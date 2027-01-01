@@ -103,10 +103,6 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "is felt."
-          },
-          {
-            "type": "paragraph",
             "text": "Nếu vẫn không thành công nhiều lần, hãy thử dùng ống có đường kính nhỏ hơn."
           },
           {
@@ -134,10 +130,6 @@ window.BOOK_CHAPTERS = [
             "caption": "Hình minh họa: Mô tả (Hình 1.1) (tr. 23)",
             "chapter": "1",
             "source": "Tài liệu dịch tiếng Việt — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)."
-          },
-          {
-            "type": "paragraph",
-            "text": "upper GI tract and patients with high risk of aspiration (e.g. kerosine oil)."
           },
           {
             "type": "image",
@@ -177,7 +169,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Hỏi: Thiếu axit dạ dày và thừa axit dạ dày: A. Thiếu axit dạ dày hoặc không có axit dạ dày: 1. Người cao tuổi trên 60 tuổi. 2. Thiếu máu ác tính. 3. Ung thư dạ dày. 4. Sau liệu pháp ức chế bơm proton. B. Tăng tiết axit dạ dày: 1. Hội chứng Zollinger-Ellison. 2. Bệnh tế bào mast toàn thân. 3. Bệnh cường tuyến cận giáp. 4. Tăng sinh tế bào G. Instruments and Bedside Procedures Tìm hiểu chi tiết về ngộ độc chất ăn mòn, quá liều thuốc, nôn ra máu. ỐNG MỞ KHÍ QUẢN (Hình 1.3)"
+            "text": "Hỏi: Thiếu axit dạ dày và thừa axit dạ dày: A. Thiếu axit dạ dày hoặc không có axit dạ dày: 1. Người cao tuổi trên 60 tuổi. 2. Thiếu máu ác tính. 3. Ung thư dạ dày. 4. Sau liệu pháp ức chế bơm proton. B. Tăng tiết axit dạ dày: 1. Hội chứng Zollinger-Ellison. 2. Bệnh tế bào mast toàn thân. 3. Bệnh cường tuyến cận giáp. 4. Tăng sinh tế bào G. Tìm hiểu chi tiết về ngộ độc chất ăn mòn, quá liều thuốc, nôn ra máu. ỐNG MỞ KHÍ QUẢN (Hình 1.3)"
           },
           {
             "type": "image",
@@ -215,10 +207,6 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "Ống mở khí quản có vòng bịt giúp ngăn ngừa sặc, giữ ống đúng vị trí và ngăn rò rỉ khí trong khi thở máy áp lực dương. Ống kim loại được sử dụng trong phẫu thuật mở khí quản vĩnh viễn, ví dụ như sau phẫu thuật cắt thanh quản."
-          },
-          {
-            "type": "paragraph",
-            "text": "laryngectomy."
           },
           {
             "type": "image",
@@ -343,10 +331,6 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "minutes or by gamma ray irradiation."
-          },
-          {
-            "type": "paragraph",
             "text": "Ống thông làm bằng cao su thiên thần (latex) có đặc tính trơ sinh học cao nhất có thể. Ống thông bằng silicon được ưu tiên sử dụng khi cần lưu giữ trong thời gian dài hoặc bệnh nhân bị dị ứng với cao su thiên thần."
           },
           {
@@ -377,7 +361,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "only. Hỏi: Hãy nêu các 'nguyên nhân y tế' thường gặp dẫn đến đặt ống thông tiểu: Ống thông tiểu có ba loại: 1. Ống thông cao su đơn giản (tự đặt ống thông gián đoạn) 2. Ống thông tự giữ (ống thông lưu): a. Ống thông Gibbons b. Ống thông Foley c. Ống thông Malecot 3. Ống thông tiểu dạng bao cao su (xem phần sau) Đặt ống thông tiểu tạm thời được thực hiện như một biện pháp cấp cứu để giảm đau do bí tiểu cấp tính. Điều này thường được thực hiện bằng cách sử dụng ống thông cao su đơn giản hoặc ống thông Gibbons."
+            "text": "Hỏi: Hãy nêu các 'nguyên nhân y tế' thường gặp dẫn đến đặt ống thông tiểu: Ống thông tiểu có ba loại: 1. Ống thông cao su đơn giản (tự đặt ống thông gián đoạn) 2. Ống thông tự giữ (ống thông lưu): a. Ống thông Gibbons b. Ống thông Foley c. Ống thông Malecot 3. Ống thông tiểu dạng bao cao su (xem phần sau) Đặt ống thông tiểu tạm thời được thực hiện như một biện pháp cấp cứu để giảm đau do bí tiểu cấp tính. Điều này thường được thực hiện bằng cách sử dụng ống thông cao su đơn giản hoặc ống thông Gibbons."
           },
           {
             "type": "paragraph",
@@ -471,7 +455,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Hỏi: Các biến chứng của thủ thuật đặt ống thông: 1. Nhiễm trùng đường tiết niệu hoặc UTI — viêm niệu đạo, viêm bàng quang (the (thường gặp nhất); sốt do đặt catheter. 2. Tổn thương niệu đạo và bàng quang do đặt ống thông, và chảy máu. 3. Tiểu ra máu sau khi đi đại tiện đột ngột và nhanh chóng. 4. Sốc (phản xạ) — hiếm gặp. 5. Lối đi giả (hiếm gặp). 6. Tắc nghẽn lòng ống thông dẫn đến tình trạng bí tiểu. nước tiểu. 7. Đặt ống thông tiểu lâu dài có thể dẫn đến loét niệu đạo, hẹp niệu đạo, hình thành sỏi bàng quang hoặc sỏi ở đầu ống thông. 8. Thủng bàng quang. Instruments and Bedside Procedures Đặt ống thông tiểu thường dẫn đến nhiễm trùng đường tiết niệu (UTI) trong vòng vài ngày hoặc vài tuần."
+            "text": "Hỏi: Các biến chứng của thủ thuật đặt ống thông: 1. Nhiễm trùng đường tiết niệu hoặc UTI — viêm niệu đạo, viêm bàng quang (the (thường gặp nhất); sốt do đặt catheter. 2. Tổn thương niệu đạo và bàng quang do đặt ống thông, và chảy máu. 3. Tiểu ra máu sau khi đi đại tiện đột ngột và nhanh chóng. 4. Sốc (phản xạ) — hiếm gặp. 5. Lối đi giả (hiếm gặp). 6. Tắc nghẽn lòng ống thông dẫn đến tình trạng bí tiểu. nước tiểu. 7. Đặt ống thông tiểu lâu dài có thể dẫn đến loét niệu đạo, hẹp niệu đạo, hình thành sỏi bàng quang hoặc sỏi ở đầu ống thông. 8. Thủng bàng quang. Đặt ống thông tiểu thường dẫn đến nhiễm trùng đường tiết niệu (UTI) trong vòng vài ngày hoặc vài tuần."
           },
           {
             "type": "paragraph",
@@ -592,7 +576,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Hỏi: Chống chỉ định của chọc hút tủy xương: 1. Nhiễm trùng hoặc nhiễm khuẩn tại chỗ; viêm xương tủy 2. Rối loạn đông máu như bệnh máu khó đông hoặc giảm tiểu cầu nặng (số lượng tiểu cầu <20000/mm3); hoặc rối loạn gan (chống chỉ định tương đối). 3. Tình trạng sức khỏe tổng quát rất kém/bệnh nhân bồn chồn. Instruments and Bedside Procedures Luôn đo số lượng tiểu cầu, BT, CT và thời gian prothrombin trước khi chọc hút. Thông thường, giảm tiểu cầu (tức là số lượng tiểu cầu <100000/mm3) không phải là chống chỉ định."
+            "text": "Hỏi: Chống chỉ định của chọc hút tủy xương: 1. Nhiễm trùng hoặc nhiễm khuẩn tại chỗ; viêm xương tủy 2. Rối loạn đông máu như bệnh máu khó đông hoặc giảm tiểu cầu nặng (số lượng tiểu cầu <20000/mm3); hoặc rối loạn gan (chống chỉ định tương đối). 3. Tình trạng sức khỏe tổng quát rất kém/bệnh nhân bồn chồn. Luôn đo số lượng tiểu cầu, BT, CT và thời gian prothrombin trước khi chọc hút. Thông thường, giảm tiểu cầu (tức là số lượng tiểu cầu <100000/mm3) không phải là chống chỉ định."
           },
           {
             "type": "paragraph",
@@ -653,10 +637,6 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "\"Chọc hút máu\" là dịch tủy xương đã bị pha loãng rất nhiều với máu."
-          },
-          {
-            "type": "paragraph",
-            "text": "blood."
           }
         ]
       },
@@ -715,7 +695,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "7. Các bệnh truyền nhiễm hoặc bệnh u hạt, ví dụ như bệnh lao, bệnh brucelosis, bệnh leptospirosis, bệnh amebiasis, bệnh sarcoidosis. 8. U lympho (sinh thiết gan để xác định giai đoạn), dị sản tủy. 9. Gan to hoặc vàng da không rõ nguyên nhân, hoặc tăng men gan; sốt không rõ nguyên nhân. 10. Sau ghép gan (để đánh giá tình trạng thải ghép và mức độ tái phát bệnh). Instruments and Bedside Procedures and intensity of recurrence of disease)."
+            "text": "7. Các bệnh truyền nhiễm hoặc bệnh u hạt, ví dụ như bệnh lao, bệnh brucelosis, bệnh leptospirosis, bệnh amebiasis, bệnh sarcoidosis. 8. U lympho (sinh thiết gan để xác định giai đoạn), dị sản tủy. 9. Gan to hoặc vàng da không rõ nguyên nhân, hoặc tăng men gan; sốt không rõ nguyên nhân. 10. Sau ghép gan (để đánh giá tình trạng thải ghép và mức độ tái phát bệnh). and intensity of recurrence of disease)."
           },
           {
             "type": "paragraph",
@@ -832,7 +812,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "A Instruments and Bedside Procedures B."
+            "text": "A."
           },
           {
             "type": "image",
@@ -965,7 +945,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "6. Điều trị đau đầu bằng cách uống nhiều nước, tiêu thụ caffeine và sử dụng thuốc chống viêm không steroid (NSAID). Instruments and Bedside Procedures Gần đây, chứng đau đầu kéo dài đang được điều trị bằng phương pháp \"vá máu tự thân trong dịch não tủy\", tức là tiêm 20 ml máu tĩnh mạch của bệnh nhân vào dịch não tủy."
+            "text": "6. Điều trị đau đầu bằng cách uống nhiều nước, tiêu thụ caffeine và sử dụng thuốc chống viêm không steroid (NSAID). Gần đây, chứng đau đầu kéo dài đang được điều trị bằng phương pháp \"vá máu tự thân trong dịch não tủy\", tức là tiêm 20 ml máu tĩnh mạch của bệnh nhân vào dịch não tủy."
           },
           {
             "type": "paragraph",
@@ -1027,10 +1007,6 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "per second on lumbar puncture."
-          },
-          {
-            "type": "paragraph",
             "text": "c. Màu sắc: Trong suốt hoặc không màu d. Độ pH và tỷ trọng: lần lượt là 7,31–7,34 và 1007, độ thẩm thấu: 292–297 mOsmol/kg nước e. Sinh hóa: i. Protein: 20–40 mg% ii. Đường: 40–80 mg% (thường bằng 1/2 đến 2/3 nồng độ đường huyết ngẫu nhiên) iii."
           },
           {
@@ -1040,10 +1016,6 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "Nồng độ amoniac trong dịch não tủy (bình thường: 25–80 µg/dL) có thể tăng cao trong bệnh não gan."
-          },
-          {
-            "type": "paragraph",
-            "text": "hepatic encephalopathy."
           },
           {
             "type": "paragraph",
@@ -1154,7 +1126,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Nuôi cấy thông thường không cho thấy sự phát triển (vô trùng) Instruments and Bedside Procedures Cục máu đông dạng mạng nhện cho thấy sự gia tăng nhẹ đến vừa phải lượng protein cùng với fibrinogen trong dịch não tủy."
+            "text": "Nuôi cấy thông thường không cho thấy sự phát triển (vô trùng) Cục máu đông dạng mạng nhện cho thấy sự gia tăng nhẹ đến vừa phải lượng protein cùng với fibrinogen trong dịch não tủy."
           },
           {
             "type": "paragraph",
@@ -1426,7 +1398,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Instruments and Bedside Procedures Công dụng 1. Để khắc phục tình trạng mất nước muối (ví dụ như tiêu chảy và nôn mửa). 2. Để khắc phục tình trạng mất nước và giảm thể tích máu. 3. Hoạt động như một phương tiện để truyền thuốc qua đường tĩnh mạch (ví dụ: sắt- (Truyền dịch sucrose). 4. Để duy trì cân bằng dịch trong cơ thể bằng đường tĩnh mạch khi không thể uống dịch qua đường miệng. 5. Trong điều trị nhiễm kiềm."
+            "text": "Công dụng 1. Để khắc phục tình trạng mất nước muối (ví dụ như tiêu chảy và nôn mửa). 2. Để khắc phục tình trạng mất nước và giảm thể tích máu. 3. Hoạt động như một phương tiện để truyền thuốc qua đường tĩnh mạch (ví dụ: sắt- (Truyền dịch sucrose). 4. Để duy trì cân bằng dịch trong cơ thể bằng đường tĩnh mạch khi không thể uống dịch qua đường miệng. 5. Trong điều trị nhiễm kiềm."
           },
           {
             "type": "paragraph",
@@ -1525,10 +1497,6 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "pH of blood varies between 7.38 and 7.44 (average 7.40)."
-          },
-          {
-            "type": "paragraph",
             "text": "Remember, IV fluid is ‘infused’ while blood is ‘transfused’."
           },
           {
@@ -1563,7 +1531,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Viêm phổi, hen phế quản, phù phổi cấp tính, độ cao (do thiếu oxy). 2. Tập thể dục. 3. Lo lắng, sốt, quá liều salicylate (do kích thích trung tâm hô hấp). 4. Tăng thông khí do chứng cuồng loạn. Instruments and Bedside Procedures Hỏi: Khoảng trống anion trong 'nhiễm toan chuyển hóa' là gì?"
+            "text": "Viêm phổi, hen phế quản, phù phổi cấp tính, độ cao (do thiếu oxy). 2. Tập thể dục. 3. Lo lắng, sốt, quá liều salicylate (do kích thích trung tâm hô hấp). 4. Tăng thông khí do chứng cuồng loạn. Hỏi: Khoảng trống anion trong 'nhiễm toan chuyển hóa' là gì?"
           },
           {
             "type": "paragraph",
@@ -1751,19 +1719,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "made by small sea fish."
-          },
-          {
-            "type": "paragraph",
             "text": "Hỏi: Kim khâu: Mô tả và công dụng (Hình 1.10E): Kim BD có đầu vát, thân và vai kim đều được vát. Phần đế của kim tiêm có thể được gắn trực tiếp vào đầu vòi của ống tiêm; hệ thống Leur Lock dùng để cố định kim tiêm với ống tiêm trước đây hiện không còn được bán nữa. Kim tiêm có nhiều kích cỡ khác nhau, ví dụ như số 20, tức là có độ dày 1/20 inch. Số càng cao thì kim càng mảnh. Hiện nay, có loại kim tiêm dùng một lần, chỉ cần sử dụng một lần rồi vứt đi."
           },
           {
             "type": "paragraph",
-            "text": "Các công dụng khác nhau: Dùng để tiêm bắp (số 22–24), để lấy máu và truyền tĩnh mạch (số 18–20), để lấy máu từ người hiến tặng (số 16), và để hút dịch đặc từ các khoang cơ thể khác nhau (số 12–14). Việc khử trùng được thực hiện bằng cách đun sôi kim tiêm trong 30 phút hoặc bằng phương pháp hấp tiệt trùng. Hình 1.10E: Kim tiêm dưới da Hỏi: Phương pháp trích máu là gì? Khi các tĩnh mạch bị xẹp và việc chọc tĩnh mạch khó khăn, thông thường tĩnh mạch hiển ở mắt cá chân sẽ được bộc lộ ra bên ngoài để duy trì truyền dịch tĩnh mạch."
-          },
-          {
-            "type": "paragraph",
-            "text": "bằng cách rạch một đường nhỏ, và được gọi là trích máu hoặc 'cắt bỏ' ( xem thêm trang 19)."
+            "text": "Các công dụng khác nhau: Dùng để tiêm bắp (số 22–24), để lấy máu và truyền tĩnh mạch (số 18–20), để lấy máu từ người hiến tặng (số 16), và để hút dịch đặc từ các khoang cơ thể khác nhau (số 12–14). Việc khử trùng được thực hiện bằng cách đun sôi kim tiêm trong 30 phút hoặc bằng phương pháp hấp tiệt trùng. Hình 1.10E: Kim tiêm dưới da Hỏi: Phương pháp trích máu là gì? Khi các tĩnh mạch bị xẹp và việc chọc tĩnh mạch khó khăn, thông thường tĩnh mạch hiển ở mắt cá chân sẽ được bộc lộ ra bên ngoài để duy trì truyền dịch tĩnh mạch bằng cách rạch một đường nhỏ, và được gọi là trích máu hoặc 'cắt bỏ' ( xem thêm trang 19)."
           },
           {
             "type": "paragraph",
@@ -1974,10 +1934,6 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "which are more acceptable than CSII."
-          },
-          {
-            "type": "paragraph",
             "text": "Phương pháp \"vòng hở\" có thể được sử dụng qua đường tiêm dưới da, tiêm tĩnh mạch hoặc tiêm phúc mạc."
           },
           {
@@ -2057,7 +2013,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Thành phần Thành phần (tính bằng gam/lít nước) Instruments and Bedside Procedures NaCl (muối ăn) 3.5 2,5 NaHCO3 (baking soda) hoặc 2.9 Trisodium citrate dihydrat KCl 1,5 20.0 Glucose (khan) Nồng độ (mEq/L): Na+ 90, K+ 20, Cl–80, HCO3 – citrate 10, hoặc glucose 111 và độ thẩm thấu 311."
+            "text": "Thành phần Thành phần (tính bằng gam/lít nước) NaCl (muối ăn) 3.5 2,5 NaHCO3 (baking soda) hoặc 2.9 Trisodium citrate dihydrat KCl 1,5 20.0 Glucose (khan) Nồng độ (mEq/L): Na+ 90, K+ 20, Cl–80, HCO3 – citrate 10, hoặc glucose 111 và độ thẩm thấu 311."
           },
           {
             "type": "paragraph",
@@ -2113,10 +2069,6 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "tropics."
-          },
-          {
-            "type": "paragraph",
             "text": "Hỏi: Độ thẩm thấu của máu, nước tiểu, phân và dịch não tủy: Độ thẩm thấu là phép đo nồng độ của tất cả các hạt chất tan trên mỗi kilogram dung dịch. Máu (huyết tương): 280–300 mOsmol/kg nước Nước tiểu: 400–750 mOsmol/kg nước Phân: 290 mOsmol/kg nước Dịch não tủy: 292–297 mOsmol/kg nước Độ thẩm thấu của huyết tương (mOsmol/kg) = 2 [Na+ (mmol/L) + K+] (mmol/L)] + glucose (mmol/L) + BUN (mmol/L). Glucose và BUN được chuyển đổi sang mmol/L bằng cách chia nồng độ tính bằng mg/dL cho 18 và 2,8 tương ứng. Độ thẩm thấu cũng có thể được đo bằng phương pháp đo độ thẩm thấu."
           },
           {
@@ -2138,10 +2090,6 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "Mót rặn là cảm giác đi ngoài không hết, kèm theo nhu cầu đi đại tiện liên tục."
-          },
-          {
-            "type": "paragraph",
-            "text": "desire for defecation."
           },
           {
             "type": "paragraph",
@@ -2172,7 +2120,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Instruments and Bedside Procedures Hỏi: Bệnh tiêu chảy cấp do nhiễm trùng ở trẻ em: Các nguyên nhân phổ biến là: 1. Virus: Virus Rota (30–40%), virus Norwalk 2. Vi khuẩn: a. Vi khuẩn E. coli - Chủng gây độc ruột (30-40%) b. Vi khuẩn V. cholerae (kiểu hình El Tor) c. Salmonella d. Shigella e. Campylobacter jejuni f. Vi khuẩn Clostridium difficile 3. Ký sinh trùng: Glardia lamblia, Entamoeba histolytica, Plasmodium falciparum (Sốt rét lạnh) 4. Nấm: Candida albicans."
+            "text": "Hỏi: Bệnh tiêu chảy cấp do nhiễm trùng ở trẻ em: Các nguyên nhân phổ biến là: 1. Virus: Virus Rota (30–40%), virus Norwalk 2. Vi khuẩn: a. Vi khuẩn E. coli - Chủng gây độc ruột (30-40%) b. Vi khuẩn V. cholerae (kiểu hình El Tor) c. Salmonella d. Shigella e. Campylobacter jejuni f. Vi khuẩn Clostridium difficile 3. Ký sinh trùng: Glardia lamblia, Entamoeba histolytica, Plasmodium falciparum (Sốt rét lạnh) 4. Nấm: Candida albicans."
           },
           {
             "type": "paragraph",
@@ -2286,7 +2234,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Máy đo huyết áp Instruments and Bedside Procedures A B"
+            "text": "Máy đo huyết áp B."
           },
           {
             "type": "image",
@@ -2317,10 +2265,6 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "Máy đo huyết áp điện tử (kỹ thuật số) được người dân sử dụng tại nhà (loại thứ ba)."
-          },
-          {
-            "type": "paragraph",
-            "text": "home (third type)."
           }
         ]
       },
@@ -2449,7 +2393,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Hỏi: Nguyên nhân gây tăng huyết áp thứ phát: Tăng huyết áp toàn thân có hai loại: vô căn và thứ phát. Các nguyên nhân thứ phát bao gồm: i. Hệ mạch máu: a. Hẹp động mạch chủ. b. Viêm động mạch chủ không đặc hiệu. ii. Thận: a. Viêm cầu thận cấp tính và mãn tính. b. Bệnh thận do tiểu đường. c. Bệnh thận đa nang. d. Hẹp động mạch thận. e. Viêm bể thận mạn tính. f. Tổn thương thận do các bệnh lý mạch máu collagen (ví dụ như lupus ban đỏ hệ thống). g. Instruments and Bedside Procedures Suy thận mãn tính: iii. Nội tiết: a. Hội chứng Cushing. b. U tuyến thượng thận. c. Hội chứng Conn. d. Bệnh to đầu chi. e."
+            "text": "Hỏi: Nguyên nhân gây tăng huyết áp thứ phát: Tăng huyết áp toàn thân có hai loại: vô căn và thứ phát. Các nguyên nhân thứ phát bao gồm: i. Hệ mạch máu: a. Hẹp động mạch chủ. b. Viêm động mạch chủ không đặc hiệu. ii. Thận: a. Viêm cầu thận cấp tính và mãn tính. b. Bệnh thận do tiểu đường. c. Bệnh thận đa nang. d. Hẹp động mạch thận. e. Viêm bể thận mạn tính. f. Tổn thương thận do các bệnh lý mạch máu collagen (ví dụ như lupus ban đỏ hệ thống). g. Suy thận mãn tính: iii. Nội tiết: a. Hội chứng Cushing. b. U tuyến thượng thận. c. Hội chứng Conn. d. Bệnh to đầu chi. e."
           },
           {
             "type": "paragraph",
@@ -2617,7 +2561,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Instruments and Bedside Procedures Các vị trí đo nhiệt độ: Miệng, nách, trực tràng, thái dương (nhiệt kế đặt trên trán) và màng nhĩ."
+            "text": "Các vị trí đo nhiệt độ: Miệng, nách, trực tràng, thái dương (nhiệt kế đặt trên trán) và màng nhĩ."
           },
           {
             "type": "paragraph",
@@ -2762,7 +2706,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Hỏi: Các công dụng khác nhau: Để thu thập thông tin về: 1. Phản xạ sâu hoặc giật cơ (gõ vào gân bị kéo căng). 2. Phản xạ bề mặt (sử dụng thân có đầu tù). 3. Kỹ thuật kích thích co giật cơ (đánh vào một nhóm cơ lớn). 4. Chứng co cứng cơ (đánh vào vùng mô cái của lòng bàn tay). 5. Dấu hiệu Chvostek (gõ vào dây thần kinh mặt phía trước tai) - hiện tượng co giật cơ mặt được quan sát thấy trong bệnh co cứng cơ. 6. Khi gõ vào ngực, có thể dùng búa như một \"ngón tay gõ\". Instruments and Bedside Procedures Đọc kỹ tất cả các phản xạ nông (đặc biệt là phản xạ gan bàn chân) và phản xạ sâu."
+            "text": "Hỏi: Các công dụng khác nhau: Để thu thập thông tin về: 1. Phản xạ sâu hoặc giật cơ (gõ vào gân bị kéo căng). 2. Phản xạ bề mặt (sử dụng thân có đầu tù). 3. Kỹ thuật kích thích co giật cơ (đánh vào một nhóm cơ lớn). 4. Chứng co cứng cơ (đánh vào vùng mô cái của lòng bàn tay). 5. Dấu hiệu Chvostek (gõ vào dây thần kinh mặt phía trước tai) - hiện tượng co giật cơ mặt được quan sát thấy trong bệnh co cứng cơ. 6. Khi gõ vào ngực, có thể dùng búa như một \"ngón tay gõ\". Đọc kỹ tất cả các phản xạ nông (đặc biệt là phản xạ gan bàn chân) và phản xạ sâu."
           }
         ]
       },
@@ -2885,7 +2829,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Hỏi: Nguyên nhân gây cứng hàm hoặc co cứng cơ hàm: Chứng cứng hàm phát triển do co thắt không tự chủ kéo dài của các cơ nhai và được thấy trong: 1. Uốn ván, 2. Răng khôn mọc lệch, 3. Áp xe quanh amidan, áp xe răng, viêm họng Ludwig, 4. Viêm amidan nang cấp tính, 5. Viêm khớp thái dương hàm hoặc viêm khớp dạng thấp, 6. Rối loạn vận động do thuốc (metoclopramide, phenothiazine), 7. Co cứng cơ, ngộ độc strychnine, 8. Viêm tuyến mang tai, quai bị, 9. Rắn cắn thuộc nhóm Hydrophidae, 10. Bệnh dại, 11. Tăng thân nhiệt ác tính, 12. Chứng cuồng loạn. Instruments and Bedside Procedures Hỏi: \"Thử nghiệm bằng thìa\" là gì? Ở người khỏe mạnh, chạm vào thành họng sau bằng thìa sẽ gây phản xạ mở miệng. Trong bệnh uốn ván, nghịch lý thay, miệng lại khép lại theo cách khiến thìa không thể dễ dàng rút ra. Do đó, nghiệm pháp thìa dương tính trong bệnh uốn ván."
+            "text": "Hỏi: Nguyên nhân gây cứng hàm hoặc co cứng cơ hàm: Chứng cứng hàm phát triển do co thắt không tự chủ kéo dài của các cơ nhai và được thấy trong: 1. Uốn ván, 2. Răng khôn mọc lệch, 3. Áp xe quanh amidan, áp xe răng, viêm họng Ludwig, 4. Viêm amidan nang cấp tính, 5. Viêm khớp thái dương hàm hoặc viêm khớp dạng thấp, 6. Rối loạn vận động do thuốc (metoclopramide, phenothiazine), 7. Co cứng cơ, ngộ độc strychnine, 8. Viêm tuyến mang tai, quai bị, 9. Rắn cắn thuộc nhóm Hydrophidae, 10. Bệnh dại, 11. Tăng thân nhiệt ác tính, 12. Chứng cuồng loạn. Hỏi: \"Thử nghiệm bằng thìa\" là gì? Ở người khỏe mạnh, chạm vào thành họng sau bằng thìa sẽ gây phản xạ mở miệng. Trong bệnh uốn ván, nghịch lý thay, miệng lại khép lại theo cách khiến thìa không thể dễ dàng rút ra. Do đó, nghiệm pháp thìa dương tính trong bệnh uốn ván."
           },
           {
             "type": "paragraph",
@@ -3172,7 +3116,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Câu hỏi: Ưu điểm và nhược điểm: Thuận lợi: 1. Nó giúp cho bình xịt hít (MDI) dễ sử dụng hơn và tăng hiệu quả. Thuốc được đưa ra từ MDI không bị lãng phí hoặc thất thoát vì nó được giữ bên trong một \"không gian\" kín. 2. Không cần sự phối hợp chặt chẽ giữa bệnh nhân (ví dụ: kích hoạt bình xịt và hít vào) vì bệnh nhân hít vào từ bình. 3. Khả năng phát triển bệnh nấm miệng với Liều corticosteroid dạng hít được giảm. 4. Chi phí thấp, dễ mang theo, không cần điện (so với máy phun khí dung). 5. Có ích cho trẻ em và người cao tuổi. 6. Lượng thuốc còn sót lại trong miệng ít hơn so với các phương pháp khác. đến MDI. Instruments and Bedside Procedures Nhược điểm: Thiết bị này khá lớn, khó mang theo bên người."
+            "text": "Câu hỏi: Ưu điểm và nhược điểm: Thuận lợi: 1. Nó giúp cho bình xịt hít (MDI) dễ sử dụng hơn và tăng hiệu quả. Thuốc được đưa ra từ MDI không bị lãng phí hoặc thất thoát vì nó được giữ bên trong một \"không gian\" kín. 2. Không cần sự phối hợp chặt chẽ giữa bệnh nhân (ví dụ: kích hoạt bình xịt và hít vào) vì bệnh nhân hít vào từ bình. 3. Khả năng phát triển bệnh nấm miệng với Liều corticosteroid dạng hít được giảm. 4. Chi phí thấp, dễ mang theo, không cần điện (so với máy phun khí dung). 5. Có ích cho trẻ em và người cao tuổi. 6. Lượng thuốc còn sót lại trong miệng ít hơn so với các phương pháp khác. đến MDI. Nhược điểm: Thiết bị này khá lớn, khó mang theo bên người."
           },
           {
             "type": "paragraph",
@@ -3341,7 +3285,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "3. Ống bịt được rút ra và phần trực tràng dưới được quan sát bằng đèn pin khi ánh sáng chiếu qua ống thông. Sau đó, ống thông được rút ra từ từ, và trực tràng cùng ống hậu môn được quan sát để phát hiện bất kỳ bệnh lý nào. Instruments and Bedside Procedures Hỏi: Những yếu tố hấp dẫn khi có bệnh trĩ nội: 1. Rặn khi đi đại tiện (ví dụ như táo bón mãn tính). 2. Mang thai, u tử cung. 3. Tăng áp lực tĩnh mạch cửa, ví dụ như xơ gan. 4. Rặn tiểu liên tục (ví dụ như BHP). 5. Ung thư trực tràng. 6. Thường xuyên nâng vật nặng. 7. Béo phì. 8. Quan hệ tình dục qua đường hậu môn."
+            "text": "3. Ống bịt được rút ra và phần trực tràng dưới được quan sát bằng đèn pin khi ánh sáng chiếu qua ống thông. Sau đó, ống thông được rút ra từ từ, và trực tràng cùng ống hậu môn được quan sát để phát hiện bất kỳ bệnh lý nào. Hỏi: Những yếu tố hấp dẫn khi có bệnh trĩ nội: 1. Rặn khi đi đại tiện (ví dụ như táo bón mãn tính). 2. Mang thai, u tử cung. 3. Tăng áp lực tĩnh mạch cửa, ví dụ như xơ gan. 4. Rặn tiểu liên tục (ví dụ như BHP). 5. Ung thư trực tràng. 6. Thường xuyên nâng vật nặng. 7. Béo phì. 8. Quan hệ tình dục qua đường hậu môn."
           },
           {
             "type": "paragraph",
@@ -3420,10 +3364,6 @@ window.BOOK_CHAPTERS = [
             "text": "Để tránh làm tổn thương các mạch máu thận, vị trí sinh thiết lý tưởng thường là cực dưới của thận. Có thể sử dụng kim Vim-Silverman thay cho kim Trucut. Trong trường hợp tổn thương hai bên thận, tốt nhất nên chọn bên trái để sinh thiết."
           },
           {
-            "type": "paragraph",
-            "text": "for biopsy."
-          },
-          {
             "type": "image",
             "file": "img_078.jpg",
             "width": 532,
@@ -3463,7 +3403,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "4. Sau khi chọc hút dịch ổ bụng, vị trí chọc kim được bịt kín bằng cồn benzoin. Sau đó, dịch ổ bụng được gửi đi để nghiên cứu vật lý, sinh hóa, tế bào học và vi khuẩn học; có thể tiến hành nuôi cấy dịch. Instruments and Bedside Procedures Thông thường không cần dùng thuốc tiền gây mê và gây tê cục bộ. Đối với bệnh nhân bồn chồn, có thể tiêm dung dịch lignocaine 2% vào da và mô dưới da. Trong trường hợp dịch màng bụng tích tụ ít, có thể thử chọc hút dịch màng bụng ở tư thế ngồi của bệnh nhân."
+            "text": "4. Sau khi chọc hút dịch ổ bụng, vị trí chọc kim được bịt kín bằng cồn benzoin. Sau đó, dịch ổ bụng được gửi đi để nghiên cứu vật lý, sinh hóa, tế bào học và vi khuẩn học; có thể tiến hành nuôi cấy dịch. Thông thường không cần dùng thuốc tiền gây mê và gây tê cục bộ. Đối với bệnh nhân bồn chồn, có thể tiêm dung dịch lignocaine 2% vào da và mô dưới da. Trong trường hợp dịch màng bụng tích tụ ít, có thể thử chọc hút dịch màng bụng ở tư thế ngồi của bệnh nhân."
           },
           {
             "type": "paragraph",
@@ -3476,10 +3416,6 @@ window.BOOK_CHAPTERS = [
         "code": "1.24",
         "title": "Nguyên nhân gây ra hiện tượng vòi nước không chảy",
         "blocks": [
-          {
-            "type": "paragraph",
-            "text": "steadily as fluid starts coming out."
-          },
           {
             "type": "image",
             "file": "img_079.jpg",
@@ -3535,10 +3471,6 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "Việc truyền thuốc (thuốc gây độc tế bào, tetracycline) được thực hiện trong trường hợp tràn dịch màng phổi ác tính."
-          },
-          {
-            "type": "paragraph",
-            "text": "malignant pleural effusion."
           },
           {
             "type": "paragraph",
@@ -3622,7 +3554,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Instruments and Bedside Procedures 4. Màu trắng sữa — Dạng dịch dưỡng chấp. 5. Mủ đặc—Tràn mủ màng phổi (Hình 1.40). 6. Sự tái tích tụ nhanh chóng sau khi hút dịch - dấu hiệu rất rõ ràng của bệnh ác tính."
+            "text": "4. Màu trắng sữa — Dạng dịch dưỡng chấp. 5. Mủ đặc—Tràn mủ màng phổi (Hình 1.40). 6. Sự tái tích tụ nhanh chóng sau khi hút dịch - dấu hiệu rất rõ ràng của bệnh ác tính."
           },
           {
             "type": "paragraph",
@@ -3741,7 +3673,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Sự tắc nghẽn nghiêm trọng dòng máu chảy vào tâm thất dẫn đến suy tim cấp tính. Instruments and Bedside Procedures Hỏi: Biến chứng: 1. Cơn ngất do phản xạ phế vị hoặc sốc phản xạ phế vị. 2. Rối loạn nhịp tim (ví dụ như nhịp nhanh thất) và tử vong đột ngột. 3. Tổn thương cơ tim hoặc phổi. 4. Tổn thương động mạch vành/động mạch vú trong. 5. Thủng tâm nhĩ phải hoặc nón phổi là trường hợp hiếm gặp. nhưng có thể gây nguy hiểm đến tính mạng. 6. Tràn khí màng ngoài tim, tràn máu màng ngoài tim hoặc tràn mủ màng ngoài tim. 7. Nhiễm trùng khoang màng phổi trái (đặc biệt khi dẫn lưu mủ màng ngoài tim qua đường đỉnh). 8. Đau vai trái. 9. Tổn thương gan hoặc cơ hoành trong phương pháp tiếp cận dưới sườn (tức là vùng thượng vị)."
+            "text": "Sự tắc nghẽn nghiêm trọng dòng máu chảy vào tâm thất dẫn đến suy tim cấp tính. Hỏi: Biến chứng: 1. Cơn ngất do phản xạ phế vị hoặc sốc phản xạ phế vị. 2. Rối loạn nhịp tim (ví dụ như nhịp nhanh thất) và tử vong đột ngột. 3. Tổn thương cơ tim hoặc phổi. 4. Tổn thương động mạch vành/động mạch vú trong. 5. Thủng tâm nhĩ phải hoặc nón phổi là trường hợp hiếm gặp. nhưng có thể gây nguy hiểm đến tính mạng. 6. Tràn khí màng ngoài tim, tràn máu màng ngoài tim hoặc tràn mủ màng ngoài tim. 7. Nhiễm trùng khoang màng phổi trái (đặc biệt khi dẫn lưu mủ màng ngoài tim qua đường đỉnh). 8. Đau vai trái. 9. Tổn thương gan hoặc cơ hoành trong phương pháp tiếp cận dưới sườn (tức là vùng thượng vị)."
           }
         ]
       }
@@ -3787,7 +3719,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Vĩ mô (tức là tổng quát) (Hình 2.1) a. Giai đoạn I hoặc giai đoạn sung huyết/ứ huyết (1-2 ngày): Phổi giãn nở và có màu đỏ xám; có các vết lõm trên bề mặt. Pathology Specimens “Kể lại quá khứ, chẩn đoán hiện tại, dự báo tương lai.” —Hippocrates (460 TCN–370 TCN), bác sĩ Hy Lạp cổ đại sống trong thời kỳ cổ điển của Hy Lạp và được coi là một trong những nhân vật xuất sắc nhất trong lịch sử y học—'Cha đẻ của y học' Áp lực (phù nề). Chất lỏng sủi bọt chảy ra từ bề mặt vết cắt khi ấn vào."
+            "text": "Vĩ mô (tức là tổng quát) (Hình 2.1) a. Giai đoạn I hoặc giai đoạn sung huyết/ứ huyết (1-2 ngày): Phổi giãn nở và có màu đỏ xám; có các vết lõm trên bề mặt. “Kể lại quá khứ, chẩn đoán hiện tại, dự báo tương lai.” —Hippocrates (460 TCN–370 TCN), bác sĩ Hy Lạp cổ đại sống trong thời kỳ cổ điển của Hy Lạp và được coi là một trong những nhân vật xuất sắc nhất trong lịch sử y học—'Cha đẻ của y học' Áp lực (phù nề). Chất lỏng sủi bọt chảy ra từ bề mặt vết cắt khi ấn vào."
           },
           {
             "type": "image",
@@ -3841,7 +3773,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Câu trả lời mẫu: Đây là mẫu mô phổi cho thấy một khoang lớn ở phần giữa - đó là áp xe phổi. Pathology Specimens"
+            "text": "Câu trả lời mẫu: Đây là mẫu mô phổi cho thấy một khoang lớn ở phần giữa - đó là áp xe phổi."
           },
           {
             "type": "image",
@@ -3936,7 +3868,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "tuberculosis 7. Kính hiển vi — Cấu trúc của củ lao 7. Kính hiển vi — Cấu trúc của ổ áp xe"
+            "text": "Kính hiển vi — Cấu trúc của củ lao 7. Kính hiển vi — Cấu trúc của ổ áp xe"
           },
           {
             "type": "image",
@@ -3982,7 +3914,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Đôi khi không thấy sự phát triển nào, thay vào đó là sự dày lên, sần sùi và hẹp lại của thành phế quản do các mô xơ màu trắng. Trong thể lan tỏa, toàn bộ phổi có thể bị lấp đầy bởi các khối u ác tính. Các hạch bạch huyết phế quản có thể bị sưng to. Những thay đổi thứ phát ở các phần khác của phổi dẫn đến xẹp phổi, giãn phế quản và hình thành áp xe. Màng phổi phía trên có thể dày lên và dính vào thành phổi. Pathology Specimens Kính hiển vi a. Ung thư biểu mô tế bào vảy: Biểu mô phế quản biến đổi thành dạng tế bào vảy do dị sản và khối u bắt nguồn từ tế bào vảy này còn được gọi là ung thư biểu mô thượng bì."
+            "text": "Đôi khi không thấy sự phát triển nào, thay vào đó là sự dày lên, sần sùi và hẹp lại của thành phế quản do các mô xơ màu trắng. Trong thể lan tỏa, toàn bộ phổi có thể bị lấp đầy bởi các khối u ác tính. Các hạch bạch huyết phế quản có thể bị sưng to. Những thay đổi thứ phát ở các phần khác của phổi dẫn đến xẹp phổi, giãn phế quản và hình thành áp xe. Màng phổi phía trên có thể dày lên và dính vào thành phổi. Kính hiển vi a. Ung thư biểu mô tế bào vảy: Biểu mô phế quản biến đổi thành dạng tế bào vảy do dị sản và khối u bắt nguồn từ tế bào vảy này còn được gọi là ung thư biểu mô thượng bì."
           },
           {
             "type": "paragraph",
@@ -4086,7 +4018,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Các phần khỏe mạnh của khối u có thể có màu vàng óng (do sự lắng đọng cholesterol và chất béo), nhưng cũng có thể có màu trắng. 2. Các vùng khác có thể biểu hiện xơ hóa, hoại tử, xuất huyết hoặc thay đổi dạng nang (chứa dịch trong hoặc dịch xuất huyết; nang có thể có màu đỏ, nâu, xanh lá cây hoặc đen). Pathology Specimens Kính hiển vi Không giống như vẻ ngoài đa dạng khi quan sát bằng mắt thường, bệnh u thận ác tính (hyper-nephroma) có đặc điểm là hình dạng đồng nhất khi quan sát dưới kính hiển vi. 1."
+            "text": "Các phần khỏe mạnh của khối u có thể có màu vàng óng (do sự lắng đọng cholesterol và chất béo), nhưng cũng có thể có màu trắng. 2. Các vùng khác có thể biểu hiện xơ hóa, hoại tử, xuất huyết hoặc thay đổi dạng nang (chứa dịch trong hoặc dịch xuất huyết; nang có thể có màu đỏ, nâu, xanh lá cây hoặc đen). Kính hiển vi Không giống như vẻ ngoài đa dạng khi quan sát bằng mắt thường, bệnh u thận ác tính (hyper-nephroma) có đặc điểm là hình dạng đồng nhất khi quan sát dưới kính hiển vi. 1."
           }
         ]
       },
@@ -4211,7 +4143,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Kính hiển vi a. Bào tương của các sợi cơ trơn nội mạc tích tụ lipid và biến đổi thành các tế bào bọt. b. Các tế bào bọt chết đi và giải phóng chất bên trong; xuất hiện các bể lipid ngoại bào. Điều này dẫn đến sự hình thành các khe hở điển hình trong tinh thể cholesterol. c. Mô liên kết của lớp nội mạc nằm trên lớp lắng đọng cholesterol trở nên dày lên: Đây là phần xơ cứng của bệnh xơ vữa động mạch. d. Mảng xơ mỡ trưởng thành bao gồm một lõi lipid ngoại bào được bao quanh bởi các tế bào cơ trơn và được ngăn cách với lòng mạch bởi mô xơ giàu collagen. Có thể có sự hình thành mạch máu bên dưới mảng xơ mỡ. e. Có thể ghi nhận hiện tượng xuất huyết, hình thành huyết khối hoặc vôi hóa. Pathology Specimens may be noted."
+            "text": "Kính hiển vi a. Bào tương của các sợi cơ trơn nội mạc tích tụ lipid và biến đổi thành các tế bào bọt. b. Các tế bào bọt chết đi và giải phóng chất bên trong; xuất hiện các bể lipid ngoại bào. Điều này dẫn đến sự hình thành các khe hở điển hình trong tinh thể cholesterol. c. Mô liên kết của lớp nội mạc nằm trên lớp lắng đọng cholesterol trở nên dày lên: Đây là phần xơ cứng của bệnh xơ vữa động mạch. d. Mảng xơ mỡ trưởng thành bao gồm một lõi lipid ngoại bào được bao quanh bởi các tế bào cơ trơn và được ngăn cách với lòng mạch bởi mô xơ giàu collagen. Có thể có sự hình thành mạch máu bên dưới mảng xơ mỡ. e. Có thể ghi nhận hiện tượng xuất huyết, hình thành huyết khối hoặc vôi hóa. may be noted."
           },
           {
             "type": "image",
@@ -4330,7 +4262,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "(Dạng nốt hoặc lan tỏa) có thể được nhìn thấy với một vài nốt nhỏ mọc rải rác ở ngoại vi. Các phần gan xen kẽ rất cứng vì u gan thường gặp ở bệnh nhân xơ gan. Các mạch máu hoặc ống mật có thể bị ảnh hưởng do sự lan rộng. Pathology Specimens"
+            "text": "(Dạng nốt hoặc lan tỏa) có thể được nhìn thấy với một vài nốt nhỏ mọc rải rác ở ngoại vi. Các phần gan xen kẽ rất cứng vì u gan thường gặp ở bệnh nhân xơ gan. Các mạch máu hoặc ống mật có thể bị ảnh hưởng do sự lan rộng."
           },
           {
             "type": "image",
@@ -4378,7 +4310,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Radiology “Những phát minh vĩ đại được tạo ra một cách tình cờ ít hơn nhiều so với suy nghĩ của nhiều người.” —William Cecil Dampier (1867-1952), một nhà khoa học, nhà nông học và nhà sử học khoa học người Anh, khi đề cập đến việc Wilhelm Roentgen tình cờ phát hiện ra tia X."
+            "text": "“Những phát minh vĩ đại được tạo ra một cách tình cờ ít hơn nhiều so với suy nghĩ của nhiều người.” —William Cecil Dampier (1867-1952), một nhà khoa học, nhà nông học và nhà sử học khoa học người Anh, khi đề cập đến việc Wilhelm Roentgen tình cờ phát hiện ra tia X."
           },
           {
             "type": "paragraph",
@@ -4448,7 +4380,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Mỗi phần được mô tả ngắn gọn bên dưới: 1. Xem 2. Tiếp xúc } Được mô tả ở trên 3. Tập trung hóa 4. Cấu trúc xương (ví dụ: đốt sống, xương sườn, xương ức, xương bả vai, xương đòn): Khi hít vào tối đa, 10 phía sau và 6 Các xương sườn phía trước phải nhìn thấy được. Xương sườn nghiêng xuống. Theo hướng từ sau ra trước. Thực tế, người ta tìm kiếm lồng ngực (lồng ngực, gai ngực, xương đòn và xương đai vai): a. Gù lưng, vẹo cột sống, lưng thẳng hoặc các bệnh lý vùng quanh cột sống (ví dụ như áp xe lạnh). b. Bất kỳ sự biến dạng nào về kích thước hoặc hình dạng của ngực, tức là đối xứng hoặc không đối xứng. c. Radiology Xương sườn bị chèn ép (ví dụ như xẹp phổi hoặc xơ phổi) hoặc cách xa nhau (ví dụ như khí phế thũng). d."
+            "text": "Mỗi phần được mô tả ngắn gọn bên dưới: 1. Xem 2. Tiếp xúc } Được mô tả ở trên 3. Tập trung hóa 4. Cấu trúc xương (ví dụ: đốt sống, xương sườn, xương ức, xương bả vai, xương đòn): Khi hít vào tối đa, 10 phía sau và 6 Các xương sườn phía trước phải nhìn thấy được. Xương sườn nghiêng xuống. Theo hướng từ sau ra trước. Thực tế, người ta tìm kiếm lồng ngực (lồng ngực, gai ngực, xương đòn và xương đai vai): a. Gù lưng, vẹo cột sống, lưng thẳng hoặc các bệnh lý vùng quanh cột sống (ví dụ như áp xe lạnh). b. Bất kỳ sự biến dạng nào về kích thước hoặc hình dạng của ngực, tức là đối xứng hoặc không đối xứng. c. Xương sườn bị chèn ép (ví dụ như xẹp phổi hoặc xơ phổi) hoặc cách xa nhau (ví dụ như khí phế thũng). d."
           },
           {
             "type": "paragraph",
@@ -4464,11 +4396,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Các mô mềm bao gồm bóng vú, vùng nách và vùng trên xương đòn."
-          },
-          {
-            "type": "paragraph",
-            "text": "các khu vực."
+            "text": "Các mô mềm bao gồm bóng vú, vùng nách và vùng trên xương đòn các khu vực."
           },
           {
             "type": "paragraph",
@@ -4607,7 +4535,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "11. Kết luận: Hình ảnh X-quang ngực bình thường nên được mô tả như sau (Hình 3.1C): Đây là hình ảnh chụp tư thế trước sau (PA) của ngực với độ phơi sáng đầy đủ, vị trí trung tâm chính xác và không có bất kỳ bất thường nào về xương. Radiology Khí quản nằm ở vị trí trung tâm và trường phổi rõ ràng với các dấu hiệu phế quản mạch máu bình thường; hình ảnh tim mạch nằm trong giới hạn bình thường với tỷ lệ tim-lồng ngực bình thường. Trung thất, góc sườn hoành và góc tim hoành, vòm hoành và các mô mềm không có bất thường."
+            "text": "11. Kết luận: Hình ảnh X-quang ngực bình thường nên được mô tả như sau (Hình 3.1C): Đây là hình ảnh chụp tư thế trước sau (PA) của ngực với độ phơi sáng đầy đủ, vị trí trung tâm chính xác và không có bất kỳ bất thường nào về xương. Khí quản nằm ở vị trí trung tâm và trường phổi rõ ràng với các dấu hiệu phế quản mạch máu bình thường; hình ảnh tim mạch nằm trong giới hạn bình thường với tỷ lệ tim-lồng ngực bình thường. Trung thất, góc sườn hoành và góc tim hoành, vòm hoành và các mô mềm không có bất thường."
           },
           {
             "type": "paragraph",
@@ -4661,10 +4589,6 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "thus revolutionary."
-          },
-          {
-            "type": "paragraph",
             "text": "Siêu âm lồng ngực được chỉ định trong các trường hợp sau: 1. Để phân biệt dày màng phổi với dịch màng phổi. 2. Để chẩn đoán bản chất đặc hay nang của tổn thương bề mặt. 3. Để kiểm tra chuyển động của cơ hoành (ví dụ như trong trường hợp co thắt cơ hoành) liệt)."
           }
         ]
@@ -4674,10 +4598,6 @@ window.BOOK_CHAPTERS = [
         "code": "3.3",
         "title": "Thùy phổi nào của phổi phải bị ảnh hưởng",
         "blocks": [
-          {
-            "type": "paragraph",
-            "text": "paralysis)."
-          },
           {
             "type": "paragraph",
             "text": "Chụp CT ngực được chỉ định trong các trường hợp sau: 1. Hình ảnh bất thường hoặc nghi ngờ trên phim X-quang ngực. 2. Phân giai đoạn ung thư biểu mô phế quản. 3. Giãn rộng trung thất. 4. Bất thường vùng rốn phổi. 5. Bệnh phổi kẽ, giãn phế quản. 6. Bất thường ở màng phổi. 7. Tắc mạch phổi. 8. Tổn thương ở thành ngực."
@@ -4736,7 +4656,7 @@ window.BOOK_CHAPTERS = [
             "width": 532,
             "height": 351,
             "figureCode": "Hình 3.1",
-            "caption": "Hình 3.1G: Máy chụp cộng hưởng từ (MRI) .",
+            "caption": "Hình 3.1G: Máy chụp cộng hưởng từ (MRI).",
             "chapter": "3",
             "source": "Tài liệu dịch tiếng Việt — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)."
           },
@@ -4774,15 +4694,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "lung volume. Radiology Phần kết luận Tổn thương đông đặc phổi phải."
+            "text": "Phần kết luận Tổn thương đông đặc phổi phải."
           },
           {
             "type": "paragraph",
             "text": "Viêm phổi hay đông đặc phổi là hiện tượng đông đặc dịch tiết của nhu mô phổi."
-          },
-          {
-            "type": "paragraph",
-            "text": "lung parenchyma."
           },
           {
             "type": "paragraph",
@@ -4919,7 +4835,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Trong trường hợp này, trước tiên hãy hút dịch ra và chụp phim lại. Siêu âm và chụp CT lồng ngực giúp phân biệt dễ dàng khối u với tràn dịch màng phổi khu trú hoặc dày màng phổi. Radiology TRÀN KHÍ MÀNG PHỔI (Hình 3.4) Câu hỏi: Mô tả: Đây là hình ảnh chụp X-quang ngực tư thế thẳng (PA), cho thấy độ mờ tăng lên ở phía bên phải ngực kèm theo sự thiếu hụt."
+            "text": "Trong trường hợp này, trước tiên hãy hút dịch ra và chụp phim lại. Siêu âm và chụp CT lồng ngực giúp phân biệt dễ dàng khối u với tràn dịch màng phổi khu trú hoặc dày màng phổi. TRÀN KHÍ MÀNG PHỔI (Hình 3.4) Câu hỏi: Mô tả: Đây là hình ảnh chụp X-quang ngực tư thế thẳng (PA), cho thấy độ mờ tăng lên ở phía bên phải ngực kèm theo sự thiếu hụt."
           },
           {
             "type": "image",
@@ -4941,15 +4857,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "collapsed lung border."
-          },
-          {
-            "type": "paragraph",
             "text": "Trong tràn khí màng phổi, đây là hiện tượng tích tụ khí bất thường bên trong khoang màng phổi."
-          },
-          {
-            "type": "paragraph",
-            "text": "the pleural cavity."
           },
           {
             "type": "paragraph",
@@ -5015,10 +4923,6 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "taken in erect posture."
-          },
-          {
-            "type": "paragraph",
             "text": "Hỏi: Có thể xác định vị trí phổi phải bị xẹp không? Không. Nó thường nằm ẩn bên trong chất lỏng và không hiển thị trên phim X-quang."
           },
           {
@@ -5052,15 +4956,11 @@ window.BOOK_CHAPTERS = [
         "blocks": [
           {
             "type": "paragraph",
-            "text": "or loculated hydropneumothorax. KHÍ PHẾ THỦNG (Hình 3.6) Câu hỏi: Mô tả: Đây là hình ảnh chụp X-quang ngực tư thế thẳng (PA) cho thấy vùng phổi tăng độ trong suốt (tức là trường phổi tối màu cho thấy sự giãn nở quá mức) ở cả hai trường phổi, khoảng gian sườn rộng với xương sườn nằm ngang, cơ hoành thấp và phẳng, tim hẹp theo chiều dọc (tim hình giọt nước hoặc tim hình ống), bóng rốn phổi lớn và nổi bật với mô hình mạch máu ngoại vi giảm. Có thể thấy một vài \"bóng khí\" dưới dạng các vùng tròn tăng độ trong suốt với bóng mờ mỏng như sợi tóc tạo thành thành. Không có sự dịch chuyển trung thất. Các điểm khác: Nằm trong giới hạn bình thường."
+            "text": "KHÍ PHẾ THỦNG (Hình 3.6) Câu hỏi: Mô tả: Đây là hình ảnh chụp X-quang ngực tư thế thẳng (PA) cho thấy vùng phổi tăng độ trong suốt (tức là trường phổi tối màu cho thấy sự giãn nở quá mức) ở cả hai trường phổi, khoảng gian sườn rộng với xương sườn nằm ngang, cơ hoành thấp và phẳng, tim hẹp theo chiều dọc (tim hình giọt nước hoặc tim hình ống), bóng rốn phổi lớn và nổi bật với mô hình mạch máu ngoại vi giảm. Có thể thấy một vài \"bóng khí\" dưới dạng các vùng tròn tăng độ trong suốt với bóng mờ mỏng như sợi tóc tạo thành thành. Không có sự dịch chuyển trung thất. Các điểm khác: Nằm trong giới hạn bình thường."
           },
           {
             "type": "paragraph",
             "text": "Khí phế thũng là tình trạng giãn nở quá mức vĩnh viễn các khoang khí trong phổi ở đoạn xa các tiểu phế quản hô hấp tận cùng, cũng như sự phá hủy các vách phế nang. Hiện nay, chụp CT ngực độ phân giải cao (HRCT) là xét nghiệm chẩn đoán xác định nhất bệnh khí phế thũng."
-          },
-          {
-            "type": "paragraph",
-            "text": "emphysema."
           },
           {
             "type": "image",
@@ -5102,7 +5002,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "GIÃN PHẾ QUẢN (Hình 3.7) Câu hỏi: Mô tả: Đây là hình ảnh chụp phổi tư thế thẳng (PA) cho thấy nhiều bóng mờ hình vòng ở cả hai vùng dưới (trái > phải). Có thể thấy các vùng mờ hoặc xơ hóa ở một số vị trí (đáy phổi). Có một bóng khí lớn ở đỉnh phổi phải: Góc sườn hoành bên phải tù. Không có sự dịch chuyển trung thất. Các điểm khác: Nằm trong giới hạn bình thường. Radiology"
+            "text": "GIÃN PHẾ QUẢN (Hình 3.7) Câu hỏi: Mô tả: Đây là hình ảnh chụp phổi tư thế thẳng (PA) cho thấy nhiều bóng mờ hình vòng ở cả hai vùng dưới (trái > phải). Có thể thấy các vùng mờ hoặc xơ hóa ở một số vị trí (đáy phổi). Có một bóng khí lớn ở đỉnh phổi phải: Góc sườn hoành bên phải tù. Không có sự dịch chuyển trung thất. Các điểm khác: Nằm trong giới hạn bình thường."
           },
           {
             "type": "image",
@@ -5243,15 +5143,11 @@ window.BOOK_CHAPTERS = [
         "blocks": [
           {
             "type": "paragraph",
-            "text": "suppuration within the lung."
-          },
-          {
-            "type": "paragraph",
             "text": "Phần kết luận Áp xe phổi đơn độc bên trái."
           },
           {
             "type": "paragraph",
-            "text": "Hỏi: Chẩn đoán phân biệt: Phân biệt các nguyên nhân gây ra hiện tượng \"mức dịch nằm ngang\" trên phim chụp X-quang ngực. Các nguyên nhân đó là: 1. Áp xe phổi (viêm kèm theo hoại tử mô phổi). 2. Tràn dịch màng phổi kèm tràn khí, tràn máu màng phổi kèm tràn khí hoặc tràn mủ màng phổi kèm tràn khí—Thể khu trú. 3. Co thắt tâm vị hoặc chứng co thắt tâm vị. 4. Thoát vị hoành (có tắc nghẽn). 5. U nang phổi bị nhiễm trùng. 6. Ung thư thực quản. 7. Tràn dịch màng ngoài tim kèm khí (hiếm gặp). Radiology Hỏi: Các yếu tố nguy cơ và chẩn đoán áp xe phổi tại giường bệnh: a. Các yếu tố tiền đề: 1. Nghiện rượu. 2. Tuổi già. 3. Bệnh tiểu đường. 4. Tiền sử co giật. 5. Tiền sử gây mê toàn thân. 6. Bệnh nhân suy dinh dưỡng hoặc suy giảm miễn dịch (ví dụ:"
+            "text": "Hỏi: Chẩn đoán phân biệt: Phân biệt các nguyên nhân gây ra hiện tượng \"mức dịch nằm ngang\" trên phim chụp X-quang ngực. Các nguyên nhân đó là: 1. Áp xe phổi (viêm kèm theo hoại tử mô phổi). 2. Tràn dịch màng phổi kèm tràn khí, tràn máu màng phổi kèm tràn khí hoặc tràn mủ màng phổi kèm tràn khí—Thể khu trú. 3. Co thắt tâm vị hoặc chứng co thắt tâm vị. 4. Thoát vị hoành (có tắc nghẽn). 5. U nang phổi bị nhiễm trùng. 6. Ung thư thực quản. 7. Tràn dịch màng ngoài tim kèm khí (hiếm gặp). Hỏi: Các yếu tố nguy cơ và chẩn đoán áp xe phổi tại giường bệnh: a. Các yếu tố tiền đề: 1. Nghiện rượu. 2. Tuổi già. 3. Bệnh tiểu đường. 4. Tiền sử co giật. 5. Tiền sử gây mê toàn thân. 6. Bệnh nhân suy dinh dưỡng hoặc suy giảm miễn dịch (ví dụ:"
           },
           {
             "type": "paragraph",
@@ -5321,10 +5217,6 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "times, read page 55."
-          },
-          {
-            "type": "paragraph",
             "text": "Áp xe phổi được điều trị bằng kháng sinh thích hợp, kết hợp với vật lý trị liệu lồng ngực và dẫn lưu tư thế. ĐỘ MỜ ĐỒNG NHẤT CỦA NỬA NGỰC (Hình 3.9) Câu hỏi: Mô tả: Đây là hình ảnh chụp X-quang ngực tư thế thẳng (PA) cho thấy toàn bộ vùng ngực trái bị mờ đục đồng nhất. Góc sườn hoành trái bị xóa mờ và trung thất đã dịch chuyển sang bên phải. Phổi phải dường như không có bất thường. Các điểm khác: Nằm trong giới hạn bình thường."
           },
           {
@@ -5365,15 +5257,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Phổi phải. Khí quản và đỉnh tim đã dịch chuyển về phía bên phải. Không ghi nhận hiện tượng vòm hoành phải nhô cao hoặc khí phế thũng bù trừ ở phổi trái. Quan sát thấy các xương sườn bên phải bị chèn ép với lồng ngực bị teo nhỏ. Các điểm khác: Nằm trong giới hạn bình thường. Radiology Phần kết luận Xẹp phổi phải (hấp thụ)."
+            "text": "Phổi phải. Khí quản và đỉnh tim đã dịch chuyển về phía bên phải. Không ghi nhận hiện tượng vòm hoành phải nhô cao hoặc khí phế thũng bù trừ ở phổi trái. Quan sát thấy các xương sườn bên phải bị chèn ép với lồng ngực bị teo nhỏ. Các điểm khác: Nằm trong giới hạn bình thường. Phần kết luận Xẹp phổi phải (hấp thụ)."
           },
           {
             "type": "paragraph",
             "text": "Để chẩn đoán xẹp phổi, cần cả phim chụp tư thế thẳng (PA) và tư thế nghiêng (lateral)."
-          },
-          {
-            "type": "paragraph",
-            "text": "are necessary."
           },
           {
             "type": "paragraph",
@@ -5388,7 +5276,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u3_s7",
         "code": "3.7",
-        "title": "Chẩn đoán phân biệt (tiếp 2)",
+        "title": "Hỏi",
         "blocks": [
           {
             "type": "paragraph",
@@ -5430,10 +5318,6 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "homogeneous."
-          },
-          {
-            "type": "paragraph",
             "text": "Trên phim X-quang ngực, các dấu hiệu của xẹp phổi ít nhiều giống với xơ phổi nhưng ở mức độ nhẹ hơn. Xâm nhập lao (Hình 3.12) Câu hỏi: Mô tả: Đây là hình ảnh chụp X-quang ngực tư thế thẳng (PA) cho thấy nhiều vùng mờ dạng lông cừu ở cả hai trường phổi, tạo nên..."
           },
           {
@@ -5472,10 +5356,6 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "component is more prominent."
-          },
-          {
-            "type": "paragraph",
             "text": "Bệnh lao hoạt động—1–4, có hang (thành mỏng). Bệnh lao đã khỏi — 6, 8, các hốc (thành dày)."
           },
           {
@@ -5484,15 +5364,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "serial chest X-rays)."
-          },
-          {
-            "type": "paragraph",
             "text": "Dấu hiệu chắc chắn nhất của hoạt động bệnh: Kết quả xét nghiệm đờm dương tính với AFB khi soi trực tiếp."
-          },
-          {
-            "type": "paragraph",
-            "text": "smear examination."
           },
           {
             "type": "paragraph",
@@ -5504,7 +5376,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Hỏi: Bạn có thể mô tả số phận của một phức hợp sơ cấp không? 1. Thường tự khỏi trong vòng vài tuần hoặc vài tháng. 2. Hình ảnh xơ hóa/vôi hóa/sẹo hoặc hốc (tái hoạt động) được thấy trên phim X-quang ngực. 3. Ở trẻ nhỏ và người có hệ miễn dịch suy yếu— Bệnh lao nguyên phát tiến triển hoặc lao kê có thể xuất hiện sau đó. Radiology Câu hỏi: Liệt kê các ổ lao khác nhau trong các cơ sở y tế khác nhau. cơ quan: 1. Hệ hô hấp: a. Vùng dưới màng phổi: Tiêu điểm Ghon. b. Vùng chóp sâu: Tiêu điểm Ashman. c. Tổn thương dưới màng phổi ở thùy trên: Tổn thương Simon. 2. Trí tuệ: Trọng tâm của Rich. 3. Gan: Trọng tâm nghiên cứu của Simmond. 4. Mạch máu: Tiêu điểm Wigard (nằm bên trong lớp áo ngoài) lớp nội mạc). 5. Bên cạnh đó, còn có các ổ bệnh lý chính ở hạch bạch huyết, lách, thận và ruột."
+            "text": "Hỏi: Bạn có thể mô tả số phận của một phức hợp sơ cấp không? 1. Thường tự khỏi trong vòng vài tuần hoặc vài tháng. 2. Hình ảnh xơ hóa/vôi hóa/sẹo hoặc hốc (tái hoạt động) được thấy trên phim X-quang ngực. 3. Ở trẻ nhỏ và người có hệ miễn dịch suy yếu— Bệnh lao nguyên phát tiến triển hoặc lao kê có thể xuất hiện sau đó. Câu hỏi: Liệt kê các ổ lao khác nhau trong các cơ sở y tế khác nhau. cơ quan: 1. Hệ hô hấp: a. Vùng dưới màng phổi: Tiêu điểm Ghon. b. Vùng chóp sâu: Tiêu điểm Ashman. c. Tổn thương dưới màng phổi ở thùy trên: Tổn thương Simon. 2. Trí tuệ: Trọng tâm của Rich. 3. Gan: Trọng tâm nghiên cứu của Simmond. 4. Mạch máu: Tiêu điểm Wigard (nằm bên trong lớp áo ngoài) lớp nội mạc). 5. Bên cạnh đó, còn có các ổ bệnh lý chính ở hạch bạch huyết, lách, thận và ruột."
           },
           {
             "type": "paragraph",
@@ -5597,7 +5469,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Các tổn thương sớm của \"vết đốm dạng kê\" thường được nhìn thấy rõ hơn trong phim chụp X-quang ngực tư thế thẳng (PA) với độ xuyên thấu cao, khi chiếu ánh sáng mạnh từ phía sau phim. Các bóng mờ dạng nốt của vết đốm dạng kê được phát hiện sớm hơn trên phim chụp CT so với phim chụp X- quang thông thường. Radiology"
+            "text": "Các tổn thương sớm của \"vết đốm dạng kê\" thường được nhìn thấy rõ hơn trong phim chụp X-quang ngực tư thế thẳng (PA) với độ xuyên thấu cao, khi chiếu ánh sáng mạnh từ phía sau phim. Các bóng mờ dạng nốt của vết đốm dạng kê được phát hiện sớm hơn trên phim chụp CT so với phim chụp X- quang thông thường."
           },
           {
             "type": "image",
@@ -5723,10 +5595,6 @@ window.BOOK_CHAPTERS = [
             "text": "Gù cơ hoành: Đây là một chỗ lồi cục bộ ở mặt trong của vòm cơ hoành bên phải. Gù này nhẵn và lồi lên trên, thường là một phát hiện bình thường. Hiện tượng giãn màng ngăn: Màng ngăn có thể bị kéo lên trên, mất đi hình dạng lồi hướng lên trên vốn có do viêm màng phổi đáy. Ở đây, sự nâng lên của cơ hoành diễn ra đột ngột và có hình dạng \"giống như cái lều\". Cơ hoành phẳng: Chiều cao vuông góc của cơ hoành nhỏ hơn 2,5 cm so với đáy, tức là trong bệnh khí phế thũng."
           },
           {
-            "type": "paragraph",
-            "text": "from base, i.e. in emphysema."
-          },
-          {
             "type": "image",
             "file": "img_140.jpg",
             "width": 532,
@@ -5764,11 +5632,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Hỏi: Chẩn đoán phân biệt (của tình trạng mờ phổi lan rộng): 1. Viêm phổi. 2. Tổn thương phổi cấp tính hoặc hội chứng suy hô hấp cấp (ARDS). 3. Ung thư tế bào phế nang. 4. Viêm phổi do urê huyết. 5. Xuất huyết trong phế nang. 6. Tắc mạch do mỡ. 7. Di căn theo đường máu. 8. Bệnh nấm phổi. Radiology Cần phải phân biệt phù phổi với nhiễm trùng phổi. Phù phổi khởi phát cấp tính, thường xảy ra ở cả hai bên phổi và nhanh chóng thuyên giảm khi được điều trị, trong khi bệnh nhân không sốt. Trên phim chụp CT ngực, phù phổi tạo ra hình ảnh \"mờ như kính mờ\"."
-          },
-          {
-            "type": "paragraph",
-            "text": "opacity’."
+            "text": "Hỏi: Chẩn đoán phân biệt (của tình trạng mờ phổi lan rộng): 1. Viêm phổi. 2. Tổn thương phổi cấp tính hoặc hội chứng suy hô hấp cấp (ARDS). 3. Ung thư tế bào phế nang. 4. Viêm phổi do urê huyết. 5. Xuất huyết trong phế nang. 6. Tắc mạch do mỡ. 7. Di căn theo đường máu. 8. Bệnh nấm phổi. Cần phải phân biệt phù phổi với nhiễm trùng phổi. Phù phổi khởi phát cấp tính, thường xảy ra ở cả hai bên phổi và nhanh chóng thuyên giảm khi được điều trị, trong khi bệnh nhân không sốt. Trên phim chụp CT ngực, phù phổi tạo ra hình ảnh \"mờ như kính mờ\"."
           },
           {
             "type": "image",
@@ -5859,10 +5723,6 @@ window.BOOK_CHAPTERS = [
         "blocks": [
           {
             "type": "paragraph",
-            "text": "activity is secreted by the tumour."
-          },
-          {
-            "type": "paragraph",
             "text": "Hỏi: Hãy nêu những đặc điểm đặc biệt của khối u Pancoast (hay hội chứng khối u rãnh phổi trên): Đây là một loại ung thư biểu mô phế quản đỉnh, thường thuộc loại tế bào không nhỏ. Nó nhanh chóng xâm lấn đám rối thần kinh cánh tay, thân giao cảm, màng phổi, màng ngoài tim và xương sườn, dẫn đến: 1. Đau dữ dội ở vai và chi trên. 2. Teo cơ và yếu cơ bàn tay cùng bên. 3. Hội chứng Horner 4. Khàn giọng và ho kiểu bò (do chèn ép dây thần kinh thanh quản quặt ngược)."
           },
           {
@@ -5895,7 +5755,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Hỏi: 'U nang giả' (giống u tân sinh ở phổi) trên phim X-quang ngực: 1. Áp xe lạnh cạnh cột sống. 2. Vẹo cột sống. 3. Phình động mạch chủ. 4. Chứng co thắt tâm vị. 5. Tạo máu ngoài tủy trong bệnh tan máu mạn tính thiếu máu (ví dụ như bệnh thalassemia). Radiology HẸP VAN HAI LÁ (Hình 3.17) Câu hỏi: Mô tả: Đây là hình ảnh chụp X-quang ngực tư thế thẳng (PA) cho thấy hiện tượng \"hình thành van hai lá\". của tim, hoặc sự thẳng ra của bờ tim bên trái và là do (từ trên xuống dưới),"
+            "text": "Hỏi: 'U nang giả' (giống u tân sinh ở phổi) trên phim X-quang ngực: 1. Áp xe lạnh cạnh cột sống. 2. Vẹo cột sống. 3. Phình động mạch chủ. 4. Chứng co thắt tâm vị. 5. Tạo máu ngoài tủy trong bệnh tan máu mạn tính thiếu máu (ví dụ như bệnh thalassemia). HẸP VAN HAI LÁ (Hình 3.17) Câu hỏi: Mô tả: Đây là hình ảnh chụp X-quang ngực tư thế thẳng (PA) cho thấy hiện tượng \"hình thành van hai lá\". của tim, hoặc sự thẳng ra của bờ tim bên trái và là do (từ trên xuống dưới),"
           },
           {
             "type": "image",
@@ -5959,15 +5819,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "central region of the lung."
-          },
-          {
-            "type": "paragraph",
             "text": "Các vạch B của Kerley được tìm thấy ở: a. Tăng áp lực tĩnh mạch phổi, ví dụ như suy tim trái, suy nhĩ trái. Từ MS. b. Hệ bạch huyết giãn do tắc nghẽn bạch huyết, ví dụ như viêm bạch huyết do ung thư, bệnh bụi phổi."
-          },
-          {
-            "type": "paragraph",
-            "text": "lymphangitis carcinomatosa, pneumoconiosis."
           },
           {
             "type": "paragraph",
@@ -6046,10 +5898,6 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "parietal pericardium."
-          },
-          {
-            "type": "paragraph",
             "text": "Phần kết luận Tràn dịch màng ngoài tim."
           },
           {
@@ -6058,15 +5906,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "A. Thiếu máu phổi (tức là giảm lưu lượng máu hoặc mạch máu phổi): a. Đặc điểm X quang: Các đường viền phế quản và mạch máu ít rõ rệt hơn, và các mạch máu phổi bị giảm kích thước. cỡ nòng. b. Nguyên nhân: Tứ chứng Fallot, thân động mạch chủ, hẹp động mạch phổi nặng, teo động mạch phổi, thuyên tắc huyết khối phổi, tràn dịch màng ngoài tim, chuyển nhịp tim từ phải sang trái. đường vòng. B. Tăng thể tích máu phổi (tức là tăng lưu lượng máu hoặc mạch máu phổi): a. Đặc điểm X quang: Các mạch máu giãn rộng được quan sát thấy khắp các trường phổi (từ rốn phổi đến ngoại vi) do lưu lượng máu phổi tăng lên [Khi bắt đầu tăng áp phổi, tình trạng sung huyết biến mất và 1/3 ngoại vi của phổi sẽ có ít dấu hiệu động mạch hơn ('hình ảnh cây bị cắt tỉa' hoặc 'hình ảnh cây bị cắt tỉa')]. b. Radiology Nguyên nhân: MS, MI, AS, AI, suy thất trái, shunt trái sang phải (ASD, VSD, PDA)."
+            "text": "A. Thiếu máu phổi (tức là giảm lưu lượng máu hoặc mạch máu phổi): a. Đặc điểm X quang: Các đường viền phế quản và mạch máu ít rõ rệt hơn, và các mạch máu phổi bị giảm kích thước. cỡ nòng. b. Nguyên nhân: Tứ chứng Fallot, thân động mạch chủ, hẹp động mạch phổi nặng, teo động mạch phổi, thuyên tắc huyết khối phổi, tràn dịch màng ngoài tim, chuyển nhịp tim từ phải sang trái. đường vòng. B. Tăng thể tích máu phổi (tức là tăng lưu lượng máu hoặc mạch máu phổi): a. Đặc điểm X quang: Các mạch máu giãn rộng được quan sát thấy khắp các trường phổi (từ rốn phổi đến ngoại vi) do lưu lượng máu phổi tăng lên [Khi bắt đầu tăng áp phổi, tình trạng sung huyết biến mất và 1/3 ngoại vi của phổi sẽ có ít dấu hiệu động mạch hơn ('hình ảnh cây bị cắt tỉa' hoặc 'hình ảnh cây bị cắt tỉa')]. b. Nguyên nhân: MS, MI, AS, AI, suy thất trái, shunt trái sang phải (ASD, VSD, PDA)."
           },
           {
             "type": "paragraph",
             "text": "Thông liên nhĩ là một nguyên nhân quan trọng gây ra tình trạng sung huyết phổi trong thực tiễn lâm sàng."
-          },
-          {
-            "type": "paragraph",
-            "text": "practice."
           },
           {
             "type": "paragraph",
@@ -6105,10 +5949,6 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "Hỏi: Hình ảnh tim to (cardiomegaly) trên phim chụp X-quang: 1. Bệnh cơ tim (vết lõm ở bờ tim vẫn còn, không có tình trạng thiếu máu phổi, góc tim hoành bên phải vẫn nhọn, tức là bình thường). 2. Tràn dịch màng ngoài tim (các vết lõm ở bờ tim biến mất và tim to lan rộng, thiếu máu phổi, góc tim hoành bên phải trở nên nhọn hơn). 3. Phì đại các buồng tim (thường do bệnh van tim đa dạng): a. Sự mở rộng đường kính ngang với cấu hình hình chiếc ủng — RVH. b. Tăng đường kính xiên – LVH. c. Đường viền kép của mép phải—LAH. d. Sự mở rộng bờ tâm nhĩ phải với độ lồi tăng lên — RAH."
-          },
-          {
-            "type": "paragraph",
-            "text": "convexity—RAH."
           },
           {
             "type": "paragraph",
@@ -6191,7 +6031,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Hỏi: Các bệnh lý liên quan đến chứng tim lệch phải: 1. Hội chứng Kartagener. 2. Hội chứng dị tật bẩm sinh ở trẻ em. 3. Thiếu lách hoặc lách yếu. Radiology KHÍ DƯỚI MÀNG NGĂN (Hình 3.20A và B) Câu hỏi: Mô tả: Đây là phim X-quang bụng thẳng (chụp ở tư thế đứng) cho thấy bóng khí hình bán nguyệt."
+            "text": "Hỏi: Các bệnh lý liên quan đến chứng tim lệch phải: 1. Hội chứng Kartagener. 2. Hội chứng dị tật bẩm sinh ở trẻ em. 3. Thiếu lách hoặc lách yếu. KHÍ DƯỚI MÀNG NGĂN (Hình 3.20A và B) Câu hỏi: Mô tả: Đây là phim X-quang bụng thẳng (chụp ở tư thế đứng) cho thấy bóng khí hình bán nguyệt."
           },
           {
             "type": "image",
@@ -6216,10 +6056,6 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "Dưới vòm hoành bên phải. Bóng khí đáy dạ dày bình thường được nhìn thấy dưới vòm hoành bên trái. Không thấy bóng cơ thắt lưng, dấu hiệu tắc ruột, sỏi hoặc bất kỳ dấu hiệu vôi hóa nào. Đáy phổi bình thường với góc sườn hoành rõ ràng (Hình 3.20A). Đừng bao giờ nói là tư thế chụp PA hoặc AP của bụng, mặc dù đó là tư thế chụp thẳng từ trước ra sau."
-          },
-          {
-            "type": "paragraph",
-            "text": "antero-posterior erect view."
           },
           {
             "type": "paragraph",
@@ -6275,10 +6111,6 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "as tripple therapy."
-          },
-          {
-            "type": "paragraph",
             "text": "6. Các bệnh khác: Viêm tụy mãn tính, bệnh Addison, vôi hóa thành bụng (ví dụ như bệnh nang sán), bệnh lý mô mềm (giun Guinea)."
           }
         ]
@@ -6306,7 +6138,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "LOÉT TÁ TRÀNG (Hình 3.21) Câu hỏi: Mô tả: Đây là phim chụp X-quang dạ dày và tá tràng có thuốc cản quang, cho thấy sự biến dạng của nắp tá tràng. Hình dạng đường viền Radiology"
+            "text": "LOÉT TÁ TRÀNG (Hình 3.21) Câu hỏi: Mô tả: Đây là phim chụp X-quang dạ dày và tá tràng có thuốc cản quang, cho thấy sự biến dạng của nắp tá tràng. Hình dạng đường viền"
           },
           {
             "type": "image",
@@ -6325,10 +6157,6 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "\"Mũ tá tràng\" là phần đầu tiên của tá tràng được nhìn thấy bằng tia X hoặc phương pháp soi huỳnh quang."
-          },
-          {
-            "type": "paragraph",
-            "text": "or fluoroscopy."
           },
           {
             "type": "paragraph",
@@ -6402,10 +6230,6 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "likely to be malignant."
-          },
-          {
-            "type": "paragraph",
             "text": "Ung thư dạ dày có thể xảy ra ở vết loét dạ dày nhưng không xảy ra ở vết loét tá tràng."
           },
           {
@@ -6442,7 +6266,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Nhiều khuyết tật lấp đầy tạo nên hình ảnh thực quản bị \"ăn mòn\" hoặc \"ăn sâu\", và sự bất thường đạt mức tối đa gần đầu dưới. Giãn tĩnh mạch thực quản (chỉ ra tăng áp lực tĩnh mạch cửa) hình thành do sự nối thông của các kênh tĩnh mạch cửa và tĩnh mạch hệ thống tạo ra những khuyết tật lấp đầy ngoằn ngoèo trong đường viền đều đặn của thực quản. Giãn tĩnh mạch thực quản cũng cần được xác nhận và phân loại bằng nội soi. Radiology CO THẮT TIM (Hình 3.24) Câu hỏi: Mô tả: Đây là ảnh chụp X-quang thực quản có thuốc cản quang barium, cho thấy sự thu hẹp hình mỏ chim một cách trơn tru và đối xứng."
+            "text": "Nhiều khuyết tật lấp đầy tạo nên hình ảnh thực quản bị \"ăn mòn\" hoặc \"ăn sâu\", và sự bất thường đạt mức tối đa gần đầu dưới. Giãn tĩnh mạch thực quản (chỉ ra tăng áp lực tĩnh mạch cửa) hình thành do sự nối thông của các kênh tĩnh mạch cửa và tĩnh mạch hệ thống tạo ra những khuyết tật lấp đầy ngoằn ngoèo trong đường viền đều đặn của thực quản. Giãn tĩnh mạch thực quản cũng cần được xác nhận và phân loại bằng nội soi. CO THẮT TIM (Hình 3.24) Câu hỏi: Mô tả: Đây là ảnh chụp X-quang thực quản có thuốc cản quang barium, cho thấy sự thu hẹp hình mỏ chim một cách trơn tru và đối xứng."
           },
           {
             "type": "image",
@@ -6549,7 +6373,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Hỏi: Tổn thương tiêu xương đơn lẻ hay đa ổ ở hộp sọ: 1. Đa u tủy (các vùng \"lõm\" tròn điển hình mà không có xơ cứng xương xung quanh). 2. Ung thư di căn từ phế quản, tuyến giáp, vú hoặc thận (phản ứng tạo xương, tức là xơ cứng xương được quan sát thấy ở rìa các tổn thương tiêu xương). 3. Bệnh cường tuyến cận giáp (khử canxi từng phần). 4. Bệnh Paget ở giai đoạn hoạt động (hình dạng như bị mối ăn) vẻ bề ngoài). 5. Bệnh histiocytosis X (vùng thấu quang lớn, dạng bản đồ hoặc 'sọ địa lý'). Radiology"
+            "text": "Hỏi: Tổn thương tiêu xương đơn lẻ hay đa ổ ở hộp sọ: 1. Đa u tủy (các vùng \"lõm\" tròn điển hình mà không có xơ cứng xương xung quanh). 2. Ung thư di căn từ phế quản, tuyến giáp, vú hoặc thận (phản ứng tạo xương, tức là xơ cứng xương được quan sát thấy ở rìa các tổn thương tiêu xương). 3. Bệnh cường tuyến cận giáp (khử canxi từng phần). 4. Bệnh Paget ở giai đoạn hoạt động (hình dạng như bị mối ăn) vẻ bề ngoài). 5. Bệnh histiocytosis X (vùng thấu quang lớn, dạng bản đồ hoặc 'sọ địa lý')."
           },
           {
             "type": "image",
@@ -6630,19 +6454,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "is a fracture (Table 3.3)."
-          },
-          {
-            "type": "paragraph",
             "text": "Hỏi: Protein Bence Jones (BJP) là gì? Tế bào nhân bản tạo ra lượng immunoglobulin đơn dòng nguyên vẹn tăng lên, đồng thời tổng hợp và tiết ra lượng dư thừa các chuỗi nhẹ tự do xuất hiện trong nước tiểu dưới dạng chuỗi nhẹ đơn dòng, và được gọi là protein Bence Jones (theo xét nghiệm Bradshaw). Protein niệu Bence Jones cũng có thể được tìm thấy trong bệnh amyloidosis nguyên phát, bệnh macroglobulinemia Waldenstrom và u lympho. BJP được tìm thấy ở 50–80% bệnh nhân mắc bệnh đa u tủy."
           },
           {
             "type": "paragraph",
             "text": "BJP được bác sĩ người Anh Henry Bence Jones mô tả vào năm 1847."
-          },
-          {
-            "type": "paragraph",
-            "text": "in 1847."
           },
           {
             "type": "paragraph",
@@ -6662,7 +6478,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Radiology Bệnh Thalassemia (Hình 3.27) Câu hỏi: Mô tả: Đây là hình ảnh nhìn nghiêng của hộp sọ, cho thấy sự giãn rộng của khoang xương xốp (tức là sự tách rời của hai lớp xương), sự mỏng đi của vỏ xương với lớp xương ngoài mờ nhạt. Các bè xương được sắp xếp vuông góc với lớp xương trong, tạo nên hình dạng \"tóc dựng đứng\" (được chỉ ra bằng mũi tên). Hố mắt, xoang, hố tuyến yên nằm trong Giới hạn bình thường. Không phát hiện vôi hóa nội sọ."
+            "text": "Bệnh Thalassemia (Hình 3.27) Câu hỏi: Mô tả: Đây là hình ảnh nhìn nghiêng của hộp sọ, cho thấy sự giãn rộng của khoang xương xốp (tức là sự tách rời của hai lớp xương), sự mỏng đi của vỏ xương với lớp xương ngoài mờ nhạt. Các bè xương được sắp xếp vuông góc với lớp xương trong, tạo nên hình dạng \"tóc dựng đứng\" (được chỉ ra bằng mũi tên). Hố mắt, xoang, hố tuyến yên nằm trong Giới hạn bình thường. Không phát hiện vôi hóa nội sọ."
           },
           {
             "type": "image",
@@ -6727,10 +6543,6 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "4. Bệnh Paget a. Kích thước hộp sọ tăng lên. b. Sự dày lên rõ rệt của xương vỏ. c. Bề mặt mờ đục, lốm đốm (như bị mối ăn)."
-          },
-          {
-            "type": "paragraph",
-            "text": "appearance)."
           }
         ]
       },
@@ -6811,7 +6623,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Đầu xương (epiphysis) có vẻ không rõ ràng và thiếu bờ vỏ xương. Quan sát thấy sự giãn rộng của cổ tay (bóng mô mềm). Khoảng cách giữa đầu xa của xương quay-trụ và xương đốt ngón tay tăng lên do sự không vôi hóa của hành xương còi xương. Các đặc điểm X quang khác không có trong Hình 3.29. Đó là các gai xương vỏ não phát triển từ vùng hành xương hướng về phía đầu xương bị lệch (gây biến dạng), và gãy xương kiểu cành cây non kèm theo uốn cong và biến dạng. Radiology"
+            "text": "Đầu xương (epiphysis) có vẻ không rõ ràng và thiếu bờ vỏ xương. Quan sát thấy sự giãn rộng của cổ tay (bóng mô mềm). Khoảng cách giữa đầu xa của xương quay-trụ và xương đốt ngón tay tăng lên do sự không vôi hóa của hành xương còi xương. Các đặc điểm X quang khác không có trong Hình 3.29. Đó là các gai xương vỏ não phát triển từ vùng hành xương hướng về phía đầu xương bị lệch (gây biến dạng), và gãy xương kiểu cành cây non kèm theo uốn cong và biến dạng."
           },
           {
             "type": "image",
@@ -6939,10 +6751,6 @@ window.BOOK_CHAPTERS = [
             "source": "Tài liệu dịch tiếng Việt — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)."
           },
           {
-            "type": "paragraph",
-            "text": "Radiology."
-          },
-          {
             "type": "image",
             "file": "img_168.jpg",
             "width": 355,
@@ -7030,7 +6838,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Radiology Bệnh nhân sẽ bị liệt nửa người hoàn toàn bên phải. Đây là bệnh nhân bị xuất huyết não."
+            "text": "Bệnh nhân sẽ bị liệt nửa người hoàn toàn bên phải. Đây là bệnh nhân bị xuất huyết não."
           },
           {
             "type": "image",
@@ -7135,10 +6943,6 @@ window.BOOK_CHAPTERS = [
             "source": "Tài liệu dịch tiếng Việt — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)."
           },
           {
-            "type": "paragraph",
-            "text": "Radiology."
-          },
-          {
             "type": "image",
             "file": "img_180.jpg",
             "width": 441,
@@ -7178,7 +6982,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "shadow means hypodense lesion. Trong ảnh MRI (Hình 3.46): (a) Ảnh T1-weighted: Đặc điểm tín hiệu của dịch não tủy, chất xám và chất trắng lần lượt là giảm tín hiệu, xám và trắng."
+            "text": "Trong ảnh MRI (Hình 3.46): (a) Ảnh T1-weighted: Đặc điểm tín hiệu của dịch não tủy, chất xám và chất trắng lần lượt là giảm tín hiệu, xám và trắng."
           },
           {
             "type": "paragraph",
@@ -7337,10 +7141,6 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "axis deviation."
-          },
-          {
-            "type": "paragraph",
             "text": "Willem Einthoven (1860–1927) người Hà Lan đã được trao giải Nobel năm 1924 nhờ phát hiện ra cơ chế của điện tâm đồ (ECG)."
           },
           {
@@ -7477,10 +7277,6 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "Sóng S: Là sóng lệch âm của phức hợp QRS theo sau sóng R. Nó biểu thị sự khử cực của phần đáy sau thất trái, nón phổi và phần trên cùng của vách liên thất. Trong các chuyển đạo tiêu chuẩn, sóng R chiếm ưu thế. Ở V1, sóng R nhỏ với sóng S lớn; dần dần từ V1 đến V6, sóng R tăng lên (không thấy sự tiến triển của sóng R trong nhồi máu cơ tim thành trước) và sóng S giảm dần về biên độ. Chiều cao của phức hợp QRS cũng phụ thuộc vào vị trí của tim và mức độ bất thường. Electrocardiography Độ lệch hoàn toàn âm mà không có sóng R được gọi là độ lệch QS."
-          },
-          {
-            "type": "paragraph",
-            "text": "as QS deflection."
           },
           {
             "type": "paragraph",
@@ -7881,10 +7677,6 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "Bảng 4.2: Các chỉ số dẫn đầu và chỉ số dẫn đầu tương hỗ trong AMI Các chỉ số dẫn đầu của AMI Dẫn đầu tương hỗ II, III, aVF Phía trước: I, aVL, V1–6 Dưới: II, III, aVF Tôi, aVL và một số chuyển đạo trước tim V1, V3R Bên: I, aVL, V5–6 Các chuyển đạo đối ứng sẽ cho thấy ST chênh xuống trong trường hợp nhồi máu cơ tim cấp tính (AMI) (Bảng 4.2)."
-          },
-          {
-            "type": "paragraph",
-            "text": "myocardial infarction (AMI) (Table 4.2)."
           },
           {
             "type": "paragraph",
@@ -8386,10 +8178,6 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "syncope or light-headedness."
-          },
-          {
-            "type": "paragraph",
             "text": "III. Block tim độ 3 hoặc Block tim hoàn toàn (CHB) (Hình 4.49) Ở đây, tất cả các xung động trên thất đều bị chặn, tức là không có xung động SA nào được phép đi qua hàng rào nút AV (tức là sự gián đoạn vĩnh viễn dẫn truyền AV). Do đó, tâm thất được kích hoạt bởi nhịp ngoại lai (nhịp tự phát tâm thất) và co bóp đều đặn với tốc độ 30–40 lần/ phút (nhịp tự phát tâm thất nằm ở thành tâm thất gần nút nhĩ thất). Vì vậy, không có mối liên hệ giữa nhịp nhĩ và nhịp thất, và nhịp nhĩ và nhịp thất không đồng bộ (có sự tách rời hoàn toàn giữa sóng P và phức hợp QRS). Nhịp nhĩ bằng nhịp xoang bình thường."
           },
           {
@@ -8484,10 +8272,6 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "Bệnh nhân mắc hội chứng WPW dễ bị các cơn loạn nhịp nhanh trên thất."
-          },
-          {
-            "type": "paragraph",
-            "text": "supraventricular tachyarrhythmias."
           },
           {
             "type": "paragraph",
@@ -8700,7 +8484,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Máy tạo nhịp tim vĩnh viễn được cấy ghép dưới lớp da và mỡ thông qua phẫu thuật, ngay bên dưới xương đòn bên trái (Hình 4.63). Bất kỳ loại thiết bị từ tính nào"
+            "text": "Máy tạo nhịp tim vĩnh viễn được cấy ghép dưới lớp da và mỡ thông qua phẫu thuật, ngay bên dưới xương đòn bên trái (Hình 4.63). Bất kỳ loại thiết bị từ tính nào có thể gây nhiễu chương trình máy tạo nhịp tim. Vì vậy hãy thử ĐẾN: 1. Tránh sử dụng máy chụp cộng hưởng từ (có thể sử dụng máy tương thích với máy tạo nhịp tim). 2. Tránh đi qua máy dò kim loại trong quá trình kiểm tra an ninh (mang theo thẻ nhận dạng máy tạo nhịp tim hoặc đeo vòng tay cảnh báo y tế). Không nên nán lại quá lâu ở cửa các cửa hàng có hệ thống chống trộm, mặc dù đi qua đó thì không sao. 3. Tránh các môn thể thao đối kháng (ví dụ: bóng bầu dục, quyền anh). 4. Tránh điều trị bằng nhiệt (liệu pháp nhiệt), tán sỏi, xạ trị."
           },
           {
             "type": "image",
@@ -8721,10 +8505,6 @@ window.BOOK_CHAPTERS = [
             "caption": "Hình 4.63: Máy tạo nhịp tim được cấy ghép bằng phẫu thuật khoảng 2 inch bên dưới xương đòn trái.",
             "chapter": "4",
             "source": "Tài liệu dịch tiếng Việt — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)."
-          },
-          {
-            "type": "paragraph",
-            "text": "có thể gây nhiễu chương trình máy tạo nhịp tim. Vì vậy hãy thử ĐẾN: 1. Tránh sử dụng máy chụp cộng hưởng từ (có thể sử dụng máy tương thích với máy tạo nhịp tim). 2. Tránh đi qua máy dò kim loại trong quá trình kiểm tra an ninh (mang theo thẻ nhận dạng máy tạo nhịp tim hoặc đeo vòng tay cảnh báo y tế). Không nên nán lại quá lâu ở cửa các cửa hàng có hệ thống chống trộm, mặc dù đi qua đó thì không sao. 3. Tránh các môn thể thao đối kháng (ví dụ: bóng bầu dục, quyền anh). 4. Tránh điều trị bằng nhiệt (liệu pháp nhiệt), tán sỏi, xạ trị."
           },
           {
             "type": "paragraph",
@@ -8811,10 +8591,6 @@ window.BOOK_CHAPTERS = [
             "source": "Tài liệu dịch tiếng Việt — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)."
           },
           {
-            "type": "paragraph",
-            "text": "organophosphorus poisoning, narcotic (morphine)"
-          },
-          {
             "type": "image",
             "file": "img_241.jpg",
             "width": 533,
@@ -8868,7 +8644,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Đề cương về quản lý Để duy trì sự sống, hãy làm theo trình tự thời gian a b c d (xem bên dưới) 1. Đặt bệnh nhân nằm ngửa trên nệm mềm; giường có lan can nếu có; thay đổi tư thế sau mỗi hai giờ. Nằm nghiêng có thể ngăn ngừa sặc dịch dạ dày. 2. Duy trì đường thở bằng cách duỗi cổ/nâng cằm; đặt ống thông khí họng hoặc ống nội khí quản; hút dịch tiết ở họng để làm sạch. Luôn cố gắng ngăn lưỡi tụt xuống phía sau. 3. Đảm bảo hô hấp đầy đủ; nếu cần, thực hiện hô hấp nhân tạo miệng- miệng. Trong trường hợp nguy cấp, cung cấp 100% oxy, hô hấp bằng mặt nạ hoặc túi Ambu."
+            "text": "Đề cương về quản lý Để duy trì sự sống, hãy làm theo trình tự thời gian A-B-C-D (xem bên dưới) 1. Đặt bệnh nhân nằm ngửa trên nệm mềm; giường có lan can nếu có; thay đổi tư thế sau mỗi hai giờ. Nằm nghiêng có thể ngăn ngừa sặc dịch dạ dày. 2. Duy trì đường thở bằng cách duỗi cổ/nâng cằm; đặt ống thông khí họng hoặc ống nội khí quản; hút dịch tiết ở họng để làm sạch. Luôn cố gắng ngăn lưỡi tụt xuống phía sau. 3. Đảm bảo hô hấp đầy đủ; nếu cần, thực hiện hô hấp nhân tạo miệng- miệng. Trong trường hợp nguy cấp, cung cấp 100% oxy, hô hấp bằng mặt nạ hoặc túi Ambu."
           },
           {
             "type": "paragraph",
@@ -9392,10 +9168,6 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "orally when the acute attack is over."
-          },
-          {
-            "type": "paragraph",
             "text": "Có thể sử dụng thuốc hít salbutamol/terbutaline/corticosteroid/ ipratropium bromide giữa các cơn. Tuyệt đối không được cho bệnh nhân dùng thuốc an thần trong cơn cấp tính. Tránh dùng thuốc chẹn beta. Bệnh nhân cần được nhập viện ít nhất 5 ngày."
           },
           {
@@ -9602,10 +9374,6 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "therapy with diuretics."
-          },
-          {
-            "type": "paragraph",
             "text": "Sự quản lý 1. Cẩn thận tìm kiếm và khắc phục nguyên nhân tiềm ẩn hoặc nguyên nhân gây ra bị bỏ sót. 2. Tìm kiếm các biến chứng do điều trị quá mức, ví dụ như giảm thể tích máu, rối loạn điện giải hoặc nhiễm độc digitalis. 3. Tạm thời nới lỏng việc hạn chế muối và sử dụng thuốc lợi tiểu. 4. Tình trạng hạ natri máu được khắc phục bằng cách tạm thời ngừng điều trị bằng thuốc lợi tiểu và hạn chế lượng nước uống vào. 5. Bắt đầu truyền tĩnh mạch natri nitroprusside kết hợp với dopamine/ dobutamine (làm tăng cung lượng tim và giảm áp lực đổ đầy). Khi bệnh nhân cảm thấy tốt hơn, sử dụng kết hợp hydralazine/enalapril và amrinone (một chất ức chế phosphodiesterase có tác dụng tăng co bóp cơ tim và giãn mạch) bằng đường uống. 6. Cấy ghép tim hai buồng thất hoặc ghép tim (tức là phương pháp điều trị cuối cùng) có thể được xem xét nếu tất cả các biện pháp trên đều thất bại."
           },
           {
@@ -9802,10 +9570,6 @@ window.BOOK_CHAPTERS = [
             "text": "Suy tim do biến chứng của nhồi máu cơ tim cấp được đánh giá theo phân loại Killip."
           },
           {
-            "type": "paragraph",
-            "text": "classification."
-          },
-          {
             "type": "image",
             "file": "img_256.jpg",
             "width": 533,
@@ -9856,10 +9620,6 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "D. Viêm màng phổi khô cấp tính 1. Nghỉ ngơi trên giường. 2. Giảm đau ngực bằng cách, a. Chườm nóng. b. Cố định thành ngực bằng băng dán Leucoplast (phương pháp cũ)."
-          },
-          {
-            "type": "paragraph",
-            "text": "strapping (old practice)."
           },
           {
             "type": "paragraph",
@@ -10292,10 +10052,6 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "a. Fixed-dose combination tablets available at present:"
-          },
-          {
-            "type": "paragraph",
             "text": "Multi-drug resistant (MDR) falciparum malaria is treated by:"
           },
           {
@@ -10462,11 +10218,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Vì vậy, bác sĩ cần thận trọng với sự phát triển của hội chứng này."
-          },
-          {
-            "type": "paragraph",
-            "text": "do hạ natri máu (hạn chế uống nước và truyền dịch ưu trương là phương pháp điều trị chính đối với hội chứng tiết hormone chống bài niệu không thích hợp)."
+            "text": "Vì vậy, bác sĩ cần thận trọng với sự phát triển của hội chứng này do hạ natri máu (hạn chế uống nước và truyền dịch ưu trương là phương pháp điều trị chính đối với hội chứng tiết hormone chống bài niệu không thích hợp)."
           },
           {
             "type": "paragraph",
@@ -10515,10 +10267,6 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "Do nguyên nhân mạch máu, ví dụ như u bướu, áp xe, đột quỵ, viêm màng não mủ. b.Gây độc tế bào, ví dụ như thiếu oxy, thiếu hụt Na+ trong hội chứng tiết hormone chống bài niệu không thích hợp (SIADH), hội chứng mất cân bằng thẩm tách máu. c. Dịch kẽ, ví dụ như tăng lượng nước trong não ở bệnh não úng thủy."
-          },
-          {
-            "type": "paragraph",
-            "text": "hydrocephalus."
           },
           {
             "type": "paragraph",
@@ -10698,19 +10446,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "as the acute stage is over."
-          },
-          {
-            "type": "paragraph",
             "text": "Truyền liên tục diazepam (2–4 mg/giờ) thường có lợi hơn so với truyền nhỏ giọt phenytoin ở một số bệnh nhân."
           },
           {
             "type": "paragraph",
             "text": "Lorazepam và diazepam có thể gây suy hô hấp và hạ huyết áp."
-          },
-          {
-            "type": "paragraph",
-            "text": "and hypotension."
           },
           {
             "type": "image",
@@ -10759,11 +10499,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "f. Methysergide: 1–2 mg, ba lần mỗi ngày đối với trường hợp kháng thuốc."
-          },
-          {
-            "type": "paragraph",
-            "text": "các trường hợp. g. Có thể sử dụng thuốc SSRI (thuốc ức chế tái hấp thu serotonin có chọn lọc) hoặc SNRI (thuốc ức chế tái hấp thu serotoninnoradrenaline), verapramil hoặc topiramate (100–200 mg, mỗi ngày, đường uống). h."
+            "text": "f. Methysergide: 1–2 mg, ba lần mỗi ngày đối với trường hợp kháng thuốc các trường hợp. g. Có thể sử dụng thuốc SSRI (thuốc ức chế tái hấp thu serotonin có chọn lọc) hoặc SNRI (thuốc ức chế tái hấp thu serotoninnoradrenaline), verapramil hoặc topiramate (100–200 mg, mỗi ngày, đường uống). h."
           },
           {
             "type": "paragraph",
@@ -10790,10 +10526,6 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "Sự quản lý 1. Điều trị suy tim trái cấp tính — Xem phần trước (trang 143). 2. Điều trị bệnh viêm cầu thận cấp tính (AGN): a. Nghỉ ngơi hoàn toàn trên giường cho đến khi các dấu hiệu viêm cầu thận (ví dụ: protein niệu, hồng cầu trong nước tiểu) và sung huyết tuần hoàn (ví dụ: phù nề, tăng huyết áp) giảm bớt. b. Hạn chế nhẹ lượng protein ở bệnh nhân tăng ure huyết. Cho ăn thức ăn không muối. Lượng dịch đưa vào được hạn chế bằng lượng dịch thải ra của ngày hôm trước cộng thêm 500 ml dịch. Kiểm tra urê máu, creatinin và điện giải thường xuyên. c. Duy trì biểu đồ lượng dịch vào-ra; kiểm tra huyết áp và các dấu hiệu sinh tồn khác thường xuyên."
-          },
-          {
-            "type": "paragraph",
-            "text": "checking of BP and other vital signs."
           },
           {
             "type": "paragraph",
@@ -10963,11 +10695,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Nội soi đường tiêu hóa trên (nếu chưa thực hiện ban đầu) sẽ được tiến hành ngay khi tình trạng bệnh nhân ổn định. iv. Nếu các biện pháp trên không hiệu quả, hãy xem xét chụp mạch máu và can thiệp phẫu thuật (thắt các mạch máu đang chảy). v. Điều trị nội soi: Tiêm adrenaline (1:10000) theo hình tứ giác xung quanh điểm chảy máu, hoặc đông máu bằng nhiệt (bằng đầu dò nhiệt hoặc điện đông máu lưỡng cực), hoặc bằng phương pháp cơ học."
-          },
-          {
-            "type": "paragraph",
-            "text": "các thiết bị (kẹp được đặt qua nội soi để giữ các mạch máu đang chảy). Liệu pháp laser cũng có thể được thực hiện. Chụp mạch điều trị bằng vasopressin nội động mạch hoặc liệu pháp tắc mạch bằng vi cuộn cần có kỹ thuật cao. b. Đối với trường hợp vỡ giãn tĩnh mạch thực quản: i. Nên truyền máu ngay khi có sẵn (chỉ định truyền máu là như nhau). (như trong trường hợp loét dạ dày tá tràng chảy máu). Duy trì truyền dịch nhỏ giọt sau khi truyền máu xong (nếu truyền máu vào những giờ muộn, bệnh nhân có thể bị tiền hôn mê gan). ii. Vasopressin (pitressin): Hòa tan 20 đơn vị trong 200 mL dung dịch dextrose 5%."
+            "text": "Nội soi đường tiêu hóa trên (nếu chưa thực hiện ban đầu) sẽ được tiến hành ngay khi tình trạng bệnh nhân ổn định. iv. Nếu các biện pháp trên không hiệu quả, hãy xem xét chụp mạch máu và can thiệp phẫu thuật (thắt các mạch máu đang chảy). v. Điều trị nội soi: Tiêm adrenaline (1:10000) theo hình tứ giác xung quanh điểm chảy máu, hoặc đông máu bằng nhiệt (bằng đầu dò nhiệt hoặc điện đông máu lưỡng cực), hoặc bằng phương pháp cơ học các thiết bị (kẹp được đặt qua nội soi để giữ các mạch máu đang chảy). Liệu pháp laser cũng có thể được thực hiện. Chụp mạch điều trị bằng vasopressin nội động mạch hoặc liệu pháp tắc mạch bằng vi cuộn cần có kỹ thuật cao. b. Đối với trường hợp vỡ giãn tĩnh mạch thực quản: i. Nên truyền máu ngay khi có sẵn (chỉ định truyền máu là như nhau). (như trong trường hợp loét dạ dày tá tràng chảy máu). Duy trì truyền dịch nhỏ giọt sau khi truyền máu xong (nếu truyền máu vào những giờ muộn, bệnh nhân có thể bị tiền hôn mê gan). ii. Vasopressin (pitressin): Hòa tan 20 đơn vị trong 200 mL dung dịch dextrose 5%."
           },
           {
             "type": "paragraph",
@@ -11236,10 +10964,6 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "abdomen and nausea/vomiting."
-          },
-          {
-            "type": "paragraph",
             "text": "3. Hút dịch dạ dày gián đoạn (ngăn ngừa chướng bụng và nôn mửa, đồng thời giảm nguy cơ viêm phổi do hít sặc) qua ống Ryle với khoảng thời gian 15 phút một lần (Hình 5.2)."
           },
           {
@@ -11376,10 +11100,6 @@ window.BOOK_CHAPTERS = [
             "text": "Convulsions (febrile convulsions) in children is treated by inj."
           },
           {
-            "type": "paragraph",
-            "text": "diazepam (0.2 mg/kg/lV dose)."
-          },
-          {
             "type": "image",
             "file": "img_282.jpg",
             "width": 533,
@@ -11503,10 +11223,6 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "Các chỉ định khác của truyền máu là: (1) Liệu pháp truyền máu quá mức để ngăn chặn sản xuất các tế bào khiếm khuyết, ví dụ như bệnh thalassemia (2) Truyền máu thay thế, ví dụ như bệnh tan máu ở trẻ sơ sinh. Tại Ấn Độ, một túi truyền máu thường chứa 350 mL máu (300 mL máu và 50 mL chất chống đông)."
-          },
-          {
-            "type": "paragraph",
-            "text": "mL blood and 50 mL anticoagulant)."
           },
           {
             "type": "image",
@@ -11734,10 +11450,6 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "Khử rung tim bằng xung điện một chiều 360 Joule Đặt ống nội khí quản cho bệnh nhân và hồi sức bằng thở máy hỗ trợ; luôn cố gắng điều chỉnh tình trạng nhiễm toan."
-          },
-          {
-            "type": "paragraph",
-            "text": "always try to correct acidosis."
           }
         ]
       },
@@ -11866,10 +11578,6 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "Cần có biện pháp phòng ngừa viêm nội tâm mạc nhiễm khuẩn trong trường hợp van tim bị tổn thương."
-          },
-          {
-            "type": "paragraph",
-            "text": "damage."
           },
           {
             "type": "paragraph",
@@ -12028,7 +11736,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Hướng dẫn sơ cứu nhanh cho bệnh nhân bị ngộ độc: 1. a b c d e = đường thở hô hấp tuần hoàn khuyết tật khám bệnh. 2. Mức độ ý thức (theo thang điểm hôn mê Glasgow). 3. Thông khí: Đánh giá bằng máy đo độ bão hòa oxy trong máu. 4. Nhịp tim và huyết áp (BP). 5. Đồng tử: Kích thước và phản ứng với ánh sáng. 6. Nhiệt độ. 7. Chấn thương đầu như một biến chứng của ngộ độc. 8. Cố gắng xác định chất độc bằng các dấu hiệu thực thể (ví dụ: co đồng tử, tăng tiết dịch, giãn phế quản, tăng tiết nước bọt trong trường hợp ngộ độc organophosphorus và carbamate)."
+            "text": "Hướng dẫn sơ cứu nhanh cho bệnh nhân bị ngộ độc: 1. A-B-C-D-E = đường thở hô hấp tuần hoàn khuyết tật khám bệnh. 2. Mức độ ý thức (theo thang điểm hôn mê Glasgow). 3. Thông khí: Đánh giá bằng máy đo độ bão hòa oxy trong máu. 4. Nhịp tim và huyết áp (BP). 5. Đồng tử: Kích thước và phản ứng với ánh sáng. 6. Nhiệt độ. 7. Chấn thương đầu như một biến chứng của ngộ độc. 8. Cố gắng xác định chất độc bằng các dấu hiệu thực thể (ví dụ: co đồng tử, tăng tiết dịch, giãn phế quản, tăng tiết nước bọt trong trường hợp ngộ độc organophosphorus và carbamate)."
           },
           {
             "type": "paragraph",
@@ -12463,12 +12171,24 @@ window.BOOK_CHAPTERS = [
             "text": "IVABRADINE 5–7,5 mg, hai lần mỗi ngày *Thuốc chẹn kênh canxi (CCB) được phân loại thành ba nhóm dựa trên cấu trúc hóa học của chúng như sau:"
           },
           {
-            "type": "paragraph",
-            "text": "z Benzothiazepine—Diltiazem z Phenylalkylamines—Verapramil z Phenylalkylamines—Verapramil — Đau thắt ngực 1. Hạ huyết áp 2. LVF 3. Sốc tim 1. Đau đầu 2. Xả nước 3. Nhịp tim nhanh 4. Nôn mửa — Bệnh nhân bị đau thắt ngực mãn tính mà vẫn còn triệu chứng dù đã được điều trị theo phương pháp tiêu chuẩn. ment 1. Suy gan 2. Suy thận 3. Thuốc gây kéo dài khoảng QT (quinidine và ketoconazole) Kéo dài khoảng QT trong Điện tâm đồ — Đau thắt ngực mạn tính ổn định không kèm suy tim 1. Nhịp tim chậm 2. Hội chứng suy xoang 3. Suy tim 4. Với CCBs 1. Nhịp tim chậm 2. Chóng mặt 3. Thị lực mờ 4. Đau đầu 5."
+            "type": "bullet",
+            "text": "Benzothiazepine—Diltiazem"
           },
           {
-            "type": "paragraph",
-            "text": "Block tim z Dihydropyridin—Amlodipine, nifedipine, nicardipine, felodipine, nisoldipine, bepridil, lacidipine, lercanidipine và isradipine QUINIDINE 200–400 mg, mỗi 4– 6 giờ IV, 800 mg được pha loãng trong 50 mL dung dịch dextrose 5% và truyền với tốc độ 1 mL/phút. PROCAINAMIDE 250–500 mg, mỗi 4–6 giờ IV: Liều khởi đầu 500 mg, sau đó là 2 mg/kg/giờ Tiêm bắp: 100–500 mg"
+            "type": "bullet",
+            "text": "Phenylalkylamines—Verapramil"
+          },
+          {
+            "type": "bullet",
+            "text": "Phenylalkylamines—Verapramil — Đau thắt ngực 1. Hạ huyết áp 2. LVF 3. Sốc tim 1. Đau đầu 2. Xả nước 3. Nhịp tim nhanh 4. Nôn mửa — Bệnh nhân bị đau thắt ngực mãn tính mà vẫn còn triệu chứng dù đã được điều trị theo phương pháp tiêu chuẩn. ment 1. Suy gan 2. Suy thận 3. Thuốc gây kéo dài khoảng QT (quinidine và ketoconazole) Kéo dài khoảng QT trong Điện tâm đồ — Đau thắt ngực mạn tính ổn định không kèm suy tim 1. Nhịp tim chậm 2. Hội chứng suy xoang 3. Suy tim 4. Với CCBs 1. Nhịp tim chậm 2. Chóng mặt 3. Thị lực mờ 4. Đau đầu 5."
+          },
+          {
+            "type": "bullet",
+            "text": "Block tim"
+          },
+          {
+            "type": "bullet",
+            "text": "Dihydropyridin—Amlodipine, nifedipine, nicardipine, felodipine, nisoldipine, bepridil, lacidipine, lercanidipine và isradipine QUINIDINE 200–400 mg, mỗi 4– 6 giờ IV, 800 mg được pha loãng trong 50 mL dung dịch dextrose 5% và truyền với tốc độ 1 mL/phút. PROCAINAMIDE 250–500 mg, mỗi 4–6 giờ IV: Liều khởi đầu 500 mg, sau đó là 2 mg/kg/giờ Tiêm bắp: 100–500 mg"
           }
         ]
       },
@@ -12796,7 +12516,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Rối loạn nhịp tim *Sự kết hợp artemether-lumefantrine (1,5 mg/9 mg)/kg mỗi ngày trong 3 ngày, dùng cùng thức ăn, có hiệu quả trong điều trị sốt rét falciparum kháng đa thuốc. **Arteether, artesunate và artemether là các dẫn xuất của Qinghaosu (artemisinin)."
+            "text": "Rối loạn nhịp tim • Sự kết hợp artemether-lumefantrine (1,5 mg/9 mg)/kg mỗi ngày trong 3 ngày, dùng cùng thức ăn, có hiệu quả trong điều trị sốt rét falciparum kháng đa thuốc. • Arteether, artesunate và artemether là các dẫn xuất của Qinghaosu (artemisinin)."
           },
           {
             "type": "paragraph",
@@ -12894,10 +12614,6 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "Tình trạng thiếu máu với chỉ số MCV thấp cho thấy có thể là thiếu máu do thiếu sắt hoặc bệnh thalassemia."
-          },
-          {
-            "type": "paragraph",
-            "text": "thalassaemia."
           },
           {
             "type": "paragraph",
@@ -13126,10 +12842,6 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "Tốc độ lắng máu (ESR) tăng cao trong trường hợp thiếu máu do bất kỳ nguyên nhân nào ngoại trừ thiếu máu hồng cầu hình liềm."
-          },
-          {
-            "type": "paragraph",
-            "text": "cell anaemia."
           }
         ]
       },
@@ -13259,10 +12971,6 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "Những điều kiện này có thể dẫn đến bệnh bạch cầu cấp tính theo thời gian."
-          },
-          {
-            "type": "paragraph",
-            "text": "of time."
           },
           {
             "type": "paragraph",
@@ -13640,10 +13348,6 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "above)."
-          },
-          {
-            "type": "paragraph",
             "text": "Hỏi: Nếu nghi ngờ mắc ITP, bạn sẽ xem xét loại trừ những bệnh nào khác? Bệnh lupus ban đỏ hệ thống (SLE), bệnh bạch cầu và hội chứng kháng thể kháng phospholipid."
           },
           {
@@ -13954,10 +13658,6 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "of this criteria."
-          },
-          {
-            "type": "paragraph",
             "text": "Hỏi: Các chất khử trong nước tiểu (thử nghiệm Benedict dương tính): a. Glucose (thường gặp nhất): Đái tháo đường, rối loạn dung nạp glucose, tiểu đường do thận, tiểu đường do ăn uống, hội chứng Fanconi. b."
           },
           {
@@ -14033,10 +13733,6 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "Trong cách phân loại này, các thuật ngữ cũ hơn như IDDM (đái tháo đường phụ thuộc insulin) và NIDDM được loại bỏ vì nhiều bệnh nhân mắc NIDDM (đái tháo đường không phụ thuộc insulin) cuối cùng cũng sẽ cần insulin. T1DM là bệnh tiểu đường loại 1 và T2DM là bệnh tiểu đường loại 2."
-          },
-          {
-            "type": "paragraph",
-            "text": "diabetes mellitus."
           },
           {
             "type": "image",
@@ -14201,10 +13897,6 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "Việc chẩn đoán bệnh lỵ trực khuẩn phụ thuộc vào việc phân lập vi khuẩn từ mẫu phân."
-          },
-          {
-            "type": "paragraph",
-            "text": "organism from stool cultures."
           },
           {
             "type": "paragraph",
@@ -14472,10 +14164,6 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "chloride test."
-          },
-          {
-            "type": "paragraph",
             "text": "c. Bảo tồn chất điện giải sau khi dùng fludrocortisone."
           },
           {
@@ -14581,7 +14269,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "compulsory to prevent death. Thể ketone Không Mật Không Kiểm tra bằng kính hiển vi Hồng cầu Không Tế bào bạch cầu/mủ 2/HPF Diễn viên: + Khuôn đúc trong suốt Hồng cầu đúc Vắng mặt Đúc dạng hạt ++ Vi khuẩn Không Tinh thể Không Giải thích 1. Lượng nước tiểu cho thấy tình trạng đa niệu (>3 lít/24 giờ). Tỷ trọng thấp hơn bình thường (1015–1025) cho thấy rối loạn chức năng ống thận. 2. Sự hiện diện của protein niệu có thể cho thấy rối loạn chức năng cầu thận. 3. Độ pH bình thường. Các kết quả xét nghiệm sinh hóa khác nằm trong giới hạn bình thường. 4. Sự hiện diện của các trụ hạt cho thấy viêm cầu thận mạn tính, tức là có tổn thương nhu mô thận."
+            "text": "Thể ketone Không Mật Không Kiểm tra bằng kính hiển vi Hồng cầu Không Tế bào bạch cầu/mủ 2/HPF Diễn viên: + Khuôn đúc trong suốt Hồng cầu đúc Vắng mặt Đúc dạng hạt ++ Vi khuẩn Không Tinh thể Không Giải thích 1. Lượng nước tiểu cho thấy tình trạng đa niệu (>3 lít/24 giờ). Tỷ trọng thấp hơn bình thường (1015–1025) cho thấy rối loạn chức năng ống thận. 2. Sự hiện diện của protein niệu có thể cho thấy rối loạn chức năng cầu thận. 3. Độ pH bình thường. Các kết quả xét nghiệm sinh hóa khác nằm trong giới hạn bình thường. 4. Sự hiện diện của các trụ hạt cho thấy viêm cầu thận mạn tính, tức là có tổn thương nhu mô thận."
           },
           {
             "type": "paragraph",
@@ -14824,10 +14512,6 @@ window.BOOK_CHAPTERS = [
             "text": "Tình trạng tiểu mủ thường do viêm thận bể thận, viêm bàng quang (nhiễm trùng) và viêm niệu đạo gây ra."
           },
           {
-            "type": "paragraph",
-            "text": "and urethritis."
-          },
-          {
             "type": "subheading",
             "text": "NHIỄM TOAN KETO Ở NGƯỜI BỆNH TIỂU ĐƯỜNG"
           },
@@ -14872,11 +14556,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Giới thiệu Trước tiên, hãy đọc phần 'Động lực học dịch não tủy và các chi tiết khác' của Dịch não tủy từ kim chọc dò tủy sống trong mục 'Dụng cụ'."
-          },
-          {
-            "type": "paragraph",
-            "text": "và phần về các thủ thuật tại giường bệnh. Tóm lại: Dịch não tủy (CSF) là một chất lỏng trong suốt lưu thông trong khoang nội sọ và tủy sống. Mẫu CSF được lấy thông qua chọc dò tủy sống. Xét nghiệm CSF rất quan trọng trong các rối loạn thần kinh như nhiễm trùng (viêm màng não, viêm não), xuất huyết dưới màng nhện, tắc nghẽn tủy sống, các rối loạn mất myelin (ví dụ như bệnh đa xơ cứng), v.v. để chẩn đoán, đánh giá mức độ nghiêm trọng và tiên lượng. Phân tích CSF bao gồm đo áp suất mở, phân tích sinh hóa, tế bào học, xét nghiệm dấu ấn sinh học và đánh giá vi sinh. A. Khám bằng mắt thường (quan sát vĩ mô): 1."
+            "text": "Giới thiệu Trước tiên, hãy đọc phần 'Động lực học dịch não tủy và các chi tiết khác' của Dịch não tủy từ kim chọc dò tủy sống trong mục 'Dụng cụ' và phần về các thủ thuật tại giường bệnh. Tóm lại: Dịch não tủy (CSF) là một chất lỏng trong suốt lưu thông trong khoang nội sọ và tủy sống. Mẫu CSF được lấy thông qua chọc dò tủy sống. Xét nghiệm CSF rất quan trọng trong các rối loạn thần kinh như nhiễm trùng (viêm màng não, viêm não), xuất huyết dưới màng nhện, tắc nghẽn tủy sống, các rối loạn mất myelin (ví dụ như bệnh đa xơ cứng), v.v. để chẩn đoán, đánh giá mức độ nghiêm trọng và tiên lượng. Phân tích CSF bao gồm đo áp suất mở, phân tích sinh hóa, tế bào học, xét nghiệm dấu ấn sinh học và đánh giá vi sinh. A. Khám bằng mắt thường (quan sát vĩ mô): 1."
           },
           {
             "type": "paragraph",
@@ -15277,10 +14957,6 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "detectable for 2 weeks."
-          },
-          {
-            "type": "paragraph",
             "text": "Hỏi: Nguyên nhân gây tắc nghẽn khoang dưới màng cứng tủy sống: 1. U tủy sống, ví dụ như u màng não, u xơ thần kinh. 2. Viêm màng nhện từng mảng. 3. Áp xe ngoài màng cứng cột sống."
           },
           {
@@ -15359,10 +15035,6 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "Thuật ngữ 'fastigium' dùng để chỉ giai đoạn tăng cao nhất trong đường cong nhiệt độ."
-          },
-          {
-            "type": "paragraph",
-            "text": "temperature curve."
           },
           {
             "type": "paragraph",
@@ -15724,10 +15396,6 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "in the first week."
-          },
-          {
-            "type": "paragraph",
             "text": "Hỏi: Sốt theo kiểu \"bậc thang\" là gì? 1. Nhiệt độ ngày hôm nay luôn cao hơn nhiệt độ ngày hôm trước. 2. Thông thường nhiệt độ sẽ tăng (2°F) vào buổi tối và giảm (1°F) vào sáng hôm sau. 3. Về cơ bản, đó là dạng sốt kéo dài hoặc tái phát (tức là không trở lại mức sốt ban đầu)."
           },
           {
@@ -15976,15 +15644,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "of fever."
-          },
-          {
-            "type": "paragraph",
             "text": "Phát ban do Chikungunya có dạng tương tự nhưng thường đi kèm với đau khớp hoặc viêm khớp."
-          },
-          {
-            "type": "paragraph",
-            "text": "is commonly associated with."
           },
           {
             "type": "paragraph",
@@ -16266,10 +15926,6 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "Các triệu chứng của ứ mật mạn tính bao gồm ngứa, u vàng da, bầm tím và đau xương."
-          },
-          {
-            "type": "paragraph",
-            "text": "and bone pain."
           },
           {
             "type": "paragraph",
@@ -16714,10 +16370,6 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "Các trường hợp cấp tính như hen suyễn cấp tính nặng, suy tim trái thường không được đề cập trong quá trình khám."
-          },
-          {
-            "type": "paragraph",
-            "text": "in the examination."
           },
           {
             "type": "paragraph",

@@ -47,7 +47,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "1% Truyền tĩnh mạch dung dịch muối sinh lý và kháng sinh 89% Truyền tĩnh mạch dung dịch muối sinh lý và hydrocortisone 2% Thyroxine tiêm tĩnh mạch Các dấu hiệu và triệu chứng: lú lẫn, ngất xỉu, hôn mê, co giật, hạ huyết áp, nhịp tim nhanh, hạ thân nhiệt, hạ natri máu, tăng kali máu, hạ đường huyết, đau bụng hoặc chuột rút. Sự quản lý Q Sách giáo khoa Quản lý không đầy đủ \"quy tắc ngày nghỉ ốm\" hoặc bệnh lý kèm theo (thường là viêm dạ dày ruột) ở bệnh nhân mắc bệnh Addison tiềm ẩn."
+            "text": "1% Truyền tĩnh mạch dung dịch muối sinh lý và kháng sinh 89% Truyền tĩnh mạch dung dịch muối sinh lý và hydrocortisone 2% Thyroxine tiêm tĩnh mạch Các dấu hiệu và triệu chứng: lú lẫn, ngất xỉu, hôn mê, co giật, hạ huyết áp, nhịp tim nhanh, hạ thân nhiệt, hạ natri máu, tăng kali máu, hạ đường huyết, đau bụng hoặc chuột rút. Sự quản lý Quản lý không đầy đủ \"quy tắc ngày nghỉ ốm\" hoặc bệnh lý kèm theo (thường là viêm dạ dày ruột) ở bệnh nhân mắc bệnh Addison tiềm ẩn."
           },
           {
             "type": "paragraph",
@@ -191,26 +191,6 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "Điều trị triệu chứng, ví dụ như dùng paracetamol để điều trị nguyên nhân gây bệnh."
-          },
-          {
-            "type": "image",
-            "file": "img_001.jpg",
-            "width": 226,
-            "height": 131,
-            "figureCode": "Hình tr.18",
-            "caption": "Hình minh họa: Câu hỏi ôn tập: Một người đàn ông 49 tuổi đến khám vì cảm thấy (tr. 18)",
-            "chapter": "1",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
-          },
-          {
-            "type": "image",
-            "file": "img_002.jpg",
-            "width": 226,
-            "height": 131,
-            "figureCode": "Hình tr.18",
-            "caption": "Hình minh họa: Câu hỏi ôn tập: Một người đàn ông 49 tuổi đến khám vì cảm thấy (tr. 18)",
-            "chapter": "1",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
           },
           {
             "type": "paragraph",
@@ -393,38 +373,8 @@ window.BOOK_CHAPTERS = [
             "text": "Sơ đồ Venn thể hiện cách các nguyên nhân khác nhau gây rối loạn chức năng tuyến giáp có thể biểu hiện. Lưu ý rằng nhiều nguyên nhân gây suy giáp có thể có giai đoạn nhiễm độc tuyến giáp ban đầu. Q Hiếm gặp, thường xảy ra hơn ở bệnh nhân cao tuổi mắc bệnh tuyến giáp từ trước (ví dụ như bướu giáp đa nhân, bệnh Graves). Bệnh nhân bị cường giáp từ trước không nên sử dụng thuốc cản quang chứa iốt. Việc sử dụng thuốc cản quang chứa iốt dẫn đến lượng iốt lớn tích tụ trong tuyến giáp gây ra chứng cường giáp trong vòng 2-12 tuần. Sách giáo khoa Sách giáo khoa năng suất cao"
           },
           {
-            "type": "image",
-            "file": "img_004.jpg",
-            "width": 226,
-            "height": 129,
-            "figureCode": "Hình tr.38",
-            "caption": "Hình minh họa: Câu 7–7: Mang thai: các vấn đề về tuyến giáp Trong thời kỳ (tr. 38)",
-            "chapter": "1",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
-          },
-          {
             "type": "paragraph",
             "text": "Hiểu về bệnh cường giáp và bệnh Graves Từ số 0 đến chung kết - YouTube 2 4 7 3 2 0"
-          },
-          {
-            "type": "image",
-            "file": "img_005.jpg",
-            "width": 226,
-            "height": 131,
-            "figureCode": "Hình tr.38",
-            "caption": "Hình minh họa: Câu 7–7: Mang thai: các vấn đề về tuyến giáp Trong thời kỳ (tr. 38)",
-            "chapter": "1",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
-          },
-          {
-            "type": "image",
-            "file": "img_006.jpg",
-            "width": 226,
-            "height": 131,
-            "figureCode": "Hình tr.39",
-            "caption": "Hình minh họa: Câu 7–7: Mang thai: các vấn đề về tuyến giáp Trong thời kỳ (tr. 39)",
-            "chapter": "1",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
           }
         ]
       },
@@ -511,7 +461,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "serum potassium is often high on admission despite total body potassium being low Ví dụ về phác đồ bù dịch của JBDS cho bệnh nhân có huyết áp tâm thu lúc nhập viện từ 90mmHg trở lên. Dịch Âm lượng Dung dịch natri clorua 0,9% (1 lít) 1000ml trong giờ đầu tiên 0,9% natri clorua 1L với kali clorua 0,9% natri clorua 1L với kali clorua 0,9% natri clorua 1L với kali clorua 0,9% natri clorua 1L với kali clorua 0,9% natri clorua 1L với kali clorua Xin lưu ý rằng việc truyền dịch chậm hơn có thể được chỉ định ở người trẻ tuổi (18-25 tuổi) vì họ có nguy cơ phù não cao hơn. Hướng dẫn về kali của JBDS Nồng độ kali trong 24 giờ đầu tiên giờ (mmol/L) Trên 5,5 Không Nồng độ kali trong máu thường giảm nhanh sau khi điều trị bằng insulin, dẫn đến hạ kali máu. Do đó, có thể cần bổ sung kali vào dịch truyền thay thế. Nếu tốc độ truyền kali lớn hơn 20 mmol/giờ, cần theo dõi tim mạch. Nên tiếp tục sử dụng insulin tác dụng kéo dài, ngừng sử dụng insulin tác dụng ngắn. 1000ml trong 2 ngày tiếp theo giờ 1000ml trong 2 ngày tiếp theo giờ 1000ml trong 4 ngày tiếp theo giờ 1000ml trong 4 ngày tiếp theo giờ 1000ml trong 6 ngày tiếp theo giờ Bổ sung kali tính bằng mmol/L dung dịch truyền Nồng độ kali trong 24 giờ đầu (mmol/L) 3.5-5.5 40 Dưới 3,5 Cần xem xét lại tình trạng bệnh nhân cấp cao vì cần bổ sung kali. Nghị quyết Quá trình hồi phục DKA được định nghĩa như sau:"
+            "text": "serum potassium is often high on admission despite total body potassium being low Ví dụ về phác đồ bù dịch của JBDS cho bệnh nhân có huyết áp tâm thu lúc nhập viện từ 90mmHg trở lên. Dịch Âm lượng Dung dịch natri clorua 0,9% (1 lít) 1000ml trong giờ đầu tiên 0,9% natri clorua 1L với kali clorua 0,9% natri clorua 1L với kali clorua 0,9% natri clorua 1L với kali clorua 0,9% natri clorua 1L với kali clorua 0,9% natri clorua 1L với kali clorua Xin lưu ý rằng việc truyền dịch chậm hơn có thể được chỉ định ở người trẻ tuổi (18-25 tuổi) vì họ có nguy cơ phù não cao hơn. Hướng dẫn về kali của JBDS Nồng độ kali trong 24 giờ đầu tiên giờ (mmol/L) Trên 5,5 Không Nồng độ kali trong máu thường giảm nhanh sau khi điều trị bằng insulin, dẫn đến hạ kali máu. Do đó, có thể cần bổ sung kali vào dịch truyền thay thế. Nếu tốc độ truyền kali lớn hơn 20 mmol/giờ, cần theo dõi tim mạch. Nên tiếp tục sử dụng insulin tác dụng kéo dài, ngừng sử dụng insulin tác dụng ngắn. 1000ml trong 2 ngày tiếp theo giờ 1000ml trong 2 ngày tiếp theo giờ 1000ml trong 4 ngày tiếp theo giờ 1000ml trong 4 ngày tiếp theo giờ 1000ml trong 6 ngày tiếp theo giờ Bổ sung kali tính bằng mmol/L dung dịch truyền Nồng độ kali trong 24 giờ đầu (mmol/L) 3.5-5.5 40 Dưới 3,5 Cần xem xét lại tình trạng bệnh nhân cấp cao vì cần bổ sung kali. Tiêu chuẩn hồi phục DKA được định nghĩa như sau:"
           },
           {
             "type": "paragraph",
@@ -527,31 +477,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "trình điều trị: ứ huyết dạ dày, huyết khối tắc mạch. Loạn nhịp tim thứ phát do tăng kali máu/hạ kali máu do điều trị không đúng cách: phù não*, hạ kali máu, hạ đường huyết, hội chứng suy hô hấp cấp tính, tổn thương thận cấp tính Theo dõi các dấu hiệu thần kinh, đau đầu, cáu gắt, rối loạn thị giác, các triệu chứng thần kinh khu trú, v.v. Thường xuất hiện sau 4-12 giờ kể từ khi bắt đầu điều trị nhưng có thể xuất hiện bất cứ lúc nào. Nếu có bất kỳ nghi ngờ nào, cần chụp CT sọ não và tham khảo ý kiến bác sĩ chuyên khoa."
-          },
-          {
-            "type": "image",
-            "file": "img_007.jpg",
-            "width": 226,
-            "height": 129,
-            "figureCode": "Hình tr.48",
-            "caption": "Hình minh họa: Câu hỏi ôn tập: Các nghiên cứu trong phòng thí nghiệm của ông ấy (tr. 48)",
-            "chapter": "1",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
+            "text": "Quá trình điều trị: ứ huyết dạ dày, huyết khối tắc mạch. Loạn nhịp tim thứ phát do tăng kali máu/hạ kali máu do điều trị không đúng cách: phù não*, hạ kali máu, hạ đường huyết, hội chứng suy hô hấp cấp tính, tổn thương thận cấp tính Theo dõi các dấu hiệu thần kinh, đau đầu, cáu gắt, rối loạn thị giác, các triệu chứng thần kinh khu trú, v.v. Thường xuất hiện sau 4-12 giờ kể từ khi bắt đầu điều trị nhưng có thể xuất hiện bất cứ lúc nào. Nếu có bất kỳ nghi ngờ nào, cần chụp CT sọ não và tham khảo ý kiến bác sĩ chuyên khoa."
           },
           {
             "type": "paragraph",
             "text": "Tóm tắt quản lý nhiễm toan ceton do đái tháo đường (Đái tháo đường loại I)"
-          },
-          {
-            "type": "image",
-            "file": "img_008.jpg",
-            "width": 226,
-            "height": 131,
-            "figureCode": "Hình tr.49",
-            "caption": "Hình minh họa: Câu hỏi ôn tập: Các nghiên cứu trong phòng thí nghiệm của ông ấy (tr. 49)",
-            "chapter": "1",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
           },
           {
             "type": "paragraph",
@@ -622,31 +552,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Chụp cộng hưởng từ tuyến yên có thể phát hiện khối u tuyến yên. Q Sách giáo khoa 1.1 Chúng tôi khuyến nghị đo nồng độ IGF-1 ở những bệnh nhân có biểu hiện lâm sàng điển hình của bệnh to đầu chi, đặc biệt là những người có biểu hiện ở vùng đầu chi và mặt.... 1.5 Ở những bệnh nhân có nồng độ IGF-1 huyết thanh tăng cao hoặc không rõ ràng, chúng tôi khuyến nghị xác nhận chẩn đoán bằng cách xác định xem có sự thiếu hụt ức chế GH xuống dưới < 1 µg/L sau khi đã ghi nhận tình trạng tăng đường huyết trong quá trình thử nghiệm dung nạp glucose đường uống hay không. Sách giáo khoa năng suất cao"
-          },
-          {
-            "type": "image",
-            "file": "img_009.jpg",
-            "width": 226,
-            "height": 131,
-            "figureCode": "Hình tr.55",
-            "caption": "Hình minh họa: Câu 9–9: Biểu hiện lâm sàng rất gợi ý bệnh to đầu chi (tr. 55)",
-            "chapter": "1",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
+            "text": "Chụp cộng hưởng từ tuyến yên có thể phát hiện khối u tuyến yên. 1.1 Chúng tôi khuyến nghị đo nồng độ IGF-1 ở những bệnh nhân có biểu hiện lâm sàng điển hình của bệnh to đầu chi, đặc biệt là những người có biểu hiện ở vùng đầu chi và mặt.... 1.5 Ở những bệnh nhân có nồng độ IGF-1 huyết thanh tăng cao hoặc không rõ ràng, chúng tôi khuyến nghị xác nhận chẩn đoán bằng cách xác định xem có sự thiếu hụt ức chế GH xuống dưới < 1 µg/L sau khi đã ghi nhận tình trạng tăng đường huyết trong quá trình thử nghiệm dung nạp glucose đường uống hay không. Sách giáo khoa năng suất cao"
           },
           {
             "type": "paragraph",
             "text": "Acromegaly Hiện tượng thẩm thấu - YouTube 1 0"
-          },
-          {
-            "type": "image",
-            "file": "img_010.jpg",
-            "width": 226,
-            "height": 131,
-            "figureCode": "Hình tr.55",
-            "caption": "Hình minh họa: Câu 9–9: Biểu hiện lâm sàng rất gợi ý bệnh to đầu chi (tr. 55)",
-            "chapter": "1",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
           },
           {
             "type": "paragraph",
@@ -701,7 +611,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "đoạn 1 (kéo dài 3-6 tuần): cường giáp, bướu cổ gây đau, tăng tiết hormone tuyến giáp."
+            "text": "Giai đoạn 1 (kéo dài 3-6 tuần): cường giáp, bướu cổ gây đau, tăng tiết hormone tuyến giáp."
           },
           {
             "type": "paragraph",
@@ -736,28 +646,8 @@ window.BOOK_CHAPTERS = [
             "text": "Thường gặp nhất ở phụ nữ lớn tuổi Xâm lấn cục bộ là một đặc điểm phổ biến. Phương pháp điều trị là phẫu thuật cắt bỏ nếu có thể, giảm nhẹ triệu chứng có thể đạt được thông qua phẫu thuật cắt bỏ eo tuyến giáp và xạ trị. Hóa trị không hiệu quả."
           },
           {
-            "type": "image",
-            "file": "img_011.jpg",
-            "width": 226,
-            "height": 129,
-            "figureCode": "Hình tr.68",
-            "caption": "Hình minh họa: Câu 10–11: Viêm tuyến giáp bán cấp (viêm tuyến giáp De (tr. 68)",
-            "chapter": "1",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
-          },
-          {
             "type": "paragraph",
             "text": "Ung thư tuyến giáp Hiện tượng thẩm thấu - YouTube 5 0"
-          },
-          {
-            "type": "image",
-            "file": "img_012.jpg",
-            "width": 226,
-            "height": 131,
-            "figureCode": "Hình tr.69",
-            "caption": "Hình minh họa: Câu 10–11: Viêm tuyến giáp bán cấp (viêm tuyến giáp De (tr. 69)",
-            "chapter": "1",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
           },
           {
             "type": "paragraph",
@@ -840,7 +730,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "độ ăn uống khuyến khích sử dụng nhiều chất xơ, nguồn carbohydrate có chỉ số đường huyết thấp bao gồm các sản phẩm từ sữa ít béo và cá béo, đồng thời kiểm soát lượng tiêu thụ thực phẩm chứa chất béo bão hòa và axit béo chuyển hóa."
+            "text": "Chế độ ăn uống khuyến khích sử dụng nhiều chất xơ, nguồn carbohydrate có chỉ số đường huyết thấp bao gồm các sản phẩm từ sữa ít béo và cá béo, đồng thời kiểm soát lượng tiêu thụ thực phẩm chứa chất béo bão hòa và axit béo chuyển hóa."
           },
           {
             "type": "paragraph",
@@ -927,7 +817,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "xét trường hợp một bệnh nhân tiểu đường loại 2 đã được chẩn đoán và đang dùng metformin liều tối đa. Chỉ số HbA1c của bệnh nhân là 55 mmol/mol (7,2%). Bạn không cần thêm thuốc khác vì chỉ số HbA1c của bệnh nhân chưa đạt đến ngưỡng 58 mmol/mol (7,5%)."
+            "text": "Xem xét trường hợp một bệnh nhân tiểu đường loại 2 đã được chẩn đoán và đang dùng metformin liều tối đa. Chỉ số HbA1c của bệnh nhân là 55 mmol/mol (7,2%). Bạn không cần thêm thuốc khác vì chỉ số HbA1c của bệnh nhân chưa đạt đến ngưỡng 58 mmol/mol (7,5%)."
           },
           {
             "type": "image",
@@ -1014,38 +904,8 @@ window.BOOK_CHAPTERS = [
             "text": "Quản lý bệnh tiểu đường năm 2010 ĐẸP Hướng dẫn điều trị bệnh tiểu đường loại 2 năm 2022 Bác sĩ 7 phút Những kiến thức cơ bản về bệnh tiểu đường loại 2 - podcast Phương tiện truyền thông 33 40 36 41 56 48 44 35"
           },
           {
-            "type": "image",
-            "file": "img_021.jpg",
-            "width": 226,
-            "height": 131,
-            "figureCode": "Hình tr.87",
-            "caption": "Hình minh họa: Câu 13–13: Bệnh Addison: cách điều trị Bệnh nhân mắc bệnh (tr. 87)",
-            "chapter": "1",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
-          },
-          {
-            "type": "image",
-            "file": "img_022.jpg",
-            "width": 226,
-            "height": 129,
-            "figureCode": "Hình tr.87",
-            "caption": "Hình minh họa: Câu 13–13: Bệnh Addison: cách điều trị Bệnh nhân mắc bệnh (tr. 87)",
-            "chapter": "1",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
-          },
-          {
             "type": "paragraph",
             "text": "Các thuốc điều trị đái tháo đường 2 và cơ chế tác dụng của chúng. Brandl's Basics - YouTube 14 4"
-          },
-          {
-            "type": "image",
-            "file": "img_023.jpg",
-            "width": 226,
-            "height": 130,
-            "figureCode": "Hình tr.87",
-            "caption": "Hình minh họa: Câu 13–13: Bệnh Addison: cách điều trị Bệnh nhân mắc bệnh (tr. 87)",
-            "chapter": "1",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
           },
           {
             "type": "paragraph",
@@ -1088,28 +948,8 @@ window.BOOK_CHAPTERS = [
             "text": "Nói một cách đơn giản, liều glucocorticoid nên được tăng gấp đôi, trong khi liều fludrocortisone vẫn giữ nguyên. Hội đồng tư vấn lâm sàng về bệnh Addison đã đưa ra các hướng dẫn chi tiết về các trường hợp cụ thể - vui lòng xem liên kết CKS để biết thêm chi tiết. Sách giáo khoa Sách giáo khoa năng suất cao"
           },
           {
-            "type": "image",
-            "file": "img_024.jpg",
-            "width": 226,
-            "height": 129,
-            "figureCode": "Hình tr.93",
-            "caption": "Hình minh họa: Câu 13–13: Bệnh Addison: cách điều trị Bệnh nhân mắc bệnh (tr. 93)",
-            "chapter": "1",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
-          },
-          {
             "type": "paragraph",
             "text": "Bệnh Addison Armando Hasudungan - YouTube 19 16 16 8 1 0"
-          },
-          {
-            "type": "image",
-            "file": "img_025.jpg",
-            "width": 226,
-            "height": 131,
-            "figureCode": "Hình tr.93",
-            "caption": "Hình minh họa: Câu 13–13: Bệnh Addison: cách điều trị Bệnh nhân mắc bệnh (tr. 93)",
-            "chapter": "1",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
           }
         ]
       },
@@ -1160,7 +1000,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Nguồn: Hướng dẫn của Diabetes UK: 0% Chụp CT đầu khẩn cấp Nồng độ ketone trong máu > 3,0 mmol/L hoặc ketone trong nước tiểu đáng kể (trên 2+ trên https://www.diabetes.org.uk/Documents/About%20Us/What%20we%20say/Management of-DKA-241013.pdf ceton do đái tháo đường (DKA) có thể là biến chứng của bệnh đái tháo đường type 1 hoặc là biểu hiện đầu tiên, chiếm khoảng 6% các trường hợp. Hiếm khi, trong điều kiện căng thẳng tột độ, bệnh nhân đái tháo đường type 2 cũng có thể phát triển DKA."
+            "text": "Nguồn: Hướng dẫn của Diabetes UK: 0% Chụp CT đầu khẩn cấp Nồng độ ketone trong máu > 3,0 mmol/L hoặc ketone trong nước tiểu đáng kể (trên 2+ trên of-DKA-241013.pdf ceton do đái tháo đường (DKA) có thể là biến chứng của bệnh đái tháo đường type 1 hoặc là biểu hiện đầu tiên, chiếm khoảng 6% các trường hợp. Hiếm khi, trong điều kiện căng thẳng tột độ, bệnh nhân đái tháo đường type 2 cũng có thể phát triển DKA."
           },
           {
             "type": "paragraph",
@@ -1180,7 +1020,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Nên tiếp tục sử dụng insulin tác dụng kéo dài, ngừng sử dụng insulin tác dụng ngắn. 1000ml trong 2 ngày tiếp theo giờ hours 1000ml trong 2 ngày tiếp theo giờ hours 1000ml trong 4 ngày tiếp theo giờ hours Dịch Âm lượng 0,9% natri clorua 1L với kali clorua chloride 0,9% natri clorua 1L với kali clorua chloride Xin lưu ý rằng việc truyền dịch chậm hơn có thể được chỉ định ở người trẻ tuổi (18-25 tuổi) vì họ có nguy cơ phù não cao hơn. Hướng dẫn về kali của JBDS Nồng độ kali trong 24 giờ đầu tiên giờ (mmol/L) Trên 5,5 Không 3.5-5.5 40 Dưới 3,5 Cần xem xét lại tình trạng bệnh nhân cấp cao Nghị quyết Quá trình hồi phục DKA được định nghĩa như sau: pH >7,3 và ketone trong máu < 0,6 mmol/L và bicarbonate > 15,0 mmol/L Các điểm bổ sung thăm khám lại."
+            "text": "Nên tiếp tục sử dụng insulin tác dụng kéo dài, ngừng sử dụng insulin tác dụng ngắn. 1000ml trong 2 ngày tiếp theo giờ hours 1000ml trong 2 ngày tiếp theo giờ hours 1000ml trong 4 ngày tiếp theo giờ hours Dịch Âm lượng 0,9% natri clorua 1L với kali clorua chloride 0,9% natri clorua 1L với kali clorua chloride Xin lưu ý rằng việc truyền dịch chậm hơn có thể được chỉ định ở người trẻ tuổi (18-25 tuổi) vì họ có nguy cơ phù não cao hơn. Hướng dẫn về kali của JBDS Nồng độ kali trong 24 giờ đầu tiên giờ (mmol/L) Trên 5,5 Không 3.5-5.5 40 Dưới 3,5 Cần xem xét lại tình trạng bệnh nhân cấp cao Tiêu chuẩn hồi phục DKA được định nghĩa như sau: pH >7,3 và ketone trong máu < 0,6 mmol/L và bicarbonate > 15,0 mmol/L Các điểm bổ sung thăm khám lại."
           },
           {
             "type": "paragraph",
@@ -1201,26 +1041,6 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "Loạn nhịp tim thứ phát do tăng kali máu/hạ kali máu do điều trị không đúng cách: phù não*, hạ kali Hiệp hội điều trị nội trú bệnh tiểu đường Anh Quốc - Chăm sóc bệnh nhân nội trú 33 23 Nhóm Quản lý tình trạng nhiễm toan ceton do đái tháo đường ở người lớn Phương tiện truyền thông"
-          },
-          {
-            "type": "image",
-            "file": "img_026.jpg",
-            "width": 222,
-            "height": 129,
-            "figureCode": "Hình tr.103",
-            "caption": "Hình minh họa: Câu 14–14: Nhiễm toan ceton do tiểu đường Câu hỏi tiếp theo (tr. 103)",
-            "chapter": "1",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
-          },
-          {
-            "type": "image",
-            "file": "img_027.jpg",
-            "width": 222,
-            "height": 127,
-            "figureCode": "Hình tr.103",
-            "caption": "Hình minh họa: Câu 14–14: Nhiễm toan ceton do tiểu đường Câu hỏi tiếp theo (tr. 103)",
-            "chapter": "1",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
           },
           {
             "type": "paragraph",
@@ -1569,26 +1389,6 @@ window.BOOK_CHAPTERS = [
             "text": "U tuyến thượng thận: phẫu thuật (cắt bỏ tuyến thượng thận nội soi) Tăng sản vỏ thượng thận hai bên: thuốc đối kháng aldosterone, ví dụ như spironolactone Sách giáo khoa Sách giáo khoa năng suất cao"
           },
           {
-            "type": "image",
-            "file": "img_029.jpg",
-            "width": 226,
-            "height": 131,
-            "figureCode": "Hình tr.136",
-            "caption": "Hình minh họa: Câu 18–18: tăng aldosteron nguyên phát Primary (tr. 136)",
-            "chapter": "1",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
-          },
-          {
-            "type": "image",
-            "file": "img_030.jpg",
-            "width": 226,
-            "height": 129,
-            "figureCode": "Hình tr.136",
-            "caption": "Hình minh họa: Câu 18–18: tăng aldosteron nguyên phát Primary (tr. 136)",
-            "chapter": "1",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
-          },
-          {
             "type": "paragraph",
             "text": "Tăng aldosteron máu và hội chứng Conn Từ số 0 đến chung kết - YouTube 5 0 14 1 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18"
           }
@@ -1670,28 +1470,8 @@ window.BOOK_CHAPTERS = [
             "text": "Biến chứng bao gồm nhuyễn xương. Nguyên nhân bao gồm vô căn, là một phần của hội chứng Fanconi, bệnh Wilson, bệnh cystinosis, thuốc tetracycline lỗi thời, thuốc ức chế carbonic anhydrase (acetazolamide, topiramate). Hội chứng RTA loại 3 (hỗn hợp) cực kỳ hiếm gặp, do thiếu hụt men carbonic anhydrase II gây ra tình trạng hạ kali máu. Sự giảm aldosterone trong RTA loại 4 (tăng kali máu) dẫn đến giảm bài tiết amoni ở ống lượn gần. Các nguyên nhân gây tăng kali máu bao gồm suy giảm chức năng aldosteron, bệnh tiểu đường."
           },
           {
-            "type": "image",
-            "file": "img_032.jpg",
-            "width": 226,
-            "height": 131,
-            "figureCode": "Hình tr.144",
-            "caption": "Hình minh họa: Câu 19–19: Nhiễm toan ống thận Cả ba loại nhiễm toan ống (tr. 144)",
-            "chapter": "1",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
-          },
-          {
             "type": "paragraph",
             "text": "Nhiễm toan ống thận."
-          },
-          {
-            "type": "image",
-            "file": "img_033.jpg",
-            "width": 226,
-            "height": 131,
-            "figureCode": "Hình tr.145",
-            "caption": "Hình minh họa: Câu 19–19: Nhiễm toan ống thận Cả ba loại nhiễm toan ống (tr. 145)",
-            "chapter": "1",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
           },
           {
             "type": "paragraph",
@@ -1761,16 +1541,6 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "Sơ đồ Venn thể hiện các loại MEN khác nhau và các đặc điểm liên quan của chúng."
-          },
-          {
-            "type": "image",
-            "file": "img_035.jpg",
-            "width": 226,
-            "height": 131,
-            "figureCode": "Hình tr.155",
-            "caption": "Hình minh họa: Câu 20–21: chứng nôn nghén nặng Hyperemesis gravidarum Mặc (tr. 155)",
-            "chapter": "1",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
           },
           {
             "type": "subheading",
@@ -1888,28 +1658,8 @@ window.BOOK_CHAPTERS = [
             "text": "Sơ đồ Venn thể hiện cách các nguyên nhân khác nhau gây rối loạn chức năng tuyến giáp có thể biểu hiện. Lưu ý rằng nhiều nguyên nhân gây suy giáp có thể có giai đoạn nhiễm độc tuyến giáp ban đầu. Suy giáp thứ phát (hiếm gặp) Do suy tuyến yên Các điều kiện liên quan khác Hội chứng Down hội chứng Turner bệnh celiac"
           },
           {
-            "type": "image",
-            "file": "img_036.jpg",
-            "width": 226,
-            "height": 129,
-            "figureCode": "Hình tr.169",
-            "caption": "Hình minh họa: Câu 22–23: 2% Ung thư ruột Bệnh Addison 3% Ngộ độc (tr. 169)",
-            "chapter": "1",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
-          },
-          {
             "type": "paragraph",
             "text": "Bệnh tuyến giáp 1 0."
-          },
-          {
-            "type": "image",
-            "file": "img_037.jpg",
-            "width": 226,
-            "height": 131,
-            "figureCode": "Hình tr.170",
-            "caption": "Hình minh họa: Câu 22–23: 2% Ung thư ruột Bệnh Addison 3% Ngộ độc (tr. 170)",
-            "chapter": "1",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
           },
           {
             "type": "paragraph",
@@ -1937,21 +1687,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Các chẩn đoán phân biệt đối với hạ natri máu thể tích bình thường bao gồm suy giáp và SiADH. Không có đặc điểm lâm sàng nào gợi ý suy giáp. Các phát hiện phù hợp với viêm phổi mắc phải trong cộng đồng kèm theo SiADH. Điều này được xác nhận bởi sự hiện diện của độ thẩm thấu huyết thanh giảm và natri niệu cao. Đo nồng độ natri niệu là một biện pháp bổ trợ hữu ích giúp phân biệt giữa hạ natri máu thứ phát do giảm thể tích tuần hoàn và SiADH. Với SiADH (và hội chứng mất muối), natri niệu cao. Với giảm thể tích tuần hoàn, natri niệu thường thấp. ù hợp (SIADH) được đặc trưng bởi tình trạng hạ natri máu do tác dụng pha loãng của việc giữ nước quá mức. Bệnh nhân mắc SIADH thường có thể tích tuần hoàn bình thường, tức là họ không biểu hiện các dấu hiệu rõ ràng của tình trạng thiếu hoặc thừa thể tích tuần hoàn. Cơ chế bệnh sinh của 12% Bệnh thận mất muối Hội chứng tiết hormone chống bài niệu không phù hợp (SIADH) 64% SIADH liên quan đến sự giải phóng quá mức hormone chống bài niệu (ADH), còn được gọi là vasopressin, dẫn đến giữ nước, tăng thể tích tuần hoàn và hạ natri máu do pha loãng. ADH được sản xuất bởi vùng dưới đồi và được lưu trữ trong tuyến yên sau. Chức năng chính của nó là điều hòa lượng nước trong cơ thể. Nguyên nhân gây ra hội chứng SIADH Loại Ví dụ Bệnh ác tính Ung thư phổi tế bào nhỏ cũng có thể do: ung thư tuyến tụy, ung thư tuyến tiền liệt đột quỵ Thần kinh xuất huyết dưới màng nhện xuất huyết dưới màng cứng viêm màng não/viêm não/áp xe Nhiễm trùng bệnh lao viêm phổi Thuốc sulfonylureas* SSRIs, thuốc chống trầm cảm ba vòng carbamazepine vincristine cyclophosphamide Các nguyên nhân khác áp lực dương cuối thì thở ra (PEEP) THĂNG BẰNG Cơ chế này hoạt động bằng cách tăng cường tái hấp thu nước ở các ống góp của thận, do đó làm giảm thể tích nước tiểu được tạo ra. Trong hội chứng SIADH, có sự giải phóng ADH không phù hợp và liên tục mà không bị ức chế bởi các cơ chế sinh lý bình thường, chẳng hạn như mức dịch cơ thể đầy đủ hoặc dư thừa. Kết quả là, thận tái hấp thu nhiều nước hơn, dẫn đến giảm lượng nước tiểu và tăng thể tích dịch ngoại bào. Điều quan trọng là, sự gia tăng thể tích dịch cơ thể này không dẫn đến các dấu hiệu quá tải dịch thường thấy, chẳng hạn như phù nề hoặc tăng huyết áp, bởi vì lượng dịch dư thừa được phân bố đồng đều khắp các khoang dịch trong cơ thể. Tuy nhiên, do cơ thể giữ nước, nồng độ chất điện giải trong máu, đặc biệt là natri, bị pha loãng, dẫn đến hạ natri máu. Loại Ví dụ bệnh rối loạn chuyển hóa porphyrin Các xét nghiệm Sự quản lý *BNF (Cẩm nang thuốc quốc gia Anh) cho biết điều này đã được báo cáo với glimepiride và glipizide. Q Sách giáo khoa Sách giáo khoa năng suất cao về độ thẩm thấu nước tiểu: Độ thẩm thấu nước tiểu cao bất thường (>100 mOsm/kg) so với độ thẩm thấu huyết thanh, vì bình thường thận sẽ làm loãng nước tiểu khi độ thẩm thấu huyết thanh thấp. Nồng độ natri trong nước tiểu: Nồng độ natri trong nước tiểu thường cao (>40 mmol/L) do tác động của ADH lên các ống thận."
+            "text": "Các chẩn đoán phân biệt đối với hạ natri máu thể tích bình thường bao gồm suy giáp và SiADH. Không có đặc điểm lâm sàng nào gợi ý suy giáp. Các phát hiện phù hợp với viêm phổi mắc phải trong cộng đồng kèm theo SiADH. Điều này được xác nhận bởi sự hiện diện của độ thẩm thấu huyết thanh giảm và natri niệu cao. Đo nồng độ natri niệu là một biện pháp bổ trợ hữu ích giúp phân biệt giữa hạ natri máu thứ phát do giảm thể tích tuần hoàn và SiADH. Với SiADH (và hội chứng mất muối), natri niệu cao. Với giảm thể tích tuần hoàn, natri niệu thường thấp. ù hợp (SIADH) được đặc trưng bởi tình trạng hạ natri máu do tác dụng pha loãng của việc giữ nước quá mức. Bệnh nhân mắc SIADH thường có thể tích tuần hoàn bình thường, tức là họ không biểu hiện các dấu hiệu rõ ràng của tình trạng thiếu hoặc thừa thể tích tuần hoàn. Cơ chế bệnh sinh của 12% Bệnh thận mất muối Hội chứng tiết hormone chống bài niệu không phù hợp (SIADH) 64% SIADH liên quan đến sự giải phóng quá mức hormone chống bài niệu (ADH), còn được gọi là vasopressin, dẫn đến giữ nước, tăng thể tích tuần hoàn và hạ natri máu do pha loãng. ADH được sản xuất bởi vùng dưới đồi và được lưu trữ trong tuyến yên sau. Chức năng chính của nó là điều hòa lượng nước trong cơ thể. Nguyên nhân gây ra hội chứng SIADH Loại Ví dụ Bệnh ác tính Ung thư phổi tế bào nhỏ cũng có thể do: ung thư tuyến tụy, ung thư tuyến tiền liệt đột quỵ Thần kinh xuất huyết dưới màng nhện xuất huyết dưới màng cứng viêm màng não/viêm não/áp xe Nhiễm trùng bệnh lao viêm phổi Thuốc sulfonylureas* SSRIs, thuốc chống trầm cảm ba vòng carbamazepine vincristine cyclophosphamide Các nguyên nhân khác áp lực dương cuối thì thở ra (PEEP) THĂNG BẰNG Cơ chế này hoạt động bằng cách tăng cường tái hấp thu nước ở các ống góp của thận, do đó làm giảm thể tích nước tiểu được tạo ra. Trong hội chứng SIADH, có sự giải phóng ADH không phù hợp và liên tục mà không bị ức chế bởi các cơ chế sinh lý bình thường, chẳng hạn như mức dịch cơ thể đầy đủ hoặc dư thừa. Kết quả là, thận tái hấp thu nhiều nước hơn, dẫn đến giảm lượng nước tiểu và tăng thể tích dịch ngoại bào. Điều quan trọng là, sự gia tăng thể tích dịch cơ thể này không dẫn đến các dấu hiệu quá tải dịch thường thấy, chẳng hạn như phù nề hoặc tăng huyết áp, bởi vì lượng dịch dư thừa được phân bố đồng đều khắp các khoang dịch trong cơ thể. Tuy nhiên, do cơ thể giữ nước, nồng độ chất điện giải trong máu, đặc biệt là natri, bị pha loãng, dẫn đến hạ natri máu. Loại Ví dụ bệnh rối loạn chuyển hóa porphyrin Các xét nghiệm Sự quản lý *BNF (Cẩm nang thuốc quốc gia Anh) cho biết điều này đã được báo cáo với glimepiride và glipizide. độ thẩm thấu nước tiểu: Độ thẩm thấu nước tiểu cao bất thường (>100 mOsm/kg) so với độ thẩm thấu huyết thanh, vì bình thường thận sẽ làm loãng nước tiểu khi độ thẩm thấu huyết thanh thấp. Nồng độ natri trong nước tiểu: Nồng độ natri trong nước tiểu thường cao (>40 mmol/L) do tác động của ADH lên các ống thận."
           },
           {
             "type": "paragraph",
             "text": "Việc điều chỉnh phải được thực hiện từ từ để tránh gây ra chứng thoái hóa myelin cầu não trung tâm và hạn chế dịch truyền. Demeclocycline: làm giảm khả năng đáp ứng của các tế bào ống góp với ADH. Các chất đối kháng thụ thể ADH (vasopressin) đã được phát triển. Sách giáo khoa mở rộng Phương tiện truyền thông"
-          },
-          {
-            "type": "image",
-            "file": "img_038.jpg",
-            "width": 226,
-            "height": 130,
-            "figureCode": "Hình tr.179",
-            "caption": "Hình minh họa: Câu 22–23: 2% Ung thư ruột Bệnh Addison 3% Ngộ độc (tr. 179)",
-            "chapter": "1",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
           },
           {
             "type": "paragraph",
@@ -1993,26 +1733,6 @@ window.BOOK_CHAPTERS = [
             "text": "Sự quản lý: Q Điều trị triệu chứng, ví dụ như paracetamol; điều trị nguyên nhân gây bệnh; thuốc chẹn beta: thường là propranolol tiêm tĩnh mạch; thuốc kháng tuyến giáp: ví dụ như methimazole hoặc propylthiouracil; dung dịch iốt Lugol; dexamethasone - ví dụ 4mg tiêm tĩnh mạch mỗi ngày 4 lần - ngăn chặn sự chuyển đổi T4 thành T3. Sách giáo khoa Sách giáo khoa năng suất cao Sách giáo khoa mở rộng Phương tiện truyền thông"
           },
           {
-            "type": "image",
-            "file": "img_039.jpg",
-            "width": 226,
-            "height": 130,
-            "figureCode": "Hình tr.187",
-            "caption": "Hình minh họa: Câu 24–26: 78% Propranolol tiêm tĩnh mạch 6% Dung dịch iốt (tr. 187)",
-            "chapter": "1",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
-          },
-          {
-            "type": "image",
-            "file": "img_040.jpg",
-            "width": 226,
-            "height": 129,
-            "figureCode": "Hình tr.187",
-            "caption": "Hình minh họa: Câu 24–26: 78% Propranolol tiêm tĩnh mạch 6% Dung dịch iốt (tr. 187)",
-            "chapter": "1",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
-          },
-          {
             "type": "paragraph",
             "text": "Thuốc điều trị cường giáp Hiện tượng thẩm thấu - YouTube 5 2 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24"
           },
@@ -2039,16 +1759,6 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "Thiếu magiê gây ra hạ canxi máu. 7% Canxi tiêm tĩnh mạch 81% magie truyền tĩnh mạch 3% Kali tiêm tĩnh mạch 8% IV phosphat 2% glucose truyền tĩnh mạch Quan trọng với tôi Ít quan trọng hơn Việc truyền canxi tĩnh mạch thêm sẽ không hiệu quả nếu không bổ sung magiê trước, và nồng độ kali và glucose nằm trong phạm vi bình thường. Việc bổ sung phosphat có thể cần thiết trong điều trị chứng nghiện rượu, nhưng điều này thường xảy ra trong bối cảnh hội chứng tái nuôi dưỡng. ết hợp với nồng độ hormone tuyến cận giáp sẽ giúp xác định nguyên nhân gây hạ canxi máu trong phần lớn các trường hợp. Nguyên nhân Thiếu vitamin D (loãng xương), bệnh thận mãn tính, suy tuyến cận giáp (ví dụ: sau phẫu thuật tuyến giáp/tuyến cận giáp), giả suy tuyến cận giáp (tế bào đích không nhạy cảm với PTH), tiêu cơ vân (giai đoạn đầu), thiếu magiê (do cơ quan đích kháng PTH), truyền máu khối lượng lớn. viêm tụy cấp tính Việc mẫu máu bị nhiễm EDTA cũng có thể dẫn đến kết quả đo nồng độ canxi thấp sai lệch. Sự quản lý Lạm dụng rượu lâu dài không chỉ dẫn đến giảm nồng độ canxi trong huyết thanh mà còn có thể dẫn đến giảm đáng kể nồng độ magiê, điều này có thể giải thích cho cả tình trạng giảm canxi dai dẳng dù đã được bổ sung, và cho các cơn nhịp nhanh trên thất (SVT) được thấy ở đây. Bước tiếp theo thích hợp nhất là bổ sung magiê, điều này có khả năng giúp cải thiện cả nồng độ canxi và chấm dứt cơn SVT. Tình trạng hạ canxi máu nghiêm trọng (ví dụ như co thắt bàn tay và bàn chân, co cứng cơ, động kinh hoặc khoảng QT kéo dài) cần được thay thế canxi bằng đường tĩnh mạch."
-          },
-          {
-            "type": "image",
-            "file": "img_041.jpg",
-            "width": 226,
-            "height": 131,
-            "figureCode": "Hình tr.193",
-            "caption": "Hình minh họa: Câu 24–26: 78% Propranolol tiêm tĩnh mạch 6% Dung dịch iốt (tr. 193)",
-            "chapter": "1",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
           },
           {
             "type": "paragraph",
@@ -2130,26 +1840,6 @@ window.BOOK_CHAPTERS = [
             "text": "rối loạn tuyến yên (ví dụ: khối u, chiếu xạ, thâm nhiễm) Liệu pháp glucocorticoid ngoại sinh"
           },
           {
-            "type": "image",
-            "file": "img_042.jpg",
-            "width": 226,
-            "height": 130,
-            "figureCode": "Hình tr.214",
-            "caption": "Hình minh họa: Câu 26–27: Tình trạng tăng đường huyết thẩm thấu cao Tình (tr. 214)",
-            "chapter": "1",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
-          },
-          {
-            "type": "image",
-            "file": "img_043.jpg",
-            "width": 226,
-            "height": 131,
-            "figureCode": "Hình tr.214",
-            "caption": "Hình minh họa: Câu 26–27: Tình trạng tăng đường huyết thẩm thấu cao Tình (tr. 214)",
-            "chapter": "1",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
-          },
-          {
             "type": "paragraph",
             "text": "Suy tuyến thượng thận nguyên phát (bệnh Addison) 3 1 Hiện tượng thẩm thấu - YouTube 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27"
           }
@@ -2197,36 +1887,6 @@ window.BOOK_CHAPTERS = [
             "text": "Thừa nước (bệnh nhân thường bị tăng thể tích máu và phù nề) Tăng aldosteron thứ phát: suy tim, xơ gan, hội chứng thận hư. IV dextrose chứng khát nước do tâm lý"
           },
           {
-            "type": "image",
-            "file": "img_044.jpg",
-            "width": 226,
-            "height": 131,
-            "figureCode": "Hình tr.222",
-            "caption": "Hình minh họa: Câu 28–28: Hạ natri máu Hạ natri máu có thể do thừa nước (tr. 222)",
-            "chapter": "1",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
-          },
-          {
-            "type": "image",
-            "file": "img_045.jpg",
-            "width": 226,
-            "height": 129,
-            "figureCode": "Hình tr.222",
-            "caption": "Hình minh họa: Câu 28–28: Hạ natri máu Hạ natri máu có thể do thừa nước (tr. 222)",
-            "chapter": "1",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
-          },
-          {
-            "type": "image",
-            "file": "img_046.jpg",
-            "width": 226,
-            "height": 130,
-            "figureCode": "Hình tr.222",
-            "caption": "Hình minh họa: Câu 28–28: Hạ natri máu Hạ natri máu có thể do thừa nước (tr. 222)",
-            "chapter": "1",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
-          },
-          {
             "type": "paragraph",
             "text": "Hội chứng tiết hormone chống bài niệu không phù hợp (SIADH) Hiện tượng thẩm thấu - YouTube 1 2 3 4 5 6 7 5 0 17 1 6 1"
           }
@@ -2271,16 +1931,6 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "BNF khuyến cáo rằng đối với bệnh nhân mắc bệnh tim, suy giáp nặng hoặc bệnh nhân trên 50 tuổi, liều khởi đầu nên là 25mcg mỗi ngày và tăng liều từ từ. Các bệnh nhân khác nên bắt đầu với liều 50-100mcg mỗi ngày sau khi thay đổi liều thyroxine. Cần kiểm tra chức năng tuyến giáp sau 8-12 tuần. Mục tiêu điều trị là \"bình thường hóa\" mức hormone kích thích tuyến giáp (TSH). Vì đa số người khỏe mạnh có giá trị TSH từ 0,5-2,5 mU/l nên hiện nay người ta cho rằng nên hướng đến mức TSH trong khoảng này. Phụ nữ bị suy giáp mãn tính khi mang thai nên tăng liều levothyroxine ít nhất 25-50 microgam do nhu cầu tăng cao trong thai kỳ. Cần theo dõi TSH cẩn thận, hướng đến mức thấp trong phạm vi bình thường. Hiện chưa có bằng chứng nào hỗ trợ liệu pháp kết hợp levothyroxine và liothyronine."
-          },
-          {
-            "type": "image",
-            "file": "img_047.jpg",
-            "width": 242,
-            "height": 139,
-            "figureCode": "Hình tr.228",
-            "caption": "Hình minh họa: Câu 29–30: Suy giáp: điều trị bằng levothyroxine Những điểm (tr. 228)",
-            "chapter": "2",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
           },
           {
             "type": "paragraph",
@@ -2365,26 +2015,6 @@ window.BOOK_CHAPTERS = [
             "text": "Hình ảnh được lấy từ Wikipedia Sách giáo khoa Sách giáo khoa năng suất cao Sách giáo khoa mở rộng Phương tiện truyền thông"
           },
           {
-            "type": "image",
-            "file": "img_049.jpg",
-            "width": 226,
-            "height": 131,
-            "figureCode": "Hình tr.238",
-            "caption": "Hình minh họa: Câu 29–30: Suy giáp: điều trị bằng levothyroxine Những điểm (tr. 238)",
-            "chapter": "2",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
-          },
-          {
-            "type": "image",
-            "file": "img_050.jpg",
-            "width": 226,
-            "height": 129,
-            "figureCode": "Hình tr.238",
-            "caption": "Hình minh họa: Câu 29–30: Suy giáp: điều trị bằng levothyroxine Những điểm (tr. 238)",
-            "chapter": "2",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
-          },
-          {
             "type": "paragraph",
             "text": "Tăng sản tuyến thượng thận bẩm sinh (CAH) - 2/2 Di truyền học y khoa nhanh - YouTube 10 0 17 18 19 20 21 22 23 24 25 26 27 28 29 30"
           }
@@ -2466,26 +2096,6 @@ window.BOOK_CHAPTERS = [
             "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
           },
           {
-            "type": "image",
-            "file": "img_052.jpg",
-            "width": 226,
-            "height": 131,
-            "figureCode": "Hình tr.247",
-            "caption": "Hình minh họa: Câu 31–31: tăng aldosteron nguyên phát Primary (tr. 247)",
-            "chapter": "2",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
-          },
-          {
-            "type": "image",
-            "file": "img_053.jpg",
-            "width": 226,
-            "height": 129,
-            "figureCode": "Hình tr.247",
-            "caption": "Hình minh họa: Câu 31–31: tăng aldosteron nguyên phát Primary (tr. 247)",
-            "chapter": "2",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
-          },
-          {
             "type": "paragraph",
             "text": "Tăng aldosteron máu và hội chứng Conn Từ số 0 đến chung kết - YouTube 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31"
           }
@@ -2523,16 +2133,6 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "BNF khuyến cáo rằng đối với bệnh nhân mắc bệnh tim, suy giáp nặng hoặc bệnh nhân trên 50 tuổi, liều khởi đầu nên là 25mcg mỗi ngày và tăng liều từ từ. Các bệnh nhân khác nên bắt đầu với liều 50-100mcg mỗi ngày sau khi thay đổi liều thyroxine. Cần kiểm tra chức năng tuyến giáp sau 8-12 tuần. Mục tiêu điều trị là \"bình thường hóa\" mức hormone kích thích tuyến giáp (TSH). Vì đa số người khỏe mạnh có giá trị TSH từ 0,5-2,5 mU/l nên hiện nay người ta cho rằng nên hướng đến mức TSH trong khoảng này. Phụ nữ bị suy giáp mãn tính khi mang thai nên tăng liều levothyroxine ít nhất 25-50 microgam do nhu cầu tăng cao trong thai kỳ. Cần theo dõi TSH cẩn thận, hướng đến mức thấp trong phạm vi bình thường. Hiện chưa có bằng chứng nào hỗ trợ liệu pháp kết hợp levothyroxine và liothyronine."
-          },
-          {
-            "type": "image",
-            "file": "img_054.jpg",
-            "width": 242,
-            "height": 140,
-            "figureCode": "Hình tr.253",
-            "caption": "Hình minh họa: Câu 32–33: Suy giáp: điều trị bằng levothyroxine Những điểm (tr. 253)",
-            "chapter": "2",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
           },
           {
             "type": "paragraph",
@@ -2604,7 +2204,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Bạn có thể tìm thấy hướng dẫn về cách quản lý DKA tại đây: https:// https://www.bsped.org.uk/clinical/docs/DKAManagementOfDKAinAdultsMarch20101.pd đường (DKA) có thể là biến chứng của bệnh đái tháo đường type 1 hoặc là biểu hiện đầu tiên, chiếm khoảng 6% các trường hợp. Hiếm khi, trong điều kiện căng thẳng tột độ, bệnh nhân đái tháo đường type 2 cũng có thể phát triển DKA."
+            "text": "Bạn có thể tìm thấy hướng dẫn về cách quản lý DKA tại đây: https:// đường (DKA) có thể là biến chứng của bệnh đái tháo đường type 1 hoặc là biểu hiện đầu tiên, chiếm khoảng 6% các trường hợp. Hiếm khi, trong điều kiện căng thẳng tột độ, bệnh nhân đái tháo đường type 2 cũng có thể phát triển DKA."
           },
           {
             "type": "paragraph",
@@ -2635,7 +2235,7 @@ window.BOOK_CHAPTERS = [
         "blocks": [
           {
             "type": "paragraph",
-            "text": "Nếu tốc độ truyền kali lớn hơn 20 mmol/giờ thì có thể cần theo dõi tim mạch. Nên tiếp tục sử dụng insulin tác dụng kéo dài, ngừng sử dụng insulin tác dụng ngắn. 1000ml trong 2 ngày tiếp theo giờ 1000ml trong 2 ngày tiếp theo giờ hours 1000ml trong 4 ngày tiếp theo giờ 1000ml trong 4 ngày tiếp theo giờ hours 1000ml trong 6 ngày tiếp theo giờ hours Bổ sung kali tính bằng mmol/L dung dịch truyền Nồng độ kali trong 24 giờ đầu tiên giờ (mmol/L) 3.5-5.5 40 Dưới 3,5 Cần xem xét lại tình trạng bệnh nhân cấp cao Nghị quyết Quá trình hồi phục DKA được định nghĩa như sau: pH >7,3 và ketone trong máu < 0,6 mmol/L và blood ketones < 0.6 mmol/L and bicarbonate > 15,0 mmol/L Các điểm bổ sung insulin tiêm dưới da. switch to subcutaneous insulin Biến chứng Biến chứng có thể xảy ra do chính bệnh nhiễm toan ceton do tiểu đường hoặc do quá trình điều trị: ứ gastric stasis huyết dạ dày, huyết khối tắc mạch. tổn thương thận cấp tính acute respiratory distress syndrome acute kidney injury"
+            "text": "Nếu tốc độ truyền kali lớn hơn 20 mmol/giờ thì có thể cần theo dõi tim mạch. Nên tiếp tục sử dụng insulin tác dụng kéo dài, ngừng sử dụng insulin tác dụng ngắn. 1000ml trong 2 ngày tiếp theo giờ 1000ml trong 2 ngày tiếp theo giờ hours 1000ml trong 4 ngày tiếp theo giờ 1000ml trong 4 ngày tiếp theo giờ hours 1000ml trong 6 ngày tiếp theo giờ hours Bổ sung kali tính bằng mmol/L dung dịch truyền Nồng độ kali trong 24 giờ đầu tiên giờ (mmol/L) 3.5-5.5 40 Dưới 3,5 Cần xem xét lại tình trạng bệnh nhân cấp cao Tiêu chuẩn hồi phục DKA được định nghĩa như sau: pH >7,3 và ketone trong máu < 0,6 mmol/L và blood ketones < 0.6 mmol/L and bicarbonate > 15,0 mmol/L Các điểm bổ sung insulin tiêm dưới da. switch to subcutaneous insulin Biến chứng Biến chứng có thể xảy ra do chính bệnh nhiễm toan ceton do tiểu đường hoặc do quá trình điều trị: ứ gastric stasis huyết dạ dày, huyết khối tắc mạch. tổn thương thận cấp tính acute respiratory distress syndrome acute kidney injury"
           },
           {
             "type": "bullet",
@@ -2654,28 +2254,8 @@ window.BOOK_CHAPTERS = [
             "text": "Loạn nhịp tim thứ phát do tăng kali máu/hạ kali máu do điều trị không đúng cách: phù não*, hạ kali máu, hạ đường huyết, hội chứng suy hô hấp cấp tính, Theo dõi các dấu hiệu thần kinh, đau đầu, cáu gắt, rối loạn thị giác, các triệu chứng thần kinh khu trú, v.v. Thường xuất hiện sau 4-12 giờ kể từ khi bắt đầu điều trị nhưng có thể xuất hiện bất cứ lúc nào. Nếu có bất kỳ nghi ngờ nào, cần chụp CT sọ não và tham khảo ý kiến bác sĩ chuyên khoa."
           },
           {
-            "type": "image",
-            "file": "img_055.jpg",
-            "width": 223,
-            "height": 128,
-            "figureCode": "Hình tr.264",
-            "caption": "Hình minh họa: Câu 34–34: Khủng hoảng Addison Nguyên nhân nhiễm trùng huyết (tr. 264)",
-            "chapter": "2",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
-          },
-          {
             "type": "paragraph",
             "text": "Tóm tắt quản lý nhiễm toan ceton do đái tháo đường (Đái tháo đường loại I) Armando Hasudungan - YouTube 6 2"
-          },
-          {
-            "type": "image",
-            "file": "img_056.jpg",
-            "width": 223,
-            "height": 129,
-            "figureCode": "Hình tr.265",
-            "caption": "Hình minh họa: Câu 34–34: Khủng hoảng Addison Nguyên nhân nhiễm trùng huyết (tr. 265)",
-            "chapter": "2",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
           },
           {
             "type": "paragraph",
@@ -2736,26 +2316,6 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "Hydrocortisone 100 mg tiêm bắp hoặc tiêm tĩnh mạch, sau đó truyền liên tục 200 mg mỗi 24 giờ hoặc 50 mg tiêm tĩnh mạch hoặc tiêm bắp mỗi 6 giờ (giảm liều dần theo đáp ứng khi bệnh nhân ổn định). Truyền 1 lít dung dịch muối sinh lý trong 30-60 phút, sau đó truyền thêm 4-6 lít trong 24 giờ đầu nếu cần; có thể thêm dextrose nếu bị hạ đường huyết. Không cần dùng fludrocortisone cấp tính vì cortisol liều cao có tác dụng mineralocorticoid yếu. Khi bệnh nhân ổn định, chuyển sang dùng thuốc thay thế đường uống sau khoảng 24 giờ, giảm liều xuống liều duy trì trong 3-4 ngày. Xác định và điều trị nguyên nhân gây bệnh (ví dụ: nhiễm trùng). Giáo dục bệnh nhân (và người chăm sóc) về \"quy tắc ngày ốm\" và khuyến khích sử dụng thẻ hoặc vòng đeo tay cảnh báo steroid để ngăn ngừa các cơn khủng hoảng trong tương lai. Sách giáo khoa Sách giáo khoa năng suất cao"
-          },
-          {
-            "type": "image",
-            "file": "img_057.jpg",
-            "width": 226,
-            "height": 130,
-            "figureCode": "Hình tr.273",
-            "caption": "Hình minh họa: Câu 34–34: Khủng hoảng Addison Nguyên nhân nhiễm trùng huyết (tr. 273)",
-            "chapter": "2",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
-          },
-          {
-            "type": "image",
-            "file": "img_058.jpg",
-            "width": 226,
-            "height": 130,
-            "figureCode": "Hình tr.273",
-            "caption": "Hình minh họa: Câu 34–34: Khủng hoảng Addison Nguyên nhân nhiễm trùng huyết (tr. 273)",
-            "chapter": "2",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
           },
           {
             "type": "paragraph",
@@ -2841,38 +2401,8 @@ window.BOOK_CHAPTERS = [
             "text": "Thừa nước (bệnh nhân thường bị tăng thể tích máu và phù nề) Tăng aldosteron thứ phát: suy tim, xơ gan, hội chứng thận hư. IV dextrose chứng khát nước do tâm lý"
           },
           {
-            "type": "image",
-            "file": "img_059.jpg",
-            "width": 226,
-            "height": 131,
-            "figureCode": "Hình tr.290",
-            "caption": "Hình minh họa: Câu 35–36: Hạ đường huyết Nguyên nhân U tuyến tụy tiết (tr. 290)",
-            "chapter": "2",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
-          },
-          {
-            "type": "image",
-            "file": "img_060.jpg",
-            "width": 226,
-            "height": 131,
-            "figureCode": "Hình tr.290",
-            "caption": "Hình minh họa: Câu 35–36: Hạ đường huyết Nguyên nhân U tuyến tụy tiết (tr. 290)",
-            "chapter": "2",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
-          },
-          {
             "type": "paragraph",
             "text": "Hiểu về hạ natri máu 5 0 17 1."
-          },
-          {
-            "type": "image",
-            "file": "img_061.jpg",
-            "width": 226,
-            "height": 131,
-            "figureCode": "Hình tr.291",
-            "caption": "Hình minh họa: Câu 35–36: Hạ đường huyết Nguyên nhân U tuyến tụy tiết (tr. 291)",
-            "chapter": "2",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
           },
           {
             "type": "paragraph",
@@ -3006,7 +2536,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Vui lòng xem ví dụ về chế độ truyền dịch bên dưới. insulin Nên bắt đầu truyền dịch tĩnh mạch với liều 0,1 đơn vị/kg/giờ khi đường huyết < 14 mmol/l. Nên bắt đầu truyền dịch dextrose 10% với tốc độ 125 ml/giờ, kết hợp với dung dịch natri clorua 0,9%. Điều chỉnh rối loạn điện giải: nồng độ kali huyết thanh thường cao khi nhập viện mặc dù tổng lượng kali trong cơ thể thấp; nồng độ này thường giảm nhanh sau khi điều trị bằng insulin, dẫn đến hạ kali máu. Do đó, có thể cần bổ sung kali vào dịch truyền thay thế. Nếu tốc độ truyền kali lớn hơn 20 mmol/giờ thì có thể cần theo dõi tim mạch. Nên tiếp tục sử dụng insulin tác dụng kéo dài, ngừng sử dụng insulin tác dụng ngắn. Dịch Âm lượng 0,9% natri clorua 1L với kali clorua 0,9% natri clorua 1L với kali clorua 0,9% natri clorua 1L với kali clorua 0,9% natri clorua 1L với kali clorua 0,9% natri clorua 1L với kali clorua Xin lưu ý rằng việc truyền dịch chậm hơn có thể được chỉ định ở người trẻ tuổi (18-25 tuổi) vì họ có nguy cơ phù não cao hơn. Hướng dẫn về kali của JBDS Nồng độ kali trong 24 giờ đầu tiên giờ (mmol/L) Trên 5,5 Không 3.5-5.5 40 Dưới 3,5 Cần xem xét lại tình trạng bệnh nhân cấp cao vì cần bổ sung kali. Nghị quyết Quá trình hồi phục DKA được định nghĩa như sau:"
+            "text": "Vui lòng xem ví dụ về chế độ truyền dịch bên dưới. insulin Nên bắt đầu truyền dịch tĩnh mạch với liều 0,1 đơn vị/kg/giờ khi đường huyết < 14 mmol/l. Nên bắt đầu truyền dịch dextrose 10% với tốc độ 125 ml/giờ, kết hợp với dung dịch natri clorua 0,9%. Điều chỉnh rối loạn điện giải: nồng độ kali huyết thanh thường cao khi nhập viện mặc dù tổng lượng kali trong cơ thể thấp; nồng độ này thường giảm nhanh sau khi điều trị bằng insulin, dẫn đến hạ kali máu. Do đó, có thể cần bổ sung kali vào dịch truyền thay thế. Nếu tốc độ truyền kali lớn hơn 20 mmol/giờ thì có thể cần theo dõi tim mạch. Nên tiếp tục sử dụng insulin tác dụng kéo dài, ngừng sử dụng insulin tác dụng ngắn. Dịch Âm lượng 0,9% natri clorua 1L với kali clorua 0,9% natri clorua 1L với kali clorua 0,9% natri clorua 1L với kali clorua 0,9% natri clorua 1L với kali clorua 0,9% natri clorua 1L với kali clorua Xin lưu ý rằng việc truyền dịch chậm hơn có thể được chỉ định ở người trẻ tuổi (18-25 tuổi) vì họ có nguy cơ phù não cao hơn. Hướng dẫn về kali của JBDS Nồng độ kali trong 24 giờ đầu tiên giờ (mmol/L) Trên 5,5 Không 3.5-5.5 40 Dưới 3,5 Cần xem xét lại tình trạng bệnh nhân cấp cao vì cần bổ sung kali. Tiêu chuẩn hồi phục DKA được định nghĩa như sau:"
           },
           {
             "type": "paragraph",
@@ -3022,27 +2552,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "trình điều trị: ứ huyết dạ dày, huyết khối tắc mạch. Loạn nhịp tim thứ phát do tăng kali máu/hạ kali máu do điều trị không đúng cách: phù não*, hạ kali máu, hạ đường huyết, hội chứng suy hô hấp cấp tính, tổn thương thận cấp tính Sách giáo khoa Sách giáo khoa năng suất cao"
-          },
-          {
-            "type": "image",
-            "file": "img_062.jpg",
-            "width": 226,
-            "height": 131,
-            "figureCode": "Hình tr.309",
-            "caption": "Hình minh họa: Câu 38–38: 14% 61% Giảm lượng đường trong máu xuống 3 mmol/l (tr. 309)",
-            "chapter": "2",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
-          },
-          {
-            "type": "image",
-            "file": "img_063.jpg",
-            "width": 226,
-            "height": 129,
-            "figureCode": "Hình tr.309",
-            "caption": "Hình minh họa: Câu 38–38: 14% 61% Giảm lượng đường trong máu xuống 3 mmol/l (tr. 309)",
-            "chapter": "2",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
+            "text": "Quá trình điều trị: ứ huyết dạ dày, huyết khối tắc mạch. Loạn nhịp tim thứ phát do tăng kali máu/hạ kali máu do điều trị không đúng cách: phù não*, hạ kali máu, hạ đường huyết, hội chứng suy hô hấp cấp tính, tổn thương thận cấp tính Sách giáo khoa Sách giáo khoa năng suất cao"
           },
           {
             "type": "paragraph",
@@ -3097,21 +2607,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Đường huyết lúc đói >= 5,6 mmol/L, đường huyết sau 2 giờ >= 7,8 mmol/L Quản lý bệnh tiểu đường thai kỳ: Phụ nữ mới được Quản lý bệnh tiểu đường sẵn có, giảm cân cho phụ nữ Các mục tiêu tự theo dõi sức khỏe cho phụ nữ mang thai (tiểu đường trước khi sinh và tiểu đường thai kỳ) chẩn đoán mắc bệnh nên được khám tại phòng khám phối hợp tiểu đường và chăm sóc trước sinh trong vòng một tuần. Phụ nữ nên được hướng dẫn về cách tự theo dõi lượng đường trong máu, tư vấn về chế độ ăn uống (bao gồm ăn các thực phẩm có chỉ số đường huyết thấp) và tập thể dục nếu mức đường huyết lúc đói < 7 mmol/lít. Nên thử nghiệm chế độ ăn uống và tập thể dục. Nếu mục tiêu kiểm soát đường huyết không đạt được trong vòng 1-2 tuần sau khi thay đổi chế độ ăn/tập thể dục, nên bắt đầu dùng metformin. Nếu vẫn không đạt được mục tiêu, cần bổ sung insulin vào liệu trình kết hợp chế độ ăn/tập thể dục/metformin. Bệnh tiểu đường thai kỳ được điều trị bằng insulin tác dụng ngắn, chứ không phải insulin tác dụng dài. Nếu tại thời điểm chẩn đoán, mức đường huyết lúc đói >= 7 mmol/l thì nên bắt đầu điều trị bằng insulin. Nếu nồng độ glucose trong huyết tương nằm trong khoảng 6-6,9 mmol/l, và có bằng chứng về các biến chứng như thai to hoặc đa ối, nên chỉ định insulin. Glibenclamide chỉ nên được chỉ định cho những phụ nữ không dung nạp metformin hoặc những người không đạt được mục tiêu glucose với metformin nhưng từ chối điều trị bằng insulin."
-          },
-          {
-            "type": "paragraph",
-            "text": "có chỉ số BMI > 27 kg/m²: ngừng sử dụng thuốc hạ đường huyết đường uống, ngoại trừ metformin, và bắt đầu dùng insulin. Axit folic 5 mg/ngày từ trước khi thụ thai đến tuần thứ 12 của thai kỳ; siêu âm sàng lọc dị tật chi tiết ở tuần thứ 20, bao gồm hình ảnh bốn buồng tim và đường dẫn máu ra khỏi tim. Kiểm soát đường huyết chặt chẽ giúp giảm tỷ lệ biến chứng và điều trị bệnh võng mạc, vì bệnh này có thể trở nặng hơn trong thai kỳ. Thời gian Mục tiêu 5,3 mmol/l Nhịn ăn 1 giờ sau bữa ăn 7,8 mmol/l, hoặc: 2 giờ sau bữa ăn 6,4 mmol/l"
-          },
-          {
-            "type": "image",
-            "file": "img_064.jpg",
-            "width": 195,
-            "height": 148,
-            "figureCode": "Hình tr.319",
-            "caption": "Hình minh họa: Câu 39–40: 34% Xét nghiệm dung nạp glucose đường uống (OGTT) (tr. 319)",
-            "chapter": "2",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
+            "text": "Đường huyết lúc đói >= 5,6 mmol/L, đường huyết sau 2 giờ >= 7,8 mmol/L Quản lý bệnh tiểu đường thai kỳ: Phụ nữ mới được Quản lý bệnh tiểu đường sẵn có, giảm cân cho phụ nữ Các mục tiêu tự theo dõi sức khỏe cho phụ nữ mang thai (tiểu đường trước khi sinh và tiểu đường thai kỳ) chẩn đoán mắc bệnh nên được khám tại phòng khám phối hợp tiểu đường và chăm sóc trước sinh trong vòng một tuần. Phụ nữ nên được hướng dẫn về cách tự theo dõi lượng đường trong máu, tư vấn về chế độ ăn uống (bao gồm ăn các thực phẩm có chỉ số đường huyết thấp) và tập thể dục nếu mức đường huyết lúc đói < 7 mmol/lít. Nên thử nghiệm chế độ ăn uống và tập thể dục. Nếu mục tiêu kiểm soát đường huyết không đạt được trong vòng 1-2 tuần sau khi thay đổi chế độ ăn/tập thể dục, nên bắt đầu dùng metformin. Nếu vẫn không đạt được mục tiêu, cần bổ sung insulin vào liệu trình kết hợp chế độ ăn/tập thể dục/metformin. Bệnh tiểu đường thai kỳ được điều trị bằng insulin tác dụng ngắn, chứ không phải insulin tác dụng dài. Nếu tại thời điểm chẩn đoán, mức đường huyết lúc đói >= 7 mmol/l thì nên bắt đầu điều trị bằng insulin. Nếu nồng độ glucose trong huyết tương nằm trong khoảng 6-6,9 mmol/l, và có bằng chứng về các biến chứng như thai to hoặc đa ối, nên chỉ định insulin. Glibenclamide chỉ nên được chỉ định cho những phụ nữ không dung nạp metformin hoặc những người không đạt được mục tiêu glucose với metformin nhưng từ chối điều trị bằng insulin có chỉ số BMI > 27 kg/m²: ngừng sử dụng thuốc hạ đường huyết đường uống, ngoại trừ metformin, và bắt đầu dùng insulin. Axit folic 5 mg/ngày từ trước khi thụ thai đến tuần thứ 12 của thai kỳ; siêu âm sàng lọc dị tật chi tiết ở tuần thứ 20, bao gồm hình ảnh bốn buồng tim và đường dẫn máu ra khỏi tim. Kiểm soát đường huyết chặt chẽ giúp giảm tỷ lệ biến chứng và điều trị bệnh võng mạc, vì bệnh này có thể trở nặng hơn trong thai kỳ. Thời gian Mục tiêu 5,3 mmol/l Nhịn ăn 1 giờ sau bữa ăn 7,8 mmol/l, hoặc: 2 giờ sau bữa ăn 6,4 mmol/l"
           },
           {
             "type": "paragraph",
@@ -3207,26 +2703,6 @@ window.BOOK_CHAPTERS = [
             "text": "Các nguyên nhân gây tăng kali máu bao gồm suy giảm chức năng aldosteron, bệnh tiểu đường."
           },
           {
-            "type": "image",
-            "file": "img_066.jpg",
-            "width": 226,
-            "height": 131,
-            "figureCode": "Hình tr.328",
-            "caption": "Hình minh họa: Câu 40–41: Nhiễm toan ống thận Cả ba loại nhiễm toan ống (tr. 328)",
-            "chapter": "2",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
-          },
-          {
-            "type": "image",
-            "file": "img_067.jpg",
-            "width": 226,
-            "height": 131,
-            "figureCode": "Hình tr.328",
-            "caption": "Hình minh họa: Câu 40–41: Nhiễm toan ống thận Cả ba loại nhiễm toan ống (tr. 328)",
-            "chapter": "2",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
-          },
-          {
             "type": "paragraph",
             "text": "Nhiễm toan ống thận DirtyUSMLE - YouTube 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 41 4"
           },
@@ -3320,26 +2796,6 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "Carbimazole được bắt đầu với liều 40mg và giảm dần để duy trì trạng thái bình giáp, thường kéo dài 12-18 tháng. Biến chứng chính của liệu pháp carbimazole là mất bạch cầu hạt. Một phác đồ thay thế được gọi là \"ức chế và thay thế\" (block-and-replace). Carbimazole được bắt đầu với liều 40mg, thyroxine được thêm vào khi bệnh nhân đạt trạng thái bình giáp. Điều trị thường kéo dài 6-9 tháng. Bệnh nhân tuân theo phác đồ điều chỉnh liều thuốc kháng giáp (ATD titration) cho thấy ít tác dụng phụ hơn so với những người theo phác đồ \"ức chế và thay thế\"."
-          },
-          {
-            "type": "image",
-            "file": "img_068.jpg",
-            "width": 226,
-            "height": 129,
-            "figureCode": "Hình tr.337",
-            "caption": "Hình minh họa: Câu 41: 7% Lặp lại điều trị bằng carbimazole 8% Ca phẫu (tr. 337)",
-            "chapter": "2",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
-          },
-          {
-            "type": "image",
-            "file": "img_069.jpg",
-            "width": 226,
-            "height": 131,
-            "figureCode": "Hình tr.338",
-            "caption": "Hình minh họa: Câu 41: 7% Lặp lại điều trị bằng carbimazole 8% Ca phẫu (tr. 338)",
-            "chapter": "2",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
           },
           {
             "type": "paragraph",
@@ -3570,38 +3026,8 @@ window.BOOK_CHAPTERS = [
             "text": "Quản lý bệnh tiểu đường năm 2010 ĐẸP Hướng dẫn điều trị bệnh tiểu đường loại 2 năm 2022 Bác sĩ 7 phút Những kiến thức cơ bản về bệnh tiểu đường loại 2 - podcast 33 40 36 41 56 48 44 35 Phương tiện truyền thông"
           },
           {
-            "type": "image",
-            "file": "img_075.jpg",
-            "width": 226,
-            "height": 129,
-            "figureCode": "Hình tr.361",
-            "caption": "Hình minh họa: Câu 44: Ngoài ra, mắt cô ấy thường có cảm giác cộm và khó (tr. 361)",
-            "chapter": "2",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
-          },
-          {
             "type": "paragraph",
             "text": "Sinh lý bệnh của bệnh tiểu đường loại II Armando Hasudungan - YouTube 5 0"
-          },
-          {
-            "type": "image",
-            "file": "img_076.jpg",
-            "width": 226,
-            "height": 131,
-            "figureCode": "Hình tr.362",
-            "caption": "Hình minh họa: Câu 44: Ngoài ra, mắt cô ấy thường có cảm giác cộm và khó (tr. 362)",
-            "chapter": "2",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
-          },
-          {
-            "type": "image",
-            "file": "img_077.jpg",
-            "width": 226,
-            "height": 129,
-            "figureCode": "Hình tr.362",
-            "caption": "Hình minh họa: Câu 44: Ngoài ra, mắt cô ấy thường có cảm giác cộm và khó (tr. 362)",
-            "chapter": "2",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
           },
           {
             "type": "paragraph",
@@ -3693,26 +3119,6 @@ window.BOOK_CHAPTERS = [
             "text": "Bệnh RTA loại 2 (ống lượn Hội chứng RTA loại 3 (hỗn hợp) cực kỳ hiếm gặp, do thiếu hụt men carbonic anhydrase II gây ra tình trạng hạ kali máu. Sự giảm aldosterone trong RTA loại 4 (tăng kali máu) dẫn đến giảm bài tiết amoni ở ống lượn gần. Các nguyên nhân gây tăng kali máu bao gồm suy giảm chức năng aldosteron, bệnh tiểu đường. Q gần): giảm tái hấp thu HCO3- ở ống lượn gần gây hạ kali máu. Biến chứng bao gồm nhuyễn xương. Nguyên nhân bao gồm vô căn, là một phần của hội chứng Fanconi, bệnh Wilson, bệnh cystinosis, thuốc tetracycline lỗi thời, thuốc ức chế carbonic anhydrase (acetazolamide, topiramate). Sách giáo khoa Sách giáo khoa năng suất cao Sách giáo khoa mở rộng Phương tiện truyền thông"
           },
           {
-            "type": "image",
-            "file": "img_079.jpg",
-            "width": 226,
-            "height": 130,
-            "figureCode": "Hình tr.370",
-            "caption": "Hình minh họa: Câu 44–45: Nhiễm toan ống thận Cả ba loại nhiễm toan ống (tr. 370)",
-            "chapter": "2",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
-          },
-          {
-            "type": "image",
-            "file": "img_080.jpg",
-            "width": 226,
-            "height": 129,
-            "figureCode": "Hình tr.370",
-            "caption": "Hình minh họa: Câu 44–45: Nhiễm toan ống thận Cả ba loại nhiễm toan ống (tr. 370)",
-            "chapter": "2",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
-          },
-          {
             "type": "paragraph",
             "text": "Nhiễm toan ống thận DirtyUSMLE - YouTube 1 2 3 4 5 6 8 0 41 4"
           },
@@ -3760,16 +3166,6 @@ window.BOOK_CHAPTERS = [
             "text": "Bệnh nhân dùng thuốc SGLT-2 thường giảm cân, điều này có thể có lợi trong việc điều trị đái tháo đường type 2. Nhiễm trùng đường tiết niệu và sinh dục (thứ phát do tiểu đường). Hoại tử Fournier cũng đã được báo cáo, nhiễm toan ceton do đường huyết bình thường làm tăng nguy cơ phải cắt cụt chi dưới: cần theo dõi chặt chẽ bàn chân. Sách giáo khoa Sách giáo khoa năng suất cao"
           },
           {
-            "type": "image",
-            "file": "img_081.jpg",
-            "width": 226,
-            "height": 129,
-            "figureCode": "Hình tr.378",
-            "caption": "Hình minh họa: Câu 45–46: Thuốc ức chế SGLT-2 Thuốc ức chế SGLT-2 ức chế (tr. 378)",
-            "chapter": "2",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
-          },
-          {
             "type": "paragraph",
             "text": "Dapagliflozin hoạt động như thế nào? Tìm hiểu về thuốc ức chế SGLT2. Từ số 0 đến chung kết - YouTube 1 2 3 4 6 0"
           },
@@ -3807,25 +3203,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Các tiêu chí này gần đây đã được NICE cập nhật, đái tháo đường thai kỳ được chẩn đoán nếu: đường huyết lúc đói >= 5,6 mmol/L hoặc đường huyết sau 2 giờ >= 7,8 mmol/L."
-          },
-          {
-            "type": "paragraph",
-            "text": "được chẩn đoán mắc bệnh nên được khám tại phòng khám phối hợp tiểu đường và chăm sóc trước sinh trong vòng một tuần. Phụ nữ nên được hướng dẫn về cách tự theo dõi lượng đường trong máu. Quản lý bệnh tiểu đường sẵn có, giảm cân cho Các mục tiêu tự theo dõi sức khỏe cho phụ nữ mang thai (tiểu đường trước khi sinh và tiểu đường thai kỳ) Thời gian Mục tiêu 5,3 mmol/l Nhịn ăn 1 giờ sau bữa ăn 7,8 mmol/l, hoặc: 2 giờ sau bữa ăn 6,4 mmol/l Nếu mức đường huyết lúc đói < 7 mmol/l, cần đưa ra lời khuyên về chế độ ăn uống (bao gồm cả việc ăn các thực phẩm có chỉ số đường huyết thấp) và tập thể dục; nên thử áp dụng chế độ ăn uống và tập thể dục. Nếu mục tiêu kiểm soát đường huyết không đạt được trong vòng 1-2 tuần sau khi thay đổi chế độ ăn/tập thể dục, nên bắt đầu dùng metformin. Nếu vẫn không đạt được mục tiêu, cần bổ sung insulin vào liệu trình kết hợp chế độ ăn/tập thể dục/metformin. Bệnh tiểu đường thai kỳ được điều trị bằng insulin tác dụng ngắn, chứ không phải insulin tác dụng dài. Nếu tại thời điểm chẩn đoán, mức đường huyết lúc đói >= 7 mmol/l thì nên bắt đầu điều trị bằng insulin. Nếu nồng độ glucose trong huyết tương nằm trong khoảng 6-6,9 mmol/l, và có bằng chứng về các biến chứng như thai to hoặc đa ối, nên chỉ định insulin. Glibenclamide chỉ nên được chỉ định cho những phụ nữ không dung nạp metformin hoặc những người không đạt được mục tiêu glucose với metformin nhưng từ chối điều trị bằng insulin."
+            "text": "Các tiêu chí này gần đây đã được NICE cập nhật, đái tháo đường thai kỳ được chẩn đoán nếu: đường huyết lúc đói >= 5,6 mmol/L hoặc đường huyết sau 2 giờ >= 7,8 mmol/L được chẩn đoán mắc bệnh nên được khám tại phòng khám phối hợp tiểu đường và chăm sóc trước sinh trong vòng một tuần. Phụ nữ nên được hướng dẫn về cách tự theo dõi lượng đường trong máu. Quản lý bệnh tiểu đường sẵn có, giảm cân cho Các mục tiêu tự theo dõi sức khỏe cho phụ nữ mang thai (tiểu đường trước khi sinh và tiểu đường thai kỳ) Thời gian Mục tiêu 5,3 mmol/l Nhịn ăn 1 giờ sau bữa ăn 7,8 mmol/l, hoặc: 2 giờ sau bữa ăn 6,4 mmol/l Nếu mức đường huyết lúc đói < 7 mmol/l, cần đưa ra lời khuyên về chế độ ăn uống (bao gồm cả việc ăn các thực phẩm có chỉ số đường huyết thấp) và tập thể dục; nên thử áp dụng chế độ ăn uống và tập thể dục. Nếu mục tiêu kiểm soát đường huyết không đạt được trong vòng 1-2 tuần sau khi thay đổi chế độ ăn/tập thể dục, nên bắt đầu dùng metformin. Nếu vẫn không đạt được mục tiêu, cần bổ sung insulin vào liệu trình kết hợp chế độ ăn/tập thể dục/metformin. Bệnh tiểu đường thai kỳ được điều trị bằng insulin tác dụng ngắn, chứ không phải insulin tác dụng dài. Nếu tại thời điểm chẩn đoán, mức đường huyết lúc đói >= 7 mmol/l thì nên bắt đầu điều trị bằng insulin. Nếu nồng độ glucose trong huyết tương nằm trong khoảng 6-6,9 mmol/l, và có bằng chứng về các biến chứng như thai to hoặc đa ối, nên chỉ định insulin. Glibenclamide chỉ nên được chỉ định cho những phụ nữ không dung nạp metformin hoặc những người không đạt được mục tiêu glucose với metformin nhưng từ chối điều trị bằng insulin."
           },
           {
             "type": "paragraph",
             "text": "phụ nữ có chỉ số BMI > 27 kg/m²: ngừng sử dụng thuốc hạ đường huyết đường uống, ngoại trừ metformin, và bắt đầu dùng insulin. Axit folic 5 mg/ngày từ trước khi thụ thai đến tuần thứ 12 của thai kỳ; siêu âm sàng lọc dị tật chi tiết ở tuần thứ 20, bao gồm hình ảnh bốn buồng tim và đường dẫn máu ra khỏi tim. Kiểm soát đường huyết chặt chẽ giúp giảm tỷ lệ biến chứng và điều trị bệnh võng mạc, vì bệnh này có thể trở nặng hơn trong thai kỳ."
-          },
-          {
-            "type": "image",
-            "file": "img_082.jpg",
-            "width": 195,
-            "height": 148,
-            "figureCode": "Hình tr.387",
-            "caption": "Hình minh họa: Câu 45–46: Thuốc ức chế SGLT-2 Thuốc ức chế SGLT-2 ức chế (tr. 387)",
-            "chapter": "2",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
           },
           {
             "type": "paragraph",
@@ -3860,7 +3242,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Mặc dù DKA vẫn là một bệnh lý nghiêm trọng, tỷ lệ tử vong đã giảm từ 8% xuống dưới 1% trong 20 năm qua. Sinh lý bệnh Các yếu tố gây ra DKA phổ biến nhất là nhiễm trùng, bỏ sót liều insulin và nhồi máu cơ tim. Đặc trưng đau bụng, tiểu nhiều, khát nhiều, mất nước Hô hấp Kussmaul (thở sâu quá mức) Hơi thở có mùi axeton (mùi \"kẹo lê\") Tiêu chí chẩn đoán Bệnh tiểu đường Mỹ Hiệp hội (2009) Các điểm chính: glucose > 13,8 mmol/ l, pH < 7,30, bicarbonate huyết thanh < 18 mmol/l khoảng trống anion > 10 nhiễm ceton DKA là do quá trình phân giải lipid không kiểm soát (không phải phân giải protein), dẫn đến sự dư thừa các axit béo tự do, cuối cùng được chuyển hóa thành thể ketone. Hiệp hội bệnh tiểu đường Anh quốc (2013) Điểm quan trọng: đường huyết > 11 mmol/l hoặc đã được chẩn đoán mắc bệnh tiểu đường. pH < 7,3, bicacbonat < 15 mmol/l, ketone > 3 mmol/l hoặc ketone trong nước tiểu dương tính trên que thử. Sự quản lý Nguyên tắc chính trong quản lý bù dịch: Hầu hết bệnh nhân DKA Ví dụ về phác đồ bù dịch của JBDS cho bệnh nhân có huyết áp tâm thu lúc nhập viện từ 90mmHg trở lên. Dịch Âm lượng 1000ml trong giờ đầu tiên Dung dịch natri clorua 0,9% (1 lít) 0,9% natri clorua 1L với kali clorua 0,9% natri clorua 1L với kali clorua đều bị mất khoảng 5-8 lít dịch; ban đầu nên sử dụng dung dịch muối đẳng trương, ngay cả khi bệnh nhân bị nhiễm toan nặng. Vui lòng xem ví dụ về chế độ truyền dịch bên dưới. insulin Nên bắt đầu truyền dịch tĩnh mạch với liều 0,1 đơn vị/kg/giờ khi đường huyết < 14 mmol/l. Nên bắt đầu truyền dịch dextrose 10% với tốc độ 125 ml/giờ, kết hợp với dung dịch natri clorua 0,9%. Điều chỉnh rối loạn điện giải: nồng độ kali huyết thanh thường cao khi nhập viện mặc dù tổng lượng kali trong cơ thể thấp; nồng độ này thường giảm nhanh sau khi điều trị bằng insulin, dẫn đến hạ kali máu. Do đó, có thể cần bổ sung kali vào dịch truyền thay thế. Nếu tốc độ truyền kali lớn hơn 20 mmol/giờ thì có thể cần theo dõi tim mạch. Nên tiếp tục sử dụng insulin tác dụng kéo dài, ngừng sử dụng insulin tác dụng ngắn. 1000ml trong 2 ngày tiếp theo giờ 1000ml trong 2 ngày tiếp theo giờ Dịch Âm lượng 0,9% natri clorua 1L với kali clorua 0,9% natri clorua 1L với kali clorua 0,9% natri clorua 1L với kali clorua Xin lưu ý rằng việc truyền dịch chậm hơn có thể được chỉ định ở người trẻ tuổi (18-25 tuổi) vì họ có nguy cơ phù não cao hơn. Hướng dẫn về kali của JBDS Nồng độ kali trong 24 giờ đầu (mmol/L) Trên 5,5 Không 3.5-5.5 40 Dưới 3,5 Cần xem xét lại tình trạng bệnh nhân cấp cao vì cần bổ sung kali. Nghị quyết Quá trình hồi phục DKA được định nghĩa như sau:"
+            "text": "Mặc dù DKA vẫn là một bệnh lý nghiêm trọng, tỷ lệ tử vong đã giảm từ 8% xuống dưới 1% trong 20 năm qua. Sinh lý bệnh Các yếu tố gây ra DKA phổ biến nhất là nhiễm trùng, bỏ sót liều insulin và nhồi máu cơ tim. Đặc trưng đau bụng, tiểu nhiều, khát nhiều, mất nước Hô hấp Kussmaul (thở sâu quá mức) Hơi thở có mùi axeton (mùi \"kẹo lê\") Tiêu chí chẩn đoán Bệnh tiểu đường Mỹ Hiệp hội (2009) Các điểm chính: glucose > 13,8 mmol/ l, pH < 7,30, bicarbonate huyết thanh < 18 mmol/l khoảng trống anion > 10 nhiễm ceton DKA là do quá trình phân giải lipid không kiểm soát (không phải phân giải protein), dẫn đến sự dư thừa các axit béo tự do, cuối cùng được chuyển hóa thành thể ketone. Hiệp hội bệnh tiểu đường Anh quốc (2013) Điểm quan trọng: đường huyết > 11 mmol/l hoặc đã được chẩn đoán mắc bệnh tiểu đường. pH < 7,3, bicacbonat < 15 mmol/l, ketone > 3 mmol/l hoặc ketone trong nước tiểu dương tính trên que thử. Sự quản lý Nguyên tắc chính trong quản lý bù dịch: Hầu hết bệnh nhân DKA Ví dụ về phác đồ bù dịch của JBDS cho bệnh nhân có huyết áp tâm thu lúc nhập viện từ 90mmHg trở lên. Dịch Âm lượng 1000ml trong giờ đầu tiên Dung dịch natri clorua 0,9% (1 lít) 0,9% natri clorua 1L với kali clorua 0,9% natri clorua 1L với kali clorua đều bị mất khoảng 5-8 lít dịch; ban đầu nên sử dụng dung dịch muối đẳng trương, ngay cả khi bệnh nhân bị nhiễm toan nặng. Vui lòng xem ví dụ về chế độ truyền dịch bên dưới. insulin Nên bắt đầu truyền dịch tĩnh mạch với liều 0,1 đơn vị/kg/giờ khi đường huyết < 14 mmol/l. Nên bắt đầu truyền dịch dextrose 10% với tốc độ 125 ml/giờ, kết hợp với dung dịch natri clorua 0,9%. Điều chỉnh rối loạn điện giải: nồng độ kali huyết thanh thường cao khi nhập viện mặc dù tổng lượng kali trong cơ thể thấp; nồng độ này thường giảm nhanh sau khi điều trị bằng insulin, dẫn đến hạ kali máu. Do đó, có thể cần bổ sung kali vào dịch truyền thay thế. Nếu tốc độ truyền kali lớn hơn 20 mmol/giờ thì có thể cần theo dõi tim mạch. Nên tiếp tục sử dụng insulin tác dụng kéo dài, ngừng sử dụng insulin tác dụng ngắn. 1000ml trong 2 ngày tiếp theo giờ 1000ml trong 2 ngày tiếp theo giờ Dịch Âm lượng 0,9% natri clorua 1L với kali clorua 0,9% natri clorua 1L với kali clorua 0,9% natri clorua 1L với kali clorua Xin lưu ý rằng việc truyền dịch chậm hơn có thể được chỉ định ở người trẻ tuổi (18-25 tuổi) vì họ có nguy cơ phù não cao hơn. Hướng dẫn về kali của JBDS Nồng độ kali trong 24 giờ đầu (mmol/L) Trên 5,5 Không 3.5-5.5 40 Dưới 3,5 Cần xem xét lại tình trạng bệnh nhân cấp cao vì cần bổ sung kali. Tiêu chuẩn hồi phục DKA được định nghĩa như sau:"
           },
           {
             "type": "paragraph",
@@ -3868,7 +3250,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Trẻ em/thanh thiếu niên đặc biệt dễ bị phù não sau khi truyền dịch trong bệnh nhiễm toan ceton do đái tháo đường và thường cần được chăm sóc 1:1 để theo dõi các dấu hiệu thần kinh, đau đầu, cáu gắt, rối loạn thị giác, các triệu chứng thần kinh khu trú, v.v. Tình trạng này thường xảy ra sau 4-12 giờ kể từ khi bắt đầu điều trị nhưng có thể xuất hiện bất cứ lúc nào. Nếu có bất kỳ nghi ngờ nào, cần chụp CT sọ não và tham khảo ý kiến của bác sĩ chuyên khoa. Q Sách giáo khoa"
+            "text": "Trẻ em/thanh thiếu niên đặc biệt dễ bị phù não sau khi truyền dịch trong bệnh nhiễm toan ceton do đái tháo đường và thường cần được chăm sóc 1:1 để theo dõi các dấu hiệu thần kinh, đau đầu, cáu gắt, rối loạn thị giác, các triệu chứng thần kinh khu trú, v.v. Tình trạng này thường xảy ra sau 4-12 giờ kể từ khi bắt đầu điều trị nhưng có thể xuất hiện bất cứ lúc nào. Nếu có bất kỳ nghi ngờ nào, cần chụp CT sọ não và tham khảo ý kiến của bác sĩ chuyên khoa."
           },
           {
             "type": "paragraph",
@@ -3876,27 +3258,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "trình điều trị: ứ huyết dạ dày, huyết khối tắc mạch. Loạn nhịp tim thứ phát do tăng kali máu/hạ kali máu do điều trị không đúng cách: phù não*, hạ kali máu, hạ đường huyết, hội chứng suy hô hấp cấp tính, tổn thương thận cấp tính Sách giáo khoa năng suất cao"
-          },
-          {
-            "type": "image",
-            "file": "img_083.jpg",
-            "width": 226,
-            "height": 131,
-            "figureCode": "Hình tr.398",
-            "caption": "Hình minh họa: Câu 47–48: 14% Lactate 3 mmol/L 5% Nồng độ bicarbonate 19 (tr. 398)",
-            "chapter": "2",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
-          },
-          {
-            "type": "image",
-            "file": "img_084.jpg",
-            "width": 226,
-            "height": 129,
-            "figureCode": "Hình tr.398",
-            "caption": "Hình minh họa: Câu 47–48: 14% Lactate 3 mmol/L 5% Nồng độ bicarbonate 19 (tr. 398)",
-            "chapter": "2",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
+            "text": "Quá trình điều trị: ứ huyết dạ dày, huyết khối tắc mạch. Loạn nhịp tim thứ phát do tăng kali máu/hạ kali máu do điều trị không đúng cách: phù não*, hạ kali máu, hạ đường huyết, hội chứng suy hô hấp cấp tính, tổn thương thận cấp tính Sách giáo khoa năng suất cao"
           },
           {
             "type": "paragraph",
@@ -3933,26 +3295,6 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "Thường gặp nhất ở phụ nữ lớn tuổi Xâm lấn cục bộ là một đặc điểm phổ biến. Phương pháp điều trị là phẫu thuật cắt bỏ nếu có thể, giảm nhẹ triệu chứng có thể đạt được thông qua phẫu thuật cắt bỏ eo tuyến giáp và xạ trị. Hóa trị không hiệu quả. Sách giáo khoa Sách giáo khoa năng suất cao"
-          },
-          {
-            "type": "image",
-            "file": "img_085.jpg",
-            "width": 226,
-            "height": 131,
-            "figureCode": "Hình tr.407",
-            "caption": "Hình minh họa: Câu 47–48: 14% Lactate 3 mmol/L 5% Nồng độ bicarbonate 19 (tr. 407)",
-            "chapter": "2",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
-          },
-          {
-            "type": "image",
-            "file": "img_086.jpg",
-            "width": 226,
-            "height": 131,
-            "figureCode": "Hình tr.407",
-            "caption": "Hình minh họa: Câu 47–48: 14% Lactate 3 mmol/L 5% Nồng độ bicarbonate 19 (tr. 407)",
-            "chapter": "2",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
           },
           {
             "type": "paragraph",
@@ -4007,31 +3349,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "rối loạn tuyến yên (ví dụ: khối u, chiếu xạ, thâm nhiễm) Liệu pháp glucocorticoid ngoại sinh Q Các MSH này cũng được sản xuất. Chúng có tác dụng kích thích các tế bào hắc tố trong da sản sinh ra nhiều melanin hơn, sắc tố chịu trách nhiệm cho màu da. Bệnh Addison nguyên phát có liên quan đến tăng sắc tố da, trong khi suy tuyến thượng thận thứ phát thì không. Bệnh bạch biến, rụng lông mu ở phụ nữ. Hạ huyết áp, hạ đường huyết, hạ natri máu và tăng kali máu có thể được thấy. Cơn khủng hoảng: suy sụp, sốc, sốt."
-          },
-          {
-            "type": "paragraph",
-            "text": "gây bệnh lao Di căn (ví dụ như ung thư biểu mô phế quản) nhiễm trùng huyết do não mô cầu (hội chứng Waterhouse-Friderichsen) HIV hội chứng kháng phospholipid Sách giáo khoa Sách giáo khoa năng suất cao"
-          },
-          {
-            "type": "image",
-            "file": "img_087.jpg",
-            "width": 226,
-            "height": 129,
-            "figureCode": "Hình tr.416",
-            "caption": "Hình minh họa: Câu 49–50: Bệnh Addison Sự phá hủy tuyến thượng thận do tự (tr. 416)",
-            "chapter": "2",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
-          },
-          {
-            "type": "image",
-            "file": "img_088.jpg",
-            "width": 226,
-            "height": 131,
-            "figureCode": "Hình tr.416",
-            "caption": "Hình minh họa: Câu 49–50: Bệnh Addison Sự phá hủy tuyến thượng thận do tự (tr. 416)",
-            "chapter": "2",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
+            "text": "rối loạn tuyến yên (ví dụ: khối u, chiếu xạ, thâm nhiễm) Liệu pháp glucocorticoid ngoại sinh Q Các MSH này cũng được sản xuất. Chúng có tác dụng kích thích các tế bào hắc tố trong da sản sinh ra nhiều melanin hơn, sắc tố chịu trách nhiệm cho màu da. Bệnh Addison nguyên phát có liên quan đến tăng sắc tố da, trong khi suy tuyến thượng thận thứ phát thì không. Bệnh bạch biến, rụng lông mu ở phụ nữ. Hạ huyết áp, hạ đường huyết, hạ natri máu và tăng kali máu có thể được thấy. Cơn khủng hoảng: suy sụp, sốc, sốt gây bệnh lao Di căn (ví dụ như ung thư biểu mô phế quản) nhiễm trùng huyết do não mô cầu (hội chứng Waterhouse-Friderichsen) HIV hội chứng kháng phospholipid Sách giáo khoa Sách giáo khoa năng suất cao"
           },
           {
             "type": "paragraph",
@@ -4110,7 +3428,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "đoạn 1 (kéo dài 3-6 tuần): cường giáp, bướu cổ gây đau, tăng tiết hormone tuyến giáp."
+            "text": "Giai đoạn 1 (kéo dài 3-6 tuần): cường giáp, bướu cổ gây đau, tăng tiết hormone tuyến giáp."
           },
           {
             "type": "paragraph",
@@ -4160,16 +3478,6 @@ window.BOOK_CHAPTERS = [
             "text": "Phương án điều tra nào sau đây là phù hợp nhất? ng nước tiểu 15% Các xét nghiệm chức năng động của tuyến yên 71% Chụp cộng hưởng từ tuyến yên 9% Kiểm tra chức năng tuyến yên trước Bệnh nhân này có kết quả xét nghiệm prolactin trên 3340 mU/l, cho thấy... Chẩn đoán nhiều khả năng là u tuyến yên tiết prolactin. Vì kết quả xét nghiệm dưới 6000 mU/l. Điều này gợi ý khả năng mắc u tuyến yên tiết prolactin nhỏ hơn là u tuyến yên tiết prolactin thông thường. u tuyến yên tiết prolactin kích thước lớn. Do đó, phương pháp chẩn đoán phù hợp nhất sẽ là... Có thể là chụp cộng hưởng từ (MRI) tuyến yên. Nhân tiện, chỉ số MCV tăng cao của anh ấy càng củng cố thêm giả thuyết này. Tiền sử bệnh án cho thấy anh ta uống quá nhiều rượu. Prolactin được tiết ra từ tuyến yên trước và sự giải phóng của nó được kiểm soát bởi nhiều yếu tố sinh lý khác nhau. Dopamine đóng vai trò là yếu tố ức chế giải phóng prolactin chính, do đó các chất chủ vận dopamine như bromocriptine có thể được sử dụng để kiểm soát chứng tiết sữa bất thường. Điều quan trọng là phải phân biệt nguyên nhân gây ra chứng tiết sữa bất thường (do tác động của prolactin lên mô vú) với nguyên nhân gây ra chứng vú to ở nam giới. Các triệu chứng của tình trạng dư thừa prolactin ở nam giới: liệt dương, giảm ham muốn tình dục, tiết sữa bất thường; ở nữ giới: vô kinh, tiết sữa bất thường. Nguyên nhân gây tăng prolactin u tuyến yên tiết prolactin mang thai Estrogen sinh lý: căng thẳng, tập thể dục, giấc ngủ; bệnh to đầu chi: 1/3 bệnh nhân; hội chứng buồng trứng đa nang; suy giáp nguyên phát (do hormone giải phóng thyrotropin); (TRH) kích thích giải phóng prolactin) Nguyên nhân gây tăng prolactin do thuốc Metoclopramide, domperidone, phenothiazine, haloperidol (rất hiếm gặp): SSRI, opioid Sách giáo khoa Sách giáo khoa năng suất cao"
           },
           {
-            "type": "image",
-            "file": "img_089.jpg",
-            "width": 226,
-            "height": 130,
-            "figureCode": "Hình tr.434",
-            "caption": "Hình minh họa: Câu 51–53: Prolactin và tiết sữa 4% Kiểm tra thị trường 2% (tr. 434)",
-            "chapter": "2",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
-          },
-          {
             "type": "paragraph",
             "text": "U tuyến yên tiết prolactin Hiện tượng thẩm thấu - YouTube 3 0 1 2 3 4 5"
           },
@@ -4200,36 +3508,6 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "Sơ đồ Venn thể hiện các nguyên nhân khác nhau gây ra bệnh tuyến giáp. Rối loạn chức năng có thể biểu hiện. Hãy lưu ý có bao nhiêu nguyên nhân gây ra Suy giáp có thể trải qua giai đoạn nhiễm độc giáp ban đầu."
-          },
-          {
-            "type": "image",
-            "file": "img_090.jpg",
-            "width": 226,
-            "height": 131,
-            "figureCode": "Hình tr.444",
-            "caption": "Hình minh họa: Câu 51–53: Prolactin và tiết sữa 4% Kiểm tra thị trường 2% (tr. 444)",
-            "chapter": "2",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
-          },
-          {
-            "type": "image",
-            "file": "img_091.jpg",
-            "width": 226,
-            "height": 129,
-            "figureCode": "Hình tr.444",
-            "caption": "Hình minh họa: Câu 51–53: Prolactin và tiết sữa 4% Kiểm tra thị trường 2% (tr. 444)",
-            "chapter": "2",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
-          },
-          {
-            "type": "image",
-            "file": "img_092.jpg",
-            "width": 226,
-            "height": 131,
-            "figureCode": "Hình tr.444",
-            "caption": "Hình minh họa: Câu 51–53: Prolactin và tiết sữa 4% Kiểm tra thị trường 2% (tr. 444)",
-            "chapter": "2",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
           },
           {
             "type": "paragraph",
@@ -4339,16 +3617,6 @@ window.BOOK_CHAPTERS = [
             "text": "Hội chứng Cushing Hội chứng Conn (tăng aldosteron nguyên phát) Hạ kali máu kèm tiêu chảy do nhiễm toan nhiễm toan ống thận acetazolamide nhiễm toan ceton do tiểu đường được điều trị một phần Thiếu magiê cũng có thể gây hạ kali máu. Trong những trường hợp như vậy, việc bình thường hóa nồng độ kali có thể khó khăn cho đến khi tình trạng thiếu magiê được khắc phục. Sách giáo khoa Sách giáo khoa năng suất cao Sách giáo khoa mở rộng Phương tiện truyền thông"
           },
           {
-            "type": "image",
-            "file": "img_093.jpg",
-            "width": 226,
-            "height": 130,
-            "figureCode": "Hình tr.454",
-            "caption": "Hình minh họa: Câu 53: Hạ kali máu Kali và hydro có thể được coi là các (tr. 454)",
-            "chapter": "2",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
-          },
-          {
             "type": "paragraph",
             "text": "Hạ kali máu - nguyên nhân, triệu chứng, chẩn đoán, điều trị, bệnh lý Hiện tượng thẩm thấu - YouTube 1 2 3 4 5 6 7 8 4 1 -"
           }
@@ -4412,28 +3680,8 @@ window.BOOK_CHAPTERS = [
             "text": "Chụp cộng hưởng từ tuyến yên có thể phát hiện khối u tuyến yên. Q 1.1 Chúng tôi khuyến nghị đo nồng độ IGF-1 ở những bệnh nhân có biểu hiện lâm sàng điển hình của bệnh to đầu chi, đặc biệt là những người có biểu hiện ở vùng đầu chi và mặt.... 1.5 Ở những bệnh nhân có nồng độ IGF-1 huyết thanh tăng cao hoặc không rõ ràng, chúng tôi khuyến nghị xác nhận chẩn đoán bằng cách xác định xem có sự thiếu hụt ức chế GH xuống dưới < 1 µg/L sau khi đã ghi nhận tình trạng tăng đường huyết trong quá trình thử nghiệm dung nạp glucose đường uống hay không. Sách giáo khoa Sách giáo khoa năng suất cao"
           },
           {
-            "type": "image",
-            "file": "img_094.jpg",
-            "width": 226,
-            "height": 130,
-            "figureCode": "Hình tr.463",
-            "caption": "Hình minh họa: Câu 54–55: Bệnh to đầu chi: các xét nghiệm Nồng độ hormone (tr. 463)",
-            "chapter": "2",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
-          },
-          {
             "type": "paragraph",
             "text": "Acromegaly Hiện tượng thẩm thấu - YouTube 1 0"
-          },
-          {
-            "type": "image",
-            "file": "img_095.jpg",
-            "width": 226,
-            "height": 131,
-            "figureCode": "Hình tr.463",
-            "caption": "Hình minh họa: Câu 54–55: Bệnh to đầu chi: các xét nghiệm Nồng độ hormone (tr. 463)",
-            "chapter": "2",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
           },
           {
             "type": "paragraph",
@@ -4504,7 +3752,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "http://www.diabetes.org.uk/Documents/About%20Us/What%20we%20say/Managementof-DKA-241013.pdf đường (DKA) có thể là biến chứng của bệnh đái tháo đường type 1 hoặc là biểu hiện đầu tiên, chiếm khoảng 6% các trường hợp. Hiếm khi, trong điều kiện căng thẳng tột độ, bệnh nhân đái tháo đường type 2 cũng có thể phát triển DKA."
+            "text": "đường (DKA) có thể là biến chứng của bệnh đái tháo đường type 1 hoặc là biểu hiện đầu tiên, chiếm khoảng 6% các trường hợp. Hiếm khi, trong điều kiện căng thẳng tột độ, bệnh nhân đái tháo đường type 2 cũng có thể phát triển DKA."
           },
           {
             "type": "paragraph",
@@ -4524,7 +3772,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "in hypokalaemia potassium may therefore need to be added to the replacement fluids Ví dụ về phác đồ bù dịch của JBDS cho bệnh nhân có huyết áp tâm thu lúc nhập viện từ 90mmHg trở lên. Dịch Âm lượng 1000ml trong giờ đầu tiên Dung dịch natri clorua 0,9% (1 lít) 0,9% natri clorua 1L với kali clorua 0,9% natri clorua 1L với kali clorua 0,9% natri clorua 1L với kali clorua 0,9% natri clorua 1L với kali clorua chloride 0,9% natri clorua 1L với kali clorua Xin lưu ý rằng việc truyền dịch chậm hơn có thể được chỉ định ở người trẻ tuổi (18-25 tuổi) vì họ có nguy cơ phù não cao hơn. Hướng dẫn về kali của JBDS Nồng độ kali trong 24 giờ đầu tiên giờ (mmol/L) Trên 5,5 Không 3.5-5.5 40 Nếu tốc độ truyền kali lớn hơn 20 mmol/giờ thì có thể cần theo dõi tim mạch; nên tiếp tục sử dụng insulin tác dụng kéo dài, ngừng sử dụng insulin tác dụng ngắn. 1000ml trong 2 ngày tiếp theo giờ 1000ml trong 2 ngày tiếp theo giờ 1000ml trong 4 ngày tiếp theo giờ 1000ml trong 4 ngày tiếp theo giờ hours 1000ml trong 6 ngày tiếp theo giờ Bổ sung kali tính bằng mmol/L dung dịch truyền infusion solution Nồng độ kali trong 24 giờ đầu tiên giờ (mmol/L) Dưới 3,5 Cần xem xét lại tình trạng bệnh nhân cấp cao vì cần bổ sung kali. Nghị quyết Quá trình hồi phục DKA được định nghĩa như sau:"
+            "text": "in hypokalaemia potassium may therefore need to be added to the replacement fluids Ví dụ về phác đồ bù dịch của JBDS cho bệnh nhân có huyết áp tâm thu lúc nhập viện từ 90mmHg trở lên. Dịch Âm lượng 1000ml trong giờ đầu tiên Dung dịch natri clorua 0,9% (1 lít) 0,9% natri clorua 1L với kali clorua 0,9% natri clorua 1L với kali clorua 0,9% natri clorua 1L với kali clorua 0,9% natri clorua 1L với kali clorua chloride 0,9% natri clorua 1L với kali clorua Xin lưu ý rằng việc truyền dịch chậm hơn có thể được chỉ định ở người trẻ tuổi (18-25 tuổi) vì họ có nguy cơ phù não cao hơn. Hướng dẫn về kali của JBDS Nồng độ kali trong 24 giờ đầu tiên giờ (mmol/L) Trên 5,5 Không 3.5-5.5 40 Nếu tốc độ truyền kali lớn hơn 20 mmol/giờ thì có thể cần theo dõi tim mạch; nên tiếp tục sử dụng insulin tác dụng kéo dài, ngừng sử dụng insulin tác dụng ngắn. 1000ml trong 2 ngày tiếp theo giờ 1000ml trong 2 ngày tiếp theo giờ 1000ml trong 4 ngày tiếp theo giờ 1000ml trong 4 ngày tiếp theo giờ hours 1000ml trong 6 ngày tiếp theo giờ Bổ sung kali tính bằng mmol/L dung dịch truyền infusion solution Nồng độ kali trong 24 giờ đầu tiên giờ (mmol/L) Dưới 3,5 Cần xem xét lại tình trạng bệnh nhân cấp cao vì cần bổ sung kali. Tiêu chuẩn hồi phục DKA được định nghĩa như sau:"
           },
           {
             "type": "paragraph",
@@ -4540,31 +3788,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "trình điều trị: ứ huyết dạ dày, huyết khối tắc mạch. Loạn nhịp tim thứ phát do tăng kali máu/hạ kali máu do điều trị không đúng cách: phù Bệnh có thể bắt đầu điều trị nhưng xuất hiện bất cứ lúc nào. Nếu có bất kỳ nghi ngờ nào, cần chụp CT sọ não và tham khảo ý kiến bác sĩ chuyên khoa."
-          },
-          {
-            "type": "image",
-            "file": "img_096.jpg",
-            "width": 225,
-            "height": 128,
-            "figureCode": "Hình tr.474",
-            "caption": "Hình minh họa: Câu 55: Nhiễm toan ceton do tiểu đường Nhiễm toan ceton (tr. 474)",
-            "chapter": "2",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
+            "text": "Quá trình điều trị: ứ huyết dạ dày, huyết khối tắc mạch. Loạn nhịp tim thứ phát do tăng kali máu/hạ kali máu do điều trị không đúng cách: phù Bệnh có thể bắt đầu điều trị nhưng xuất hiện bất cứ lúc nào. Nếu có bất kỳ nghi ngờ nào, cần chụp CT sọ não và tham khảo ý kiến bác sĩ chuyên khoa."
           },
           {
             "type": "paragraph",
             "text": "Tóm tắt quản lý nhiễm toan ceton do đái tháo đường (Đái tháo đường loại I) Armando Hasudungan - YouTube 6 2"
-          },
-          {
-            "type": "image",
-            "file": "img_097.jpg",
-            "width": 225,
-            "height": 130,
-            "figureCode": "Hình tr.475",
-            "caption": "Hình minh họa: Câu 55: Nhiễm toan ceton do tiểu đường Nhiễm toan ceton (tr. 475)",
-            "chapter": "2",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
           },
           {
             "type": "paragraph",
@@ -4616,16 +3844,6 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "Chẩn đoán kháng thể thụ thể hormone kích thích tuyến giáp là không chính xác. Bệnh nhân có chức năng tuyến giáp bình thường, do đó không cần thiết phải tiến hành xét nghiệm suy giáp kèm theo kháng thể tự miễn tuyến giáp. ứng đa u nội tiết (MEN). MEN là một rối loạn di truyền trội trên nhiễm sắc thể thường. NAM loại I MEN loại IIa MEN loại IIb Ung thư tuyến giáp thể tủy (70%) 3 chữ P Tuyến giáp tủy bệnh ung thư NAM loại I MEN loại IIa MEN loại IIb Tuyến cận giáp (95%): cường tuyến cận giáp do tăng sản tuyến cận giáp Tuyến yên (70%) Tuyến tụy (50%): ví dụ như u tiết insulin, u tiết gastrin (dẫn đến loét dạ dày tá tràng tái phát) Ngoài ra: tuyến thượng thận và tuyến giáp Gen MEN1 Phổ biến nhất biểu hiện = tăng canxi huyết 1 P 2 chữ P Tuyến cận giáp (60%) U tuyến thượng thận U tuyến thượng thận Thể trạng cơ thể kiểu Marfan U thần kinh Gen gây ung thư RET Gen gây ung thư RET Sơ đồ Venn thể hiện các loại MEN khác nhau và các đặc điểm liên quan của chúng."
-          },
-          {
-            "type": "image",
-            "file": "img_098.jpg",
-            "width": 226,
-            "height": 130,
-            "figureCode": "Hình tr.485",
-            "caption": "Hình minh họa: Câu 56–57: Đa u nội tiết Bảng dưới đây tóm tắt ba loại chính (tr. 485)",
-            "chapter": "2",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
           },
           {
             "type": "subheading",
@@ -4755,17 +3973,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "*BMJ 2012; 344 doi: http://dx.doi.org/10.1136/bmj.e1042 (Xuất bản ngày 20 tháng 2 năm 2012) Q Sách giáo khoa Ngoài tuyến thượng thận ở 10% trường hợp (vị trí phổ biến nhất là cơ quan Zuckerkandl, nằm cạnh chỗ phân nhánh của động mạch chủ) Sách giáo khoa năng suất cao Sách giáo khoa mở rộng Phương tiện truyền thông"
-          },
-          {
-            "type": "image",
-            "file": "img_099.jpg",
-            "width": 226,
-            "height": 130,
-            "figureCode": "Hình tr.503",
-            "caption": "Hình minh họa: Câu 57–58: U tuyến yên U tuyến yên là một khối u lành tính (tr. 503)",
-            "chapter": "3",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
+            "text": "*BMJ 2012; 344 doi: (Xuất bản ngày 20 tháng 2 năm 2012) Ngoài tuyến thượng thận ở 10% trường hợp (vị trí phổ biến nhất là cơ quan Zuckerkandl, nằm cạnh chỗ phân nhánh của động mạch chủ) Sách giáo khoa năng suất cao Sách giáo khoa mở rộng Phương tiện truyền thông"
           },
           {
             "type": "paragraph",
@@ -4832,7 +4040,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Tối thiểu hoạt động glucocorticoid, mineralocorticoid rất cao hoạt động, Hoạt tính glucocorticoid, hoạt tính mineralocorticoid cao. Tác dụng phụ của glucocorticoid nội tiết endocrine rối loạn điều tiết glucose, tăng cảm giác thèm ăn/tăng cân, rậm lông. tăng lipid máu hội chứng Cushing mặt tròn vết rạn da bướu trâu hệ cơ xương loãng xương, bệnh cơ vùng gần, hoại tử vô mạch đầu xương đùi Suy giảm miễn dịch làm tăng nguy cơ mắc các bệnh nhiễm trùng nặng và tái phát bệnh lao. mất ngủ tâm thần chứng cuồng loạn trầm cảm rối loạn tâm thần đường tiêu hóa loét dạ dày tá tràng peptic ulceration Hoạt động glucocorticoid rất cao, hoạt động mineralocorticoid cao. viêm tụy cấp tính bệnh tăng nhãn áp đục thủy tinh thể ức chế tăng trưởng ở trẻ em, tăng áp lực nội sọ, tăng bạch cầu trung tính Tác dụng phụ của mineralocorticoid giữ nước tăng huyết áp fluid retention hypertension Một số điểm cần lưu ý về việc sử dụng corticosteroid: Q Sách giáo khoa Bệnh nhân dùng steroid dài hạn nên được tăng gấp đôi liều trong thời gian mắc bệnh cấp tính. Corticosteroid toàn thân dùng dài hạn ức chế sản xuất steroid nội sinh tự nhiên. Do đó, không nên ngừng thuốc đột ngột, vì điều này có thể gây ra cơn khủng hoảng Addison. BNF khuyến cáo nên ngừng corticosteroid toàn thân dần dần nếu bệnh nhân: đã dùng hơn 40mg prednisolone mỗi ngày trong hơn một tuần."
+            "text": "Tối thiểu hoạt động glucocorticoid, mineralocorticoid rất cao hoạt động, Hoạt tính glucocorticoid, hoạt tính mineralocorticoid cao. Tác dụng phụ của glucocorticoid nội tiết endocrine rối loạn điều tiết glucose, tăng cảm giác thèm ăn/tăng cân, rậm lông. tăng lipid máu hội chứng Cushing mặt tròn vết rạn da bướu trâu hệ cơ xương loãng xương, bệnh cơ vùng gần, hoại tử vô mạch đầu xương đùi Suy giảm miễn dịch làm tăng nguy cơ mắc các bệnh nhiễm trùng nặng và tái phát bệnh lao. mất ngủ tâm thần chứng cuồng loạn trầm cảm rối loạn tâm thần đường tiêu hóa loét dạ dày tá tràng peptic ulceration Hoạt động glucocorticoid rất cao, hoạt động mineralocorticoid cao. viêm tụy cấp tính bệnh tăng nhãn áp đục thủy tinh thể ức chế tăng trưởng ở trẻ em, tăng áp lực nội sọ, tăng bạch cầu trung tính Tác dụng phụ của mineralocorticoid giữ nước tăng huyết áp fluid retention hypertension Một số điểm cần lưu ý về việc sử dụng corticosteroid: Bệnh nhân dùng steroid dài hạn nên được tăng gấp đôi liều trong thời gian mắc bệnh cấp tính. Corticosteroid toàn thân dùng dài hạn ức chế sản xuất steroid nội sinh tự nhiên. Do đó, không nên ngừng thuốc đột ngột, vì điều này có thể gây ra cơn khủng hoảng Addison. BNF khuyến cáo nên ngừng corticosteroid toàn thân dần dần nếu bệnh nhân: đã dùng hơn 40mg prednisolone mỗi ngày trong hơn một tuần."
           },
           {
             "type": "paragraph",
@@ -4926,16 +4134,6 @@ window.BOOK_CHAPTERS = [
             "text": "Mức độ hormone tuyến cận giáp thường không bị ức chế, trái ngược với dự đoán trong tất cả các trường hợp tăng canxi máu không liên quan đến cường tuyến cận giáp. Điều này là do độ nhạy cảm với sự gia tăng canxi ngoại bào giảm."
           },
           {
-            "type": "image",
-            "file": "img_100.jpg",
-            "width": 226,
-            "height": 131,
-            "figureCode": "Hình tr.532",
-            "caption": "Hình minh họa: Câu 60–61: Liệu pháp insulin: tác dụng phụ Bệnh nhân hạ (tr. 532)",
-            "chapter": "3",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
-          },
-          {
             "type": "paragraph",
             "text": "Tăng canxi máu giảm bài tiết canxi niệu gia đình + các rối loạn cảm nhận canxi khác Armando Hasudungan - YouTube 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 7 1"
           }
@@ -5023,7 +4221,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u3_s5",
         "code": "3.5",
-        "title": "Câu 63–64: × Lịch hẹn khám với bác sĩ nội tiết phải chờ hai",
+        "title": "Câu 63–64 — Nội tiết lâm sàng",
         "blocks": [
           {
             "type": "subheading",
@@ -5117,36 +4315,6 @@ window.BOOK_CHAPTERS = [
             "text": "Sơ đồ Venn thể hiện cách các nguyên nhân khác nhau gây rối loạn chức năng tuyến giáp có thể biểu hiện. Lưu ý rằng nhiều nguyên nhân gây suy giáp có thể có giai đoạn nhiễm độc tuyến giáp ban đầu. Q Hiếm gặp, thường xảy ra hơn ở bệnh nhân cao tuổi mắc bệnh tuyến giáp từ trước (ví dụ như bướu giáp đa nhân, bệnh Graves). Bệnh nhân bị cường giáp từ trước không nên sử dụng thuốc cản quang chứa iốt. Việc sử dụng thuốc cản quang chứa iốt dẫn đến lượng iốt lớn tích tụ trong tuyến giáp gây ra chứng cường giáp trong vòng 2-12 tuần. Sách giáo khoa Sách giáo khoa năng suất cao"
           },
           {
-            "type": "image",
-            "file": "img_101.jpg",
-            "width": 226,
-            "height": 130,
-            "figureCode": "Hình tr.562",
-            "caption": "Hình minh họa: Câu 64–65: Bệnh cường giáp: nguyên nhân và cách chẩn đoán (tr. 562)",
-            "chapter": "3",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
-          },
-          {
-            "type": "image",
-            "file": "img_102.jpg",
-            "width": 226,
-            "height": 129,
-            "figureCode": "Hình tr.562",
-            "caption": "Hình minh họa: Câu 64–65: Bệnh cường giáp: nguyên nhân và cách chẩn đoán (tr. 562)",
-            "chapter": "3",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
-          },
-          {
-            "type": "image",
-            "file": "img_103.jpg",
-            "width": 226,
-            "height": 131,
-            "figureCode": "Hình tr.563",
-            "caption": "Hình minh họa: Câu 64–65: Bệnh cường giáp: nguyên nhân và cách chẩn đoán (tr. 563)",
-            "chapter": "3",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
-          },
-          {
             "type": "paragraph",
             "text": "Bệnh tuyến giáp Podmedics - YouTube 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 0 0"
           },
@@ -5193,26 +4361,6 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "Hydrocortisone 100 mg tiêm bắp hoặc tiêm tĩnh mạch, sau đó truyền liên tục 200 mg mỗi 24 giờ hoặc 50 mg tiêm tĩnh mạch hoặc tiêm bắp mỗi 6 giờ (giảm dần liều)."
-          },
-          {
-            "type": "image",
-            "file": "img_104.jpg",
-            "width": 226,
-            "height": 131,
-            "figureCode": "Hình tr.573",
-            "caption": "Hình minh họa: Câu 64–65: Bệnh cường giáp: nguyên nhân và cách chẩn đoán (tr. 573)",
-            "chapter": "3",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
-          },
-          {
-            "type": "image",
-            "file": "img_105.jpg",
-            "width": 226,
-            "height": 129,
-            "figureCode": "Hình tr.573",
-            "caption": "Hình minh họa: Câu 64–65: Bệnh cường giáp: nguyên nhân và cách chẩn đoán (tr. 573)",
-            "chapter": "3",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
           },
           {
             "type": "paragraph",
@@ -5397,38 +4545,8 @@ window.BOOK_CHAPTERS = [
             "text": "Quản lý bệnh tiểu đường năm 2010 ĐẸP Hướng dẫn điều trị bệnh tiểu đường loại 2 năm 2022 Bác sĩ 7 phút Những kiến thức cơ bản về bệnh tiểu đường loại 2 - podcast 36 41 56 48 44 35 Phương tiện truyền thông"
           },
           {
-            "type": "image",
-            "file": "img_112.jpg",
-            "width": 226,
-            "height": 129,
-            "figureCode": "Hình tr.589",
-            "caption": "Hình minh họa: Câu 67–67: U tuyến yên có thể được phân loại theo (tr. 589)",
-            "chapter": "3",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
-          },
-          {
             "type": "paragraph",
             "text": "Sinh lý bệnh của bệnh tiểu đường loại II Armando Hasudungan - YouTube 5 0"
-          },
-          {
-            "type": "image",
-            "file": "img_113.jpg",
-            "width": 226,
-            "height": 131,
-            "figureCode": "Hình tr.589",
-            "caption": "Hình minh họa: Câu 67–67: U tuyến yên có thể được phân loại theo (tr. 589)",
-            "chapter": "3",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
-          },
-          {
-            "type": "image",
-            "file": "img_114.jpg",
-            "width": 226,
-            "height": 129,
-            "figureCode": "Hình tr.589",
-            "caption": "Hình minh họa: Câu 67–67: U tuyến yên có thể được phân loại theo (tr. 589)",
-            "chapter": "3",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
           },
           {
             "type": "paragraph",
@@ -5497,16 +4615,6 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "Trong hầu hết các trường hợp, bệnh nhân có triệu chứng được điều trị bằng thuốc với các chất chủ vận dopamine (ví dụ: cabergoline, bromocriptine) ức chế sự giải phóng prolactin từ tuyến yên. Phẫu thuật được thực hiện cho những bệnh nhân không dung nạp hoặc không đáp ứng với điều trị bằng thuốc. Phương pháp tiếp cận qua xương bướm thường được ưu tiên trừ khi có sự lan rộng đáng kể ra ngoài tuyến yên. Phương tiện truyền thông"
-          },
-          {
-            "type": "image",
-            "file": "img_115.jpg",
-            "width": 242,
-            "height": 139,
-            "figureCode": "Hình tr.602",
-            "caption": "Hình minh họa: Câu 67–67: U tuyến yên có thể được phân loại theo (tr. 602)",
-            "chapter": "3",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
           },
           {
             "type": "paragraph",
@@ -5605,17 +4713,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "hyperkalaemia hyponatraemia hypoglycaemia metabolic acidosis Q Sách giáo khoa Sách giáo khoa năng suất cao"
-          },
-          {
-            "type": "image",
-            "file": "img_116.jpg",
-            "width": 226,
-            "height": 131,
-            "figureCode": "Hình tr.621",
-            "caption": "Hình minh họa: Câu 68–69: Hội chứng suy giáp Trong hội chứng suy giáp (nay (tr. 621)",
-            "chapter": "3",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
+            "text": "hyperkalaemia hyponatraemia hypoglycaemia metabolic acidosis"
           },
           {
             "type": "paragraph",
@@ -5689,16 +4787,6 @@ window.BOOK_CHAPTERS = [
             "text": "Thuốc ức chế IL-1 ngày càng được sử dụng rộng rãi trong y học. Ví dụ bao gồm: anakinra Thuốc đối kháng thụ thể IL-1 được sử dụng trong điều trị viêm khớp dạng thấp canakinumab Kháng thể đơn dòng nhắm mục tiêu vào IL-1 beta"
           },
           {
-            "type": "image",
-            "file": "img_117.jpg",
-            "width": 226,
-            "height": 131,
-            "figureCode": "Hình tr.630",
-            "caption": "Hình minh họa: Câu 70–70: IL-1 Interleukin 1 (IL-1) là chất trung gian quan (tr. 630)",
-            "chapter": "3",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
-          },
-          {
             "type": "paragraph",
             "text": "Sinh lý học Interleukin 1 (IL1) và dược lý học chất đối kháng IL1 Armando Hasudungan - YouTube đã sử dụng bệnh viêm khớp tự phát toàn thân ở trẻ vị thành niên và bệnh Still khởi phát ở người lớn. 2 0"
           }
@@ -5707,7 +4795,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u3_s11",
         "code": "3.11",
-        "title": "Câu 71–72: × Uống 500mg metformin trước bữa ăn chính lúc",
+        "title": "Câu 71–72: Tổng liều metformin hàng ngày nên được chia như",
         "blocks": [
           {
             "type": "subheading",
@@ -5826,11 +4914,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Bệnh nhân có thể ở trạng thái bình giáp, suy giáp hoặc cường giáp tại thời điểm khám bệnh. Các triệu chứng bao gồm lồi mắt, phù kết mạc, sưng đĩa thị giác, liệt vận nhãn, không thể nhắm mắt, dẫn đến đau và khô mắt. Nếu nặng và không được điều trị, bệnh nhân có thể có nguy cơ bị viêm giác mạc do tiếp xúc."
-          },
-          {
-            "type": "paragraph",
-            "text": "là biến chứng phổ biến nhất của bệnh lý mắt do tuyến giáp gây ra, do hiện tượng co rút mi mắt và lồi mắt (lồi mắt) giác mạc bị hở quá mức, làm gián đoạn màng nước mắt bình thường gây khô, kích ứng và loét giác mạc. Các triệu chứng bao gồm cảm giác có dị vật trong mắt, đau và sợ ánh sáng. Trong trường hợp nặng, có thể dẫn đến sẹo giác mạc và suy giảm thị lực."
+            "text": "Bệnh nhân có thể ở trạng thái bình giáp, suy giáp hoặc cường giáp tại thời điểm khám bệnh. Các triệu chứng bao gồm lồi mắt, phù kết mạc, sưng đĩa thị giác, liệt vận nhãn, không thể nhắm mắt, dẫn đến đau và khô mắt. Nếu nặng và không được điều trị, bệnh nhân có thể có nguy cơ bị viêm giác mạc do tiếp xúc là biến chứng phổ biến nhất của bệnh lý mắt do tuyến giáp gây ra, do hiện tượng co rút mi mắt và lồi mắt (lồi mắt) giác mạc bị hở quá mức, làm gián đoạn màng nước mắt bình thường gây khô, kích ứng và loét giác mạc. Các triệu chứng bao gồm cảm giác có dị vật trong mắt, đau và sợ ánh sáng. Trong trường hợp nặng, có thể dẫn đến sẹo giác mạc và suy giảm thị lực."
           },
           {
             "type": "paragraph",
@@ -5838,7 +4922,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Đối với bệnh nhân mắc bệnh lý mắt do tuyến giáp, các triệu chứng/dấu hiệu sau đây cần được bác sĩ nhãn khoa thăm khám khẩn cấp (xem hướng dẫn của EUGOGO): suy giảm thị lực không rõ nguyên nhân; nhận thấy sự thay đổi về Q Sách giáo khoa Các khiếm khuyết về thị lực và tổn thương thị trường đòi hỏi sự can thiệp y tế khẩn cấp để ngăn ngừa mất thị lực vĩnh viễn."
+            "text": "Đối với bệnh nhân mắc bệnh lý mắt do tuyến giáp, các triệu chứng/dấu hiệu sau đây cần được bác sĩ nhãn khoa thăm khám khẩn cấp (xem hướng dẫn của EUGOGO): suy giảm thị lực không rõ nguyên nhân; nhận thấy sự thay đổi về Các khiếm khuyết về thị lực và tổn thương thị trường đòi hỏi sự can thiệp y tế khẩn cấp để ngăn ngừa mất thị lực vĩnh viễn."
           },
           {
             "type": "paragraph",
@@ -5924,26 +5008,6 @@ window.BOOK_CHAPTERS = [
             "text": "Hydrocortisone 100 mg tiêm bắp hoặc tiêm tĩnh mạch, sau đó truyền liên tục 200 mg mỗi 24 giờ hoặc 50 mg tiêm tĩnh mạch hoặc tiêm bắp mỗi 6 giờ (giảm liều dần theo đáp ứng khi bệnh nhân ổn định). Truyền 1 lít dung dịch muối sinh lý trong 30-60 phút, sau đó truyền thêm 4-6 lít trong 24 giờ đầu nếu cần; có thể thêm dextrose nếu bị hạ đường huyết. Không cần dùng fludrocortisone cấp tính vì cortisol liều cao có tác dụng mineralocorticoid yếu. Khi bệnh nhân ổn định, chuyển sang dùng thuốc thay thế đường uống sau khoảng 24 giờ, giảm liều xuống liều duy trì trong 3-4 ngày. Xác định và điều trị nguyên nhân gây bệnh (ví dụ: nhiễm trùng). Giáo dục bệnh nhân (và người chăm sóc) về \"quy tắc ngày ốm\" và khuyến khích sử dụng thẻ hoặc vòng đeo tay cảnh báo steroid để ngăn ngừa các cơn khủng hoảng trong tương lai. Sách giáo khoa Sách giáo khoa năng suất cao"
           },
           {
-            "type": "image",
-            "file": "img_118.jpg",
-            "width": 226,
-            "height": 130,
-            "figureCode": "Hình tr.662",
-            "caption": "Hình minh họa: Câu 73–74: Khủng hoảng Addison Kháng thể tự miễn tuyến giáp (tr. 662)",
-            "chapter": "3",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
-          },
-          {
-            "type": "image",
-            "file": "img_119.jpg",
-            "width": 226,
-            "height": 130,
-            "figureCode": "Hình tr.662",
-            "caption": "Hình minh họa: Câu 73–74: Khủng hoảng Addison Kháng thể tự miễn tuyến giáp (tr. 662)",
-            "chapter": "3",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
-          },
-          {
             "type": "paragraph",
             "text": "Bệnh Addison Armando Hasudungan - YouTube 6 0 4 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30"
           },
@@ -5970,16 +5034,6 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "Hội chứng Cushing Hội chứng Conn (tăng aldosteron nguyên phát) Hạ kali máu kèm tiêu chảy do nhiễm toan nhiễm toan ống thận diarrhoea renal tubular acidosis 51% Hạ kali máu Quan trọng với tôi Ít quan trọng hơn acetazolamide nhiễm toan ceton do tiểu đường được điều trị một phần Thiếu magiê cũng có thể gây hạ kali máu. Trong những trường hợp như vậy, việc bình thường hóa nồng độ kali có thể khó khăn cho đến khi tình trạng thiếu magiê được khắc phục."
-          },
-          {
-            "type": "image",
-            "file": "img_120.jpg",
-            "width": 242,
-            "height": 140,
-            "figureCode": "Hình tr.668",
-            "caption": "Hình minh họa: Câu 73–74: Khủng hoảng Addison Kháng thể tự miễn tuyến giáp (tr. 668)",
-            "chapter": "3",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
           },
           {
             "type": "paragraph",
@@ -6164,26 +5218,6 @@ window.BOOK_CHAPTERS = [
             "text": "Điều trị triệu chứng, ví dụ như paracetamol; điều trị nguyên nhân gây bệnh; thuốc chẹn beta: thường là propranolol tiêm tĩnh mạch; thuốc kháng tuyến giáp: ví dụ như methimazole hoặc propylthiouracil; dung dịch iốt Lugol."
           },
           {
-            "type": "image",
-            "file": "img_121.jpg",
-            "width": 226,
-            "height": 131,
-            "figureCode": "Hình tr.710",
-            "caption": "Hình minh họa: Câu 76–78: Hội chứng Gitelman Hội chứng Gitelman là do khiếm (tr. 710)",
-            "chapter": "3",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
-          },
-          {
-            "type": "image",
-            "file": "img_122.jpg",
-            "width": 226,
-            "height": 131,
-            "figureCode": "Hình tr.710",
-            "caption": "Hình minh họa: Câu 76–78: Hội chứng Gitelman Hội chứng Gitelman là do khiếm (tr. 710)",
-            "chapter": "3",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
-          },
-          {
             "type": "paragraph",
             "text": "Thuốc điều trị cường giáp 5 2 Hiện tượng thẩm thấu - YouTube Dexamethasone - ví dụ 4mg tiêm tĩnh mạch mỗi ngày 4 lần - ngăn chặn quá trình chuyển đổi T4 thành T3. 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28"
           }
@@ -6326,28 +5360,8 @@ window.BOOK_CHAPTERS = [
             "text": "Axit ibandronic là một ví dụ khác về bisphosphonate. Vì axit ibandronic đã được thử nghiệm và không thành công, nên calcitonin sẽ là một bước đi hợp lý hơn ở giai đoạn này, thay vì thử một loại bisphosphonate khác. bù nước bằng dịch truyền. Tuy nhiên, chúng nên được sử dụng thận trọng vì có thể gây ra tác dụng phụ. Tình trạng rối loạn điện giải và giảm thể tích tuần hoàn càng trầm trọng hơn."
           },
           {
-            "type": "image",
-            "file": "img_123.jpg",
-            "width": 226,
-            "height": 129,
-            "figureCode": "Hình tr.731",
-            "caption": "Hình minh họa: Câu 80–80: Tăng canxi huyết: cách điều trị Điều trị ban đầu (tr. 731)",
-            "chapter": "3",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
-          },
-          {
             "type": "paragraph",
             "text": "Tăng canxi huyết trong bệnh ác tính Armando Hasudungan - YouTube 1 0"
-          },
-          {
-            "type": "image",
-            "file": "img_124.jpg",
-            "width": 226,
-            "height": 131,
-            "figureCode": "Hình tr.732",
-            "caption": "Hình minh họa: Câu 80–80: Tăng canxi huyết: cách điều trị Điều trị ban đầu (tr. 732)",
-            "chapter": "3",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
           },
           {
             "type": "paragraph",
@@ -6468,26 +5482,6 @@ window.BOOK_CHAPTERS = [
             "text": "Phương pháp điều trị chủ yếu là thay thế glucocorticoid để giảm nồng độ ACTH và giảm thiểu sản xuất androgen tuyến thượng thận; trong trường hợp thiếu mineralocorticoid, fludrocortisone cũng được kê đơn. Sách giáo khoa Sách giáo khoa năng suất cao Sách giáo khoa mở rộng Phương tiện truyền thông"
           },
           {
-            "type": "image",
-            "file": "img_125.jpg",
-            "width": 226,
-            "height": 131,
-            "figureCode": "Hình tr.752",
-            "caption": "Hình minh họa: Câu 82–83: Tăng sản tuyến thượng thận bẩm sinh 12% 17-OH (tr. 752)",
-            "chapter": "3",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
-          },
-          {
-            "type": "image",
-            "file": "img_126.jpg",
-            "width": 226,
-            "height": 129,
-            "figureCode": "Hình tr.752",
-            "caption": "Hình minh họa: Câu 82–83: Tăng sản tuyến thượng thận bẩm sinh 12% 17-OH (tr. 752)",
-            "chapter": "3",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
-          },
-          {
             "type": "paragraph",
             "text": "Tăng sản tuyến thượng thận bẩm sinh (CAH) - 2/2 13 2 Di truyền học y khoa nhanh - YouTube 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 38 39 40 41 42 43 44 45 46 47 48 49 50 51 52 53 54 55 56 57 58 59 60 61 62 63 64 65 66 67 68 69 70 73 74 75 76 77 78 79 80 81 82"
           },
@@ -6530,16 +5524,6 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "Tất cả các lựa chọn khác đều liên quan đến chẩn đoán nhưng không phải là bước tiếp theo tốt nhất trong trường hợp này. ết thần kinh chủ yếu bắt nguồn từ các tế bào đảo Langerhans của tuyến tụy. Những điều cơ bản U tuyến tụy nội tiết phổ biến nhất, 10% ác tính, 10% đa u, 50% bệnh nhân có nhiều khối u, 50% mắc hội chứng MEN-1. Đặc trưng Chẩn đoán được giám sát chặt chẽ, nhịn ăn kéo dài (lên đến 72 giờ) Chụp CT tuyến tụy Triệu chứng hạ đường huyết: thường xảy ra vào sáng sớm hoặc ngay trước bữa ăn, ví dụ như nhìn đôi, yếu mệt, v.v.; tăng cân nhanh; insulin cao, tỷ lệ proinsulin:insulin tăng cao, C-peptide cao. Sự quản lý phẫu thuật diazoxide và somatostatin nếu bệnh nhân không đủ điều kiện để phẫu thuật. ca phẫu thuật"
-          },
-          {
-            "type": "image",
-            "file": "img_127.jpg",
-            "width": 226,
-            "height": 131,
-            "figureCode": "Hình tr.762",
-            "caption": "Hình minh họa: Câu 82–83: Tăng sản tuyến thượng thận bẩm sinh 12% 17-OH (tr. 762)",
-            "chapter": "3",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
           },
           {
             "type": "paragraph",
@@ -7003,16 +5987,6 @@ window.BOOK_CHAPTERS = [
             "text": "U tuyến yên kích thước lớn bán manh hai bên thái dương; đột quỵ tuyến yên đau đầu dữ dội đột ngột. Điều tra, xét nghiệm hồ sơ hormone, hình ảnh hormone profile testing imaging Điều trị các Q nguyên nhân tiềm ẩn (ví dụ: phẫu thuật cắt bỏ u tuyến yên lớn), bổ sung hormone bị thiếu hụt. Sách giáo khoa Sách giáo khoa năng suất cao Sách giáo khoa mở rộng Phương tiện truyền thông"
           },
           {
-            "type": "image",
-            "file": "img_128.jpg",
-            "width": 226,
-            "height": 130,
-            "figureCode": "Hình tr.846",
-            "caption": "Hình minh họa: Câu 90–91: Suy tuyến yên Suy tuyến yên là tình trạng sản (tr. 846)",
-            "chapter": "4",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
-          },
-          {
             "type": "paragraph",
             "text": "Suy tuyến yên Hiện tượng thẩm thấu - YouTube 1 2 3 4 5 6 7 8 5 0"
           },
@@ -7098,7 +6072,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Việc điều chỉnh tăng natri máu cần hết sức thận trọng. Mặc dù mô não có thể mất natri và kali nhanh chóng, nhưng việc giảm nồng độ các chất thẩm thấu khác (và quan trọng là nước) diễn ra chậm hơn, dẫn đến phù não, gây co giật, hôn mê và tử vong. Mặc dù hiện tại không có hướng dẫn lâm sàng nào từ NICE hoặc Royal College of Physicians, nhưng nhìn chung người ta chấp nhận rằng tốc độ điều chỉnh không quá 0,5 mmol/giờ là phù hợp. Q Sách giáo khoa Sách giáo khoa năng suất cao 1 Sách giáo khoa mở rộng 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27"
+            "text": "Việc điều chỉnh tăng natri máu cần hết sức thận trọng. Mặc dù mô não có thể mất natri và kali nhanh chóng, nhưng việc giảm nồng độ các chất thẩm thấu khác (và quan trọng là nước) diễn ra chậm hơn, dẫn đến phù não, gây co giật, hôn mê và tử vong. Mặc dù hiện tại không có hướng dẫn lâm sàng nào từ NICE hoặc Royal College of Physicians, nhưng nhìn chung người ta chấp nhận rằng tốc độ điều chỉnh không quá 0,5 mmol/giờ là phù hợp. 1 Sách giáo khoa mở rộng 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27"
           }
         ]
       },
@@ -7142,16 +6116,6 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "Hội chứng APS loại 1 đôi khi còn được gọi là bệnh nấm Candida tự miễn do suy giảm đa tuyến nội tiết (MEDAC). Đây là một rối loạn di truyền lặn trên nhiễm sắc thể thường rất hiếm gặp, gây ra bởi đột biến gen AIRE1 trên nhiễm sắc thể 21. 58% Hội chứng tự miễn đa tuyến loại 1 3% Hội chứng tự miễn đa tuyến loại III HIV 6% Chẩn đoán có khả năng nhất là hội chứng tự miễn đa tuyến loại 1. Hội chứng di truyền lặn trên nhiễm sắc thể thường này là một dạng phụ của hội chứng đa nội tiết tự miễn, trong đó một số tuyến nội tiết bị rối loạn chức năng. Bệnh nấm miệng của bệnh nhân là do suy giảm miễn dịch nhẹ và suy giảm chức năng lách. Hơn nữa, bệnh nhân bị hạ canxi máu, do rối loạn chức năng tự miễn của tuyến cận giáp và hạ đường huyết kèm theo hạ huyết áp, do rối loạn chức năng tự miễn của tuyến thượng thận. Đặc điểm của hội chứng APS loại 1 (cần 2 trong số 3 đặc Bệnh bạch biến có thể xảy ra ở cả hai loại"
-          },
-          {
-            "type": "image",
-            "file": "img_129.jpg",
-            "width": 226,
-            "height": 131,
-            "figureCode": "Hình tr.868",
-            "caption": "Hình minh họa: Câu 92–92: Hội chứng đa nội tiết tự miễn dịch Bệnh Addison (tr. 868)",
-            "chapter": "4",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
           },
           {
             "type": "paragraph",
@@ -7278,27 +6242,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "trình điều trị: ứ huyết dạ dày, huyết khối tắc mạch. Loạn nhịp tim thứ phát do tăng kali máu/hạ kali máu do điều trị không đúng cách: phù não*, hạ kali máu, hạ đường huyết, hội chứng suy hô hấp cấp tính, tổn thương thận cấp tính Sách giáo khoa Sách giáo khoa năng suất cao"
-          },
-          {
-            "type": "image",
-            "file": "img_130.jpg",
-            "width": 226,
-            "height": 131,
-            "figureCode": "Hình tr.899",
-            "caption": "Hình minh họa: Câu 93–94: Hội chứng Gitelman Hội chứng Gitelman là do khiếm (tr. 899)",
-            "chapter": "4",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
-          },
-          {
-            "type": "image",
-            "file": "img_131.jpg",
-            "width": 226,
-            "height": 131,
-            "figureCode": "Hình tr.899",
-            "caption": "Hình minh họa: Câu 93–94: Hội chứng Gitelman Hội chứng Gitelman là do khiếm (tr. 899)",
-            "chapter": "4",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
+            "text": "Quá trình điều trị: ứ huyết dạ dày, huyết khối tắc mạch. Loạn nhịp tim thứ phát do tăng kali máu/hạ kali máu do điều trị không đúng cách: phù não*, hạ kali máu, hạ đường huyết, hội chứng suy hô hấp cấp tính, tổn thương thận cấp tính Sách giáo khoa Sách giáo khoa năng suất cao"
           },
           {
             "type": "paragraph",
@@ -7428,7 +6372,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Để xem xét chi tiết hơn, vui lòng truy cập http://www.ncbi.nlm.nih.gov/pmc/articles/PMC2266964/ với tiêu đề \"Phương pháp tiếp cận người lớn mắc chứng tăng sản tuyến thượng thận bẩm sinh do thiếu hụt 21-hydroxylase\". olactone 28% Tăng sản tuyến thượng thận bẩm sinh: đặc điểm Bệnh thiếu hụt 21-hydroxylase gây ra các triệu chứng như nam hóa bộ phận sinh dục nữ, dậy thì sớm ở nam giới. 60-70% bệnh nhân bị khủng hoảng mất muối ở độ tuổi 1-3 tuần."
+            "text": "Để xem xét chi tiết hơn, vui lòng truy cập với tiêu đề \"Phương pháp tiếp cận người lớn mắc chứng tăng sản tuyến thượng thận bẩm sinh do thiếu hụt 21-hydroxylase\". olactone 28% Tăng sản tuyến thượng thận bẩm sinh: đặc điểm Bệnh thiếu hụt 21-hydroxylase gây ra các triệu chứng như nam hóa bộ phận sinh dục nữ, dậy thì sớm ở nam giới. 60-70% bệnh nhân bị khủng hoảng mất muối ở độ tuổi 1-3 tuần."
           },
           {
             "type": "paragraph",
@@ -7451,26 +6395,6 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "Hình ảnh được lấy từ Wikipedia Sách giáo khoa Sách giáo khoa năng suất cao Sách giáo khoa mở rộng Phương tiện truyền thông"
-          },
-          {
-            "type": "image",
-            "file": "img_133.jpg",
-            "width": 226,
-            "height": 131,
-            "figureCode": "Hình tr.922",
-            "caption": "Hình minh họa: Câu 96–97: 13% steroid nhịp sinh học ngược Metformin kết hợp (tr. 922)",
-            "chapter": "4",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
-          },
-          {
-            "type": "image",
-            "file": "img_134.jpg",
-            "width": 226,
-            "height": 129,
-            "figureCode": "Hình tr.922",
-            "caption": "Hình minh họa: Câu 96–97: 13% steroid nhịp sinh học ngược Metformin kết hợp (tr. 922)",
-            "chapter": "4",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
           },
           {
             "type": "paragraph",
@@ -7541,27 +6465,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Hội chứng tiết hormone chống bài niệu không phù hợp là không chính xác. Hội chứng tiết hormone chống bài niệu không thích hợp (SIADH) có liên quan đến hạ natri máu, giảm độ thẩm thấu huyết tương (<275 mOsm/kg), độ thẩm thấu nước tiểu tương đối thấp (<100 mOsm/kg) và nồng độ natri trong nước tiểu cao (>40 mmol/L). trọng với tôi Ít quan trọng hơn Chẩn đoán đái tháo nhạt toàn bộ vùng sọ não là chính xác. Xét nghiệm hạn chế nước xác nhận chẩn đoán đái tháo nhạt (DI) do nước tiểu không thể cô đặc khi bị mất nước (độ thẩm thấu nước tiểu <300 mmol/L). Sau khi dùng desmopressin, độ thẩm thấu của nước tiểu tăng hơn 50%, xác nhận chẩn đoán đái tháo nhạt do tổn thương não. Thử nghiệm thiếu nước Xét nghiệm hạn chế nước được thiết kế để giúp đánh giá các bệnh nhân mắc chứng khát nước nhiều. Phương pháp ngăn bệnh nhân uống nước Yêu cầu bệnh nhân đi tiểu. nồng độ thẩm thấu nước tiểu và huyết tương hàng giờ Bắt đầu Áp suất thẩm thấu huyết tương. > 600 > 600 Bình thường Bình thường Tâm lý khát nước nhiều DI sọ não < 300 > 600 Cao < 300 < 300 Cao Bệnh đái tháo nhạt do thận Q Sách giáo khoa Sách giáo khoa năng suất cao Nước tiểu cuối cùng osm. Độ thẩm thấu của nước tiểu. sau DDAVP Thấp > 400 > 400 Sách giáo khoa mở rộng Phương tiện truyền thông"
-          },
-          {
-            "type": "image",
-            "file": "img_135.jpg",
-            "width": 226,
-            "height": 130,
-            "figureCode": "Hình tr.934",
-            "caption": "Hình minh họa: Câu 97–98: 1% Hội chứng tiết hormone chống bài niệu không (tr. 934)",
-            "chapter": "4",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
-          },
-          {
-            "type": "image",
-            "file": "img_136.jpg",
-            "width": 226,
-            "height": 129,
-            "figureCode": "Hình tr.934",
-            "caption": "Hình minh họa: Câu 97–98: 1% Hội chứng tiết hormone chống bài niệu không (tr. 934)",
-            "chapter": "4",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
+            "text": "Hội chứng tiết hormone chống bài niệu không phù hợp là không chính xác. Hội chứng tiết hormone chống bài niệu không thích hợp (SIADH) có liên quan đến hạ natri máu, giảm độ thẩm thấu huyết tương (<275 mOsm/kg), độ thẩm thấu nước tiểu tương đối thấp (<100 mOsm/kg) và nồng độ natri trong nước tiểu cao (>40 mmol/L). trọng với tôi Ít quan trọng hơn Chẩn đoán đái tháo nhạt toàn bộ vùng sọ não là chính xác. Xét nghiệm hạn chế nước xác nhận chẩn đoán đái tháo nhạt (DI) do nước tiểu không thể cô đặc khi bị mất nước (độ thẩm thấu nước tiểu <300 mmol/L). Sau khi dùng desmopressin, độ thẩm thấu của nước tiểu tăng hơn 50%, xác nhận chẩn đoán đái tháo nhạt do tổn thương não. Thử nghiệm thiếu nước Xét nghiệm hạn chế nước được thiết kế để giúp đánh giá các bệnh nhân mắc chứng khát nước nhiều. Phương pháp ngăn bệnh nhân uống nước Yêu cầu bệnh nhân đi tiểu. nồng độ thẩm thấu nước tiểu và huyết tương hàng giờ Bắt đầu Áp suất thẩm thấu huyết tương. > 600 > 600 Bình thường Bình thường Tâm lý khát nước nhiều DI sọ não < 300 > 600 Cao < 300 < 300 Cao Bệnh đái tháo nhạt do thận Nước tiểu cuối cùng osm. Độ thẩm thấu của nước tiểu. sau DDAVP Thấp > 400 > 400 Sách giáo khoa mở rộng Phương tiện truyền thông"
           },
           {
             "type": "paragraph",
@@ -7683,28 +6587,8 @@ window.BOOK_CHAPTERS = [
             "text": "Chụp cộng hưởng từ tuyến yên có thể phát hiện khối u tuyến yên. Q 1.1 Chúng tôi khuyến nghị đo nồng độ IGF-1 ở những bệnh nhân có biểu hiện lâm sàng điển hình của bệnh to đầu chi, đặc biệt là những người có biểu hiện ở vùng đầu chi và mặt.... 1.5 Ở những bệnh nhân có nồng độ IGF-1 huyết thanh tăng cao hoặc không rõ ràng, chúng tôi khuyến nghị xác nhận chẩn đoán bằng cách xác định xem có sự thiếu hụt ức chế GH xuống dưới < 1 µg/L sau khi đã ghi nhận tình trạng tăng đường huyết trong quá trình thử nghiệm dung nạp glucose đường uống hay không. Sách giáo khoa Sách giáo khoa năng suất cao"
           },
           {
-            "type": "image",
-            "file": "img_137.jpg",
-            "width": 226,
-            "height": 131,
-            "figureCode": "Hình tr.946",
-            "caption": "Hình minh họa: Câu 98: Bệnh to đầu chi: các xét nghiệm Câu hỏi tiếp theo (tr. 946)",
-            "chapter": "4",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
-          },
-          {
             "type": "paragraph",
             "text": "Acromegaly Hiện tượng thẩm thấu - YouTube 1 0"
-          },
-          {
-            "type": "image",
-            "file": "img_138.jpg",
-            "width": 226,
-            "height": 131,
-            "figureCode": "Hình tr.946",
-            "caption": "Hình minh họa: Câu 98: Bệnh to đầu chi: các xét nghiệm Câu hỏi tiếp theo (tr. 946)",
-            "chapter": "4",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
           },
           {
             "type": "paragraph",
@@ -7715,7 +6599,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u4_s11",
         "code": "4.11",
-        "title": "Câu 99: × Bắt đầu dùng atorvastatin 80mg",
+        "title": "Câu 99: Một người đàn ông 59 tuổi đến phòng khám",
         "blocks": [
           {
             "type": "subheading",
@@ -7901,36 +6785,6 @@ window.BOOK_CHAPTERS = [
             "text": "Quản lý bệnh tiểu đường năm 2010 33 40 36 41 ĐẸP Hướng dẫn điều trị bệnh tiểu đường loại 2 năm 2022 Bác sĩ 7 phút Những kiến thức cơ bản về bệnh tiểu đường loại 2 - podcast 56 48 44 35 Phương tiện truyền thông"
           },
           {
-            "type": "image",
-            "file": "img_143.jpg",
-            "width": 226,
-            "height": 131,
-            "figureCode": "Hình tr.964",
-            "caption": "Hình minh họa: Câu 100–100: Tăng cholesterol máu gia đình Tìm kiếm ca bệnh (tr. 964)",
-            "chapter": "4",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
-          },
-          {
-            "type": "image",
-            "file": "img_144.jpg",
-            "width": 226,
-            "height": 131,
-            "figureCode": "Hình tr.964",
-            "caption": "Hình minh họa: Câu 100–100: Tăng cholesterol máu gia đình Tìm kiếm ca bệnh (tr. 964)",
-            "chapter": "4",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
-          },
-          {
-            "type": "image",
-            "file": "img_145.jpg",
-            "width": 226,
-            "height": 131,
-            "figureCode": "Hình tr.964",
-            "caption": "Hình minh họa: Câu 100–100: Tăng cholesterol máu gia đình Tìm kiếm ca bệnh (tr. 964)",
-            "chapter": "4",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
-          },
-          {
             "type": "paragraph",
             "text": "Dược lý học của các loại thuốc dùng để điều trị bệnh tiểu đường loại 2 Brandl's Basics - YouTube 5 2 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31"
           },
@@ -7956,7 +6810,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "https://www.medicines.org.uk/emc/medicine/30627 Một người đàn ông 32 tuổi được tái khám tại phòng khám bệnh tim thiếu máu cục bộ sau khi bị nhồi máu cơ tim vùng dưới. Ông được chẩn đoán mắc chứng tăng cholesterol máu gia đình dị hợp tử và được bắt đầu điều trị bằng atorvastatin 80mg mỗi ngày. Mức cholesterol LDL của ông vẫn là 3,5 mmol/l. 5% Thêm cholestyramine Thêm evolocumab 38% Thêm fenofibrate 38% Thêm axit nicotinic 11% 8% Thay thế atorvastatin bằng rosuvastatin."
+            "text": "Một người đàn ông 32 tuổi được tái khám tại phòng khám bệnh tim thiếu máu cục bộ sau khi bị nhồi máu cơ tim vùng dưới. Ông được chẩn đoán mắc chứng tăng cholesterol máu gia đình dị hợp tử và được bắt đầu điều trị bằng atorvastatin 80mg mỗi ngày. Mức cholesterol LDL của ông vẫn là 3,5 mmol/l. 5% Thêm cholestyramine Thêm evolocumab 38% Thêm fenofibrate 38% Thêm axit nicotinic 11% 8% Thay thế atorvastatin bằng rosuvastatin."
           },
           {
             "type": "paragraph",
@@ -7977,16 +6831,6 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "Ở người lớn, tổng cholesterol (TC) > 7,5 mmol/l và LDL-C > 4,9 mmol/l hoặc ở trẻ em, TC > 6,7 mmol/l và LDL-C > 4,0 mmol/l, cộng thêm: đối với FH chắc chắn: u vàng ở gân ở bệnh nhân hoặc người thân bậc 1 hoặc bậc 2 hoặc bằng chứng FH dựa trên DNA; đối với FH có thể xảy ra: tiền sử gia đình bị nhồi máu cơ tim dưới 50 tuổi ở người thân bậc 2, dưới 60 tuổi ở người thân bậc 1, hoặc tiền sử gia đình có mức cholesterol cao."
-          },
-          {
-            "type": "image",
-            "file": "img_146.jpg",
-            "width": 226,
-            "height": 131,
-            "figureCode": "Hình tr.976",
-            "caption": "Hình minh họa: Câu 100–100: Tăng cholesterol máu gia đình Tìm kiếm ca bệnh (tr. 976)",
-            "chapter": "4",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
           },
           {
             "type": "paragraph",
@@ -8076,42 +6920,12 @@ window.BOOK_CHAPTERS = [
             "text": "Xét nghiệm gắng sức insulin được sử dụng để phân biệt giữa hội chứng Cushing thực sự và hội chứng Cushing giả."
           },
           {
-            "type": "image",
-            "file": "img_147.jpg",
-            "width": 226,
-            "height": 129,
-            "figureCode": "Hình tr.989",
-            "caption": "Hình minh họa: Câu 101–101: Hội chứng Cushing: các cuộc điều tra Phần này sẽ (tr. 989)",
-            "chapter": "4",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
-          },
-          {
             "type": "paragraph",
             "text": "Tìm hiểu về xét nghiệm ức chế Dexamethasone 31 3"
           },
           {
-            "type": "image",
-            "file": "img_148.jpg",
-            "width": 226,
-            "height": 131,
-            "figureCode": "Hình tr.990",
-            "caption": "Hình minh họa: Câu 101–101: Hội chứng Cushing: các cuộc điều tra Phần này sẽ (tr. 990)",
-            "chapter": "4",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
-          },
-          {
             "type": "paragraph",
             "text": "Hội chứng Cushing Hiện tượng thẩm thấu - YouTube 7 1"
-          },
-          {
-            "type": "image",
-            "file": "img_149.jpg",
-            "width": 226,
-            "height": 131,
-            "figureCode": "Hình tr.990",
-            "caption": "Hình minh họa: Câu 101–101: Hội chứng Cushing: các cuộc điều tra Phần này sẽ (tr. 990)",
-            "chapter": "4",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
           },
           {
             "type": "paragraph",
@@ -8225,58 +7039,8 @@ window.BOOK_CHAPTERS = [
             "text": "propranolol: thuốc này thường được sử dụng khi chẩn đoán để kiểm soát các triệu chứng cường giáp như run tay; carbimazole: ngăn chặn peroxidase tuyến giáp liên kết và iốt hóa các gốc tyrosine trên thyroglobulin làm giảm sản xuất hormone tuyến giáp. Mất bạch cầu hạt là một tác dụng phụ quan trọng cần lưu ý. điều trị bằng iốt phóng xạ Sách giáo khoa Sách giáo khoa năng suất cao"
           },
           {
-            "type": "image",
-            "file": "img_150.jpg",
-            "width": 226,
-            "height": 129,
-            "figureCode": "Hình tr.1006",
-            "caption": "Hình minh họa: Câu 102–102: Các rối loạn tuyến giáp: Giới thiệu cơ bản Các (tr. 1006)",
-            "chapter": "4",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
-          },
-          {
-            "type": "image",
-            "file": "img_151.jpg",
-            "width": 226,
-            "height": 131,
-            "figureCode": "Hình tr.1006",
-            "caption": "Hình minh họa: Câu 102–102: Các rối loạn tuyến giáp: Giới thiệu cơ bản Các (tr. 1006)",
-            "chapter": "4",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
-          },
-          {
-            "type": "image",
-            "file": "img_152.jpg",
-            "width": 226,
-            "height": 131,
-            "figureCode": "Hình tr.1006",
-            "caption": "Hình minh họa: Câu 102–102: Các rối loạn tuyến giáp: Giới thiệu cơ bản Các (tr. 1006)",
-            "chapter": "4",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
-          },
-          {
             "type": "paragraph",
             "text": "Bệnh tuyến giáp 2 0 1 0."
-          },
-          {
-            "type": "image",
-            "file": "img_153.jpg",
-            "width": 226,
-            "height": 131,
-            "figureCode": "Hình tr.1007",
-            "caption": "Hình minh họa: Câu 102–102: Các rối loạn tuyến giáp: Giới thiệu cơ bản Các (tr. 1007)",
-            "chapter": "4",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
-          },
-          {
-            "type": "image",
-            "file": "img_154.jpg",
-            "width": 226,
-            "height": 131,
-            "figureCode": "Hình tr.1007",
-            "caption": "Hình minh họa: Câu 102–102: Các rối loạn tuyến giáp: Giới thiệu cơ bản Các (tr. 1007)",
-            "chapter": "4",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
           },
           {
             "type": "paragraph",
@@ -8408,26 +7172,6 @@ window.BOOK_CHAPTERS = [
             "text": "Bệnh Addison thường gây tăng kali máu, thường đi kèm với các bất thường điện giải khác bao gồm hạ natri máu và hạ đường huyết. Do đó, kết quả xét nghiệm sinh hóa hiện tại sẽ không phù hợp. Hội chứng RTA loại 3 (hỗn hợp) cực kỳ hiếm gặp, do thiếu hụt men carbonic anhydrase II gây ra tình trạng hạ kali máu. Sự giảm aldosterone trong RTA loại 4 (tăng kali máu) dẫn đến giảm bài tiết amoni ở ống lượn gần. Các nguyên nhân gây tăng kali máu bao gồm suy giảm chức năng aldosteron, bệnh tiểu đường."
           },
           {
-            "type": "image",
-            "file": "img_156.jpg",
-            "width": 226,
-            "height": 131,
-            "figureCode": "Hình tr.1031",
-            "caption": "Hình minh họa: Câu 103–104: 86% Propylthiouracil 11% Carbimazole Iốt phóng xạ (tr. 1031)",
-            "chapter": "4",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
-          },
-          {
-            "type": "image",
-            "file": "img_157.jpg",
-            "width": 226,
-            "height": 129,
-            "figureCode": "Hình tr.1031",
-            "caption": "Hình minh họa: Câu 103–104: 86% Propylthiouracil 11% Carbimazole Iốt phóng xạ (tr. 1031)",
-            "chapter": "4",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
-          },
-          {
             "type": "paragraph",
             "text": "Nhiễm toan ống thận DirtyUSMLE - YouTube 1 2 3 4 5 6 7 8 9 10 11 12 13 14 8 0 41 4"
           }
@@ -8461,26 +7205,6 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "Việc bổ sung testosterone hoặc gonadotropin có thể giúp tăng sản xuất tinh trùng nếu bạn muốn có con sau này trong cuộc sống. Sách giáo khoa Sách giáo khoa năng suất cao Sách giáo khoa mở rộng Phương tiện truyền thông"
-          },
-          {
-            "type": "image",
-            "file": "img_158.jpg",
-            "width": 226,
-            "height": 130,
-            "figureCode": "Hình tr.1041",
-            "caption": "Hình minh họa: Câu 105–107: Một nam thanh niên 17 tuổi được chuyển đến phòng (tr. 1041)",
-            "chapter": "4",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
-          },
-          {
-            "type": "image",
-            "file": "img_159.jpg",
-            "width": 226,
-            "height": 129,
-            "figureCode": "Hình tr.1041",
-            "caption": "Hình minh họa: Câu 105–107: Một nam thanh niên 17 tuổi được chuyển đến phòng (tr. 1041)",
-            "chapter": "4",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
           },
           {
             "type": "paragraph",
@@ -8691,26 +7415,6 @@ window.BOOK_CHAPTERS = [
             "text": "Thuốc lợi tiểu quai như furosemide đôi khi được sử dụng trong trường hợp tăng canxi máu, đặc biệt ở những bệnh nhân không dung nạp được việc bù dịch tích cực. Tuy nhiên, cần thận trọng khi sử dụng vì chúng có thể làm trầm trọng thêm tình trạng rối loạn điện giải và giảm thể tích tuần hoàn. Sách giáo khoa Sách giáo khoa năng suất cao"
           },
           {
-            "type": "image",
-            "file": "img_161.jpg",
-            "width": 226,
-            "height": 131,
-            "figureCode": "Hình tr.1090",
-            "caption": "Hình minh họa: Câu 108–109: Đa u nội tiết Bảng dưới đây tóm tắt ba loại chính (tr. 1090)",
-            "chapter": "4",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
-          },
-          {
-            "type": "image",
-            "file": "img_162.jpg",
-            "width": 226,
-            "height": 130,
-            "figureCode": "Hình tr.1090",
-            "caption": "Hình minh họa: Câu 108–109: Đa u nội tiết Bảng dưới đây tóm tắt ba loại chính (tr. 1090)",
-            "chapter": "4",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
-          },
-          {
             "type": "paragraph",
             "text": "Tăng canxi huyết Hiện tượng thẩm thấu - YouTube 1 0 0 1"
           }
@@ -8719,7 +7423,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u4_s19",
         "code": "4.19",
-        "title": "Câu 110: × Chỉ tiêm insulin tĩnh mạch với liều cố định",
+        "title": "Câu 110: Quá trình điều trị",
         "blocks": [
           {
             "type": "subheading",
@@ -8771,7 +7475,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "đều bị mất khoảng 5-8 lít dịch; ban đầu nên sử dụng dung dịch muối đẳng trương, ngay cả khi bệnh nhân bị nhiễm toan nặng. Vui lòng xem ví dụ về chế độ truyền dịch bên dưới. insulin Nên bắt đầu truyền dịch tĩnh mạch với liều 0,1 đơn vị/kg/giờ khi đường huyết < 14 mmol/l. Nên bắt đầu truyền dịch dextrose 10% với tốc độ 125 ml/giờ, kết hợp với dung dịch natri clorua 0,9%. Điều chỉnh rối loạn điện giải: nồng độ kali huyết thanh thường cao khi nhập viện mặc dù tổng lượng kali trong cơ thể thấp; nồng độ này thường giảm nhanh sau khi điều trị bằng insulin, dẫn đến hạ kali máu. Do đó, có thể cần bổ sung kali vào dịch truyền thay thế. Nếu tốc độ truyền kali lớn hơn 20 mmol/giờ thì có thể cần theo dõi tim mạch. Nên tiếp tục sử dụng insulin tác dụng kéo dài, ngừng sử dụng insulin tác dụng ngắn. Dịch Âm lượng 1000ml trong giờ đầu tiên Dung dịch natri clorua 0,9% (1 lít) 0,9% natri clorua 1L với kali clorua 0,9% natri clorua 1L với kali clorua 0,9% natri clorua 1L với kali clorua 0,9% natri clorua 1L với kali clorua 0,9% natri clorua 1L với kali clorua Xin lưu ý rằng việc truyền dịch chậm hơn có thể được chỉ định ở người trẻ tuổi (18-25 tuổi) vì họ có nguy cơ phù não cao hơn. Hướng dẫn về kali của JBDS Nồng độ kali trong 24 giờ đầu (mmol/L) Trên 5,5 Không 3.5-5.5 40 Dưới 3,5 Cần xem xét lại tình trạng bệnh nhân cấp cao vì cần bổ sung kali. Nghị quyết Quá trình hồi phục DKA được định nghĩa như sau: pH >7,3 và ketone trong máu < 0,6 mmol/L và 1000ml trong 2 ngày tiếp theo giờ 1000ml trong 2 ngày tiếp theo giờ 1000ml trong 4 ngày tiếp theo giờ 1000ml trong 4 ngày tiếp theo giờ 1000ml trong 6 ngày tiếp theo giờ Bổ sung kali tính bằng mmol/L dung dịch truyền bicarbonate > 15,0 mmol/L Các điểm bổ sung Biến chứng Biến chứng có thể xảy ra do chính bệnh nhiễm toan ceton do tiểu đường hoặc do quá"
+            "text": "đều bị mất khoảng 5-8 lít dịch; ban đầu nên sử dụng dung dịch muối đẳng trương, ngay cả khi bệnh nhân bị nhiễm toan nặng. Vui lòng xem ví dụ về chế độ truyền dịch bên dưới. insulin Nên bắt đầu truyền dịch tĩnh mạch với liều 0,1 đơn vị/kg/giờ khi đường huyết < 14 mmol/l. Nên bắt đầu truyền dịch dextrose 10% với tốc độ 125 ml/giờ, kết hợp với dung dịch natri clorua 0,9%. Điều chỉnh rối loạn điện giải: nồng độ kali huyết thanh thường cao khi nhập viện mặc dù tổng lượng kali trong cơ thể thấp; nồng độ này thường giảm nhanh sau khi điều trị bằng insulin, dẫn đến hạ kali máu. Do đó, có thể cần bổ sung kali vào dịch truyền thay thế. Nếu tốc độ truyền kali lớn hơn 20 mmol/giờ thì có thể cần theo dõi tim mạch. Nên tiếp tục sử dụng insulin tác dụng kéo dài, ngừng sử dụng insulin tác dụng ngắn. Dịch Âm lượng 1000ml trong giờ đầu tiên Dung dịch natri clorua 0,9% (1 lít) 0,9% natri clorua 1L với kali clorua 0,9% natri clorua 1L với kali clorua 0,9% natri clorua 1L với kali clorua 0,9% natri clorua 1L với kali clorua 0,9% natri clorua 1L với kali clorua Xin lưu ý rằng việc truyền dịch chậm hơn có thể được chỉ định ở người trẻ tuổi (18-25 tuổi) vì họ có nguy cơ phù não cao hơn. Hướng dẫn về kali của JBDS Nồng độ kali trong 24 giờ đầu (mmol/L) Trên 5,5 Không 3.5-5.5 40 Dưới 3,5 Cần xem xét lại tình trạng bệnh nhân cấp cao vì cần bổ sung kali. Tiêu chuẩn hồi phục DKA được định nghĩa như sau: pH >7,3 và ketone trong máu < 0,6 mmol/L và 1000ml trong 2 ngày tiếp theo giờ 1000ml trong 2 ngày tiếp theo giờ 1000ml trong 4 ngày tiếp theo giờ 1000ml trong 4 ngày tiếp theo giờ 1000ml trong 6 ngày tiếp theo giờ Bổ sung kali tính bằng mmol/L dung dịch truyền bicarbonate > 15,0 mmol/L Các điểm bổ sung Biến chứng Biến chứng có thể xảy ra do chính bệnh nhiễm toan ceton do tiểu đường hoặc do quá"
           },
           {
             "type": "bullet",
@@ -8783,27 +7487,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "trình điều trị: ứ huyết dạ dày, huyết khối tắc mạch. Loạn nhịp tim thứ phát do tăng kali máu/hạ kali máu do điều trị không đúng cách: phù não*, hạ kali máu, hạ đường huyết, hội chứng suy hô hấp cấp tính, tổn thương thận cấp tính Sách giáo khoa Sách giáo khoa năng suất cao"
-          },
-          {
-            "type": "image",
-            "file": "img_163.jpg",
-            "width": 226,
-            "height": 130,
-            "figureCode": "Hình tr.1105",
-            "caption": "Hình minh họa: Câu 110–110: Nhiễm toan ceton do tiểu đường Nhiễm toan ceton (tr. 1105)",
-            "chapter": "4",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
-          },
-          {
-            "type": "image",
-            "file": "img_164.jpg",
-            "width": 226,
-            "height": 131,
-            "figureCode": "Hình tr.1105",
-            "caption": "Hình minh họa: Câu 110–110: Nhiễm toan ceton do tiểu đường Nhiễm toan ceton (tr. 1105)",
-            "chapter": "4",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
+            "text": "Quá trình điều trị: ứ huyết dạ dày, huyết khối tắc mạch. Loạn nhịp tim thứ phát do tăng kali máu/hạ kali máu do điều trị không đúng cách: phù não*, hạ kali máu, hạ đường huyết, hội chứng suy hô hấp cấp tính, tổn thương thận cấp tính Sách giáo khoa Sách giáo khoa năng suất cao"
           },
           {
             "type": "paragraph",
@@ -9018,11 +7702,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Vô kinh nguyên phát, ít hoặc không có lông nách và lông mu, vùng kín nhô cao testosterone hội chứng không nhạy cảm với androgen thiếu hụt 17-alpha-hydroxylase 11% 78% Hội chứng không nhạy cảm với androgen Hội chứng Klinefelter 6% U bướu tuyến yên 1% Hội chứng Turner 3% Quan trọng với tôi Ít quan trọng hơn Hội chứng không nhạy cảm với androgen là đáp án đúng. Đây là một bệnh di truyền lặn liên kết X do cơ quan đích kháng lại androgen. Testosterone gây ra hiện tượng trẻ em có kiểu gen nam (46XY) mắc bệnh Kiểu hình nữ. Bệnh nhân thường có biểu hiện vô kinh nguyên phát. kèm theo tình trạng không có lông mu/lông nách. Sưng bẹn hai bên có thể phản ánh Tinh hoàn ẩn và sự phát triển ngực có thể xảy ra do Sự chuyển hóa testosterone thành oestradiol. Testosterone thường ở dạng..."
-          },
-          {
-            "type": "paragraph",
-            "text": "giới hạn trên bình thường đối với nam giới sau tuổi dậy thì."
+            "text": "Vô kinh nguyên phát, ít hoặc không có lông nách và lông mu, vùng kín nhô cao testosterone hội chứng không nhạy cảm với androgen thiếu hụt 17-alpha-hydroxylase 11% 78% Hội chứng không nhạy cảm với androgen Hội chứng Klinefelter 6% U bướu tuyến yên 1% Hội chứng Turner 3% Quan trọng với tôi Ít quan trọng hơn Hội chứng không nhạy cảm với androgen là đáp án đúng. Đây là một bệnh di truyền lặn liên kết X do cơ quan đích kháng lại androgen. Testosterone gây ra hiện tượng trẻ em có kiểu gen nam (46XY) mắc bệnh Kiểu hình nữ. Bệnh nhân thường có biểu hiện vô kinh nguyên phát. kèm theo tình trạng không có lông mu/lông nách. Sưng bẹn hai bên có thể phản ánh Tinh hoàn ẩn và sự phát triển ngực có thể xảy ra do Sự chuyển hóa testosterone thành oestradiol. Testosterone thường ở dạng giới hạn trên bình thường đối với nam giới sau tuổi dậy thì."
           },
           {
             "type": "paragraph",
@@ -9386,16 +8066,6 @@ window.BOOK_CHAPTERS = [
             "text": "Sơ đồ Venn thể hiện các loại đàn ông khác nhau và đặc điểm của họ. các tính năng liên quan Q Gen gây ung thư RET Gen gây ung thư RET Sách giáo khoa Sách giáo khoa năng suất cao Sách giáo khoa mở rộng Phương tiện truyền thông"
           },
           {
-            "type": "image",
-            "file": "img_167.jpg",
-            "width": 226,
-            "height": 130,
-            "figureCode": "Hình tr.1225",
-            "caption": "Hình minh họa: Câu 119–120: Đa u nội tiết Bảng dưới đây tóm tắt ba loại chính (tr. 1225)",
-            "chapter": "5",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
-          },
-          {
             "type": "paragraph",
             "text": "U bướu thần kinh nội tiết tuyến tụy 6 0 Hiện tượng thẩm thấu - YouTube 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 46 47 48 49 50 51 52 53 54 55 56 57 58 59 60 61 62 63 64 65 66 67 68 69 70 71 72 73 74 75 76 77 78 81 82 83 84 85 86 87 88 89 90 91 92 93 94 95 96 97 98 99 100 101 102 103 104 105 106 107 108 109 110 111 112 113 116 117 118 119"
           },
@@ -9458,16 +8128,6 @@ window.BOOK_CHAPTERS = [
             "text": "Thấp Thấp Liệu pháp thay thế steroid là cần thiết trước khi dùng thyroxine. Cao bình thường Cao bình thường *Hiện nay được gọi là bệnh không liên quan đến tuyến giáp Trong một số trường hợp, TSH có thể bình thường"
           },
           {
-            "type": "image",
-            "file": "img_169.jpg",
-            "width": 226,
-            "height": 129,
-            "figureCode": "Hình tr.1239",
-            "caption": "Hình minh họa: Câu 119–120: Đa u nội tiết Bảng dưới đây tóm tắt ba loại chính (tr. 1239)",
-            "chapter": "5",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
-          },
-          {
             "type": "paragraph",
             "text": "Tìm hiểu về các xét nghiệm chức năng tuyến giáp 0 0 Từ số 0 đến chung kết - YouTube 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27"
           }
@@ -9503,26 +8163,6 @@ window.BOOK_CHAPTERS = [
             "text": "testosterone và gonadotropin có thể giúp tăng sản xuất tinh trùng nếu muốn có con sau này trong cuộc sống. Sách giáo khoa Sách giáo khoa năng suất cao Sách giáo khoa mở rộng Phương tiện truyền thông"
           },
           {
-            "type": "image",
-            "file": "img_170.jpg",
-            "width": 226,
-            "height": 130,
-            "figureCode": "Hình tr.1251",
-            "caption": "Hình minh họa: Câu 121–123: Một phụ nữ 22 tuổi, có tiền sử mắc hội chứng (tr. 1251)",
-            "chapter": "5",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
-          },
-          {
-            "type": "image",
-            "file": "img_171.jpg",
-            "width": 226,
-            "height": 130,
-            "figureCode": "Hình tr.1251",
-            "caption": "Hình minh họa: Câu 121–123: Một phụ nữ 22 tuổi, có tiền sử mắc hội chứng (tr. 1251)",
-            "chapter": "5",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
-          },
-          {
             "type": "paragraph",
             "text": "Hội chứng Kallman Hiện tượng thẩm thấu - YouTube 1 2 3 4 0 0 8 2"
           },
@@ -9541,16 +8181,6 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "Việc điều trị được thực hiện bằng amiloride hoặc triamterene. Q Amiloride 69% Sách giáo khoa Sách giáo khoa năng suất cao Sách giáo khoa mở rộng Phương tiện truyền thông"
-          },
-          {
-            "type": "image",
-            "file": "img_172.jpg",
-            "width": 226,
-            "height": 130,
-            "figureCode": "Hình tr.1263",
-            "caption": "Hình minh họa: Câu 121–123: Một phụ nữ 22 tuổi, có tiền sử mắc hội chứng (tr. 1263)",
-            "chapter": "5",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
           },
           {
             "type": "paragraph",
@@ -9622,16 +8252,6 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "U tuyến yên kích thước lớn bán manh hai bên thái dương; đột quỵ tuyến yên đau đầu dữ dội đột ngột. Điều tra, xét nghiệm hồ sơ hormone, hình ảnh hormone profile testing imaging Điều trị và xử Chèn ép tuyến yên do u tuyến yên không tiết hormone kích thước lớn (thường gặp nhất); xuất huyết tuyến yên; hội chứng Sheehan: hoại tử tuyến yên sau sinh do xuất huyết sau sinh; u vùng dưới đồi, ví dụ như u sọ hầu. tổn thương Xạ trị xâm lấn do điều trị y khoa, ví dụ như bệnh nhiễm sắc tố sắt, bệnh sarcoidosis lý bất kỳ nguyên nhân tiềm ẩn nào (ví dụ: phẫu thuật cắt bỏ u tuyến yên kích thước lớn). bổ sung hormone bị thiếu Sách giáo khoa Sách giáo khoa năng suất cao Sách giáo khoa mở rộng Phương tiện truyền thông"
-          },
-          {
-            "type": "image",
-            "file": "img_173.jpg",
-            "width": 226,
-            "height": 131,
-            "figureCode": "Hình tr.1285",
-            "caption": "Hình minh họa: Câu hỏi ôn tập: Suy tuyến yên Suy tuyến yên là tình trạng sản (tr. 1285)",
-            "chapter": "5",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
           },
           {
             "type": "paragraph",
@@ -9799,16 +8419,6 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "Giảm cân cho phụ nữ có chỉ số BMI > 27 kg/m² Ngừng sử dụng các thuốc hạ đường huyết đường uống, ngoại trừ metformin, và bắt đầu dùng insulin Axit folic 5 mg/ngày từ trước khi thụ thai đến tuần thứ 12 của thai kỳ. Siêu âm dị tật chi tiết ở tuần thứ 20, bao gồm hình ảnh bốn buồng tim. tim và các đường dẫn máu ra khỏi tim Kiểm soát đường huyết chặt chẽ giúp giảm tỷ lệ biến chứng. Điều trị bệnh võng mạc vì bệnh có thể trở nặng hơn trong thai kỳ. Sách giáo khoa Sách giáo khoa năng suất cao"
-          },
-          {
-            "type": "image",
-            "file": "img_174.jpg",
-            "width": 195,
-            "height": 148,
-            "figureCode": "Hình tr.1301",
-            "caption": "Hình minh họa: Câu hỏi ôn tập: Tiểu đường thai kỳ Bệnh tiểu đường có thể là vấn (tr. 1301)",
-            "chapter": "5",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
           }
         ]
       },
@@ -9876,26 +8486,6 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "Sự quản lý: Q Điều trị triệu chứng, ví dụ như paracetamol; điều trị nguyên nhân gây bệnh; thuốc chẹn beta: thường là propranolol tiêm tĩnh mạch; thuốc kháng tuyến giáp: ví dụ như methimazole hoặc propylthiouracil; dung dịch iốt Lugol; dexamethasone - ví dụ 4mg tiêm tĩnh mạch mỗi ngày 4 lần - ngăn chặn sự chuyển đổi T4 thành T3. Sách giáo khoa Sách giáo khoa năng suất cao Sách giáo khoa mở rộng Phương tiện truyền thông"
-          },
-          {
-            "type": "image",
-            "file": "img_175.jpg",
-            "width": 226,
-            "height": 131,
-            "figureCode": "Hình tr.1308",
-            "caption": "Hình minh họa: Câu hỏi ôn tập: Cơn bão tuyến giáp 2% Cần chuyển gấp bệnh nhân đi (tr. 1308)",
-            "chapter": "5",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
-          },
-          {
-            "type": "image",
-            "file": "img_176.jpg",
-            "width": 226,
-            "height": 131,
-            "figureCode": "Hình tr.1308",
-            "caption": "Hình minh họa: Câu hỏi ôn tập: Cơn bão tuyến giáp 2% Cần chuyển gấp bệnh nhân đi (tr. 1308)",
-            "chapter": "5",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
           }
         ]
       },
@@ -10009,7 +8599,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Nồng độ ALP và canxi tăng cao. Nồng độ ALP tăng cao và canxi thấp. Di căn xương cường tuyến cận giáp Q Sách giáo khoa Loãng xương Suy thận Sách giáo khoa năng suất cao Sách giáo khoa mở rộng 1 2 3 4 Một phụ nữ 28 tuổi đến khám với các triệu chứng giống cúm, tim đập nhanh và Cô ấy bị đau vùng cổ trước trong 2-3 tuần qua. Cô ấy cũng bị... Tôi bị sụt cân nhanh chóng và ngày càng lo lắng rằng có thể... Có thể có vấn đề nghiêm trọng với sức khỏe của cô ấy. Hormone kích thích tuyến giáp của cô ấy... đã được bác sĩ gia đình đo được là <0,05 IU. Khi khám, máu của cô ấy Huyết áp của cô ấy là 128/82 mmHg, mạch 95 nhịp/phút và đều đặn. và cô ấy bị run nhẹ. Có cảm giác đau nhẹ ở phía trước. cổ. Chỉ số khối lượng cơ thể là 22 kg/m² Bạn cũng mong đợi sẽ tìm thấy những điều nào sau đây? 1 × Hồng ban nốt × Lồi mắt × Hình ảnh siêu âm cho thấy nhiều nốt nhỏ ở tuyến giáp. × Kháng thể kháng tuyến giáp dương tính × Giảm hấp thụ trên hình ảnh xạ hình tuyến giáp."
+            "text": "Nồng độ ALP và canxi tăng cao. Nồng độ ALP tăng cao và canxi thấp. Di căn xương cường tuyến cận giáp Loãng xương Suy thận Sách giáo khoa năng suất cao Sách giáo khoa mở rộng 1 2 3 4 Một phụ nữ 28 tuổi đến khám với các triệu chứng giống cúm, tim đập nhanh và Cô ấy bị đau vùng cổ trước trong 2-3 tuần qua. Cô ấy cũng bị... Tôi bị sụt cân nhanh chóng và ngày càng lo lắng rằng có thể... Có thể có vấn đề nghiêm trọng với sức khỏe của cô ấy. Hormone kích thích tuyến giáp của cô ấy... đã được bác sĩ gia đình đo được là <0,05 IU. Khi khám, máu của cô ấy Huyết áp của cô ấy là 128/82 mmHg, mạch 95 nhịp/phút và đều đặn. và cô ấy bị run nhẹ. Có cảm giác đau nhẹ ở phía trước. cổ. Chỉ số khối lượng cơ thể là 22 kg/m² Bạn cũng mong đợi sẽ tìm thấy những điều nào sau đây? 1 × Hồng ban nốt × Lồi mắt × Hình ảnh siêu âm cho thấy nhiều nốt nhỏ ở tuyến giáp. × Kháng thể kháng tuyến giáp dương tính × Giảm hấp thụ trên hình ảnh xạ hình tuyến giáp."
           },
           {
             "type": "paragraph",
@@ -10029,7 +8619,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "đoạn 1 (kéo dài 3-6 tuần): cường giáp, bướu cổ gây đau, tăng tiết hormone tuyến giáp."
+            "text": "Giai đoạn 1 (kéo dài 3-6 tuần): cường giáp, bướu cổ gây đau, tăng tiết hormone tuyến giáp."
           },
           {
             "type": "paragraph",
@@ -10089,16 +8679,6 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "Lựa chọn 5: Nồng độ urate không ảnh hưởng đến sự cân bằng canxi. ết hợp với nồng độ hormone tuyến cận giáp sẽ giúp xác định nguyên nhân gây hạ canxi máu trong phần lớn các trường hợp. Nguyên nhân Thiếu vitamin D (loãng xương), bệnh thận mãn tính, suy tuyến cận giáp (ví dụ: sau phẫu thuật tuyến giáp/tuyến cận giáp), giả suy tuyến cận giáp (tế bào đích không nhạy cảm với PTH), tiêu cơ vân (giai đoạn đầu). thiếu magiê (do kháng PTH ở cơ quan đích) truyền máu khối lượng lớn viêm tụy cấp tính Việc mẫu máu bị nhiễm EDTA cũng có thể dẫn đến kết quả đo nồng độ canxi thấp sai lệch. Sự quản lý"
-          },
-          {
-            "type": "image",
-            "file": "img_177.jpg",
-            "width": 226,
-            "height": 131,
-            "figureCode": "Hình tr.1341",
-            "caption": "Hình minh họa: Câu 7: Hạ canxi máu: nguyên nhân và cách điều trị Tiền (tr. 1341)",
-            "chapter": "5",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
           },
           {
             "type": "paragraph",
@@ -10276,7 +8856,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "NICE khuyến nghị bệnh nhân mắc bệnh Graves nên được chuyển đến cơ sở y tế tuyến hai để tiếp tục điều trị. Liệu pháp ATD NICE khuyến nghị nên xem xét sử dụng carbimazole trong chăm sóc sức khỏe ban đầu nếu các triệu chứng của bệnh nhân không được kiểm soát bằng propanolol. Điều trị bằng iốt phóng xạ Q Sách giáo khoa Carbimazole được bắt đầu với liều 40mg và giảm dần để duy trì trạng thái bình giáp, thường kéo dài 12-18 tháng. Biến chứng chính của liệu pháp carbimazole là mất bạch cầu hạt. Một phác đồ thay thế được gọi là \"ức chế và thay thế\" (block-and-replace). Carbimazole được bắt đầu với liều 40mg, thyroxine được thêm vào khi bệnh nhân đạt trạng thái bình giáp."
+            "text": "NICE khuyến nghị bệnh nhân mắc bệnh Graves nên được chuyển đến cơ sở y tế tuyến hai để tiếp tục điều trị. Liệu pháp ATD NICE khuyến nghị nên xem xét sử dụng carbimazole trong chăm sóc sức khỏe ban đầu nếu các triệu chứng của bệnh nhân không được kiểm soát bằng propanolol. Điều trị bằng iốt phóng xạ Carbimazole được bắt đầu với liều 40mg và giảm dần để duy trì trạng thái bình giáp, thường kéo dài 12-18 tháng. Biến chứng chính của liệu pháp carbimazole là mất bạch cầu hạt. Một phác đồ thay thế được gọi là \"ức chế và thay thế\" (block-and-replace). Carbimazole được bắt đầu với liều 40mg, thyroxine được thêm vào khi bệnh nhân đạt trạng thái bình giáp."
           },
           {
             "type": "paragraph",
@@ -10285,26 +8865,6 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "Thuốc này thường được sử dụng ở những bệnh nhân tái phát sau khi điều trị bằng thuốc kháng giáp (ATD) hoặc kháng lại điều trị ATD ban đầu. Chống chỉ định bao gồm mang thai (nên tránh trong 4-6 tháng sau điều trị) và trẻ em dưới 16 tuổi. Bệnh lý mắt do tuyến giáp là một chống chỉ định tương đối, vì nó có thể làm trầm trọng thêm tình trạng bệnh. Tỷ lệ bệnh nhân bị suy giáp phụ thuộc vào liều lượng được sử dụng, nhưng nhìn chung, đa số bệnh nhân sẽ cần bổ sung thyroxine sau 5 năm. Sách giáo khoa năng suất cao"
-          },
-          {
-            "type": "image",
-            "file": "img_178.jpg",
-            "width": 226,
-            "height": 131,
-            "figureCode": "Hình tr.1361",
-            "caption": "Hình minh họa: Câu 9–10: Bệnh Graves: cách điều trị Mặc dù đã có nhiều thử (tr. 1361)",
-            "chapter": "5",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
-          },
-          {
-            "type": "image",
-            "file": "img_179.jpg",
-            "width": 226,
-            "height": 131,
-            "figureCode": "Hình tr.1361",
-            "caption": "Hình minh họa: Câu 9–10: Bệnh Graves: cách điều trị Mặc dù đã có nhiều thử (tr. 1361)",
-            "chapter": "5",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
           },
           {
             "type": "paragraph",
@@ -10514,18 +9074,14 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Nếu són tiểu do căng thẳng là nguyên nhân chính: Q Sách giáo khoa Nếu tiểu đêm gây khó chịu là một triệu chứng thường gặp, có thể xem xét sử dụng desmopressin. Đối với phụ nữ bị bàng quang hoạt động quá mức mà không đáp ứng với điều trị không phẫu thuật: nếu các xét nghiệm niệu động học xác định rằng sự hoạt động quá mức của cơ bàng quang là nguyên nhân gây ra các triệu chứng bàng quang hoạt động quá mức của cô ấy, thì hãy xem xét tiêm độc tố botulinum loại A vào thành bàng quang."
-          },
-          {
-            "type": "paragraph",
-            "text": "các biện pháp thay đổi lối sống, ví dụ như giảm cân, giảm lượng caffeine, tập luyện cơ sàn chậu. NICE khuyến nghị ít nhất 8 lần co thắt, 3 lần mỗi ngày, trong tối thiểu 3 tháng. Các thủ thuật phẫu thuật bao gồm: đặt dải nâng đỡ niệu đạo giữa (vẫn được NICE khuyến nghị nhưng chỉ sau khi thảo luận về rủi ro và lợi ích), tiêm chất làm đầy nội mạc tử cung, treo cổ tử cung. Duloxetine có thể được chỉ định cho phụ nữ nếu họ từ chối các thủ thuật phẫu thuật. Cơ chế tác dụng của thuốc ức chế tái hấp thu noradrenaline và serotonin kết hợp: tăng nồng độ noradrenaline và serotonin trong dây thần kinh sinh dục tăng kích thích các cơ vân niệu đạo. cơ vòng co thắt tăng cường Sách giáo khoa năng suất cao"
+            "text": "Nếu són tiểu do căng thẳng là nguyên nhân chính: Nếu tiểu đêm gây khó chịu là một triệu chứng thường gặp, có thể xem xét sử dụng desmopressin. Đối với phụ nữ bị bàng quang hoạt động quá mức mà không đáp ứng với điều trị không phẫu thuật: nếu các xét nghiệm niệu động học xác định rằng sự hoạt động quá mức của cơ bàng quang là nguyên nhân gây ra các triệu chứng bàng quang hoạt động quá mức của cô ấy, thì hãy xem xét tiêm độc tố botulinum loại A vào thành bàng quang các biện pháp thay đổi lối sống, ví dụ như giảm cân, giảm lượng caffeine, tập luyện cơ sàn chậu. NICE khuyến nghị ít nhất 8 lần co thắt, 3 lần mỗi ngày, trong tối thiểu 3 tháng. Các thủ thuật phẫu thuật bao gồm: đặt dải nâng đỡ niệu đạo giữa (vẫn được NICE khuyến nghị nhưng chỉ sau khi thảo luận về rủi ro và lợi ích), tiêm chất làm đầy nội mạc tử cung, treo cổ tử cung. Duloxetine có thể được chỉ định cho phụ nữ nếu họ từ chối các thủ thuật phẫu thuật. Cơ chế tác dụng của thuốc ức chế tái hấp thu noradrenaline và serotonin kết hợp: tăng nồng độ noradrenaline và serotonin trong dây thần kinh sinh dục tăng kích thích các cơ vân niệu đạo. cơ vòng co thắt tăng cường Sách giáo khoa năng suất cao"
           }
         ]
       },
       {
         "id": "u5_s16",
         "code": "5.16",
-        "title": "Câu 13–14: × Uống 1 viên dextrose lúc 9 giờ tối",
+        "title": "Câu 13–14: Bệnh nhân thường cần kết hợp nhiều loại thuốc (ví",
         "blocks": [
           {
             "type": "subheading",
@@ -10928,11 +9484,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Theo Hướng dẫn chung của Hiệp hội Đái tháo đường Anh về HHS, tỷ lệ này là 0,9%. 6% dung dịch muối sinh lý 0,45% 74% dung dịch muối sinh lý 0,9% Insulin liều cố định và dung dịch muối sinh lý 0,9% 14% Hartmann's 1% 5% Liều insulin điều chỉnh và dung dịch muối sinh lý 0,9% Dung dịch muối sinh lý là dịch truyền hồi sức ban đầu được khuyến cáo, với mục tiêu duy trì thể tích dương 3-6 lít sau 12 giờ. Chỉ nên chuyển sang dung dịch muối sinh lý 0,45% nếu độ thẩm thấu không giảm mặc dù thể tích dịch dương. Chỉ nên bổ sung insulin liều cố định nếu lượng đường huyết không giảm sau khi truyền dịch. ờng huyết thẩm thấu cao (HHS) là một trường hợp cấp cứu y tế khó điều trị và có tỷ lệ tử vong đáng kể (lên đến 20%). Tăng đường huyết dẫn đến lợi tiểu thẩm thấu, mất nước nghiêm trọng và thiếu hụt chất điện giải. HHS thường xuất hiện ở người cao tuổi mắc bệnh tiểu đường type 2 (T2DM). Sinh lý bệnh của tăng đường huyết tăng độ thẩm thấu huyết thanh lợi tiểu thẩm thấu giảm thể tích tuần hoàn nghiêm trọng Các yếu tố gây ra bệnh lý kèm theo chứng mất trí nhớ thuốc an thần Đặc điểm lâm sàng Trong khi DKA xuất hiện trong vòng vài giờ sau khi khởi phát, HHS diễn tiến trong nhiều ngày, và do đó, tình trạng mất nước và rối loạn chuyển hóa có thể là những hậu quả nghiêm trọng hơn của việc mất dịch."
-          },
-          {
-            "type": "paragraph",
-            "text": "các dấu hiệu lâm sàng của mất nước tiểu nhiều Tài liệu tham khảo: Nhóm Chăm sóc Bệnh nhân Nội trú của Hiệp hội Đái tháo đường Anh Quốc. Quản lý tình trạng tăng đường huyết thẩm thấu cao (HHS) ở người lớn mắc bệnh đái tháo đường. 2012. khát nước nhiều, hôn mê toàn thân, buồn nôn và nôn mửa, rối loạn thần kinh, thay đổi mức độ ý thức, thiếu hụt thần kinh khu trú, rối loạn huyết học, tăng độ Không có tiêu chuẩn chẩn đoán chính xác, nhưng các triệu chứng thường gặp bao gồm: đã xem Giảm thể tích máu, tăng đường huyết rõ rệt (>30 mmol/L), độ thẩm thấu huyết thanh tăng cao đáng kể (> 320 mosmol/kg) có thể được tính bằng công thức: 2 * Na + glucose + urê Không có tình trạng tăng nồng độ ketone trong máu đáng kể (<3 mmol/L), không có tình trạng nhiễm toan đáng kể (bicarbonate > 15 mmol/ l hoặc pH > 7,3 - nhiễm toan có thể xảy ra do nhiễm toan lactic hoặc suy thận). Lượng dịch mất do bù dịch trong hội fluid replacement chứng HHS ước tính nằm trong khoảng 100 - 220 ml/kg dung dịch natri clorua 0,9% truyền tĩnh mạch. Thường được truyền với tốc độ 0,5 - 1 lít/giờ tùy thuộc vào tình trạng lâm sàng. đánh giá Nên theo dõi nồng độ kali và bổ sung vào dịch truyền tùy thuộc vào nồng độ insulin. Biến chứng mạch máu có thể xảy ra do độ nhớt máu cao:"
+            "text": "Theo Hướng dẫn chung của Hiệp hội Đái tháo đường Anh về HHS, tỷ lệ này là 0,9%. 6% dung dịch muối sinh lý 0,45% 74% dung dịch muối sinh lý 0,9% Insulin liều cố định và dung dịch muối sinh lý 0,9% 14% Hartmann's 1% 5% Liều insulin điều chỉnh và dung dịch muối sinh lý 0,9% Dung dịch muối sinh lý là dịch truyền hồi sức ban đầu được khuyến cáo, với mục tiêu duy trì thể tích dương 3-6 lít sau 12 giờ. Chỉ nên chuyển sang dung dịch muối sinh lý 0,45% nếu độ thẩm thấu không giảm mặc dù thể tích dịch dương. Chỉ nên bổ sung insulin liều cố định nếu lượng đường huyết không giảm sau khi truyền dịch. ờng huyết thẩm thấu cao (HHS) là một trường hợp cấp cứu y tế khó điều trị và có tỷ lệ tử vong đáng kể (lên đến 20%). Tăng đường huyết dẫn đến lợi tiểu thẩm thấu, mất nước nghiêm trọng và thiếu hụt chất điện giải. HHS thường xuất hiện ở người cao tuổi mắc bệnh tiểu đường type 2 (T2DM). Sinh lý bệnh của tăng đường huyết tăng độ thẩm thấu huyết thanh lợi tiểu thẩm thấu giảm thể tích tuần hoàn nghiêm trọng Các yếu tố gây ra bệnh lý kèm theo chứng mất trí nhớ thuốc an thần Đặc điểm lâm sàng Trong khi DKA xuất hiện trong vòng vài giờ sau khi khởi phát, HHS diễn tiến trong nhiều ngày, và do đó, tình trạng mất nước và rối loạn chuyển hóa có thể là những hậu quả nghiêm trọng hơn của việc mất dịch các dấu hiệu lâm sàng của mất nước tiểu nhiều Tài liệu tham khảo: Nhóm Chăm sóc Bệnh nhân Nội trú của Hiệp hội Đái tháo đường Anh Quốc. Quản lý tình trạng tăng đường huyết thẩm thấu cao (HHS) ở người lớn mắc bệnh đái tháo đường. 2012. khát nước nhiều, hôn mê toàn thân, buồn nôn và nôn mửa, rối loạn thần kinh, thay đổi mức độ ý thức, thiếu hụt thần kinh khu trú, rối loạn huyết học, tăng độ Không có tiêu chuẩn chẩn đoán chính xác, nhưng các triệu chứng thường gặp bao gồm: đã xem Giảm thể tích máu, tăng đường huyết rõ rệt (>30 mmol/L), độ thẩm thấu huyết thanh tăng cao đáng kể (> 320 mosmol/kg) có thể được tính bằng công thức: 2 * Na + glucose + urê Không có tình trạng tăng nồng độ ketone trong máu đáng kể (<3 mmol/L), không có tình trạng nhiễm toan đáng kể (bicarbonate > 15 mmol/ l hoặc pH > 7,3 - nhiễm toan có thể xảy ra do nhiễm toan lactic hoặc suy thận). Lượng dịch mất do bù dịch trong hội fluid replacement chứng HHS ước tính nằm trong khoảng 100 - 220 ml/kg dung dịch natri clorua 0,9% truyền tĩnh mạch. Thường được truyền với tốc độ 0,5 - 1 lít/giờ tùy thuộc vào tình trạng lâm sàng. đánh giá Nên theo dõi nồng độ kali và bổ sung vào dịch truyền tùy thuộc vào nồng độ insulin. Biến chứng mạch máu có thể xảy ra do độ nhớt máu cao:"
           },
           {
             "type": "paragraph",
@@ -11000,26 +9552,6 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "Phương pháp điều trị chủ yếu là thay thế glucocorticoid để giảm nồng độ ACTH và giảm thiểu sản xuất androgen tuyến thượng thận; trong trường hợp thiếu mineralocorticoid, fludrocortisone cũng được kê đơn. Sách giáo khoa Sách giáo khoa năng suất cao Sách giáo khoa mở rộng Phương tiện truyền thông"
-          },
-          {
-            "type": "image",
-            "file": "img_182.jpg",
-            "width": 226,
-            "height": 131,
-            "figureCode": "Hình tr.1441",
-            "caption": "Hình minh họa: Câu 19–20: Quan trọng với tôi Ít quan trọng hơn Câu hỏi tiếp (tr. 1441)",
-            "chapter": "6",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
-          },
-          {
-            "type": "image",
-            "file": "img_183.jpg",
-            "width": 226,
-            "height": 131,
-            "figureCode": "Hình tr.1441",
-            "caption": "Hình minh họa: Câu 19–20: Quan trọng với tôi Ít quan trọng hơn Câu hỏi tiếp (tr. 1441)",
-            "chapter": "6",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
           },
           {
             "type": "paragraph",
@@ -11090,17 +9622,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "dùng metformin nhưng từ chối điều trị bằng insulin. Quản lý bệnh tiểu đường sẵn có Các mục tiêu tự theo dõi sức khỏe cho phụ nữ mang thai (tiểu đường trước khi sinh và tiểu đường thai kỳ) Thời gian Mục tiêu 5,3 mmol/l Nhịn ăn 1 giờ sau bữa ăn 7,8 mmol/l, hoặc: 2 giờ sau bữa ăn 6,4 mmol/l Q Sách giáo khoa Giảm cân cho phụ nữ có chỉ số BMI > 27 kg/m² Ngừng sử dụng các thuốc hạ đường huyết đường uống, ngoại trừ metformin, và bắt đầu dùng insulin Axit folic 5 mg/ngày từ trước khi thụ thai đến tuần thứ 12 của thai kỳ. Siêu âm dị tật chi tiết ở tuần thứ 20, bao gồm hình ảnh bốn buồng tim. tim và các đường dẫn máu ra khỏi tim Kiểm soát đường huyết chặt chẽ giúp giảm tỷ lệ biến chứng. Điều trị bệnh võng mạc vì bệnh có thể trở nặng hơn trong thai kỳ. Sách giáo khoa năng suất cao"
-          },
-          {
-            "type": "image",
-            "file": "img_184.jpg",
-            "width": 195,
-            "height": 148,
-            "figureCode": "Hình tr.1449",
-            "caption": "Hình minh họa: Câu 20–21: Tiểu đường thai kỳ Bệnh tiểu đường có thể là vấn (tr. 1449)",
-            "chapter": "6",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
+            "text": "dùng metformin nhưng từ chối điều trị bằng insulin. Quản lý bệnh tiểu đường sẵn có Các mục tiêu tự theo dõi sức khỏe cho phụ nữ mang thai (tiểu đường trước khi sinh và tiểu đường thai kỳ) Thời gian Mục tiêu 5,3 mmol/l Nhịn ăn 1 giờ sau bữa ăn 7,8 mmol/l, hoặc: 2 giờ sau bữa ăn 6,4 mmol/l Giảm cân cho phụ nữ có chỉ số BMI > 27 kg/m² Ngừng sử dụng các thuốc hạ đường huyết đường uống, ngoại trừ metformin, và bắt đầu dùng insulin Axit folic 5 mg/ngày từ trước khi thụ thai đến tuần thứ 12 của thai kỳ. Siêu âm dị tật chi tiết ở tuần thứ 20, bao gồm hình ảnh bốn buồng tim. tim và các đường dẫn máu ra khỏi tim Kiểm soát đường huyết chặt chẽ giúp giảm tỷ lệ biến chứng. Điều trị bệnh võng mạc vì bệnh có thể trở nặng hơn trong thai kỳ. Sách giáo khoa năng suất cao"
           },
           {
             "type": "paragraph",
@@ -11365,36 +9887,6 @@ window.BOOK_CHAPTERS = [
             "text": "Thừa nước (bệnh nhân thường bị tăng thể tích máu và phù nề) Tăng aldosteron thứ phát: suy tim, xơ gan, hội chứng thận hư. IV dextrose chứng khát nước do tâm lý Sách giáo khoa Sách giáo khoa năng suất cao Sách giáo khoa mở rộng Phương tiện truyền thông"
           },
           {
-            "type": "image",
-            "file": "img_187.jpg",
-            "width": 226,
-            "height": 130,
-            "figureCode": "Hình tr.1475",
-            "caption": "Hình minh họa: Câu 23–23: Hạ natri máu Lượng nước tiểu cao với độ thẩm thấu (tr. 1475)",
-            "chapter": "6",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
-          },
-          {
-            "type": "image",
-            "file": "img_188.jpg",
-            "width": 226,
-            "height": 129,
-            "figureCode": "Hình tr.1475",
-            "caption": "Hình minh họa: Câu 23–23: Hạ natri máu Lượng nước tiểu cao với độ thẩm thấu (tr. 1475)",
-            "chapter": "6",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
-          },
-          {
-            "type": "image",
-            "file": "img_189.jpg",
-            "width": 226,
-            "height": 131,
-            "figureCode": "Hình tr.1475",
-            "caption": "Hình minh họa: Câu 23–23: Hạ natri máu Lượng nước tiểu cao với độ thẩm thấu (tr. 1475)",
-            "chapter": "6",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
-          },
-          {
             "type": "paragraph",
             "text": "Hội chứng tiết hormone chống bài niệu không phù hợp (SIADH) Hiện tượng thẩm thấu - YouTube 5 0 17 1 6 1 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23"
           }
@@ -11443,7 +9935,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "đều bị mất khoảng 5-8 lít dịch; ban đầu nên sử dụng dung dịch muối đẳng trương, ngay cả khi bệnh nhân bị nhiễm toan nặng. Vui lòng xem ví dụ về chế độ truyền dịch bên dưới. insulin Nên bắt đầu truyền dịch tĩnh mạch với liều 0,1 đơn vị/kg/giờ khi đường huyết < 14 mmol/l. Nên bắt đầu truyền dịch dextrose 10% với tốc độ 125 ml/giờ, kết hợp với dung dịch natri clorua 0,9%. Điều chỉnh rối loạn điện giải: nồng độ kali huyết thanh thường cao khi nhập viện mặc dù tổng lượng kali trong cơ thể thấp; nồng độ này thường giảm nhanh sau khi điều trị bằng insulin, dẫn đến hạ kali máu. Do đó, có thể cần bổ sung kali vào dịch truyền thay thế. Nếu tốc độ truyền kali lớn hơn 20 mmol/giờ thì có thể cần theo dõi tim mạch. Nên tiếp tục sử dụng insulin tác dụng kéo dài, ngừng sử dụng insulin tác dụng ngắn. Dịch Âm lượng 1000ml trong giờ đầu tiên Dung dịch natri clorua 0,9% (1 lít) 0,9% natri clorua 1L với kali clorua 0,9% natri clorua 1L với kali clorua 0,9% natri clorua 1L với kali clorua 0,9% natri clorua 1L với kali clorua 0,9% natri clorua 1L với kali clorua Xin lưu ý rằng việc truyền dịch chậm hơn có thể được chỉ định ở người trẻ tuổi (18-25 tuổi) vì họ có nguy cơ phù não cao hơn. Hướng dẫn về kali của JBDS Nồng độ kali trong 24 giờ đầu (mmol/L) Trên 5,5 Không 3.5-5.5 40 Dưới 3,5 Cần xem xét lại tình trạng bệnh nhân cấp cao vì cần bổ sung kali. Nghị quyết Quá trình hồi phục DKA được định nghĩa như sau: pH >7,3 và ketone trong máu < 0,6 mmol/L và 1000ml trong 2 ngày tiếp theo giờ 1000ml trong 2 ngày tiếp theo giờ 1000ml trong 4 ngày tiếp theo giờ 1000ml trong 4 ngày tiếp theo giờ 1000ml trong 6 ngày tiếp theo giờ Bổ sung kali tính bằng mmol/L dung dịch truyền bicarbonate > 15,0 mmol/L Các điểm bổ sung Biến chứng Biến chứng có thể xảy ra do chính bệnh nhiễm toan ceton do tiểu đường hoặc do quá"
+            "text": "đều bị mất khoảng 5-8 lít dịch; ban đầu nên sử dụng dung dịch muối đẳng trương, ngay cả khi bệnh nhân bị nhiễm toan nặng. Vui lòng xem ví dụ về chế độ truyền dịch bên dưới. insulin Nên bắt đầu truyền dịch tĩnh mạch với liều 0,1 đơn vị/kg/giờ khi đường huyết < 14 mmol/l. Nên bắt đầu truyền dịch dextrose 10% với tốc độ 125 ml/giờ, kết hợp với dung dịch natri clorua 0,9%. Điều chỉnh rối loạn điện giải: nồng độ kali huyết thanh thường cao khi nhập viện mặc dù tổng lượng kali trong cơ thể thấp; nồng độ này thường giảm nhanh sau khi điều trị bằng insulin, dẫn đến hạ kali máu. Do đó, có thể cần bổ sung kali vào dịch truyền thay thế. Nếu tốc độ truyền kali lớn hơn 20 mmol/giờ thì có thể cần theo dõi tim mạch. Nên tiếp tục sử dụng insulin tác dụng kéo dài, ngừng sử dụng insulin tác dụng ngắn. Dịch Âm lượng 1000ml trong giờ đầu tiên Dung dịch natri clorua 0,9% (1 lít) 0,9% natri clorua 1L với kali clorua 0,9% natri clorua 1L với kali clorua 0,9% natri clorua 1L với kali clorua 0,9% natri clorua 1L với kali clorua 0,9% natri clorua 1L với kali clorua Xin lưu ý rằng việc truyền dịch chậm hơn có thể được chỉ định ở người trẻ tuổi (18-25 tuổi) vì họ có nguy cơ phù não cao hơn. Hướng dẫn về kali của JBDS Nồng độ kali trong 24 giờ đầu (mmol/L) Trên 5,5 Không 3.5-5.5 40 Dưới 3,5 Cần xem xét lại tình trạng bệnh nhân cấp cao vì cần bổ sung kali. Tiêu chuẩn hồi phục DKA được định nghĩa như sau: pH >7,3 và ketone trong máu < 0,6 mmol/L và 1000ml trong 2 ngày tiếp theo giờ 1000ml trong 2 ngày tiếp theo giờ 1000ml trong 4 ngày tiếp theo giờ 1000ml trong 4 ngày tiếp theo giờ 1000ml trong 6 ngày tiếp theo giờ Bổ sung kali tính bằng mmol/L dung dịch truyền bicarbonate > 15,0 mmol/L Các điểm bổ sung Biến chứng Biến chứng có thể xảy ra do chính bệnh nhiễm toan ceton do tiểu đường hoặc do quá"
           },
           {
             "type": "bullet",
@@ -11455,7 +9947,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "trình điều trị: ứ huyết dạ dày, huyết khối tắc mạch. Loạn nhịp tim thứ phát do tăng kali máu/hạ kali máu do điều trị không đúng cách: phù não*, hạ kali máu, hạ đường huyết, hội chứng suy hô hấp cấp tính, tổn thương thận cấp tính Sách giáo khoa Sách giáo khoa năng suất cao"
+            "text": "Quá trình điều trị: ứ huyết dạ dày, huyết khối tắc mạch. Loạn nhịp tim thứ phát do tăng kali máu/hạ kali máu do điều trị không đúng cách: phù não*, hạ kali máu, hạ đường huyết, hội chứng suy hô hấp cấp tính, tổn thương thận cấp tính Sách giáo khoa Sách giáo khoa năng suất cao"
           },
           {
             "type": "subheading",
@@ -11533,28 +10025,8 @@ window.BOOK_CHAPTERS = [
             "text": "Nói một cách đơn giản, liều glucocorticoid nên được tăng gấp đôi, trong khi liều fludrocortisone vẫn giữ nguyên. Hội đồng tư vấn lâm sàng về bệnh Addison đã đưa ra các hướng dẫn chi tiết về các trường hợp cụ thể - vui lòng xem liên kết CKS để biết thêm chi tiết. 19 16 16 8 2017 Suy tuyến thượng thận – nhận biết và quản lý Phương tiện truyền thông"
           },
           {
-            "type": "image",
-            "file": "img_190.jpg",
-            "width": 226,
-            "height": 131,
-            "figureCode": "Hình tr.1492",
-            "caption": "Hình minh họa: Câu 25–26: Bệnh Addison: cách điều trị Bệnh nhân mắc bệnh (tr. 1492)",
-            "chapter": "6",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
-          },
-          {
             "type": "paragraph",
             "text": "Bệnh Addison Armando Hasudungan - YouTube 1 0"
-          },
-          {
-            "type": "image",
-            "file": "img_191.jpg",
-            "width": 226,
-            "height": 131,
-            "figureCode": "Hình tr.1492",
-            "caption": "Hình minh họa: Câu 25–26: Bệnh Addison: cách điều trị Bệnh nhân mắc bệnh (tr. 1492)",
-            "chapter": "6",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
           },
           {
             "type": "paragraph",
@@ -11662,26 +10134,6 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "Sự quản lý: Điều trị triệu chứng, ví dụ như paracetamol; điều trị nguyên nhân gây bệnh; thuốc chẹn beta: thường là propranolol tiêm tĩnh mạch; thuốc kháng tuyến giáp: ví dụ như methimazole hoặc propylthiouracil; dung dịch iốt Lugol; dexamethasone - ví dụ 4mg tiêm tĩnh mạch mỗi ngày 4 lần - ngăn chặn sự chuyển đổi T4 thành T3. Sách giáo khoa Sách giáo khoa năng suất cao Sách giáo khoa mở rộng Phương tiện truyền thông"
-          },
-          {
-            "type": "image",
-            "file": "img_192.jpg",
-            "width": 226,
-            "height": 131,
-            "figureCode": "Hình tr.1504",
-            "caption": "Hình minh họa: Câu 26–27: cường giáp dưới lâm sàng Subclinical (tr. 1504)",
-            "chapter": "6",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
-          },
-          {
-            "type": "image",
-            "file": "img_193.jpg",
-            "width": 226,
-            "height": 131,
-            "figureCode": "Hình tr.1504",
-            "caption": "Hình minh họa: Câu 26–27: cường giáp dưới lâm sàng Subclinical (tr. 1504)",
-            "chapter": "6",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
           },
           {
             "type": "paragraph",
@@ -11814,16 +10266,6 @@ window.BOOK_CHAPTERS = [
             "text": "Các biến chứng bao gồm vôi hóa thận và sỏi thận. Nguyên nhân bao gồm vô căn, viêm khớp dạng thấp, lupus ban đỏ hệ thống (SLE), hội chứng Sjogren, nhiễm độc amphotericin B, bệnh thận do thuốc giảm đau. 11% Nhiễm toan ống thận loại 2 Nhiễm toan ống thận loại 4 2% Bệnh RTA loại 2 (ống lượn Hội chứng RTA loại 3 (hỗn hợp) cực kỳ hiếm gặp, do thiếu hụt men carbonic anhydrase II gây ra tình trạng hạ kali máu. Sự giảm aldosterone trong RTA loại 4 (tăng kali máu) dẫn đến giảm bài tiết amoni ở ống lượn gần. Các nguyên nhân gây tăng kali máu bao gồm suy giảm chức năng aldosteron, bệnh tiểu đường. Q gần): giảm tái hấp thu HCO3- ở ống lượn gần gây hạ kali máu. Biến chứng bao gồm nhuyễn xương. Nguyên nhân bao gồm vô căn, là một phần của hội chứng Fanconi, bệnh Wilson, bệnh cystinosis, thuốc tetracycline lỗi thời, thuốc ức chế carbonic anhydrase (acetazolamide, topiramate). Sách giáo khoa Sách giáo khoa năng suất cao Sách giáo khoa mở rộng Phương tiện truyền thông Nhiễm toan ống thận Hiện tượng thẩm thấu - YouTube"
           },
           {
-            "type": "image",
-            "file": "img_194.jpg",
-            "width": 226,
-            "height": 129,
-            "figureCode": "Hình tr.1520",
-            "caption": "Hình minh họa: Câu 29–30: Nhiễm toan ống thận Cả ba loại nhiễm toan ống (tr. 1520)",
-            "chapter": "6",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
-          },
-          {
             "type": "paragraph",
             "text": "Nhiễm toan ống thận DirtyUSMLE - YouTube 1 2 3 4 5 8 0 41 4"
           },
@@ -11949,16 +10391,6 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "Việc truyền tĩnh mạch canxi clorua dễ gây kích ứng tại chỗ hơn. Nên theo dõi điện tâm đồ (ECG), việc điều trị tiếp theo phụ thuộc vào nguyên nhân cơ bản."
-          },
-          {
-            "type": "image",
-            "file": "img_195.jpg",
-            "width": 226,
-            "height": 131,
-            "figureCode": "Hình tr.1537",
-            "caption": "Hình minh họa: Câu 31–32: Hạ canxi máu: nguyên nhân và cách điều trị Tiền (tr. 1537)",
-            "chapter": "6",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
           },
           {
             "type": "paragraph",
@@ -12100,42 +10532,12 @@ window.BOOK_CHAPTERS = [
             "text": "Quản lý bệnh tiểu đường năm 2010 ĐẸP Hướng dẫn điều trị bệnh tiểu đường loại 2 năm 2022 Bác sĩ 7 phút Những kiến thức cơ bản về bệnh tiểu đường loại 2 - podcast 33 40 36 41 56 48 44 35 Phương tiện truyền thông"
           },
           {
-            "type": "image",
-            "file": "img_198.jpg",
-            "width": 226,
-            "height": 131,
-            "figureCode": "Hình tr.1551",
-            "caption": "Hình minh họa: Câu 33–33: Prolactin và tiết sữa Prolactin được tiết ra từ (tr. 1551)",
-            "chapter": "6",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
-          },
-          {
             "type": "paragraph",
             "text": "Sinh lý bệnh của bệnh tiểu đường loại II 5 0."
           },
           {
-            "type": "image",
-            "file": "img_199.jpg",
-            "width": 226,
-            "height": 131,
-            "figureCode": "Hình tr.1552",
-            "caption": "Hình minh họa: Câu 33–33: Prolactin và tiết sữa Prolactin được tiết ra từ (tr. 1552)",
-            "chapter": "6",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
-          },
-          {
             "type": "paragraph",
             "text": "Các thuốc điều trị đái tháo đường 2 và cơ chế tác dụng của chúng. Brandl's Basics - YouTube 14 4"
-          },
-          {
-            "type": "image",
-            "file": "img_200.jpg",
-            "width": 226,
-            "height": 131,
-            "figureCode": "Hình tr.1552",
-            "caption": "Hình minh họa: Câu 33–33: Prolactin và tiết sữa Prolactin được tiết ra từ (tr. 1552)",
-            "chapter": "6",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
           },
           {
             "type": "paragraph",
@@ -12172,16 +10574,6 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "Kết quả xét nghiệm hormone hoàn toàn phù hợp với thai kỳ. Oestradiol và progesterone được tiết ra từ thể vàng vào giai đoạn đầu mang thai. Vào khoảng tháng thứ ba của thai kỳ, nhau thai Đảm nhận vai trò là nguồn cung cấp estrogen và progesterone. Nồng độ cao của Các hormone này dẫn đến sự ức chế LH và FSH. Trong quá trình 21% Chụp cộng hưởng từ tuyến yên 7% Xét nghiệm chức năng tuyến giáp 61% que thử thai Siêu âm vùng chậu 10% Không tiến hành điều tra thêm 1% Mang thai là một yếu tố phân biệt quan trọng cần xem xét khi đánh giá tình trạng bệnh. Bệnh nhân nữ mắc chứng tăng prolactin máu. Quan trọng với tôi Ít quan trọng hơn Trong thời kỳ mang thai, nồng độ prolactin cũng tăng lên. Prolactin làm cho tuyến vú phình to và chuẩn bị cho quá trình sản xuất sữa. ước và sự giải phóng của nó được kiểm soát bởi nhiều yếu tố sinh lý khác nhau. Dopamine đóng vai trò là yếu tố ức chế giải phóng prolactin chính, do đó các chất chủ vận dopamine như bromocriptine có thể được sử dụng để kiểm soát chứng tiết sữa bất thường. Điều quan trọng là phải phân biệt nguyên nhân gây ra chứng tiết sữa bất thường (do tác động của prolactin lên mô vú) với nguyên nhân gây ra chứng vú to ở nam giới. Các triệu chứng của tình trạng dư thừa prolactin ở nam giới: liệt dương, giảm ham muốn tình dục, tiết sữa bất thường; ở nữ giới: vô kinh, tiết sữa bất thường. Nguyên nhân gây tăng prolactin u tuyến yên tiết prolactin mang thai Estrogen sinh lý: căng thẳng, tập thể dục, giấc ngủ; bệnh to đầu chi: 1/3 bệnh nhân; hội chứng buồng trứng đa nang; suy giáp nguyên phát (do hormone giải phóng thyrotropin); (TRH) kích thích giải phóng prolactin) Nguyên nhân gây tăng prolactin do thuốc Metoclopramide, domperidone, phenothiazine, haloperidol (rất hiếm gặp): SSRI, opioid"
-          },
-          {
-            "type": "image",
-            "file": "img_201.jpg",
-            "width": 226,
-            "height": 129,
-            "figureCode": "Hình tr.1559",
-            "caption": "Hình minh họa: Câu 33–33: Prolactin và tiết sữa Prolactin được tiết ra từ (tr. 1559)",
-            "chapter": "6",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
           },
           {
             "type": "paragraph",
@@ -12267,26 +10659,6 @@ window.BOOK_CHAPTERS = [
             "text": "Sự quản lý:"
           },
           {
-            "type": "image",
-            "file": "img_202.jpg",
-            "width": 226,
-            "height": 131,
-            "figureCode": "Hình tr.1576",
-            "caption": "Hình minh họa: Câu 34–35: Bệnh thần kinh do tiểu đường Bệnh thần kinh ngoại (tr. 1576)",
-            "chapter": "6",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
-          },
-          {
-            "type": "image",
-            "file": "img_203.jpg",
-            "width": 226,
-            "height": 129,
-            "figureCode": "Hình tr.1576",
-            "caption": "Hình minh họa: Câu 34–35: Bệnh thần kinh do tiểu đường Bệnh thần kinh ngoại (tr. 1576)",
-            "chapter": "6",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
-          },
-          {
             "type": "paragraph",
             "text": "Thuốc điều trị cường giáp Hiện tượng thẩm thấu - YouTube 5 2 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35"
           }
@@ -12355,11 +10727,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Nếu són tiểu do căng thẳng là nguyên nhân chính: Q Mirabegron (một chất chủ vận beta-3) có thể hữu ích nếu có lo ngại về tác dụng phụ kháng cholinergic ở những bệnh nhân cao tuổi yếu ớt; nếu tiểu đêm gây khó chịu là một triệu chứng, desmopressin có thể được xem xét. Đối với phụ nữ bị bàng quang hoạt động quá mức mà không đáp ứng với điều trị không phẫu thuật: nếu các xét nghiệm niệu động học xác định rằng sự hoạt động quá mức của cơ bàng quang là nguyên nhân gây ra các triệu chứng bàng quang hoạt động quá mức của cô ấy, thì hãy xem xét tiêm độc tố botulinum loại A vào thành bàng quang."
-          },
-          {
-            "type": "paragraph",
-            "text": "các biện pháp thay đổi lối sống, ví dụ như giảm cân, giảm lượng caffeine, tập luyện cơ sàn chậu. NICE khuyến nghị ít nhất 8 lần co thắt, 3 lần mỗi ngày, trong tối thiểu 3 tháng. Các thủ thuật phẫu thuật bao gồm: đặt dải nâng đỡ niệu đạo giữa (vẫn được NICE khuyến nghị nhưng chỉ sau khi thảo luận về rủi ro và lợi ích), tiêm chất làm đầy nội mạc tử cung, treo cổ tử cung. Duloxetine có thể được chỉ định cho phụ nữ nếu họ từ chối các thủ thuật phẫu thuật."
+            "text": "Nếu són tiểu do căng thẳng là nguyên nhân chính: Q Mirabegron (một chất chủ vận beta-3) có thể hữu ích nếu có lo ngại về tác dụng phụ kháng cholinergic ở những bệnh nhân cao tuổi yếu ớt; nếu tiểu đêm gây khó chịu là một triệu chứng, desmopressin có thể được xem xét. Đối với phụ nữ bị bàng quang hoạt động quá mức mà không đáp ứng với điều trị không phẫu thuật: nếu các xét nghiệm niệu động học xác định rằng sự hoạt động quá mức của cơ bàng quang là nguyên nhân gây ra các triệu chứng bàng quang hoạt động quá mức của cô ấy, thì hãy xem xét tiêm độc tố botulinum loại A vào thành bàng quang các biện pháp thay đổi lối sống, ví dụ như giảm cân, giảm lượng caffeine, tập luyện cơ sàn chậu. NICE khuyến nghị ít nhất 8 lần co thắt, 3 lần mỗi ngày, trong tối thiểu 3 tháng. Các thủ thuật phẫu thuật bao gồm: đặt dải nâng đỡ niệu đạo giữa (vẫn được NICE khuyến nghị nhưng chỉ sau khi thảo luận về rủi ro và lợi ích), tiêm chất làm đầy nội mạc tử cung, treo cổ tử cung. Duloxetine có thể được chỉ định cho phụ nữ nếu họ từ chối các thủ thuật phẫu thuật."
           },
           {
             "type": "paragraph",
@@ -12370,7 +10738,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u6_s15",
         "code": "6.15",
-        "title": "Câu 37: × Tiếp tục dùng liều hiện tại",
+        "title": "Câu 37 — Nội tiết lâm sàng",
         "blocks": [
           {
             "type": "subheading",
@@ -12504,16 +10872,6 @@ window.BOOK_CHAPTERS = [
             "text": "Việc điều trị được thực hiện bằng amiloride hoặc triamterene."
           },
           {
-            "type": "image",
-            "file": "img_204.jpg",
-            "width": 226,
-            "height": 131,
-            "figureCode": "Hình tr.1598",
-            "caption": "Hình minh họa: Câu 38–39: 4% Liệu pháp ức chế men chuyển angiotensin (tr. 1598)",
-            "chapter": "6",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
-          },
-          {
             "type": "paragraph",
             "text": "Hội chứng Liddle 28 29 30 31 32 33 34 35 36 37 38"
           },
@@ -12585,26 +10943,6 @@ window.BOOK_CHAPTERS = [
             "text": "Thừa nước (bệnh nhân thường bị tăng thể tích máu và phù nề) Tăng aldosteron thứ phát: suy tim, xơ gan, hội chứng thận hư. IV dextrose chứng khát nước do tâm lý Sách giáo khoa Sách giáo khoa năng suất cao Sách giáo khoa mở rộng Phương tiện truyền thông"
           },
           {
-            "type": "image",
-            "file": "img_205.jpg",
-            "width": 226,
-            "height": 131,
-            "figureCode": "Hình tr.1607",
-            "caption": "Hình minh họa: Câu 40–41: Quan trọng với tôi Ít quan trọng hơn Nếu độ thẩm (tr. 1607)",
-            "chapter": "6",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
-          },
-          {
-            "type": "image",
-            "file": "img_206.jpg",
-            "width": 226,
-            "height": 129,
-            "figureCode": "Hình tr.1607",
-            "caption": "Hình minh họa: Câu 40–41: Quan trọng với tôi Ít quan trọng hơn Nếu độ thẩm (tr. 1607)",
-            "chapter": "6",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
-          },
-          {
             "type": "paragraph",
             "text": "Hiểu về hạ natri máu Từ số 0 đến chung kết - YouTube Hội chứng tiết hormone chống bài niệu không phù hợp (SIADH) 5 0 17 1 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25"
           },
@@ -12626,7 +10964,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "http://www.fda.gov/Drugs/DrugSafety/ucm446845.htm ăng thẩm thấu không nhiễm ceton 86% Nhiễm toan ceton do đường huyết bình thường Nhiễm toan ceton do đói 9% 1% Nhiễm trùng đường tiết niệu Nhiễm toan ceton do đường huyết bình thường Vấn đề này có thể tránh được bằng cách giảm liều thuốc ức chế SGLT-2 khi bệnh nhân đạt được mục tiêu kiểm soát đường huyết."
+            "text": "ăng thẩm thấu không nhiễm ceton 86% Nhiễm toan ceton do đường huyết bình thường Nhiễm toan ceton do đói 9% 1% Nhiễm trùng đường tiết niệu Nhiễm toan ceton do đường huyết bình thường Vấn đề này có thể tránh được bằng cách giảm liều thuốc ức chế SGLT-2 khi bệnh nhân đạt được mục tiêu kiểm soát đường huyết."
           },
           {
             "type": "subheading",
@@ -12655,16 +10993,6 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "về độ thẩm thấu nước tiểu: Độ thẩm thấu nước tiểu cao bất thường (>100 mOsm/kg) so với độ thẩm thấu huyết thanh, vì bình thường thận sẽ làm loãng nước tiểu khi độ thẩm thấu huyết thanh thấp. Nồng độ natri trong nước tiểu: Nồng độ natri trong nước tiểu thường cao (>40 mmol/L) do tác động của ADH lên các ống thận. Sự quản lý *BNF (Cẩm nang thuốc quốc gia Anh) cho biết điều này đã được báo cáo với glimepiride và glipizide."
-          },
-          {
-            "type": "image",
-            "file": "img_207.jpg",
-            "width": 226,
-            "height": 131,
-            "figureCode": "Hình tr.1623",
-            "caption": "Hình minh họa: Câu 40–41: Quan trọng với tôi Ít quan trọng hơn Nếu độ thẩm (tr. 1623)",
-            "chapter": "6",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
           },
           {
             "type": "paragraph",
@@ -12707,7 +11035,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "serum potassium is often high on admission despite total body potassium being low Ví dụ về phác đồ bù dịch của JBDS cho bệnh nhân có huyết áp tâm thu lúc nhập viện từ 90mmHg trở lên. Dịch Âm lượng Dung dịch natri clorua 0,9% (1 lít) 1000ml trong giờ đầu tiên 0,9% natri clorua 1L với kali clorua 0,9% natri clorua 1L với kali clorua 0,9% natri clorua 1L với kali clorua 0,9% natri clorua 1L với kali clorua 0,9% natri clorua 1L với kali clorua Xin lưu ý rằng việc truyền dịch chậm hơn có thể được chỉ định ở người trẻ tuổi (18-25 tuổi) vì họ có nguy cơ phù não cao hơn. Hướng dẫn về kali của JBDS Nồng độ kali trong 24 giờ đầu tiên giờ (mmol/L) Trên 5,5 Không Nồng độ kali trong máu thường giảm nhanh sau khi điều trị bằng insulin, dẫn đến hạ kali máu. Do đó, có thể cần bổ sung kali vào dịch truyền thay thế. Nếu tốc độ truyền kali lớn hơn 20 mmol/giờ, cần theo dõi tim mạch. Nên tiếp tục sử dụng insulin tác dụng kéo dài, ngừng sử dụng insulin tác dụng ngắn. 1000ml trong 2 ngày tiếp theo giờ 1000ml trong 2 ngày tiếp theo giờ 1000ml trong 4 ngày tiếp theo giờ 1000ml trong 4 ngày tiếp theo giờ 1000ml trong 6 ngày tiếp theo giờ Bổ sung kali tính bằng mmol/L dung dịch truyền Nồng độ kali trong 24 giờ đầu (mmol/L) 3.5-5.5 40 Dưới 3,5 Cần xem xét lại tình trạng bệnh nhân cấp cao vì cần bổ sung kali. Nghị quyết Quá trình hồi phục DKA được định nghĩa như sau:"
+            "text": "serum potassium is often high on admission despite total body potassium being low Ví dụ về phác đồ bù dịch của JBDS cho bệnh nhân có huyết áp tâm thu lúc nhập viện từ 90mmHg trở lên. Dịch Âm lượng Dung dịch natri clorua 0,9% (1 lít) 1000ml trong giờ đầu tiên 0,9% natri clorua 1L với kali clorua 0,9% natri clorua 1L với kali clorua 0,9% natri clorua 1L với kali clorua 0,9% natri clorua 1L với kali clorua 0,9% natri clorua 1L với kali clorua Xin lưu ý rằng việc truyền dịch chậm hơn có thể được chỉ định ở người trẻ tuổi (18-25 tuổi) vì họ có nguy cơ phù não cao hơn. Hướng dẫn về kali của JBDS Nồng độ kali trong 24 giờ đầu tiên giờ (mmol/L) Trên 5,5 Không Nồng độ kali trong máu thường giảm nhanh sau khi điều trị bằng insulin, dẫn đến hạ kali máu. Do đó, có thể cần bổ sung kali vào dịch truyền thay thế. Nếu tốc độ truyền kali lớn hơn 20 mmol/giờ, cần theo dõi tim mạch. Nên tiếp tục sử dụng insulin tác dụng kéo dài, ngừng sử dụng insulin tác dụng ngắn. 1000ml trong 2 ngày tiếp theo giờ 1000ml trong 2 ngày tiếp theo giờ 1000ml trong 4 ngày tiếp theo giờ 1000ml trong 4 ngày tiếp theo giờ 1000ml trong 6 ngày tiếp theo giờ Bổ sung kali tính bằng mmol/L dung dịch truyền Nồng độ kali trong 24 giờ đầu (mmol/L) 3.5-5.5 40 Dưới 3,5 Cần xem xét lại tình trạng bệnh nhân cấp cao vì cần bổ sung kali. Tiêu chuẩn hồi phục DKA được định nghĩa như sau:"
           },
           {
             "type": "paragraph",
@@ -12723,7 +11051,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "trình điều trị: ứ huyết dạ dày, huyết khối tắc mạch. Loạn nhịp tim thứ phát do tăng kali máu/hạ kali máu do điều trị không đúng cách: phù não*, hạ kali máu, hạ đường huyết, hội chứng suy hô hấp cấp tính, tổn thương thận cấp tính Theo dõi các dấu hiệu thần kinh, đau đầu, cáu gắt, rối loạn thị giác, các triệu chứng thần kinh khu trú, v.v. Thường xuất hiện sau 4-12 giờ kể từ khi bắt đầu điều trị nhưng có thể xuất hiện bất cứ lúc nào. Nếu có bất kỳ nghi ngờ nào, cần chụp CT sọ não và tham khảo ý kiến bác sĩ chuyên khoa."
+            "text": "Quá trình điều trị: ứ huyết dạ dày, huyết khối tắc mạch. Loạn nhịp tim thứ phát do tăng kali máu/hạ kali máu do điều trị không đúng cách: phù não*, hạ kali máu, hạ đường huyết, hội chứng suy hô hấp cấp tính, tổn thương thận cấp tính Theo dõi các dấu hiệu thần kinh, đau đầu, cáu gắt, rối loạn thị giác, các triệu chứng thần kinh khu trú, v.v. Thường xuất hiện sau 4-12 giờ kể từ khi bắt đầu điều trị nhưng có thể xuất hiện bất cứ lúc nào. Nếu có bất kỳ nghi ngờ nào, cần chụp CT sọ não và tham khảo ý kiến bác sĩ chuyên khoa."
           },
           {
             "type": "paragraph",
@@ -12751,7 +11079,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "serum potassium is often high on admission despite total body potassium being low Ví dụ về phác đồ bù dịch của JBDS cho bệnh nhân có huyết áp tâm thu lúc nhập viện từ 90mmHg trở lên. Dịch Âm lượng Dung dịch natri clorua 0,9% (1 lít) 1000ml trong giờ đầu tiên 0,9% natri clorua 1L với kali clorua 0,9% natri clorua 1L với kali clorua 0,9% natri clorua 1L với kali clorua 0,9% natri clorua 1L với kali clorua 0,9% natri clorua 1L với kali clorua Xin lưu ý rằng việc truyền dịch chậm hơn có thể được chỉ định ở người trẻ tuổi (18-25 tuổi) vì họ có nguy cơ phù não cao hơn. Hướng dẫn về kali của JBDS Nồng độ kali trong 24 giờ đầu tiên giờ (mmol/L) Trên 5,5 Không Nồng độ kali trong máu thường giảm nhanh sau khi điều trị bằng insulin, dẫn đến hạ kali máu. Do đó, có thể cần bổ sung kali vào dịch truyền thay thế. Nếu tốc độ truyền kali lớn hơn 20 mmol/giờ, cần theo dõi tim mạch. Nên tiếp tục sử dụng insulin tác dụng kéo dài, ngừng sử dụng insulin tác dụng ngắn. 1000ml trong 2 ngày tiếp theo giờ 1000ml trong 2 ngày tiếp theo giờ 1000ml trong 4 ngày tiếp theo giờ 1000ml trong 4 ngày tiếp theo giờ 1000ml trong 6 ngày tiếp theo giờ Bổ sung kali tính bằng mmol/L dung dịch truyền Nồng độ kali trong 24 giờ đầu (mmol/L) 3.5-5.5 40 Dưới 3,5 Cần xem xét lại tình trạng bệnh nhân cấp cao vì cần bổ sung kali. Nghị quyết Quá trình hồi phục DKA được định nghĩa như sau:"
+            "text": "serum potassium is often high on admission despite total body potassium being low Ví dụ về phác đồ bù dịch của JBDS cho bệnh nhân có huyết áp tâm thu lúc nhập viện từ 90mmHg trở lên. Dịch Âm lượng Dung dịch natri clorua 0,9% (1 lít) 1000ml trong giờ đầu tiên 0,9% natri clorua 1L với kali clorua 0,9% natri clorua 1L với kali clorua 0,9% natri clorua 1L với kali clorua 0,9% natri clorua 1L với kali clorua 0,9% natri clorua 1L với kali clorua Xin lưu ý rằng việc truyền dịch chậm hơn có thể được chỉ định ở người trẻ tuổi (18-25 tuổi) vì họ có nguy cơ phù não cao hơn. Hướng dẫn về kali của JBDS Nồng độ kali trong 24 giờ đầu tiên giờ (mmol/L) Trên 5,5 Không Nồng độ kali trong máu thường giảm nhanh sau khi điều trị bằng insulin, dẫn đến hạ kali máu. Do đó, có thể cần bổ sung kali vào dịch truyền thay thế. Nếu tốc độ truyền kali lớn hơn 20 mmol/giờ, cần theo dõi tim mạch. Nên tiếp tục sử dụng insulin tác dụng kéo dài, ngừng sử dụng insulin tác dụng ngắn. 1000ml trong 2 ngày tiếp theo giờ 1000ml trong 2 ngày tiếp theo giờ 1000ml trong 4 ngày tiếp theo giờ 1000ml trong 4 ngày tiếp theo giờ 1000ml trong 6 ngày tiếp theo giờ Bổ sung kali tính bằng mmol/L dung dịch truyền Nồng độ kali trong 24 giờ đầu (mmol/L) 3.5-5.5 40 Dưới 3,5 Cần xem xét lại tình trạng bệnh nhân cấp cao vì cần bổ sung kali. Tiêu chuẩn hồi phục DKA được định nghĩa như sau:"
           },
           {
             "type": "paragraph",
@@ -12767,7 +11095,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "trình điều trị: ứ huyết dạ dày, huyết khối tắc mạch. Loạn nhịp tim thứ phát do tăng kali máu/hạ kali máu do điều trị không đúng cách: phù não*, hạ kali máu, hạ đường huyết, hội chứng suy hô hấp cấp tính, tổn thương thận cấp tính Theo dõi các dấu hiệu thần kinh, đau đầu, cáu gắt, rối loạn thị giác, các triệu chứng thần kinh khu trú, v.v. Thường xuất hiện sau 4-12 giờ kể từ khi bắt đầu điều trị nhưng có thể xuất hiện bất cứ lúc nào. Nếu có bất kỳ nghi ngờ nào, cần chụp CT sọ não và tham khảo ý kiến bác sĩ chuyên khoa."
+            "text": "Quá trình điều trị: ứ huyết dạ dày, huyết khối tắc mạch. Loạn nhịp tim thứ phát do tăng kali máu/hạ kali máu do điều trị không đúng cách: phù não*, hạ kali máu, hạ đường huyết, hội chứng suy hô hấp cấp tính, tổn thương thận cấp tính Theo dõi các dấu hiệu thần kinh, đau đầu, cáu gắt, rối loạn thị giác, các triệu chứng thần kinh khu trú, v.v. Thường xuất hiện sau 4-12 giờ kể từ khi bắt đầu điều trị nhưng có thể xuất hiện bất cứ lúc nào. Nếu có bất kỳ nghi ngờ nào, cần chụp CT sọ não và tham khảo ý kiến bác sĩ chuyên khoa."
           }
         ]
       },
@@ -12877,16 +11205,6 @@ window.BOOK_CHAPTERS = [
             "text": "Việc điều chỉnh phải được thực hiện từ từ để tránh gây ra bệnh thoái hóa myelin cầu não trung tâm; hạn chế dịch truyền; demeclocycline: làm giảm khả năng đáp ứng của các tế bào ống góp với ADH. Các chất đối kháng thụ thể ADH (vasopressin) đã được phát triển."
           },
           {
-            "type": "image",
-            "file": "img_208.jpg",
-            "width": 226,
-            "height": 131,
-            "figureCode": "Hình tr.1651",
-            "caption": "Hình minh họa: Câu 43–43: Hội chứng tiết ADH không phù hợp Hội chứng tiết (tr. 1651)",
-            "chapter": "6",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
-          },
-          {
             "type": "paragraph",
             "text": "Hội chứng tiết hormone chống bài niệu không phù hợp (SIADH) 11 2 Hiện tượng thẩm thấu - YouTube 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43"
           }
@@ -12927,17 +11245,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Sơ đồ Venn thể hiện cách các nguyên nhân khác nhau gây rối loạn chức năng tuyến giáp có thể biểu hiện. Lưu ý rằng nhiều nguyên nhân gây suy giáp có thể có giai đoạn nhiễm độc tuyến giáp ban đầu. Suy giáp thứ phát (hiếm gặp) Do suy tuyến yên Các điều kiện liên quan khác Hội chứng Down hội chứng Turner bệnh celiac Q Sách giáo khoa Sách giáo khoa năng suất cao Sách giáo khoa mở rộng Phương tiện truyền thông"
-          },
-          {
-            "type": "image",
-            "file": "img_209.jpg",
-            "width": 226,
-            "height": 130,
-            "figureCode": "Hình tr.1659",
-            "caption": "Hình minh họa: Câu 44–45: Suy giáp: nguyên nhân Suy giáp ảnh hưởng đến (tr. 1659)",
-            "chapter": "6",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
+            "text": "Sơ đồ Venn thể hiện cách các nguyên nhân khác nhau gây rối loạn chức năng tuyến giáp có thể biểu hiện. Lưu ý rằng nhiều nguyên nhân gây suy giáp có thể có giai đoạn nhiễm độc tuyến giáp ban đầu. Suy giáp thứ phát (hiếm gặp) Do suy tuyến yên Các điều kiện liên quan khác Hội chứng Down hội chứng Turner bệnh celiac Sách giáo khoa mở rộng Phương tiện truyền thông"
           },
           {
             "type": "paragraph",
@@ -12992,16 +11300,6 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "đau đầu. rối loạn thị giác (điển hình là bán manh hai bên thái dương (trường thị giác bên) hoặc bán manh góc phần tư thái dương trên), các triệu chứng và dấu hiệu của suy tuyến yên. Sự quản lý"
-          },
-          {
-            "type": "image",
-            "file": "img_210.jpg",
-            "width": 242,
-            "height": 140,
-            "figureCode": "Hình tr.1670",
-            "caption": "Hình minh họa: Câu 45–46: U tuyến yên tiết prolactin U tuyến yên tiết (tr. 1670)",
-            "chapter": "7",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
           },
           {
             "type": "paragraph",
@@ -13127,28 +11425,8 @@ window.BOOK_CHAPTERS = [
             "text": "Thừa nước (bệnh nhân thường bị tăng thể tích máu và phù nề) Tăng aldosteron thứ phát: suy tim, xơ gan, hội chứng thận hư. IV dextrose chứng khát nước do tâm lý"
           },
           {
-            "type": "image",
-            "file": "img_211.jpg",
-            "width": 226,
-            "height": 130,
-            "figureCode": "Hình tr.1690",
-            "caption": "Hình minh họa: Câu 47–47: Hạ natri máu Hạ natri máu có thể do thừa nước (tr. 1690)",
-            "chapter": "7",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
-          },
-          {
             "type": "paragraph",
             "text": "Hạ natri máu - phân loại, nguyên nhân, sinh lý bệnh, điều trị Armando Hasudungan - YouTube Hiểu về hạ natri máu Từ số 0 đến chung kết - YouTube"
-          },
-          {
-            "type": "image",
-            "file": "img_212.jpg",
-            "width": 226,
-            "height": 130,
-            "figureCode": "Hình tr.1691",
-            "caption": "Hình minh họa: Câu 47–47: Hạ natri máu Hạ natri máu có thể do thừa nước (tr. 1691)",
-            "chapter": "7",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
           },
           {
             "type": "paragraph",
@@ -13184,16 +11462,6 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "Tình trạng bệnh lý phức tạp này cần được nghiên cứu để tìm ra nguyên nhân cơ bản gây hạ magiê máu và hạ canxi máu ở một bệnh nhân mắc bệnh lý đường tiêu hóa nghiêm trọng. Với việc bổ sung vitamin D thường xuyên, nguyên nhân này khó có thể là do thiếu magiê. Chức năng thận của bệnh nhân cũng nằm trong giới hạn bình thường. Mặc dù nồng độ hormone tuyến cận giáp thấp, nguyên nhân cơ bản có thể là do hấp thu magiê không đủ do xơ cứng hệ thống đường tiêu hóa, dẫn đến giảm tiết hormone tuyến cận giáp. Tiền sử bệnh không cho thấy dấu hiệu của suy tuyến cận giáp nguyên phát hoặc viêm tụy mãn tính. ết hợp với nồng độ hormone tuyến cận giáp sẽ giúp xác định nguyên nhân gây hạ canxi máu trong phần lớn các trường hợp. Nguyên nhân Thiếu vitamin D (loãng xương), bệnh thận mãn tính, suy tuyến cận giáp (ví dụ: sau phẫu thuật tuyến giáp/tuyến cận giáp), giả suy tuyến cận giáp (tế bào đích không nhạy cảm với PTH), tiêu cơ vân (giai đoạn đầu), thiếu magiê (do cơ quan đích kháng PTH), truyền máu khối lượng lớn. viêm tụy cấp tính 9% Bổ sung vitamin D không đầy đủ Suy thận mãn tính 3% 2% Viêm tụy mãn tính Quan trọng với tôi Ít quan trọng hơn Việc mẫu máu bị nhiễm EDTA cũng có thể dẫn đến kết quả đo nồng độ canxi thấp sai lệch. Sự quản lý"
-          },
-          {
-            "type": "image",
-            "file": "img_213.jpg",
-            "width": 226,
-            "height": 131,
-            "figureCode": "Hình tr.1699",
-            "caption": "Hình minh họa: Câu 48–49: Hạ canxi máu: nguyên nhân và cách điều trị Tiền (tr. 1699)",
-            "chapter": "7",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
           },
           {
             "type": "paragraph",
@@ -13395,7 +11663,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Nguồn: http://www.diabetes.org.uk/Documents/Position%20statements/JBDS-IP-HHS-Adults.pdf ờng huyết thẩm thấu cao (HHS) là một trường hợp cấp cứu y tế khó điều trị và có tỷ lệ tử vong đáng kể (lên đến 20%). Tăng đường huyết dẫn đến lợi tiểu thẩm thấu, mất nước nghiêm trọng và thiếu hụt chất điện giải. HHS thường xuất hiện ở người cao tuổi mắc bệnh tiểu đường type 2 (T2DM). Sinh lý bệnh của tăng đường huyết tăng độ thẩm thấu huyết thanh lợi tiểu thẩm thấu giảm thể tích tuần hoàn nghiêm trọng Các yếu tố gây ra bệnh lý kèm theo chứng mất trí nhớ thuốc an thần Đặc điểm lâm sàng Trong khi DKA xuất hiện trong vòng vài giờ sau khi khởi phát, HHS diễn tiến trong nhiều ngày, và do đó, tình trạng mất nước và rối loạn chuyển hóa có thể là những hậu quả nghiêm trọng hơn của việc mất dịch."
+            "text": "Nguồn: ờng huyết thẩm thấu cao (HHS) là một trường hợp cấp cứu y tế khó điều trị và có tỷ lệ tử vong đáng kể (lên đến 20%). Tăng đường huyết dẫn đến lợi tiểu thẩm thấu, mất nước nghiêm trọng và thiếu hụt chất điện giải. HHS thường xuất hiện ở người cao tuổi mắc bệnh tiểu đường type 2 (T2DM). Sinh lý bệnh của tăng đường huyết tăng độ thẩm thấu huyết thanh lợi tiểu thẩm thấu giảm thể tích tuần hoàn nghiêm trọng Các yếu tố gây ra bệnh lý kèm theo chứng mất trí nhớ thuốc an thần Đặc điểm lâm sàng Trong khi DKA xuất hiện trong vòng vài giờ sau khi khởi phát, HHS diễn tiến trong nhiều ngày, và do đó, tình trạng mất nước và rối loạn chuyển hóa có thể là những hậu quả nghiêm trọng hơn của việc mất dịch."
           },
           {
             "type": "paragraph",
@@ -13671,26 +11939,6 @@ window.BOOK_CHAPTERS = [
             "text": "Thuốc lợi tiểu quai như furosemide đôi khi được sử dụng trong trường hợp tăng canxi máu, đặc biệt ở những bệnh nhân không dung nạp được việc bù dịch tích cực. Tuy nhiên, cần thận trọng khi sử dụng vì chúng có thể làm trầm trọng thêm tình trạng rối loạn điện giải và giảm thể tích tuần hoàn."
           },
           {
-            "type": "image",
-            "file": "img_214.jpg",
-            "width": 226,
-            "height": 131,
-            "figureCode": "Hình tr.1767",
-            "caption": "Hình minh họa: Câu 54–54: Tăng canxi huyết: cách điều trị Điều trị ban đầu (tr. 1767)",
-            "chapter": "7",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
-          },
-          {
-            "type": "image",
-            "file": "img_215.jpg",
-            "width": 226,
-            "height": 129,
-            "figureCode": "Hình tr.1767",
-            "caption": "Hình minh họa: Câu 54–54: Tăng canxi huyết: cách điều trị Điều trị ban đầu (tr. 1767)",
-            "chapter": "7",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
-          },
-          {
             "type": "paragraph",
             "text": "Tăng canxi huyết Hiện tượng thẩm thấu - YouTube 1 2 3 4 5 6 7 8 9 10 11 12 13 14 1 0 0 1"
           }
@@ -13778,7 +12026,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u7_s10",
         "code": "7.10",
-        "title": "Câu 56: × Không cần thay đổi gì cả",
+        "title": "Câu 56: Như đã nêu",
         "blocks": [
           {
             "type": "subheading",
@@ -13904,26 +12152,6 @@ window.BOOK_CHAPTERS = [
             "text": "Các biến chứng bao gồm vôi hóa thận và sỏi thận. 67% Nhiễm toan ống thận loại 4 6% Hội chứng Gitelman 17% Suy tuyến thượng thận Các nguyên nhân bao gồm vô căn, viêm khớp dạng thấp, lupus ban đỏ hệ thống (SLE), hội chứng Sjogren, nhiễm độc amphotericin B, bệnh thận do thuốc giảm đau. Bệnh RTA loại 2 (ống lượn Hội chứng RTA loại 3 (hỗn hợp) cực kỳ hiếm gặp, do thiếu hụt men carbonic anhydrase II gây ra tình trạng hạ kali máu. Sự giảm aldosterone trong RTA loại 4 (tăng kali máu) dẫn đến giảm bài tiết amoni ở ống lượn gần. Các nguyên nhân gây tăng kali máu bao gồm suy giảm chức năng aldosteron, bệnh tiểu đường. Q gần): giảm tái hấp thu HCO3- ở ống lượn gần gây hạ kali máu. Biến chứng bao gồm nhuyễn xương. Nguyên nhân bao gồm vô căn, là một phần của hội chứng Fanconi, bệnh Wilson, bệnh cystinosis, thuốc tetracycline lỗi thời, thuốc ức chế carbonic anhydrase (acetazolamide, topiramate). Sách giáo khoa Sách giáo khoa năng suất cao Sách giáo khoa mở rộng Phương tiện truyền thông"
           },
           {
-            "type": "image",
-            "file": "img_216.jpg",
-            "width": 226,
-            "height": 131,
-            "figureCode": "Hình tr.1802",
-            "caption": "Hình minh họa: Câu 57–58: Nhiễm toan ống thận Cả ba loại nhiễm toan ống (tr. 1802)",
-            "chapter": "7",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
-          },
-          {
-            "type": "image",
-            "file": "img_217.jpg",
-            "width": 226,
-            "height": 131,
-            "figureCode": "Hình tr.1802",
-            "caption": "Hình minh họa: Câu 57–58: Nhiễm toan ống thận Cả ba loại nhiễm toan ống (tr. 1802)",
-            "chapter": "7",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
-          },
-          {
             "type": "paragraph",
             "text": "Nhiễm toan ống thận DirtyUSMLE - YouTube 1 2 3 4 8 0 41 4"
           },
@@ -13976,16 +12204,6 @@ window.BOOK_CHAPTERS = [
             "text": "Lựa chọn 5: Siêu âm có thể được chỉ định ở những bệnh nhân có đau vùng chậu bất thường, phì đại hoặc có khối u ở các cơ quan vùng chậu khi khám, hoặc có dấu hiệu tăng androgen (ví dụ: hội chứng buồng trứng đa nang, u androgen), nhưng không có dấu hiệu nào trong số đó được thấy ở bệnh nhân này. ước và sự giải phóng của nó được kiểm soát bởi nhiều yếu tố sinh lý khác nhau. Dopamine đóng vai trò là yếu tố ức chế giải phóng prolactin chính, do đó các chất chủ vận dopamine như bromocriptine có thể được sử dụng để kiểm soát chứng tiết sữa bất thường. Điều quan trọng là phải phân biệt nguyên nhân gây ra chứng tiết sữa bất thường (do tác động của prolactin lên mô vú) với nguyên nhân gây ra chứng vú to ở nam giới. Các triệu chứng của tình trạng dư thừa prolactin ở nam giới: liệt dương, giảm ham muốn tình dục, tiết sữa bất thường; ở nữ giới: vô kinh, tiết sữa bất thường. Nguyên nhân gây tăng prolactin u tuyến yên tiết prolactin mang thai Estrogen sinh lý: căng thẳng, tập thể dục, giấc ngủ; bệnh to đầu chi: 1/3 bệnh nhân; hội chứng buồng trứng đa nang; suy giáp nguyên phát (do hormone giải phóng thyrotropin); (TRH) kích thích giải phóng prolactin) Nguyên nhân gây tăng prolactin do thuốc Metoclopramide, domperidone, phenothiazine, haloperidol (rất hiếm gặp): SSRI, opioid"
           },
           {
-            "type": "image",
-            "file": "img_218.jpg",
-            "width": 226,
-            "height": 131,
-            "figureCode": "Hình tr.1811",
-            "caption": "Hình minh họa: Câu 57–58: Nhiễm toan ống thận Cả ba loại nhiễm toan ống (tr. 1811)",
-            "chapter": "7",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
-          },
-          {
             "type": "paragraph",
             "text": "U tuyến yên tiết prolactin Hiện tượng thẩm thấu - YouTube 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 3 0"
           }
@@ -14027,26 +12245,6 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "thiazide thuốc kháng axit chứa canxi mất nước Bệnh Addison Bệnh Paget ở xương thường không ảnh"
-          },
-          {
-            "type": "image",
-            "file": "img_219.jpg",
-            "width": 242,
-            "height": 139,
-            "figureCode": "Hình tr.1820",
-            "caption": "Hình minh họa: Câu 59–60: Tăng canxi huyết: nguyên nhân Hai nguyên nhân (tr. 1820)",
-            "chapter": "7",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
-          },
-          {
-            "type": "image",
-            "file": "img_220.jpg",
-            "width": 242,
-            "height": 139,
-            "figureCode": "Hình tr.1821",
-            "caption": "Hình minh họa: Câu 59–60: Tăng canxi huyết: nguyên nhân Hai nguyên nhân (tr. 1821)",
-            "chapter": "7",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
           },
           {
             "type": "paragraph",
@@ -14154,26 +12352,6 @@ window.BOOK_CHAPTERS = [
             "text": "U tuyến thượng thận: phẫu thuật (cắt bỏ tuyến thượng thận nội soi) Tăng sản vỏ thượng thận hai bên: thuốc đối kháng aldosterone, ví dụ như spironolactone Liên kết Hiệp hội Nội tiết 16 13 2016: Quản lý bệnh cường aldosteron nguyên phát: Phát hiện ca bệnh, chẩn đoán và điều trị Phương tiện truyền thông"
           },
           {
-            "type": "image",
-            "file": "img_222.jpg",
-            "width": 226,
-            "height": 130,
-            "figureCode": "Hình tr.1836",
-            "caption": "Hình minh họa: Câu 60–61: Quan trọng với tôi Ít quan trọng hơn Thông tin về (tr. 1836)",
-            "chapter": "7",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
-          },
-          {
-            "type": "image",
-            "file": "img_223.jpg",
-            "width": 226,
-            "height": 131,
-            "figureCode": "Hình tr.1836",
-            "caption": "Hình minh họa: Câu 60–61: Quan trọng với tôi Ít quan trọng hơn Thông tin về (tr. 1836)",
-            "chapter": "7",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
-          },
-          {
             "type": "paragraph",
             "text": "Tăng aldosteron máu và hội chứng Conn Từ số 0 đến chung kết - YouTube 1 2 3 4 5 5 0 14 1"
           },
@@ -14223,16 +12401,6 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "Bệnh nhiễm toan ống thận loại 4 có liên quan đến tăng kali máu Sách giáo khoa Sách giáo khoa năng suất cao Sách giáo khoa mở rộng Phương tiện truyền thông"
-          },
-          {
-            "type": "image",
-            "file": "img_224.jpg",
-            "width": 226,
-            "height": 131,
-            "figureCode": "Hình tr.1845",
-            "caption": "Hình minh họa: Câu 61–62: hạ kali máu và tăng huyết áp Hypokalaemia and (tr. 1845)",
-            "chapter": "7",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
           },
           {
             "type": "paragraph",
@@ -14300,7 +12468,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Nguyên tắc chính trong quản lý bù dịch: Hầu hết bệnh nhân DKA Ví dụ về phác đồ bù dịch của JBDS cho bệnh nhân có huyết áp tâm thu lúc nhập viện từ 90mmHg trở lên. Dịch Âm lượng Dung dịch natri clorua 0,9% (1 lít) 1000ml trong giờ đầu tiên 0,9% natri clorua 1L với kali clorua 0,9% natri clorua 1L với kali clorua 0,9% natri clorua 1L với kali clorua đều bị mất khoảng 5-8 lít dịch; ban đầu nên sử dụng dung dịch muối đẳng trương, ngay cả khi bệnh nhân bị nhiễm toan nặng. Vui lòng xem ví dụ về chế độ truyền dịch bên dưới. insulin Nên bắt đầu truyền dịch tĩnh mạch với liều 0,1 đơn vị/kg/giờ khi lượng đường huyết < 14 mmol/l. Ngoài ra, nên truyền dịch glucose 10% với tốc độ 125 ml/giờ cùng với dung dịch natri 0,9%. Chế độ clorua điều chỉnh rối loạn điện giải. Nồng độ kali huyết thanh thường cao khi nhập viện mặc dù tổng lượng kali trong cơ thể thấp. Nồng độ này thường giảm nhanh sau khi điều trị bằng insulin, dẫn đến hạ kali máu. Do đó, có thể cần bổ sung kali vào dịch truyền thay thế. Nếu tốc độ truyền kali lớn hơn 20 mmol/giờ, thì cần theo dõi tim mạch. Nên tiếp tục sử dụng insulin tác dụng kéo dài, ngừng sử dụng insulin tác dụng ngắn. 1000ml trong 2 ngày tiếp theo giờ 1000ml trong 2 ngày tiếp theo giờ 1000ml trong 4 ngày tiếp theo giờ Dịch Âm lượng 0,9% natri clorua 1L với kali clorua 0,9% natri clorua 1L với kali clorua Xin lưu ý rằng việc truyền dịch chậm hơn có thể được chỉ định ở người trẻ tuổi (18-25 tuổi) vì họ có nguy cơ phù não cao hơn. Hướng dẫn về kali của JBDS Nồng độ kali trong 24 giờ đầu (mmol/L) Trên 5,5 Không 3.5-5.5 40 Dưới 3,5 Cần xem xét lại tình trạng bệnh nhân cấp cao vì cần bổ sung kali. Nghị quyết Quá trình hồi phục DKA được định nghĩa như sau:"
+            "text": "Nguyên tắc chính trong quản lý bù dịch: Hầu hết bệnh nhân DKA Ví dụ về phác đồ bù dịch của JBDS cho bệnh nhân có huyết áp tâm thu lúc nhập viện từ 90mmHg trở lên. Dịch Âm lượng Dung dịch natri clorua 0,9% (1 lít) 1000ml trong giờ đầu tiên 0,9% natri clorua 1L với kali clorua 0,9% natri clorua 1L với kali clorua 0,9% natri clorua 1L với kali clorua đều bị mất khoảng 5-8 lít dịch; ban đầu nên sử dụng dung dịch muối đẳng trương, ngay cả khi bệnh nhân bị nhiễm toan nặng. Vui lòng xem ví dụ về chế độ truyền dịch bên dưới. insulin Nên bắt đầu truyền dịch tĩnh mạch với liều 0,1 đơn vị/kg/giờ khi lượng đường huyết < 14 mmol/l. Ngoài ra, nên truyền dịch glucose 10% với tốc độ 125 ml/giờ cùng với dung dịch natri 0,9%. Chế độ clorua điều chỉnh rối loạn điện giải. Nồng độ kali huyết thanh thường cao khi nhập viện mặc dù tổng lượng kali trong cơ thể thấp. Nồng độ này thường giảm nhanh sau khi điều trị bằng insulin, dẫn đến hạ kali máu. Do đó, có thể cần bổ sung kali vào dịch truyền thay thế. Nếu tốc độ truyền kali lớn hơn 20 mmol/giờ, thì cần theo dõi tim mạch. Nên tiếp tục sử dụng insulin tác dụng kéo dài, ngừng sử dụng insulin tác dụng ngắn. 1000ml trong 2 ngày tiếp theo giờ 1000ml trong 2 ngày tiếp theo giờ 1000ml trong 4 ngày tiếp theo giờ Dịch Âm lượng 0,9% natri clorua 1L với kali clorua 0,9% natri clorua 1L với kali clorua Xin lưu ý rằng việc truyền dịch chậm hơn có thể được chỉ định ở người trẻ tuổi (18-25 tuổi) vì họ có nguy cơ phù não cao hơn. Hướng dẫn về kali của JBDS Nồng độ kali trong 24 giờ đầu (mmol/L) Trên 5,5 Không 3.5-5.5 40 Dưới 3,5 Cần xem xét lại tình trạng bệnh nhân cấp cao vì cần bổ sung kali. Tiêu chuẩn hồi phục DKA được định nghĩa như sau:"
           },
           {
             "type": "paragraph",
@@ -14312,27 +12480,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "trình điều trị: ứ huyết dạ dày, huyết khối tắc mạch. Loạn nhịp tim thứ phát do tăng kali máu/hạ kali máu do điều trị không đúng cách: phù não*, hạ kali máu, hạ đường huyết, hội chứng suy hô hấp cấp tính, tổn thương thận cấp tính Hiệp hội điều trị nội trú bệnh tiểu đường Anh Quốc - Chăm sóc bệnh nhân nội trú 33 23 Nhóm Quản lý tình trạng nhiễm toan ceton do đái tháo đường ở người lớn Phương tiện truyền thông"
-          },
-          {
-            "type": "image",
-            "file": "img_225.jpg",
-            "width": 226,
-            "height": 130,
-            "figureCode": "Hình tr.1858",
-            "caption": "Hình minh họa: Câu 61–62: hạ kali máu và tăng huyết áp Hypokalaemia and (tr. 1858)",
-            "chapter": "7",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
-          },
-          {
-            "type": "image",
-            "file": "img_226.jpg",
-            "width": 226,
-            "height": 129,
-            "figureCode": "Hình tr.1858",
-            "caption": "Hình minh họa: Câu 61–62: hạ kali máu và tăng huyết áp Hypokalaemia and (tr. 1858)",
-            "chapter": "7",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
+            "text": "Quá trình điều trị: ứ huyết dạ dày, huyết khối tắc mạch. Loạn nhịp tim thứ phát do tăng kali máu/hạ kali máu do điều trị không đúng cách: phù não*, hạ kali máu, hạ đường huyết, hội chứng suy hô hấp cấp tính, tổn thương thận cấp tính Hiệp hội điều trị nội trú bệnh tiểu đường Anh Quốc - Chăm sóc bệnh nhân nội trú 33 23 Nhóm Quản lý tình trạng nhiễm toan ceton do đái tháo đường ở người lớn Phương tiện truyền thông"
           },
           {
             "type": "paragraph",
@@ -14395,7 +12543,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Hội chứng SIADH gây giữ nước tự do không phù hợp, dẫn đến nước tiểu cô đặc ngay cả khi đáng lẽ ra phải loãng; thông thường bệnh nhân có nồng độ natri/độ thẩm thấu huyết tương thấp với độ thẩm thấu nước tiểu cao bất thường ở trạng thái ban đầu — điều không được quan sát thấy ở đây — và sẽ không đáp ứng đáng kể với desmopressin. Thảo luận và cải thiện Thử nghiệm thiếu nước Xét nghiệm hạn chế nước được thiết kế để giúp đánh giá các bệnh nhân mắc chứng khát nước nhiều. Phương pháp ngăn bệnh nhân uống nước Yêu cầu bệnh nhân đi tiểu. nồng độ thẩm thấu nước tiểu và huyết tương hàng giờ Bắt đầu Áp suất thẩm thấu huyết tương. > 600 > 600 Bình thường Bình thường Tâm lý khát nước nhiều DI sọ não < 300 > 600 Cao < 300 < 300 Cao Bệnh đái tháo nhạt do thận Q Sách giáo khoa Sách giáo khoa năng suất cao Nước tiểu cuối cùng osm. Độ thẩm thấu của nước tiểu. sau DDAVP Thấp > 400 > 400 Sách giáo khoa mở rộng Phương tiện truyền thông Hiểu về bệnh đái tháo nhạt 3 0 Từ số 0 đến chung kết - YouTube Một cách tiếp cận đối với chứng đa niệu Thuốc mạnh - YouTube 1 0 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44 47 48 49 50 51 52 53 54 55 56 57 58 59 60 61 62 63"
+            "text": "Hội chứng SIADH gây giữ nước tự do không phù hợp, dẫn đến nước tiểu cô đặc ngay cả khi đáng lẽ ra phải loãng; thông thường bệnh nhân có nồng độ natri/độ thẩm thấu huyết tương thấp với độ thẩm thấu nước tiểu cao bất thường ở trạng thái ban đầu — điều không được quan sát thấy ở đây — và sẽ không đáp ứng đáng kể với desmopressin. Thảo luận và cải thiện Thử nghiệm thiếu nước Xét nghiệm hạn chế nước được thiết kế để giúp đánh giá các bệnh nhân mắc chứng khát nước nhiều. Phương pháp ngăn bệnh nhân uống nước Yêu cầu bệnh nhân đi tiểu. nồng độ thẩm thấu nước tiểu và huyết tương hàng giờ Bắt đầu Áp suất thẩm thấu huyết tương. > 600 > 600 Bình thường Bình thường Tâm lý khát nước nhiều DI sọ não < 300 > 600 Cao < 300 < 300 Cao Bệnh đái tháo nhạt do thận Nước tiểu cuối cùng osm. Độ thẩm thấu của nước tiểu. sau DDAVP Thấp > 400 > 400 Sách giáo khoa mở rộng Phương tiện truyền thông Hiểu về bệnh đái tháo nhạt 3 0 Từ số 0 đến chung kết - YouTube Một cách tiếp cận đối với chứng đa niệu Thuốc mạnh - YouTube 1 0 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44 47 48 49 50 51 52 53 54 55 56 57 58 59 60 61 62 63"
           },
           {
             "type": "subheading",
@@ -14472,7 +12620,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Sơ đồ Venn thể hiện cách các nguyên nhân khác nhau gây rối loạn chức năng tuyến giáp có thể biểu hiện. Lưu ý rằng nhiều nguyên nhân gây suy giáp có thể có giai đoạn nhiễm độc tuyến giáp ban đầu. Q Sách giáo khoa Sách giáo khoa năng suất cao Sách giáo khoa mở rộng 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27"
+            "text": "Sơ đồ Venn thể hiện cách các nguyên nhân khác nhau gây rối loạn chức năng tuyến giáp có thể biểu hiện. Lưu ý rằng nhiều nguyên nhân gây suy giáp có thể có giai đoạn nhiễm độc tuyến giáp ban đầu. Sách giáo khoa mở rộng 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27"
           },
           {
             "type": "subheading",
@@ -14528,16 +12676,6 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "Ngừng sử dụng carbimazole và cho dùng iốt phóng xạ. 3% Ngừng sử dụng carbimazole và chuyển sang dùng kháng sinh. 18% Giảm liều carbimazole 12% Tiếp tục sử dụng carbimazole 37% Kết quả phân tích tế bào máu bình thường, vì vậy cô ấy nên yên tâm và tiếp tục. Carbimazole. áp. Thuốc thường được dùng với liều cao trong 6 tuần cho đến khi bệnh nhân trở về trạng thái bình giáp, sau đó mới giảm liều. Cơ chế tác dụng Tác dụng phụ Bệnh mất bạch cầu hạt có thể truyền qua nhau thai, nhưng có thể được sử dụng ở liều thấp trong quá trình điều trị. mang thai Q Nếu xảy ra tình trạng giảm bạch cầu trung tính, cần ngừng sử dụng carbimazole và thay thế bằng propylthiouracil cho đến khi số lượng bạch cầu trung tính phục hồi, sau đó lên kế hoạch điều trị bằng iốt phóng xạ cho bệnh nhân. Thuốc này ngăn chặn peroxidase tuyến giáp liên kết và iốt hóa các gốc tyrosine trên thyroglobulin làm giảm sản xuất hormone tuyến giáp. Ngược lại, propylthiouracil, ngoài cơ chế tác động trung ương này, còn có tác động ngoại biên bằng cách ức chế 5'-deiodinase, làm giảm quá trình chuyển đổi T4 thành T3 ở ngoại vi. Sách giáo khoa Sách giáo khoa năng suất cao Sách giáo khoa mở rộng Phương tiện truyền thông"
-          },
-          {
-            "type": "image",
-            "file": "img_228.jpg",
-            "width": 226,
-            "height": 130,
-            "figureCode": "Hình tr.1885",
-            "caption": "Hình minh họa: Câu 65–66: Carbimazole Carbimazole được sử dụng trong điều (tr. 1885)",
-            "chapter": "7",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
           },
           {
             "type": "paragraph",
@@ -14715,36 +12853,6 @@ window.BOOK_CHAPTERS = [
             "text": "Hội chứng Cushing bị ức chế do các nguyên nhân khác (ví dụ: u tuyến thượng thận) Hội chứng ACTH lạc chỗ Sách giáo khoa Sách giáo khoa năng suất cao Sách giáo khoa mở rộng Phương tiện truyền thông"
           },
           {
-            "type": "image",
-            "file": "img_229.jpg",
-            "width": 226,
-            "height": 131,
-            "figureCode": "Hình tr.1917",
-            "caption": "Hình minh họa: Câu 67–68: Một người đàn ông 45 tuổi đến khám tại phòng khám (tr. 1917)",
-            "chapter": "7",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
-          },
-          {
-            "type": "image",
-            "file": "img_230.jpg",
-            "width": 226,
-            "height": 131,
-            "figureCode": "Hình tr.1917",
-            "caption": "Hình minh họa: Câu 67–68: Một người đàn ông 45 tuổi đến khám tại phòng khám (tr. 1917)",
-            "chapter": "7",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
-          },
-          {
-            "type": "image",
-            "file": "img_231.jpg",
-            "width": 226,
-            "height": 131,
-            "figureCode": "Hình tr.1918",
-            "caption": "Hình minh họa: Câu 67–68: Một người đàn ông 45 tuổi đến khám tại phòng khám (tr. 1918)",
-            "chapter": "7",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
-          },
-          {
             "type": "paragraph",
             "text": "Tìm hiểu về hội chứng Cushing 1 1 Từ số 0 đến chung kết - YouTube 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46 47 48 49 50 51 52 53 54 55 56 59 60 61 62 63 64 65 66 67 68"
           }
@@ -14817,17 +12925,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "hyperkalaemia hyponatraemia hypoglycaemia metabolic acidosis Q Sách giáo khoa Sách giáo khoa năng suất cao"
-          },
-          {
-            "type": "image",
-            "file": "img_232.jpg",
-            "width": 226,
-            "height": 131,
-            "figureCode": "Hình tr.1928",
-            "caption": "Hình minh họa: Câu 69–69: 0% Metanephrin trong nước tiểu Quan trọng với tôi (tr. 1928)",
-            "chapter": "7",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
+            "text": "hyperkalaemia hyponatraemia hypoglycaemia metabolic acidosis"
           },
           {
             "type": "paragraph",
@@ -14863,26 +12961,6 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "hyperkalaemia hyponatraemia hypoglycaemia metabolic acidosis"
-          },
-          {
-            "type": "image",
-            "file": "img_233.jpg",
-            "width": 226,
-            "height": 130,
-            "figureCode": "Hình tr.1939",
-            "caption": "Hình minh họa: Câu 70–71: Bệnh Addison: các cuộc điều tra Ở bệnh nhân nghi (tr. 1939)",
-            "chapter": "7",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
-          },
-          {
-            "type": "image",
-            "file": "img_234.jpg",
-            "width": 226,
-            "height": 129,
-            "figureCode": "Hình tr.1939",
-            "caption": "Hình minh họa: Câu 70–71: Bệnh Addison: các cuộc điều tra Ở bệnh nhân nghi (tr. 1939)",
-            "chapter": "7",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
           },
           {
             "type": "paragraph",
@@ -14969,26 +13047,6 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "hyperkalaemia hyponatraemia hypoglycaemia metabolic acidosis"
-          },
-          {
-            "type": "image",
-            "file": "img_235.jpg",
-            "width": 226,
-            "height": 131,
-            "figureCode": "Hình tr.1949",
-            "caption": "Hình minh họa: Câu 71: Bệnh Addison: các cuộc điều tra Ở bệnh nhân nghi (tr. 1949)",
-            "chapter": "8",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
-          },
-          {
-            "type": "image",
-            "file": "img_236.jpg",
-            "width": 226,
-            "height": 131,
-            "figureCode": "Hình tr.1949",
-            "caption": "Hình minh họa: Câu 71: Bệnh Addison: các cuộc điều tra Ở bệnh nhân nghi (tr. 1949)",
-            "chapter": "8",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
           },
           {
             "type": "paragraph",
@@ -15141,28 +13199,8 @@ window.BOOK_CHAPTERS = [
             "text": "U tuyến thượng thận: phẫu thuật (cắt bỏ tuyến thượng thận nội soi) Tăng sản vỏ thượng thận hai bên: thuốc đối kháng aldosterone, ví dụ như spironolactone"
           },
           {
-            "type": "image",
-            "file": "img_237.jpg",
-            "width": 226,
-            "height": 130,
-            "figureCode": "Hình tr.1982",
-            "caption": "Hình minh họa: Câu 74–75: tăng aldosteron nguyên phát Primary (tr. 1982)",
-            "chapter": "8",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
-          },
-          {
             "type": "paragraph",
             "text": "Tăng aldosteron máu - nguyên nhân, triệu chứng, chẩn đoán, điều trị, bệnh lý Hiện tượng thẩm thấu - YouTube 5 0"
-          },
-          {
-            "type": "image",
-            "file": "img_238.jpg",
-            "width": 226,
-            "height": 131,
-            "figureCode": "Hình tr.1983",
-            "caption": "Hình minh họa: Câu 74–75: tăng aldosteron nguyên phát Primary (tr. 1983)",
-            "chapter": "8",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
           },
           {
             "type": "paragraph",
@@ -15328,7 +13366,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Bệnh tiểu đường loại 2 có thể gây lợi tiểu thẩm thấu nếu nồng độ glucose đủ cao vượt quá ngưỡng thận; tuy nhiên, kết quả xét nghiệm máu ban đầu bình thường và không đề cập đến tình trạng tăng đường huyết hoặc tiểu đường. Hơn nữa, bệnh tiểu đường loại 2 không ảnh hưởng đến khả năng cô đặc nước tiểu theo cách này. Thảo luận và cải thiện Thử nghiệm thiếu nước Xét nghiệm hạn chế nước được thiết kế để giúp đánh giá các bệnh nhân mắc chứng khát nước nhiều. Phương pháp ngăn bệnh nhân uống nước Yêu cầu bệnh nhân đi tiểu. nồng độ thẩm thấu nước tiểu và huyết tương hàng giờ Bắt đầu Áp suất thẩm thấu huyết tương. > 600 > 600 Bình thường Bình thường Tâm lý khát nước nhiều DI sọ não Cao < 300 > 600 < 300 < 300 Cao Bệnh đái tháo nhạt do thận Q Sách giáo khoa Sách giáo khoa năng suất cao Nước tiểu cuối cùng osm. Độ thẩm thấu của nước tiểu. sau DDAVP > 400 > 400 Thấp Sách giáo khoa mở rộng Phương tiện truyền thông Hiểu về bệnh đái tháo nhạt 3 0 Từ số 0 đến chung kết - YouTube Một cách tiếp cận đối với chứng đa niệu Thuốc mạnh - YouTube 1 0 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44 47 48 49 50 51 52 53 54 55 56 57 58 59 60 61 62 63 64 65 66 67 68 69 70 71 72 73 74 75 76 77"
+            "text": "Bệnh tiểu đường loại 2 có thể gây lợi tiểu thẩm thấu nếu nồng độ glucose đủ cao vượt quá ngưỡng thận; tuy nhiên, kết quả xét nghiệm máu ban đầu bình thường và không đề cập đến tình trạng tăng đường huyết hoặc tiểu đường. Hơn nữa, bệnh tiểu đường loại 2 không ảnh hưởng đến khả năng cô đặc nước tiểu theo cách này. Thảo luận và cải thiện Thử nghiệm thiếu nước Xét nghiệm hạn chế nước được thiết kế để giúp đánh giá các bệnh nhân mắc chứng khát nước nhiều. Phương pháp ngăn bệnh nhân uống nước Yêu cầu bệnh nhân đi tiểu. nồng độ thẩm thấu nước tiểu và huyết tương hàng giờ Bắt đầu Áp suất thẩm thấu huyết tương. > 600 > 600 Bình thường Bình thường Tâm lý khát nước nhiều DI sọ não Cao < 300 > 600 < 300 < 300 Cao Bệnh đái tháo nhạt do thận Nước tiểu cuối cùng osm. Độ thẩm thấu của nước tiểu. sau DDAVP > 400 > 400 Thấp Sách giáo khoa mở rộng Phương tiện truyền thông Hiểu về bệnh đái tháo nhạt 3 0 Từ số 0 đến chung kết - YouTube Một cách tiếp cận đối với chứng đa niệu Thuốc mạnh - YouTube 1 0 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44 47 48 49 50 51 52 53 54 55 56 57 58 59 60 61 62 63 64 65 66 67 68 69 70 71 72 73 74 75 76 77"
           },
           {
             "type": "subheading",
@@ -15365,26 +13403,6 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "Các biến chứng bao gồm vôi hóa thận và sỏi thận. Nguyên nhân bao gồm vô căn, viêm khớp dạng thấp, lupus ban đỏ hệ thống (SLE), hội chứng Sjogren, nhiễm độc amphotericin B, bệnh thận do thuốc giảm đau. Bệnh RTA loại 2 (ống lượn Hội chứng RTA loại 3 (hỗn hợp) cực kỳ hiếm gặp, do thiếu hụt men carbonic anhydrase II gây ra tình trạng hạ kali máu. Sự giảm aldosterone trong RTA loại 4 (tăng kali máu) dẫn đến giảm bài tiết amoni ở ống lượn gần. Các nguyên nhân gây tăng kali máu bao gồm suy giảm chức năng aldosteron, bệnh tiểu đường. Q gần): giảm tái hấp thu HCO3- ở ống lượn gần gây hạ kali máu. Biến chứng bao gồm nhuyễn xương. Nguyên nhân bao gồm vô căn, là một phần của hội chứng Fanconi, bệnh Wilson, bệnh cystinosis, thuốc tetracycline lỗi thời, thuốc ức chế carbonic anhydrase (acetazolamide, topiramate). Sách giáo khoa Sách giáo khoa năng suất cao Sách giáo khoa mở rộng Phương tiện truyền thông"
-          },
-          {
-            "type": "image",
-            "file": "img_239.jpg",
-            "width": 226,
-            "height": 131,
-            "figureCode": "Hình tr.2027",
-            "caption": "Hình minh họa: Câu 77–78: Nhiễm toan ống thận Cả ba loại nhiễm toan ống (tr. 2027)",
-            "chapter": "8",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
-          },
-          {
-            "type": "image",
-            "file": "img_240.jpg",
-            "width": 226,
-            "height": 129,
-            "figureCode": "Hình tr.2027",
-            "caption": "Hình minh họa: Câu 77–78: Nhiễm toan ống thận Cả ba loại nhiễm toan ống (tr. 2027)",
-            "chapter": "8",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
           },
           {
             "type": "paragraph",
@@ -15438,16 +13456,6 @@ window.BOOK_CHAPTERS = [
             "text": "Việc điều trị tiếp theo phụ thuộc vào nguyên nhân cơ bản."
           },
           {
-            "type": "image",
-            "file": "img_241.jpg",
-            "width": 226,
-            "height": 131,
-            "figureCode": "Hình tr.2037",
-            "caption": "Hình minh họa: Câu 79–80: Hạ canxi máu: nguyên nhân và cách điều trị Tiền (tr. 2037)",
-            "chapter": "8",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
-          },
-          {
             "type": "paragraph",
             "text": "Hạ canxi máu 3 2 Hiện tượng thẩm thấu - YouTube 1"
           },
@@ -15478,16 +13486,6 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "Việc điều chỉnh phải được thực hiện từ từ để tránh gây ra bệnh thoái hóa myelin cầu não trung tâm; hạn chế dịch truyền; demeclocycline: làm giảm khả năng đáp ứng của các tế bào ống góp với ADH. Các chất đối kháng thụ thể ADH (vasopressin) đã được phát triển."
-          },
-          {
-            "type": "image",
-            "file": "img_242.jpg",
-            "width": 226,
-            "height": 131,
-            "figureCode": "Hình tr.2048",
-            "caption": "Hình minh họa: Câu 79–80: Hạ canxi máu: nguyên nhân và cách điều trị Tiền (tr. 2048)",
-            "chapter": "8",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
           },
           {
             "type": "paragraph",
@@ -15553,16 +13551,6 @@ window.BOOK_CHAPTERS = [
             "text": "Spironolactone là một chất đối kháng aldosterone. Một tác dụng phụ của spironolactone thường được kiểm tra trong các bài thi là sự phát triển chứng vú to ở nam giới. Tuy nhiên, chứng tiết sữa bất thường thì không xảy ra. ước và sự giải phóng của nó được kiểm soát bởi nhiều yếu tố sinh lý khác nhau. Dopamine đóng vai trò là yếu tố ức chế giải phóng prolactin chính, do đó các chất chủ vận dopamine như bromocriptine có thể được sử dụng để kiểm soát chứng tiết sữa bất thường. Điều quan trọng là phải phân biệt nguyên nhân gây ra chứng tiết sữa bất thường (do tác động của prolactin lên mô vú) với nguyên nhân gây ra chứng vú to ở nam giới. Các triệu chứng của tình trạng dư thừa prolactin ở nam giới: liệt dương, giảm ham muốn tình dục, tiết sữa bất thường; ở nữ giới: vô kinh, tiết sữa bất thường. Nguyên nhân gây tăng prolactin u tuyến yên tiết prolactin mang thai Estrogen sinh lý: căng thẳng, tập thể dục, giấc ngủ; bệnh to đầu chi: 1/3 bệnh nhân; hội chứng buồng trứng đa nang; suy giáp nguyên phát (do hormone giải phóng thyrotropin); (TRH) kích thích giải phóng prolactin) Nguyên nhân gây tăng prolactin do thuốc Metoclopramide, domperidone, phenothiazine, haloperidol (rất hiếm gặp): SSRI, opioid"
           },
           {
-            "type": "image",
-            "file": "img_243.jpg",
-            "width": 226,
-            "height": 131,
-            "figureCode": "Hình tr.2059",
-            "caption": "Hình minh họa: Câu 81–82: Prolactin và tiết sữa Prolactin được tiết ra từ (tr. 2059)",
-            "chapter": "8",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
-          },
-          {
             "type": "paragraph",
             "text": "U tuyến yên tiết prolactin Hiện tượng thẩm thấu - YouTube 3 0 1 2 3 4 5 6 7 8 9 10 11 12"
           },
@@ -15615,11 +13603,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Đường huyết lúc đói >= 5,6 mmol/L, đường huyết sau 2 giờ >= 7,8 mmol/L Quản lý bệnh tiểu đường thai kỳ: Phụ nữ mới được Quản lý bệnh tiểu đường sẵn có, giảm cân cho phụ nữ Các mục tiêu tự theo dõi sức khỏe cho phụ nữ mang thai (tiểu đường trước khi sinh và tiểu đường thai kỳ) chẩn đoán mắc bệnh nên được khám tại phòng khám phối hợp tiểu đường và chăm sóc trước sinh trong vòng một tuần. Phụ nữ nên được hướng dẫn về cách tự theo dõi lượng đường trong máu, tư vấn về chế độ ăn uống (bao gồm ăn các thực phẩm có chỉ số đường huyết thấp) và tập thể dục nếu mức đường huyết lúc đói < 7 mmol/lít. Nên thử nghiệm chế độ ăn uống và tập thể dục. Nếu mục tiêu kiểm soát đường huyết không đạt được trong vòng 1-2 tuần sau khi thay đổi chế độ ăn/tập thể dục, nên bắt đầu dùng metformin. Nếu vẫn không đạt được mục tiêu, cần bổ sung insulin vào liệu trình kết hợp chế độ ăn/tập thể dục/metformin. Bệnh tiểu đường thai kỳ được điều trị bằng insulin tác dụng ngắn, chứ không phải insulin tác dụng dài. Nếu tại thời điểm chẩn đoán, mức đường huyết lúc đói >= 7 mmol/l thì nên bắt đầu điều trị bằng insulin. Nếu nồng độ glucose trong huyết tương nằm trong khoảng 6-6,9 mmol/l, và có bằng chứng về các biến chứng như thai to hoặc đa ối, nên chỉ định insulin. Glibenclamide chỉ nên được chỉ định cho những phụ nữ không dung nạp metformin hoặc những người không đạt được mục tiêu glucose với metformin nhưng từ chối điều trị bằng insulin."
-          },
-          {
-            "type": "paragraph",
-            "text": "có chỉ số BMI > 27 kg/m²: ngừng sử dụng thuốc hạ đường huyết đường uống, ngoại trừ metformin, và bắt đầu dùng insulin. Axit folic 5 mg/ngày từ trước khi thụ thai đến tuần thứ 12 của thai kỳ; siêu âm sàng lọc dị tật chi tiết ở tuần thứ 20, bao gồm hình ảnh bốn buồng tim và đường dẫn máu ra khỏi tim. Kiểm soát đường huyết chặt chẽ giúp giảm tỷ lệ biến chứng và điều trị bệnh võng mạc, vì bệnh này có thể trở nặng hơn trong thai kỳ. Thời gian Mục tiêu 5,3 mmol/l Nhịn ăn 1 giờ sau bữa ăn 7,8 mmol/l, hoặc: 2 giờ sau bữa ăn 6,4 mmol/l"
+            "text": "Đường huyết lúc đói >= 5,6 mmol/L, đường huyết sau 2 giờ >= 7,8 mmol/L Quản lý bệnh tiểu đường thai kỳ: Phụ nữ mới được Quản lý bệnh tiểu đường sẵn có, giảm cân cho phụ nữ Các mục tiêu tự theo dõi sức khỏe cho phụ nữ mang thai (tiểu đường trước khi sinh và tiểu đường thai kỳ) chẩn đoán mắc bệnh nên được khám tại phòng khám phối hợp tiểu đường và chăm sóc trước sinh trong vòng một tuần. Phụ nữ nên được hướng dẫn về cách tự theo dõi lượng đường trong máu, tư vấn về chế độ ăn uống (bao gồm ăn các thực phẩm có chỉ số đường huyết thấp) và tập thể dục nếu mức đường huyết lúc đói < 7 mmol/lít. Nên thử nghiệm chế độ ăn uống và tập thể dục. Nếu mục tiêu kiểm soát đường huyết không đạt được trong vòng 1-2 tuần sau khi thay đổi chế độ ăn/tập thể dục, nên bắt đầu dùng metformin. Nếu vẫn không đạt được mục tiêu, cần bổ sung insulin vào liệu trình kết hợp chế độ ăn/tập thể dục/metformin. Bệnh tiểu đường thai kỳ được điều trị bằng insulin tác dụng ngắn, chứ không phải insulin tác dụng dài. Nếu tại thời điểm chẩn đoán, mức đường huyết lúc đói >= 7 mmol/l thì nên bắt đầu điều trị bằng insulin. Nếu nồng độ glucose trong huyết tương nằm trong khoảng 6-6,9 mmol/l, và có bằng chứng về các biến chứng như thai to hoặc đa ối, nên chỉ định insulin. Glibenclamide chỉ nên được chỉ định cho những phụ nữ không dung nạp metformin hoặc những người không đạt được mục tiêu glucose với metformin nhưng từ chối điều trị bằng insulin có chỉ số BMI > 27 kg/m²: ngừng sử dụng thuốc hạ đường huyết đường uống, ngoại trừ metformin, và bắt đầu dùng insulin. Axit folic 5 mg/ngày từ trước khi thụ thai đến tuần thứ 12 của thai kỳ; siêu âm sàng lọc dị tật chi tiết ở tuần thứ 20, bao gồm hình ảnh bốn buồng tim và đường dẫn máu ra khỏi tim. Kiểm soát đường huyết chặt chẽ giúp giảm tỷ lệ biến chứng và điều trị bệnh võng mạc, vì bệnh này có thể trở nặng hơn trong thai kỳ. Thời gian Mục tiêu 5,3 mmol/l Nhịn ăn 1 giờ sau bữa ăn 7,8 mmol/l, hoặc: 2 giờ sau bữa ăn 6,4 mmol/l"
           },
           {
             "type": "subheading",
@@ -15717,16 +13701,6 @@ window.BOOK_CHAPTERS = [
             "text": "Do khả năng hấp thu levothyroxine bị giảm, nên uống cách nhau ít nhất 4 giờ. Liên kết Tóm tắt kiến thức lâm sàng 15 24 Quản lý bệnh suy giáp Phương tiện truyền thông"
           },
           {
-            "type": "image",
-            "file": "img_244.jpg",
-            "width": 226,
-            "height": 131,
-            "figureCode": "Hình tr.2081",
-            "caption": "Hình minh họa: Câu 84–84: cường tuyến cận giáp nguyên phát Primary (tr. 2081)",
-            "chapter": "8",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
-          },
-          {
             "type": "paragraph",
             "text": "Thuốc điều trị suy giáp Hiện tượng thẩm thấu - YouTube 3 1 1 2 3 4 5 6 7 8 9 10 11 12"
           },
@@ -15799,38 +13773,8 @@ window.BOOK_CHAPTERS = [
             "text": "Chất bắt chước canxi (calcimimetic) 'bắt chước' tác dụng của canxi trên các mô bằng cách kích hoạt dị lập thể thụ thể cảm nhận canxi."
           },
           {
-            "type": "image",
-            "file": "img_245.jpg",
-            "width": 226,
-            "height": 131,
-            "figureCode": "Hình tr.2092",
-            "caption": "Hình minh họa: Câu 84–84: cường tuyến cận giáp nguyên phát Primary (tr. 2092)",
-            "chapter": "8",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
-          },
-          {
-            "type": "image",
-            "file": "img_246.jpg",
-            "width": 226,
-            "height": 131,
-            "figureCode": "Hình tr.2092",
-            "caption": "Hình minh họa: Câu 84–84: cường tuyến cận giáp nguyên phát Primary (tr. 2092)",
-            "chapter": "8",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
-          },
-          {
             "type": "paragraph",
             "text": "Bệnh cường tuyến cận giáp và các loại khác nhau, nguyên nhân, cơ chế bệnh sinh. sự đối đãi Armando Hasudungan - YouTube 13 0 2 0"
-          },
-          {
-            "type": "image",
-            "file": "img_247.jpg",
-            "width": 226,
-            "height": 131,
-            "figureCode": "Hình tr.2093",
-            "caption": "Hình minh họa: Câu 84–84: cường tuyến cận giáp nguyên phát Primary (tr. 2093)",
-            "chapter": "8",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
           },
           {
             "type": "paragraph",
@@ -16001,16 +13945,6 @@ window.BOOK_CHAPTERS = [
             "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
           },
           {
-            "type": "image",
-            "file": "img_249.jpg",
-            "width": 226,
-            "height": 131,
-            "figureCode": "Hình tr.2124",
-            "caption": "Hình minh họa: Câu 87–88: Bệnh Graves: đặc điểm Bệnh Graves là một bệnh tự (tr. 2124)",
-            "chapter": "8",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
-          },
-          {
             "type": "paragraph",
             "text": "Bệnh Graves Armando Hasudungan - YouTube 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 2 0 1 1"
           },
@@ -16049,16 +13983,6 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "Biến chứng bao gồm nhuyễn xương. Nguyên nhân bao gồm vô căn, là một phần của hội chứng Fanconi, bệnh Wilson, bệnh cystinosis, tetracycline hết hạn sử dụng, thiếu men carbonic anhydrase. chất ức chế (acetazolamide, topiramate) Hội chứng RTA loại 3 (hỗn hợp) cực kỳ hiếm gặp, do thiếu hụt men carbonic anhydrase II gây ra tình trạng hạ kali máu. Sự giảm aldosterone trong RTA loại 4 (tăng kali máu) dẫn đến giảm bài tiết amoni ở ống lượn gần. Các nguyên nhân gây tăng kali máu bao gồm suy giảm chức năng aldosteron, bệnh tiểu đường."
-          },
-          {
-            "type": "image",
-            "file": "img_250.jpg",
-            "width": 226,
-            "height": 129,
-            "figureCode": "Hình tr.2135",
-            "caption": "Hình minh họa: Câu 87–88: Bệnh Graves: đặc điểm Bệnh Graves là một bệnh tự (tr. 2135)",
-            "chapter": "8",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
           },
           {
             "type": "paragraph",
@@ -16302,36 +14226,6 @@ window.BOOK_CHAPTERS = [
             "text": "Thừa nước (bệnh nhân thường bị tăng thể tích máu và phù nề) Tăng aldosteron thứ phát: suy tim, xơ gan, hội chứng thận hư. IV dextrose chứng khát nước do tâm lý"
           },
           {
-            "type": "image",
-            "file": "img_251.jpg",
-            "width": 226,
-            "height": 131,
-            "figureCode": "Hình tr.2182",
-            "caption": "Hình minh họa: Câu 91–92: Tăng natri máu Nguyên nhân gây tăng natri máu (tr. 2182)",
-            "chapter": "8",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
-          },
-          {
-            "type": "image",
-            "file": "img_252.jpg",
-            "width": 226,
-            "height": 129,
-            "figureCode": "Hình tr.2182",
-            "caption": "Hình minh họa: Câu 91–92: Tăng natri máu Nguyên nhân gây tăng natri máu (tr. 2182)",
-            "chapter": "8",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
-          },
-          {
-            "type": "image",
-            "file": "img_253.jpg",
-            "width": 226,
-            "height": 130,
-            "figureCode": "Hình tr.2182",
-            "caption": "Hình minh họa: Câu 91–92: Tăng natri máu Nguyên nhân gây tăng natri máu (tr. 2182)",
-            "chapter": "8",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
-          },
-          {
             "type": "paragraph",
             "text": "Hội chứng tiết hormone chống bài niệu không phù hợp (SIADH) Hiện tượng thẩm thấu - YouTube 1 2 3 4 5 6 5 0 17 1 6 1"
           }
@@ -16367,28 +14261,8 @@ window.BOOK_CHAPTERS = [
             "text": "Các nguyên nhân khác gây u hạt cũng có thể dẫn đến tăng canxi huyết, ví dụ như bệnh lao và bệnh nấm histoplasmosis. ngộ độc vitamin D bệnh to đầu chi cường giáp Thuốc điều trị hội chứng kiềm sữa: thuốc"
           },
           {
-            "type": "image",
-            "file": "img_254.jpg",
-            "width": 242,
-            "height": 138,
-            "figureCode": "Hình tr.2192",
-            "caption": "Hình minh họa: Câu 93–94: Tăng canxi huyết: nguyên nhân Hai nguyên nhân (tr. 2192)",
-            "chapter": "8",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
-          },
-          {
             "type": "paragraph",
             "text": "Tăng canxi huyết Hiện tượng thẩm thấu - YouTube Thông thường, tình trạng này là bình thường nhưng tăng canxi huyết có thể xảy ra. với tình trạng bất động kéo dài 4 0"
-          },
-          {
-            "type": "image",
-            "file": "img_255.jpg",
-            "width": 242,
-            "height": 139,
-            "figureCode": "Hình tr.2193",
-            "caption": "Hình minh họa: Câu 93–94: Tăng canxi huyết: nguyên nhân Hai nguyên nhân (tr. 2193)",
-            "chapter": "8",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
           },
           {
             "type": "paragraph",
@@ -16437,16 +14311,6 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "BNF khuyến cáo rằng đối với bệnh nhân mắc bệnh tim, suy giáp nặng hoặc bệnh nhân trên 50 tuổi, liều khởi đầu nên là 25mcg mỗi ngày và tăng liều từ từ. Các bệnh nhân khác nên bắt đầu với liều 50-100mcg mỗi ngày sau khi thay đổi liều thyroxine. Cần kiểm tra chức năng tuyến giáp sau 8-12 tuần. Mục tiêu điều trị là \"bình thường hóa\" mức hormone kích thích tuyến giáp (TSH). Vì đa số người khỏe mạnh có giá trị TSH từ 0,5-2,5 mU/l nên hiện nay người ta cho rằng nên hướng đến mức TSH trong khoảng này. Phụ nữ bị suy giáp mãn tính khi mang thai nên tăng liều levothyroxine ít nhất 25-50 microgam do nhu cầu tăng cao trong thai kỳ. Cần theo dõi TSH cẩn thận, hướng đến mức thấp trong phạm vi bình thường. Hiện chưa có bằng chứng nào hỗ trợ liệu pháp kết hợp levothyroxine và liothyronine. sắt, canxi cacbonat"
-          },
-          {
-            "type": "image",
-            "file": "img_256.jpg",
-            "width": 226,
-            "height": 131,
-            "figureCode": "Hình tr.2203",
-            "caption": "Hình minh họa: Câu 93–94: Tăng canxi huyết: nguyên nhân Hai nguyên nhân (tr. 2203)",
-            "chapter": "8",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
           },
           {
             "type": "paragraph",
@@ -16612,7 +14476,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "độ ăn uống khuyến khích sử dụng nhiều chất xơ, nguồn carbohydrate có chỉ số đường huyết thấp bao gồm các sản phẩm từ sữa ít béo và cá béo, đồng thời kiểm soát lượng tiêu thụ thực phẩm chứa chất béo bão hòa và axit béo chuyển hóa."
+            "text": "Chế độ ăn uống khuyến khích sử dụng nhiều chất xơ, nguồn carbohydrate có chỉ số đường huyết thấp bao gồm các sản phẩm từ sữa ít béo và cá béo, đồng thời kiểm soát lượng tiêu thụ thực phẩm chứa chất béo bão hòa và axit béo chuyển hóa."
           },
           {
             "type": "paragraph",
@@ -16732,16 +14596,6 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "Có thể sử dụng xét nghiệm ức chế dexamethasone hoặc xét nghiệm cortisol tự do trong nước tiểu 24 giờ để phân biệt."
-          },
-          {
-            "type": "image",
-            "file": "img_257.jpg",
-            "width": 226,
-            "height": 129,
-            "figureCode": "Hình tr.2250",
-            "caption": "Hình minh họa: Câu 97–98: Hội chứng Cushing: nguyên nhân Cần lưu ý rằng các (tr. 2250)",
-            "chapter": "8",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
           },
           {
             "type": "paragraph",
@@ -16921,51 +14775,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Ác tính Sản sinh estrogen, dẫn đến dậy thì sớm ở trẻ em hoặc tăng sản nội mạc tử cung ở người lớn. Chứa các thân Call-Exner (các khoảng trống nhỏ chứa dịch ưa eosin giữa các tế bào hạt) Lành tính Sản sinh androgen tác dụng nam hóa Liên quan đến hội chứng Peutz-Jegher Khối u Ghi chú về bệnh lý lành tính/ác tính Khối u di căn Chiếm khoảng 5% tổng số khối u. Khối u Ghi chú về bệnh lý lành tính/ác tính Krukenberg khối u Q Sách giáo khoa U xơ Có liên quan đến Meigs' Lành tính hội chứng (cổ trướng, màng phổi) tràn dịch) Khối u rắn bao gồm bó hình thoi nguyên bào sợi Thường xảy ra xung quanh mãn kinh, thường gây ra cảm giác kéo căng ở vùng xương chậu Di căn từ một Ác tính khối u đường tiêu hóa dẫn đến trong một nhẫn đăng ký tiết chất nhầy ung thư biểu mô tuyến tế bào Sách giáo khoa năng suất cao Sách giáo khoa mở rộng Phương tiện truyền thông"
-          },
-          {
-            "type": "image",
-            "file": "img_258.jpg",
-            "width": 226,
-            "height": 130,
-            "figureCode": "Hình tr.2282",
-            "caption": "Hình minh họa: Câu 99–100: U bướu buồng trứng Có 4 loại u buồng trứng chính (tr. 2282)",
-            "chapter": "9",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
-          },
-          {
-            "type": "image",
-            "file": "img_259.jpg",
-            "width": 226,
-            "height": 129,
-            "figureCode": "Hình tr.2282",
-            "caption": "Hình minh họa: Câu 99–100: U bướu buồng trứng Có 4 loại u buồng trứng chính (tr. 2282)",
-            "chapter": "9",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
+            "text": "Ác tính Sản sinh estrogen, dẫn đến dậy thì sớm ở trẻ em hoặc tăng sản nội mạc tử cung ở người lớn. Chứa các thân Call-Exner (các khoảng trống nhỏ chứa dịch ưa eosin giữa các tế bào hạt) Lành tính Sản sinh androgen tác dụng nam hóa Liên quan đến hội chứng Peutz-Jegher Khối u Ghi chú về bệnh lý lành tính/ác tính Khối u di căn Chiếm khoảng 5% tổng số khối u. Khối u Ghi chú về bệnh lý lành tính/ác tính Krukenberg khối u U xơ Có liên quan đến Meigs' Lành tính hội chứng (cổ trướng, màng phổi) tràn dịch) Khối u rắn bao gồm bó hình thoi nguyên bào sợi Thường xảy ra xung quanh mãn kinh, thường gây ra cảm giác kéo căng ở vùng xương chậu Di căn từ một Ác tính khối u đường tiêu hóa dẫn đến trong một nhẫn đăng ký tiết chất nhầy ung thư biểu mô tuyến tế bào Sách giáo khoa năng suất cao Sách giáo khoa mở rộng Phương tiện truyền thông"
           },
           {
             "type": "paragraph",
             "text": "Ung thư biểu mô buồng trứng Hiện tượng thẩm thấu - YouTube 1 0"
-          },
-          {
-            "type": "image",
-            "file": "img_260.jpg",
-            "width": 226,
-            "height": 131,
-            "figureCode": "Hình tr.2282",
-            "caption": "Hình minh họa: Câu 99–100: U bướu buồng trứng Có 4 loại u buồng trứng chính (tr. 2282)",
-            "chapter": "9",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
-          },
-          {
-            "type": "image",
-            "file": "img_261.jpg",
-            "width": 226,
-            "height": 129,
-            "figureCode": "Hình tr.2282",
-            "caption": "Hình minh họa: Câu 99–100: U bướu buồng trứng Có 4 loại u buồng trứng chính (tr. 2282)",
-            "chapter": "9",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
           },
           {
             "type": "paragraph",
@@ -17057,16 +14871,6 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "Sơ đồ Venn thể hiện cách các nguyên nhân khác nhau gây rối loạn chức năng tuyến giáp có thể biểu hiện. Lưu ý rằng nhiều nguyên nhân gây suy giáp có thể có giai đoạn nhiễm độc tuyến giáp ban đầu."
-          },
-          {
-            "type": "image",
-            "file": "img_262.jpg",
-            "width": 226,
-            "height": 130,
-            "figureCode": "Hình tr.2305",
-            "caption": "Hình minh họa: Câu 101–101: Viêm tuyến giáp sau sinh Ba giai đoạn (tr. 2305)",
-            "chapter": "9",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
           },
           {
             "type": "paragraph",
@@ -17189,7 +14993,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "trình điều trị: ứ huyết dạ dày, huyết khối tắc mạch. Loạn nhịp tim thứ phát do tăng kali máu/hạ kali máu do điều trị không đúng cách: phù não*, hạ kali máu, hạ đường huyết, hội chứng suy hô hấp cấp tính, tổn thương thận cấp tính Sách giáo khoa Sách giáo khoa năng suất cao"
+            "text": "Quá trình điều trị: ứ huyết dạ dày, huyết khối tắc mạch. Loạn nhịp tim thứ phát do tăng kali máu/hạ kali máu do điều trị không đúng cách: phù não*, hạ kali máu, hạ đường huyết, hội chứng suy hô hấp cấp tính, tổn thương thận cấp tính Sách giáo khoa Sách giáo khoa năng suất cao"
           }
         ]
       },
@@ -17228,17 +15032,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Việc điều trị được thực hiện bằng amiloride hoặc triamterene. Q Sách giáo khoa 1% Thuốc chẹn thụ thể Angiotensin II Sách giáo khoa năng suất cao Sách giáo khoa mở rộng Phương tiện truyền thông"
-          },
-          {
-            "type": "image",
-            "file": "img_263.jpg",
-            "width": 226,
-            "height": 130,
-            "figureCode": "Hình tr.2332",
-            "caption": "Hình minh họa: Câu 103–104: Hội chứng Liddle Hội chứng Liddle là một bệnh di (tr. 2332)",
-            "chapter": "9",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
+            "text": "Việc điều trị được thực hiện bằng amiloride hoặc triamterene. 1% Thuốc chẹn thụ thể Angiotensin II Sách giáo khoa năng suất cao Sách giáo khoa mở rộng Phương tiện truyền thông"
           },
           {
             "type": "paragraph",
@@ -17333,7 +15127,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Không có chỉ định sử dụng thuốc chủ vận GLP1 (BMI 26) và nên tiếp tục dùng metformin (giả sử eGFR vẫn trên 30) để giảm liều insulin xuống mức thấp nhất có hiệu quả. đổi liều Humulin M3 thành 30 đơn vị mỗi ngày một lần. Liệu pháp insulin: tác dụng phụ Bệnh nhân hạ đường Loạn dưỡng mỡ thường biểu hiện dưới dạng teo/vón cục mỡ dưới da; có thể phòng ngừa bằng cách xoay vị trí tiêm; có thể gây ra sự hấp thu insulin không ổn định. Q Sách giáo khoa Sách giáo khoa năng suất cao huyết cần được hướng dẫn về các dấu hiệu của hạ đường huyết: đổ mồ hôi, lo lắng, nhìn mờ, lú lẫn, hung hăng. Bệnh nhân tỉnh táo nên dùng 10-20g carbohydrate tác dụng ngắn (ví dụ: một ly Lucozade hoặc đồ uống không ăn kiêng, ba viên glucose trở lên, gel glucose). Mỗi người được điều trị bằng insulin nên có bộ dụng cụ glucagon để sử dụng trong trường hợp khẩn cấp khi bệnh nhân không thể uống carbohydrate tác dụng ngắn. Bệnh nhân thường xuyên bị hạ đường huyết có thể bị giảm nhận thức. Nếu điều này xảy ra, việc để cho kiểm soát đường huyết giảm trong một thời gian có thể khôi phục lại nhận thức của họ. Thuốc chẹn beta làm giảm nhận thức về hạ đường huyết. Sách giáo khoa mở rộng 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27"
+            "text": "Không có chỉ định sử dụng thuốc chủ vận GLP1 (BMI 26) và nên tiếp tục dùng metformin (giả sử eGFR vẫn trên 30) để giảm liều insulin xuống mức thấp nhất có hiệu quả. đổi liều Humulin M3 thành 30 đơn vị mỗi ngày một lần. Liệu pháp insulin: tác dụng phụ Bệnh nhân hạ đường Loạn dưỡng mỡ thường biểu hiện dưới dạng teo/vón cục mỡ dưới da; có thể phòng ngừa bằng cách xoay vị trí tiêm; có thể gây ra sự hấp thu insulin không ổn định. huyết cần được hướng dẫn về các dấu hiệu của hạ đường huyết: đổ mồ hôi, lo lắng, nhìn mờ, lú lẫn, hung hăng. Bệnh nhân tỉnh táo nên dùng 10-20g carbohydrate tác dụng ngắn (ví dụ: một ly Lucozade hoặc đồ uống không ăn kiêng, ba viên glucose trở lên, gel glucose). Mỗi người được điều trị bằng insulin nên có bộ dụng cụ glucagon để sử dụng trong trường hợp khẩn cấp khi bệnh nhân không thể uống carbohydrate tác dụng ngắn. Bệnh nhân thường xuyên bị hạ đường huyết có thể bị giảm nhận thức. Nếu điều này xảy ra, việc để cho kiểm soát đường huyết giảm trong một thời gian có thể khôi phục lại nhận thức của họ. Thuốc chẹn beta làm giảm nhận thức về hạ đường huyết. Sách giáo khoa mở rộng 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27"
           },
           {
             "type": "subheading",
@@ -17388,16 +15182,6 @@ window.BOOK_CHAPTERS = [
             "text": "Rối loạn điện giải đi kèm được phát hiện ở khoảng một phần ba số bệnh nhân chưa được chẩn đoán: tăng kali máu, hạ natri máu, hạ đường huyết, nhiễm toan chuyển hóa."
           },
           {
-            "type": "image",
-            "file": "img_264.jpg",
-            "width": 226,
-            "height": 129,
-            "figureCode": "Hình tr.2356",
-            "caption": "Hình minh họa: Câu 104–105: 12% 9% Ngừng dùng metformin 3% Thêm sitagliptin (tr. 2356)",
-            "chapter": "9",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
-          },
-          {
             "type": "paragraph",
             "text": "Bệnh Addison Armando Hasudungan - YouTube 2 1 Suy tuyến thượng thận nguyên phát (bệnh Addison) 2 1 Hiện tượng thẩm thấu - YouTube 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46 47 48 49 50 51 52 53 54 55 56 59 60 61 62 63 64 65 66 67 68 69 70 71 72 73 74 75 76 77 78 79 80 81 82 83 84 85 86 87 88 89 90 91 94 95 96 97 98 99 100 101 102 103 104 105"
           }
@@ -17435,26 +15219,6 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "giảm ham muốn tình dục, rối loạn cương dương, mệt mỏi, giảm khối lượng và sức mạnh cơ bắp, giảm sự phát triển lông mặt, suy giảm khả năng dung nạp glucose. Sách giáo khoa Sách giáo khoa năng suất cao Sách giáo khoa mở rộng Phương tiện truyền thông"
-          },
-          {
-            "type": "image",
-            "file": "img_265.jpg",
-            "width": 226,
-            "height": 131,
-            "figureCode": "Hình tr.2368",
-            "caption": "Hình minh họa: Câu 106–107: Suy giảm chức năng sinh dục ở nam giới Nguyên (tr. 2368)",
-            "chapter": "9",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
-          },
-          {
-            "type": "image",
-            "file": "img_266.jpg",
-            "width": 226,
-            "height": 131,
-            "figureCode": "Hình tr.2368",
-            "caption": "Hình minh họa: Câu 106–107: Suy giảm chức năng sinh dục ở nam giới Nguyên (tr. 2368)",
-            "chapter": "9",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
           },
           {
             "type": "paragraph",
@@ -17657,11 +15421,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Dung dịch muối ưu trương (thường là 3% NaCl) được sử dụng để điều chỉnh nồng độ natri nhanh hơn so với trường hợp bệnh nhân bị hạ natri máu mãn tính. Ghi chú về các loại thuốc cụ thể Thuốc đối kháng thụ thể Vasopressin/ADH (vaptans): các thuốc Biến chứng của điều trị Hội chứng mất myelin do thẩm thấu (mất myelin cầu não trung tâm) có thể xảy ra do điều chỉnh quá mức tình trạng hạ natri máu nghiêm trọng. Cơ chế bệnh sinh: được cho này tác động chủ yếu lên thụ thể V2 - sự đối kháng với thụ thể V2 dẫn đến lợi tiểu chọn lọc, bảo toàn chất điện giải. Nên tránh sử dụng ở bệnh nhân bị hạ natri máu do giảm thể tích tuần hoàn. Thuốc đối kháng thụ thể Vasopressin/ADH có thể kích thích các thụ thể khát, dẫn đến mong muốn uống nước. Chúng có thể gây độc cho gan ở bệnh nhân mắc bệnh gan tiềm ẩn."
-          },
-          {
-            "type": "paragraph",
-            "text": "là phát triển thứ phát do sự chết tế bào theo chương trình của tế bào thần kinh đệm (và có thể cả tế bào oligodendroglia). Tế bào thần kinh đệm và tế bào oligodendroglia (các tế bào của hệ thống tế bào thần kinh đệm) rất quan trọng cho quá trình myelin hóa bình thường. Hạ natri máu mãn tính mất các chất thẩm thấu hữu cơ hoạt động về mặt thẩm thấu (như myoinositol, glutamate, glutamine) từ tế bào thần kinh đệm. Những chất này bảo vệ chống lại phù não. Các chất thẩm thấu hữu cơ không thể được thay thế đủ nhanh khi thể tích não bắt đầu co lại để đáp ứng với việc điều chỉnh tình trạng hạ natri máu."
+            "text": "Dung dịch muối ưu trương (thường là 3% NaCl) được sử dụng để điều chỉnh nồng độ natri nhanh hơn so với trường hợp bệnh nhân bị hạ natri máu mãn tính. Ghi chú về các loại thuốc cụ thể Thuốc đối kháng thụ thể Vasopressin/ADH (vaptans): các thuốc Biến chứng của điều trị Hội chứng mất myelin do thẩm thấu (mất myelin cầu não trung tâm) có thể xảy ra do điều chỉnh quá mức tình trạng hạ natri máu nghiêm trọng. Cơ chế bệnh sinh: được cho này tác động chủ yếu lên thụ thể V2 - sự đối kháng với thụ thể V2 dẫn đến lợi tiểu chọn lọc, bảo toàn chất điện giải. Nên tránh sử dụng ở bệnh nhân bị hạ natri máu do giảm thể tích tuần hoàn. Thuốc đối kháng thụ thể Vasopressin/ADH có thể kích thích các thụ thể khát, dẫn đến mong muốn uống nước. Chúng có thể gây độc cho gan ở bệnh nhân mắc bệnh gan tiềm ẩn là phát triển thứ phát do sự chết tế bào theo chương trình của tế bào thần kinh đệm (và có thể cả tế bào oligodendroglia). Tế bào thần kinh đệm và tế bào oligodendroglia (các tế bào của hệ thống tế bào thần kinh đệm) rất quan trọng cho quá trình myelin hóa bình thường. Hạ natri máu mãn tính mất các chất thẩm thấu hữu cơ hoạt động về mặt thẩm thấu (như myoinositol, glutamate, glutamine) từ tế bào thần kinh đệm. Những chất này bảo vệ chống lại phù não. Các chất thẩm thấu hữu cơ không thể được thay thế đủ nhanh khi thể tích não bắt đầu co lại để đáp ứng với việc điều chỉnh tình trạng hạ natri máu."
           }
         ]
       },
@@ -17696,37 +15456,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Sơ đồ Venn thể hiện cách các nguyên nhân khác nhau gây rối loạn chức năng tuyến giáp có thể biểu hiện. Lưu ý rằng nhiều nguyên nhân gây suy giáp có thể có giai đoạn nhiễm độc tuyến giáp ban đầu. Q Sách giáo khoa Việc sử dụng thuốc cản quang chứa iốt dẫn đến lượng iốt lớn tích tụ trong tuyến giáp gây ra chứng cường giáp trong vòng 2-12 tuần. Sách giáo khoa năng suất cao"
-          },
-          {
-            "type": "image",
-            "file": "img_267.jpg",
-            "width": 226,
-            "height": 129,
-            "figureCode": "Hình tr.2416",
-            "caption": "Hình minh họa: Câu 110–111: Bệnh cường giáp: nguyên nhân và cách chẩn đoán (tr. 2416)",
-            "chapter": "9",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
-          },
-          {
-            "type": "image",
-            "file": "img_268.jpg",
-            "width": 226,
-            "height": 131,
-            "figureCode": "Hình tr.2416",
-            "caption": "Hình minh họa: Câu 110–111: Bệnh cường giáp: nguyên nhân và cách chẩn đoán (tr. 2416)",
-            "chapter": "9",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
-          },
-          {
-            "type": "image",
-            "file": "img_269.jpg",
-            "width": 226,
-            "height": 129,
-            "figureCode": "Hình tr.2416",
-            "caption": "Hình minh họa: Câu 110–111: Bệnh cường giáp: nguyên nhân và cách chẩn đoán (tr. 2416)",
-            "chapter": "9",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
+            "text": "Sơ đồ Venn thể hiện cách các nguyên nhân khác nhau gây rối loạn chức năng tuyến giáp có thể biểu hiện. Lưu ý rằng nhiều nguyên nhân gây suy giáp có thể có giai đoạn nhiễm độc tuyến giáp ban đầu. Việc sử dụng thuốc cản quang chứa iốt dẫn đến lượng iốt lớn tích tụ trong tuyến giáp gây ra chứng cường giáp trong vòng 2-12 tuần. Sách giáo khoa năng suất cao"
           },
           {
             "type": "paragraph",
@@ -17762,7 +15492,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "độ ăn uống khuyến khích sử dụng nhiều chất xơ, nguồn carbohydrate có chỉ số đường huyết thấp bao gồm các sản phẩm từ sữa ít béo và cá béo, đồng thời kiểm soát lượng tiêu thụ thực phẩm chứa chất béo bão hòa và axit béo chuyển hóa."
+            "text": "Chế độ ăn uống khuyến khích sử dụng nhiều chất xơ, nguồn carbohydrate có chỉ số đường huyết thấp bao gồm các sản phẩm từ sữa ít béo và cá béo, đồng thời kiểm soát lượng tiêu thụ thực phẩm chứa chất béo bão hòa và axit béo chuyển hóa."
           },
           {
             "type": "paragraph",
@@ -17825,7 +15555,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "xét trường hợp một bệnh nhân tiểu đường loại 2 đã được chẩn đoán và đang dùng metformin liều tối đa. Chỉ số HbA1c của bệnh nhân là 55 mmol/mol (7,2%). Bạn không cần thêm thuốc khác vì chỉ số HbA1c của bệnh nhân chưa đạt đến ngưỡng 58 mmol/mol (7,5%). Điều chỉnh yếu tố rủi ro Một bệnh nhân tiểu đường loại 2 được phát hiện có chỉ số HbA1c là 62 mmol/mol (7,8%) trong lần kiểm tra định kỳ hàng năm. Hiện tại, họ đang dùng metformin với liều tối đa. Bạn chọn thêm thuốc sulfonylurea. Tăng huyết áp Tuổi dưới 80 năm 140/90 mmHg 135/85 mmHg Tuổi > 80 năm 150/90 mmHg 145/85 mmHg Thuốc chống kết tập tiểu cầu Chất béo Đồ họa minh họa sự lựa chọn thuốc statin. Q Mục tiêu huyết áp giống như đối với bệnh nhân không mắc tiểu đường loại 2. bệnh tiểu đường (xem bảng bên dưới) Thuốc ức chế men chuyển ACE hoặc thuốc chẹn thụ thể angiotensin II (ARB) là lựa chọn điều trị đầu tiên."
+            "text": "Xem xét trường hợp một bệnh nhân tiểu đường loại 2 đã được chẩn đoán và đang dùng metformin liều tối đa. Chỉ số HbA1c của bệnh nhân là 55 mmol/mol (7,2%). Bạn không cần thêm thuốc khác vì chỉ số HbA1c của bệnh nhân chưa đạt đến ngưỡng 58 mmol/mol (7,5%). Điều chỉnh yếu tố rủi ro Một bệnh nhân tiểu đường loại 2 được phát hiện có chỉ số HbA1c là 62 mmol/mol (7,8%) trong lần kiểm tra định kỳ hàng năm. Hiện tại, họ đang dùng metformin với liều tối đa. Bạn chọn thêm thuốc sulfonylurea. Tăng huyết áp Tuổi dưới 80 năm 140/90 mmHg 135/85 mmHg Tuổi > 80 năm 150/90 mmHg 145/85 mmHg Thuốc chống kết tập tiểu cầu Chất béo Đồ họa minh họa sự lựa chọn thuốc statin. Q Mục tiêu huyết áp giống như đối với bệnh nhân không mắc tiểu đường loại 2. bệnh tiểu đường (xem bảng bên dưới) Thuốc ức chế men chuyển ACE hoặc thuốc chẹn thụ thể angiotensin II (ARB) là lựa chọn điều trị đầu tiên."
           },
           {
             "type": "paragraph",
@@ -17914,26 +15644,6 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "Chất bắt chước canxi (calcimimetic) 'bắt chước' tác dụng của canxi trên các mô bằng cách kích hoạt dị lập thể thụ thể cảm nhận canxi. Sách giáo khoa Sách giáo khoa năng suất cao Sách giáo khoa mở rộng Phương tiện truyền thông Hiểu về bệnh cường tuyến cận giáp Từ số 0 đến chung kết - YouTube 13 0"
-          },
-          {
-            "type": "image",
-            "file": "img_270.jpg",
-            "width": 226,
-            "height": 131,
-            "figureCode": "Hình tr.2450",
-            "caption": "Hình minh họa: Câu 112–112: cường tuyến cận giáp nguyên phát Primary (tr. 2450)",
-            "chapter": "9",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
-          },
-          {
-            "type": "image",
-            "file": "img_271.jpg",
-            "width": 226,
-            "height": 131,
-            "figureCode": "Hình tr.2450",
-            "caption": "Hình minh họa: Câu 112–112: cường tuyến cận giáp nguyên phát Primary (tr. 2450)",
-            "chapter": "9",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
           },
           {
             "type": "paragraph",
@@ -18065,16 +15775,6 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "NICE gợi ý rằng thuốc ức chế DPP-4 có thể được ưu tiên hơn so với thiazolidinedione nếu việc tăng cân thêm sẽ gây ra các vấn đề nghiêm trọng, thiazolidinedione chống chỉ định hoặc người đó đã có phản ứng kém với thiazolidinedione."
-          },
-          {
-            "type": "image",
-            "file": "img_272.jpg",
-            "width": 226,
-            "height": 131,
-            "figureCode": "Hình tr.2473",
-            "caption": "Hình minh họa: Câu 113–114: tăng aldosteron nguyên phát Primary (tr. 2473)",
-            "chapter": "9",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
           }
         ]
       },
@@ -18086,26 +15786,6 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "Sitagliptin hoạt động như thế nào? Thuốc ức chế DPP-4 và chất bắt chước GLP-1 Từ số 0 đến chung kết - YouTube Dược lý học của các loại thuốc dùng để điều trị bệnh tiểu đường loại 2 Brandl's Basics - YouTube"
-          },
-          {
-            "type": "image",
-            "file": "img_273.jpg",
-            "width": 226,
-            "height": 130,
-            "figureCode": "Hình tr.2473",
-            "caption": "Hình minh họa: Câu 115–116: Ung thư tuyến giáp Các triệu chứng của cường giáp (tr. 2473)",
-            "chapter": "9",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
-          },
-          {
-            "type": "image",
-            "file": "img_274.jpg",
-            "width": 226,
-            "height": 129,
-            "figureCode": "Hình tr.2473",
-            "caption": "Hình minh họa: Câu 115–116: Ung thư tuyến giáp Các triệu chứng của cường giáp (tr. 2473)",
-            "chapter": "9",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
           },
           {
             "type": "paragraph",
@@ -18142,26 +15822,6 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "Thường gặp nhất ở phụ nữ lớn tuổi Xâm lấn cục bộ là một đặc điểm phổ biến. Ghi chú Kiểu"
-          },
-          {
-            "type": "image",
-            "file": "img_275.jpg",
-            "width": 226,
-            "height": 131,
-            "figureCode": "Hình tr.2482",
-            "caption": "Hình minh họa: Câu 115–116: Ung thư tuyến giáp Các triệu chứng của cường giáp (tr. 2482)",
-            "chapter": "9",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
-          },
-          {
-            "type": "image",
-            "file": "img_276.jpg",
-            "width": 226,
-            "height": 129,
-            "figureCode": "Hình tr.2482",
-            "caption": "Hình minh họa: Câu 115–116: Ung thư tuyến giáp Các triệu chứng của cường giáp (tr. 2482)",
-            "chapter": "9",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
           },
           {
             "type": "paragraph",
@@ -18264,7 +15924,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Cơ chế bệnh sinh: được cho là phát triển thứ phát do sự chết tế bào theo chương trình của tế bào thần kinh đệm (và có thể cả tế bào thần kinh đệm ít nhánh). Q Sách giáo khoa Tế bào thần kinh đệm và tế bào thần kinh đệm ít nhánh (các tế bào của mạng lưới tế bào thần kinh đệm) rất quan trọng cho quá trình myelin hóa bình thường. Hạ natri máu mãn tính mất các chất thẩm thấu hữu cơ hoạt động về mặt thẩm thấu (như myoinositol, glutamate, glutamine) từ tế bào thần kinh đệm. Những chất này giúp bảo vệ chống lại phù não; các chất thẩm thấu hữu cơ không thể được thay thế đủ nhanh khi thể tích não bắt đầu co lại để đáp ứng với việc điều chỉnh hạ natri máu; các tế bào thần kinh đệm và tế bào oligodendroglia bị mất nước sẽ trải qua quá trình chết tế bào theo chương trình (apoptosis) hoặc các dạng tổn thương khác mất myelin; để tránh điều này, nồng độ Na+ chỉ được tăng lên từ 4 đến 6 mmol/l trong vòng 24 giờ; các triệu chứng thường xuất hiện sau 2 ngày và thường không thể hồi phục: nói khó, nuốt khó, liệt nửa người hoặc liệt tứ chi, co giật, lú lẫn và hôn mê; bệnh nhân tỉnh táo nhưng không thể cử động hoặc giao tiếp bằng lời nói, còn được gọi là \"Hội chứng khóa trong\" (Locked-in syndrome). Sách giáo khoa năng suất cao"
+            "text": "Cơ chế bệnh sinh: được cho là phát triển thứ phát do sự chết tế bào theo chương trình của tế bào thần kinh đệm (và có thể cả tế bào thần kinh đệm ít nhánh). Tế bào thần kinh đệm và tế bào thần kinh đệm ít nhánh (các tế bào của mạng lưới tế bào thần kinh đệm) rất quan trọng cho quá trình myelin hóa bình thường. Hạ natri máu mãn tính mất các chất thẩm thấu hữu cơ hoạt động về mặt thẩm thấu (như myoinositol, glutamate, glutamine) từ tế bào thần kinh đệm. Những chất này giúp bảo vệ chống lại phù não; các chất thẩm thấu hữu cơ không thể được thay thế đủ nhanh khi thể tích não bắt đầu co lại để đáp ứng với việc điều chỉnh hạ natri máu; các tế bào thần kinh đệm và tế bào oligodendroglia bị mất nước sẽ trải qua quá trình chết tế bào theo chương trình (apoptosis) hoặc các dạng tổn thương khác mất myelin; để tránh điều này, nồng độ Na+ chỉ được tăng lên từ 4 đến 6 mmol/l trong vòng 24 giờ; các triệu chứng thường xuất hiện sau 2 ngày và thường không thể hồi phục: nói khó, nuốt khó, liệt nửa người hoặc liệt tứ chi, co giật, lú lẫn và hôn mê; bệnh nhân tỉnh táo nhưng không thể cử động hoặc giao tiếp bằng lời nói, còn được gọi là \"Hội chứng khóa trong\" (Locked-in syndrome). Sách giáo khoa năng suất cao"
           },
           {
             "type": "paragraph",
@@ -18413,16 +16073,6 @@ window.BOOK_CHAPTERS = [
             "text": "Việc chụp X-quang toàn bộ xương là không chính xác. Đây là một phần của quá trình chẩn đoán đa u tủy. Mặc dù có tình trạng tăng canxi máu ở đây, nhưng không có dấu hiệu hoặc triệu chứng nào khác của đa u tủy. Chẩn đoán đa u tủy không thể giải thích được chứng đau đầu do hoạt động và caffeine gây ra. Do đó, đây không phải là câu trả lời chính xác. 6% Khảo sát xương Siêu âm tuyến thượng thận 21% Quan trọng với tôi Ít quan trọng hơn Siêu âm tuyến thượng thận là không chính xác. Chụp ảnh tuyến thượng thận rất quan trọng để đánh giá xem có u tế bào ưa crom hay không. Tuy nhiên, siêu âm không phải là phương pháp chẩn đoán hình ảnh thích hợp - chụp CT mới là phương pháp được sử dụng. ứng đa u nội tiết (MEN). MEN là một rối loạn di truyền trội trên nhiễm sắc thể thường. NAM loại I MEN loại IIa MEN loại IIb Ung thư tuyến giáp thể tủy (70%) 3 chữ P Tuyến cận giáp (95%): cường tuyến cận giáp do tăng sản tuyến cận giáp Tuyến yên (70%) Tuyến tụy (50%): ví dụ như u tiết insulin, u tiết gastrin (dẫn đến loét dạ dày tá tràng tái phát) Ngoài ra: tuyến thượng thận và tuyến giáp Gen MEN1 Phổ biến nhất biểu hiện = tăng canxi huyết Tuyến giáp tủy bệnh ung thư 1 P 2 chữ P Tuyến cận giáp (60%) U tuyến thượng thận U tuyến thượng thận Thể trạng cơ thể kiểu Marfan U thần kinh Gen gây ung thư RET Gen gây ung thư RET Sơ đồ Venn thể hiện các loại MEN khác nhau và các đặc điểm liên quan của chúng."
           },
           {
-            "type": "image",
-            "file": "img_277.jpg",
-            "width": 226,
-            "height": 130,
-            "figureCode": "Hình tr.2516",
-            "caption": "Hình minh họa: Câu hỏi ôn tập: Đa u nội tiết Bảng dưới đây tóm tắt ba loại chính (tr. 2516)",
-            "chapter": "9",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
-          },
-          {
             "type": "paragraph",
             "text": "U bướu thần kinh nội tiết tuyến tụy 6 0 Hiện tượng thẩm thấu - YouTube Một phụ nữ 27 tuổi được chuyển đến phòng khám nội tiết. Cô ấy than phiền về tình trạng hồi hộp, tim đập nhanh trong ba tuần qua, và điện tâm đồ (ECG) trong một cơn hồi hộp cho thấy nhịp tim nhanh xoang. Tình trạng này đã được cải thiện sau khi thực hiện nghiệm pháp Valsalva. Cô ấy được đề nghị dùng thuốc chẹn beta nhưng đã từ chối. Cô ấy không có tiền sử bệnh lý nào khác và không dùng bất kỳ loại thuốc nào thường xuyên ngoài thuốc chẹn beta không cần kê đơn và thuốc tránh thai đường uống. Cô ấy không hút thuốc nhưng uống khoảng hai đơn vị rượu mỗi tuần. Khi khám, cô ấy có bướu cổ không đau. Các xét nghiệm sinh hóa cho thấy TSH không thể phát hiện được, T4 tự do là 46 ng/dl và kháng thể thụ thể hormone kích thích tuyến giáp dương tính. Khi phát hiện bướu cổ, bà rất muốn bắt đầu điều trị. Sau khi thảo luận, bà chọn điều trị bằng carbimazole với hy vọng làm cho bệnh thuyên giảm. Khi bắt đầu dùng carbimazole, bệnh nhân được cảnh báo rằng nếu bị đau họng hoặc bất kỳ nhiễm trùng nào, cô ấy phải làm xét nghiệm máu để loại trừ chứng mất bạch cầu hạt. Ngoài ra, cần cảnh báo bệnh nhân về những triệu chứng nào khác? × Mất thị lực × Mất cảm giác ngoại biên × Vàng da × Tim đập nhanh hơn × Mất ngủ 1 2 3 4- Một phụ nữ 27 tuổi được chuyển đến phòng khám nội tiết. Cô ấy than phiền về tình trạng hồi hộp, tim đập nhanh trong ba tuần qua, và điện tâm đồ (ECG) trong một cơn hồi hộp cho thấy nhịp tim nhanh xoang. Tình trạng này đã được cải thiện sau khi thực hiện nghiệm pháp Valsalva. Cô ấy được đề nghị dùng thuốc chẹn beta nhưng đã từ chối. Cô ấy không có tiền sử bệnh lý nào khác và không dùng bất kỳ loại thuốc nào thường xuyên ngoài thuốc chẹn beta không cần kê đơn và thuốc tránh thai đường uống. Cô ấy không hút thuốc nhưng uống khoảng hai đơn vị rượu mỗi tuần. Khi khám, cô ấy có bướu cổ không đau. Các xét nghiệm sinh hóa cho thấy TSH không thể phát hiện được, T4 tự do là 46 ng/ dl và kháng thể thụ thể hormone kích thích tuyến giáp dương tính. Khi phát hiện bướu cổ, bà rất muốn bắt đầu điều trị. Sau khi thảo luận, bà chọn điều trị bằng carbimazole với hy vọng làm cho bệnh thuyên giảm. Khi bắt đầu dùng carbimazole, bệnh nhân được cảnh báo rằng nếu bị đau họng hoặc bất kỳ nhiễm trùng nào, cô ấy phải làm xét nghiệm máu để loại trừ chứng mất bạch cầu hạt. Ngoài ra, cần cảnh báo bệnh nhân về những triệu chứng nào khác?"
           },
@@ -18433,16 +16083,6 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "Đây là bệnh nhân có bằng chứng lâm sàng và sinh hóa về bệnh Graves. Điều này đã được xác nhận bằng xét nghiệm kích thích tuyến giáp dương tính. 10% Mất thị lực 19% Mất cảm giác ngoại biên Vàng da 47% 9% Tim đập nhanh hơn 14% Mất ngủ Quan trọng với tôi Ít quan trọng hơn Đối với kháng thể thụ thể hormone, việc điều trị bằng carbimazole, iốt phóng xạ hoặc phẫu thuật là hoàn toàn phù hợp. Khi bắt đầu điều trị bằng carbimazole, điều rất quan trọng là phải đảm bảo bệnh nhân nhận thức được nguy cơ mất bạch cầu hạt, nhưng cũng cần cảnh báo về rối loạn chức năng gan có thể phát triển và có thể cần phải ngừng điều trị. Phát ban, đau đầu, sốt và khó chịu cũng thường xảy ra, nhưng thường có thể được kiểm soát bằng thuốc giảm đau và thuốc kháng histamine. Mất thị lực có thể xảy ra trong trường hợp bệnh Graves từ trung bình đến nặng kèm theo bệnh lý hốc mắt và bắt đầu điều trị bằng iốt phóng xạ, điều này có thể làm trầm trọng thêm bệnh lý mắt do tuyến giáp. Tình trạng tim đập nhanh và mất ngủ sẽ được cải thiện khi điều trị vì đây là những triệu chứng của bệnh cường giáp. áp. Thuốc thường được dùng với liều cao trong 6 tuần cho đến khi bệnh nhân trở về trạng thái bình giáp, sau đó mới giảm liều. Cơ chế tác dụng Tác dụng phụ Bệnh mất bạch cầu hạt có thể truyền qua nhau thai, nhưng có thể được sử dụng ở liều thấp trong quá trình điều trị. mang thai Thuốc này ngăn chặn peroxidase tuyến giáp liên kết và iốt hóa các gốc tyrosine trên thyroglobulin làm giảm sản xuất hormone tuyến giáp. Ngược lại, propylthiouracil, ngoài cơ chế tác động trung ương này, còn có tác động ngoại biên bằng cách ức chế 5'-deiodinase, làm giảm quá trình chuyển đổi T4 thành T3 ở ngoại vi. Sách giáo khoa Sách giáo khoa năng suất cao Sách giáo khoa mở rộng Phương tiện truyền thông"
-          },
-          {
-            "type": "image",
-            "file": "img_278.jpg",
-            "width": 226,
-            "height": 131,
-            "figureCode": "Hình tr.2521",
-            "caption": "Hình minh họa: Câu hỏi ôn tập: Đa u nội tiết Bảng dưới đây tóm tắt ba loại chính (tr. 2521)",
-            "chapter": "9",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
           }
         ]
       },
@@ -18477,11 +16117,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Nên kiểm tra đường huyết ít nhất 4 lần một ngày, bao gồm trước mỗi bữa ăn và trước khi đi ngủ. Nên theo dõi thường xuyên hơn nếu tần suất các cơn hạ đường huyết tăng lên; trong thời gian bị ốm; trước, trong và sau khi chơi thể thao; khi có kế hoạch mang thai, trong khi mang thai và trong thời gian cho con bú."
-          },
-          {
-            "type": "paragraph",
-            "text": "được đề xuất là phác đồ tiêm insulin nền-bolus nhiều lần mỗi ngày, thay vì phác đồ insulin hỗn hợp hai lần mỗi ngày. Phác đồ tiêm insulin được lựa chọn cho tất cả người lớn là insulin detemir hai lần mỗi ngày. Insulin glargine hoặc insulin detemir một lần mỗi ngày là một lựa chọn thay thế. Các loại insulin tác dụng nhanh được tiêm trước bữa ăn, thay vì insulin hòa tan tác dụng nhanh của người hoặc động vật, được sử dụng để thay thế insulin trong bữa ăn cho người lớn mắc bệnh tiểu đường loại 1."
+            "text": "Nên kiểm tra đường huyết ít nhất 4 lần một ngày, bao gồm trước mỗi bữa ăn và trước khi đi ngủ. Nên theo dõi thường xuyên hơn nếu tần suất các cơn hạ đường huyết tăng lên; trong thời gian bị ốm; trước, trong và sau khi chơi thể thao; khi có kế hoạch mang thai, trong khi mang thai và trong thời gian cho con bú được đề xuất là phác đồ tiêm insulin nền-bolus nhiều lần mỗi ngày, thay vì phác đồ insulin hỗn hợp hai lần mỗi ngày. Phác đồ tiêm insulin được lựa chọn cho tất cả người lớn là insulin detemir hai lần mỗi ngày. Insulin glargine hoặc insulin detemir một lần mỗi ngày là một lựa chọn thay thế. Các loại insulin tác dụng nhanh được tiêm trước bữa ăn, thay vì insulin hòa tan tác dụng nhanh của người hoặc động vật, được sử dụng để thay thế insulin trong bữa ăn cho người lớn mắc bệnh tiểu đường loại 1."
           },
           {
             "type": "paragraph",
@@ -18548,7 +16184,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u9_s16",
         "code": "9.16",
-        "title": "Câu hỏi ôn tập: × Ngừng sử dụng metformin và liraglutide",
+        "title": "Câu hỏi ôn tập: Bạn thống nhất mục tiêu là 48 mmol/mol (6,5%)",
         "blocks": [
           {
             "type": "subheading",
@@ -18584,7 +16220,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "độ ăn uống khuyến khích sử dụng nhiều chất xơ, nguồn carbohydrate có chỉ số đường huyết thấp bao gồm các sản phẩm từ sữa ít béo và cá béo, đồng thời kiểm soát lượng tiêu thụ thực phẩm chứa chất béo bão hòa và axit béo chuyển hóa."
+            "text": "Chế độ ăn uống khuyến khích sử dụng nhiều chất xơ, nguồn carbohydrate có chỉ số đường huyết thấp bao gồm các sản phẩm từ sữa ít béo và cá béo, đồng thời kiểm soát lượng tiêu thụ thực phẩm chứa chất béo bão hòa và axit béo chuyển hóa."
           },
           {
             "type": "paragraph",
@@ -18640,7 +16276,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "xét trường hợp một bệnh nhân tiểu đường loại 2 đã được chẩn đoán và đang dùng metformin liều tối đa. Chỉ số HbA1c của bệnh nhân là 55 mmol/mol (7,2%). Bạn không cần thêm thuốc khác vì chỉ số HbA1c của bệnh nhân chưa đạt đến ngưỡng 58 mmol/mol (7,5%). Điều chỉnh yếu tố rủi ro Một bệnh nhân tiểu đường loại 2 được phát hiện có chỉ số HbA1c là 62 mmol/mol (7,8%) trong lần kiểm tra định kỳ hàng năm. Hiện tại, họ đang dùng metformin với liều tối đa. Bạn chọn thêm thuốc sulfonylurea. Tăng huyết áp Tuổi dưới 80 năm 140/90 mmHg 135/85 mmHg Tuổi > 80 năm 150/90 mmHg 145/85 mmHg Thuốc chống kết tập tiểu cầu Chất béo Đồ họa minh họa sự lựa chọn thuốc statin. Q Mục tiêu huyết áp giống như đối với bệnh nhân không mắc tiểu đường loại 2. bệnh tiểu đường (xem bảng bên dưới) Thuốc ức chế men chuyển ACE hoặc thuốc chẹn thụ thể angiotensin II (ARB) là lựa chọn điều trị đầu tiên."
+            "text": "Xem xét trường hợp một bệnh nhân tiểu đường loại 2 đã được chẩn đoán và đang dùng metformin liều tối đa. Chỉ số HbA1c của bệnh nhân là 55 mmol/mol (7,2%). Bạn không cần thêm thuốc khác vì chỉ số HbA1c của bệnh nhân chưa đạt đến ngưỡng 58 mmol/mol (7,5%). Điều chỉnh yếu tố rủi ro Một bệnh nhân tiểu đường loại 2 được phát hiện có chỉ số HbA1c là 62 mmol/mol (7,8%) trong lần kiểm tra định kỳ hàng năm. Hiện tại, họ đang dùng metformin với liều tối đa. Bạn chọn thêm thuốc sulfonylurea. Tăng huyết áp Tuổi dưới 80 năm 140/90 mmHg 135/85 mmHg Tuổi > 80 năm 150/90 mmHg 145/85 mmHg Thuốc chống kết tập tiểu cầu Chất béo Đồ họa minh họa sự lựa chọn thuốc statin. Q Mục tiêu huyết áp giống như đối với bệnh nhân không mắc tiểu đường loại 2. bệnh tiểu đường (xem bảng bên dưới) Thuốc ức chế men chuyển ACE hoặc thuốc chẹn thụ thể angiotensin II (ARB) là lựa chọn điều trị đầu tiên."
           },
           {
             "type": "paragraph",
@@ -18655,7 +16291,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u9_s17",
         "code": "9.17",
-        "title": "Câu hỏi ôn tập: × Giảm liều xuống còn metformin 500mg mỗi ngày",
+        "title": "Câu hỏi ôn tập: Bạn thống nhất mục tiêu là 48 mmol/mol (6,5%) — Phần 2",
         "blocks": [
           {
             "type": "subheading",
@@ -18699,7 +16335,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "độ ăn uống khuyến khích sử dụng nhiều chất xơ, nguồn carbohydrate có chỉ số đường huyết thấp bao gồm các sản phẩm từ sữa ít béo và cá béo, đồng thời kiểm soát lượng tiêu thụ thực phẩm chứa chất béo bão hòa và axit béo chuyển hóa."
+            "text": "Chế độ ăn uống khuyến khích sử dụng nhiều chất xơ, nguồn carbohydrate có chỉ số đường huyết thấp bao gồm các sản phẩm từ sữa ít béo và cá béo, đồng thời kiểm soát lượng tiêu thụ thực phẩm chứa chất béo bão hòa và axit béo chuyển hóa."
           },
           {
             "type": "paragraph",
@@ -18996,11 +16632,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Nguy cơ ung thư bàng quang ở bệnh nhân tiểu đường được điều trị bằng Pioglitazone: Báo cáo tạm thời của một nghiên cứu đoàn hệ dọc http://care.diabetesjournals.org/content/34/4/916 Gliclazide 1% Tolbutamide 4% Pioglitazone 93% Insulin detemir 1% 1% Sitagliptin Quan trọng với tôi Ít quan trọng hơn sử dụng trong điều trị đái tháo đường type 2. Chúng là chất chủ vận của thụ thể PPAR-gamma và làm giảm kháng insulin ngoại biên. Rosiglitazone đã bị thu hồi vào năm 2010 do lo ngại về các tác dụng phụ trên tim mạch."
+            "text": "Nguy cơ ung thư bàng quang ở bệnh nhân tiểu đường được điều trị bằng Pioglitazone: Báo cáo tạm thời của một nghiên cứu đoàn hệ dọc Gliclazide 1% Tolbutamide 4% Pioglitazone 93% Insulin detemir 1% 1% Sitagliptin Quan trọng với tôi Ít quan trọng hơn sử dụng trong điều trị đái tháo đường type 2. Chúng là chất chủ vận của thụ thể PPAR-gamma và làm giảm kháng insulin ngoại biên. Rosiglitazone đã bị thu hồi vào năm 2010 do lo ngại về các tác dụng phụ trên tim mạch."
           },
           {
             "type": "paragraph",
-            "text": "Thụ thể PPAR-gamma là một thụ thể nhân nội bào. Các chất liên kết tự nhiên của nó là các axit béo tự do và người ta cho rằng nó kiểm soát sự biệt hóa và chức năng của tế bào mỡ. Tác dụng phụ Q Sách giáo khoa Tăng cân, suy gan: cần theo dõi chức năng gan (LFT), giữ nước - do đó chống chỉ định ở bệnh nhân suy tim. Nguy cơ giữ nước tăng lên nếu bệnh nhân cũng đang dùng insulin. Các nghiên cứu gần đây đã chỉ ra nguy cơ gãy xương tăng cao. Ung thư bàng quang: các nghiên cứu gần đây đã chỉ ra nguy cơ ung thư bàng quang tăng cao ở bệnh nhân dùng pioglitazone (tỷ lệ nguy cơ 2,64). Sách giáo khoa năng suất cao"
+            "text": "Thụ thể PPAR-gamma là một thụ thể nhân nội bào. Các chất liên kết tự nhiên của nó là các axit béo tự do và người ta cho rằng nó kiểm soát sự biệt hóa và chức năng của tế bào mỡ. Tác dụng phụ Tăng cân, suy gan: cần theo dõi chức năng gan (LFT), giữ nước - do đó chống chỉ định ở bệnh nhân suy tim. Nguy cơ giữ nước tăng lên nếu bệnh nhân cũng đang dùng insulin. Các nghiên cứu gần đây đã chỉ ra nguy cơ gãy xương tăng cao. Ung thư bàng quang: các nghiên cứu gần đây đã chỉ ra nguy cơ ung thư bàng quang tăng cao ở bệnh nhân dùng pioglitazone (tỷ lệ nguy cơ 2,64). Sách giáo khoa năng suất cao"
           },
           {
             "type": "subheading",
@@ -19095,7 +16731,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u9_s21",
         "code": "9.21",
-        "title": "Câu hỏi ôn tập — Nội tiết lâm sàng (tiếp 2)",
+        "title": "Thuốc ức chế DPP-4, pioglitazone hoặc sulfonylurea SGLT-2 có thể",
         "blocks": [
           {
             "type": "paragraph",
@@ -19123,7 +16759,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "xét trường hợp một bệnh nhân tiểu đường loại 2 đã được chẩn đoán và đang dùng metformin liều tối đa. Chỉ số HbA1c của bệnh nhân là 55 mmol/mol (7,2%). Bạn không cần thêm thuốc khác vì chỉ số HbA1c của bệnh nhân chưa đạt đến ngưỡng 58 mmol/mol (7,5%). Điều chỉnh yếu tố rủi ro Một bệnh nhân tiểu đường loại 2 được phát hiện có chỉ số HbA1c là 62 mmol/mol (7,8%) trong lần kiểm tra định kỳ hàng năm. Hiện tại, họ đang dùng metformin với liều tối đa. Bạn chọn thêm thuốc sulfonylurea. Tăng huyết áp Tuổi dưới 80 năm 140/90 mmHg 135/85 mmHg Tuổi > 80 năm 150/90 mmHg 145/85 mmHg Thuốc chống kết tập tiểu cầu Chất béo Đồ họa minh họa sự lựa chọn thuốc statin. Q Mục tiêu huyết áp giống như đối với bệnh nhân không mắc tiểu đường loại 2. bệnh tiểu đường (xem bảng bên dưới) Thuốc ức chế men chuyển ACE hoặc thuốc chẹn thụ thể angiotensin II (ARB) là lựa chọn điều trị đầu tiên."
+            "text": "Xem xét trường hợp một bệnh nhân tiểu đường loại 2 đã được chẩn đoán và đang dùng metformin liều tối đa. Chỉ số HbA1c của bệnh nhân là 55 mmol/mol (7,2%). Bạn không cần thêm thuốc khác vì chỉ số HbA1c của bệnh nhân chưa đạt đến ngưỡng 58 mmol/mol (7,5%). Điều chỉnh yếu tố rủi ro Một bệnh nhân tiểu đường loại 2 được phát hiện có chỉ số HbA1c là 62 mmol/mol (7,8%) trong lần kiểm tra định kỳ hàng năm. Hiện tại, họ đang dùng metformin với liều tối đa. Bạn chọn thêm thuốc sulfonylurea. Tăng huyết áp Tuổi dưới 80 năm 140/90 mmHg 135/85 mmHg Tuổi > 80 năm 150/90 mmHg 145/85 mmHg Thuốc chống kết tập tiểu cầu Chất béo Đồ họa minh họa sự lựa chọn thuốc statin. Q Mục tiêu huyết áp giống như đối với bệnh nhân không mắc tiểu đường loại 2. bệnh tiểu đường (xem bảng bên dưới) Thuốc ức chế men chuyển ACE hoặc thuốc chẹn thụ thể angiotensin II (ARB) là lựa chọn điều trị đầu tiên."
           },
           {
             "type": "paragraph",
@@ -19229,7 +16865,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "đều bị mất khoảng 5-8 lít dịch; ban đầu nên sử dụng dung dịch muối đẳng trương, ngay cả khi bệnh nhân bị nhiễm toan nặng. Vui lòng xem ví dụ về chế độ truyền dịch bên dưới. insulin Nên bắt đầu truyền dịch tĩnh mạch với liều 0,1 đơn vị/kg/giờ khi đường huyết < 14 mmol/l. Nên bắt đầu truyền dịch dextrose 10% với tốc độ 125 ml/giờ, kết hợp với dung dịch natri clorua 0,9%. Điều chỉnh rối loạn điện giải: nồng độ kali huyết thanh thường cao khi nhập viện mặc dù tổng lượng kali trong cơ thể thấp; nồng độ này thường giảm nhanh sau khi điều trị bằng insulin, dẫn đến hạ kali máu. Do đó, có thể cần bổ sung kali vào dịch truyền thay thế. Nếu tốc độ truyền kali lớn hơn 20 mmol/giờ thì có thể cần theo dõi tim mạch. Nên tiếp tục sử dụng insulin tác dụng kéo dài, ngừng sử dụng insulin tác dụng ngắn. Dịch Âm lượng Dung dịch natri clorua 0,9% (1 lít) 1000ml trong giờ đầu tiên 0,9% natri clorua 1L với kali clorua 0,9% natri clorua 1L với kali clorua 0,9% natri clorua 1L với kali clorua 0,9% natri clorua 1L với kali clorua 0,9% natri clorua 1L với kali clorua Xin lưu ý rằng việc truyền dịch chậm hơn có thể được chỉ định ở người trẻ tuổi (18-25 tuổi) vì họ có nguy cơ phù não cao hơn. Hướng dẫn về kali của JBDS Nồng độ kali trong 24 giờ đầu (mmol/L) Trên 5,5 Không 3.5-5.5 40 Dưới 3,5 Cần xem xét lại tình trạng bệnh nhân cấp cao vì cần bổ sung kali. Nghị quyết Quá trình hồi phục DKA được định nghĩa như sau: pH >7,3 và ketone trong máu < 0,6 mmol/L và 1000ml trong 2 ngày tiếp theo giờ 1000ml trong 2 ngày tiếp theo giờ 1000ml trong 4 ngày tiếp theo giờ 1000ml trong 4 ngày tiếp theo giờ 1000ml trong 6 ngày tiếp theo giờ Bổ sung kali tính bằng mmol/L dung dịch truyền bicarbonate > 15,0 mmol/L Các điểm bổ sung Biến chứng Biến chứng có thể xảy ra do chính bệnh nhiễm toan ceton do tiểu đường hoặc do quá"
+            "text": "đều bị mất khoảng 5-8 lít dịch; ban đầu nên sử dụng dung dịch muối đẳng trương, ngay cả khi bệnh nhân bị nhiễm toan nặng. Vui lòng xem ví dụ về chế độ truyền dịch bên dưới. insulin Nên bắt đầu truyền dịch tĩnh mạch với liều 0,1 đơn vị/kg/giờ khi đường huyết < 14 mmol/l. Nên bắt đầu truyền dịch dextrose 10% với tốc độ 125 ml/giờ, kết hợp với dung dịch natri clorua 0,9%. Điều chỉnh rối loạn điện giải: nồng độ kali huyết thanh thường cao khi nhập viện mặc dù tổng lượng kali trong cơ thể thấp; nồng độ này thường giảm nhanh sau khi điều trị bằng insulin, dẫn đến hạ kali máu. Do đó, có thể cần bổ sung kali vào dịch truyền thay thế. Nếu tốc độ truyền kali lớn hơn 20 mmol/giờ thì có thể cần theo dõi tim mạch. Nên tiếp tục sử dụng insulin tác dụng kéo dài, ngừng sử dụng insulin tác dụng ngắn. Dịch Âm lượng Dung dịch natri clorua 0,9% (1 lít) 1000ml trong giờ đầu tiên 0,9% natri clorua 1L với kali clorua 0,9% natri clorua 1L với kali clorua 0,9% natri clorua 1L với kali clorua 0,9% natri clorua 1L với kali clorua 0,9% natri clorua 1L với kali clorua Xin lưu ý rằng việc truyền dịch chậm hơn có thể được chỉ định ở người trẻ tuổi (18-25 tuổi) vì họ có nguy cơ phù não cao hơn. Hướng dẫn về kali của JBDS Nồng độ kali trong 24 giờ đầu (mmol/L) Trên 5,5 Không 3.5-5.5 40 Dưới 3,5 Cần xem xét lại tình trạng bệnh nhân cấp cao vì cần bổ sung kali. Tiêu chuẩn hồi phục DKA được định nghĩa như sau: pH >7,3 và ketone trong máu < 0,6 mmol/L và 1000ml trong 2 ngày tiếp theo giờ 1000ml trong 2 ngày tiếp theo giờ 1000ml trong 4 ngày tiếp theo giờ 1000ml trong 4 ngày tiếp theo giờ 1000ml trong 6 ngày tiếp theo giờ Bổ sung kali tính bằng mmol/L dung dịch truyền bicarbonate > 15,0 mmol/L Các điểm bổ sung Biến chứng Biến chứng có thể xảy ra do chính bệnh nhiễm toan ceton do tiểu đường hoặc do quá"
           },
           {
             "type": "bullet",
@@ -19241,7 +16877,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "trình điều trị: ứ huyết dạ dày, huyết khối tắc mạch. Loạn nhịp tim thứ phát do tăng kali máu/hạ kali máu do điều trị không đúng cách: phù não*, hạ kali máu, hạ đường huyết, hội chứng suy hô hấp cấp tính, tổn thương thận cấp tính Sách giáo khoa Sách giáo khoa năng suất cao"
+            "text": "Quá trình điều trị: ứ huyết dạ dày, huyết khối tắc mạch. Loạn nhịp tim thứ phát do tăng kali máu/hạ kali máu do điều trị không đúng cách: phù não*, hạ kali máu, hạ đường huyết, hội chứng suy hô hấp cấp tính, tổn thương thận cấp tính Sách giáo khoa Sách giáo khoa năng suất cao"
           }
         ]
       },
@@ -19367,7 +17003,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "độ ăn uống khuyến khích sử dụng nhiều chất xơ, nguồn carbohydrate có chỉ số đường huyết thấp bao gồm các sản phẩm từ sữa ít béo và cá béo, đồng thời kiểm soát lượng tiêu thụ thực phẩm chứa chất béo bão hòa và axit béo chuyển hóa."
+            "text": "Chế độ ăn uống khuyến khích sử dụng nhiều chất xơ, nguồn carbohydrate có chỉ số đường huyết thấp bao gồm các sản phẩm từ sữa ít béo và cá béo, đồng thời kiểm soát lượng tiêu thụ thực phẩm chứa chất béo bão hòa và axit béo chuyển hóa."
           },
           {
             "type": "paragraph",
@@ -19423,7 +17059,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "xét trường hợp một bệnh nhân tiểu đường loại 2 đã được chẩn đoán và đang dùng metformin liều tối đa. Chỉ số HbA1c của bệnh nhân là 55 mmol/mol (7,2%). Bạn không cần thêm thuốc khác vì chỉ số HbA1c của bệnh nhân chưa đạt đến ngưỡng 58 mmol/mol (7,5%). Điều chỉnh yếu tố rủi ro Một bệnh nhân tiểu đường loại 2 được phát hiện có chỉ số HbA1c là 62 mmol/mol (7,8%) trong lần kiểm tra định kỳ hàng năm. Hiện tại, họ đang dùng metformin với liều tối đa. Bạn chọn thêm thuốc sulfonylurea. Tăng huyết áp Tuổi dưới 80 năm 140/90 mmHg 135/85 mmHg Tuổi > 80 năm 150/90 mmHg 145/85 mmHg Thuốc chống kết tập tiểu cầu Chất béo Đồ họa minh họa sự lựa chọn thuốc statin. Q Mục tiêu huyết áp giống như đối với bệnh nhân không mắc tiểu đường loại 2. bệnh tiểu đường (xem bảng bên dưới) Thuốc ức chế men chuyển ACE hoặc thuốc chẹn thụ thể angiotensin II (ARB) là lựa chọn điều trị đầu tiên."
+            "text": "Xem xét trường hợp một bệnh nhân tiểu đường loại 2 đã được chẩn đoán và đang dùng metformin liều tối đa. Chỉ số HbA1c của bệnh nhân là 55 mmol/mol (7,2%). Bạn không cần thêm thuốc khác vì chỉ số HbA1c của bệnh nhân chưa đạt đến ngưỡng 58 mmol/mol (7,5%). Điều chỉnh yếu tố rủi ro Một bệnh nhân tiểu đường loại 2 được phát hiện có chỉ số HbA1c là 62 mmol/mol (7,8%) trong lần kiểm tra định kỳ hàng năm. Hiện tại, họ đang dùng metformin với liều tối đa. Bạn chọn thêm thuốc sulfonylurea. Tăng huyết áp Tuổi dưới 80 năm 140/90 mmHg 135/85 mmHg Tuổi > 80 năm 150/90 mmHg 145/85 mmHg Thuốc chống kết tập tiểu cầu Chất béo Đồ họa minh họa sự lựa chọn thuốc statin. Q Mục tiêu huyết áp giống như đối với bệnh nhân không mắc tiểu đường loại 2. bệnh tiểu đường (xem bảng bên dưới) Thuốc ức chế men chuyển ACE hoặc thuốc chẹn thụ thể angiotensin II (ARB) là lựa chọn điều trị đầu tiên."
           },
           {
             "type": "paragraph",
@@ -19533,11 +17169,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "1. Hướng dẫn NICE 171. Tiểu không tự chủ. Quản lý chứng tiểu không tự chủ ở phụ nữ. Tháng 9 năm 2013 hai và sinh nở, chỉ số khối cơ thể cao, cắt bỏ tử cung, tiền sử gia đình. Phân loại Hội chứng bàng quang tăng hoạt (OAB)/tiểu không tự chủ Chứng tiểu không tự chủ (UI) là một vấn đề phổ biến, ảnh hưởng đến khoảng 4-5% dân số. Tình trạng này phổ biến hơn ở phụ nữ lớn tuổi."
-          },
-          {
-            "type": "paragraph",
-            "text": "do co thắt bàng quang quá mức: cảm giác muốn đi tiểu nhanh chóng đi kèm với hiện tượng rò rỉ không kiểm soát, từ vài giọt đến làm rỗng hoàn toàn bàng quang; tiểu không tự chủ do gắng sức: rò rỉ một lượng nhỏ khi ho hoặc cười; tiểu không tự chủ hỗn hợp: cả tiểu không tự chủ do co thắt và do gắng sức; tiểu không tự chủ do tràn bàng quang: do tắc nghẽn đường ra bàng quang, ví dụ như do phì đại tuyến tiền liệt; tiểu không tự chủ chức năng."
+            "text": "1. Hướng dẫn NICE 171. Tiểu không tự chủ. Quản lý chứng tiểu không tự chủ ở phụ nữ. Tháng 9 năm 2013 hai và sinh nở, chỉ số khối cơ thể cao, cắt bỏ tử cung, tiền sử gia đình. Phân loại Hội chứng bàng quang tăng hoạt (OAB)/tiểu không tự chủ Chứng tiểu không tự chủ (UI) là một vấn đề phổ biến, ảnh hưởng đến khoảng 4-5% dân số. Tình trạng này phổ biến hơn ở phụ nữ lớn tuổi do co thắt bàng quang quá mức: cảm giác muốn đi tiểu nhanh chóng đi kèm với hiện tượng rò rỉ không kiểm soát, từ vài giọt đến làm rỗng hoàn toàn bàng quang; tiểu không tự chủ do gắng sức: rò rỉ một lượng nhỏ khi ho hoặc cười; tiểu không tự chủ hỗn hợp: cả tiểu không tự chủ do co thắt và do gắng sức; tiểu không tự chủ do tràn bàng quang: do tắc nghẽn đường ra bàng quang, ví dụ như do phì đại tuyến tiền liệt; tiểu không tự chủ chức năng."
           },
           {
             "type": "paragraph",
@@ -19637,17 +17269,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Sự quản lý: Q Sách giáo khoa Điều trị triệu chứng, ví dụ như paracetamol; điều trị nguyên nhân gây bệnh; thuốc chẹn beta: thường là propranolol tiêm tĩnh mạch; thuốc kháng tuyến giáp: ví dụ như methimazole hoặc propylthiouracil; dung dịch iốt Lugol; dexamethasone - ví dụ 4mg tiêm tĩnh mạch mỗi ngày 4 lần - ngăn chặn sự chuyển đổi T4 thành T3. Sách giáo khoa năng suất cao Sách giáo khoa mở rộng Phương tiện truyền thông"
-          },
-          {
-            "type": "image",
-            "file": "img_279.jpg",
-            "width": 226,
-            "height": 130,
-            "figureCode": "Hình tr.2664",
-            "caption": "Hình minh họa: Câu hỏi ôn tập: Tiểu không tự chủ Các yếu tố rủi ro tuổi cao (tr. 2664)",
-            "chapter": "10",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
+            "text": "Sự quản lý: Điều trị triệu chứng, ví dụ như paracetamol; điều trị nguyên nhân gây bệnh; thuốc chẹn beta: thường là propranolol tiêm tĩnh mạch; thuốc kháng tuyến giáp: ví dụ như methimazole hoặc propylthiouracil; dung dịch iốt Lugol; dexamethasone - ví dụ 4mg tiêm tĩnh mạch mỗi ngày 4 lần - ngăn chặn sự chuyển đổi T4 thành T3. Sách giáo khoa năng suất cao Sách giáo khoa mở rộng Phương tiện truyền thông"
           }
         ]
       },
@@ -19656,16 +17278,6 @@ window.BOOK_CHAPTERS = [
         "code": "10.6",
         "title": "Câu hỏi ôn tập: Thiếu niacin dẫn đến bệnh pellagra",
         "blocks": [
-          {
-            "type": "image",
-            "file": "img_280.jpg",
-            "width": 226,
-            "height": 129,
-            "figureCode": "Hình tr.2664",
-            "caption": "Hình minh họa: Câu hỏi ôn tập: chứng nôn nghén nặng Hyperemesis gravidarum Mặc (tr. 2664)",
-            "chapter": "10",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
-          },
           {
             "type": "paragraph",
             "text": "Thuốc điều trị cường giáp Hiện tượng thẩm thấu - YouTube 5 2 10 11 12 13 14 15 16 17 18 19 20"
@@ -19770,26 +17382,6 @@ window.BOOK_CHAPTERS = [
             "text": "Tăng tiết mồ hôi Phù niêm trước xương chày: các tổn thương đỏ, phù nề phía trên mắt cá ngoài. Bệnh đầu chi do tuyến giáp: ngón tay dùi trống Sách giáo khoa Sách giáo khoa năng suất cao"
           },
           {
-            "type": "image",
-            "file": "img_281.jpg",
-            "width": 226,
-            "height": 131,
-            "figureCode": "Hình tr.2678",
-            "caption": "Hình minh họa: Câu hỏi ôn tập: 30% Ngừng dùng aspirin (tr. 2678)",
-            "chapter": "10",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
-          },
-          {
-            "type": "image",
-            "file": "img_282.jpg",
-            "width": 226,
-            "height": 131,
-            "figureCode": "Hình tr.2678",
-            "caption": "Hình minh họa: Câu hỏi ôn tập: 30% Ngừng dùng aspirin (tr. 2678)",
-            "chapter": "10",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
-          },
-          {
             "type": "paragraph",
             "text": "Hiểu về bệnh cường giáp và bệnh Graves Từ số 0 đến chung kết - YouTube 2 0 1 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22"
           },
@@ -19815,7 +17407,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "http://www.nejm.org/doi/full/10.1056/NEJMoa1504720#t=article chất vận chuyển đồng thời natri-glucose 2 (SGLT-2) trong ống lượn gần của thận để giảm tái hấp thu glucose và tăng bài tiết glucose qua nước tiểu."
+            "text": "chất vận chuyển đồng thời natri-glucose 2 (SGLT-2) trong ống lượn gần của thận để giảm tái hấp thu glucose và tăng bài tiết glucose qua nước tiểu."
           },
           {
             "type": "paragraph",
@@ -19828,16 +17420,6 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "Tăng nguy cơ phải cắt cụt chi dưới: bàn chân nên được giữ sát nhau. được theo dõi Bệnh nhân dùng thuốc SGLT-2 thường giảm cân, điều này có thể có lợi. trong bệnh tiểu đường loại 2."
-          },
-          {
-            "type": "image",
-            "file": "img_283.jpg",
-            "width": 226,
-            "height": 129,
-            "figureCode": "Hình tr.2685",
-            "caption": "Hình minh họa: Câu hỏi ôn tập: 30% Ngừng dùng aspirin (tr. 2685)",
-            "chapter": "10",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
           },
           {
             "type": "paragraph",
@@ -19918,11 +17500,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "'Những người có chỉ số đường huyết lúc đói (IFG) nên được làm xét nghiệm dung nạp glucose đường uống để loại trừ chẩn đoán tiểu đường. Kết quả dưới 11,1 mmol/l là tốt nhất."
-          },
-          {
-            "type": "paragraph",
-            "text": "nhưng trên 7,8 mmol/l cho thấy người đó không có \"Bệnh tiểu đường nhưng cũng mắc chứng rối loạn dung nạp glucose.\""
+            "text": "'Những người có chỉ số đường huyết lúc đói (IFG) nên được làm xét nghiệm dung nạp glucose đường uống để loại trừ chẩn đoán tiểu đường. Kết quả dưới 11,1 mmol/l là tốt nhất nhưng trên 7,8 mmol/l cho thấy người đó không có \"Bệnh tiểu đường nhưng cũng mắc chứng rối loạn dung nạp glucose.\""
           }
         ]
       },
@@ -19970,26 +17548,6 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "Hội chứng tiết hormone chống bài niệu không phù hợp (SIADH) thường biểu hiện bằng hạ natri máu và nước tiểu cô đặc mặc dù huyết tương có độ thẩm thấu thấp do tiết ADH không phù hợp; bệnh nhân này lại bị tăng natri máu và nước tiểu loãng kéo dài ngay cả sau khi bù nước và dùng desmopressin - những phát hiện này không phù hợp với SIADH. Thảo luận và cải thiện Thử nghiệm thiếu nước Chứng khát nước nguyên phát, còn được gọi là chứng khát nước do tâm lý, liên quan đến việc uống quá nhiều nước làm ức chế sự tiết ADH nội sinh và gây ra nước tiểu loãng ban đầu; tuy nhiên, khi hạn chế uống nước, những bệnh nhân này thường có thể cô đặc nước tiểu một cách thích hợp khi sự tiết ADH nội sinh được phục hồi. Trong trường hợp này, không có sự gia tăng thích hợp về độ thẩm thấu của nước tiểu khi bị mất nước hoặc dùng desmopressin, điều này bác bỏ chẩn đoán chứng khát nước nguyên phát. Xét nghiệm hạn chế nước được thiết kế để giúp đánh giá các bệnh nhân mắc chứng khát nước nhiều. Phương pháp ngăn bệnh nhân uống nước Yêu cầu bệnh nhân đi tiểu. nồng độ thẩm thấu nước tiểu và huyết tương hàng giờ Bắt đầu Áp suất thẩm thấu huyết tương. Bình thường Bình thường > 600 > 600 Tâm lý khát nước nhiều DI sọ não < 300 > 600 Cao Cao < 300 < 300 Bệnh đái tháo nhạt do thận"
-          },
-          {
-            "type": "image",
-            "file": "img_285.jpg",
-            "width": 226,
-            "height": 131,
-            "figureCode": "Hình tr.2702",
-            "caption": "Hình minh họa: Câu hỏi ôn tập: Tăng sản tuyến thượng thận bẩm sinh Bệnh tăng sản (tr. 2702)",
-            "chapter": "10",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
-          },
-          {
-            "type": "image",
-            "file": "img_286.jpg",
-            "width": 226,
-            "height": 129,
-            "figureCode": "Hình tr.2702",
-            "caption": "Hình minh họa: Câu hỏi ôn tập: Tăng sản tuyến thượng thận bẩm sinh Bệnh tăng sản (tr. 2702)",
-            "chapter": "10",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
           },
           {
             "type": "paragraph",
@@ -20080,7 +17638,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Nồng độ ALP và canxi tăng cao. Nồng độ ALP tăng cao và canxi thấp. Di căn xương cường tuyến cận giáp Q Sách giáo khoa Loãng xương Suy thận Sách giáo khoa năng suất cao Sách giáo khoa mở rộng 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24"
+            "text": "Nồng độ ALP và canxi tăng cao. Nồng độ ALP tăng cao và canxi thấp. Di căn xương cường tuyến cận giáp Loãng xương Suy thận Sách giáo khoa năng suất cao Sách giáo khoa mở rộng 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24"
           },
           {
             "type": "subheading",
@@ -20135,7 +17693,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Sơ đồ Venn thể hiện cách các nguyên nhân khác nhau gây rối loạn chức năng tuyến giáp có thể biểu hiện. Lưu ý rằng nhiều nguyên nhân gây suy giáp có thể có giai đoạn nhiễm độc tuyến giáp ban đầu. Q Sách giáo khoa Sách giáo khoa năng suất cao Sách giáo khoa mở rộng 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24"
+            "text": "Sơ đồ Venn thể hiện cách các nguyên nhân khác nhau gây rối loạn chức năng tuyến giáp có thể biểu hiện. Lưu ý rằng nhiều nguyên nhân gây suy giáp có thể có giai đoạn nhiễm độc tuyến giáp ban đầu. Sách giáo khoa mở rộng 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24"
           },
           {
             "type": "subheading",
@@ -20461,7 +18019,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u10_s15",
         "code": "10.15",
-        "title": "Câu hỏi ôn tập: × Cần chụp xạ hình xương khẩn cấp",
+        "title": "Câu hỏi ôn tập — Nội tiết lâm sàng — Phần 2",
         "blocks": [
           {
             "type": "subheading",
@@ -20522,26 +18080,6 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "Các nguyên nhân khác gây u hạt cũng có thể dẫn đến tăng canxi huyết, ví dụ như bệnh lao và bệnh nấm histoplasmosis. ngộ độc vitamin D bệnh to đầu chi cường giáp Thuốc điều trị hội chứng kiềm sữa: thuốc ảnh hưởng đến tình trạng này, nhưng tăng canxi huyết có thể xảy ra khi bất động kéo dài. Sách giáo khoa Sách giáo khoa năng suất cao"
-          },
-          {
-            "type": "image",
-            "file": "img_288.jpg",
-            "width": 226,
-            "height": 131,
-            "figureCode": "Hình tr.2768",
-            "caption": "Hình minh họa: Câu hỏi ôn tập: Tăng canxi huyết: nguyên nhân Hai nguyên nhân (tr. 2768)",
-            "chapter": "10",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
-          },
-          {
-            "type": "image",
-            "file": "img_289.jpg",
-            "width": 226,
-            "height": 130,
-            "figureCode": "Hình tr.2768",
-            "caption": "Hình minh họa: Câu hỏi ôn tập: Tăng canxi huyết: nguyên nhân Hai nguyên nhân (tr. 2768)",
-            "chapter": "10",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
           },
           {
             "type": "paragraph",
@@ -20662,16 +18200,6 @@ window.BOOK_CHAPTERS = [
             "text": "Các nguyên nhân khác gây u hạt cũng có thể dẫn đến tăng canxi huyết, ví dụ như bệnh lao và bệnh nấm histoplasmosis. ngộ độc vitamin D bệnh to đầu chi cường giáp Thuốc điều trị hội chứng kiềm sữa: thuốc ảnh hưởng đến tình trạng này, nhưng tăng canxi huyết có thể xảy ra khi bất động kéo dài."
           },
           {
-            "type": "image",
-            "file": "img_290.jpg",
-            "width": 226,
-            "height": 129,
-            "figureCode": "Hình tr.2787",
-            "caption": "Hình minh họa: Câu hỏi ôn tập: Tăng canxi huyết: nguyên nhân Hai nguyên nhân (tiếp 2) (tr. 2787)",
-            "chapter": "10",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
-          },
-          {
             "type": "paragraph",
             "text": "Tăng canxi huyết Hiện tượng thẩm thấu - YouTube 4 0 Tăng canxi huyết trong bệnh ác tính Armando Hasudungan - YouTube 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 1 0"
           },
@@ -20771,16 +18299,6 @@ window.BOOK_CHAPTERS = [
             "text": "Nguyên nhân là do thiếu hụt carbonic anhydrase II dẫn đến hạ kali máu. Sự giảm aldosterone trong RTA loại 4 (tăng kali máu) dẫn đến giảm bài tiết amoni ở ống lượn gần. Các nguyên nhân gây tăng kali máu bao gồm suy giảm chức năng aldosteron, bệnh tiểu đường."
           },
           {
-            "type": "image",
-            "file": "img_291.jpg",
-            "width": 226,
-            "height": 131,
-            "figureCode": "Hình tr.2804",
-            "caption": "Hình minh họa: Câu hỏi ôn tập: Nhiễm toan ống thận Cả ba loại nhiễm toan ống (tr. 2804)",
-            "chapter": "10",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
-          },
-          {
             "type": "paragraph",
             "text": "Nhiễm toan ống thận DirtyUSMLE - YouTube 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 41 4"
           },
@@ -20813,28 +18331,8 @@ window.BOOK_CHAPTERS = [
             "text": "Nói một cách đơn giản, liều glucocorticoid nên được tăng gấp đôi, trong khi liều fludrocortisone vẫn giữ nguyên. Hội đồng tư vấn lâm sàng về bệnh Addison đã đưa ra các hướng dẫn chi tiết về các trường hợp cụ thể - vui lòng xem liên kết CKS để biết thêm chi tiết."
           },
           {
-            "type": "image",
-            "file": "img_292.jpg",
-            "width": 226,
-            "height": 131,
-            "figureCode": "Hình tr.2811",
-            "caption": "Hình minh họa: Câu hỏi ôn tập: Nhiễm toan ống thận Cả ba loại nhiễm toan ống (tr. 2811)",
-            "chapter": "10",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
-          },
-          {
             "type": "paragraph",
             "text": "Bệnh Addison 19 16 16 8 1 0."
-          },
-          {
-            "type": "image",
-            "file": "img_293.jpg",
-            "width": 226,
-            "height": 131,
-            "figureCode": "Hình tr.2812",
-            "caption": "Hình minh họa: Câu hỏi ôn tập: Nhiễm toan ống thận Cả ba loại nhiễm toan ống (tr. 2812)",
-            "chapter": "10",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
           },
           {
             "type": "paragraph",
@@ -20845,7 +18343,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u10_s19",
         "code": "10.19",
-        "title": "Câu hỏi ôn tập: Xét nghiệm máu (tiếp 2)",
+        "title": "Trong vài ngày tiếp theo, nồng độ natri trong huyết thanh của",
         "blocks": [
           {
             "type": "subheading",
@@ -20874,16 +18372,6 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "Việc điều chỉnh phải được thực hiện từ từ để tránh gây ra bệnh thoái hóa myelin cầu não trung tâm; hạn chế dịch truyền; demeclocycline: làm giảm khả năng đáp ứng của các tế bào ống góp với ADH. Các chất đối kháng thụ thể ADH (vasopressin) đã được phát triển. Sách giáo khoa Sách giáo khoa năng suất cao Sách giáo khoa mở rộng Phương tiện truyền thông"
-          },
-          {
-            "type": "image",
-            "file": "img_294.jpg",
-            "width": 226,
-            "height": 131,
-            "figureCode": "Hình tr.2820",
-            "caption": "Hình minh họa: Câu hỏi ôn tập: Hội chứng tiết ADH không phù hợp Một bệnh nhân 58 (tr. 2820)",
-            "chapter": "10",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
           },
           {
             "type": "paragraph",
@@ -20915,11 +18403,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Một phụ nữ 65 tuổi được bác sĩ giới thiệu đến khoa nội tiết. Bác sĩ đa khoa. Cô ấy phàn nàn về việc bàn tay ngày càng to ra trong 12 tháng qua và Cô ấy bị chứng đau chân và không thể đeo những chiếc nhẫn thường ngày. Cô ấy cũng cho biết thêm rằng... Diện mạo khuôn mặt thay đổi và than phiền về tình trạng đổ mồ hôi liên tục. và đau khớp. Cô ấy không có tiền sử bệnh lý đáng kể và không dùng thuốc nào. thuốc thường xuyên."
-          },
-          {
-            "type": "paragraph",
-            "text": "và sự mệt mỏi."
+            "text": "Một phụ nữ 65 tuổi được bác sĩ giới thiệu đến khoa nội tiết. Bác sĩ đa khoa. Cô ấy phàn nàn về việc bàn tay ngày càng to ra trong 12 tháng qua và Cô ấy bị chứng đau chân và không thể đeo những chiếc nhẫn thường ngày. Cô ấy cũng cho biết thêm rằng... Diện mạo khuôn mặt thay đổi và than phiền về tình trạng đổ mồ hôi liên tục. và đau khớp. Cô ấy không có tiền sử bệnh lý đáng kể và không dùng thuốc nào. thuốc thường xuyên và sự mệt mỏi."
           },
           {
             "type": "paragraph",
@@ -20938,7 +18422,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u10_s20",
         "code": "10.20",
-        "title": "Câu hỏi ôn tập: Xét nghiệm máu (tiếp 3)",
+        "title": "Khi khám xét, người ta nhận thấy cô ấy có những đường nét thô",
         "blocks": [
           {
             "type": "subheading",
@@ -20966,11 +18450,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Một phụ nữ 65 tuổi được bác sĩ giới thiệu đến khoa nội tiết. Bác sĩ đa khoa. Cô ấy phàn nàn về việc bàn tay ngày càng to ra trong 12 tháng qua và Cô ấy bị chứng đau chân và không thể đeo những chiếc nhẫn thường ngày. Cô ấy cũng cho biết thêm rằng... Diện mạo khuôn mặt thay đổi và than phiền về tình trạng đổ mồ hôi liên tục. và đau khớp. Cô ấy không có tiền sử bệnh lý đáng kể và không dùng thuốc nào. thuốc thường xuyên."
-          },
-          {
-            "type": "paragraph",
-            "text": "và sự mệt mỏi."
+            "text": "Một phụ nữ 65 tuổi được bác sĩ giới thiệu đến khoa nội tiết. Bác sĩ đa khoa. Cô ấy phàn nàn về việc bàn tay ngày càng to ra trong 12 tháng qua và Cô ấy bị chứng đau chân và không thể đeo những chiếc nhẫn thường ngày. Cô ấy cũng cho biết thêm rằng... Diện mạo khuôn mặt thay đổi và than phiền về tình trạng đổ mồ hôi liên tục. và đau khớp. Cô ấy không có tiền sử bệnh lý đáng kể và không dùng thuốc nào. thuốc thường xuyên và sự mệt mỏi."
           },
           {
             "type": "paragraph",
@@ -21017,28 +18497,8 @@ window.BOOK_CHAPTERS = [
             "text": "Xạ trị ngoài đôi khi được sử dụng cho bệnh nhân lớn tuổi hoặc sau khi điều trị phẫu thuật/y tế thất bại."
           },
           {
-            "type": "image",
-            "file": "img_295.jpg",
-            "width": 226,
-            "height": 130,
-            "figureCode": "Hình tr.2831",
-            "caption": "Hình minh họa: Câu hỏi ôn tập: Bệnh to đầu chi: cách điều trị Phẫu thuật qua (tr. 2831)",
-            "chapter": "10",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
-          },
-          {
             "type": "paragraph",
             "text": "Hiểu về bệnh to đầu chi Từ số 0 đến chung kết - YouTube bệnh to đầu chi"
-          },
-          {
-            "type": "image",
-            "file": "img_296.jpg",
-            "width": 226,
-            "height": 129,
-            "figureCode": "Hình tr.2831",
-            "caption": "Hình minh họa: Câu hỏi ôn tập: Bệnh to đầu chi: cách điều trị Phẫu thuật qua (tr. 2831)",
-            "chapter": "10",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
           },
           {
             "type": "paragraph",
@@ -21049,7 +18509,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u10_s21",
         "code": "10.21",
-        "title": "Câu hỏi ôn tập — Nội tiết lâm sàng (tiếp 2)",
+        "title": "Một phụ nữ 38 tuổi được bác sĩ gia đình giới thiệu đến để điều",
         "blocks": [
           {
             "type": "subheading",
@@ -21077,7 +18537,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Một đánh giá có hệ thống được công bố năm 2006 đã khẳng định mối liên hệ chặt chẽ giữa hút thuốc lá và bệnh lý mắt do tuyến giáp. Qua 15 nghiên cứu, người ta đã xác định được mối liên hệ mạnh mẽ giữa bệnh lý mắt do tuyến giáp ở bệnh nhân mắc bệnh Graves và việc hút thuốc, với tỷ lệ chênh lệch (odds ratio) lên đến 20 đối với bệnh lý mắt do tuyến giáp ở người hút thuốc hiện tại so với người không hút thuốc mắc bệnh Graves. http://www.ncbi.nlm.nih.gov/pubmed/16980921 3% Uống rượu 85% Hút thuốc lá DR4 HLA type 5% Tiêu đề LATS 2% 5% Sử dụng liệu pháp thay thế khối Quan trọng với tôi Ít quan trọng hơn Liệu pháp thay thế bằng kháng thể ức chế giúp kiểm soát ổn định chức năng tuyến giáp và thực tế có liên quan đến việc giảm tỷ lệ mắc bệnh mắt do tuyến giáp vì nồng độ thyroxine luôn nằm trong phạm vi bình thường. Việc tiêu thụ rượu trong giới hạn an toàn được khuyến nghị thực sự có thể làm giảm mức độ nghiêm trọng của bệnh mắt do tuyến giáp ở bệnh Graves. Bệnh mắt do tuyến giáp chủ yếu do các tế bào T gây bệnh gây ra, do đó nó không liên quan chặt chẽ đến nồng độ kháng thể LATS. HLA DR4 có liên quan mạnh mẽ hơn với bệnh tiểu đường loại 1, viêm khớp dạng thấp và viêm gan tự miễn dịch hơn là với bệnh tuyến giáp. g đến từ 25-50% bệnh nhân mắc bệnh Graves. Về mặt sinh lý bệnh, Phòng ngừa Đặc trưng Bệnh nhân có thể ở trạng thái bình giáp, suy giáp hoặc cường giáp tại thời điểm khám bệnh."
+            "text": "Một đánh giá có hệ thống được công bố năm 2006 đã khẳng định mối liên hệ chặt chẽ giữa hút thuốc lá và bệnh lý mắt do tuyến giáp. Qua 15 nghiên cứu, người ta đã xác định được mối liên hệ mạnh mẽ giữa bệnh lý mắt do tuyến giáp ở bệnh nhân mắc bệnh Graves và việc hút thuốc, với tỷ lệ chênh lệch (odds ratio) lên đến 20 đối với bệnh lý mắt do tuyến giáp ở người hút thuốc hiện tại so với người không hút thuốc mắc bệnh Graves. 3% Uống rượu 85% Hút thuốc lá DR4 HLA type 5% Tiêu đề LATS 2% 5% Sử dụng liệu pháp thay thế khối Quan trọng với tôi Ít quan trọng hơn Liệu pháp thay thế bằng kháng thể ức chế giúp kiểm soát ổn định chức năng tuyến giáp và thực tế có liên quan đến việc giảm tỷ lệ mắc bệnh mắt do tuyến giáp vì nồng độ thyroxine luôn nằm trong phạm vi bình thường. Việc tiêu thụ rượu trong giới hạn an toàn được khuyến nghị thực sự có thể làm giảm mức độ nghiêm trọng của bệnh mắt do tuyến giáp ở bệnh Graves. Bệnh mắt do tuyến giáp chủ yếu do các tế bào T gây bệnh gây ra, do đó nó không liên quan chặt chẽ đến nồng độ kháng thể LATS. HLA DR4 có liên quan mạnh mẽ hơn với bệnh tiểu đường loại 1, viêm khớp dạng thấp và viêm gan tự miễn dịch hơn là với bệnh tuyến giáp. g đến từ 25-50% bệnh nhân mắc bệnh Graves. Về mặt sinh lý bệnh, Phòng ngừa Đặc trưng Bệnh nhân có thể ở trạng thái bình giáp, suy giáp hoặc cường giáp tại thời điểm khám bệnh."
           },
           {
             "type": "paragraph",
@@ -21274,7 +18734,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "https://www.nice.org.uk/guidance/ng28/chapter/1-Recommendations#drugtreatment-2 Tăng liều metformin cho anh ấy. 67% 3% Thêm pioglitazone 10% Không thay đổi phương pháp điều trị hiện tại của anh ấy. 20% Thêm sulfonylurea 1% Khuyên nên tăng tần suất tập thể dục. đã cập nhật hướng dẫn về quản lý bệnh đái tháo đường type 2 (T2DM) vào năm 2022. Bản cập nhật này phản ánh những tiến bộ trong điều trị bằng thuốc và bằng chứng được cải thiện liên quan đến các liệu pháp mới hơn như thuốc ức chế SGLT-2."
+            "text": "Tăng liều metformin cho anh ấy. 67% 3% Thêm pioglitazone 10% Không thay đổi phương pháp điều trị hiện tại của anh ấy. 20% Thêm sulfonylurea 1% Khuyên nên tăng tần suất tập thể dục. đã cập nhật hướng dẫn về quản lý bệnh đái tháo đường type 2 (T2DM) vào năm 2022. Bản cập nhật này phản ánh những tiến bộ trong điều trị bằng thuốc và bằng chứng được cải thiện liên quan đến các liệu pháp mới hơn như thuốc ức chế SGLT-2."
           },
           {
             "type": "paragraph",
@@ -21282,7 +18742,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "độ ăn uống khuyến khích sử dụng nhiều chất xơ, nguồn carbohydrate có chỉ số đường huyết thấp bao gồm các sản phẩm từ sữa ít béo và cá béo, đồng thời kiểm soát lượng tiêu thụ thực phẩm chứa chất béo bão hòa và axit béo chuyển hóa."
+            "text": "Chế độ ăn uống khuyến khích sử dụng nhiều chất xơ, nguồn carbohydrate có chỉ số đường huyết thấp bao gồm các sản phẩm từ sữa ít béo và cá béo, đồng thời kiểm soát lượng tiêu thụ thực phẩm chứa chất béo bão hòa và axit béo chuyển hóa."
           },
           {
             "type": "paragraph",
@@ -21325,7 +18785,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u11_s2",
         "code": "11.2",
-        "title": "Câu hỏi ôn tập: × Chuyên gia tư vấn nên thông báo cho DVLA",
+        "title": "Câu hỏi ôn tập: Một số điểm cụ thể khác dành cho các tài xế nhóm 1",
         "blocks": [
           {
             "type": "paragraph",
@@ -21345,7 +18805,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "xét trường hợp một bệnh nhân tiểu đường loại 2 đã được chẩn đoán và đang dùng metformin liều tối đa. Chỉ số HbA1c của bệnh nhân là 55 mmol/mol (7,2%). Bạn không cần thêm thuốc khác vì chỉ số HbA1c của bệnh nhân chưa đạt đến ngưỡng 58 mmol/mol (7,5%). Điều chỉnh yếu tố rủi ro Một bệnh nhân tiểu đường loại 2 được phát hiện có chỉ số HbA1c là 62 mmol/mol (7,8%) trong lần kiểm tra định kỳ hàng năm. Hiện tại, họ đang dùng metformin với liều tối đa. Bạn chọn thêm thuốc sulfonylurea. Tăng huyết áp Tuổi dưới 80 năm 140/90 mmHg 135/85 mmHg Tuổi > 80 năm 150/90 mmHg 145/85 mmHg Thuốc chống kết tập tiểu cầu Chất béo Đồ họa minh họa sự lựa chọn thuốc statin. Q Mục tiêu huyết áp giống như đối với bệnh nhân không mắc tiểu đường loại 2. bệnh tiểu đường (xem bảng bên dưới) Thuốc ức chế men chuyển ACE hoặc thuốc chẹn thụ thể angiotensin II (ARB) là lựa chọn điều trị đầu tiên."
+            "text": "Xem xét trường hợp một bệnh nhân tiểu đường loại 2 đã được chẩn đoán và đang dùng metformin liều tối đa. Chỉ số HbA1c của bệnh nhân là 55 mmol/mol (7,2%). Bạn không cần thêm thuốc khác vì chỉ số HbA1c của bệnh nhân chưa đạt đến ngưỡng 58 mmol/mol (7,5%). Điều chỉnh yếu tố rủi ro Một bệnh nhân tiểu đường loại 2 được phát hiện có chỉ số HbA1c là 62 mmol/mol (7,8%) trong lần kiểm tra định kỳ hàng năm. Hiện tại, họ đang dùng metformin với liều tối đa. Bạn chọn thêm thuốc sulfonylurea. Tăng huyết áp Tuổi dưới 80 năm 140/90 mmHg 135/85 mmHg Tuổi > 80 năm 150/90 mmHg 145/85 mmHg Thuốc chống kết tập tiểu cầu Chất béo Đồ họa minh họa sự lựa chọn thuốc statin. Q Mục tiêu huyết áp giống như đối với bệnh nhân không mắc tiểu đường loại 2. bệnh tiểu đường (xem bảng bên dưới) Thuốc ức chế men chuyển ACE hoặc thuốc chẹn thụ thể angiotensin II (ARB) là lựa chọn điều trị đầu tiên."
           },
           {
             "type": "paragraph",
@@ -21519,38 +18979,8 @@ window.BOOK_CHAPTERS = [
             "text": "Xét nghiệm gắng sức insulin được sử dụng để phân biệt giữa hội chứng Cushing thực sự và hội chứng Cushing giả."
           },
           {
-            "type": "image",
-            "file": "img_297.jpg",
-            "width": 226,
-            "height": 131,
-            "figureCode": "Hình tr.2889",
-            "caption": "Hình minh họa: Câu hỏi ôn tập: Hội chứng Cushing: các cuộc điều tra Phần này sẽ (tr. 2889)",
-            "chapter": "11",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
-          },
-          {
-            "type": "image",
-            "file": "img_298.jpg",
-            "width": 226,
-            "height": 129,
-            "figureCode": "Hình tr.2889",
-            "caption": "Hình minh họa: Câu hỏi ôn tập: Hội chứng Cushing: các cuộc điều tra Phần này sẽ (tr. 2889)",
-            "chapter": "11",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
-          },
-          {
             "type": "paragraph",
             "text": "Hội chứng Cushing Hiện tượng thẩm thấu - YouTube 7 1"
-          },
-          {
-            "type": "image",
-            "file": "img_299.jpg",
-            "width": 226,
-            "height": 130,
-            "figureCode": "Hình tr.2889",
-            "caption": "Hình minh họa: Câu hỏi ôn tập: Hội chứng Cushing: các cuộc điều tra Phần này sẽ (tr. 2889)",
-            "chapter": "11",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
           },
           {
             "type": "paragraph",
@@ -21561,7 +18991,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u11_s4",
         "code": "11.4",
-        "title": "Câu hỏi ôn tập: × Hãy khuyên cô ấy đến phòng cấp cứu",
+        "title": "Câu hỏi ôn tập: Giáo dục bệnh nhân rất quan trọng",
         "blocks": [
           {
             "type": "subheading",
@@ -21754,26 +19184,6 @@ window.BOOK_CHAPTERS = [
             "text": "Thường gặp nhất ở phụ nữ lớn tuổi. Xâm lấn tại chỗ là đặc điểm phổ biến. Điều trị bằng phẫu thuật cắt bỏ nếu có thể, giảm nhẹ triệu chứng có thể đạt được thông qua phẫu thuật cắt bỏ eo tuyến giáp và xạ trị. Hóa trị không hiệu quả. Sách giáo khoa Sách giáo khoa năng suất cao"
           },
           {
-            "type": "image",
-            "file": "img_300.jpg",
-            "width": 226,
-            "height": 129,
-            "figureCode": "Hình tr.2919",
-            "caption": "Hình minh họa: Câu hỏi ôn tập: Ung thư tuyến giáp 23% Thyroglobulin 1% Yếu tố (tr. 2919)",
-            "chapter": "11",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
-          },
-          {
-            "type": "image",
-            "file": "img_301.jpg",
-            "width": 226,
-            "height": 131,
-            "figureCode": "Hình tr.2919",
-            "caption": "Hình minh họa: Câu hỏi ôn tập: Ung thư tuyến giáp 23% Thyroglobulin 1% Yếu tố (tr. 2919)",
-            "chapter": "11",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
-          },
-          {
             "type": "paragraph",
             "text": "Khối u tuyến giáp Armando Hasudungan - YouTube 5 0 9 3 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32"
           },
@@ -21807,7 +19217,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "http://www.eje-online.org/content/173/2/G1.full.pdf iết PTH. ví dụ: thứ phát sau phẫu thuật tuyến giáp* nồng độ canxi thấp, phốt phát cao được điều trị bằng alfacalcidol Các triệu chứng chính của suy tuyến cận giáp là do hạ canxi máu: co cứng cơ, chuột rút và co Hội chứng giả suy tuyến cận giáp thắt cơ, dị cảm quanh miệng."
+            "text": "iết PTH. ví dụ: thứ phát sau phẫu thuật tuyến giáp* nồng độ canxi thấp, phốt phát cao được điều trị bằng alfacalcidol Các triệu chứng chính của suy tuyến cận giáp là do hạ canxi máu: co cứng cơ, chuột rút và co Hội chứng giả suy tuyến cận giáp thắt cơ, dị cảm quanh miệng."
           },
           {
             "type": "paragraph",
@@ -21893,28 +19303,8 @@ window.BOOK_CHAPTERS = [
             "text": "Thường gặp nhất ở phụ nữ lớn tuổi Xâm lấn cục bộ là một đặc điểm phổ biến. Phương pháp điều trị là phẫu thuật cắt bỏ nếu có thể, giảm nhẹ triệu chứng có thể đạt được thông qua các biện pháp khác. Kiểu Ghi chú"
           },
           {
-            "type": "image",
-            "file": "img_302.jpg",
-            "width": 226,
-            "height": 131,
-            "figureCode": "Hình tr.2936",
-            "caption": "Hình minh họa: Câu hỏi ôn tập: Ung thư tuyến giáp Các triệu chứng cường giáp (tr. 2936)",
-            "chapter": "11",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
-          },
-          {
             "type": "paragraph",
             "text": "Ung thư tuyến giáp Cắt bỏ eo cơ và xạ trị. Hóa trị. Không hiệu quả."
-          },
-          {
-            "type": "image",
-            "file": "img_303.jpg",
-            "width": 226,
-            "height": 131,
-            "figureCode": "Hình tr.2937",
-            "caption": "Hình minh họa: Câu hỏi ôn tập: Ung thư tuyến giáp Các triệu chứng cường giáp (tr. 2937)",
-            "chapter": "11",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
           },
           {
             "type": "paragraph",
@@ -21925,7 +19315,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u11_s8",
         "code": "11.8",
-        "title": "Câu hỏi ôn tập: × Thay thế empagliflozin bằng insulin tác dụng",
+        "title": "Câu hỏi ôn tập: Đây là một khu vực đã thay đổi trong năm 2015",
         "blocks": [
           {
             "type": "subheading",
@@ -21953,7 +19343,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Một người đàn ông 62 tuổi đến khoa Cấp cứu với triệu chứng buồn nôn và nôn mửa ngày càng nặng hơn trong 2-3 tuần qua. Ông bị tiểu đường 2 trong 7 năm và hiện đang được điều trị bằng metformin, sitagliptin và empagliflozin. Ông cho biết đã giảm khoảng 5kg trong tháng qua. Khi khám, huyết áp của ông là 110/65 mmHg, mạch 85 nhịp/ phút và đều. Xét nghiệm máu khẩn cấp cho thấy nồng độ ketone tăng cao và glucose là 12,2 mmol/l. 3% Thêm liraglutide 18% Bổ sung insulin tác dụng kéo dài Thay thế empagliflozin bằng liraglutide. 25% 42% Thay thế empagliflozin bằng insulin tác dụng kéo dài. 11% Ngừng dùng metformin http://care.diabetesjournals.org/content/38/9/1638 đã cập nhật hướng dẫn về quản lý bệnh đái tháo đường type 2 (T2DM) vào năm 2022. Bản cập nhật này phản ánh những tiến bộ trong điều trị bằng thuốc và bằng chứng được cải thiện liên quan đến các liệu pháp mới hơn như thuốc ức chế SGLT-2."
+            "text": "Một người đàn ông 62 tuổi đến khoa Cấp cứu với triệu chứng buồn nôn và nôn mửa ngày càng nặng hơn trong 2-3 tuần qua. Ông bị tiểu đường 2 trong 7 năm và hiện đang được điều trị bằng metformin, sitagliptin và empagliflozin. Ông cho biết đã giảm khoảng 5kg trong tháng qua. Khi khám, huyết áp của ông là 110/65 mmHg, mạch 85 nhịp/ phút và đều. Xét nghiệm máu khẩn cấp cho thấy nồng độ ketone tăng cao và glucose là 12,2 mmol/l. 3% Thêm liraglutide 18% Bổ sung insulin tác dụng kéo dài Thay thế empagliflozin bằng liraglutide. 25% 42% Thay thế empagliflozin bằng insulin tác dụng kéo dài. 11% Ngừng dùng metformin đã cập nhật hướng dẫn về quản lý bệnh đái tháo đường type 2 (T2DM) vào năm 2022. Bản cập nhật này phản ánh những tiến bộ trong điều trị bằng thuốc và bằng chứng được cải thiện liên quan đến các liệu pháp mới hơn như thuốc ức chế SGLT-2."
           },
           {
             "type": "paragraph",
@@ -22013,7 +19403,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "xét trường hợp một bệnh nhân tiểu đường loại 2 đã được chẩn đoán và đang dùng metformin liều tối đa. Chỉ số HbA1c của bệnh nhân là 55 mmol/mol (7,2%). Bạn không cần thêm thuốc khác vì chỉ số HbA1c của bệnh nhân chưa đạt đến ngưỡng 58 mmol/mol (7,5%). Điều chỉnh yếu tố rủi ro Một bệnh nhân tiểu đường loại 2 được phát hiện có chỉ số HbA1c là 62 mmol/mol (7,8%) trong lần kiểm tra định kỳ hàng năm. Hiện tại, họ đang dùng metformin với liều tối đa. Bạn chọn thêm thuốc sulfonylurea. Tăng huyết áp Tuổi dưới 80 năm 140/90 mmHg 135/85 mmHg 150/90 mmHg 145/85 mmHg Tuổi > 80 năm Thuốc chống kết tập tiểu cầu Chất béo Đồ họa minh họa sự lựa chọn thuốc statin. Q Mục tiêu huyết áp giống như đối với bệnh nhân không mắc tiểu đường loại 2. bệnh tiểu đường (xem bảng bên dưới) Thuốc ức chế men chuyển ACE hoặc thuốc chẹn thụ thể angiotensin II (ARB) là lựa chọn điều trị đầu tiên."
+            "text": "Xem xét trường hợp một bệnh nhân tiểu đường loại 2 đã được chẩn đoán và đang dùng metformin liều tối đa. Chỉ số HbA1c của bệnh nhân là 55 mmol/mol (7,2%). Bạn không cần thêm thuốc khác vì chỉ số HbA1c của bệnh nhân chưa đạt đến ngưỡng 58 mmol/mol (7,5%). Điều chỉnh yếu tố rủi ro Một bệnh nhân tiểu đường loại 2 được phát hiện có chỉ số HbA1c là 62 mmol/mol (7,8%) trong lần kiểm tra định kỳ hàng năm. Hiện tại, họ đang dùng metformin với liều tối đa. Bạn chọn thêm thuốc sulfonylurea. Tăng huyết áp Tuổi dưới 80 năm 140/90 mmHg 135/85 mmHg 150/90 mmHg 145/85 mmHg Tuổi > 80 năm Thuốc chống kết tập tiểu cầu Chất béo Đồ họa minh họa sự lựa chọn thuốc statin. Q Mục tiêu huyết áp giống như đối với bệnh nhân không mắc tiểu đường loại 2. bệnh tiểu đường (xem bảng bên dưới) Thuốc ức chế men chuyển ACE hoặc thuốc chẹn thụ thể angiotensin II (ARB) là lựa chọn điều trị đầu tiên."
           },
           {
             "type": "paragraph",
@@ -22204,16 +19594,6 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "Ở người lớn, tổng cholesterol (TC) > 7,5 mmol/l và LDL-C > 4,9 mmol/l hoặc ở trẻ em, TC > 6,7 mmol/l và LDL-C > 4,0 mmol/l, cộng thêm: đối với FH chắc chắn: u vàng ở gân ở bệnh nhân hoặc người thân bậc 1 hoặc bậc 2 hoặc bằng chứng FH dựa trên DNA; đối với FH có thể xảy ra: tiền sử gia đình bị nhồi máu cơ tim dưới 50 tuổi ở người thân bậc 2, dưới 60 tuổi ở người thân bậc 1, hoặc tiền sử gia đình có mức cholesterol cao. Việc quản lý bằng"
-          },
-          {
-            "type": "image",
-            "file": "img_304.jpg",
-            "width": 226,
-            "height": 129,
-            "figureCode": "Hình tr.2976",
-            "caption": "Hình minh họa: Câu hỏi ôn tập: Tăng cholesterol máu gia đình Tìm kiếm ca bệnh (tr. 2976)",
-            "chapter": "11",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
           },
           {
             "type": "paragraph",
@@ -22438,7 +19818,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u11_s13",
         "code": "11.13",
-        "title": "Câu hỏi ôn tập: × Cô ấy nên luôn tránh cho con bú",
+        "title": "Câu hỏi ôn tập: Một phụ nữ 29 tuổi được chuyển đến phòng khám nội",
         "blocks": [
           {
             "type": "subheading",
@@ -22477,28 +19857,8 @@ window.BOOK_CHAPTERS = [
             "text": "Nếu khối u tuyến yên không thể phẫu thuật hoặc phẫu thuật không thành công, thì có thể cần dùng thuốc: thuốc tương tự somatostatin ức chế somatostatin analogue trực tiếp sự giải phóng hormone tăng trưởng, ví dụ như octreotide (hiệu quả ở 50-70% bệnh nhân), pegvisomant Xạ trị ngoài đôi khi được sử dụng cho bệnh nhân lớn tuổi hoặc sau khi điều trị phẫu thuật/y tế thất bại. Thuốc đối kháng thụ thể GH - ngăn ngừa sự dimer hóa của thụ thể GH, tiêm dưới da một lần mỗi ngày, rất hiệu quả - làm giảm nồng độ IGF-1 ở 90% bệnh nhân xuống mức bình thường. Không làm giảm thể tích khối u, do đó vẫn cần phẫu thuật nếu có hiệu ứng khối u. Ví dụ như bromocriptine, các chất chủ vận dopamine là phương pháp điều trị y tế hiệu quả đầu tiên cho bệnh to đầu chi, tuy nhiên hiện nay đã được thay thế bằng các chất tương tự somatostatin, chỉ hiệu quả ở một số ít bệnh nhân. Sách giáo khoa Sách giáo khoa năng suất cao"
           },
           {
-            "type": "image",
-            "file": "img_305.jpg",
-            "width": 226,
-            "height": 131,
-            "figureCode": "Hình tr.3019",
-            "caption": "Hình minh họa: Câu hỏi ôn tập: Bệnh to đầu chi: cách điều trị Phẫu thuật qua (tr. 3019)",
-            "chapter": "11",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
-          },
-          {
             "type": "paragraph",
             "text": "Hiểu về bệnh to đầu chi Từ số 0 đến chung kết - YouTube bệnh to đầu chi 7 1"
-          },
-          {
-            "type": "image",
-            "file": "img_306.jpg",
-            "width": 226,
-            "height": 131,
-            "figureCode": "Hình tr.3019",
-            "caption": "Hình minh họa: Câu hỏi ôn tập: Bệnh to đầu chi: cách điều trị Phẫu thuật qua (tr. 3019)",
-            "chapter": "11",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
           },
           {
             "type": "paragraph",
@@ -22546,18 +19906,14 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Sau khi điều trị bằng iốt phóng xạ, bệnh nhân nên được khuyên giữ trẻ sơ sinh, trẻ em dưới 5 tuổi, phụ nữ mang thai và vật nuôi ở khoảng cách an toàn trong vòng hai đến ba tuần. Điều quan trọng là không được mang thai trong ít nhất sáu tháng sau khi điều trị bằng iốt phóng xạ. Bệnh nhân nam được khuyến cáo không nên mang thai trong vòng sáu tháng sau khi điều trị bằng iốt phóng xạ."
-          },
-          {
-            "type": "paragraph",
-            "text": "và giám sát chức năng tuyến giáp của bệnh nhân (suy giáp là biến chứng thường gặp nhất của liệu pháp iốt phóng xạ). Đối với ung thư tuyến giáp, cần theo dõi nồng độ thyroglobulin. Nếu nồng độ thyroglobulin ban đầu tăng cao ở người được chẩn đoán mắc ung thư tuyến giáp, thì thyroglobulin có thể được sử dụng như một dấu ấn khối u. Sách giáo khoa Sách giáo khoa năng suất cao Sách giáo khoa mở rộng 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17"
+            "text": "Sau khi điều trị bằng iốt phóng xạ, bệnh nhân nên được khuyên giữ trẻ sơ sinh, trẻ em dưới 5 tuổi, phụ nữ mang thai và vật nuôi ở khoảng cách an toàn trong vòng hai đến ba tuần. Điều quan trọng là không được mang thai trong ít nhất sáu tháng sau khi điều trị bằng iốt phóng xạ. Bệnh nhân nam được khuyến cáo không nên mang thai trong vòng sáu tháng sau khi điều trị bằng iốt phóng xạ và giám sát chức năng tuyến giáp của bệnh nhân (suy giáp là biến chứng thường gặp nhất của liệu pháp iốt phóng xạ). Đối với ung thư tuyến giáp, cần theo dõi nồng độ thyroglobulin. Nếu nồng độ thyroglobulin ban đầu tăng cao ở người được chẩn đoán mắc ung thư tuyến giáp, thì thyroglobulin có thể được sử dụng như một dấu ấn khối u. Sách giáo khoa Sách giáo khoa năng suất cao Sách giáo khoa mở rộng 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17"
           }
         ]
       },
       {
         "id": "u11_s14",
         "code": "11.14",
-        "title": "Câu hỏi ôn tập: Kết quả khám không có gì bất thường (tiếp 2)",
+        "title": "Một phụ nữ 69 tuổi đến khám lại",
         "blocks": [
           {
             "type": "subheading",
@@ -22648,16 +20004,6 @@ window.BOOK_CHAPTERS = [
             "text": "Chẩn đoán cường tuyến cận giáp thứ phát là không chính xác. Cường tuyến cận giáp thứ phát phát triển ở những bệnh nhân mắc chứng cường tuyến cận giáp thứ phát lâu năm (thường là hậu quả của bệnh thận mãn tính, nhưng trường hợp này không có). Do đó, điều này không có khả năng xảy ra. chất gia đình Tăng canxi máu không kèm bài tiết canxi niệu lành tính gia đình là một rối loạn di truyền trội trên nhiễm sắc thể thường hiếm gặp, đặc trưng bởi tình trạng tăng canxi máu không triệu chứng. Nguyên nhân là do khiếm khuyết ở thụ thể cảm nhận canxi và giảm độ nhạy cảm với sự gia tăng canxi ngoại bào. Mức độ hormone tuyến cận giáp thường không bị ức chế, trái ngược với dự đoán trong tất cả các trường hợp tăng canxi máu không liên quan đến cường tuyến cận giáp. Điều này là do độ nhạy cảm với sự gia tăng canxi ngoại bào giảm."
           },
           {
-            "type": "image",
-            "file": "img_307.jpg",
-            "width": 226,
-            "height": 129,
-            "figureCode": "Hình tr.3047",
-            "caption": "Hình minh họa: Câu hỏi ôn tập: Đa u nội tiết Bảng dưới đây tóm tắt ba loại chính (tr. 3047)",
-            "chapter": "11",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
-          },
-          {
             "type": "paragraph",
             "text": "Tăng canxi máu giảm bài tiết canxi niệu gia đình + các rối loạn cảm nhận canxi khác Armando Hasudungan - YouTube 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 7 1"
           }
@@ -22737,28 +20083,8 @@ window.BOOK_CHAPTERS = [
             "text": "Hydrocortisone 100 mg tiêm bắp hoặc tiêm tĩnh mạch, sau đó truyền liên tục 200 mg mỗi 24 giờ hoặc 50 mg tiêm tĩnh mạch hoặc tiêm bắp mỗi 6 giờ (giảm liều dần theo đáp ứng khi bệnh nhân ổn định). Truyền 1 lít dung dịch muối sinh lý trong 30-60 phút, sau đó truyền thêm 4-6 lít trong 24 giờ đầu nếu cần; có thể thêm dextrose nếu bị hạ đường huyết. Không cần dùng fludrocortisone cấp tính vì cortisol liều cao có tác dụng mineralocorticoid yếu. Khi bệnh nhân ổn định, chuyển sang dùng thuốc thay thế đường uống sau khoảng 24 giờ, giảm liều xuống liều duy trì trong 3-4 ngày. Xác định và điều trị nguyên nhân gây bệnh (ví dụ: nhiễm trùng)."
           },
           {
-            "type": "image",
-            "file": "img_308.jpg",
-            "width": 226,
-            "height": 129,
-            "figureCode": "Hình tr.3062",
-            "caption": "Hình minh họa: Câu hỏi ôn tập: Khủng hoảng Addison Nguyên nhân Các dấu hiệu và (tr. 3062)",
-            "chapter": "11",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
-          },
-          {
             "type": "paragraph",
             "text": "Suy tuyến thượng thận nguyên phát (bệnh Addison) Hiện tượng thẩm thấu - YouTube Giáo dục bệnh nhân (và người chăm sóc) về 'các quy tắc khi ốm' và khuyến khích họ. Sử dụng thẻ hoặc vòng đeo tay cảnh báo steroid để ngăn ngừa các khủng hoảng trong tương lai. 6 0"
-          },
-          {
-            "type": "image",
-            "file": "img_309.jpg",
-            "width": 226,
-            "height": 131,
-            "figureCode": "Hình tr.3063",
-            "caption": "Hình minh họa: Câu hỏi ôn tập: Khủng hoảng Addison Nguyên nhân Các dấu hiệu và (tr. 3063)",
-            "chapter": "11",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
           },
           {
             "type": "paragraph",
@@ -23012,16 +20338,6 @@ window.BOOK_CHAPTERS = [
             "text": "Mức độ hormone tuyến cận giáp thường không bị ức chế, như lẽ ra phải vậy. dự kiến xảy ra ở tất cả các trường hợp không liên quan đến cường tuyến cận giáp. tăng canxi huyết. Điều này là do giảm độ nhạy cảm với sự gia tăng Canxi ngoại bào. cường tuyến cận giáp nguyên phát 19% 2% cường tuyến cận giáp thứ phát 1% Ngộ độc vitamin D 1% U tân sinh nội tiết đa dạng loại I 77% Tăng canxi máu do giảm bài tiết canxi niệu lành tính có tính chất gia đình Quan trọng với tôi Ít quan trọng hơn"
           },
           {
-            "type": "image",
-            "file": "img_311.jpg",
-            "width": 226,
-            "height": 129,
-            "figureCode": "Hình tr.3097",
-            "caption": "Hình minh họa: Câu hỏi ôn tập: Tăng canxi máu do giảm bài tiết canxi niệu lành (tr. 3097)",
-            "chapter": "11",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
-          },
-          {
             "type": "paragraph",
             "text": "Tăng canxi máu giảm bài tiết canxi niệu gia đình + các rối loạn cảm nhận canxi khác Armando Hasudungan - YouTube 7 1 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30"
           },
@@ -23102,11 +20418,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Các điểm cụ thể khác dành cho người lái xe nhóm 1: Trong 12 tháng qua, không có trường hợp hạ đường huyết nghiêm trọng nào xảy ra. Người lái xe phải nhận thức đầy đủ về tình trạng hạ đường huyết; người lái xe phải thể hiện khả năng kiểm soát tình trạng này một cách đầy đủ bằng cách theo dõi đường huyết thường xuyên*, ít nhất hai lần mỗi ngày và vào những thời điểm thích hợp cho việc lái xe; người lái xe phải chứng minh sự hiểu biết về các rủi ro của hạ đường huyết; không có biến chứng nào khác gây cản trở việc lái xe do bệnh tiểu đường."
-          },
-          {
-            "type": "paragraph",
-            "text": "nếu đang dùng insulin thì bệnh nhân có thể lái xe miễn là họ nhận biết được tình trạng hạ đường huyết, không bị quá một lần hạ đường huyết cần sự trợ giúp của người khác trong vòng 12 tháng trước đó và không bị suy giảm thị lực đáng kể. DVLA thường liên hệ với người lái xe nếu đang dùng thuốc viên hoặc exenatide thì không cần thông báo cho DVLA. Nếu thuốc viên có thể gây hạ đường huyết (ví dụ như sulfonylureas) thì không được có Nếu trong vòng 12 tháng trước đó đã có hơn một lần bị hạ đường huyết cần sự trợ giúp của người khác, và nếu chỉ kiểm soát bằng chế độ ăn uống thì không cần thông báo cho DVLA."
+            "text": "Các điểm cụ thể khác dành cho người lái xe nhóm 1: Trong 12 tháng qua, không có trường hợp hạ đường huyết nghiêm trọng nào xảy ra. Người lái xe phải nhận thức đầy đủ về tình trạng hạ đường huyết; người lái xe phải thể hiện khả năng kiểm soát tình trạng này một cách đầy đủ bằng cách theo dõi đường huyết thường xuyên*, ít nhất hai lần mỗi ngày và vào những thời điểm thích hợp cho việc lái xe; người lái xe phải chứng minh sự hiểu biết về các rủi ro của hạ đường huyết; không có biến chứng nào khác gây cản trở việc lái xe do bệnh tiểu đường nếu đang dùng insulin thì bệnh nhân có thể lái xe miễn là họ nhận biết được tình trạng hạ đường huyết, không bị quá một lần hạ đường huyết cần sự trợ giúp của người khác trong vòng 12 tháng trước đó và không bị suy giảm thị lực đáng kể. DVLA thường liên hệ với người lái xe nếu đang dùng thuốc viên hoặc exenatide thì không cần thông báo cho DVLA. Nếu thuốc viên có thể gây hạ đường huyết (ví dụ như sulfonylureas) thì không được có Nếu trong vòng 12 tháng trước đó đã có hơn một lần bị hạ đường huyết cần sự trợ giúp của người khác, và nếu chỉ kiểm soát bằng chế độ ăn uống thì không cần thông báo cho DVLA."
           },
           {
             "type": "paragraph",
@@ -23292,7 +20604,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "cường giáp do điều trị quá liều, giảm mật độ khoáng xương, làm trầm trọng thêm chứng đau thắt ngực và rung nhĩ. Tương tác sắt, canxi cacbonat iron, calcium carbonate Q Sách giáo khoa Sách giáo khoa năng suất cao Sau khi thay đổi liều thyroxine, cần kiểm tra chức năng tuyến giáp sau 8-12 tuần. Mục tiêu điều trị là \"bình thường hóa\" mức hormone kích thích tuyến giáp (TSH). Vì đa số người khỏe mạnh có giá trị TSH từ 0,5-2,5 mU/l nên hiện nay người ta cho rằng nên hướng đến mức TSH trong khoảng này. Phụ nữ bị suy giáp mãn tính khi mang thai nên tăng liều levothyroxine ít nhất 25-50 microgam do nhu cầu tăng cao trong thai kỳ. Cần theo dõi TSH cẩn thận, hướng đến mức thấp trong phạm vi bình thường. Hiện chưa có bằng chứng nào hỗ trợ liệu pháp kết hợp levothyroxine và liothyronine."
+            "text": "cường giáp do điều trị quá liều, giảm mật độ khoáng xương, làm trầm trọng thêm chứng đau thắt ngực và rung nhĩ. Tương tác sắt, canxi cacbonat iron, calcium carbonate Sau khi thay đổi liều thyroxine, cần kiểm tra chức năng tuyến giáp sau 8-12 tuần. Mục tiêu điều trị là \"bình thường hóa\" mức hormone kích thích tuyến giáp (TSH). Vì đa số người khỏe mạnh có giá trị TSH từ 0,5-2,5 mU/l nên hiện nay người ta cho rằng nên hướng đến mức TSH trong khoảng này. Phụ nữ bị suy giáp mãn tính khi mang thai nên tăng liều levothyroxine ít nhất 25-50 microgam do nhu cầu tăng cao trong thai kỳ. Cần theo dõi TSH cẩn thận, hướng đến mức thấp trong phạm vi bình thường. Hiện chưa có bằng chứng nào hỗ trợ liệu pháp kết hợp levothyroxine và liothyronine."
           },
           {
             "type": "paragraph",
@@ -23363,7 +20675,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "độ ăn uống khuyến khích sử dụng nhiều chất xơ, nguồn carbohydrate có chỉ số đường huyết thấp bao gồm các sản phẩm từ sữa ít béo và cá béo, đồng thời kiểm soát lượng tiêu thụ thực phẩm chứa chất béo bão hòa và axit béo chuyển hóa."
+            "text": "Chế độ ăn uống khuyến khích sử dụng nhiều chất xơ, nguồn carbohydrate có chỉ số đường huyết thấp bao gồm các sản phẩm từ sữa ít béo và cá béo, đồng thời kiểm soát lượng tiêu thụ thực phẩm chứa chất béo bão hòa và axit béo chuyển hóa."
           },
           {
             "type": "paragraph",
@@ -23448,7 +20760,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u12_s1",
         "code": "12.1",
-        "title": "Câu hỏi ôn tập: × Cung cấp thiết bị theo dõi đường huyết tại nhà",
+        "title": "Câu hỏi ôn tập: Khi nào HbA1c được sử dụng để chẩn đoán bệnh tiểu",
         "blocks": [
           {
             "type": "subheading",
@@ -23563,16 +20875,6 @@ window.BOOK_CHAPTERS = [
             "text": "Ở những bệnh nhân không có triệu chứng, cần lặp lại xét nghiệm để xác nhận chẩn đoán. Cần nhớ rằng kết quả HbA1c sai lệch có thể do sự gia tăng tốc độ chuyển hóa hồng cầu (xem bên dưới)."
           },
           {
-            "type": "image",
-            "file": "img_312.jpg",
-            "width": 226,
-            "height": 131,
-            "figureCode": "Hình tr.3156",
-            "caption": "Hình minh họa: Câu hỏi ôn tập: Bệnh đái tháo đường (loại 2): chẩn đoán Nếu bệnh (tr. 3156)",
-            "chapter": "12",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
-          },
-          {
             "type": "paragraph",
             "text": "Sinh lý bệnh của bệnh tiểu đường loại II Armando Hasudungan - YouTube 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 0 0"
           }
@@ -23685,7 +20987,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Ví dụ về phác đồ bù dịch của JBDS cho bệnh nhân có huyết áp tâm thu lúc nhập viện từ 90mmHg trở lên. Dịch Âm lượng Dung dịch natri clorua 0,9% (1 lít) 1000ml trong giờ đầu tiên 0,9% natri clorua 1L với kali clorua 0,9% natri clorua 1L với kali clorua 0,9% natri clorua 1L với kali clorua 0,9% natri clorua 1L với kali clorua 0,9% natri clorua 1L với kali clorua Dung dịch muối đẳng trương được sử dụng ban đầu, ngay cả khi bệnh nhân bị nhiễm toan nặng. Vui lòng xem ví dụ về chế độ truyền dịch bên dưới. insulin Nên bắt đầu truyền dịch tĩnh mạch với liều 0,1 đơn vị/kg/giờ khi lượng đường huyết < 14 mmol/l. Ngoài ra, nên truyền dịch glucose 10% với tốc độ 125 ml/giờ cùng với dung dịch natri 0,9%. Chế độ clorua điều chỉnh rối loạn điện giải. Nồng độ kali huyết thanh thường cao khi nhập viện mặc dù tổng lượng kali trong cơ thể thấp. Nồng độ này thường giảm nhanh sau khi điều trị bằng insulin, dẫn đến hạ kali máu. Do đó, có thể cần bổ sung kali vào dịch truyền thay thế. Nếu tốc độ truyền kali lớn hơn 20 mmol/giờ, thì cần theo dõi tim mạch. Nên tiếp tục sử dụng insulin tác dụng kéo dài, ngừng sử dụng insulin tác dụng ngắn. 1000ml trong 2 ngày tiếp theo giờ 1000ml trong 2 ngày tiếp theo giờ 1000ml trong 4 ngày tiếp theo giờ 1000ml trong 4 ngày tiếp theo giờ 1000ml trong 6 ngày tiếp theo giờ Xin lưu ý rằng việc truyền dịch chậm hơn có thể được chỉ định ở người trẻ tuổi (18-25 tuổi) vì họ có nguy cơ phù não cao hơn. Hướng dẫn về kali của JBDS Nồng độ kali trong 24 giờ đầu (mmol/L) Trên 5,5 Không 3.5-5.5 40 Dưới 3,5 Cần xem xét lại tình trạng bệnh nhân cấp cao vì cần bổ sung kali. Nghị quyết Quá trình hồi phục DKA được định nghĩa như sau:"
+            "text": "Ví dụ về phác đồ bù dịch của JBDS cho bệnh nhân có huyết áp tâm thu lúc nhập viện từ 90mmHg trở lên. Dịch Âm lượng Dung dịch natri clorua 0,9% (1 lít) 1000ml trong giờ đầu tiên 0,9% natri clorua 1L với kali clorua 0,9% natri clorua 1L với kali clorua 0,9% natri clorua 1L với kali clorua 0,9% natri clorua 1L với kali clorua 0,9% natri clorua 1L với kali clorua Dung dịch muối đẳng trương được sử dụng ban đầu, ngay cả khi bệnh nhân bị nhiễm toan nặng. Vui lòng xem ví dụ về chế độ truyền dịch bên dưới. insulin Nên bắt đầu truyền dịch tĩnh mạch với liều 0,1 đơn vị/kg/giờ khi lượng đường huyết < 14 mmol/l. Ngoài ra, nên truyền dịch glucose 10% với tốc độ 125 ml/giờ cùng với dung dịch natri 0,9%. Chế độ clorua điều chỉnh rối loạn điện giải. Nồng độ kali huyết thanh thường cao khi nhập viện mặc dù tổng lượng kali trong cơ thể thấp. Nồng độ này thường giảm nhanh sau khi điều trị bằng insulin, dẫn đến hạ kali máu. Do đó, có thể cần bổ sung kali vào dịch truyền thay thế. Nếu tốc độ truyền kali lớn hơn 20 mmol/giờ, thì cần theo dõi tim mạch. Nên tiếp tục sử dụng insulin tác dụng kéo dài, ngừng sử dụng insulin tác dụng ngắn. 1000ml trong 2 ngày tiếp theo giờ 1000ml trong 2 ngày tiếp theo giờ 1000ml trong 4 ngày tiếp theo giờ 1000ml trong 4 ngày tiếp theo giờ 1000ml trong 6 ngày tiếp theo giờ Xin lưu ý rằng việc truyền dịch chậm hơn có thể được chỉ định ở người trẻ tuổi (18-25 tuổi) vì họ có nguy cơ phù não cao hơn. Hướng dẫn về kali của JBDS Nồng độ kali trong 24 giờ đầu (mmol/L) Trên 5,5 Không 3.5-5.5 40 Dưới 3,5 Cần xem xét lại tình trạng bệnh nhân cấp cao vì cần bổ sung kali. Tiêu chuẩn hồi phục DKA được định nghĩa như sau:"
           },
           {
             "type": "paragraph",
@@ -23702,16 +21004,6 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "Hiệp hội điều trị nội trú bệnh tiểu đường Anh Quốc - Chăm sóc bệnh nhân nội trú 33 23 Nhóm Quản lý tình trạng nhiễm toan ceton do đái tháo đường ở người lớn Loạn nhịp tim thứ phát do tăng kali máu/hạ kali máu do điều trị không đúng cách: phù não*, hạ kali máu, hạ đường huyết, hội chứng suy hô hấp cấp tính, tổn thương thận cấp tính Phương tiện truyền thông Tóm tắt quản lý nhiễm toan ceton do đái tháo đường (Đái tháo đường loại I) Armando Hasudungan - YouTube"
-          },
-          {
-            "type": "image",
-            "file": "img_313.jpg",
-            "width": 226,
-            "height": 129,
-            "figureCode": "Hình tr.3171",
-            "caption": "Hình minh họa: Câu hỏi ôn tập: Nhiễm toan ceton do tiểu đường Nhiễm toan ceton (tr. 3171)",
-            "chapter": "12",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
           }
         ]
       },
@@ -23801,7 +21093,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u12_s4",
         "code": "12.4",
-        "title": "Câu hỏi ôn tập: Tiếp theo đó là tăng tiết glucagon (tiếp 2)",
+        "title": "Một phụ nữ 23 tuổi được đưa đến phòng cấp cứu bằng xe cứu thương",
         "blocks": [
           {
             "type": "subheading",
@@ -23936,7 +21228,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "đều bị mất khoảng 5-8 lít dịch; ban đầu nên sử dụng dung dịch muối đẳng trương, ngay cả khi bệnh nhân bị nhiễm toan nặng. Vui lòng xem ví dụ về chế độ truyền dịch bên dưới. insulin Nên bắt đầu truyền dịch tĩnh mạch với liều 0,1 đơn vị/kg/giờ khi đường huyết < 14 mmol/l. Nên bắt đầu truyền dịch dextrose 10% với tốc độ 125 ml/giờ, kết hợp với dung dịch natri clorua 0,9%. Điều chỉnh rối loạn điện giải: nồng độ kali huyết thanh thường cao khi nhập viện mặc dù tổng lượng kali trong cơ thể thấp; nồng độ này thường giảm nhanh sau khi điều trị bằng insulin, dẫn đến hạ kali máu. Do đó, có thể cần bổ sung kali vào dịch truyền thay thế. Nếu tốc độ truyền kali lớn hơn 20 mmol/giờ thì có thể cần theo dõi tim mạch. Nên tiếp tục sử dụng insulin tác dụng kéo dài, ngừng sử dụng insulin tác dụng ngắn. Dịch Âm lượng 1000ml trong giờ đầu tiên Dung dịch natri clorua 0,9% (1 lít) 0,9% natri clorua 1L với kali clorua 0,9% natri clorua 1L với kali clorua 0,9% natri clorua 1L với kali clorua 0,9% natri clorua 1L với kali clorua 0,9% natri clorua 1L với kali clorua Xin lưu ý rằng việc truyền dịch chậm hơn có thể được chỉ định ở người trẻ tuổi (18-25 tuổi) vì họ có nguy cơ phù não cao hơn. Hướng dẫn về kali của JBDS Nồng độ kali trong 24 giờ đầu (mmol/L) Trên 5,5 Không 3.5-5.5 40 Dưới 3,5 Cần xem xét lại tình trạng bệnh nhân cấp cao vì cần bổ sung kali. Nghị quyết Quá trình hồi phục DKA được định nghĩa như sau: pH >7,3 và ketone trong máu < 0,6 mmol/L và 1000ml trong 2 ngày tiếp theo giờ 1000ml trong 2 ngày tiếp theo giờ 1000ml trong 4 ngày tiếp theo giờ 1000ml trong 4 ngày tiếp theo giờ 1000ml trong 6 ngày tiếp theo giờ Bổ sung kali tính bằng mmol/L dung dịch truyền bicarbonate > 15,0 mmol/L Các điểm bổ sung Biến chứng Biến chứng có thể xảy ra do chính bệnh nhiễm toan ceton do tiểu đường hoặc do quá"
+            "text": "đều bị mất khoảng 5-8 lít dịch; ban đầu nên sử dụng dung dịch muối đẳng trương, ngay cả khi bệnh nhân bị nhiễm toan nặng. Vui lòng xem ví dụ về chế độ truyền dịch bên dưới. insulin Nên bắt đầu truyền dịch tĩnh mạch với liều 0,1 đơn vị/kg/giờ khi đường huyết < 14 mmol/l. Nên bắt đầu truyền dịch dextrose 10% với tốc độ 125 ml/giờ, kết hợp với dung dịch natri clorua 0,9%. Điều chỉnh rối loạn điện giải: nồng độ kali huyết thanh thường cao khi nhập viện mặc dù tổng lượng kali trong cơ thể thấp; nồng độ này thường giảm nhanh sau khi điều trị bằng insulin, dẫn đến hạ kali máu. Do đó, có thể cần bổ sung kali vào dịch truyền thay thế. Nếu tốc độ truyền kali lớn hơn 20 mmol/giờ thì có thể cần theo dõi tim mạch. Nên tiếp tục sử dụng insulin tác dụng kéo dài, ngừng sử dụng insulin tác dụng ngắn. Dịch Âm lượng 1000ml trong giờ đầu tiên Dung dịch natri clorua 0,9% (1 lít) 0,9% natri clorua 1L với kali clorua 0,9% natri clorua 1L với kali clorua 0,9% natri clorua 1L với kali clorua 0,9% natri clorua 1L với kali clorua 0,9% natri clorua 1L với kali clorua Xin lưu ý rằng việc truyền dịch chậm hơn có thể được chỉ định ở người trẻ tuổi (18-25 tuổi) vì họ có nguy cơ phù não cao hơn. Hướng dẫn về kali của JBDS Nồng độ kali trong 24 giờ đầu (mmol/L) Trên 5,5 Không 3.5-5.5 40 Dưới 3,5 Cần xem xét lại tình trạng bệnh nhân cấp cao vì cần bổ sung kali. Tiêu chuẩn hồi phục DKA được định nghĩa như sau: pH >7,3 và ketone trong máu < 0,6 mmol/L và 1000ml trong 2 ngày tiếp theo giờ 1000ml trong 2 ngày tiếp theo giờ 1000ml trong 4 ngày tiếp theo giờ 1000ml trong 4 ngày tiếp theo giờ 1000ml trong 6 ngày tiếp theo giờ Bổ sung kali tính bằng mmol/L dung dịch truyền bicarbonate > 15,0 mmol/L Các điểm bổ sung Biến chứng Biến chứng có thể xảy ra do chính bệnh nhiễm toan ceton do tiểu đường hoặc do quá"
           },
           {
             "type": "bullet",
@@ -23948,7 +21240,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "trình điều trị: ứ huyết dạ dày, huyết khối tắc mạch. Loạn nhịp tim thứ phát do tăng kali máu/hạ kali máu do điều trị không đúng cách: phù não*, hạ kali máu, hạ đường huyết, hội chứng suy hô hấp cấp tính, tổn thương thận cấp tính Sách giáo khoa Sách giáo khoa năng suất cao"
+            "text": "Quá trình điều trị: ứ huyết dạ dày, huyết khối tắc mạch. Loạn nhịp tim thứ phát do tăng kali máu/hạ kali máu do điều trị không đúng cách: phù não*, hạ kali máu, hạ đường huyết, hội chứng suy hô hấp cấp tính, tổn thương thận cấp tính Sách giáo khoa Sách giáo khoa năng suất cao"
           },
           {
             "type": "subheading",
@@ -24009,26 +21301,6 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "Chất bắt chước canxi (calcimimetic) 'bắt chước' tác dụng của canxi trên các mô bằng cách kích hoạt dị lập thể thụ thể cảm nhận canxi. Sách giáo khoa Sách giáo khoa năng suất cao Sách giáo khoa mở rộng Phương tiện truyền thông"
-          },
-          {
-            "type": "image",
-            "file": "img_314.jpg",
-            "width": 226,
-            "height": 131,
-            "figureCode": "Hình tr.3214",
-            "caption": "Hình minh họa: Câu hỏi ôn tập: cường tuyến cận giáp nguyên phát Primary (tr. 3214)",
-            "chapter": "12",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
-          },
-          {
-            "type": "image",
-            "file": "img_315.jpg",
-            "width": 226,
-            "height": 129,
-            "figureCode": "Hình tr.3214",
-            "caption": "Hình minh họa: Câu hỏi ôn tập: cường tuyến cận giáp nguyên phát Primary (tr. 3214)",
-            "chapter": "12",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
           }
         ]
       },
@@ -24037,16 +21309,6 @@ window.BOOK_CHAPTERS = [
         "code": "12.6",
         "title": "Câu hỏi ôn tập — Nội tiết lâm sàng",
         "blocks": [
-          {
-            "type": "image",
-            "file": "img_316.jpg",
-            "width": 226,
-            "height": 129,
-            "figureCode": "Hình tr.3214",
-            "caption": "Hình minh họa: Câu hỏi ôn tập: Tăng canxi máu do giảm bài tiết canxi niệu lành (tr. 3214)",
-            "chapter": "12",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
-          },
           {
             "type": "paragraph",
             "text": "Tuyến cận giáp và cường tuyến cận giáp Trung tâm tuyến cận giáp Norman - YouTube 13 0 2 0 2 1 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27"
@@ -24066,16 +21328,6 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "Mức độ hormone tuyến cận giáp thường không bị ức chế, trái ngược với dự đoán trong tất cả các trường hợp tăng canxi máu không liên quan đến cường tuyến cận giáp. Điều này là do độ nhạy cảm với sự gia tăng canxi ngoại bào giảm."
-          },
-          {
-            "type": "image",
-            "file": "img_317.jpg",
-            "width": 226,
-            "height": 131,
-            "figureCode": "Hình tr.3220",
-            "caption": "Hình minh họa: Câu hỏi ôn tập: Tăng canxi máu do giảm bài tiết canxi niệu lành (tr. 3220)",
-            "chapter": "12",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
           },
           {
             "type": "paragraph",
@@ -24126,28 +21378,8 @@ window.BOOK_CHAPTERS = [
             "text": "Xạ trị ngoài đôi khi được sử dụng cho bệnh nhân lớn tuổi hoặc sau khi điều trị phẫu thuật/y tế thất bại."
           },
           {
-            "type": "image",
-            "file": "img_318.jpg",
-            "width": 226,
-            "height": 131,
-            "figureCode": "Hình tr.3230",
-            "caption": "Hình minh họa: Câu hỏi ôn tập: Tăng canxi máu do giảm bài tiết canxi niệu lành (tr. 3230)",
-            "chapter": "12",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
-          },
-          {
             "type": "paragraph",
             "text": "Hiểu về bệnh to đầu chi Từ số 0 đến chung kết - YouTube bệnh to đầu chi"
-          },
-          {
-            "type": "image",
-            "file": "img_319.jpg",
-            "width": 226,
-            "height": 129,
-            "figureCode": "Hình tr.3230",
-            "caption": "Hình minh họa: Câu hỏi ôn tập: Tăng canxi máu do giảm bài tiết canxi niệu lành (tr. 3230)",
-            "chapter": "12",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
           },
           {
             "type": "paragraph",
@@ -24186,7 +21418,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Việc điều trị cho những bệnh nhân này tương tự như đối với bệnh nhân mắc bệnh không có kháng thể tự miễn, metformin là liệu pháp ban đầu được lựa chọn. Giảm cân có thể làm chậm quá trình tiến triển đến việc cần dùng insulin, do đó, các chiến lược tiết kiệm insulin, ít nhất là trong vài năm đầu sau khi chẩn đoán, là biện pháp can thiệp được ưu tiên. Điều này có thể bao gồm sử dụng thuốc ức chế SGLT-2 hoặc thuốc chủ vận GLP-1. 21% Gliclazide 7% Liraglutide Metformin 47% 2% Sitagliptin 23% Insulin nền và insulin bổ trợ Nguồn tham khảo Diapedia: http://www.diapedia.org/type-1-diabetes-mellitus/2104458121/lada-latent-autoimmunediabetes-of-the-adult đã cập nhật hướng dẫn về quản lý bệnh đái tháo đường type 2 (T2DM) vào năm 2022. Bản cập nhật này phản ánh những tiến bộ trong điều trị bằng thuốc và bằng chứng được cải thiện liên quan đến các liệu pháp mới hơn như thuốc ức chế SGLT-2."
+            "text": "Việc điều trị cho những bệnh nhân này tương tự như đối với bệnh nhân mắc bệnh không có kháng thể tự miễn, metformin là liệu pháp ban đầu được lựa chọn. Giảm cân có thể làm chậm quá trình tiến triển đến việc cần dùng insulin, do đó, các chiến lược tiết kiệm insulin, ít nhất là trong vài năm đầu sau khi chẩn đoán, là biện pháp can thiệp được ưu tiên. Điều này có thể bao gồm sử dụng thuốc ức chế SGLT-2 hoặc thuốc chủ vận GLP-1. 21% Gliclazide 7% Liraglutide Metformin 47% 2% Sitagliptin 23% Insulin nền và insulin bổ trợ Nguồn tham khảo Diapedia: đã cập nhật hướng dẫn về quản lý bệnh đái tháo đường type 2 (T2DM) vào năm 2022. Bản cập nhật này phản ánh những tiến bộ trong điều trị bằng thuốc và bằng chứng được cải thiện liên quan đến các liệu pháp mới hơn như thuốc ức chế SGLT-2."
           },
           {
             "type": "paragraph",
@@ -24321,7 +21553,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Đây là một triệu chứng điển hình trong các xét nghiệm, nhưng các nghiên cứu cho thấy triệu chứng này chỉ xuất hiện ở 10-40% bệnh nhân, và phổ biến hơn ở những người bị u tuyến thượng thận. nhiễm kiềm chuyển hóa chẩn đoán khác nhau nhưng một số bệnh nhân cần được sàng lọc bệnh cường aldosteron nguyên phát, ví dụ như tăng Sự quản lý Q Sách giáo khoa Hiệp hội Nội tiết năm 2016 khuyến nghị rằng tỷ lệ aldosterone/renin trong huyết tương là xét nghiệm đầu tiên cần thực hiện trong trường hợp nghi ngờ tăng aldosterone nguyên phát, nếu kết quả cho thấy nồng độ aldosterone cao cùng với nồng độ renin thấp (phản hồi âm do giữ natri từ aldosterone). Tiếp theo đó, chụp CT bụng độ phân giải cao và lấy mẫu tĩnh mạch tuyến thượng thận được sử dụng để phân biệt giữa nguồn gây dư thừa aldosterone một bên và hai bên."
+            "text": "Đây là một triệu chứng điển hình trong các xét nghiệm, nhưng các nghiên cứu cho thấy triệu chứng này chỉ xuất hiện ở 10-40% bệnh nhân, và phổ biến hơn ở những người bị u tuyến thượng thận. nhiễm kiềm chuyển hóa chẩn đoán khác nhau nhưng một số bệnh nhân cần được sàng lọc bệnh cường aldosteron nguyên phát, ví dụ như tăng Sự quản lý Hiệp hội Nội tiết năm 2016 khuyến nghị rằng tỷ lệ aldosterone/renin trong huyết tương là xét nghiệm đầu tiên cần thực hiện trong trường hợp nghi ngờ tăng aldosterone nguyên phát, nếu kết quả cho thấy nồng độ aldosterone cao cùng với nồng độ renin thấp (phản hồi âm do giữ natri từ aldosterone). Tiếp theo đó, chụp CT bụng độ phân giải cao và lấy mẫu tĩnh mạch tuyến thượng thận được sử dụng để phân biệt giữa nguồn gây dư thừa aldosterone một bên và hai bên."
           },
           {
             "type": "paragraph",
@@ -24332,26 +21564,6 @@ window.BOOK_CHAPTERS = [
             "text": "U tuyến thượng thận: phẫu thuật (cắt bỏ tuyến thượng thận nội soi) Tăng sản vỏ thượng thận hai bên: thuốc đối kháng aldosterone, ví dụ như spironolactone Sách giáo khoa năng suất cao"
           },
           {
-            "type": "image",
-            "file": "img_320.jpg",
-            "width": 226,
-            "height": 131,
-            "figureCode": "Hình tr.3258",
-            "caption": "Hình minh họa: Câu hỏi ôn tập: tăng aldosteron nguyên phát Primary (tr. 3258)",
-            "chapter": "12",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
-          },
-          {
-            "type": "image",
-            "file": "img_321.jpg",
-            "width": 226,
-            "height": 130,
-            "figureCode": "Hình tr.3258",
-            "caption": "Hình minh họa: Câu hỏi ôn tập: tăng aldosteron nguyên phát Primary (tr. 3258)",
-            "chapter": "12",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
-          },
-          {
             "type": "paragraph",
             "text": "Tăng aldosteron máu và hội chứng Conn Từ số 0 đến chung kết - YouTube 5 0 14 1"
           }
@@ -24360,7 +21572,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u12_s9",
         "code": "12.9",
-        "title": "Câu hỏi ôn tập — Nội tiết lâm sàng (tiếp 2)",
+        "title": "Một phụ nữ 42 tuổi đến phòng cấp cứu mắt với tiền sử bệnh kéo",
         "blocks": [
           {
             "type": "subheading",
@@ -24512,26 +21724,6 @@ window.BOOK_CHAPTERS = [
             "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
           },
           {
-            "type": "image",
-            "file": "img_323.jpg",
-            "width": 226,
-            "height": 131,
-            "figureCode": "Hình tr.3282",
-            "caption": "Hình minh họa: Câu hỏi ôn tập: tăng aldosteron nguyên phát Primary (tiếp 2) (tr. 3282)",
-            "chapter": "12",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
-          },
-          {
-            "type": "image",
-            "file": "img_324.jpg",
-            "width": 226,
-            "height": 129,
-            "figureCode": "Hình tr.3282",
-            "caption": "Hình minh họa: Câu hỏi ôn tập: tăng aldosteron nguyên phát Primary (tiếp 2) (tr. 3282)",
-            "chapter": "12",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
-          },
-          {
             "type": "paragraph",
             "text": "Tăng aldosteron máu và hội chứng Conn Từ số 0 đến chung kết - YouTube 1 2 3 4 5 6 7 8 9 10 11 5 0 14 1"
           }
@@ -24596,11 +21788,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Thuốc tránh thai kết hợp (COC) có thể được sử dụng để giúp kiểm soát chứng rậm lông. Các lựa chọn khả thi bao gồm thuốc COC thế hệ thứ ba có tác dụng androgenic ít hơn hoặc co-cyprindiol có tác dụng kháng androgen. Cả hai loại thuốc COC này đều có thể làm tăng nguy cơ huyết khối tĩnh mạch. Nếu không đáp ứng với thuốc tránh thai kết hợp (COC), có thể thử dùng eflornithine bôi tại chỗ. Spironolactone, flutamide và finasteride có thể được sử dụng dưới sự giám sát của chuyên gia."
-          },
-          {
-            "type": "paragraph",
-            "text": "để điều trị vô sinh nếu phù hợp, việc quản lý vô sinh ở bệnh nhân mắc PCOS cần được giám sát bởi chuyên gia. Hiện vẫn đang có tranh luận về việc nên sử dụng metformin, clomifene hay kết hợp cả hai để kích thích buồng trứng. rụng trứng *Thuốc hoạt động bằng cách chiếm giữ các thụ thể estrogen vùng dưới đồi mà không kích hoạt chúng. Điều này cản trở sự gắn kết của estradiol và do đó ngăn chặn sự ức chế phản hồi tiêu cực đối với sự tiết FSH."
+            "text": "Thuốc tránh thai kết hợp (COC) có thể được sử dụng để giúp kiểm soát chứng rậm lông. Các lựa chọn khả thi bao gồm thuốc COC thế hệ thứ ba có tác dụng androgenic ít hơn hoặc co-cyprindiol có tác dụng kháng androgen. Cả hai loại thuốc COC này đều có thể làm tăng nguy cơ huyết khối tĩnh mạch. Nếu không đáp ứng với thuốc tránh thai kết hợp (COC), có thể thử dùng eflornithine bôi tại chỗ. Spironolactone, flutamide và finasteride có thể được sử dụng dưới sự giám sát của chuyên gia để điều trị vô sinh nếu phù hợp, việc quản lý vô sinh ở bệnh nhân mắc PCOS cần được giám sát bởi chuyên gia. Hiện vẫn đang có tranh luận về việc nên sử dụng metformin, clomifene hay kết hợp cả hai để kích thích buồng trứng. rụng trứng *Thuốc hoạt động bằng cách chiếm giữ các thụ thể estrogen vùng dưới đồi mà không kích hoạt chúng. Điều này cản trở sự gắn kết của estradiol và do đó ngăn chặn sự ức chế phản hồi tiêu cực đối với sự tiết FSH."
           },
           {
             "type": "subheading",
@@ -24667,7 +21855,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Vui lòng xem ví dụ về chế độ truyền dịch bên dưới. insulin Ví dụ về phác đồ bù dịch của JBDS cho bệnh nhân có huyết áp tâm thu lúc nhập viện từ 90mmHg trở lên. Dịch Âm lượng Dung dịch natri clorua 0,9% (1 lít) 1000ml trong giờ đầu tiên 0,9% natri clorua 1L với kali clorua 0,9% natri clorua 1L với kali clorua 0,9% natri clorua 1L với kali clorua 0,9% natri clorua 1L với kali clorua 0,9% natri clorua 1L với kali clorua Nên bắt đầu truyền dịch tĩnh mạch với liều 0,1 đơn vị/kg/giờ khi lượng đường huyết < 14 mmol/l. Ngoài ra, nên truyền dịch glucose 10% với tốc độ 125 ml/giờ cùng với dung dịch natri 0,9%. Chế độ clorua điều chỉnh rối loạn điện giải. Nồng độ kali huyết thanh thường cao khi nhập viện mặc dù tổng lượng kali trong cơ thể thấp. Nồng độ này thường giảm nhanh sau khi điều trị bằng insulin, dẫn đến hạ kali máu. Do đó, có thể cần bổ sung kali vào dịch truyền thay thế. Nếu tốc độ truyền kali lớn hơn 20 mmol/giờ, thì cần theo dõi tim mạch. Nên tiếp tục sử dụng insulin tác dụng kéo dài, ngừng sử dụng insulin tác dụng ngắn. 1000ml trong 2 ngày tiếp theo giờ 1000ml trong 2 ngày tiếp theo giờ 1000ml trong 4 ngày tiếp theo giờ 1000ml trong 4 ngày tiếp theo giờ 1000ml trong 6 ngày tiếp theo giờ Xin lưu ý rằng việc truyền dịch chậm hơn có thể được chỉ định ở người trẻ tuổi (18-25 tuổi) vì họ có nguy cơ phù não cao hơn. Hướng dẫn về kali của JBDS Nồng độ kali trong 24 giờ đầu (mmol/L) Trên 5,5 Không 3.5-5.5 40 Dưới 3,5 Cần xem xét lại tình trạng bệnh nhân cấp cao vì cần bổ sung kali. Nghị quyết Quá trình hồi phục DKA được định nghĩa như sau:"
+            "text": "Vui lòng xem ví dụ về chế độ truyền dịch bên dưới. insulin Ví dụ về phác đồ bù dịch của JBDS cho bệnh nhân có huyết áp tâm thu lúc nhập viện từ 90mmHg trở lên. Dịch Âm lượng Dung dịch natri clorua 0,9% (1 lít) 1000ml trong giờ đầu tiên 0,9% natri clorua 1L với kali clorua 0,9% natri clorua 1L với kali clorua 0,9% natri clorua 1L với kali clorua 0,9% natri clorua 1L với kali clorua 0,9% natri clorua 1L với kali clorua Nên bắt đầu truyền dịch tĩnh mạch với liều 0,1 đơn vị/kg/giờ khi lượng đường huyết < 14 mmol/l. Ngoài ra, nên truyền dịch glucose 10% với tốc độ 125 ml/giờ cùng với dung dịch natri 0,9%. Chế độ clorua điều chỉnh rối loạn điện giải. Nồng độ kali huyết thanh thường cao khi nhập viện mặc dù tổng lượng kali trong cơ thể thấp. Nồng độ này thường giảm nhanh sau khi điều trị bằng insulin, dẫn đến hạ kali máu. Do đó, có thể cần bổ sung kali vào dịch truyền thay thế. Nếu tốc độ truyền kali lớn hơn 20 mmol/giờ, thì cần theo dõi tim mạch. Nên tiếp tục sử dụng insulin tác dụng kéo dài, ngừng sử dụng insulin tác dụng ngắn. 1000ml trong 2 ngày tiếp theo giờ 1000ml trong 2 ngày tiếp theo giờ 1000ml trong 4 ngày tiếp theo giờ 1000ml trong 4 ngày tiếp theo giờ 1000ml trong 6 ngày tiếp theo giờ Xin lưu ý rằng việc truyền dịch chậm hơn có thể được chỉ định ở người trẻ tuổi (18-25 tuổi) vì họ có nguy cơ phù não cao hơn. Hướng dẫn về kali của JBDS Nồng độ kali trong 24 giờ đầu (mmol/L) Trên 5,5 Không 3.5-5.5 40 Dưới 3,5 Cần xem xét lại tình trạng bệnh nhân cấp cao vì cần bổ sung kali. Tiêu chuẩn hồi phục DKA được định nghĩa như sau:"
           },
           {
             "type": "paragraph",
@@ -24766,31 +21954,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Việc đo lại nồng độ IGF-1 sau 12 tuần là không phù hợp vì nồng độ IGF-1 lẽ ra đã trở lại bình thường sau 12 tuần kể từ ca phẫu thuật qua đường xương bướm. Nồng độ IGF-1 đo lại sau 12 tuần của bệnh nhân vẫn cao. Ông ấy cần được điều trị y tế hoặc phẫu thuật thêm thay vì theo dõi sau 12 tuần. Nếu khối u tuyến yên không thể phẫu thuật hoặc phẫu thuật không thành công, thì có thể cần dùng thuốc: thuốc tương tự somatostatin ức chế trực tiếp somatostatin analogue sự giải phóng hormone tăng trưởng, ví dụ như octreotide (hiệu quả ở 50-70% bệnh nhân), pegvisomant Xạ trị ngoài đôi khi được sử dụng cho bệnh nhân lớn tuổi hoặc sau khi điều trị phẫu thuật/ y tế thất bại. Q Sách giáo khoa Sách giáo khoa năng suất cao Thuốc đối kháng thụ thể GH - ngăn ngừa sự dimer hóa của thụ thể GH, tiêm dưới da một lần mỗi ngày, rất hiệu quả - làm giảm nồng độ IGF-1 ở 90% bệnh nhân xuống mức bình thường. Không làm giảm thể tích khối u, do đó vẫn cần phẫu thuật nếu có hiệu ứng khối u. Ví dụ như bromocriptine, các chất chủ vận dopamine là phương pháp điều trị y tế hiệu quả đầu tiên cho bệnh to đầu chi, tuy nhiên hiện nay đã được thay thế bằng các chất tương tự somatostatin, chỉ hiệu quả ở một số ít bệnh nhân."
-          },
-          {
-            "type": "image",
-            "file": "img_325.jpg",
-            "width": 226,
-            "height": 131,
-            "figureCode": "Hình tr.3321",
-            "caption": "Hình minh họa: Câu hỏi ôn tập: Bệnh to đầu chi: cách điều trị Phẫu thuật qua (tr. 3321)",
-            "chapter": "12",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
+            "text": "Việc đo lại nồng độ IGF-1 sau 12 tuần là không phù hợp vì nồng độ IGF-1 lẽ ra đã trở lại bình thường sau 12 tuần kể từ ca phẫu thuật qua đường xương bướm. Nồng độ IGF-1 đo lại sau 12 tuần của bệnh nhân vẫn cao. Ông ấy cần được điều trị y tế hoặc phẫu thuật thêm thay vì theo dõi sau 12 tuần. Nếu khối u tuyến yên không thể phẫu thuật hoặc phẫu thuật không thành công, thì có thể cần dùng thuốc: thuốc tương tự somatostatin ức chế trực tiếp somatostatin analogue sự giải phóng hormone tăng trưởng, ví dụ như octreotide (hiệu quả ở 50-70% bệnh nhân), pegvisomant Xạ trị ngoài đôi khi được sử dụng cho bệnh nhân lớn tuổi hoặc sau khi điều trị phẫu thuật/ y tế thất bại. Thuốc đối kháng thụ thể GH - ngăn ngừa sự dimer hóa của thụ thể GH, tiêm dưới da một lần mỗi ngày, rất hiệu quả - làm giảm nồng độ IGF-1 ở 90% bệnh nhân xuống mức bình thường. Không làm giảm thể tích khối u, do đó vẫn cần phẫu thuật nếu có hiệu ứng khối u. Ví dụ như bromocriptine, các chất chủ vận dopamine là phương pháp điều trị y tế hiệu quả đầu tiên cho bệnh to đầu chi, tuy nhiên hiện nay đã được thay thế bằng các chất tương tự somatostatin, chỉ hiệu quả ở một số ít bệnh nhân."
           },
           {
             "type": "paragraph",
             "text": "Hiểu về bệnh to đầu chi Từ số 0 đến chung kết - YouTube bệnh to đầu chi 7 1"
-          },
-          {
-            "type": "image",
-            "file": "img_326.jpg",
-            "width": 226,
-            "height": 130,
-            "figureCode": "Hình tr.3321",
-            "caption": "Hình minh họa: Câu hỏi ôn tập: Bệnh to đầu chi: cách điều trị Phẫu thuật qua (tr. 3321)",
-            "chapter": "12",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
           },
           {
             "type": "paragraph",
@@ -24801,7 +21969,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u12_s14",
         "code": "12.14",
-        "title": "Câu hỏi ôn tập: Xét nghiệm máu (tiếp 2)",
+        "title": "Một phụ nữ 35 tuổi đến phòng cấp cứu với các triệu chứng kéo dài",
         "blocks": [
           {
             "type": "subheading",
@@ -24963,38 +22131,8 @@ window.BOOK_CHAPTERS = [
             "text": "Xét nghiệm gắng sức insulin được sử dụng để phân biệt giữa hội chứng Cushing thực sự và hội chứng Cushing giả."
           },
           {
-            "type": "image",
-            "file": "img_327.jpg",
-            "width": 226,
-            "height": 130,
-            "figureCode": "Hình tr.3347",
-            "caption": "Hình minh họa: Câu hỏi ôn tập: Hội chứng Cushing: các cuộc điều tra Phần này sẽ (tr. 3347)",
-            "chapter": "12",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
-          },
-          {
-            "type": "image",
-            "file": "img_328.jpg",
-            "width": 226,
-            "height": 129,
-            "figureCode": "Hình tr.3347",
-            "caption": "Hình minh họa: Câu hỏi ôn tập: Hội chứng Cushing: các cuộc điều tra Phần này sẽ (tr. 3347)",
-            "chapter": "12",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
-          },
-          {
             "type": "paragraph",
             "text": "Hội chứng Cushing Hiện tượng thẩm thấu - YouTube 7 1"
-          },
-          {
-            "type": "image",
-            "file": "img_329.jpg",
-            "width": 226,
-            "height": 131,
-            "figureCode": "Hình tr.3347",
-            "caption": "Hình minh họa: Câu hỏi ôn tập: Hội chứng Cushing: các cuộc điều tra Phần này sẽ (tr. 3347)",
-            "chapter": "12",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
           },
           {
             "type": "paragraph",
@@ -25084,38 +22222,8 @@ window.BOOK_CHAPTERS = [
             "text": "Xét nghiệm gắng sức insulin được sử dụng để phân biệt giữa hội chứng Cushing thực sự và hội chứng Cushing giả. Q Hội chứng Cushing bị ức chế do các nguyên nhân khác (ví dụ: u tuyến thượng thận) Hội chứng ACTH lạc chỗ Sách giáo khoa Sách giáo khoa năng suất cao Sách giáo khoa mở rộng Phương tiện truyền thông"
           },
           {
-            "type": "image",
-            "file": "img_330.jpg",
-            "width": 226,
-            "height": 130,
-            "figureCode": "Hình tr.3359",
-            "caption": "Hình minh họa: Câu hỏi ôn tập: Hội chứng Cushing: các cuộc điều tra Phần này sẽ (tiếp 2) (tr. 3359)",
-            "chapter": "12",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
-          },
-          {
-            "type": "image",
-            "file": "img_331.jpg",
-            "width": 226,
-            "height": 129,
-            "figureCode": "Hình tr.3359",
-            "caption": "Hình minh họa: Câu hỏi ôn tập: Hội chứng Cushing: các cuộc điều tra Phần này sẽ (tiếp 2) (tr. 3359)",
-            "chapter": "12",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
-          },
-          {
             "type": "paragraph",
             "text": "Hội chứng Cushing Hiện tượng thẩm thấu - YouTube 7 1"
-          },
-          {
-            "type": "image",
-            "file": "img_332.jpg",
-            "width": 226,
-            "height": 131,
-            "figureCode": "Hình tr.3359",
-            "caption": "Hình minh họa: Câu hỏi ôn tập: Hội chứng Cushing: các cuộc điều tra Phần này sẽ (tiếp 2) (tr. 3359)",
-            "chapter": "12",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
           },
           {
             "type": "paragraph",
@@ -25185,16 +22293,6 @@ window.BOOK_CHAPTERS = [
             "text": "gõ nhẹ vào vùng tuyến mang tai gây co giật cơ mặt, thường thấy ở khoảng 70% bệnh nhân hạ canxi máu và khoảng 10% người có nồng độ canxi máu bình thường. Sách giáo khoa Sách giáo khoa năng suất cao Sách giáo khoa mở rộng Phương tiện truyền thông"
           },
           {
-            "type": "image",
-            "file": "img_333.jpg",
-            "width": 226,
-            "height": 131,
-            "figureCode": "Hình tr.3370",
-            "caption": "Hình minh họa: Câu hỏi ôn tập: Hạ canxi máu: đặc điểm Natri bicacbonat 2% Câu (tr. 3370)",
-            "chapter": "12",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
-          },
-          {
             "type": "paragraph",
             "text": "Hạ canxi máu Hiện tượng thẩm thấu - YouTube 1 2 3 4 5 6 7 8 9 10 2 0"
           },
@@ -25246,16 +22344,6 @@ window.BOOK_CHAPTERS = [
             "text": "Hạ kali máu kèm nhiễm kiềm, nôn mửa, thuốc lợi tiểu thiazide và lợi tiểu quai. vomiting thiazide and loop diuretics 34% Nồng độ renin và aldosterone trong huyết thanh 6% Mức đường huyết lúc đói Hội chứng Bartter xuất hiện sớm trong đời, với các đặc điểm kinh điển là khuôn mặt hình tam giác, tiểu nhiều, khát nhiều và suy thận. Nồng độ renin và aldosterone trong huyết thanh cao mặc dù huyết áp thấp hoặc bình thường. Canxi trong nước tiểu có thể tăng cao, và sỏi thận là một đặc điểm thường gặp. Ở hội chứng Gitelman, bệnh nhân có thể xuất hiện muộn hơn ở tuổi trưởng thành, nhưng diễn tiến bệnh nhẹ hơn hoặc có thể không có triệu chứng so với bệnh nhân mắc hội chứng Bartter. Hạ magiê máu và hạ canxi niệu là điểm khác biệt giữa hội chứng Gitelman và hội chứng Bartter. Hội chứng Cushing Hội chứng Conn (tăng aldosteron nguyên phát) Hạ kali máu kèm tiêu chảy do nhiễm toan nhiễm toan ống thận acetazolamide nhiễm toan ceton do tiểu đường được điều trị một phần Thiếu magiê cũng có thể gây hạ kali máu. Trong những trường hợp như vậy, việc bình thường hóa nồng độ kali có thể khó khăn cho đến khi tình trạng thiếu magiê được khắc phục."
           },
           {
-            "type": "image",
-            "file": "img_334.jpg",
-            "width": 226,
-            "height": 131,
-            "figureCode": "Hình tr.3381",
-            "caption": "Hình minh họa: Câu hỏi ôn tập: Hạ kali máu Kali và hydro có thể được coi là các (tr. 3381)",
-            "chapter": "12",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
-          },
-          {
             "type": "paragraph",
             "text": "Hạ kali máu - nguyên nhân, triệu chứng, chẩn đoán, điều trị, bệnh lý Hiện tượng thẩm thấu - YouTube 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 4 1"
           },
@@ -25304,16 +22392,6 @@ window.BOOK_CHAPTERS = [
             "text": "Các nguyên nhân bao gồm suy tuyến thượng thận, bệnh tiểu đường Sách giáo khoa Sách giáo khoa năng suất cao Sách giáo khoa mở rộng Phương tiện truyền thông Nhiễm toan ống thận 8 0 Hiện tượng thẩm thấu - YouTube"
           },
           {
-            "type": "image",
-            "file": "img_335.jpg",
-            "width": 226,
-            "height": 131,
-            "figureCode": "Hình tr.3388",
-            "caption": "Hình minh họa: Câu hỏi ôn tập: Hạ kali máu Kali và hydro có thể được coi là các (tr. 3388)",
-            "chapter": "12",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
-          },
-          {
             "type": "paragraph",
             "text": "Nhiễm toan ống thận 41 4 DirtyUSMLE - YouTube 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29"
           }
@@ -25356,7 +22434,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "© Hình ảnh được sử dụng theo giấy phép từ Radiopaedia Vôi hóa tuyến thượng thận do xuất huyết tuyến thượng thận trước đó. Q Sách giáo khoa Sách giáo khoa năng suất cao Sách giáo khoa mở rộng 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24"
+            "text": "© Hình ảnh được sử dụng theo giấy phép từ Radiopaedia Vôi hóa tuyến thượng thận do xuất huyết tuyến thượng thận trước đó. Sách giáo khoa mở rộng 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24"
           },
           {
             "type": "subheading",
@@ -25459,7 +22537,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "đoạn 1 (kéo dài 3-6 tuần): cường giáp, bướu cổ gây đau, tăng tiết hormone tuyến giáp."
+            "text": "Giai đoạn 1 (kéo dài 3-6 tuần): cường giáp, bướu cổ gây đau, tăng tiết hormone tuyến giáp."
           },
           {
             "type": "paragraph",
@@ -25520,16 +22598,6 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "Thuốc này thường được sử dụng ở những bệnh nhân tái phát sau khi điều trị bằng thuốc kháng giáp (ATD) hoặc kháng lại điều trị ATD ban đầu. Chống chỉ định bao gồm mang thai (nên tránh trong 4-6 tháng sau điều trị) và trẻ em dưới 16 tuổi. Bệnh lý mắt do tuyến giáp là một chống chỉ định tương đối, vì nó có thể làm trầm trọng thêm tình trạng bệnh. Tỷ lệ bệnh nhân bị suy giáp phụ thuộc vào liều lượng được sử dụng, nhưng nhìn chung, đa số bệnh nhân sẽ cần bổ sung thyroxine sau 5 năm. Sách giáo khoa Sách giáo khoa năng suất cao"
-          },
-          {
-            "type": "image",
-            "file": "img_337.jpg",
-            "width": 226,
-            "height": 130,
-            "figureCode": "Hình tr.3430",
-            "caption": "Hình minh họa: Câu hỏi ôn tập: Viêm tuyến giáp bán cấp (viêm tuyến giáp De (tr. 3430)",
-            "chapter": "12",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
           },
           {
             "type": "paragraph",
@@ -25628,11 +22696,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Các tiêu chí này gần đây đã được NICE cập nhật, đái tháo đường thai kỳ được chẩn đoán nếu: đường huyết lúc đói >= 5,6 mmol/L hoặc đường huyết sau 2 giờ >= 7,8 mmol/L."
-          },
-          {
-            "type": "paragraph",
-            "text": "được chẩn đoán mắc bệnh nên được khám tại phòng khám phối hợp tiểu đường và chăm sóc trước sinh trong vòng một tuần. Phụ nữ nên được hướng dẫn về cách tự theo dõi lượng đường trong máu. Quản lý bệnh tiểu đường sẵn có, giảm cân cho Các mục tiêu tự theo dõi sức khỏe cho phụ nữ mang thai (tiểu đường trước khi sinh và tiểu đường thai kỳ) Thời gian Mục tiêu 5,3 mmol/l Nhịn ăn 1 giờ sau bữa ăn 7,8 mmol/l, hoặc: 2 giờ sau bữa ăn 6,4 mmol/l Nếu mức đường huyết lúc đói < 7 mmol/l, cần đưa ra lời khuyên về chế độ ăn uống (bao gồm cả việc ăn các thực phẩm có chỉ số đường huyết thấp) và tập thể dục; nên thử áp dụng chế độ ăn uống và tập thể dục. Nếu mục tiêu kiểm soát đường huyết không đạt được trong vòng 1-2 tuần sau khi thay đổi chế độ ăn/tập thể dục, nên bắt đầu dùng metformin. Nếu vẫn không đạt được mục tiêu, cần bổ sung insulin vào liệu trình kết hợp chế độ ăn/tập thể dục/metformin. Bệnh tiểu đường thai kỳ được điều trị bằng insulin tác dụng ngắn, chứ không phải insulin tác dụng dài. Nếu tại thời điểm chẩn đoán, mức đường huyết lúc đói >= 7 mmol/l thì nên bắt đầu điều trị bằng insulin. Nếu nồng độ glucose trong huyết tương nằm trong khoảng 6-6,9 mmol/l, và có bằng chứng về các biến chứng như thai to hoặc đa ối, nên chỉ định insulin. Glibenclamide chỉ nên được chỉ định cho những phụ nữ không dung nạp metformin hoặc những người không đạt được mục tiêu glucose với metformin nhưng từ chối điều trị bằng insulin."
+            "text": "Các tiêu chí này gần đây đã được NICE cập nhật, đái tháo đường thai kỳ được chẩn đoán nếu: đường huyết lúc đói >= 5,6 mmol/L hoặc đường huyết sau 2 giờ >= 7,8 mmol/L được chẩn đoán mắc bệnh nên được khám tại phòng khám phối hợp tiểu đường và chăm sóc trước sinh trong vòng một tuần. Phụ nữ nên được hướng dẫn về cách tự theo dõi lượng đường trong máu. Quản lý bệnh tiểu đường sẵn có, giảm cân cho Các mục tiêu tự theo dõi sức khỏe cho phụ nữ mang thai (tiểu đường trước khi sinh và tiểu đường thai kỳ) Thời gian Mục tiêu 5,3 mmol/l Nhịn ăn 1 giờ sau bữa ăn 7,8 mmol/l, hoặc: 2 giờ sau bữa ăn 6,4 mmol/l Nếu mức đường huyết lúc đói < 7 mmol/l, cần đưa ra lời khuyên về chế độ ăn uống (bao gồm cả việc ăn các thực phẩm có chỉ số đường huyết thấp) và tập thể dục; nên thử áp dụng chế độ ăn uống và tập thể dục. Nếu mục tiêu kiểm soát đường huyết không đạt được trong vòng 1-2 tuần sau khi thay đổi chế độ ăn/tập thể dục, nên bắt đầu dùng metformin. Nếu vẫn không đạt được mục tiêu, cần bổ sung insulin vào liệu trình kết hợp chế độ ăn/tập thể dục/metformin. Bệnh tiểu đường thai kỳ được điều trị bằng insulin tác dụng ngắn, chứ không phải insulin tác dụng dài. Nếu tại thời điểm chẩn đoán, mức đường huyết lúc đói >= 7 mmol/l thì nên bắt đầu điều trị bằng insulin. Nếu nồng độ glucose trong huyết tương nằm trong khoảng 6-6,9 mmol/l, và có bằng chứng về các biến chứng như thai to hoặc đa ối, nên chỉ định insulin. Glibenclamide chỉ nên được chỉ định cho những phụ nữ không dung nạp metformin hoặc những người không đạt được mục tiêu glucose với metformin nhưng từ chối điều trị bằng insulin."
           },
           {
             "type": "paragraph",
@@ -25668,26 +22732,6 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "giảm ham muốn tình dục, rối loạn cương dương, mệt mỏi, giảm khối lượng và sức mạnh cơ bắp, giảm sự phát triển lông mặt, suy giảm khả năng dung nạp glucose. Sách giáo khoa Sách giáo khoa năng suất cao Sách giáo khoa mở rộng Phương tiện truyền thông"
-          },
-          {
-            "type": "image",
-            "file": "img_338.jpg",
-            "width": 242,
-            "height": 140,
-            "figureCode": "Hình tr.3461",
-            "caption": "Hình minh họa: Câu hỏi ôn tập: Suy giảm chức năng sinh dục ở nam giới Nguyên (tr. 3461)",
-            "chapter": "12",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
-          },
-          {
-            "type": "image",
-            "file": "img_339.jpg",
-            "width": 242,
-            "height": 139,
-            "figureCode": "Hình tr.3461",
-            "caption": "Hình minh họa: Câu hỏi ôn tập: Suy giảm chức năng sinh dục ở nam giới Nguyên (tr. 3461)",
-            "chapter": "12",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
           },
           {
             "type": "paragraph",
@@ -25735,17 +22779,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Tăng huyết áp (khoảng 90% trường hợp, có thể kéo dài) đau đầu tim đập nhanh, đổ mồ hôi, lo lắng Các bài kiểm tra Xét nghiệm nước tiểu 24 giờ thu thập metanephrines (độ nhạy 97%*) đã thay thế xét nghiệm nước tiểu 24 giờ thu thập catecholamines (độ nhạy 86%). song phương ở 10% U ác tính chiếm 10%, u ngoài tuyến thượng thận chiếm 10% (vị trí phổ biến nhất là cơ quan Zuckerkandl, nằm cạnh chỗ phân nhánh của động mạch chủ) Phẫu thuật là phương pháp điều trị dứt điểm. Tuy nhiên, trước tiên bệnh nhân cần được ổn định bằng điều trị nội khoa: thuốc chẹn alpha (ví dụ: phenoxybenzamine), được dùng trước thuốc chẹn beta (ví dụ: propranolol). alpha-blocker (e.g. phenoxybenzamine), given before a beta-blocker (e.g. propranolol) *BMJ 2012; 344 doi: http://dx.doi.org/10.1136/bmj.e1042 (Xuất bản ngày 20 tháng 2 năm 2012)"
-          },
-          {
-            "type": "image",
-            "file": "img_340.jpg",
-            "width": 226,
-            "height": 131,
-            "figureCode": "Hình tr.3468",
-            "caption": "Hình minh họa: Câu hỏi ôn tập: Suy giảm chức năng sinh dục ở nam giới Nguyên (tr. 3468)",
-            "chapter": "12",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
+            "text": "Tăng huyết áp (khoảng 90% trường hợp, có thể kéo dài) đau đầu tim đập nhanh, đổ mồ hôi, lo lắng Các bài kiểm tra Xét nghiệm nước tiểu 24 giờ thu thập metanephrines (độ nhạy 97%*) đã thay thế xét nghiệm nước tiểu 24 giờ thu thập catecholamines (độ nhạy 86%). song phương ở 10% U ác tính chiếm 10%, u ngoài tuyến thượng thận chiếm 10% (vị trí phổ biến nhất là cơ quan Zuckerkandl, nằm cạnh chỗ phân nhánh của động mạch chủ) Phẫu thuật là phương pháp điều trị dứt điểm. Tuy nhiên, trước tiên bệnh nhân cần được ổn định bằng điều trị nội khoa: thuốc chẹn alpha (ví dụ: phenoxybenzamine), được dùng trước thuốc chẹn beta (ví dụ: propranolol). alpha-blocker (e.g. phenoxybenzamine), given before a beta-blocker (e.g. propranolol) *BMJ 2012; 344 doi: (Xuất bản ngày 20 tháng 2 năm 2012)"
           },
           {
             "type": "paragraph",
@@ -25831,16 +22865,6 @@ window.BOOK_CHAPTERS = [
             "text": "Phẫu thuật được thực hiện cho những bệnh nhân không dung nạp hoặc không đáp ứng với điều trị nội khoa. Phương pháp tiếp cận qua xương bướm thường được ưu tiên trừ khi có sự lan rộng đáng kể ra ngoài tuyến yên."
           },
           {
-            "type": "image",
-            "file": "img_341.jpg",
-            "width": 226,
-            "height": 131,
-            "figureCode": "Hình tr.3482",
-            "caption": "Hình minh họa: Câu 100–100: Quan trọng với tôi Ít quan trọng hơn Câu hỏi tiếp (tr. 3482)",
-            "chapter": "12",
-            "source": "Tài liệu dịch tiếng Việt — PassMedicine MRCP Part II 2025 — Nội tiết học."
-          },
-          {
             "type": "paragraph",
             "text": "U tuyến yên tiết prolactin 5 2 Hiện tượng thẩm thấu - YouTube 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32"
           }
@@ -25901,7 +22925,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Ở người lớn, tổng cholesterol (TC) > 7,5 mmol/l và LDL-C > 4,9 mmol/l hoặc ở trẻ em, TC > 6,7 mmol/l và LDL-C > 4,0 mmol/l, cộng thêm: đối với FH chắc chắn: u vàng ở gân ở bệnh nhân hoặc người thân bậc 1 hoặc bậc 2 hoặc bằng chứng FH dựa trên xét nghiệm DNA Đối với khả năng mắc FH: tiền sử gia đình bị nhồi máu cơ tim ở người thân bậc 2 dưới 50 tuổi, ở người thân bậc 1 dưới 60 tuổi, hoặc tiền sử gia đình có mức cholesterol cao. Việc quản lý bằng Q Sách giáo khoa High-yield textbook"
+            "text": "Ở người lớn, tổng cholesterol (TC) > 7,5 mmol/l và LDL-C > 4,9 mmol/l hoặc ở trẻ em, TC > 6,7 mmol/l và LDL-C > 4,0 mmol/l, cộng thêm: đối với FH chắc chắn: u vàng ở gân ở bệnh nhân hoặc người thân bậc 1 hoặc bậc 2 hoặc bằng chứng FH dựa trên xét nghiệm DNA Đối với khả năng mắc FH: tiền sử gia đình bị nhồi máu cơ tim ở người thân bậc 2 dưới 50 tuổi, ở người thân bậc 1 dưới 60 tuổi, hoặc tiền sử gia đình có mức cholesterol cao. Việc quản lý bằng High-yield textbook"
           },
           {
             "type": "paragraph",

@@ -212,7 +212,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Nghiệm pháp kéo tóc (pull test) thường cho thấy các chân tóc ở pha telogen, nhưng ngày nay soi da đầu (trichoscopy) là công cụ chẩn đoán quan trọng nhất và đã thay thế hoàn toàn sinh thiết da đầu. Các dấu hiệu chẩn đoán gồm: giảm độ dày sợi tóc kèm tăng số lượng sợi tóc có đường kính dưới 0,03 mm do hiện tượng thu nhỏ nang tóc (hair miniaturization); biến thiên đường kính sợi tóc ảnh hưởng đến hơn 20% số tóc ở các vùng phụ thuộc androgen; giảm số lượng sợi tóc; giảm số lượng sợi tóc trên mỗi tuyến bã (pilosebaceous unit). Trong"
+            "text": "Nghiệm pháp kéo tóc (pull test) thường cho thấy các chân tóc ở pha telogen, nhưng ngày nay soi da đầu (trichoscopy) là công cụ chẩn đoán quan trọng nhất và đã thay thế hoàn toàn sinh thiết da đầu. Các dấu hiệu chẩn đoán gồm: giảm độ dày sợi tóc kèm tăng số lượng sợi tóc có đường kính dưới 0,03 mm do hiện tượng thu nhỏ nang tóc (hair miniaturization); biến thiên đường kính sợi tóc ảnh hưởng đến hơn 20% số tóc ở các vùng phụ thuộc androgen; giảm số lượng sợi tóc; giảm số lượng sợi tóc trên mỗi tuyến bã (pilosebaceous unit). Trong những trường hợp nghi ngờ, có thể thực hiện sinh thiết da đầu (bấm sinh thiết 5 mm). Việc phát hiện các nang tóc thu nhỏ có giá trị chẩn đoán, cùng với sự giảm số lượng tóc trưởng thành (terminal hair), tóc pha anagen và tăng các sợi tóc dạng lông tơ (vellus-like hair), tóc pha telogen cũng như các dải xơ (fibrous streamer). Có thể thấy thâm nhiễm viêm lympho – mô bào quanh nang lông mức độ nhẹ đến vừa xung quanh vùng phễu nang lông. Điều trị Đối với bệnh lý này, hiện có nhiều phương pháp điều trị tại chỗ và điều trị toàn thân (systemic treatment)."
           },
           {
             "type": "image",
@@ -233,10 +233,6 @@ window.BOOK_CHAPTERS = [
             "caption": "HÌNH 2.2 Các mức độ khác nhau của rụng tóc nội tiết tố nam ở nam giới. Thăm khám Mức độ nặng của AGA ở nam giới thường được đánh giá bằng thang điểm Hamilton-Norwood gồm 12 mức độ, trong khi ở AGA nữ có thể sử dụng",
             "chapter": "1",
             "source": "Tài liệu dịch tiếng Việt — Kỹ thuật Đánh giá và Xử trí Bệnh lý Tóc."
-          },
-          {
-            "type": "paragraph",
-            "text": "những trường hợp nghi ngờ, có thể thực hiện sinh thiết da đầu (bấm sinh thiết 5 mm). Việc phát hiện các nang tóc thu nhỏ có giá trị chẩn đoán, cùng với sự giảm số lượng tóc trưởng thành (terminal hair), tóc pha anagen và tăng các sợi tóc dạng lông tơ (vellus-like hair), tóc pha telogen cũng như các dải xơ (fibrous streamer). Có thể thấy thâm nhiễm viêm lympho – mô bào quanh nang lông mức độ nhẹ đến vừa xung quanh vùng phễu nang lông. Điều trị Đối với bệnh lý này, hiện có nhiều phương pháp điều trị tại chỗ và điều trị toàn thân (systemic treatment)."
           },
           {
             "type": "paragraph",
@@ -371,11 +367,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Corticosteroid bôi tại chỗ (topical corticosteroids) hoạt lực mạnh, là liệu pháp hàng đầu (first-line"
-          },
-          {
-            "type": "paragraph",
-            "text": "therapy) ở trẻ em và người lớn từ chối tiêm trong tổn thương."
+            "text": "Corticosteroid bôi tại chỗ (topical corticosteroids) hoạt lực mạnh, là liệu pháp hàng đầu (first-line therapy) ở trẻ em và người lớn từ chối tiêm trong tổn thương."
           },
           {
             "type": "bullet",
@@ -383,11 +375,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Liệu pháp miễn dịch tại chỗ, lựa chọn điều trị hàng đầu cho bệnh nhân AA mạn tính lan rộng, sử"
-          },
-          {
-            "type": "paragraph",
-            "text": "dụng diphenylcyclopropenone (DPCP) hoặc squaric acid dibutyl ester (SADBE)."
+            "text": "Liệu pháp miễn dịch tại chỗ, lựa chọn điều trị hàng đầu cho bệnh nhân AA mạn tính lan rộng, sử dụng diphenylcyclopropenone (DPCP) hoặc squaric acid dibutyl ester (SADBE)."
           },
           {
             "type": "bullet",
@@ -395,11 +383,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Các thuốc ức chế miễn dịch toàn thân (systemic immunosuppressive agents), như methotrexate và"
-          },
-          {
-            "type": "paragraph",
-            "text": "azathioprine, đặc biệt khi phối hợp với steroid toàn thân."
+            "text": "Các thuốc ức chế miễn dịch toàn thân (systemic immunosuppressive agents), như methotrexate và azathioprine, đặc biệt khi phối hợp với steroid toàn thân."
           },
           {
             "type": "bullet",
@@ -407,11 +391,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Thuốc sinh học (biologic drugs), như infliximab và etanercept, hoặc kháng thể đơn dòng như"
-          },
-          {
-            "type": "paragraph",
-            "text": "efalizumab và alefacept. Một nhóm thuốc sinh học mới, các thuốc ức chế Janus kinase (JAK), tỏ ra hiệu quả, đặc biệt là tofacitinib dùng liều 5 đến 10 mg, 2 lần mỗi ngày, và ruxolitinib đường uống liều 20 mg. Các chế phẩm bôi tại chỗ của thuốc sinh học (thuốc mỡ tofacitinib 2%, thuốc mỡ ruxolitinib 1%) cũng đang được nghiên cứu. Cần thêm các nghiên cứu để chứng minh hiệu quả và độ an toàn của tất cả các thuốc này."
+            "text": "Thuốc sinh học (biologic drugs), như infliximab và etanercept, hoặc kháng thể đơn dòng như efalizumab và alefacept. Một nhóm thuốc sinh học mới, các thuốc ức chế Janus kinase (JAK), tỏ ra hiệu quả, đặc biệt là tofacitinib dùng liều 5 đến 10 mg, 2 lần mỗi ngày, và ruxolitinib đường uống liều 20 mg. Các chế phẩm bôi tại chỗ của thuốc sinh học (thuốc mỡ tofacitinib 2%, thuốc mỡ ruxolitinib 1%) cũng đang được nghiên cứu. Cần thêm các nghiên cứu để chứng minh hiệu quả và độ an toàn của tất cả các thuốc này."
           },
           {
             "type": "bullet",
@@ -666,10 +646,6 @@ window.BOOK_CHAPTERS = [
             "caption": "HÌNH 2.12 Hình ảnh lâm sàng (A) của một ca bệnh da mụn mủ trợt loét da đầu (EPDS) nặng, với bầu tóc anagen nhìn thấy qua da khi soi da đầu (B)",
             "chapter": "2",
             "source": "Tài liệu dịch tiếng Việt — Kỹ thuật Đánh giá và Xử trí Bệnh lý Tóc."
-          },
-          {
-            "type": "paragraph",
-            "text": "and dutasteride: A comprehensive review. Dermatol Online J. 2017;23(11)."
           }
         ]
       },
@@ -680,11 +656,7 @@ window.BOOK_CHAPTERS = [
         "blocks": [
           {
             "type": "paragraph",
-            "text": "in male patients with male pattern hair loss: a randomized, double-blind, placebo-controlled, phase III 2002;146:992–999. Các kỹ thuật đánh giá và xử trí bệnh lý tóc Điều trị Chưa có khuyến cáo điều trị (treatment) nào được thiết lập, nhưng corticosteroid tại chỗ và corticosteroid toàn thân (systemic corticosteroids) là nhóm được sử dụng nhiều nhất và là điều trị bước một (first line) nhằm thúc đẩy quá trình tái biểu mô hóa."
-          },
-          {
-            "type": "paragraph",
-            "text": "Dermatol Venereol Leprol. 2009;75:20–31."
+            "text": "Các kỹ thuật đánh giá và xử trí bệnh lý tóc Điều trị Chưa có khuyến cáo điều trị (treatment) nào được thiết lập, nhưng corticosteroid tại chỗ và corticosteroid toàn thân (systemic corticosteroids) là nhóm được sử dụng nhiều nhất và là điều trị bước một (first line) nhằm thúc đẩy quá trình tái biểu mô hóa."
           },
           {
             "type": "paragraph",
@@ -692,27 +664,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "F1000Res. 2017;6:1650."
-          },
-          {
-            "type": "paragraph",
             "text": "2019."
           },
           {
             "type": "paragraph",
-            "text": "observation. Dermatology. 2007;215: 36–40."
-          },
-          {
-            "type": "paragraph",
             "text": "Database Syst Rev. 2013;(11):CD007662."
-          },
-          {
-            "type": "paragraph",
-            "text": "Investig Dermatol. 2016;9:175–181."
-          },
-          {
-            "type": "paragraph",
-            "text": "central centrifugal cicatricial alopecia. J Cutan Pathol. 2020 Feb 18."
           },
           {
             "type": "paragraph",
@@ -724,11 +680,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "of erosive pustular dermatosis of the scalp. Int J Trichol. 2016;8:91."
-          },
-          {
-            "type": "paragraph",
-            "text": "Eur Acad Dermatol Venereol. 2020 Jan 18. Tóm tắt các bệnh lý về tóc Adriana Rakowska Chụp ảnh trong các bệnh lý về tóc Giới thiệu Một trong những mối quan tâm hàng đầu khi xử trí bệnh nhân rụng tóc là theo dõi hiệu quả điều trị."
+            "text": "Tóm tắt các bệnh lý về tóc Adriana Rakowska Chụp ảnh trong các bệnh lý về tóc Giới thiệu Một trong những mối quan tâm hàng đầu khi xử trí bệnh nhân rụng tóc là theo dõi hiệu quả điều trị."
           },
           {
             "type": "paragraph",
@@ -935,10 +887,6 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "phương pháp. Skin Res Technol 2003;9:64–72."
-          },
-          {
-            "type": "paragraph",
             "text": "Thăm khám về tóc rất thường gặp trong thực hành hằng ngày. Theo ước tính, 17.5% lượt khám da liễu liên quan đến rụng tóc (alopecia), nhiều hơn cả thẩm mỹ, mụn trứng cá hay da liễu nhi khoa, và chiếm 12.1% tổng doanh thu. Mặt khác, bệnh nhân đến khám vì vấn đề về tóc thường rất lo lắng, đã từng khám ở các cơ sở khác (chuyên khoa hoặc không) và đòi hỏi sự chăm sóc chuyên sâu."
           },
           {
@@ -978,11 +926,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Kinh nguyệt không đều (Irregular Menses), với chu kỳ dưới 21 ngày hoặc trên 35 ngày, hoặc vô kinh"
-          },
-          {
-            "type": "paragraph",
-            "text": "kéo dài hơn 3 tháng trong 2 năm qua."
+            "text": "Kinh nguyệt không đều (Irregular Menses), với chu kỳ dưới 21 ngày hoặc trên 35 ngày, hoặc vô kinh kéo dài hơn 3 tháng trong 2 năm qua."
           },
           {
             "type": "bullet",
@@ -1255,19 +1199,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Ở pha anagen, thân tóc có chiều dài lớn hơn, đường kính đồng đều, hình chữ nhật và hơi gập"
-          },
-          {
-            "type": "paragraph",
-            "text": "góc ở đầu xa. Sắc tố rất đậm ở vùng hành tóc, có bao và màng. Tóc loạn dưỡng Đường kính giảm dần Viền biến dạng Không có bao biểu mô Gập góc đầu xa > 20 ° Nghiệm pháp kéo tóc và biểu đồ tóc HÌNH 4.3 Quan sát đầu gần. (A) Tóc ở pha anagen, (B) catagen, (C) và telogen trong Bảng 4.2. Kính hiển vi quang học ánh sáng phân cực (×40)."
+            "text": "Ở pha anagen, thân tóc có chiều dài lớn hơn, đường kính đồng đều, hình chữ nhật và hơi gập góc ở đầu xa. Sắc tố rất đậm ở vùng hành tóc, có bao và màng. Tóc loạn dưỡng Đường kính giảm dần Viền biến dạng Không có bao biểu mô Gập góc đầu xa > 20 ° Nghiệm pháp kéo tóc và biểu đồ tóc HÌNH 4.3 Quan sát đầu gần. (A) Tóc ở pha anagen, (B) catagen, (C) và telogen trong Bảng 4.2. Kính hiển vi quang học ánh sáng phân cực (×40)."
           },
           {
             "type": "bullet",
-            "text": "Ở pha telogen, thân tóc ngắn hơn, trên biểu đồ tóc (trichogram) chúng nằm cao hơn phía trên"
-          },
-          {
-            "type": "paragraph",
-            "text": "chân tóc anagen, chân tóc phình dày dạng chùy và không gập góc ở đầu xa. Sắc tố nhạt hơn hoặc không có, và bao chỉ giới hạn ở vùng xa nhất hoặc vắng mặt."
+            "text": "Ở pha telogen, thân tóc ngắn hơn, trên biểu đồ tóc (trichogram) chúng nằm cao hơn phía trên chân tóc anagen, chân tóc phình dày dạng chùy và không gập góc ở đầu xa. Sắc tố nhạt hơn hoặc không có, và bao chỉ giới hạn ở vùng xa nhất hoặc vắng mặt."
           },
           {
             "type": "paragraph",
@@ -1283,27 +1219,15 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Tóc loạn dưỡng là những sợi có đường kính giảm dần về phía đầu gần, biến dạng đường viền,"
-          },
-          {
-            "type": "paragraph",
-            "text": "không có bao biểu mô và gập góc hơn 20 độ. Ta thường gặp loại tóc này trong rụng tóc nội tiết tố nam (androgenetic alopecia), hoặc do lấy mẫu kém."
+            "text": "Tóc loạn dưỡng là những sợi có đường kính giảm dần về phía đầu gần, biến dạng đường viền, không có bao biểu mô và gập góc hơn 20 độ. Ta thường gặp loại tóc này trong rụng tóc nội tiết tố nam (androgenetic alopecia), hoặc do lấy mẫu kém."
           },
           {
             "type": "bullet",
-            "text": "Đôi khi có thể quan sát thấy chất sừng ở phần gần của sợi tóc trong các trường hợp viêm da tiết"
-          },
-          {
-            "type": "paragraph",
-            "text": "bã (seborrheic dermatitis), vảy nến (psoriasis) hoặc viêm nang lông. Một phát hiện thường gặp khác trong bệnh do Demodex (demodecidosis) là sự hiện diện của Demodex folliculorum tiếp xúc với chân tóc, dù đa số trường hợp có thể chẩn đoán qua sinh thiết da (skin biopsy) bề mặt."
+            "text": "Đôi khi có thể quan sát thấy chất sừng ở phần gần của sợi tóc trong các trường hợp viêm da tiết bã (seborrheic dermatitis), vảy nến (psoriasis) hoặc viêm nang lông. Một phát hiện thường gặp khác trong bệnh do Demodex (demodecidosis) là sự hiện diện của Demodex folliculorum tiếp xúc với chân tóc, dù đa số trường hợp có thể chẩn đoán qua sinh thiết da (skin biopsy) bề mặt."
           },
           {
             "type": "bullet",
-            "text": "Quan sát thân tóc: Ở thân tóc, cần kiểm tra tính đồng nhất và sự lắng đọng chất. a. Tính đồng"
-          },
-          {
-            "type": "paragraph",
-            "text": "nhất: Tóc bình thường phải có hình thái và cấu trúc đồng nhất suốt chiều dài và giữa các sợi tóc khác nhau trong mẫu (Hình 4.4). b. Tính đồng nhất trên cùng một thân tóc. Loạn sản tóc được định nghĩa là các dị dạng thân tóc (hair shaft)."
+            "text": "Quan sát thân tóc: Ở thân tóc, cần kiểm tra tính đồng nhất và sự lắng đọng chất. a. Tính đồng nhất: Tóc bình thường phải có hình thái và cấu trúc đồng nhất suốt chiều dài và giữa các sợi tóc khác nhau trong mẫu (Hình 4.4). b. Tính đồng nhất trên cùng một thân tóc. Loạn sản tóc được định nghĩa là các dị dạng thân tóc (hair shaft)."
           },
           {
             "type": "paragraph",
@@ -1311,19 +1235,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Tóc chuỗi hạt (Monilethrix, “tóc xoăn»): Sự xen kẽ định kỳ giữa các đoạn thắt hẹp và các nút"
-          },
-          {
-            "type": "paragraph",
-            "text": "phình, tạo hình ảnh chuỗi hạt đặc trưng."
+            "text": "Tóc chuỗi hạt (Monilethrix, “tóc xoăn»): Sự xen kẽ định kỳ giữa các đoạn thắt hẹp và các nút phình, tạo hình ảnh chuỗi hạt đặc trưng."
           },
           {
             "type": "bullet",
-            "text": "Giả tóc chuỗi hạt (Pseudomonilethrix): Sợi tóc tròn với các hình ảnh nốt tròn không đều và đơn"
-          },
-          {
-            "type": "paragraph",
-            "text": "phát (sporadic). Không quan sát thấy đoạn thắt hẹp."
+            "text": "Giả tóc chuỗi hạt (Pseudomonilethrix): Sợi tóc tròn với các hình ảnh nốt tròn không đều và đơn phát (sporadic). Không quan sát thấy đoạn thắt hẹp."
           },
           {
             "type": "image",
@@ -1341,19 +1257,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Nứt tóc lồng que (Trichorrhexis invaginata, “tóc đốt tre”): Biến dạng hình cầu nằm trên phần đế dạng"
-          },
-          {
-            "type": "paragraph",
-            "text": "chén ở đầu gần."
+            "text": "Nứt tóc lồng que (Trichorrhexis invaginata, “tóc đốt tre”): Biến dạng hình cầu nằm trên phần đế dạng chén ở đầu gần."
           },
           {
             "type": "bullet",
-            "text": "Tóc loạn dưỡng lưu huỳnh: Thuộc bệnh loạn dưỡng lưu huỳnh của tóc (trichothiodystrophy), biểu hiện"
-          },
-          {
-            "type": "paragraph",
-            "text": "bằng sợi tóc dẹt dạng dải băng, có các đường gãy trichoschisis điển hình (ngang và sắc nét) với bề mặt không đều và dạng vằn."
+            "text": "Tóc loạn dưỡng lưu huỳnh: Thuộc bệnh loạn dưỡng lưu huỳnh của tóc (trichothiodystrophy), biểu hiện bằng sợi tóc dẹt dạng dải băng, có các đường gãy trichoschisis điển hình (ngang và sắc nét) với bề mặt không đều và dạng vằn."
           },
           {
             "type": "bullet",
@@ -1361,11 +1269,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Nứt tóc dạng nốt (Trichorrhexis nodosa): Tóc có các “hạt”. Thấy các nốt gãy hở của lớp vỏ ở cả hai phía"
-          },
-          {
-            "type": "paragraph",
-            "text": "của nốt. Nếu cuối cùng bị đứt, hai đầu còn lại có dạng hình chổi."
+            "text": "Nứt tóc dạng nốt (Trichorrhexis nodosa): Tóc có các “hạt”. Thấy các nốt gãy hở của lớp vỏ ở cả hai phía của nốt. Nếu cuối cùng bị đứt, hai đầu còn lại có dạng hình chổi."
           },
           {
             "type": "bullet",
@@ -1373,11 +1277,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Hội chứng tóc anagen lỏng lẻo (Loose anagen hair): Tóc từ chân tóc anagen bị xoắn kèm hiện tượng gập"
-          },
-          {
-            "type": "paragraph",
-            "text": "lớp biểu bì ở đầu gần. Trên thân tóc thường có các rãnh dọc giống rãnh tóc (pili canaliculi)."
+            "text": "Hội chứng tóc anagen lỏng lẻo (Loose anagen hair): Tóc từ chân tóc anagen bị xoắn kèm hiện tượng gập lớp biểu bì ở đầu gần. Trên thân tóc thường có các rãnh dọc giống rãnh tóc (pili canaliculi)."
           },
           {
             "type": "bullet",
@@ -1427,11 +1327,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Trong rụng tóc từng mảng, do tấn công miễn dịch, pha anagen xuất hiện điểm gãy rồi tóc mọc"
-          },
-          {
-            "type": "paragraph",
-            "text": "lại bình thường. Điều này biểu hiện thành các đoạn thắt trên thân tóc xen kẽ đường kính bình thường, đôi khi rõ đến mức gây gãy ngang thân tóc. Trên tóc đồ, hiện tượng này là giả tóc chuỗi hạt và/hoặc gãy thân tóc ngang. a. Đồng nhất giữa các thân tóc: Bình thường, mọi sợi tóc trong mẫu phải có đường kính tương tự nhau. Khi đường kính tóc không đều, cần nghi ngờ rụng tóc nội tiết tố nam. Trong bệnh này, pha anagen rút ngắn dần nên tóc vào pha telogen nhiều lần hơn suốt vòng đời, rụng nhiều và ngày càng ngắn hơn. Ngoài chiều dài, đường kính tóc cũng mảnh dần. Khác biệt giữa các thân tóc càng lớn khi rụng tóc tiến triển theo các giai đoạn Ludwing."
+            "text": "Trong rụng tóc từng mảng, do tấn công miễn dịch, pha anagen xuất hiện điểm gãy rồi tóc mọc lại bình thường. Điều này biểu hiện thành các đoạn thắt trên thân tóc xen kẽ đường kính bình thường, đôi khi rõ đến mức gây gãy ngang thân tóc. Trên tóc đồ, hiện tượng này là giả tóc chuỗi hạt và/hoặc gãy thân tóc ngang. a. Đồng nhất giữa các thân tóc: Bình thường, mọi sợi tóc trong mẫu phải có đường kính tương tự nhau. Khi đường kính tóc không đều, cần nghi ngờ rụng tóc nội tiết tố nam. Trong bệnh này, pha anagen rút ngắn dần nên tóc vào pha telogen nhiều lần hơn suốt vòng đời, rụng nhiều và ngày càng ngắn hơn. Ngoài chiều dài, đường kính tóc cũng mảnh dần. Khác biệt giữa các thân tóc càng lớn khi rụng tóc tiến triển theo các giai đoạn Ludwing."
           },
           {
             "type": "paragraph",
@@ -1553,18 +1449,6 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "Sebastián: 18 y 19 de febrero de 2011."
-          },
-          {
-            "type": "paragraph",
-            "text": "Med Cutan Iber Lat Am 2011;39:211–219."
-          },
-          {
-            "type": "paragraph",
-            "text": "Invest Dermatol 1964;42:427–430."
-          },
-          {
-            "type": "paragraph",
-            "text": "Chil 2009;137:1437–1440."
           },
           {
             "type": "paragraph",
@@ -1805,14 +1689,6 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "alopecia and the disease severity. Int J Trichology 2019;11: 118–122."
-          },
-          {
-            "type": "paragraph",
-            "text": "London: Springer; 2012."
-          },
-          {
-            "type": "paragraph",
             "text": "HÌNH 5.12 Soi da đầu trong rụng tóc thể telogen với ưu thế các đơn vị nang có một sợi tóc (×20)."
           },
           {
@@ -1837,31 +1713,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Acad Dermatol 2006;55: 799–806."
-          },
-          {
-            "type": "paragraph",
-            "text": "analysis of 300 cases. Int J Dermatol 2008;47: 688–693."
-          },
-          {
-            "type": "paragraph",
             "text": "640–645."
           },
           {
             "type": "paragraph",
-            "text": "copy. Clin Exp Dermatol 2010;35: 361–365."
-          },
-          {
-            "type": "paragraph",
-            "text": "alopecia areata. Indian J Dermatol 2016;61: 628–633."
-          },
-          {
-            "type": "paragraph",
             "text": "hair and scalp diseases. Dermatol Clin 2013;31: 695–708, x."
-          },
-          {
-            "type": "paragraph",
-            "text": "disorders. Int J Trichology 2011;3: 46–56."
           }
         ]
       },
@@ -1872,19 +1728,11 @@ window.BOOK_CHAPTERS = [
         "blocks": [
           {
             "type": "paragraph",
-            "text": "ity in some forms of hair loss. Am J Clin Dermatol 2004;5: 205–208."
-          },
-          {
-            "type": "paragraph",
             "text": "554–555."
           },
           {
             "type": "paragraph",
-            "text": "copy. J Cosmet Dermatol 2019;18: 575–580."
-          },
-          {
-            "type": "paragraph",
-            "text": "angular granular structures and solitary yellow dots. J Dermatol Case Rep 2015;9: 1–5. Các kỹ thuật đánh giá và xử trí bệnh lý tóc Soi da đầu II: Rụng tóc có sẹo Bruna Duque-Estrada và Rodrigo Pirmez Giới thiệu Một trong những tiến bộ lớn của soi da đầu (trichoscopy) là cho phép phân biệt nhanh chóng và dễ dàng giữa các dạng rụng tóc không có sẹo và có sẹo. Sự phá hủy nang tóc được bác sĩ da liễu nhận biết qua tình trạng mất lỗ nang tóc, dấu hiệu đặc trưng trên soi da đầu của rụng tóc có sẹo (Hình 6.1). Ngoài ra, hầu hết các phát hiện trên soi da đầu đều có sự tương quan tốt với mô bệnh học (pathology). Nhờ đó, các đặc điểm cụ thể sẽ giúp chẩn đoán bằng soi da đầu giữa các loại rụng tóc có sẹo khác nhau. Chương này sẽ tập trung vào soi da đầu của các chứng rụng tóc có sẹo nguyên phát."
+            "text": "Các kỹ thuật đánh giá và xử trí bệnh lý tóc Soi da đầu II: Rụng tóc có sẹo Bruna Duque-Estrada và Rodrigo Pirmez Giới thiệu Một trong những tiến bộ lớn của soi da đầu (trichoscopy) là cho phép phân biệt nhanh chóng và dễ dàng giữa các dạng rụng tóc không có sẹo và có sẹo. Sự phá hủy nang tóc được bác sĩ da liễu nhận biết qua tình trạng mất lỗ nang tóc, dấu hiệu đặc trưng trên soi da đầu của rụng tóc có sẹo (Hình 6.1). Ngoài ra, hầu hết các phát hiện trên soi da đầu đều có sự tương quan tốt với mô bệnh học (pathology). Nhờ đó, các đặc điểm cụ thể sẽ giúp chẩn đoán bằng soi da đầu giữa các loại rụng tóc có sẹo khác nhau. Chương này sẽ tập trung vào soi da đầu của các chứng rụng tóc có sẹo nguyên phát."
           },
           {
             "type": "paragraph",
@@ -2221,18 +2069,6 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "doi: 10.1016/j.jaad.2012.02.013."
-          },
-          {
-            "type": "paragraph",
-            "text": "doi: 10.1001/archderm.144.8.1007."
-          },
-          {
-            "type": "paragraph",
-            "text": "doi: 10.1016/j.jaad.2014.05.008."
-          },
-          {
-            "type": "paragraph",
             "text": "6. Martínez-Velasco MA, Vázquez-Herrera NE, Misciali C, et al. Frontal fibrosing alopecia severity index: A trichoscopic visual scale that correlates thickness of peripilar casts with severity of inflamma- 7. Duque-Estrada B, Tamler C, Sodré CT, et al. Dermoscopy patterns of cicatricial alopecia resulting from 8. de Moura LH, Duque-Estrada B, Abraham LS, et al. Dermoscopy findings of alopecia areata in an 10. Ardigò M, Torres F, Abraham LS, et al. Reflectance confocal microscopy can differentiate dermoscopic Các kỹ thuật đánh giá và xử trí bệnh lý tóc Mụn trứng cá sẹo lồi vùng gáy Mụn trứng cá sẹo lồi vùng gáy (Acne keloidalis nuchae) là một bệnh lý viêm mạn tính ảnh hưởng đến người trẻ tuổi gốc Phi và gốc Tây Ban Nha/Bồ Đào Nha. Việc cạo các sợi tóc xoăn ngắn được ghi nhận là yếu tố khởi phát chính dẫn đến viêm và hình thành sẹo lồi. Bệnh có thể đi kèm với viêm mô tế bào bóc tách da đầu (dissecting cellulitis) và viêm nang lông gây trụi tóc (folliculitis decalvans)."
           },
           {
@@ -2256,14 +2092,6 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "jaad.2019.12.023. Online ahead of print."
-          },
-          {
-            "type": "paragraph",
-            "text": "doi: 10.1001/archderm.136.2.205."
-          },
-          {
-            "type": "paragraph",
-            "text": "biopsy. Dermatol Clin. 2014; 32:145–151."
           }
         ]
       },
@@ -2282,27 +2110,15 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Phân biệt rụng tóc có sẹo với rụng tóc không sẹo dựa trên tổng quan cấu trúc nang lông, bao gồm sự"
-          },
-          {
-            "type": "paragraph",
-            "text": "thay thế các đơn vị nang (follicular units) và từng nang lông riêng lẻ bằng sẹo nang lông/dải xơ hóa (fibrotic tracts) (tình trạng mất nang follicular dropout) cũng như sự biến mất của tuyến bã (sebaceous glands) (ngoại trừ rụng tóc do lực kéo traction alopecia) (Hình 7.1) HÌNH 7.1 Sinh thiết da đầu phân biệt rụng tóc không sẹo (A) và rụng tóc có sẹo dựa trên thay đổi cấu trúc nang tóc và mất các đơn vị nang, tuyến bã cùng nhiều nang bị xơ hóa và viêm quanh nang (B) (hematoxylin và eosin, 4x)."
+            "text": "Phân biệt rụng tóc có sẹo với rụng tóc không sẹo dựa trên tổng quan cấu trúc nang lông, bao gồm sự thay thế các đơn vị nang (follicular units) và từng nang lông riêng lẻ bằng sẹo nang lông/dải xơ hóa (fibrotic tracts) (tình trạng mất nang follicular dropout) cũng như sự biến mất của tuyến bã (sebaceous glands) (ngoại trừ rụng tóc do lực kéo traction alopecia) (Hình 7.1) HÌNH 7.1 Sinh thiết da đầu phân biệt rụng tóc không sẹo (A) và rụng tóc có sẹo dựa trên thay đổi cấu trúc nang tóc và mất các đơn vị nang, tuyến bã cùng nhiều nang bị xơ hóa và viêm quanh nang (B) (hematoxylin và eosin, 4x)."
           },
           {
             "type": "bullet",
-            "text": "Đánh giá mức độ hoạt động của bệnh trong rụng tóc có sẹo dựa trên sự hiện diện và mật độ của thâm"
-          },
-          {
-            "type": "paragraph",
-            "text": "nhiễm viêm (inflammatory infiltrate) cũng như sự chiếm ưu thế của nang lông so với các dải xơ hóa"
+            "text": "Đánh giá mức độ hoạt động của bệnh trong rụng tóc có sẹo dựa trên sự hiện diện và mật độ của thâm nhiễm viêm (inflammatory infiltrate) cũng như sự chiếm ưu thế của nang lông so với các dải xơ hóa"
           },
           {
             "type": "bullet",
-            "text": "Cung cấp các chi tiết giúp định hướng xử trí (như mật độ thâm nhiễm viêm trong rụng tóc có sẹo, loại"
-          },
-          {
-            "type": "paragraph",
-            "text": "thâm nhiễm viêm, sự hiện diện của viêm và tăng sản xơ quanh nang (perifollicular fibroplasia)"
+            "text": "Cung cấp các chi tiết giúp định hướng xử trí (như mật độ thâm nhiễm viêm trong rụng tóc có sẹo, loại thâm nhiễm viêm, sự hiện diện của viêm và tăng sản xơ quanh nang (perifollicular fibroplasia)"
           }
         ]
       }
@@ -2338,11 +2154,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Xác minh sự hiện diện của lichen phẳng nang lông (lichen planopilaris, LPP) kín đáo/tiến triển âm thầm ở"
-          },
-          {
-            "type": "paragraph",
-            "text": "bệnh nhân không có triệu chứng trước khi thực hiện thủ thuật cấy tóc"
+            "text": "Xác minh sự hiện diện của lichen phẳng nang lông (lichen planopilaris, LPP) kín đáo/tiến triển âm thầm ở bệnh nhân không có triệu chứng trước khi thực hiện thủ thuật cấy tóc"
           },
           {
             "type": "bullet",
@@ -2358,19 +2170,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Trong rụng tóc lan tỏa không sẹo, nên lấy mẫu sinh thiết bấm 4 mm ở vùng da đầu đỉnh hoặc giữa da đầu vì"
-          },
-          {
-            "type": "paragraph",
-            "text": "đây được xem là vị trí tối ưu để đánh giá tình trạng thu nhỏ nang tóc (follicular miniaturization), đặc biệt trong rụng tóc kiểu nữ (female pattern hair loss) giai đoạn sớm. Không nên lấy sinh thiết ngay trên đường ngôi tóc để tránh sẹo lộ rõ."
+            "text": "Trong rụng tóc lan tỏa không sẹo, nên lấy mẫu sinh thiết bấm 4 mm ở vùng da đầu đỉnh hoặc giữa da đầu vì đây được xem là vị trí tối ưu để đánh giá tình trạng thu nhỏ nang tóc (follicular miniaturization), đặc biệt trong rụng tóc kiểu nữ (female pattern hair loss) giai đoạn sớm. Không nên lấy sinh thiết ngay trên đường ngôi tóc để tránh sẹo lộ rõ."
           },
           {
             "type": "bullet",
-            "text": "Trong rụng tóc có sẹo, mẫu bệnh phẩm tối ưu được lấy bằng cách sử dụng kính soi da cầm tay hoặc kính"
-          },
-          {
-            "type": "paragraph",
-            "text": "soi da video để định hướng vị trí sinh thiết (sinh thiết da đầu dưới hướng dẫn soi da/soi da đầu dermoscopy/trichoscopy) (Hình 7.2)."
+            "text": "Trong rụng tóc có sẹo, mẫu bệnh phẩm tối ưu được lấy bằng cách sử dụng kính soi da cầm tay hoặc kính soi da video để định hướng vị trí sinh thiết (sinh thiết da đầu dưới hướng dẫn soi da/soi da đầu dermoscopy/trichoscopy) (Hình 7.2)."
           },
           {
             "type": "paragraph",
@@ -2378,35 +2182,19 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Trong rụng tóc xơ hóa vùng trán (frontal fibrosing alopecia, FFA), sinh thiết bấm 3 mm thường đủ để chẩn"
-          },
-          {
-            "type": "paragraph",
-            "text": "đoán, nhất là khi áp dụng kỹ thuật dưới hướng dẫn soi da; đối với vùng lông mày, sinh thiết bấm 2 mm dưới hướng dẫn soi da đầu là đủ."
+            "text": "Trong rụng tóc xơ hóa vùng trán (frontal fibrosing alopecia, FFA), sinh thiết bấm 3 mm thường đủ để chẩn đoán, nhất là khi áp dụng kỹ thuật dưới hướng dẫn soi da; đối với vùng lông mày, sinh thiết bấm 2 mm dưới hướng dẫn soi da đầu là đủ."
           },
           {
             "type": "bullet",
-            "text": "Ở những bệnh nhân có biểu hiện lâm sàng và soi da đầu chưa rõ ràng, khi số lượng và tỷ lệ nang lông"
-          },
-          {
-            "type": "paragraph",
-            "text": "không đóng vai trò quyết định chẩn đoán — chẳng hạn như phân biệt bệnh mô liên kết (connective tissue disease) với trứng cá đỏ (rosacea) vùng da đầu — cần lấy hai mẫu sinh thiết và ưu tiên lát cắt dọc."
+            "text": "Ở những bệnh nhân có biểu hiện lâm sàng và soi da đầu chưa rõ ràng, khi số lượng và tỷ lệ nang lông không đóng vai trò quyết định chẩn đoán — chẳng hạn như phân biệt bệnh mô liên kết (connective tissue disease) với trứng cá đỏ (rosacea) vùng da đầu — cần lấy hai mẫu sinh thiết và ưu tiên lát cắt dọc."
           },
           {
             "type": "bullet",
-            "text": "Trong các bệnh lý da đầu có vảy và viêm như viêm da tiết bã (seborrheic dermatitis), vảy nến (psoriasis),"
-          },
-          {
-            "type": "paragraph",
-            "text": "lichen đơn mạn tính (lichen simplex chronicus) và viêm nang lông (folliculitis), ưu tiên sử dụng lát cắt dọc."
+            "text": "Trong các bệnh lý da đầu có vảy và viêm như viêm da tiết bã (seborrheic dermatitis), vảy nến (psoriasis), lichen đơn mạn tính (lichen simplex chronicus) và viêm nang lông (folliculitis), ưu tiên sử dụng lát cắt dọc."
           },
           {
             "type": "bullet",
-            "text": "Trong bất kỳ rối loạn tóc nào chưa rõ chẩn đoán, biểu hiện bằng rụng tóc và nghi ngờ căn nguyên viêm"
-          },
-          {
-            "type": "paragraph",
-            "text": "hoặc tự miễn – cần lấy hai mẫu sinh thiết: một mẫu để cắt ngang và một mẫu để cắt dọc. Các kỹ thuật đánh giá và xử trí bệnh lý tóc Cách xử lý mẫu sinh thiết theo lát cắt ngang Việc diễn giải mô bệnh học các tổn thương nang lông trên mẫu sinh thiết da đầu gặp nhiều khó khăn do tính phức tạp về giải phẫu của các cấu trúc nang lông bình thường ở những giai đoạn khác nhau của chu kỳ sợi tóc (hair cycle). Các lát cắt ngang (horizontal sections) được Headington giới thiệu lần đầu tiên vào năm 1984 và công trình của ông đã trở thành tài liệu hướng dẫn nền tảng cho các bác sĩ giải phẫu bệnh da khi đọc mẫu sinh thiết tóc và da đầu. Các phương pháp khác bao gồm kỹ thuật HoVert và Tyler."
+            "text": "Trong bất kỳ rối loạn tóc nào chưa rõ chẩn đoán, biểu hiện bằng rụng tóc và nghi ngờ căn nguyên viêm hoặc tự miễn – cần lấy hai mẫu sinh thiết: một mẫu để cắt ngang và một mẫu để cắt dọc. Các kỹ thuật đánh giá và xử trí bệnh lý tóc Cách xử lý mẫu sinh thiết theo lát cắt ngang Việc diễn giải mô bệnh học các tổn thương nang lông trên mẫu sinh thiết da đầu gặp nhiều khó khăn do tính phức tạp về giải phẫu của các cấu trúc nang lông bình thường ở những giai đoạn khác nhau của chu kỳ sợi tóc (hair cycle). Các lát cắt ngang (horizontal sections) được Headington giới thiệu lần đầu tiên vào năm 1984 và công trình của ông đã trở thành tài liệu hướng dẫn nền tảng cho các bác sĩ giải phẫu bệnh da khi đọc mẫu sinh thiết tóc và da đầu. Các phương pháp khác bao gồm kỹ thuật HoVert và Tyler."
           },
           {
             "type": "paragraph",
@@ -2911,7 +2699,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Như đã đề cập trước đó, hiện vẫn thiếu các phác đồ chuẩn hóa quy định phương pháp gây mẫn cảm cũng như chế độ điều trị sau khi gây mẫn cảm. Điều này bao gồm phương pháp bôi chất gây mẫn cảm, thể tích và nồng độ sử dụng, diện tích bề mặt được gây mẫn cảm và điều trị sau đó, cũng như khoảng cách giữa các lần bôi lại chất gây mẫn cảm. Trong một số trường hợp, chất gây mẫn cảm được phân phát"
+            "text": "Như đã đề cập trước đó, hiện vẫn thiếu các phác đồ chuẩn hóa quy định phương pháp gây mẫn cảm cũng như chế độ điều trị sau khi gây mẫn cảm. Điều này bao gồm phương pháp bôi chất gây mẫn cảm, thể tích và nồng độ sử dụng, diện tích bề mặt được gây mẫn cảm và điều trị sau đó, cũng như khoảng cách giữa các lần bôi lại chất gây mẫn cảm. Trong một số trường hợp, chất gây mẫn cảm được phân phát theo “giọt hoặc mL”, và trong các trường hợp khác bằng tăm bông thấm đẫm, do đó khó tính toán được thể tích thực tế được phân bố."
           },
           {
             "type": "image",
@@ -2922,10 +2710,6 @@ window.BOOK_CHAPTERS = [
             "caption": "Hình minh họa: Khi sử dụng, có thể bôi anthralin 0,5–1% qua đêm (tr. 88)",
             "chapter": "4",
             "source": "Tài liệu dịch tiếng Việt — Kỹ thuật Đánh giá và Xử trí Bệnh lý Tóc."
-          },
-          {
-            "type": "paragraph",
-            "text": "theo “giọt hoặc mL”, và trong các trường hợp khác bằng tăm bông thấm đẫm, do đó khó tính toán được thể tích thực tế được phân bố."
           },
           {
             "type": "paragraph",
@@ -3308,10 +3092,6 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Lasers Surg Med. 2014;46:144–151."
-          },
-          {
-            "type": "paragraph",
             "text": "2010 Dec 2(12 Suppl 2):S292–S305."
           },
           {
@@ -3336,19 +3116,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "pulsed radiation. Science. 1983;220:524–527."
-          },
-          {
-            "type": "paragraph",
-            "text": "and 1200 patients: Personal observations. J Cosmet Dermatol. 2000;2:2–13."
-          },
-          {
-            "type": "paragraph",
             "text": "0000000000002157; (Published online 11 April 2019.) 1–6."
-          },
-          {
-            "type": "paragraph",
-            "text": "laser in the treatment of androgenic alopecia. J Cosmet Dermatol. 2019;00:1–6."
           },
           {
             "type": "paragraph",
@@ -3511,11 +3279,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Cầm thiết bị như cầm bút chì ở một phần ba xa của cán bằng tay thuận và lăn thiết bị theo nhiều"
-          },
-          {
-            "type": "paragraph",
-            "text": "hướng trong vùng giữa hai ngón tay."
+            "text": "Cầm thiết bị như cầm bút chì ở một phần ba xa của cán bằng tay thuận và lăn thiết bị theo nhiều hướng trong vùng giữa hai ngón tay."
           },
           {
             "type": "bullet",
@@ -3666,55 +3430,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "approach to transdermal drug delivery. J Pharm Sci. 1998;87:922–925."
-          },
-          {
-            "type": "paragraph",
-            "text": "Am. 2006;17:51–63."
-          },
-          {
-            "type": "paragraph",
-            "text": "in androgenetic alopecia: a pilot study. Int J Trichol. 2013;5:6–1."
-          },
-          {
-            "type": "paragraph",
-            "text": "ates keratinocyte migration and skin wound healing. J Cell Sci. 2005;118:2363."
-          },
-          {
-            "type": "paragraph",
-            "text": "derma fibroblasts in dermal equivalents. Cell Mol Biol. 1991;37:823."
-          },
-          {
-            "type": "paragraph",
-            "text": "hair-growth-related genes. Int J Trichology. 2012;4:117."
-          },
-          {
-            "type": "paragraph",
-            "text": "roller. Int J Trichology. 2012;4:117."
-          },
-          {
-            "type": "paragraph",
             "text": "Mech Dev. 2001;107(1–2):69–82."
           },
           {
             "type": "paragraph",
-            "text": "maintain dermal papilla cells. Biochem Biophys Res Commun. 2013;438:493–499."
-          },
-          {
-            "type": "paragraph",
             "text": "Kỹ thuật trong Đánh giá và Xử trí các Bệnh lý Tóc Kết luận Trong vài năm qua, nhiều cải tiến mới đã ra đời và lăn kim là một thủ thuật xâm lấn tối thiểu tương đối mới, tạo các vi chích nông và có kiểm soát trên da bằng cách lăn các kim nhỏ mịn, đã chứng minh nhiều đặc tính trong việc kích thích mọc lại tóc. Hiện nay, nhiều ý tưởng kim vi điểm (microneedle) mới đầy hứa hẹn đang xuất hiện và sẽ rất hữu ích trong tương lai (the future)."
-          },
-          {
-            "type": "paragraph",
-            "text": "Dermatol. 1988;6:108–118."
-          },
-          {
-            "type": "paragraph",
-            "text": "10.1006/bbrc.1995.2527. microneedling. Dermatol Ther. 2019;32(3)."
-          },
-          {
-            "type": "paragraph",
-            "text": "in androgenetic alopecia: A pilot study. Int J Trichol. 2013;5:6–11."
           },
           {
             "type": "paragraph",
@@ -3785,11 +3505,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Tóm tắt báo cáo Tofacitinib uống trong AA, AT, AU Loại bài báo Đặc điểm bệnh nhân Tác giả, Năm Nam 51t 8 thiếu niên, tuổi 11 3Nam 8Nữ, 21–58 tuổi 13 1Nam 3Nữ, 12–17 tuổi 1Nam 3Nữ, 8–10 tuổi 2Nam 1Nữ, 20–40 tuổi Nữ 44t 2Nam, 42t và NR 13 1Nam 12Nữ, 20–60 tuổi 12 4Nam 8Nữ, 18-52 tuổi 66 31Nam 35Nữ, 19–65 tuổi AA, AT, AU 0.5–43 năm 90 40Nam 50Nữ, 18–70 tuổi AA, AT, AU 2–54 năm 2Nam 2Nữ, 13–19 tuổi 32 16Nam 16Nữ, 18–54 tuổi AA, AT, AU 1–35 năm 2Nam, 17–40 tuổi Nam 25 tuổi; 2 nam, 2 nữ, 20–60 tuổi 63; 33 nam, 30 nữ, 18–62t; AA, AT, AU 1–40 năm 3 nam, 3 nữ, 22–35t * +++ mọc lại ≥90%, ++ mọc lại 50–89%, + mọc lại 5–49%, – mọc lại <5% hoặc tái phát khi ngừng điều trị, –/+ không xác định. BD = 2 lần mỗi ngày; CR = báo cáo ca bệnh; CS = loạt ca bệnh; ER = phóng thích kéo dài; NR = không ghi nhận; OL = nghiên cứu nhãn mở."
-          },
-          {
-            "type": "paragraph",
-            "text": "và trẻ em, với hơn một nửa số bệnh nhân cải thiện điểm Công cụ Đánh giá Mức độ Rụng tóc (Severity of Alopecia Tool SALT) ≥50% (Hình 11A.3). Hai nghiên cứu lớn cho thấy bệnh nhân thể AA và thể rắn bò (ophiasis) đáp ứng tốt hơn so với AT và AU. Tái phát thường xảy ra sau 3-6 tháng ngừng điều trị tofacitinib. Hiện tượng này cũng được ghi nhận khi giảm liều tofacitinib. Thời gian mắc bệnh Liều dùngChẩn đoán Kết quả* 5 mg/ngày đến 5 mg BD đến 15 mg mỗi ngày năm 5 mg BD đến 15 mg mỗi ngày 5 mg/ngày đến BD 5 mg BD đến 15 mg mỗi ngày 5 mg BD đến 15 mg mỗi ngày AA, AT, AU 5–54 năm AA, AT, AU 3–34 năm AA, AT, AU 9–15 năm 10-15 mg/ngày 5 mg/ngày đến 5 mg NR 2–10 năm 7.5-10 mg/ngày 5 mg/ngày N Harris, 2016 CR 1 M 35y AA 19y 20 mg BD + Liu, 2019 CS 8 10–25 mg BD –,+++ Mackay-Wiggan, 2016 OL AA NR 20 mg BD –,+++ Peterson, 2020 CR 1 9M AT +++ Pieri, 2015 CR 1 F 38y AU 4y +++ Ramot, 2017 CR 1 M 33y AU 11y Vandiver, 2017 CS 2 AT, AU Xing, 2014 OL 3 NR AA NR Các kỹ thuật trong Đánh giá và Xử trí Bệnh lý Tóc HÌNH 11A.3 Đáp ứng với tofacitinib đường uống ở bệnh nhân AA/AT 18 tuổi trước đó không đáp ứng với ciclosporin, prednisolone và minoxidil. (a) Không đáp ứng ở tuần 18 với tofacitinib 1–2.5 mg BD. (b) Đáp ứng ban đầu ở tuần 10 sau khi tăng tofacitinib lên 5 mg BD. (c) Tiếp tục mọc lại tóc ở tuần 14. (d) Đáp ứng hoàn toàn ở tuần 24 với tofacitinib 5 mg BD. Các thuốc dùng kèm: clarithromycin 250 mg/ngày, minoxidil 1 mg/ngày. BD = 2 lần mỗi ngày. Ruxolitinib đường uống Tỷ lệ đáp ứng tương tự cũng được ghi nhận với liệu pháp ruxolitinib đường uống (Bảng 11A.3). Một nghiên cứu báo cáo mọc lại tóc hoàn toàn ở một bệnh nhân dùng ruxolitinib 10 mg 2 lần mỗi ngày dù trước đó không đáp ứng với tofacitinib liều cao. Tái phát cũng được ghi nhận tương tự sau 3 tháng ngừng điều trị ruxolitinib, hoặc khi giảm liều ruxolitinib xuống dưới 20 mg/ngày. Một bệnh nhân nhi duy trì tình trạng lui bệnh (remission) sau khi giảm liều ruxolitinib xuống 10 mg cách ngày."
+            "text": "Tóm tắt báo cáo Tofacitinib uống trong AA, AT, AU Loại bài báo Đặc điểm bệnh nhân Tác giả, Năm Nam 51t 8 thiếu niên, tuổi 11 3Nam 8Nữ, 21–58 tuổi 13 1Nam 3Nữ, 12–17 tuổi 1Nam 3Nữ, 8–10 tuổi 2Nam 1Nữ, 20–40 tuổi Nữ 44t 2Nam, 42t và NR 13 1Nam 12Nữ, 20–60 tuổi 12 4Nam 8Nữ, 18-52 tuổi 66 31Nam 35Nữ, 19–65 tuổi AA, AT, AU 0.5–43 năm 90 40Nam 50Nữ, 18–70 tuổi AA, AT, AU 2–54 năm 2Nam 2Nữ, 13–19 tuổi 32 16Nam 16Nữ, 18–54 tuổi AA, AT, AU 1–35 năm 2Nam, 17–40 tuổi Nam 25 tuổi; 2 nam, 2 nữ, 20–60 tuổi 63; 33 nam, 30 nữ, 18–62t; AA, AT, AU 1–40 năm 3 nam, 3 nữ, 22–35t * +++ mọc lại ≥90%, ++ mọc lại 50–89%, + mọc lại 5–49%, – mọc lại <5% hoặc tái phát khi ngừng điều trị, –/+ không xác định. BD = 2 lần mỗi ngày; CR = báo cáo ca bệnh; CS = loạt ca bệnh; ER = phóng thích kéo dài; NR = không ghi nhận; OL = nghiên cứu nhãn mở và trẻ em, với hơn một nửa số bệnh nhân cải thiện điểm Công cụ Đánh giá Mức độ Rụng tóc (Severity of Alopecia Tool SALT) ≥50% (Hình 11A.3). Hai nghiên cứu lớn cho thấy bệnh nhân thể AA và thể rắn bò (ophiasis) đáp ứng tốt hơn so với AT và AU. Tái phát thường xảy ra sau 3-6 tháng ngừng điều trị tofacitinib. Hiện tượng này cũng được ghi nhận khi giảm liều tofacitinib. Thời gian mắc bệnh Liều dùngChẩn đoán Kết quả* 5 mg/ngày đến 5 mg BD đến 15 mg mỗi ngày năm 5 mg BD đến 15 mg mỗi ngày 5 mg/ngày đến BD 5 mg BD đến 15 mg mỗi ngày 5 mg BD đến 15 mg mỗi ngày AA, AT, AU 5–54 năm AA, AT, AU 3–34 năm AA, AT, AU 9–15 năm 10-15 mg/ngày 5 mg/ngày đến 5 mg NR 2–10 năm 7.5-10 mg/ngày 5 mg/ngày N Harris, 2016 CR 1 M 35y AA 19y 20 mg BD + Liu, 2019 CS 8 10–25 mg BD –,+++ Mackay-Wiggan, 2016 OL AA NR 20 mg BD –,+++ Peterson, 2020 CR 1 9M AT +++ Pieri, 2015 CR 1 F 38y AU 4y +++ Ramot, 2017 CR 1 M 33y AU 11y Vandiver, 2017 CS 2 AT, AU Xing, 2014 OL 3 NR AA NR Các kỹ thuật trong Đánh giá và Xử trí Bệnh lý Tóc HÌNH 11A.3 Đáp ứng với tofacitinib đường uống ở bệnh nhân AA/AT 18 tuổi trước đó không đáp ứng với ciclosporin, prednisolone và minoxidil. (a) Không đáp ứng ở tuần 18 với tofacitinib 1–2.5 mg BD. (b) Đáp ứng ban đầu ở tuần 10 sau khi tăng tofacitinib lên 5 mg BD. (c) Tiếp tục mọc lại tóc ở tuần 14. (d) Đáp ứng hoàn toàn ở tuần 24 với tofacitinib 5 mg BD. Các thuốc dùng kèm: clarithromycin 250 mg/ngày, minoxidil 1 mg/ngày. BD = 2 lần mỗi ngày. Ruxolitinib đường uống Tỷ lệ đáp ứng tương tự cũng được ghi nhận với liệu pháp ruxolitinib đường uống (Bảng 11A.3). Một nghiên cứu báo cáo mọc lại tóc hoàn toàn ở một bệnh nhân dùng ruxolitinib 10 mg 2 lần mỗi ngày dù trước đó không đáp ứng với tofacitinib liều cao. Tái phát cũng được ghi nhận tương tự sau 3 tháng ngừng điều trị ruxolitinib, hoặc khi giảm liều ruxolitinib xuống dưới 20 mg/ngày. Một bệnh nhân nhi duy trì tình trạng lui bệnh (remission) sau khi giảm liều ruxolitinib xuống 10 mg cách ngày."
           },
           {
             "type": "subheading",
@@ -3827,14 +3543,6 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Drug Des Devel Ther. 2018;12:2323–2335."
-          },
-          {
-            "type": "paragraph",
-            "text": "Immunol. 2019;10:2342."
-          },
-          {
-            "type": "paragraph",
             "text": "điều trị rụng tóc từng mảng ở thanh thiếu niên. Boletin medico del Hospital Infantil de Mexico."
           },
           {
@@ -3843,11 +3551,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "điều trị rụng tóc toàn thể bằng tofacitinib ở thanh thiếu niên và người lớn. J Cutan Med Surg."
-          },
-          {
-            "type": "paragraph",
-            "text": "một ca bệnh và tổng quan y văn ngắn. Dermatol Online J. 2017;23(7)."
+            "text": "điều trị rụng tóc toàn thể bằng tofacitinib ở thanh thiếu niên và người lớn. J Cutan Med Surg một ca bệnh và tổng quan y văn ngắn. Dermatol Online J. 2017;23(7)."
           },
           {
             "type": "paragraph",
@@ -3911,14 +3615,6 @@ window.BOOK_CHAPTERS = [
             "caption": "Hình minh họa: mọc lại tóc ở bệnh nhân rụng tóc từng mảng vừa đến nặng (tr. 124)",
             "chapter": "6",
             "source": "Tài liệu dịch tiếng Việt — Kỹ thuật Đánh giá và Xử trí Bệnh lý Tóc."
-          },
-          {
-            "type": "paragraph",
-            "text": "Dermatology Journal. 2010;4(1)."
-          },
-          {
-            "type": "paragraph",
-            "text": "role in hair loss? Int J Trichology. 2014;6:88–94."
           },
           {
             "type": "paragraph",
@@ -4368,11 +4064,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "T.đồ: ko"
-          },
-          {
-            "type": "paragraph",
-            "text": "tăng; B: thân tóc TB %telogen khác biệt thay đổi 7.739 ± 1.104 sợi tóc"
+            "text": "T.đồ: ko tăng; B: thân tóc TB %telogen khác biệt thay đổi 7.739 ± 1.104 sợi tóc"
           },
           {
             "type": "bullet",
@@ -4450,27 +4142,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Dermatitis. 1994;31:198–199."
-          },
-          {
-            "type": "paragraph",
-            "text": "Dermatol Venereol. 1992;119:936–937."
-          },
-          {
-            "type": "paragraph",
-            "text": "report. Thyroid. 2008;18:655-657."
-          },
-          {
-            "type": "paragraph",
             "text": "after antihair loss mesotherapy. JEADV. 2018;(32):e164–e207."
-          },
-          {
-            "type": "paragraph",
-            "text": "therapy. Eur Rev Med Pharmacol Sci. 2014;18:566–574."
-          },
-          {
-            "type": "paragraph",
-            "text": "tion pain- a randomized controlled trial. Ear, nose Throat J. 2019;98:351–355."
           },
           {
             "type": "paragraph",
@@ -4659,35 +4331,19 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Chất hoạt động bề mặt cation, chẳng hạn như cetyltrimethylammonium chloride, behentrimonium"
-          },
-          {
-            "type": "paragraph",
-            "text": "hoặc propyltrimonium, stearamidopropyl dimethylamine, được xem là thành phần cốt lõi của dầu xả; các polymer, như mono và polypeptide, chẳng hạn như protein thủy phân (acid amin), polypeptide có nguồn gốc từ collagen và polyvinylpyrrolidone (PVP), giúp lấp đầy các khiếm khuyết trên thân tóc, tạo bề mặt mịn màng để tăng độ bóng đồng thời loại bỏ tĩnh điện;"
+            "text": "Chất hoạt động bề mặt cation, chẳng hạn như cetyltrimethylammonium chloride, behentrimonium hoặc propyltrimonium, stearamidopropyl dimethylamine, được xem là thành phần cốt lõi của dầu xả; các polymer, như mono và polypeptide, chẳng hạn như protein thủy phân (acid amin), polypeptide có nguồn gốc từ collagen và polyvinylpyrrolidone (PVP), giúp lấp đầy các khiếm khuyết trên thân tóc, tạo bề mặt mịn màng để tăng độ bóng đồng thời loại bỏ tĩnh điện;"
           },
           {
             "type": "bullet",
-            "text": "Chất tạo độ đặc và chất làm đặc: cồn béo (ví dụ: cetyl alcohol và stearyl alcohol), sáp (ví dụ: sáp"
-          },
-          {
-            "type": "paragraph",
-            "text": "carnauba và sáp parafin), hoặc gôm (ví dụ: gôm guar) và muối (natri chloride);"
+            "text": "Chất tạo độ đặc và chất làm đặc: cồn béo (ví dụ: cetyl alcohol và stearyl alcohol), sáp (ví dụ: sáp carnauba và sáp parafin), hoặc gôm (ví dụ: gôm guar) và muối (natri chloride);"
           },
           {
             "type": "bullet",
-            "text": "Chất làm mềm da (emollients)/hợp chất dầu: dầu tự nhiên hoặc tổng hợp, ester và sáp. Các loại"
-          },
-          {
-            "type": "paragraph",
-            "text": "dầu tổng hợp và hoạt tính được sử dụng phổ biến nhất là silicone, đặc biệt là dimethicone, trong khi các loại dầu tự nhiên dùng trong dầu xả ví dụ như dầu jojoba, dầu ô liu hoặc dầu hạt nho;"
+            "text": "Chất làm mềm da (emollients)/hợp chất dầu: dầu tự nhiên hoặc tổng hợp, ester và sáp. Các loại dầu tổng hợp và hoạt tính được sử dụng phổ biến nhất là silicone, đặc biệt là dimethicone, trong khi các loại dầu tự nhiên dùng trong dầu xả ví dụ như dầu jojoba, dầu ô liu hoặc dầu hạt nho;"
           },
           {
             "type": "bullet",
-            "text": "Chất nhũ hóa phụ trợ. Chẳng hạn như cồn béo ethoxyl hóa (ví dụ: polysorbate-80 hoặc"
-          },
-          {
-            "type": "paragraph",
-            "text": "ceteareth-20), là các tác nhân không ion được sử dụng để tạo độ ổn định cho nhũ tương."
+            "text": "Chất nhũ hóa phụ trợ. Chẳng hạn như cồn béo ethoxyl hóa (ví dụ: polysorbate-80 hoặc ceteareth-20), là các tác nhân không ion được sử dụng để tạo độ ổn định cho nhũ tương."
           },
           {
             "type": "paragraph",
@@ -4979,15 +4635,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Dermatol 2009;160:207–209."
-          },
-          {
-            "type": "paragraph",
             "text": "hair extensions. BMJ Case Rep. 2020 Jan 26;13(1)."
-          },
-          {
-            "type": "paragraph",
-            "text": "Surgical and psychiatric considerations. Int J Surg Case Rep. 2015;17:155–157."
           },
           {
             "type": "paragraph",
@@ -5626,10 +5274,6 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Acad Sci. 1959;83:463–479."
-          },
-          {
-            "type": "paragraph",
             "text": "2015;1(1)2059513115607764."
           },
           {
@@ -5655,10 +5299,6 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "Ít gặp hơn, tình trạng mọc kém có thể do một bệnh lý da tiềm ẩn như lichen phẳng nang lông (lichen planopilaris LPP) chưa được chẩn đoán đúng hoặc chưa biểu hiện rõ trên lâm sàng tại thời điểm phẫu thuật. Hiếm khi, một số bệnh nhân gặp phải tình trạng thất bại mọc tóc ngoài ý muốn vì những lý do không giải thích được mặc dù tất cả các bước cấy tóc đều đã được thực hiện đúng. https://doi.org/10.33589/22.2.0053."
-          },
-          {
-            "type": "paragraph",
-            "text": "J Cutan Aesthet Surg. 2010;3:69–75."
           },
           {
             "type": "paragraph",
@@ -5819,7 +5459,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Chúng sẽ biến mất trong những ngày tiếp theo. Sau một tuần, có thể thấy hồng ban (erythema) rất nhẹ và các vùng tròn nhạt màu, có lẽ do quá trình lành thương. Vào thời điểm đó, các đơn vị nang có nhiều"
+            "text": "Chúng sẽ biến mất trong những ngày tiếp theo. Sau một tuần, có thể thấy hồng ban (erythema) rất nhẹ và các vùng tròn nhạt màu, có lẽ do quá trình lành thương. Vào thời điểm đó, các đơn vị nang có nhiều sợi tóc trông giống hình chiếc quạt Tây Ban Nha, do góc gập lớn giữa các sợi tóc kề nhau mọc ra từ cùng một lỗ nang (Hình 17.6). Đây là đặc điểm phân biệt các đơn vị nang được cấy so với các đơn vị nang nguyên thủy."
           },
           {
             "type": "image",
@@ -5840,10 +5480,6 @@ window.BOOK_CHAPTERS = [
             "caption": "HÌNH 17.5A Vi vảy tiết bình thường 72 giờ sau cấy tóc",
             "chapter": "10",
             "source": "Tài liệu dịch tiếng Việt — Kỹ thuật Đánh giá và Xử trí Bệnh lý Tóc."
-          },
-          {
-            "type": "paragraph",
-            "text": "sợi tóc trông giống hình chiếc quạt Tây Ban Nha, do góc gập lớn giữa các sợi tóc kề nhau mọc ra từ cùng một lỗ nang (Hình 17.6). Đây là đặc điểm phân biệt các đơn vị nang được cấy so với các đơn vị nang nguyên thủy."
           },
           {
             "type": "paragraph",
@@ -6004,19 +5640,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Dermatol. Surg. 1995;21:306–311."
-          },
-          {
-            "type": "paragraph",
-            "text": "Sci Rep. 2016;6:24877."
-          },
-          {
-            "type": "paragraph",
             "text": "2012;V38:1998–2004."
-          },
-          {
-            "type": "paragraph",
-            "text": "had undergone hair transplantation. Int J Dermoscop. 2017;1:20–25."
           },
           {
             "type": "paragraph",
@@ -6786,11 +6410,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Điều trị nên được thực hiện mỗi 4 đến 6 tuần (nếu thực hiện sớm hơn sẽ làm tăng"
-          },
-          {
-            "type": "paragraph",
-            "text": "nguy cơ tác dụng phụ). Index A dyphenciprone, 184 Acetaminophen, 132, 188 Adenosine triphosphate (ATP), 81 cytochrome p450, 109 dutasteride, 193 finasteride, 6 minoxidil, 6 triamcinolone acetonide, 196 minoxidil, 11, 113 Alefacept, 10 140, 144, 145 Lưu ý: Số trang in nghiêng chỉ hình ảnh và in đậm chỉ bảng trong văn bản. duỗi thẳng, 142 toàn thân, 116–117 AA, xem Rụng tóc từng mảng Châu Phi, 164 AAI, xem Rụng tóc từng mảng thể ẩn Người Mỹ gốc Phi, 65 Phụ nữ gốc Phi, 15 Tóc kiểu Phi, 33 TuổiAAT, xem Rụng tóc toàn bộ da đầu AAU, xem Rụng tóc toàn thể Laser vi điểm bóc tách, 84, 84–85 Laser CO2 (CO2 10.600 nm), 88–89 tỷ lệ anagen/telogen, 37 rụng tóc nội tiết tố nam (AGA), 4, 150–151 lựa chọn điều trị, 9 thủ thuật thẩm mỹ, 137 lupus ban đỏ dạng đĩa (DLE), 14 mật độ tóc, 32 phục hồi tóc, 158 bệnh nhân, 159 laser erbium:YAG (Er:YAG 2940 nm), 88 AC, xem Mụn trứng cá kết tụ Các yếu tố phụ trợ tiêm thấm thuốc, 183, 183 bàn khám, 183 ghép tóc, 184 kính hiển vi, 182–183 vảy nến, 42 thiết bị khác, 184 lông mu, 42 hình dạng sợi tóc, 141 huyết tương giàu tiểu cầu (PRP), 184 tủ lạnh, 183 ACD, xem Viêm da tiếp xúc dị ứng Chứng mù cảm xúc, 152 Viêm da tiếp xúc dị ứng (ACD), 78, 75, 77, 113, 138, Mụn trứng cá kết tụ (AC), 17 Mụn trứng cá sẹo lồi vùng gáy, soi da đầu, 60, 60 Rụng tóc Tổn thương hoạt động, 14, 17 nội tiết tố nam, xem Rụng tóc nội tiết tố nam Cấp tính, rụng tóc xơ hóa vùng trán (FFA), 13, 13 khu trú, 32 lan tỏa, 32 Cấp tính, rụng tóc thể telogen (TE), 7, 7 Adalimumab, viêm mô tế bào bóc tách da đầu, 19 khu trú, 32 Thêm chất phụ gia, 130–131 mô hình, 32, 40–42 rụng tóc từng mảng, 41 rụng tóc anagen, 41 rụng tóc nội tiết tố nam, 40–41, 41 vảy nến, 42 lông mu, 42 rụng tóc thể telogen, 41 tật nhổ tóc, 41 Kỹ thuật bổ trợ, sinh thiết da đầu, 65–68, 66–69 Liệu pháp tâm lý bổ trợ, 10 Đường dùng thuốc giải lo âu, 164 không sẹo, xem Rụng tóc không sẹo corticosteroid tiêm trong tổn thương, 183, 196–198, 196 tư thế bệnh nhân, 25–16 huyết tương giàu tiểu cầu (PRP), 129tiêm vi điểm dutasteride, 193, 194 có sẹo, xem Rụng tóc có sẹo đường uống, 114 do lực kéo, 32 huyết tương giàu tiểu cầu, 186–192 Rụng tóc từng mảng (AA), 2, 4, 8–10, 67, 67, 71–78, 185, 196 tuần tự, 73 biểu hiện lâm sàng, 9 tranh cãi, 77–78 định nghĩa, 8, 104 chẩn đoán, 197 lan tỏa, 9ngậm dưới lưỡi, 114 Tác dụng có hại/biến cố liệu pháp miễn dịch tiếp xúc, 71, 75, 77–78 liệu pháp laser mức độ thấp (LLLT), 82–84 căn nguyên, 8 khám, 9 màu tóc, 32 mọc lại tóc, 46 tấn công miễn dịch, 39 miễn dịch học chất nhạy cảm bôi ngoài, 71điều trị đường uống, 106 huyết tương giàu tiểu cầu (PRP), 133–134 nguy cơ, 114 chất nhạy cảm, 73 200 Index anthralin, 76–77, 76 dinitrochlorobenzene, 73 diphenylcyclopropenone (DPCP), 73–75, 74–75 dithtranol, 76–77 squaric acid dibutyl ester (SADBE), 75–76 5-alpha DHT, 6 Ammonium thioglycolate, 141–142 129, 168 Apira Science Revage, 82 B Bao, L., 101 tiền sử bệnh, 30 kèm lichen phẳng nang lông, 66 điều trị tiêm vi điểm, 120 tăng sinh xơ quanh phễu nhẹ, 66 minoxidil, 6, 101, 112–113 rụng tóc không sẹo, 44–45, 45 chụp ảnh bệnh nhân, 26 kiểu hình trên tóc đồ, 40 di truyền đa gen, 30 PRP trong, 188 điều trị tiêm vi điểm, 120 rụng tóc không sẹo, 44–49, 45–46 thể vành khăn, 9 điều trị đường uống, 104 cơ chế bệnh sinh, 104 bệnh nhân, 2, 72 tóc đuôi lợn, 46 chấm trắng đầu kim, 53 thắt eo Pohl-Pinkus, 46 tâm thần da liễu tóc, 150–151 điều trị, 6, 26, 85 tóc đồ, 40–41, 41 nghiệm pháp gội đầu, 33 thận trọng, 78 tâm thần da liễu tóc, 150–151 quá trình nhạy cảm hóa, 72, 72 chất nhạy cảm, 73–77 chấm vàng, 44–45 Nam tính hóa, 31 Gây tê tại chỗ, 188 tiêm vi điểm, 118–119 huyết tương giàu tiểu cầu (PRP), 131–132 vùng nhận, 165 phong bế thân thần kinh, 119 dụng cụ rung để, 131 tác dụng phụ, 77–78 tính phù hợp, 72 tóc thuôn nhọn, 46 toàn đầu, 9 Tân tạo mạch, 96, 104 Bất đồng kích thước sợi tóc, 39, 44 Anthralin, 10, 76–77, 76 Chất chống oxy hóa, 116, 126, 138 ANVISA, 142 điều trị, 2, 9–10 biểu đồ tóc, 41 soi da đầu, 46 phân loại, 9 chấm vàng, 45 Lo âu, 3, 150–153; xem thêm Trầm cảm Rụng tóc từng mảng thể ẩn (AAI), 9, 67, 68 Rụng tóc từng mảng thể sisaipho, 32 APM, xem Cơ dựng lông Rụng tóc từng mảng, dạng trên biểu đồ tóc, 40 Cơ dựng lông (APM), 112 Người châu Á, 4, 32–33, 164 Đánh giá Bộ da đầu (AAT), 9, 71–72, 146 Rụng tóc toàn thể (AAU), 9, 71–72 Thuốc ức chế 5-alpha-reductase, 14, 121 hiệu quả điều trị bổ trợ, 178 phẫu thuật cấy tóc, 177–178, 178 điều trị PRP, 178 làm việc nhóm, 176–178, 177 Rụng tóc anagen, 4, 8, 32, 185 tóc gãy, 48 biểu hiện lâm sàng, 8 thăm khám, 8 Rụng tóc tự miễn, 183; xem thêm Rụng tóc Các bệnh tự miễn, 30, 71, 104 Chất nhũ hóa phụ trợ, 139 Azathioprine, 10 tóc dấu chấm than, 48 tóc ngọn lửa, 48 tiền sử bệnh, 30 rụng tóc không sẹo, 48 nút thắt Pohl-Pinkus, 48 điều trị, 8 biểu đồ tóc, 41 Dầu gội trẻ em, 138 Bae, J. M., 89 Tóc anagen, 6, 8, 11, 48, 104, 117, 169 Rụng tóc anagen, dạng trên biểu đồ tóc, 40 Hói đầu, 112 Pha anagen, 6, 8–9, 36, 36, 39, 41, 82, 88, 113, 121, 125, bất thường thân tóc bẩm sinh, 25 kiểu nam giới, 3, 97, 156 mức độ của bệnh nhân, 158 điều trị, 1–2Rụng tóc nội tiết tố nam (AGA), 4–6, 145, 190, 194 tuổi, 4, 151–152 androgen, 121 biểu hiện lâm sàng, 5 Baricitinib, 106, 109 Râu định nghĩa, 4, 112 đặc điểm, 169 finasteride, 6các mức độ ở nữ giới, 5 các mức độ ở nam giới, 5 gây căng thẳng cho bệnh nhân, 185 thu hoạch nang, 168–169 dát mảng, 9 nghiên cứu mù đôi, 81 thăm khám, 5–6 chỉnh sửa ngoại khoa, 156 không đồng nhất đường kính thân tóc, 44 Liệu pháp hành vi, 10 201Index Betamethasone, 197 Bimatoprost, 6 Biotin, 11, 126 59, 59, 140 Brazil, 142 Bupivacaine, 165 C Chandrashekar, B. S., 101 Cho, S. B., 87"
+            "text": "Điều trị nên được thực hiện mỗi 4 đến 6 tuần (nếu thực hiện sớm hơn sẽ làm tăng nguy cơ tác dụng phụ). Index A dyphenciprone, 184 Acetaminophen, 132, 188 Adenosine triphosphate (ATP), 81 cytochrome p450, 109 dutasteride, 193 finasteride, 6 minoxidil, 6 triamcinolone acetonide, 196 minoxidil, 11, 113 Alefacept, 10 140, 144, 145 Lưu ý: Số trang in nghiêng chỉ hình ảnh và in đậm chỉ bảng trong văn bản. duỗi thẳng, 142 toàn thân, 116–117 AA, xem Rụng tóc từng mảng Châu Phi, 164 AAI, xem Rụng tóc từng mảng thể ẩn Người Mỹ gốc Phi, 65 Phụ nữ gốc Phi, 15 Tóc kiểu Phi, 33 TuổiAAT, xem Rụng tóc toàn bộ da đầu AAU, xem Rụng tóc toàn thể Laser vi điểm bóc tách, 84, 84–85 Laser CO2 (CO2 10.600 nm), 88–89 tỷ lệ anagen/telogen, 37 rụng tóc nội tiết tố nam (AGA), 4, 150–151 lựa chọn điều trị, 9 thủ thuật thẩm mỹ, 137 lupus ban đỏ dạng đĩa (DLE), 14 mật độ tóc, 32 phục hồi tóc, 158 bệnh nhân, 159 laser erbium:YAG (Er:YAG 2940 nm), 88 AC, xem Mụn trứng cá kết tụ Các yếu tố phụ trợ tiêm thấm thuốc, 183, 183 bàn khám, 183 ghép tóc, 184 kính hiển vi, 182–183 vảy nến, 42 thiết bị khác, 184 lông mu, 42 hình dạng sợi tóc, 141 huyết tương giàu tiểu cầu (PRP), 184 tủ lạnh, 183 ACD, xem Viêm da tiếp xúc dị ứng Chứng mù cảm xúc, 152 Viêm da tiếp xúc dị ứng (ACD), 78, 75, 77, 113, 138, Mụn trứng cá kết tụ (AC), 17 Mụn trứng cá sẹo lồi vùng gáy, soi da đầu, 60, 60 Rụng tóc Tổn thương hoạt động, 14, 17 nội tiết tố nam, xem Rụng tóc nội tiết tố nam Cấp tính, rụng tóc xơ hóa vùng trán (FFA), 13, 13 khu trú, 32 lan tỏa, 32 Cấp tính, rụng tóc thể telogen (TE), 7, 7 Adalimumab, viêm mô tế bào bóc tách da đầu, 19 khu trú, 32 Thêm chất phụ gia, 130–131 mô hình, 32, 40–42 rụng tóc từng mảng, 41 rụng tóc anagen, 41 rụng tóc nội tiết tố nam, 40–41, 41 vảy nến, 42 lông mu, 42 rụng tóc thể telogen, 41 tật nhổ tóc, 41 Kỹ thuật bổ trợ, sinh thiết da đầu, 65–68, 66–69 Liệu pháp tâm lý bổ trợ, 10 Đường dùng thuốc giải lo âu, 164 không sẹo, xem Rụng tóc không sẹo corticosteroid tiêm trong tổn thương, 183, 196–198, 196 tư thế bệnh nhân, 25–16 huyết tương giàu tiểu cầu (PRP), 129tiêm vi điểm dutasteride, 193, 194 có sẹo, xem Rụng tóc có sẹo đường uống, 114 do lực kéo, 32 huyết tương giàu tiểu cầu, 186–192 Rụng tóc từng mảng (AA), 2, 4, 8–10, 67, 67, 71–78, 185, 196 tuần tự, 73 biểu hiện lâm sàng, 9 tranh cãi, 77–78 định nghĩa, 8, 104 chẩn đoán, 197 lan tỏa, 9ngậm dưới lưỡi, 114 Tác dụng có hại/biến cố liệu pháp miễn dịch tiếp xúc, 71, 75, 77–78 liệu pháp laser mức độ thấp (LLLT), 82–84 căn nguyên, 8 khám, 9 màu tóc, 32 mọc lại tóc, 46 tấn công miễn dịch, 39 miễn dịch học chất nhạy cảm bôi ngoài, 71điều trị đường uống, 106 huyết tương giàu tiểu cầu (PRP), 133–134 nguy cơ, 114 chất nhạy cảm, 73 200 Index anthralin, 76–77, 76 dinitrochlorobenzene, 73 diphenylcyclopropenone (DPCP), 73–75, 74–75 dithtranol, 76–77 squaric acid dibutyl ester (SADBE), 75–76 5-alpha DHT, 6 Ammonium thioglycolate, 141–142 129, 168 Apira Science Revage, 82 B Bao, L., 101 tiền sử bệnh, 30 kèm lichen phẳng nang lông, 66 điều trị tiêm vi điểm, 120 tăng sinh xơ quanh phễu nhẹ, 66 minoxidil, 6, 101, 112–113 rụng tóc không sẹo, 44–45, 45 chụp ảnh bệnh nhân, 26 kiểu hình trên tóc đồ, 40 di truyền đa gen, 30 PRP trong, 188 điều trị tiêm vi điểm, 120 rụng tóc không sẹo, 44–49, 45–46 thể vành khăn, 9 điều trị đường uống, 104 cơ chế bệnh sinh, 104 bệnh nhân, 2, 72 tóc đuôi lợn, 46 chấm trắng đầu kim, 53 thắt eo Pohl-Pinkus, 46 tâm thần da liễu tóc, 150–151 điều trị, 6, 26, 85 tóc đồ, 40–41, 41 nghiệm pháp gội đầu, 33 thận trọng, 78 tâm thần da liễu tóc, 150–151 quá trình nhạy cảm hóa, 72, 72 chất nhạy cảm, 73–77 chấm vàng, 44–45 Nam tính hóa, 31 Gây tê tại chỗ, 188 tiêm vi điểm, 118–119 huyết tương giàu tiểu cầu (PRP), 131–132 vùng nhận, 165 phong bế thân thần kinh, 119 dụng cụ rung để, 131 tác dụng phụ, 77–78 tính phù hợp, 72 tóc thuôn nhọn, 46 toàn đầu, 9 Tân tạo mạch, 96, 104 Bất đồng kích thước sợi tóc, 39, 44 Anthralin, 10, 76–77, 76 Chất chống oxy hóa, 116, 126, 138 ANVISA, 142 điều trị, 2, 9–10 biểu đồ tóc, 41 soi da đầu, 46 phân loại, 9 chấm vàng, 45 Lo âu, 3, 150–153; xem thêm Trầm cảm Rụng tóc từng mảng thể ẩn (AAI), 9, 67, 68 Rụng tóc từng mảng thể sisaipho, 32 APM, xem Cơ dựng lông Rụng tóc từng mảng, dạng trên biểu đồ tóc, 40 Cơ dựng lông (APM), 112 Người châu Á, 4, 32–33, 164 Đánh giá Bộ da đầu (AAT), 9, 71–72, 146 Rụng tóc toàn thể (AAU), 9, 71–72 Thuốc ức chế 5-alpha-reductase, 14, 121 hiệu quả điều trị bổ trợ, 178 phẫu thuật cấy tóc, 177–178, 178 điều trị PRP, 178 làm việc nhóm, 176–178, 177 Rụng tóc anagen, 4, 8, 32, 185 tóc gãy, 48 biểu hiện lâm sàng, 8 thăm khám, 8 Rụng tóc tự miễn, 183; xem thêm Rụng tóc Các bệnh tự miễn, 30, 71, 104 Chất nhũ hóa phụ trợ, 139 Azathioprine, 10 tóc dấu chấm than, 48 tóc ngọn lửa, 48 tiền sử bệnh, 30 rụng tóc không sẹo, 48 nút thắt Pohl-Pinkus, 48 điều trị, 8 biểu đồ tóc, 41 Dầu gội trẻ em, 138 Bae, J. M., 89 Tóc anagen, 6, 8, 11, 48, 104, 117, 169 Rụng tóc anagen, dạng trên biểu đồ tóc, 40 Hói đầu, 112 Pha anagen, 6, 8–9, 36, 36, 39, 41, 82, 88, 113, 121, 125, bất thường thân tóc bẩm sinh, 25 kiểu nam giới, 3, 97, 156 mức độ của bệnh nhân, 158 điều trị, 1–2Rụng tóc nội tiết tố nam (AGA), 4–6, 145, 190, 194 tuổi, 4, 151–152 androgen, 121 biểu hiện lâm sàng, 5 Baricitinib, 106, 109 Râu định nghĩa, 4, 112 đặc điểm, 169 finasteride, 6các mức độ ở nữ giới, 5 các mức độ ở nam giới, 5 gây căng thẳng cho bệnh nhân, 185 thu hoạch nang, 168–169 dát mảng, 9 nghiên cứu mù đôi, 81 thăm khám, 5–6 chỉnh sửa ngoại khoa, 156 không đồng nhất đường kính thân tóc, 44 Liệu pháp hành vi, 10 201Index Betamethasone, 197 Bimatoprost, 6 Biotin, 11, 126 59, 59, 140 Brazil, 142 Bupivacaine, 165 C Chandrashekar, B. S., 101 Cho, S. B., 87"
           }
         ]
       },

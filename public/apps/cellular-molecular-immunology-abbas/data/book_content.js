@@ -295,7 +295,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Chúng ta sẽ giới thiệu một số phân tử bề mặt được sử dụng để xác định các loại tế bào lympho trong Chương 2 và thảo luận chi tiết hơn về chúng ở các phần sau. miễn dịch dịch thể Vi sinh vật Ngoại bào vi sinh vật Trả lời tế bào lympho tế bào lympho B Được tiết ra kháng thể Bộ phận tác động cơ chế Kháng thể ngăn ngừa nhiễm trùng và loại bỏ vi khuẩn ngoại bào Chức năng microbes Miễn dịch qua trung gian tế bào Ngoại bào vi sinh vật Vi sinh vật nội bào (ví dụ: vi rút) nhân lên bên trong tế bào bị nhiễm bệnh Vi khuẩn bị thực bào có thể sống bên trong đại thực bào Người trợ giúp tế bào lympho T Gây độc tế bào tế bào lympho T Cytokine Đã kích hoạt đại thực bào Bị giết tế bào bị nhiễm Bạch cầu trung tính Được kích Tế bào T gây độc (CTL) tiêu diệt các tế bào bị nhiễm hoạt bởi cytokine thực bào tiêu diệt vi khuẩn bệnh và loại bỏ các ổ chứa mầm bệnh."
+            "text": "Chúng ta sẽ giới thiệu một số phân tử bề mặt được sử dụng để xác định các loại tế bào lympho trong Chương 2 và thảo luận chi tiết hơn về chúng ở các phần sau. miễn dịch dịch thể Vi sinh vật Ngoại bào vi sinh vật Trả lời tế bào lympho tế bào lympho B Được tiết ra kháng thể Bộ phận tác động cơ chế Kháng thể ngăn ngừa nhiễm trùng và loại bỏ vi khuẩn ngoại bào Chức năng microbes Miễn dịch qua trung gian tế bào Ngoại bào vi sinh vật Vi sinh vật nội bào (ví dụ: vi rút) nhân lên bên trong tế bào bị nhiễm bệnh Vi khuẩn bị thực bào có thể sống bên trong đại thực bào Người trợ giúp tế bào lympho T Gây độc tế bào tế bào lympho T Cytokine Đã kích hoạt đại thực bào Bị giết tế bào bị nhiễm Bạch cầu trung tính Được kích Tế bào T gây độc (CTL) tiêu diệt các tế bào bị nhiễm hoạt bởi cytokine thực bào tiêu diệt vi khuẩn bệnh và loại bỏ các ổ chứa mầm bệnh các chương. Phụ lục I cung cấp bản tóm tắt các phân tử được ký hiệu bằng số CD được đề cập trong sách. Khả năng miễn dịch bảo vệ chống lại vi khuẩn có thể được cung cấp bởi phản ứng của vật chủ với vi khuẩn hoặc bằng cách truyền kháng thể từ cá thể khác (cùng loài hoặc khác loài) để bảo vệ chống lại vi khuẩn (Hình 1.6). Hình thức miễn dịch được tạo ra bởi phản ứng của vật chủ với kháng nguyên lạ được gọi là miễn dịch chủ động. Các cá thể và tế bào lympho chưa tiếp xúc với một kháng nguyên cụ thể được gọi là chưa có kinh nghiệm miễn dịch (naive)."
           },
           {
             "type": "image",
@@ -306,10 +306,6 @@ window.BOOK_CHAPTERS = [
             "caption": "Hình 1.4 Các loại miễn dịch thích ứng. Trong miễn dịch dịch thể, tế bào lympho B tiết ra kháng thể ngăn ngừa nhiễm trùng và loại bỏ vi sinh vật ngoại bào. Trong miễn dịch tế bào, tế bào lympho T hỗ trợ kích hoạt đại thực bào và bạch cầu trung tính để tiêu diệt",
             "chapter": "1",
             "source": "Tài liệu dịch tiếng Việt — Miễn dịch học Tế bào và Phân tử (Abbas 11e)."
-          },
-          {
-            "type": "paragraph",
-            "text": "các chương. Phụ lục I cung cấp bản tóm tắt các phân tử được ký hiệu bằng số CD được đề cập trong sách. Khả năng miễn dịch bảo vệ chống lại vi khuẩn có thể được cung cấp bởi phản ứng của vật chủ với vi khuẩn hoặc bằng cách truyền kháng thể từ cá thể khác (cùng loài hoặc khác loài) để bảo vệ chống lại vi khuẩn (Hình 1.6). Hình thức miễn dịch được tạo ra bởi phản ứng của vật chủ với kháng nguyên lạ được gọi là miễn dịch chủ động. Các cá thể và tế bào lympho chưa tiếp xúc với một kháng nguyên cụ thể được gọi là chưa có kinh nghiệm miễn dịch (naive)."
           },
           {
             "type": "paragraph",
@@ -738,7 +734,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "C D."
+            "text": "C D các sợi khung xương tế bào (Hình 2.3). Tất cả các tế bào đơn nhân ở người đều biểu hiện các phân tử phức hợp tương thích mô chính (MHC) lớp II, CD11b và CD86, và tất cả các tế bào đơn nhân ở chuột đều biểu hiện CD115, CD11b và CD64. Tuy nhiên, các tế bào đơn nhân rất không đồng nhất và bao gồm các phân nhóm khác nhau có thể phân biệt được bằng các dấu ấn bề mặt tế bào và chức năng, nhưng không phải bằng hình thái."
           },
           {
             "type": "image",
@@ -759,10 +755,6 @@ window.BOOK_CHAPTERS = [
             "caption": "Hình 2.1 Hình thái của bạch cầu trung tính, tế bào mast, bạch cầu ái kiềm và bạch cầu ái toan. (A) Ảnh hiển vi quang học của một bạch cầu trung tính trong máu được nhuộm Wright-Giemsa cho thấy nhân đa thùy, do đó các tế bào này còn được gọi là bạch cầu đa nhân",
             "chapter": "2",
             "source": "Tài liệu dịch tiếng Việt — Miễn dịch học Tế bào và Phân tử (Abbas 11e)."
-          },
-          {
-            "type": "paragraph",
-            "text": "các sợi khung xương tế bào (Hình 2.3). Tất cả các tế bào đơn nhân ở người đều biểu hiện các phân tử phức hợp tương thích mô chính (MHC) lớp II, CD11b và CD86, và tất cả các tế bào đơn nhân ở chuột đều biểu hiện CD115, CD11b và CD64. Tuy nhiên, các tế bào đơn nhân rất không đồng nhất và bao gồm các phân nhóm khác nhau có thể phân biệt được bằng các dấu ấn bề mặt tế bào và chức năng, nhưng không phải bằng hình thái."
           },
           {
             "type": "paragraph",
@@ -983,7 +975,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Common dendritic cell precursor Bone marrow Hematopoietic stem cell Monocyte precursor cell Các cơ quan tạo máu của thai nhi (túi noãn hoàng, gan) Mô bào thai đại thực bào tiền thân Tissue DC tiền cổ điển cDC1 cDC2 DC dạng tương bào Conventional DC cDC2 Plasmacytoid DC Plasmacytoid DC Bạch cầu đơn nhân Inflammatory DC Da Tế bào Langerhans Gan thai nhi"
+            "text": "Common dendritic cell precursor Bone marrow Hematopoietic stem cell Monocyte precursor cell Các cơ quan tạo máu của thai nhi (túi noãn hoàng, gan) Mô bào thai đại thực bào tiền thân Tissue DC tiền cổ điển cDC1 cDC2 DC dạng tương bào Conventional DC cDC2 Plasmacytoid DC Plasmacytoid DC Bạch cầu đơn nhân Inflammatory DC Da Tế bào Langerhans Gan thai nhi trong các cơ quan bạch huyết. Các tế bào dendritic dạng tương bào là những tế bào sản xuất chính IFN loại I trong cơ thể, có hoạt tính kháng virus mạnh và đóng vai trò quan trọng trong hệ thống phòng thủ bẩm sinh của vật chủ chống lại virus (xem Chương 4). • Các tế bào DC có nguồn gốc từ bạch cầu đơn nhân bao gồm các tế bào có chức năng tương tự như các tế bào cDC nhưng được hình thành từ các bạch cầu đơn nhân được huy động đến các vị trí viêm trong mô."
           },
           {
             "type": "image",
@@ -994,10 +986,6 @@ window.BOOK_CHAPTERS = [
             "caption": "Hình 2.6 Sự trưởng thành của tế bào dendritic (DC). Tế bào DC phát sinh từ một tế bào tiền thân chung thuộc dòng tủy trong tủy xương và tiếp tục biệt hóa thành các phân nhóm, trong đó các phân nhóm chính là tế bào DC thông thường (cDC) và tế bào DC dạng tương",
             "chapter": "2",
             "source": "Tài liệu dịch tiếng Việt — Miễn dịch học Tế bào và Phân tử (Abbas 11e)."
-          },
-          {
-            "type": "paragraph",
-            "text": "trong các cơ quan bạch huyết. Các tế bào dendritic dạng tương bào là những tế bào sản xuất chính IFN loại I trong cơ thể, có hoạt tính kháng virus mạnh và đóng vai trò quan trọng trong hệ thống phòng thủ bẩm sinh của vật chủ chống lại virus (xem Chương 4). • Các tế bào DC có nguồn gốc từ bạch cầu đơn nhân bao gồm các tế bào có chức năng tương tự như các tế bào cDC nhưng được hình thành từ các bạch cầu đơn nhân được huy động đến các vị trí viêm trong mô."
           },
           {
             "type": "paragraph",
@@ -1096,11 +1084,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Tế bào B vùng rìa Sản sinh kháng thể Ig bề mặt Các chi tiết cụ thể hạn chế đối với cells (miễn dịch dịch thể) tập hợp phân tử bị hạn chế Tế bào B-1b Sản sinh kháng thể Ig bề mặt Thông tin cụ thể hạn chế (miễn dịch dịch thể) đối với một tập hợp phân tử hạn chế Tế bào lympho T dị hợp tử αβ Các đặc điểm riêng biệt đa tế bào hỗ trợ CD4+ Sự hoạt hóa tế bào tế bào lympho T B (miễn dịch dịch thể) Sự hoạt hóa đại dạng của phức hợp peptide– MHC lớp II thực bào (miễn dịch qua trung gian tế bào) Kích thích viêm dị hợp tử αβ Các đặc điểm riêng biệt đa CD8+ gây độc tế bào Tiêu diệt các tế bào bị tế bào lympho T nhiễm trùng nội bào vi khuẩn, tế bào khối u dạng của phức hợp peptide–MHC lớp I dị hợp tử αβ Cụ thể cho bản thân và Tế bào T điều hòa ức chế chức năng của các tế bào T khác và các tế bào miễn dịch khác (điều hòa phản ứng miễn dịch, duy trì khả năng dung nạp tự thân)."
-          },
-          {
-            "type": "paragraph",
-            "text": "một số kháng nguyên ngoại lai (phức hợp peptide–MHC lớp II) dị hợp tử αβ Tính đặc hiệu hạn αβ heterodimers Limited specificity Tế bào T sát thủ Ức chế hoặc kích hoạt tự nhiên phản ứng miễn dịch bẩm sinh và thích ứng. chế đối với phức hợp glycolipid-CD1 Tế bào lympho T γδ Chức năng hỗ trợ và gây dị hợp tử γδ Tính đặc hiệu hạn chế đối với độc tế bào (miễn dịch bẩm sinh) kháng nguyên peptide và không phải peptide. dị hợp tử αβ Tính đặc hiệu hạn chế đối với Chức năng hỗ trợ và gây T bất độc tế bào trong ruột biến liên kết với niêm mạc Tế bào (MAIT) các chất chuyển hóa riboflavin có nguồn gốc từ vi khuẩn Tỷ lệ phần trăm của tổng số Tế bào lympho Đã chọn Kiểu hình Dấu hiệu Hạch bạch huyết, Lá lách CD19+, IgD cao, IgM+, 5–20 20–25 40–45 CD23+ CD19+, IgM cao, CD23, 2–3 3–5 7–10 CD27 cao, CD21 cao Hiếm Hiếm IgM cao, CD27+, CD43+, 1–3 CD3+, CD4+, CD8 35–60 độ C 5–60 50–50"
+            "text": "Tế bào B vùng rìa Sản sinh kháng thể Ig bề mặt Các chi tiết cụ thể hạn chế đối với cells (miễn dịch dịch thể) tập hợp phân tử bị hạn chế Tế bào B-1b Sản sinh kháng thể Ig bề mặt Thông tin cụ thể hạn chế (miễn dịch dịch thể) đối với một tập hợp phân tử hạn chế Tế bào lympho T dị hợp tử αβ Các đặc điểm riêng biệt đa tế bào hỗ trợ CD4+ Sự hoạt hóa tế bào tế bào lympho T B (miễn dịch dịch thể) Sự hoạt hóa đại dạng của phức hợp peptide– MHC lớp II thực bào (miễn dịch qua trung gian tế bào) Kích thích viêm dị hợp tử αβ Các đặc điểm riêng biệt đa CD8+ gây độc tế bào Tiêu diệt các tế bào bị tế bào lympho T nhiễm trùng nội bào vi khuẩn, tế bào khối u dạng của phức hợp peptide–MHC lớp I dị hợp tử αβ Cụ thể cho bản thân và Tế bào T điều hòa ức chế chức năng của các tế bào T khác và các tế bào miễn dịch khác (điều hòa phản ứng miễn dịch, duy trì khả năng dung nạp tự thân) một số kháng nguyên ngoại lai (phức hợp peptide–MHC lớp II) dị hợp tử αβ Tính đặc hiệu hạn αβ heterodimers Limited specificity Tế bào T sát thủ Ức chế hoặc kích hoạt tự nhiên phản ứng miễn dịch bẩm sinh và thích ứng. chế đối với phức hợp glycolipid-CD1 Tế bào lympho T γδ Chức năng hỗ trợ và gây dị hợp tử γδ Tính đặc hiệu hạn chế đối với độc tế bào (miễn dịch bẩm sinh) kháng nguyên peptide và không phải peptide. dị hợp tử αβ Tính đặc hiệu hạn chế đối với Chức năng hỗ trợ và gây T bất độc tế bào trong ruột biến liên kết với niêm mạc Tế bào (MAIT) các chất chuyển hóa riboflavin có nguồn gốc từ vi khuẩn Tỷ lệ phần trăm của tổng số Tế bào lympho Đã chọn Kiểu hình Dấu hiệu Hạch bạch huyết, Lá lách CD19+, IgD cao, IgM+, 5–20 20–25 40–45 CD23+ CD19+, IgM cao, CD23, 2–3 3–5 7–10 CD27 cao, CD21 cao Hiếm Hiếm IgM cao, CD27+, CD43+, 1–3 CD3+, CD4+, CD8 35–60 độ C 5–60 50–50"
           }
         ]
       },
@@ -1255,7 +1239,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "B D."
+            "text": "B D những chất cần thiết để khởi phát quá trình tăng sinh và biệt hóa thành các tế bào hiệu quả. Các cytokine cũng rất cần thiết cho sự sống sót của các tế bào lympho chưa trưởng thành, và các tế bào B và T chưa trưởng thành biểu hiện các thụ thể đối với các cytokine này. Quan trọng nhất trong số các cytokine này là IL-7, thúc đẩy sự sống sót và chu kỳ phân chia ở mức độ thấp của các tế bào T chưa trưởng thành, và yếu tố hoạt hóa tế bào B (BAFF), cần thiết cho sự sống sót của các tế bào B chưa trưởng thành."
           },
           {
             "type": "image",
@@ -1276,10 +1260,6 @@ window.BOOK_CHAPTERS = [
             "caption": "Hình 2.10 Hình thái của tế bào lympho. (A) Ảnh hiển vi quang học của một tế bào lympho trong tiêu bản máu ngoại vi. (B) Ảnh hiển vi điện tử của một tế bào lympho nhỏ. (C) Ảnh hiển vi quang học của một tế bào lympho lớn (tế bào lympho non). (D) Ảnh hiển vi điện",
             "chapter": "2",
             "source": "Tài liệu dịch tiếng Việt — Miễn dịch học Tế bào và Phân tử (Abbas 11e)."
-          },
-          {
-            "type": "paragraph",
-            "text": "những chất cần thiết để khởi phát quá trình tăng sinh và biệt hóa thành các tế bào hiệu quả. Các cytokine cũng rất cần thiết cho sự sống sót của các tế bào lympho chưa trưởng thành, và các tế bào B và T chưa trưởng thành biểu hiện các thụ thể đối với các cytokine này. Quan trọng nhất trong số các cytokine này là IL-7, thúc đẩy sự sống sót và chu kỳ phân chia ở mức độ thấp của các tế bào T chưa trưởng thành, và yếu tố hoạt hóa tế bào B (BAFF), cần thiết cho sự sống sót của các tế bào B chưa trưởng thành."
           }
         ]
       },
@@ -1314,11 +1294,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Cả CD4+ và CD8+ Các tế bào T hiệu quả có thể biểu hiện tạm thời các protein bề mặt cho thấy sự hoạt hóa gần đây, bao gồm CD25 (một thành phần của thụ thể cho yếu tố tăng trưởng tế bào T IL-2), và các kiểu hình bị thay đổi."
-          },
-          {
-            "type": "paragraph",
-            "text": "bao gồm các phân tử trung gian cho sự di chuyển (selectin, integrin và thụ thể chemokine, được thảo luận trong Chương 3). Phần lớn các tế bào lympho T hiệu quả đã biệt hóa di chuyển từ các cơ quan bạch huyết thứ cấp, nơi chúng được tạo ra, đến các vị trí mô bị nhiễm trùng và có tuổi thọ ngắn. Nhiều tế bào B tiết kháng thể có thể được nhận dạng về mặt hình thái trong các lát cắt mô nhuộm màu là tế bào plasma."
+            "text": "Cả CD4+ và CD8+ Các tế bào T hiệu quả có thể biểu hiện tạm thời các protein bề mặt cho thấy sự hoạt hóa gần đây, bao gồm CD25 (một thành phần của thụ thể cho yếu tố tăng trưởng tế bào T IL-2), và các kiểu hình bị thay đổi bao gồm các phân tử trung gian cho sự di chuyển (selectin, integrin và thụ thể chemokine, được thảo luận trong Chương 3). Phần lớn các tế bào lympho T hiệu quả đã biệt hóa di chuyển từ các cơ quan bạch huyết thứ cấp, nơi chúng được tạo ra, đến các vị trí mô bị nhiễm trùng và có tuổi thọ ngắn. Nhiều tế bào B tiết kháng thể có thể được nhận dạng về mặt hình thái trong các lát cắt mô nhuộm màu là tế bào plasma."
           },
           {
             "type": "paragraph",
@@ -1628,7 +1604,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Các tế bào dendritic (DC) đã bắt giữ kháng nguyên trong các mô ngoại vi cũng di chuyển. A Cao nội mô Subcapsular sinus T-cell zone Germinal center Medulla Medullary sinus Lymphoid follicles (B-cell zone) with germinal centers B"
+            "text": "Các tế bào dendritic (DC) đã bắt giữ kháng nguyên trong các mô ngoại vi cũng di chuyển. A Cao nội mô Subcapsular sinus T-cell zone Germinal center Medulla Medullary sinus Lymphoid follicles (B-cell zone) with germinal centers B đến vùng tế bào T của hạch bạch huyết, nơi chúng có thể trình diện kháng nguyên cho các tế bào T (xem Chương 6)."
           },
           {
             "type": "image",
@@ -1639,10 +1615,6 @@ window.BOOK_CHAPTERS = [
             "caption": "Hình 2.16 Hình thái của hạch bạch huyết. (A) Sơ đồ hạch bạch huyết minh họa các vùng giàu tế bào T và vùng giàu tế bào B cũng như các đường xâm nhập của tế bào lympho và kháng nguyên (được tế bào dendritic bắt giữ). (B) Ảnh hiển vi quang học của một hạch bạch",
             "chapter": "2",
             "source": "Tài liệu dịch tiếng Việt — Miễn dịch học Tế bào và Phân tử (Abbas 11e)."
-          },
-          {
-            "type": "paragraph",
-            "text": "đến vùng tế bào T của hạch bạch huyết, nơi chúng có thể trình diện kháng nguyên cho các tế bào T (xem Chương 6)."
           },
           {
             "type": "paragraph",
@@ -1723,7 +1695,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Các kháng nguyên hòa tan có trọng lượng phân tử thấp được vận chuyển ra khỏi xoang qua các ống dẫn FRC và A Lề Xoang dưới bao reticular FRC conduit cell Reticular fiber Reticular fiber Fibroblastic reticular cell (FRC) lưới nguyên bào sợi lưới nguyên bào sợi đại thực bào hoặc cell (FRC) Subcapsular macrophage or dendritic cell Dưới bao Dưới bao đại thực bào macrophage tế bào dendrit tế bào dendrit HEV Trabecular sinus Xương bè Xương bè xoang xoang sinus Hình cây tế bào Viên nang Capsu Vùng quanh mạch máu tế bào lưới Kênh quanh tĩnh mạch Kênh quanh tĩnh mạch Perivenular channel C B"
+            "text": "Các kháng nguyên hòa tan có trọng lượng phân tử thấp được vận chuyển ra khỏi xoang qua các ống dẫn FRC và A Lề Xoang dưới bao reticular FRC conduit cell Reticular fiber Reticular fiber Fibroblastic reticular cell (FRC) lưới nguyên bào sợi lưới nguyên bào sợi đại thực bào hoặc cell (FRC) Subcapsular macrophage or dendritic cell Dưới bao Dưới bao đại thực bào macrophage tế bào dendrit tế bào dendrit HEV Trabecular sinus Xương bè Xương bè xoang xoang sinus Hình cây tế bào Viên nang Capsu Vùng quanh mạch máu tế bào lưới Kênh quanh tĩnh mạch Kênh quanh tĩnh mạch Perivenular channel C B được truyền đến các tế bào DC vỏ não cư trú nằm liền kề với các ống dẫn. Các tế bào DC cư trú kéo dài các nhánh giữa các tế bào lót các ống dẫn và vào bên trong lòng ống, đồng thời sử dụng các nhánh này để bắt giữ và nuốt các kháng nguyên hòa tan đã xâm nhập vào các ống dẫn. Con đường vận chuyển kháng nguyên này có thể đóng vai trò trong các phản ứng miễn dịch tế bào T ban đầu đối với một số kháng nguyên vi khuẩn, nhưng các kháng nguyên lớn hơn và Các phản ứng kéo dài đòi hỏi phải vận chuyển kháng nguyên đến hạch bạch huyết bằng các tế bào dendritic mô, như đã thảo luận trong Chương 6."
           },
           {
             "type": "image",
@@ -1734,10 +1706,6 @@ window.BOOK_CHAPTERS = [
             "caption": "Hình 2.18 Vi cấu trúc giải phẫu của vỏ hạch bạch huyết. (A) Sơ đồ vi cấu trúc giải phẫu của hạch bạch huyết cho thấy vị trí của các tế bào lưới sợi (FRC) và mô tả đường dẫn lưu bạch huyết từ xoang dưới bao, qua các ống dẫn FRC, đến kênh quanh tĩnh mạch nội mô",
             "chapter": "2",
             "source": "Tài liệu dịch tiếng Việt — Miễn dịch học Tế bào và Phân tử (Abbas 11e)."
-          },
-          {
-            "type": "paragraph",
-            "text": "được truyền đến các tế bào DC vỏ não cư trú nằm liền kề với các ống dẫn. Các tế bào DC cư trú kéo dài các nhánh giữa các tế bào lót các ống dẫn và vào bên trong lòng ống, đồng thời sử dụng các nhánh này để bắt giữ và nuốt các kháng nguyên hòa tan đã xâm nhập vào các ống dẫn. Con đường vận chuyển kháng nguyên này có thể đóng vai trò trong các phản ứng miễn dịch tế bào T ban đầu đối với một số kháng nguyên vi khuẩn, nhưng các kháng nguyên lớn hơn và Các phản ứng kéo dài đòi hỏi phải vận chuyển kháng nguyên đến hạch bạch huyết bằng các tế bào dendritic mô, như đã thảo luận trong Chương 6."
           },
           {
             "type": "paragraph",
@@ -1860,11 +1828,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Ñ Hạch bạch huyết là các cơ quan bạch huyết thứ cấp được bao bọc nằm rải rác khắp cơ thể dọc theo hệ thống bạch huyết."
-          },
-          {
-            "type": "paragraph",
-            "text": "trong đó các tế bào B và T chưa trưởng thành phản ứng với các kháng nguyên được bạch huyết thu thập từ các mô ngoại vi. Lá lách là một cơ quan có vỏ bọc nằm trong khoang bụng, nơi các tế bào máu già cỗi hoặc bị opson hóa được loại bỏ khỏi hệ tuần hoàn, và nơi các tế bào lympho phản ứng với các kháng nguyên trong máu. Các hạch bạch huyết và mô bạch huyết của lá lách được tổ chức thành các vùng tế bào B (các nang) và các vùng tế bào T. Vùng tế bào T cũng là nơi cư trú của các tế bào dendritic trưởng thành (DC), là các tế bào trình diện kháng nguyên (APC) quan trọng cho sự hoạt hóa các tế bào T non."
+            "text": "Ñ Hạch bạch huyết là các cơ quan bạch huyết thứ cấp được bao bọc nằm rải rác khắp cơ thể dọc theo hệ thống bạch huyết trong đó các tế bào B và T chưa trưởng thành phản ứng với các kháng nguyên được bạch huyết thu thập từ các mô ngoại vi. Lá lách là một cơ quan có vỏ bọc nằm trong khoang bụng, nơi các tế bào máu già cỗi hoặc bị opson hóa được loại bỏ khỏi hệ tuần hoàn, và nơi các tế bào lympho phản ứng với các kháng nguyên trong máu. Các hạch bạch huyết và mô bạch huyết của lá lách được tổ chức thành các vùng tế bào B (các nang) và các vùng tế bào T. Vùng tế bào T cũng là nơi cư trú của các tế bào dendritic trưởng thành (DC), là các tế bào trình diện kháng nguyên (APC) quan trọng cho sự hoạt hóa các tế bào T non."
           },
           {
             "type": "paragraph",
@@ -2962,11 +2926,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "BẢNG 4.2 Ví dụ về các mẫu phân tử liên quan đến tác nhân gây bệnh và các mẫu phân tử liên quan đến tổn thương Các mẫu phân tử liên quan đến mầm bệnh Axit nucleic ssRNA: virus dsRNA: virus dsRNA: viruses CpG không bị methyl hóa: virus, vi khuẩn Protein Pilin: vi khuẩn Flagellin: vi khuẩn di động LPS: vi khuẩn gram âm Lipid thành tế bào Axit lipoteichoic: vi khuẩn gram dương Carbohydrate Mannan: nấm, vi khuẩn Glucan: nấm Các mẫu phân tử liên quan đến tổn thương HSPs Protein gây ra bởi stress Mononatri urat Tinh thể Ma trận ngoại bào bị phân Các peptit proteoglycan cắt bởi enzyme protease Các thành phần ty thể Các peptide formyl hóa được tìm thấy bên ngoài ty thể ngoại bào và ATP Các protein nhân hoặc axit nucleic HMGB1 ngoại bào, được tìm thấy bên ngoài nhân tế bào. histon, dsDNA tế bào chất ATP, Adenosine triphosphate; CpG, oligonucleotide giàu cytosine-guanine; dsRNA, RNA mạch đôi; HMGB1, protein nhóm di động cao 1; HSP, protein sốc nhiệt; LPS, lipopolysaccharide; ssRNA, RNA mạch đơn."
-          },
-          {
-            "type": "paragraph",
-            "text": "bằng cách tăng cường sự hấp thụ vào thực bào hoặc bằng cách kích hoạt các cơ chế tiêu diệt ngoại bào. Các nhà miễn dịch học đề cập đến nhánh tế bào và nhánh dịch thể của hệ miễn dịch bẩm sinh, mô tả các phân tử nhận dạng liên kết với tế bào so với các phân tử nhận dạng hòa tan và các phản ứng hiệu quả mà chúng liên kết, tương tự như nhánh tế bào và nhánh dịch thể của miễn dịch thích ứng."
+            "text": "BẢNG 4.2 Ví dụ về các mẫu phân tử liên quan đến tác nhân gây bệnh và các mẫu phân tử liên quan đến tổn thương Các mẫu phân tử liên quan đến mầm bệnh Axit nucleic ssRNA: virus dsRNA: virus dsRNA: viruses CpG không bị methyl hóa: virus, vi khuẩn Protein Pilin: vi khuẩn Flagellin: vi khuẩn di động LPS: vi khuẩn gram âm Lipid thành tế bào Axit lipoteichoic: vi khuẩn gram dương Carbohydrate Mannan: nấm, vi khuẩn Glucan: nấm Các mẫu phân tử liên quan đến tổn thương HSPs Protein gây ra bởi stress Mononatri urat Tinh thể Ma trận ngoại bào bị phân Các peptit proteoglycan cắt bởi enzyme protease Các thành phần ty thể Các peptide formyl hóa được tìm thấy bên ngoài ty thể ngoại bào và ATP Các protein nhân hoặc axit nucleic HMGB1 ngoại bào, được tìm thấy bên ngoài nhân tế bào. histon, dsDNA tế bào chất ATP, Adenosine triphosphate; CpG, oligonucleotide giàu cytosine-guanine; dsRNA, RNA mạch đôi; HMGB1, protein nhóm di động cao 1; HSP, protein sốc nhiệt; LPS, lipopolysaccharide; ssRNA, RNA mạch đơn bằng cách tăng cường sự hấp thụ vào thực bào hoặc bằng cách kích hoạt các cơ chế tiêu diệt ngoại bào. Các nhà miễn dịch học đề cập đến nhánh tế bào và nhánh dịch thể của hệ miễn dịch bẩm sinh, mô tả các phân tử nhận dạng liên kết với tế bào so với các phân tử nhận dạng hòa tan và các phản ứng hiệu quả mà chúng liên kết, tương tự như nhánh tế bào và nhánh dịch thể của miễn dịch thích ứng."
           },
           {
             "type": "paragraph",
@@ -3787,10 +3747,6 @@ window.BOOK_CHAPTERS = [
         "blocks": [
           {
             "type": "paragraph",
-            "text": "of ILCs."
-          },
-          {
-            "type": "paragraph",
             "text": "RORít."
           },
           {
@@ -3887,11 +3843,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Trong giai đoạn đầu của nhiễm virus, tế bào NK được tăng sinh và hoạt hóa nhờ nhận diện các phối tử hoạt hóa trên tế bào bị nhiễm và bởi các cytokine IL-12 và IL-15, và chúng tiêu diệt các tế bào bị nhiễm trước khi các tế bào CTL đặc hiệu kháng nguyên có thể hoạt động hoàn toàn, thường mất từ 5 đến 7 ngày. Tế bào NK cũng có thể đóng vai trò quan trọng ở giai đoạn sau của nhiễm virus bằng cách tiêu diệt các tế bào bị nhiễm đã thoát khỏi sự tấn công miễn dịch qua trung gian của CTL bằng cách giảm biểu hiện phức hợp tương thích mô chính lớp I (MHC-I)."
-          },
-          {
-            "type": "paragraph",
-            "text": "các phân tử. Một số khối u, đặc biệt là các khối u có nguồn gốc tạo máu, là mục tiêu của tế bào NK vì các tế bào khối u tăng cường sản sinh các phối tử để kích hoạt thụ thể NK và không biểu hiện mức độ hoặc loại phân tử MHC-I bình thường, điều này ức chế sự hoạt hóa tế bào NK, sẽ được thảo luận sau. IFN-γ do tế bào NK tiết ra làm tăng khả năng tiêu diệt vi khuẩn bị thực bào của đại thực bào, tương tự như IFN-γ do tế bào T sản sinh (xem Chương 10)."
+            "text": "Trong giai đoạn đầu của nhiễm virus, tế bào NK được tăng sinh và hoạt hóa nhờ nhận diện các phối tử hoạt hóa trên tế bào bị nhiễm và bởi các cytokine IL-12 và IL-15, và chúng tiêu diệt các tế bào bị nhiễm trước khi các tế bào CTL đặc hiệu kháng nguyên có thể hoạt động hoàn toàn, thường mất từ 5 đến 7 ngày. Tế bào NK cũng có thể đóng vai trò quan trọng ở giai đoạn sau của nhiễm virus bằng cách tiêu diệt các tế bào bị nhiễm đã thoát khỏi sự tấn công miễn dịch qua trung gian của CTL bằng cách giảm biểu hiện phức hợp tương thích mô chính lớp I (MHC-I) các phân tử. Một số khối u, đặc biệt là các khối u có nguồn gốc tạo máu, là mục tiêu của tế bào NK vì các tế bào khối u tăng cường sản sinh các phối tử để kích hoạt thụ thể NK và không biểu hiện mức độ hoặc loại phân tử MHC-I bình thường, điều này ức chế sự hoạt hóa tế bào NK, sẽ được thảo luận sau. IFN-γ do tế bào NK tiết ra làm tăng khả năng tiêu diệt vi khuẩn bị thực bào của đại thực bào, tương tự như IFN-γ do tế bào T sản sinh (xem Chương 10)."
           },
           {
             "type": "paragraph",
@@ -4206,7 +4158,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "N-Acetylglucosamine trên thành tế bào vi khuẩn"
+            "text": "N-Acetylglucosamine trên thành tế bào vi khuẩn các tế bào. CRP, SAP và PTX3 đều kích hoạt con đường bổ thể cổ điển bằng cách liên kết với C1q. Nồng độ CRP trong huyết tương ở người khỏe mạnh rất thấp nhưng có thể tăng lên đến 1000 lần trong các trường hợp nhiễm trùng và phản ứng với các tác nhân gây viêm khác. Mức CRP tăng cao là do sự tổng hợp tăng lên của các tế bào gan được kích thích bởi các cytokine IL-6, IL-1 và TNF, được sản sinh bởi các tế bào thực bào và tế bào dendritic (DC) như một phần của phản ứng miễn dịch bẩm sinh đối với nhiễm trùng hoặc tổn thương."
           },
           {
             "type": "image",
@@ -4217,10 +4169,6 @@ window.BOOK_CHAPTERS = [
             "caption": "Hình 4.13 C1, lectin liên kết mannose và ficolin. Ba protein lục giác đồng nhất này đều có thể khởi phát hoạt hóa bổ thể khi liên kết với các phối tử của chúng trên bề mặt tế bào. Đầu hình cầu giống lectin loại C (H) ở cuối cuống giống collagen trong protein C",
             "chapter": "4",
             "source": "Tài liệu dịch tiếng Việt — Miễn dịch học Tế bào và Phân tử (Abbas 11e)."
-          },
-          {
-            "type": "paragraph",
-            "text": "các tế bào. CRP, SAP và PTX3 đều kích hoạt con đường bổ thể cổ điển bằng cách liên kết với C1q. Nồng độ CRP trong huyết tương ở người khỏe mạnh rất thấp nhưng có thể tăng lên đến 1000 lần trong các trường hợp nhiễm trùng và phản ứng với các tác nhân gây viêm khác. Mức CRP tăng cao là do sự tổng hợp tăng lên của các tế bào gan được kích thích bởi các cytokine IL-6, IL-1 và TNF, được sản sinh bởi các tế bào thực bào và tế bào dendritic (DC) như một phần của phản ứng miễn dịch bẩm sinh đối với nhiễm trùng hoặc tổn thương."
           },
           {
             "type": "paragraph",
@@ -4782,11 +4730,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Interferon loại I (IFN I) kích hoạt sự biểu hiện của một số gen mã hóa protein giúp tế bào kháng lại sự nhiễm virus, được gọi là trạng thái kháng virus (Hình 4.19). Một số gen được kích hoạt bởi IFN I này mã hóa các protein ngăn chặn quá trình phiên mã và dịch mã gen virus. Ví dụ, protein kinase serine/threonine hoạt hóa bởi RNA sợi đôi (PKR) ngăn chặn các sự kiện phiên mã và dịch mã của virus; 2,5-oligoadenylate synthetase và RNase L thúc đẩy sự phân hủy RNA virus. Các protein được kích hoạt bởi interferon với các trình tự lặp lại tetratrico-peptide (IFIT) ức chế quá trình dịch mã protein virus bằng cách liên kết với phức hợp khởi đầu dịch mã yếu tố khởi đầu eukaryotic 3 (eIF3). IFIT cũng liên kết với các motif 5′-triphosphate không có mũ của virus RNA, do đó ngăn chặn quá trình này. Production of"
-          },
-          {
-            "type": "paragraph",
-            "text": "của các enzyme đó ngăn chặn sự nhân lên của virus IFN loại I Type I IFN IFN receptor Nhiễm virus Không bị nhiễm bệnh tế bào tế bào"
+            "text": "Interferon loại I (IFN I) kích hoạt sự biểu hiện của một số gen mã hóa protein giúp tế bào kháng lại sự nhiễm virus, được gọi là trạng thái kháng virus (Hình 4.19). Một số gen được kích hoạt bởi IFN I này mã hóa các protein ngăn chặn quá trình phiên mã và dịch mã gen virus. Ví dụ, protein kinase serine/threonine hoạt hóa bởi RNA sợi đôi (PKR) ngăn chặn các sự kiện phiên mã và dịch mã của virus; 2,5-oligoadenylate synthetase và RNase L thúc đẩy sự phân hủy RNA virus. Các protein được kích hoạt bởi interferon với các trình tự lặp lại tetratrico-peptide (IFIT) ức chế quá trình dịch mã protein virus bằng cách liên kết với phức hợp khởi đầu dịch mã yếu tố khởi đầu eukaryotic 3 (eIF3). IFIT cũng liên kết với các motif 5′-triphosphate không có mũ của virus RNA, do đó ngăn chặn quá trình này. Production of của các enzyme đó ngăn chặn sự nhân lên của virus IFN loại I Type I IFN IFN receptor Nhiễm virus Không bị nhiễm bệnh tế bào tế bào"
           },
           {
             "type": "subheading",
@@ -4972,11 +4916,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Các phân tử tác động hòa tan của hệ miễn dịch bẩm sinh được tìm thấy trong huyết tương và bao gồm pentraxin (ví dụ: protein phản ứng C [CRP]), collectin (ví dụ: lectin liên kết mannose [MBL]) và ficolin. Các phân tử này liên kết với vi khuẩn."
-          },
-          {
-            "type": "paragraph",
-            "text": "các phối tử và tăng cường quá trình thanh thải thông qua các cơ chế phụ thuộc bổ thể và không phụ thuộc bổ thể. Tế bào lympho bẩm sinh là những tế bào có hình thái và chức năng tương tự như tế bào lympho T, nhưng chúng không biểu hiện các thụ thể kháng nguyên tế bào T phân bố theo kiểu dòng vô tính. Ba phân nhóm của ILC tiết ra cùng các cytokine như tế bào T hỗ trợ Th1, Th2 và Th17. Tế bào NK có liên quan đến tế bào ILC và có chức năng gây độc tế bào, tiết ra interferon-γ (IFN-γ), tương tự như tế bào lympho T gây độc tế bào (CTL)."
+            "text": "Các phân tử tác động hòa tan của hệ miễn dịch bẩm sinh được tìm thấy trong huyết tương và bao gồm pentraxin (ví dụ: protein phản ứng C [CRP]), collectin (ví dụ: lectin liên kết mannose [MBL]) và ficolin. Các phân tử này liên kết với vi khuẩn các phối tử và tăng cường quá trình thanh thải thông qua các cơ chế phụ thuộc bổ thể và không phụ thuộc bổ thể. Tế bào lympho bẩm sinh là những tế bào có hình thái và chức năng tương tự như tế bào lympho T, nhưng chúng không biểu hiện các thụ thể kháng nguyên tế bào T phân bố theo kiểu dòng vô tính. Ba phân nhóm của ILC tiết ra cùng các cytokine như tế bào T hỗ trợ Th1, Th2 và Th17. Tế bào NK có liên quan đến tế bào ILC và có chức năng gây độc tế bào, tiết ra interferon-γ (IFN-γ), tương tự như tế bào lympho T gây độc tế bào (CTL)."
           },
           {
             "type": "paragraph",
@@ -5165,7 +5105,7 @@ window.BOOK_CHAPTERS = [
             "width": 763,
             "height": 1002,
             "figureCode": "Hình 5.1",
-            "caption": "Hình 5.1 Cấu trúc của một phân tử kháng thể. (A) Sơ đồ cấu trúc của một phân tử immunoglobulin G (IgG) được tiết ra. Các vị trí gắn kháng nguyên được hình thành bởi sự sắp xếp liền kề của các miền VL và VH . Vùng C của chuỗi nặng kết thúc bằng các đoạn đuôi. V",
+            "caption": "Hình 5.1 Cấu trúc của một phân tử kháng thể. (A) Sơ đồ cấu trúc của một phân tử immunoglobulin G (IgG) được tiết ra. Các vị trí gắn kháng nguyên được hình thành bởi sự sắp xếp liền kề của các miền VL và VH. Vùng C của chuỗi nặng kết thúc bằng các đoạn đuôi. V",
             "chapter": "5",
             "source": "Tài liệu dịch tiếng Việt — Miễn dịch học Tế bào và Phân tử (Abbas 11e)."
           },
@@ -5296,7 +5236,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Variability 0 10 20 30 40 50 60 70 80 90 100 110 Dư lượng # B 96 N CDR3 47 42 CDR1 70 53 CDR2 112 15"
+            "text": "Variability 0 10 20 30 40 50 60 70 80 90 100 110 Dư lượng # B 96 N CDR3 47 42 CDR1 70 53 CDR2 112 15 một phân tử kháng thể, ba vùng siêu biến đổi của VL Miền VH và ba vùng siêu biến đổi của miền VH được kết hợp với nhau để tạo ra bề mặt liên kết kháng nguyên. Các vòng siêu biến đổi có thể được hình dung giống như những ngón tay nhô ra từ mỗi miền biến đổi, với ba ngón tay từ... B A CDRs Kháng nguyên Kháng nguyên"
           },
           {
             "type": "image",
@@ -5307,10 +5247,6 @@ window.BOOK_CHAPTERS = [
             "caption": "Hình 5.5 Các vùng siêu biến đổi trong phân tử immunoglobulin (Ig). (A) Các đường thẳng đứng mô tả mức độ biến đổi, được định nghĩa là số lượng khác biệt trong mỗi gốc axit amin giữa các chuỗi nhẹ Ig được giải trình tự độc lập khác nhau, được vẽ biểu đồ so với",
             "chapter": "5",
             "source": "Tài liệu dịch tiếng Việt — Miễn dịch học Tế bào và Phân tử (Abbas 11e)."
-          },
-          {
-            "type": "paragraph",
-            "text": "một phân tử kháng thể, ba vùng siêu biến đổi của VL Miền VH và ba vùng siêu biến đổi của miền VH được kết hợp với nhau để tạo ra bề mặt liên kết kháng nguyên. Các vòng siêu biến đổi có thể được hình dung giống như những ngón tay nhô ra từ mỗi miền biến đổi, với ba ngón tay từ... B A CDRs Kháng nguyên Kháng nguyên"
           },
           {
             "type": "subheading",
@@ -5340,11 +5276,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Đặc điểm cấu trúc của vùng hằng định kháng thể Các phân tử kháng thể có thể được chia thành các lớp và phân lớp riêng biệt dựa trên sự khác biệt về cấu trúc của vùng C chuỗi nặng. Các lớp (còn được gọi là isotype) của các phân tử kháng thể được đặt tên là IgA, IgD, IgE, IgG và IgM (Bảng 5.2). Ở người, các lớp IgA và IgG có thể được chia nhỏ hơn nữa thành các phân lớp hoặc phân nhóm có liên quan chặt chẽ, được gọi là IgA1 và IgA2."
-          },
-          {
-            "type": "paragraph",
-            "text": "và IgG1, IgG2, IgG3, và IgG4. (Chuột, thường được sử dụng trong nghiên cứu đáp ứng miễn dịch, khác với con người ở chỗ lớp IgG được chia thành các phân lớp IgG1, IgG2a, IgG2b và IgG3; một số dòng chuột thiếu gen IgG2a nhưng lại sản sinh ra một phân lớp liên quan gọi là IgG2c.) Vùng C của chuỗi nặng của tất cả các phân tử kháng thể thuộc cùng một lớp hoặc phân lớp về cơ bản đều có cùng trình tự axit amin. Trình tự này khác nhau ở các kháng thể thuộc các lớp hoặc phân lớp khác."
+            "text": "Đặc điểm cấu trúc của vùng hằng định kháng thể Các phân tử kháng thể có thể được chia thành các lớp và phân lớp riêng biệt dựa trên sự khác biệt về cấu trúc của vùng C chuỗi nặng. Các lớp (còn được gọi là isotype) của các phân tử kháng thể được đặt tên là IgA, IgD, IgE, IgG và IgM (Bảng 5.2). Ở người, các lớp IgA và IgG có thể được chia nhỏ hơn nữa thành các phân lớp hoặc phân nhóm có liên quan chặt chẽ, được gọi là IgA1 và IgA2 và IgG1, IgG2, IgG3, và IgG4. (Chuột, thường được sử dụng trong nghiên cứu đáp ứng miễn dịch, khác với con người ở chỗ lớp IgG được chia thành các phân lớp IgG1, IgG2a, IgG2b và IgG3; một số dòng chuột thiếu gen IgG2a nhưng lại sản sinh ra một phân lớp liên quan gọi là IgG2c.) Vùng C của chuỗi nặng của tất cả các phân tử kháng thể thuộc cùng một lớp hoặc phân lớp về cơ bản đều có cùng trình tự axit amin. Trình tự này khác nhau ở các kháng thể thuộc các lớp hoặc phân lớp khác."
           },
           {
             "type": "paragraph",
@@ -5352,11 +5284,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "BẢNG 5.2 Các loại kháng thể ở người (các isotype) Huyết tương Nồng độ (mg/mL) Lớp Kháng thể Lớp con (Chuỗi H) Thời gian bán rã (Ngày) IgA IgA1,2 (α1 hoặc α2) 3.5 6 Chủ yếu là Được tiết ra Chức năng và hoạt động Hình thức Miễn dịch niêm mạc CÜ1 dạng dimer; cũng vậy monome, trime C2 C3 Chuỗi J IgD Không có (δ) Dấu vết 3 Monomer thụ thể kháng nguyên tế bào B C1 IgE Không có (ε) 0,05 2 Monomer IgG IgG1–4 (γ1, γ2, 13,5 23 Monomer γ3 hoặc γ4) C1 IgM Không có (µ) 1,5 5 Pentamer Chức năng tác động của kháng thể được thảo luận chi tiết trong Chương 13. Ig, Globulin miễn dịch."
-          },
-          {
-            "type": "paragraph",
-            "text": "có thể được chỉ định cụ thể hơn (ví dụ: Cγ1, Cγ2 cho các loại IgG khác nhau)."
+            "text": "BẢNG 5.2 Các loại kháng thể ở người (các isotype) Huyết tương Nồng độ (mg/mL) Lớp Kháng thể Lớp con (Chuỗi H) Thời gian bán rã (Ngày) IgA IgA1,2 (α1 hoặc α2) 3.5 6 Chủ yếu là Được tiết ra Chức năng và hoạt động Hình thức Miễn dịch niêm mạc CÜ1 dạng dimer; cũng vậy monome, trime C2 C3 Chuỗi J IgD Không có (δ) Dấu vết 3 Monomer thụ thể kháng nguyên tế bào B C1 IgE Không có (ε) 0,05 2 Monomer IgG IgG1–4 (γ1, γ2, 13,5 23 Monomer γ3 hoặc γ4) C1 IgM Không có (µ) 1,5 5 Pentamer Chức năng tác động của kháng thể được thảo luận chi tiết trong Chương 13. Ig, Globulin miễn dịch có thể được chỉ định cụ thể hơn (ví dụ: Cγ1, Cγ2 cho các loại IgG khác nhau)."
           },
           {
             "type": "paragraph",
@@ -5463,11 +5391,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Chẩn đoán miễn dịch. Việc chẩn đoán nhiều bệnh truyền nhiễm và bệnh toàn thân dựa trên việc phát hiện các kháng nguyên đặc hiệu."
-          },
-          {
-            "type": "paragraph",
-            "text": "hoặc kháng thể trong máu, nước tiểu hoặc mô bằng cách sử dụng kháng thể đơn dòng trong các xét nghiệm miễn dịch (xem Phụ lục III)."
+            "text": "Chẩn đoán miễn dịch. Việc chẩn đoán nhiều bệnh truyền nhiễm và bệnh toàn thân dựa trên việc phát hiện các kháng nguyên đặc hiệu hoặc kháng thể trong máu, nước tiểu hoặc mô bằng cách sử dụng kháng thể đơn dòng trong các xét nghiệm miễn dịch (xem Phụ lục III)."
           },
           {
             "type": "bullet",
@@ -5854,7 +5778,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Ý nghĩa chức năng: Những thay đổi trong cấu trúc kháng thể Antigen recognition Bộ phận tác động các hàm Increased Không thay đổi ái lực IgE IgM IgG Mỗi loại đồng phân phục vụ một bộ khác Không thay đổi của tác nhân các hàm IgA Change from B-cell receptor Không thay đổi function to effector function"
+            "text": "Ý nghĩa chức năng: Những thay đổi trong cấu trúc kháng thể Antigen recognition Bộ phận tác động các hàm Increased Không thay đổi ái lực IgE IgM IgG Mỗi loại đồng phân phục vụ một bộ khác Không thay đổi của tác nhân các hàm IgA Change from B-cell receptor Không thay đổi function to effector function hướng tới việc loại bỏ các kháng nguyên được kháng thể nhận diện và đảm bảo rằng các kháng thể tự do lưu hành không kích hoạt các phản ứng gây hại một cách không phù hợp và nguy hiểm."
           },
           {
             "type": "image",
@@ -5865,10 +5789,6 @@ window.BOOK_CHAPTERS = [
             "caption": "Hình 5.16. Những thay đổi trong cấu trúc kháng thể trong quá trình đáp ứng miễn dịch dịch thể. Hình minh họa mô tả những thay đổi trong cấu trúc của kháng thể có thể được tạo ra bởi các tế bào B hoạt hóa (một dòng tế bào) và những thay đổi liên quan đến chức n",
             "chapter": "5",
             "source": "Tài liệu dịch tiếng Việt — Miễn dịch học Tế bào và Phân tử (Abbas 11e)."
-          },
-          {
-            "type": "paragraph",
-            "text": "hướng tới việc loại bỏ các kháng nguyên được kháng thể nhận diện và đảm bảo rằng các kháng thể tự do lưu hành không kích hoạt các phản ứng gây hại một cách không phù hợp và nguy hiểm."
           },
           {
             "type": "paragraph",
@@ -6398,11 +6318,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Các protein đa hình được nhận diện bởi các kháng thể này được gọi là kháng nguyên bạch cầu người (HLA) (bạch cầu vì các kháng thể được thử nghiệm bằng cách liên kết với bạch cầu của các cá thể khác, và kháng nguyên vì các phân tử được nhận diện bởi kháng thể). Các phân tích tiếp theo cho thấy rằng, tương tự như ở chuột, sự di truyền của các gen mã hóa các kháng nguyên HLA cụ thể là yếu tố quyết định chính đến sự chấp nhận hoặc ghép tạng."
-          },
-          {
-            "type": "paragraph",
-            "text": "sự từ chối (xem Chương 17). Các nghiên cứu sinh hóa đã cho kết quả khả quan rằng các protein được mã hóa trong locus H-2 của chuột và các protein HLA được xác định ở người có cấu trúc giống hệt nhau. Từ những kết quả này, người ta đi đến kết luận rằng các gen đa hình quyết định số phận của các mô được ghép có mặt ở tất cả các loài động vật có vú và tương đồng với các gen H-2 được xác định lần đầu tiên ở chuột; chúng được gọi là gen MHC. Các gen đa hình khác góp phần gây ra hiện tượng thải ghép ở mức độ thấp hơn được gọi là gen tương thích mô thứ yếu; chúng ta sẽ quay lại với những gen này trong Chương 17, khi thảo luận về miễn dịch học cấy ghép."
+            "text": "Các protein đa hình được nhận diện bởi các kháng thể này được gọi là kháng nguyên bạch cầu người (HLA) (bạch cầu vì các kháng thể được thử nghiệm bằng cách liên kết với bạch cầu của các cá thể khác, và kháng nguyên vì các phân tử được nhận diện bởi kháng thể). Các phân tích tiếp theo cho thấy rằng, tương tự như ở chuột, sự di truyền của các gen mã hóa các kháng nguyên HLA cụ thể là yếu tố quyết định chính đến sự chấp nhận hoặc ghép tạng sự từ chối (xem Chương 17). Các nghiên cứu sinh hóa đã cho kết quả khả quan rằng các protein được mã hóa trong locus H-2 của chuột và các protein HLA được xác định ở người có cấu trúc giống hệt nhau. Từ những kết quả này, người ta đi đến kết luận rằng các gen đa hình quyết định số phận của các mô được ghép có mặt ở tất cả các loài động vật có vú và tương đồng với các gen H-2 được xác định lần đầu tiên ở chuột; chúng được gọi là gen MHC. Các gen đa hình khác góp phần gây ra hiện tượng thải ghép ở mức độ thấp hơn được gọi là gen tương thích mô thứ yếu; chúng ta sẽ quay lại với những gen này trong Chương 17, khi thảo luận về miễn dịch học cấy ghép."
           },
           {
             "type": "paragraph",
@@ -7078,11 +6994,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Trình diện chéo các kháng nguyên nội bào cho tế bào T CD8+ Một số tế bào tua gai có thể trình diện các kháng nguyên đã được hấp thụ trên các phân tử MHC-I cho tế bào lympho T CD8+. Phản ứng ban đầu của tế bào T CD8+ chưa biệt hóa, tương tự như tế bào CD4+, đòi hỏi các kháng nguyên phải được trình diện bởi các tế bào tua gai trưởng thành trong các hạch bạch huyết mà các tế bào T chưa biệt hóa lưu thông qua đó. Tuy nhiên, nhiều loại virus chỉ có thể lây nhiễm các loại tế bào cụ thể trong các mô khác nhau chứ không phải tế bào tua gai, và các tế bào mô bị nhiễm bệnh này có thể không có khả năng di chuyển đến hạch bạch huyết."
-          },
-          {
-            "type": "paragraph",
-            "text": "các hạch bạch huyết hoặc tạo ra tất cả các tín hiệu cần thiết để khởi phát quá trình hoạt hóa tế bào T. Tương tự, khối u phát sinh từ nhiều loại tế bào khác nhau và phải được các tế bào dendritic (DC) trình diện cho các tế bào T CD8+ chưa trưởng thành trong các hạch bạch huyết. Nhiều tế bào dendritic (DC) thông thường (và các loại tế bào khác) có khả năng nuốt các tế bào chủ bị nhiễm bệnh, tế bào khối u chết, vi khuẩn, và kháng nguyên vi khuẩn và khối u, sau đó vận chuyển các kháng nguyên đã nuốt từ các túi thực bào vào bào tương, nơi chúng được xử lý bởi proteasome."
+            "text": "Trình diện chéo các kháng nguyên nội bào cho tế bào T CD8+ Một số tế bào tua gai có thể trình diện các kháng nguyên đã được hấp thụ trên các phân tử MHC-I cho tế bào lympho T CD8+. Phản ứng ban đầu của tế bào T CD8+ chưa biệt hóa, tương tự như tế bào CD4+, đòi hỏi các kháng nguyên phải được trình diện bởi các tế bào tua gai trưởng thành trong các hạch bạch huyết mà các tế bào T chưa biệt hóa lưu thông qua đó. Tuy nhiên, nhiều loại virus chỉ có thể lây nhiễm các loại tế bào cụ thể trong các mô khác nhau chứ không phải tế bào tua gai, và các tế bào mô bị nhiễm bệnh này có thể không có khả năng di chuyển đến hạch bạch huyết các hạch bạch huyết hoặc tạo ra tất cả các tín hiệu cần thiết để khởi phát quá trình hoạt hóa tế bào T. Tương tự, khối u phát sinh từ nhiều loại tế bào khác nhau và phải được các tế bào dendritic (DC) trình diện cho các tế bào T CD8+ chưa trưởng thành trong các hạch bạch huyết. Nhiều tế bào dendritic (DC) thông thường (và các loại tế bào khác) có khả năng nuốt các tế bào chủ bị nhiễm bệnh, tế bào khối u chết, vi khuẩn, và kháng nguyên vi khuẩn và khối u, sau đó vận chuyển các kháng nguyên đã nuốt từ các túi thực bào vào bào tương, nơi chúng được xử lý bởi proteasome."
           },
           {
             "type": "paragraph",
@@ -7195,7 +7107,7 @@ window.BOOK_CHAPTERS = [
             "width": 1047,
             "height": 487,
             "figureCode": "Hình 6.16",
-            "caption": "Hình 6.16 Chức năng của chuỗi bất biến liên kết với phức hợp tương thích mô chính (MHC) lớp II (Ii ) và kháng nguyên bạch cầu người (HLA) DM. MHC-II với Ii liên kết , hoặc peptide Ii liên kết với lớp II (CLIP), được vận chuyển vào các thể nội bào muộn và lysos",
+            "caption": "Hình 6.16 Chức năng của chuỗi bất biến liên kết với phức hợp tương thích mô chính (MHC) lớp II (Ii ) và kháng nguyên bạch cầu người (HLA) DM. MHC-II với Ii liên kết, hoặc peptide Ii liên kết với lớp II (CLIP), được vận chuyển vào các thể nội bào muộn và lysos",
             "chapter": "6",
             "source": "Tài liệu dịch tiếng Việt — Miễn dịch học Tế bào và Phân tử (Abbas 11e)."
           },
@@ -7294,7 +7206,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Chúng được gọi là các epitope hoặc yếu tố quyết định miễn dịch trội. Các protease tham gia vào quá trình xử lý kháng nguyên tạo ra nhiều loại peptide từ protein tự nhiên, và chỉ một số peptide trong số này sở hữu các đặc điểm cho phép chúng liên kết với các phân tử MHC có trong cơ thể cá thể và do đó là các peptide miễn dịch trội (Hình 6.18). Việc xác định các epitope miễn dịch trội của kháng nguyên có thể hữu ích trong việc thiết kế Internalization Antigen processing of antigen into APC CD4+ Epitope Tế bào T Nhiều năng chi phối miễn dịch"
+            "text": "Chúng được gọi là các epitope hoặc yếu tố quyết định miễn dịch trội. Các protease tham gia vào quá trình xử lý kháng nguyên tạo ra nhiều loại peptide từ protein tự nhiên, và chỉ một số peptide trong số này sở hữu các đặc điểm cho phép chúng liên kết với các phân tử MHC có trong cơ thể cá thể và do đó là các peptide miễn dịch trội (Hình 6.18). Việc xác định các epitope miễn dịch trội của kháng nguyên có thể hữu ích trong việc thiết kế Internalization Antigen processing of antigen into APC CD4+ Epitope Tế bào T Nhiều năng chi phối miễn dịch vắc-xin. Ví dụ, một protein virus có thể được phân tích để tìm sự hiện diện của các chuỗi axit amin tạo thành các epitope có khả năng liên kết với các phân tử MHC của một cá thể với ái lực cao. Các phân tích như vậy có thể được thực hiện bằng thực nghiệm hoặc trên máy tính. Các peptide tổng hợp chứa các epitope này có thể là vắc-xin hiệu quả để tạo ra phản ứng tế bào T chống lại các peptide virus được biểu hiện trong tế bào bị nhiễm bệnh. Tương tự, các peptide được tạo ra bởi các gen đột biến trong bệnh ung thư được phân tích về khả năng liên kết với các phân tử MHC-I ở mỗi bệnh nhân ung thư."
           },
           {
             "type": "image",
@@ -7305,10 +7217,6 @@ window.BOOK_CHAPTERS = [
             "caption": "Hình 6.18 Tính ưu thế miễn dịch của peptit. Các kháng nguyên protein được xử lý để tạo ra nhiều peptit; peptit ưu thế miễn dịch là những peptit liên kết tốt nhất với các phân tử phức hợp tương thích mô chính (MHC) lớp I và MHC-II hiện có. Hình minh họa cho thấ",
             "chapter": "6",
             "source": "Tài liệu dịch tiếng Việt — Miễn dịch học Tế bào và Phân tử (Abbas 11e)."
-          },
-          {
-            "type": "paragraph",
-            "text": "vắc-xin. Ví dụ, một protein virus có thể được phân tích để tìm sự hiện diện của các chuỗi axit amin tạo thành các epitope có khả năng liên kết với các phân tử MHC của một cá thể với ái lực cao. Các phân tích như vậy có thể được thực hiện bằng thực nghiệm hoặc trên máy tính. Các peptide tổng hợp chứa các epitope này có thể là vắc-xin hiệu quả để tạo ra phản ứng tế bào T chống lại các peptide virus được biểu hiện trong tế bào bị nhiễm bệnh. Tương tự, các peptide được tạo ra bởi các gen đột biến trong bệnh ung thư được phân tích về khả năng liên kết với các phân tử MHC-I ở mỗi bệnh nhân ung thư."
           },
           {
             "type": "paragraph",
@@ -7721,11 +7629,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Do đó, sự phosphoryl hóa tyrosine của adaptor có thể dẫn đến việc tyrosine kinase và PI3-kinase nằm cạnh nhau, dẫn đến sự phosphoryl hóa và hoạt hóa PI3-kinase. Do đó, quá trình truyền tín hiệu có thể được hình dung như một hiện tượng mạng lưới xã hội. Một tín hiệu ban đầu (ví dụ: phosphoryl hóa tyrosine) dẫn đến việc các protein được đưa lại gần nhau tại các trung tâm được chỉ định (adaptor), dẫn đến sự hoạt hóa."
-          },
-          {
-            "type": "paragraph",
-            "text": "bao gồm các enzyme cụ thể có thể ảnh hưởng đến vị trí trong nhân hoặc hoạt động của các yếu tố phiên mã hạ nguồn cụ thể, hoặc gây ra các sự kiện tế bào khác, chẳng hạn như sự trùng hợp actin."
+            "text": "Do đó, sự phosphoryl hóa tyrosine của adaptor có thể dẫn đến việc tyrosine kinase và PI3-kinase nằm cạnh nhau, dẫn đến sự phosphoryl hóa và hoạt hóa PI3-kinase. Do đó, quá trình truyền tín hiệu có thể được hình dung như một hiện tượng mạng lưới xã hội. Một tín hiệu ban đầu (ví dụ: phosphoryl hóa tyrosine) dẫn đến việc các protein được đưa lại gần nhau tại các trung tâm được chỉ định (adaptor), dẫn đến sự hoạt hóa bao gồm các enzyme cụ thể có thể ảnh hưởng đến vị trí trong nhân hoặc hoạt động của các yếu tố phiên mã hạ nguồn cụ thể, hoặc gây ra các sự kiện tế bào khác, chẳng hạn như sự trùng hợp actin."
           },
           {
             "type": "paragraph",
@@ -7976,7 +7880,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Ngoài ra, sự nhận diện phức hợp peptide-MHC bởi TCR có thể gây ra sự thay đổi cấu trúc trong TCR, khiến các ITAM liên kết với chuỗi CD3 hoặc ζ được liên kết. TCR Ü á CD3 è CD3 Immunoreceptor tyrosine-based activation motif Disulfide bond"
+            "text": "Ngoài ra, sự nhận diện phức hợp peptide-MHC bởi TCR có thể gây ra sự thay đổi cấu trúc trong TCR, khiến các ITAM liên kết với chuỗi CD3 hoặc ζ được liên kết. TCR Ü á CD3 è CD3 Immunoreceptor tyrosine-based activation motif Disulfide bond có thể được phosphoryl hóa tyrosine bởi các kinase thuộc họ SRC liên kết với thụ thể đồng vận."
           },
           {
             "type": "image",
@@ -7987,10 +7891,6 @@ window.BOOK_CHAPTERS = [
             "caption": "Hình 7.8 Các thành phần của phức hợp TCR. Phức hợp TCR của tế bào T giới hạn MHC bao gồm αβ TCR liên kết không cộng hóa trị với các protein CD3 và ζ. Sự liên kết giữa các protein này được trung gian bởi các gốc tích điện trong vùng xuyên màng của chúng (không",
             "chapter": "7",
             "source": "Tài liệu dịch tiếng Việt — Miễn dịch học Tế bào và Phân tử (Abbas 11e)."
-          },
-          {
-            "type": "paragraph",
-            "text": "có thể được phosphoryl hóa tyrosine bởi các kinase thuộc họ SRC liên kết với thụ thể đồng vận."
           },
           {
             "type": "paragraph",
@@ -8614,7 +8514,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Vùng SH2 chứa tyrosin phosphatase Gia đình SRC kinase Tyrosine phosphorylated substrates P P Đã khử phosphoryl chất nền P Ức chế tín hiệu thụ thể miễn dịch"
+            "text": "Vùng SH2 chứa tyrosin phosphatase Gia đình SRC kinase Tyrosine phosphorylated substrates P P Đã khử phosphoryl chất nền P Ức chế tín hiệu thụ thể miễn dịch các phosphatase chứa miền SH2 và do đó làm suy yếu tín hiệu theo cách tương tự nhau (Hình 7.20). Các gốc tyrosine trên ITIM của các thụ thể này có thể được phosphoryl hóa bởi các kinase thuộc họ SRC liên quan đến hoạt hóa tế bào lympho và, như đã mô tả trước đó, tuyển dụng các phosphatase tyrosine chứa miền SH2 như SHP1 và SHP2 và phosphatase inositol chứa miền SH2 SHIP. SHP1 và SHP2 làm suy yếu tyrosine kinase– Quá trình này khởi phát tín hiệu từ các thụ thể kích hoạt trong tế bào NK cũng như từ BCR và TCR trong tế bào B và T tương ứng."
           },
           {
             "type": "image",
@@ -8628,19 +8528,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "các phosphatase chứa miền SH2 và do đó làm suy yếu tín hiệu theo cách tương tự nhau (Hình 7.20). Các gốc tyrosine trên ITIM của các thụ thể này có thể được phosphoryl hóa bởi các kinase thuộc họ SRC liên quan đến hoạt hóa tế bào lympho và, như đã mô tả trước đó, tuyển dụng các phosphatase tyrosine chứa miền SH2 như SHP1 và SHP2 và phosphatase inositol chứa miền SH2 SHIP. SHP1 và SHP2 làm suy yếu tyrosine kinase– Quá trình này khởi phát tín hiệu từ các thụ thể kích hoạt trong tế bào NK cũng như từ BCR và TCR trong tế bào B và T tương ứng."
-          },
-          {
-            "type": "paragraph",
             "text": "SHIP loại bỏ các nhóm phosphate khỏi PIP3, như đã mô tả trước đó, và do đó ức chế hoạt động của PI3-kinase trong tế bào lympho B và T, tế bào NK và một số tế bào tủy. Trong tế bào NK, các thụ thể ức chế được gọi là thụ thể immunoglobulin của tế bào diệt (KIR) (xem Chương 4) chứa các miền Ig ngoại bào có thể nhận biết các phân tử HLA lớp I; một tập hợp con của các thụ thể này chứa các mô típ ITIM trong bào tương. CD94/ Thụ thể ức chế NKG2A liên kết với một phân tử MHC lớp I không điển hình gọi là HLA-E, và chuỗi NKG2A của dimer này chứa các motif ITIM trong bào tương."
           },
           {
             "type": "paragraph",
-            "text": "Các thụ thể ức chế chính của tế bào T là các protein thuộc họ CD28. Chúng còn được gọi là chất ức chế đồng thời, để phân biệt với chất kích thích đồng thời. Một trong số đó, CTLA-4 (CD152), có ái lực cao hơn CD28 đối với protein B7 và là chất ức chế cạnh tranh của tương tác B7-CD28. Nó ức chế các phản ứng miễn dịch chủ yếu bằng cách ngăn chặn và loại bỏ các phân tử B7 khỏi tế bào trình diện kháng nguyên (APC), là các phối tử cho thụ thể hoạt hóa CD28, chứ không phải là các thụ thể kích thích đồng thời."
-          },
-          {
-            "type": "paragraph",
-            "text": "bằng cách truyền các tín hiệu sinh hóa ức chế (xem Chương 9). Một thụ thể ức chế khác cùng họ là PD-1 (protein gây chết tế bào theo chương trình-1); điều này cũng được thảo luận trong Chương 9. PD-1 chứa các motif ITIM và ITSM trong bào tương, cả hai đều góp phần vào quá trình truyền tín hiệu ức chế trong tế bào T. Motif ITSM, khi được phosphoryl hóa, sẽ thu hút tyrosine phosphatase SHP2, chất này ngăn chặn sự hoạt hóa tế bào T do phức hợp TCR và CD28 điều hòa. FcγRIIB là một chất làm giảm tín hiệu quan trọng trong các tế bào B được hoạt hóa cũng như trong các tế bào dendritic và đại thực bào. Nó có thể liên kết với các phức hợp miễn dịch chứa IgG thông qua các miền Ig ngoại bào, và chủ yếu tuyển dụng SHIP và đối kháng với PI3-. Tín hiệu kinase. Thụ thể này làm giảm hoạt hóa tế bào B sau khi kháng thể được sản xuất và sẽ được thảo luận chi tiết hơn trong Chương 12."
+            "text": "Các thụ thể ức chế chính của tế bào T là các protein thuộc họ CD28. Chúng còn được gọi là chất ức chế đồng thời, để phân biệt với chất kích thích đồng thời. Một trong số đó, CTLA-4 (CD152), có ái lực cao hơn CD28 đối với protein B7 và là chất ức chế cạnh tranh của tương tác B7-CD28. Nó ức chế các phản ứng miễn dịch chủ yếu bằng cách ngăn chặn và loại bỏ các phân tử B7 khỏi tế bào trình diện kháng nguyên (APC), là các phối tử cho thụ thể hoạt hóa CD28, chứ không phải là các thụ thể kích thích đồng thời bằng cách truyền các tín hiệu sinh hóa ức chế (xem Chương 9). Một thụ thể ức chế khác cùng họ là PD-1 (protein gây chết tế bào theo chương trình-1); điều này cũng được thảo luận trong Chương 9. PD-1 chứa các motif ITIM và ITSM trong bào tương, cả hai đều góp phần vào quá trình truyền tín hiệu ức chế trong tế bào T. Motif ITSM, khi được phosphoryl hóa, sẽ thu hút tyrosine phosphatase SHP2, chất này ngăn chặn sự hoạt hóa tế bào T do phức hợp TCR và CD28 điều hòa. FcγRIIB là một chất làm giảm tín hiệu quan trọng trong các tế bào B được hoạt hóa cũng như trong các tế bào dendritic và đại thực bào. Nó có thể liên kết với các phức hợp miễn dịch chứa IgG thông qua các miền Ig ngoại bào, và chủ yếu tuyển dụng SHIP và đối kháng với PI3-. Tín hiệu kinase. Thụ thể này làm giảm hoạt hóa tế bào B sau khi kháng thể được sản xuất và sẽ được thảo luận chi tiết hơn trong Chương 12."
           },
           {
             "type": "paragraph",
@@ -8688,7 +8580,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Các chuỗi này chứa một hoặc hai miền với một cặp dư lượng cysteine được bảo tồn và một đoạn peptide gần màng chứa mô típ tryptophan-serine-X- tryptophan-serine (WSXWS), trong đó X là bất kỳ axit amin nào (xem Hình 7.22A). Tính đặc hiệu của từng cytokine được xác định bởi các gốc axit amin trong vùng liên kết phối tử, các gốc này khác nhau giữa các cytokine. Recruitment of CBL-b to activated ZAP70 and CD3 chains CD3 ± ± ZAP70 CBL-b TNF và các họ thụ thể TNF Họ TNF bao gồm cả các cytokine hòa tan được tiết ra, chẳng hạn như TNF và lymphotoxin, và các phối tử gắn màng, chẳng hạn như... Monoubiquitination of ZAP70 and TCR Monoubiquitination of ZAP70 and TCR complex by CBL-b complex by CBL-b TCR P Ub P P P Degradation of ubiquitinated ZAP70 and TCR complex"
+            "text": "Các chuỗi này chứa một hoặc hai miền với một cặp dư lượng cysteine được bảo tồn và một đoạn peptide gần màng chứa mô típ tryptophan-serine-X- tryptophan-serine (WSXWS), trong đó X là bất kỳ axit amin nào (xem Hình 7.22A). Tính đặc hiệu của từng cytokine được xác định bởi các gốc axit amin trong vùng liên kết phối tử, các gốc này khác nhau giữa các cytokine. Recruitment of CBL-b to activated ZAP70 and CD3 chains CD3 ± ± ZAP70 CBL-b TNF và các họ thụ thể TNF Họ TNF bao gồm cả các cytokine hòa tan được tiết ra, chẳng hạn như TNF và lymphotoxin, và các phối tử gắn màng, chẳng hạn như... Monoubiquitination of ZAP70 and TCR Monoubiquitination of ZAP70 and TCR complex by CBL-b complex by CBL-b TCR P Ub P P P Degradation of ubiquitinated ZAP70 and TCR complex như FASL và CD40L. Cả cytokine được tiết ra và các phối tử thuộc họ TNF gắn màng đều tạo thành các homotrimer, và chúng liên kết với các thụ thể trimer đã được hình thành sẵn, là thành viên của một họ thụ thể TNF (TNFR) lớn (còn được gọi là siêu họ TNFR). Các protein TNFR có chung các miền ngoại bào giàu cysteine được bảo tồn và các cơ chế truyền tín hiệu nội bào thường kích thích biểu hiện gen, nhưng trong một số trường hợp lại gây ra apo Một số thụ thể được nghiên cứu kỹ lưỡng nhất trong họ này sẽ được thảo luận dưới đây, trong khi những thụ thể khác sẽ được mô tả trong các chương khác trong bối cảnh sinh học của chúng; các thụ thể này bao gồm các thụ thể TNF, TNFRI và TNFRII; protein CD40, FAS; thụ thể lymphotoxin; và họ thụ thể BAFF, cùng nhiều thụ thể khác."
           },
           {
             "type": "image",
@@ -8699,10 +8591,6 @@ window.BOOK_CHAPTERS = [
             "caption": "Hình 7.21 Vai trò của enzyme ubiquitin (Ub) ligase CBLb trong việc chấm dứt phản ứng tế bào T. CBLb được tuyển chọn vào phức hợp TCR, nơi nó tạo điều kiện thuận lợi cho quá trình monoubiquitination của CD3, ZAP70 và các protein khác của phức hợp TCR. Các prote",
             "chapter": "7",
             "source": "Tài liệu dịch tiếng Việt — Miễn dịch học Tế bào và Phân tử (Abbas 11e)."
-          },
-          {
-            "type": "paragraph",
-            "text": "như FASL và CD40L. Cả cytokine được tiết ra và các phối tử thuộc họ TNF gắn màng đều tạo thành các homotrimer, và chúng liên kết với các thụ thể trimer đã được hình thành sẵn, là thành viên của một họ thụ thể TNF (TNFR) lớn (còn được gọi là siêu họ TNFR). Các protein TNFR có chung các miền ngoại bào giàu cysteine được bảo tồn và các cơ chế truyền tín hiệu nội bào thường kích thích biểu hiện gen, nhưng trong một số trường hợp lại gây ra apo Một số thụ thể được nghiên cứu kỹ lưỡng nhất trong họ này sẽ được thảo luận dưới đây, trong khi những thụ thể khác sẽ được mô tả trong các chương khác trong bối cảnh sinh học của chúng; các thụ thể này bao gồm các thụ thể TNF, TNFRI và TNFRII; protein CD40, FAS; thụ thể lymphotoxin; và họ thụ thể BAFF, cùng nhiều thụ thể khác."
           },
           {
             "type": "paragraph",
@@ -8738,10 +8626,6 @@ window.BOOK_CHAPTERS = [
           {
             "type": "subheading",
             "text": "IL-12, IL-13, IL-15, IL-21, IL-23, IL-27, TSLP, GM-CSF, G-CSF"
-          },
-          {
-            "type": "paragraph",
-            "text": "factor, OX40L, TNF, TNFSF18."
           },
           {
             "type": "image",
@@ -9080,11 +8964,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Trong quá trình phát triển tế bào B và T, các tế bào được chọn lọc tích cực khi chúng tạo ra các thụ thể tiền kháng nguyên và thụ thể kháng nguyên có chức năng, như đã mô tả trong Chương 8. Sự sống sót chủ yếu được thúc đẩy bởi điều này."
-          },
-          {
-            "type": "paragraph",
-            "text": "bằng cách kích hoạt các thành viên chống apoptosis thuộc họ BCL-2. Các tế bào lympho tự phản ứng trải qua quá trình chọn lọc âm tính trong quá trình phát triển và bị loại bỏ bằng cách tạo ra dạng hoạt động của BIM. Sau các phản ứng miễn dịch, các tế bào lympho được hoạt hóa (tế bào lympho hiệu quả) chết đi vì chúng bị mất các tín hiệu sống còn và con đường apoptosis ty thể được kích hoạt. Ngược lại, các tế bào lympho nhớ tồn tại trong thời gian dài nhờ sự tạo ra nồng độ BCL-2 cao."
+            "text": "Trong quá trình phát triển tế bào B và T, các tế bào được chọn lọc tích cực khi chúng tạo ra các thụ thể tiền kháng nguyên và thụ thể kháng nguyên có chức năng, như đã mô tả trong Chương 8. Sự sống sót chủ yếu được thúc đẩy bởi điều này bằng cách kích hoạt các thành viên chống apoptosis thuộc họ BCL-2. Các tế bào lympho tự phản ứng trải qua quá trình chọn lọc âm tính trong quá trình phát triển và bị loại bỏ bằng cách tạo ra dạng hoạt động của BIM. Sau các phản ứng miễn dịch, các tế bào lympho được hoạt hóa (tế bào lympho hiệu quả) chết đi vì chúng bị mất các tín hiệu sống còn và con đường apoptosis ty thể được kích hoạt. Ngược lại, các tế bào lympho nhớ tồn tại trong thời gian dài nhờ sự tạo ra nồng độ BCL-2 cao."
           },
           {
             "type": "paragraph",
@@ -9345,11 +9225,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Các quá trình chọn lọc định hình nên tập hợp tế bào lympho B và T. Quá trình phát triển tế bào lympho có nhiều bước, đôi khi được gọi là các điểm kiểm soát, tại đó các tế bào đang phát triển được kiểm tra và chỉ tiếp tục trưởng thành nếu một bước trước đó trong quá trình đã được hoàn thành thành công. Một trong những điểm kiểm soát phát triển này dựa trên sự sản xuất thành công một trong các chuỗi polypeptide của protein thụ thể kháng nguyên hai chuỗi, và điểm kiểm soát thứ hai yêu cầu chuỗi thứ hai và do đó cần lắp ráp một thụ thể hoàn chỉnh. Yêu cầu vượt qua các điểm kiểm soát phát triển này đảm bảo rằng chỉ những tế bào lympho sản xuất ra các thụ thể kháng nguyên hoàn chỉnh mới được tiếp tục phát triển."
-          },
-          {
-            "type": "paragraph",
-            "text": "và do đó có khả năng hoạt động tốt, nên được chọn lọc để trưởng thành. Các quá trình chọn lọc bổ sung hoạt động sau khi các thụ thể kháng nguyên được biểu hiện và có chức năng loại bỏ các tế bào lympho tự phản ứng có khả năng gây hại và định hướng các tế bào đang phát triển vào các dòng tế bào cụ thể. (Lưu ý rằng thuật ngữ “điểm kiểm soát” cũng được sử dụng để mô tả các hiện tượng rất khác nhau trong bối cảnh kích hoạt miễn dịch ngoại vi và liệu pháp miễn dịch ung thư [xem Chương 18]). Tiếp theo, chúng ta sẽ tóm tắt các nguyên tắc chung của những quá trình này. sự kiện."
+            "text": "Các quá trình chọn lọc định hình nên tập hợp tế bào lympho B và T. Quá trình phát triển tế bào lympho có nhiều bước, đôi khi được gọi là các điểm kiểm soát, tại đó các tế bào đang phát triển được kiểm tra và chỉ tiếp tục trưởng thành nếu một bước trước đó trong quá trình đã được hoàn thành thành công. Một trong những điểm kiểm soát phát triển này dựa trên sự sản xuất thành công một trong các chuỗi polypeptide của protein thụ thể kháng nguyên hai chuỗi, và điểm kiểm soát thứ hai yêu cầu chuỗi thứ hai và do đó cần lắp ráp một thụ thể hoàn chỉnh. Yêu cầu vượt qua các điểm kiểm soát phát triển này đảm bảo rằng chỉ những tế bào lympho sản xuất ra các thụ thể kháng nguyên hoàn chỉnh mới được tiếp tục phát triển và do đó có khả năng hoạt động tốt, nên được chọn lọc để trưởng thành. Các quá trình chọn lọc bổ sung hoạt động sau khi các thụ thể kháng nguyên được biểu hiện và có chức năng loại bỏ các tế bào lympho tự phản ứng có khả năng gây hại và định hướng các tế bào đang phát triển vào các dòng tế bào cụ thể. (Lưu ý rằng thuật ngữ “điểm kiểm soát” cũng được sử dụng để mô tả các hiện tượng rất khác nhau trong bối cảnh kích hoạt miễn dịch ngoại vi và liệu pháp miễn dịch ung thư [xem Chương 18]). Tiếp theo, chúng ta sẽ tóm tắt các nguyên tắc chung của những quá trình này. sự kiện."
           },
           {
             "type": "paragraph",
@@ -9377,7 +9253,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Kháng nguyên tiền B/T Antigen receptor expression Positive and Sự tăng sinh Sự tăng sinh tiêu cực lựa chọn Pre-B/T cell: expresses one chain of antigen receptor Pro- B/T cell Không thể bày tỏ tiền kháng nguyên thụ thể; tế bào chết Weak antigen recognition Trưởng thành Tế bào T/B Immature B/T cell: expresses complete antigen receptor Tích cực lựa chọn Strong antigen recognition Failure to express hiện kháng nguyên thụ thể; sự chết tế bào Tiêu cực lựa chọn"
+            "text": "Kháng nguyên tiền B/T Antigen receptor expression Positive and Sự tăng sinh Sự tăng sinh tiêu cực lựa chọn Pre-B/T cell: expresses one chain of antigen receptor Pro- B/T cell Không thể bày tỏ tiền kháng nguyên thụ thể; tế bào chết Weak antigen recognition Trưởng thành Tế bào T/B Immature B/T cell: expresses complete antigen receptor Tích cực lựa chọn Strong antigen recognition Failure to express hiện kháng nguyên thụ thể; sự chết tế bào Tiêu cực lựa chọn receptor expression (tương ứng với lớp I hoặc lớp II). Các tế bào T trưởng thành, có tiền thân được chọn lọc dương tính bởi các phân tử MHC tự thân trong tuyến ức, có khả năng nhận diện các kháng nguyên peptide ngoại lai được hiển thị bởi cùng các phân tử MHC tự thân đó trên các tế bào trình diện kháng nguyên (APC) trong các mô ngoại vi. Trong dòng tế bào B, quá trình chọn lọc dương tính bảo tồn các tế bào biểu hiện thụ thể và được kết hợp với sự hình thành các phân nhóm tế bào B khác nhau."
           },
           {
             "type": "image",
@@ -9391,10 +9267,6 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "receptor expression (tương ứng với lớp I hoặc lớp II). Các tế bào T trưởng thành, có tiền thân được chọn lọc dương tính bởi các phân tử MHC tự thân trong tuyến ức, có khả năng nhận diện các kháng nguyên peptide ngoại lai được hiển thị bởi cùng các phân tử MHC tự thân đó trên các tế bào trình diện kháng nguyên (APC) trong các mô ngoại vi. Trong dòng tế bào B, quá trình chọn lọc dương tính bảo tồn các tế bào biểu hiện thụ thể và được kết hợp với sự hình thành các phân nhóm tế bào B khác nhau."
-          },
-          {
-            "type": "paragraph",
             "text": "Chọn lọc âm tính là quá trình loại bỏ hoặc làm thay đổi các tế bào lympho đang phát triển có thụ thể kháng nguyên liên kết mạnh với các kháng nguyên tự thân có trong các cơ quan bạch huyết sinh sản. Cả tế bào B và T đang phát triển đều dễ bị chọn lọc âm tính trong một thời gian ngắn sau khi thụ thể kháng nguyên được biểu hiện lần đầu."
           },
           {
@@ -9403,11 +9275,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Nếu quá trình chỉnh sửa thất bại, các tế bào B tự phản ứng có thể chết, hiện tượng này còn được gọi là loại bỏ dòng tế bào. Sự chọn lọc âm tính của các tế bào lympho chưa trưởng thành là một cơ chế quan trọng để duy trì khả năng dung nạp đối với nhiều kháng nguyên tự thân; điều này cũng được gọi là dung nạp trung tâm."
-          },
-          {
-            "type": "paragraph",
-            "text": "vì nó phát triển trong các cơ quan bạch huyết trung tâm (sinh sản) (xem Chương 15)."
+            "text": "Nếu quá trình chỉnh sửa thất bại, các tế bào B tự phản ứng có thể chết, hiện tượng này còn được gọi là loại bỏ dòng tế bào. Sự chọn lọc âm tính của các tế bào lympho chưa trưởng thành là một cơ chế quan trọng để duy trì khả năng dung nạp đối với nhiều kháng nguyên tự thân; điều này cũng được gọi là dung nạp trung tâm vì nó phát triển trong các cơ quan bạch huyết trung tâm (sinh sản) (xem Chương 15)."
           },
           {
             "type": "paragraph",
@@ -9450,7 +9318,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "5´ L L L Vị trí chuỗi (1820 kb; nhiễm sắc thể 2) V(n = ~35) Vn J C Vñ1 Vñ2 5´ 3´ LL L ó chain locus (1050 kb; chromosome 22) Vó (n = ~30) Vó1 Vó2 Vn J1 C1 J2 C2 J3 C3 J7 C7 5´ 3´ LL L"
+            "text": "5´ L L L Vị trí chuỗi (1820 kb; nhiễm sắc thể 2) V(n = ~35) Vn J C Vñ1 Vñ2 5´ 3´ LL L ó chain locus (1050 kb; chromosome 22) Vó (n = ~30) Vó1 Vó2 Vn J1 C1 J2 C2 J3 C3 J7 C7 5´ 3´ LL L và các gen TCR, sau đó mô tả sự sắp xếp lại của chúng trong quá trình trưởng thành của tế bào lympho."
           },
           {
             "type": "image",
@@ -9461,10 +9329,6 @@ window.BOOK_CHAPTERS = [
             "caption": "Hình 8.4 Tổ chức dòng mầm của các locus Ig ở người. Các locus chuỗi nặng, chuỗi nhẹ κ và chuỗi nhẹ λ của người được hiển thị. Chỉ các đoạn gen chức năng được hiển thị; các gen giả đã được lược bỏ để đơn giản hóa. Các exon và intron không được vẽ theo tỷ lệ. Mỗ",
             "chapter": "8",
             "source": "Tài liệu dịch tiếng Việt — Miễn dịch học Tế bào và Phân tử (Abbas 11e)."
-          },
-          {
-            "type": "paragraph",
-            "text": "và các gen TCR, sau đó mô tả sự sắp xếp lại của chúng trong quá trình trưởng thành của tế bào lympho."
           },
           {
             "type": "paragraph",
@@ -9660,11 +9524,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Quá trình cắt nối RNA tiếp theo kết hợp exon dẫn đầu, exon V(D)J và các exon vùng C, tạo thành một mRNA có thể được dịch mã để tạo ra một trong các chuỗi của thụ thể kháng nguyên. Việc sử dụng các tổ hợp khác nhau của các đoạn gen V, D và J, cùng với việc thêm và loại bỏ các nucleotide tại các điểm nối, góp phần tạo nên sự đa dạng to lớn của kháng nguyên."
-          },
-          {
-            "type": "paragraph",
-            "text": "các thụ thể, như chúng ta sẽ thảo luận chi tiết hơn sau. Ngoài ra, vì sự kết hợp các đoạn gen và các điểm nối giữa chúng khác nhau ở mỗi tế bào lympho B hoặc T đang phát triển, nên mỗi tế bào và các tế bào con sinh ra từ nó đều tạo ra một thụ thể kháng nguyên riêng biệt."
+            "text": "Quá trình cắt nối RNA tiếp theo kết hợp exon dẫn đầu, exon V(D)J và các exon vùng C, tạo thành một mRNA có thể được dịch mã để tạo ra một trong các chuỗi của thụ thể kháng nguyên. Việc sử dụng các tổ hợp khác nhau của các đoạn gen V, D và J, cùng với việc thêm và loại bỏ các nucleotide tại các điểm nối, góp phần tạo nên sự đa dạng to lớn của kháng nguyên các thụ thể, như chúng ta sẽ thảo luận chi tiết hơn sau. Ngoài ra, vì sự kết hợp các đoạn gen và các điểm nối giữa chúng khác nhau ở mỗi tế bào lympho B hoặc T đang phát triển, nên mỗi tế bào và các tế bào con sinh ra từ nó đều tạo ra một thụ thể kháng nguyên riêng biệt."
           },
           {
             "type": "paragraph",
@@ -10032,7 +9892,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "A A A A G C."
+            "text": "A A A A G C và nhiều nucleotide adenine, được gọi là đuôi poly-A, được thêm vào đầu 3′. RNA nhân này trải qua quá trình cắt nối, một sự kiện xử lý RNA trong đó các intron được loại bỏ và các exon được nối lại với nhau. Trong trường hợp của µRNA, các intron nằm giữa exon dẫn đầu và exon VDJ, giữa VDJ Stage of maturation Proliferation RAG expression Biểu hiện TdT Ongoing Ig gene rearrangement DH to JH Germline ñ Germline ó VH to DJH Germline ñ Germline ó Germline H Germline ñ Germline ó Ig RNA expression Tế bào gốc Pro-B Pre-B lớn Pre-B nhỏ B chưa trưởng thành B trưởng thành Vñ to Jñ Germline ó (Vñ to Jñ Vó to Jó/ Các dạng màng của mRNA và mRNA û mRNA ñ mRNA (ó mRNA) of û mRNA and è mRNA mRNA mRNA hoặc protein Ig IgM, tiền BCR Tế bào chất dạng màng sự biểu lộ Surface markers B220low Anatomic site Phản ứng với Không có Không có Không có kháng nguyên"
           },
           {
             "type": "image",
@@ -10043,10 +9903,6 @@ window.BOOK_CHAPTERS = [
             "caption": "Hình 8.12 Sự đa dạng tại điểm nối. Trong quá trình nối các đoạn gen khác nhau, việc thêm hoặc loại bỏ các nucleotide có thể dẫn đến sự hình thành các trình tự nucleotide và axit amin mới tại điểm nối. Các nucleotide (trình tự P) có thể được thêm vào các cấu tr",
             "chapter": "8",
             "source": "Tài liệu dịch tiếng Việt — Miễn dịch học Tế bào và Phân tử (Abbas 11e)."
-          },
-          {
-            "type": "paragraph",
-            "text": "và nhiều nucleotide adenine, được gọi là đuôi poly-A, được thêm vào đầu 3′. RNA nhân này trải qua quá trình cắt nối, một sự kiện xử lý RNA trong đó các intron được loại bỏ và các exon được nối lại với nhau. Trong trường hợp của µRNA, các intron nằm giữa exon dẫn đầu và exon VDJ, giữa VDJ Stage of maturation Proliferation RAG expression Biểu hiện TdT Ongoing Ig gene rearrangement DH to JH Germline ñ Germline ó VH to DJH Germline ñ Germline ó Germline H Germline ñ Germline ó Ig RNA expression Tế bào gốc Pro-B Pre-B lớn Pre-B nhỏ B chưa trưởng thành B trưởng thành Vñ to Jñ Germline ó (Vñ to Jñ Vó to Jó/ Các dạng màng của mRNA và mRNA û mRNA ñ mRNA (ó mRNA) of û mRNA and è mRNA mRNA mRNA hoặc protein Ig IgM, tiền BCR Tế bào chất dạng màng sự biểu lộ Surface markers B220low Anatomic site Phản ứng với Không có Không có Không có kháng nguyên"
           },
           {
             "type": "image",
@@ -10100,7 +9956,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "LV2 C AAA AAA Translation V C L Xử lý Xử lý của protein V C"
+            "text": "LV2 C AAA AAA Translation V C L Xử lý Xử lý của protein V C sự thiếu hụt của các thụ thể này. Ví dụ, ở chuột, việc xóa bỏ gen mã hóa chuỗi µ hoặc một trong các chuỗi nhẹ thay thế dẫn đến số lượng tế bào B trưởng thành giảm đáng kể vì quá trình phát triển bị chặn ở giai đoạn tiền tế bào B. A B Thụ thể tiền tế bào B Thụ thể tiền tế bào T û V pre-ó5 IgÜ Igá"
           },
           {
             "type": "image",
@@ -10111,10 +9967,6 @@ window.BOOK_CHAPTERS = [
             "caption": "Hình 8.14 Sự tái tổ hợp và biểu hiện gen chuỗi nặng và chuỗi nhẹ immunoglobulin (Ig). Trình tự các sự kiện tái tổ hợp DNA và biểu hiện gen được thể hiện cho chuỗi nặng Ig µ (A) và chuỗi nhẹ Ig κ (B). Trong ví dụ được thể hiện trong (A), vùng V của chuỗi nặng µ",
             "chapter": "8",
             "source": "Tài liệu dịch tiếng Việt — Miễn dịch học Tế bào và Phân tử (Abbas 11e)."
-          },
-          {
-            "type": "paragraph",
-            "text": "sự thiếu hụt của các thụ thể này. Ví dụ, ở chuột, việc xóa bỏ gen mã hóa chuỗi µ hoặc một trong các chuỗi nhẹ thay thế dẫn đến số lượng tế bào B trưởng thành giảm đáng kể vì quá trình phát triển bị chặn ở giai đoạn tiền tế bào B. A B Thụ thể tiền tế bào B Thụ thể tiền tế bào T û V pre-ó5 IgÜ Igá"
           },
           {
             "type": "bullet",
@@ -10774,11 +10626,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Quá trình tái tổ hợp gen soma này được thực hiện bởi một phức hợp enzyme tái tổ hợp bao gồm các thành phần đặc hiệu của tế bào lympho là RAG-1 và RAG-2. Sự đa dạng của các tập hợp kháng thể và TCR được tạo ra bởi sự kết hợp của nhiều đoạn gen V, D và J trong dòng mầm và sự đa dạng tại các điểm nối được tạo ra bởi việc thêm hoặc loại bỏ các nucleotide ngẫu nhiên tại các vị trí tái tổ hợp. Các cơ chế này tạo ra sự đa dạng lớn nhất tại các điểm nối của..."
-          },
-          {
-            "type": "paragraph",
-            "text": "các đoạn tạo thành vùng siêu biến đổi thứ ba của cả chuỗi polypeptide kháng thể và TCR. Quá trình trưởng thành của tế bào B diễn ra theo các giai đoạn được đặc trưng bởi các mô hình sắp xếp lại và biểu hiện gen Ig khác nhau. Trong các tiền thân tế bào B sớm nhất, được gọi là tế bào tiền B (pro-B cells), các gen Ig ban đầu ở cấu hình dòng mầm, và sự sắp xếp lại từ D sang J xảy ra tại vị trí chuỗi nặng Ig."
+            "text": "Quá trình tái tổ hợp gen soma này được thực hiện bởi một phức hợp enzyme tái tổ hợp bao gồm các thành phần đặc hiệu của tế bào lympho là RAG-1 và RAG-2. Sự đa dạng của các tập hợp kháng thể và TCR được tạo ra bởi sự kết hợp của nhiều đoạn gen V, D và J trong dòng mầm và sự đa dạng tại các điểm nối được tạo ra bởi việc thêm hoặc loại bỏ các nucleotide ngẫu nhiên tại các vị trí tái tổ hợp. Các cơ chế này tạo ra sự đa dạng lớn nhất tại các điểm nối của các đoạn tạo thành vùng siêu biến đổi thứ ba của cả chuỗi polypeptide kháng thể và TCR. Quá trình trưởng thành của tế bào B diễn ra theo các giai đoạn được đặc trưng bởi các mô hình sắp xếp lại và biểu hiện gen Ig khác nhau. Trong các tiền thân tế bào B sớm nhất, được gọi là tế bào tiền B (pro-B cells), các gen Ig ban đầu ở cấu hình dòng mầm, và sự sắp xếp lại từ D sang J xảy ra tại vị trí chuỗi nặng Ig."
           },
           {
             "type": "paragraph",
@@ -12078,11 +11926,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Những tác động này lên sự biệt hóa phân nhóm tế bào T xảy ra là do chính IFN-γ kích thích sự biểu hiện của các yếu tố phiên mã cần thiết cho sự phát triển và duy trì Th1."
-          },
-          {
-            "type": "paragraph",
-            "text": "và ức chế các yếu tố phiên mã liên quan đến quá trình biệt hóa tế bào Th2 và Th17."
+            "text": "Những tác động này lên sự biệt hóa phân nhóm tế bào T xảy ra là do chính IFN-γ kích thích sự biểu hiện của các yếu tố phiên mã cần thiết cho sự phát triển và duy trì Th1 và ức chế các yếu tố phiên mã liên quan đến quá trình biệt hóa tế bào Th2 và Th17."
           },
           {
             "type": "bullet",
@@ -12208,7 +12052,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Amplification IL-4 IL-4 Tế bào Th2 IL-5 IL-13"
+            "text": "Amplification IL-4 IL-4 Tế bào Th2 IL-5 IL-13 thúc đẩy việc loại bỏ giun sán và kích hoạt một loại đại thực bào tham gia vào quá trình sửa chữa mô (Hình 10.9). Trước tiên, chúng ta sẽ mô tả các đặc tính của các cytokine này và sau đó là vai trò của chúng trong hệ thống phòng vệ của cơ thể."
           },
           {
             "type": "image",
@@ -12222,15 +12066,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "thúc đẩy việc loại bỏ giun sán và kích hoạt một loại đại thực bào tham gia vào quá trình sửa chữa mô (Hình 10.9). Trước tiên, chúng ta sẽ mô tả các đặc tính của các cytokine này và sau đó là vai trò của chúng trong hệ thống phòng vệ của cơ thể."
-          },
-          {
-            "type": "paragraph",
             "text": "Interleukin-4 IL-4 là cytokine đặc trưng của nhóm tế bào Th2 và hoạt động như cả cytokine gây cảm ứng lẫn cytokine tác động lên các tế bào này. Nó là một thành viên của họ cytokine loại I có bốn chuỗi xoắn α. APC Helminths or protein antigens Tế bào Tfh B cell IgG4 (human), IgG1 (mouse)."
           },
           {
             "type": "paragraph",
-            "text": "IgE Antibody production Chất nhầy ruột Tế bào mast sự giải phóng hạt sự tiết và nhu động ruột Naive CD4+ T cell Sự gia tăng và sự phân biệt Đại thực bào Th2 cell Eosinophil IL-5 Thay thế đại thực bào kích hoạt (sửa chữa mô) Giun sán Bạch cầu ái toan kích hoạt"
+            "text": "IgE Antibody production Chất nhầy ruột Tế bào mast sự giải phóng hạt sự tiết và nhu động ruột Naive CD4+ T cell Sự gia tăng và sự phân biệt Đại thực bào Th2 cell Eosinophil IL-5 Thay thế đại thực bào kích hoạt (sửa chữa mô) Giun sán Bạch cầu ái toan kích hoạt sự hoạt hóa (xem Chương 20). IL-4 cũng tăng cường quá trình chuyển đổi sang IgG4 (ở người, hoặc IgG1 tương đồng ở chuột), nhưng ý nghĩa của vai trò này của IL-4 vẫn chưa rõ ràng vì các phân lớp IgG này không liên kết với thụ thể Fc của tế bào mast hoặc thực bào hoặc kích hoạt bổ thể (xem Chương 13)."
           },
           {
             "type": "image",
@@ -12241,10 +12081,6 @@ window.BOOK_CHAPTERS = [
             "caption": "Hình 10.9 Chức năng của tế bào Th2. Các tế bào T CD4+ biệt hóa thành tế bào Th2 tiết ra interleukin-4 (IL-4), IL-5 và IL-13. IL-4 (và IL-13) tác động lên tế bào B để kích thích sản xuất kháng thể liên kết với tế bào mast và bạch cầu ái toan, chẳng hạn như immu",
             "chapter": "10",
             "source": "Tài liệu dịch tiếng Việt — Miễn dịch học Tế bào và Phân tử (Abbas 11e)."
-          },
-          {
-            "type": "paragraph",
-            "text": "sự hoạt hóa (xem Chương 20). IL-4 cũng tăng cường quá trình chuyển đổi sang IgG4 (ở người, hoặc IgG1 tương đồng ở chuột), nhưng ý nghĩa của vai trò này của IL-4 vẫn chưa rõ ràng vì các phân lớp IgG này không liên kết với thụ thể Fc của tế bào mast hoặc thực bào hoặc kích hoạt bổ thể (xem Chương 13)."
           },
           {
             "type": "bullet",
@@ -12391,7 +12227,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "IL-17A và IL-17F là hai cytokine có cấu trúc tương tự nhau nhất, và các chức năng miễn dịch của nhóm cytokine này chủ yếu được điều hòa bởi IL-17A. IL-17A được sản xuất bởi tế bào Th17 cũng như ILC3 và một số tế bào T γδ và CD8+. Thụ thể IL-17 có cấu trúc đa phân tử và được biểu hiện trên nhiều loại tế bào (xem Chương 7). Chúng kích hoạt NF-κB và các yếu tố phiên mã khác. IL-17 là mắt xích quan trọng giữa miễn dịch thích ứng qua trung gian tế bào T và phản ứng viêm cấp tính, mà chúng ta đã thảo luận trong Chương 4 như một trong những phản ứng chính của hệ miễn dịch bẩm sinh. APC Bacteria, fungi CD4+ chưa trưởng thành Tế bào T Sự gia tăng và sự phân biệt Tế bào Th17 Leukocytes and tissue cells Mô tế bào Chemokines, TNF, IL-1, IL-6, CSFs Kháng khuẩn peptit Tăng Viêm nhiễm, phản ứng bạch cầu trung tính rào cản chức năng"
+            "text": "IL-17A và IL-17F là hai cytokine có cấu trúc tương tự nhau nhất, và các chức năng miễn dịch của nhóm cytokine này chủ yếu được điều hòa bởi IL-17A. IL-17A được sản xuất bởi tế bào Th17 cũng như ILC3 và một số tế bào T γδ và CD8+. Thụ thể IL-17 có cấu trúc đa phân tử và được biểu hiện trên nhiều loại tế bào (xem Chương 7). Chúng kích hoạt NF-κB và các yếu tố phiên mã khác. IL-17 là mắt xích quan trọng giữa miễn dịch thích ứng qua trung gian tế bào T và phản ứng viêm cấp tính, mà chúng ta đã thảo luận trong Chương 4 như một trong những phản ứng chính của hệ miễn dịch bẩm sinh. APC Bacteria, fungi CD4+ chưa trưởng thành Tế bào T Sự gia tăng và sự phân biệt Tế bào Th17 Leukocytes and tissue cells Mô tế bào Chemokines, TNF, IL-1, IL-6, CSFs Kháng khuẩn peptit Tăng Viêm nhiễm, phản ứng bạch cầu trung tính rào cản chức năng miễn dịch. Khi tế bào Th17 được kích hoạt, các phản ứng này có cường độ lớn hơn và kéo dài hơn so với những gì quan sát thấy trong miễn dịch bẩm sinh khi không có sự tham gia của tế bào T. IL-17 có một số chức năng quan trọng trong hệ thống phòng vệ của cơ thể."
           },
           {
             "type": "image",
@@ -12402,10 +12238,6 @@ window.BOOK_CHAPTERS = [
             "caption": "Hình 10.12 Chức năng của tế bào Th17. Các cytokine do tế bào Th17 sản sinh kích thích sản xuất chemokine tại chỗ, thu hút bạch cầu trung tính và các bạch cầu khác, tăng sản xuất peptide kháng khuẩn (defensins) và thúc đẩy chức năng hàng rào biểu mô. APC, tế bà",
             "chapter": "10",
             "source": "Tài liệu dịch tiếng Việt — Miễn dịch học Tế bào và Phân tử (Abbas 11e)."
-          },
-          {
-            "type": "paragraph",
-            "text": "miễn dịch. Khi tế bào Th17 được kích hoạt, các phản ứng này có cường độ lớn hơn và kéo dài hơn so với những gì quan sát thấy trong miễn dịch bẩm sinh khi không có sự tham gia của tế bào T. IL-17 có một số chức năng quan trọng trong hệ thống phòng vệ của cơ thể."
           },
           {
             "type": "bullet",
@@ -12750,7 +12582,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Các tế bào CD8+ biểu hiện chuỗi β và γ của thụ thể IL-2 và có thể biểu hiện mức độ cao của chuỗi α tạm thời sau khi được kích hoạt (xem Chương 9). • Cả IL-12 và IFN loại I đều được chứng minh là có khả năng kích thích sự biệt hóa của tế bào T CD8+ chưa trưởng thành thành tế bào CTL hiệu quả. Các cytokine này có thể được sản xuất bởi các quần thể tế bào DC khác nhau trong quá trình đáp ứng miễn dịch bẩm sinh đối với virus và một số vi khuẩn. Naive CD8+ T cell Tế bào CTL biệt hóa, tế bào T CD8+ nhớ Costimulator Costimulator receptor Ngây thơ CD8+ Tế bào T Tế bào CTL biệt hóa, tế bào T CD8+ nhớ Cytokine"
+            "text": "Các tế bào CD8+ biểu hiện chuỗi β và γ của thụ thể IL-2 và có thể biểu hiện mức độ cao của chuỗi α tạm thời sau khi được kích hoạt (xem Chương 9). • Cả IL-12 và IFN loại I đều được chứng minh là có khả năng kích thích sự biệt hóa của tế bào T CD8+ chưa trưởng thành thành tế bào CTL hiệu quả. Các cytokine này có thể được sản xuất bởi các quần thể tế bào DC khác nhau trong quá trình đáp ứng miễn dịch bẩm sinh đối với virus và một số vi khuẩn. Naive CD8+ T cell Tế bào CTL biệt hóa, tế bào T CD8+ nhớ Costimulator Costimulator receptor Ngây thơ CD8+ Tế bào T Tế bào CTL biệt hóa, tế bào T CD8+ nhớ Cytokine nhiễm trùng. Hãy nhớ rằng cùng một loại cytokine tham gia vào quá trình biệt hóa tế bào T CD4+ thành tế bào Th1. Các cytokine thúc đẩy sự phát triển của hai quần thể tế bào hiệu quả này bằng cách kích thích sự biểu hiện của các yếu tố phiên mã liên quan là T-BET (đối với cả tế bào Th1 và CTL) và eomesodermin (đối với CTL). • IL-15 rất quan trọng cho sự sống còn của tế bào T CD8+ nhớ. IL-15 có thể được sản xuất bởi nhiều loại tế bào, bao gồm cả tế bào dendritic (DC). Chuột thiếu IL-15 cho thấy sự suy giảm đáng kể các tế bào T CD8+ nhớ. IL-7, được sản xuất bởi các tế bào mô liên kết, cũng thúc đẩy việc duy trì các tế bào T CD8+ nhớ."
           },
           {
             "type": "image",
@@ -12761,10 +12593,6 @@ window.BOOK_CHAPTERS = [
             "caption": "Hình 11.2 Vai trò của tế bào T hỗ trợ trong quá trình biệt hóa tế bào lympho T CD8+. Tế bào T hỗ trợ CD4+ thúc đẩy sự phát triển của tế bào lympho T gây độc tế bào CD8+ (CTL) và tế bào nhớ bằng cách tiết ra các cytokine tác động trực tiếp lên tế bào CD8+ (A) h",
             "chapter": "11",
             "source": "Tài liệu dịch tiếng Việt — Miễn dịch học Tế bào và Phân tử (Abbas 11e)."
-          },
-          {
-            "type": "paragraph",
-            "text": "nhiễm trùng. Hãy nhớ rằng cùng một loại cytokine tham gia vào quá trình biệt hóa tế bào T CD4+ thành tế bào Th1. Các cytokine thúc đẩy sự phát triển của hai quần thể tế bào hiệu quả này bằng cách kích thích sự biểu hiện của các yếu tố phiên mã liên quan là T-BET (đối với cả tế bào Th1 và CTL) và eomesodermin (đối với CTL). • IL-15 rất quan trọng cho sự sống còn của tế bào T CD8+ nhớ. IL-15 có thể được sản xuất bởi nhiều loại tế bào, bao gồm cả tế bào dendritic (DC). Chuột thiếu IL-15 cho thấy sự suy giảm đáng kể các tế bào T CD8+ nhớ. IL-7, được sản xuất bởi các tế bào mô liên kết, cũng thúc đẩy việc duy trì các tế bào T CD8+ nhớ."
           },
           {
             "type": "paragraph",
@@ -13205,11 +13033,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Trong đáp ứng miễn dịch sơ cấp, các tế bào B chưa trưởng thành được kích thích bởi kháng nguyên, trở nên hoạt hóa và biệt hóa thành các tế bào tiết kháng thể, sản sinh ra các kháng thể đặc hiệu với kháng nguyên gây ra. Đáp ứng miễn dịch thứ cấp được tạo ra khi cùng một kháng nguyên kích thích các tế bào B nhớ, dẫn đến sản sinh ra lượng kháng thể đặc hiệu lớn hơn so với lượng được sản sinh trong đáp ứng sơ cấp. Lưu ý rằng các đặc điểm của đáp ứng kháng thể thứ cấp được tóm tắt trong bảng là điển hình của đáp ứng kháng thể phụ thuộc tế bào T đối với các kháng nguyên protein."
-          },
-          {
-            "type": "paragraph",
-            "text": "hoặc vi khuẩn hít vào, và chủ yếu tạo ra các phản ứng kháng thể không phụ thuộc tế bào T. Những ưu tiên này không tuyệt đối. Một số tế bào B vùng rìa tham gia vào các phản ứng phụ thuộc tế bào T, và một số tế bào B nang có thể tạo ra các phản ứng không phụ thuộc tế bào T."
+            "text": "Trong đáp ứng miễn dịch sơ cấp, các tế bào B chưa trưởng thành được kích thích bởi kháng nguyên, trở nên hoạt hóa và biệt hóa thành các tế bào tiết kháng thể, sản sinh ra các kháng thể đặc hiệu với kháng nguyên gây ra. Đáp ứng miễn dịch thứ cấp được tạo ra khi cùng một kháng nguyên kích thích các tế bào B nhớ, dẫn đến sản sinh ra lượng kháng thể đặc hiệu lớn hơn so với lượng được sản sinh trong đáp ứng sơ cấp. Lưu ý rằng các đặc điểm của đáp ứng kháng thể thứ cấp được tóm tắt trong bảng là điển hình của đáp ứng kháng thể phụ thuộc tế bào T đối với các kháng nguyên protein hoặc vi khuẩn hít vào, và chủ yếu tạo ra các phản ứng kháng thể không phụ thuộc tế bào T. Những ưu tiên này không tuyệt đối. Một số tế bào B vùng rìa tham gia vào các phản ứng phụ thuộc tế bào T, và một số tế bào B nang có thể tạo ra các phản ứng không phụ thuộc tế bào T."
           },
           {
             "type": "paragraph",
@@ -14059,11 +13883,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Những kháng thể này có thể cung cấp sự bảo vệ tức thì nếu kháng nguyên được gặp lại sau đó. Người ta ước tính rằng gần một nửa lượng kháng thể trong máu của một người trưởng thành khỏe mạnh được sản sinh bởi các tế bào huyết tương sống lâu."
-          },
-          {
-            "type": "paragraph",
-            "text": "và đặc hiệu với các kháng nguyên đã gặp trong quá khứ. Kháng thể được tiết ra đi vào hệ tuần hoàn và dịch tiết niêm mạc, nhưng các tế bào plasma trưởng thành thì không tái tuần hoàn. Độ bền của tế bào plasma trong tủy xương phụ thuộc vào sự tương tác của chúng với các tế bào khác trong khoang đó. Các tế bào hỗ trợ này bao gồm các tế bào megakaryocyte hoạt hóa biểu hiện các phối tử integrin tương tác với integrin trên các tế bào plasma. Các tế bào hỗ trợ cũng tiết ra APRIL, một phối tử cho BCMA trên các tế bào plasma và thúc đẩy sự sống sót của các tế bào plasma. Sự hình thành các tế bào plasma sống lâu thường xuyên hơn trong các phản ứng liên quan đến phản ứng trung tâm mầm, nhưng có bằng chứng cho thấy các tế bào plasma sống lâu cũng có thể được tạo ra trong quá trình một số phản ứng tế bào B ngoài nang."
+            "text": "Những kháng thể này có thể cung cấp sự bảo vệ tức thì nếu kháng nguyên được gặp lại sau đó. Người ta ước tính rằng gần một nửa lượng kháng thể trong máu của một người trưởng thành khỏe mạnh được sản sinh bởi các tế bào huyết tương sống lâu và đặc hiệu với các kháng nguyên đã gặp trong quá khứ. Kháng thể được tiết ra đi vào hệ tuần hoàn và dịch tiết niêm mạc, nhưng các tế bào plasma trưởng thành thì không tái tuần hoàn. Độ bền của tế bào plasma trong tủy xương phụ thuộc vào sự tương tác của chúng với các tế bào khác trong khoang đó. Các tế bào hỗ trợ này bao gồm các tế bào megakaryocyte hoạt hóa biểu hiện các phối tử integrin tương tác với integrin trên các tế bào plasma. Các tế bào hỗ trợ cũng tiết ra APRIL, một phối tử cho BCMA trên các tế bào plasma và thúc đẩy sự sống sót của các tế bào plasma. Sự hình thành các tế bào plasma sống lâu thường xuyên hơn trong các phản ứng liên quan đến phản ứng trung tâm mầm, nhưng có bằng chứng cho thấy các tế bào plasma sống lâu cũng có thể được tạo ra trong quá trình một số phản ứng tế bào B ngoài nang."
           },
           {
             "type": "paragraph",
@@ -14150,11 +13970,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "BẢNG 12.2 Đặc tính của kháng nguyên phụ thuộc tuyến ức và kháng nguyên không phụ thuộc tuyến ức Kháng nguyên phụ thuộc tuyến ức Kháng nguyên độc lập với tuyến ức Bản chất hóa học Protein Các kháng nguyên polymer, đặc biệt là polysaccharid; cũng như glycolipid và axit nucleic. Đặc điểm của phản ứng kháng thể also glycolipids and nucleic acids chuyển đổi đồng loại Đúng vậy; IgG, IgE và IgA Nồng độ IgG (chủ yếu là IgG2) và IgA thấp. Đúng Sự trưởng thành của ái lực KHÔNG Đúng Phản ứng thứ cấp (tế bào B nhớ) Ít hơn; chỉ thấy ở một số polysaccharid."
-          },
-          {
-            "type": "paragraph",
-            "text": "có ái lực thấp và chủ yếu bao gồm IgM, với khả năng chuyển đổi lớp kháng thể hạn chế."
+            "text": "BẢNG 12.2 Đặc tính của kháng nguyên phụ thuộc tuyến ức và kháng nguyên không phụ thuộc tuyến ức Kháng nguyên phụ thuộc tuyến ức Kháng nguyên độc lập với tuyến ức Bản chất hóa học Protein Các kháng nguyên polymer, đặc biệt là polysaccharid; cũng như glycolipid và axit nucleic. Đặc điểm của phản ứng kháng thể also glycolipids and nucleic acids chuyển đổi đồng loại Đúng vậy; IgG, IgE và IgA Nồng độ IgG (chủ yếu là IgG2) và IgA thấp. Đúng Sự trưởng thành của ái lực KHÔNG Đúng Phản ứng thứ cấp (tế bào B nhớ) Ít hơn; chỉ thấy ở một số polysaccharid có ái lực thấp và chủ yếu bao gồm IgM, với khả năng chuyển đổi lớp kháng thể hạn chế."
           },
           {
             "type": "paragraph",
@@ -14451,11 +14267,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Đôi khi được gọi là cấu trúc bạch huyết bậc ba. Trong miễn dịch tế bào, các tế bào lympho T được hoạt hóa di chuyển đến các vị trí nhiễm trùng và viêm ở ngoại vi, nhưng chúng không được vận chuyển vào dịch tiết niêm mạc hoặc qua nhau thai. Do đó, kháng thể là cơ chế phòng vệ duy nhất của cơ thể."
-          },
-          {
-            "type": "paragraph",
-            "text": "và vi khuẩn hít vào (xem Chương 14). Kháng thể cũng được vận chuyển tích cực qua nhau thai vào hệ tuần hoàn của thai nhi đang phát triển (xem Chương 14). Trong các trạng thái bệnh lý, kháng thể có thể được sản sinh trong các mô không phải bạch huyết ngoại vi, tại các vị trí nhiễm trùng hoặc viêm mãn tính. BẢNG 13.2 Chức năng của các lớp kháng thể Kháng thể Lớp học (Đồng loại) Chức năng tác động đặc hiệu theo isotype IgG Trung hòa vi khuẩn và độc tố Sự opson hóa kháng nguyên để thực bào bởi đại thực bào và bạch cầu trung tính."
+            "text": "Đôi khi được gọi là cấu trúc bạch huyết bậc ba. Trong miễn dịch tế bào, các tế bào lympho T được hoạt hóa di chuyển đến các vị trí nhiễm trùng và viêm ở ngoại vi, nhưng chúng không được vận chuyển vào dịch tiết niêm mạc hoặc qua nhau thai. Do đó, kháng thể là cơ chế phòng vệ duy nhất của cơ thể và vi khuẩn hít vào (xem Chương 14). Kháng thể cũng được vận chuyển tích cực qua nhau thai vào hệ tuần hoàn của thai nhi đang phát triển (xem Chương 14). Trong các trạng thái bệnh lý, kháng thể có thể được sản sinh trong các mô không phải bạch huyết ngoại vi, tại các vị trí nhiễm trùng hoặc viêm mãn tính. BẢNG 13.2 Chức năng của các lớp kháng thể Kháng thể Lớp học (Đồng loại) Chức năng tác động đặc hiệu theo isotype IgG Trung hòa vi khuẩn và độc tố Sự opson hóa kháng nguyên để thực bào bởi đại thực bào và bạch cầu trung tính."
           },
           {
             "type": "paragraph",
@@ -14514,7 +14326,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Kháng thể có ái lực cao được tạo ra thông qua quá trình trưởng thành ái lực (xem Chương 12). Nhiều loại vắc-xin phòng ngừa hoạt động bằng cách kích thích sản xuất kháng thể trung hòa có ái lực cao (xem Bảng 13.1). Một cơ chế mà vi sinh vật đã phát triển để né tránh hệ miễn dịch của vật chủ là đột biến các gen mã hóa A Microbe entry through epithelial barrier Microbe Tế bào biểu mô hàng rào B Infection of cell by microbe Receptor for microbe Infected tissue cell Tissue cell C Pathologic effect of toxin Bệnh lý ảnh hưởng của độc tố (ví dụ: hoại tử tế bào) Bề mặt tế bào thụ thể đối với chất độc Độc tố"
+            "text": "Kháng thể có ái lực cao được tạo ra thông qua quá trình trưởng thành ái lực (xem Chương 12). Nhiều loại vắc-xin phòng ngừa hoạt động bằng cách kích thích sản xuất kháng thể trung hòa có ái lực cao (xem Bảng 13.1). Một cơ chế mà vi sinh vật đã phát triển để né tránh hệ miễn dịch của vật chủ là đột biến các gen mã hóa A Microbe entry through epithelial barrier Microbe Tế bào biểu mô hàng rào B Infection of cell by microbe Receptor for microbe Infected tissue cell Tissue cell C Pathologic effect of toxin Bệnh lý ảnh hưởng của độc tố (ví dụ: hoại tử tế bào) Bề mặt tế bào thụ thể đối với chất độc Độc tố các kháng nguyên bề mặt là mục tiêu của kháng thể trung hòa (xem Chương 16). Kháng thể tác động qua thụ thể Fc CHỨC NĂNG Kháng thể IgG bao phủ (opson hóa) vi khuẩn và thúc đẩy quá trình thực bào bằng cách liên kết với các thụ thể Fc trên tế bào thực bào. Các tế bào thực bào đơn nhân và bạch cầu trung tính nuốt vi khuẩn như một bước chuẩn bị cho quá trình tiêu diệt và phân hủy nội bào. Các tế bào thực bào này biểu hiện nhiều loại thụ thể bề mặt liên kết trực tiếp với vi khuẩn và nuốt chúng, ngay cả khi không có kháng thể; đây là một cơ chế của miễn dịch bẩm sinh (xem Chương 4)."
           },
           {
             "type": "image",
@@ -14525,10 +14337,6 @@ window.BOOK_CHAPTERS = [
             "caption": "Hình 13.2. Trung hòa vi khuẩn và độc tố bởi kháng thể. (A) Kháng thể ngăn cản sự bám dính của vi khuẩn vào tế bào và do đó ngăn chặn khả năng lây nhiễm tế bào chủ của vi khuẩn. (B) Kháng thể ức chế sự lây lan của vi khuẩn từ tế bào bị nhiễm sang tế bào không b",
             "chapter": "13",
             "source": "Tài liệu dịch tiếng Việt — Miễn dịch học Tế bào và Phân tử (Abbas 11e)."
-          },
-          {
-            "type": "paragraph",
-            "text": "các kháng nguyên bề mặt là mục tiêu của kháng thể trung hòa (xem Chương 16). Kháng thể tác động qua thụ thể Fc CHỨC NĂNG Kháng thể IgG bao phủ (opson hóa) vi khuẩn và thúc đẩy quá trình thực bào bằng cách liên kết với các thụ thể Fc trên tế bào thực bào. Các tế bào thực bào đơn nhân và bạch cầu trung tính nuốt vi khuẩn như một bước chuẩn bị cho quá trình tiêu diệt và phân hủy nội bào. Các tế bào thực bào này biểu hiện nhiều loại thụ thể bề mặt liên kết trực tiếp với vi khuẩn và nuốt chúng, ngay cả khi không có kháng thể; đây là một cơ chế của miễn dịch bẩm sinh (xem Chương 4)."
           },
           {
             "type": "paragraph",
@@ -14560,11 +14368,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Ba nhóm thụ thể Fcγ được đánh số I, II và III, và các dạng đồng phân trong hai nhóm trong số đó được đặt tên là A, B và C. DCs, tế bào dendritic; GPI, glycophosphatidylinositol; Ig, immunoglobulin; NK, tế bào diệt tự nhiên."
-          },
-          {
-            "type": "paragraph",
-            "text": "và trên nội mô mạch máu và các loại tế bào khác, đồng thời có các chức năng độc đáo liên quan đến vận chuyển IgG qua nhau thai và bảo vệ các kháng thể thuộc isotype này khỏi bị phân hủy. Trong Chương 14, chúng ta sẽ thảo luận về chức năng của FcRn trong nhau thai và vai trò của thụ thể poly-Ig trong việc vận chuyển chủ yếu là IgA qua biểu mô niêm mạc."
+            "text": "Ba nhóm thụ thể Fcγ được đánh số I, II và III, và các dạng đồng phân trong hai nhóm trong số đó được đặt tên là A, B và C. DCs, tế bào dendritic; GPI, glycophosphatidylinositol; Ig, immunoglobulin; NK, tế bào diệt tự nhiên và trên nội mô mạch máu và các loại tế bào khác, đồng thời có các chức năng độc đáo liên quan đến vận chuyển IgG qua nhau thai và bảo vệ các kháng thể thuộc isotype này khỏi bị phân hủy. Trong Chương 14, chúng ta sẽ thảo luận về chức năng của FcRn trong nhau thai và vai trò của thụ thể poly-Ig trong việc vận chuyển chủ yếu là IgA qua biểu mô niêm mạc."
           },
           {
             "type": "paragraph",
@@ -15062,11 +14866,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "BẢNG 13.7 Các protein của các bước cuối cùng trong quá trình hoạt hóa bổ thể Protein Kết cấu C5 Phân tử nhị trùng 190-kD gồm các chuỗi 115- và 75-kD. Nồng độ trong huyết Chức năng thanh (µg/mL) 80 C5b khởi đầu quá trình lắp ráp MAC. C5a kích thích phản ứng viêm (anaphylatoxin) C6 Monomer 110-kD 45 Thành phần của MAC: liên kết với C5b và tiếp nhận C7 C7 Monomer 100-kD 90 Thành phần của MAC: liên kết với C5b,6 và chèn vào màng lipid. into lipid membranes C8 60 Trimer 155-kD của 64-, Thành phần của MAC: liên kết với C5b,6,7 và khởi đầu quá chuỗi 64- và 22-kD C9 Monomer 79-kD 60 Thành phần của MAC: liên kết với C5b,6,7,8 và trùng MAC, phức hợp tấn công màng tế bào."
-          },
-          {
-            "type": "paragraph",
-            "text": "và các hồng cầu tiếp tục lưu thông. CR1 cũng là chất điều hòa hoạt hóa bổ thể (sẽ được thảo luận trong phần tiếp theo). • Thụ thể bổ thể loại 2 (CR2, hay CD21) có chức năng kích thích đáp ứng miễn dịch dịch thể bằng cách tăng cường hoạt hóa tế bào B bởi kháng nguyên và thúc đẩy sự giữ lại các phức hợp kháng nguyên-kháng thể trong trung tâm mầm. CR2 có mặt trên tế bào lympho B, tế bào FDC và một số tế bào biểu mô. Nó liên kết với các sản phẩm phân cắt của C3b, được gọi là C3d, C3dg và trình liên kết và trùng hợp của C9."
+            "text": "BẢNG 13.7 Các protein của các bước cuối cùng trong quá trình hoạt hóa bổ thể Protein Kết cấu C5 Phân tử nhị trùng 190-kD gồm các chuỗi 115- và 75-kD. Nồng độ trong huyết Chức năng thanh (µg/mL) 80 C5b khởi đầu quá trình lắp ráp MAC. C5a kích thích phản ứng viêm (anaphylatoxin) C6 Monomer 110-kD 45 Thành phần của MAC: liên kết với C5b và tiếp nhận C7 C7 Monomer 100-kD 90 Thành phần của MAC: liên kết với C5b,6 và chèn vào màng lipid. into lipid membranes C8 60 Trimer 155-kD của 64-, Thành phần của MAC: liên kết với C5b,6,7 và khởi đầu quá chuỗi 64- và 22-kD C9 Monomer 79-kD 60 Thành phần của MAC: liên kết với C5b,6,7,8 và trùng MAC, phức hợp tấn công màng tế bào và các hồng cầu tiếp tục lưu thông. CR1 cũng là chất điều hòa hoạt hóa bổ thể (sẽ được thảo luận trong phần tiếp theo). • Thụ thể bổ thể loại 2 (CR2, hay CD21) có chức năng kích thích đáp ứng miễn dịch dịch thể bằng cách tăng cường hoạt hóa tế bào B bởi kháng nguyên và thúc đẩy sự giữ lại các phức hợp kháng nguyên-kháng thể trong trung tâm mầm. CR2 có mặt trên tế bào lympho B, tế bào FDC và một số tế bào biểu mô. Nó liên kết với các sản phẩm phân cắt của C3b, được gọi là C3d, C3dg và trình liên kết và trùng hợp của C9."
           },
           {
             "type": "paragraph",
@@ -15088,11 +14888,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "các phức hợp trong trung tâm mầm. Chức năng của bổ thể trong hoạt hóa tế bào B sẽ được mô tả sau. • Thụ thể bổ thể loại 3, còn được gọi là MAC-1 (CR3, CD11bCD18), là một integrin hoạt động như một thụ thể cho mảnh iC3b được tạo ra do quá trình phân giải protein của C3b. MAC-1 được biểu hiện trên bạch cầu trung tính, thực bào đơn nhân, tế bào mast và tế bào NK. Thành viên này của họ integrin (xem Chương 3) bao gồm một chuỗi α (CD11b) liên kết không cộng hóa trị với một chuỗi β (CD18) giống hệt với chuỗi β."
-          },
-          {
-            "type": "paragraph",
-            "text": "các chuỗi của hai phân tử integrin có liên quan chặt chẽ với nhau, kháng nguyên liên kết chức năng bạch cầu 1 (LFA-1) và p150,95 (CR4). MAC-1 trên bạch cầu trung tính và bạch cầu đơn nhân thúc đẩy quá trình thực bào các vi sinh vật được opson hóa bằng iC3b. Ngoài ra, MAC-1 có thể trực tiếp nhận diện vi khuẩn để thực bào bằng cách liên kết với một số phân tử vi sinh vật chưa được biết đến (xem Chương 4). MAC-1 cũng liên kết với ICAM-1 (phân tử kết dính giữa các tế bào 1) trên tế bào nội mô và thúc đẩy sự bám dính ổn định của bạch cầu vào nội mô, ngay cả khi không có sự hoạt hóa bổ thể."
+            "text": "các phức hợp trong trung tâm mầm. Chức năng của bổ thể trong hoạt hóa tế bào B sẽ được mô tả sau. • Thụ thể bổ thể loại 3, còn được gọi là MAC-1 (CR3, CD11bCD18), là một integrin hoạt động như một thụ thể cho mảnh iC3b được tạo ra do quá trình phân giải protein của C3b. MAC-1 được biểu hiện trên bạch cầu trung tính, thực bào đơn nhân, tế bào mast và tế bào NK. Thành viên này của họ integrin (xem Chương 3) bao gồm một chuỗi α (CD11b) liên kết không cộng hóa trị với một chuỗi β (CD18) giống hệt với chuỗi β các chuỗi của hai phân tử integrin có liên quan chặt chẽ với nhau, kháng nguyên liên kết chức năng bạch cầu 1 (LFA-1) và p150,95 (CR4). MAC-1 trên bạch cầu trung tính và bạch cầu đơn nhân thúc đẩy quá trình thực bào các vi sinh vật được opson hóa bằng iC3b. Ngoài ra, MAC-1 có thể trực tiếp nhận diện vi khuẩn để thực bào bằng cách liên kết với một số phân tử vi sinh vật chưa được biết đến (xem Chương 4). MAC-1 cũng liên kết với ICAM-1 (phân tử kết dính giữa các tế bào 1) trên tế bào nội mô và thúc đẩy sự bám dính ổn định của bạch cầu vào nội mô, ngay cả khi không có sự hoạt hóa bổ thể."
           },
           {
             "type": "paragraph",
@@ -15321,7 +15117,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Sự gắn kết của C3b với vi khuẩn. kích hoạt các thành phần muộn bổ sung of complement"
+            "text": "Sự gắn kết của C3b với vi khuẩn. kích hoạt các thành phần muộn bổ sung of complement và sự biểu hiện của P-selectin, chất thúc đẩy sự gắn kết của bạch cầu trung tính. Sự kết hợp các tác động của C5a lên tế bào mast, bạch cầu trung tính và tế bào nội mô góp phần gây viêm tại các vị trí hoạt hóa bổ thể. C5a là chất trung gian mạnh nhất gây giải phóng hạt từ tế bào mast, C3a có hiệu lực thấp hơn khoảng 20 lần, và C4a thấp hơn khoảng 2500 lần."
           },
           {
             "type": "image",
@@ -15332,10 +15128,6 @@ window.BOOK_CHAPTERS = [
             "caption": "Hình 13.17 Chức năng của hệ thống bổ thể. Các chức năng chính của hệ thống bổ thể trong bảo vệ vật chủ được thể hiện. C3b gắn trên tế bào là một opsonin thúc đẩy quá trình thực bào các tế bào được bao phủ (A); các sản phẩm phân giải protein C5a, C3a và (ở mức",
             "chapter": "13",
             "source": "Tài liệu dịch tiếng Việt — Miễn dịch học Tế bào và Phân tử (Abbas 11e)."
-          },
-          {
-            "type": "paragraph",
-            "text": "và sự biểu hiện của P-selectin, chất thúc đẩy sự gắn kết của bạch cầu trung tính. Sự kết hợp các tác động của C5a lên tế bào mast, bạch cầu trung tính và tế bào nội mô góp phần gây viêm tại các vị trí hoạt hóa bổ thể. C5a là chất trung gian mạnh nhất gây giải phóng hạt từ tế bào mast, C3a có hiệu lực thấp hơn khoảng 20 lần, và C4a thấp hơn khoảng 2500 lần."
           },
           {
             "type": "paragraph",
@@ -15596,11 +15388,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Phần lớn nội dung thảo luận về miễn dịch bẩm sinh và miễn dịch thích ứng trong cuốn sách này cho đến nay đều đề cập đến các đặc điểm và cơ chế của phản ứng miễn dịch ở bất kỳ vị trí giải phẫu nào trong cơ thể. Tuy nhiên, hệ thống miễn dịch đã phát triển các đặc tính chuyên biệt ở những vị trí khác nhau."
-          },
-          {
-            "type": "paragraph",
-            "text": "các bộ phận của cơ thể, đặc biệt là ở các mô rào cản biểu mô. Những đặc điểm này rất cần thiết để bảo vệ chống lại các loại thách thức vi sinh vật thường gặp nhất ở những vị trí này, và chúng cũng đảm bảo rằng chúng ta sống hài hòa với các sinh vật cộng sinh không gây bệnh cư trú trên bề mặt biểu mô của da và lòng các cơ quan niêm mạc (Bảng 14.1). Tập hợp các tế bào và phân tử miễn dịch thực hiện các chức năng chuyên biệt tại một vị trí giải phẫu cụ thể được gọi là hệ thống miễn dịch khu vực. Phần lớn chương này dành để thảo luận về các hệ thống miễn dịch khu vực này. Chúng ta sẽ kết thúc bằng việc xem xét một số mô thường không hỗ trợ và có thể chủ động ức chế các phản ứng miễn dịch, được gọi là các mô đặc quyền miễn dịch."
+            "text": "Phần lớn nội dung thảo luận về miễn dịch bẩm sinh và miễn dịch thích ứng trong cuốn sách này cho đến nay đều đề cập đến các đặc điểm và cơ chế của phản ứng miễn dịch ở bất kỳ vị trí giải phẫu nào trong cơ thể. Tuy nhiên, hệ thống miễn dịch đã phát triển các đặc tính chuyên biệt ở những vị trí khác nhau các bộ phận của cơ thể, đặc biệt là ở các mô rào cản biểu mô. Những đặc điểm này rất cần thiết để bảo vệ chống lại các loại thách thức vi sinh vật thường gặp nhất ở những vị trí này, và chúng cũng đảm bảo rằng chúng ta sống hài hòa với các sinh vật cộng sinh không gây bệnh cư trú trên bề mặt biểu mô của da và lòng các cơ quan niêm mạc (Bảng 14.1). Tập hợp các tế bào và phân tử miễn dịch thực hiện các chức năng chuyên biệt tại một vị trí giải phẫu cụ thể được gọi là hệ thống miễn dịch khu vực. Phần lớn chương này dành để thảo luận về các hệ thống miễn dịch khu vực này. Chúng ta sẽ kết thúc bằng việc xem xét một số mô thường không hỗ trợ và có thể chủ động ức chế các phản ứng miễn dịch, được gọi là các mô đặc quyền miễn dịch."
           },
           {
             "type": "subheading",
@@ -16588,11 +16376,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Trong phổi, vi khuẩn và các tác nhân kích thích tại chỗ khác gây ra sự sản sinh các neuropeptide hỗ trợ kích hoạt hệ miễn dịch bẩm sinh loại 2."
-          },
-          {
-            "type": "paragraph",
-            "text": "các tế bào lympho và do đó hệ miễn dịch loại 2, là cơ sở của các bệnh dị ứng."
+            "text": "Trong phổi, vi khuẩn và các tác nhân kích thích tại chỗ khác gây ra sự sản sinh các neuropeptide hỗ trợ kích hoạt hệ miễn dịch bẩm sinh loại 2 các tế bào lympho và do đó hệ miễn dịch loại 2, là cơ sở của các bệnh dị ứng."
           },
           {
             "type": "bullet",
@@ -17076,7 +16860,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Tissue antigen Peripheral tissue Negative selection: deletion Apoptosis Treg phát triển Mature self-reactive T cell Thất bại của lựa chọn tiêu cực hoặc sự phát triển của tế bào Treg Autoimmunity"
+            "text": "Tissue antigen Peripheral tissue Negative selection: deletion Apoptosis Treg phát triển Mature self-reactive T cell Thất bại của lựa chọn tiêu cực hoặc sự phát triển của tế bào Treg Autoimmunity ở vùng ngoại vi. Điều gì quyết định sự lựa chọn giữa việc loại bỏ và phát triển tế bào Treg vẫn chưa được biết rõ. Các yếu tố có thể bao gồm ái lực nhận diện kháng nguyên, loại tế bào trình diện kháng nguyên (APC) trình diện kháng nguyên, và sự sẵn có của một số cytokine nhất định tại chỗ trong tuyến ức. Chúng ta sẽ mô tả các đặc điểm và chức năng của tế bào Treg sau này trong bối cảnh dung nạp ngoại vi vì các tế bào này ức chế phản ứng miễn dịch ở vùng ngoại vi."
           },
           {
             "type": "image",
@@ -17087,10 +16871,6 @@ window.BOOK_CHAPTERS = [
             "caption": "Hình 15.3 Chức năng của chất điều hòa tự miễn dịch (AIRE) trong việc loại bỏ tế bào T tự phản ứng ở tuyến ức. (A) Protein AIRE là một phần của phức hợp điều hòa sự biểu hiện của các kháng nguyên giới hạn mô (TRA) trong các tế bào biểu mô tuyến ức tủy (mTEC) và",
             "chapter": "15",
             "source": "Tài liệu dịch tiếng Việt — Miễn dịch học Tế bào và Phân tử (Abbas 11e)."
-          },
-          {
-            "type": "paragraph",
-            "text": "ở vùng ngoại vi. Điều gì quyết định sự lựa chọn giữa việc loại bỏ và phát triển tế bào Treg vẫn chưa được biết rõ. Các yếu tố có thể bao gồm ái lực nhận diện kháng nguyên, loại tế bào trình diện kháng nguyên (APC) trình diện kháng nguyên, và sự sẵn có của một số cytokine nhất định tại chỗ trong tuyến ức. Chúng ta sẽ mô tả các đặc điểm và chức năng của tế bào Treg sau này trong bối cảnh dung nạp ngoại vi vì các tế bào này ức chế phản ứng miễn dịch ở vùng ngoại vi."
           },
           {
             "type": "paragraph",
@@ -17861,7 +17641,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "A Tự khoan dung B Kích hoạt của APC C Phân tử bắt chước \"Nghỉ ngơi\" mô DC Tế bào T Tự khoan dung Kháng nguyên tự thân Tự phản ứng Tế bào T Biểu hiện của chất kích thích đồng thời trên DC Bản thân mô Kháng nguyên tự thân B7 CD28 Vi sinh vật Tự miễn dịch Vi sinh vật Tế bào T tự phản ứng nhận biết peptide vi khuẩn Vi sinh vật kháng nguyên Sự hoạt hóa tế bào T Bản thân kháng nguyên Protein tự thân Peptide Bản thân mô Vi sinh vật protein Tự miễn dịch Kháng thể kháng khuẩn phản ứng chéo"
+            "text": "A Tự khoan dung B Kích hoạt của APC C Phân tử bắt chước \"Nghỉ ngơi\" mô DC Tế bào T Tự khoan dung Kháng nguyên tự thân Tự phản ứng Tế bào T Biểu hiện của chất kích thích đồng thời trên DC Bản thân mô Kháng nguyên tự thân B7 CD28 Vi sinh vật Tự miễn dịch Vi sinh vật Tế bào T tự phản ứng nhận biết peptide vi khuẩn Vi sinh vật kháng nguyên Sự hoạt hóa tế bào T Bản thân kháng nguyên Protein tự thân Peptide Bản thân mô Vi sinh vật protein Tự miễn dịch Kháng thể kháng khuẩn phản ứng chéo bệnh tự miễn dịch. Trong các mô hình thực nghiệm khác, kháng nguyên virus được biểu hiện trong các mô như tế bào β đảo tụy gây ra sự dung nạp tế bào T, nhưng nhiễm trùng toàn thân ở chuột bằng virus dẫn đến sự thất bại của dung nạp và sự phá hủy tự miễn dịch các tế bào sản xuất insulin. Vi sinh vật cũng có thể tác động lên các thụ thể Toll-like (TLR) trên tế bào dendritic (DC), dẫn đến sản xuất các chất kích thích đồng thời và cytokine hoạt hóa tế bào lympho, và trên các tế bào B tự phản ứng, dẫn đến sản xuất kháng thể tự miễn."
           },
           {
             "type": "image",
@@ -17872,10 +17652,6 @@ window.BOOK_CHAPTERS = [
             "caption": "Hình 15.12 Vai trò của nhiễm trùng trong sự phát triển của bệnh tự miễn dịch. (A) Thông thường, sự tiếp xúc của tế bào T tự phản ứng trưởng thành với kháng nguyên tự thân được trình bày bởi các tế bào trình diện kháng nguyên mô (APC) nghỉ ngơi thiếu chất kích",
             "chapter": "15",
             "source": "Tài liệu dịch tiếng Việt — Miễn dịch học Tế bào và Phân tử (Abbas 11e)."
-          },
-          {
-            "type": "paragraph",
-            "text": "bệnh tự miễn dịch. Trong các mô hình thực nghiệm khác, kháng nguyên virus được biểu hiện trong các mô như tế bào β đảo tụy gây ra sự dung nạp tế bào T, nhưng nhiễm trùng toàn thân ở chuột bằng virus dẫn đến sự thất bại của dung nạp và sự phá hủy tự miễn dịch các tế bào sản xuất insulin. Vi sinh vật cũng có thể tác động lên các thụ thể Toll-like (TLR) trên tế bào dendritic (DC), dẫn đến sản xuất các chất kích thích đồng thời và cytokine hoạt hóa tế bào lympho, và trên các tế bào B tự phản ứng, dẫn đến sản xuất kháng thể tự miễn."
           },
           {
             "type": "paragraph",
@@ -18365,7 +18141,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Eradication of infection Macrophages Innate immunity Adaptive immunity 0 7 14"
+            "text": "Eradication of infection Macrophages Innate immunity Adaptive immunity 0 7 14 được truyền sang động vật chưa từng tiếp xúc với mầm bệnh bằng tế bào lympho nhưng không được truyền bằng huyết thanh từ động vật bị nhiễm bệnh hoặc đã được miễn dịch (xem Hình 10.3)."
           },
           {
             "type": "image",
@@ -18376,10 +18152,6 @@ window.BOOK_CHAPTERS = [
             "caption": "Hình 16.5. Miễn dịch bẩm sinh và miễn dịch thích ứng đối với vi khuẩn nội bào. Đáp ứng miễn dịch bẩm sinh đối với vi khuẩn nội bào bao gồm các tế bào thực bào và tế bào tiêu diệt tự nhiên (NK), sự tương tác giữa chúng được điều hòa bởi các cytokine (interleuki",
             "chapter": "16",
             "source": "Tài liệu dịch tiếng Việt — Miễn dịch học Tế bào và Phân tử (Abbas 11e)."
-          },
-          {
-            "type": "paragraph",
-            "text": "được truyền sang động vật chưa từng tiếp xúc với mầm bệnh bằng tế bào lympho nhưng không được truyền bằng huyết thanh từ động vật bị nhiễm bệnh hoặc đã được miễn dịch (xem Hình 10.3)."
           },
           {
             "type": "paragraph",
@@ -18522,11 +18294,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Virus là vi sinh vật nội bào bắt buộc, sử dụng các thành phần của bộ máy tổng hợp axit nucleic và protein của vật chủ để nhân lên. Virus thường lây nhiễm nhiều loại tế bào khác nhau bằng quá trình nội bào qua trung gian thụ thể sau khi liên kết với các phân tử bề mặt tế bào bình thường. Virus có thể gây tổn thương mô và bệnh tật bằng nhiều cơ chế khác nhau. Sự nhân lên của virus can thiệp vào quá trình tổng hợp và chức năng protein bình thường của tế bào, dẫn đến tổn thương và cuối cùng là cái chết của các tế bào bị nhiễm. Kết quả này là một loại tác động gây độc tế bào của virus, và sự nhiễm trùng được gọi là nhiễm trùng ly giải vì các tế bào bị nhiễm bị ly giải. Sự tổng hợp một lượng lớn protein virus trong các tế bào bị nhiễm dẫn đến sự tích tụ các protein bị gấp sai cấu trúc, gây ra cái chết theo chương trình (apoptosis) của tế bào."
-          },
-          {
-            "type": "paragraph",
-            "text": "các tế bào. Virus có thể kích thích các phản ứng viêm gây tổn thương mô. Virus cũng có thể gây nhiễm trùng tiềm ẩn, sẽ được thảo luận sau. Một số virus có khả năng gây ung thư. Các phản ứng miễn dịch bẩm sinh và thích ứng đối với virus nhằm mục đích ngăn chặn sự lây nhiễm và loại bỏ các tế bào bị nhiễm bệnh (Hình 16.8)."
+            "text": "Virus là vi sinh vật nội bào bắt buộc, sử dụng các thành phần của bộ máy tổng hợp axit nucleic và protein của vật chủ để nhân lên. Virus thường lây nhiễm nhiều loại tế bào khác nhau bằng quá trình nội bào qua trung gian thụ thể sau khi liên kết với các phân tử bề mặt tế bào bình thường. Virus có thể gây tổn thương mô và bệnh tật bằng nhiều cơ chế khác nhau. Sự nhân lên của virus can thiệp vào quá trình tổng hợp và chức năng protein bình thường của tế bào, dẫn đến tổn thương và cuối cùng là cái chết của các tế bào bị nhiễm. Kết quả này là một loại tác động gây độc tế bào của virus, và sự nhiễm trùng được gọi là nhiễm trùng ly giải vì các tế bào bị nhiễm bị ly giải. Sự tổng hợp một lượng lớn protein virus trong các tế bào bị nhiễm dẫn đến sự tích tụ các protein bị gấp sai cấu trúc, gây ra cái chết theo chương trình (apoptosis) của tế bào các tế bào. Virus có thể kích thích các phản ứng viêm gây tổn thương mô. Virus cũng có thể gây nhiễm trùng tiềm ẩn, sẽ được thảo luận sau. Một số virus có khả năng gây ung thư. Các phản ứng miễn dịch bẩm sinh và thích ứng đối với virus nhằm mục đích ngăn chặn sự lây nhiễm và loại bỏ các tế bào bị nhiễm bệnh (Hình 16.8)."
           },
           {
             "type": "paragraph",
@@ -19184,11 +18952,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Truyền máu đề cập đến việc chuyển các tế bào máu, tiểu cầu hoặc huyết tương từ cá thể này sang cá thể khác. Cấy ghép lâm sàng để điều trị các bệnh ở người đã tăng đều đặn trong 60 năm qua. Cấy ghép tế bào gốc tạo máu (HSC), thận, gan và tim hiện nay là phương pháp phổ biến trong y học lâm sàng (Hình 17.1). Khoảng 46.600 ca cấy ghép thận, tim, phổi, gan, tuyến tụy và ruột đã được thực hiện tại Hoa Kỳ vào năm 2023. Cấy ghép tay và mặt cũng hiện đang được thực hiện tại một vài trung tâm y tế, và việc cấy ghép nhiều cơ quan hoặc tế bào khác, bao gồm cả tế bào gốc mô, đang được thử nghiệm."
-          },
-          {
-            "type": "paragraph",
-            "text": "của các mô hoặc cơ quan được cấy ghép. Ngược lại, kiểm soát phản ứng miễn dịch này là chìa khóa để cấy ghép thành công. Những nhận thức này đã dẫn đến sự phát triển của miễn dịch học cấy ghép như một ngành học trong lĩnh vực miễn dịch học rộng hơn, và đây là chủ đề của chương này. Việc cấy ghép tế bào hoặc mô từ một cá thể sang một cá thể không đồng nhất về mặt di truyền luôn dẫn đến sự đào thải mô cấy ghép do phản ứng miễn dịch thích ứng."
+            "text": "Truyền máu đề cập đến việc chuyển các tế bào máu, tiểu cầu hoặc huyết tương từ cá thể này sang cá thể khác. Cấy ghép lâm sàng để điều trị các bệnh ở người đã tăng đều đặn trong 60 năm qua. Cấy ghép tế bào gốc tạo máu (HSC), thận, gan và tim hiện nay là phương pháp phổ biến trong y học lâm sàng (Hình 17.1). Khoảng 46.600 ca cấy ghép thận, tim, phổi, gan, tuyến tụy và ruột đã được thực hiện tại Hoa Kỳ vào năm 2023. Cấy ghép tay và mặt cũng hiện đang được thực hiện tại một vài trung tâm y tế, và việc cấy ghép nhiều cơ quan hoặc tế bào khác, bao gồm cả tế bào gốc mô, đang được thử nghiệm của các mô hoặc cơ quan được cấy ghép. Ngược lại, kiểm soát phản ứng miễn dịch này là chìa khóa để cấy ghép thành công. Những nhận thức này đã dẫn đến sự phát triển của miễn dịch học cấy ghép như một ngành học trong lĩnh vực miễn dịch học rộng hơn, và đây là chủ đề của chương này. Việc cấy ghép tế bào hoặc mô từ một cá thể sang một cá thể không đồng nhất về mặt di truyền luôn dẫn đến sự đào thải mô cấy ghép do phản ứng miễn dịch thích ứng."
           },
           {
             "type": "paragraph",
@@ -19694,7 +19458,7 @@ window.BOOK_CHAPTERS = [
             "width": 750,
             "height": 267,
             "figureCode": "Hình 17.9",
-            "caption": "Hình 17.9 . Thải ghép cấp tính qua trung gian kháng thể. (A) Các kháng thể phản ứng với mô ghép được hình thành sau khi ghép có thể góp phần gây tổn thương nhu mô và mạch máu. (B) Thải ghép thận cấp tính qua trung gian kháng thể với các tế bào viêm trong mao m",
+            "caption": "Hình 17.9. Thải ghép cấp tính qua trung gian kháng thể. (A) Các kháng thể phản ứng với mô ghép được hình thành sau khi ghép có thể góp phần gây tổn thương nhu mô và mạch máu. (B) Thải ghép thận cấp tính qua trung gian kháng thể với các tế bào viêm trong mao m",
             "chapter": "17",
             "source": "Tài liệu dịch tiếng Việt — Miễn dịch học Tế bào và Phân tử (Abbas 11e)."
           },
@@ -19704,7 +19468,7 @@ window.BOOK_CHAPTERS = [
             "width": 930,
             "height": 402,
             "figureCode": "Hình tr.417",
-            "caption": "Hình 17.9 . Thải ghép cấp tính qua trung gian kháng thể. (A) Các kháng thể phản ứng với mô ghép được hình thành sau khi (tiếp theo) (tr. 417)",
+            "caption": "Hình 17.9. Thải ghép cấp tính qua trung gian kháng thể. (A) Các kháng thể phản ứng với mô ghép được hình thành sau khi (tiếp theo) (tr. 417)",
             "chapter": "17",
             "source": "Tài liệu dịch tiếng Việt — Miễn dịch học Tế bào và Phân tử (Abbas 11e)."
           },
@@ -20300,11 +20064,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Mặc dù tế bào gốc phôi chưa được sử dụng rộng rãi trong lâm sàng, nhưng rào cản chính đối với việc cấy ghép thành công có thể là tính dị loại và sự đào thải của hệ thống miễn dịch của người nhận. Một giải pháp khả thi cho vấn đề này có thể là sử dụng tế bào gốc vạn năng cảm ứng (iPS), có thể được tạo ra từ các mô soma trưởng thành bằng phương pháp chuyển gen."
-          },
-          {
-            "type": "paragraph",
-            "text": "của một số gen nhất định. Ưu điểm về mặt miễn dịch của phương pháp tế bào iPS là các tế bào này có thể được tạo ra từ các tế bào soma thu thập từ bệnh nhân, và do đó chúng sẽ không bị đào thải. Tuy nhiên, kinh nghiệm hiện tại cho thấy tế bào iPS không tạo ra hiệu quả các quần thể tế bào trưởng thành và ổn định trong cơ thể sống, do đó tiềm năng thay thế tế bào của chúng có thể bị hạn chế. Một giải pháp khác đang được nghiên cứu là loại bỏ gen MHC khỏi tế bào gốc phôi đồng loại bằng công nghệ chỉnh sửa bộ gen CRISPR-Cas9."
+            "text": "Mặc dù tế bào gốc phôi chưa được sử dụng rộng rãi trong lâm sàng, nhưng rào cản chính đối với việc cấy ghép thành công có thể là tính dị loại và sự đào thải của hệ thống miễn dịch của người nhận. Một giải pháp khả thi cho vấn đề này có thể là sử dụng tế bào gốc vạn năng cảm ứng (iPS), có thể được tạo ra từ các mô soma trưởng thành bằng phương pháp chuyển gen của một số gen nhất định. Ưu điểm về mặt miễn dịch của phương pháp tế bào iPS là các tế bào này có thể được tạo ra từ các tế bào soma thu thập từ bệnh nhân, và do đó chúng sẽ không bị đào thải. Tuy nhiên, kinh nghiệm hiện tại cho thấy tế bào iPS không tạo ra hiệu quả các quần thể tế bào trưởng thành và ổn định trong cơ thể sống, do đó tiềm năng thay thế tế bào của chúng có thể bị hạn chế. Một giải pháp khác đang được nghiên cứu là loại bỏ gen MHC khỏi tế bào gốc phôi đồng loại bằng công nghệ chỉnh sửa bộ gen CRISPR-Cas9."
           }
         ]
       },
@@ -21329,11 +21089,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Sự phát triển của các khối u do virus gây ra có thể được giảm thiểu bằng cách tiêm phòng dự phòng với kháng nguyên virus hoặc virus sống giảm độc lực. Như đã đề cập trước đó, vắc xin HPV đã có hiệu quả trong việc giảm tỷ lệ mắc các tổn thương tiền ung thư và ung thư cổ tử cung do HPV gây ra. Phương pháp này cũng đã rất thành công trong việc giảm tỷ lệ mắc các bệnh ung thư máu do virus gây bệnh bạch cầu ở mèo."
-          },
-          {
-            "type": "paragraph",
-            "text": "trong việc ngăn ngừa bệnh Marek, một loại u lympho do virus herpes gây ra, ở gà."
+            "text": "Sự phát triển của các khối u do virus gây ra có thể được giảm thiểu bằng cách tiêm phòng dự phòng với kháng nguyên virus hoặc virus sống giảm độc lực. Như đã đề cập trước đó, vắc xin HPV đã có hiệu quả trong việc giảm tỷ lệ mắc các tổn thương tiền ung thư và ung thư cổ tử cung do HPV gây ra. Phương pháp này cũng đã rất thành công trong việc giảm tỷ lệ mắc các bệnh ung thư máu do virus gây bệnh bạch cầu ở mèo trong việc ngăn ngừa bệnh Marek, một loại u lympho do virus herpes gây ra, ở gà."
           },
           {
             "type": "paragraph",
@@ -21341,11 +21097,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Liệu pháp Cytokine Bệnh nhân ung thư có thể được điều trị bằng các cytokine kích thích sự tăng sinh và biệt hóa của tế bào lympho T và tế bào NK. Các cytokine này có thể tăng cường hoạt hóa tế bào dendritic (DC) và tế bào T đặc hiệu khối u, đặc biệt là tế bào CTL CD8+. Nhiều cytokine cũng có khả năng gây ra phản ứng viêm không đặc hiệu."
-          },
-          {
-            "type": "paragraph",
-            "text": "các phản ứng này, tự bản thân chúng có thể có hoạt tính chống khối u. Kinh nghiệm lâm sàng lớn nhất là với liều cao IL-2 được truyền tĩnh mạch, phương pháp này đã có hiệu quả trong việc gây thoái hóa khối u có thể đo lường được ở khoảng 10% bệnh nhân mắc ung thư hắc tố da giai đoạn tiến triển và ung thư biểu mô tế bào thận, và hiện là liệu pháp được phê duyệt cho các loại ung thư này."
+            "text": "Liệu pháp Cytokine Bệnh nhân ung thư có thể được điều trị bằng các cytokine kích thích sự tăng sinh và biệt hóa của tế bào lympho T và tế bào NK. Các cytokine này có thể tăng cường hoạt hóa tế bào dendritic (DC) và tế bào T đặc hiệu khối u, đặc biệt là tế bào CTL CD8+. Nhiều cytokine cũng có khả năng gây ra phản ứng viêm không đặc hiệu các phản ứng này, tự bản thân chúng có thể có hoạt tính chống khối u. Kinh nghiệm lâm sàng lớn nhất là với liều cao IL-2 được truyền tĩnh mạch, phương pháp này đã có hiệu quả trong việc gây thoái hóa khối u có thể đo lường được ở khoảng 10% bệnh nhân mắc ung thư hắc tố da giai đoạn tiến triển và ung thư biểu mô tế bào thận, và hiện là liệu pháp được phê duyệt cho các loại ung thư này."
           },
           {
             "type": "paragraph",
@@ -21518,11 +21270,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Phản ứng quá mẫn có thể đặc hiệu với các loại kháng nguyên khác nhau. • Phản ứng chống lại kháng nguyên tự thân: bệnh tự miễn dịch. Sự thất bại của các cơ chế dung nạp tự thân bình thường dẫn đến phản ứng miễn dịch tế bào T."
-          },
-          {
-            "type": "paragraph",
-            "text": "và các phản ứng tế bào B chống lại các tế bào và mô của chính cơ thể được gọi là tự miễn dịch (xem Chương 15), và các bệnh do những phản ứng này gây ra được gọi là bệnh tự miễn dịch. Ước tính bệnh tự miễn dịch ảnh hưởng đến 3% đến 5% dân số ở các quốc gia có nguồn lực cao hơn, và tỷ lệ mắc các rối loạn này đang gia tăng. Nhiều bệnh trong số này phổ biến hơn ở nữ giới so với nam giới; cơ chế underlying sự khác biệt giới tính này vẫn chưa rõ ràng. Bệnh tự miễn dịch thường mãn tính và thường gây suy nhược, đồng thời là gánh nặng y tế và kinh tế rất lớn."
+            "text": "Phản ứng quá mẫn có thể đặc hiệu với các loại kháng nguyên khác nhau. • Phản ứng chống lại kháng nguyên tự thân: bệnh tự miễn dịch. Sự thất bại của các cơ chế dung nạp tự thân bình thường dẫn đến phản ứng miễn dịch tế bào T và các phản ứng tế bào B chống lại các tế bào và mô của chính cơ thể được gọi là tự miễn dịch (xem Chương 15), và các bệnh do những phản ứng này gây ra được gọi là bệnh tự miễn dịch. Ước tính bệnh tự miễn dịch ảnh hưởng đến 3% đến 5% dân số ở các quốc gia có nguồn lực cao hơn, và tỷ lệ mắc các rối loạn này đang gia tăng. Nhiều bệnh trong số này phổ biến hơn ở nữ giới so với nam giới; cơ chế underlying sự khác biệt giới tính này vẫn chưa rõ ràng. Bệnh tự miễn dịch thường mãn tính và thường gây suy nhược, đồng thời là gánh nặng y tế và kinh tế rất lớn."
           },
           {
             "type": "paragraph",
@@ -21593,11 +21341,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "1. Tế bào T CD4+ (tế bào Th1 và Th17) 2. Tế bào T gây độc CD8+ loại IV CTLs, tế bào lympho T gây độc; Ig, globulin miễn dịch."
-          },
-          {
-            "type": "paragraph",
-            "text": "và có thể khác nhau về tính đặc hiệu mô. Kết quả là, các cơ chế miễn dịch khác nhau gây ra các rối loạn với các đặc điểm lâm sàng và bệnh lý riêng biệt. Tuy nhiên, các bệnh miễn dịch ở người thường phức tạp và do sự kết hợp của các phản ứng miễn dịch dịch thể và miễn dịch tế bào cùng nhiều cơ chế tác động. Sự phức tạp này không đáng ngạc nhiên, vì một kháng nguyên duy nhất có thể kích thích cả phản ứng miễn dịch dịch thể và miễn dịch tế bào, trong đó sản sinh ra nhiều loại kháng thể và tế bào T tác động. Trong phần thảo luận tiếp theo, chúng ta sẽ sử dụng các mô tả xác định các cơ chế gây bệnh hơn là các ký hiệu số ít thông tin hơn cho các loại quá mẫn."
+            "text": "1. Tế bào T CD4+ (tế bào Th1 và Th17) 2. Tế bào T gây độc CD8+ loại IV CTLs, tế bào lympho T gây độc; Ig, globulin miễn dịch và có thể khác nhau về tính đặc hiệu mô. Kết quả là, các cơ chế miễn dịch khác nhau gây ra các rối loạn với các đặc điểm lâm sàng và bệnh lý riêng biệt. Tuy nhiên, các bệnh miễn dịch ở người thường phức tạp và do sự kết hợp của các phản ứng miễn dịch dịch thể và miễn dịch tế bào cùng nhiều cơ chế tác động. Sự phức tạp này không đáng ngạc nhiên, vì một kháng nguyên duy nhất có thể kích thích cả phản ứng miễn dịch dịch thể và miễn dịch tế bào, trong đó sản sinh ra nhiều loại kháng thể và tế bào T tác động. Trong phần thảo luận tiếp theo, chúng ta sẽ sử dụng các mô tả xác định các cơ chế gây bệnh hơn là các ký hiệu số ít thông tin hơn cho các loại quá mẫn."
           },
           {
             "type": "subheading",
@@ -21756,7 +21500,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Các phức hợp này lắng đọng trong nhiều mô, hoạt hóa bổ thể (dẫn đến giảm nồng độ bổ thể trong huyết thanh) và gây ra các tổn thương viêm, các tổn thương này sẽ biến mất khi các phức hợp và kháng nguyên còn lại được loại bỏ và kháng thể tự do (không liên kết với kháng nguyên) xuất hiện trong tuần hoàn. (Được sửa đổi từ Cochrane CG. Tổn thương mô do phức hợp miễn dịch gây ra. Trong: Cohen S, Ward PA, McCluskey RT, eds. Cơ chế bệnh lý miễn dịch. Werbel & Peck; 1979:29–48.) Bản quyền © 1979, Wiley-Liss, Inc."
+            "text": "Các phức hợp này lắng đọng trong nhiều mô, hoạt hóa bổ thể (dẫn đến giảm nồng độ bổ thể trong huyết thanh) và gây ra các tổn thương viêm, các tổn thương này sẽ biến mất khi các phức hợp và kháng nguyên còn lại được loại bỏ và kháng thể tự do (không liên kết với kháng nguyên) xuất hiện trong tuần hoàn."
           },
           {
             "type": "paragraph",
@@ -22162,11 +21906,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "CD19 (xem Chương 18) đã cho thấy hiệu quả đáng kể ở một số bệnh nhân, ngay cả những người mắc bệnh viêm thận lupus. Một kháng thể ngăn chặn IFN-α đã được phê duyệt để điều trị SLE. Các phương pháp tiếp cận khác đang được thử nghiệm là kết hợp loại bỏ tế bào B với loại bỏ các tế bào plasma sống lâu bằng cách sử dụng chất ức chế proteasome, dẫn đến sự tích tụ các protein bị gấp sai và cuối cùng là chết tế bào, và kích hoạt tế bào T điều hòa (Tregs) bằng cách điều trị bệnh nhân bằng IL-2 liều thấp (xem Chương 15). Các phương pháp khác để đạt được sự loại bỏ lâu dài các tế bào plasma ở bệnh nhân SLE, bao gồm cả tế bào CAR-T."
-          },
-          {
-            "type": "paragraph",
-            "text": "và các kháng thể lưỡng đặc hiệu đối với protein bề mặt tế bào huyết tương BCMA (kháng nguyên trưởng thành tế bào B) đang trong giai đoạn thử nghiệm lâm sàng."
+            "text": "CD19 (xem Chương 18) đã cho thấy hiệu quả đáng kể ở một số bệnh nhân, ngay cả những người mắc bệnh viêm thận lupus. Một kháng thể ngăn chặn IFN-α đã được phê duyệt để điều trị SLE. Các phương pháp tiếp cận khác đang được thử nghiệm là kết hợp loại bỏ tế bào B với loại bỏ các tế bào plasma sống lâu bằng cách sử dụng chất ức chế proteasome, dẫn đến sự tích tụ các protein bị gấp sai và cuối cùng là chết tế bào, và kích hoạt tế bào T điều hòa (Tregs) bằng cách điều trị bệnh nhân bằng IL-2 liều thấp (xem Chương 15). Các phương pháp khác để đạt được sự loại bỏ lâu dài các tế bào plasma ở bệnh nhân SLE, bao gồm cả tế bào CAR-T và các kháng thể lưỡng đặc hiệu đối với protein bề mặt tế bào huyết tương BCMA (kháng nguyên trưởng thành tế bào B) đang trong giai đoạn thử nghiệm lâm sàng."
           },
           {
             "type": "paragraph",
@@ -24326,11 +24066,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Tương tự, các đột biến trong gen mã hóa một thành phần của phức hợp protein thích ứng AP3 trong tế bào chất cũng có thể làm gián đoạn quá trình vận chuyển nội bào và góp phần vào một dạng HLH. Một số bệnh nhiễm trùng do miễn dịch (IEI) có thể trở nên phức tạp hơn do HLH."
-          },
-          {
-            "type": "paragraph",
-            "text": "bao gồm, như đã đề cập trước đó, hội chứng Chédiak-Higashi. Hội chứng HLH thứ phát cũng có thể được coi là biến chứng của CGD (xem ở trên) và XLP-1 và XLP-2 (xem ở dưới), hoặc ở người có hệ miễn dịch bình thường nhưng mắc một số bệnh nhiễm trùng nặng. HLH được chẩn đoán dựa trên các tiêu chí lâm sàng và có thể được điều trị bằng phác đồ hóa trị hoặc, trong trường hợp di truyền, có thể xem xét ghép tế bào gốc tạo máu (HSCT). Một kháng thể trung hòa IFN-γ đã được phê duyệt để điều trị một số dạng HLH."
+            "text": "Tương tự, các đột biến trong gen mã hóa một thành phần của phức hợp protein thích ứng AP3 trong tế bào chất cũng có thể làm gián đoạn quá trình vận chuyển nội bào và góp phần vào một dạng HLH. Một số bệnh nhiễm trùng do miễn dịch (IEI) có thể trở nên phức tạp hơn do HLH bao gồm, như đã đề cập trước đó, hội chứng Chédiak-Higashi. Hội chứng HLH thứ phát cũng có thể được coi là biến chứng của CGD (xem ở trên) và XLP-1 và XLP-2 (xem ở dưới), hoặc ở người có hệ miễn dịch bình thường nhưng mắc một số bệnh nhiễm trùng nặng. HLH được chẩn đoán dựa trên các tiêu chí lâm sàng và có thể được điều trị bằng phác đồ hóa trị hoặc, trong trường hợp di truyền, có thể xem xét ghép tế bào gốc tạo máu (HSCT). Một kháng thể trung hòa IFN-γ đã được phê duyệt để điều trị một số dạng HLH."
           },
           {
             "type": "paragraph",
@@ -24672,7 +24408,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Sự gia tăng đáng kể các tế bào T CD8+ đặc hiệu với virus xảy ra trong thời gian này, và có tới 10% CTL của bệnh nhân có thể đặc hiệu với HIV ở tuần thứ 12. Đáp ứng miễn dịch dịch thể với HIV đạt đỉnh điểm vào khoảng tuần thứ 12. (A, Từ Pantaleo G, Graziosi C, Fauci AS. Các khái niệm mới về cơ chế bệnh sinh miễn dịch của nhiễm virus gây suy giảm miễn dịch ở người.) N Engl J Med. 1993;328:327–335.)"
+            "text": "Sự gia tăng đáng kể các tế bào T CD8+ đặc hiệu với virus xảy ra trong thời gian này, và có tới 10% CTL của bệnh nhân có thể đặc hiệu với HIV ở tuần thứ 12. Đáp ứng miễn dịch dịch thể với HIV đạt đỉnh điểm vào khoảng tuần thứ 12."
           },
           {
             "type": "bullet",
@@ -24753,10 +24489,6 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "BẢNG 21.6 Đặc điểm lâm sàng của nhiễm HIV Giai đoạn của Bệnh Đặc điểm lâm sàng Bệnh HIV Sốt, đau đầu, đau họng kèm viêm họng, sưng hạch toàn cấp tính thân, phát ban Thời gian tiềm ẩn Số lượng tế bào T CD4+ trong máu giảm lâm sàng AIDS Nhiễm trùng cơ hội:"
-          },
-          {
-            "type": "paragraph",
-            "text": "varicella-zoster) Tumors:"
           },
           {
             "type": "paragraph",
@@ -25108,11 +24840,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Bệnh này do đột biến gen mã hóa các yếu tố điều hòa quá trình phiên mã gen MHC lớp II gây ra. Bạch cầu ái kiềm (Basophil) là một loại bạch cầu hạt lưu hành bệnh đa nội tiết tự miễn - nhiễm nấm Candida - loạn sản/ suy giảm ngoại bì (APECED). Đây là một bệnh tự miễn hiếm gặp do thiếu hụt gen của protein điều hòa tự miễn dịch (AIRE), cần thiết cho sự dung nạp tế bào T trung tâm đối với nhiều kháng nguyên mô khác nhau. Bệnh nhân APS-1 bị tổn thương miễn dịch ở nhiều cơ quan nội tiết và da."
-          },
-          {
-            "type": "paragraph",
-            "text": "có nguồn gốc từ tủy xương, có cấu trúc và chức năng tương tự như tế bào mast, chứa các hạt có nhiều chất trung gian gây viêm giống như tế bào mast và biểu hiện thụ thể Fc ái lực cao đối với IgE."
+            "text": "Bệnh này do đột biến gen mã hóa các yếu tố điều hòa quá trình phiên mã gen MHC lớp II gây ra. Bạch cầu ái kiềm (Basophil) là một loại bạch cầu hạt lưu hành bệnh đa nội tiết tự miễn - nhiễm nấm Candida - loạn sản/ suy giảm ngoại bì (APECED). Đây là một bệnh tự miễn hiếm gặp do thiếu hụt gen của protein điều hòa tự miễn dịch (AIRE), cần thiết cho sự dung nạp tế bào T trung tâm đối với nhiều kháng nguyên mô khác nhau. Bệnh nhân APS-1 bị tổn thương miễn dịch ở nhiều cơ quan nội tiết và da có nguồn gốc từ tủy xương, có cấu trúc và chức năng tương tự như tế bào mast, chứa các hạt có nhiều chất trung gian gây viêm giống như tế bào mast và biểu hiện thụ thể Fc ái lực cao đối với IgE."
           },
           {
             "type": "paragraph",
@@ -25247,11 +24975,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Sự nhân lên theo kiểu vô tính xảy ra trong các mô bạch huyết và cần thiết để tạo ra đủ tế bào lympho T hiệu quả đặc hiệu kháng nguyên và huyết tương."
-          },
-          {
-            "type": "paragraph",
-            "text": "các tế bào từ các tiền thân chưa biệt hóa hiếm gặp để tiêu diệt nhiễm trùng. Hiện tượng \"vô hiệu hóa tế bào lympho\" là một dạng không phản ứng của tế bào lympho, trong đó các kháng nguyên tự thân bị hệ thống miễn dịch bỏ qua mặc dù các tế bào lympho đặc hiệu với các kháng nguyên đó vẫn tồn tại và hoạt động bình thường. Giả thuyết chọn lọc dòng tế bào: Một nguyên lý cơ bản của hệ Trong quá trình phát triển tế bào B và T, sự đa dạng tổ hợp là một cơ chế hoạt động cùng với sự đa dạng liên kết để tạo ra một số lượng lớn các gen thụ thể kháng nguyên khác nhau từ một số lượng hạn chế các đoạn gen."
+            "text": "Sự nhân lên theo kiểu vô tính xảy ra trong các mô bạch huyết và cần thiết để tạo ra đủ tế bào lympho T hiệu quả đặc hiệu kháng nguyên và huyết tương các tế bào từ các tiền thân chưa biệt hóa hiếm gặp để tiêu diệt nhiễm trùng. Hiện tượng \"vô hiệu hóa tế bào lympho\" là một dạng không phản ứng của tế bào lympho, trong đó các kháng nguyên tự thân bị hệ thống miễn dịch bỏ qua mặc dù các tế bào lympho đặc hiệu với các kháng nguyên đó vẫn tồn tại và hoạt động bình thường. Giả thuyết chọn lọc dòng tế bào: Một nguyên lý cơ bản của hệ Trong quá trình phát triển tế bào B và T, sự đa dạng tổ hợp là một cơ chế hoạt động cùng với sự đa dạng liên kết để tạo ra một số lượng lớn các gen thụ thể kháng nguyên khác nhau từ một số lượng hạn chế các đoạn gen."
           },
           {
             "type": "paragraph",
@@ -25291,11 +25015,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Xác định tính bổ sung Các vùng CDR (Critical Dispatcher Dispatcher) là những đoạn ngắn của protein Ig và TCR chứa hầu hết các khác biệt về trình tự giữa các kháng thể hoặc TCR khác nhau và tiếp xúc với kháng nguyên; còn được gọi là vùng siêu biến đổi. Có ba vùng CDR trong vùng biến đổi của mỗi chuỗi polypeptide thụ thể kháng nguyên, và sáu vùng CDR có trong một phân tử Ig hoặc TCR hoàn chỉnh. Các đoạn siêu biến đổi này tạo thành cấu trúc vòng, cùng nhau hình thành một bề mặt bổ sung cho cấu trúc ba chiều của kháng nguyên liên kết."
-          },
-          {
-            "type": "paragraph",
-            "text": "được đặc trưng bởi một miền giống collagen và một miền lectin (tức là miền liên kết carbohydrate). Collectin đóng vai trò trong hệ miễn dịch bẩm sinh bằng cách hoạt động như các thụ thể nhận dạng mẫu vi khuẩn, và chúng có thể kích hoạt hệ thống bổ thể bằng cách liên kết với C1q. Các yếu tố kích thích tạo cụm tế bào (CSF) là các cytokine thúc đẩy sự phát triển và biệt hóa của các tế bào gốc tủy xương. CSF rất cần thiết cho sự trưởng thành của hồng cầu, bạch cầu hạt, bạch cầu đơn nhân và tế bào lympho. Một số ví dụ về CSF bao gồm yếu tố kích thích tạo cụm tế bào bạch cầu hạt-bạch cầu đơn nhân (GM-CSF), yếu tố kích thích tạo cụm tế bào bạch cầu hạt (G-CSF) và IL-3. Sự đa dạng tổ hợp Sự đa dạng của Ig và Tính đặc hiệu của TCR được tạo ra bằng cách sử dụng nhiều tổ hợp khác nhau của các đoạn biến đổi, đa dạng và nối trong quá trình tái tổ hợp soma của DNA tại các locus Ig và TCR."
+            "text": "Xác định tính bổ sung Các vùng CDR (Critical Dispatcher Dispatcher) là những đoạn ngắn của protein Ig và TCR chứa hầu hết các khác biệt về trình tự giữa các kháng thể hoặc TCR khác nhau và tiếp xúc với kháng nguyên; còn được gọi là vùng siêu biến đổi. Có ba vùng CDR trong vùng biến đổi của mỗi chuỗi polypeptide thụ thể kháng nguyên, và sáu vùng CDR có trong một phân tử Ig hoặc TCR hoàn chỉnh. Các đoạn siêu biến đổi này tạo thành cấu trúc vòng, cùng nhau hình thành một bề mặt bổ sung cho cấu trúc ba chiều của kháng nguyên liên kết được đặc trưng bởi một miền giống collagen và một miền lectin (tức là miền liên kết carbohydrate). Collectin đóng vai trò trong hệ miễn dịch bẩm sinh bằng cách hoạt động như các thụ thể nhận dạng mẫu vi khuẩn, và chúng có thể kích hoạt hệ thống bổ thể bằng cách liên kết với C1q. Các yếu tố kích thích tạo cụm tế bào (CSF) là các cytokine thúc đẩy sự phát triển và biệt hóa của các tế bào gốc tủy xương. CSF rất cần thiết cho sự trưởng thành của hồng cầu, bạch cầu hạt, bạch cầu đơn nhân và tế bào lympho. Một số ví dụ về CSF bao gồm yếu tố kích thích tạo cụm tế bào bạch cầu hạt-bạch cầu đơn nhân (GM-CSF), yếu tố kích thích tạo cụm tế bào bạch cầu hạt (G-CSF) và IL-3. Sự đa dạng tổ hợp Sự đa dạng của Ig và Tính đặc hiệu của TCR được tạo ra bằng cách sử dụng nhiều tổ hợp khác nhau của các đoạn biến đổi, đa dạng và nối trong quá trình tái tổ hợp soma của DNA tại các locus Ig và TCR."
           },
           {
             "type": "paragraph",
@@ -25410,11 +25130,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Diacylglycerol (DAG) là một phân tử tín hiệu được tạo ra bởi quá trình thủy phân phospholipid màng tế bào phosphatidylinositol 4,5-bisphosphate (PIP2) do phospholipase C (PLCγ) xúc tác trong quá trình hoạt hóa kháng nguyên của tế bào lympho và nhiều tế bào miễn dịch khác. Thành phần chính của DAG là..."
-          },
-          {
-            "type": "paragraph",
-            "text": "các đặc tính kháng nguyên khác nhau trong bất kỳ cá thể nào. Đa dạng là một đặc tính cơ bản của hệ thống miễn dịch thích ứng và là kết quả của sự biến đổi trong cấu trúc của các vị trí gắn kết kháng nguyên của thụ thể tế bào lympho đối với kháng nguyên (kháng thể và TCR). Các đoạn đa dạng (D): Các trình tự mã hóa ngắn nằm giữa các đoạn gen biến đổi (V) và gen hằng định (C) trong chuỗi nặng Ig và TCR β và γ."
+            "text": "Diacylglycerol (DAG) là một phân tử tín hiệu được tạo ra bởi quá trình thủy phân phospholipid màng tế bào phosphatidylinositol 4,5-bisphosphate (PIP2) do phospholipase C (PLCγ) xúc tác trong quá trình hoạt hóa kháng nguyên của tế bào lympho và nhiều tế bào miễn dịch khác. Thành phần chính của DAG là các đặc tính kháng nguyên khác nhau trong bất kỳ cá thể nào. Đa dạng là một đặc tính cơ bản của hệ thống miễn dịch thích ứng và là kết quả của sự biến đổi trong cấu trúc của các vị trí gắn kết kháng nguyên của thụ thể tế bào lympho đối với kháng nguyên (kháng thể và TCR). Các đoạn đa dạng (D): Các trình tự mã hóa ngắn nằm giữa các đoạn gen biến đổi (V) và gen hằng định (C) trong chuỗi nặng Ig và TCR β và γ."
           },
           {
             "type": "paragraph",
@@ -25612,11 +25328,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Mô bạch huyết liên kết ruột (GALT) Các cụm tế bào lympho và tế bào trình diện kháng nguyên (APC) nằm trong niêm mạc đường tiêu hóa, nơi mà..."
-          },
-          {
-            "type": "paragraph",
-            "text": "tạo máu lấy từ máu hoặc tủy xương. Phương pháp này được thực hiện trên lâm sàng để điều trị ung thư máu cũng như các khuyết tật di truyền của tế bào máu, và cũng được sử dụng trong nhiều thí nghiệm miễn dịch trên động vật. Còn được gọi là ghép tủy xương."
+            "text": "Mô bạch huyết liên kết ruột (GALT) Các cụm tế bào lympho và tế bào trình diện kháng nguyên (APC) nằm trong niêm mạc đường tiêu hóa, nơi mà tạo máu lấy từ máu hoặc tủy xương. Phương pháp này được thực hiện trên lâm sàng để điều trị ung thư máu cũng như các khuyết tật di truyền của tế bào máu, và cũng được sử dụng trong nhiều thí nghiệm miễn dịch trên động vật. Còn được gọi là ghép tủy xương."
           },
           {
             "type": "paragraph",
@@ -25830,11 +25542,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "chính của chúng là làm trung gian cho sự kết dính của các tế bào với nhau hoặc với chất nền ngoại bào. Integrin rất quan trọng đối với sự tương tác giữa tế bào T và tế bào trình diện kháng nguyên (APC), cũng như sự di chuyển của bạch cầu từ máu vào các mô. Các tín hiệu được tạo ra do chemokine liên kết với thụ thể chemokine làm tăng ái lực của integrin đối với các phối tử của chúng. Hai ví dụ về integrin quan trọng trong hệ thống miễn dịch là kháng nguyên rất muộn 4 (VLA-4) và kháng nguyên liên kết chức năng bạch cầu 1 (LFA-1). Các yếu tố điều hòa interferon (IRF) là một họ các yếu tố phiên mã quan trọng trong việc biểu hiện các gen gây viêm và kháng virus. Ví dụ, IRF3 được kích hoạt bởi tín hiệu TLR."
-          },
-          {
-            "type": "paragraph",
-            "text": "và kích thích sản xuất IFN loại I, là các cytokine bảo vệ tế bào khỏi nhiễm virus. Interferon (IFN) là các cytokine ban đầu được đặt tên theo khả năng can thiệp vào các bệnh nhiễm virus, nhưng chúng còn có các chức năng điều hòa miễn dịch quan trọng khác. IFN loại I bao gồm IFN-α và IFN-β, chức năng chính của chúng là ngăn chặn sự nhân lên của virus trong tế bào. IFN-γ, một loại IFN loại II, kích hoạt đại thực bào và nhiều loại tế bào khác (xem Phụ lục II)."
+            "text": "chính của chúng là làm trung gian cho sự kết dính của các tế bào với nhau hoặc với chất nền ngoại bào. Integrin rất quan trọng đối với sự tương tác giữa tế bào T và tế bào trình diện kháng nguyên (APC), cũng như sự di chuyển của bạch cầu từ máu vào các mô. Các tín hiệu được tạo ra do chemokine liên kết với thụ thể chemokine làm tăng ái lực của integrin đối với các phối tử của chúng. Hai ví dụ về integrin quan trọng trong hệ thống miễn dịch là kháng nguyên rất muộn 4 (VLA-4) và kháng nguyên liên kết chức năng bạch cầu 1 (LFA-1). Các yếu tố điều hòa interferon (IRF) là một họ các yếu tố phiên mã quan trọng trong việc biểu hiện các gen gây viêm và kháng virus. Ví dụ, IRF3 được kích hoạt bởi tín hiệu TLR và kích thích sản xuất IFN loại I, là các cytokine bảo vệ tế bào khỏi nhiễm virus. Interferon (IFN) là các cytokine ban đầu được đặt tên theo khả năng can thiệp vào các bệnh nhiễm virus, nhưng chúng còn có các chức năng điều hòa miễn dịch quan trọng khác. IFN loại I bao gồm IFN-α và IFN-β, chức năng chính của chúng là ngăn chặn sự nhân lên của virus trong tế bào. IFN-γ, một loại IFN loại II, kích hoạt đại thực bào và nhiều loại tế bào khác (xem Phụ lục II)."
           },
           {
             "type": "paragraph",
@@ -25949,11 +25657,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "U lympho là khối u ác tính của tế bào lympho B hoặc T, thường phát sinh và lan rộng trong các mô bạch huyết, nhưng cũng có thể lan sang các mô khác. U lympho thường thể hiện các đặc điểm kiểu hình của các tế bào lympho bình thường mà chúng bắt nguồn từ đó. Lysosome là một bào quan có màng bao bọc, có tính axit, tập trung nhiều trong các tế bào thực bào, chứa các enzyme phân giải protein có nguồn gốc từ môi trường ngoại bào."
-          },
-          {
-            "type": "paragraph",
-            "text": "và từ bên trong tế bào. Lysosome tham gia vào con đường xử lý kháng nguyên MHC lớp II."
+            "text": "U lympho là khối u ác tính của tế bào lympho B hoặc T, thường phát sinh và lan rộng trong các mô bạch huyết, nhưng cũng có thể lan sang các mô khác. U lympho thường thể hiện các đặc điểm kiểu hình của các tế bào lympho bình thường mà chúng bắt nguồn từ đó. Lysosome là một bào quan có màng bao bọc, có tính axit, tập trung nhiều trong các tế bào thực bào, chứa các enzyme phân giải protein có nguồn gốc từ môi trường ngoại bào và từ bên trong tế bào. Lysosome tham gia vào con đường xử lý kháng nguyên MHC lớp II."
           },
           {
             "type": "paragraph",
@@ -26449,11 +26153,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Mỗi vùng SH2 có một đặc tính liên kết duy nhất được xác định bởi các axit amin liền kề với phosphotyrosine trên protein mục tiêu. Một số protein tham gia vào các sự kiện truyền tín hiệu sớm trong tế bào lympho T và B tương tác với nhau thông qua các miền SH2. Vùng tương đồng SRC 3 (SH3) là một cấu trúc miền ba chiều của tế bào T đang trưởng thành trong tuyến ức, biểu hiện các phân tử CD4 hoặc CD8 nhưng không cả hai. Tế bào T đơn dương chủ yếu được tìm thấy ở vùng tủy và đã trưởng thành từ giai đoạn tế bào T kép dương (Double-positive), trong đó tế bào T biểu hiện cả phân tử CD4 và CD8. Bệnh đậu mùa: Một bệnh do virus variola gây ra."
-          },
-          {
-            "type": "paragraph",
-            "text": "gồm khoảng 60 axit amin, có mặt trong nhiều protein truyền tín hiệu và đóng vai trò trung gian trong liên kết protein-protein. Vùng SH3 liên kết với các gốc proline và hoạt động phối hợp với vùng SH2 của cùng một protein. Ví dụ, SOS, yếu tố trao đổi nucleotide guanine cho RAS, chứa cả vùng SH2 và SH3, và cả hai đều tham gia vào quá trình liên kết của SOS với protein thích ứng GRB2. Tế bào gốc là tế bào chưa biệt hóa, phân chia liên tục và Bệnh đậu mùa là bệnh truyền nhiễm đầu tiên được chứng minh là có thể phòng ngừa bằng vắc-xin và là bệnh đầu tiên được xóa sổ hoàn toàn nhờ chương trình tiêm chủng toàn cầu."
+            "text": "Mỗi vùng SH2 có một đặc tính liên kết duy nhất được xác định bởi các axit amin liền kề với phosphotyrosine trên protein mục tiêu. Một số protein tham gia vào các sự kiện truyền tín hiệu sớm trong tế bào lympho T và B tương tác với nhau thông qua các miền SH2. Vùng tương đồng SRC 3 (SH3) là một cấu trúc miền ba chiều của tế bào T đang trưởng thành trong tuyến ức, biểu hiện các phân tử CD4 hoặc CD8 nhưng không cả hai. Tế bào T đơn dương chủ yếu được tìm thấy ở vùng tủy và đã trưởng thành từ giai đoạn tế bào T kép dương (Double-positive), trong đó tế bào T biểu hiện cả phân tử CD4 và CD8. Bệnh đậu mùa: Một bệnh do virus variola gây ra gồm khoảng 60 axit amin, có mặt trong nhiều protein truyền tín hiệu và đóng vai trò trung gian trong liên kết protein-protein. Vùng SH3 liên kết với các gốc proline và hoạt động phối hợp với vùng SH2 của cùng một protein. Ví dụ, SOS, yếu tố trao đổi nucleotide guanine cho RAS, chứa cả vùng SH2 và SH3, và cả hai đều tham gia vào quá trình liên kết của SOS với protein thích ứng GRB2. Tế bào gốc là tế bào chưa biệt hóa, phân chia liên tục và Bệnh đậu mùa là bệnh truyền nhiễm đầu tiên được chứng minh là có thể phòng ngừa bằng vắc-xin và là bệnh đầu tiên được xóa sổ hoàn toàn nhờ chương trình tiêm chủng toàn cầu."
           },
           {
             "type": "paragraph",
@@ -26608,11 +26308,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Các thành viên TNFSF thường tạo thành các homotrimer, hoặc bên trong màng tế bào hoặc sau khi được giải phóng khỏi màng bằng quá trình phân giải protein, và liên kết với các phân tử homotrimer thuộc họ thụ thể TNF (TNFRSF), từ đó khởi phát nhiều con đường truyền tín hiệu khác nhau (xem Phụ lục II). Kháng nguyên đặc hiệu khối u: Là kháng nguyên có sự biểu hiện chỉ giới hạn ở một khối u cụ thể và không được biểu hiện bởi các tế bào bình thường. Kháng nguyên đặc hiệu khối u có thể đóng vai trò là kháng nguyên đích cho các phản ứng miễn dịch chống khối u. Giả thuyết hai tín hiệu: Một giả thuyết đã được chứng minh cho rằng sự hoạt hóa tế bào lympho cần hai tín hiệu riêng biệt, tín hiệu đầu tiên là kháng nguyên và tín hiệu thứ hai là sản phẩm của vi khuẩn hoặc các thành phần của phản ứng miễn dịch bẩm sinh đối với vi khuẩn."
-          },
-          {
-            "type": "paragraph",
-            "text": "được đưa vào bộ gen bằng cách tiêm một trình tự DNA cụ thể vào nhân tiền phôi của trứng chuột đã thụ tinh. Gen chuyển được chèn ngẫu nhiên tại các điểm đứt gãy nhiễm sắc thể và sau đó được di truyền theo quy luật Mendel đơn giản. Bằng cách thiết kế các gen chuyển với trình tự điều hòa đặc hiệu mô, người ta có thể tạo ra những con chuột chỉ biểu hiện một gen cụ thể ở một số mô nhất định. Chuột chuyển gen được sử dụng rộng rãi trong nghiên cứu miễn dịch học để nghiên cứu chức năng của các cytokine khác nhau, các phân tử bề mặt tế bào và các phân tử tín hiệu nội bào."
+            "text": "Các thành viên TNFSF thường tạo thành các homotrimer, hoặc bên trong màng tế bào hoặc sau khi được giải phóng khỏi màng bằng quá trình phân giải protein, và liên kết với các phân tử homotrimer thuộc họ thụ thể TNF (TNFRSF), từ đó khởi phát nhiều con đường truyền tín hiệu khác nhau (xem Phụ lục II). Kháng nguyên đặc hiệu khối u: Là kháng nguyên có sự biểu hiện chỉ giới hạn ở một khối u cụ thể và không được biểu hiện bởi các tế bào bình thường. Kháng nguyên đặc hiệu khối u có thể đóng vai trò là kháng nguyên đích cho các phản ứng miễn dịch chống khối u. Giả thuyết hai tín hiệu: Một giả thuyết đã được chứng minh cho rằng sự hoạt hóa tế bào lympho cần hai tín hiệu riêng biệt, tín hiệu đầu tiên là kháng nguyên và tín hiệu thứ hai là sản phẩm của vi khuẩn hoặc các thành phần của phản ứng miễn dịch bẩm sinh đối với vi khuẩn được đưa vào bộ gen bằng cách tiêm một trình tự DNA cụ thể vào nhân tiền phôi của trứng chuột đã thụ tinh. Gen chuyển được chèn ngẫu nhiên tại các điểm đứt gãy nhiễm sắc thể và sau đó được di truyền theo quy luật Mendel đơn giản. Bằng cách thiết kế các gen chuyển với trình tự điều hòa đặc hiệu mô, người ta có thể tạo ra những con chuột chỉ biểu hiện một gen cụ thể ở một số mô nhất định. Chuột chuyển gen được sử dụng rộng rãi trong nghiên cứu miễn dịch học để nghiên cứu chức năng của các cytokine khác nhau, các phân tử bề mặt tế bào và các phân tử tín hiệu nội bào."
           },
           {
             "type": "paragraph",
@@ -26675,11 +26371,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Gen đột biến mã hóa một protein trong bào tương tham gia vào các chuỗi tín hiệu và điều hòa bộ khung xương actin. X XBP1 là một yếu tố phiên mã cần thiết cho phản ứng truyền nhiễm bao gồm một bộ gen axit nucleic đơn giản được đóng gói trong một vỏ protein, đôi khi được bao quanh bởi một màng bao. Nhiều virus gây bệnh ở động vật gây ra..."
-          },
-          {
-            "type": "paragraph",
-            "text": "protein bị gấp sai và rất quan trọng cho sự phát triển của tế bào plasma. Kháng nguyên ngoại lai: Kháng nguyên trên mô ghép từ một loài khác."
+            "text": "Gen đột biến mã hóa một protein trong bào tương tham gia vào các chuỗi tín hiệu và điều hòa bộ khung xương actin. X XBP1 là một yếu tố phiên mã cần thiết cho phản ứng truyền nhiễm bao gồm một bộ gen axit nucleic đơn giản được đóng gói trong một vỏ protein, đôi khi được bao quanh bởi một màng bao. Nhiều virus gây bệnh ở động vật gây ra protein bị gấp sai và rất quan trọng cho sự phát triển của tế bào plasma. Kháng nguyên ngoại lai: Kháng nguyên trên mô ghép từ một loài khác."
           },
           {
             "type": "paragraph",

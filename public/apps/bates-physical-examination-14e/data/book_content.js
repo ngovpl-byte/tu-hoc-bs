@@ -456,11 +456,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Thu thập thông tin nền tảng và bối cảnh quan trọng36 Hộp 1-9. Lưu ý về việc ghi chép."
-          },
-          {
-            "type": "paragraph",
-            "text": "và chuẩn hóa việc giao tiếp với các nhà cung cấp dịch vụ chăm sóc sức khỏe khác."
+            "text": "Thu thập thông tin nền tảng và bối cảnh quan trọng36 Hộp 1-9. Lưu ý về việc ghi chép và chuẩn hóa việc giao tiếp với các nhà cung cấp dịch vụ chăm sóc sức khỏe khác."
           },
           {
             "type": "paragraph",
@@ -490,11 +486,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Vì khám sức khỏe hầu như luôn được thực hiện sau khi hỏi bệnh sử, nó tạo điều kiện cho bệnh nhân nói về những nỗi sợ hãi sâu kín hơn hoặc các vấn đề nghiêm trọng hơn. Hãy duy trì sự thoải mái cho bệnh nhân trong suốt quá trình khám, tránh gây khó chịu."
-          },
-          {
-            "type": "paragraph",
-            "text": "sự bối rối, và thể hiện sự thành thạo các kỹ năng khám bệnh để nâng cao sự hài lòng của bệnh nhân đối với cuộc gặp gỡ lâm sàng. Khung 1-10. Những manh mối về quan điểm của bệnh nhân đối với bệnh tật Lời phát biểu trực tiếp của bệnh nhân về những giải thích, cảm xúc, kỳ vọng và tác động của bệnh. Biểu hiện cảm xúc về bệnh mà không nêu tên bệnh."
+            "text": "Vì khám sức khỏe hầu như luôn được thực hiện sau khi hỏi bệnh sử, nó tạo điều kiện cho bệnh nhân nói về những nỗi sợ hãi sâu kín hơn hoặc các vấn đề nghiêm trọng hơn. Hãy duy trì sự thoải mái cho bệnh nhân trong suốt quá trình khám, tránh gây khó chịu sự bối rối, và thể hiện sự thành thạo các kỹ năng khám bệnh để nâng cao sự hài lòng của bệnh nhân đối với cuộc gặp gỡ lâm sàng. Khung 1-10. Những manh mối về quan điểm của bệnh nhân đối với bệnh tật Lời phát biểu trực tiếp của bệnh nhân về những giải thích, cảm xúc, kỳ vọng và tác động của bệnh. Biểu hiện cảm xúc về bệnh mà không nêu tên bệnh."
           },
           {
             "type": "paragraph",
@@ -702,11 +694,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Tìm hiểu về trải nghiệm thiên vị của bệnh nhân."
-          },
-          {
-            "type": "paragraph",
-            "text": "những giả định về danh tính bệnh nhân. Chỉ cần yêu cầu bệnh nhân làm rõ ý nghĩa của bản sắc cá nhân đối với họ, các bác sĩ lâm sàng có thể phá bỏ những định kiến của mình và hiểu bệnh nhân tốt hơn. Nhiều phương pháp khám phá bản sắc của bệnh nhân được trình bày trong cuốn sách này (xem trang 52–53)."
+            "text": "Tìm hiểu về trải nghiệm thiên vị của bệnh nhân những giả định về danh tính bệnh nhân. Chỉ cần yêu cầu bệnh nhân làm rõ ý nghĩa của bản sắc cá nhân đối với họ, các bác sĩ lâm sàng có thể phá bỏ những định kiến của mình và hiểu bệnh nhân tốt hơn. Nhiều phương pháp khám phá bản sắc của bệnh nhân được trình bày trong cuốn sách này (xem trang 52–53)."
           },
           {
             "type": "paragraph",
@@ -817,11 +805,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Các phán quyết của tòa án như vụ Schloendorff kiện Hiệp hội Bệnh viện New York đã thiết lập sự cần thiết đối với các bác sĩ lâm sàng phải có được sự đồng ý có hiểu biết từ bệnh nhân trước khi điều trị. Ngoài ra, những tiết lộ về hành vi sai trái của bác sĩ, chẳng hạn như các bác sĩ Đức Quốc xã, cũng góp phần vào sự phát triển của ngành y tế."
-          },
-          {
-            "type": "paragraph",
-            "text": "và nghiên cứu bệnh giang mai Tuskegee của Hoa Kỳ đã dẫn đến việc đánh giá lại sâu hơn về đạo đức y học. Khung 1-20. Các câu hỏi hướng dẫn trong việc đánh giá vai trò của tâm linh đối với bệnh nhân của bạn Những giá trị nào định hướng các quyết định chăm sóc sức khỏe của bệnh nhân?"
+            "text": "Các phán quyết của tòa án như vụ Schloendorff kiện Hiệp hội Bệnh viện New York đã thiết lập sự cần thiết đối với các bác sĩ lâm sàng phải có được sự đồng ý có hiểu biết từ bệnh nhân trước khi điều trị. Ngoài ra, những tiết lộ về hành vi sai trái của bác sĩ, chẳng hạn như các bác sĩ Đức Quốc xã, cũng góp phần vào sự phát triển của ngành y tế và nghiên cứu bệnh giang mai Tuskegee của Hoa Kỳ đã dẫn đến việc đánh giá lại sâu hơn về đạo đức y học. Khung 1-20. Các câu hỏi hướng dẫn trong việc đánh giá vai trò của tâm linh đối với bệnh nhân của bạn Những giá trị nào định hướng các quyết định chăm sóc sức khỏe của bệnh nhân?"
           },
           {
             "type": "paragraph",
@@ -1285,7 +1269,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "van de Poel K, Vanagt E, Schrimpf U, Gasiorek J. Kỹ năng giao tiếp dành cho các chuyên gia y tế nước ngoài và lưu động. Springer; 2013."
+            "text": "Vanagt E, Schrimpf U, Gasiorek J. Kỹ năng giao tiếp dành cho các chuyên gia y tế nước ngoài và lưu động. Springer; 2013."
           },
           {
             "type": "subheading",
@@ -1862,11 +1846,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Việc chú ý đến các tín hiệu phi ngôn ngữ là vô cùng quan trọng. Kỹ năng và kỹ thuật giao tiếp Silent support: Use nonverbal cues to show attentiveness, and use open-ended questions to encourage dialogue. Bệnh nhân hay nói nhiều Bệnh nhân có lời khai khó hiểu Cảm giác thoải mái trong im lặng có thể mang lại hiệu quả trị liệu. Hãy trực tiếp giải quyết xem liệu sự im lặng đó có phải do cách tiếp cận của bác sĩ hay do sự bỏ sót các triệu chứng hay không. Ban đầu, hãy để bệnh nhân tự Lắng nghe chủ động và định hướng cuộc trò chuyện: Hãy thực hành lắng nghe chủ động đồng thời hướng dẫn cuộc trò chuyện tập trung vào các chủ đề liên quan."
-          },
-          {
-            "type": "paragraph",
-            "text": "do bày tỏ suy nghĩ trong khi lắng nghe cẩn thận."
+            "text": "Việc chú ý đến các tín hiệu phi ngôn ngữ là vô cùng quan trọng. Kỹ năng và kỹ thuật giao tiếp Silent support: Use nonverbal cues to show attentiveness, and use open-ended questions to encourage dialogue. Bệnh nhân hay nói nhiều Bệnh nhân có lời khai khó hiểu Cảm giác thoải mái trong im lặng có thể mang lại hiệu quả trị liệu. Hãy trực tiếp giải quyết xem liệu sự im lặng đó có phải do cách tiếp cận của bác sĩ hay do sự bỏ sót các triệu chứng hay không. Ban đầu, hãy để bệnh nhân tự Lắng nghe chủ động và định hướng cuộc trò chuyện: Hãy thực hành lắng nghe chủ động đồng thời hướng dẫn cuộc trò chuyện tập trung vào các chủ đề liên quan do bày tỏ suy nghĩ trong khi lắng nghe cẩn thận."
           },
           {
             "type": "paragraph",
@@ -1965,11 +1945,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "viên bệnh nhân thảo luận về cảm xúc của họ, cũng như những ưu điểm và nhược điểm của từng lựa chọn. Bệnh nhân không tuân thủ điều trị Bệnh nhân có trình độ đọc viết thấp: Đánh giá khả năng đọc và mức độ Bệnh nhân có trình độ hiểu biết về sức khỏe thấp Hãy để bệnh nhân trình bày vấn đề của mình, và lắng nghe họ một cách thấu đáo. Nhận biết các yếu tố dẫn Phỏng vấn tạo động lực: Khám phá và giải quyết sự lưỡng lự đối với việc điều trị."
-          },
-          {
-            "type": "paragraph",
-            "text": "đến việc không tuân thủ điều trị như khả năng nhận thức, trạng thái cảm xúc và điều kiện kinh tế xã hội. Hãy áp dụng các chiến lược để tăng cường sự tuân thủ như phát tài liệu thông tin và phản hồi tích cực. Assess reading ability Giao tiếp rõ ràng và đơn giản: Sử dụng ngôn ngữ dễ hiểu và đảm bảo bệnh nhân hiểu các hướng dẫn thông qua xác nhận bằng lời nói."
+            "text": "viên bệnh nhân thảo luận về cảm xúc của họ, cũng như những ưu điểm và nhược điểm của từng lựa chọn. Bệnh nhân không tuân thủ điều trị Bệnh nhân có trình độ đọc viết thấp: Đánh giá khả năng đọc và mức độ Bệnh nhân có trình độ hiểu biết về sức khỏe thấp Hãy để bệnh nhân trình bày vấn đề của mình, và lắng nghe họ một cách thấu đáo. Nhận biết các yếu tố dẫn Phỏng vấn tạo động lực: Khám phá và giải quyết sự lưỡng lự đối với việc điều trị đến việc không tuân thủ điều trị như khả năng nhận thức, trạng thái cảm xúc và điều kiện kinh tế xã hội. Hãy áp dụng các chiến lược để tăng cường sự tuân thủ như phát tài liệu thông tin và phản hồi tích cực. Assess reading ability Giao tiếp rõ ràng và đơn giản: Sử dụng ngôn ngữ dễ hiểu và đảm bảo bệnh nhân hiểu các hướng dẫn thông qua xác nhận bằng lời nói."
           },
           {
             "type": "paragraph",
@@ -2688,11 +2664,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Hãy dùng từ ngữ rõ ràng khi đề cập đến bộ phận sinh dục. Chọn từ ngữ dễ hiểu và giải thích được ý bạn muốn nói. Lưu ý tránh dùng ngôn từ tục tĩu để nói về các bộ phận cơ thể."
-          },
-          {
-            "type": "paragraph",
-            "text": "có thể làm tăng sự khó chịu của bệnh nhân với cách họ tự nhận dạng giới tính hiện tại, đặc biệt là đối với bệnh nhân chuyển giới và phi nhị giới. Ví dụ, bệnh nhân chuyển giới nam có thể sử dụng thuật ngữ “lỗ trước” hoặc “đáy” để mô tả âm đạo và “ngực” thay vì vú. Bạn nên cố gắng sử dụng ngôn ngữ trung lập về giới tính để chỉ các bộ phận cơ thể bất cứ khi nào có thể, hoặc tốt hơn hết là hỏi bệnh nhân xem họ sử dụng thuật ngữ nào cho các bộ phận cơ thể của chính họ và sau đó sử dụng những thuật ngữ đó trong suốt buổi khám. Hỏi về việc sử dụng đồ chơi hoặc các vật dụng khác cho hoạt động tình dục. Nếu bệnh nhân đang quan hệ tình dục qua đường hậu môn, bác sĩ lâm sàng nên làm rõ xem họ đang thực hiện thâm nhập chủ động (“trên”) hay thụ động (“dưới”) hoặc cả hai."
+            "text": "Hãy dùng từ ngữ rõ ràng khi đề cập đến bộ phận sinh dục. Chọn từ ngữ dễ hiểu và giải thích được ý bạn muốn nói. Lưu ý tránh dùng ngôn từ tục tĩu để nói về các bộ phận cơ thể có thể làm tăng sự khó chịu của bệnh nhân với cách họ tự nhận dạng giới tính hiện tại, đặc biệt là đối với bệnh nhân chuyển giới và phi nhị giới. Ví dụ, bệnh nhân chuyển giới nam có thể sử dụng thuật ngữ “lỗ trước” hoặc “đáy” để mô tả âm đạo và “ngực” thay vì vú. Bạn nên cố gắng sử dụng ngôn ngữ trung lập về giới tính để chỉ các bộ phận cơ thể bất cứ khi nào có thể, hoặc tốt hơn hết là hỏi bệnh nhân xem họ sử dụng thuật ngữ nào cho các bộ phận cơ thể của chính họ và sau đó sử dụng những thuật ngữ đó trong suốt buổi khám. Hỏi về việc sử dụng đồ chơi hoặc các vật dụng khác cho hoạt động tình dục. Nếu bệnh nhân đang quan hệ tình dục qua đường hậu môn, bác sĩ lâm sàng nên làm rõ xem họ đang thực hiện thâm nhập chủ động (“trên”) hay thụ động (“dưới”) hoặc cả hai."
           },
           {
             "type": "paragraph",
@@ -3387,11 +3359,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Búa phản xạ thần kinh bao gồm các loại như..."
-          },
-          {
-            "type": "paragraph",
-            "text": "cảm giác rung động tương ứng."
+            "text": "Búa phản xạ thần kinh bao gồm các loại như cảm giác rung động tương ứng."
           },
           {
             "type": "paragraph",
@@ -3796,11 +3764,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Semi-Fowler's Bệnh nhân ngồi hoặc nằm ở tư thế nửa ngồi (~30°–45°) với hai chân duỗi thẳng hoặc hơi gập lại."
-          },
-          {
-            "type": "paragraph",
-            "text": "các thủ tục, cũng như khám trực tràng."
+            "text": "Semi-Fowler's Bệnh nhân ngồi hoặc nằm ở tư thế nửa ngồi (~30°–45°) với hai chân duỗi thẳng hoặc hơi gập lại các thủ tục, cũng như khám trực tràng."
           },
           {
             "type": "paragraph",
@@ -3977,15 +3941,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Tai và mũi Tai: Kiểm tra vành tai, ống tai, màng nhĩ, kiểm tra thính lực, thực hiện các bài kiểm tra Weber và Rinne. Mũi: Khám mũi ngoài, niêm mạc mũi, vách ngăn mũi."
-          },
-          {
-            "type": "paragraph",
-            "text": "sự riêng tư và thoải mái."
-          },
-          {
-            "type": "paragraph",
-            "text": "các bề mặt, điều chỉnh tư thế của bạn khi tiến hành kiểm tra."
+            "text": "Tai và mũi Tai: Kiểm tra vành tai, ống tai, màng nhĩ, kiểm tra thính lực, thực hiện các bài kiểm tra Weber và Rinne. Mũi: Khám mũi ngoài, niêm mạc mũi, vách ngăn mũi sự riêng tư và thoải mái các bề mặt, điều chỉnh tư thế của bạn khi tiến hành kiểm tra."
           },
           {
             "type": "paragraph",
@@ -4572,7 +4528,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Phổi Viêm/Vô căn/Do điều trị Thận Bẩm sinh Truyền nhiễm Tự miễn dịch/Dị ứng Thần kinh Chấn thương/Độc tố Tim mạch Nội tiết/chuyển hóa Nội tiết Chuyển hóa/di truyền Da liễu Tâm thần học Hệ tiết niệu sinh dục/phụ khoa Huyết học Nguồn: Collins RD. Chẩn đoán phân biệt động. JB Lippincott; 1981."
+            "text": "Phổi Viêm/Vô căn/Do điều trị Thận Bẩm sinh Truyền nhiễm Tự miễn dịch/Dị ứng Thần kinh Chấn thương/Độc tố Tim mạch Nội tiết/chuyển hóa Nội tiết Chuyển hóa/di truyền Da liễu Tâm thần học Hệ tiết niệu sinh dục/phụ khoa Huyết học"
           },
           {
             "type": "paragraph",
@@ -4835,11 +4791,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Thuyết trình miệng trong lĩnh vực chăm sóc sức khỏe Các bài thuyết trình miệng cũng quan trọng không kém, thường đóng vai trò là kênh giao tiếp chính giữa các nhà cung cấp dịch vụ chăm sóc sức khỏe để trao đổi thông tin. Chúng không chỉ..."
-          },
-          {
-            "type": "paragraph",
-            "text": "đóng vai trò quan trọng trong việc hợp lý hóa chăm sóc bệnh nhân và nâng cao hiệu quả, đồng thời cũng là một nền tảng hấp dẫn để học hỏi, chia sẻ kiến thức và thể hiện kỹ năng ra quyết định lâm sàng. Các bài thuyết trình này khác nhau về hình thức và nội dung, tùy thuộc vào đối tượng, bối cảnh và mục tiêu cụ thể (Bảng 6-2). Từ việc thảo luận về việc tiếp nhận bệnh nhân mới đến việc phối hợp chăm sóc khi xuất viện, mỗi loại bài thuyết trình miệng đều đóng một vai trò riêng biệt trong chu trình chăm sóc bệnh nhân."
+            "text": "Thuyết trình miệng trong lĩnh vực chăm sóc sức khỏe Các bài thuyết trình miệng cũng quan trọng không kém, thường đóng vai trò là kênh giao tiếp chính giữa các nhà cung cấp dịch vụ chăm sóc sức khỏe để trao đổi thông tin. Chúng không chỉ đóng vai trò quan trọng trong việc hợp lý hóa chăm sóc bệnh nhân và nâng cao hiệu quả, đồng thời cũng là một nền tảng hấp dẫn để học hỏi, chia sẻ kiến thức và thể hiện kỹ năng ra quyết định lâm sàng. Các bài thuyết trình này khác nhau về hình thức và nội dung, tùy thuộc vào đối tượng, bối cảnh và mục tiêu cụ thể (Bảng 6-2). Từ việc thảo luận về việc tiếp nhận bệnh nhân mới đến việc phối hợp chăm sóc khi xuất viện, mỗi loại bài thuyết trình miệng đều đóng một vai trò riêng biệt trong chu trình chăm sóc bệnh nhân."
           },
           {
             "type": "paragraph",
@@ -5884,11 +5836,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "không mắc bệnh; những cá nhân có nguy cơ bị lạm dụng thuốc."
-          },
-          {
-            "type": "paragraph",
-            "text": "trong các khối u tình cờ phát hiện trên phim chụp X-quang để tránh các can thiệp không cần thiết. Xem xét lại việc sử dụng thuốc chống loạn nhịp tim sau nhồi máu cơ tim do tỷ lệ tử vong tăng cao mặc dù đã giảm thiểu chứng loạn nhịp tim. Đánh giá lại liệu pháp thay thế hormone do nguy cơ ung thư vú, đột quỵ tăng cao và không hiệu quả trong việc giảm tỷ lệ tử vong do bệnh tim mạch."
+            "text": "không mắc bệnh; những cá nhân có nguy cơ bị lạm dụng thuốc trong các khối u tình cờ phát hiện trên phim chụp X-quang để tránh các can thiệp không cần thiết. Xem xét lại việc sử dụng thuốc chống loạn nhịp tim sau nhồi máu cơ tim do tỷ lệ tử vong tăng cao mặc dù đã giảm thiểu chứng loạn nhịp tim. Đánh giá lại liệu pháp thay thế hormone do nguy cơ ung thư vú, đột quỵ tăng cao và không hiệu quả trong việc giảm tỷ lệ tử vong do bệnh tim mạch."
           },
           {
             "type": "paragraph",
@@ -7001,7 +6949,7 @@ window.BOOK_CHAPTERS = [
             "width": 825,
             "height": 295,
             "figureCode": "Hình 8-2",
-            "caption": "HÌNH 8-2. Điều chỉnh xác suất cho viêm túi mật cấp tính. (Được điều chỉnh với sự cho phép của Elsevier Science & Technology Journals từ McGee S, ed.) Đau bụng và ấn đau vùng bụng. Trong: Chẩn đoán thực thể dựa trên bằng chứng. Ấn bản thứ 5. Elsevier; 2022:433–",
+            "caption": "HÌNH 8-2. Điều chỉnh xác suất cho viêm túi mật cấp tính. (Được điều chỉnh ) Đau bụng và ấn đau vùng bụng. Trong: Chẩn đoán thực thể dựa trên bằng chứng. Ấn bản thứ 5.:433–",
             "chapter": "8",
             "source": "Tài liệu dịch tiếng Việt — Cẩm nang Khám Lâm sàng & Hỏi Bệnh sử Bates (Ấn bản 14)."
           },
@@ -7667,7 +7615,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Nguồn: Au A, Zwank M. Vật lý và các sự kiện kỹ thuật dành cho người mới bắt đầu. Truy cập ngày 15 tháng 1 năm 2024. https://www.acep.org/sonoguide/basic/ultrasound-physics-and-technical-facts-for-the-beginner/; Loukas M, Burns D. Giải phẫu siêu âm thiết yếu. Wolters Kluwer; 2020:xi, 275 trang; Noble VE, Nelson B. Cẩm nang siêu âm cấp cứu và chăm sóc đặc biệt. Ấn bản thứ 2. Y học Cambridge. Nhà xuất bản Đại học Cambridge; 2011:xi, 346 trang."
+            "text": "ặc biệt. Ấn bản thứ 2. Y học Cambridge. Nhà xuất bản Đại học Cambridge; 2011:xi, 346 trang."
           },
           {
             "type": "paragraph",
@@ -8062,7 +8010,7 @@ window.BOOK_CHAPTERS = [
             "width": 789,
             "height": 531,
             "figureCode": "Hình 10-1",
-            "caption": "HÌNH 10-1. Đo chiều cao bằng thước đo chiều cao. (In lại với sự cho phép từ Springhouse. Lippincott's Visual Encyclopedia of Clinical Skills. Wolters Kluwer Health/Lippincott Williams & Wilkins; 2009:232.)",
+            "caption": "HÌNH 10-1. Đo chiều cao bằng thước đo chiều cao. (In lại với sự cho phép từ Springhouse. Lippincott's Visual Encyclopedia of Clinical Skills.:232.)",
             "chapter": "10",
             "source": "Tài liệu dịch tiếng Việt — Cẩm nang Khám Lâm sàng & Hỏi Bệnh sử Bates (Ấn bản 14)."
           },
@@ -8072,7 +8020,7 @@ window.BOOK_CHAPTERS = [
             "width": 789,
             "height": 531,
             "figureCode": "Hình 10-2",
-            "caption": "HÌNH 10-2. Đo trọng lượng bằng cân đứng. (In lại với sự cho phép từ Springhouse. Lippincott's Visual Encyclopedia of Clinical Skills. Wolters Kluwer Health/Lippincott Williams & Wilkins; 2009:232.)",
+            "caption": "HÌNH 10-2. Đo trọng lượng bằng cân đứng. (In lại với sự cho phép từ Springhouse. Lippincott's Visual Encyclopedia of Clinical Skills.:232.)",
             "chapter": "10",
             "source": "Tài liệu dịch tiếng Việt — Cẩm nang Khám Lâm sàng & Hỏi Bệnh sử Bates (Ấn bản 14)."
           },
@@ -8580,7 +8528,7 @@ window.BOOK_CHAPTERS = [
             "width": 791,
             "height": 532,
             "figureCode": "Hình 10-10",
-            "caption": "HÌNH 10-10. Đo nhiệt độ màng nhĩ bằng nhiệt kế đo nhiệt độ màng nhĩ. (In lại với sự cho phép từ Springhouse. Lippincott's Visual Encyclopedia of Clinical Skills. Wolters Kluwer Health/Lippincott Williams & Wilkins; 2009:519.)",
+            "caption": "HÌNH 10-10. Đo nhiệt độ màng nhĩ bằng nhiệt kế đo nhiệt độ màng nhĩ. (In lại với sự cho phép từ Springhouse. Lippincott's Visual Encyclopedia of Clinical Skills.:519.)",
             "chapter": "10",
             "source": "Tài liệu dịch tiếng Việt — Cẩm nang Khám Lâm sàng & Hỏi Bệnh sử Bates (Ấn bản 14)."
           },
@@ -8640,7 +8588,7 @@ window.BOOK_CHAPTERS = [
             "width": 900,
             "height": 233,
             "figureCode": "Hình 10-13",
-            "caption": "HÌNH 10-13. Thang đánh giá mức độ đau Wong-Baker FACES® . (Bản quyền © 1983 Tổ chức Wong-Baker FACES. www.WongBakerFACES.org. Được sử dụng với sự cho phép. Ấn bản gốc được xuất bản trong cuốn Chăm sóc điều dưỡng trẻ sơ sinh và trẻ em của Whaley & Wong. © Elsev",
+            "caption": "HÌNH 10-13. Thang đánh giá mức độ đau Wong-Baker FACES®. (Bản quyền © 1983 Tổ chức Wong-Baker FACES. www.WongBakerFACES.org. Được sử dụng với sự cho phép. Ấn bản gốc được xuất bản trong cuốn Chăm sóc điều dưỡng trẻ sơ sinh và trẻ em của Whaley & Wong. © Elsev",
             "chapter": "10",
             "source": "Tài liệu dịch tiếng Việt — Cẩm nang Khám Lâm sàng & Hỏi Bệnh sử Bates (Ấn bản 14)."
           },
@@ -9616,11 +9564,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Điều gì ngăn cản hoặc kìm hãm bạn hành động theo những suy nghĩ đó? Đánh giá quá trình tư duy và nhận thức Quá trình tư duy đề cập đến tính logic, sự tổ chức, tính mạch lạc và sự liên quan của suy nghĩ của bệnh nhân đối với các mục tiêu cụ thể. Về cơ bản, nó mô tả cách con người suy nghĩ. Nhận thức đề cập đến cách các cá nhân diễn giải thông tin cảm giác từ môi trường xung quanh. Đó là sự nhận biết và hiểu biết của cá nhân về thực tại, thường thông qua các giác quan như thính giác hoặc thị giác. Để rõ ràng hơn, trong khi quá trình tư duy liên quan đến dòng chảy và sự tổ chức của các ý tưởng, thì nhận thức tập trung vào việc diễn giải thông tin cảm giác từ bên ngoài. Bạn nên xác định xem bệnh nhân của mình có thể đang trải qua những sự méo mó trong thực tại hay không, chẳng hạn như..."
-          },
-          {
-            "type": "paragraph",
-            "text": "ảo giác. Đánh giá quá trình suy nghĩ của bệnh nhân trong suốt cuộc phỏng vấn (Ô 11-12 đến 11-15)."
+            "text": "Điều gì ngăn cản hoặc kìm hãm bạn hành động theo những suy nghĩ đó? Đánh giá quá trình tư duy và nhận thức Quá trình tư duy đề cập đến tính logic, sự tổ chức, tính mạch lạc và sự liên quan của suy nghĩ của bệnh nhân đối với các mục tiêu cụ thể. Về cơ bản, nó mô tả cách con người suy nghĩ. Nhận thức đề cập đến cách các cá nhân diễn giải thông tin cảm giác từ môi trường xung quanh. Đó là sự nhận biết và hiểu biết của cá nhân về thực tại, thường thông qua các giác quan như thính giác hoặc thị giác. Để rõ ràng hơn, trong khi quá trình tư duy liên quan đến dòng chảy và sự tổ chức của các ý tưởng, thì nhận thức tập trung vào việc diễn giải thông tin cảm giác từ bên ngoài. Bạn nên xác định xem bệnh nhân của mình có thể đang trải qua những sự méo mó trong thực tại hay không, chẳng hạn như ảo giác. Đánh giá quá trình suy nghĩ của bệnh nhân trong suốt cuộc phỏng vấn (Ô 11-12 đến 11-15)."
           },
           {
             "type": "paragraph",
@@ -10531,7 +10475,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Sự bất thường ở biên giới, đặc biệt nếu U hắc tố Nốt ruồi lành tính"
+            "text": "Sự bất thường ở biên giới, đặc biệt nếu U hắc tố Nốt ruồi lành tính rách rưới, khía hoặc mờ."
           },
           {
             "type": "image",
@@ -10542,10 +10486,6 @@ window.BOOK_CHAPTERS = [
             "caption": "Hình minh họa: Da, Tóc và Móng: Mô Tả Tổn Thương Da (tr. 588)",
             "chapter": "12",
             "source": "Tài liệu dịch tiếng Việt — Cẩm nang Khám Lâm sàng & Hỏi Bệnh sử Bates (Ấn bản 14)."
-          },
-          {
-            "type": "paragraph",
-            "text": "rách rưới, khía hoặc mờ."
           },
           {
             "type": "image",
@@ -10587,7 +10527,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Phát triển hoặc thay đổi nhanh chóng về kích thước,"
+            "text": "Phát triển hoặc thay đổi nhanh chóng về kích thước, triệu chứng, hoặc hình thái."
           },
           {
             "type": "image",
@@ -10618,10 +10558,6 @@ window.BOOK_CHAPTERS = [
             "caption": "HÌNH 12-4. U hắc tố với tất cả các đặc điểm kinh điển của phương pháp ABCD: Bất đối xứng, Đường viền không đều, Màu sắc (tiếp theo) (tr. 589)",
             "chapter": "12",
             "source": "Tài liệu dịch tiếng Việt — Cẩm nang Khám Lâm sàng & Hỏi Bệnh sử Bates (Ấn bản 14)."
-          },
-          {
-            "type": "paragraph",
-            "text": "triệu chứng, hoặc hình thái."
           },
           {
             "type": "image",
@@ -10715,7 +10651,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Nốt ruồi, mụn cóc, lichen planus, vết côn trùng cắn, dày sừng tiết bã, dày sừng quang hóa, một số tổn thương do mụn trứng cá và ung thư da41 Các tổn thương do bệnh vảy nến"
+            "text": "Nốt ruồi, mụn cóc, lichen planus, vết côn trùng cắn, dày sừng tiết bã, dày sừng quang hóa, một số tổn thương do mụn trứng cá và ung thư da41 Các tổn thương do bệnh vảy nến hình thành do sự hợp nhất của các nốt sần Vùng da nhô cao, đường kính >1 cm, thường lan vào các lớp da sâu hơn. U nang, u mỡ và u xơ41 Khối u nhỏ, khu trú ở lớp biểu bì, chứa đầy dịch mủ."
           },
           {
             "type": "image",
@@ -10756,10 +10692,6 @@ window.BOOK_CHAPTERS = [
             "caption": "HÌNH 12-11. Túi nhỏ.",
             "chapter": "12",
             "source": "Tài liệu dịch tiếng Việt — Cẩm nang Khám Lâm sàng & Hỏi Bệnh sử Bates (Ấn bản 14)."
-          },
-          {
-            "type": "paragraph",
-            "text": "hình thành do sự hợp nhất của các nốt sần Vùng da nhô cao, đường kính >1 cm, thường lan vào các lớp da sâu hơn. U nang, u mỡ và u xơ41 Khối u nhỏ, khu trú ở lớp biểu bì, chứa đầy dịch mủ."
           },
           {
             "type": "paragraph",
@@ -11088,7 +11020,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Khoảng 15-20 mụn mủ và sẩn dạng mụn trứng cá."
+            "text": "Khoảng 15-20 mụn mủ và sẩn dạng mụn trứng cá trên hai bên má và tuyến mang tai; mụn trứng cá thông thường Khoảng 30 nốt sẩn và mụn mủ đỏ, kích thước 2–5 mm, trên da đầu vùng trán, thái dương và đỉnh đầu; viêm nang lông do vi khuẩn."
           },
           {
             "type": "image",
@@ -11099,10 +11031,6 @@ window.BOOK_CHAPTERS = [
             "caption": "BẢNG 12-2. Các tổn thương nguyên phát khác: Mụn mủ, nhọt, nốt sần, u nang, sẩn ngứa, hang Mụn mủ: Khối u nhỏ, sờ thấy được, chứa bạch cầu trung tính hoặc keratin, có màu trắng",
             "chapter": "12",
             "source": "Tài liệu dịch tiếng Việt — Cẩm nang Khám Lâm sàng & Hỏi Bệnh sử Bates (Ấn bản 14)."
-          },
-          {
-            "type": "paragraph",
-            "text": "trên hai bên má và tuyến mang tai; mụn trứng cá thông thường Khoảng 30 nốt sẩn và mụn mủ đỏ, kích thước 2–5 mm, trên da đầu vùng trán, thái dương và đỉnh đầu; viêm nang lông do vi khuẩn."
           },
           {
             "type": "paragraph",
@@ -12675,7 +12603,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Đây là các mạch máu giãn nở, hay còn gọi là chứng giãn mao mạch, có màu đỏ hoặc xanh lam. Nguồn ảnh: U mạch hình mạng nhện—Marks R. Bệnh da ở người cao tuổi. JB Lippincott; 1987; Ban xuất huyết/Ban xuất huyết dưới da—Tái bản với sự cho phép của Kelley WN. Sách giáo khoa Nội khoa. JB Lippincott; 1989. BẢNG 12-8. Rụng tóc4 Khi hỏi kỹ về tiền sử rụng tóc, cần bao gồm thời gian kéo dài, mức độ khởi phát, nguyên nhân (do giảm mật độ tóc hoặc rụng tóc nhiều), kiểu rụng (lan tỏa hoặc khu trú), tiền sử sử dụng thuốc, thói quen chăm sóc tóc và các bệnh lý hoặc yếu tố gây căng thẳng liên quan."
+            "text": "Đây là các mạch máu giãn nở, hay còn gọi là chứng giãn mao mạch, có màu đỏ hoặc xanh lam. Nguồn ảnh: U mạch hình mạng nhện—Marks R. Bệnh da ở người cao tuổi. JB; Ban xuất huyết/Ban xuất huyết dưới da—Tái bản với sự cho phép của Kelley WN. Sách giáo khoa Nội khoa. JB BẢNG 12-8. Rụng tóc4 Khi hỏi kỹ về tiền sử rụng tóc, cần bao gồm thời gian kéo dài, mức độ khởi phát, nguyên nhân (do giảm mật độ tóc hoặc rụng tóc nhiều), kiểu rụng (lan tỏa hoặc khu trú), tiền sử sử dụng thuốc, thói quen chăm sóc tóc và các bệnh lý hoặc yếu tố gây căng thẳng liên quan."
           },
           {
             "type": "paragraph",
@@ -12843,7 +12771,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "rụng tóc sẹo ly tâm trung tâm Các rối loạn về thân tóc"
+            "text": "rụng tóc sẹo ly tâm trung tâm Các rối loạn về thân tóc rụng tóc do sẹo lupus dạng đĩa Những bệnh nhân có tóc bất thường từ khi sinh ra, như trường hợp bệnh nhân này mắc chứng bệnh di truyền gọi là monilethrix, nên được chuyển đến chuyên khoa da liễu."
           },
           {
             "type": "image",
@@ -12854,10 +12782,6 @@ window.BOOK_CHAPTERS = [
             "caption": "Hình minh họa: Da, Tóc và Móng: Tổn Thương Ban Xuất Huyết (tr. 663)",
             "chapter": "12",
             "source": "Tài liệu dịch tiếng Việt — Cẩm nang Khám Lâm sàng & Hỏi Bệnh sử Bates (Ấn bản 14)."
-          },
-          {
-            "type": "paragraph",
-            "text": "rụng tóc do sẹo lupus dạng đĩa Những bệnh nhân có tóc bất thường từ khi sinh ra, như trường hợp bệnh nhân này mắc chứng bệnh di truyền gọi là monilethrix, nên được chuyển đến chuyên khoa da liễu."
           },
           {
             "type": "image",
@@ -13020,7 +12944,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Nguồn ảnh: Onycholysis, Terry Nails—Tái bản từ Habif TP. Da liễu lâm sàng: Hướng dẫn chẩn đoán và điều trị bằng hình ảnh màu. Ấn bản thứ 2. CV Mosby; 1990. Bản quyền © 1990 Elsevier. Được sự cho phép."
+            "text": "Nguồn ảnh: Onycholysis, Terry Nails—Tái bản từ Habif TP. Da liễu lâm sàng: Hướng dẫn chẩn đoán và điều trị bằng hình ảnh màu. Ấn bản thứ 2. CV Mosby; 1990. Được sự cho phép."
           },
           {
             "type": "image",
@@ -13477,11 +13401,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Một cách phân loại xác định các hạch dựa trên tên gọi cụ thể của giải phẫu vùng như thể hiện trong Khung 13-1 và Hình 13-8, cùng với hướng dẫn lưu bạch huyết. Lưu ý rằng đây là vị trí tổng quát của các hạch bạch huyết này, và vị trí chính xác của chúng có thể hơi khác nhau giữa các cá nhân. Hộp 13-1. Các nhóm hạch bạch huyết cổ Vị trí Nhóm hạch bạch huyết Nhóm hạch bạch huyết dưới cằm Ngay dưới cằm, ở đường giữa của..."
-          },
-          {
-            "type": "paragraph",
-            "text": "sàn trước của miệng."
+            "text": "Một cách phân loại xác định các hạch dựa trên tên gọi cụ thể của giải phẫu vùng như thể hiện trong Khung 13-1 và Hình 13-8, cùng với hướng dẫn lưu bạch huyết. Lưu ý rằng đây là vị trí tổng quát của các hạch bạch huyết này, và vị trí chính xác của chúng có thể hơi khác nhau giữa các cá nhân. Hộp 13-1. Các nhóm hạch bạch huyết cổ Vị trí Nhóm hạch bạch huyết Nhóm hạch bạch huyết dưới cằm Ngay dưới cằm, ở đường giữa của sàn trước của miệng."
           },
           {
             "type": "paragraph",
@@ -14123,11 +14043,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Cấu trúc quang học Thấu kính là một cấu trúc trong suốt nằm phía sau mống mắt, được treo bởi các dây chằng nhỏ gọi là sợi zonule. Các dây chằng này được điều khiển bởi các cơ của thể mi để điều chỉnh thấu kính sao cho nó tập trung vào các vật thể ở gần hoặc xa (điều tiết) và chiếu một hình ảnh rõ nét lên võng mạc, phần cảm giác của mắt. Mắt có ba khoang chứa dịch. Khoang trước và khoang sau, nằm giữa giác mạc và mống mắt, và giữa mống mắt và thủy tinh thể, lần lượt chứa một chất lỏng trong suốt gọi là thủy dịch. Khoang thủy tinh thể, nằm giữa thủy tinh thể và võng mạc, chứa một chất lỏng đặc hơn và có dạng gel, gọi là thủy tinh thể, giúp duy trì hình dạng của mắt. Thủy dịch được sản xuất bởi thể mi, lưu thông từ khoang sau qua đồng tử vào..."
-          },
-          {
-            "type": "paragraph",
-            "text": "tiền phòng, và dẫn lưu ra ngoài qua ống Schlemm, giúp kiểm soát áp lực nội nhãn (IOP) (Hình 14-5)."
+            "text": "Cấu trúc quang học Thấu kính là một cấu trúc trong suốt nằm phía sau mống mắt, được treo bởi các dây chằng nhỏ gọi là sợi zonule. Các dây chằng này được điều khiển bởi các cơ của thể mi để điều chỉnh thấu kính sao cho nó tập trung vào các vật thể ở gần hoặc xa (điều tiết) và chiếu một hình ảnh rõ nét lên võng mạc, phần cảm giác của mắt. Mắt có ba khoang chứa dịch. Khoang trước và khoang sau, nằm giữa giác mạc và mống mắt, và giữa mống mắt và thủy tinh thể, lần lượt chứa một chất lỏng trong suốt gọi là thủy dịch. Khoang thủy tinh thể, nằm giữa thủy tinh thể và võng mạc, chứa một chất lỏng đặc hơn và có dạng gel, gọi là thủy tinh thể, giúp duy trì hình dạng của mắt. Thủy dịch được sản xuất bởi thể mi, lưu thông từ khoang sau qua đồng tử vào tiền phòng, và dẫn lưu ra ngoài qua ống Schlemm, giúp kiểm soát áp lực nội nhãn (IOP) (Hình 14-5)."
           },
           {
             "type": "image",
@@ -14476,7 +14392,7 @@ window.BOOK_CHAPTERS = [
             "width": 359,
             "height": 900,
             "figureCode": "Hình 14-11",
-            "caption": "HÌNH 14-11. Rối loạn khúc xạ. (In lại với sự cho phép từ McConnell TH. Bản chất của bệnh tật: Bệnh lý học dành cho các ngành nghề y tế. Ấn bản thứ 2. Wolters Kluwer Health/Lippincott Williams & Wilkins; 2014. Hình 20-6.)",
+            "caption": "HÌNH 14-11. Rối loạn khúc xạ. (In lại với sự cho phép từ McConnell TH. Bản chất của bệnh tật: Bệnh lý học dành cho các ngành nghề y tế. Ấn bản thứ 2. Hình 20-6.)",
             "chapter": "14",
             "source": "Tài liệu dịch tiếng Việt — Cẩm nang Khám Lâm sàng & Hỏi Bệnh sử Bates (Ấn bản 14)."
           },
@@ -14590,11 +14506,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "5. Hẹp thị giác trên trái đồng nhất 6. Hẹp thị giác bán phần trái đồng nhất (Khuyết tật góc phần (Đường dẫn thị giác) Sự gián đoạn hoàn toàn các sợi thần kinh trong đường dẫn thị giác sẽ gây ra khiếm khuyết thị giác tương tự như khiếm khuyết do tổn thương đường dẫn thị giác gây ra."
-          },
-          {
-            "type": "paragraph",
-            "text": "một khuyết tật góc phần tư đồng âm (\"ảo tưởng\")."
+            "text": "5. Hẹp thị giác trên trái đồng nhất 6. Hẹp thị giác bán phần trái đồng nhất (Khuyết tật góc phần (Đường dẫn thị giác) Sự gián đoạn hoàn toàn các sợi thần kinh trong đường dẫn thị giác sẽ gây ra khiếm khuyết thị giác tương tự như khiếm khuyết do tổn thương đường dẫn thị giác gây ra một khuyết tật góc phần tư đồng âm (\"ảo tưởng\")."
           },
           {
             "type": "image",
@@ -14843,7 +14755,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Nguồn ảnh: Được in lại với sự cho phép từ Tasman W, Jaeger E, eds. Tập bản đồ nhãn khoa lâm sàng của Bệnh viện Wills Eye. Ấn bản thứ 2. Lippincott Williams & Wilkins; 2001."
+            "text": "Nguồn ảnh: Được in lại với sự cho phép từ Tasman W, Jaeger E, eds. Tập bản đồ nhãn khoa lâm sàng của Bệnh viện Wills Eye. Ấn bản thứ 2."
           },
           {
             "type": "paragraph",
@@ -15502,7 +15414,7 @@ window.BOOK_CHAPTERS = [
             "width": 515,
             "height": 417,
             "figureCode": "Hình 14-23",
-            "caption": "HÌNH 14-23. Các hạt drusen cứng. (In lại với sự cho phép từ Tasman W, Jaeger E, eds. Tập bản đồ nhãn khoa lâm sàng của Bệnh viện Wills Eye. Ấn bản thứ 2. Lippincott Williams & Wilkins; 2001.)",
+            "caption": "HÌNH 14-23. Các hạt drusen cứng. (In lại với sự cho phép từ Tasman W, Jaeger E, eds. Tập bản đồ nhãn khoa lâm sàng của Bệnh viện Wills Eye. Ấn bản thứ 2.",
             "chapter": "14",
             "source": "Tài liệu dịch tiếng Việt — Cẩm nang Khám Lâm sàng & Hỏi Bệnh sử Bates (Ấn bản 14)."
           },
@@ -15611,7 +15523,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Nguồn ảnh: Bình thường—Được in lại với sự cho phép từ Tasman W, Jaeger E, eds. Tập bản đồ nhãn khoa lâm sàng của Bệnh viện Wills Eye. Ấn bản thứ 2. Lippincott Williams & Wilkins; 2001; Phù gai thị, Lõm đĩa thị giác do bệnh tăng nhãn áp, Teo dây thần kinh thị giác—Ảnh do Kenn Freedman, MD cung cấp."
+            "text": "Nguồn ảnh: Bình thường—Được in lại với sự cho phép từ Tasman W, Jaeger E, eds. Tập bản đồ nhãn khoa lâm sàng của Bệnh viện Wills Eye. Ấn bản thứ 2.; Phù gai thị, Lõm đĩa thị giác do bệnh tăng nhãn áp, Teo dây thần kinh thị giác—Ảnh do Kenn Freedman, MD cung cấp."
           },
           {
             "type": "paragraph",
@@ -15783,7 +15695,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Nguồn ảnh: Được in lại với sự cho phép từ Tasman W, Jaeger E, eds. Tập bản đồ nhãn khoa lâm sàng của Bệnh viện Wills Eye. Ấn bản thứ 2. Lippincott Williams & Wilkins; 2001. BẢNG 14-12. Các đốm màu sáng ở đáy mắt"
+            "text": "Nguồn ảnh: Được in lại với sự cho phép từ Tasman W, Jaeger E, eds. Tập bản đồ nhãn khoa lâm sàng của Bệnh viện Wills Eye. Ấn bản thứ 2. BẢNG 14-12. Các đốm màu sáng ở đáy mắt"
           },
           {
             "type": "image",
@@ -15827,7 +15739,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Nguồn ảnh: Các mảng bông gòn, Drusen, Viêm màng bồ đào đã lành — Được in lại với sự cho phép từ Tasman W, Jaeger E, eds. Tập bản đồ lâm sàng nhãn khoa của Bệnh viện Wills Eye. Ấn bản thứ 2. Lippincott Williams & Wilkins; 2001; Dịch tiết cứng — Được sự cho phép của Kenn Freedman, MD, Học viện Nhãn khoa Hoa Kỳ."
+            "text": "Nguồn ảnh: Các mảng bông gòn, Drusen, Viêm màng bồ đào đã lành — Được in lại với sự cho phép từ Tasman W, Jaeger E, eds. Tập bản đồ lâm sàng nhãn khoa của Bệnh viện Wills Eye. Ấn bản thứ 2.; Dịch tiết cứng — Được sự cho phép của Kenn Freedman, MD, Học viện Nhãn khoa Hoa Kỳ."
           }
         ]
       },
@@ -16150,11 +16062,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Đường dẫn thính giác Phần đầu tiên của đường dẫn truyền thính giác, từ tai ngoài qua tai giữa, được gọi là giai đoạn dẫn truyền. Phần thứ hai của đường dẫn truyền, liên quan đến ốc tai..."
-          },
-          {
-            "type": "paragraph",
-            "text": "và nhánh ốc tai của dây thần kinh sọ VIII là pha thần kinh cảm giác (Hình 15-4)."
+            "text": "Đường dẫn thính giác Phần đầu tiên của đường dẫn truyền thính giác, từ tai ngoài qua tai giữa, được gọi là giai đoạn dẫn truyền. Phần thứ hai của đường dẫn truyền, liên quan đến ốc tai và nhánh ốc tai của dây thần kinh sọ VIII là pha thần kinh cảm giác (Hình 15-4)."
           },
           {
             "type": "image",
@@ -16666,7 +16574,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Nguồn ảnh: Sẹo lồi—Tái bản từ Sams WM Jr, Lynch PJ, eds. Nguyên tắc và Thực hành Da liễu. Churchill Livingstone; 1990. Bản quyền © 1990 Elsevier. Được phép; Viêm sụn vành tai—Hình ảnh do Stedman cung cấp; U hạt—Tái bản với sự cho phép từ Weber J, Kelley J. Đánh giá sức khỏe trong điều dưỡng. Ấn bản thứ 2. Lippincott Williams & Wilkins; 2003. Hình 12-2; U nang da— Ảnh Shutterstock của jaojormami; Nốt thấp khớp— Từ Champion RH, Burton JL, Ebling FJG, eds. Sách giáo khoa Da liễu Rook/Wilkinson/Ebling. Ấn bản thứ 5. Blackwell Scientific; 1992. Bản quyền © 1992 của Blackwell Scientific Publications. Tái bản với sự cho phép của John Wiley & Sons, Inc."
+            "text": "Nguồn ảnh: Sẹo lồi—Tái bản từ Sams WM Jr, Lynch PJ, eds. Nguyên tắc và Thực hành Da liễu. Churchill Livingstone; 1990. Được phép; Viêm sụn vành tai—Hình ảnh do Stedman cung cấp; U hạt—Tái bản với sự cho phép từ Weber J, Kelley J. Đánh giá sức khỏe trong điều dưỡng. Ấn bản thứ 2. Hình 12-2; U nang da— Ảnh Shutterstock của jaojormami; Nốt thấp khớp— Từ Champion RH, Burton JL, Ebling FJG, eds. Sách giáo khoa Da liễu Rook/Wilkinson/Ebling. Ấn bản thứ 5. Blackwell Scientific; 1992. Bản quyền © 1992 của Blackwell Scientific Publications. Tái bản với sự cho phép của John Wiley & Sons, Inc."
           },
           {
             "type": "paragraph",
@@ -16885,11 +16793,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Nguồn ảnh: Màng nhĩ bình thường —Tái bản từ Hawke M, Keene M, Alberti PW. Soi tai lâm sàng: Tập bản thảo và hình ảnh màu. Churchill Livingstone; 1984. Bản quyền © 1984 Elsevier. Được sự cho phép; Thủng màng nhĩ, Xơ cứng màng nhĩ—Ảnh do Michael Hawke, MD, Toronto, Canada cung cấp; Tràn dịch huyết thanh —Tái bản từ Hawke M, Keene M, Alberti PW. Soi tai lâm sàng: Tập bản thảo và hình ảnh màu. Churchill Livingstone; 1984. Bản quyền © 1984 Elsevier. Được sự cho phép; Viêm tai giữa cấp tính —Từ Johnson JT, Rosen CA. Phẫu thuật đầu và cổ của Bailey. Ấn bản thứ 5."
+            "text": "Nguồn ảnh: Màng nhĩ bình thường —Tái bản từ Hawke M, Keene M, Alberti PW. Soi tai lâm sàng: Tập bản thảo và hình ảnh màu. Churchill Livingstone; 1984. Được sự cho phép; Thủng màng nhĩ, Xơ cứng màng nhĩ—Ảnh do Michael Hawke, MD, Toronto, Canada cung cấp; Tràn dịch huyết thanh —Tái bản từ Hawke M, Keene M, Alberti PW. Soi tai lâm sàng: Tập bản thảo và hình ảnh màu. Churchill Livingstone; 1984. Được sự cho phép; Viêm tai giữa cấp tính —Từ Johnson JT, Rosen CA. Phẫu thuật đầu và cổ của Bailey. Ấn bản thứ 5."
           },
           {
             "type": "paragraph",
-            "text": "Wolters Kluwer Health/ Lippincott Williams & Wilkins; 2014. Hình 99-1. Ảnh do Alejandro Hoberman, MD, Bệnh viện Nhi đồng Pittsburgh thuộc UPMC cung cấp; Viêm màng nhĩ bóng nước — Được in lại với sự cho phép từ Jensen S. Đánh giá sức khỏe điều dưỡng: Một cách tiếp cận thực hành tốt nhất. Ấn bản thứ 2. Wolters Kluwer Health/Lippincott Williams & Wilkins; 2011:370."
+            "text": "Hình 99-1. Ảnh do Alejandro Hoberman, MD, Bệnh viện Nhi đồng Pittsburgh thuộc UPMC cung cấp; Viêm màng nhĩ bóng nước — Được in lại với sự cho phép từ Jensen S. Đánh giá sức khỏe điều dưỡng: Một cách tiếp cận thực hành tốt nhất. Ấn bản thứ 2.:370."
           },
           {
             "type": "paragraph",
@@ -17121,11 +17029,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Trong ống tai (ITC), đặt vừa vặn trong ống tai. Hoàn toàn nằm trong kênh (CIC), không hiển thị ra bên ngoài 1. Yêu cầu bệnh nhân tháo nhẹ nhàng bộ phận thiết bị bên ngoài hiệu kích ứng nào từ tai và da đầu không. 2. Khi kiểm tra thiết bị, hãy cẩn thận gần khu vực nơi thiết bị và ảnh hưởng đến chức năng của thiết bị. khi soi tai để tránh làm rơi các thiết bị trong tai hoặc gây khó chịu. 4. Nhẹ nhàng khi soi tai để tránh làm rơi các thiết bị trong tai hoặc gây khó chịu. Điều chỉnh quy trình khám sức khỏe thiết bị này được cấy ghép phẫu thuật dưới da và đưa vào ốc tai."
-          },
-          {
-            "type": "paragraph",
-            "text": "trước khi khám. Tránh giật mạnh. 2. Kiểm tra ống tai xem có dấu hoặc thiết bị được cấy ghép vào. 3. Kiểm tra sự tích tụ ráy tai hoặc các mảnh vụn khác, vì chúng có thể gây áp lực hoặc làm tắc nghẽn 3. Kiểm tra các dấu hiệu kích ứng da hoặc Sự cố xảy ra xung quanh vị trí của linh kiện bên ngoài. 4. Tránh nội soi tai sâu nếu không chắc chắn về vị trí của thiết bị cấy ghép ốc tai, để tránh làm hỏng hoặc làm lệch vị trí."
+            "text": "Trong ống tai (ITC), đặt vừa vặn trong ống tai. Hoàn toàn nằm trong kênh (CIC), không hiển thị ra bên ngoài 1. Yêu cầu bệnh nhân tháo nhẹ nhàng bộ phận thiết bị bên ngoài hiệu kích ứng nào từ tai và da đầu không. 2. Khi kiểm tra thiết bị, hãy cẩn thận gần khu vực nơi thiết bị và ảnh hưởng đến chức năng của thiết bị. khi soi tai để tránh làm rơi các thiết bị trong tai hoặc gây khó chịu. 4. Nhẹ nhàng khi soi tai để tránh làm rơi các thiết bị trong tai hoặc gây khó chịu. Điều chỉnh quy trình khám sức khỏe thiết bị này được cấy ghép phẫu thuật dưới da và đưa vào ốc tai trước khi khám. Tránh giật mạnh. 2. Kiểm tra ống tai xem có dấu hoặc thiết bị được cấy ghép vào. 3. Kiểm tra sự tích tụ ráy tai hoặc các mảnh vụn khác, vì chúng có thể gây áp lực hoặc làm tắc nghẽn 3. Kiểm tra các dấu hiệu kích ứng da hoặc Sự cố xảy ra xung quanh vị trí của linh kiện bên ngoài. 4. Tránh nội soi tai sâu nếu không chắc chắn về vị trí của thiết bị cấy ghép ốc tai, để tránh làm hỏng hoặc làm lệch vị trí."
           },
           {
             "type": "subheading",
@@ -17838,7 +17742,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Nguồn ảnh: Viêm khóe miệng, Herpes Simplex, Phù mạch—Tái bản với sự cho phép của Neville BW. Tập ảnh minh họa bệnh lý răng miệng lâm sàng. Lea & Febiger; 1991; Giãn mao mạch xuất huyết di truyền—Tái bản với sự cho phép của Mansoor N. Khung lý thuyết nội khoa. Wolters Kluwer; 2019. Hình 40-2; Hội chứng Peutz-Jeghers —Tái bản với sự cho phép của Robinson HBG, Miller AS. Tập ảnh minh họa bệnh lý răng miệng của Colby, Kerr và Robinson. Ấn bản thứ 5. JB Lippincott; 1990; Sán giang mai—Tái bản từ Wisdom A. Tập ảnh minh họa các bệnh lây truyền qua đường tình dục. Ấn bản thứ 2. Wolfe Medical Publications; 1989. Bản quyền © 1989 Elsevier. Với sự cho phép; Ung thư môi —Tái bản từ Tyldesley WR. Tập ảnh minh họa màu về các bệnh lý vùng mặt và miệng. Ấn bản lần thứ 2. Nhà xuất bản Wolfe Medical Publications; 1991. Bản quyền © 1991 Elsevier. Được phép sử dụng."
+            "text": "Nguồn ảnh: Viêm khóe miệng, Herpes Simplex, Phù mạch—Tái bản với sự cho phép của Neville BW. Tập ảnh minh họa bệnh lý răng miệng lâm sàng. Lea & Febiger; 1991; Giãn mao mạch xuất huyết di truyền—Tái bản với sự cho phép của Mansoor N. Khung lý thuyết nội khoa. Wolters Kluwer; 2019. Hình 40-2; Hội chứng Peutz-Jeghers —Tái bản với sự cho phép của Robinson HBG, Miller AS. Tập ảnh minh họa bệnh lý răng miệng của Colby, Kerr và Robinson. Ấn bản thứ 5. JB; Sán giang mai—Tái bản từ Wisdom A. Tập ảnh minh họa các bệnh lây truyền qua đường tình dục. Ấn bản thứ 2. Wolfe Medical Publications; 1989. Với sự cho phép; Ung thư môi —Tái bản từ Tyldesley WR. Tập ảnh minh họa màu về các bệnh lý vùng mặt và miệng. Ấn bản lần thứ 2. Nhà xuất bản Wolfe Medical Publications; 1991. Được phép sử dụng."
           },
           {
             "type": "paragraph",
@@ -17896,7 +17800,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Bệnh bạch hầu, một bệnh nhiễm trùng cấp tính do vi khuẩn Corynebacterium diphtheriae gây ra, hiện nay hiếm gặp nhưng vẫn rất quan trọng. Chẩn đoán kịp thời có thể dẫn đến điều trị cứu sống bệnh nhân. Họng có màu đỏ xỉn, và có dịch tiết màu xám (màng giả) trên lưỡi gà, hầu họng và"
+            "text": "Bệnh bạch hầu, một bệnh nhiễm trùng cấp tính do vi khuẩn Corynebacterium diphtheriae gây ra, hiện nay hiếm gặp nhưng vẫn rất quan trọng. Chẩn đoán kịp thời có thể dẫn đến điều trị cứu sống bệnh nhân. Họng có màu đỏ xỉn, và có dịch tiết màu xám (màng giả) trên lưỡi gà, hầu họng và lưỡi. Đường thở có thể bị tắc nghẽn. Chẩn đoán kịp thời có thể dẫn đến điều trị cứu sống."
           },
           {
             "type": "image",
@@ -17917,10 +17821,6 @@ window.BOOK_CHAPTERS = [
             "caption": "BẢNG 16-2. Các phát hiện ở họng, vòm miệng và niêm mạc miệng Amidan bình thường có thể to mà không bị nhiễm trùng, đặc (tiếp theo) (tr. 894)",
             "chapter": "16",
             "source": "Tài liệu dịch tiếng Việt — Cẩm nang Khám Lâm sàng & Hỏi Bệnh sử Bates (Ấn bản 14)."
-          },
-          {
-            "type": "paragraph",
-            "text": "lưỡi. Đường thở có thể bị tắc nghẽn. Chẩn đoán kịp thời có thể dẫn đến điều trị cứu sống."
           },
           {
             "type": "paragraph",
@@ -17971,7 +17871,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Các đốm Koplik là dấu hiệu sớm của bệnh sởi (rubeola). Hãy tìm những chấm trắng nhỏ, giống như hạt muối trên nền đỏ. Chúng thường xuất hiện trên niêm mạc má gần răng hàm thứ nhất và thứ hai. Trong ảnh này, hãy nhìn cả ở phần ba trên của hàm."
+            "text": "Các đốm Koplik là dấu hiệu sớm của bệnh sởi (rubeola). Hãy tìm những chấm trắng nhỏ, giống như hạt muối trên nền đỏ. Chúng thường xuất hiện trên niêm mạc má gần răng hàm thứ nhất và thứ hai. Trong ảnh này, hãy nhìn cả ở phần ba trên của hàm của niêm mạc. Phát ban sởi xuất hiện trong vòng một ngày."
           },
           {
             "type": "image",
@@ -18002,10 +17902,6 @@ window.BOOK_CHAPTERS = [
             "caption": "Hình minh họa: U sarcoma Kaposi ở bệnh nhân HIV/AIDS (tr. 896)",
             "chapter": "16",
             "source": "Tài liệu dịch tiếng Việt — Cẩm nang Khám Lâm sàng & Hỏi Bệnh sử Bates (Ấn bản 14)."
-          },
-          {
-            "type": "paragraph",
-            "text": "của niêm mạc. Phát ban sởi xuất hiện trong vòng một ngày."
           },
           {
             "type": "paragraph",
@@ -18047,7 +17943,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Nguồn ảnh: Amidan lớn bình thường — Được in lại với sự cho phép của Moore KL, Agur AMR, Dalley AF. Giải phẫu lâm sàng thiết yếu. Ấn bản thứ 5. Wolters Kluwer; 2015. Hình 9-23A; Viêm amidan xuất tiết—In lại với sự cho phép của Hatfield NT, Kincheloe CA. Điều dưỡng sản khoa và nhi khoa cơ bản. Ấn bản thứ 4. Wolters Kluwer; 2018. Hình 41-12; Viêm họng—Ảnh do Naline Lai, MD cung cấp; Nấm miệng (Candidiasis) —In lại với sự cho phép của Engleberg NC, DiRita V, Dermody TS. Cơ chế bệnh lý vi sinh vật của Schaechter. Ấn bản thứ 5. Wolters Kluwer Health/Lippincott Williams & Wilkins; 2013."
+            "text": "Nguồn ảnh: Amidan lớn bình thường — Được in lại với sự cho phép của Moore KL, Agur AMR, Dalley AF. Giải phẫu lâm sàng thiết yếu. Ấn bản thứ 5. Wolters Kluwer; 2015. Hình 9-23A; Viêm amidan xuất tiết—In lại với sự cho phép của Hatfield NT, Kincheloe CA. Điều dưỡng sản khoa và nhi khoa cơ bản. Ấn bản thứ 4. Wolters Kluwer; 2018. Hình 41-12; Viêm họng—Ảnh do Naline Lai, MD cung cấp; Nấm miệng (Candidiasis) —In lại với sự cho phép của Engleberg NC, DiRita V, Dermody TS. Cơ chế bệnh lý vi sinh vật của Schaechter. Ấn bản thứ 5."
           },
           {
             "type": "paragraph",
@@ -18055,7 +17951,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "CN, Fisher BD, Harvey RA. Lippincott's Illustrated Reviews: Microbiology. Ấn bản thứ 3. Wolters Kluwer Health/Lippincott Williams & Wilkins; 2013:313; Petechiae—Từ Thư viện Hình ảnh Y tế Công cộng của Trung tâm Kiểm soát và Phòng ngừa Dịch bệnh, ảnh do Heinz F. Eichenwald, MD cung cấp; ID #3185; Leukoplakia—In lại với sự cho phép từ Robinson HBG, Miller AS. Colby, Kerr, và Robinson's Color Atlas of Oral Pathology. Ấn bản thứ 5. JB Lippincott; 1990."
+            "text": "CN, Fisher BD, Harvey RA. Lippincott's Illustrated Reviews: Microbiology. Ấn bản thứ 3.:313; Petechiae—Từ Thư viện Hình ảnh Y tế Công cộng của Trung tâm Kiểm soát và Phòng ngừa Dịch bệnh, ảnh do Heinz F. Eichenwald, MD cung cấp; ID #3185; Leukoplakia—In lại với sự cho phép từ Robinson HBG, Miller AS. Colby, Kerr, và Robinson's Color Atlas of Oral Pathology. Ấn bản thứ 5. JB"
           },
           {
             "type": "paragraph",
@@ -18199,7 +18095,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Nguồn ảnh: Viêm lợi viền, Viêm lợi loét hoại tử cấp tính — In lại từ Tyldesley WR. Tập bản đồ màu về các bệnh vùng mặt miệng. Ấn bản thứ 2. Nhà xuất bản Y khoa Wolfe; 1991. Bản quyền © 1991 Elsevier. Được sự cho phép; Tăng sản lợi — Ảnh do Tiến sĩ James Cottone cung cấp; U thai kỳ — Ảnh Shutterstock của Kasama Kanpittaya; Mòn răng — In lại với sự cho phép từ DeLong L, Burkhart NW. Bệnh lý tổng quát và răng miệng dành cho nha sĩ vệ sinh. Ấn bản thứ 2. Wolters Kluwer Health/Lippincott Williams & Wilkins; 2013. Hình 21-1; Xói mòn răng — In lại với sự cho phép từ Timby BK, Smith NE. Điều dưỡng Y khoa - Phẫu thuật Nhập môn. Ấn bản thứ 12. Wolters Kluwer; 2018. Hình 70-2B; Mòn răng, Răng Hutchinson — Được in lại với sự cho phép từ Robinson HBG, Miller AS. Tập bản đồ màu về bệnh lý răng miệng của Colby, Kerr và Robinson. Ấn bản thứ 5. JB Lippincott; 1990."
+            "text": "Nguồn ảnh: Viêm lợi viền, Viêm lợi loét hoại tử cấp tính — In lại từ Tyldesley WR. Tập bản đồ màu về các bệnh vùng mặt miệng. Ấn bản thứ 2. Nhà xuất bản Y khoa Wolfe; 1991. Được sự cho phép; Tăng sản lợi — Ảnh do Tiến sĩ James Cottone cung cấp; U thai kỳ — Ảnh Shutterstock của Kasama Kanpittaya; Mòn răng — In lại với sự cho phép từ DeLong L, Burkhart NW. Bệnh lý tổng quát và răng miệng dành cho nha sĩ vệ sinh. Ấn bản thứ 2. Hình 21-1; Xói mòn răng — In lại với sự cho phép từ Timby BK, Smith NE. Điều dưỡng Y khoa - Phẫu thuật Nhập môn. Ấn bản thứ 12. Wolters Kluwer; 2018. Hình 70-2B; Mòn răng, Răng Hutchinson — Được in lại với sự cho phép từ Robinson HBG, Miller AS. Tập bản đồ màu về bệnh lý răng miệng của Colby, Kerr và Robinson. Ấn bản thứ 5. JB"
           },
           {
             "type": "paragraph",
@@ -18438,7 +18334,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Nguồn ảnh: Lưỡi nứt, Nhiễm nấm Candida, Mảng niêm mạc, Bạch sản, Ung thư biểu mô—In lại với sự cho phép từ Robinson HBG, Miller AS. Tập bản đồ màu về bệnh lý răng miệng của Colby, Kerr và Robinson. Ấn bản thứ 5. JB Lippincott; 1990; Lưỡi trơn —In lại với sự cho phép từ Jensen S. Đánh giá sức khỏe điều dưỡng: Phương pháp thực hành tốt nhất. Ấn bản thứ 3. Wolters Kluwer; 2019. Hình 15-25; Lưỡi bản đồ —Từ Thư viện hình ảnh sức khỏe cộng đồng của Trung tâm Kiểm soát và Phòng ngừa Dịch bệnh; ID #16520; Bạch sản lông miệng— Từ Thư viện hình ảnh sức khỏe cộng đồng của Trung tâm Kiểm soát và Phòng ngừa Dịch bệnh, ảnh của Sol Silverman, Jr., DDS; ID #6061; Giãn tĩnh mạch —In lại với sự cho phép từ Neville BW. Tập bản đồ màu về bệnh lý răng miệng lâm sàng. Lea & Febiger; 1991."
+            "text": "Nguồn ảnh: Lưỡi nứt, Nhiễm nấm Candida, Mảng niêm mạc, Bạch sản, Ung thư biểu mô—In lại với sự cho phép từ Robinson HBG, Miller AS. Tập bản đồ màu về bệnh lý răng miệng của Colby, Kerr và Robinson. Ấn bản thứ 5. JB; Lưỡi trơn —In lại với sự cho phép từ Jensen S. Đánh giá sức khỏe điều dưỡng: Phương pháp thực hành tốt nhất. Ấn bản thứ 3. Wolters Kluwer; 2019. Hình 15-25; Lưỡi bản đồ —Từ Thư viện hình ảnh sức khỏe cộng đồng của Trung tâm Kiểm soát và Phòng ngừa Dịch bệnh; ID #16520; Bạch sản lông miệng— Từ Thư viện hình ảnh sức khỏe cộng đồng của Trung tâm Kiểm soát và Phòng ngừa Dịch bệnh, ảnh của Sol Silverman, Jr., DDS; ID #6061; Giãn tĩnh mạch —In lại với sự cho phép từ Neville BW. Tập bản đồ màu về bệnh lý răng miệng lâm sàng. Lea & Febiger; 1991."
           },
           {
             "type": "paragraph",
@@ -18513,7 +18409,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Thiết bị/tình trạng: Bộ phận giả có thể tháo rời"
+            "text": "Thiết bị/tình trạng: Bộ phận giả có thể tháo rời được thiết kế để thay thế răng bị mất, được neo vào xương hàm. Chỉ dẫn chung Chỉ định cho những người bị mất một số răng (hàm giả bán phần) hoặc toàn bộ răng (hàm giả toàn phần)."
           },
           {
             "type": "image",
@@ -18524,10 +18420,6 @@ window.BOOK_CHAPTERS = [
             "caption": "Hình minh họa: Họng và Khoang miệng: Kỹ Thuật Và Diễn Tập Đặc Biệt (tr. 913)",
             "chapter": "16",
             "source": "Tài liệu dịch tiếng Việt — Cẩm nang Khám Lâm sàng & Hỏi Bệnh sử Bates (Ấn bản 14)."
-          },
-          {
-            "type": "paragraph",
-            "text": "được thiết kế để thay thế răng bị mất, được neo vào xương hàm. Chỉ dẫn chung Chỉ định cho những người bị mất một số răng (hàm giả bán phần) hoặc toàn bộ răng (hàm giả toàn phần)."
           },
           {
             "type": "paragraph",
@@ -18578,11 +18470,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Sâu răng ở răng hàm dưới: Sự hiện diện của chúng cho thấy cần phải chăm sóc nha khoa để ngăn ngừa sâu răng tiến triển và các biến chứng tiềm ẩn như đau răng, nhiễm trùng hoặc gãy răng."
-          },
-          {
-            "type": "paragraph",
-            "text": "sự mất mát."
+            "text": "Sâu răng ở răng hàm dưới: Sự hiện diện của chúng cho thấy cần phải chăm sóc nha khoa để ngăn ngừa sâu răng tiến triển và các biến chứng tiềm ẩn như đau răng, nhiễm trùng hoặc gãy răng sự mất mát."
           },
           {
             "type": "paragraph",
@@ -18830,7 +18718,7 @@ window.BOOK_CHAPTERS = [
             "width": 900,
             "height": 424,
             "figureCode": "Hình 17-9",
-            "caption": "HÌNH 17-9. Phổi phải và phổi trái nhìn từ phía trước trên phim chụp X-quang ngực. (Trích dẫn có sự cho phép từ Brant WE, Helms CA. Fundamentals of Diagnostic Radiology. Ấn bản thứ 3. Lippincott Williams & Wilkins; 2007. Hình 1-5.)",
+            "caption": "HÌNH 17-9. Phổi phải và phổi trái nhìn từ phía trước trên phim chụp X-quang ngực. (Trích dẫn có sự cho phép từ Brant WE, Helms CA. Fundamentals of Diagnostic Radiology. Ấn bản thứ 3. Hình 1-5.)",
             "chapter": "17",
             "source": "Tài liệu dịch tiếng Việt — Cẩm nang Khám Lâm sàng & Hỏi Bệnh sử Bates (Ấn bản 14)."
           },
@@ -18864,7 +18752,7 @@ window.BOOK_CHAPTERS = [
             "width": 823,
             "height": 706,
             "figureCode": "Hình 17-12",
-            "caption": "HÌNH 17-12. Các thùy phổi phải nhìn từ mặt bên của phim chụp X-quang ngực. (Được chỉnh sửa với sự cho phép của Brant WE, Helms CA.) Nguyên tắc cơ bản của Chẩn đoán Hình ảnh X quang. Ấn bản lần thứ 3. Nhà xuất bản Lippincott Williams & Wilkins; 2007. Hình 21-2.",
+            "caption": "HÌNH 17-12. Các thùy phổi phải nhìn từ mặt bên của phim chụp X-quang ngực. (Được chỉnh sửa với sự cho phép của Brant WE, Helms CA.) Nguyên tắc cơ bản của Chẩn đoán Hình ảnh X quang. Ấn bản lần thứ 3. Nhà xuất bản Hình 21-2.",
             "chapter": "17",
             "source": "Tài liệu dịch tiếng Việt — Cẩm nang Khám Lâm sàng & Hỏi Bệnh sử Bates (Ấn bản 14)."
           },
@@ -18874,7 +18762,7 @@ window.BOOK_CHAPTERS = [
             "width": 808,
             "height": 706,
             "figureCode": "Hình 17-13",
-            "caption": "HÌNH 17-13. Các thùy phổi trái nhìn từ mặt bên của phim chụp X-quang ngực. (Được chỉnh sửa với sự cho phép từ Brant WE, Helms CA. Fundamentals of Diagnostic Radiology. Ấn bản thứ 3. Lippincott Williams & Wilkins; 2007. Hình 21-2.)",
+            "caption": "HÌNH 17-13. Các thùy phổi trái nhìn từ mặt bên của phim chụp X-quang ngực. (Được chỉnh sửa với sự cho phép từ Brant WE, Helms CA. Fundamentals of Diagnostic Radiology. Ấn bản thứ 3. Hình 21-2.)",
             "chapter": "17",
             "source": "Tài liệu dịch tiếng Việt — Cẩm nang Khám Lâm sàng & Hỏi Bệnh sử Bates (Ấn bản 14)."
           },
@@ -19120,7 +19008,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "mucoid or purulent sputum; may be bloodstreaked or bloody Áp xe phổi Đờm có mủ và mùi hôi thối; có thể lẫn máu."
+            "text": "Áp xe phổi Đờm có mủ và mùi hôi thối; có thể lẫn máu."
           },
           {
             "type": "paragraph",
@@ -19223,11 +19111,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Thuốc chống đông máu và thuốc chống kết tập tiểu cầu có thể làm tăng nguy cơ chảy máu, bao gồm cả ho ra máu."
-          },
-          {
-            "type": "paragraph",
-            "text": "hoặc ung thư phổi."
+            "text": "Thuốc chống đông máu và thuốc chống kết tập tiểu cầu có thể làm tăng nguy cơ chảy máu, bao gồm cả ho ra máu hoặc ung thư phổi."
           },
           {
             "type": "paragraph",
@@ -19413,7 +19297,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "nhanh Biot ) (Tăng thở, Nhịp ngừng thở xảy ra trong tăng thở, các nhịp thở nhanh xen kẽ với các nhịp thở sâu đều đặn làm gián đoạn phản ứng với nhu cầu chuyển hóa. Nguyên nhân bao gồm các yếu tố như tập thể dục, viêm màng não do độ cao, nhiễm trùng huyết và thiếu máu não. Trong trường hợp tăng thông khí, kiểu thở này độc lập với nhu cầu chuyển hóa, ngoại trừ nhiễm toan hô hấp. Cảm giác choáng váng và tê bì có thể xuất hiện do nồng độ CO2 giảm. Ở bệnh nhân hôn mê, cần xem xét tình trạng thiếu oxy hoặc hạ đường huyết ảnh hưởng đến não giữa hoặc cầu não. Hô hấp Kussmaul là hiện tượng thở quá mức để bù trừ do nhiễm toan toàn thân. Nhịp thở có thể nhanh, bình thường hoặc chậm."
+            "text": "Tăng thở, Nhịp ngừng thở xảy ra trong tăng thở, các nhịp thở nhanh xen kẽ với các nhịp thở sâu đều đặn làm gián đoạn phản ứng với nhu cầu chuyển hóa. Nguyên nhân bao gồm các yếu tố như tập thể dục, viêm màng não do độ cao, nhiễm trùng huyết và thiếu máu não. Trong trường hợp tăng thông khí, kiểu thở này độc lập với nhu cầu chuyển hóa, ngoại trừ nhiễm toan hô hấp. Cảm giác choáng váng và tê bì có thể xuất hiện do nồng độ CO2 giảm. Ở bệnh nhân hôn mê, cần xem xét tình trạng thiếu oxy hoặc hạ đường huyết ảnh hưởng đến não giữa hoặc cầu não. Hô hấp Kussmaul là hiện tượng thở quá mức để bù trừ do nhiễm toan toàn thân. Nhịp thở có thể nhanh, bình thường hoặc chậm."
           },
           {
             "type": "paragraph",
@@ -19867,11 +19751,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Tiếng lạo xạo trung thất (Dấu hiệu Hamman): Tiếng lạo xạo trung thất là một loạt các tiếng ran nổ ở vùng trước tim đồng bộ với nhịp tim, chứ không phải với nhịp thở. Nghe rõ nhất ở tư thế nằm nghiêng bên trái, bệnh này xuất phát từ việc không khí xâm nhập vào trung thất gây ra tràn khí trung thất (tràn khí trung thất). Bệnh thường gây ra đau ngực dữ dội ở vùng giữa và có thể xảy ra đột ngột. Tình trạng này đã được ghi nhận trong các trường hợp tổn thương khí quản phế quản, chấn thương do vật tù, bệnh phổi, sử dụng..."
-          },
-          {
-            "type": "paragraph",
-            "text": "thuốc kích thích, sinh nở và nổi lên nhanh chóng từ lặn biển. Nếu bạn nghe thấy tiếng lách tách, đặc biệt là những tiếng không hết sau khi ho, hãy lắng nghe kỹ các đặc điểm sau 1, 2, 16, 25, 28, 29 được liệt kê trong Khung 17-16. Đây là những manh mối về tình trạng bệnh tiềm ẩn."
+            "text": "Tiếng lạo xạo trung thất (Dấu hiệu Hamman): Tiếng lạo xạo trung thất là một loạt các tiếng ran nổ ở vùng trước tim đồng bộ với nhịp tim, chứ không phải với nhịp thở. Nghe rõ nhất ở tư thế nằm nghiêng bên trái, bệnh này xuất phát từ việc không khí xâm nhập vào trung thất gây ra tràn khí trung thất (tràn khí trung thất). Bệnh thường gây ra đau ngực dữ dội ở vùng giữa và có thể xảy ra đột ngột. Tình trạng này đã được ghi nhận trong các trường hợp tổn thương khí quản phế quản, chấn thương do vật tù, bệnh phổi, sử dụng thuốc kích thích, sinh nở và nổi lên nhanh chóng từ lặn biển. Nếu bạn nghe thấy tiếng lách tách, đặc biệt là những tiếng không hết sau khi ho, hãy lắng nghe kỹ các đặc điểm sau 1, 2, 16, 25, 28, 29 được liệt kê trong Khung 17-16. Đây là những manh mối về tình trạng bệnh tiềm ẩn."
           },
           {
             "type": "paragraph",
@@ -19944,11 +19824,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Tiếng ran rít khi hít vào: hít vào có thể là dấu hiệu viêm phổi, xơ phổi kẽ; vấn đề về phế quản, hen suyễn."
-          },
-          {
-            "type": "paragraph",
-            "text": "khi thở ra: thở ra, viêm phế quản mãn tính, các Tiếng ran do suy tim thường nghe rõ nhất ở vùng phổi dưới phía sau."
+            "text": "Tiếng ran rít khi hít vào: hít vào có thể là dấu hiệu viêm phổi, xơ phổi kẽ; vấn đề về phế quản, hen suyễn khi thở ra: thở ra, viêm phế quản mãn tính, các Tiếng ran do suy tim thường nghe rõ nhất ở vùng phổi dưới phía sau."
           },
           {
             "type": "paragraph",
@@ -19964,7 +19840,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "bronchiectasis, early CHF Persists:advanced pulmonary fibrosis, severe CHF Khung 17-17. Âm thanh giọng nói truyền qua trong quá trình khám phổi."
+            "text": "CHF Persists:advanced pulmonary fibrosis, severe CHF Khung 17-17. Âm thanh giọng nói truyền qua trong quá trình khám phổi."
           },
           {
             "type": "image",
@@ -20039,11 +19915,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Thông thường, ống thông được đặt vào khoang liên sườn thứ năm, hơi phía trước đường giữa nách và hướng về phía đáy hoặc đỉnh phổi, tùy thuộc vào tình trạng bệnh đang được điều trị."
-          },
-          {
-            "type": "paragraph",
-            "text": "các mối nối và các chỗ gấp khúc, vòng xoắn hoặc vật cản tại vị trí đặt ống mở khí quản. Đảm bảo ống không bị đỏ, sưng bị tuột. Đánh giá nguy cơ bị tuột lỗ mở khí quản (lỗ mở trên da). hoặc tấy và không có dấu hiệu nhiễm trùng. Đảm bảo ống không bị kéo căng hoặc hoặc bằng sáng chế và bất kỳ phóng điện. 2. Nghe tim phổi để âm thanh hơi thở xung quanh mở khí quản dấu hiệu đảm bảo đầy đủ Đường dẫn khí. 3. Sờ nắn nhẹ nhàng xung quanh mở khí quản kiểm tra dưới da khí phế thũng (không khí) bị mắc kẹt bên dưới da). 4. Hỏi về khó chịu, khó khăn thở, và khác bất kỳ thay đổi nào liên quan đến cái về mở khí quản. 5. Không được tháo gỡ cái mở khí quản ống không có sự hỗ trợ của một đổi đã trải qua nhà cung cấp."
+            "text": "Thông thường, ống thông được đặt vào khoang liên sườn thứ năm, hơi phía trước đường giữa nách và hướng về phía đáy hoặc đỉnh phổi, tùy thuộc vào tình trạng bệnh đang được điều trị các mối nối và các chỗ gấp khúc, vòng xoắn hoặc vật cản tại vị trí đặt ống mở khí quản. Đảm bảo ống không bị đỏ, sưng bị tuột. Đánh giá nguy cơ bị tuột lỗ mở khí quản (lỗ mở trên da). hoặc tấy và không có dấu hiệu nhiễm trùng. Đảm bảo ống không bị kéo căng hoặc hoặc bằng sáng chế và bất kỳ phóng điện. 2. Nghe tim phổi để âm thanh hơi thở xung quanh mở khí quản dấu hiệu đảm bảo đầy đủ Đường dẫn khí. 3. Sờ nắn nhẹ nhàng xung quanh mở khí quản kiểm tra dưới da khí phế thũng (không khí) bị mắc kẹt bên dưới da). 4. Hỏi về khó chịu, khó khăn thở, và khác bất kỳ thay đổi nào liên quan đến cái về mở khí quản. 5. Không được tháo gỡ cái mở khí quản ống không có sự hỗ trợ của một đổi đã trải qua nhà cung cấp."
           },
           {
             "type": "paragraph",
@@ -20389,7 +20261,7 @@ window.BOOK_CHAPTERS = [
             "width": 900,
             "height": 489,
             "figureCode": "Hình 18-3",
-            "caption": "HÌNH 18-3. Hình ảnh X-quang ngực bình thường theo hướng trước-sau (A) và hướng bên (B) . (Được in lại với sự cho phép từ Collins J, Stern EJ. Chest Radiology: The Essentials. Ấn bản thứ 3. Wolters Kluwer; 2015. Hình 1-2A-B.)",
+            "caption": "HÌNH 18-3. Hình ảnh X-quang ngực bình thường theo hướng trước-sau (A) và hướng bên (B). (Được in lại với sự cho phép từ Collins J, Stern EJ. Chest Radiology: The Essentials. Ấn bản thứ 3. Wolters Kluwer; 2015. Hình 1-2A-B.)",
             "chapter": "18",
             "source": "Tài liệu dịch tiếng Việt — Cẩm nang Khám Lâm sàng & Hỏi Bệnh sử Bates (Ấn bản 14)."
           },
@@ -20501,7 +20373,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Đổ đầy tâm thất nhanh: Máu đổ nhanh vào tâm thất trái từ tâm nhĩ trái, và giai đoạn này có thể kèm theo tiếng tim thứ ba (S3) trong"
+            "text": "Đổ đầy tâm thất nhanh: Máu đổ nhanh vào tâm thất trái từ tâm nhĩ trái, và giai đoạn này có thể kèm theo tiếng tim thứ ba (S3) trong các tình trạng tăng cung lượng tim hoặc suy tim."
           },
           {
             "type": "image",
@@ -20522,10 +20394,6 @@ window.BOOK_CHAPTERS = [
             "caption": "HÌNH 18-6. Chu kỳ tim, hướng dòng máu. (Được sửa đổi với sự cho phép từ Jensen S. Đánh giá sức khỏe điều dưỡng: Một (tiếp theo) (tr. 1023)",
             "chapter": "18",
             "source": "Tài liệu dịch tiếng Việt — Cẩm nang Khám Lâm sàng & Hỏi Bệnh sử Bates (Ấn bản 14)."
-          },
-          {
-            "type": "paragraph",
-            "text": "các tình trạng tăng cung lượng tim hoặc suy tim."
           },
           {
             "type": "paragraph",
@@ -22415,11 +22283,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Bức xạ các khoang liên sườn thứ nhất và thứ hai bên phải hoặc bên trái Nhẹ đến vừa phải. Cường độ Tiếng vo ve biến mất khi tĩnh mạch cảnh trong được ấn vào."
-          },
-          {
-            "type": "paragraph",
-            "text": "sau khi thở ra mạnh. (Ngược lại, tiếng cọ màng phổi chỉ nghe thấy khi hít vào.) Triệu chứng có thể xuất hiện rồi biến mất một cách tự phát và cần phải nghe tim phổi ở nhiều tư thế khác nhau. Các nguyên nhân bao gồm nhồi máu cơ tim, tăng urê huyết, bệnh mô liên kết. Tối thiểu Hướng về phía xương đòn bên trái Âm thanh nghe được ở bề ngoài, với cường độ thay đổi, dường như \"gần với ống nghe\"."
+            "text": "Bức xạ các khoang liên sườn thứ nhất và thứ hai bên phải hoặc bên trái Nhẹ đến vừa phải. Cường độ Tiếng vo ve biến mất khi tĩnh mạch cảnh trong được ấn vào sau khi thở ra mạnh. (Ngược lại, tiếng cọ màng phổi chỉ nghe thấy khi hít vào.) Triệu chứng có thể xuất hiện rồi biến mất một cách tự phát và cần phải nghe tim phổi ở nhiều tư thế khác nhau. Các nguyên nhân bao gồm nhồi máu cơ tim, tăng urê huyết, bệnh mô liên kết. Tối thiểu Hướng về phía xương đòn bên trái Âm thanh nghe được ở bề ngoài, với cường độ thay đổi, dường như \"gần với ống nghe\"."
           },
           {
             "type": "paragraph",
@@ -22802,11 +22666,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Sàng lọc bệnh tăng huyết áp Dịch tễ học. Tăng huyết áp là nguyên nhân gây ra nhiều ca tử vong do bệnh tim mạch xơ vữa động mạch hơn bất kỳ yếu tố nguy cơ nào khác có thể điều chỉnh được. Gần một nửa số người trưởng thành từ 20 tuổi trở lên mắc bệnh này."
-          },
-          {
-            "type": "paragraph",
-            "text": "có hơn 120 triệu người mắc chứng tăng huyết áp (huyết áp tâm thu [SBP] ≥130 mm Hg hoặc huyết áp tâm trương [DBP] ≥80 mm Hg) (Bảng 18-31). Những người được xác định giới tính nam khi sinh (51%) có tỷ lệ mắc tăng huyết áp cao hơn những người được xác định giới tính nữ khi sinh (40%); tỷ lệ này tăng đáng kể theo tuổi, dao động từ 22% ở người lớn từ 18 đến 39 tuổi, đến 55% ở người lớn từ 40 đến 59 tuổi, và đến 75% ở người lớn từ 60 tuổi trở lên."
+            "text": "Sàng lọc bệnh tăng huyết áp Dịch tễ học. Tăng huyết áp là nguyên nhân gây ra nhiều ca tử vong do bệnh tim mạch xơ vữa động mạch hơn bất kỳ yếu tố nguy cơ nào khác có thể điều chỉnh được. Gần một nửa số người trưởng thành từ 20 tuổi trở lên mắc bệnh này có hơn 120 triệu người mắc chứng tăng huyết áp (huyết áp tâm thu [SBP] ≥130 mm Hg hoặc huyết áp tâm trương [DBP] ≥80 mm Hg) (Bảng 18-31). Những người được xác định giới tính nam khi sinh (51%) có tỷ lệ mắc tăng huyết áp cao hơn những người được xác định giới tính nữ khi sinh (40%); tỷ lệ này tăng đáng kể theo tuổi, dao động từ 22% ở người lớn từ 18 đến 39 tuổi, đến 55% ở người lớn từ 40 đến 59 tuổi, và đến 75% ở người lớn từ 60 tuổi trở lên."
           },
           {
             "type": "paragraph",
@@ -22830,11 +22690,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Sàng lọc. Lực lượng Đặc nhiệm Dịch vụ Phòng ngừa Hoa Kỳ (USPSTF) đã đưa ra khuyến nghị hạng A, mạnh mẽ khuyến khích sàng lọc huyết áp hàng năm cho người lớn từ 40 tuổi trở lên và những người có nguy cơ cao bị huyết áp cao. Các yếu tố quyết định nguy cơ cao bao gồm huyết áp ở mức cao bình thường (130–139/85–89 mm Hg), thừa cân hoặc béo phì, và có nguồn gốc chủng tộc hoặc dân tộc da đen. Người lớn có nguy cơ trung bình từ 18 đến 39 tuổi có thể được sàng lọc 3 đến 5 năm một lần. USPSTF luôn tìm thấy chất lượng tốt."
-          },
-          {
-            "type": "paragraph",
-            "text": "bằng chứng cho thấy sàng lọc mang lại lợi ích đáng kể trong việc giảm các biến cố tim mạch. Tác hại tiềm tàng quan trọng nhất của sàng lọc là chẩn đoán quá mức, dẫn đến việc dùng thuốc không cần thiết. Tuy nhiên, hướng dẫn của USPSTF nhấn mạnh tầm quan trọng của việc không bắt đầu điều trị bằng thuốc cho đến khi xác nhận các chỉ số huyết áp cao tại phòng khám bằng phương pháp theo dõi huyết áp lưu động (ABPM) hoặc theo dõi huyết áp tại nhà (HBPM)."
+            "text": "Sàng lọc. Lực lượng Đặc nhiệm Dịch vụ Phòng ngừa Hoa Kỳ (USPSTF) đã đưa ra khuyến nghị hạng A, mạnh mẽ khuyến khích sàng lọc huyết áp hàng năm cho người lớn từ 40 tuổi trở lên và những người có nguy cơ cao bị huyết áp cao. Các yếu tố quyết định nguy cơ cao bao gồm huyết áp ở mức cao bình thường (130–139/85–89 mm Hg), thừa cân hoặc béo phì, và có nguồn gốc chủng tộc hoặc dân tộc da đen. Người lớn có nguy cơ trung bình từ 18 đến 39 tuổi có thể được sàng lọc 3 đến 5 năm một lần. USPSTF luôn tìm thấy chất lượng tốt bằng chứng cho thấy sàng lọc mang lại lợi ích đáng kể trong việc giảm các biến cố tim mạch. Tác hại tiềm tàng quan trọng nhất của sàng lọc là chẩn đoán quá mức, dẫn đến việc dùng thuốc không cần thiết. Tuy nhiên, hướng dẫn của USPSTF nhấn mạnh tầm quan trọng của việc không bắt đầu điều trị bằng thuốc cho đến khi xác nhận các chỉ số huyết áp cao tại phòng khám bằng phương pháp theo dõi huyết áp lưu động (ABPM) hoặc theo dõi huyết áp tại nhà (HBPM)."
           },
           {
             "type": "paragraph",
@@ -23248,7 +23104,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Phù do suy tĩnh mạch mạn tính thường mềm và có thể xảy ra ở cả hai bên, ấn lõm vào thấy đau. Kiểm tra xem da có dày lên và có những thay đổi sần sùi, đặc biệt là gần mắt cá chân. Phù bàn chân, sắc tố nâu và loét là những triệu chứng thường gặp. Nguyên nhân là do tắc nghẽn hệ thống tĩnh mạch sâu và van tĩnh mạch hoạt động không hiệu quả. (Xem Bảng 19-2, Các rối loạn mạch máu ngoại biên gây đau và các bệnh lý tương tự, trang 570–573.) Phù bạch huyết gây ra tình trạng phù mềm và lõm ban đầu, sau đó trở nên cứng, chai và không lõm, với da dày lên rõ rệt và hiếm khi bị loét. Phù hai bên ở bàn chân và ngón chân là phổ biến, không có hiện tượng tăng sắc tố. Nguyên nhân là do sự tích tụ dịch giàu protein do tắc nghẽn hoặc thâm nhiễm bạch huyết."
+            "text": "Phù do suy tĩnh mạch mạn tính thường mềm và có thể xảy ra ở cả hai bên, ấn lõm vào thấy đau. Kiểm tra xem da có dày lên và có những thay đổi sần sùi, đặc biệt là gần mắt cá chân. Phù bàn chân, sắc tố nâu và loét là những triệu chứng thường gặp. Nguyên nhân là do tắc nghẽn hệ thống tĩnh mạch sâu và van tĩnh mạch hoạt động không hiệu quả. (Xem Bảng 19-2, Các rối loạn mạch máu ngoại biên gây đau và các bệnh lý tương tự, trang 570–573.) Phù bạch huyết gây ra tình trạng phù mềm và lõm ban đầu, sau đó trở nên cứng, chai và không lõm, với da dày lên rõ rệt và hiếm khi bị loét. Phù hai bên ở bàn chân và ngón chân là phổ biến, không có hiện tượng tăng sắc tố. Nguyên nhân là do sự tích tụ dịch giàu protein do tắc nghẽn hoặc thâm nhiễm bạch huyết các kênh, xơ hóa, viêm nhiễm, phẫu thuật cắt bỏ hạch nách và/hoặc xạ trị."
           },
           {
             "type": "image",
@@ -23269,10 +23125,6 @@ window.BOOK_CHAPTERS = [
             "caption": "BẢNG 19-2. Các rối loạn mạch máu ngoại biên gây đau và các bệnh lý tương tự",
             "chapter": "19",
             "source": "Tài liệu dịch tiếng Việt — Cẩm nang Khám Lâm sàng & Hỏi Bệnh sử Bates (Ấn bản 14)."
-          },
-          {
-            "type": "paragraph",
-            "text": "các kênh, xơ hóa, viêm nhiễm, phẫu thuật cắt bỏ hạch nách và/hoặc xạ trị."
           },
           {
             "type": "image",
@@ -23773,11 +23625,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Loét Nếu có, liên quan đến các ngón chân hoặc các điểm tổn thương trên bàn chân."
-          },
-          {
-            "type": "paragraph",
-            "text": "và có thể gây dày da và thu hẹp chân khi sẹo hình thành."
+            "text": "Loét Nếu có, liên quan đến các ngón chân hoặc các điểm tổn thương trên bàn chân và có thể gây dày da và thu hẹp chân khi sẹo hình thành."
           },
           {
             "type": "paragraph",
@@ -23789,7 +23637,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Suy giảm tuần hoàn động mạch: Tình trạng này xảy ra ở các ngón chân, bàn chân, hoặc có thể ở các vùng bị chấn thương (ví dụ: cẳng chân). Vùng da xung quanh không có vết chai hoặc sắc tố dư thừa, mặc dù có thể bị teo. Cơn đau thường rất dữ dội trừ khi bị che lấp bởi bệnh lý thần kinh. Có thể kèm theo hoại tử, dọc theo..."
+            "text": "Suy giảm tuần hoàn động mạch: Tình trạng này xảy ra ở các ngón chân, bàn chân, hoặc có thể ở các vùng bị chấn thương (ví dụ: cẳng chân). Vùng da xung quanh không có vết chai hoặc sắc tố dư thừa, mặc dù có thể bị teo. Cơn đau thường rất dữ dội trừ khi bị che lấp bởi bệnh lý thần kinh. Có thể kèm theo hoại tử, dọc theo với nhịp tim giảm, thay đổi dinh dưỡng, bàn chân nhợt nhạt khi nâng cao và da sẫm màu khi nằm xuống."
           },
           {
             "type": "image",
@@ -23800,10 +23648,6 @@ window.BOOK_CHAPTERS = [
             "caption": "BẢNG 19-4. Các vết loét thường gặp ở mắt cá chân và bàn chân Suy tĩnh mạch mạn tính. Tình trạng này thường xuất hiện ở mắt cá trong và đôi khi là mắt cá ngoài. Vết loét chứa mô hạt nhỏ, gây đau và fibrin; hoại tử hoặc",
             "chapter": "19",
             "source": "Tài liệu dịch tiếng Việt — Cẩm nang Khám Lâm sàng & Hỏi Bệnh sử Bates (Ấn bản 14)."
-          },
-          {
-            "type": "paragraph",
-            "text": "với nhịp tim giảm, thay đổi dinh dưỡng, bàn chân nhợt nhạt khi nâng cao và da sẫm màu khi nằm xuống."
           },
           {
             "type": "paragraph",
@@ -23922,11 +23766,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Nếu cần, hãy đếm nhịp tim của mình và so sánh với nhịp tim của bệnh nhân. Nhịp tim thường khác nhau. Mạch cảnh của bạn rất thuận tiện cho việc so sánh này. 5. Trong một số trường hợp, việc so sánh mạch mà bạn đang cố gắng bắt sẽ rất hữu ích. Đồng thời kiểm tra mạch cảnh hoặc mạch quay của bệnh nhân. Sờ mạch mu bàn chân Sờ nắn mu bàn chân (không phải mắt cá chân) ngay phía ngoài gân duỗi ngón chân cái (Hình 19-23). Động mạch mu bàn chân có thể bị thiếu bẩm sinh hoặc phân nhánh ở vị trí cao hơn trong..."
-          },
-          {
-            "type": "paragraph",
-            "text": "mắt cá chân. Nếu không cảm nhận được mạch, hãy kiểm tra mu bàn chân ở phía ngoài hơn."
+            "text": "Nếu cần, hãy đếm nhịp tim của mình và so sánh với nhịp tim của bệnh nhân. Nhịp tim thường khác nhau. Mạch cảnh của bạn rất thuận tiện cho việc so sánh này. 5. Trong một số trường hợp, việc so sánh mạch mà bạn đang cố gắng bắt sẽ rất hữu ích. Đồng thời kiểm tra mạch cảnh hoặc mạch quay của bệnh nhân. Sờ mạch mu bàn chân Sờ nắn mu bàn chân (không phải mắt cá chân) ngay phía ngoài gân duỗi ngón chân cái (Hình 19-23). Động mạch mu bàn chân có thể bị thiếu bẩm sinh hoặc phân nhánh ở vị trí cao hơn trong mắt cá chân. Nếu không cảm nhận được mạch, hãy kiểm tra mu bàn chân ở phía ngoài hơn."
           },
           {
             "type": "image",
@@ -24441,7 +24281,7 @@ window.BOOK_CHAPTERS = [
             "width": 641,
             "height": 776,
             "figureCode": "Hình 20-3",
-            "caption": "HÌNH 20-3. Mặt cắt dọc của vú. (In lại với sự cho phép từ Tank PW. Grant's Dissector. Ấn bản thứ 15. Wolters Kluwer Health/Lippincott Williams & Wilkins; 2013. Hình 2-6.)",
+            "caption": "HÌNH 20-3. Mặt cắt dọc của vú. (In lại với sự cho phép từ Tank PW. Grant's Dissector. Ấn bản thứ 15. Hình 2-6.)",
             "chapter": "20",
             "source": "Tài liệu dịch tiếng Việt — Cẩm nang Khám Lâm sàng & Hỏi Bệnh sử Bates (Ấn bản 14)."
           },
@@ -24533,7 +24373,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "of the pectoralis minor behind the pectoralis major Nhóm phía sau (dưới xương bả vai) Phía trước cơ dưới vai Nhóm bên (xương cánh tay hoặc sâu) Dọc theo phía trong của tĩnh mạch nách Ở trung tâm vùng nách, trong Nhóm trung tâm mô mỡ nách."
+            "text": "Nhóm phía sau (dưới xương bả vai) Phía trước cơ dưới vai Nhóm bên (xương cánh tay hoặc sâu) Dọc theo phía trong của tĩnh mạch nách Ở trung tâm vùng nách, trong Nhóm trung tâm mô mỡ nách."
           },
           {
             "type": "paragraph",
@@ -25077,7 +24917,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Ép quầng vú theo các vị trí xuyên tâm xung quanh núm vú để xác định nguồn gốc dịch tiết, quan sát màu sắc, độ đặc và lượng dịch (Hình 20-15)."
+            "text": "Ép quầng vú theo các vị trí xuyên tâm xung quanh núm vú để xác định nguồn gốc dịch tiết, quan sát màu sắc, độ đặc và lượng dịch (Hình 20-15) bao gồm cả nhiễm trùng hoặc khối u ác tính. Cần ghi nhận đặc điểm của bất kỳ dịch tiết nào."
           },
           {
             "type": "image",
@@ -25088,10 +24928,6 @@ window.BOOK_CHAPTERS = [
             "caption": "HÌNH 20-12. Mẫu sọc dọc, ngực bên.",
             "chapter": "20",
             "source": "Tài liệu dịch tiếng Việt — Cẩm nang Khám Lâm sàng & Hỏi Bệnh sử Bates (Ấn bản 14)."
-          },
-          {
-            "type": "paragraph",
-            "text": "bao gồm cả nhiễm trùng hoặc khối u ác tính. Cần ghi nhận đặc điểm của bất kỳ dịch tiết nào."
           },
           {
             "type": "image",
@@ -25250,11 +25086,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Vị trí các vết rạch quầng vú, phía trên cơ ngực theo chiều dọc, từ Toàn bộ mô vú được loại bỏ, thường bao gồm cả núm vú và quầng vú. Một số bệnh nhân có thể lựa chọn phẫu thuật tái tạo."
-          },
-          {
-            "type": "paragraph",
-            "text": "hoặc bên dưới hoặc nằm ngang trên cơ ngực. dọc theo vú hoặc sờ nắn xung quanh các tra kỹ lưỡng vùng nách và vùng trên xương đòn. quần chúng. tiết từ cấy ghép. 4. Khám cả hai vùng dưới Thay đổi về mặt vật lý bài thi nếp gấp."
+            "text": "Vị trí các vết rạch quầng vú, phía trên cơ ngực theo chiều dọc, từ Toàn bộ mô vú được loại bỏ, thường bao gồm cả núm vú và quầng vú. Một số bệnh nhân có thể lựa chọn phẫu thuật tái tạo hoặc bên dưới hoặc nằm ngang trên cơ ngực. dọc theo vú hoặc sờ nắn xung quanh các tra kỹ lưỡng vùng nách và vùng trên xương đòn. quần chúng. tiết từ cấy ghép. 4. Khám cả hai vùng dưới Thay đổi về mặt vật lý bài thi nếp gấp."
           },
           {
             "type": "paragraph",
@@ -25266,11 +25098,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "ghép theo hình tròn, để phân biệt vị trí phẫu thuật và kiểm tra các dấu hiệu phù bạch huyết mới Các khối u, bất thường ở thành ngực hoặc hiện tượng da bị kéo căng."
-          },
-          {
-            "type": "paragraph",
-            "text": "các ngực cơ bắp. 5. Kiểm tra cho của các dấu hiệu rách túi độn, chẳng hạn như bất đối xứng hoặc thay đổi hình dạng. 6. Sử dụng phần đệm của ba ngón tay đầu tiên, và luôn hỏi xem có đau hoặc khó chịu gì trong quá trình khám hay không. bài thi. 7. Kiểm tra các hạch bạch huyết vùng nách để xem có bị sưng to hay không, điều này có thể cho thấy silicon đã di chuyển."
+            "text": "ghép theo hình tròn, để phân biệt vị trí phẫu thuật và kiểm tra các dấu hiệu phù bạch huyết mới Các khối u, bất thường ở thành ngực hoặc hiện tượng da bị kéo căng các ngực cơ bắp. 5. Kiểm tra cho của các dấu hiệu rách túi độn, chẳng hạn như bất đối xứng hoặc thay đổi hình dạng. 6. Sử dụng phần đệm của ba ngón tay đầu tiên, và luôn hỏi xem có đau hoặc khó chịu gì trong quá trình khám hay không. bài thi. 7. Kiểm tra các hạch bạch huyết vùng nách để xem có bị sưng to hay không, điều này có thể cho thấy silicon đã di chuyển."
           }
         ]
       },
@@ -26036,11 +25864,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Đau bụng vùng hạ vị/trên xương mu: Câu hỏi tiền sử bệnh lý trọng tâm Lý do Câu hỏi Bạn có thể cho tôi biết chính xác cảm giác nóng rát hoặc đau khó chịu của bạn ở đâu, kéo dài bao lâu mỗi lần, trong khi đi tiểu: có thể là nhiễm trùng đường tiết niệu và mức độ nghiêm trọng như thế nào trên thang điểm từ 1 đến 10 (1 là rất nhẹ và 10 là nặng nhất)? Đau vùng chậu mãn tính có thể nặng hơn khi bàng quang đầy: có thể là viêm bàng quang kẽ hoặc ung thư bàng quang. Đau theo chu kỳ hoặc không liên tục, nặng hơn trong thời kỳ Bạn có nhận thấy bất kỳ thay đổi nào về tần suất đi tiểu của mình không, hay là..."
-          },
-          {
-            "type": "paragraph",
-            "text": "kinh nguyệt hoặc hoạt động tình dục: có thể là lạc nội mạc tử cung, u nang buồng trứng hoặc viêm vùng chậu (PID). Đau lan tỏa hoặc đau quặn bụng có thể liên quan đến việc đi đại tiện: có thể là táo bón, hội chứng ruột kích thích (IBS) hoặc bệnh viêm ruột (IBD)."
+            "text": "Đau bụng vùng hạ vị/trên xương mu: Câu hỏi tiền sử bệnh lý trọng tâm Lý do Câu hỏi Bạn có thể cho tôi biết chính xác cảm giác nóng rát hoặc đau khó chịu của bạn ở đâu, kéo dài bao lâu mỗi lần, trong khi đi tiểu: có thể là nhiễm trùng đường tiết niệu và mức độ nghiêm trọng như thế nào trên thang điểm từ 1 đến 10 (1 là rất nhẹ và 10 là nặng nhất)? Đau vùng chậu mãn tính có thể nặng hơn khi bàng quang đầy: có thể là viêm bàng quang kẽ hoặc ung thư bàng quang. Đau theo chu kỳ hoặc không liên tục, nặng hơn trong thời kỳ Bạn có nhận thấy bất kỳ thay đổi nào về tần suất đi tiểu của mình không, hay là kinh nguyệt hoặc hoạt động tình dục: có thể là lạc nội mạc tử cung, u nang buồng trứng hoặc viêm vùng chậu (PID). Đau lan tỏa hoặc đau quặn bụng có thể liên quan đến việc đi đại tiện: có thể là táo bón, hội chứng ruột kích thích (IBS) hoặc bệnh viêm ruột (IBD)."
           },
           {
             "type": "paragraph",
@@ -27697,11 +27521,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "ra khỏi khoang phúc mạc. Túi chứa chất thải bám vào đó chất lỏng, chất điện giải, phân và nước tiểu được Điều trị bệnh thận giai đoạn cuối hoặc suy thận; loại bỏ Để bỏ qua phần ruột kết bị tổn thương hoặc bị bệnh, hoặc để cho phân đi qua... hệ tiêu hóa Vị trí chung: Thường ở góc phần tư trên bên trái của bụng."
-          },
-          {
-            "type": "paragraph",
-            "text": "hoặc chạm trực tiếp vào vùng da nhạy cảm. hoặc vị trí đặt ống. trên 6. Nhiễm trùng (viêm phúc mạc) có thể xảy ra, Thay đổi về mặt vật lý bài thi chất thải và chất lỏng dư thừa Chúng rời khỏi cơ thể sau khi một phần ruột kết hoặc trực tràng được cắt bỏ."
+            "text": "ra khỏi khoang phúc mạc. Túi chứa chất thải bám vào đó chất lỏng, chất điện giải, phân và nước tiểu được Điều trị bệnh thận giai đoạn cuối hoặc suy thận; loại bỏ Để bỏ qua phần ruột kết bị tổn thương hoặc bị bệnh, hoặc để cho phân đi qua... hệ tiêu hóa Vị trí chung: Thường ở góc phần tư trên bên trái của bụng hoặc chạm trực tiếp vào vùng da nhạy cảm. hoặc vị trí đặt ống. trên 6. Nhiễm trùng (viêm phúc mạc) có thể xảy ra, Thay đổi về mặt vật lý bài thi chất thải và chất lỏng dư thừa Chúng rời khỏi cơ thể sau khi một phần ruột kết hoặc trực tràng được cắt bỏ."
           },
           {
             "type": "paragraph",
@@ -28482,7 +28302,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Bên ngoài Bệnh trĩ (Huyết khối) Trĩ ngoại là tình trạng giãn tĩnh mạch trĩ, bắt nguồn từ bên dưới đường lược và được bao phủ bởi da. Chúng hiếm khi gây ra triệu chứng trừ khi bị huyết khối. xảy ra. Huyết khối gây ra đau cấp tính tại chỗ, cơn đau tăng lên khi đi đại tiện và U nang lông vùng mông khá phổ biến, có lẽ là dị tật bẩm sinh, nằm ở khe mông giữa. Hãy tìm lỗ thông của đường rò, đôi khi có một búi lông nhỏ bao quanh bởi quầng đỏ. Các u nang này thường không có triệu chứng, ngoại trừ hiện tượng chảy dịch nhẹ, nhưng có thể hình thành áp xe và các đường rò thứ phát. Nội bộ Bệnh trĩ (Sa tràng) Trĩ nội là sự phình to của các đệm mạch máu bình thường nằm phía trên đường lược, thường không sờ thấy được. Trĩ nội có thể gây chảy máu đỏ tươi, đặc biệt là khi đi đại tiện. Chúng cũng có thể sa ra ngoài qua ống hậu môn và xuất hiện dưới dạng dịch màu đỏ, ẩm ướt,"
+            "text": "Bên ngoài Bệnh trĩ (Huyết khối) Trĩ ngoại là tình trạng giãn tĩnh mạch trĩ, bắt nguồn từ bên dưới đường lược và được bao phủ bởi da. Chúng hiếm khi gây ra triệu chứng trừ khi bị huyết khối. xảy ra. Huyết khối gây ra đau cấp tính tại chỗ, cơn đau tăng lên khi đi đại tiện và U nang lông vùng mông khá phổ biến, có lẽ là dị tật bẩm sinh, nằm ở khe mông giữa. Hãy tìm lỗ thông của đường rò, đôi khi có một búi lông nhỏ bao quanh bởi quầng đỏ. Các u nang này thường không có triệu chứng, ngoại trừ hiện tượng chảy dịch nhẹ, nhưng có thể hình thành áp xe và các đường rò thứ phát. Nội bộ Bệnh trĩ (Sa tràng) Trĩ nội là sự phình to của các đệm mạch máu bình thường nằm phía trên đường lược, thường không sờ thấy được. Trĩ nội có thể gây chảy máu đỏ tươi, đặc biệt là khi đi đại tiện. Chúng cũng có thể sa ra ngoài qua ống hậu môn và xuất hiện dưới dạng dịch màu đỏ, ẩm ướt, ngồi. Một khối u mềm, sưng tấy, màu xanh tím, hình bầu dục có thể nhìn thấy ở rìa hậu môn. Sa tràng Trực tràng"
           },
           {
             "type": "image",
@@ -28503,10 +28323,6 @@ window.BOOK_CHAPTERS = [
             "caption": "BẢNG 22-1. Các bất thường của hậu môn, da vùng xung quanh và trực tràng U nang và xoang lông",
             "chapter": "22",
             "source": "Tài liệu dịch tiếng Việt — Cẩm nang Khám Lâm sàng & Hỏi Bệnh sử Bates (Ấn bản 14)."
-          },
-          {
-            "type": "paragraph",
-            "text": "ngồi. Một khối u mềm, sưng tấy, màu xanh tím, hình bầu dục có thể nhìn thấy ở rìa hậu môn. Sa tràng Trực tràng"
           },
           {
             "type": "image",
@@ -28759,7 +28575,7 @@ window.BOOK_CHAPTERS = [
             "width": 900,
             "height": 364,
             "figureCode": "Hình 23-4",
-            "caption": "HÌNH 23-4. Cơ hoành chậu, nhìn từ trên xuống. (In lại với sự cho phép từ Pansky B, Gest TR. Lippincott's Concise Illustrated Anatomy: Thorax, Abdomen & Pelvis. Wolters Kluwer Health/Lippincott Williams & Wilkins; 2012. Hình 3.12F.)",
+            "caption": "HÌNH 23-4. Cơ hoành chậu, nhìn từ trên xuống. (In lại với sự cho phép từ Pansky B, Gest TR. Lippincott's Concise Illustrated Anatomy: Thorax, Abdomen & Pelvis. Hình 3.12F.)",
             "chapter": "23",
             "source": "Tài liệu dịch tiếng Việt — Cẩm nang Khám Lâm sàng & Hỏi Bệnh sử Bates (Ấn bản 14)."
           },
@@ -29214,11 +29030,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Tác nhân gây bệnh: Treponema pallidum, một loại xoắn khuẩn. Thời gian ủ bệnh: 9–90 ngày sau khi tiếp xúc."
-          },
-          {
-            "type": "paragraph",
-            "text": "những đoạn nghỉ. Tác nhân gây bệnh: Thường là virus Herpes simplex loại 2 (90%), một loại virus DNA mạch kép. Thời gian ủ bệnh: 2–7 ngày sau khi tiếp xúc."
+            "text": "Tác nhân gây bệnh: Treponema pallidum, một loại xoắn khuẩn. Thời gian ủ bệnh: 9–90 ngày sau khi tiếp xúc những đoạn nghỉ. Tác nhân gây bệnh: Thường là virus Herpes simplex loại 2 (90%), một loại virus DNA mạch kép. Thời gian ủ bệnh: 2–7 ngày sau khi tiếp xúc."
           },
           {
             "type": "paragraph",
@@ -29957,7 +29769,7 @@ window.BOOK_CHAPTERS = [
             "width": 517,
             "height": 412,
             "figureCode": "Hình 23-12",
-            "caption": "HÌNH 23-12. Chiếu sáng xuyên thấu một nang dịch màng tinh hoàn. (In lại với sự cho phép từ Fletcher MA. Chẩn đoán lâm sàng trong sơ sinh học.) Lippincott-Raven; 1998.)",
+            "caption": "HÌNH 23-12. Chiếu sáng xuyên thấu một nang dịch màng tinh hoàn. (In lại với sự cho phép từ Fletcher MA. Chẩn đoán lâm sàng trong sơ sinh học.)",
             "chapter": "23",
             "source": "Tài liệu dịch tiếng Việt — Cẩm nang Khám Lâm sàng & Hỏi Bệnh sử Bates (Ấn bản 14)."
           },
@@ -30221,11 +30033,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Họ đưa ra khuyến nghị cấp độ C rằng nam giới từ 55 đến 69 tuổi nên đưa ra quyết định cá nhân sau khi thảo luận về lợi ích và tác hại tiềm tàng của việc sàng lọc với bác sĩ lâm sàng của họ. Xét nghiệm PSA chỉ nên được cung cấp cho những người bày tỏ mong muốn được sàng lọc. USPSTF khuyến nghị không nên sàng lọc nam giới từ 70 tuổi trở lên."
-          },
-          {
-            "type": "paragraph",
-            "text": "từ 50 đến 69 tuổi (mức độ D). Hiệp hội Tiết niệu Hoa Kỳ khuyến nghị sàng lọc bằng xét nghiệm PSA kết hợp với việc cùng đưa ra quyết định. Các bác sĩ lâm sàng được khuyên nên thường xuyên cung cấp dịch vụ sàng lọc PSA 2 đến 4 năm một lần cho những người có nguy cơ trung bình từ 50 đến 69 tuổi; nên bắt đầu sàng lọc từ 40 đến 45 tuổi cho những người có nguy cơ mắc ung thư tuyến tiền liệt cao hơn."
+            "text": "Họ đưa ra khuyến nghị cấp độ C rằng nam giới từ 55 đến 69 tuổi nên đưa ra quyết định cá nhân sau khi thảo luận về lợi ích và tác hại tiềm tàng của việc sàng lọc với bác sĩ lâm sàng của họ. Xét nghiệm PSA chỉ nên được cung cấp cho những người bày tỏ mong muốn được sàng lọc. USPSTF khuyến nghị không nên sàng lọc nam giới từ 70 tuổi trở lên từ 50 đến 69 tuổi (mức độ D). Hiệp hội Tiết niệu Hoa Kỳ khuyến nghị sàng lọc bằng xét nghiệm PSA kết hợp với việc cùng đưa ra quyết định. Các bác sĩ lâm sàng được khuyên nên thường xuyên cung cấp dịch vụ sàng lọc PSA 2 đến 4 năm một lần cho những người có nguy cơ trung bình từ 50 đến 69 tuổi; nên bắt đầu sàng lọc từ 40 đến 45 tuổi cho những người có nguy cơ mắc ung thư tuyến tiền liệt cao hơn."
           }
         ]
       }
@@ -30572,11 +30380,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Phần phụ Thuật ngữ adnexa bắt nguồn từ động từ tiếng Latinh “adnectere”, có nghĩa là “kết nối với nhau”. Thuật ngữ này đặc biệt đề cập đến các cấu trúc giải phẫu phụ trợ hoặc bổ sung."
-          },
-          {
-            "type": "paragraph",
-            "text": "đến một cơ quan chính. Trong phụ khoa, phần phụ (adnexa) chỉ nhóm các cấu trúc liên quan chặt chẽ với tử cung, chủ yếu bao gồm buồng trứng, ống dẫn trứng và các mô liên kết và dây chằng nâng đỡ. Hai ống dẫn trứng hai bên cắm vào đáy tử cung. Ống dẫn trứng có đầu hình quạt, gọi là tua vòi (fimbria), kéo dài đến buồng trứng ở mỗi bên của tử cung và thu thập noãn bào từ khoang phúc mạc quanh buồng trứng và dẫn chúng vào khoang tử cung (Hình 24-8)."
+            "text": "Phần phụ Thuật ngữ adnexa bắt nguồn từ động từ tiếng Latinh “adnectere”, có nghĩa là “kết nối với nhau”. Thuật ngữ này đặc biệt đề cập đến các cấu trúc giải phẫu phụ trợ hoặc bổ sung đến một cơ quan chính. Trong phụ khoa, phần phụ (adnexa) chỉ nhóm các cấu trúc liên quan chặt chẽ với tử cung, chủ yếu bao gồm buồng trứng, ống dẫn trứng và các mô liên kết và dây chằng nâng đỡ. Hai ống dẫn trứng hai bên cắm vào đáy tử cung. Ống dẫn trứng có đầu hình quạt, gọi là tua vòi (fimbria), kéo dài đến buồng trứng ở mỗi bên của tử cung và thu thập noãn bào từ khoang phúc mạc quanh buồng trứng và dẫn chúng vào khoang tử cung (Hình 24-8)."
           },
           {
             "type": "image",
@@ -30650,11 +30454,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Hội chứng tiền kinh nguyệt. Hội chứng tiền kinh nguyệt (PMS) bao gồm các triệu chứng về cảm xúc và thể chất gây ảnh hưởng đến cuộc sống sinh hoạt hàng ngày bình thường. Các triệu chứng này có thể bao gồm trầm cảm, lo âu, cáu gắt, rối loạn giấc ngủ, đau đầu, thay đổi khẩu vị, đau bụng và thu mình khỏi xã hội. Tiêu chí chẩn đoán là các triệu chứng và dấu hiệu trong 5 ngày trước kỳ kinh nguyệt trong ít nhất ba chu kỳ liên tiếp, các triệu chứng và dấu hiệu chấm dứt trong vòng 4 ngày sau khi bắt đầu kỳ kinh nguyệt, và gây ảnh hưởng đến các hoạt động hàng ngày. Mãn kinh Mãn kinh được đặc trưng bởi sự ngừng kinh nguyệt (vô kinh) trong 12 tháng liên tiếp, xảy ra mà không có bất kỳ nguyên nhân bệnh lý hoặc sinh lý rõ ràng nào khác. Thường xuất hiện ở độ tuổi từ 48 đến 55, với độ tuổi trung bình là 51, nó được bởi thời kỳ tiền mãn kinh, giai đoạn chuyển tiếp trước khi mãn kinh."
-          },
-          {
-            "type": "paragraph",
-            "text": "do chu kỳ kinh nguyệt không đều và các triệu chứng vận mạch như bốc hỏa, đỏ mặt và đổ mồ hôi. Khi buồng trứng ngừng sản xuất estradiol và progesterone, nồng độ estrogen giảm đáng kể. Đồng thời, sự giảm phản hồi âm tính lên vùng dưới đồi dẫn đến tăng tiết hormone giải phóng gonadotropin (GnRH), từ đó làm tăng nồng độ hormone luteinizing (LH) và hormone kích thích nang trứng (FSH). Các triệu chứng mãn kinh đi kèm có thể bao gồm thay đổi tâm trạng, bốc hỏa, loãng xương nhanh, tăng nồng độ cholesterol và teo âm hộ-âm đạo, có thể dẫn đến khô âm đạo, tiểu đau (tiểu khó) và đau khi quan hệ tình dục (đau giao hợp). Các triệu chứng tiết niệu cũng có thể xuất hiện do teo niệu đạo và tam giác bàng quang."
+            "text": "Hội chứng tiền kinh nguyệt. Hội chứng tiền kinh nguyệt (PMS) bao gồm các triệu chứng về cảm xúc và thể chất gây ảnh hưởng đến cuộc sống sinh hoạt hàng ngày bình thường. Các triệu chứng này có thể bao gồm trầm cảm, lo âu, cáu gắt, rối loạn giấc ngủ, đau đầu, thay đổi khẩu vị, đau bụng và thu mình khỏi xã hội. Tiêu chí chẩn đoán là các triệu chứng và dấu hiệu trong 5 ngày trước kỳ kinh nguyệt trong ít nhất ba chu kỳ liên tiếp, các triệu chứng và dấu hiệu chấm dứt trong vòng 4 ngày sau khi bắt đầu kỳ kinh nguyệt, và gây ảnh hưởng đến các hoạt động hàng ngày. Mãn kinh Mãn kinh được đặc trưng bởi sự ngừng kinh nguyệt (vô kinh) trong 12 tháng liên tiếp, xảy ra mà không có bất kỳ nguyên nhân bệnh lý hoặc sinh lý rõ ràng nào khác. Thường xuất hiện ở độ tuổi từ 48 đến 55, với độ tuổi trung bình là 51, nó được bởi thời kỳ tiền mãn kinh, giai đoạn chuyển tiếp trước khi mãn kinh do chu kỳ kinh nguyệt không đều và các triệu chứng vận mạch như bốc hỏa, đỏ mặt và đổ mồ hôi. Khi buồng trứng ngừng sản xuất estradiol và progesterone, nồng độ estrogen giảm đáng kể. Đồng thời, sự giảm phản hồi âm tính lên vùng dưới đồi dẫn đến tăng tiết hormone giải phóng gonadotropin (GnRH), từ đó làm tăng nồng độ hormone luteinizing (LH) và hormone kích thích nang trứng (FSH). Các triệu chứng mãn kinh đi kèm có thể bao gồm thay đổi tâm trạng, bốc hỏa, loãng xương nhanh, tăng nồng độ cholesterol và teo âm hộ-âm đạo, có thể dẫn đến khô âm đạo, tiểu đau (tiểu khó) và đau khi quan hệ tình dục (đau giao hợp). Các triệu chứng tiết niệu cũng có thể xuất hiện do teo niệu đạo và tam giác bàng quang."
           }
         ]
       },
@@ -30753,11 +30553,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Tiền sử sử dụng thuốc Bạn đã từng thử bất kỳ loại thuốc giảm đau không kê đơn (OTC) nào, chẳng hạn như ibuprofen hoặc..."
-          },
-          {
-            "type": "paragraph",
-            "text": "kinh nguyệt và kéo dài 1-2 ngày. Đau bụng kinh thứ phát: có thể xảy ra trong suốt chu kỳ kinh nguyệt và có thể kéo dài hơn."
+            "text": "Tiền sử sử dụng thuốc Bạn đã từng thử bất kỳ loại thuốc giảm đau không kê đơn (OTC) nào, chẳng hạn như ibuprofen hoặc kinh nguyệt và kéo dài 1-2 ngày. Đau bụng kinh thứ phát: có thể xảy ra trong suốt chu kỳ kinh nguyệt và có thể kéo dài hơn."
           },
           {
             "type": "paragraph",
@@ -31544,11 +31340,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Đặt mẫu trực tiếp vào chất bảo quản. Trượt truyền thống Xử lý phương pháp Dùng cọ quét nhẹ hai mặt của cọ lên lam kính, sau đó cố định ngay lập tức."
-          },
-          {
-            "type": "paragraph",
-            "text": "trong lỗ cổ tử cung theo chiều kim đồng hồ hoàn toàn."
+            "text": "Đặt mẫu trực tiếp vào chất bảo quản. Trượt truyền thống Xử lý phương pháp Dùng cọ quét nhẹ hai mặt của cọ lên lam kính, sau đó cố định ngay lập tức trong lỗ cổ tử cung theo chiều kim đồng hồ hoàn toàn."
           },
           {
             "type": "image",
@@ -31975,7 +31767,7 @@ window.BOOK_CHAPTERS = [
             "width": 900,
             "height": 382,
             "figureCode": "Hình 24-18",
-            "caption": "HÌNH 24-18. Đo thể tích bàng quang theo mặt phẳng ngang (A) và mặt phẳng dọc (B) .",
+            "caption": "HÌNH 24-18. Đo thể tích bàng quang theo mặt phẳng ngang (A) và mặt phẳng dọc (B).",
             "chapter": "24",
             "source": "Tài liệu dịch tiếng Việt — Cẩm nang Khám Lâm sàng & Hỏi Bệnh sử Bates (Ấn bản 14)."
           },
@@ -32291,7 +32083,7 @@ window.BOOK_CHAPTERS = [
             "width": 900,
             "height": 631,
             "figureCode": "Hình 25-8",
-            "caption": "HÌNH 25-8. Xương cùng và xương cụt. (Nguồn: Công ty Anatomical Chart; Wolters Kluwer.)",
+            "caption": "HÌNH 25-8. Xương cùng và xương cụt.",
             "chapter": "25",
             "source": "Tài liệu dịch tiếng Việt — Cẩm nang Khám Lâm sàng & Hỏi Bệnh sử Bates (Ấn bản 14)."
           },
@@ -33293,7 +33085,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u25_s11",
         "code": "25.11",
-        "title": "Các Kỹ Thuật Kiểm Tra (tiếp 2)",
+        "title": "Khám Khớp Vai: Kỹ Thuật Kiểm Tra",
         "blocks": [
           {
             "type": "subheading",
@@ -33963,7 +33755,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u25_s15",
         "code": "25.15",
-        "title": "Các Kỹ Thuật Kiểm Tra (tiếp 3)",
+        "title": "Khám Khớp Khuỷu Tay: Kỹ Thuật Kiểm Tra",
         "blocks": [
           {
             "type": "subheading",
@@ -34170,11 +33962,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Xương trụ, không khớp trực tiếp với hàng xương cổ tay, được kết nối phức tạp với các xương cổ tay thông qua phức hợp sụn sợi tam giác (TFCC). TFCC, một cấu trúc quan trọng ở cổ tay, không chỉ nối liền xương trụ và xương cổ tay mà còn đóng vai trò thiết yếu trong sự lệch hướng về phía xương quay và xương trụ cũng như sự gập và duỗi cổ tay. Phức hợp này bao gồm đĩa khớp, sụn chêm tương đồng, khớp khuỷu tay."
-          },
-          {
-            "type": "paragraph",
-            "text": "các dây chằng, dây chằng bên trụ và bao gân cơ duỗi cổ tay trụ, tất cả đều phối hợp với nhau để ổn định phần trụ của cổ tay (Hình 25-30). Ngoài ra, bao khớp và màng hoạt dịch kết nối xương quay với xương trụ và hàng xương cổ tay gần, giúp tăng cường sự ổn định tổng thể và phạm vi chuyển động của cổ tay."
+            "text": "Xương trụ, không khớp trực tiếp với hàng xương cổ tay, được kết nối phức tạp với các xương cổ tay thông qua phức hợp sụn sợi tam giác (TFCC). TFCC, một cấu trúc quan trọng ở cổ tay, không chỉ nối liền xương trụ và xương cổ tay mà còn đóng vai trò thiết yếu trong sự lệch hướng về phía xương quay và xương trụ cũng như sự gập và duỗi cổ tay. Phức hợp này bao gồm đĩa khớp, sụn chêm tương đồng, khớp khuỷu tay các dây chằng, dây chằng bên trụ và bao gân cơ duỗi cổ tay trụ, tất cả đều phối hợp với nhau để ổn định phần trụ của cổ tay (Hình 25-30). Ngoài ra, bao khớp và màng hoạt dịch kết nối xương quay với xương trụ và hàng xương cổ tay gần, giúp tăng cường sự ổn định tổng thể và phạm vi chuyển động của cổ tay."
           },
           {
             "type": "image",
@@ -34291,7 +34079,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u25_s17",
         "code": "25.17",
-        "title": "Tiểu Sử Sức Khỏe: Cách Tiếp Cận Chung (tiếp 2)",
+        "title": "Cổ Tay & Bàn Tay: Khai Thác Bệnh Sử",
         "blocks": [
           {
             "type": "subheading",
@@ -34722,11 +34510,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Khung 25-28. Phạm vi chuyển động: Bàn tay (Khớp đốt ngón tay và các khớp liên đốt ngón tay gần và xa) Sự chuyển động Kỹ thuật khám bệnh Hướng dẫn cho bệnh nhân Gập các ngón tay đồng thời (tạo thành nắm đấm hoàn chỉnh) Quan sát bệnh nhân khi họ nắm các ngón tay thành nắm đấm, đồng thời gập các khớp MCP, PIP và DIP. Ghi nhận độ khép kín của nắm đấm và bất kỳ sự khó chịu nào. Sự kết hợp duỗi ngón tay Quan sát bệnh nhân khi họ duỗi đồng thời tất cả các khớp ngón tay. Đánh giá khả năng duỗi hoàn toàn các khớp MCP, PIP và DIP cũng như khả năng xòe rộng các ngón tay."
-          },
-          {
-            "type": "paragraph",
-            "text": "sự gập khớp MCP Quan sát bệnh nhân khi gập các khớp MCP của chúng bằng các khớp gốc hướng về phía trước “Hãy nắm chặt các ngón tay lại thành nắm đấm.” “Xòe rộng các ngón tay hết cỡ, duỗi thẳng tất cả các khớp.” “Gập các ngón tay của bạn uốn cong các ngón tay về phía lòng bàn tay."
+            "text": "Khung 25-28. Phạm vi chuyển động: Bàn tay (Khớp đốt ngón tay và các khớp liên đốt ngón tay gần và xa) Sự chuyển động Kỹ thuật khám bệnh Hướng dẫn cho bệnh nhân Gập các ngón tay đồng thời (tạo thành nắm đấm hoàn chỉnh) Quan sát bệnh nhân khi họ nắm các ngón tay thành nắm đấm, đồng thời gập các khớp MCP, PIP và DIP. Ghi nhận độ khép kín của nắm đấm và bất kỳ sự khó chịu nào. Sự kết hợp duỗi ngón tay Quan sát bệnh nhân khi họ duỗi đồng thời tất cả các khớp ngón tay. Đánh giá khả năng duỗi hoàn toàn các khớp MCP, PIP và DIP cũng như khả năng xòe rộng các ngón tay sự gập khớp MCP Quan sát bệnh nhân khi gập các khớp MCP của chúng bằng các khớp gốc hướng về phía trước “Hãy nắm chặt các ngón tay lại thành nắm đấm.” “Xòe rộng các ngón tay hết cỡ, duỗi thẳng tất cả các khớp.” “Gập các ngón tay của bạn uốn cong các ngón tay về phía lòng bàn tay."
           },
           {
             "type": "paragraph",
@@ -34738,7 +34522,7 @@ window.BOOK_CHAPTERS = [
             "width": 242,
             "height": 208,
             "figureCode": "Hình 25-44",
-            "caption": "HÌNH 25-44: Khép khớp MCP Quan sát bệnh nhân : “Hãy đưa các ngón tay của bạn lại gần nhau, chạm vào các khớp MCP của các ngón tay.” (Hình 25-45).",
+            "caption": "HÌNH 25-44: Khép khớp MCP Quan sát bệnh nhân: “Hãy đưa các ngón tay của bạn lại gần nhau, chạm vào các khớp MCP của các ngón tay.” (Hình 25-45).",
             "chapter": "25",
             "source": "Tài liệu dịch tiếng Việt — Cẩm nang Khám Lâm sàng & Hỏi Bệnh sử Bates (Ấn bản 14)."
           },
@@ -34771,7 +34555,7 @@ window.BOOK_CHAPTERS = [
         "blocks": [
           {
             "type": "paragraph",
-            "text": "Mở rộng khớp nối PIP/DIP Sau khi cố định khớp MCP, hãy quan sát lòng bàn tay của bạn.” “Duỗi thẳng các ngón tay ở các khớp gốc.” “Hãy tách các ngón tay ra ở phần gốc ngón tay.” “Bring your fingers together at the base of your fingers.” “Hãy gập các ngón tay của bạn ở khớp giữa và khớp cuối, trong khi tôi giữ ngón tay của bạn ở gốc.” “Duỗi thẳng các ngón tay ở giữa"
+            "text": "Mở rộng khớp nối PIP/DIP Sau khi cố định khớp MCP, hãy quan sát lòng bàn tay của bạn.” “Duỗi thẳng các ngón tay ở các khớp gốc.” “Hãy tách các ngón tay ra ở phần gốc ngón tay.” “Bring your fingers together at the base of your fingers.” “Hãy gập các ngón tay của bạn ở khớp giữa và khớp cuối, trong khi tôi giữ ngón tay của bạn ở gốc.” “Duỗi thẳng các ngón tay ở giữa và các khớp cuối, trong khi tôi giữ ngón tay bạn ở phần gốc.” Ngón cái. Phạm vi chuyển động (ROM) của ngón cái rất quan trọng đối với chức năng của bàn tay, đóng vai trò chủ yếu trong việc cầm nắm và thao tác chính xác các vật thể. Ngón cái có những chuyển động độc đáo so với các ngón tay khác, bao gồm gập, duỗi, dạng lòng bàn tay, dạng hướng tâm và khép, cũng như đối ngón (Bảng 25-29). Những chuyển động này được thực hiện bởi các cơ như cơ gấp ngón cái dài, cơ duỗi ngón cái ngắn và dài, và cơ đối ngón cái."
           },
           {
             "type": "image",
@@ -34782,10 +34566,6 @@ window.BOOK_CHAPTERS = [
             "caption": "HÌNH 25-47: bệnh nhân duỗi thẳng ở các khớp PIP và DIP (Hình 25-47).",
             "chapter": "25",
             "source": "Tài liệu dịch tiếng Việt — Cẩm nang Khám Lâm sàng & Hỏi Bệnh sử Bates (Ấn bản 14)."
-          },
-          {
-            "type": "paragraph",
-            "text": "và các khớp cuối, trong khi tôi giữ ngón tay bạn ở phần gốc.” Ngón cái. Phạm vi chuyển động (ROM) của ngón cái rất quan trọng đối với chức năng của bàn tay, đóng vai trò chủ yếu trong việc cầm nắm và thao tác chính xác các vật thể. Ngón cái có những chuyển động độc đáo so với các ngón tay khác, bao gồm gập, duỗi, dạng lòng bàn tay, dạng hướng tâm và khép, cũng như đối ngón (Bảng 25-29). Những chuyển động này được thực hiện bởi các cơ như cơ gấp ngón cái dài, cơ duỗi ngón cái ngắn và dài, và cơ đối ngón cái."
           },
           {
             "type": "paragraph",
@@ -35205,11 +34985,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Đau lưng về đêm, Không thuyên giảm khi nghỉ ngơi 1 Cần xem xét khả năng di căn ung thư đến cột sống từ ung thư tuyến tiền liệt, vú, phổi, tuyến giáp và thận, cũng như bệnh đa u tủy. Ngoài ra, cần xem xét viêm tủy xương và viêm cột sống dính khớp."
-          },
-          {
-            "type": "paragraph",
-            "text": "có thể xảy ra sau 30 giây duỗi lưng hoặc đi bộ trong thời gian ngắn. Nâng chân thẳng thường là động tác âm."
+            "text": "Đau lưng về đêm, Không thuyên giảm khi nghỉ ngơi 1 Cần xem xét khả năng di căn ung thư đến cột sống từ ung thư tuyến tiền liệt, vú, phổi, tuyến giáp và thận, cũng như bệnh đa u tủy. Ngoài ra, cần xem xét viêm tủy xương và viêm cột sống dính khớp có thể xảy ra sau 30 giây duỗi lưng hoặc đi bộ trong thời gian ngắn. Nâng chân thẳng thường là động tác âm."
           },
           {
             "type": "paragraph",
@@ -35501,7 +35277,7 @@ window.BOOK_CHAPTERS = [
             "width": 685,
             "height": 659,
             "figureCode": "Hình 26-8",
-            "caption": "HÌNH 26-8. Các khớp và xương của khung chậu và hông. (In lại với sự cho phép từ Moore KL, Agur AMR, Dalley AF II. Giải phẫu lâm sàng thiết yếu. Ấn bản thứ 4. Wolters Kluwer Health/Lippincott Williams & Wilkins; 2011. Hình 5.44A.)",
+            "caption": "HÌNH 26-8. Các khớp và xương của khung chậu và hông. (In lại với sự cho phép từ Moore KL, Agur AMR, Dalley AF II. Giải phẫu lâm sàng thiết yếu. Ấn bản thứ 4. Hình 5.44A.)",
             "chapter": "26",
             "source": "Tài liệu dịch tiếng Việt — Cẩm nang Khám Lâm sàng & Hỏi Bệnh sử Bates (Ấn bản 14)."
           },
@@ -35670,11 +35446,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Mấu chuyển lớn của xương đùi. Di chuyển các ngón tay sang hai bên đến mấu chuyển lớn của xương đùi, thường ở vị trí mà bệnh nhân cho là hông của họ và ngang với khớp mu. Hãy chắc chắn sờ nắn được mặt trước, mặt trên và mặt sau của mấu chuyển."
-          },
-          {
-            "type": "paragraph",
-            "text": "các khía cạnh của mấu chuyển lớn vì mỗi mấu chuyển có các điểm bám gân khác nhau. Cũng sờ nắn túi hoạt dịch mấu chuyển để tìm xem có đau không (Hình 26-15)."
+            "text": "Mấu chuyển lớn của xương đùi. Di chuyển các ngón tay sang hai bên đến mấu chuyển lớn của xương đùi, thường ở vị trí mà bệnh nhân cho là hông của họ và ngang với khớp mu. Hãy chắc chắn sờ nắn được mặt trước, mặt trên và mặt sau của mấu chuyển các khía cạnh của mấu chuyển lớn vì mỗi mấu chuyển có các điểm bám gân khác nhau. Cũng sờ nắn túi hoạt dịch mấu chuyển để tìm xem có đau không (Hình 26-15)."
           },
           {
             "type": "image",
@@ -36177,7 +35949,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u26_s8",
         "code": "26.8",
-        "title": "Các Kỹ Thuật Kiểm Tra (tiếp 2)",
+        "title": "Khám Khớp Gối: Kỹ Thuật Kiểm Tra",
         "blocks": [
           {
             "type": "subheading",
@@ -36588,7 +36360,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u26_s11",
         "code": "26.11",
-        "title": "Các Kỹ Thuật Kiểm Tra (tiếp 3)",
+        "title": "Khám Khớp Cổ Chân & Bàn Chân: Kỹ Thuật Kiểm Tra",
         "blocks": [
           {
             "type": "subheading",
@@ -36624,7 +36396,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Bàn chân phẳng Bàn chân bẹt có thể chỉ dễ nhận thấy khi đứng. Vòm dọc của bàn chân bị phẳng và gần chạm hoặc chạm sàn. Mắt cá chân thường ở tư thế vẹo ngoài. Có thể có cảm giác đau từ mắt cá trong xuống dọc theo mặt trong của lòng bàn chân."
+            "text": "Bàn chân phẳng Bàn chân bẹt có thể chỉ dễ nhận thấy khi đứng. Vòm dọc của bàn chân bị phẳng và gần chạm hoặc chạm sàn. Mắt cá chân thường ở tư thế vẹo ngoài. Có thể có cảm giác đau từ mắt cá trong xuống dọc theo mặt trong của lòng bàn chân của bàn chân. Bàn chân bẹt có thể là một biến thể bình thường hoặc phát sinh từ rối loạn chức năng gân chày sau hoặc chấn thương bàn chân trước đó. Kiểm tra giày xem có bị mòn quá mức ở mặt trong của đế và gót giày hay không."
           },
           {
             "type": "image",
@@ -36645,10 +36417,6 @@ window.BOOK_CHAPTERS = [
             "caption": "Hình minh họa: Các Kỹ Thuật Kiểm Tra (tiếp 3) (tr. 1816)",
             "chapter": "26",
             "source": "Tài liệu dịch tiếng Việt — Cẩm nang Khám Lâm sàng & Hỏi Bệnh sử Bates (Ấn bản 14)."
-          },
-          {
-            "type": "paragraph",
-            "text": "của bàn chân. Bàn chân bẹt có thể là một biến thể bình thường hoặc phát sinh từ rối loạn chức năng gân chày sau hoặc chấn thương bàn chân trước đó. Kiểm tra giày xem có bị mòn quá mức ở mặt trong của đế và gót giày hay không."
           },
           {
             "type": "paragraph",
@@ -37259,7 +37027,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "or part of a limb, usually due to trauma, disease, or congenital conditions Tổng quan Chỉ định Chỉ định sau chấn thương, bệnh lý mạch máu ngoại biên, khối u hoặc nhiễm trùng nặng không thể điều trị bằng phương pháp bảo tồn."
+            "text": "Tổng quan Chỉ định Chỉ định sau chấn thương, bệnh lý mạch máu ngoại biên, khối u hoặc nhiễm trùng nặng không thể điều trị bằng phương pháp bảo tồn."
           },
           {
             "type": "paragraph",
@@ -37279,11 +37047,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Các vị trí thường gặp để thay thế khớp háng, khớp gối và khớp vai; khớp khuỷu tay, cổ tay và mắt cá chân ít được thay thế hơn nhiều."
-          },
-          {
-            "type": "paragraph",
-            "text": "có thể tháo chi giả nếu có sự hiện diện của sẹo và vết thương trên phần còn 1. Hỏi bệnh nhân xem họ lại của chi giả để kiểm tra hay không. 2. Kiểm tra phần còn lại của mỏm cụt xem có dấu hiệu kích ứng da, viêm nhiễm hoặc loét do tỳ đè, kích ứng hoặc bất kỳ dấu hiệu khớp. 3. Sờ nắn nhẹ nhàng phần còn lại của chi và phần mỏm cụt để đánh giá xem có gai xương hay không. 4. Đánh giá các vùng trên chi về vệ sinh và tình trạng mạch máu. 4. Kiểm tra độ vừa vặn và sự thẳng hàng của chi giả. 5. Hỏi về cảm giác đau và chức năng của chi giả. 6. Hỏi về bất thường nào của khớp."
+            "text": "Các vị trí thường gặp để thay thế khớp háng, khớp gối và khớp vai; khớp khuỷu tay, cổ tay và mắt cá chân ít được thay thế hơn nhiều có thể tháo chi giả nếu có sự hiện diện của sẹo và vết thương trên phần còn 1. Hỏi bệnh nhân xem họ lại của chi giả để kiểm tra hay không. 2. Kiểm tra phần còn lại của mỏm cụt xem có dấu hiệu kích ứng da, viêm nhiễm hoặc loét do tỳ đè, kích ứng hoặc bất kỳ dấu hiệu khớp. 3. Sờ nắn nhẹ nhàng phần còn lại của chi và phần mỏm cụt để đánh giá xem có gai xương hay không. 4. Đánh giá các vùng trên chi về vệ sinh và tình trạng mạch máu. 4. Kiểm tra độ vừa vặn và sự thẳng hàng của chi giả. 5. Hỏi về cảm giác đau và chức năng của chi giả. 6. Hỏi về bất thường nào của khớp."
           },
           {
             "type": "paragraph",
@@ -37623,11 +37387,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Dây thần kinh sọ. 12 cặp dây thần kinh sọ được đánh số bằng chữ số La Mã và kéo dài từ não và thân não qua các lỗ trên hộp sọ đến đầu và cổ (Hình 27-1). Các dây thần kinh sọ III đến XII bắt nguồn từ thân não, trong khi dây thần kinh sọ I và II xuất phát trực tiếp từ não."
-          },
-          {
-            "type": "paragraph",
-            "text": "các dây thần kinh mở rộng. Những dây thần kinh này có vai trò từ các chức năng vận động và cảm giác cơ bản đến các giác quan cụ thể như khứu giác (I), thị giác (II) và thính giác (VIII). Hộp 27-1. Dây thần kinh sọ não Tên Chức năng KHÔNG. Khứu giác Khứu giác TÔI Tầm nhìn II Quang học Vận động nhãn cầu III Đồng tử co lại, mí mắt nâng lên (mở mắt), và hầu hết các bộ phận ngoài nhãn cầu chuyển động"
+            "text": "Dây thần kinh sọ. 12 cặp dây thần kinh sọ được đánh số bằng chữ số La Mã và kéo dài từ não và thân não qua các lỗ trên hộp sọ đến đầu và cổ (Hình 27-1). Các dây thần kinh sọ III đến XII bắt nguồn từ thân não, trong khi dây thần kinh sọ I và II xuất phát trực tiếp từ não các dây thần kinh mở rộng. Những dây thần kinh này có vai trò từ các chức năng vận động và cảm giác cơ bản đến các giác quan cụ thể như khứu giác (I), thị giác (II) và thính giác (VIII). Hộp 27-1. Dây thần kinh sọ não Tên Chức năng KHÔNG. Khứu giác Khứu giác TÔI Tầm nhìn II Quang học Vận động nhãn cầu III Đồng tử co lại, mí mắt nâng lên (mở mắt), và hầu hết các bộ phận ngoài nhãn cầu chuyển động"
           },
           {
             "type": "image",
@@ -38365,7 +38125,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Hãy học cách phân biệt tổn thương vỏ não và tổn thương dưới vỏ não. Hội chứng tổn thương dưới vỏ não hoặc tổn thương dạng ổ khuyết không ảnh hưởng đến chức năng nhận thức cao cấp, ngôn ngữ hoặc thị giác. Nguồn: Được sao chép với sự cho phép từ Chương trình Tự đánh giá Kiến thức Y khoa, ấn bản thứ 14 (MKSAP 14), Thần kinh học. Trường Cao đẳng Bác sĩ Hoa Kỳ; 2006:52–68. Bản quyền © 2006 Trường Cao đẳng Bác sĩ Hoa Kỳ."
+            "text": "Hãy học cách phân biệt tổn thương vỏ não và tổn thương dưới vỏ não. Hội chứng tổn thương dưới vỏ não hoặc tổn thương dạng ổ khuyết không ảnh hưởng đến chức năng nhận thức cao cấp, ngôn ngữ hoặc thị giác. Nguồn: Được sao chép với sự cho phép từ Chương trình Tự đánh giá Kiến thức Y khoa, ấn bản thứ 14 (MKSAP 14), Thần kinh học. Trường Cao đẳng Bác sĩ Hoa Kỳ; 2006:52–68."
           },
           {
             "type": "paragraph",
@@ -38748,11 +38508,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Tics là những chuyển động ngắn, lặp đi lặp lại, rập khuôn, phối hợp nhịp nhàng xảy ra không đều đặn. Ví dụ bao gồm nháy mắt lặp đi lặp lại, nhăn mặt và nhún vai. Các nguyên nhân bao gồm hội chứng Tourette và các tác dụng phụ muộn của thuốc như phenothiazine."
-          },
-          {
-            "type": "paragraph",
-            "text": "và thân mình ít khi bị ảnh hưởng. Những cử động này có thể là biến chứng muộn của thuốc chống loạn thần hoặc thuốc chống nôn như phenothiazine, được gọi là rối loạn vận động muộn (tardive dyskinesia). Chúng cũng xuất hiện ở những người mắc bệnh tâm thần mãn tính, ở một số người lớn tuổi và ở một số người mất răng."
+            "text": "Tics là những chuyển động ngắn, lặp đi lặp lại, rập khuôn, phối hợp nhịp nhàng xảy ra không đều đặn. Ví dụ bao gồm nháy mắt lặp đi lặp lại, nhăn mặt và nhún vai. Các nguyên nhân bao gồm hội chứng Tourette và các tác dụng phụ muộn của thuốc như phenothiazine và thân mình ít khi bị ảnh hưởng. Những cử động này có thể là biến chứng muộn của thuốc chống loạn thần hoặc thuốc chống nôn như phenothiazine, được gọi là rối loạn vận động muộn (tardive dyskinesia). Chúng cũng xuất hiện ở những người mắc bệnh tâm thần mãn tính, ở một số người lớn tuổi và ở một số người mất răng."
           },
           {
             "type": "paragraph",
@@ -38825,11 +38581,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Lặp đi lặp lại và có nhịp điệu: gợi ý sự run rẩy."
-          },
-          {
-            "type": "paragraph",
-            "text": "và có nhịp điệu, hay chúng không đều, khó đoán: không đều hơn và có thể là chứng giật cơ, chứng co giật, khó đoán? hoặc chứng múa giật Thuốc hoặc một số thuốc chống loạn thần nhất định chưa? Việc cai rượu hoặc benzodiazepine cũng có thể gây run tay."
+            "text": "Lặp đi lặp lại và có nhịp điệu: gợi ý sự run rẩy và có nhịp điệu, hay chúng không đều, khó đoán: không đều hơn và có thể là chứng giật cơ, chứng co giật, khó đoán? hoặc chứng múa giật Thuốc hoặc một số thuốc chống loạn thần nhất định chưa? Việc cai rượu hoặc benzodiazepine cũng có thể gây run tay."
           },
           {
             "type": "paragraph",
@@ -39899,11 +39651,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Việc kích thích phản xạ căng cơ đòi hỏi phải sử dụng búa phản xạ một cách đặc biệt. Chọn một chiếc búa phản xạ có trọng lượng phù hợp và tìm hiểu các công dụng khác nhau của đầu nhọn."
-          },
-          {
-            "type": "paragraph",
-            "text": "và đầu phẳng. Ví dụ, đầu nhọn rất hữu ích để đánh vào những vùng nhỏ như ngón tay của bạn, nơi nằm ngay trên gân cơ nhị đầu. Kiểm tra phản xạ bao gồm một số bước quan trọng để đảm bảo độ chính xác và tính nhất quán trong kết quả. Đầu tiên, hãy đảm bảo bệnh nhân thư giãn và đặt các chi ở vị trí thích hợp và đối xứng. Điều này giúp tạo ra phản xạ tự nhiên hơn. Kỹ thuật kích thích phản xạ thay đổi tùy thuộc vào loại búa phản xạ được sử dụng, nhưng nguyên tắc cơ bản vẫn nhất quán: tạo ra một cú gõ nhanh, chính xác để kích thích phản xạ một cách hiệu quả mà không dùng lực quá mạnh."
+            "text": "Việc kích thích phản xạ căng cơ đòi hỏi phải sử dụng búa phản xạ một cách đặc biệt. Chọn một chiếc búa phản xạ có trọng lượng phù hợp và tìm hiểu các công dụng khác nhau của đầu nhọn và đầu phẳng. Ví dụ, đầu nhọn rất hữu ích để đánh vào những vùng nhỏ như ngón tay của bạn, nơi nằm ngay trên gân cơ nhị đầu. Kiểm tra phản xạ bao gồm một số bước quan trọng để đảm bảo độ chính xác và tính nhất quán trong kết quả. Đầu tiên, hãy đảm bảo bệnh nhân thư giãn và đặt các chi ở vị trí thích hợp và đối xứng. Điều này giúp tạo ra phản xạ tự nhiên hơn. Kỹ thuật kích thích phản xạ thay đổi tùy thuộc vào loại búa phản xạ được sử dụng, nhưng nguyên tắc cơ bản vẫn nhất quán: tạo ra một cú gõ nhanh, chính xác để kích thích phản xạ một cách hiệu quả mà không dùng lực quá mạnh."
           },
           {
             "type": "paragraph",
@@ -40186,11 +39934,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Cảm giác phân biệt: Loại này bao gồm những trải nghiệm cảm giác phức tạp hơn, không chỉ phụ thuộc vào các phương thức cảm giác cơ bản đã đề cập mà còn đòi hỏi sự xử lý phức tạp của vỏ não cảm giác. Những cảm giác này cho phép nhận biết kết cấu, hình dạng và khả năng phân biệt hai điểm. Vì việc kiểm tra cảm giác có thể gây mệt mỏi cho bệnh nhân, dẫn đến kết quả không đáng tin cậy, hãy tiếp cận việc kiểm tra một cách hiệu quả. Không cần thiết phải đánh giá mọi giác quan ở tất cả bệnh nhân. Thay vào đó, hãy ưu tiên kiểm tra dựa trên các chỉ định lâm sàng cụ thể: Bằng cách điều chỉnh phương pháp khám cảm quan cho phù hợp với các triệu chứng và biểu hiện lâm sàng riêng của từng bệnh nhân, bạn có thể tối đa hóa hiệu quả đánh giá đồng thời giảm thiểu tối đa các tác hại."
-          },
-          {
-            "type": "paragraph",
-            "text": "sự khó chịu và mệt mỏi cho bệnh nhân (Ô 27-18)."
+            "text": "Cảm giác phân biệt: Loại này bao gồm những trải nghiệm cảm giác phức tạp hơn, không chỉ phụ thuộc vào các phương thức cảm giác cơ bản đã đề cập mà còn đòi hỏi sự xử lý phức tạp của vỏ não cảm giác. Những cảm giác này cho phép nhận biết kết cấu, hình dạng và khả năng phân biệt hai điểm. Vì việc kiểm tra cảm giác có thể gây mệt mỏi cho bệnh nhân, dẫn đến kết quả không đáng tin cậy, hãy tiếp cận việc kiểm tra một cách hiệu quả. Không cần thiết phải đánh giá mọi giác quan ở tất cả bệnh nhân. Thay vào đó, hãy ưu tiên kiểm tra dựa trên các chỉ định lâm sàng cụ thể: Bằng cách điều chỉnh phương pháp khám cảm quan cho phù hợp với các triệu chứng và biểu hiện lâm sàng riêng của từng bệnh nhân, bạn có thể tối đa hóa hiệu quả đánh giá đồng thời giảm thiểu tối đa các tác hại sự khó chịu và mệt mỏi cho bệnh nhân (Ô 27-18)."
           },
           {
             "type": "paragraph",
@@ -40985,11 +40729,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Máy bơm chứa thuốc được cấy ghép vào vùng bụng hoặc thắt lưng, hoặc được đặt bên ngoài cơ thể, với một ống thông kéo dài vào khoang nội tủy, thường là ở vùng thắt lưng nhưng cũng có thể là vùng ngực."
-          },
-          {
-            "type": "paragraph",
-            "text": "gồm ban đỏ, nóng, đau hoặc rò rỉ dịch não tủy tại vị trí đặt ống. 3. Trong quá trình khám trạng thái tinh thần và thần kinh, cần quan sát các thay đổi có thể cho thấy độc tính, quá liều hoặc trục trặc của ống dẫn lưu dẫn đến hội chứng cai thuốc. 4. Nếu có máy bơm cấy ghép, hãy nhẹ nhàng khi sờ nắn đầu và kiểm tra."
+            "text": "Máy bơm chứa thuốc được cấy ghép vào vùng bụng hoặc thắt lưng, hoặc được đặt bên ngoài cơ thể, với một ống thông kéo dài vào khoang nội tủy, thường là ở vùng thắt lưng nhưng cũng có thể là vùng ngực gồm ban đỏ, nóng, đau hoặc rò rỉ dịch não tủy tại vị trí đặt ống. 3. Trong quá trình khám trạng thái tinh thần và thần kinh, cần quan sát các thay đổi có thể cho thấy độc tính, quá liều hoặc trục trặc của ống dẫn lưu dẫn đến hội chứng cai thuốc. 4. Nếu có máy bơm cấy ghép, hãy nhẹ nhàng khi sờ nắn đầu và kiểm tra."
           },
           {
             "type": "paragraph",
@@ -41108,11 +40848,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Lực lượng đặc nhiệm dịch vụ phòng ngừa Hoa Kỳ (USPSTF) đã ban hành các hướng dẫn về sàng lọc, tư vấn và điều trị các yếu tố nguy cơ có thể điều chỉnh được, bao gồm sử dụng statin để phòng ngừa tiên phát bệnh tim mạch (Chương 18, Hệ tim mạch), cai thuốc lá (Chương 7, Duy trì sức khỏe và sàng lọc), sàng lọc tiền tiểu đường và tiểu đường loại 2 (Chương 7, Duy trì sức khỏe và sàng lọc), sàng lọc huyết áp cao (Chương 18, Hệ tim mạch), các can thiệp hành vi để giảm cân nhằm ngăn ngừa bệnh tật và tử vong liên quan đến béo phì (Chương 10, Khảo sát chung, Dấu hiệu sinh tồn và Đau), các can thiệp tư vấn hành vi về chế độ ăn uống lành mạnh và hoạt động thể chất để phòng ngừa bệnh tim mạch (Chương 18, Hệ tim mạch)."
-          },
-          {
-            "type": "paragraph",
-            "text": "và sàng lọc cũng như tư vấn hành vi đối với việc sử dụng rượu không lành mạnh (Chương 7, Duy trì sức khỏe và sàng lọc). Phòng ngừa hóa trị bằng Aspirin USPSTF đã tìm thấy bằng chứng cho thấy aspirin liều thấp có liên quan đến việc giảm nguy cơ đáng kể về mặt thống kê đối với đột quỵ không gây tử vong và nhồi máu cơ tim, mặc dù không phải đối với tử vong do tim mạch hoặc tử vong do mọi nguyên nhân. Việc sử dụng aspirin có liên quan đến tăng nguy cơ chảy máu đường tiêu hóa nghiêm trọng và chảy máu nội sọ. Nguy cơ chảy máu được ghi nhận tăng lên đặc biệt ở người lớn từ 60 tuổi trở lên."
+            "text": "Lực lượng đặc nhiệm dịch vụ phòng ngừa Hoa Kỳ (USPSTF) đã ban hành các hướng dẫn về sàng lọc, tư vấn và điều trị các yếu tố nguy cơ có thể điều chỉnh được, bao gồm sử dụng statin để phòng ngừa tiên phát bệnh tim mạch (Chương 18, Hệ tim mạch), cai thuốc lá (Chương 7, Duy trì sức khỏe và sàng lọc), sàng lọc tiền tiểu đường và tiểu đường loại 2 (Chương 7, Duy trì sức khỏe và sàng lọc), sàng lọc huyết áp cao (Chương 18, Hệ tim mạch), các can thiệp hành vi để giảm cân nhằm ngăn ngừa bệnh tật và tử vong liên quan đến béo phì (Chương 10, Khảo sát chung, Dấu hiệu sinh tồn và Đau), các can thiệp tư vấn hành vi về chế độ ăn uống lành mạnh và hoạt động thể chất để phòng ngừa bệnh tim mạch (Chương 18, Hệ tim mạch) và sàng lọc cũng như tư vấn hành vi đối với việc sử dụng rượu không lành mạnh (Chương 7, Duy trì sức khỏe và sàng lọc). Phòng ngừa hóa trị bằng Aspirin USPSTF đã tìm thấy bằng chứng cho thấy aspirin liều thấp có liên quan đến việc giảm nguy cơ đáng kể về mặt thống kê đối với đột quỵ không gây tử vong và nhồi máu cơ tim, mặc dù không phải đối với tử vong do tim mạch hoặc tử vong do mọi nguyên nhân. Việc sử dụng aspirin có liên quan đến tăng nguy cơ chảy máu đường tiêu hóa nghiêm trọng và chảy máu nội sọ. Nguy cơ chảy máu được ghi nhận tăng lên đặc biệt ở người lớn từ 60 tuổi trở lên."
           },
           {
             "type": "paragraph",
@@ -41489,14 +41225,6 @@ window.BOOK_CHAPTERS = [
           {
             "type": "bullet",
             "text": "Grasps objects using the• Smiles or laughs• Looks when you call together"
-          },
-          {
-            "type": "bullet",
-            "text": "Drinks from cup without a special name things they see"
-          },
-          {
-            "type": "paragraph",
-            "text": "lid, as you hold it• Understands \"no\" you hide"
           },
           {
             "type": "bullet",
@@ -41909,11 +41637,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Giữ nhiệt kế ở vị trí đó trong ít nhất 2 phút. Thời gian hồi phục mao mạch (CRT) Ấn ngón tay vào trong 5 giây với lực vừa phải; tính thời gian cần thiết để ngón tay trở lại màu sắc ban đầu."
-          },
-          {
-            "type": "paragraph",
-            "text": "và nhiệt độ da đo bằng băng dính nhiệt không chính xác. Nhiệt độ trực tràng trung bình >99 °F (37,2 °C) cho đến sau 3 tuổi. Mặc quá nhiều quần áo có thể làm tăng nhiệt độ da nhưng thường không làm tăng nhiệt độ cơ thể. Có thể bị rối loạn thân nhiệt (cao hoặc thấp) do nhiễm trùng huyết, rối loạn chuyển hóa hoặc các bệnh lý nghiêm trọng khác."
+            "text": "Giữ nhiệt kế ở vị trí đó trong ít nhất 2 phút. Thời gian hồi phục mao mạch (CRT) Ấn ngón tay vào trong 5 giây với lực vừa phải; tính thời gian cần thiết để ngón tay trở lại màu sắc ban đầu và nhiệt độ da đo bằng băng dính nhiệt không chính xác. Nhiệt độ trực tràng trung bình >99 °F (37,2 °C) cho đến sau 3 tuổi. Mặc quá nhiều quần áo có thể làm tăng nhiệt độ da nhưng thường không làm tăng nhiệt độ cơ thể. Có thể bị rối loạn thân nhiệt (cao hoặc thấp) do nhiễm trùng huyết, rối loạn chuyển hóa hoặc các bệnh lý nghiêm trọng khác."
           },
           {
             "type": "paragraph",
@@ -42008,7 +41732,7 @@ window.BOOK_CHAPTERS = [
             "width": 900,
             "height": 350,
             "figureCode": "Hình 28-20",
-            "caption": "HÌNH 28-20. Ấn vào vùng da có màu đỏ giúp nhận biết rõ hơn vùng da vàng (trái) hoặc vàng da (phải). (In lại với sự cho phép từ Fletcher MA. Chẩn đoán lâm sàng trong sơ sinh học). Lippincott-Raven; 1998.)",
+            "caption": "HÌNH 28-20. Ấn vào vùng da có màu đỏ giúp nhận biết rõ hơn vùng da vàng (trái) hoặc vàng da (phải). (In lại với sự cho phép từ Fletcher MA. Chẩn đoán lâm sàng trong sơ sinh học).",
             "chapter": "28",
             "source": "Tài liệu dịch tiếng Việt — Cẩm nang Khám Lâm sàng & Hỏi Bệnh sử Bates (Ấn bản 14)."
           },
@@ -42178,7 +41902,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Nguồn ảnh: Vàng da—Tái bản với sự cho phép từ Chung EK, Atkinson-McEvoy LR, Lai NL, Terry M. Chẩn đoán và điều trị bằng hình ảnh trong nhi khoa. Ấn bản thứ 3. Wolters Kluwer; 2015. Hình 7-7; Mụn cám —Tái bản với sự cho phép từ Burkhart CN, Morrell D. VisualDx: Da liễu nhi khoa thiết yếu. Wolters Kluwer Health/Lippincott Williams & Wilkins; 2010. Hình 4-87; Vết bớt màu cá hồi — Được in lại với sự cho phép của Goodheart HP, Gonzalez ME. Goodheart's Photoguide to Common Pediatric and Adult Skin Disorders. Ấn bản thứ 4. Wolters Kluwer; 2016. Hình 1-8."
+            "text": "Nguồn ảnh: Vàng da—Tái bản với sự cho phép từ Chung EK, Atkinson-McEvoy LR, Lai NL, Terry M. Chẩn đoán và điều trị bằng hình ảnh trong nhi khoa. Ấn bản thứ 3. Wolters Kluwer; 2015. Hình 7-7; Mụn cám —Tái bản với sự cho phép từ Burkhart CN, Morrell D. VisualDx: Da liễu nhi khoa thiết yếu. Hình 4-87; Vết bớt màu cá hồi — Được in lại với sự cho phép của Goodheart HP, Gonzalez ME. Goodheart's Photoguide to Common Pediatric and Adult Skin Disorders. Ấn bản thứ 4. Wolters Kluwer; 2016. Hình 1-8."
           },
           {
             "type": "paragraph",
@@ -43107,7 +42831,7 @@ window.BOOK_CHAPTERS = [
             "width": 617,
             "height": 493,
             "figureCode": "Hình 28-31",
-            "caption": "HÌNH 28-31. Chiếu sáng xuyên thấu dịch màng tinh hoàn. (In lại với sự cho phép từ Fletcher MA. Chẩn đoán lâm sàng trong sơ sinh). Lippincott-Raven; 1998.)",
+            "caption": "HÌNH 28-31. Chiếu sáng xuyên thấu dịch màng tinh hoàn. (In lại với sự cho phép từ Fletcher MA. Chẩn đoán lâm sàng trong sơ sinh).",
             "chapter": "28",
             "source": "Tài liệu dịch tiếng Việt — Cẩm nang Khám Lâm sàng & Hỏi Bệnh sử Bates (Ấn bản 14)."
           },
@@ -44331,7 +44055,7 @@ window.BOOK_CHAPTERS = [
             "width": 738,
             "height": 900,
             "figureCode": "Hình 28-55",
-            "caption": "HÌNH 28-55. Đường cong vận tốc tăng trưởng chiều dài và chiều cao của bé trai và bé gái dựa trên các khoảng thời gian 1 năm. (Trích từ Lowrey GH. Sự tăng trưởng và phát triển của trẻ em. Ấn bản thứ 8. Niên giám Y học; 1986. Bản quyền © 1986 Elsevier. Được sự c",
+            "caption": "HÌNH 28-55. Đường cong vận tốc tăng trưởng chiều dài và chiều cao của bé trai và bé gái dựa trên các khoảng thời gian 1 năm. (Trích từ Lowrey GH. Sự tăng trưởng và phát triển của trẻ em. Ấn bản thứ 8. Niên giám Y học; 1986. Được sự c",
             "chapter": "28",
             "source": "Tài liệu dịch tiếng Việt — Cẩm nang Khám Lâm sàng & Hỏi Bệnh sử Bates (Ấn bản 14)."
           },
@@ -44820,11 +44544,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Kiểm tra răng. Kiểm tra thời gian và trình tự mọc răng, số lượng, đặc điểm, tình trạng và vị trí. Men răng bất thường có thể là dấu hiệu của bệnh. Kiểm tra răng hàm trên."
-          },
-          {
-            "type": "paragraph",
-            "text": "bằng cách cho trẻ ngước nhìn lên với miệng há rộng (kỹ thuật “nâng môi”, Hình 28-69)."
+            "text": "Kiểm tra răng. Kiểm tra thời gian và trình tự mọc răng, số lượng, đặc điểm, tình trạng và vị trí. Men răng bất thường có thể là dấu hiệu của bệnh. Kiểm tra răng hàm trên bằng cách cho trẻ ngước nhìn lên với miệng há rộng (kỹ thuật “nâng môi”, Hình 28-69)."
           },
           {
             "type": "image",
@@ -45434,7 +45154,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Nguồn ảnh: Được in lại với sự cho phép từ Reece R, Ludwig S, eds. Lạm dụng trẻ em: Chẩn đoán và quản lý y tế. Ấn bản thứ 2. Lippincott Williams & Wilkins; 2001."
+            "text": "Nguồn ảnh: Được in lại với sự cho phép từ Reece R, Ludwig S, eds. Lạm dụng trẻ em: Chẩn đoán và quản lý y tế. Ấn bản thứ 2."
           },
           {
             "type": "paragraph",
@@ -46200,7 +45920,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u28_s35",
         "code": "28.35",
-        "title": "Khám Sức Khỏe: Phương Pháp Tổng Quát (tiếp 2)",
+        "title": "Khám Thực Thể Thanh Thiếu Niên: Phương Pháp Tổng Quát",
         "blocks": [
           {
             "type": "subheading",
@@ -46497,10 +46217,6 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Nguồn: Ảnh được sử dụng với sự cho phép của Học viện Nhi khoa Hoa Kỳ — Sách của Herman-Giddens ME, Bourdony CJ. Đánh giá các giai đoạn trưởng thành giới tính ở bé gái. Học viện Nhi khoa Hoa Kỳ, 1995; quyền được chuyển giao thông qua Trung tâm Cấp phép Bản quyền, Inc."
-          },
-          {
-            "type": "paragraph",
             "text": "Khung 28-61. Vị trí và đặc điểm của tiếng thổi phổi ở thanh thiếu niên"
           },
           {
@@ -46558,7 +46274,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Giai đoạn tiền thiếu niên — kích thước và tỷ lệ cơ thể tương tự như thời thơ ấu Giai đoạn tiền thiếu niên — kích thước và tỷ lệ cơ thể giống như ở thời thơ ấu Phóng to nhẹ hoặc không phóng to Tinh hoàn to hơn; bìu to hơn, hơi đỏ và có sự thay đổi về cấu trúc. Lớn hơn, đặc biệt là về chiều dài Được mở rộng thêm Được mở rộng thêm và to hơn; rộng hơn, với sự phát triển của da bìu làm sẫm màu quy đầu. Dài hơn"
+            "text": "Giai đoạn tiền thiếu niên — kích thước và tỷ lệ cơ thể tương tự như thời thơ ấu Giai đoạn tiền thiếu niên — kích thước và tỷ lệ cơ thể giống như ở thời thơ ấu Phóng to nhẹ hoặc không phóng to Tinh hoàn to hơn; bìu to hơn, hơi đỏ và có sự thay đổi về cấu trúc. Lớn hơn, đặc biệt là về chiều dài Được mở rộng thêm Được mở rộng thêm và to hơn; rộng hơn, với sự phát triển của da bìu làm sẫm màu quy đầu. Dài hơn nhưng không nhiều như ở người lớn và chưa bao gồm phần đùi. Giai đoạn 5 Lông mọc nhiều và dày ở người trưởng thành, lan rộng đến mặt trong của đùi nhưng không lan lên vùng bụng."
           },
           {
             "type": "image",
@@ -46569,10 +46285,6 @@ window.BOOK_CHAPTERS = [
             "caption": "Hình minh họa: Giai đoạn 4 Tóc thô và xoăn, giống như ở người trưởng thành; diện (tr. 2246)",
             "chapter": "28",
             "source": "Tài liệu dịch tiếng Việt — Cẩm nang Khám Lâm sàng & Hỏi Bệnh sử Bates (Ấn bản 14)."
-          },
-          {
-            "type": "paragraph",
-            "text": "nhưng không nhiều như ở người lớn và chưa bao gồm phần đùi. Giai đoạn 5 Lông mọc nhiều và dày ở người trưởng thành, lan rộng đến mặt trong của đùi nhưng không lan lên vùng bụng."
           },
           {
             "type": "paragraph",
@@ -46587,10 +46299,6 @@ window.BOOK_CHAPTERS = [
             "caption": "Hình minh họa: Giai đoạn 4 Tóc thô và xoăn, giống như ở người trưởng thành; diện (tr. 2247)",
             "chapter": "28",
             "source": "Tài liệu dịch tiếng Việt — Cẩm nang Khám Lâm sàng & Hỏi Bệnh sử Bates (Ấn bản 14)."
-          },
-          {
-            "type": "paragraph",
-            "text": "Nguồn: Ảnh được in lại từ Wales JKH, Wit JM, Rogol AD. Nội tiết và sự phát triển ở trẻ em. Ấn bản lần thứ 2. WB Saunders; 2003. Bản quyền © 2003 Elsevier. Được phép sử dụng."
           },
           {
             "type": "paragraph",
@@ -46651,10 +46359,6 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "Lông mọc nhiều và dày, lan rộng ở mặt trong đùi nhưng không lan lên vùng bụng."
-          },
-          {
-            "type": "paragraph",
-            "text": "Nguồn: Ảnh được sử dụng với sự cho phép của Học viện Nhi khoa Hoa Kỳ — Sách của Herman-Giddens ME, Bourdony CJ. Đánh giá các giai đoạn trưởng thành giới tính ở bé gái. Học viện Nhi khoa Hoa Kỳ, 1995; quyền được chuyển giao thông qua Trung tâm Cấp phép Bản quyền, Inc."
           },
           {
             "type": "paragraph",
@@ -46866,7 +46570,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u28_s39",
         "code": "28.39",
-        "title": "Ghi Lại Kết Quả Nghiên Cứu Của Bạn (tiếp 2)",
+        "title": "Ghi Chép Kết Quả Khám Thanh Thiếu Niên",
         "blocks": [
           {
             "type": "subheading",
@@ -47067,7 +46771,7 @@ window.BOOK_CHAPTERS = [
         "blocks": [
           {
             "type": "paragraph",
-            "text": "Nguồn ảnh: Erythema Toxicum—Được in lại với sự cho phép của Bowden VR, Greenberg CS. Trẻ em và Gia đình: Sự Liên tục của Chăm sóc Điều dưỡng. Ấn bản thứ 3. Wolters Kluwer Health/Lippincott Williams & Wilkins; 2014. Hình 25-7; Viêm da tiết bã nhờn—In lại với sự cho phép từ Salimpour RR, Salimpour P, Salimpour P. Tập ảnh về các Rối loạn và Chẩn đoán Nhi khoa. Wolters Kluwer Health/Lippincott Williams & Wilkins; 2014:283; Viêm da cơ địa —In lại với sự cho phép từ Goodheart HP. Cẩm nang Ảnh về các Rối loạn Da Thường gặp của Goodheart. Ấn bản thứ 2. Lippincott Williams & Wilkins; 2003. Hình 2-9 và Goodheart HP. Cẩm nang Ảnh về các Rối loạn Da Thường gặp của Goodheart. Ấn bản thứ 2. Lippincott Williams & Wilkins; 2003. Hình 2-11; Chốc lở—Tái bản với sự cho phép từ Fleisher GR, Ludwig W, Baskin MN. Tập bản đồ Y học Cấp cứu Nhi khoa. Lippincott Williams & Wilkins; 2004. Hình 11-30."
+            "text": "Nguồn ảnh: Erythema Toxicum—Được in lại với sự cho phép của Bowden VR, Greenberg CS. Trẻ em và Gia đình: Sự Liên tục của Chăm sóc Điều dưỡng. Ấn bản thứ 3. Hình 25-7; Viêm da tiết bã nhờn—In lại với sự cho phép từ Salimpour RR, Salimpour P, Salimpour P. Tập ảnh về các Rối loạn và Chẩn đoán Nhi khoa.:283; Viêm da cơ địa —In lại với sự cho phép từ Goodheart HP. Cẩm nang Ảnh về các Rối loạn Da Thường gặp của Goodheart. Ấn bản thứ 2. Hình 2-9 và Goodheart HP. Cẩm nang Ảnh về các Rối loạn Da Thường gặp của Goodheart. Ấn bản thứ 2. Hình 2-11; Chốc lở—Tái bản với sự cho phép từ Fleisher GR, Ludwig W, Baskin MN. Tập bản đồ Y học Cấp cứu Nhi khoa. Hình 11-30."
           },
           {
             "type": "paragraph",
@@ -47089,7 +46793,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Nguồn ảnh: Bệnh u nhú lây nhiễm (Molluscum Contagiosum) — Được in lại với sự cho phép từ Fleisher GR, Ludwig W, Baskin MN. Tập bản đồ Y học Cấp cứu Nhi khoa. Lippincott Williams & Wilkins; 2004. Hình 6-25."
+            "text": "Nguồn ảnh: Bệnh u nhú lây nhiễm (Molluscum Contagiosum) — Được in lại với sự cho phép từ Fleisher GR, Ludwig W, Baskin MN. Tập bản đồ Y học Cấp cứu Nhi khoa. Hình 6-25."
           },
           {
             "type": "paragraph",
@@ -47133,7 +46837,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Nguồn ảnh: Vết cắn, Nấm da đầu và Nấm da toàn thân — Được in lại với sự cho phép của Goodheart HP, Gonzalez ME. Goodheart's Photoguide to Common Pediatric and Adult Skin Disorders. Ấn bản thứ 4. Wolters Kluwer; 2016. Hình 9-11, 18-8 và 29-2; Mề đay — Được in lại với sự cho phép của Chung EK, Atkinson-McEvoy LR, Lai NL, Terry M. Visual Diagnosis and Treatment in Pediatrics. Ấn bản thứ 3. Wolters Kluwer; 2015. Hình 64-1; Ghẻ — Ảnh do Ronald W. Cotliar, MD cung cấp; Bệnh vảy phấn hồng — Được in lại với sự cho phép của Salimpour RR, Salimpour P, Salimpour P. Photographic Atlas of Pediatric Disorders and Diagnosis. Wolters Kluwer Health/Lippincott Williams & Wilkins; 2014:244. BẢNG 28-6. Các bất thường của đầu"
+            "text": "Nguồn ảnh: Vết cắn, Nấm da đầu và Nấm da toàn thân — Được in lại với sự cho phép của Goodheart HP, Gonzalez ME. Goodheart's Photoguide to Common Pediatric and Adult Skin Disorders. Ấn bản thứ 4. Wolters Kluwer; 2016. Hình 9-11, 18-8 và 29-2; Mề đay — Được in lại với sự cho phép của Chung EK, Atkinson-McEvoy LR, Lai NL, Terry M. Visual Diagnosis and Treatment in Pediatrics. Ấn bản thứ 3. Wolters Kluwer; 2015. Hình 64-1; Ghẻ — Ảnh do Ronald W. Cotliar, MD cung cấp; Bệnh vảy phấn hồng — Được in lại với sự cho phép của Salimpour RR, Salimpour P, Salimpour P. Photographic Atlas of Pediatric Disorders and Diagnosis.:244. BẢNG 28-6. Các bất thường của đầu"
           },
           {
             "type": "image",
@@ -47179,7 +46883,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Nguồn ảnh: Tụ máu dưới da đầu — Được in lại với sự cho phép từ Chung EK, Atkinson-McEvoy LR, Lai NL, Terry M. Chẩn đoán và điều trị bằng hình ảnh trong nhi khoa. Ấn bản thứ 3. Wolters Kluwer; 2015. Hình 2- 6; Tràn dịch não—Tái bản với sự cho phép từ Fleisher GR, Ludwig W, Baskin MN. Tập bản đồ Y học Cấp cứu Nhi khoa. Lippincott Williams & Wilkins; 2004. Hình 14.4."
+            "text": "Nguồn ảnh: Tụ máu dưới da đầu — Được in lại với sự cho phép từ Chung EK, Atkinson-McEvoy LR, Lai NL, Terry M. Chẩn đoán và điều trị bằng hình ảnh trong nhi khoa. Ấn bản thứ 3. Wolters Kluwer; 2015. Hình 2- 6; Tràn dịch não—Tái bản với sự cho phép từ Fleisher GR, Ludwig W, Baskin MN. Tập bản đồ Y học Cấp cứu Nhi khoa. Hình 14.4."
           },
           {
             "type": "paragraph",
@@ -47342,11 +47046,11 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u28_s41",
         "code": "28.41",
-        "title": "Nguồn ảnh (tiếp 2)",
+        "title": "Bảng 28-9: Bất Thường Răng, Họng & Cổ (Nhi Khoa)",
         "blocks": [
           {
             "type": "paragraph",
-            "text": "Nguồn ảnh: Viêm tai giữa —Ảnh do Alejandro Hoberman, Bệnh viện Nhi Pittsburgh, Đại học Pittsburgh cung cấp; Bệnh tưa miệng—In lại với sự cho phép của Salimpour RR, Salimpour P, Salimpour P. Tập ảnh minh họa về các rối loạn và chẩn đoán ở trẻ em. Wolters Kluwer Health/Lippincott Williams & Wilkins; 2014:304; Viêm miệng do virus Herpes —Tái bản với sự cho phép từ Fleisher GR, Ludwig W, Baskin MN. Tập ảnh về Y học Cấp cứu Nhi khoa. Lippincott Williams & Wilkins; 2004. Hình 11-7B."
+            "text": "Nguồn ảnh: Viêm tai giữa —Ảnh do Alejandro Hoberman, Bệnh viện Nhi Pittsburgh, Đại học Pittsburgh cung cấp; Bệnh tưa miệng—In lại với sự cho phép của Salimpour RR, Salimpour P, Salimpour P. Tập ảnh minh họa về các rối loạn và chẩn đoán ở trẻ em.:304; Viêm miệng do virus Herpes —Tái bản với sự cho phép từ Fleisher GR, Ludwig W, Baskin MN. Tập ảnh về Y học Cấp cứu Nhi khoa. Hình 11-7B."
           },
           {
             "type": "paragraph",
@@ -47460,7 +47164,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Nguồn ảnh: Chứng xanh tím quanh miệng, Môi xanh tím, Gây ra vẻ ngoài xanh tím — Được in lại với sự cho phép từ Fletcher MA. Chẩn đoán lâm sàng trong sơ sinh. Lippincott-Raven; 1998; Chứng xanh tím đầu chi — Được in lại với sự cho phép từ Kyle T, Carman S. Những điều cần thiết trong điều dưỡng nhi khoa. Ấn bản thứ 3. Wolters Kluwer; 2017. BẢNG 28-11. Tiếng thổi tim bẩm sinh Một số tiếng thổi tim phản ánh bệnh tim tiềm ẩn. Nếu hiểu được nguyên nhân sinh lý của chúng, bạn sẽ dễ dàng nhận biết và phân biệt chúng với những tiếng thổi tim vô hại."
+            "text": "Nguồn ảnh: Chứng xanh tím quanh miệng, Môi xanh tím, Gây ra vẻ ngoài xanh tím — Được in lại với sự cho phép từ Fletcher MA. Chẩn đoán lâm sàng trong sơ sinh.; Chứng xanh tím đầu chi — Được in lại với sự cho phép từ Kyle T, Carman S. Những điều cần thiết trong điều dưỡng nhi khoa. Ấn bản thứ 3. Wolters Kluwer; 2017. BẢNG 28-11. Tiếng thổi tim bẩm sinh Một số tiếng thổi tim phản ánh bệnh tim tiềm ẩn. Nếu hiểu được nguyên nhân sinh lý của chúng, bạn sẽ dễ dàng nhận biết và phân biệt chúng với những tiếng thổi tim vô hại."
           },
           {
             "type": "paragraph",
@@ -47647,7 +47351,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Nguồn ảnh: Dị tật niệu đạo lệch vị trí (Hypospadias) — Ảnh do Warren Snodgrass, MD, Trung tâm Chuyên khoa Dị tật niệu đạo lệch vị trí cung cấp; Tinh hoàn ẩn — Được in lại với sự cho phép từ Fletcher MA. Chẩn đoán thực thể trong sơ sinh học. Lippincott-Raven; 1998."
+            "text": "Nguồn ảnh: Dị tật niệu đạo lệch vị trí (Hypospadias) — Ảnh do Warren Snodgrass, MD, Trung tâm Chuyên khoa Dị tật niệu đạo lệch vị trí cung cấp; Tinh hoàn ẩn — Được in lại với sự cho phép từ Fletcher MA. Chẩn đoán thực thể trong sơ sinh học."
           },
           {
             "type": "paragraph",
@@ -47787,11 +47491,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Ho gà, thường kèm theo tiếng \"hú\" the thé khi hít vào."
-          },
-          {
-            "type": "paragraph",
-            "text": "và đầu và cổ. Tiêm phòng là rất quan trọng để ngăn ngừa các bệnh ung thư liên quan đến HPV."
+            "text": "Ho gà, thường kèm theo tiếng \"hú\" the thé khi hít vào và đầu và cổ. Tiêm phòng là rất quan trọng để ngăn ngừa các bệnh ung thư liên quan đến HPV."
           },
           {
             "type": "image",
@@ -47923,7 +47623,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "linea nigra (Hình 29-2). Khi thai kỳ tiến triển, sự căng thẳng tăng lên ở thành bụng có thể khiến các cơ thẳng bụng tách ra ở đường giữa, một tình trạng gọi là diastasis recti, khiến các bộ phận của thai nhi có thể sờ thấy được trong trường hợp nặng."
+            "text": "Hình 29-2). Khi thai kỳ tiến triển, sự căng thẳng tăng lên ở thành bụng có thể khiến các cơ thẳng bụng tách ra ở đường giữa, một tình trạng gọi là diastasis recti, khiến các bộ phận của thai nhi có thể sờ thấy được trong trường hợp nặng."
           },
           {
             "type": "image",
@@ -48949,7 +48649,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Sản phụ khoa. 2012;119(2 Phần 1):412–417. Bản quyền © 2012 thuộc về Trường Cao đẳng Sản phụ khoa Hoa Kỳ."
+            "text": "Sản phụ khoa. 2012;119(2 Phần 1):412–417."
           },
           {
             "type": "paragraph",
@@ -49285,7 +48985,7 @@ window.BOOK_CHAPTERS = [
             "width": 835,
             "height": 834,
             "figureCode": "Hình 30-2",
-            "caption": "HÌNH 30-2. Những thay đổi do lão hóa ở cột sống. A. Cột sống bình thường. B. Gù lưng. (Nguồn: Hình ảnh LifeART bản quyền © 2019 Lippincott Williams & Wilkins. Bảo lưu mọi quyền.)",
+            "caption": "HÌNH 30-2. Những thay đổi do lão hóa ở cột sống. A. Cột sống bình thường. B. Gù lưng.",
             "chapter": "30",
             "source": "Tài liệu dịch tiếng Việt — Cẩm nang Khám Lâm sàng & Hỏi Bệnh sử Bates (Ấn bản 14)."
           },
@@ -49335,11 +49035,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Trước khi bắt đầu cuộc trò chuyện, hãy hỏi về..."
-          },
-          {
-            "type": "paragraph",
-            "text": "cân nhắc Hãy lưu ý đến sở thích nghe của bệnh nhân và điều chỉnh âm lượng khi nói cho phù hợp. Định dạng và nội dung truy cập Đánh giá hiệu quả và chu đáo Hãy đặt mình sao cho ánh sáng chiếu vào mặt, chứ không phải phía sau lưng, để tạo điều kiện thuận lợi cho việc đọc khẩu hình đối với những bệnh nhân dựa vào tín hiệu thị giác. Hãy sử dụng tài liệu viết hoặc hình ảnh minh họa để hỗ trợ giao tiếp bằng lời nói, đảm bảo rằng các tài liệu này được in bằng phông chữ lớn, dễ đọc. Thường xuyên liên lạc với bệnh nhân để xác nhận họ đã hiểu rõ vấn đề, khuyến khích họ đặt câu hỏi và làm rõ thêm."
+            "text": "Trước khi bắt đầu cuộc trò chuyện, hãy hỏi về cân nhắc Hãy lưu ý đến sở thích nghe của bệnh nhân và điều chỉnh âm lượng khi nói cho phù hợp. Định dạng và nội dung truy cập Đánh giá hiệu quả và chu đáo Hãy đặt mình sao cho ánh sáng chiếu vào mặt, chứ không phải phía sau lưng, để tạo điều kiện thuận lợi cho việc đọc khẩu hình đối với những bệnh nhân dựa vào tín hiệu thị giác. Hãy sử dụng tài liệu viết hoặc hình ảnh minh họa để hỗ trợ giao tiếp bằng lời nói, đảm bảo rằng các tài liệu này được in bằng phông chữ lớn, dễ đọc. Thường xuyên liên lạc với bệnh nhân để xác nhận họ đã hiểu rõ vấn đề, khuyến khích họ đặt câu hỏi và làm rõ thêm."
           },
           {
             "type": "paragraph",
@@ -50422,11 +50118,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Thảo luận và hiểu rõ nguyện vọng của bệnh nhân về chăm sóc sức khỏe trong tương lai, bao gồm cả chăm sóc cuối đời, là điều vô cùng quan trọng để đảm bảo việc chăm sóc phù hợp với những điều quan trọng nhất đối với họ. Điều này định hướng việc lập kế hoạch chăm sóc trước, đảm bảo các can thiệp phù hợp với mong muốn của bệnh nhân, đặc biệt trong những trường hợp họ không thể tự đưa ra quyết định. Các văn bản chỉ thị trước phục vụ mục đích này."
-          },
-          {
-            "type": "paragraph",
-            "text": "như những công cụ thiết yếu trong quá trình này, cho phép bệnh nhân thể hiện rõ ràng các nguyện vọng chăm sóc sức khỏe của họ và đảm bảo các nguyện vọng này được tôn trọng (Hộp 30-17)."
+            "text": "Thảo luận và hiểu rõ nguyện vọng của bệnh nhân về chăm sóc sức khỏe trong tương lai, bao gồm cả chăm sóc cuối đời, là điều vô cùng quan trọng để đảm bảo việc chăm sóc phù hợp với những điều quan trọng nhất đối với họ. Điều này định hướng việc lập kế hoạch chăm sóc trước, đảm bảo các can thiệp phù hợp với mong muốn của bệnh nhân, đặc biệt trong những trường hợp họ không thể tự đưa ra quyết định. Các văn bản chỉ thị trước phục vụ mục đích này như những công cụ thiết yếu trong quá trình này, cho phép bệnh nhân thể hiện rõ ràng các nguyện vọng chăm sóc sức khỏe của họ và đảm bảo các nguyện vọng này được tôn trọng (Hộp 30-17)."
           },
           {
             "type": "paragraph",

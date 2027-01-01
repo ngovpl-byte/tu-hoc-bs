@@ -17,7 +17,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Kết quả khám : Nhiệt độ 37,4°C, nhịp tim 42/phút, huyết áp 128/84 mmHg, nhịp thở 20/phút, SpO2 99% trong không khí phòng. Không thấy tổn thương nào. Niêm mạc khô. Khám tim mạch, hô hấp và bụng không có gì bất thường. Khám thần kinh cho thấy bệnh nhân có run tay chân không đều, thô ráp ở cả bốn chi, cũng như tăng trương lực cơ đối xứng ở chi dưới và dáng đi ngoại tháp."
+            "text": "Kết quả khám: Nhiệt độ 37,4°C, nhịp tim 42/phút, huyết áp 128/84 mmHg, nhịp thở 20/phút, SpO2 99% trong không khí phòng. Không thấy tổn thương nào. Niêm mạc khô. Khám tim mạch, hô hấp và bụng không có gì bất thường. Khám thần kinh cho thấy bệnh nhân có run tay chân không đều, thô ráp ở cả bốn chi, cũng như tăng trương lực cơ đối xứng ở chi dưới và dáng đi ngoại tháp."
           },
           {
             "type": "subheading",
@@ -25,7 +25,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Nồng độ lithium của cô ấy là 3 mmol/L (khoảng tham chiếu điều trị 0,4–1,0 mmol/L). • Điện tâm đồ được hiển thị trong Hình 1.1."
+            "text": "Nồng độ lithium của cô ấy là 3 mmol/L (khoảng tham chiếu điều trị 0,4–1,0 mmol/L)."
+          },
+          {
+            "type": "bullet",
+            "text": "Điện tâm đồ được hiển thị trong Hình 1.1."
           },
           {
             "type": "subheading",
@@ -124,7 +128,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Quản lý bệnh nhân theo lộ trình ABC : A: Đường thở — đánh giá xem đường thở có thông thoáng hay không."
+            "text": "Quản lý bệnh nhân theo lộ trình ABC: A: Đường thở — đánh giá xem đường thở có thông thoáng hay không."
           },
           {
             "type": "paragraph",
@@ -248,7 +252,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Kết quả xét nghiệm HIV âm tính. • Ban đầu, chụp CT sọ não cho thấy một tổn thương dạng nang có viền tăng cường tín hiệu. Hai ngày sau, chụp MRI sọ não được thực hiện và cho thấy một tổn thương dạng nang có viền tăng cường tín hiệu kích thước 13 × 10 × 10 mm ở thùy đỉnh bên trái có hình dạng \"chấm trong lỗ\" và phù nhẹ xung quanh (Hình 4.1)."
+            "text": "Kết quả xét nghiệm HIV âm tính."
+          },
+          {
+            "type": "bullet",
+            "text": "Ban đầu, chụp CT sọ não cho thấy một tổn thương dạng nang có viền tăng cường tín hiệu. Hai ngày sau, chụp MRI sọ não được thực hiện và cho thấy một tổn thương dạng nang có viền tăng cường tín hiệu kích thước 13 × 10 × 10 mm ở thùy đỉnh bên trái có hình dạng \"chấm trong lỗ\" và phù nhẹ xung quanh (Hình 4.1)."
           },
           {
             "type": "subheading",
@@ -278,7 +286,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Kết quả chụp CT sọ não cho thấy một tổn thương ở thùy đỉnh trái với một ổ trung tâm và viền tăng cường tín hiệu. Chẩn đoán phân biệt các tổn thương não có viền tăng cường tín hiệu ở bệnh nhân không bị suy giảm miễn dịch thường bao gồm các khối u nguyên phát hoặc thứ phát và áp xe mủ. Ở bệnh nhân suy giảm miễn dịch, cần xem xét thêm nhiễm trùng Toxoplasma , u lympho và lao não. Xét nghiệm HIV của bệnh nhân này âm tính và số lượng tế bào máu bình thường."
+            "text": "Kết quả chụp CT sọ não cho thấy một tổn thương ở thùy đỉnh trái với một ổ trung tâm và viền tăng cường tín hiệu. Chẩn đoán phân biệt các tổn thương não có viền tăng cường tín hiệu ở bệnh nhân không bị suy giảm miễn dịch thường bao gồm các khối u nguyên phát hoặc thứ phát và áp xe mủ. Ở bệnh nhân suy giảm miễn dịch, cần xem xét thêm nhiễm trùng Toxoplasma, u lympho và lao não. Xét nghiệm HIV của bệnh nhân này âm tính và số lượng tế bào máu bình thường."
           },
           {
             "type": "paragraph",
@@ -400,7 +408,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Khám lâm sàng : Bệnh nhân có vẻ khá thoải mái khi nghỉ ngơi, mặc dù đang chống tay trái. Khi khám, huyết áp của bệnh nhân là 160/94 mmHg và mạch là 102 nhịp/phút."
+            "text": "Khám lâm sàng: Bệnh nhân có vẻ khá thoải mái khi nghỉ ngơi, mặc dù đang chống tay trái. Khi khám, huyết áp của bệnh nhân là 160/94 mmHg và mạch là 102 nhịp/phút."
           },
           {
             "type": "subheading",
@@ -408,7 +416,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Chụp X-quang cánh tay trái cho thấy có vết gãy ở giữa thân xương cánh tay. Ông được nhóm bác sĩ chỉnh hình thăm khám và nhận định đây là vết gãy bệnh lý (Hình 6.1). • Kết quả xét nghiệm máu: WCC 6.0, Hb 11.8, Plt 320, Na 138, K 4.2, creatinine 150 và canxi hiệu chỉnh 3.1."
+            "text": "Chụp X-quang cánh tay trái cho thấy có vết gãy ở giữa thân xương cánh tay. Ông được nhóm bác sĩ chỉnh hình thăm khám và nhận định đây là vết gãy bệnh lý (Hình 6.1)."
+          },
+          {
+            "type": "bullet",
+            "text": "Kết quả xét nghiệm máu: WCC 6.0, Hb 11.8, Plt 320, Na 138, K 4.2, creatinine 150 và canxi hiệu chỉnh 3.1."
           },
           {
             "type": "image",
@@ -539,7 +551,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Vi khuẩn Clostridium difficile là vi khuẩn kỵ khí có thể cư trú bình thường trong ruột, nhưng cũng có thể xâm nhập vào cơ thể qua đường ăn uống tại các cơ sở như bệnh viện và nhà dưỡng lão. Khi ruột có hệ vi khuẩn đường ruột đa dạng bình thường, C. difficile hiếm khi gây ra vấn đề. Bệnh nhân này gần đây đã sử dụng nhiều đợt kháng sinh, điều này sẽ làm suy giảm hệ vi khuẩn bình thường trong ruột. Vi khuẩn C. difficile có nhiều khả năng sống sót sau liệu pháp kháng sinh và sinh sôi nảy nở, gây mất cân bằng hệ vi khuẩn đường ruột. Những vi khuẩn này giải phóng độc tố gây ra các triệu chứng như đau bụng, đầy hơi và tiêu chảy ở bệnh nhân. Điều này dẫn đến các triệu chứng của viêm đại tràng giả màng. Mặc dù bất kỳ loại kháng sinh nào cũng có thể làm tăng nguy cơ nhiễm trùng C. difficile , nhưng một số loại có khả năng gây ra điều này cao hơn - bao gồm penicillin, fluoroquinolone và clindamycin."
+            "text": "Vi khuẩn Clostridium difficile là vi khuẩn kỵ khí có thể cư trú bình thường trong ruột, nhưng cũng có thể xâm nhập vào cơ thể qua đường ăn uống tại các cơ sở như bệnh viện và nhà dưỡng lão. Khi ruột có hệ vi khuẩn đường ruột đa dạng bình thường, C. difficile hiếm khi gây ra vấn đề. Bệnh nhân này gần đây đã sử dụng nhiều đợt kháng sinh, điều này sẽ làm suy giảm hệ vi khuẩn bình thường trong ruột. Vi khuẩn C. difficile có nhiều khả năng sống sót sau liệu pháp kháng sinh và sinh sôi nảy nở, gây mất cân bằng hệ vi khuẩn đường ruột. Những vi khuẩn này giải phóng độc tố gây ra các triệu chứng như đau bụng, đầy hơi và tiêu chảy ở bệnh nhân. Điều này dẫn đến các triệu chứng của viêm đại tràng giả màng. Mặc dù bất kỳ loại kháng sinh nào cũng có thể làm tăng nguy cơ nhiễm trùng C. difficile, nhưng một số loại có khả năng gây ra điều này cao hơn - bao gồm penicillin, fluoroquinolone và clindamycin."
           },
           {
             "type": "paragraph",
@@ -551,7 +563,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Cần thông báo cho khoa vi sinh về chẩn đoán nghi ngờ và phải gửi mẫu phân để tìm độc tố C. difficile . Nếu bệnh nhân khỏe, bù dịch có thể là đủ. Đôi khi, cần dùng kháng sinh đường uống nhắm vào vi khuẩn C. difficile . Các loại kháng sinh thường được sử dụng để điều trị nhiễm trùng này bao gồm metronidazole, vancomycin và fidaxomicin. Kháng sinh để điều trị viêm đại tràng giả màng chỉ nên được sử dụng sau khi có lời khuyên của chuyên gia vi sinh."
+            "text": "Cần thông báo cho khoa vi sinh về chẩn đoán nghi ngờ và phải gửi mẫu phân để tìm độc tố C. difficile. Nếu bệnh nhân khỏe, bù dịch có thể là đủ. Đôi khi, cần dùng kháng sinh đường uống nhắm vào vi khuẩn C. difficile. Các loại kháng sinh thường được sử dụng để điều trị nhiễm trùng này bao gồm metronidazole, vancomycin và fidaxomicin. Kháng sinh để điều trị viêm đại tràng giả màng chỉ nên được sử dụng sau khi có lời khuyên của chuyên gia vi sinh."
           },
           {
             "type": "paragraph",
@@ -559,7 +571,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Nên tránh sử dụng các loại thuốc như loperamide, có tác dụng làm chậm quá trình bài tiết phân, vì người ta cho rằng chúng kéo dài thời gian tiếp xúc với độc tố C. difficile và làm trầm trọng thêm tiên lượng bệnh. Bào tử gây bệnh có trong phân, vì vậy việc rửa tay hiệu quả và thực hiện các biện pháp cách ly là cần thiết để ngăn ngừa sự lây lan của vi khuẩn C. difficile giữa nhân viên và bệnh nhân. Việc uống các loại đồ uống chứa men vi sinh cùng lúc với thuốc kháng sinh có thể làm giảm nguy cơ nhiễm trùng C. difficile , nhưng hiện tại chưa có bằng chứng mạnh mẽ nào để chứng minh điều này."
+            "text": "Nên tránh sử dụng các loại thuốc như loperamide, có tác dụng làm chậm quá trình bài tiết phân, vì người ta cho rằng chúng kéo dài thời gian tiếp xúc với độc tố C. difficile và làm trầm trọng thêm tiên lượng bệnh. Bào tử gây bệnh có trong phân, vì vậy việc rửa tay hiệu quả và thực hiện các biện pháp cách ly là cần thiết để ngăn ngừa sự lây lan của vi khuẩn C. difficile giữa nhân viên và bệnh nhân. Việc uống các loại đồ uống chứa men vi sinh cùng lúc với thuốc kháng sinh có thể làm giảm nguy cơ nhiễm trùng C. difficile, nhưng hiện tại chưa có bằng chứng mạnh mẽ nào để chứng minh điều này."
           },
           {
             "type": "subheading",
@@ -661,7 +673,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Các xét nghiệm máu định kỳ cho thấy các chỉ số viêm tăng cao, chức năng thận bình thường. và chức năng gan bình thường. Xét nghiệm HIV cho kết quả âm tính. • Biểu đồ thính lực cho thấy sự suy giảm thính lực đáng kể ở tai trái (Hình 9.1): đường thẳng biểu thị thính lực bình thường ở các tần số nhất định, và bất cứ điều gì dưới mức này đều được xếp vào loại bất thường."
+            "text": "Các xét nghiệm máu định kỳ cho thấy các chỉ số viêm tăng cao, chức năng thận bình thường. và chức năng gan bình thường. Xét nghiệm HIV cho kết quả âm tính."
+          },
+          {
+            "type": "bullet",
+            "text": "Biểu đồ thính lực cho thấy sự suy giảm thính lực đáng kể ở tai trái (Hình 9.1): đường thẳng biểu thị thính lực bình thường ở các tần số nhất định, và bất cứ điều gì dưới mức này đều được xếp vào loại bất thường."
           },
           {
             "type": "image",
@@ -734,7 +750,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Kết quả xét nghiệm công thức máu toàn phần của bệnh nhân lúc nhập viện là: WCC 9.9, Hb 12.4, Plt 350. • Xét nghiệm công thức máu toàn phần được thực hiện lại sau khi bị chảy máu cam: WCC 10.6, Hb 10.8, Plt 90."
+            "text": "Kết quả xét nghiệm công thức máu toàn phần của bệnh nhân lúc nhập viện là: WCC 9.9, Hb 12.4, Plt 350."
+          },
+          {
+            "type": "bullet",
+            "text": "Xét nghiệm công thức máu toàn phần được thực hiện lại sau khi bị chảy máu cam: WCC 10.6, Hb 10.8, Plt 90."
           },
           {
             "type": "paragraph",
@@ -802,7 +822,59 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Kết quả xét nghiệm khí máu động mạch (ABG) khi thở không khí phòng cho thấy: • pH: 7,06 • pO2: 12,0 kPa • pCO2: 2,7 kPa • Natri: 140 mmol • Kali: 4,0 mmol • Clorua: 103 mmol/L • Bicarbonat (chuẩn): 8 mmol/L • Lượng kiềm dư: –26 • Lactat: 4,4 mmol/L • Nồng độ glucose trong máu: 4,5 mmol/L • Nồng độ ketone trong máu: 1,9 mmol/L • Nồng độ paracetamol: không phát hiện được • Nồng độ salicylat: không phát hiện được"
+            "text": "Kết quả xét nghiệm khí máu động mạch (ABG) khi thở không khí phòng cho thấy:"
+          },
+          {
+            "type": "bullet",
+            "text": "pH: 7,06"
+          },
+          {
+            "type": "bullet",
+            "text": "pO2: 12,0 kPa"
+          },
+          {
+            "type": "bullet",
+            "text": "pCO2: 2,7 kPa"
+          },
+          {
+            "type": "bullet",
+            "text": "Natri: 140 mmol"
+          },
+          {
+            "type": "bullet",
+            "text": "Kali: 4,0 mmol"
+          },
+          {
+            "type": "bullet",
+            "text": "Clorua: 103 mmol/L"
+          },
+          {
+            "type": "bullet",
+            "text": "Bicarbonat (chuẩn): 8 mmol/L"
+          },
+          {
+            "type": "bullet",
+            "text": "Lượng kiềm dư: –26"
+          },
+          {
+            "type": "bullet",
+            "text": "Lactat: 4,4 mmol/L"
+          },
+          {
+            "type": "bullet",
+            "text": "Nồng độ glucose trong máu: 4,5 mmol/L"
+          },
+          {
+            "type": "bullet",
+            "text": "Nồng độ ketone trong máu: 1,9 mmol/L"
+          },
+          {
+            "type": "bullet",
+            "text": "Nồng độ paracetamol: không phát hiện được"
+          },
+          {
+            "type": "bullet",
+            "text": "Nồng độ salicylat: không phát hiện được"
           },
           {
             "type": "subheading",
@@ -864,8 +936,44 @@ window.BOOK_CHAPTERS = [
             "text": "Các chỉ số quan sát: Nhịp tim: 94 nhịp/phút, huyết áp: 126/82 mmHg, nhịp thở: 20 nhịp/phút, SpO2: 93% trong không khí phòng."
           },
           {
-            "type": "paragraph",
-            "text": "ĐIỀU TRA • WCC 5.6 • Hb 128 • Plt 163 • Na 140 • K 4.5 • Creatinine 68 • CRP 5 • D-dimer 2.17 • X-quang ngực: phổi trong, không có tổn thương đông đặc khu trú."
+            "type": "subheading",
+            "text": "ĐIỀU TRA"
+          },
+          {
+            "type": "bullet",
+            "text": "WCC 5.6"
+          },
+          {
+            "type": "bullet",
+            "text": "Hb 128"
+          },
+          {
+            "type": "bullet",
+            "text": "Plt 163"
+          },
+          {
+            "type": "bullet",
+            "text": "Na 140"
+          },
+          {
+            "type": "bullet",
+            "text": "K 4.5"
+          },
+          {
+            "type": "bullet",
+            "text": "Creatinine 68"
+          },
+          {
+            "type": "bullet",
+            "text": "CRP 5"
+          },
+          {
+            "type": "bullet",
+            "text": "D-dimer 2.17"
+          },
+          {
+            "type": "bullet",
+            "text": "X-quang ngực: phổi trong, không có tổn thương đông đặc khu trú."
           },
           {
             "type": "subheading",
@@ -901,7 +1009,23 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Bất động kéo dài, chẳng hạn như sau phẫu thuật hoặc chuyến bay đường dài • Mang thai • Sử dụng thuốc có chứa estrogen, chẳng hạn như thuốc tránh thai đường uống • Bệnh ác tính • Rối loạn đông máu, chẳng hạn như hội chứng thiếu hụt yếu tố V Leiden và hội chứng kháng phospholipid"
+            "text": "Bất động kéo dài, chẳng hạn như sau phẫu thuật hoặc chuyến bay đường dài"
+          },
+          {
+            "type": "bullet",
+            "text": "Mang thai"
+          },
+          {
+            "type": "bullet",
+            "text": "Sử dụng thuốc có chứa estrogen, chẳng hạn như thuốc tránh thai đường uống"
+          },
+          {
+            "type": "bullet",
+            "text": "Bệnh ác tính"
+          },
+          {
+            "type": "bullet",
+            "text": "Rối loạn đông máu, chẳng hạn như hội chứng thiếu hụt yếu tố V Leiden và hội chứng kháng phospholipid"
           },
           {
             "type": "paragraph",
@@ -1123,8 +1247,16 @@ window.BOOK_CHAPTERS = [
             "text": "Ghi nhận: nhiệt độ 36,8 C, nhịp tim 110 bpm, huyết áp 90/50 mmHg, nhịp thở 32, SaO2 99% trong không khí phòng."
           },
           {
-            "type": "paragraph",
-            "text": "ĐIỀU TRA • Xét nghiệm nước tiểu nhanh: glucose 4+, ketone 3+. • Mẫu khí máu động mạch lấy khi thở không khí phòng: pH 7.12, pO2 12.8, pCO2 2.8, lactate 4.0, HCO3 18, lượng kiềm dư –6"
+            "type": "subheading",
+            "text": "ĐIỀU TRA"
+          },
+          {
+            "type": "bullet",
+            "text": "Xét nghiệm nước tiểu nhanh: glucose 4+, ketone 3+."
+          },
+          {
+            "type": "bullet",
+            "text": "Mẫu khí máu động mạch lấy khi thở không khí phòng: pH 7.12, pO2 12.8, pCO2 2.8, lactate 4.0, HCO3 18, lượng kiềm dư –6"
           },
           {
             "type": "subheading",
@@ -1233,7 +1365,27 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "1. Phim chụp X-quang ngực cho thấy trung thất giãn rộng, tràn dịch màng phổi hai bên và một số vùng mờ ở thùy giữa. Rốn phổi hai bên phình to do hạch bạch huyết to. Một số bệnh lý có thể gây ra hình ảnh này, bao gồm: • Ung thư phổi nguyên phát • Ung thư di căn phổi • U lympho • Bệnh lao • Bệnh sarcoidosis 2. Bệnh nhân nhập viện với tình trạng giảm bạch cầu hạt kèm sốt (còn gọi là nhiễm trùng huyết do giảm bạch cầu hạt). Hóa trị đã ức chế chức năng tủy xương của bệnh nhân, và hiện tại số lượng bạch cầu trung tính của cô ấy rất thấp, điều này khiến cô ấy có nguy cơ cao bị nhiễm trùng do vi khuẩn."
+            "text": "1. Phim chụp X-quang ngực cho thấy trung thất giãn rộng, tràn dịch màng phổi hai bên và một số vùng mờ ở thùy giữa. Rốn phổi hai bên phình to do hạch bạch huyết to. Một số bệnh lý có thể gây ra hình ảnh này, bao gồm:"
+          },
+          {
+            "type": "bullet",
+            "text": "Ung thư phổi nguyên phát"
+          },
+          {
+            "type": "bullet",
+            "text": "Ung thư di căn phổi"
+          },
+          {
+            "type": "bullet",
+            "text": "U lympho"
+          },
+          {
+            "type": "bullet",
+            "text": "Bệnh lao"
+          },
+          {
+            "type": "bullet",
+            "text": "Bệnh sarcoidosis 2. Bệnh nhân nhập viện với tình trạng giảm bạch cầu hạt kèm sốt (còn gọi là nhiễm trùng huyết do giảm bạch cầu hạt). Hóa trị đã ức chế chức năng tủy xương của bệnh nhân, và hiện tại số lượng bạch cầu trung tính của cô ấy rất thấp, điều này khiến cô ấy có nguy cơ cao bị nhiễm trùng do vi khuẩn."
           },
           {
             "type": "paragraph",
@@ -1322,8 +1474,28 @@ window.BOOK_CHAPTERS = [
             "text": "Khám tổng quát, bao gồm cả đánh giá thần kinh toàn diện, không phát hiện bất thường nào."
           },
           {
-            "type": "paragraph",
-            "text": "ĐIỀU TRA • Điện tâm đồ cho thấy nhịp xoang bình thường với tần số 70 nhịp/phút. • Công thức máu toàn phần, chức năng thận và CRP đều nằm trong phạm vi tham chiếu. • Khí máu tĩnh mạch: pH 7.40, natri 137 mmol/L, kali 4.0 mmol/L, glucose 4.4 0,8 mmol/L, lactate 0,8 mmol/ L. • Chụp CT não không phát hiện bệnh lý nội sọ. • Điện não đồ cho thấy hoạt động não bình thường."
+            "type": "subheading",
+            "text": "ĐIỀU TRA"
+          },
+          {
+            "type": "bullet",
+            "text": "Điện tâm đồ cho thấy nhịp xoang bình thường với tần số 70 nhịp/phút."
+          },
+          {
+            "type": "bullet",
+            "text": "Công thức máu toàn phần, chức năng thận và CRP đều nằm trong phạm vi tham chiếu."
+          },
+          {
+            "type": "bullet",
+            "text": "Khí máu tĩnh mạch: pH 7.40, natri 137 mmol/L, kali 4.0 mmol/L, glucose 4.4 0,8 mmol/L, lactate 0,8 mmol/ L."
+          },
+          {
+            "type": "bullet",
+            "text": "Chụp CT não không phát hiện bệnh lý nội sọ."
+          },
+          {
+            "type": "bullet",
+            "text": "Điện não đồ cho thấy hoạt động não bình thường."
           },
           {
             "type": "subheading",
@@ -1377,8 +1549,16 @@ window.BOOK_CHAPTERS = [
             "text": "Khám lâm sàng: Bệnh nhân bị sốt (39,4°C) và nhịp tim nhanh (108 nhịp/phút). Cô ấy là một phụ nữ mảnh khảnh, nặng khoảng 55 kg. Tiếng tim bình thường, phổi trong. Bụng mềm, ấn nhẹ vùng trên xương mu. Khám thần kinh không có gì bất thường. Điểm kiểm tra trí tuệ rút gọn của cô ấy là 6/10."
           },
           {
-            "type": "paragraph",
-            "text": "ĐIỀU TRA • Xét nghiệm nước tiểu: 3+ bạch cầu, nitrit dương tính • Xét nghiệm máu: Bạch cầu 18.0, bạch cầu trung tính 16.0, Hb 130, Tiểu cầu 305, Na 138, K 3.9, urê 12.0 tạo 140, CRP 94"
+            "type": "subheading",
+            "text": "ĐIỀU TRA"
+          },
+          {
+            "type": "bullet",
+            "text": "Xét nghiệm nước tiểu: 3+ bạch cầu, nitrit dương tính"
+          },
+          {
+            "type": "bullet",
+            "text": "Xét nghiệm máu: Bạch cầu 18.0, bạch cầu trung tính 16.0, Hb 130, Tiểu cầu 305, Na 138, K 3.9, urê 12.0 tạo 140, CRP 94"
           },
           {
             "type": "subheading",
@@ -1576,7 +1756,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Kết quả khám : Nhiệt độ 38,7°C, nhịp tim 108 bpm, huyết áp 110/70 mmHg, nhịp thở 20, độ bão hòa oxy trong máu 99% khi thở không khí phòng."
+            "text": "Kết quả khám: Nhiệt độ 38,7°C, nhịp tim 108 bpm, huyết áp 110/70 mmHg, nhịp thở 20, độ bão hòa oxy trong máu 99% khi thở không khí phòng."
           },
           {
             "type": "paragraph",
@@ -1588,7 +1768,19 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Kết quả xét nghiệm máu: WCC 2.9, Hb 148, Plt 105, Na 135, K 4.2, creatinin 73, bilirubin 11, ALT 120, ALP 54, INR 1.2 và CRP 80 • Xét nghiệm máu cho thấy giảm bạch cầu và tiểu cầu nhẹ; có cả màng máu dày và mỏng. • Chụp X-quang ngực: Không phát hiện ký sinh trùng sốt rét • Chụp CT não: Không thấy bệnh lý nội sọ"
+            "text": "Kết quả xét nghiệm máu: WCC 2.9, Hb 148, Plt 105, Na 135, K 4.2, creatinin 73, bilirubin 11, ALT 120, ALP 54, INR 1.2 và CRP 80"
+          },
+          {
+            "type": "bullet",
+            "text": "Xét nghiệm máu cho thấy giảm bạch cầu và tiểu cầu nhẹ; có cả màng máu dày và mỏng."
+          },
+          {
+            "type": "bullet",
+            "text": "Chụp X-quang ngực: Không phát hiện ký sinh trùng sốt rét"
+          },
+          {
+            "type": "bullet",
+            "text": "Chụp CT não: Không thấy bệnh lý nội sọ"
           },
           {
             "type": "subheading",
@@ -1616,7 +1808,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "2. Sốt xuất huyết là một bệnh nhiễm trùng chủ yếu lây truyền qua muỗi cái Aedes aegypti . Người nhiễm bệnh thường không có triệu chứng hoặc chỉ có các triệu chứng nhẹ giống cúm, nhưng khoảng 5% bệnh nhân phát triển các biến chứng nghiêm trọng hơn. Các triệu chứng xuất hiện trong vòng 2-14 ngày sau khi tiếp xúc, và các đặc điểm điển hình bao gồm sốt, đau đầu (thường ở vùng sau hốc mắt), đau cơ và đau khớp, tất cả đều được bệnh nhân này báo cáo."
+            "text": "2. Sốt xuất huyết là một bệnh nhiễm trùng chủ yếu lây truyền qua muỗi cái Aedes aegypti. Người nhiễm bệnh thường không có triệu chứng hoặc chỉ có các triệu chứng nhẹ giống cúm, nhưng khoảng 5% bệnh nhân phát triển các biến chứng nghiêm trọng hơn. Các triệu chứng xuất hiện trong vòng 2-14 ngày sau khi tiếp xúc, và các đặc điểm điển hình bao gồm sốt, đau đầu (thường ở vùng sau hốc mắt), đau cơ và đau khớp, tất cả đều được bệnh nhân này báo cáo."
           },
           {
             "type": "paragraph",
@@ -1632,7 +1824,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Phòng ngừa nhiễm trùng ở cấp độ cá nhân bao gồm tránh bị côn trùng cắn bằng cách che chắn da, đặc biệt là vào buổi tối; sử dụng màn chống muỗi vào ban đêm; và sử dụng thuốc chống côn trùng. Ở quy mô lớn hơn, có thể ngăn ngừa nhiễm trùng bằng cách kiểm soát môi trường sống của muỗi A. aegypti , bao gồm các vùng nước mở."
+            "text": "Phòng ngừa nhiễm trùng ở cấp độ cá nhân bao gồm tránh bị côn trùng cắn bằng cách che chắn da, đặc biệt là vào buổi tối; sử dụng màn chống muỗi vào ban đêm; và sử dụng thuốc chống côn trùng. Ở quy mô lớn hơn, có thể ngăn ngừa nhiễm trùng bằng cách kiểm soát môi trường sống của muỗi A. aegypti, bao gồm các vùng nước mở."
           },
           {
             "type": "paragraph",
@@ -1667,7 +1859,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Khí máu động mạch (lấy trong không khí phòng): pH 7.43, pCO2 3.1 , pO2 7.4, lactate 2.7, BE +1, HCO3 24"
+            "text": "Khí máu động mạch (lấy trong không khí phòng): pH 7.43, pCO2 3.1, pO2 7.4, lactate 2.7, BE +1, HCO3 24"
           },
           {
             "type": "subheading",
@@ -1791,7 +1983,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Khám lâm sàng : Bệnh nhân không thể nói trọn câu do khó thở. Khi nghe phổi, có tiếng ran rít thì hít vào ở vùng phổi dưới và giữa hai bên. Nhịp tim 96 nhịp/phút, huyết áp 150/90 mmHg. Nghe thấy tiếng tim thứ ba ở bờ xương ức bên trái, nhưng không nghe thấy tiếng thổi. Áp lực tĩnh mạch cảnh (JVP) tăng 8 cm. Bụng mềm và không đau. Có phù nề ấn lõm đến ngang đầu gối."
+            "text": "Khám lâm sàng: Bệnh nhân không thể nói trọn câu do khó thở. Khi nghe phổi, có tiếng ran rít thì hít vào ở vùng phổi dưới và giữa hai bên. Nhịp tim 96 nhịp/phút, huyết áp 150/90 mmHg. Nghe thấy tiếng tim thứ ba ở bờ xương ức bên trái, nhưng không nghe thấy tiếng thổi. Áp lực tĩnh mạch cảnh (JVP) tăng 8 cm. Bụng mềm và không đau. Có phù nề ấn lõm đến ngang đầu gối."
           },
           {
             "type": "subheading",
@@ -1799,7 +1991,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Xét nghiệm khí máu động mạch cho thấy tình trạng thiếu oxy (suy hô hấp loại 1). • Chụp X-quang ngực (Hình 25.1) cho thấy các vùng mờ hai bên phổi, phù hợp với bệnh phổi. xâm nhiễm."
+            "text": "Xét nghiệm khí máu động mạch cho thấy tình trạng thiếu oxy (suy hô hấp loại 1)."
+          },
+          {
+            "type": "bullet",
+            "text": "Chụp X-quang ngực (Hình 25.1) cho thấy các vùng mờ hai bên phổi, phù hợp với bệnh phổi. xâm nhiễm."
           },
           {
             "type": "subheading",
@@ -1900,7 +2096,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "FMF là một bệnh di truyền theo kiểu lặn trên nhiễm sắc thể thường. Nguyên nhân là do đột biến gen MEFV ."
+            "text": "FMF là một bệnh di truyền theo kiểu lặn trên nhiễm sắc thể thường. Nguyên nhân là do đột biến gen MEFV."
           },
           {
             "type": "paragraph",
@@ -1912,7 +2108,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Bệnh FMF được nghi ngờ khi có tiền sử rõ ràng về các đợt tái phát mà không có nguyên nhân tiềm ẩn rõ ràng, đặc biệt nếu các thành viên khác trong gia đình đã được chẩn đoán mắc bệnh FMF. Nếu chẩn đoán còn nghi ngờ, có thể tiến hành các xét nghiệm di truyền để xác định các gen MEFV bị đột biến . Bệnh nhân mắc FMF có thể tiến triển thành bệnh amyloidosis - một tình trạng trong đó các protein bất thường tích tụ trong thận, tim và phổi dẫn đến bệnh tật."
+            "text": "Bệnh FMF được nghi ngờ khi có tiền sử rõ ràng về các đợt tái phát mà không có nguyên nhân tiềm ẩn rõ ràng, đặc biệt nếu các thành viên khác trong gia đình đã được chẩn đoán mắc bệnh FMF. Nếu chẩn đoán còn nghi ngờ, có thể tiến hành các xét nghiệm di truyền để xác định các gen MEFV bị đột biến. Bệnh nhân mắc FMF có thể tiến triển thành bệnh amyloidosis - một tình trạng trong đó các protein bất thường tích tụ trong thận, tim và phổi dẫn đến bệnh tật."
           },
           {
             "type": "subheading",
@@ -1935,7 +2131,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Kết quả khám : Nhiệt độ 37,6°C, nhịp tim 90, huyết áp 128/84, nhịp thở 16, độ bão hòa oxy trong máu 98% khi thở không khí phòng."
+            "text": "Kết quả khám: Nhiệt độ 37,6°C, nhịp tim 90, huyết áp 128/84, nhịp thở 16, độ bão hòa oxy trong máu 98% khi thở không khí phòng."
           },
           {
             "type": "paragraph",
@@ -1965,7 +2161,19 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Kháng Isoniazid • Kháng Rifampicin • Nhạy cảm với Ethambutol • Nhạy cảm với Pyrazinamide"
+            "text": "Kháng Isoniazid"
+          },
+          {
+            "type": "bullet",
+            "text": "Kháng Rifampicin"
+          },
+          {
+            "type": "bullet",
+            "text": "Nhạy cảm với Ethambutol"
+          },
+          {
+            "type": "bullet",
+            "text": "Nhạy cảm với Pyrazinamide"
           },
           {
             "type": "subheading",
@@ -2052,7 +2260,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "2. Tiền sử tiêu chảy ra máu trước khi suy thận và xét nghiệm máu cho thấy thiếu máu tán huyết và giảm tiểu cầu hỗ trợ chẩn đoán hội chứng tán huyết urê huyết. Hầu hết các trường hợp là do nhiễm khuẩn chủng Escherichia coli -0157. Bệnh nhân thường phát triển các triệu chứng ngộ độc thực phẩm kèm theo tiêu chảy ra máu. Nhiễm trùng này có thể đe dọa tính mạng và có tỷ lệ tử vong cao, lên đến 10%. Các chẩn đoán phân biệt khác của tiêu chảy ra máu bao gồm viêm dạ dày ruột do Campylobacter hoặc Shigella ."
+            "text": "2. Tiền sử tiêu chảy ra máu trước khi suy thận và xét nghiệm máu cho thấy thiếu máu tán huyết và giảm tiểu cầu hỗ trợ chẩn đoán hội chứng tán huyết urê huyết. Hầu hết các trường hợp là do nhiễm khuẩn chủng Escherichia coli -0157. Bệnh nhân thường phát triển các triệu chứng ngộ độc thực phẩm kèm theo tiêu chảy ra máu. Nhiễm trùng này có thể đe dọa tính mạng và có tỷ lệ tử vong cao, lên đến 10%. Các chẩn đoán phân biệt khác của tiêu chảy ra máu bao gồm viêm dạ dày ruột do Campylobacter hoặc Shigella."
           },
           {
             "type": "paragraph",
@@ -2095,7 +2303,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Kết quả khám : Nhiệt độ 37,4°C, nhịp tim 108 bpm, huyết áp 90/66 mmHg, nhịp thở 28, độ bão hòa oxy trong máu 94% khi thở không khí phòng."
+            "text": "Kết quả khám: Nhiệt độ 37,4°C, nhịp tim 108 bpm, huyết áp 90/66 mmHg, nhịp thở 28, độ bão hòa oxy trong máu 94% khi thở không khí phòng."
           },
           {
             "type": "paragraph",
@@ -2107,7 +2315,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Kết quả xét nghiệm máu—WCC 15.4, Hb 102, Plt 568, Na 130, K 3.1, creatinin 150 (giá trị ban đầu 100), CRP 290 • X-quang ngực: Hình ảnh đông đặc lan rộng khắp thùy dưới bên phải."
+            "text": "Kết quả xét nghiệm máu—WCC 15.4, Hb 102, Plt 568, Na 130, K 3.1, creatinin 150 (giá trị ban đầu 100), CRP 290"
+          },
+          {
+            "type": "bullet",
+            "text": "X-quang ngực: Hình ảnh đông đặc lan rộng khắp thùy dưới bên phải."
           },
           {
             "type": "subheading",
@@ -2154,7 +2366,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Khám lâm sàng : Bệnh nhân có vẻ thoải mái khi nghỉ ngơi. Khám tim mạch, hô hấp và bụng không có gì bất thường. Khi khám hệ thần kinh, bệnh nhân bị giảm cảm giác cả khi chạm nhẹ và châm kim từ S1 đến L2. Sức mạnh cơ giảm ở toàn bộ chi dưới, đặc biệt là ở vùng xa. Phản xạ gân gối và gân cổ chân đều mất ở cả hai bên. Chi trên và các dây thần kinh sọ não không có bất thường, mặc dù bệnh nhân cho biết anh ta cảm thấy như bị \"kim châm\" hoặc tê bì ở bàn tay."
+            "text": "Khám lâm sàng: Bệnh nhân có vẻ thoải mái khi nghỉ ngơi. Khám tim mạch, hô hấp và bụng không có gì bất thường. Khi khám hệ thần kinh, bệnh nhân bị giảm cảm giác cả khi chạm nhẹ và châm kim từ S1 đến L2. Sức mạnh cơ giảm ở toàn bộ chi dưới, đặc biệt là ở vùng xa. Phản xạ gân gối và gân cổ chân đều mất ở cả hai bên. Chi trên và các dây thần kinh sọ não không có bất thường, mặc dù bệnh nhân cho biết anh ta cảm thấy như bị \"kim châm\" hoặc tê bì ở bàn tay."
           },
           {
             "type": "subheading",
@@ -2222,7 +2434,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Khám lâm sàng : Bệnh nhân đổ mồ hôi nhiều và có vẻ rất kích động. Nhịp tim bình thường, phổi không có tiếng thở bất thường. Bụng mềm, không đau và nhu động ruột bình thường. Bệnh nhân bị ảo giác, mô tả côn trùng bám đầy tường, và tay run rõ rệt."
+            "text": "Khám lâm sàng: Bệnh nhân đổ mồ hôi nhiều và có vẻ rất kích động. Nhịp tim bình thường, phổi không có tiếng thở bất thường. Bụng mềm, không đau và nhu động ruột bình thường. Bệnh nhân bị ảo giác, mô tả côn trùng bám đầy tường, và tay run rõ rệt."
           },
           {
             "type": "paragraph",
@@ -2415,7 +2627,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Khám lâm sàng : Bệnh nhân có niêm mạc khô và trông mệt mỏi. Không thấy mạch tĩnh mạch cảnh. Tiếng tim bình thường, phổi trong. Bụng mềm, ấn đau nhẹ lan tỏa. Quan sát: Nhiệt độ 37,3 ºC, nhịp tim 98 nhịp/phút, huyết áp 84/40 mmHg, nhịp thở 24 lần/ phút, SpO2 98% trong không khí phòng."
+            "text": "Khám lâm sàng: Bệnh nhân có niêm mạc khô và trông mệt mỏi. Không thấy mạch tĩnh mạch cảnh. Tiếng tim bình thường, phổi trong. Bụng mềm, ấn đau nhẹ lan tỏa. Quan sát: Nhiệt độ 37,3 ºC, nhịp tim 98 nhịp/phút, huyết áp 84/40 mmHg, nhịp thở 24 lần/ phút, SpO2 98% trong không khí phòng."
           },
           {
             "type": "subheading",
@@ -2553,7 +2765,15 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Kết quả xét nghiệm máu ban đầu: WCC 7.2, Hb 110, Plt 320, Na 140, K 4.0, creatinin 53, CRP 5 • Khí máu động mạch (lấy trong không khí phòng): pH 7.35, pO2 11.0, pCO2 2.9, BE –3.1, HCO3 20,2, CO Hb 24% (phạm vi tham chiếu 0,5%–2,5%), lactate 2,3 • X-quang ngực—phổi trong sạch"
+            "text": "Kết quả xét nghiệm máu ban đầu: WCC 7.2, Hb 110, Plt 320, Na 140, K 4.0, creatinin 53, CRP 5"
+          },
+          {
+            "type": "bullet",
+            "text": "Khí máu động mạch (lấy trong không khí phòng): pH 7.35, pO2 11.0, pCO2 2.9, BE –3.1, HCO3 20,2, CO Hb 24% (phạm vi tham chiếu 0,5%–2,5%), lactate 2,3"
+          },
+          {
+            "type": "bullet",
+            "text": "X-quang ngực—phổi trong sạch"
           },
           {
             "type": "subheading",
@@ -2726,7 +2946,35 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Phạm vi bình thường • Bạch cầu • 8.0 4–11 × 10⁹/L 13–18 × 10⁹/L Hemoglobin • Tiểu cầu 15.4 • Natri • Kali 198 150–400 × 10⁹/L • Urê • 139 135–145 mmol/L 3.6 3,5–5,0 mmol/L Creatinine 5.8 3,0–7,0 mmol/L 77 60–110 μmol/L"
+            "text": "Phạm vi bình thường:"
+          },
+          {
+            "type": "bullet",
+            "text": "Bạch cầu"
+          },
+          {
+            "type": "bullet",
+            "text": "8.0 4–11 × 10⁹/L 13–18 × 10⁹/L Hemoglobin"
+          },
+          {
+            "type": "bullet",
+            "text": "Tiểu cầu 15.4"
+          },
+          {
+            "type": "bullet",
+            "text": "Natri"
+          },
+          {
+            "type": "bullet",
+            "text": "Kali 198 150–400 × 10⁹/L"
+          },
+          {
+            "type": "bullet",
+            "text": "Urê"
+          },
+          {
+            "type": "bullet",
+            "text": "139 135–145 mmol/L 3.6 3,5–5,0 mmol/L Creatinine 5.8 3,0–7,0 mmol/L 77 60–110 μmol/L"
           },
           {
             "type": "image",
@@ -2760,7 +3008,43 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Vô căn • Có tính chất gia đình • Liên quan đến bệnh mô liên kết, thông nối hệ thống tuần hoàn toàn thân với phổi bẩm sinh, Tăng huyết áp tĩnh mạch cửa, HIV, thuốc và độc tố • Bệnh tắc nghẽn tĩnh mạch phổi • U mạch máu mao mạch phổi • Liên quan đến bệnh lý tâm nhĩ hoặc tâm thất trái hoặc bệnh lý van tim • Liên quan đến bệnh lý hô hấp (bệnh phổi tắc nghẽn mãn tính [COPD], • Bệnh phổi kẽ • Bệnh huyết khối tắc mạch mạn tính • Các nguyên nhân khác: bệnh sarcoidosis, bệnh u mạch bạch huyết, bệnh histiocytosis X"
+            "text": "Vô căn"
+          },
+          {
+            "type": "bullet",
+            "text": "Có tính chất gia đình"
+          },
+          {
+            "type": "bullet",
+            "text": "Liên quan đến bệnh mô liên kết, thông nối hệ thống tuần hoàn toàn thân với phổi bẩm sinh, Tăng huyết áp tĩnh mạch cửa, HIV, thuốc và độc tố"
+          },
+          {
+            "type": "bullet",
+            "text": "Bệnh tắc nghẽn tĩnh mạch phổi"
+          },
+          {
+            "type": "bullet",
+            "text": "U mạch máu mao mạch phổi"
+          },
+          {
+            "type": "bullet",
+            "text": "Liên quan đến bệnh lý tâm nhĩ hoặc tâm thất trái hoặc bệnh lý van tim"
+          },
+          {
+            "type": "bullet",
+            "text": "Liên quan đến bệnh lý hô hấp (bệnh phổi tắc nghẽn mãn tính [COPD],"
+          },
+          {
+            "type": "bullet",
+            "text": "Bệnh phổi kẽ"
+          },
+          {
+            "type": "bullet",
+            "text": "Bệnh huyết khối tắc mạch mạn tính"
+          },
+          {
+            "type": "bullet",
+            "text": "Các nguyên nhân khác: bệnh sarcoidosis, bệnh u mạch bạch huyết, bệnh histiocytosis X"
           },
           {
             "type": "paragraph",
@@ -2911,11 +3195,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Bệnh nhân này có lượng hemoglobin thấp và thể tích hồng cầu trung bình (MCV) tăng cao, dẫn đến thiếu máu hồng cầu to. Có nhiều nguyên nhân gây ra chứng hồng cầu to, bao gồm thiếu vitamin B12 , thiếu folate, lạm dụng rượu, thuốc, loạn sản tủy, tăng hồng cầu lưới, bệnh gan mãn tính, suy giáp và mang thai."
+            "text": "Bệnh nhân này có lượng hemoglobin thấp và thể tích hồng cầu trung bình (MCV) tăng cao, dẫn đến thiếu máu hồng cầu to. Có nhiều nguyên nhân gây ra chứng hồng cầu to, bao gồm thiếu vitamin B12, thiếu folate, lạm dụng rượu, thuốc, loạn sản tủy, tăng hồng cầu lưới, bệnh gan mãn tính, suy giáp và mang thai."
           },
           {
             "type": "paragraph",
-            "text": "Bệnh nhân có yếu cơ ở vùng xa và mất phản xạ khớp gối và khớp mắt cá chân, gợi ý bệnh lý thần kinh vận động ngoại biên. Chưa rõ liệu bệnh nhân có các triệu chứng cảm giác nổi bật hay không, nhưng ông ấy có than phiền về tình trạng tê chân. Sự kết hợp giữa thiếu máu hồng cầu to nghiêm trọng và các dấu hiệu thần kinh cho thấy thiếu vitamin B12 ."
+            "text": "Bệnh nhân có yếu cơ ở vùng xa và mất phản xạ khớp gối và khớp mắt cá chân, gợi ý bệnh lý thần kinh vận động ngoại biên. Chưa rõ liệu bệnh nhân có các triệu chứng cảm giác nổi bật hay không, nhưng ông ấy có than phiền về tình trạng tê chân. Sự kết hợp giữa thiếu máu hồng cầu to nghiêm trọng và các dấu hiệu thần kinh cho thấy thiếu vitamin B12."
           },
           {
             "type": "paragraph",
@@ -2923,7 +3207,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Thiếu vitamin B12 được chẩn đoán bằng cách đo nồng độ vitamin B12 trong huyết thanh . Điều quan trọng cần lưu ý là giá trị tham chiếu khác nhau giữa các phòng thí nghiệm và nồng độ này không phải lúc nào cũng tương quan với sự hiện diện, vắng mặt hoặc mức độ nghiêm trọng của các triệu chứng huyết học và thần kinh. Nồng độ vitamin B12 <200 nanogram/L (148 picomol/L) thường được dùng để chẩn đoán thiếu vitamin B12 trong hầu hết các trường hợp . Xét nghiệm máu ngoại vi sẽ cho thấy các tế bào khổng lồ (tiền thân của hồng cầu) với các tế bào đa nhân phân đoạn quá mức. Số lượng hồng cầu lưới sẽ thấp, cho thấy sự giảm sản xuất hồng cầu. Thiếu vitamin B12 nghiêm trọng có thể dẫn đến suy giảm nhận thức hoặc sa sút trí tuệ, thoái hóa tủy sống bán cấp tính và teo thị giác. Các triệu chứng và dấu hiệu khác liên quan đến mức độ thiếu máu. Nồng độ vitamin B12 và folate trong huyết thanh nên được đánh giá cùng nhau do chúng có chung con đường chuyển hóa và để tránh làm trầm trọng thêm tình trạng thoái hóa tủy sống bán cấp tính."
+            "text": "Thiếu vitamin B12 được chẩn đoán bằng cách đo nồng độ vitamin B12 trong huyết thanh. Điều quan trọng cần lưu ý là giá trị tham chiếu khác nhau giữa các phòng thí nghiệm và nồng độ này không phải lúc nào cũng tương quan với sự hiện diện, vắng mặt hoặc mức độ nghiêm trọng của các triệu chứng huyết học và thần kinh. Nồng độ vitamin B12 <200 nanogram/L (148 picomol/L) thường được dùng để chẩn đoán thiếu vitamin B12 trong hầu hết các trường hợp. Xét nghiệm máu ngoại vi sẽ cho thấy các tế bào khổng lồ (tiền thân của hồng cầu) với các tế bào đa nhân phân đoạn quá mức. Số lượng hồng cầu lưới sẽ thấp, cho thấy sự giảm sản xuất hồng cầu. Thiếu vitamin B12 nghiêm trọng có thể dẫn đến suy giảm nhận thức hoặc sa sút trí tuệ, thoái hóa tủy sống bán cấp tính và teo thị giác. Các triệu chứng và dấu hiệu khác liên quan đến mức độ thiếu máu. Nồng độ vitamin B12 và folate trong huyết thanh nên được đánh giá cùng nhau do chúng có chung con đường chuyển hóa và để tránh làm trầm trọng thêm tình trạng thoái hóa tủy sống bán cấp tính."
           },
           {
             "type": "paragraph",
@@ -2931,11 +3215,27 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Khi đã xác định được tình trạng thiếu vitamin B12 , bệnh nhân cần được tiêm bắp hydroxycobalamin ngay lập tức, vì họ có các triệu chứng huyết học và thần kinh nghiêm trọng (bệnh thần kinh ngoại biên và yếu cơ đường dẫn truyền tháp kèm theo lú lẫn). Trong trường hợp có các triệu chứng thần kinh, liều thông thường là 1 mg tiêm bắp cách ngày cho đến khi không còn cải thiện triệu chứng nữa, sau đó duy trì liều 1 mg mỗi 2-3 tháng suốt đời. Đối với những người không có triệu chứng thần kinh, liều thông thường là 1 mg tiêm bắp cách ngày trong 2 tuần, sau đó mỗi 3 tháng một lần suốt đời. Xác định nguyên nhân gây thiếu vitamin B12 là bước tiếp theo sau khi bổ sung khẩn cấp. Trong trường hợp này, yếu tố nội tại (IF) dương tính. Kháng thể IF có tính đặc hiệu cao nhưng chỉ nhạy trong 50%-70% trường hợp. Kháng thể kháng thành dạ dày có độ nhạy cao nhưng thiếu tính đặc hiệu và do đó không được khuyến cáo sử dụng. Vì vậy, thiếu máu ác tính có thể là nguyên nhân gây thiếu vitamin B12 ở đây. Thiếu máu ác tính là một bệnh tự miễn dịch trong đó có sự phá hủy các tế bào thành dạ dày tạo ra IF. Bệnh này có liên quan đến các bệnh tự miễn dịch khác và ung thư dạ dày. Các nguyên nhân khác gây thiếu vitamin B12 cần biết là:"
+            "text": "Khi đã xác định được tình trạng thiếu vitamin B12, bệnh nhân cần được tiêm bắp hydroxycobalamin ngay lập tức, vì họ có các triệu chứng huyết học và thần kinh nghiêm trọng (bệnh thần kinh ngoại biên và yếu cơ đường dẫn truyền tháp kèm theo lú lẫn). Trong trường hợp có các triệu chứng thần kinh, liều thông thường là 1 mg tiêm bắp cách ngày cho đến khi không còn cải thiện triệu chứng nữa, sau đó duy trì liều 1 mg mỗi 2-3 tháng suốt đời. Đối với những người không có triệu chứng thần kinh, liều thông thường là 1 mg tiêm bắp cách ngày trong 2 tuần, sau đó mỗi 3 tháng một lần suốt đời. Xác định nguyên nhân gây thiếu vitamin B12 là bước tiếp theo sau khi bổ sung khẩn cấp. Trong trường hợp này, yếu tố nội tại (IF) dương tính. Kháng thể IF có tính đặc hiệu cao nhưng chỉ nhạy trong 50%-70% trường hợp. Kháng thể kháng thành dạ dày có độ nhạy cao nhưng thiếu tính đặc hiệu và do đó không được khuyến cáo sử dụng. Vì vậy, thiếu máu ác tính có thể là nguyên nhân gây thiếu vitamin B12 ở đây. Thiếu máu ác tính là một bệnh tự miễn dịch trong đó có sự phá hủy các tế bào thành dạ dày tạo ra IF. Bệnh này có liên quan đến các bệnh tự miễn dịch khác và ung thư dạ dày. Các nguyên nhân khác gây thiếu vitamin B12 cần biết là:"
           },
           {
             "type": "bullet",
-            "text": "Giảm lượng thức ăn nạp vào (chế độ ăn chay, phẫu thuật dạ dày/ruột) • Hội chứng kém hấp thu từ đường tiêu hóa (bệnh Crohn, bệnh celiac, nhiễm khuẩn đường ruột) sự phát triển quá mức) • Thuốc ức chế bơm proton (giảm sự phân giải vitamin B12 từ thức ăn) • Metformin (giảm hấp thu vitamin B12) • Viêm teo dạ dày"
+            "text": "Giảm lượng thức ăn nạp vào (chế độ ăn chay, phẫu thuật dạ dày/ruột)"
+          },
+          {
+            "type": "bullet",
+            "text": "Hội chứng kém hấp thu từ đường tiêu hóa (bệnh Crohn, bệnh celiac, nhiễm khuẩn đường ruột) sự phát triển quá mức)"
+          },
+          {
+            "type": "bullet",
+            "text": "Thuốc ức chế bơm proton (giảm sự phân giải vitamin B12 từ thức ăn)"
+          },
+          {
+            "type": "bullet",
+            "text": "Metformin (giảm hấp thu vitamin B12)"
+          },
+          {
+            "type": "bullet",
+            "text": "Viêm teo dạ dày"
           },
           {
             "type": "subheading",
@@ -2943,7 +3243,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "1. Việc nhận biết và điều trị sớm tình trạng thiếu vitamin B12 là vô cùng quan trọng, vì nó có thể dẫn đến: Bệnh thần kinh nghiêm trọng, trong nhiều trường hợp không thể hồi phục. 2. Cần tìm ra nguyên nhân tiềm ẩn gây ra tình trạng thiếu vitamin B12 . 3. Việc kiểm tra nồng độ axit folic cũng rất quan trọng trong trường hợp này. Nếu bệnh nhân thiếu cả vitamin B12 và axit folic, cần phải khắc phục tình trạng thiếu vitamin B12 trước để tránh gây ra thoái hóa tủy sống bán cấp tính kết hợp."
+            "text": "1. Việc nhận biết và điều trị sớm tình trạng thiếu vitamin B12 là vô cùng quan trọng, vì nó có thể dẫn đến: Bệnh thần kinh nghiêm trọng, trong nhiều trường hợp không thể hồi phục. 2. Cần tìm ra nguyên nhân tiềm ẩn gây ra tình trạng thiếu vitamin B12. 3. Việc kiểm tra nồng độ axit folic cũng rất quan trọng trong trường hợp này. Nếu bệnh nhân thiếu cả vitamin B12 và axit folic, cần phải khắc phục tình trạng thiếu vitamin B12 trước để tránh gây ra thoái hóa tủy sống bán cấp tính kết hợp."
           }
         ]
       },
@@ -2969,8 +3269,8 @@ window.BOOK_CHAPTERS = [
             "text": "Bạch cầu 6.0 11.1 Hemoglobin 15 Tiểu cầu 133 Natri 3.7 Kali 5.4 Urê 65 Creatinine 1.0 INR"
           },
           {
-            "type": "subheading",
-            "text": "23 APTT"
+            "type": "paragraph",
+            "text": "23 APTT."
           },
           {
             "type": "paragraph",
@@ -3116,7 +3416,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "1. Chẩn đoán hen suyễn dựa trên một nhóm các triệu chứng theo từng đợt, kèm theo đánh giá khách quan về sự hạn chế luồng khí và/hoặc viêm đường thở. 2. Việc điều trị hen suyễn cấp tính phụ thuộc vào các chỉ số lâm sàng về mức độ nhẹ, trung bình, nặng hoặc đe dọa tính mạng dựa trên kết quả xét nghiệm khí máu GCS, lưu lượng đỉnh, nhịp tim (HR), nhịp , thở (RR) và độ bão hòa oxy. Nồng độ PCO2 nên thấp hơn phạm vi bình thường, vì nhịp thở của bệnh nhân tăng lên. Nếu tăng lên phạm vi bình thường, điều này có thể biểu hiện giảm thông khí và cho thấy tình trạng hen suyễn đang xấu đi."
+            "text": "1. Chẩn đoán hen suyễn dựa trên một nhóm các triệu chứng theo từng đợt, kèm theo đánh giá khách quan về sự hạn chế luồng khí và/hoặc viêm đường thở. 2. Việc điều trị hen suyễn cấp tính phụ thuộc vào các chỉ số lâm sàng về mức độ nhẹ, trung bình, nặng hoặc đe dọa tính mạng dựa trên kết quả xét nghiệm khí máu GCS, lưu lượng đỉnh, nhịp tim (HR), nhịp, thở (RR) và độ bão hòa oxy. Nồng độ PCO2 nên thấp hơn phạm vi bình thường, vì nhịp thở của bệnh nhân tăng lên. Nếu tăng lên phạm vi bình thường, điều này có thể biểu hiện giảm thông khí và cho thấy tình trạng hen suyễn đang xấu đi."
           }
         ]
       },
@@ -3186,7 +3486,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Khám lâm sàng : Có nhiều nốt sẩn đỏ trên cả hai cẳng chân, kích thước 5-10 cm và rất đau khi chạm vào. Có phù nề mắt cá chân hai bên, không lõm, sờ thấy đau. Các phần khám còn lại không có gì bất thường. Theo dõi: nhiệt độ 37,5°C, nhịp tim 88 nhịp/phút, huyết áp 100/70 mmHg, SpO2 100% trong không khí phòng."
+            "text": "Khám lâm sàng: Có nhiều nốt sẩn đỏ trên cả hai cẳng chân, kích thước 5-10 cm và rất đau khi chạm vào. Có phù nề mắt cá chân hai bên, không lõm, sờ thấy đau. Các phần khám còn lại không có gì bất thường. Theo dõi: nhiệt độ 37,5°C, nhịp tim 88 nhịp/phút, huyết áp 100/70 mmHg, SpO2 100% trong không khí phòng."
           },
           {
             "type": "subheading",
@@ -3684,7 +3984,15 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Hb 124 g/L, WCC—số lượng tế bào lympho thấp, CRP 105 mg/L, Procalcitonin 0,05 ng/ mL • Creatinine 64 umol/L, Urea 4.1 D-dimer Troponin 317 • Bilirubin 7, ALP 76, AST 76 GGT 40"
+            "text": "Hb 124 g/L, WCC—số lượng tế bào lympho thấp, CRP 105 mg/L, Procalcitonin 0,05 ng/ mL"
+          },
+          {
+            "type": "bullet",
+            "text": "Creatinine 64 umol/L, Urea 4.1 D-dimer Troponin 317"
+          },
+          {
+            "type": "bullet",
+            "text": "Bilirubin 7, ALP 76, AST 76 GGT 40"
           },
           {
             "type": "subheading",
@@ -3958,7 +4266,23 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Bệnh thận mãn tính trở nặng • Do thuốc • Tắc nghẽn • Hội chứng tim thận • Giảm thể tích tuần hoàn"
+            "text": "Bệnh thận mãn tính trở nặng"
+          },
+          {
+            "type": "bullet",
+            "text": "Do thuốc"
+          },
+          {
+            "type": "bullet",
+            "text": "Tắc nghẽn"
+          },
+          {
+            "type": "bullet",
+            "text": "Hội chứng tim thận"
+          },
+          {
+            "type": "bullet",
+            "text": "Giảm thể tích tuần hoàn"
           },
           {
             "type": "paragraph",
@@ -4041,7 +4365,27 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Bệnh cầu thận nguyên phát: bệnh thay đổi tối thiểu, bệnh cầu thận phân đoạn khu trú- bệnh hồng cầu, bệnh thận màng • Bệnh hệ thống: bệnh thận do tiểu đường, đa u tủy, bệnh thận do immunoglobulin A (IgA), lupus ban đỏ hệ thống (SLE), bệnh amyloidosis • Nhiễm trùng: virus viêm gan B (HBV), virus viêm gan C (HCV), HIV, nhiễm trùng sau liên cầu khuẩn, giang mai, viêm nội tâm mạc • Bệnh ác tính: U lympho Hodgkin và các khối u nội tạng khác • Thuốc: vàng, penicillamine, thuốc chống viêm không steroid (NSAID), captopril, lithium • Các nguyên nhân hiếm gặp khác: hội chứng Alport, bệnh Fabry, hội chứng móng-xương bánh chè."
+            "text": "Bệnh cầu thận nguyên phát: bệnh thay đổi tối thiểu, bệnh cầu thận phân đoạn khu trú- bệnh hồng cầu, bệnh thận màng"
+          },
+          {
+            "type": "bullet",
+            "text": "Bệnh hệ thống: bệnh thận do tiểu đường, đa u tủy, bệnh thận do immunoglobulin A (IgA), lupus ban đỏ hệ thống (SLE), bệnh amyloidosis"
+          },
+          {
+            "type": "bullet",
+            "text": "Nhiễm trùng: virus viêm gan B (HBV), virus viêm gan C (HCV), HIV, nhiễm trùng sau liên cầu khuẩn, giang mai, viêm nội tâm mạc"
+          },
+          {
+            "type": "bullet",
+            "text": "Bệnh ác tính: U lympho Hodgkin và các khối u nội tạng khác"
+          },
+          {
+            "type": "bullet",
+            "text": "Thuốc: vàng, penicillamine, thuốc chống viêm không steroid (NSAID), captopril, lithium"
+          },
+          {
+            "type": "bullet",
+            "text": "Các nguyên nhân hiếm gặp khác: hội chứng Alport, bệnh Fabry, hội chứng móng-xương bánh chè."
           },
           {
             "type": "paragraph",
@@ -4211,7 +4555,19 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Dịch khớp: • Tế bào bạch cầu 10567/mm3 (75% bạch cầu trung tính) • Không quan sát thấy sinh vật nào • Quan sát thấy các tinh thể lưỡng chiết âm"
+            "text": "Dịch khớp:"
+          },
+          {
+            "type": "bullet",
+            "text": "Tế bào bạch cầu 10567/mm3 (75% bạch cầu trung tính)"
+          },
+          {
+            "type": "bullet",
+            "text": "Không quan sát thấy sinh vật nào"
+          },
+          {
+            "type": "bullet",
+            "text": "Quan sát thấy các tinh thể lưỡng chiết âm"
           },
           {
             "type": "subheading",
@@ -4435,7 +4791,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Khám lâm sàng : Bệnh nhân tỉnh táo và định hướng tốt nhưng lờ đờ. Có dấu hiệu chảy máu nướu răng gần đây, và cả hai lỗ mũi đều được nhét bông để cầm máu cam. Có vết bầm tím trên cánh tay và chân. Không phát hiện hạch bạch huyết sưng to. Khám tim mạch, thần kinh và bụng không có gì bất thường. Khám hô hấp cho thấy giảm lượng khí vào ở đáy phổi trái kèm theo tiếng ran khi hít vào. Điện tâm đồ cho thấy nhịp tim nhanh xoang. Các chỉ số theo dõi: nhiệt độ 38,0°C, huyết áp 110/78 mmHg, nhịp tim 110 nhịp/phút, nhịp thở 24 lần/phút, SpO2 94% trong không khí phòng."
+            "text": "Khám lâm sàng: Bệnh nhân tỉnh táo và định hướng tốt nhưng lờ đờ. Có dấu hiệu chảy máu nướu răng gần đây, và cả hai lỗ mũi đều được nhét bông để cầm máu cam. Có vết bầm tím trên cánh tay và chân. Không phát hiện hạch bạch huyết sưng to. Khám tim mạch, thần kinh và bụng không có gì bất thường. Khám hô hấp cho thấy giảm lượng khí vào ở đáy phổi trái kèm theo tiếng ran khi hít vào. Điện tâm đồ cho thấy nhịp tim nhanh xoang. Các chỉ số theo dõi: nhiệt độ 38,0°C, huyết áp 110/78 mmHg, nhịp tim 110 nhịp/phút, nhịp thở 24 lần/phút, SpO2 94% trong không khí phòng."
           },
           {
             "type": "subheading",
@@ -4595,7 +4951,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Khám lâm sàng : Bệnh nhân nam được ghi nhận là thừa cân. Mạch tĩnh mạch cảnh nổi rõ. Tiếng tim bình thường, phổi trong nhưng có phù chân. Quan sát: nhiệt độ 36,5°C, huyết áp 164/84 mmHg, nhịp tim 150 nhịp/phút, nhịp thở 22 lần/phút, SaO2 96% trong không khí phòng."
+            "text": "Khám lâm sàng: Bệnh nhân nam được ghi nhận là thừa cân. Mạch tĩnh mạch cảnh nổi rõ. Tiếng tim bình thường, phổi trong nhưng có phù chân. Quan sát: nhiệt độ 36,5°C, huyết áp 164/84 mmHg, nhịp tim 150 nhịp/phút, nhịp thở 22 lần/phút, SaO2 96% trong không khí phòng."
           },
           {
             "type": "paragraph",
@@ -4638,8 +4994,20 @@ window.BOOK_CHAPTERS = [
             "text": "Rung nhĩ hoặc cuồng nhĩ nhanh kéo dài vài tuần có thể dẫn đến bệnh cơ tim liên quan đến nhịp tim, và tình trạng này có xu hướng cải thiện khi kiểm soát được nhịp tim."
           },
           {
-            "type": "paragraph",
-            "text": "NHỮNG ĐIỂM CHÍNH • Rung nhĩ và cuồng nhĩ làm tăng nguy cơ đột quỵ. Nên sử dụng thuốc chống đông máu. đã được xem xét. • SVT có nhiều nguyên nhân. • Điều trị ngay lập tức phụ thuộc vào tình trạng ổn định của bệnh nhân. Bệnh nhân không ổn định cần được điều trị. Sốc điện tim ngay lập tức."
+            "type": "subheading",
+            "text": "NHỮNG ĐIỂM CHÍNH"
+          },
+          {
+            "type": "bullet",
+            "text": "Rung nhĩ và cuồng nhĩ làm tăng nguy cơ đột quỵ. Nên sử dụng thuốc chống đông máu. đã được xem xét."
+          },
+          {
+            "type": "bullet",
+            "text": "SVT có nhiều nguyên nhân."
+          },
+          {
+            "type": "bullet",
+            "text": "Điều trị ngay lập tức phụ thuộc vào tình trạng ổn định của bệnh nhân. Bệnh nhân không ổn định cần được điều trị. Sốc điện tim ngay lập tức."
           }
         ]
       },
@@ -4654,7 +5022,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Khám tim : Khi khám vùng trước tim, nghe thấy tiếng cọ xát ở mép xương ức bên trái phía dưới cả trong thì tâm thu và tâm trương. Các phần khám tim mạch, hô hấp và bụng còn lại đều bình thường. Các chỉ số quan sát: nhiệt độ 37,6 °C, nhịp tim 98 nhịp/phút, huyết áp 121/72 mmHg, nhịp thở 18 lần/phút, SaO2 100% trong không khí phòng."
+            "text": "Khám tim: Khi khám vùng trước tim, nghe thấy tiếng cọ xát ở mép xương ức bên trái phía dưới cả trong thì tâm thu và tâm trương. Các phần khám tim mạch, hô hấp và bụng còn lại đều bình thường. Các chỉ số quan sát: nhiệt độ 37,6 °C, nhịp tim 98 nhịp/phút, huyết áp 121/72 mmHg, nhịp thở 18 lần/phút, SaO2 100% trong không khí phòng."
           },
           {
             "type": "paragraph",
@@ -4804,7 +5172,15 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Giai đoạn 1 = Tăng Cr >150%–200% so với mức ban đầu hoặc UO <0,5 mL/kg/h trở lên hơn 6 giờ • Giai đoạn 2 = Tăng Cr >200%–300% so với mức ban đầu hoặc UO <0,5 mL/kg/h trở lên hơn 12 giờ • Giai đoạn 3 = Tăng Cr >300% hoặc Cr >350 μmol/L kèm theo tăng Cr cấp tính >45 μmol/L hoặc đang điều trị thay thế thận hoặc lượng nước tiểu <0,3 mL/kg/giờ trong 12 giờ hoặc vô niệu trong 12 giờ"
+            "text": "Giai đoạn 1 = Tăng Cr >150%–200% so với mức ban đầu hoặc UO <0,5 mL/kg/h trở lên hơn 6 giờ"
+          },
+          {
+            "type": "bullet",
+            "text": "Giai đoạn 2 = Tăng Cr >200%–300% so với mức ban đầu hoặc UO <0,5 mL/kg/h trở lên hơn 12 giờ"
+          },
+          {
+            "type": "bullet",
+            "text": "Giai đoạn 3 = Tăng Cr >300% hoặc Cr >350 μmol/L kèm theo tăng Cr cấp tính >45 μmol/L hoặc đang điều trị thay thế thận hoặc lượng nước tiểu <0,3 mL/kg/giờ trong 12 giờ hoặc vô niệu trong 12 giờ"
           },
           {
             "type": "paragraph",
@@ -4816,7 +5192,19 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Trước thận (hạ huyết áp, giảm thể tích máu, bệnh mạch máu thận) • Nhu mô thận (hoại tử ống thận cấp tính, viêm mạch máu, rối loạn cầu thận hoặc bệnh lý ống thận ) • Rối loạn mô kẽ thắt lưng • Sau thận (tắc nghẽn đường thoát nước tiểu)"
+            "text": "Trước thận (hạ huyết áp, giảm thể tích máu, bệnh mạch máu thận)"
+          },
+          {
+            "type": "bullet",
+            "text": "Nhu mô thận (hoại tử ống thận cấp tính, viêm mạch máu, rối loạn cầu thận hoặc bệnh lý ống thận )"
+          },
+          {
+            "type": "bullet",
+            "text": "Rối loạn mô kẽ thắt lưng"
+          },
+          {
+            "type": "bullet",
+            "text": "Sau thận (tắc nghẽn đường thoát nước tiểu)"
           },
           {
             "type": "paragraph",
@@ -4828,11 +5216,43 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Tìm hiểu tiền sử các bệnh lý toàn thân có thể góp phần gây ra suy thận cấp hiện tại (ví dụ: bệnh mạch máu, tiểu đường, rối loạn thấp khớp, đa u tủy, nhiễm trùng huyết). • Kiểm tra tình trạng thể tích dịch và quyết định xem có cần bù dịch hay lợi tiểu hay không. Việc theo dõi cẩn thận lượng dịch trong cơ thể rất quan trọng để giám sát đáp ứng điều trị và thiết lập các mục tiêu điều trị. • Khám xem bàng quang có sờ thấy được không/tuyến tiền liệt phì đại và đau vùng thắt lưng. Điều quan trọng là phải đặt ống thông tiểu để loại trừ tắc nghẽn đường ra bàng quang. • Đo điện giải và lấy mẫu khí máu động mạch/tĩnh mạch để kiểm tra nồng độ kali và bicarbonate. Nhiễm toan thường làm trầm trọng thêm tình trạng tăng kali máu, và đôi khi có thể xem xét sử dụng natri bicarbonate đường uống/tiêm tĩnh mạch. Cần thực hiện điện tâm đồ 12 chuyển đạo để tìm kiếm rối loạn nhịp tim kèm theo, đặc biệt khi có tăng kali máu. • Trừ khi bệnh nhân vô niệu, điều bắt buộc là phải lấy mẫu nước tiểu để xét nghiệm que thử, lấy mẫu vi sinh và đánh giá tế bào học. Kết quả que thử nước tiểu \"bình thường\" (tất cả các kết quả đều âm tính) rất gợi ý đến suy thận cấp trước thận và hoại tử ống thận cấp (ATN). Các nguyên nhân hiếm gặp khác gây ra nước tiểu nhạt màu bao gồm xơ cứng bì, tắc mạch do xơ vữa động mạch và rối loạn ống thận kẽ. Máu trên que thử nước tiểu có thể gợi ý viêm cầu thận, viêm mạch máu, bệnh vi mạch huyết khối, tiểu ra huyết sắc tố, tiểu ra myoglobin hoặc chấn thương. Protein niệu nặng có thể gợi ý hội chứng thận hư. Sự hiện diện của bạch cầu gợi ý nhiễm trùng đường tiết niệu hoặc viêm thận kẽ cấp tính (bạch cầu ái toan). Tinh thể tìm thấy trong xét nghiệm nước tiểu có thể gợi ý bệnh thận do urat hoặc bệnh thận do thuốc (ví dụ: ethylene glycol/acyclovir). Nồng độ natri và độ thẩm thấu trong nước tiểu có thể..."
+            "text": "Tìm hiểu tiền sử các bệnh lý toàn thân có thể góp phần gây ra suy thận cấp hiện tại (ví dụ: bệnh mạch máu, tiểu đường, rối loạn thấp khớp, đa u tủy, nhiễm trùng huyết)."
+          },
+          {
+            "type": "bullet",
+            "text": "Kiểm tra tình trạng thể tích dịch và quyết định xem có cần bù dịch hay lợi tiểu hay không. Việc theo dõi cẩn thận lượng dịch trong cơ thể rất quan trọng để giám sát đáp ứng điều trị và thiết lập các mục tiêu điều trị."
+          },
+          {
+            "type": "bullet",
+            "text": "Khám xem bàng quang có sờ thấy được không/tuyến tiền liệt phì đại và đau vùng thắt lưng. Điều quan trọng là phải đặt ống thông tiểu để loại trừ tắc nghẽn đường ra bàng quang."
+          },
+          {
+            "type": "bullet",
+            "text": "Đo điện giải và lấy mẫu khí máu động mạch/tĩnh mạch để kiểm tra nồng độ kali và bicarbonate. Nhiễm toan thường làm trầm trọng thêm tình trạng tăng kali máu, và đôi khi có thể xem xét sử dụng natri bicarbonate đường uống/tiêm tĩnh mạch. Cần thực hiện điện tâm đồ 12 chuyển đạo để tìm kiếm rối loạn nhịp tim kèm theo, đặc biệt khi có tăng kali máu."
+          },
+          {
+            "type": "bullet",
+            "text": "Trừ khi bệnh nhân vô niệu, điều bắt buộc là phải lấy mẫu nước tiểu để xét nghiệm que thử, lấy mẫu vi sinh và đánh giá tế bào học. Kết quả que thử nước tiểu \"bình thường\" (tất cả các kết quả đều âm tính) rất gợi ý đến suy thận cấp trước thận và hoại tử ống thận cấp (ATN). Các nguyên nhân hiếm gặp khác gây ra nước tiểu nhạt màu bao gồm xơ cứng bì, tắc mạch do xơ vữa động mạch và rối loạn ống thận kẽ. Máu trên que thử nước tiểu có thể gợi ý viêm cầu thận, viêm mạch máu, bệnh vi mạch huyết khối, tiểu ra huyết sắc tố, tiểu ra myoglobin hoặc chấn thương. Protein niệu nặng có thể gợi ý hội chứng thận hư. Sự hiện diện của bạch cầu gợi ý nhiễm trùng đường tiết niệu hoặc viêm thận kẽ cấp tính (bạch cầu ái toan). Tinh thể tìm thấy trong xét nghiệm nước tiểu có thể gợi ý bệnh thận do urat hoặc bệnh thận do thuốc (ví dụ: ethylene glycol/acyclovir). Nồng độ natri và độ thẩm thấu trong nước tiểu có thể..."
           },
           {
             "type": "paragraph",
-            "text": "Đôi khi có thể giúp phân biệt suy thận cấp trước thận với hoại tử ống thận cấp, nhưng trên thực tế thường khó khăn do điều trị lợi tiểu đồng thời. • Thực hiện siêu âm đường tiết niệu khẩn cấp để loại trừ tắc nghẽn đường tiết niệu, kiểm tra kích thước thận không đối xứng do bệnh thận thiếu máu cục bộ và tìm bằng chứng teo thận, điều này rất gợi ý bệnh thận mạn tính giai đoạn nặng (ngoại lệ là bệnh thận do tiểu đường, vẫn giữ kích thước thận 'bình thường'). • Tìm kiếm các dấu hiệu của thiếu máu mãn tính, tăng phosphat máu hoặc hạ canxi máu. Điều này có thể cho thấy tiền sử bệnh thận mãn tính. • Xem xét kỹ lịch sử sử dụng thuốc gần đây và ngừng tất cả các loại thuốc gây độc cho thận. Đồng thời kiểm tra xem bệnh nhân có sử dụng thuốc gần đây hay không. Đơn thuốc cản quang dùng trong chụp X-quang (tuần). • Trong một số trường hợp nhất định, việc yêu cầu xét nghiệm chức năng gan (albumin thấp trong hội chứng thận hư hoặc hội chứng gan thận); creatine kinase; urate (hội chứng ly giải khối u); lactate (giảm tưới máu); kháng nguyên đặc hiệu tuyến tiền liệt; kháng thể kháng nhân; kháng thể kháng bào tương bạch cầu trung tính; yếu tố thấp khớp; nồng độ bổ thể; nồng độ cryoglobulin; xét nghiệm huyết thanh viêm gan B và C; immunoglobulin huyết thanh; và điện di protein huyết thanh (đa u tủy). Tất cả các rối loạn toàn thân đều có thể dẫn đến bệnh thận."
+            "text": "Đôi khi có thể giúp phân biệt suy thận cấp trước thận với hoại tử ống thận cấp, nhưng trên thực tế thường khó khăn do điều trị lợi tiểu đồng thời."
+          },
+          {
+            "type": "bullet",
+            "text": "Thực hiện siêu âm đường tiết niệu khẩn cấp để loại trừ tắc nghẽn đường tiết niệu, kiểm tra kích thước thận không đối xứng do bệnh thận thiếu máu cục bộ và tìm bằng chứng teo thận, điều này rất gợi ý bệnh thận mạn tính giai đoạn nặng (ngoại lệ là bệnh thận do tiểu đường, vẫn giữ kích thước thận 'bình thường')."
+          },
+          {
+            "type": "bullet",
+            "text": "Tìm kiếm các dấu hiệu của thiếu máu mãn tính, tăng phosphat máu hoặc hạ canxi máu. Điều này có thể cho thấy tiền sử bệnh thận mãn tính."
+          },
+          {
+            "type": "bullet",
+            "text": "Xem xét kỹ lịch sử sử dụng thuốc gần đây và ngừng tất cả các loại thuốc gây độc cho thận. Đồng thời kiểm tra xem bệnh nhân có sử dụng thuốc gần đây hay không. Đơn thuốc cản quang dùng trong chụp X-quang (tuần)."
+          },
+          {
+            "type": "bullet",
+            "text": "Trong một số trường hợp nhất định, việc yêu cầu xét nghiệm chức năng gan (albumin thấp trong hội chứng thận hư hoặc hội chứng gan thận); creatine kinase; urate (hội chứng ly giải khối u); lactate (giảm tưới máu); kháng nguyên đặc hiệu tuyến tiền liệt; kháng thể kháng nhân; kháng thể kháng bào tương bạch cầu trung tính; yếu tố thấp khớp; nồng độ bổ thể; nồng độ cryoglobulin; xét nghiệm huyết thanh viêm gan B và C; immunoglobulin huyết thanh; và điện di protein huyết thanh (đa u tủy). Tất cả các rối loạn toàn thân đều có thể dẫn đến bệnh thận."
           },
           {
             "type": "paragraph",
@@ -4975,7 +5395,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "ABPA là do phản ứng miễn dịch bất thường với bào tử nấm Aspergillus . Aspergillus là một loại nấm phổ biến và có mặt trong đờm của hầu hết mọi người. Bệnh nhân dị ứng phát triển kháng thể immunoglobulin E (IgE) và immunoglobulin G (IgG) chống lại bào tử Aspergillus , dẫn đến phản ứng dị ứng gây tắc nghẽn phế quản với các nút nhầy sẫm màu, ho ra máu, khó chịu và sốt. ABPA có thể dẫn đến nhiễm trùng ngực tái phát, giãn phế quản và xơ phổi. Chẩn đoán ABPA được thiết lập bằng xét nghiệm chích da cho thấy phản ứng da nhạy cảm tức thì với Aspergillus, nồng độ IgE huyết thanh toàn phần tăng cao (>417 kilounit/L) và sự hiện diện của IgE/IgG đặc hiệu với Aspergillus . Chụp CT ngực có thể xác định sự hiện diện và mức độ giãn phế quản hoặc xơ phổi. Viêm phổi tăng bạch cầu ái toan mạn tính có thể biểu hiện giống như ABPA, nhưng các xét nghiệm miễn dịch đối với Aspergillus sẽ âm tính. Trong trường hợp này, không có các đặc điểm nào gợi ý bệnh u hạt tăng bạch cầu ái toan kèm viêm mạch. Các đặc điểm điển hình là viêm xoang, bệnh thần kinh ngoại biên, ban xuất huyết sờ thấy được và kháng thể kháng tế bào chất bạch cầu trung tính dương tính. Hội chứng tăng bạch cầu ái toan được đặc trưng bởi sự thâm nhiễm bạch cầu ái toan vào nhiều cơ quan, và bệnh nhân thường biểu hiện với nhiều triệu chứng khác nhau, bao gồm phù mạch, viêm cơ tim, bệnh cơ tim, bệnh não, bệnh phổi kẽ, tràn dịch màng phổi, huyết khối tắc mạch động mạch và tĩnh mạch, bệnh não, bệnh thần kinh ngoại biên, viêm dạ dày, gan lách to và bệnh khớp."
+            "text": "ABPA là do phản ứng miễn dịch bất thường với bào tử nấm Aspergillus. Aspergillus là một loại nấm phổ biến và có mặt trong đờm của hầu hết mọi người. Bệnh nhân dị ứng phát triển kháng thể immunoglobulin E (IgE) và immunoglobulin G (IgG) chống lại bào tử Aspergillus, dẫn đến phản ứng dị ứng gây tắc nghẽn phế quản với các nút nhầy sẫm màu, ho ra máu, khó chịu và sốt. ABPA có thể dẫn đến nhiễm trùng ngực tái phát, giãn phế quản và xơ phổi. Chẩn đoán ABPA được thiết lập bằng xét nghiệm chích da cho thấy phản ứng da nhạy cảm tức thì với Aspergillus, nồng độ IgE huyết thanh toàn phần tăng cao (>417 kilounit/L) và sự hiện diện của IgE/IgG đặc hiệu với Aspergillus. Chụp CT ngực có thể xác định sự hiện diện và mức độ giãn phế quản hoặc xơ phổi. Viêm phổi tăng bạch cầu ái toan mạn tính có thể biểu hiện giống như ABPA, nhưng các xét nghiệm miễn dịch đối với Aspergillus sẽ âm tính. Trong trường hợp này, không có các đặc điểm nào gợi ý bệnh u hạt tăng bạch cầu ái toan kèm viêm mạch. Các đặc điểm điển hình là viêm xoang, bệnh thần kinh ngoại biên, ban xuất huyết sờ thấy được và kháng thể kháng tế bào chất bạch cầu trung tính dương tính. Hội chứng tăng bạch cầu ái toan được đặc trưng bởi sự thâm nhiễm bạch cầu ái toan vào nhiều cơ quan, và bệnh nhân thường biểu hiện với nhiều triệu chứng khác nhau, bao gồm phù mạch, viêm cơ tim, bệnh cơ tim, bệnh não, bệnh phổi kẽ, tràn dịch màng phổi, huyết khối tắc mạch động mạch và tĩnh mạch, bệnh não, bệnh thần kinh ngoại biên, viêm dạ dày, gan lách to và bệnh khớp."
           },
           {
             "type": "paragraph",
@@ -5006,7 +5426,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Khám lâm sàng : Người đàn ông này trông không khỏe – mất nước, môi khô và da giảm độ đàn hồi. Huyết áp tư thế thấp 30 mmHg. Không thấy mạch cảnh (JVP) khi nằm ngửa. Tiếng tim bình thường. Khám phổi cho thấy tiếng ran nổ thì hít vào ở vùng giữa bên phải khi nghe phổi. Khám bụng và thần kinh không có gì bất thường. Các chỉ số quan sát: nhiệt độ 38,3°C, nhịp tim 120 nhịp/phút, huyết áp 100/60 mmHg, nhịp thở 28 lần/phút, SpO2 92% trong không khí phòng."
+            "text": "Khám lâm sàng: Người đàn ông này trông không khỏe – mất nước, môi khô và da giảm độ đàn hồi. Huyết áp tư thế thấp 30 mmHg. Không thấy mạch cảnh (JVP) khi nằm ngửa. Tiếng tim bình thường. Khám phổi cho thấy tiếng ran nổ thì hít vào ở vùng giữa bên phải khi nghe phổi. Khám bụng và thần kinh không có gì bất thường. Các chỉ số quan sát: nhiệt độ 38,3°C, nhịp tim 120 nhịp/phút, huyết áp 100/60 mmHg, nhịp thở 28 lần/phút, SpO2 92% trong không khí phòng."
           },
           {
             "type": "subheading",
@@ -5223,7 +5643,31 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Các bệnh viêm khớp huyết thanh âm tính như viêm cột sống dính khớp • Hội chứng Behçet • Bệnh vảy nến • Viêm khớp phản ứng • Bệnh viêm ruột • Bệnh sarcoidosis • Nhiễm trùng—bệnh toxoplasmosis, herpes simplex, virus varicella zoster và bệnh lao"
+            "text": "Các bệnh viêm khớp huyết thanh âm tính như viêm cột sống dính khớp"
+          },
+          {
+            "type": "bullet",
+            "text": "Hội chứng Behçet"
+          },
+          {
+            "type": "bullet",
+            "text": "Bệnh vảy nến"
+          },
+          {
+            "type": "bullet",
+            "text": "Viêm khớp phản ứng"
+          },
+          {
+            "type": "bullet",
+            "text": "Bệnh viêm ruột"
+          },
+          {
+            "type": "bullet",
+            "text": "Bệnh sarcoidosis"
+          },
+          {
+            "type": "bullet",
+            "text": "Nhiễm trùng—bệnh toxoplasmosis, herpes simplex, virus varicella zoster và bệnh lao"
           },
           {
             "type": "paragraph",
@@ -5419,7 +5863,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Khám lâm sàng : Người đàn ông này sờ vào thấy rất nóng. Có phát ban toàn thân đối xứng, lan rộng khắp hầu hết cơ thể với vảy thô. Không có hạch bạch huyết sưng to và không có loét miệng, nhưng lưỡi khô. Không thấy áp lực tĩnh mạch cảnh (JVP) ngay cả khi nằm phẳng, và mạch đập nhanh nhưng đều. Các phần khám còn lại về tim mạch, hô hấp, bụng và thần kinh đều bình thường. Quan sát: nhiệt độ 37,7°C, nhịp tim 130 nhịp/phút, huyết áp 110/70 mmHg, nhịp thở 24/phút, SaO2 100% trong không khí phòng."
+            "text": "Khám lâm sàng: Người đàn ông này sờ vào thấy rất nóng. Có phát ban toàn thân đối xứng, lan rộng khắp hầu hết cơ thể với vảy thô. Không có hạch bạch huyết sưng to và không có loét miệng, nhưng lưỡi khô. Không thấy áp lực tĩnh mạch cảnh (JVP) ngay cả khi nằm phẳng, và mạch đập nhanh nhưng đều. Các phần khám còn lại về tim mạch, hô hấp, bụng và thần kinh đều bình thường. Quan sát: nhiệt độ 37,7°C, nhịp tim 130 nhịp/phút, huyết áp 110/70 mmHg, nhịp thở 24/phút, SaO2 100% trong không khí phòng."
           },
           {
             "type": "subheading",
@@ -5463,7 +5907,55 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Thực hiện các biện pháp duy trì nhiệt độ cơ thể để ngăn ngừa hạ thân nhiệt. • Ngừng tất cả các loại thuốc không cần thiết. • Bổ sung dinh dưỡng, vì bệnh nhân mắc chứng đỏ da toàn thân đang trong trạng thái dị hóa cao. tình trạng. • Giảm thiểu tối đa việc tiếp cận đường truyền tĩnh mạch. • Sử dụng thuốc chống đông máu trừ khi có chống chỉ định rõ ràng. • Đánh giá tình trạng dịch cơ thể bằng khám lâm sàng và cân nặng hàng ngày để duy trì đủ nước. Điều trị suy thận một cách phù hợp. • Theo dõi sát sao tình trạng lâm sàng xấu đi, vì nhiễm trùng huyết thứ phát rất phổ biến. Cấy khuẩn và Điều trị bằng kháng sinh. • Ngăn ngừa loét do căng thẳng bằng thuốc ức chế bơm proton. • Tránh để lượng đường trong máu >10 mmol/L và điều chỉnh bằng insulin tiêm tĩnh mạch khi cần thiết. • Thường xuyên chăm sóc da. Sử dụng các chất làm mềm da như paraffin mềm. Tránh dùng băng dính ở vùng da bị ảnh hưởng. Thường xuyên xoay trở bệnh nhân được gây mê/bất động. • Thường xuyên lấy mẫu dịch từ tất cả các vùng bị ảnh hưởng để tìm kiếm bội nhiễm vi khuẩn và điều trị nhiễm trùng huyết sớm. một cách quyết liệt. • Cân nhắc chuyển bệnh nhân đến chuyên khoa mắt nếu nguyên nhân cơ bản gây ra các biến chứng về mắt (ví dụ: hoại tử biểu bì nhiễm độc). • Đau và ngứa thường khó kiểm soát. Sử dụng nhiều thuốc giảm đau opioid và thuốc kháng histamine gây buồn ngủ... Mìn có thể là cần thiết."
+            "text": "Thực hiện các biện pháp duy trì nhiệt độ cơ thể để ngăn ngừa hạ thân nhiệt."
+          },
+          {
+            "type": "bullet",
+            "text": "Ngừng tất cả các loại thuốc không cần thiết."
+          },
+          {
+            "type": "bullet",
+            "text": "Bổ sung dinh dưỡng, vì bệnh nhân mắc chứng đỏ da toàn thân đang trong trạng thái dị hóa cao. tình trạng."
+          },
+          {
+            "type": "bullet",
+            "text": "Giảm thiểu tối đa việc tiếp cận đường truyền tĩnh mạch."
+          },
+          {
+            "type": "bullet",
+            "text": "Sử dụng thuốc chống đông máu trừ khi có chống chỉ định rõ ràng."
+          },
+          {
+            "type": "bullet",
+            "text": "Đánh giá tình trạng dịch cơ thể bằng khám lâm sàng và cân nặng hàng ngày để duy trì đủ nước. Điều trị suy thận một cách phù hợp."
+          },
+          {
+            "type": "bullet",
+            "text": "Theo dõi sát sao tình trạng lâm sàng xấu đi, vì nhiễm trùng huyết thứ phát rất phổ biến. Cấy khuẩn và Điều trị bằng kháng sinh."
+          },
+          {
+            "type": "bullet",
+            "text": "Ngăn ngừa loét do căng thẳng bằng thuốc ức chế bơm proton."
+          },
+          {
+            "type": "bullet",
+            "text": "Tránh để lượng đường trong máu >10 mmol/L và điều chỉnh bằng insulin tiêm tĩnh mạch khi cần thiết."
+          },
+          {
+            "type": "bullet",
+            "text": "Thường xuyên chăm sóc da. Sử dụng các chất làm mềm da như paraffin mềm. Tránh dùng băng dính ở vùng da bị ảnh hưởng. Thường xuyên xoay trở bệnh nhân được gây mê/bất động."
+          },
+          {
+            "type": "bullet",
+            "text": "Thường xuyên lấy mẫu dịch từ tất cả các vùng bị ảnh hưởng để tìm kiếm bội nhiễm vi khuẩn và điều trị nhiễm trùng huyết sớm. một cách quyết liệt."
+          },
+          {
+            "type": "bullet",
+            "text": "Cân nhắc chuyển bệnh nhân đến chuyên khoa mắt nếu nguyên nhân cơ bản gây ra các biến chứng về mắt (ví dụ: hoại tử biểu bì nhiễm độc)."
+          },
+          {
+            "type": "bullet",
+            "text": "Đau và ngứa thường khó kiểm soát. Sử dụng nhiều thuốc giảm đau opioid và thuốc kháng histamine gây buồn ngủ... Mìn có thể là cần thiết."
           },
           {
             "type": "subheading",
@@ -5547,7 +6039,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Vi khuẩn Helicobacter pylori có liên quan đến 80%–95% trường hợp loét tá tràng ở những bệnh nhân không có tiền sử sử dụng thuốc kháng viêm không steroid (NSAID). Tỷ lệ mắc bệnh thấp hơn ở những bệnh nhân bị loét tá tràng liên quan đến NSAID. Trong giai đoạn cấp tính, việc sử dụng kháng sinh theo kinh nghiệm có thể không cần thiết, vì chúng không làm giảm nguy cơ chảy máu tức thì. Xét nghiệm CLO ( vi khuẩn giống Campylobacter) thường được thực hiện để phát hiện nhiễm H. pylori . Khi kết quả xét nghiệm dương tính, cần bắt đầu liệu pháp ba thuốc gồm hai loại kháng sinh và một loại thuốc làm lành vết loét để giảm nguy cơ tái phát loét trong tương lai. Nội soi thực quản dạ dày tá tràng (OGD) lặp lại thường được thực hiện khi có nguy cơ chảy máu cao hoặc chảy máu tái phát. Tuy nhiên, ở những bệnh nhân ổn định, OGD lặp lại chỉ cần thiết khi có loét dạ dày để tìm bằng chứng về bệnh ác tính tiềm ẩn."
+            "text": "Vi khuẩn Helicobacter pylori có liên quan đến 80%–95% trường hợp loét tá tràng ở những bệnh nhân không có tiền sử sử dụng thuốc kháng viêm không steroid (NSAID). Tỷ lệ mắc bệnh thấp hơn ở những bệnh nhân bị loét tá tràng liên quan đến NSAID. Trong giai đoạn cấp tính, việc sử dụng kháng sinh theo kinh nghiệm có thể không cần thiết, vì chúng không làm giảm nguy cơ chảy máu tức thì. Xét nghiệm CLO ( vi khuẩn giống Campylobacter) thường được thực hiện để phát hiện nhiễm H. pylori. Khi kết quả xét nghiệm dương tính, cần bắt đầu liệu pháp ba thuốc gồm hai loại kháng sinh và một loại thuốc làm lành vết loét để giảm nguy cơ tái phát loét trong tương lai. Nội soi thực quản dạ dày tá tràng (OGD) lặp lại thường được thực hiện khi có nguy cơ chảy máu cao hoặc chảy máu tái phát. Tuy nhiên, ở những bệnh nhân ổn định, OGD lặp lại chỉ cần thiết khi có loét dạ dày để tìm bằng chứng về bệnh ác tính tiềm ẩn."
           },
           {
             "type": "subheading",
@@ -5724,7 +6216,19 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Loại 1 (đa vi khuẩn) • Loại 2 (liên cầu khuẩn nhóm A) • Loại 3 (Clostridia - được biết là nguyên nhân gây hoại tử mô do vi khuẩn) • Loại 4 (nấm)"
+            "text": "Loại 1 (đa vi khuẩn)"
+          },
+          {
+            "type": "bullet",
+            "text": "Loại 2 (liên cầu khuẩn nhóm A)"
+          },
+          {
+            "type": "bullet",
+            "text": "Loại 3 (Clostridia - được biết là nguyên nhân gây hoại tử mô do vi khuẩn)"
+          },
+          {
+            "type": "bullet",
+            "text": "Loại 4 (nấm)"
           },
           {
             "type": "paragraph",
@@ -5791,7 +6295,35 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Điều trị bằng thuốc đối kháng dopamine hoặc ngừng đột ngột thuốc chủ vận dopamine Trong vòng 72 giờ • Nhiệt độ >38°C trong hai lần đo • Cứng cơ • Thay đổi trạng thái tinh thần — lú lẫn và/hoặc giảm ý thức • Creatinine kinase tăng gấp bốn lần giới hạn trên bình thường • Rối loạn chức năng thần kinh tự chủ với huyết áp dao động, đổ mồ hôi và tiểu tiện bất thường tiểu không tự chủ • Tăng chuyển hóa (nhịp tim tăng 25% và nhịp tim tăng 50% trở lên) đường cơ sở) • Các nguyên nhân khác, bao gồm các bệnh do độc tố, rối loạn chuyển hóa, nhiễm trùng và thần kinh, là... bị loại trừ"
+            "text": "Điều trị bằng thuốc đối kháng dopamine hoặc ngừng đột ngột thuốc chủ vận dopamine Trong vòng 72 giờ"
+          },
+          {
+            "type": "bullet",
+            "text": "Nhiệt độ >38°C trong hai lần đo"
+          },
+          {
+            "type": "bullet",
+            "text": "Cứng cơ"
+          },
+          {
+            "type": "bullet",
+            "text": "Thay đổi trạng thái tinh thần — lú lẫn và/hoặc giảm ý thức"
+          },
+          {
+            "type": "bullet",
+            "text": "Creatinine kinase tăng gấp bốn lần giới hạn trên bình thường"
+          },
+          {
+            "type": "bullet",
+            "text": "Rối loạn chức năng thần kinh tự chủ với huyết áp dao động, đổ mồ hôi và tiểu tiện bất thường tiểu không tự chủ"
+          },
+          {
+            "type": "bullet",
+            "text": "Tăng chuyển hóa (nhịp tim tăng 25% và nhịp tim tăng 50% trở lên) đường cơ sở)"
+          },
+          {
+            "type": "bullet",
+            "text": "Các nguyên nhân khác, bao gồm các bệnh do độc tố, rối loạn chuyển hóa, nhiễm trùng và thần kinh, là... bị loại trừ"
           },
           {
             "type": "paragraph",
@@ -5916,7 +6448,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Khám lâm sàng : Không có hạch bạch huyết sưng to. Khám tim mạch, bụng và thần kinh không có gì bất thường. Có cảm giác đau lan tỏa quanh cột sống ngực kéo dài xuống vùng thắt lưng trên. Không có thiếu sót thần kinh. Khám trực tràng bình thường. Chụp X-quang ngực cho thấy một nốt vôi hóa ở vùng trên. Hình ảnh X-quang cột sống được thể hiện trong Hình 88.1. Theo dõi: nhiệt độ 37,5°C, nhịp tim 96 nhịp/phút, huyết áp 120/80 mmHg, SaO2 99% trong không khí phòng."
+            "text": "Khám lâm sàng: Không có hạch bạch huyết sưng to. Khám tim mạch, bụng và thần kinh không có gì bất thường. Có cảm giác đau lan tỏa quanh cột sống ngực kéo dài xuống vùng thắt lưng trên. Không có thiếu sót thần kinh. Khám trực tràng bình thường. Chụp X-quang ngực cho thấy một nốt vôi hóa ở vùng trên. Hình ảnh X-quang cột sống được thể hiện trong Hình 88.1. Theo dõi: nhiệt độ 37,5°C, nhịp tim 96 nhịp/phút, huyết áp 120/80 mmHg, SaO2 99% trong không khí phòng."
           },
           {
             "type": "image",
@@ -5954,7 +6486,35 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Đau lưng lần đầu tiên ở độ tuổi dưới 20 hoặc trên 55 • Đau lưng không do cơ học (cứng khớp khi nghỉ ngơi) • Đau lưng vùng ngực • Tiền sử ung thư • Tiền sử hoặc kết quả khám cho thấy suy giảm miễn dịch (ví dụ: nhiễm nấm Candida miệng họng, bạch sản lông miệng, sarcoma Kaposi) • Triệu chứng toàn thân (ví dụ: sụt cân, đổ mồ hôi đêm, sốt, rét run) • Rối loạn thần kinh (ví dụ: rối loạn chức năng ruột và bàng quang, rối loạn cảm giác) (sự phối hợp và khả năng vận động, yếu cơ) • Tổn thương cấu trúc cột sống và đau nhức khu trú nghiêm trọng, đặc biệt là ở vùng ngực. vùng đất"
+            "text": "Đau lưng lần đầu tiên ở độ tuổi dưới 20 hoặc trên 55"
+          },
+          {
+            "type": "bullet",
+            "text": "Đau lưng không do cơ học (cứng khớp khi nghỉ ngơi)"
+          },
+          {
+            "type": "bullet",
+            "text": "Đau lưng vùng ngực"
+          },
+          {
+            "type": "bullet",
+            "text": "Tiền sử ung thư"
+          },
+          {
+            "type": "bullet",
+            "text": "Tiền sử hoặc kết quả khám cho thấy suy giảm miễn dịch (ví dụ: nhiễm nấm Candida miệng họng, bạch sản lông miệng, sarcoma Kaposi)"
+          },
+          {
+            "type": "bullet",
+            "text": "Triệu chứng toàn thân (ví dụ: sụt cân, đổ mồ hôi đêm, sốt, rét run)"
+          },
+          {
+            "type": "bullet",
+            "text": "Rối loạn thần kinh (ví dụ: rối loạn chức năng ruột và bàng quang, rối loạn cảm giác) (sự phối hợp và khả năng vận động, yếu cơ)"
+          },
+          {
+            "type": "bullet",
+            "text": "Tổn thương cấu trúc cột sống và đau nhức khu trú nghiêm trọng, đặc biệt là ở vùng ngực. vùng đất"
           },
           {
             "type": "paragraph",
@@ -6199,7 +6759,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Khám lâm sàng : Bệnh nhân này không bị vàng da. Không có hạch bạch huyết sưng to. Nghe phổi hai bên bằng ống nghe có tiếng ran rít khi hít vào. Khám bụng cho thấy một tĩnh mạch giãn lớn bên phải, không xẹp xuống khi nằm ngửa. Các phần khám còn lại không có gì bất thường. Hình ảnh X-quang ngực được thể hiện trong Hình 92.1. Các chỉ số quan sát: nhiệt độ 37,6°C, nhịp tim 104 nhịp/phút, huyết áp 190/110 mmHg, SpO2 94% trong không khí phòng."
+            "text": "Khám lâm sàng: Bệnh nhân này không bị vàng da. Không có hạch bạch huyết sưng to. Nghe phổi hai bên bằng ống nghe có tiếng ran rít khi hít vào. Khám bụng cho thấy một tĩnh mạch giãn lớn bên phải, không xẹp xuống khi nằm ngửa. Các phần khám còn lại không có gì bất thường. Hình ảnh X-quang ngực được thể hiện trong Hình 92.1. Các chỉ số quan sát: nhiệt độ 37,6°C, nhịp tim 104 nhịp/phút, huyết áp 190/110 mmHg, SpO2 94% trong không khí phòng."
           },
           {
             "type": "subheading",
@@ -6513,7 +7073,15 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Sự xuất hiện của các tổn thương dạng mục tiêu trong bối cảnh phản ứng thuốc là dấu hiệu rất đáng chú ý. cử chỉ của EM. • Hội chứng Stevens-Johnson (SJS) và hoại tử biểu bì nhiễm độc (TEN) là những trường hợp cấp cứu da liễu cần được điều trị kịp thời. • Ngừng tất cả các loại thuốc điều trị có liên quan càng sớm càng tốt."
+            "text": "Sự xuất hiện của các tổn thương dạng mục tiêu trong bối cảnh phản ứng thuốc là dấu hiệu rất đáng chú ý. cử chỉ của EM."
+          },
+          {
+            "type": "bullet",
+            "text": "Hội chứng Stevens-Johnson (SJS) và hoại tử biểu bì nhiễm độc (TEN) là những trường hợp cấp cứu da liễu cần được điều trị kịp thời."
+          },
+          {
+            "type": "bullet",
+            "text": "Ngừng tất cả các loại thuốc điều trị có liên quan càng sớm càng tốt."
           }
         ]
       },
@@ -6568,7 +7136,15 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Khắc phục các yếu tố nguy cơ mạch máu — điều trị chống đông máu cho rung nhĩ và điều trị chống kết tập tiểu cầu sau đột quỵ thiếu máu cục bộ, kiểm soát huyết áp tốt, kiểm soát cholesterol và đường huyết, phẫu thuật bóc tách nội mạc động mạch cảnh trong nếu cần thiết • Hỗ trợ dinh dưỡng • Phục hồi chức năng thần kinh chuyên sâu tại đơn vị đột quỵ với sự hỗ trợ đa ngành — đánh giá khả năng nuốt, phòng ngừa loét do tỳ đè, theo dõi nhiệt độ, phòng ngừa huyết khối tĩnh mạch sâu, trị liệu ngôn ngữ và lời nói, vật lý trị liệu và trị liệu nghề nghiệp"
+            "text": "Khắc phục các yếu tố nguy cơ mạch máu — điều trị chống đông máu cho rung nhĩ và điều trị chống kết tập tiểu cầu sau đột quỵ thiếu máu cục bộ, kiểm soát huyết áp tốt, kiểm soát cholesterol và đường huyết, phẫu thuật bóc tách nội mạc động mạch cảnh trong nếu cần thiết"
+          },
+          {
+            "type": "bullet",
+            "text": "Hỗ trợ dinh dưỡng"
+          },
+          {
+            "type": "bullet",
+            "text": "Phục hồi chức năng thần kinh chuyên sâu tại đơn vị đột quỵ với sự hỗ trợ đa ngành — đánh giá khả năng nuốt, phòng ngừa loét do tỳ đè, theo dõi nhiệt độ, phòng ngừa huyết khối tĩnh mạch sâu, trị liệu ngôn ngữ và lời nói, vật lý trị liệu và trị liệu nghề nghiệp"
           },
           {
             "type": "paragraph",
@@ -6627,7 +7203,27 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Bệnh cơ (tức là không phải rối loạn thần kinh) • Rối loạn khớp thần kinh cơ • Thần kinh ngoại biên • Bệnh rễ thần kinh/tổn thương tủy sống/bệnh tủy sống • Tổn thương ở thân não và/hoặc tiểu não • Tổn thương vỏ não"
+            "text": "Bệnh cơ (tức là không phải rối loạn thần kinh)"
+          },
+          {
+            "type": "bullet",
+            "text": "Rối loạn khớp thần kinh cơ"
+          },
+          {
+            "type": "bullet",
+            "text": "Thần kinh ngoại biên"
+          },
+          {
+            "type": "bullet",
+            "text": "Bệnh rễ thần kinh/tổn thương tủy sống/bệnh tủy sống"
+          },
+          {
+            "type": "bullet",
+            "text": "Tổn thương ở thân não và/hoặc tiểu não"
+          },
+          {
+            "type": "bullet",
+            "text": "Tổn thương vỏ não"
           },
           {
             "type": "paragraph",
@@ -6639,7 +7235,15 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Liệt cứng hai chi dưới (được chứng minh bằng tổn thương thần kinh vận động trên hai bên) (Ron Signs) • Mất cảm giác phân ly ở chi trên (tức là tổn thương tủy sống - đồi thị nhưng cột sống sau vẫn còn nguyên vẹn) • Mất phản xạ chi trên kèm teo cơ bàn tay."
+            "text": "Liệt cứng hai chi dưới (được chứng minh bằng tổn thương thần kinh vận động trên hai bên) (Ron Signs)"
+          },
+          {
+            "type": "bullet",
+            "text": "Mất cảm giác phân ly ở chi trên (tức là tổn thương tủy sống - đồi thị nhưng cột sống sau vẫn còn nguyên vẹn)"
+          },
+          {
+            "type": "bullet",
+            "text": "Mất phản xạ chi trên kèm teo cơ bàn tay."
           },
           {
             "type": "paragraph",
@@ -6708,7 +7312,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Khám lâm sàng : Người đàn ông thở nhanh rõ rệt và có vẻ mất phương hướng về thời gian và không gian. Không có phát ban hoặc dấu hiệu kích thích màng não. Ông ta sờ thấy nóng, mạch nhanh và đều nhưng có tính chất đập mạnh. Khi nghe phổi, có tiếng thở phế quản và tiếng ran thô ở vùng giữa và dưới bên phải phía sau. Các phần khám tim mạch, bụng và thần kinh còn lại đều bình thường. Hình ảnh chụp X-quang ngực được thể hiện trong Hình 99.1. Các chỉ số quan sát: nhiệt độ 40°C, nhịp tim 130 nhịp/phút, huyết áp 108/55 mmHg, nhịp thở 32 lần/phút, SaO2 90% trong không khí phòng."
+            "text": "Khám lâm sàng: Người đàn ông thở nhanh rõ rệt và có vẻ mất phương hướng về thời gian và không gian. Không có phát ban hoặc dấu hiệu kích thích màng não. Ông ta sờ thấy nóng, mạch nhanh và đều nhưng có tính chất đập mạnh. Khi nghe phổi, có tiếng thở phế quản và tiếng ran thô ở vùng giữa và dưới bên phải phía sau. Các phần khám tim mạch, bụng và thần kinh còn lại đều bình thường. Hình ảnh chụp X-quang ngực được thể hiện trong Hình 99.1. Các chỉ số quan sát: nhiệt độ 40°C, nhịp tim 130 nhịp/phút, huyết áp 108/55 mmHg, nhịp thở 32 lần/phút, SaO2 90% trong không khí phòng."
           },
           {
             "type": "subheading",
@@ -6758,7 +7362,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Bệnh nhân này có các triệu chứng điển hình của sốt kèm theo các biểu hiện ngoài phổi như đau đầu, đau cơ và tiêu chảy phân lỏng. Xét nghiệm máu cũng cho thấy men gan tăng cao và tổn thương thận cấp tính. Mặc dù tất cả các đặc điểm này có thể phù hợp với viêm phổi nặng dẫn đến tổn thương hoặc suy đa cơ quan, nhưng cần nghi ngờ viêm phổi không điển hình. Viêm phổi không điển hình không phải là một hội chứng lâm sàng riêng biệt. Hầu hết, nếu không phải tất cả, các trường hợp viêm phổi không điển hình đều có các triệu chứng viêm phổi điển hình (sốt, ho có đờm và khó thở), vì vậy rất khó phân biệt trên lâm sàng. Viêm phổi không điển hình là thuật ngữ được sử dụng để mô tả viêm phổi do (i) Mycoplasma pneumoniae, (ii) Chlamydophila pneumoniae, (iii ) Chlamydophila psittaci, (iv) Coxiella burnetii, (v) Legionella spp., hoặc (vi) Francisella tularensi gây ra ."
+            "text": "Bệnh nhân này có các triệu chứng điển hình của sốt kèm theo các biểu hiện ngoài phổi như đau đầu, đau cơ và tiêu chảy phân lỏng. Xét nghiệm máu cũng cho thấy men gan tăng cao và tổn thương thận cấp tính. Mặc dù tất cả các đặc điểm này có thể phù hợp với viêm phổi nặng dẫn đến tổn thương hoặc suy đa cơ quan, nhưng cần nghi ngờ viêm phổi không điển hình. Viêm phổi không điển hình không phải là một hội chứng lâm sàng riêng biệt. Hầu hết, nếu không phải tất cả, các trường hợp viêm phổi không điển hình đều có các triệu chứng viêm phổi điển hình (sốt, ho có đờm và khó thở), vì vậy rất khó phân biệt trên lâm sàng. Viêm phổi không điển hình là thuật ngữ được sử dụng để mô tả viêm phổi do (i) Mycoplasma pneumoniae, (ii) Chlamydophila pneumoniae, (iii ) Chlamydophila psittaci, (iv) Coxiella burnetii, (v) Legionella spp., hoặc (vi) Francisella tularensi gây ra."
           },
           {
             "type": "paragraph",
@@ -6766,7 +7370,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Trong trường hợp này, dựa trên lịch sử du lịch và tiền sử mắc bệnh tương tự của vợ ông, có lý do để nghi ngờ ông mắc bệnh Legionnaire . Vi khuẩn Legionella spp. là một nhóm vi khuẩn hình que gram âm, sống ký sinh bắt buộc hoặc tùy ý trong tế bào. Sự lây truyền thường xảy ra qua đường hít phải các giọt bắn chứa vi khuẩn. Khoảng một nửa số ca bệnh có liên quan đến du lịch, và hầu hết các trường hợp ở Anh xảy ra chủ yếu vào tháng 8 và tháng 10 hàng năm do sự kết hợp của các yếu tố môi trường và hành vi của con người trong những tháng hè. Vi khuẩn Legionella phát triển mạnh trong nước ấm vào mùa hè, và trong thời gian này thường có sự gia tăng sử dụng tháp làm mát và máy điều hòa không khí, do đó sự lây truyền diễn ra thường xuyên hơn. Nhiễm trùng Legionella có hai dạng lâm sàng đặc trưng. Nó có thể gây ra bệnh tiến triển nhanh và thường gặp hơn ở những bệnh nhân nguy kịch. Nó cũng có thể gây ra một bệnh nhẹ tự khỏi được gọi là \"sốt Pontiac\". Dạng bệnh Legionella nặng hơn thường có thể dẫn đến các biểu hiện ở đường tiêu hóa, tim mạch và hệ thần kinh trung ương, mặc dù các vi sinh vật không điển hình khác như C. psittaci, C. burnetiid và M. pneumoniae cũng có các biểu hiện ngoài phổi đặc trưng."
+            "text": "Trong trường hợp này, dựa trên lịch sử du lịch và tiền sử mắc bệnh tương tự của vợ ông, có lý do để nghi ngờ ông mắc bệnh Legionnaire. Vi khuẩn Legionella spp. là một nhóm vi khuẩn hình que gram âm, sống ký sinh bắt buộc hoặc tùy ý trong tế bào. Sự lây truyền thường xảy ra qua đường hít phải các giọt bắn chứa vi khuẩn. Khoảng một nửa số ca bệnh có liên quan đến du lịch, và hầu hết các trường hợp ở Anh xảy ra chủ yếu vào tháng 8 và tháng 10 hàng năm do sự kết hợp của các yếu tố môi trường và hành vi của con người trong những tháng hè. Vi khuẩn Legionella phát triển mạnh trong nước ấm vào mùa hè, và trong thời gian này thường có sự gia tăng sử dụng tháp làm mát và máy điều hòa không khí, do đó sự lây truyền diễn ra thường xuyên hơn. Nhiễm trùng Legionella có hai dạng lâm sàng đặc trưng. Nó có thể gây ra bệnh tiến triển nhanh và thường gặp hơn ở những bệnh nhân nguy kịch. Nó cũng có thể gây ra một bệnh nhẹ tự khỏi được gọi là \"sốt Pontiac\". Dạng bệnh Legionella nặng hơn thường có thể dẫn đến các biểu hiện ở đường tiêu hóa, tim mạch và hệ thần kinh trung ương, mặc dù các vi sinh vật không điển hình khác như C. psittaci, C. burnetiid và M. pneumoniae cũng có các biểu hiện ngoài phổi đặc trưng."
           },
           {
             "type": "paragraph",
@@ -6821,7 +7425,23 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Tăng sản xuất ADH vùng dưới đồi (chấn thương sọ não, nhiễm trùng, chèn ép khoang não) tổn thương mủ) • Thuốc—thuốc lợi tiểu (gây thiếu hụt natri), chlorpropamide, carbamazepine, thuốc chống viêm không steroid, thuốc chống trầm cảm ba vòng, thuốc ức chế tái hấp thu serotonin chọn lọc (SSRIs), thuốc chống loạn thần điển hình, thuốc ức chế monoamine oxidase, thuốc hóa trị liệu • Bệnh phổi (ung thư, viêm phổi) • Sử dụng ADH ngoại sinh • Vô căn"
+            "text": "Tăng sản xuất ADH vùng dưới đồi (chấn thương sọ não, nhiễm trùng, chèn ép khoang não) tổn thương mủ)"
+          },
+          {
+            "type": "bullet",
+            "text": "Thuốc—thuốc lợi tiểu (gây thiếu hụt natri), chlorpropamide, carbamazepine, thuốc chống viêm không steroid, thuốc chống trầm cảm ba vòng, thuốc ức chế tái hấp thu serotonin chọn lọc (SSRIs), thuốc chống loạn thần điển hình, thuốc ức chế monoamine oxidase, thuốc hóa trị liệu"
+          },
+          {
+            "type": "bullet",
+            "text": "Bệnh phổi (ung thư, viêm phổi)"
+          },
+          {
+            "type": "bullet",
+            "text": "Sử dụng ADH ngoại sinh"
+          },
+          {
+            "type": "bullet",
+            "text": "Vô căn"
           },
           {
             "type": "paragraph",

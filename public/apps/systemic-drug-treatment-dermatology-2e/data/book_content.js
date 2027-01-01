@@ -27,11 +27,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Vảy nến nặng lan tỏa không kiểm soát được bằng điều trị tại chỗ hoặc"
-          },
-          {
-            "type": "paragraph",
-            "text": "quang trị liệu."
+            "text": "Vảy nến nặng lan tỏa không kiểm soát được bằng điều trị tại chỗ hoặc quang trị liệu."
           },
           {
             "type": "bullet",
@@ -195,11 +191,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Chuyển hóa ciclosporin: có thể bị ức chế bởi acitretin do cả hai thuốc"
-          },
-          {
-            "type": "paragraph",
-            "text": "đều chuyển hóa qua cùng hệ cytochrome P450, dẫn đến nguy cơ ngộ độc ciclosporin."
+            "text": "Chuyển hóa ciclosporin: có thể bị ức chế bởi acitretin do cả hai thuốc đều chuyển hóa qua cùng hệ cytochrome P450, dẫn đến nguy cơ ngộ độc ciclosporin."
           },
           {
             "type": "bullet",
@@ -207,35 +199,19 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Methotrexate và acitretin: đã được dùng thành công dưới dạng liệu pháp phối hợp"
-          },
-          {
-            "type": "paragraph",
-            "text": "ở những bệnh nhân thất bại với mọi phương pháp điều trị vảy nến khác. Tuy nhiên, độc tính gan nặng đã được báo cáo, nên bắt buộc theo dõi chặt chẽ. Vì bản thân methotrexate gây độc tính gan nên chưa rõ acitretin có vai trò gì trong độc tính gan hay không."
+            "text": "Methotrexate và acitretin: đã được dùng thành công dưới dạng liệu pháp phối hợp ở những bệnh nhân thất bại với mọi phương pháp điều trị vảy nến khác. Tuy nhiên, độc tính gan nặng đã được báo cáo, nên bắt buộc theo dõi chặt chẽ. Vì bản thân methotrexate gây độc tính gan nên chưa rõ acitretin có vai trò gì trong độc tính gan hay không."
           },
           {
             "type": "bullet",
-            "text": "Thuốc tránh thai đường uống: có tác dụng cộng hợp làm tăng triglycerid và"
-          },
-          {
-            "type": "paragraph",
-            "text": "cholesterol huyết thanh nhưng không ảnh hưởng đến tác dụng ức chế rụng trứng của thuốc tránh thai kết hợp."
+            "text": "Thuốc tránh thai đường uống: có tác dụng cộng hợp làm tăng triglycerid và cholesterol huyết thanh nhưng không ảnh hưởng đến tác dụng ức chế rụng trứng của thuốc tránh thai kết hợp."
           },
           {
             "type": "bullet",
-            "text": "Phenytoin: gắn kết protein bị giảm bởi acitretin nhưng ý nghĩa lâm sàng"
-          },
-          {
-            "type": "paragraph",
-            "text": "chưa được biết rõ."
+            "text": "Phenytoin: gắn kết protein bị giảm bởi acitretin nhưng ý nghĩa lâm sàng chưa được biết rõ."
           },
           {
             "type": "bullet",
-            "text": "Tetracycline: nên tránh trong khi điều trị acitretin vì cả hai thuốc đều có thể"
-          },
-          {
-            "type": "paragraph",
-            "text": "gây tăng áp lực nội sọ lành tính; nguy cơ có thể tăng khi dùng đồng thời."
+            "text": "Tetracycline: nên tránh trong khi điều trị acitretin vì cả hai thuốc đều có thể gây tăng áp lực nội sọ lành tính; nguy cơ có thể tăng khi dùng đồng thời."
           },
           {
             "type": "bullet",
@@ -247,47 +223,27 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Rượu: thúc đẩy quá trình este hóa acitretin thành etretinate (‘chuyển hóa ngược’),"
-          },
-          {
-            "type": "paragraph",
-            "text": "chất được thải trừ chậm hơn nhiều. Điều này có thể kéo dài nguy cơ gây quái thai ở phụ nữ trong độ tuổi sinh đẻ. + Tác dụng có hại & cách xử trí"
+            "text": "Rượu: thúc đẩy quá trình este hóa acitretin thành etretinate (‘chuyển hóa ngược’), chất được thải trừ chậm hơn nhiều. Điều này có thể kéo dài nguy cơ gây quái thai ở phụ nữ trong độ tuổi sinh đẻ. + Tác dụng có hại & cách xử trí"
           },
           {
             "type": "bullet",
-            "text": "Tính gây quái thai là vấn đề chính của mọi retinoid toàn thân. Cả hai dạng"
-          },
-          {
-            "type": "paragraph",
-            "text": "retinol tự nhiên liều cao (nhưng không phải tiền chất betacarotene) và các retinoid tổng hợp đều gây quái thai mạnh. Tác dụng gây quái thai gồm dị tật tim, tật đầu nhỏ, tật nứt đốt sống và dị tật chi. Phụ nữ có khả năng mang thai và mong muốn có con không nên dùng acitretin do thời gian bán thải dài. Acitretin"
+            "text": "Tính gây quái thai là vấn đề chính của mọi retinoid toàn thân. Cả hai dạng retinol tự nhiên liều cao (nhưng không phải tiền chất betacarotene) và các retinoid tổng hợp đều gây quái thai mạnh. Tác dụng gây quái thai gồm dị tật tim, tật đầu nhỏ, tật nứt đốt sống và dị tật chi. Phụ nữ có khả năng mang thai và mong muốn có con không nên dùng acitretin do thời gian bán thải dài. Acitretin"
           },
           {
             "type": "bullet",
-            "text": "Tăng lipid máu là mối lo ngại khi điều trị dài hạn. Triglycerid và cholesterol"
-          },
-          {
-            "type": "paragraph",
-            "text": "tăng trong quá trình điều trị acitretin ở khoảng 30% bệnh nhân, kèm tăng tỷ lệ lipoprotein tỷ trọng thấp trên lipoprotein tỷ trọng cao (chỉ số sinh xơ vữa). Điều này đặc biệt xảy ra ở bệnh nhân có các yếu tố nguy cơ tăng lipid máu, như uống rượu quá mức, đái tháo đường, béo phì hoặc tiền sử gia đình tăng lipid máu. Mức tăng liên quan đến liều và có thể xử trí bằng kiểm soát chế độ ăn, giảm liều hoặc dùng thuốc hạ lipid máu trong một số trường hợp. Nếu không duy trì được cholesterol dưới 8,5 mmol/L và triglycerid dưới 3,0 mmol/L, nên ngừng điều trị."
+            "text": "Tăng lipid máu là mối lo ngại khi điều trị dài hạn. Triglycerid và cholesterol tăng trong quá trình điều trị acitretin ở khoảng 30% bệnh nhân, kèm tăng tỷ lệ lipoprotein tỷ trọng thấp trên lipoprotein tỷ trọng cao (chỉ số sinh xơ vữa). Điều này đặc biệt xảy ra ở bệnh nhân có các yếu tố nguy cơ tăng lipid máu, như uống rượu quá mức, đái tháo đường, béo phì hoặc tiền sử gia đình tăng lipid máu. Mức tăng liên quan đến liều và có thể xử trí bằng kiểm soát chế độ ăn, giảm liều hoặc dùng thuốc hạ lipid máu trong một số trường hợp. Nếu không duy trì được cholesterol dưới 8,5 mmol/L và triglycerid dưới 3,0 mmol/L, nên ngừng điều trị."
           },
           {
             "type": "bullet",
-            "text": "Viêm gan: tăng nhẹ thoáng qua men gan thường gặp nhưng viêm gan cấp và vàng da"
-          },
-          {
-            "type": "paragraph",
-            "text": "hiếm gặp. Tăng men gan trên 2–3 lần giới hạn trên của mức bình thường cần ngừng điều trị. Nếu men gan tăng dưới 2 lần giới hạn trên của mức bình thường, có thể theo dõi thường xuyên hơn, ví dụ mỗi 2 tuần."
+            "text": "Viêm gan: tăng nhẹ thoáng qua men gan thường gặp nhưng viêm gan cấp và vàng da hiếm gặp. Tăng men gan trên 2–3 lần giới hạn trên của mức bình thường cần ngừng điều trị. Nếu men gan tăng dưới 2 lần giới hạn trên của mức bình thường, có thể theo dõi thường xuyên hơn, ví dụ mỗi 2 tuần."
           },
           {
             "type": "bullet",
-            "text": "Da niêm mạc: do thường gặp khô hoặc trợt da và niêm mạc, nên dùng thường quy"
-          },
-          {
-            "type": "paragraph",
-            "text": "chất làm mềm da tại chỗ và sáp dưỡng môi. Cũng có thể thấy bong vảy, khô, mỏng da và hồng ban, đặc biệt ở mặt và lòng bàn tay bàn chân. Các biểu hiện da hiếm hơn gồm da mỏng manh/dễ vỡ, tăng nhạy cảm ánh sáng và phát triển mô hạt quá mức. Đôi khi có thể chảy máu cam. Có thể bôi petrolatum vào lỗ mũi để giảm khô."
+            "text": "Da niêm mạc: do thường gặp khô hoặc trợt da và niêm mạc, nên dùng thường quy chất làm mềm da tại chỗ và sáp dưỡng môi. Cũng có thể thấy bong vảy, khô, mỏng da và hồng ban, đặc biệt ở mặt và lòng bàn tay bàn chân. Các biểu hiện da hiếm hơn gồm da mỏng manh/dễ vỡ, tăng nhạy cảm ánh sáng và phát triển mô hạt quá mức. Đôi khi có thể chảy máu cam. Có thể bôi petrolatum vào lỗ mũi để giảm khô."
           },
           {
             "type": "bullet",
-            "text": "Rụng tóc phụ thuộc liều và xảy ra ở tới 75% bệnh nhân dùng"
+            "text": "Rụng tóc phụ thuộc liều và xảy ra ở tới 75% bệnh nhân dùng acitretin, nhưng chỉ một số ít bị nặng. Rụng tóc giảm dần theo thời gian và thường hồi phục trong vòng 6 tháng sau khi ngừng thuốc. Tóc xoăn đã được báo cáo là một tác dụng hiếm gặp."
           }
         ]
       },
@@ -297,32 +253,16 @@ window.BOOK_CHAPTERS = [
         "title": "acitretin, nhưng chỉ một số ít bị nặng",
         "blocks": [
           {
-            "type": "paragraph",
-            "text": "acitretin, nhưng chỉ một số ít bị nặng. Rụng tóc giảm dần theo thời gian và thường hồi phục trong vòng 6 tháng sau khi ngừng thuốc. Tóc xoăn đã được báo cáo là một tác dụng hiếm gặp."
+            "type": "bullet",
+            "text": "Tác dụng có hại ở mắt gồm đau mắt và giảm dung nạp kính áp tròng, có thể giảm nhẹ bằng thuốc nhỏ mắt (‘nước mắt nhân tạo’). Giảm thị lực ban đêm đôi khi được báo cáo."
           },
           {
             "type": "bullet",
-            "text": "Tác dụng có hại ở mắt gồm đau mắt và giảm dung nạp kính áp tròng, có thể giảm nhẹ"
-          },
-          {
-            "type": "paragraph",
-            "text": "bằng thuốc nhỏ mắt (‘nước mắt nhân tạo’). Giảm thị lực ban đêm đôi khi được báo cáo."
+            "text": "Tác dụng có hại cơ xương khớp gồm đau khớp và đau cơ, thường nhẹ nhưng có thể làm giảm khả năng gắng sức. Điều trị dài hạn (>2 năm) bằng retinoid thế hệ hai liên quan đến tăng nguy cơ vôi hóa gân và dây chằng ngoài cột sống, đặc biệt ở cổ chân, khung chậu và gối, cùng các thay đổi giống bệnh tăng sinh xương lan tỏa nguyên phát ở cột sống. Tuy nhiên, điều này không tương quan rõ với liều hay thời gian dùng. Do đó không cần chụp X-quang theo dõi thường quy ở bệnh nhân không triệu chứng, nhưng có thể chỉ định X-quang khu trú khi đau cơ xương không điển hình."
           },
           {
             "type": "bullet",
-            "text": "Tác dụng có hại cơ xương khớp gồm đau khớp và đau cơ, thường nhẹ nhưng có thể làm"
-          },
-          {
-            "type": "paragraph",
-            "text": "giảm khả năng gắng sức. Điều trị dài hạn (>2 năm) bằng retinoid thế hệ hai liên quan đến tăng nguy cơ vôi hóa gân và dây chằng ngoài cột sống, đặc biệt ở cổ chân, khung chậu và gối, cùng các thay đổi giống bệnh tăng sinh xương lan tỏa nguyên phát ở cột sống. Tuy nhiên, điều này không tương quan rõ với liều hay thời gian dùng. Do đó không cần chụp X-quang theo dõi thường quy ở bệnh nhân không triệu chứng, nhưng có thể chỉ định X-quang khu trú khi đau cơ xương không điển hình."
-          },
-          {
-            "type": "bullet",
-            "text": "Đóng sụn tiếp hợp sớm có thể xảy ra ở trẻ em. Do ảnh hưởng của"
-          },
-          {
-            "type": "paragraph",
-            "text": "retinoid lên sụn tăng trưởng, có nguy cơ tiềm tàng làm giảm tăng trưởng. Tuy nhiên, nên theo dõi tăng trưởng định kỳ ở trẻ em điều trị bằng acitretin."
+            "text": "Đóng sụn tiếp hợp sớm có thể xảy ra ở trẻ em. Do ảnh hưởng của retinoid lên sụn tăng trưởng, có nguy cơ tiềm tàng làm giảm tăng trưởng. Tuy nhiên, nên theo dõi tăng trưởng định kỳ ở trẻ em điều trị bằng acitretin."
           },
           {
             "type": "bullet",
@@ -334,11 +274,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Toàn thân: các triệu chứng không đặc hiệu như buồn nôn, khó chịu hoặc vã mồ hôi có thể"
-          },
-          {
-            "type": "paragraph",
-            "text": "đôi khi xảy ra. + Sử dụng trong các tình huống đặc biệt Thai kỳ (Phân loại X của FDA) Acitretin chống chỉ định tuyệt đối trong thai kỳ và phụ nữ không được mang thai trong ít nhất 3 năm sau khi ngừng điều trị. Thời gian này được khuyến cáo bởi hiệp hội bác sĩ da liễu anh, FDA và BNF khuyến cáo khoảng thời gian 3 năm. Phải loại trừ mang thai trước khi bắt đầu điều trị. Phụ nữ trong độ tuổi sinh đẻ phải có xét nghiệm thai âm tính không quá 2 tuần trước khi bắt đầu acitretin."
+            "text": "Toàn thân: các triệu chứng không đặc hiệu như buồn nôn, khó chịu hoặc vã mồ hôi có thể đôi khi xảy ra. + Sử dụng trong các tình huống đặc biệt Thai kỳ (Phân loại X của FDA) Acitretin chống chỉ định tuyệt đối trong thai kỳ và phụ nữ không được mang thai trong ít nhất 3 năm sau khi ngừng điều trị. Thời gian này được khuyến cáo bởi hiệp hội bác sĩ da liễu anh, FDA và BNF khuyến cáo khoảng thời gian 3 năm. Phải loại trừ mang thai trước khi bắt đầu điều trị. Phụ nữ trong độ tuổi sinh đẻ phải có xét nghiệm thai âm tính không quá 2 tuần trước khi bắt đầu acitretin."
           },
           {
             "type": "paragraph",
@@ -522,11 +458,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Bệnh nhân đã dùng nhiều đợt kháng sinh uống và/hoặc bôi nối tiếp"
-          },
-          {
-            "type": "paragraph",
-            "text": "kéo dài."
+            "text": "Bệnh nhân đã dùng nhiều đợt kháng sinh uống và/hoặc bôi nối tiếp kéo dài."
           },
           {
             "type": "bullet",
@@ -534,11 +466,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Bệnh nhân tái phát sau đáp ứng ban đầu dù vẫn"
-          },
-          {
-            "type": "paragraph",
-            "text": "tiếp tục điều trị."
+            "text": "Bệnh nhân tái phát sau đáp ứng ban đầu dù vẫn tiếp tục điều trị."
           }
         ]
       },
@@ -585,27 +513,15 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Dùng các liệu pháp không kháng sinh: isotretinoin uống, liệu pháp hormone,"
-          },
-          {
-            "type": "paragraph",
-            "text": "liệu pháp tại chỗ không kháng sinh. + Theo dõi"
+            "text": "Dùng các liệu pháp không kháng sinh: isotretinoin uống, liệu pháp hormone, liệu pháp tại chỗ không kháng sinh. + Theo dõi"
           },
           {
             "type": "bullet",
-            "text": "Không cần theo dõi thường quy trước hoặc trong khi điều trị mụn trứng cá bằng"
-          },
-          {
-            "type": "paragraph",
-            "text": "kháng sinh đường uống."
+            "text": "Không cần theo dõi thường quy trước hoặc trong khi điều trị mụn trứng cá bằng kháng sinh đường uống."
           },
           {
             "type": "bullet",
-            "text": "Thăm dò cận lâm sàng ban đầu và theo dõi mỗi 3 tháng về độc tính trên gan"
-          },
-          {
-            "type": "paragraph",
-            "text": "và lupus (ANA và xét nghiệm chức năng gan) được khuyến nghị cho bệnh nhân dùng minocycline. + Chống chỉ định"
+            "text": "Thăm dò cận lâm sàng ban đầu và theo dõi mỗi 3 tháng về độc tính trên gan và lupus (ANA và xét nghiệm chức năng gan) được khuyến nghị cho bệnh nhân dùng minocycline. + Chống chỉ định"
           },
           {
             "type": "bullet",
@@ -629,11 +545,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Kéo dài khoảng QT và phối hợp với các thuốc có thể gây"
-          },
-          {
-            "type": "paragraph",
-            "text": "kéo dài khoảng QT (nguy cơ rối loạn nhịp thất)."
+            "text": "Kéo dài khoảng QT và phối hợp với các thuốc có thể gây kéo dài khoảng QT (nguy cơ rối loạn nhịp thất)."
           },
           {
             "type": "bullet",
@@ -641,11 +553,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Suy gan nặng, tiền sử viêm gan do macrolide,"
-          },
-          {
-            "type": "paragraph",
-            "text": "ứ mật."
+            "text": "Suy gan nặng, tiền sử viêm gan do macrolide, ứ mật."
           },
           {
             "type": "bullet",
@@ -677,11 +585,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Suy thận (giảm liều, cân nhắc định lượng nồng độ thuốc huyết thanh khi điều"
-          },
-          {
-            "type": "paragraph",
-            "text": "trị dài hạn – xem Liệu pháp toàn thân & Bệnh thận)."
+            "text": "Suy thận (giảm liều, cân nhắc định lượng nồng độ thuốc huyết thanh khi điều trị dài hạn – xem Liệu pháp toàn thân & Bệnh thận)."
           },
           {
             "type": "bullet",
@@ -689,11 +593,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Bệnh nhược cơ, do nguy cơ tăng cường phong bế"
-          },
-          {
-            "type": "paragraph",
-            "text": "thần kinh cơ."
+            "text": "Bệnh nhược cơ, do nguy cơ tăng cường phong bế thần kinh cơ."
           },
           {
             "type": "bullet",
@@ -721,19 +621,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Retinoid đường uống, do có thể tăng nguy cơ tăng áp lực nội sọ"
-          },
-          {
-            "type": "paragraph",
-            "text": "lành tính (xem Isotretinoin)."
+            "text": "Retinoid đường uống, do có thể tăng nguy cơ tăng áp lực nội sọ lành tính (xem Isotretinoin)."
           },
           {
             "type": "bullet",
-            "text": "Penicillin, vì tác dụng diệt khuẩn của penicillin có thể giảm do"
-          },
-          {
-            "type": "paragraph",
-            "text": "đối kháng dược lực học."
+            "text": "Penicillin, vì tác dụng diệt khuẩn của penicillin có thể giảm do đối kháng dược lực học."
           },
           {
             "type": "paragraph",
@@ -745,43 +637,23 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Thuốc chống đông đường uống: tetracycline có thể tăng tác dụng chống đông do"
-          },
-          {
-            "type": "paragraph",
-            "text": "giảm hoạt tính prothrombin."
+            "text": "Thuốc chống đông đường uống: tetracycline có thể tăng tác dụng chống đông do giảm hoạt tính prothrombin."
           },
           {
             "type": "bullet",
-            "text": "Muối calci, sắt, stronti, bismuth, nhôm, kẽm, magnesi,"
-          },
-          {
-            "type": "paragraph",
-            "text": "thuốc kháng acid và quinapril (chứa magnesi) có thể giảm hấp thu tetracycline và làm giảm hiệu quả."
+            "text": "Muối calci, sắt, stronti, bismuth, nhôm, kẽm, magnesi, thuốc kháng acid và quinapril (chứa magnesi) có thể giảm hấp thu tetracycline và làm giảm hiệu quả."
           },
           {
             "type": "bullet",
-            "text": "Thuốc tránh thai đường uống (OCP): có thể giảm ngắn hạn"
-          },
-          {
-            "type": "paragraph",
-            "text": "hiệu quả tránh thai của thuốc chứa oestrogen do thay đổi hệ vi khuẩn đường ruột."
+            "text": "Thuốc tránh thai đường uống (OCP): có thể giảm ngắn hạn hiệu quả tránh thai của thuốc chứa oestrogen do thay đổi hệ vi khuẩn đường ruột."
           },
           {
             "type": "bullet",
-            "text": "Thuốc hạ đường huyết đường uống: tác dụng hạ đường huyết của sulphonylurea"
-          },
-          {
-            "type": "paragraph",
-            "text": "có thể tăng lên."
+            "text": "Thuốc hạ đường huyết đường uống: tác dụng hạ đường huyết của sulphonylurea có thể tăng lên."
           },
           {
             "type": "bullet",
-            "text": "Ciclosporin (cyclosporine) và methotrexate, do có thể tăng"
-          },
-          {
-            "type": "paragraph",
-            "text": "độc tính."
+            "text": "Ciclosporin (cyclosporine) và methotrexate, do có thể tăng độc tính."
           },
           {
             "type": "bullet",
@@ -797,19 +669,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Cisapride (đã ngừng lưu hành tại Anh và Mỹ), do nguy cơ"
-          },
-          {
-            "type": "paragraph",
-            "text": "rối loạn nhịp thất."
+            "text": "Cisapride (đã ngừng lưu hành tại Anh và Mỹ), do nguy cơ rối loạn nhịp thất."
           },
           {
             "type": "bullet",
-            "text": "Alkaloid nấm cựa gà (dùng ngoài chỉ định trị đau đầu), do tăng nguy cơ"
-          },
-          {
-            "type": "paragraph",
-            "text": "ngộ độc nấm cựa gà."
+            "text": "Alkaloid nấm cựa gà (dùng ngoài chỉ định trị đau đầu), do tăng nguy cơ ngộ độc nấm cựa gà."
           },
           {
             "type": "bullet",
@@ -825,11 +689,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Atorvastatin và pravastatin: nên dùng liều thấp hơn và theo dõi"
-          },
-          {
-            "type": "paragraph",
-            "text": "cẩn thận các dấu hiệu bệnh cơ ở bệnh nhân. Các statin khác không chuyển hóa qua CYP3A4 (rosuvastatin, fluvastatin) có thể ít nguy cơ bệnh cơ hơn."
+            "text": "Atorvastatin và pravastatin: nên dùng liều thấp hơn và theo dõi cẩn thận các dấu hiệu bệnh cơ ở bệnh nhân. Các statin khác không chuyển hóa qua CYP3A4 (rosuvastatin, fluvastatin) có thể ít nguy cơ bệnh cơ hơn."
           },
           {
             "type": "bullet",
@@ -841,11 +701,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Thuốc chống đông coumarin (vd. warfarin), do tăng tác dụng"
-          },
-          {
-            "type": "paragraph",
-            "text": "chống đông."
+            "text": "Thuốc chống đông coumarin (vd. warfarin), do tăng tác dụng chống đông."
           },
           {
             "type": "bullet",
@@ -853,27 +709,15 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "OCP: có thể suy giảm ngắn hạn hiệu quả tránh thai của"
-          },
-          {
-            "type": "paragraph",
-            "text": "thuốc chứa oestrogen do thay đổi hệ vi khuẩn đường ruột."
+            "text": "OCP: có thể suy giảm ngắn hạn hiệu quả tránh thai của thuốc chứa oestrogen do thay đổi hệ vi khuẩn đường ruột."
           },
           {
             "type": "bullet",
-            "text": "Thuốc chống co giật (phenytoin, carbamazepine, clozapine và acid valproic),"
-          },
-          {
-            "type": "paragraph",
-            "text": "do giảm độ thanh thải chuyển hóa và tăng nồng độ huyết tương."
+            "text": "Thuốc chống co giật (phenytoin, carbamazepine, clozapine và acid valproic), do giảm độ thanh thải chuyển hóa và tăng nồng độ huyết tương."
           },
           {
             "type": "bullet",
-            "text": "Theophylline, do tăng nồng độ theophylline huyết tương, có thể gây"
-          },
-          {
-            "type": "paragraph",
-            "text": "buồn nôn, nôn và co giật."
+            "text": "Theophylline, do tăng nồng độ theophylline huyết tương, có thể gây buồn nôn, nôn và co giật."
           },
           {
             "type": "bullet",
@@ -892,11 +736,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Thuốc gây độc tế bào (methotrexate, mercaptopurine, azathioprine), do"
-          },
-          {
-            "type": "paragraph",
-            "text": "tăng nguy cơ độc tính tủy xương."
+            "text": "Thuốc gây độc tế bào (methotrexate, mercaptopurine, azathioprine), do tăng nguy cơ độc tính tủy xương."
           },
           {
             "type": "paragraph",
@@ -928,11 +768,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Phenytoin, lamivudine, zidovudin, digoxin, procainamide, do tăng"
-          },
-          {
-            "type": "paragraph",
-            "text": "nồng độ huyết tương và nguy cơ độc tính."
+            "text": "Phenytoin, lamivudine, zidovudin, digoxin, procainamide, do tăng nồng độ huyết tương và nguy cơ độc tính."
           },
           {
             "type": "paragraph",
@@ -940,27 +776,15 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Tiêu hóa: buồn nôn, đau quặn bụng và tiêu chảy có thể gặp với mọi"
-          },
-          {
-            "type": "paragraph",
-            "text": "kháng sinh trị mụn trứng cá nhưng đặc biệt thường gặp với erythromycin do làm tăng nhu động dạ dày-tá tràng. Triệu chứng có thể đáp ứng khi chia nhỏ liều hoặc dùng co-phenotrope không thường xuyên (Lomotil®, hỗn hợp 2.5 mg diphenoxylate hydrochloride và 25 µg atropine sulfate). Điều trị bằng chế phẩm sinh học (như Pro-Symbioflor®, hỗn dịch chứa Escherichia coli và E. faecalis) có thể giúp điều hòa hệ vi khuẩn đường ruột. Khó chịu thượng vị thường gặp với doxycycline và có thể cải thiện khi uống sau ăn (có thể làm giảm hấp thu đến 20%)."
+            "text": "Tiêu hóa: buồn nôn, đau quặn bụng và tiêu chảy có thể gặp với mọi kháng sinh trị mụn trứng cá nhưng đặc biệt thường gặp với erythromycin do làm tăng nhu động dạ dày-tá tràng. Triệu chứng có thể đáp ứng khi chia nhỏ liều hoặc dùng co-phenotrope không thường xuyên (Lomotil®, hỗn hợp 2.5 mg diphenoxylate hydrochloride và 25 µg atropine sulfate). Điều trị bằng chế phẩm sinh học (như Pro-Symbioflor®, hỗn dịch chứa Escherichia coli và E. faecalis) có thể giúp điều hòa hệ vi khuẩn đường ruột. Khó chịu thượng vị thường gặp với doxycycline và có thể cải thiện khi uống sau ăn (có thể làm giảm hấp thu đến 20%)."
           },
           {
             "type": "bullet",
-            "text": "Nhiễm nấm candida âm đạo là tác dụng phụ thường gặp. Có sẵn thuốc"
-          },
-          {
-            "type": "paragraph",
-            "text": "điều trị hiệu quả không cần kê đơn."
+            "text": "Nhiễm nấm candida âm đạo là tác dụng phụ thường gặp. Có sẵn thuốc điều trị hiệu quả không cần kê đơn."
           },
           {
             "type": "bullet",
-            "text": "Phát ban do thuốc toàn thân và hồng ban nhiễm sắc cố định do thuốc ít gặp,"
-          },
-          {
-            "type": "paragraph",
-            "text": "dù 4% bệnh nhân có thể xuất hiện ban dát sẩn lan tỏa khi dùng trimethoprim."
+            "text": "Phát ban do thuốc toàn thân và hồng ban nhiễm sắc cố định do thuốc ít gặp, dù 4% bệnh nhân có thể xuất hiện ban dát sẩn lan tỏa khi dùng trimethoprim."
           },
           {
             "type": "paragraph",
@@ -968,19 +792,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Thất bại tránh thai nội tiết: kháng sinh phổ rộng có liên quan đến"
-          },
-          {
-            "type": "paragraph",
-            "text": "giảm hiệu quả của OCP phối hợp, do thay đổi hệ vi khuẩn đại tràng và giảm tuần hoàn gan ruột của oestrogen. Dù mức độ ảnh hưởng có vẻ khiêm tốn, nên dùng thêm biện pháp tránh thai không nội tiết trong tháng đầu điều trị kháng sinh. Nếu phụ nữ đang điều trị kháng sinh trị mụn trứng cá dài hạn (>3 tuần) bắt đầu dùng OCP phối hợp, không cần biện pháp phòng ngừa bổ sung. Trường Sản phụ khoa Hoa Kỳ khuyến cáo rằng tetracycline, doxycycline, ampicillin và metronidazole không ảnh hưởng đến nồng độ steroid của thuốc tránh thai đường uống."
+            "text": "Thất bại tránh thai nội tiết: kháng sinh phổ rộng có liên quan đến giảm hiệu quả của OCP phối hợp, do thay đổi hệ vi khuẩn đại tràng và giảm tuần hoàn gan ruột của oestrogen. Dù mức độ ảnh hưởng có vẻ khiêm tốn, nên dùng thêm biện pháp tránh thai không nội tiết trong tháng đầu điều trị kháng sinh. Nếu phụ nữ đang điều trị kháng sinh trị mụn trứng cá dài hạn (>3 tuần) bắt đầu dùng OCP phối hợp, không cần biện pháp phòng ngừa bổ sung. Trường Sản phụ khoa Hoa Kỳ khuyến cáo rằng tetracycline, doxycycline, ampicillin và metronidazole không ảnh hưởng đến nồng độ steroid của thuốc tránh thai đường uống."
           },
           {
             "type": "bullet",
-            "text": "Liên quan Clostridium difficile"
-          },
-          {
-            "type": "paragraph",
-            "text": "viêm đại tràng giả mạc rất hiếm gặp với kháng sinh đường uống trị mụn trứng cá. Bệnh cần điều trị đặc hiệu kịp thời bằng metronidazole hoặc vancomycin."
+            "text": "Liên quan Clostridium difficile viêm đại tràng giả mạc rất hiếm gặp với kháng sinh đường uống trị mụn trứng cá. Bệnh cần điều trị đặc hiệu kịp thời bằng metronidazole hoặc vancomycin."
           },
           {
             "type": "paragraph",
@@ -988,11 +804,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Tăng sắc tố do minocycline: có thể ảnh hưởng đến nhiều vị trí cơ thể"
-          },
-          {
-            "type": "paragraph",
-            "text": "gồm da, móng, niêm mạc, mắt và xương (‘xương đen’) do lắng đọng các chất chuyển hóa màu đen của thuốc. Đổi màu xanh/xám/nâu bùn có thể khu trú hoặc lan tỏa. Nguy cơ thường liên quan đến thời gian điều trị, và tình trạng"
+            "text": "Tăng sắc tố do minocycline: có thể ảnh hưởng đến nhiều vị trí cơ thể gồm da, móng, niêm mạc, mắt và xương (‘xương đen’) do lắng đọng các chất chuyển hóa màu đen của thuốc. Đổi màu xanh/xám/nâu bùn có thể khu trú hoặc lan tỏa. Nguy cơ thường liên quan đến thời gian điều trị, và tình trạng"
           }
         ]
       }
@@ -1014,35 +826,19 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Tăng nhạy cảm ánh sáng (độc tính quang) có thể gặp với mọi tetracycline, nhưng"
-          },
-          {
-            "type": "paragraph",
-            "text": "đặc biệt thường gặp với doxycycline và demeclocycline và hiếm nhất với minocycline. Độc tính quang biểu hiện lâm sàng như ‘cháy nắng tăng mức độ nghiêm trọng’, đôi khi kèm phù nề và bọng nước, và có thể kèm theo ly móng. tiêu chảy (CDAD) và đặc biệt erythromycin. Kháng sinh điều trị mụn trứng cá"
+            "text": "Tăng nhạy cảm ánh sáng (độc tính quang) có thể gặp với mọi tetracycline, nhưng đặc biệt thường gặp với doxycycline và demeclocycline và hiếm nhất với minocycline. Độc tính quang biểu hiện lâm sàng như ‘cháy nắng tăng mức độ nghiêm trọng’, đôi khi kèm phù nề và bọng nước, và có thể kèm theo ly móng. tiêu chảy (CDAD) và đặc biệt erythromycin. Kháng sinh điều trị mụn trứng cá"
           },
           {
             "type": "bullet",
-            "text": "Tăng áp lực nội sọ lành tính là tác dụng phụ hiếm gặp của nhóm tetracycline,"
-          },
-          {
-            "type": "paragraph",
-            "text": "đặc biệt là doxycycline. Thường xảy ra trong vòng 4 tuần đầu điều trị. Triệu chứng gồm đau đầu, rối loạn thị giác thoáng qua, nhìn đôi, ù tai theo nhịp mạch, buồn nôn và nôn. Có thể gây mất thị trường vĩnh viễn. Nếu nghi ngờ, cần khám mắt hoặc thần kinh để tìm phù gai thị."
+            "text": "Tăng áp lực nội sọ lành tính là tác dụng phụ hiếm gặp của nhóm tetracycline, đặc biệt là doxycycline. Thường xảy ra trong vòng 4 tuần đầu điều trị. Triệu chứng gồm đau đầu, rối loạn thị giác thoáng qua, nhìn đôi, ù tai theo nhịp mạch, buồn nôn và nôn. Có thể gây mất thị trường vĩnh viễn. Nếu nghi ngờ, cần khám mắt hoặc thần kinh để tìm phù gai thị."
           },
           {
             "type": "bullet",
-            "text": "Hội chứng quá mẫn thuốc liên quan đến minocycline là phản ứng hiếm gặp và"
-          },
-          {
-            "type": "paragraph",
-            "text": "có thể gây tử vong. Xảy ra trong 1–2 tháng đầu điều trị, biểu hiện bằng phát ban toàn thân, bệnh hạch bạch huyết và sốt."
+            "text": "Hội chứng quá mẫn thuốc liên quan đến minocycline là phản ứng hiếm gặp và có thể gây tử vong. Xảy ra trong 1–2 tháng đầu điều trị, biểu hiện bằng phát ban toàn thân, bệnh hạch bạch huyết và sốt."
           },
           {
             "type": "bullet",
-            "text": "Hội chứng giống lupus do minocycline kèm viêm gan, đau đa khớp,"
-          },
-          {
-            "type": "paragraph",
-            "text": "và kháng thể kháng nhân dương tính hiếm khi được báo cáo (khoảng 1 ca trên 10.000 người-năm), đặc biệt khi điều trị kéo dài. ANCA quanh nhân (p-ANCA) cũng có thể xuất hiện ở một số người. Nguy cơ phát triển rối loạn giống lupus ước tính tăng gấp 2–5 lần khi dùng minocycline, nên cần cân nhắc kỹ khi sử dụng thuốc này."
+            "text": "Hội chứng giống lupus do minocycline kèm viêm gan, đau đa khớp, và kháng thể kháng nhân dương tính hiếm khi được báo cáo (khoảng 1 ca trên 10.000 người-năm), đặc biệt khi điều trị kéo dài. ANCA quanh nhân (p-ANCA) cũng có thể xuất hiện ở một số người. Nguy cơ phát triển rối loạn giống lupus ước tính tăng gấp 2–5 lần khi dùng minocycline, nên cần cân nhắc kỹ khi sử dụng thuốc này."
           },
           {
             "type": "bullet",
@@ -1054,11 +850,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Nhiễm màu răng là tác dụng phụ đã biết của mọi tetracycline. Tình trạng này"
-          },
-          {
-            "type": "paragraph",
-            "text": "có thể ảnh hưởng đến răng sữa hoặc răng vĩnh viễn và được ghi nhận ở người lớn sau điều trị kéo dài. Điều này xảy ra do nhóm kháng sinh này có khả năng tạo phức chelat với ion canxi, dẫn đến lắng đọng vào răng, sụn và xương."
+            "text": "Nhiễm màu răng là tác dụng phụ đã biết của mọi tetracycline. Tình trạng này có thể ảnh hưởng đến răng sữa hoặc răng vĩnh viễn và được ghi nhận ở người lớn sau điều trị kéo dài. Điều này xảy ra do nhóm kháng sinh này có khả năng tạo phức chelat với ion canxi, dẫn đến lắng đọng vào răng, sụn và xương."
           },
           {
             "type": "bullet",
@@ -1070,11 +862,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Loạn tạo máu đặc ứng gồm mất bạch cầu hạt, giảm tiểu cầu"
-          },
-          {
-            "type": "paragraph",
-            "text": "và thiếu máu có thể xảy ra với trimethoprim. + Sử dụng trong các tình huống đặc biệt Thai kỳ & tiền thụ thai Chống chỉ định tetracycline (FDA kê đơn cho thai kỳ loại D). Thuốc qua nhau thai và có thể gây độc cho sự phát triển thai nhi, đặc biệt là chậm phát triển xương."
+            "text": "Loạn tạo máu đặc ứng gồm mất bạch cầu hạt, giảm tiểu cầu và thiếu máu có thể xảy ra với trimethoprim. + Sử dụng trong các tình huống đặc biệt Thai kỳ & tiền thụ thai Chống chỉ định tetracycline (FDA kê đơn cho thai kỳ loại D). Thuốc qua nhau thai và có thể gây độc cho sự phát triển thai nhi, đặc biệt là chậm phát triển xương."
           },
           {
             "type": "paragraph",
@@ -1133,11 +921,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Chỉ định duy nhất được cấp phép cho alitretinoin tại Anh là chàm tay mạn tính"
-          },
-          {
-            "type": "paragraph",
-            "text": "nặng không đáp ứng với steroid bôi hiệu lực cao ở người lớn. Chàm tay mạn tính nặng được xác định bằng thang điểm lâm sàng – Đánh giá toàn diện của bác sĩ (PGA) – và điểm số chất lượng cuộc sống da liễu (DLQI) từ 15 trở lên."
+            "text": "Chỉ định duy nhất được cấp phép cho alitretinoin tại Anh là chàm tay mạn tính nặng không đáp ứng với steroid bôi hiệu lực cao ở người lớn. Chàm tay mạn tính nặng được xác định bằng thang điểm lâm sàng – Đánh giá toàn diện của bác sĩ (PGA) – và điểm số chất lượng cuộc sống da liễu (DLQI) từ 15 trở lên."
           },
           {
             "type": "paragraph",
@@ -1153,11 +937,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Viên nang chứa dầu đậu nành và sorbitol. Dạng bào chế bôi ngoài da của"
-          },
-          {
-            "type": "paragraph",
-            "text": "alitretinoin được FDA Hoa Kỳ phê duyệt điều trị sarcoma Kaposi liên quan đến hội chứng suy giảm miễn dịch mắc phải (AIDS). Điểm lưu ý đặc biệt Alitretinoin và acitretin đều do bác sĩ da liễu kê đơn và là các thuốc ‘đọc giống nhau’. Điều này làm tăng nguy cơ sai sót khi kê đơn và cấp phát, có thể dẫn đến hậu quả nghiêm trọng và kiện tụng. Kê đơn theo tên biệt dược có thể giảm nguy cơ này. Dược sĩ cấp phát alitretinoin cần cảnh giác trước khả năng nhầm lẫn. + Liều dùng & phác đồ gợi ý Liều khởi đầu thông thường là 30 mg 1 lần/ngày. Nuốt nguyên viên nang trong hoặc ngay sau bữa ăn để tối đa hóa sinh khả dụng. Nếu không dung nạp tác dụng phụ, có thể giảm liều xuống 10 mg/ngày. Ở bệnh nhân đái tháo đường, tăng lipid máu hoặc có các yếu tố nguy cơ bệnh tim mạch, khuyến cáo liều khởi đầu thấp hơn là 10 mg 1 lần/ngày. Có thể tăng liều nếu cần lên tối đa 30 mg/ngày. Alitretinoin Thuốc khởi phát tác dụng chậm, nhưng thường có cải thiện phần nào trong tháng đầu tiên. Hướng dẫn tại Anh khuyến cáo đánh giá đáp ứng lâm sàng ở tuần thứ 12 và ngừng điều trị nếu không đạt yêu cầu. Với bệnh nhân đáp ứng, tổng thời gian điều trị khuyến cáo là 12–24 tuần. Một số bệnh nhân chưa đáp ứng ở các mốc thời gian này vẫn có thể hưởng lợi từ liệu trình kéo dài hơn. Nên ngừng điều trị khi đạt đáp ứng lâm sàng đầy đủ (sạch hoặc gần như sạch tổn thương)."
+            "text": "Viên nang chứa dầu đậu nành và sorbitol. Dạng bào chế bôi ngoài da của alitretinoin được FDA Hoa Kỳ phê duyệt điều trị sarcoma Kaposi liên quan đến hội chứng suy giảm miễn dịch mắc phải (AIDS). Điểm lưu ý đặc biệt Alitretinoin và acitretin đều do bác sĩ da liễu kê đơn và là các thuốc ‘đọc giống nhau’. Điều này làm tăng nguy cơ sai sót khi kê đơn và cấp phát, có thể dẫn đến hậu quả nghiêm trọng và kiện tụng. Kê đơn theo tên biệt dược có thể giảm nguy cơ này. Dược sĩ cấp phát alitretinoin cần cảnh giác trước khả năng nhầm lẫn. + Liều dùng & phác đồ gợi ý Liều khởi đầu thông thường là 30 mg 1 lần/ngày. Nuốt nguyên viên nang trong hoặc ngay sau bữa ăn để tối đa hóa sinh khả dụng. Nếu không dung nạp tác dụng phụ, có thể giảm liều xuống 10 mg/ngày. Ở bệnh nhân đái tháo đường, tăng lipid máu hoặc có các yếu tố nguy cơ bệnh tim mạch, khuyến cáo liều khởi đầu thấp hơn là 10 mg 1 lần/ngày. Có thể tăng liều nếu cần lên tối đa 30 mg/ngày. Alitretinoin Thuốc khởi phát tác dụng chậm, nhưng thường có cải thiện phần nào trong tháng đầu tiên. Hướng dẫn tại Anh khuyến cáo đánh giá đáp ứng lâm sàng ở tuần thứ 12 và ngừng điều trị nếu không đạt yêu cầu. Với bệnh nhân đáp ứng, tổng thời gian điều trị khuyến cáo là 12–24 tuần. Một số bệnh nhân chưa đáp ứng ở các mốc thời gian này vẫn có thể hưởng lợi từ liệu trình kéo dài hơn. Nên ngừng điều trị khi đạt đáp ứng lâm sàng đầy đủ (sạch hoặc gần như sạch tổn thương)."
           },
           {
             "type": "paragraph",
@@ -1185,19 +965,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Rối loạn chức năng gan/xơ gan (cần theo dõi chặt chẽ; xem Liệu pháp"
-          },
-          {
-            "type": "paragraph",
-            "text": "toàn thân & Bệnh gan)."
+            "text": "Rối loạn chức năng gan/xơ gan (cần theo dõi chặt chẽ; xem Liệu pháp toàn thân & Bệnh gan)."
           },
           {
             "type": "bullet",
-            "text": "Suy thận (chất chuyển hóa của alitretinoin chủ yếu thải trừ qua nước tiểu;"
-          },
-          {
-            "type": "paragraph",
-            "text": "xem Liệu pháp toàn thân & Bệnh thận)."
+            "text": "Suy thận (chất chuyển hóa của alitretinoin chủ yếu thải trừ qua nước tiểu; xem Liệu pháp toàn thân & Bệnh thận)."
           },
           {
             "type": "bullet",
@@ -1221,27 +993,15 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Ketoconazole: là chất ức chế mạnh chuyển hóa qua cytochrome P450 (CYP450) 3A4"
-          },
-          {
-            "type": "paragraph",
-            "text": "của alitretinoin, làm suy giảm chuyển hóa và tăng nồng độ alitretinoin trong huyết tương. Alitretinoin Isotretinoin.)"
+            "text": "Ketoconazole: là chất ức chế mạnh chuyển hóa qua cytochrome P450 (CYP450) 3A4 của alitretinoin, làm suy giảm chuyển hóa và tăng nồng độ alitretinoin trong huyết tương. Alitretinoin Isotretinoin.)"
           },
           {
             "type": "bullet",
-            "text": "Simvastatin: ghi nhận giảm nhẹ nồng độ simvastatin trong huyết tương"
-          },
-          {
-            "type": "paragraph",
-            "text": "khi dùng đồng thời với alitretinoin."
+            "text": "Simvastatin: ghi nhận giảm nhẹ nồng độ simvastatin trong huyết tương khi dùng đồng thời với alitretinoin."
           },
           {
             "type": "bullet",
-            "text": "Retinol: chống chỉ định chế phẩm bổ sung do nguy cơ"
-          },
-          {
-            "type": "paragraph",
-            "text": "thừa vitamin/ngộ độc retinoid."
+            "text": "Retinol: chống chỉ định chế phẩm bổ sung do nguy cơ thừa vitamin/ngộ độc retinoid."
           },
           {
             "type": "bullet",
@@ -1289,130 +1049,70 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Cần theo dõi lipid máu đói (cholesterol và triglyceride) nhằm"
-          },
-          {
-            "type": "paragraph",
-            "text": "để phát hiện tăng lipid máu. Nếu nhà sản xuất không có khuyến cáo cụ thể, xét nghiệm mỗi 3 tháng là hợp lý. Có thể chỉ định theo dõi hàng tháng cho người bị đái tháo đường, tăng lipid máu sẵn có hoặc có các yếu tố nguy cơ bệnh tim mạch."
+            "text": "Cần theo dõi lipid máu đói (cholesterol và triglyceride) nhằm để phát hiện tăng lipid máu. Nếu nhà sản xuất không có khuyến cáo cụ thể, xét nghiệm mỗi 3 tháng là hợp lý. Có thể chỉ định theo dõi hàng tháng cho người bị đái tháo đường, tăng lipid máu sẵn có hoặc có các yếu tố nguy cơ bệnh tim mạch."
           },
           {
             "type": "bullet",
-            "text": "Theo dõi urê, điện giải và chức năng gan có thể hợp lý dù không được"
-          },
-          {
-            "type": "paragraph",
-            "text": "nhà sản xuất khuyến cáo cụ thể."
+            "text": "Theo dõi urê, điện giải và chức năng gan có thể hợp lý dù không được nhà sản xuất khuyến cáo cụ thể."
           },
           {
             "type": "bullet",
-            "text": "Cần theo dõi chức năng tuyến giáp ở người có bệnh sẵn có. Ở"
-          },
-          {
-            "type": "paragraph",
-            "text": "người bình thường, nồng độ hormone kích thích tuyến giáp (TSH) thấp có thể xảy ra khi điều trị nhưng thường không cần thuốc tuyến giáp. Alitretinoin + Tác dụng có hại & cách xử trí"
+            "text": "Cần theo dõi chức năng tuyến giáp ở người có bệnh sẵn có. Ở người bình thường, nồng độ hormone kích thích tuyến giáp (TSH) thấp có thể xảy ra khi điều trị nhưng thường không cần thuốc tuyến giáp. Alitretinoin + Tác dụng có hại & cách xử trí"
           },
           {
             "type": "bullet",
-            "text": "Gây quái thai: ở phụ nữ trong độ tuổi sinh đẻ phải tuân thủ PPP"
-          },
-          {
-            "type": "paragraph",
-            "text": "trừ khi người bệnh đã ký cam kết không có hoạt động tình dục và không có nguy cơ mang thai. Yêu cầu theo dõi giống hệt isotretinoin đường uống (xem Isotretinoin). Tại Anh, điều này bao gồm:"
+            "text": "Gây quái thai: ở phụ nữ trong độ tuổi sinh đẻ phải tuân thủ PPP trừ khi người bệnh đã ký cam kết không có hoạt động tình dục và không có nguy cơ mang thai. Yêu cầu theo dõi giống hệt isotretinoin đường uống (xem Isotretinoin). Tại Anh, điều này bao gồm:"
           },
           {
             "type": "bullet",
-            "text": "Thử thai trước khi bắt đầu dùng alitretinoin, định kỳ hàng tháng"
-          },
-          {
-            "type": "paragraph",
-            "text": "trong suốt quá trình điều trị và sau khi kết thúc điều trị 5 tuần."
+            "text": "Thử thai trước khi bắt đầu dùng alitretinoin, định kỳ hàng tháng trong suốt quá trình điều trị và sau khi kết thúc điều trị 5 tuần."
           },
           {
             "type": "bullet",
-            "text": "Phụ nữ có nguy cơ mang thai phải dùng biện pháp tránh thai phù hợp ít"
-          },
-          {
-            "type": "paragraph",
-            "text": "nhất 1 tháng trước khi bắt đầu điều trị, trong khi điều trị và ít nhất 1 tháng sau khi ngừng điều trị."
+            "text": "Phụ nữ có nguy cơ mang thai phải dùng biện pháp tránh thai phù hợp ít nhất 1 tháng trước khi bắt đầu điều trị, trong khi điều trị và ít nhất 1 tháng sau khi ngừng điều trị."
           },
           {
             "type": "bullet",
-            "text": "Cần khuyên phụ nữ dùng ít nhất một biện pháp tránh thai hiệu quả"
-          },
-          {
-            "type": "paragraph",
-            "text": "cao và lý tưởng nhất là dùng hai biện pháp. Thuốc tránh thai đường uống chỉ chứa progesterone (OCP) (mini-pill) hoặc biện pháp màng chắn đơn độc không được xem là đủ nhưng có thể phối hợp với các biện pháp tránh thai khác. Hiệu quả của thuốc tránh thai nội tiết không bị alitretinoin làm giảm."
+            "text": "Cần khuyên phụ nữ dùng ít nhất một biện pháp tránh thai hiệu quả cao và lý tưởng nhất là dùng hai biện pháp. Thuốc tránh thai đường uống chỉ chứa progesterone (OCP) (mini-pill) hoặc biện pháp màng chắn đơn độc không được xem là đủ nhưng có thể phối hợp với các biện pháp tránh thai khác. Hiệu quả của thuốc tránh thai nội tiết không bị alitretinoin làm giảm."
           },
           {
             "type": "bullet",
-            "text": "Cần khuyên phụ nữ ngừng điều trị và đến cơ sở y tế khám ngay"
-          },
-          {
-            "type": "paragraph",
-            "text": "nếu mang thai trong khi điều trị hoặc trong vòng 1 tháng sau khi ngừng điều trị."
+            "text": "Cần khuyên phụ nữ ngừng điều trị và đến cơ sở y tế khám ngay nếu mang thai trong khi điều trị hoặc trong vòng 1 tháng sau khi ngừng điều trị."
           },
           {
             "type": "bullet",
-            "text": "Tăng lipid máu: tăng cholesterol toàn phần và triglyceride có thể xảy ra khi"
-          },
-          {
-            "type": "paragraph",
-            "text": "điều trị. Tác dụng này thường liên quan đến liều, có thể hồi phục và thường đáp ứng khi giảm liều. Nếu các biện pháp này thất bại và tăng lipid máu nặng, phải ngừng điều trị. Tăng triglyceride máu liên quan đến tăng nguy cơ viêm tụy, đặc biệt khi nồng độ vượt quá 9 mmol/L."
+            "text": "Tăng lipid máu: tăng cholesterol toàn phần và triglyceride có thể xảy ra khi điều trị. Tác dụng này thường liên quan đến liều, có thể hồi phục và thường đáp ứng khi giảm liều. Nếu các biện pháp này thất bại và tăng lipid máu nặng, phải ngừng điều trị. Tăng triglyceride máu liên quan đến tăng nguy cơ viêm tụy, đặc biệt khi nồng độ vượt quá 9 mmol/L."
           },
           {
             "type": "bullet",
-            "text": "Đau đầu và đỏ bừng mặt là các tác dụng có hại ban đầu phổ biến nhất,"
-          },
-          {
-            "type": "paragraph",
-            "text": "gặp ở khoảng một nửa số bệnh nhân. Chúng thường gặp với alitretinoin hơn các retinoid toàn thân khác và có xu hướng cải thiện sau vài tuần tiếp tục điều trị. Thuốc giảm đau thông thường và uống thuốc ngay trước khi ngủ có thể hữu ích."
+            "text": "Đau đầu và đỏ bừng mặt là các tác dụng có hại ban đầu phổ biến nhất, gặp ở khoảng một nửa số bệnh nhân. Chúng thường gặp với alitretinoin hơn các retinoid toàn thân khác và có xu hướng cải thiện sau vài tuần tiếp tục điều trị. Thuốc giảm đau thông thường và uống thuốc ngay trước khi ngủ có thể hữu ích."
           },
           {
             "type": "bullet",
-            "text": "U giả não (PTC)/tăng áp lực nội sọ lành tính là tác dụng có hại rất"
+            "text": "U giả não (PTC)/tăng áp lực nội sọ lành tính là tác dụng có hại rất hiếm gặp chung cho mọi retinoid, đặc biệt khi dùng cùng tetracycline. Triệu chứng gồm đau đầu dữ dội, buồn nôn và nôn và rối loạn thị giác. Nếu không điều trị, có nguy cơ mất thị lực vĩnh viễn."
           }
         ]
       },
       {
         "id": "u2_s3",
         "code": "2.3",
-        "title": "Rar Rxr (tiếp 2)",
+        "title": "Sử dụng trong các tình huống đặc biệt Thai kỳ",
         "blocks": [
           {
-            "type": "paragraph",
-            "text": "hiếm gặp chung cho mọi retinoid, đặc biệt khi dùng cùng tetracycline. Triệu chứng gồm đau đầu dữ dội, buồn nôn và nôn và rối loạn thị giác. Nếu không điều trị, có nguy cơ mất thị lực vĩnh viễn."
+            "type": "bullet",
+            "text": "Tác dụng có hại ở mắt gồm nhìn mờ, viêm kết mạc, nhạy cảm ánh sáng, suy giảm thị lực ban đêm, đục thủy tinh thể, viêm giác mạc và kích ứng mắt."
           },
           {
             "type": "bullet",
-            "text": "Tác dụng có hại ở mắt gồm nhìn mờ, viêm kết mạc, nhạy cảm ánh sáng,"
-          },
-          {
-            "type": "paragraph",
-            "text": "suy giảm thị lực ban đêm, đục thủy tinh thể, viêm giác mạc và kích ứng mắt."
+            "text": "Tác dụng có hại trên da gồm đỏ bừng mặt và ngứa, khô da, viêm môi, chảy máu cam, chàm khô da, viêm mạch và rụng tóc. Viêm môi và rụng tóc ít phổ biến hơn so với isotretinoin và acitretin tương ứng. Nhạy cảm ánh sáng có thể xảy ra khi điều trị với alitretinoin nên cần khuyên bệnh nhân tránh dùng giường tắm nắng và bảo vệ da khỏi tiếp xúc ánh nắng quá mức."
           },
           {
             "type": "bullet",
-            "text": "Tác dụng có hại trên da gồm đỏ bừng mặt và ngứa, khô da, viêm môi,"
-          },
-          {
-            "type": "paragraph",
-            "text": "chảy máu cam, chàm khô da, viêm mạch và rụng tóc. Viêm môi và rụng tóc ít phổ biến hơn so với isotretinoin và acitretin tương ứng. Nhạy cảm ánh sáng có thể xảy ra khi điều trị với alitretinoin nên cần khuyên bệnh nhân tránh dùng giường tắm nắng và bảo vệ da khỏi tiếp xúc ánh nắng quá mức."
+            "text": "Tác dụng có hại cơ xương khớp thường gặp của retinoid uống gồm mệt mỏi khi gắng sức, đau cơ và đau khớp. Các triệu chứng này có thể kèm theo Alitretinoin tăng creatine kinase huyết thanh. Thay đổi X-quang khi điều trị retinoid dài hạn gồm tăng sinh xương và viêm cột sống (hiếm)."
           },
           {
             "type": "bullet",
-            "text": "Tác dụng có hại cơ xương khớp thường gặp của retinoid uống gồm mệt mỏi"
-          },
-          {
-            "type": "paragraph",
-            "text": "khi gắng sức, đau cơ và đau khớp. Các triệu chứng này có thể kèm theo Alitretinoin tăng creatine kinase huyết thanh. Thay đổi X-quang khi điều trị retinoid dài hạn gồm tăng sinh xương và viêm cột sống (hiếm)."
-          },
-          {
-            "type": "bullet",
-            "text": "Rối loạn tâm thần gồm trầm cảm là tác dụng có hại tiềm ẩn của mọi"
-          },
-          {
-            "type": "paragraph",
-            "text": "retinoid đường uống, đặc biệt là isotretinoin (xem Isotretinoin). Chưa rõ điều này có áp dụng cho alitretinoin vốn thường dùng ở bệnh nhân lớn tuổi có đặc điểm tâm lý xã hội khác với người bị mụn trứng cá hay không. Nếu bệnh nhân bị thay đổi khí sắc, có thể dùng PHQ-9 làm công cụ tầm soát trầm cảm đơn giản (xem Phụ lục 1). + Sử dụng trong các tình huống đặc biệt Thai kỳ & tiền thụ thai Alitretinoin là chất gây quái thai và chống chỉ định tuyệt đối trong thai kỳ. Phụ nữ không được mang thai trong vòng 1 tháng sau khi ngừng điều trị (xem PPP của Isotretinoin)."
+            "text": "Rối loạn tâm thần gồm trầm cảm là tác dụng có hại tiềm ẩn của mọi retinoid đường uống, đặc biệt là isotretinoin (xem Isotretinoin). Chưa rõ điều này có áp dụng cho alitretinoin vốn thường dùng ở bệnh nhân lớn tuổi có đặc điểm tâm lý xã hội khác với người bị mụn trứng cá hay không. Nếu bệnh nhân bị thay đổi khí sắc, có thể dùng PHQ-9 làm công cụ tầm soát trầm cảm đơn giản (xem Phụ lục 1). + Sử dụng trong các tình huống đặc biệt Thai kỳ & tiền thụ thai Alitretinoin là chất gây quái thai và chống chỉ định tuyệt đối trong thai kỳ. Phụ nữ không được mang thai trong vòng 1 tháng sau khi ngừng điều trị (xem PPP của Isotretinoin)."
           },
           {
             "type": "paragraph",
@@ -1424,19 +1124,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Cần thông báo cho bệnh nhân lý do điều trị, các tác dụng phụ có thể gặp"
-          },
-          {
-            "type": "paragraph",
-            "text": "và các yêu cầu theo dõi."
+            "text": "Cần thông báo cho bệnh nhân lý do điều trị, các tác dụng phụ có thể gặp và các yêu cầu theo dõi."
           },
           {
             "type": "bullet",
-            "text": "Cần giải thích rằng việc điều trị sẽ ngừng nếu đáp ứng không đủ"
-          },
-          {
-            "type": "paragraph",
-            "text": "ở tháng thứ 3, sau khi hoàn tất liệu trình 6 tháng hoặc sớm hơn nếu bệnh thuyên giảm."
+            "text": "Cần giải thích rằng việc điều trị sẽ ngừng nếu đáp ứng không đủ ở tháng thứ 3, sau khi hoàn tất liệu trình 6 tháng hoặc sớm hơn nếu bệnh thuyên giảm."
           },
           {
             "type": "bullet",
@@ -1488,27 +1180,15 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Danazol được cấp phép điều trị lạc nội mạc tử cung và bệnh xơ nang"
-          },
-          {
-            "type": "paragraph",
-            "text": "tuyến vú lành tính. Stanozolol không còn được cấp phép tại Anh."
+            "text": "Danazol được cấp phép điều trị lạc nội mạc tử cung và bệnh xơ nang tuyến vú lành tính. Stanozolol không còn được cấp phép tại Anh."
           },
           {
             "type": "bullet",
-            "text": "Danazol được dùng trong quản lý dài hạn phù mạch di truyền"
-          },
-          {
-            "type": "paragraph",
-            "text": "ở bệnh nhân có các đợt tái phát thường xuyên và/hoặc nặng. Thuốc cũng được dùng cho mày đay cholinergic kháng trị và bệnh mạch máu lividoid."
+            "text": "Danazol được dùng trong quản lý dài hạn phù mạch di truyền ở bệnh nhân có các đợt tái phát thường xuyên và/hoặc nặng. Thuốc cũng được dùng cho mày đay cholinergic kháng trị và bệnh mạch máu lividoid."
           },
           {
             "type": "bullet",
-            "text": "Stanozolol được dùng cho phù mạch di truyền và nhiều bệnh của da liễu bệnh lý"
-          },
-          {
-            "type": "paragraph",
-            "text": "biểu hiện mạch máu của bệnh Behçet, cryofibrinogen huyết và xơ cứng mỡ da."
+            "text": "Stanozolol được dùng cho phù mạch di truyền và nhiều bệnh của da liễu bệnh lý biểu hiện mạch máu của bệnh Behçet, cryofibrinogen huyết và xơ cứng mỡ da."
           },
           {
             "type": "paragraph",
@@ -1544,19 +1224,15 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Thử thai và tránh thai cho phụ nữ có khả năng mang thai (xem"
+            "text": "Thử thai và tránh thai cho phụ nữ có khả năng mang thai (xem trên và mục Sử dụng trong các tình huống đặc biệt). + Theo dõi Độc tính gan và u gan đã được báo cáo ở những trường hợp hiếm gặp, do đó nên dùng liều thấp nhất và theo dõi chặt chẽ như sau:"
           }
         ]
       },
       {
         "id": "u2_s4",
         "code": "2.4",
-        "title": "Rar Rxr (tiếp 3)",
+        "title": "Theo dõi Độc tính gan và u gan đã được báo cáo",
         "blocks": [
-          {
-            "type": "paragraph",
-            "text": "trên và mục Sử dụng trong các tình huống đặc biệt). + Theo dõi Độc tính gan và u gan đã được báo cáo ở những trường hợp hiếm gặp, do đó nên dùng liều thấp nhất và theo dõi chặt chẽ như sau:"
-          },
           {
             "type": "bullet",
             "text": "Công thức máu."
@@ -1619,11 +1295,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Bệnh lý nền liên quan giữ nước: bệnh tim, thận"
-          },
-          {
-            "type": "paragraph",
-            "text": "và gan, đau nửa đầu, động kinh, đa hồng cầu, rối loạn lipoprotein, đái tháo đường."
+            "text": "Bệnh lý nền liên quan giữ nước: bệnh tim, thận và gan, đau nửa đầu, động kinh, đa hồng cầu, rối loạn lipoprotein, đái tháo đường."
           },
           {
             "type": "bullet",
@@ -1631,19 +1303,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Bệnh nhân từng có đáp ứng androgen rõ rệt hoặc kéo dài với"
-          },
-          {
-            "type": "paragraph",
-            "text": "liệu pháp steroid tuyến sinh dục trước đây."
+            "text": "Bệnh nhân từng có đáp ứng androgen rõ rệt hoặc kéo dài với liệu pháp steroid tuyến sinh dục trước đây."
           },
           {
             "type": "bullet",
-            "text": "Bệnh ác tính – trước khi điều trị, cần loại trừ ung thư biểu mô"
-          },
-          {
-            "type": "paragraph",
-            "text": "phụ thuộc hormone ít nhất bằng hỏi bệnh sử và khám lâm sàng kỹ lưỡng."
+            "text": "Bệnh ác tính – trước khi điều trị, cần loại trừ ung thư biểu mô phụ thuộc hormone ít nhất bằng hỏi bệnh sử và khám lâm sàng kỹ lưỡng."
           },
           {
             "type": "paragraph",
@@ -1651,27 +1315,15 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Thuốc chống co giật: dùng androgen có thể tăng nồng độ huyết tương của"
-          },
-          {
-            "type": "paragraph",
-            "text": "carbamazepine, phenobarbital và phenytoin."
+            "text": "Thuốc chống co giật: dùng androgen có thể tăng nồng độ huyết tương của carbamazepine, phenobarbital và phenytoin."
           },
           {
             "type": "bullet",
-            "text": "Thuốc điều trị đái tháo đường: nhu cầu thuốc có thể tăng do androgen"
-          },
-          {
-            "type": "paragraph",
-            "text": "làm tăng kháng insulin và rối loạn dung nạp glucose."
+            "text": "Thuốc điều trị đái tháo đường: nhu cầu thuốc có thể tăng do androgen làm tăng kháng insulin và rối loạn dung nạp glucose."
           },
           {
             "type": "bullet",
-            "text": "Thuốc hạ huyết áp: nhu cầu thuốc có thể tăng do tác dụng tăng huyết áp"
-          },
-          {
-            "type": "paragraph",
-            "text": "của các androgen tổng hợp."
+            "text": "Thuốc hạ huyết áp: nhu cầu thuốc có thể tăng do tác dụng tăng huyết áp của các androgen tổng hợp."
           },
           {
             "type": "bullet",
@@ -1683,27 +1335,15 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Thuốc điều trị đau nửa đầu: danazol có thể khởi phát cơn và giảm"
-          },
-          {
-            "type": "paragraph",
-            "text": "hiệu quả của thuốc dự phòng tình trạng này."
+            "text": "Thuốc điều trị đau nửa đầu: danazol có thể khởi phát cơn và giảm hiệu quả của thuốc dự phòng tình trạng này."
           },
           {
             "type": "bullet",
-            "text": "Alpha calcidol: danazol có thể tăng đáp ứng calci máu trong suy cận giáp"
-          },
-          {
-            "type": "paragraph",
-            "text": "nguyên phát, đòi hỏi phải giảm liều thuốc này."
+            "text": "Alpha calcidol: danazol có thể tăng đáp ứng calci máu trong suy cận giáp nguyên phát, đòi hỏi phải giảm liều thuốc này."
           },
           {
             "type": "bullet",
-            "text": "Ciclosporin và tacrolimus: danazol có thể làm tăng nồng độ huyết tương"
-          },
-          {
-            "type": "paragraph",
-            "text": "của ciclosporin và tacrolimus, dẫn đến tăng độc tính trên thận."
+            "text": "Ciclosporin và tacrolimus: danazol có thể làm tăng nồng độ huyết tương của ciclosporin và tacrolimus, dẫn đến tăng độc tính trên thận."
           },
           {
             "type": "bullet",
@@ -1711,75 +1351,39 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Statin: nguy cơ bệnh cơ và tiêu cơ vân tăng lên khi dùng đồng thời"
-          },
-          {
-            "type": "paragraph",
-            "text": "danazol với các statin như simvastatin, atorvastatin và lovastatin. + Tác dụng có hại & xử trí"
+            "text": "Statin: nguy cơ bệnh cơ và tiêu cơ vân tăng lên khi dùng đồng thời danazol với các statin như simvastatin, atorvastatin và lovastatin. + Tác dụng có hại & xử trí"
           },
           {
             "type": "bullet",
-            "text": "Tác dụng androgen: tác dụng nhẹ thường gặp gồm mụn trứng cá, tăng cân,"
-          },
-          {
-            "type": "paragraph",
-            "text": "tăng cảm giác thèm ăn và tăng tiết bã nhờn. Rối loạn kinh nguyệt, khô âm đạo, đỏ bừng mặt, thay đổi ham muốn tình dục và giảm kích thước tuyến vú cũng có thể xảy ra. Nên ngừng điều trị nếu xuất hiện dấu hiệu nam hóa (rậm lông, rụng tóc kiểu hói, thay đổi giọng nói). Nếu ngừng thuốc kịp thời, các tác dụng này thường hồi phục. Tuy nhiên, phì đại âm vật vĩnh viễn đã xảy ra khi tiếp tục điều trị. Khả năng sinh sản và chức năng tình dục nam có thể bị ảnh hưởng (xem mục Sử dụng trong các tình huống đặc biệt)."
+            "text": "Tác dụng androgen: tác dụng nhẹ thường gặp gồm mụn trứng cá, tăng cân, tăng cảm giác thèm ăn và tăng tiết bã nhờn. Rối loạn kinh nguyệt, khô âm đạo, đỏ bừng mặt, thay đổi ham muốn tình dục và giảm kích thước tuyến vú cũng có thể xảy ra. Nên ngừng điều trị nếu xuất hiện dấu hiệu nam hóa (rậm lông, rụng tóc kiểu hói, thay đổi giọng nói). Nếu ngừng thuốc kịp thời, các tác dụng này thường hồi phục. Tuy nhiên, phì đại âm vật vĩnh viễn đã xảy ra khi tiếp tục điều trị. Khả năng sinh sản và chức năng tình dục nam có thể bị ảnh hưởng (xem mục Sử dụng trong các tình huống đặc biệt)."
           },
           {
             "type": "bullet",
-            "text": "Trên gan: điều trị kéo dài với liều cao làm tăng nguy cơ u gan và"
-          },
-          {
-            "type": "paragraph",
-            "text": "ung thư biểu mô tế bào gan. Tăng men transaminase huyết thanh đơn độc, vàng da ứ mật và u tuyến gan lành tính cũng có thể xảy ra, nên cần theo dõi chặt chẽ. Bệnh giãn tĩnh mạch xoang gan đã được báo cáo (tình trạng mô gan và đôi khi mô lách bị thay thế bằng các nang chứa đầy máu)."
+            "text": "Trên gan: điều trị kéo dài với liều cao làm tăng nguy cơ u gan và ung thư biểu mô tế bào gan. Tăng men transaminase huyết thanh đơn độc, vàng da ứ mật và u tuyến gan lành tính cũng có thể xảy ra, nên cần theo dõi chặt chẽ. Bệnh giãn tĩnh mạch xoang gan đã được báo cáo (tình trạng mô gan và đôi khi mô lách bị thay thế bằng các nang chứa đầy máu)."
           },
           {
             "type": "bullet",
-            "text": "Trên thận: tiểu máu đã được báo cáo khi dùng kéo dài ở bệnh nhân"
-          },
-          {
-            "type": "paragraph",
-            "text": "phù mạch di truyền."
+            "text": "Trên thận: tiểu máu đã được báo cáo khi dùng kéo dài ở bệnh nhân phù mạch di truyền."
           },
           {
             "type": "bullet",
-            "text": "Tác dụng có hại chuyển hóa và sinh xơ vữa gồm tăng kháng insulin"
-          },
-          {
-            "type": "paragraph",
-            "text": "và rối loạn dung nạp glucose kèm tăng glucagon huyết tương. Có thể xảy ra tăng cholesterol lipoprotein tỷ trọng thấp (LDL) và giảm cholesterol lipoprotein tỷ trọng cao (HDL). Do đó, cần theo dõi xét nghiệm định kỳ. Androgen"
+            "text": "Tác dụng có hại chuyển hóa và sinh xơ vữa gồm tăng kháng insulin và rối loạn dung nạp glucose kèm tăng glucagon huyết tương. Có thể xảy ra tăng cholesterol lipoprotein tỷ trọng thấp (LDL) và giảm cholesterol lipoprotein tỷ trọng cao (HDL). Do đó, cần theo dõi xét nghiệm định kỳ. Androgen"
           },
           {
             "type": "bullet",
-            "text": "Bất thường huyết học bao gồm tăng tạo hồng cầu và"
-          },
-          {
-            "type": "paragraph",
-            "text": "đa hồng cầu, giảm bạch cầu, giảm tiểu cầu, tăng bạch cầu ái toan và thay đổi các yếu tố đông máu kèm kéo dài thời gian prothrombin (PT)."
+            "text": "Bất thường huyết học bao gồm tăng tạo hồng cầu và đa hồng cầu, giảm bạch cầu, giảm tiểu cầu, tăng bạch cầu ái toan và thay đổi các yếu tố đông máu kèm kéo dài thời gian prothrombin (PT)."
           },
           {
             "type": "bullet",
-            "text": "Tác dụng có hại trên hệ thần kinh trung ương gồm chóng mặt, đau đầu, mệt mỏi,"
-          },
-          {
-            "type": "paragraph",
-            "text": "mất ngủ và rối loạn khí sắc (lo âu, trầm cảm, hung hăng). Tăng áp lực nội sọ lành tính đã được báo cáo (triệu chứng gồm đau đầu dữ dội, buồn nôn và rối loạn thị giác). Có thể làm nặng thêm bệnh động kinh và hội chứng ống cổ tay."
+            "text": "Tác dụng có hại trên hệ thần kinh trung ương gồm chóng mặt, đau đầu, mệt mỏi, mất ngủ và rối loạn khí sắc (lo âu, trầm cảm, hung hăng). Tăng áp lực nội sọ lành tính đã được báo cáo (triệu chứng gồm đau đầu dữ dội, buồn nôn và rối loạn thị giác). Có thể làm nặng thêm bệnh động kinh và hội chứng ống cổ tay."
           },
           {
             "type": "bullet",
-            "text": "Tác dụng có hại ở mắt gồm nhìn mờ và thay đổi khúc xạ, có thể ảnh hưởng đến"
-          },
-          {
-            "type": "paragraph",
-            "text": "người đeo kính áp tròng hoặc kính gọng."
+            "text": "Tác dụng có hại ở mắt gồm nhìn mờ và thay đổi khúc xạ, có thể ảnh hưởng đến người đeo kính áp tròng hoặc kính gọng."
           },
           {
             "type": "bullet",
-            "text": "Tác dụng có hại trên tiêu hóa gồm buồn nôn, nôn, khó tiêu và"
-          },
-          {
-            "type": "paragraph",
-            "text": "viêm tụy."
+            "text": "Tác dụng có hại trên tiêu hóa gồm buồn nôn, nôn, khó tiêu và viêm tụy."
           },
           {
             "type": "bullet",
@@ -1787,43 +1391,23 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Tim mạch: tăng huyết áp có thể là tác dụng dài hạn đáng kể nhất của"
-          },
-          {
-            "type": "paragraph",
-            "text": "điều trị. Kết hợp với các thay đổi bất lợi về chuyển hóa (xem trên), điều này có thể làm tăng nguy cơ tim mạch. Các tác dụng tim mạch khác gồm đánh trống ngực và nhịp tim nhanh. Biến cố huyết khối gồm huyết khối xoang dọc, mạch máu não và nhồi máu cơ tim."
+            "text": "Tim mạch: tăng huyết áp có thể là tác dụng dài hạn đáng kể nhất của điều trị. Kết hợp với các thay đổi bất lợi về chuyển hóa (xem trên), điều này có thể làm tăng nguy cơ tim mạch. Các tác dụng tim mạch khác gồm đánh trống ngực và nhịp tim nhanh. Biến cố huyết khối gồm huyết khối xoang dọc, mạch máu não và nhồi máu cơ tim."
           },
           {
             "type": "bullet",
-            "text": "Tác dụng có hại trên da gồm phát ban và ngứa, nhạy cảm ánh sáng,"
-          },
-          {
-            "type": "paragraph",
-            "text": "thay đổi sắc tố da, viêm da tróc vảy và hồng ban đa dạng. Quá mẫn týp tức thì đã được báo cáo."
+            "text": "Tác dụng có hại trên da gồm phát ban và ngứa, nhạy cảm ánh sáng, thay đổi sắc tố da, viêm da tróc vảy và hồng ban đa dạng. Quá mẫn týp tức thì đã được báo cáo."
           },
           {
             "type": "bullet",
-            "text": "Tác dụng có hại trên cơ xương và mô liên kết gồm"
-          },
-          {
-            "type": "paragraph",
-            "text": "chuột rút và run cơ, giật bó cơ, đau chi, đau khớp và sưng khớp. Đóng đầu xương sớm có thể xảy ra ở trẻ em và thanh thiếu niên."
+            "text": "Tác dụng có hại trên cơ xương và mô liên kết gồm chuột rút và run cơ, giật bó cơ, đau chi, đau khớp và sưng khớp. Đóng đầu xương sớm có thể xảy ra ở trẻ em và thanh thiếu niên."
           },
           {
             "type": "bullet",
-            "text": "Rượu: không dung nạp chủ quan biểu hiện bằng buồn nôn và"
-          },
-          {
-            "type": "paragraph",
-            "text": "khó thở đã được báo cáo với danazol. + Sử dụng trong các tình huống đặc biệt Thai kỳ & trước khi thụ thai (Phân loại X của FDA) Chống chỉ định androgen trong thai kỳ vì có thể gây nam hóa thai nhi nữ. Ở nam giới, dùng androgen tổng hợp có thể liên quan đến giảm sinh tinh do ức chế sản xuất FHS. Các tác động khác gồm thay đổi ham muốn tình dục và cương đau dương vật kéo dài. Cho con bú Chống chỉ định androgen vì chưa rõ thuốc có bài tiết qua sữa mẹ hay không. miễn dịch Không khuyến cáo dùng androgen tổng hợp ở trẻ trước tuổi dậy thì. Nguy cơ gồm phát triển sinh dục sớm ở bé trai, nam hóa ở bé gái và đóng sớm đầu xương ở cả hai giới. Nếu dùng ở trẻ em, cần theo dõi chặt chẽ sự phát triển bằng chụp X quang khi có chỉ định để đánh giá tuổi xương."
+            "text": "Rượu: không dung nạp chủ quan biểu hiện bằng buồn nôn và khó thở đã được báo cáo với danazol. + Sử dụng trong các tình huống đặc biệt Thai kỳ & trước khi thụ thai (Phân loại X của FDA) Chống chỉ định androgen trong thai kỳ vì có thể gây nam hóa thai nhi nữ. Ở nam giới, dùng androgen tổng hợp có thể liên quan đến giảm sinh tinh do ức chế sản xuất FHS. Các tác động khác gồm thay đổi ham muốn tình dục và cương đau dương vật kéo dài. Cho con bú Chống chỉ định androgen vì chưa rõ thuốc có bài tiết qua sữa mẹ hay không. miễn dịch Không khuyến cáo dùng androgen tổng hợp ở trẻ trước tuổi dậy thì. Nguy cơ gồm phát triển sinh dục sớm ở bé trai, nam hóa ở bé gái và đóng sớm đầu xương ở cả hai giới. Nếu dùng ở trẻ em, cần theo dõi chặt chẽ sự phát triển bằng chụp X quang khi có chỉ định để đánh giá tuổi xương."
           },
           {
             "type": "bullet",
-            "text": "Không nên dùng các thuốc này trong thai kỳ vì có thể gây hại"
-          },
-          {
-            "type": "paragraph",
-            "text": "cho thai nhi."
+            "text": "Không nên dùng các thuốc này trong thai kỳ vì có thể gây hại cho thai nhi."
           },
           {
             "type": "bullet",
@@ -1831,11 +1415,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Cần dặn bệnh nhân ngừng thuốc này và hỏi ý kiến"
-          },
-          {
-            "type": "paragraph",
-            "text": "bác sĩ nếu gặp bất kỳ triệu chứng nào sau đây: rụng tóc (đặc biệt hói đầu kiểu nam); tăng rõ rệt lông mặt hoặc lông cơ thể; thay đổi giọng nói – khàn giọng hoặc đổi âm sắc; phì đại âm vật; thay đổi thị lực; đau đầu dữ dội và nôn; đau nhói và/hoặc sưng bất thường ở một chân; đau khi thở hoặc ho; ho ra máu; khó thở đột ngột; đau ngực dữ dội đột ngột; hoặc bất kỳ triệu chứng nặng không rõ nguyên nhân nào khác."
+            "text": "Cần dặn bệnh nhân ngừng thuốc này và hỏi ý kiến bác sĩ nếu gặp bất kỳ triệu chứng nào sau đây: rụng tóc (đặc biệt hói đầu kiểu nam); tăng rõ rệt lông mặt hoặc lông cơ thể; thay đổi giọng nói – khàn giọng hoặc đổi âm sắc; phì đại âm vật; thay đổi thị lực; đau đầu dữ dội và nôn; đau nhói và/hoặc sưng bất thường ở một chân; đau khi thở hoặc ho; ho ra máu; khó thở đột ngột; đau ngực dữ dội đột ngột; hoặc bất kỳ triệu chứng nặng không rõ nguyên nhân nào khác."
           },
           {
             "type": "bullet",
@@ -1858,11 +1438,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Ức chế cạnh tranh sự gắn kết của androgen (testosterone và"
-          },
-          {
-            "type": "paragraph",
-            "text": "dihydrotestosterone [DHT]) vào thụ thể androgen (chất đối kháng thụ thể androgen)."
+            "text": "Ức chế cạnh tranh sự gắn kết của androgen (testosterone và dihydrotestosterone [DHT]) vào thụ thể androgen (chất đối kháng thụ thể androgen)."
           },
           {
             "type": "bullet",
@@ -1942,11 +1518,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Spironolactone: các tình trạng phù gồm suy tim xung huyết,"
-          },
-          {
-            "type": "paragraph",
-            "text": "hội chứng thận hư, xơ gan cổ trướng, cổ trướng ác tính và tăng aldosteron nguyên phát."
+            "text": "Spironolactone: các tình trạng phù gồm suy tim xung huyết, hội chứng thận hư, xơ gan cổ trướng, cổ trướng ác tính và tăng aldosteron nguyên phát."
           },
           {
             "type": "bullet",
@@ -1958,11 +1530,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Finasteride: viên nén 1 mg và 5 mg. Liều 1 mg được chỉ định cho nam giới"
-          },
-          {
-            "type": "paragraph",
-            "text": "bị rụng tóc nội tiết tố nam."
+            "text": "Finasteride: viên nén 1 mg và 5 mg. Liều 1 mg được chỉ định cho nam giới bị rụng tóc nội tiết tố nam."
           },
           {
             "type": "bullet",
@@ -1978,11 +1546,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Spironolactone: viên nén chứa 25 mg, 50 mg và 100 mg"
-          },
-          {
-            "type": "paragraph",
-            "text": "spironolactone. Hỗn dịch uống từ 5 đến 100 mg/5 mL có sẵn theo đơn đặt hàng đặc biệt."
+            "text": "Spironolactone: viên nén chứa 25 mg, 50 mg và 100 mg spironolactone. Hỗn dịch uống từ 5 đến 100 mg/5 mL có sẵn theo đơn đặt hàng đặc biệt."
           },
           {
             "type": "bullet",
@@ -1994,11 +1558,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Cyproterone acetate: viên nén có vạch bẻ chứa 50 mg và 100 mg"
-          },
-          {
-            "type": "paragraph",
-            "text": "cyproterone acetate. Chế phẩm phối hợp co-cyprindiol chứa 2 mg cyproterone acetate và 35 µg ethinyloestradiol có dạng viên bao đường (Dianette®). + Liều dùng và phác đồ đề xuất Finasteride: liều khuyến cáo cho rụng tóc nội tiết tố nam ở nam giới là 1 mg/ngày."
+            "text": "Cyproterone acetate: viên nén có vạch bẻ chứa 50 mg và 100 mg cyproterone acetate. Chế phẩm phối hợp co-cyprindiol chứa 2 mg cyproterone acetate và 35 µg ethinyloestradiol có dạng viên bao đường (Dianette®). + Liều dùng và phác đồ đề xuất Finasteride: liều khuyến cáo cho rụng tóc nội tiết tố nam ở nam giới là 1 mg/ngày."
           },
           {
             "type": "paragraph",
@@ -2038,19 +1598,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Nữ thừa cân hoặc béo phì (số khối cơ thể [BMI] ≥30) nên"
-          },
-          {
-            "type": "paragraph",
-            "text": "được khuyên giảm cân vì có thể cải thiện các triệu chứng liên quan androgen."
+            "text": "Nữ thừa cân hoặc béo phì (số khối cơ thể [BMI] ≥30) nên được khuyên giảm cân vì có thể cải thiện các triệu chứng liên quan androgen."
           },
           {
             "type": "bullet",
-            "text": "Xét nghiệm androgen, cortisol và siêu âm vùng chậu ở nữ bị nặng/"
-          },
-          {
-            "type": "paragraph",
-            "text": "rậm lông hoặc mụn trứng cá tiến triển – đặc biệt nếu kèm rối loạn kinh nguyệt."
+            "text": "Xét nghiệm androgen, cortisol và siêu âm vùng chậu ở nữ bị nặng/ rậm lông hoặc mụn trứng cá tiến triển – đặc biệt nếu kèm rối loạn kinh nguyệt."
           },
           {
             "type": "bullet",
@@ -2066,11 +1618,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Theo dõi: kiểm tra PSA định kỳ và đối chiếu với giá trị nền của từng"
-          },
-          {
-            "type": "paragraph",
-            "text": "cá nhân. PSA thường giảm khi điều trị. Mọi mức tăng PSA có thể báo hiệu ung thư tuyến tiền liệt và cần đánh giá thêm ngay cả khi trong giới hạn bình thường. Nồng độ PSA sẽ trở về mức nền trong vòng 6 tháng sau khi ngừng điều trị."
+            "text": "Theo dõi: kiểm tra PSA định kỳ và đối chiếu với giá trị nền của từng cá nhân. PSA thường giảm khi điều trị. Mọi mức tăng PSA có thể báo hiệu ung thư tuyến tiền liệt và cần đánh giá thêm ngay cả khi trong giới hạn bình thường. Nồng độ PSA sẽ trở về mức nền trong vòng 6 tháng sau khi ngừng điều trị."
           },
           {
             "type": "bullet",
@@ -2082,7 +1630,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Theo dõi: XN chức năng gan hàng tháng 4 tháng đầu, sau đó mỗi 3 tháng. Ngừng nếu"
+            "text": "Theo dõi: XN chức năng gan hàng tháng 4 tháng đầu, sau đó mỗi 3 tháng. Ngừng nếu alanine aminotransferase (ALT) tăng gấp đôi giới hạn trên của mức bình thường. Theo dõi nồng độ methaemoglobin ở bệnh nhân nhạy cảm với tác động của thiếu oxy."
           }
         ]
       },
@@ -2091,10 +1639,6 @@ window.BOOK_CHAPTERS = [
         "code": "2.6",
         "title": "Rar Rxr (tiếp 4)",
         "blocks": [
-          {
-            "type": "paragraph",
-            "text": "alanine aminotransferase (ALT) tăng gấp đôi giới hạn trên của mức bình thường. Theo dõi nồng độ methaemoglobin ở bệnh nhân nhạy cảm với tác động của thiếu oxy."
-          },
           {
             "type": "bullet",
             "text": "Ban đầu: Huyết áp, cân nặng và BMI."
@@ -2135,11 +1679,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Cần đánh giá nguy cơ thuyên tắc huyết khối tĩnh mạch (tiền sử bản thân hoặc"
-          },
-          {
-            "type": "paragraph",
-            "text": "tiền sử gia đình gần) vì nguy cơ thuyên tắc huyết khối tĩnh mạch ở nữ dùng drospirenone có thể cao hơn so với thuốc tránh thai phối hợp liều thấp khác (xem bên dưới)."
+            "text": "Cần đánh giá nguy cơ thuyên tắc huyết khối tĩnh mạch (tiền sử bản thân hoặc tiền sử gia đình gần) vì nguy cơ thuyên tắc huyết khối tĩnh mạch ở nữ dùng drospirenone có thể cao hơn so với thuốc tránh thai phối hợp liều thấp khác (xem bên dưới)."
           },
           {
             "type": "bullet",
@@ -2167,11 +1707,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Cần đánh giá nguy cơ VTE (tiền sử bản thân hoặc tiền sử gia đình gần) vì VTE"
-          },
-          {
-            "type": "paragraph",
-            "text": "xảy ra thường xuyên hơn ở nữ dùng co-cyprindiol so với thuốc tránh thai phối hợp liều thấp (xem bên dưới)."
+            "text": "Cần đánh giá nguy cơ VTE (tiền sử bản thân hoặc tiền sử gia đình gần) vì VTE xảy ra thường xuyên hơn ở nữ dùng co-cyprindiol so với thuốc tránh thai phối hợp liều thấp (xem bên dưới)."
           },
           {
             "type": "bullet",
@@ -2183,11 +1719,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Như trên kèm XN ban đầu và định kỳ (tổng phân tích tế bào máu, urê và"
-          },
-          {
-            "type": "paragraph",
-            "text": "điện giải, glucose, XN chức năng gan). + Chống chỉ định Mọi thuốc kháng androgen đều chống chỉ định trong thai kỳ. (Xem thai kỳ & tiền thụ thai) Flutamide/bicalutamide:"
+            "text": "Như trên kèm XN ban đầu và định kỳ (tổng phân tích tế bào máu, urê và điện giải, glucose, XN chức năng gan). + Chống chỉ định Mọi thuốc kháng androgen đều chống chỉ định trong thai kỳ. (Xem thai kỳ & tiền thụ thai) Flutamide/bicalutamide:"
           },
           {
             "type": "bullet",
@@ -2243,11 +1775,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Chống chỉ định với thuốc tránh thai phối hợp gồm tiền sử bản thân hoặc"
-          },
-          {
-            "type": "paragraph",
-            "text": "gia đình gần bị VTE."
+            "text": "Chống chỉ định với thuốc tránh thai phối hợp gồm tiền sử bản thân hoặc gia đình gần bị VTE."
           },
           {
             "type": "bullet",
@@ -2263,11 +1791,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Dù nguy cơ chung ung thư tuyến tiền liệt giảm, vẫn tăng nguy cơ bệnh"
-          },
-          {
-            "type": "paragraph",
-            "text": "độ ác tính cao và xét nghiệm PSA khó diễn giải hơn."
+            "text": "Dù nguy cơ chung ung thư tuyến tiền liệt giảm, vẫn tăng nguy cơ bệnh độ ác tính cao và xét nghiệm PSA khó diễn giải hơn."
           },
           {
             "type": "bullet",
@@ -2299,19 +1823,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Như thuốc tránh thai phối hợp gồm đái tháo đường, tăng huyết áp, trên 35 tuổi,"
-          },
-          {
-            "type": "paragraph",
-            "text": "béo phì và người có nguy cơ bệnh huyết khối tắc mạch, trầm cảm. Mọi thuốc tránh thai phối hợp đều làm tăng nguy cơ thuyên tắc huyết khối tĩnh mạch, mức độ nguy cơ liên quan đến liều oestrogen và progestagen. Nguy cơ cao nhất trong năm đầu điều trị hoặc khi đổi/dùng lại sau thời gian ngưng thuốc ít nhất 1 tháng. Các nghiên cứu dịch tễ cho thấy tần suất mắc thuyên tắc huyết khối tĩnh mạch ở thuốc tránh thai phối hợp chứa 30–35 µg ethinyloestradiol và drospirenone, cyproterone acetate, gestodene, desorgestrel là tương tự nhau và cao hơn khoảng 50–80% so với loại chứa levonorgestrel."
+            "text": "Như thuốc tránh thai phối hợp gồm đái tháo đường, tăng huyết áp, trên 35 tuổi, béo phì và người có nguy cơ bệnh huyết khối tắc mạch, trầm cảm. Mọi thuốc tránh thai phối hợp đều làm tăng nguy cơ thuyên tắc huyết khối tĩnh mạch, mức độ nguy cơ liên quan đến liều oestrogen và progestagen. Nguy cơ cao nhất trong năm đầu điều trị hoặc khi đổi/dùng lại sau thời gian ngưng thuốc ít nhất 1 tháng. Các nghiên cứu dịch tễ cho thấy tần suất mắc thuyên tắc huyết khối tĩnh mạch ở thuốc tránh thai phối hợp chứa 30–35 µg ethinyloestradiol và drospirenone, cyproterone acetate, gestodene, desorgestrel là tương tự nhau và cao hơn khoảng 50–80% so với loại chứa levonorgestrel."
           },
           {
             "type": "bullet",
-            "text": "Tăng nguy cơ tăng kali máu (ở người suy thận, suy gan"
-          },
-          {
-            "type": "paragraph",
-            "text": "và suy thượng thận)."
+            "text": "Tăng nguy cơ tăng kali máu (ở người suy thận, suy gan và suy thượng thận)."
           },
           {
             "type": "bullet",
@@ -2323,75 +1839,39 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Finasteride và dutasteride: liệu pháp phối hợp với thuốc chẹn alpha,"
-          },
-          {
-            "type": "paragraph",
-            "text": "đặc biệt tamsulosin, có thể khởi phát suy tim."
+            "text": "Finasteride và dutasteride: liệu pháp phối hợp với thuốc chẹn alpha, đặc biệt tamsulosin, có thể khởi phát suy tim."
           },
           {
             "type": "bullet",
-            "text": "Dutasteride: verapamil, diltiazem, isoniazid và kháng sinh nhóm macrolide"
-          },
-          {
-            "type": "paragraph",
-            "text": "có thể làm tăng nồng độ dutasteride huyết thanh."
+            "text": "Dutasteride: verapamil, diltiazem, isoniazid và kháng sinh nhóm macrolide có thể làm tăng nồng độ dutasteride huyết thanh."
           },
           {
             "type": "bullet",
-            "text": "Flutamide: corticosteroid làm chậm chuyển hóa thuốc; tránh dùng đồng thời"
-          },
-          {
-            "type": "paragraph",
-            "text": "với thuốc có khả năng gây độc gan, uống rượu quá mức, dùng đồng thời với theophylline – làm tăng nồng độ theophylline huyết tương. Thuốc cũng làm tăng tác dụng chống đông của warfarin."
+            "text": "Flutamide: corticosteroid làm chậm chuyển hóa thuốc; tránh dùng đồng thời với thuốc có khả năng gây độc gan, uống rượu quá mức, dùng đồng thời với theophylline – làm tăng nồng độ theophylline huyết tương. Thuốc cũng làm tăng tác dụng chống đông của warfarin."
           },
           {
             "type": "bullet",
-            "text": "Bicalutamide: ức chế cytochrome P450 (CYP450) 3A4 và cần thận trọng khi dùng"
-          },
-          {
-            "type": "paragraph",
-            "text": "cùng các thuốc khác chuyển hóa qua hệ enzym này, như ciclosporin, cimetidine, thuốc chẹn kênh calci. Thuốc cũng làm tăng tác dụng chống đông của warfarin."
+            "text": "Bicalutamide: ức chế cytochrome P450 (CYP450) 3A4 và cần thận trọng khi dùng cùng các thuốc khác chuyển hóa qua hệ enzym này, như ciclosporin, cimetidine, thuốc chẹn kênh calci. Thuốc cũng làm tăng tác dụng chống đông của warfarin."
           },
           {
             "type": "bullet",
-            "text": "Spironolactone: do tác dụng lợi tiểu của thuốc, có nguy cơ tăng"
-          },
-          {
-            "type": "paragraph",
-            "text": "hạ natri máu với chlorpropamide và tăng kali máu với thuốc lợi tiểu giữ kali, ciclosporin, trimethoprim, thuốc kháng viêm không steroid (NSAID) và tacrolimus. Độc tính thận của các thuốc như NSAID có thể tăng lên và sự thải trừ digoxin, lithium giảm, nên cần theo dõi điều trị sát hơn."
+            "text": "Spironolactone: do tác dụng lợi tiểu của thuốc, có nguy cơ tăng hạ natri máu với chlorpropamide và tăng kali máu với thuốc lợi tiểu giữ kali, ciclosporin, trimethoprim, thuốc kháng viêm không steroid (NSAID) và tacrolimus. Độc tính thận của các thuốc như NSAID có thể tăng lên và sự thải trừ digoxin, lithium giảm, nên cần theo dõi điều trị sát hơn."
           },
           {
             "type": "bullet",
-            "text": "Drospirenone: có thể làm nặng thêm tăng kali máu (xem Spironolactone). Tương tác"
-          },
-          {
-            "type": "paragraph",
-            "text": "thuốc cũng liên quan đến thành phần oestrogen trong Yasmin® và các chất cảm ứng CYP3A4 có thể làm tăng chuyển hóa oestrogen và gây mất hiệu quả (xem dược thư để biết thông tin kê đơn đầy đủ)."
+            "text": "Drospirenone: có thể làm nặng thêm tăng kali máu (xem Spironolactone). Tương tác thuốc cũng liên quan đến thành phần oestrogen trong Yasmin® và các chất cảm ứng CYP3A4 có thể làm tăng chuyển hóa oestrogen và gây mất hiệu quả (xem dược thư để biết thông tin kê đơn đầy đủ)."
           },
           {
             "type": "bullet",
-            "text": "Cyproterone acetate: nhu cầu thuốc hạ đường huyết uống hoặc insulin có thể"
-          },
-          {
-            "type": "paragraph",
-            "text": "thay đổi. Tương tác thuốc cũng liên quan đến thành phần oestrogen trong Dianette® như đối với Yasmin® (xem trên và tham khảo thông tin kê đơn đầy đủ). + Tác dụng có hại & cách xử trí"
+            "text": "Cyproterone acetate: nhu cầu thuốc hạ đường huyết uống hoặc insulin có thể thay đổi. Tương tác thuốc cũng liên quan đến thành phần oestrogen trong Dianette® như đối với Yasmin® (xem trên và tham khảo thông tin kê đơn đầy đủ). + Tác dụng có hại & cách xử trí"
           },
           {
             "type": "bullet",
-            "text": "Vô sinh: đã có các báo cáo rải rác về vô sinh và/hoặc chất lượng tinh dịch"
-          },
-          {
-            "type": "paragraph",
-            "text": "kém, nhưng ở một số trường hợp bệnh nhân có thêm các yếu tố nguy cơ vô sinh. Đã có báo cáo cải thiện hoặc bình thường hóa chất lượng tinh dịch sau khi ngừng finasteride."
+            "text": "Vô sinh: đã có các báo cáo rải rác về vô sinh và/hoặc chất lượng tinh dịch kém, nhưng ở một số trường hợp bệnh nhân có thêm các yếu tố nguy cơ vô sinh. Đã có báo cáo cải thiện hoặc bình thường hóa chất lượng tinh dịch sau khi ngừng finasteride."
           },
           {
             "type": "bullet",
-            "text": "Tác dụng có hại về tình dục: trong một thử nghiệm đối chứng giả dược, có sự tăng"
-          },
-          {
-            "type": "paragraph",
-            "text": "nhẹ tần suất mắc các tác dụng có hại về tình dục như giảm ham muốn, liệt dương và rối loạn xuất tinh khi dùng finasteride. Các tác dụng có hại này giảm dần khi điều trị kéo dài. Tuy nhiên, dữ liệu hậu mãi ghi nhận giảm ham muốn và rối loạn cương dương kéo dài sau khi ngừng thuốc. Nguy cơ rối loạn chức năng tình dục ở nam giới dùng dutasteride hơi cao hơn so với finasteride. Flutamide/bicalutamide Spironolactone Thuốc kháng androgen"
+            "text": "Tác dụng có hại về tình dục: trong một thử nghiệm đối chứng giả dược, có sự tăng nhẹ tần suất mắc các tác dụng có hại về tình dục như giảm ham muốn, liệt dương và rối loạn xuất tinh khi dùng finasteride. Các tác dụng có hại này giảm dần khi điều trị kéo dài. Tuy nhiên, dữ liệu hậu mãi ghi nhận giảm ham muốn và rối loạn cương dương kéo dài sau khi ngừng thuốc. Nguy cơ rối loạn chức năng tình dục ở nam giới dùng dutasteride hơi cao hơn so với finasteride. Flutamide/bicalutamide Spironolactone Thuốc kháng androgen"
           },
           {
             "type": "bullet",
@@ -2403,51 +1883,27 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Tác dụng có hại trên da gồm phát ban và ngứa, mày đay, phù khu trú,"
-          },
-          {
-            "type": "paragraph",
-            "text": "phù mạch, rụng tóc (chủ yếu rụng lông cơ thể) và rậm lông tóc."
+            "text": "Tác dụng có hại trên da gồm phát ban và ngứa, mày đay, phù khu trú, phù mạch, rụng tóc (chủ yếu rụng lông cơ thể) và rậm lông tóc."
           },
           {
             "type": "bullet",
-            "text": "Độc tính gan từ tăng transaminase nhẹ và vàng da đến hoại tử gan"
-          },
-          {
-            "type": "paragraph",
-            "text": "và bệnh não gan. Tình trạng này có thể ít gặp hơn với bicalutamide so với flutamide. Cần theo dõi cẩn thận và ngừng thuốc sớm nếu xét nghiệm chức năng gan rối loạn."
+            "text": "Độc tính gan từ tăng transaminase nhẹ và vàng da đến hoại tử gan và bệnh não gan. Tình trạng này có thể ít gặp hơn với bicalutamide so với flutamide. Cần theo dõi cẩn thận và ngừng thuốc sớm nếu xét nghiệm chức năng gan rối loạn."
           },
           {
             "type": "bullet",
-            "text": "Tác dụng có hại về tình dục thường gặp với thuốc kháng androgen không steroid"
-          },
-          {
-            "type": "paragraph",
-            "text": "gồm mất ham muốn, vú to nam giới, căng đau vú và tiết sữa. Có thể xảy ra da khô ráp, ngứa và đỏ bừng mặt."
+            "text": "Tác dụng có hại về tình dục thường gặp với thuốc kháng androgen không steroid gồm mất ham muốn, vú to nam giới, căng đau vú và tiết sữa. Có thể xảy ra da khô ráp, ngứa và đỏ bừng mặt."
           },
           {
             "type": "bullet",
-            "text": "Tác dụng có hại trên tiêu hóa thường gặp, gồm buồn nôn và"
-          },
-          {
-            "type": "paragraph",
-            "text": "khó tiêu."
+            "text": "Tác dụng có hại trên tiêu hóa thường gặp, gồm buồn nôn và khó tiêu."
           },
           {
             "type": "bullet",
-            "text": "Tác dụng có hại về huyết học gồm thiếu máu và rất hiếm gặp"
-          },
-          {
-            "type": "paragraph",
-            "text": "tăng methemoglobin máu (flutamide)."
+            "text": "Tác dụng có hại về huyết học gồm thiếu máu và rất hiếm gặp tăng methemoglobin máu (flutamide)."
           },
           {
             "type": "bullet",
-            "text": "Tác dụng có hại trên da gồm nhạy cảm ánh sáng và hội chứng giống lupus ban đỏ"
-          },
-          {
-            "type": "paragraph",
-            "text": "hệ thống đã được mô tả."
+            "text": "Tác dụng có hại trên da gồm nhạy cảm ánh sáng và hội chứng giống lupus ban đỏ hệ thống đã được mô tả."
           },
           {
             "type": "paragraph",
@@ -2455,11 +1911,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Tăng kali máu phụ thuộc liều và phổ biến hơn ở người cao tuổi và người"
-          },
-          {
-            "type": "paragraph",
-            "text": "suy thận hoặc suy tim. Tình trạng này có thể dẫn đến loạn nhịp tim và trụy tim mạch. Cần rà soát các thuốc khác (xem Tương tác thuốc quan trọng) và ngừng thuốc nếu cần."
+            "text": "Tăng kali máu phụ thuộc liều và phổ biến hơn ở người cao tuổi và người suy thận hoặc suy tim. Tình trạng này có thể dẫn đến loạn nhịp tim và trụy tim mạch. Cần rà soát các thuốc khác (xem Tương tác thuốc quan trọng) và ngừng thuốc nếu cần."
           },
           {
             "type": "bullet",
@@ -2467,42 +1919,26 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Tác dụng có hại trên tiêu hóa gồm viêm dạ dày và tăng nguy cơ"
+            "text": "Tác dụng có hại trên tiêu hóa gồm viêm dạ dày và tăng nguy cơ xuất huyết dạ dày-tá tràng (phụ thuộc liều)."
           }
         ]
       },
       {
         "id": "u3_s2",
         "code": "3.2",
-        "title": "Rar Rxr (tiếp 2)",
+        "title": "Sử dụng trong tình huống đặc biệt Thai kỳ và t",
         "blocks": [
           {
-            "type": "paragraph",
-            "text": "xuất huyết dạ dày-tá tràng (phụ thuộc liều)."
+            "type": "bullet",
+            "text": "Tác dụng có hại về sinh dục gồm vú to nam giới, đau tức vú, giảm ham muốn và thay đổi âm sắc giọng nói. Các triệu chứng này thường hồi phục khi ngừng thuốc nhưng hiếm khi vú to và thay đổi giọng nói có thể kéo dài. Rối loạn kinh nguyệt thường gặp ở liều trên 100 mg/ngày và có thể cải thiện khi phối hợp thuốc tránh thai đường uống hoặc điều trị theo chu kỳ (ngày 4–21 của chu kỳ kinh)."
           },
           {
             "type": "bullet",
-            "text": "Tác dụng có hại về sinh dục gồm vú to nam giới, đau tức vú, giảm"
-          },
-          {
-            "type": "paragraph",
-            "text": "ham muốn và thay đổi âm sắc giọng nói. Các triệu chứng này thường hồi phục khi ngừng thuốc nhưng hiếm khi vú to và thay đổi giọng nói có thể kéo dài. Rối loạn kinh nguyệt thường gặp ở liều trên 100 mg/ngày và có thể cải thiện khi phối hợp thuốc tránh thai đường uống hoặc điều trị theo chu kỳ (ngày 4–21 của chu kỳ kinh)."
+            "text": "Tác dụng có hại trên da gồm ngứa, rụng tóc, quá mẫn tức thì và các phản ứng có hại nặng trên da (hội chứng DRESS và Stevens– Johnson)."
           },
           {
             "type": "bullet",
-            "text": "Tác dụng có hại trên da gồm ngứa, rụng tóc, quá mẫn tức thì"
-          },
-          {
-            "type": "paragraph",
-            "text": "và các phản ứng có hại nặng trên da (hội chứng DRESS và Stevens– Johnson)."
-          },
-          {
-            "type": "bullet",
-            "text": "Các tác dụng bất lợi khác gồm nhuyễn xương, mất bạch cầu hạt, tăng bạch cầu"
-          },
-          {
-            "type": "paragraph",
-            "text": "ái toan, giảm tiểu cầu và hạ natri máu."
+            "text": "Các tác dụng bất lợi khác gồm nhuyễn xương, mất bạch cầu hạt, tăng bạch cầu ái toan, giảm tiểu cầu và hạ natri máu."
           },
           {
             "type": "paragraph",
@@ -2510,19 +1946,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Các biến cố bất lợi của thuốc tránh thai đường uống kết hợp: thuyên tắc"
-          },
-          {
-            "type": "paragraph",
-            "text": "huyết khối động mạch và tĩnh mạch, tăng huyết áp, tăng cân, trầm cảm, đau đầu và rám má."
+            "text": "Các biến cố bất lợi của thuốc tránh thai đường uống kết hợp: thuyên tắc huyết khối động mạch và tĩnh mạch, tăng huyết áp, tăng cân, trầm cảm, đau đầu và rám má."
           },
           {
             "type": "bullet",
-            "text": "Tăng kali máu là tác dụng có hại tiềm ẩn do đặc tính lợi tiểu giữ kali"
-          },
-          {
-            "type": "paragraph",
-            "text": "của thuốc, nhưng các nghiên cứu lớn ở phụ nữ khỏe mạnh chưa ghi nhận bất thường chuyển hóa này."
+            "text": "Tăng kali máu là tác dụng có hại tiềm ẩn do đặc tính lợi tiểu giữ kali của thuốc, nhưng các nghiên cứu lớn ở phụ nữ khỏe mạnh chưa ghi nhận bất thường chuyển hóa này."
           },
           {
             "type": "paragraph",
@@ -2546,11 +1974,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Tác dụng có hại về sinh dục gồm giảm ham muốn, rối loạn cương dương,"
-          },
-          {
-            "type": "paragraph",
-            "text": "ức chế sinh tinh có hồi phục, vú to nam giới, tiết sữa và bốc hỏa."
+            "text": "Tác dụng có hại về sinh dục gồm giảm ham muốn, rối loạn cương dương, ức chế sinh tinh có hồi phục, vú to nam giới, tiết sữa và bốc hỏa."
           },
           {
             "type": "bullet",
@@ -2558,11 +1982,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Tác dụng có hại thần kinh gồm u màng não (ở liều từ 25 mg/ngày"
-          },
-          {
-            "type": "paragraph",
-            "text": "trở lên), trầm cảm."
+            "text": "Tác dụng có hại thần kinh gồm u màng não (ở liều từ 25 mg/ngày trở lên), trầm cảm."
           },
           {
             "type": "bullet",
@@ -2582,19 +2002,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Cần tư vấn cho phụ nữ về việc phải tránh thai trong thời gian"
-          },
-          {
-            "type": "paragraph",
-            "text": "điều trị kháng androgen."
+            "text": "Cần tư vấn cho phụ nữ về việc phải tránh thai trong thời gian điều trị kháng androgen."
           },
           {
             "type": "bullet",
-            "text": "Tư vấn về nguy cơ và lợi ích của thuốc tránh thai nội tiết kết hợp"
-          },
-          {
-            "type": "paragraph",
-            "text": "đối với Yasmin® và Dianette®."
+            "text": "Tư vấn về nguy cơ và lợi ích của thuốc tránh thai nội tiết kết hợp đối với Yasmin® và Dianette®."
           },
           {
             "type": "paragraph",
@@ -2618,11 +2030,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Flucloxacillin kháng lại sự phân hủy bởi enzyme này và do đó"
-          },
-          {
-            "type": "paragraph",
-            "text": "có hiệu quả đối với tụ cầu kháng penicillin. Penicillin V (còn gọi là phenoxymethylpenicillin) có đặc tính kháng khuẩn tương tự Kháng sinh thường dùng trong nhiễm trùng da benzylpenicillin, nhưng hoạt lực kém hơn và tạo nồng độ huyết tương thay đổi."
+            "text": "Flucloxacillin kháng lại sự phân hủy bởi enzyme này và do đó có hiệu quả đối với tụ cầu kháng penicillin. Penicillin V (còn gọi là phenoxymethylpenicillin) có đặc tính kháng khuẩn tương tự Kháng sinh thường dùng trong nhiễm trùng da benzylpenicillin, nhưng hoạt lực kém hơn và tạo nồng độ huyết tương thay đổi."
           },
           {
             "type": "paragraph",
@@ -2646,11 +2054,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Flucloxacillin: viên nang (250 mg hoặc 500 mg); dung dịch uống (125 mg/5 mL"
-          },
-          {
-            "type": "paragraph",
-            "text": "hoặc 250 mg/5 mL); thuốc tiêm bắp, tiêm tĩnh mạch chậm hoặc truyền tĩnh mạch (lọ 250 mg hoặc 500 mg). + Liều dùng & phác đồ khuyến nghị Penicillin V: người lớn, 500 mg mỗi 6 giờ, có thể tăng đến 1 g mỗi 6 giờ trong nhiễm trùng nặng. Trẻ em đến 1 tuổi, 62.5 mg mỗi 6 giờ; 1–6 tuổi, 125 mg mỗi 6 giờ; 6–12 tuổi, 250 mg mỗi 6 giờ. Nếu nhiễm trùng nặng, có thể tăng liều đến 12.5 mg/kg mỗi 6 giờ."
+            "text": "Flucloxacillin: viên nang (250 mg hoặc 500 mg); dung dịch uống (125 mg/5 mL hoặc 250 mg/5 mL); thuốc tiêm bắp, tiêm tĩnh mạch chậm hoặc truyền tĩnh mạch (lọ 250 mg hoặc 500 mg). + Liều dùng & phác đồ khuyến nghị Penicillin V: người lớn, 500 mg mỗi 6 giờ, có thể tăng đến 1 g mỗi 6 giờ trong nhiễm trùng nặng. Trẻ em đến 1 tuổi, 62.5 mg mỗi 6 giờ; 1–6 tuổi, 125 mg mỗi 6 giờ; 6–12 tuổi, 250 mg mỗi 6 giờ. Nếu nhiễm trùng nặng, có thể tăng liều đến 12.5 mg/kg mỗi 6 giờ."
           },
           {
             "type": "paragraph",
@@ -2662,11 +2066,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Suy thận mạn: giảm liều flucloxacillin nếu ước tính"
-          },
-          {
-            "type": "paragraph",
-            "text": "mức lọc cầu thận (eGFR) dưới 10 mL/min/1.73 m2 (xem Liệu pháp toàn thân & Bệnh thận)."
+            "text": "Suy thận mạn: giảm liều flucloxacillin nếu ước tính mức lọc cầu thận (eGFR) dưới 10 mL/min/1.73 m2 (xem Liệu pháp toàn thân & Bệnh thận)."
           },
           {
             "type": "bullet",
@@ -2674,38 +2074,26 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Người cao tuổi và người có bệnh nền nặng (tăng nguy cơ viêm gan"
+            "text": "Người cao tuổi và người có bệnh nền nặng (tăng nguy cơ viêm gan do flucloxacillin). + Tương tác thuốc quan trọng Có ít tương tác thuốc đáng kể. Cần lưu ý các điểm sau:"
           }
         ]
       },
       {
         "id": "u3_s3",
         "code": "3.3",
-        "title": "Rar Rxr (tiếp 3)",
+        "title": "Tương tác thuốc quan trọng Có ít tương tác thu",
         "blocks": [
-          {
-            "type": "paragraph",
-            "text": "do flucloxacillin). + Tương tác thuốc quan trọng Có ít tương tác thuốc đáng kể. Cần lưu ý các điểm sau:"
-          },
           {
             "type": "bullet",
             "text": "Neomycin làm giảm hấp thu penicillin V."
           },
           {
             "type": "bullet",
-            "text": "Penicillin có thể làm thay đổi tác dụng thuốc chống đông uống (và INR),"
-          },
-          {
-            "type": "paragraph",
-            "text": "đặc biệt là penicillin phổ rộng; cần theo dõi chặt chẽ."
+            "text": "Penicillin có thể làm thay đổi tác dụng thuốc chống đông uống (và INR), đặc biệt là penicillin phổ rộng; cần theo dõi chặt chẽ."
           },
           {
             "type": "bullet",
-            "text": "Penicillin có thể làm giảm thải trừ methotrexate, làm tăng nguy cơ"
-          },
-          {
-            "type": "paragraph",
-            "text": "gây độc tính."
+            "text": "Penicillin có thể làm giảm thải trừ methotrexate, làm tăng nguy cơ gây độc tính."
           },
           {
             "type": "bullet",
@@ -2713,11 +2101,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Tiêu hóa (GI): khó chịu đường tiêu hóa nhẹ và tiêu chảy là vấn đề thường gặp,"
-          },
-          {
-            "type": "paragraph",
-            "text": "trong khi viêm đại tràng liên quan kháng sinh rất hiếm gặp. Phải ngừng penicillin ngay lập tức và điều trị bằng vancomycin hoặc metronidazole đường uống."
+            "text": "Tiêu hóa (GI): khó chịu đường tiêu hóa nhẹ và tiêu chảy là vấn đề thường gặp, trong khi viêm đại tràng liên quan kháng sinh rất hiếm gặp. Phải ngừng penicillin ngay lập tức và điều trị bằng vancomycin hoặc metronidazole đường uống."
           },
           {
             "type": "bullet",
@@ -2729,35 +2113,19 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Phản ứng quá mẫn týp tức thì với mày đay, phù mạch và"
-          },
-          {
-            "type": "paragraph",
-            "text": "phản vệ có thể xảy ra sau liệu pháp đường tiêm hoặc liệu pháp đường uống. Phản ứng quá mẫn kiểu bệnh huyết thanh kèm sốt, đau khớp và phát ban có thể xảy ra."
+            "text": "Phản ứng quá mẫn týp tức thì với mày đay, phù mạch và phản vệ có thể xảy ra sau liệu pháp đường tiêm hoặc liệu pháp đường uống. Phản ứng quá mẫn kiểu bệnh huyết thanh kèm sốt, đau khớp và phát ban có thể xảy ra."
           },
           {
             "type": "bullet",
-            "text": "Phát ban do thuốc thường dạng sởi (‘giống sởi’), nhưng nhiều dạng phát ban"
-          },
-          {
-            "type": "paragraph",
-            "text": "do thuốc có thể xảy ra, gồm hội chứng Stevens–Johnson, mụn mủ ngoại ban toàn thân cấp tính và hoại tử thượng bì nhiễm độc."
+            "text": "Phát ban do thuốc thường dạng sởi (‘giống sởi’), nhưng nhiều dạng phát ban do thuốc có thể xảy ra, gồm hội chứng Stevens–Johnson, mụn mủ ngoại ban toàn thân cấp tính và hoại tử thượng bì nhiễm độc."
           },
           {
             "type": "bullet",
-            "text": "Viêm gan và vàng da ứ mật là tác dụng có hại đặc ứng rất hiếm gặp,"
-          },
-          {
-            "type": "paragraph",
-            "text": "nhất là với flucloxacillin. Khởi phát có thể muộn đến 2 tháng sau điều trị và kéo dài nhiều tháng. Các yếu tố nguy cơ gồm tuổi trên 55 và thời gian điều trị trên 2 tuần."
+            "text": "Viêm gan và vàng da ứ mật là tác dụng có hại đặc ứng rất hiếm gặp, nhất là với flucloxacillin. Khởi phát có thể muộn đến 2 tháng sau điều trị và kéo dài nhiều tháng. Các yếu tố nguy cơ gồm tuổi trên 55 và thời gian điều trị trên 2 tuần."
           },
           {
             "type": "bullet",
-            "text": "Các phản ứng rất hiếm gặp khác gồm viêm thận kẽ, thiếu máu tan máu,"
-          },
-          {
-            "type": "paragraph",
-            "text": "giảm bạch cầu, giảm tiểu cầu và các rối loạn đông máu. + Sử dụng trong tình huống đặc biệt Thai kỳ (FDA Loại B) Penicillin chưa được ghi nhận gây hại trong thai kỳ. Cho con bú Penicillin chưa được ghi nhận gây hại khi cho con bú. Một lượng vết penicillin được bài tiết qua sữa mẹ. miễn dịch Dùng penicillin ở trẻ em là an toàn khi có chỉ định lâm sàng. Liều lượng tính theo tuổi và cân nặng. Người cao tuổi Penicillin V chưa được ghi nhận gây vấn đề ở người cao tuổi nhưng cần lưu ý kỹ các thuốc dùng đồng thời để tránh tương tác thuốc. Lưu ý đặc biệt: quá mẫn tức thì Bệnh nhân quá mẫn qua trung gian IgE (týp tức thì) với penicillin có thể phản ứng với vòng b-lactam chung cho mọi penicillin (gồm cephalosporin, carbapenem và monobactram) hoặc chuỗi bên nhóm R giúp phân biệt các penicillin khác nhau. Dù các nghiên cứu ban đầu báo cáo tỷ lệ Erythromycin & clarithromycin Kháng sinh thường dùng trong nhiễm trùng da phản ứng chéo 5–10% giữa cephalosporin và dị ứng penicillin ở bệnh nhân dị ứng penicillin qua trung gian IgE, phần lớn bệnh nhân dị ứng penicillin dung nạp được cephalosporin thế hệ 3 và 4 vì chuỗi bên R (thay vì vòng b-lactam) dường như đóng vai trò chính trong dị ứng cephalosporin."
+            "text": "Các phản ứng rất hiếm gặp khác gồm viêm thận kẽ, thiếu máu tan máu, giảm bạch cầu, giảm tiểu cầu và các rối loạn đông máu. + Sử dụng trong tình huống đặc biệt Thai kỳ (FDA Loại B) Penicillin chưa được ghi nhận gây hại trong thai kỳ. Cho con bú Penicillin chưa được ghi nhận gây hại khi cho con bú. Một lượng vết penicillin được bài tiết qua sữa mẹ. miễn dịch Dùng penicillin ở trẻ em là an toàn khi có chỉ định lâm sàng. Liều lượng tính theo tuổi và cân nặng. Người cao tuổi Penicillin V chưa được ghi nhận gây vấn đề ở người cao tuổi nhưng cần lưu ý kỹ các thuốc dùng đồng thời để tránh tương tác thuốc. Lưu ý đặc biệt: quá mẫn tức thì Bệnh nhân quá mẫn qua trung gian IgE (týp tức thì) với penicillin có thể phản ứng với vòng b-lactam chung cho mọi penicillin (gồm cephalosporin, carbapenem và monobactram) hoặc chuỗi bên nhóm R giúp phân biệt các penicillin khác nhau. Dù các nghiên cứu ban đầu báo cáo tỷ lệ Erythromycin & clarithromycin Kháng sinh thường dùng trong nhiễm trùng da phản ứng chéo 5–10% giữa cephalosporin và dị ứng penicillin ở bệnh nhân dị ứng penicillin qua trung gian IgE, phần lớn bệnh nhân dị ứng penicillin dung nạp được cephalosporin thế hệ 3 và 4 vì chuỗi bên R (thay vì vòng b-lactam) dường như đóng vai trò chính trong dị ứng cephalosporin."
           },
           {
             "type": "paragraph",
@@ -2765,19 +2133,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Erythromycin là macrolide được dùng rộng rãi nhất. Thuốc có hoạt tính chủ yếu"
-          },
-          {
-            "type": "paragraph",
-            "text": "trên vi khuẩn Gram dương như tụ cầu và liên cầu. Tụ cầu và liên cầu có thể kháng erythromycin, gồm tới 50% số chủng tụ cầu. Tuy nhiên, erythromycin có thể còn tác dụng với nhiều tụ cầu kháng penicillin. Chỉ định gồm viêm da mủ do tụ cầu và liên cầu, đặc biệt ở bệnh nhân dị ứng penicillin, bệnh erythrasma và mụn trứng cá. Macrolide có thể hiệu quả hơn penicillin trong điều trị viêm mô tế bào. Macrolide cũng có thể dùng cho nhiễm trùng do mycobacteria không điển hình, bệnh Lyme và giang mai."
+            "text": "Erythromycin là macrolide được dùng rộng rãi nhất. Thuốc có hoạt tính chủ yếu trên vi khuẩn Gram dương như tụ cầu và liên cầu. Tụ cầu và liên cầu có thể kháng erythromycin, gồm tới 50% số chủng tụ cầu. Tuy nhiên, erythromycin có thể còn tác dụng với nhiều tụ cầu kháng penicillin. Chỉ định gồm viêm da mủ do tụ cầu và liên cầu, đặc biệt ở bệnh nhân dị ứng penicillin, bệnh erythrasma và mụn trứng cá. Macrolide có thể hiệu quả hơn penicillin trong điều trị viêm mô tế bào. Macrolide cũng có thể dùng cho nhiễm trùng do mycobacteria không điển hình, bệnh Lyme và giang mai."
           },
           {
             "type": "bullet",
-            "text": "Clarithromycin là dẫn xuất của erythromycin có hoạt tính hơi mạnh hơn"
-          },
-          {
-            "type": "paragraph",
-            "text": "và nồng độ mô cao hơn. Dù ít được dùng rộng rãi trong da liễu, thuốc được cấp phép điều trị nhiễm trùng da và cũng được dùng điều trị nhiễm trùng do mycobacteria không điển hình. Erythromycin Kháng sinh thường dùng cho nhiễm trùng da + Dạng bào chế/Quy cách"
+            "text": "Clarithromycin là dẫn xuất của erythromycin có hoạt tính hơi mạnh hơn và nồng độ mô cao hơn. Dù ít được dùng rộng rãi trong da liễu, thuốc được cấp phép điều trị nhiễm trùng da và cũng được dùng điều trị nhiễm trùng do mycobacteria không điển hình. Erythromycin Kháng sinh thường dùng cho nhiễm trùng da + Dạng bào chế/Quy cách"
           },
           {
             "type": "bullet",
@@ -2805,11 +2165,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Suy gan nặng, tiền sử viêm gan do kháng sinh nhóm macrolide,"
-          },
-          {
-            "type": "paragraph",
-            "text": "ứ mật."
+            "text": "Suy gan nặng, tiền sử viêm gan do kháng sinh nhóm macrolide, ứ mật."
           },
           {
             "type": "bullet",
@@ -2817,11 +2173,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Liều tối đa 1,5 g/ngày trong suy thận nặng (nguy cơ giảm"
-          },
-          {
-            "type": "paragraph",
-            "text": "thính lực)."
+            "text": "Liều tối đa 1,5 g/ngày trong suy thận nặng (nguy cơ giảm thính lực)."
           },
           {
             "type": "bullet",
@@ -2833,19 +2185,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Có khuynh hướng kéo dài khoảng QT, do đó cần thận trọng khi"
-          },
-          {
-            "type": "paragraph",
-            "text": "dùng đồng thời thuốc kéo dài khoảng QT và rối loạn điện giải."
+            "text": "Có khuynh hướng kéo dài khoảng QT, do đó cần thận trọng khi dùng đồng thời thuốc kéo dài khoảng QT và rối loạn điện giải."
           },
           {
             "type": "bullet",
-            "text": "Thận trọng ở bệnh nhân suy gan vì clarithromycin thải trừ chủ yếu"
-          },
-          {
-            "type": "paragraph",
-            "text": "qua gan."
+            "text": "Thận trọng ở bệnh nhân suy gan vì clarithromycin thải trừ chủ yếu qua gan."
           },
           {
             "type": "bullet",
@@ -2869,19 +2213,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Cisapride (không còn lưu hành tại Anh), do nguy cơ loạn nhịp"
-          },
-          {
-            "type": "paragraph",
-            "text": "thất."
+            "text": "Cisapride (không còn lưu hành tại Anh), do nguy cơ loạn nhịp thất."
           },
           {
             "type": "bullet",
-            "text": "Alkaloid nấm cựa gà (dùng ngoài chỉ định cho đau đầu), do tăng nguy cơ"
-          },
-          {
-            "type": "paragraph",
-            "text": "ngộ độc nấm cựa gà."
+            "text": "Alkaloid nấm cựa gà (dùng ngoài chỉ định cho đau đầu), do tăng nguy cơ ngộ độc nấm cựa gà."
           },
           {
             "type": "bullet",
@@ -2897,11 +2233,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Atorvastatin và pravastatin: nên dùng liều thấp hơn và theo dõi"
-          },
-          {
-            "type": "paragraph",
-            "text": "cẩn thận dấu hiệu bệnh cơ (đau và yếu cơ). Các statin khác không chuyển hóa qua CYP3A4 (rosuvastatin, fluvastatin) có thể ít nguy cơ bệnh cơ hơn. Đo creatine kinase (CK) huyết thanh rất hữu ích vì mức tăng nhẹ (đến 5 lần giới hạn trên của mức bình thường) thường gặp và hay liên quan đến vận động."
+            "text": "Atorvastatin và pravastatin: nên dùng liều thấp hơn và theo dõi cẩn thận dấu hiệu bệnh cơ (đau và yếu cơ). Các statin khác không chuyển hóa qua CYP3A4 (rosuvastatin, fluvastatin) có thể ít nguy cơ bệnh cơ hơn. Đo creatine kinase (CK) huyết thanh rất hữu ích vì mức tăng nhẹ (đến 5 lần giới hạn trên của mức bình thường) thường gặp và hay liên quan đến vận động."
           },
           {
             "type": "paragraph",
@@ -2909,38 +2241,26 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Thuốc chẹn kênh calci: tăng nguy cơ hạ huyết áp hoặc sốc khi dùng với"
-          },
-          {
-            "type": "paragraph",
-            "text": "erythromycin và clarithromycin. Ở người cao tuổi có nguy cơ, azithromycin là macrolide được lựa chọn."
+            "text": "Thuốc chẹn kênh calci: tăng nguy cơ hạ huyết áp hoặc sốc khi dùng với erythromycin và clarithromycin. Ở người cao tuổi có nguy cơ, azithromycin là macrolide được lựa chọn."
           },
           {
             "type": "bullet",
-            "text": "Chuyển hóa ciclosporin (cyclosporine) có thể bị ức chế, làm tăng"
+            "text": "Chuyển hóa ciclosporin (cyclosporine) có thể bị ức chế, làm tăng độc tính (xem Ciclosporin)."
           }
         ]
       },
       {
         "id": "u3_s4",
         "code": "3.4",
-        "title": "Rar Rxr (tiếp 4)",
+        "title": "Tác dụng có hại & cách xử trí",
         "blocks": [
-          {
-            "type": "paragraph",
-            "text": "độc tính (xem Ciclosporin)."
-          },
           {
             "type": "bullet",
             "text": "Colchicine, do tăng nguy cơ ngộ độc colchicine (xem Colchicine)."
           },
           {
             "type": "bullet",
-            "text": "Thuốc chống đông coumarin (vd: warfarin), do tăng tác dụng chống"
-          },
-          {
-            "type": "paragraph",
-            "text": "đông kèm nguy cơ xuất huyết nặng. Theo dõi sát INR là thiết yếu."
+            "text": "Thuốc chống đông coumarin (vd: warfarin), do tăng tác dụng chống đông kèm nguy cơ xuất huyết nặng. Theo dõi sát INR là thiết yếu."
           },
           {
             "type": "bullet",
@@ -2952,35 +2272,19 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Thuốc tránh thai đường uống: có thể giảm ngắn hạn"
-          },
-          {
-            "type": "paragraph",
-            "text": "hiệu quả tránh thai của viên uống chứa oestrogen do thay đổi hệ vi khuẩn ruột."
+            "text": "Thuốc tránh thai đường uống: có thể giảm ngắn hạn hiệu quả tránh thai của viên uống chứa oestrogen do thay đổi hệ vi khuẩn ruột."
           },
           {
             "type": "bullet",
-            "text": "Thuốc hạ đường huyết uống/insulin: dùng đồng thời macrolide và"
-          },
-          {
-            "type": "paragraph",
-            "text": "một số thuốc hạ đường huyết uống và/hoặc insulin có thể gây hạ đường huyết đáng kể. Khuyến cáo theo dõi đường huyết cẩn thận."
+            "text": "Thuốc hạ đường huyết uống/insulin: dùng đồng thời macrolide và một số thuốc hạ đường huyết uống và/hoặc insulin có thể gây hạ đường huyết đáng kể. Khuyến cáo theo dõi đường huyết cẩn thận."
           },
           {
             "type": "bullet",
-            "text": "Phenytoin, carbamazepine, clozapine và valproate, do giảm"
-          },
-          {
-            "type": "paragraph",
-            "text": "độ thanh thải chuyển hóa và tăng nồng độ huyết tương."
+            "text": "Phenytoin, carbamazepine, clozapine và valproate, do giảm độ thanh thải chuyển hóa và tăng nồng độ huyết tương."
           },
           {
             "type": "bullet",
-            "text": "Theophylline, do tăng theophylline huyết tương có thể gây"
-          },
-          {
-            "type": "paragraph",
-            "text": "buồn nôn, nôn và co giật."
+            "text": "Theophylline, do tăng theophylline huyết tương có thể gây buồn nôn, nôn và co giật."
           },
           {
             "type": "bullet",
@@ -2992,35 +2296,19 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Tiêu hóa: buồn nôn và đau quặn bụng thường gặp, thỉnh thoảng"
-          },
-          {
-            "type": "paragraph",
-            "text": "có nôn và tiêu chảy. Triệu chứng có thể cải thiện khi giảm liều (250 mg, 4 lần/ ngày)."
+            "text": "Tiêu hóa: buồn nôn và đau quặn bụng thường gặp, thỉnh thoảng có nôn và tiêu chảy. Triệu chứng có thể cải thiện khi giảm liều (250 mg, 4 lần/ ngày)."
           },
           {
             "type": "bullet",
-            "text": "Phản ứng quá mẫn hiếm gặp, gồm hội chứng Stevens–Johnson"
-          },
-          {
-            "type": "paragraph",
-            "text": "và hoại tử thượng bì nhiễm độc."
+            "text": "Phản ứng quá mẫn hiếm gặp, gồm hội chứng Stevens–Johnson và hoại tử thượng bì nhiễm độc."
           },
           {
             "type": "bullet",
-            "text": "Giảm thính lực hồi phục được và ù tai đã được báo cáo sau liều tiêm"
-          },
-          {
-            "type": "paragraph",
-            "text": "tĩnh mạch lớn và trong suy thận."
+            "text": "Giảm thính lực hồi phục được và ù tai đã được báo cáo sau liều tiêm tĩnh mạch lớn và trong suy thận."
           },
           {
             "type": "bullet",
-            "text": "Các tác động khác gồm viêm tụy, tác động trên tim, hội chứng giống nhược cơ/"
-          },
-          {
-            "type": "paragraph",
-            "text": "làm nặng thêm bệnh nhược cơ."
+            "text": "Các tác động khác gồm viêm tụy, tác động trên tim, hội chứng giống nhược cơ/ làm nặng thêm bệnh nhược cơ."
           },
           {
             "type": "paragraph",
@@ -3028,19 +2316,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Viêm gan và các ca suy gan tử vong đã được báo cáo. Khuyên"
-          },
-          {
-            "type": "paragraph",
-            "text": "bệnh nhân ngừng điều trị và liên hệ bác sĩ nếu xuất hiện dấu hiệu và triệu chứng bệnh gan."
+            "text": "Viêm gan và các ca suy gan tử vong đã được báo cáo. Khuyên bệnh nhân ngừng điều trị và liên hệ bác sĩ nếu xuất hiện dấu hiệu và triệu chứng bệnh gan."
           },
           {
             "type": "bullet",
-            "text": "Đổi màu răng và lưỡi, rối loạn khứu giác và vị giác, viêm miệng"
-          },
-          {
-            "type": "paragraph",
-            "text": "và viêm lưỡi."
+            "text": "Đổi màu răng và lưỡi, rối loạn khứu giác và vị giác, viêm miệng và viêm lưỡi."
           },
           {
             "type": "bullet",
@@ -3048,11 +2328,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Rất hiếm gặp: chóng mặt, mất ngủ, ác mộng, lo âu, lú lẫn, loạn thần,"
-          },
-          {
-            "type": "paragraph",
-            "text": "dị cảm, co giật, hạ đường huyết, suy thận, viêm thận ruột [?], giảm bạch cầu và giảm tiểu cầu."
+            "text": "Rất hiếm gặp: chóng mặt, mất ngủ, ác mộng, lo âu, lú lẫn, loạn thần, dị cảm, co giật, hạ đường huyết, suy thận, viêm thận ruột [?], giảm bạch cầu và giảm tiểu cầu."
           },
           {
             "type": "paragraph",
@@ -3076,19 +2352,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Không nên kê đơn đồng thời erythromycin vì tác dụng kháng khuẩn của thuốc"
-          },
-          {
-            "type": "paragraph",
-            "text": "có thể bị suy giảm bởi clindamycin."
+            "text": "Không nên kê đơn đồng thời erythromycin vì tác dụng kháng khuẩn của thuốc có thể bị suy giảm bởi clindamycin."
           },
           {
             "type": "bullet",
-            "text": "Tác dụng của thuốc chẹn thần kinh cơ có thể tăng lên và tác dụng của"
-          },
-          {
-            "type": "paragraph",
-            "text": "thuốc ức chế cholinesterase bị kéo dài."
+            "text": "Tác dụng của thuốc chẹn thần kinh cơ có thể tăng lên và tác dụng của thuốc ức chế cholinesterase bị kéo dài."
           },
           {
             "type": "bullet",
@@ -3096,11 +2364,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Tiêu chảy liên quan Clostridium difficile là nguyên nhân thường gặp nhất"
-          },
-          {
-            "type": "paragraph",
-            "text": "gây viêm đại tràng giả mạc, là tác dụng có hại thường gặp nghiêm trọng nhất của clindamycin. Dù tiêu chảy liên quan C. difficile có thể xảy ra với hầu hết kháng sinh (bao gồm beta-lactam), tình trạng này kinh điển liên quan đến dùng clindamycin. Triệu chứng có thể xuất hiện vài tuần sau khi ngừng điều trị. Cần ngừng thuốc ngay lập tức nếu xuất hiện tiêu chảy rõ rệt hoặc viêm đại tràng (đau bụng dữ dội kèm đi ngoài ra máu và nhầy). Nếu để tiến triển, bệnh có thể dẫn đến phình đại tràng nhiễm độc, viêm phúc mạc và sốc nhiễm khuẩn gây tử vong. Kháng sinh thường dùng cho nhiễm trùng da Bệnh có khả năng diễn tiến nặng hơn ở bệnh nhân cao tuổi hoặc suy kiệt. Có thể xác nhận chẩn đoán bằng nội soi đại tràng thấy viêm đại tràng giả mạc và cấy phân tìm C. difficile hoặc xét nghiệm mẫu phân tìm độc tố C. difficile."
+            "text": "Tiêu chảy liên quan Clostridium difficile là nguyên nhân thường gặp nhất gây viêm đại tràng giả mạc, là tác dụng có hại thường gặp nghiêm trọng nhất của clindamycin. Dù tiêu chảy liên quan C. difficile có thể xảy ra với hầu hết kháng sinh (bao gồm beta-lactam), tình trạng này kinh điển liên quan đến dùng clindamycin. Triệu chứng có thể xuất hiện vài tuần sau khi ngừng điều trị. Cần ngừng thuốc ngay lập tức nếu xuất hiện tiêu chảy rõ rệt hoặc viêm đại tràng (đau bụng dữ dội kèm đi ngoài ra máu và nhầy). Nếu để tiến triển, bệnh có thể dẫn đến phình đại tràng nhiễm độc, viêm phúc mạc và sốc nhiễm khuẩn gây tử vong. Kháng sinh thường dùng cho nhiễm trùng da Bệnh có khả năng diễn tiến nặng hơn ở bệnh nhân cao tuổi hoặc suy kiệt. Có thể xác nhận chẩn đoán bằng nội soi đại tràng thấy viêm đại tràng giả mạc và cấy phân tìm C. difficile hoặc xét nghiệm mẫu phân tìm độc tố C. difficile."
           },
           {
             "type": "paragraph",
@@ -3124,27 +2388,15 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Da liễu: phát ban dạng sởi toàn thân mức độ nhẹ–trung bình"
-          },
-          {
-            "type": "paragraph",
-            "text": "là dạng phát ban thường gặp nhất. Đã có báo cáo các trường hợp hiếm gặp hồng ban đa dạng, hội chứng Stevens–Johnson, ngứa, viêm âm đạo, viêm da tróc vảy hoặc viêm da mụn nước-bọng nước và hoại tử thượng bì nhiễm độc."
+            "text": "Da liễu: phát ban dạng sởi toàn thân mức độ nhẹ–trung bình là dạng phát ban thường gặp nhất. Đã có báo cáo các trường hợp hiếm gặp hồng ban đa dạng, hội chứng Stevens–Johnson, ngứa, viêm âm đạo, viêm da tróc vảy hoặc viêm da mụn nước-bọng nước và hoại tử thượng bì nhiễm độc."
           },
           {
             "type": "bullet",
-            "text": "Cứng, đau và hình thành áp xe sau tiêm bắp; viêm tĩnh mạch huyết khối"
-          },
-          {
-            "type": "paragraph",
-            "text": "sau tiêm tĩnh mạch."
+            "text": "Cứng, đau và hình thành áp xe sau tiêm bắp; viêm tĩnh mạch huyết khối sau tiêm tĩnh mạch."
           },
           {
             "type": "bullet",
-            "text": "Tác dụng có hại huyết học gồm tăng bạch cầu ái toan, giảm bạch cầu trung tính và"
-          },
-          {
-            "type": "paragraph",
-            "text": "giảm tiểu cầu. + Sử dụng trong các tình huống đặc biệt Thai kỳ (Phân loại B của FDA) Chưa ghi nhận clindamycin gây hại trong thai kỳ. Cho con bú Thuốc bài tiết qua sữa mẹ, nhưng lượng bài tiết có lẽ quá nhỏ để gây ý nghĩa lâm sàng. miễn dịch Được cấp phép cho trẻ trên 1 tháng tuổi tại Anh. Có thể tìm mua dạng siro chứa 75 mg clindamycin/5 mL từ ngoài nước Anh. Người cao tuổi Nên thận trọng khi dùng clindamycin ở bệnh nhân cao tuổi suy yếu do tăng nguy cơ mắc các biến chứng của tiêu chảy liên quan C. difficile. + Thông tin thiết yếu cho bệnh nhân Cần thông báo đầy đủ cho bệnh nhân về nguy cơ tiêu chảy và viêm đại tràng, khuyên ngừng thuốc ngay lập tức và liên hệ bác sĩ nếu có triệu chứng. Nên nuốt viên nang cùng một cốc nước. Rifampicin Kháng sinh thường dùng cho nhiễm trùng da Rifampicin là kháng sinh phức tạp biến đổi tổng hợp thuộc nhóm rifamycin, có tác dụng hậu kháng sinh kéo dài phụ thuộc nồng độ. Thuốc có tác dụng diệt khuẩn và rất hiệu quả với Mycobacterium tuberculosis, nhiều mycobacteria không điển hình và cầu khuẩn Gram dương như S. aureus. + Chỉ định & ứng dụng da liễu Rifampicin luôn được phối hợp với các kháng sinh khác như clarithromycin hoặc clindamycin để ngăn ngừa nhanh chóng xuất hiện các chủng kháng thuốc. Thuốc được cấp phép dùng trong các nhiễm trùng sau:"
+            "text": "Tác dụng có hại huyết học gồm tăng bạch cầu ái toan, giảm bạch cầu trung tính và giảm tiểu cầu. + Sử dụng trong các tình huống đặc biệt Thai kỳ (Phân loại B của FDA) Chưa ghi nhận clindamycin gây hại trong thai kỳ. Cho con bú Thuốc bài tiết qua sữa mẹ, nhưng lượng bài tiết có lẽ quá nhỏ để gây ý nghĩa lâm sàng. miễn dịch Được cấp phép cho trẻ trên 1 tháng tuổi tại Anh. Có thể tìm mua dạng siro chứa 75 mg clindamycin/5 mL từ ngoài nước Anh. Người cao tuổi Nên thận trọng khi dùng clindamycin ở bệnh nhân cao tuổi suy yếu do tăng nguy cơ mắc các biến chứng của tiêu chảy liên quan C. difficile. + Thông tin thiết yếu cho bệnh nhân Cần thông báo đầy đủ cho bệnh nhân về nguy cơ tiêu chảy và viêm đại tràng, khuyên ngừng thuốc ngay lập tức và liên hệ bác sĩ nếu có triệu chứng. Nên nuốt viên nang cùng một cốc nước. Rifampicin Kháng sinh thường dùng cho nhiễm trùng da Rifampicin là kháng sinh phức tạp biến đổi tổng hợp thuộc nhóm rifamycin, có tác dụng hậu kháng sinh kéo dài phụ thuộc nồng độ. Thuốc có tác dụng diệt khuẩn và rất hiệu quả với Mycobacterium tuberculosis, nhiều mycobacteria không điển hình và cầu khuẩn Gram dương như S. aureus. + Chỉ định & ứng dụng da liễu Rifampicin luôn được phối hợp với các kháng sinh khác như clarithromycin hoặc clindamycin để ngăn ngừa nhanh chóng xuất hiện các chủng kháng thuốc. Thuốc được cấp phép dùng trong các nhiễm trùng sau:"
           },
           {
             "type": "bullet",
@@ -3187,7 +2439,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u3_s5",
         "code": "3.5",
-        "title": "Rar Rxr (tiếp 5)",
+        "title": "Chống chỉ định Suy gan nặng hoặc vàng da",
         "blocks": [
           {
             "type": "paragraph",
@@ -3199,11 +2451,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Suy gan: cần giảm liều do giảm thải trừ, kèm theo dõi men gan định kỳ mỗi 2–4"
-          },
-          {
-            "type": "paragraph",
-            "text": "tuần trong quá trình điều trị."
+            "text": "Suy gan: cần giảm liều do giảm thải trừ, kèm theo dõi men gan định kỳ mỗi 2–4 tuần trong quá trình điều trị."
           },
           {
             "type": "bullet",
@@ -3219,11 +2467,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Oestrogen, progestogen trong thuốc tránh thai nội tiết và chất"
-          },
-          {
-            "type": "paragraph",
-            "text": "đối kháng hormon (kháng oestrogen, ví dụ tamoxifen). Khuyên bệnh nhân dùng các biện pháp tránh thai không nội tiết thay thế trong thời gian điều trị rifampicin."
+            "text": "Oestrogen, progestogen trong thuốc tránh thai nội tiết và chất đối kháng hormon (kháng oestrogen, ví dụ tamoxifen). Khuyên bệnh nhân dùng các biện pháp tránh thai không nội tiết thay thế trong thời gian điều trị rifampicin."
           },
           {
             "type": "bullet",
@@ -3251,11 +2495,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Thuốc hạ đường huyết đường uống trị đái tháo đường. Bệnh có thể trở nên"
-          },
-          {
-            "type": "paragraph",
-            "text": "khó kiểm soát hơn."
+            "text": "Thuốc hạ đường huyết đường uống trị đái tháo đường. Bệnh có thể trở nên khó kiểm soát hơn."
           },
           {
             "type": "bullet",
@@ -3275,19 +2515,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Tác dụng có hại trên da mức độ nhẹ và tự giới hạn gồm đỏ bừng mặt"
-          },
-          {
-            "type": "paragraph",
-            "text": "và ngứa kèm hoặc không kèm phát ban. Mày đay và các phản ứng có hại của thuốc trên da nghiêm trọng hơn ít gặp. Hiếm gặp báo cáo viêm da tróc vảy, các bệnh da có bọng nước, hồng ban đa dạng/hội chứng Stevens–Johnson và viêm mạch."
+            "text": "Tác dụng có hại trên da mức độ nhẹ và tự giới hạn gồm đỏ bừng mặt và ngứa kèm hoặc không kèm phát ban. Mày đay và các phản ứng có hại của thuốc trên da nghiêm trọng hơn ít gặp. Hiếm gặp báo cáo viêm da tróc vảy, các bệnh da có bọng nước, hồng ban đa dạng/hội chứng Stevens–Johnson và viêm mạch."
           },
           {
             "type": "bullet",
-            "text": "Tác dụng có hại trên tiêu hóa thường gặp, gồm chán ăn,"
-          },
-          {
-            "type": "paragraph",
-            "text": "buồn nôn, nôn, khó chịu ở bụng và tiêu chảy."
+            "text": "Tác dụng có hại trên tiêu hóa thường gặp, gồm chán ăn, buồn nôn, nôn, khó chịu ở bụng và tiêu chảy."
           },
           {
             "type": "bullet",
@@ -3299,27 +2531,15 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Giảm tiểu cầu kèm hoặc không kèm ban xuất huyết có thể xảy ra, liên quan"
-          },
-          {
-            "type": "paragraph",
-            "text": "đến điều trị ngắt quãng. Tăng bạch cầu ái toan, giảm bạch cầu và mất bạch cầu hạt cũng đã được báo cáo."
+            "text": "Giảm tiểu cầu kèm hoặc không kèm ban xuất huyết có thể xảy ra, liên quan đến điều trị ngắt quãng. Tăng bạch cầu ái toan, giảm bạch cầu và mất bạch cầu hạt cũng đã được báo cáo."
           },
           {
             "type": "bullet",
-            "text": "Hội chứng giả cúm gồm các đợt sốt, ớn lạnh, đau đầu,"
-          },
-          {
-            "type": "paragraph",
-            "text": "chóng mặt và đau xương chủ yếu được báo cáo khi điều trị ngắt quãng hoặc không đều và có thể là biểu hiện quá mẫn thuốc. Phản vệ cũng đã được mô tả."
+            "text": "Hội chứng giả cúm gồm các đợt sốt, ớn lạnh, đau đầu, chóng mặt và đau xương chủ yếu được báo cáo khi điều trị ngắt quãng hoặc không đều và có thể là biểu hiện quá mẫn thuốc. Phản vệ cũng đã được mô tả."
           },
           {
             "type": "bullet",
-            "text": "Nước tiểu, mồ hôi, đờm và nước mắt đổi màu đỏ cam thường gặp"
-          },
-          {
-            "type": "paragraph",
-            "text": "và có thể gây nhuộm màu vĩnh viễn kính áp tròng mềm. + Sử dụng trong các tình huống đặc biệt Thai kỳ (FDA phân loại C) Dữ liệu trên động vật cho thấy có nguy cơ tiềm tàng cho thai nhi nhưng chưa có thông tin xác nhận ở người. Do đó cần thận trọng, nhưng tùy tình trạng đang điều trị, lợi ích có thể vượt trội nguy cơ. Cho con bú Rifampicin bài tiết qua sữa mẹ ở nồng độ thấp. Lượng này được xem là quá nhỏ"
+            "text": "Nước tiểu, mồ hôi, đờm và nước mắt đổi màu đỏ cam thường gặp và có thể gây nhuộm màu vĩnh viễn kính áp tròng mềm. + Sử dụng trong các tình huống đặc biệt Thai kỳ (FDA phân loại C) Dữ liệu trên động vật cho thấy có nguy cơ tiềm tàng cho thai nhi nhưng chưa có thông tin xác nhận ở người. Do đó cần thận trọng, nhưng tùy tình trạng đang điều trị, lợi ích có thể vượt trội nguy cơ. Cho con bú Rifampicin bài tiết qua sữa mẹ ở nồng độ thấp. Lượng này được xem là quá nhỏ"
           }
         ]
       }
@@ -3341,19 +2561,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Phải ngừng thuốc ngay lập tức nếu xuất hiện ban xuất huyết và không được"
-          },
-          {
-            "type": "paragraph",
-            "text": "dùng lại."
+            "text": "Phải ngừng thuốc ngay lập tức nếu xuất hiện ban xuất huyết và không được dùng lại."
           },
           {
             "type": "bullet",
-            "text": "Cần hướng dẫn bệnh nhân cách nhận biết dấu hiệu rối loạn gan và"
-          },
-          {
-            "type": "paragraph",
-            "text": "ngừng điều trị ngay và đi khám nếu xuất hiện các triệu chứng như buồn nôn kéo dài, nôn, mệt mỏi, vàng da hoặc bầm tím. Kháng sinh thường dùng cho nhiễm trùng da Fluoroquinolone Fluoroquinolone hay 4-quinolone là kháng sinh chủ yếu dùng trong da liễu để điều trị nhiễm trùng Gram âm. Cơ chế tác dụng là ức chế tổng hợp DNA. Thường chỉ dùng một thuốc trong nhóm này là ciprofloxacin trong da liễu. Các fluoroquinolone khác gồm norfloxacin và ofloxacin. + Chỉ định & ứng dụng da liễu Ciprofloxacin dùng điều trị nhiễm trùng đường hô hấp dưới, tiêu hóa, tiết niệu và sinh dục. Trong da liễu, thuốc dùng cho nhiễm trùng da và mô mềm do vi khuẩn Gram âm và viêm nang lông Gram âm. + Dạng bào chế/Quy cách Ciprofloxacin có dạng viên nén 100 mg, 250 mg, 500 mg và 750 mg, hỗn dịch vị dâu 250 mg/5 mL và bột pha truyền tĩnh mạch. + Liều dùng & phác đồ khuyến nghị Với hầu hết nhiễm trùng da, liều thường dùng là 250–750 mg, 2 lần mỗi ngày trong 7–14 ngày tùy mức độ nặng. Với viêm mô tế bào không đáp ứng, dùng liều cao hơn 750 mg, 2 lần mỗi ngày. Ciprofloxacin hấp thu tốt qua đường uống và hiếm khi cần dùng đường ngoài tiêu hóa. + Theo dõi Không cần theo dõi thường quy. + Chống chỉ định Bệnh nhân có tiền sử quá mẫn với quinolone. + Thận trọng Dùng liều thấp hơn ở bệnh nhân suy thận (xem Liệu pháp toàn thân & Bệnh thận)."
+            "text": "Cần hướng dẫn bệnh nhân cách nhận biết dấu hiệu rối loạn gan và ngừng điều trị ngay và đi khám nếu xuất hiện các triệu chứng như buồn nôn kéo dài, nôn, mệt mỏi, vàng da hoặc bầm tím. Kháng sinh thường dùng cho nhiễm trùng da Fluoroquinolone Fluoroquinolone hay 4-quinolone là kháng sinh chủ yếu dùng trong da liễu để điều trị nhiễm trùng Gram âm. Cơ chế tác dụng là ức chế tổng hợp DNA. Thường chỉ dùng một thuốc trong nhóm này là ciprofloxacin trong da liễu. Các fluoroquinolone khác gồm norfloxacin và ofloxacin. + Chỉ định & ứng dụng da liễu Ciprofloxacin dùng điều trị nhiễm trùng đường hô hấp dưới, tiêu hóa, tiết niệu và sinh dục. Trong da liễu, thuốc dùng cho nhiễm trùng da và mô mềm do vi khuẩn Gram âm và viêm nang lông Gram âm. + Dạng bào chế/Quy cách Ciprofloxacin có dạng viên nén 100 mg, 250 mg, 500 mg và 750 mg, hỗn dịch vị dâu 250 mg/5 mL và bột pha truyền tĩnh mạch. + Liều dùng & phác đồ khuyến nghị Với hầu hết nhiễm trùng da, liều thường dùng là 250–750 mg, 2 lần mỗi ngày trong 7–14 ngày tùy mức độ nặng. Với viêm mô tế bào không đáp ứng, dùng liều cao hơn 750 mg, 2 lần mỗi ngày. Ciprofloxacin hấp thu tốt qua đường uống và hiếm khi cần dùng đường ngoài tiêu hóa. + Theo dõi Không cần theo dõi thường quy. + Chống chỉ định Bệnh nhân có tiền sử quá mẫn với quinolone. + Thận trọng Dùng liều thấp hơn ở bệnh nhân suy thận (xem Liệu pháp toàn thân & Bệnh thận)."
           },
           {
             "type": "paragraph",
@@ -3365,11 +2577,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Ciprofloxacin ức chế enzyme CYP1A2 nên có thể làm tăng nồng độ"
-          },
-          {
-            "type": "paragraph",
-            "text": "huyết thanh của các thuốc dùng đồng thời chuyển hóa qua enzyme này (ví dụ:"
+            "text": "Ciprofloxacin ức chế enzyme CYP1A2 nên có thể làm tăng nồng độ huyết thanh của các thuốc dùng đồng thời chuyển hóa qua enzyme này (ví dụ:"
           },
           {
             "type": "paragraph",
@@ -3393,43 +2601,23 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Kéo dài khoảng QT có thể xảy ra ở bệnh nhân rối loạn tim mạch,"
-          },
-          {
-            "type": "paragraph",
-            "text": "rối loạn điện giải (hạ kali máu, hạ magie máu) và điều trị bằng thuốc (xem ở trên)."
+            "text": "Kéo dài khoảng QT có thể xảy ra ở bệnh nhân rối loạn tim mạch, rối loạn điện giải (hạ kali máu, hạ magie máu) và điều trị bằng thuốc (xem ở trên)."
           },
           {
             "type": "bullet",
-            "text": "Viêm gân và đứt gân (đặc biệt là gân Achilles) có thể xảy ra"
-          },
-          {
-            "type": "paragraph",
-            "text": "ngay trong 48 giờ đầu điều trị. Viêm và đứt gân cũng có thể xảy ra đến vài tháng sau điều trị. Nguy cơ tăng ở bệnh nhân cao tuổi và người đang dùng corticosteroid. Cần ngừng thuốc ngay khi có bất kỳ dấu hiệu viêm gân nào và để chi bị ảnh hưởng nghỉ ngơi."
+            "text": "Viêm gân và đứt gân (đặc biệt là gân Achilles) có thể xảy ra ngay trong 48 giờ đầu điều trị. Viêm và đứt gân cũng có thể xảy ra đến vài tháng sau điều trị. Nguy cơ tăng ở bệnh nhân cao tuổi và người đang dùng corticosteroid. Cần ngừng thuốc ngay khi có bất kỳ dấu hiệu viêm gân nào và để chi bị ảnh hưởng nghỉ ngơi."
           },
           {
             "type": "bullet",
-            "text": "Có thể hạ ngưỡng co giật ở bệnh nhân có rối loạn thần kinh trung ương. Đã có"
-          },
-          {
-            "type": "paragraph",
-            "text": "báo cáo về bệnh đa dây thần kinh, trầm cảm và loạn thần."
+            "text": "Có thể hạ ngưỡng co giật ở bệnh nhân có rối loạn thần kinh trung ương. Đã có báo cáo về bệnh đa dây thần kinh, trầm cảm và loạn thần."
           },
           {
             "type": "bullet",
-            "text": "Phản ứng tan máu có thể xảy ra ở bệnh nhân thiếu men glucose-6phosphate"
-          },
-          {
-            "type": "paragraph",
-            "text": "dehydrogenase."
+            "text": "Phản ứng tan máu có thể xảy ra ở bệnh nhân thiếu men glucose-6phosphate dehydrogenase."
           },
           {
             "type": "bullet",
-            "text": "Viêm gan từ bất thường nhẹ xét nghiệm chức năng gan đến hoại tử gan và suy gan"
-          },
-          {
-            "type": "paragraph",
-            "text": "đe dọa tính mạng. + Sử dụng trong các tình huống đặc biệt Thai kỳ (FDA phân loại C) Nghiên cứu trên động vật ghi nhận ảnh hưởng đến sụn chưa trưởng thành, nên để phòng ngừa, tốt nhất tránh dùng trong thai kỳ. Cho con bú Ciprofloxacin bài tiết qua sữa mẹ và không nên dùng khi cho con bú do nguy cơ tiềm ẩn tổn thương khớp. miễn dịch Ciprofloxacin liên quan đến tăng nguy cơ rối loạn cơ xương ở trẻ em nên không được khuyến cáo, trừ trường hợp nhiễm trùng nặng."
+            "text": "Viêm gan từ bất thường nhẹ xét nghiệm chức năng gan đến hoại tử gan và suy gan đe dọa tính mạng. + Sử dụng trong các tình huống đặc biệt Thai kỳ (FDA phân loại C) Nghiên cứu trên động vật ghi nhận ảnh hưởng đến sụn chưa trưởng thành, nên để phòng ngừa, tốt nhất tránh dùng trong thai kỳ. Cho con bú Ciprofloxacin bài tiết qua sữa mẹ và không nên dùng khi cho con bú do nguy cơ tiềm ẩn tổn thương khớp. miễn dịch Ciprofloxacin liên quan đến tăng nguy cơ rối loạn cơ xương ở trẻ em nên không được khuyến cáo, trừ trường hợp nhiễm trùng nặng."
           },
           {
             "type": "paragraph",
@@ -3524,11 +2712,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Dung dịch uống (10 mg/mL) phù hợp cho trẻ em và người HIV/suy giảm miễn dịch"
-          },
-          {
-            "type": "paragraph",
-            "text": "bị nhiễm nấm candida miệng hoặc thực quản."
+            "text": "Dung dịch uống (10 mg/mL) phù hợp cho trẻ em và người HIV/suy giảm miễn dịch bị nhiễm nấm candida miệng hoặc thực quản."
           },
           {
             "type": "bullet",
@@ -3544,11 +2728,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Cần xét nghiệm nấm khẳng định nhiễm nấm trước khi bắt đầu điều trị"
-          },
-          {
-            "type": "paragraph",
-            "text": "nghi ngờ nấm móng."
+            "text": "Cần xét nghiệm nấm khẳng định nhiễm nấm trước khi bắt đầu điều trị nghi ngờ nấm móng."
           },
           {
             "type": "bullet",
@@ -3556,11 +2736,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Thử thai và đảm bảo tránh thai đầy đủ ở phụ nữ trong"
-          },
-          {
-            "type": "paragraph",
-            "text": "độ tuổi sinh sản. + Theo dõi Xét nghiệm chức năng gan ở bệnh nhân có bệnh gan từ trước, dùng thuốc liên tục trên 1 tháng hoặc đang dùng các thuốc gây độc gan khác. Liều dùng 200 mg, 2 lần mỗi ngày trong 1 ngày 200 mg, 1 lần/ngày trong 7 ngày 100 mg, 1 lần/ngày trong 15 ngày hoặc 200 mg, 1 lần/ngày trong 7 ngày 100 mg, 1 lần/ngày trong 30 ngày hoặc 200 mg, 2 lần mỗi ngày trong 7 ngày. 3–5 mg/kg/ngày tối đa 200 mg/ngày trong 2–6 tuần hoặc phác đồ xung (xem Sử dụng trong tình huống đặc biệt – Trẻ em) 100 mg, 1 lần/ngày trong 15 ngày 200 mg, 1 lần/ngày trong 3 tháng hoặc phác đồ xung 200 mg, 2 lần mỗi ngày trong 7 ngày/tháng, các đợt tiếp theo lặp lại sau khoảng cách 21 ngày. 2 đợt xung cho móng tay, 3 đợt xung cho móng chân Thuốc kháng nấm + Chống chỉ định & thận trọng Chống chỉ định:"
+            "text": "Thử thai và đảm bảo tránh thai đầy đủ ở phụ nữ trong độ tuổi sinh sản. + Theo dõi Xét nghiệm chức năng gan ở bệnh nhân có bệnh gan từ trước, dùng thuốc liên tục trên 1 tháng hoặc đang dùng các thuốc gây độc gan khác. Liều dùng 200 mg, 2 lần mỗi ngày trong 1 ngày 200 mg, 1 lần/ngày trong 7 ngày 100 mg, 1 lần/ngày trong 15 ngày hoặc 200 mg, 1 lần/ngày trong 7 ngày 100 mg, 1 lần/ngày trong 30 ngày hoặc 200 mg, 2 lần mỗi ngày trong 7 ngày. 3–5 mg/kg/ngày tối đa 200 mg/ngày trong 2–6 tuần hoặc phác đồ xung (xem Sử dụng trong tình huống đặc biệt – Trẻ em) 100 mg, 1 lần/ngày trong 15 ngày 200 mg, 1 lần/ngày trong 3 tháng hoặc phác đồ xung 200 mg, 2 lần mỗi ngày trong 7 ngày/tháng, các đợt tiếp theo lặp lại sau khoảng cách 21 ngày. 2 đợt xung cho móng tay, 3 đợt xung cho móng chân Thuốc kháng nấm + Chống chỉ định & thận trọng Chống chỉ định:"
           },
           {
             "type": "bullet",
@@ -3580,19 +2756,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Bệnh gan: dùng liều giảm nếu lợi ích vượt trội nguy cơ"
-          },
-          {
-            "type": "paragraph",
-            "text": "độc gan. Cần theo dõi chức năng gan."
+            "text": "Bệnh gan: dùng liều giảm nếu lợi ích vượt trội nguy cơ độc gan. Cần theo dõi chức năng gan."
           },
           {
             "type": "bullet",
-            "text": "Suy tim: itraconazole có liên quan đến suy tim sung"
-          },
-          {
-            "type": "paragraph",
-            "text": "huyết sau liều cao và đợt điều trị kéo dài. Cần thận trọng ở bệnh nhân nguy cơ cao suy tim, như người cao tuổi và người mắc bệnh tim. Có thể chỉ định siêu âm tim ban đầu. + Tương tác thuốc quan trọng Do itraconazole chủ yếu được chuyển hóa qua CYP3A4, các chất ức chế mạnh enzym này có thể làm tăng sinh khả dụng của thuốc, ví dụ như ritonavir, indinavir, clarithromycin và erythromycin. Tương tự, các chất cảm ứng enzym gồm rifampicin có thể làm giảm sinh khả dụng. Itraconazole cũng có thể ức chế chuyển hóa nhiều thuốc khác qua CYP450 3A4 và làm tăng nguy cơ độc tính."
+            "text": "Suy tim: itraconazole có liên quan đến suy tim sung huyết sau liều cao và đợt điều trị kéo dài. Cần thận trọng ở bệnh nhân nguy cơ cao suy tim, như người cao tuổi và người mắc bệnh tim. Có thể chỉ định siêu âm tim ban đầu. + Tương tác thuốc quan trọng Do itraconazole chủ yếu được chuyển hóa qua CYP3A4, các chất ức chế mạnh enzym này có thể làm tăng sinh khả dụng của thuốc, ví dụ như ritonavir, indinavir, clarithromycin và erythromycin. Tương tự, các chất cảm ứng enzym gồm rifampicin có thể làm giảm sinh khả dụng. Itraconazole cũng có thể ức chế chuyển hóa nhiều thuốc khác qua CYP450 3A4 và làm tăng nguy cơ độc tính."
           },
           {
             "type": "paragraph",
@@ -3600,11 +2768,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Thuốc chẹn kênh calci do tương tác dược lý và tác dụng"
-          },
-          {
-            "type": "paragraph",
-            "text": "giảm co bóp cơ tim cộng gộp có thể thúc đẩy suy tim."
+            "text": "Thuốc chẹn kênh calci do tương tác dược lý và tác dụng giảm co bóp cơ tim cộng gộp có thể thúc đẩy suy tim."
           },
           {
             "type": "bullet",
@@ -3624,11 +2788,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Corticosteroid dạng hít: chuyển hóa có thể bị suy giảm khi dùng"
-          },
-          {
-            "type": "paragraph",
-            "text": "itraconazole dài ngày, dẫn đến hội chứng cushing do thầy thuốc."
+            "text": "Corticosteroid dạng hít: chuyển hóa có thể bị suy giảm khi dùng itraconazole dài ngày, dẫn đến hội chứng cushing do thầy thuốc."
           },
           {
             "type": "bullet",
@@ -3636,27 +2796,15 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Tiêu hóa: buồn nôn và đau bụng là những tác dụng phụ phổ biến"
-          },
-          {
-            "type": "paragraph",
-            "text": "nhất và thường nhẹ. Tác dụng phụ phụ thuộc liều nên có thể giảm liều."
+            "text": "Tiêu hóa: buồn nôn và đau bụng là những tác dụng phụ phổ biến nhất và thường nhẹ. Tác dụng phụ phụ thuộc liều nên có thể giảm liều."
           },
           {
             "type": "bullet",
-            "text": "Viêm gan: rất ít gặp (<1/10,000) nhưng có thể nghiêm trọng. Nguy cơ"
-          },
-          {
-            "type": "paragraph",
-            "text": "tăng ở người có bệnh gan từ trước, điều trị kéo dài (>1 tháng) và liều cao. Cần dặn bệnh nhân về các dấu hiệu và triệu chứng của Thuốc kháng nấm viêm gan (xem bên dưới) và ngừng điều trị ngay. Đa số trường hợp, chức năng gan trở về bình thường sau khi ngừng thuốc."
+            "text": "Viêm gan: rất ít gặp (<1/10,000) nhưng có thể nghiêm trọng. Nguy cơ tăng ở người có bệnh gan từ trước, điều trị kéo dài (>1 tháng) và liều cao. Cần dặn bệnh nhân về các dấu hiệu và triệu chứng của Thuốc kháng nấm viêm gan (xem bên dưới) và ngừng điều trị ngay. Đa số trường hợp, chức năng gan trở về bình thường sau khi ngừng thuốc."
           },
           {
             "type": "bullet",
-            "text": "Da liễu: ngứa, ngoại ban mụn mủ toàn thân cấp tính,"
-          },
-          {
-            "type": "paragraph",
-            "text": "mày đay, hội chứng Stevens–Johnson và phản ứng dị ứng ánh sáng đã được báo cáo. Phản ứng có hại trên da phổ biến hơn ở bệnh nhân suy giảm miễn dịch."
+            "text": "Da liễu: ngứa, ngoại ban mụn mủ toàn thân cấp tính, mày đay, hội chứng Stevens–Johnson và phản ứng dị ứng ánh sáng đã được báo cáo. Phản ứng có hại trên da phổ biến hơn ở bệnh nhân suy giảm miễn dịch."
           },
           {
             "type": "bullet",
@@ -3664,11 +2812,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Đau đầu, choáng váng, phản ứng quá mẫn, giảm tiểu cầu và giảm"
-          },
-          {
-            "type": "paragraph",
-            "text": "ham muốn tình dục cũng có thể xảy ra. + Sử dụng trong tình huống đặc biệt Thai kỳ & trước thụ thai (FDA phân loại C) Itraconazole gây độc phôi và quái thai ở động vật, chống chỉ định trong thai kỳ trừ trường hợp nhiễm trùng đe dọa tính mạng. Phải áp dụng biện pháp tránh thai hiệu quả trong quá trình điều trị và cho đến kỳ kinh tiếp theo sau khi ngừng thuốc."
+            "text": "Đau đầu, choáng váng, phản ứng quá mẫn, giảm tiểu cầu và giảm ham muốn tình dục cũng có thể xảy ra. + Sử dụng trong tình huống đặc biệt Thai kỳ & trước thụ thai (FDA phân loại C) Itraconazole gây độc phôi và quái thai ở động vật, chống chỉ định trong thai kỳ trừ trường hợp nhiễm trùng đe dọa tính mạng. Phải áp dụng biện pháp tránh thai hiệu quả trong quá trình điều trị và cho đến kỳ kinh tiếp theo sau khi ngừng thuốc."
           },
           {
             "type": "paragraph",
@@ -3711,11 +2855,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Các bệnh nấm nông: nấm bàn chân, nấm thân, nấm bẹn, lang"
-          },
-          {
-            "type": "paragraph",
-            "text": "ben và nhiễm nấm candida ở da."
+            "text": "Các bệnh nấm nông: nấm bàn chân, nấm thân, nấm bẹn, lang ben và nhiễm nấm candida ở da."
           },
           {
             "type": "paragraph",
@@ -3731,27 +2871,15 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Dự phòng hoặc điều trị các bệnh nấm toàn thân như nhiễm Cryptococcus và"
-          },
-          {
-            "type": "paragraph",
-            "text": "nhiễm nấm candida trong nhiễm HIV, điều trị bệnh do Histoplasma và Coccidioides, và phòng ngừa nhiễm nấm ở bệnh nhân suy giảm miễn dịch. + Dạng bào chế/Quy cách"
+            "text": "Dự phòng hoặc điều trị các bệnh nấm toàn thân như nhiễm Cryptococcus và nhiễm nấm candida trong nhiễm HIV, điều trị bệnh do Histoplasma và Coccidioides, và phòng ngừa nhiễm nấm ở bệnh nhân suy giảm miễn dịch. + Dạng bào chế/Quy cách"
           },
           {
             "type": "bullet",
-            "text": "Viên nang 50 mg, 150 mg và 200 mg; có sẵn dạng vỉ 1 viên nang 150 mg"
-          },
-          {
-            "type": "paragraph",
-            "text": "bán rộng rãi cho công chúng để điều trị nhiễm nấm candida âm đạo."
+            "text": "Viên nang 50 mg, 150 mg và 200 mg; có sẵn dạng vỉ 1 viên nang 150 mg bán rộng rãi cho công chúng để điều trị nhiễm nấm candida âm đạo."
           },
           {
             "type": "bullet",
-            "text": "Hỗn dịch uống: 50 mg/5 mL, hỗn dịch uống 35 mL, 200 mg/5 mL, 35 mL"
-          },
-          {
-            "type": "paragraph",
-            "text": "hỗn dịch uống."
+            "text": "Hỗn dịch uống: 50 mg/5 mL, hỗn dịch uống 35 mL, 200 mg/5 mL, 35 mL hỗn dịch uống."
           },
           {
             "type": "bullet",
@@ -3763,11 +2891,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Nhiễm nấm candida hầu họng/thực quản: 50 mg/ngày (tối đa 100 mg"
-          },
-          {
-            "type": "paragraph",
-            "text": "mỗi ngày với nhiễm trùng kháng trị) dùng trong 7–14 ngày."
+            "text": "Nhiễm nấm candida hầu họng/thực quản: 50 mg/ngày (tối đa 100 mg mỗi ngày với nhiễm trùng kháng trị) dùng trong 7–14 ngày."
           },
           {
             "type": "bullet",
@@ -3779,19 +2903,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Nhiễm nấm candida thực quản và niêm mạc da: 50 mg trong 14–30 ngày. Ở"
-          },
-          {
-            "type": "paragraph",
-            "text": "các trường hợp nhiễm nấm candida niêm mạc đặc biệt khó điều trị, có thể tăng liều lên 100 mg/ngày."
+            "text": "Nhiễm nấm candida thực quản và niêm mạc da: 50 mg trong 14–30 ngày. Ở các trường hợp nhiễm nấm candida niêm mạc đặc biệt khó điều trị, có thể tăng liều lên 100 mg/ngày."
           },
           {
             "type": "bullet",
-            "text": "Nấm bàn chân, nấm thân, nấm bẹn, lang ben và nhiễm nấm"
-          },
-          {
-            "type": "paragraph",
-            "text": "candida da: 50 mg/ngày trong 2–4 tuần (đến 6 tuần với nấm bàn chân)."
+            "text": "Nấm bàn chân, nấm thân, nấm bẹn, lang ben và nhiễm nấm candida da: 50 mg/ngày trong 2–4 tuần (đến 6 tuần với nấm bàn chân)."
           },
           {
             "type": "paragraph",
@@ -3803,11 +2919,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Nền/trước điều trị: công thức máu, chức năng thận và gan ở người có bệnh"
-          },
-          {
-            "type": "paragraph",
-            "text": "lý nền. Thử thai."
+            "text": "Nền/trước điều trị: công thức máu, chức năng thận và gan ở người có bệnh lý nền. Thử thai."
           },
           {
             "type": "bullet",
@@ -3815,11 +2927,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Không dùng fluconazole cho bệnh nhân đã biết quá mẫn với thuốc"
-          },
-          {
-            "type": "paragraph",
-            "text": "này hoặc các azole liên quan."
+            "text": "Không dùng fluconazole cho bệnh nhân đã biết quá mẫn với thuốc này hoặc các azole liên quan."
           },
           {
             "type": "bullet",
@@ -3835,11 +2943,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Rifampicin: giảm nhẹ nồng độ fluconazole do cảm ứng CYP450"
-          },
-          {
-            "type": "paragraph",
-            "text": "bởi rifampicin."
+            "text": "Rifampicin: giảm nhẹ nồng độ fluconazole do cảm ứng CYP450 bởi rifampicin."
           },
           {
             "type": "bullet",
@@ -3898,7 +3002,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u4_s4",
         "code": "4.4",
-        "title": "Azole (tiếp 2)",
+        "title": "Dạng bào chế/Quy cách",
         "blocks": [
           {
             "type": "paragraph",
@@ -3918,11 +3022,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Cốm uống có thể rắc lên thức ăn đã được FDA Hoa Kỳ phê duyệt dùng cho"
-          },
-          {
-            "type": "paragraph",
-            "text": "trẻ em từ 4 tuổi trở lên."
+            "text": "Cốm uống có thể rắc lên thức ăn đã được FDA Hoa Kỳ phê duyệt dùng cho trẻ em từ 4 tuổi trở lên."
           },
           {
             "type": "bullet",
@@ -3970,19 +3070,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Lupus ban đỏ hệ thống và lupus ban đỏ ở da có thể bị nặng lên hoặc"
-          },
-          {
-            "type": "paragraph",
-            "text": "khởi phát."
+            "text": "Lupus ban đỏ hệ thống và lupus ban đỏ ở da có thể bị nặng lên hoặc khởi phát."
           },
           {
             "type": "bullet",
-            "text": "Suy gan: độ thanh thải qua gan của terbinafine giảm ở bệnh nhân bệnh"
-          },
-          {
-            "type": "paragraph",
-            "text": "gan và vì thuốc cũng có thể gây độc gan nên tránh dùng khi có bệnh gan."
+            "text": "Suy gan: độ thanh thải qua gan của terbinafine giảm ở bệnh nhân bệnh gan và vì thuốc cũng có thể gây độc gan nên tránh dùng khi có bệnh gan."
           },
           {
             "type": "bullet",
@@ -4002,43 +3094,23 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Chuyển hóa thuốc qua CYP2D6 bị terbinafine ức chế. Bệnh nhân đang dùng"
-          },
-          {
-            "type": "paragraph",
-            "text": "thuốc chuyển hóa qua enzym này (chẹn β, SSRI, MAOI typ B) có thể cần theo dõi sát hơn."
+            "text": "Chuyển hóa thuốc qua CYP2D6 bị terbinafine ức chế. Bệnh nhân đang dùng thuốc chuyển hóa qua enzym này (chẹn β, SSRI, MAOI typ B) có thể cần theo dõi sát hơn."
           },
           {
             "type": "bullet",
-            "text": "Chuyển hóa thuốc tránh thai đường uống thường không bị ảnh hưởng nhưng"
-          },
-          {
-            "type": "paragraph",
-            "text": "đã có báo cáo rải rác về rối loạn kinh nguyệt/xuất huyết giữa chu kỳ."
+            "text": "Chuyển hóa thuốc tránh thai đường uống thường không bị ảnh hưởng nhưng đã có báo cáo rải rác về rối loạn kinh nguyệt/xuất huyết giữa chu kỳ."
           },
           {
             "type": "bullet",
-            "text": "Warfarin: hiếm gặp trường hợp tăng hoặc giảm thời gian prothrombin"
-          },
-          {
-            "type": "paragraph",
-            "text": "nên có chỉ định theo dõi sát hơn. + Tác dụng có hại & cách xử trí"
+            "text": "Warfarin: hiếm gặp trường hợp tăng hoặc giảm thời gian prothrombin nên có chỉ định theo dõi sát hơn. + Tác dụng có hại & cách xử trí"
           },
           {
             "type": "bullet",
-            "text": "Tác dụng trên đường tiêu hóa nhẹ gồm khó chịu vùng bụng, chán ăn,"
-          },
-          {
-            "type": "paragraph",
-            "text": "buồn nôn và tiêu chảy thường gặp (>2%), có thể tự hết khi tiếp tục điều trị. Mất vị giác/vị kim loại không hiếm gặp và dù thường hồi phục, mất vị giác vĩnh viễn đã được báo cáo."
+            "text": "Tác dụng trên đường tiêu hóa nhẹ gồm khó chịu vùng bụng, chán ăn, buồn nôn và tiêu chảy thường gặp (>2%), có thể tự hết khi tiếp tục điều trị. Mất vị giác/vị kim loại không hiếm gặp và dù thường hồi phục, mất vị giác vĩnh viễn đã được báo cáo."
           },
           {
             "type": "bullet",
-            "text": "Da liễu: gồm ngứa, mày đay, rụng tóc, nhạy cảm ánh sáng, khởi phát"
-          },
-          {
-            "type": "paragraph",
-            "text": "hoặc làm nặng thêm lupus ban đỏ ở da bán cấp hoặc lupus ban đỏ hệ thống, làm nặng thêm vảy nến và các phản ứng có hại nghiêm trọng trên da (mụn mủ ngoại ban toàn thân cấp tính, hội chứng Stevens–Johnson và hoại tử thượng bì nhiễm độc). Cần ngừng điều trị ngay lập tức nếu xuất hiện phát ban tiến triển."
+            "text": "Da liễu: gồm ngứa, mày đay, rụng tóc, nhạy cảm ánh sáng, khởi phát hoặc làm nặng thêm lupus ban đỏ ở da bán cấp hoặc lupus ban đỏ hệ thống, làm nặng thêm vảy nến và các phản ứng có hại nghiêm trọng trên da (mụn mủ ngoại ban toàn thân cấp tính, hội chứng Stevens–Johnson và hoại tử thượng bì nhiễm độc). Cần ngừng điều trị ngay lập tức nếu xuất hiện phát ban tiến triển."
           },
           {
             "type": "bullet",
@@ -4050,11 +3122,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Không đặc hiệu khác: gồm đau đầu, triệu chứng giống cúm, đôi khi kèm"
-          },
-          {
-            "type": "paragraph",
-            "text": "đau khớp hoặc đau cơ."
+            "text": "Không đặc hiệu khác: gồm đau đầu, triệu chứng giống cúm, đôi khi kèm đau khớp hoặc đau cơ."
           },
           {
             "type": "bullet",
@@ -4062,11 +3130,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Rối loạn huyết học (gồm giảm bạch cầu và giảm tiểu cầu) rất hiếm"
-          },
-          {
-            "type": "paragraph",
-            "text": "khi được báo cáo. Griseofulvin Thuốc kháng nấm + Sử dụng trong các tình huống đặc biệt Thai kỳ & trước thụ thai (Phân loại B của FDA) Mặc dù chưa có bằng chứng gây hại, không khuyến cáo dùng terbinafine trong thai kỳ trừ khi lợi ích tiềm năng vượt trội nguy cơ. Cho con bú Tránh dùng vì terbinafine bài tiết vào sữa mẹ và tỷ lệ thuốc trong sữa so với huyết tương sau khi uống là 7:1. miễn dịch Dù chưa được cấp phép dùng cho trẻ em tại Anh, terbinafine đã cho thấy dung nạp tốt và hiệu quả. Thuốc có thể có độ thanh thải cao hơn và thời gian bán thải ngắn hơn ở nhóm tuổi này. Thuốc gần đây đã được FDA cấp phép dùng cho trẻ từ 4 tuổi trở lên tại Mỹ. Về liều dùng trong nấm da đầu, xem trang 68. + Thông tin thiết yếu cho bệnh nhân Cần khuyên bệnh nhân đi khám ngay nếu xuất hiện phát ban mới hoặc nặng lên, hoặc có dấu hiệu và triệu chứng rối loạn chức năng gan (như vàng da, đau bụng trên bên phải, buồn nôn, mệt mỏi, nôn, nước tiểu sẫm màu hoặc phân bạc màu). Cần khuyên bệnh nhân báo ngay mọi dấu hiệu rối loạn vị giác, khứu giác và/hoặc triệu chứng trầm cảm. + Phân loại & cơ chế tác dụng Griseofulvin được phân lập lần đầu từ nấm mốc Penicillium griseofulvum vào năm 1939 và được dùng làm liệu pháp đường uống cho nhiễm nấm nông từ thập niên 1960. Thuốc có tác dụng kìm nấm và hiệu quả nhất đối với các vi nấm ngoài da gây bệnh nấm da. Thuốc lắng đọng ở lớp keratin mới hình thành tại da và tóc, được cho là giúp đề kháng nhiễm nấm nhờ ức chế sự hình thành vi ống của nấm."
+            "text": "Rối loạn huyết học (gồm giảm bạch cầu và giảm tiểu cầu) rất hiếm khi được báo cáo. Griseofulvin Thuốc kháng nấm + Sử dụng trong các tình huống đặc biệt Thai kỳ & trước thụ thai (Phân loại B của FDA) Mặc dù chưa có bằng chứng gây hại, không khuyến cáo dùng terbinafine trong thai kỳ trừ khi lợi ích tiềm năng vượt trội nguy cơ. Cho con bú Tránh dùng vì terbinafine bài tiết vào sữa mẹ và tỷ lệ thuốc trong sữa so với huyết tương sau khi uống là 7:1. miễn dịch Dù chưa được cấp phép dùng cho trẻ em tại Anh, terbinafine đã cho thấy dung nạp tốt và hiệu quả. Thuốc có thể có độ thanh thải cao hơn và thời gian bán thải ngắn hơn ở nhóm tuổi này. Thuốc gần đây đã được FDA cấp phép dùng cho trẻ từ 4 tuổi trở lên tại Mỹ. Về liều dùng trong nấm da đầu, xem trang 68. + Thông tin thiết yếu cho bệnh nhân Cần khuyên bệnh nhân đi khám ngay nếu xuất hiện phát ban mới hoặc nặng lên, hoặc có dấu hiệu và triệu chứng rối loạn chức năng gan (như vàng da, đau bụng trên bên phải, buồn nôn, mệt mỏi, nôn, nước tiểu sẫm màu hoặc phân bạc màu). Cần khuyên bệnh nhân báo ngay mọi dấu hiệu rối loạn vị giác, khứu giác và/hoặc triệu chứng trầm cảm. + Phân loại & cơ chế tác dụng Griseofulvin được phân lập lần đầu từ nấm mốc Penicillium griseofulvum vào năm 1939 và được dùng làm liệu pháp đường uống cho nhiễm nấm nông từ thập niên 1960. Thuốc có tác dụng kìm nấm và hiệu quả nhất đối với các vi nấm ngoài da gây bệnh nấm da. Thuốc lắng đọng ở lớp keratin mới hình thành tại da và tóc, được cho là giúp đề kháng nhiễm nấm nhờ ức chế sự hình thành vi ống của nấm."
           },
           {
             "type": "paragraph",
@@ -4078,11 +3142,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Nhiễm vi nấm ngoài da nông (móng, da, tóc) khi liệu pháp tại chỗ"
-          },
-          {
-            "type": "paragraph",
-            "text": "thất bại hoặc không phù hợp (bệnh nặng hoặc lan rộng)."
+            "text": "Nhiễm vi nấm ngoài da nông (móng, da, tóc) khi liệu pháp tại chỗ thất bại hoặc không phù hợp (bệnh nặng hoặc lan rộng)."
           },
           {
             "type": "paragraph",
@@ -4112,11 +3172,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Đã có các báo cáo riêng lẻ về lợi ích của điều trị bằng griseofulvin"
-          },
-          {
-            "type": "paragraph",
-            "text": "trong nhiều bệnh lý da liễu bao gồm liken phẳng và viêm cân mạc tăng bạch cầu ái toan, và các nghiên cứu gần đây đã nhấn mạnh tác dụng kháng u tiềm năng. + Dạng bào chế/Quy cách"
+            "text": "Đã có các báo cáo riêng lẻ về lợi ích của điều trị bằng griseofulvin trong nhiều bệnh lý da liễu bao gồm liken phẳng và viêm cân mạc tăng bạch cầu ái toan, và các nghiên cứu gần đây đã nhấn mạnh tác dụng kháng u tiềm năng. + Dạng bào chế/Quy cách"
           },
           {
             "type": "bullet",
@@ -4128,11 +3184,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Hỗn dịch uống hương bạc hà chứa 125 mg/5mL griseofulvin"
-          },
-          {
-            "type": "paragraph",
-            "text": "hữu ích trong điều trị cho trẻ em. + Liều dùng & phác đồ gợi ý Liều thường dùng ở người lớn (chế phẩm vi hạt) là 500 mg/ngày uống 1 lần hoặc chia liều sau bữa ăn. Khi có chế phẩm siêu vi hạt, liều là 375 mg/ngày. Với trẻ em, xem mục Sử dụng trong các tình huống đặc biệt. + Thăm dò cận lâm sàng ban đầu & cân nhắc Không cần thăm dò cận lâm sàng thường quy cho các đợt ngắn (đến 6 tuần). Thuốc kháng nấm + Theo dõi Trong khi điều trị: CTM và chức năng gan sau 3 tháng. + Chống chỉ định"
+            "text": "Hỗn dịch uống hương bạc hà chứa 125 mg/5mL griseofulvin hữu ích trong điều trị cho trẻ em. + Liều dùng & phác đồ gợi ý Liều thường dùng ở người lớn (chế phẩm vi hạt) là 500 mg/ngày uống 1 lần hoặc chia liều sau bữa ăn. Khi có chế phẩm siêu vi hạt, liều là 375 mg/ngày. Với trẻ em, xem mục Sử dụng trong các tình huống đặc biệt. + Thăm dò cận lâm sàng ban đầu & cân nhắc Không cần thăm dò cận lâm sàng thường quy cho các đợt ngắn (đến 6 tuần). Thuốc kháng nấm + Theo dõi Trong khi điều trị: CTM và chức năng gan sau 3 tháng. + Chống chỉ định"
           },
           {
             "type": "bullet",
@@ -4144,11 +3196,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Bệnh porphyrin, nhất là thể cấp từng đợt; nên tránh trong thể đa dạng"
-          },
-          {
-            "type": "paragraph",
-            "text": "và porphyria cắt cụt da."
+            "text": "Bệnh porphyrin, nhất là thể cấp từng đợt; nên tránh trong thể đa dạng và porphyria cắt cụt da."
           },
           {
             "type": "bullet",
@@ -4164,11 +3212,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Dị ứng penicillin: có thể có phản ứng chéo quá mẫn giữa penicillin và"
-          },
-          {
-            "type": "paragraph",
-            "text": "griseofulvin."
+            "text": "Dị ứng penicillin: có thể có phản ứng chéo quá mẫn giữa penicillin và griseofulvin."
           },
           {
             "type": "bullet",
@@ -4176,27 +3220,15 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Griseofulvin có thể làm giảm nồng độ máu các thuốc chuyển hóa qua CYP3A4"
-          },
-          {
-            "type": "paragraph",
-            "text": "và có thể cần điều chỉnh liều của chúng."
+            "text": "Griseofulvin có thể làm giảm nồng độ máu các thuốc chuyển hóa qua CYP3A4 và có thể cần điều chỉnh liều của chúng."
           },
           {
             "type": "bullet",
-            "text": "Hoạt tính chống đông coumarin (warfarin) bị giảm nên cần theo dõi"
-          },
-          {
-            "type": "paragraph",
-            "text": "chặt chẽ hơn."
+            "text": "Hoạt tính chống đông coumarin (warfarin) bị giảm nên cần theo dõi chặt chẽ hơn."
           },
           {
             "type": "bullet",
-            "text": "Thuốc tránh thai đường uống: tăng chuyển hóa và có thể gây thất bại"
-          },
-          {
-            "type": "paragraph",
-            "text": "tránh thai, nên cần biện pháp bảo vệ bổ sung trong khi điều trị griseofulvin và 1 tháng sau đó."
+            "text": "Thuốc tránh thai đường uống: tăng chuyển hóa và có thể gây thất bại tránh thai, nên cần biện pháp bảo vệ bổ sung trong khi điều trị griseofulvin và 1 tháng sau đó."
           },
           {
             "type": "bullet",
@@ -4208,11 +3240,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Đau đầu: là phản ứng có hại thường gặp và do giảm trương lực"
-          },
-          {
-            "type": "paragraph",
-            "text": "mạch máu. Triệu chứng thường cải thiện khi tiếp tục điều trị. Buồn nôn, tiêu chảy và nôn là các tác dụng phụ thường gặp. Có thể khắc phục bằng cách chia nhỏ liều. Thuốc kháng nấm"
+            "text": "Đau đầu: là phản ứng có hại thường gặp và do giảm trương lực mạch máu. Triệu chứng thường cải thiện khi tiếp tục điều trị. Buồn nôn, tiêu chảy và nôn là các tác dụng phụ thường gặp. Có thể khắc phục bằng cách chia nhỏ liều. Thuốc kháng nấm"
           },
           {
             "type": "bullet",
@@ -4224,11 +3252,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Thần kinh-tâm thần: đã ghi nhận lú lẫn, buồn ngủ, giảm tập trung"
-          },
-          {
-            "type": "paragraph",
-            "text": "và bệnh lý thần kinh ngoại biên. Tác dụng an thần của rượu có thể tăng lên."
+            "text": "Thần kinh-tâm thần: đã ghi nhận lú lẫn, buồn ngủ, giảm tập trung và bệnh lý thần kinh ngoại biên. Tác dụng an thần của rượu có thể tăng lên."
           },
           {
             "type": "bullet",
@@ -4236,11 +3260,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Rượu: độc tính tăng lên do griseofulvin và việc uống rượu có thể"
-          },
-          {
-            "type": "paragraph",
-            "text": "gây ra phản ứng giống disulfiram. + Sử dụng trong các tình huống đặc biệt Thai kỳ & trước thụ thai (FDA xếp vào phân loại C) Griseofulvin phá vỡ thoi phân bào, có khả năng gây lệch bội (phân ly nhiễm sắc thể bất thường sau phân chia tế bào) và gây độc phôi. Các trường hợp hiếm song thai dính liền đã được báo cáo sau điều trị griseofulvin trong giai đoạn đầu thai kỳ. Phụ nữ không nên dùng thuốc khi mang thai hoặc mang thai trong vòng 1 tháng sau khi ngừng điều trị. Nam giới không nên có con trong vòng 6 tháng điều trị. Cho con bú Cần tránh griseofulvin khi cho con bú vì tính an toàn chưa được thiết lập. miễn dịch Griseofulvin là thuốc duy nhất được cấp phép điều trị nhiễm nấm nông bao gồm nấm da đầu ở trẻ dưới 12 tuổi. Ở trẻ em, liều khuyến cáo là 10 mg/kg/ngày (tối đa 500 mg/ngày). Thời gian điều trị thay đổi từ 2 đến 4 tuần với nấm thân và 2–4 tháng với nấm móng. Thời gian điều trị griseofulvin khuyến cáo cho nấm da đầu là 6–12 tuần. Tuy nhiên, để tránh thất bại điều trị, có thể cần tăng liều lên 20 mg/kg/ ngày (tối đa 1 g/ngày) trong cùng khoảng thời gian. Điều này đặc biệt được khuyến nghị ở bệnh nhân nhiễm nấm nội sợi tóc (xem Bảng 3)."
+            "text": "Rượu: độc tính tăng lên do griseofulvin và việc uống rượu có thể gây ra phản ứng giống disulfiram. + Sử dụng trong các tình huống đặc biệt Thai kỳ & trước thụ thai (FDA xếp vào phân loại C) Griseofulvin phá vỡ thoi phân bào, có khả năng gây lệch bội (phân ly nhiễm sắc thể bất thường sau phân chia tế bào) và gây độc phôi. Các trường hợp hiếm song thai dính liền đã được báo cáo sau điều trị griseofulvin trong giai đoạn đầu thai kỳ. Phụ nữ không nên dùng thuốc khi mang thai hoặc mang thai trong vòng 1 tháng sau khi ngừng điều trị. Nam giới không nên có con trong vòng 6 tháng điều trị. Cho con bú Cần tránh griseofulvin khi cho con bú vì tính an toàn chưa được thiết lập. miễn dịch Griseofulvin là thuốc duy nhất được cấp phép điều trị nhiễm nấm nông bao gồm nấm da đầu ở trẻ dưới 12 tuổi. Ở trẻ em, liều khuyến cáo là 10 mg/kg/ngày (tối đa 500 mg/ngày). Thời gian điều trị thay đổi từ 2 đến 4 tuần với nấm thân và 2–4 tháng với nấm móng. Thời gian điều trị griseofulvin khuyến cáo cho nấm da đầu là 6–12 tuần. Tuy nhiên, để tránh thất bại điều trị, có thể cần tăng liều lên 20 mg/kg/ ngày (tối đa 1 g/ngày) trong cùng khoảng thời gian. Điều này đặc biệt được khuyến nghị ở bệnh nhân nhiễm nấm nội sợi tóc (xem Bảng 3)."
           },
           {
             "type": "paragraph",
@@ -4264,19 +3284,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Người lớn cần được tư vấn về biện pháp tránh thai, kế hoạch hóa"
-          },
-          {
-            "type": "paragraph",
-            "text": "gia đình và sự giảm hiệu quả của thuốc tránh thai đường uống."
+            "text": "Người lớn cần được tư vấn về biện pháp tránh thai, kế hoạch hóa gia đình và sự giảm hiệu quả của thuốc tránh thai đường uống."
           },
           {
             "type": "paragraph",
             "text": "Trân trọng cảm ơn Wanda Robles, tác giả chương này trong ấn bản lần thứ 1. + Tài liệu đọc thêm Nhóm azole Liều dùng 10–20 mg/kg/ngày trong 6–12 tuần <20 kg: 62.5 mg/kg 20–40 kg: 125 mg/ kg >40 kg: 250 mg – dùng hàng ngày trong 1 tháng 3–5 mg/kg/ngày (tối đa 100 mg/ngày) trong 2–6 tuần Hoặc xung hàng tuần 5 mg/kg/ngày mỗi 4 tuần trong 2–3 tháng 3–6 mg/kg/ngày trong 3–6 tuần Gupta AK, Katz HI, Shear NH. Drug interactions with itraconazole, fluconazole, Kakourou T, Uksal U. European Society for Pediatric Dermatology. Guidelines for Terbinafine Ahmen M, Lear JT, Madan V, Mohd Mustapha MF, Richardson M. British Association of Dermatologists guidelines for the management of onychomycosis."
-          },
-          {
-            "type": "paragraph",
-            "text": "10.1002/14651858.CD003584.pub2. Review."
           },
           {
             "type": "paragraph",
@@ -4292,7 +3304,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "(Clinical Review) BMJ 2012;435:37–42. Thuốc kháng nấm Tabi A. Leslie & Clive E. Grattan Thuốc kháng histamin Thuốc kháng histamine toàn thân thường được kê đơn để giảm triệu chứng ngứa."
+            "text": "Thuốc kháng nấm Tabi A. Leslie & Clive E. Grattan Thuốc kháng histamin Thuốc kháng histamine toàn thân thường được kê đơn để giảm triệu chứng ngứa."
           },
           {
             "type": "paragraph",
@@ -4315,7 +3327,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u5_s2",
         "code": "5.2",
-        "title": "Azole (tiếp 2)",
+        "title": "Chỉ định & ứng dụng da liễu",
         "blocks": [
           {
             "type": "paragraph",
@@ -4335,35 +3347,19 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Chỉ định được cấp phép của hầu hết thuốc kháng histamin gồm mày đay có hoặc"
-          },
-          {
-            "type": "paragraph",
-            "text": "không kèm phù mạch. Thuốc kháng histamin thế hệ hai (không gây buồn ngủ) là thuốc lựa chọn cho triệu chứng ban ngày. Thuốc kháng histamin thế hệ một có thể hữu ích để giảm triệu chứng ban đêm nhờ tính gây buồn ngủ, nhưng không được khuyến cáo dùng ban ngày."
+            "text": "Chỉ định được cấp phép của hầu hết thuốc kháng histamin gồm mày đay có hoặc không kèm phù mạch. Thuốc kháng histamin thế hệ hai (không gây buồn ngủ) là thuốc lựa chọn cho triệu chứng ban ngày. Thuốc kháng histamin thế hệ một có thể hữu ích để giảm triệu chứng ban đêm nhờ tính gây buồn ngủ, nhưng không được khuyến cáo dùng ban ngày."
           },
           {
             "type": "bullet",
-            "text": "Thuốc kháng histamin gây buồn ngủ có thể hữu ích trong điều trị ngứa do"
-          },
-          {
-            "type": "paragraph",
-            "text": "các bệnh da liễu khác như chàm cơ địa. Hydroxyzine được phê duyệt dùng cho ngứa do viêm da tiếp xúc hoặc viêm da cơ địa."
+            "text": "Thuốc kháng histamin gây buồn ngủ có thể hữu ích trong điều trị ngứa do các bệnh da liễu khác như chàm cơ địa. Hydroxyzine được phê duyệt dùng cho ngứa do viêm da tiếp xúc hoặc viêm da cơ địa."
           },
           {
             "type": "bullet",
-            "text": "Thuốc kháng histamin H1 cũng được dùng cho phản ứng quá mẫn týp I bao"
-          },
-          {
-            "type": "paragraph",
-            "text": "gồm phản vệ. Hầu hết được phê duyệt cho viêm mũi kết mạc dị ứng. Chlorphenamine và promethazine được phê duyệt dùng trong phản vệ."
+            "text": "Thuốc kháng histamin H1 cũng được dùng cho phản ứng quá mẫn týp I bao gồm phản vệ. Hầu hết được phê duyệt cho viêm mũi kết mạc dị ứng. Chlorphenamine và promethazine được phê duyệt dùng trong phản vệ."
           },
           {
             "type": "bullet",
-            "text": "Một số thuốc kháng histamin có đặc tính chống nôn, như diphenhydramine"
-          },
-          {
-            "type": "paragraph",
-            "text": "và promethazine. Chúng có thể được dùng trong say tàu xe, bệnh Ménière và các rối loạn tiền đình khác. Diphenhydramine có sẵn như thuốc hỗ trợ ngủ ban đêm không kê đơn chuẩn tại Anh và được dùng rộng rãi cho mày đay tại Mỹ. + Dạng bào chế/Quy cách Tên gốc và liều dùng các viên nén kháng histamin đường uống tại Anh được liệt kê trong Bảng 1. Các thuốc sau có dạng dung dịch hoặc siro: cetirizine, chlorpheniramine, desloratadine và promethazine."
+            "text": "Một số thuốc kháng histamin có đặc tính chống nôn, như diphenhydramine và promethazine. Chúng có thể được dùng trong say tàu xe, bệnh Ménière và các rối loạn tiền đình khác. Diphenhydramine có sẵn như thuốc hỗ trợ ngủ ban đêm không kê đơn chuẩn tại Anh và được dùng rộng rãi cho mày đay tại Mỹ. + Dạng bào chế/Quy cách Tên gốc và liều dùng các viên nén kháng histamin đường uống tại Anh được liệt kê trong Bảng 1. Các thuốc sau có dạng dung dịch hoặc siro: cetirizine, chlorpheniramine, desloratadine và promethazine."
           },
           {
             "type": "paragraph",
@@ -4379,11 +3375,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Mizolastine chuyển hóa một phần qua CYP3A4. Nồng độ thuốc tăng cao"
-          },
-          {
-            "type": "paragraph",
-            "text": "có thể dẫn đến các tác dụng có hại nghiêm trọng trên tim mạch (xem bên dưới) nên không được dùng quá liều khuyến cáo. Không dùng cho bệnh nhân có khả năng suy giảm chuyển hóa thuốc, như người mắc bệnh gan, người cao tuổi hoặc người đang dùng thuốc ức chế CYP450 (xem Tương tác thuốc quan trọng). Cần dặn bệnh nhân không uống nước ép bưởi chùm vì chất này ức chế CYP450. Bệnh nhân mắc bệnh tim có thể tăng nguy cơ gặp tác dụng có hại trên tim, và không được dùng thuốc này cho người bị nhịp tim chậm, kéo dài khoảng QT, loạn nhịp tim hoặc rối loạn điện giải."
+            "text": "Mizolastine chuyển hóa một phần qua CYP3A4. Nồng độ thuốc tăng cao có thể dẫn đến các tác dụng có hại nghiêm trọng trên tim mạch (xem bên dưới) nên không được dùng quá liều khuyến cáo. Không dùng cho bệnh nhân có khả năng suy giảm chuyển hóa thuốc, như người mắc bệnh gan, người cao tuổi hoặc người đang dùng thuốc ức chế CYP450 (xem Tương tác thuốc quan trọng). Cần dặn bệnh nhân không uống nước ép bưởi chùm vì chất này ức chế CYP450. Bệnh nhân mắc bệnh tim có thể tăng nguy cơ gặp tác dụng có hại trên tim, và không được dùng thuốc này cho người bị nhịp tim chậm, kéo dài khoảng QT, loạn nhịp tim hoặc rối loạn điện giải."
           },
           {
             "type": "bullet",
@@ -4395,19 +3387,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Porphyria cấp tính từng cơn có thể khởi phát do một số thuốc kháng"
-          },
-          {
-            "type": "paragraph",
-            "text": "histamin. Chlorphenamine, desloratadine, loratadine và fexofenadine được coi là an toàn. Bệnh gan nặng: tránh dùng thuốc kháng histamin gây buồn ngủ vì làm tăng nguy cơ hôn mê."
+            "text": "Porphyria cấp tính từng cơn có thể khởi phát do một số thuốc kháng histamin. Chlorphenamine, desloratadine, loratadine và fexofenadine được coi là an toàn. Bệnh gan nặng: tránh dùng thuốc kháng histamin gây buồn ngủ vì làm tăng nguy cơ hôn mê."
           },
           {
             "type": "bullet",
-            "text": "Suy thận nặng: có thể cần giảm liều hoặc giảm tần suất dùng"
-          },
-          {
-            "type": "paragraph",
-            "text": "thuốc."
+            "text": "Suy thận nặng: có thể cần giảm liều hoặc giảm tần suất dùng thuốc."
           },
           {
             "type": "bullet",
@@ -4415,11 +3399,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Không dùng mizolastine cùng các thuốc ức chế CYP450, vì các thuốc này"
-          },
-          {
-            "type": "paragraph",
-            "text": "có thể làm tăng nồng độ thuốc trong huyết tương và dễ gây độc tính trên tim."
+            "text": "Không dùng mizolastine cùng các thuốc ức chế CYP450, vì các thuốc này có thể làm tăng nồng độ thuốc trong huyết tương và dễ gây độc tính trên tim."
           },
           {
             "type": "paragraph",
@@ -4427,67 +3407,35 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Thuốc ức chế hệ thần kinh trung ương (TKTW), như barbiturate, thuốc giải lo âu,"
-          },
-          {
-            "type": "paragraph",
-            "text": "thuốc giảm đau nhóm opioid và rượu, có thể cộng hưởng tác dụng ức chế TKTW với thuốc kháng histamin gây buồn ngủ."
+            "text": "Thuốc ức chế hệ thần kinh trung ương (TKTW), như barbiturate, thuốc giải lo âu, thuốc giảm đau nhóm opioid và rượu, có thể cộng hưởng tác dụng ức chế TKTW với thuốc kháng histamin gây buồn ngủ."
           },
           {
             "type": "bullet",
-            "text": "Các thuốc ức chế monoamine oxidase, hiện ít dùng hơn trước đây,"
-          },
-          {
-            "type": "paragraph",
-            "text": "chống chỉ định phối hợp với chlorphenamine vì có thể kéo dài và tăng cường tác dụng kháng cholinergic và an thần. Dù thường được nêu là tương tác tiềm ẩn với các thuốc kháng histamin khác, ngoại trừ cyproheptadine, điều này chưa được xác nhận trên lâm sàng."
+            "text": "Các thuốc ức chế monoamine oxidase, hiện ít dùng hơn trước đây, chống chỉ định phối hợp với chlorphenamine vì có thể kéo dài và tăng cường tác dụng kháng cholinergic và an thần. Dù thường được nêu là tương tác tiềm ẩn với các thuốc kháng histamin khác, ngoại trừ cyproheptadine, điều này chưa được xác nhận trên lâm sàng."
           },
           {
             "type": "bullet",
-            "text": "Tác dụng co mạch tăng huyết áp của epinephrine có thể bị ức chế và đảo ngược"
-          },
-          {
-            "type": "paragraph",
-            "text": "bởi thuốc kháng histamin nhóm phenothiazine (promethazine). + Tác dụng có hại & cách xử trí Độc tính nghiêm trọng hiếm khi xảy ra."
+            "text": "Tác dụng co mạch tăng huyết áp của epinephrine có thể bị ức chế và đảo ngược bởi thuốc kháng histamin nhóm phenothiazine (promethazine). + Tác dụng có hại & cách xử trí Độc tính nghiêm trọng hiếm khi xảy ra."
           },
           {
             "type": "bullet",
-            "text": "Tình trạng an thần (buồn ngủ) xảy ra chủ yếu với thuốc kháng histamin thế hệ một"
-          },
-          {
-            "type": "paragraph",
-            "text": "do thuốc tan nhiều trong lipid và dễ dàng vượt qua hàng rào máu–não, chẹn cả thụ thể H1 trung ương lẫn ngoại biên. Tuy nhiên, tình trạng buồn ngủ và suy giảm hiệu suất hoạt động cũng có thể xảy ra với thuốc thế hệ hai, nên không thể coi nhóm này hoàn toàn không gây buồn ngủ. Tần suất mắc buồn ngủ thấp hơn đáng kể đã được ghi nhận ở fexofenadine và loratadine so với cetirizine và acrivastine. Đau đầu, choáng váng, mệt mỏi rã rời, rối loạn giấc ngủ, bất thường phối hợp vận động và yếu cơ cũng có thể xảy ra. Ở một số bệnh nhân, các tác dụng này tự hết sau 2–3 ngày. Mọi bệnh nhân, đặc biệt là người thực hiện các công việc tiềm ẩn nguy hiểm như lái xe cơ giới hoặc vận hành máy móc, PHẢI được cảnh báo về các tác dụng này. Tác dụng an thần cũng có thể tăng lên khi dùng cùng các thuốc ức chế TKTW khác như thuốc an thần, thuốc giải lo âu và rượu."
+            "text": "Tình trạng an thần (buồn ngủ) xảy ra chủ yếu với thuốc kháng histamin thế hệ một do thuốc tan nhiều trong lipid và dễ dàng vượt qua hàng rào máu–não, chẹn cả thụ thể H1 trung ương lẫn ngoại biên. Tuy nhiên, tình trạng buồn ngủ và suy giảm hiệu suất hoạt động cũng có thể xảy ra với thuốc thế hệ hai, nên không thể coi nhóm này hoàn toàn không gây buồn ngủ. Tần suất mắc buồn ngủ thấp hơn đáng kể đã được ghi nhận ở fexofenadine và loratadine so với cetirizine và acrivastine. Đau đầu, choáng váng, mệt mỏi rã rời, rối loạn giấc ngủ, bất thường phối hợp vận động và yếu cơ cũng có thể xảy ra. Ở một số bệnh nhân, các tác dụng này tự hết sau 2–3 ngày. Mọi bệnh nhân, đặc biệt là người thực hiện các công việc tiềm ẩn nguy hiểm như lái xe cơ giới hoặc vận hành máy móc, PHẢI được cảnh báo về các tác dụng này. Tác dụng an thần cũng có thể tăng lên khi dùng cùng các thuốc ức chế TKTW khác như thuốc an thần, thuốc giải lo âu và rượu."
           },
           {
             "type": "bullet",
-            "text": "Kích thích nghịch thường (hưng phấn) cũng xảy ra chủ yếu với thuốc kháng histamin"
-          },
-          {
-            "type": "paragraph",
-            "text": "thế hệ một. Bồn chồn, mất ngủ, run, sảng khoái, bứt rứt, mê sảng và co giật có thể xảy ra, đặc biệt ở trẻ em."
+            "text": "Kích thích nghịch thường (hưng phấn) cũng xảy ra chủ yếu với thuốc kháng histamin thế hệ một. Bồn chồn, mất ngủ, run, sảng khoái, bứt rứt, mê sảng và co giật có thể xảy ra, đặc biệt ở trẻ em."
           },
           {
             "type": "bullet",
-            "text": "Tác dụng có hại trên tim mạch ít gặp, thường chỉ giới hạn trong các"
-          },
-          {
-            "type": "paragraph",
-            "text": "trường hợp quá liều, hoặc khi nồng độ thuốc huyết tương tăng cao do tương tác thuốc, suy giảm chức năng gan hay tuổi già. Với đa số thuốc kháng histamin, tác dụng có hại trên tim là do tác dụng kháng cholinergic hoặc giống quinidine, gồm nhịp tim nhanh, đánh trống ngực, giãn Thuốc kháng histamin rộng phức bộ QRS và loạn nhịp tim. Có thể xảy ra tăng huyết áp và hạ huyết áp. Mizolastine, rupatadine và bilastine có thể kéo dài khoảng QT, do đó cần thận trọng khi dùng ở bệnh nhân mắc bệnh tim."
+            "text": "Tác dụng có hại trên tim mạch ít gặp, thường chỉ giới hạn trong các trường hợp quá liều, hoặc khi nồng độ thuốc huyết tương tăng cao do tương tác thuốc, suy giảm chức năng gan hay tuổi già. Với đa số thuốc kháng histamin, tác dụng có hại trên tim là do tác dụng kháng cholinergic hoặc giống quinidine, gồm nhịp tim nhanh, đánh trống ngực, giãn Thuốc kháng histamin rộng phức bộ QRS và loạn nhịp tim. Có thể xảy ra tăng huyết áp và hạ huyết áp. Mizolastine, rupatadine và bilastine có thể kéo dài khoảng QT, do đó cần thận trọng khi dùng ở bệnh nhân mắc bệnh tim."
           },
           {
             "type": "bullet",
-            "text": "Tác dụng có hại trên tiêu hóa gồm đau thượng vị, chán ăn, buồn nôn,"
-          },
-          {
-            "type": "paragraph",
-            "text": "nôn, tiêu chảy và táo bón. Uống thuốc cùng bữa ăn hoặc với sữa có thể làm giảm triệu chứng. Ứ mật, viêm gan và vàng da đã được báo cáo nhưng hiếm gặp. Tăng cảm giác thèm ăn và tăng cân có thể xảy ra với cyproheptadine và mizolastine."
+            "text": "Tác dụng có hại trên tiêu hóa gồm đau thượng vị, chán ăn, buồn nôn, nôn, tiêu chảy và táo bón. Uống thuốc cùng bữa ăn hoặc với sữa có thể làm giảm triệu chứng. Ứ mật, viêm gan và vàng da đã được báo cáo nhưng hiếm gặp. Tăng cảm giác thèm ăn và tăng cân có thể xảy ra với cyproheptadine và mizolastine."
           },
           {
             "type": "bullet",
-            "text": "Phản ứng quá mẫn: tránh dùng thuốc kháng histamin tại chỗ kéo dài"
-          },
-          {
-            "type": "paragraph",
-            "text": "vì nguy cơ gây viêm da tiếp xúc dị ứng. Viêm da có thể tái phát khi tiếp xúc lại tại chỗ hoặc toàn thân với thuốc đó hay thuốc có cấu trúc hóa học liên quan như thuốc gây tê tại chỗ. Viêm da dị ứng ánh sáng cũng đã được báo cáo."
+            "text": "Phản ứng quá mẫn: tránh dùng thuốc kháng histamin tại chỗ kéo dài vì nguy cơ gây viêm da tiếp xúc dị ứng. Viêm da có thể tái phát khi tiếp xúc lại tại chỗ hoặc toàn thân với thuốc đó hay thuốc có cấu trúc hóa học liên quan như thuốc gây tê tại chỗ. Viêm da dị ứng ánh sáng cũng đã được báo cáo."
           },
           {
             "type": "paragraph",
@@ -4495,26 +3443,18 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Tác dụng kháng cholinergic xảy ra chủ yếu với thuốc kháng histamin thế hệ"
-          },
-          {
-            "type": "paragraph",
-            "text": "một, gồm khô miệng, mũi và họng, tiểu khó, bí tiểu, liệt dương, trào ngược dạ dày, táo bón, chóng mặt xoay, rối loạn thị giác, nhìn mờ, nhìn đôi, ù tai, viêm mê đạo cấp, mất ngủ, run, bứt rứt, cáu gắt và rối loạn vận động mặt. Ngoài ra, tức ngực, đặc quánh dịch tiết phế quản, thở khò khè, nghẹt mũi, vã mồ hôi, ớn lạnh, kinh nguyệt sớm, rối loạn tâm thần do ngộ độc, đau đầu, choáng xỉu và dị cảm đã xảy ra khi dùng quá liều được cấp phép."
+            "text": "Tác dụng kháng cholinergic xảy ra chủ yếu với thuốc kháng histamin thế hệ một, gồm khô miệng, mũi và họng, tiểu khó, bí tiểu, liệt dương, trào ngược dạ dày, táo bón, chóng mặt xoay, rối loạn thị giác, nhìn mờ, nhìn đôi, ù tai, viêm mê đạo cấp, mất ngủ, run, bứt rứt, cáu gắt và rối loạn vận động mặt. Ngoài ra, tức ngực, đặc quánh dịch tiết phế quản, thở khò khè, nghẹt mũi, vã mồ hôi, ớn lạnh, kinh nguyệt sớm, rối loạn tâm thần do ngộ độc, đau đầu, choáng xỉu và dị cảm đã xảy ra khi dùng quá liều được cấp phép."
           },
           {
             "type": "bullet",
-            "text": "Tác dụng có hại về huyết học hiếm gặp, gồm mất bạch cầu hạt, thiếu máu tan"
-          },
-          {
-            "type": "paragraph",
-            "text": "máu, giảm bạch cầu, giảm tiểu cầu và giảm ba dòng tế bào máu. + Sử dụng trong các tình huống đặc biệt Thai kỳ/Cho con bú Các nhà sản xuất thuốc kháng histamin khuyến cáo tránh dùng thuốc trong thai kỳ. Chưa có bằng chứng gây quái thai, ngoại trừ hydroxyzine (xếp vào phân loại C của FDA), vốn liên quan đến độc tính khi dùng liều cao trong các nghiên cứu trên động vật."
+            "text": "Tác dụng có hại về huyết học hiếm gặp, gồm mất bạch cầu hạt, thiếu máu tan máu, giảm bạch cầu, giảm tiểu cầu và giảm ba dòng tế bào máu. + Sử dụng trong các tình huống đặc biệt Thai kỳ/Cho con bú Các nhà sản xuất thuốc kháng histamin khuyến cáo tránh dùng thuốc trong thai kỳ. Chưa có bằng chứng gây quái thai, ngoại trừ hydroxyzine (xếp vào phân loại C của FDA), vốn liên quan đến độc tính khi dùng liều cao trong các nghiên cứu trên động vật."
           }
         ]
       },
       {
         "id": "u5_s3",
         "code": "5.3",
-        "title": "Azole (tiếp 3)",
+        "title": "Thông tin thiết yếu cho bệnh nhân Cần cảnh báo",
         "blocks": [
           {
             "type": "paragraph",
@@ -4570,35 +3510,19 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Tác dụng có hại gồm an thần, co giật, phản ứng ở gan và huyết học,"
-          },
-          {
-            "type": "paragraph",
-            "text": "tác dụng kháng muscarinic (như khô miệng, nhìn mờ, táo bón và bí tiểu), đổ mồ hôi, hạ huyết áp và ngất, hạ natri máu và tăng cân."
+            "text": "Tác dụng có hại gồm an thần, co giật, phản ứng ở gan và huyết học, tác dụng kháng muscarinic (như khô miệng, nhìn mờ, táo bón và bí tiểu), đổ mồ hôi, hạ huyết áp và ngất, hạ natri máu và tăng cân."
           },
           {
             "type": "bullet",
-            "text": "Do tác dụng an thần và nguy cơ té ngã đi kèm, cần thận trọng khi dùng"
-          },
-          {
-            "type": "paragraph",
-            "text": "doxepin ở người cao tuổi."
+            "text": "Do tác dụng an thần và nguy cơ té ngã đi kèm, cần thận trọng khi dùng doxepin ở người cao tuổi."
           },
           {
             "type": "bullet",
-            "text": "Doxepin cũng được báo cáo gây mày đay và phù mạch. Dùng doxepin"
-          },
-          {
-            "type": "paragraph",
-            "text": "bôi ngoài da có thể gây viêm da tiếp xúc dị ứng."
+            "text": "Doxepin cũng được báo cáo gây mày đay và phù mạch. Dùng doxepin bôi ngoài da có thể gây viêm da tiếp xúc dị ứng."
           },
           {
             "type": "bullet",
-            "text": "Liều cao doxepin (150–300 mg/ngày) liên quan đến"
-          },
-          {
-            "type": "paragraph",
-            "text": "bất thường điện tâm đồ. Liều thường dùng trong da liễu thấp hơn nhiều. Tuy nhiên, cần thận trọng hoặc tránh dùng ở bệnh nhân mắc bệnh tim."
+            "text": "Liều cao doxepin (150–300 mg/ngày) liên quan đến bất thường điện tâm đồ. Liều thường dùng trong da liễu thấp hơn nhiều. Tuy nhiên, cần thận trọng hoặc tránh dùng ở bệnh nhân mắc bệnh tim."
           },
           {
             "type": "bullet",
@@ -4615,10 +3539,6 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "Zubier T, Asero R, Bindslev-Jensen C, et al. EAACI/GA2LEN/EDF/WAO guideline:"
-          },
-          {
-            "type": "paragraph",
-            "text": "management of urticaria. Allergy 2009;64:1427–43."
           },
           {
             "type": "paragraph",
@@ -4646,35 +3566,23 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Mọi thể lupus ban đỏ ở da gồm lupus ban đỏ dạng đĩa (DLE) và"
-          },
-          {
-            "type": "paragraph",
-            "text": "lupus ban đỏ bán cấp."
+            "text": "Mọi thể lupus ban đỏ ở da gồm lupus ban đỏ dạng đĩa (DLE) và lupus ban đỏ bán cấp."
           },
           {
             "type": "bullet",
-            "text": "SLE có các triệu chứng gồm đau khớp, đau cơ, mệt mỏi, phát ban"
-          },
-          {
-            "type": "paragraph",
-            "text": "và rụng tóc."
+            "text": "SLE có các triệu chứng gồm đau khớp, đau cơ, mệt mỏi, phát ban và rụng tóc."
           },
           {
             "type": "bullet",
-            "text": "Các bệnh thấp khớp khác, gồm viêm khớp dạng thấp và viêm khớp"
+            "text": "Các bệnh thấp khớp khác, gồm viêm khớp dạng thấp và viêm khớp mạn tính thiếu niên."
           }
         ]
       },
       {
         "id": "u5_s4",
         "code": "5.4",
-        "title": "Azole (tiếp 4)",
+        "title": "Dạng bào chế/Trình bày",
         "blocks": [
-          {
-            "type": "paragraph",
-            "text": "mạn tính thiếu niên."
-          },
           {
             "type": "paragraph",
             "text": "Hydroxychloroquine và chloroquine đều được cấp phép tại Anh để điều trị DLE và SLE, cũng như ‘các bệnh da nặng lên do ánh sáng’. Mepacrine hiện chưa được cấp phép sử dụng cho các bệnh da và rối loạn mô liên kết. Hydroxychloroquine sulphate Thuốc chống sốt rét Nhiều thử nghiệm đối chứng ngẫu nhiên cung cấp bằng chứng cho thấy thuốc chống sốt rét hữu ích trong việc kiểm soát hoạt tính bệnh ở SLE, đặc biệt các biểu hiện ở da và mệt mỏi. Ít nghiên cứu chứng minh hiệu quả riêng trên lupus ở da. Ngừng hydroxychloroquine ở bệnh nhân SLE ổn định có thể làm tăng hoạt tính bệnh."
@@ -4709,11 +3617,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Tại Anh, chloroquine được cấp phát dưới dạng viên nén 250 mg chloroquine"
-          },
-          {
-            "type": "paragraph",
-            "text": "phosphate (chứa 150 mg chloroquine base)."
+            "text": "Tại Anh, chloroquine được cấp phát dưới dạng viên nén 250 mg chloroquine phosphate (chứa 150 mg chloroquine base)."
           },
           {
             "type": "bullet",
@@ -4725,11 +3629,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Viên nén chloroquine sulphate 250 mg và 500 mg là dạng phổ biến nhất"
-          },
-          {
-            "type": "paragraph",
-            "text": "tại Hoa Kỳ."
+            "text": "Viên nén chloroquine sulphate 250 mg và 500 mg là dạng phổ biến nhất tại Hoa Kỳ."
           },
           {
             "type": "bullet",
@@ -4753,11 +3653,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Hỏi về suy giảm thị lực (không cải thiện khi đeo kính). Khám"
-          },
-          {
-            "type": "paragraph",
-            "text": "thị lực nhìn gần từng mắt (đeo kính nếu phù hợp). Nếu bệnh nhân không đọc được cỡ N.5 hoặc N.6 trên bảng đọc chữ (khi đeo kính đọc sách), cần chuyển khám kỹ thuật viên khúc xạ để chỉnh tật khúc xạ trước, rồi đến bác sĩ nhãn khoa nếu vẫn còn suy giảm. (Xem Phụ lục 2 về bảng đọc chữ.)"
+            "text": "Hỏi về suy giảm thị lực (không cải thiện khi đeo kính). Khám thị lực nhìn gần từng mắt (đeo kính nếu phù hợp). Nếu bệnh nhân không đọc được cỡ N.5 hoặc N.6 trên bảng đọc chữ (khi đeo kính đọc sách), cần chuyển khám kỹ thuật viên khúc xạ để chỉnh tật khúc xạ trước, rồi đến bác sĩ nhãn khoa nếu vẫn còn suy giảm. (Xem Phụ lục 2 về bảng đọc chữ.)"
           },
           {
             "type": "bullet",
@@ -4765,11 +3661,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Theo dõi bệnh nhân hằng năm, hỏi triệu chứng thị giác, kiểm tra lại"
-          },
-          {
-            "type": "paragraph",
-            "text": "thị lực và đánh giá nhìn mờ bằng bảng đọc chữ. Khuyến cáo chuyển bác sĩ nhãn khoa trong các trường hợp sau:"
+            "text": "Theo dõi bệnh nhân hằng năm, hỏi triệu chứng thị giác, kiểm tra lại thị lực và đánh giá nhìn mờ bằng bảng đọc chữ. Khuyến cáo chuyển bác sĩ nhãn khoa trong các trường hợp sau:"
           },
           {
             "type": "bullet",
@@ -4777,11 +3669,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Giảm thị lực hoặc nhìn mờ (đánh giá bằng bảng"
-          },
-          {
-            "type": "paragraph",
-            "text": "đọc chữ) khi đang điều trị."
+            "text": "Giảm thị lực hoặc nhìn mờ (đánh giá bằng bảng đọc chữ) khi đang điều trị."
           },
           {
             "type": "bullet",
@@ -4805,11 +3693,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Tránh dùng nếu có thể ở bệnh nhân có bệnh hoàng điểm từ trước, ví dụ thoái hóa"
-          },
-          {
-            "type": "paragraph",
-            "text": "hoàng điểm liên quan đến tuổi. Quyết định khởi trị thuốc này ở bệnh nhân có bệnh hoàng điểm cần được thực hiện với sự phối hợp chặt chẽ cùng bác sĩ nhãn khoa."
+            "text": "Tránh dùng nếu có thể ở bệnh nhân có bệnh hoàng điểm từ trước, ví dụ thoái hóa hoàng điểm liên quan đến tuổi. Quyết định khởi trị thuốc này ở bệnh nhân có bệnh hoàng điểm cần được thực hiện với sự phối hợp chặt chẽ cùng bác sĩ nhãn khoa."
           },
           {
             "type": "bullet",
@@ -4817,11 +3701,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Suy thận: nhẹ–trung bình – cần giảm liều (hydroxy"
-          },
-          {
-            "type": "paragraph",
-            "text": "chloroquine, ví dụ có thể giảm xuống 200 mg ba lần một tuần). Tránh dùng khi suy thận nặng (mức lọc cầu thận [GFR] <10 mL/phút). Hiện chưa có xét nghiệm theo dõi nồng độ thuốc điều trị thường quy cho các thuốc chống sốt rét."
+            "text": "Suy thận: nhẹ–trung bình – cần giảm liều (hydroxy chloroquine, ví dụ có thể giảm xuống 200 mg ba lần một tuần). Tránh dùng khi suy thận nặng (mức lọc cầu thận [GFR] <10 mL/phút). Hiện chưa có xét nghiệm theo dõi nồng độ thuốc điều trị thường quy cho các thuốc chống sốt rét."
           },
           {
             "type": "bullet",
@@ -4849,27 +3729,15 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Chloroquine và hydroxychloroquine làm tăng nguy cơ loạn nhịp"
-          },
-          {
-            "type": "paragraph",
-            "text": "thất khi dùng cùng amiodarone."
+            "text": "Chloroquine và hydroxychloroquine làm tăng nguy cơ loạn nhịp thất khi dùng cùng amiodarone."
           },
           {
             "type": "bullet",
-            "text": "Cimetidine có thể làm giảm chuyển hóa chloroquine và tăng nồng độ"
-          },
-          {
-            "type": "paragraph",
-            "text": "thuốc trong huyết tương."
+            "text": "Cimetidine có thể làm giảm chuyển hóa chloroquine và tăng nồng độ thuốc trong huyết tương."
           },
           {
             "type": "bullet",
-            "text": "Chloroquine và hydroxychloroquine đối kháng tác dụng của các thuốc"
-          },
-          {
-            "type": "paragraph",
-            "text": "chống động kinh."
+            "text": "Chloroquine và hydroxychloroquine đối kháng tác dụng của các thuốc chống động kinh."
           },
           {
             "type": "bullet",
@@ -4877,27 +3745,15 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Chloroquine và hydroxychloroquine làm tăng nồng độ ciclosporin (cyclo"
-          },
-          {
-            "type": "paragraph",
-            "text": "sporine) trong huyết tương."
+            "text": "Chloroquine và hydroxychloroquine làm tăng nồng độ ciclosporin (cyclo sporine) trong huyết tương."
           },
           {
             "type": "bullet",
-            "text": "Nồng độ huyết tương và độc tính của penicillamine có thể tăng khi dùng"
-          },
-          {
-            "type": "paragraph",
-            "text": "cùng chloroquine và hydroxychloroquine. + Tác dụng có hại & cách xử trí"
+            "text": "Nồng độ huyết tương và độc tính của penicillamine có thể tăng khi dùng cùng chloroquine và hydroxychloroquine. + Tác dụng có hại & cách xử trí"
           },
           {
             "type": "bullet",
-            "text": "Tác dụng có hại ở mắt, đặc biệt là bệnh võng mạc không hồi phục gây mù"
-          },
-          {
-            "type": "paragraph",
-            "text": "lòa, là nguy cơ chính khi điều trị bằng chloroquine và hydroxychloroquine."
+            "text": "Tác dụng có hại ở mắt, đặc biệt là bệnh võng mạc không hồi phục gây mù lòa, là nguy cơ chính khi điều trị bằng chloroquine và hydroxychloroquine."
           },
           {
             "type": "paragraph",
@@ -4942,35 +3798,19 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Tác dụng có hại thường gặp gồm rối loạn tiêu hóa (GI), đau đầu và"
-          },
-          {
-            "type": "paragraph",
-            "text": "ngứa. Các triệu chứng này thường nhẹ. Tác dụng có hại hiếm gặp nhưng nặng hơn gồm tổn thương gan, bệnh cơ, bệnh thần kinh và rối loạn tâm thần."
+            "text": "Tác dụng có hại thường gặp gồm rối loạn tiêu hóa (GI), đau đầu và ngứa. Các triệu chứng này thường nhẹ. Tác dụng có hại hiếm gặp nhưng nặng hơn gồm tổn thương gan, bệnh cơ, bệnh thần kinh và rối loạn tâm thần."
           },
           {
             "type": "bullet",
-            "text": "Tác dụng có hại trên da gồm tăng sắc tố da và niêm mạc, mất sắc tố"
-          },
-          {
-            "type": "paragraph",
-            "text": "tóc, rụng tóc và viêm da tróc vảy. Các phản ứng da nghiêm trọng gồm mụn mủ ngoại ban toàn thân cấp tính (AGEP) và hoại tử thượng bì nhiễm độc đã được báo cáo với hydroxychloroquine. Mepacrine gây vàng da có hồi phục khi dùng liều duy trì 100 mg mỗi ngày, và đôi khi có thể gây phát ban dạng lichen nặng (khởi phát bằng ngứa). Bệnh vảy nến có thể nặng lên khi dùng chloroquine và hydroxychloroquine."
+            "text": "Tác dụng có hại trên da gồm tăng sắc tố da và niêm mạc, mất sắc tố tóc, rụng tóc và viêm da tróc vảy. Các phản ứng da nghiêm trọng gồm mụn mủ ngoại ban toàn thân cấp tính (AGEP) và hoại tử thượng bì nhiễm độc đã được báo cáo với hydroxychloroquine. Mepacrine gây vàng da có hồi phục khi dùng liều duy trì 100 mg mỗi ngày, và đôi khi có thể gây phát ban dạng lichen nặng (khởi phát bằng ngứa). Bệnh vảy nến có thể nặng lên khi dùng chloroquine và hydroxychloroquine."
           },
           {
             "type": "bullet",
-            "text": "Tác dụng có hại về huyết học của thuốc chống sốt rét gồm nguy cơ nhỏ nhưng"
-          },
-          {
-            "type": "paragraph",
-            "text": "đáng kể gây ức chế tủy xương và tan máu ở người thiếu G6PD."
+            "text": "Tác dụng có hại về huyết học của thuốc chống sốt rét gồm nguy cơ nhỏ nhưng đáng kể gây ức chế tủy xương và tan máu ở người thiếu G6PD."
           },
           {
             "type": "bullet",
-            "text": "Quá liều: thuốc chống sốt rét rất độc khi quá liều, đặc biệt ở trẻ nhỏ,"
-          },
-          {
-            "type": "paragraph",
-            "text": "nên cần bảo quản an toàn. + Sử dụng trong các tình huống đặc biệt Thai kỳ Việc sử dụng hydroxychloroquine (FDA phân loại C) trong thai kỳ còn nhiều tranh cãi. Nhà sản xuất khuyến cáo tránh dùng hydroxychloroquine khi mang thai và cho con bú do nguy cơ lý thuyết gây tổn thương ốc tai. Tuy nhiên, ngừng hydroxychloroquine khi phát hiện có thai không có nhiều ý nghĩa do thuốc có thời gian bán thải dài. Các nghiên cứu riêng rẽ tại Anh và Bắc Mỹ cho thấy việc tiếp tục dùng hydroxychloroquine ở thai phụ mắc lupus ban đỏ hệ thống (SLE) có thể an toàn. Đã có nhiều kinh nghiệm về thai kỳ an toàn ở những người dùng thuốc chống sốt rét dự phòng tại các vùng dịch tễ sốt rét, và các bác sĩ sản khoa tại Anh sẵn sàng tiếp tục dùng hydroxychloroquine cho bệnh nhân trong các chương trình thụ tinh trong ống nghiệm (IVF)."
+            "text": "Quá liều: thuốc chống sốt rét rất độc khi quá liều, đặc biệt ở trẻ nhỏ, nên cần bảo quản an toàn. + Sử dụng trong các tình huống đặc biệt Thai kỳ Việc sử dụng hydroxychloroquine (FDA phân loại C) trong thai kỳ còn nhiều tranh cãi. Nhà sản xuất khuyến cáo tránh dùng hydroxychloroquine khi mang thai và cho con bú do nguy cơ lý thuyết gây tổn thương ốc tai. Tuy nhiên, ngừng hydroxychloroquine khi phát hiện có thai không có nhiều ý nghĩa do thuốc có thời gian bán thải dài. Các nghiên cứu riêng rẽ tại Anh và Bắc Mỹ cho thấy việc tiếp tục dùng hydroxychloroquine ở thai phụ mắc lupus ban đỏ hệ thống (SLE) có thể an toàn. Đã có nhiều kinh nghiệm về thai kỳ an toàn ở những người dùng thuốc chống sốt rét dự phòng tại các vùng dịch tễ sốt rét, và các bác sĩ sản khoa tại Anh sẵn sàng tiếp tục dùng hydroxychloroquine cho bệnh nhân trong các chương trình thụ tinh trong ống nghiệm (IVF)."
           },
           {
             "type": "paragraph",
@@ -4978,27 +3818,15 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Expert Opin Drug Saf 2011;10;705–14."
-          },
-          {
-            "type": "paragraph",
-            "text": "Toubi E, Rosner I, Rozenbaum M, Kessel A, Golan TD. The benefit of combining hydroxychloroquine with quinacrine in the treatment of SLE patients. Lupus 2000;9:92–5. Thuốc chống sốt rét Cho con bú Một lượng nhỏ thuốc chống sốt rét bài tiết qua sữa mẹ, do đó người mẹ dùng thuốc này không nên cho con bú. Tuy nhiên, kinh nghiệm từ dự phòng sốt rét cho thấy điều tương tự đối với thời kỳ cho con bú cũng như thai kỳ. miễn dịch Quinolone và mepacrine chưa được cấp phép dùng cho trẻ em. Khi thật sự cần thiết, nên dùng hydroxychloroquine ở liều thấp nhất có hiệu quả và không quá 6,5 mg/kg/ngày hoặc 400 mg. Do đó không thể dùng viên 200 mg cho trẻ cân nặng <31 kg. Chloroquine đôi khi được dùng tại các đơn vị chuyên khoa với liều hằng ngày 4 mg/kg/ngày để dễ sử dụng. + Thông tin thiết yếu cho bệnh nhân"
+            "text": "Thuốc chống sốt rét Cho con bú Một lượng nhỏ thuốc chống sốt rét bài tiết qua sữa mẹ, do đó người mẹ dùng thuốc này không nên cho con bú. Tuy nhiên, kinh nghiệm từ dự phòng sốt rét cho thấy điều tương tự đối với thời kỳ cho con bú cũng như thai kỳ. miễn dịch Quinolone và mepacrine chưa được cấp phép dùng cho trẻ em. Khi thật sự cần thiết, nên dùng hydroxychloroquine ở liều thấp nhất có hiệu quả và không quá 6,5 mg/kg/ngày hoặc 400 mg. Do đó không thể dùng viên 200 mg cho trẻ cân nặng <31 kg. Chloroquine đôi khi được dùng tại các đơn vị chuyên khoa với liều hằng ngày 4 mg/kg/ngày để dễ sử dụng. + Thông tin thiết yếu cho bệnh nhân"
           },
           {
             "type": "bullet",
-            "text": "Cần cảnh báo bệnh nhân ngừng thuốc và hỏi ý kiến bác sĩ kê đơn"
-          },
-          {
-            "type": "paragraph",
-            "text": "nếu xuất hiện triệu chứng thị giác như giảm thị lực, rối loạn sắc giác hoặc nhìn mờ."
+            "text": "Cần cảnh báo bệnh nhân ngừng thuốc và hỏi ý kiến bác sĩ kê đơn nếu xuất hiện triệu chứng thị giác như giảm thị lực, rối loạn sắc giác hoặc nhìn mờ."
           },
           {
             "type": "bullet",
-            "text": "Bệnh nhân được kê chloroquine cần được tư vấn cụ thể về nguy cơ"
-          },
-          {
-            "type": "paragraph",
-            "text": "mất thị lực vĩnh viễn."
+            "text": "Bệnh nhân được kê chloroquine cần được tư vấn cụ thể về nguy cơ mất thị lực vĩnh viễn."
           },
           {
             "type": "paragraph",
@@ -5006,7 +3834,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Wallace DJ, Gudsoorkar VS, Weisman MH, Venuturupalli SR. New insights into mechanisms of therapeutic effects of antimalarial agents in SLE. Nat Rev Rheumatol 2012;8:522–33. Thuốc chống sốt rét David J. Eedy Thuốc kháng vi-rút điều trị vi-rút herpes + Phân loại & cơ chế tác dụng Vi-rút herpes thuộc một họ lớn các virus DNA gây bệnh ở người và động vật. Ít nhất năm loài rất phổ biến ở người, gồm HSV (HSV-1 và HSV-2) (đều có thể gây nhiễm trùng miệng-môi và nhiễm trùng sinh dục), virus varicella zoster (VZV) (gây thủy đậu và zona), virus Epstein–Barr (EBV) (nguyên nhân gây tăng bạch cầu đơn nhân nhiễm khuẩn) và cytomegalovirus (CMV). HSV và VZV hướng thần kinh và sau nhiễm trùng tiên phát, thiết lập trạng thái tiềm ẩn không triệu chứng lâu dài tại hạch của các dây thần kinh cảm giác. Sự tái hoạt của virus tiềm ẩn dẫn đến tăng nhân lên, ly giải tế bào và gây triệu chứng bệnh. Các vi-rút herpes ở người khác thiết lập trạng thái tiềm ẩn trong tế bào lympho và có thể đóng vai trò trong sinh ung thư."
+            "text": "Thuốc chống sốt rét David J. Eedy Thuốc kháng vi-rút điều trị vi-rút herpes + Phân loại & cơ chế tác dụng Vi-rút herpes thuộc một họ lớn các virus DNA gây bệnh ở người và động vật. Ít nhất năm loài rất phổ biến ở người, gồm HSV (HSV-1 và HSV-2) (đều có thể gây nhiễm trùng miệng-môi và nhiễm trùng sinh dục), virus varicella zoster (VZV) (gây thủy đậu và zona), virus Epstein–Barr (EBV) (nguyên nhân gây tăng bạch cầu đơn nhân nhiễm khuẩn) và cytomegalovirus (CMV). HSV và VZV hướng thần kinh và sau nhiễm trùng tiên phát, thiết lập trạng thái tiềm ẩn không triệu chứng lâu dài tại hạch của các dây thần kinh cảm giác. Sự tái hoạt của virus tiềm ẩn dẫn đến tăng nhân lên, ly giải tế bào và gây triệu chứng bệnh. Các vi-rút herpes ở người khác thiết lập trạng thái tiềm ẩn trong tế bào lympho và có thể đóng vai trò trong sinh ung thư."
           },
           {
             "type": "paragraph",
@@ -5034,11 +3862,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Valaciclovir được cấp phép cho nhiễm trùng HSV, VZV và dự phòng CMV ở"
-          },
-          {
-            "type": "paragraph",
-            "text": "người nhận ghép tạng."
+            "text": "Valaciclovir được cấp phép cho nhiễm trùng HSV, VZV và dự phòng CMV ở người nhận ghép tạng."
           },
           {
             "type": "bullet",
@@ -5046,11 +3870,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Foscarnet được cấp phép cho nhiễm trùng HSV không đáp ứng ở bệnh nhân"
-          },
-          {
-            "type": "paragraph",
-            "text": "suy giảm miễn dịch và viêm võng mạc CMV ở bệnh nhân HIV. Nhiễm trùng HSV Nhiễm trùng HSV tiên phát ở miệng và môi (viêm lợi miệng) hoặc mắt ở người có miễn dịch bình thường thường được điều trị bằng aciclovir hoặc penciclovir tại chỗ. Aciclovir đường uống có thể mang lại lợi ích lâm sàng khiêm tốn trong việc ngăn ngừa herpes miệng-môi tái phát sau đó. Nhiễm trùng nặng, HSV sơ sinh và người suy giảm miễn dịch cần liệu pháp toàn thân."
+            "text": "Foscarnet được cấp phép cho nhiễm trùng HSV không đáp ứng ở bệnh nhân suy giảm miễn dịch và viêm võng mạc CMV ở bệnh nhân HIV. Nhiễm trùng HSV Nhiễm trùng HSV tiên phát ở miệng và môi (viêm lợi miệng) hoặc mắt ở người có miễn dịch bình thường thường được điều trị bằng aciclovir hoặc penciclovir tại chỗ. Aciclovir đường uống có thể mang lại lợi ích lâm sàng khiêm tốn trong việc ngăn ngừa herpes miệng-môi tái phát sau đó. Nhiễm trùng nặng, HSV sơ sinh và người suy giảm miễn dịch cần liệu pháp toàn thân."
           },
           {
             "type": "paragraph",
@@ -5090,19 +3910,15 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Aciclovir: viên nén 200 mg và 800 mg; viên phân tán 200 mg, 400 mg và 800 mg;"
+            "text": "Aciclovir: viên nén 200 mg và 800 mg; viên phân tán 200 mg, 400 mg và 800 mg; hỗn dịch 200 mg/5 mL, 400 mg/5 mL (có loại không đường). Bột pha truyền tĩnh mạch chậm. Aciclovir tại chỗ dạng kem 5% và thuốc mỡ tra mắt 3%."
           }
         ]
       },
       {
         "id": "u6_s2",
         "code": "6.2",
-        "title": "Azole (tiếp 2)",
+        "title": "Liều dùng & phác đồ gợi ý",
         "blocks": [
-          {
-            "type": "paragraph",
-            "text": "hỗn dịch 200 mg/5 mL, 400 mg/5 mL (có loại không đường). Bột pha truyền tĩnh mạch chậm. Aciclovir tại chỗ dạng kem 5% và thuốc mỡ tra mắt 3%."
-          },
           {
             "type": "bullet",
             "text": "Valaciclovir: viên nén 250 mg và 500 mg."
@@ -5129,11 +3945,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Người lớn và trẻ trên 2 tuổi: 200 mg, 5 lần/ngày × 5 ngày (gấp đôi liều nếu"
-          },
-          {
-            "type": "paragraph",
-            "text": "suy giảm miễn dịch hoặc kém hấp thu)."
+            "text": "Người lớn và trẻ trên 2 tuổi: 200 mg, 5 lần/ngày × 5 ngày (gấp đôi liều nếu suy giảm miễn dịch hoặc kém hấp thu)."
           },
           {
             "type": "bullet",
@@ -5145,51 +3957,27 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Người lớn và trẻ trên 12 tuổi: 5 mg/kg, 3 lần/ngày × 5 ngày. Người béo phì"
-          },
-          {
-            "type": "paragraph",
-            "text": "nên dùng liều theo cân nặng lý tưởng."
+            "text": "Người lớn và trẻ trên 12 tuổi: 5 mg/kg, 3 lần/ngày × 5 ngày. Người béo phì nên dùng liều theo cân nặng lý tưởng."
           },
           {
             "type": "bullet",
-            "text": "Trẻ sơ sinh, nhũ nhi và trẻ đến 12 tuổi: xem dược thư nhi khoa để tính"
-          },
-          {
-            "type": "paragraph",
-            "text": "liều theo diện tích bề mặt cơ thể hoặc cân nặng."
+            "text": "Trẻ sơ sinh, nhũ nhi và trẻ đến 12 tuổi: xem dược thư nhi khoa để tính liều theo diện tích bề mặt cơ thể hoặc cân nặng."
           },
           {
             "type": "bullet",
-            "text": "Người lớn: 500 mg, 2 lần/ngày × 5 ngày (đến 10 ngày nếu có sang thương mới"
-          },
-          {
-            "type": "paragraph",
-            "text": "hoặc chưa lành hẳn; gấp đôi liều ở người suy giảm miễn dịch)."
+            "text": "Người lớn: 500 mg, 2 lần/ngày × 5 ngày (đến 10 ngày nếu có sang thương mới hoặc chưa lành hẳn; gấp đôi liều ở người suy giảm miễn dịch)."
           },
           {
             "type": "bullet",
-            "text": "Người lớn và trẻ trên 12 tuổi: hai liều 2 g cách nhau 12 giờ để điều trị"
-          },
-          {
-            "type": "paragraph",
-            "text": "herpes môi cấp tính. Nhiễm trùng HSV sinh dục tiên phát"
+            "text": "Người lớn và trẻ trên 12 tuổi: hai liều 2 g cách nhau 12 giờ để điều trị herpes môi cấp tính. Nhiễm trùng HSV sinh dục tiên phát"
           },
           {
             "type": "bullet",
-            "text": "Aciclovir uống: 200 mg, 5 lần/ngày hoặc 400 mg, 3 lần/ngày × 5 ngày (kéo"
-          },
-          {
-            "type": "paragraph",
-            "text": "dài nếu còn sang thương mới). Tăng 400 mg, 5 lần/ngày ở suy giảm miễn dịch."
+            "text": "Aciclovir uống: 200 mg, 5 lần/ngày hoặc 400 mg, 3 lần/ngày × 5 ngày (kéo dài nếu còn sang thương mới). Tăng 400 mg, 5 lần/ngày ở suy giảm miễn dịch."
           },
           {
             "type": "bullet",
-            "text": "Valaciclovir: 500 mg, 2 lần/ngày × 5 ngày (đến 10 ngày nếu có sang thương"
-          },
-          {
-            "type": "paragraph",
-            "text": "mới hoặc chưa lành hẳn; gấp đôi liều ở người suy giảm miễn dịch)."
+            "text": "Valaciclovir: 500 mg, 2 lần/ngày × 5 ngày (đến 10 ngày nếu có sang thương mới hoặc chưa lành hẳn; gấp đôi liều ở người suy giảm miễn dịch)."
           },
           {
             "type": "bullet",
@@ -5197,27 +3985,15 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Aciclovir uống: 200 mg 5 lần/ngày, 400 mg 3 lần/ngày × 3–5 ngày hoặc 800 mg 3 lần/ngày × 2"
-          },
-          {
-            "type": "paragraph",
-            "text": "ngày. Ở người suy giảm miễn dịch, dùng 400 mg, 3 lần/ngày × 5–10 ngày."
+            "text": "Aciclovir uống: 200 mg 5 lần/ngày, 400 mg 3 lần/ngày × 3–5 ngày hoặc 800 mg 3 lần/ngày × 2 ngày. Ở người suy giảm miễn dịch, dùng 400 mg, 3 lần/ngày × 5–10 ngày."
           },
           {
             "type": "bullet",
-            "text": "Valaciclovir: 500 mg, 2 lần/ngày × 3–5 ngày (gấp đôi liều và điều trị đến 10"
-          },
-          {
-            "type": "paragraph",
-            "text": "đến 10 ngày ở người suy giảm miễn dịch)."
+            "text": "Valaciclovir: 500 mg, 2 lần/ngày × 3–5 ngày (gấp đôi liều và điều trị đến 10 đến 10 ngày ở người suy giảm miễn dịch)."
           },
           {
             "type": "bullet",
-            "text": "Famciclovir: 125 mg 2×/ngày (5 ngày) hay 1 g 2×/ngày (1 ngày) (500 mg 2×/ngày 5–10"
-          },
-          {
-            "type": "paragraph",
-            "text": "đến 10 ngày ở người suy giảm miễn dịch)."
+            "text": "Famciclovir: 125 mg 2×/ngày (5 ngày) hay 1 g 2×/ngày (1 ngày) (500 mg 2×/ngày 5–10 đến 10 ngày ở người suy giảm miễn dịch)."
           },
           {
             "type": "paragraph",
@@ -5233,11 +4009,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Dự phòng dài hạn: aciclovir (400 mg 2 lần/ngày hoặc 200 mg 3 lần/ngày);"
-          },
-          {
-            "type": "paragraph",
-            "text": "valaciclovir 500 mg 1 lần/ngày (tăng lên 2 lần mỗi ngày nếu tái phát rất thường xuyên); famciclovir 250 mg 2 lần/ngày. Liệu pháp dự phòng dài hạn thường được ngưng tạm thời sau 6–12 tháng để đánh giá tần suất tái phát. Nhiễm trùng VZV tiên phát (thủy đậu)"
+            "text": "Dự phòng dài hạn: aciclovir (400 mg 2 lần/ngày hoặc 200 mg 3 lần/ngày); valaciclovir 500 mg 1 lần/ngày (tăng lên 2 lần mỗi ngày nếu tái phát rất thường xuyên); famciclovir 250 mg 2 lần/ngày. Liệu pháp dự phòng dài hạn thường được ngưng tạm thời sau 6–12 tháng để đánh giá tần suất tái phát. Nhiễm trùng VZV tiên phát (thủy đậu)"
           },
           {
             "type": "bullet",
@@ -5253,19 +4025,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Aciclovir tiêm tĩnh mạch: 10 mg/kg, 3 lần/ngày cho zona thần kinh cấp tính"
-          },
-          {
-            "type": "paragraph",
-            "text": "ảnh hưởng dây thần kinh sinh ba (trán và mí mắt)."
+            "text": "Aciclovir tiêm tĩnh mạch: 10 mg/kg, 3 lần/ngày cho zona thần kinh cấp tính ảnh hưởng dây thần kinh sinh ba (trán và mí mắt)."
           },
           {
             "type": "bullet",
-            "text": "Valaciclovir: 1 g, 3 lần/ngày × 7 ngày ở người lớn và trẻ suy giảm miễn dịch"
-          },
-          {
-            "type": "paragraph",
-            "text": "trên 12 tuổi."
+            "text": "Valaciclovir: 1 g, 3 lần/ngày × 7 ngày ở người lớn và trẻ suy giảm miễn dịch trên 12 tuổi."
           },
           {
             "type": "bullet",
@@ -5305,11 +4069,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Valaciclovir; thận trọng liều cao khi suy gan và giảm liều"
-          },
-          {
-            "type": "paragraph",
-            "text": "truyền tĩnh mạch khi suy thận."
+            "text": "Valaciclovir; thận trọng liều cao khi suy gan và giảm liều truyền tĩnh mạch khi suy thận."
           },
           {
             "type": "bullet",
@@ -5317,11 +4077,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Kem aciclovir và penciclovir có thể gây châm chích, nóng rát hoặc"
-          },
-          {
-            "type": "paragraph",
-            "text": "tê thoáng qua. Không nên dùng trong miệng. + Tương tác thuốc quan trọng"
+            "text": "Kem aciclovir và penciclovir có thể gây châm chích, nóng rát hoặc tê thoáng qua. Không nên dùng trong miệng. + Tương tác thuốc quan trọng"
           },
           {
             "type": "bullet",
@@ -5364,59 +4120,31 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Aciclovir ít khi gây buồn nôn, tiêu chảy, phát ban,"
-          },
-          {
-            "type": "paragraph",
-            "text": "đau đầu, ngứa, tăng nhạy cảm ánh sáng và rất hiếm gặp suy thận, viêm gan, vàng da, tác dụng thần kinh tâm thần (choáng váng, lú lẫn, buồn ngủ, ảo giác, loạn thần, co giật), run và sốt. Thiếu máu, giảm tiểu cầu hoặc giảm bạch cầu đã được ghi nhận."
+            "text": "Aciclovir ít khi gây buồn nôn, tiêu chảy, phát ban, đau đầu, ngứa, tăng nhạy cảm ánh sáng và rất hiếm gặp suy thận, viêm gan, vàng da, tác dụng thần kinh tâm thần (choáng váng, lú lẫn, buồn ngủ, ảo giác, loạn thần, co giật), run và sốt. Thiếu máu, giảm tiểu cầu hoặc giảm bạch cầu đã được ghi nhận."
           },
           {
             "type": "bullet",
-            "text": "Valaciclovir có tác dụng có hại tương tự nhưng ở liều cao có thể liên"
-          },
-          {
-            "type": "paragraph",
-            "text": "quan đến lú lẫn, ảo giác, độc tính thận và ít gặp hội chứng giảm tiểu cầu nặng, đặc biệt ở bệnh nhân suy giảm miễn dịch."
+            "text": "Valaciclovir có tác dụng có hại tương tự nhưng ở liều cao có thể liên quan đến lú lẫn, ảo giác, độc tính thận và ít gặp hội chứng giảm tiểu cầu nặng, đặc biệt ở bệnh nhân suy giảm miễn dịch."
           },
           {
             "type": "bullet",
-            "text": "Famciclovir có thể gây đau đầu, tiêu chảy và buồn nôn. Mày"
-          },
-          {
-            "type": "paragraph",
-            "text": "đay, phát ban và ảo giác hoặc lú lẫn (chủ yếu ở người cao tuổi) đã được báo cáo."
+            "text": "Famciclovir có thể gây đau đầu, tiêu chảy và buồn nôn. Mày đay, phát ban và ảo giác hoặc lú lẫn (chủ yếu ở người cao tuổi) đã được báo cáo."
           },
           {
             "type": "bullet",
-            "text": "Foscarnet tĩnh mạch có thể gây nhiều tác dụng có hại gồm tác dụng tiêu"
-          },
-          {
-            "type": "paragraph",
-            "text": "hóa, rối loạn thần kinh tâm thần, suy thận và độc tính tủy xương. Cần theo dõi chặt chẽ rối loạn điện giải, đặc biệt hạ canxi máu."
+            "text": "Foscarnet tĩnh mạch có thể gây nhiều tác dụng có hại gồm tác dụng tiêu hóa, rối loạn thần kinh tâm thần, suy thận và độc tính tủy xương. Cần theo dõi chặt chẽ rối loạn điện giải, đặc biệt hạ canxi máu."
           },
           {
             "type": "bullet",
-            "text": "Kem aciclovir và penciclovir có thể gây châm chích, nóng rát hoặc"
-          },
-          {
-            "type": "paragraph",
-            "text": "tê. Dùng aciclovir nhỏ mắt có thể gây kích ứng tại chỗ và hiếm gặp viêm bờ mi hoặc rất hiếm gặp quá mẫn. Thuốc kháng virus Herpes + Sử dụng trong các tình huống đặc biệt Thai kỳ"
+            "text": "Kem aciclovir và penciclovir có thể gây châm chích, nóng rát hoặc tê. Dùng aciclovir nhỏ mắt có thể gây kích ứng tại chỗ và hiếm gặp viêm bờ mi hoặc rất hiếm gặp quá mẫn. Thuốc kháng virus Herpes + Sử dụng trong các tình huống đặc biệt Thai kỳ"
           },
           {
             "type": "bullet",
-            "text": "Aciclovir và valaciclovir (đều phân loại B của FDA) chưa biết có gây"
-          },
-          {
-            "type": "paragraph",
-            "text": "hại ở phụ nữ mang thai, nhưng nhà sản xuất khuyên chỉ dùng khi lợi ích vượt trội nguy cơ. Không ghi nhận tăng tần suất bất thường bẩm sinh ở trẻ sinh ra từ mẹ dùng aciclovir khi mang thai, và thuốc đã được dùng an toàn ở trẻ sơ sinh."
+            "text": "Aciclovir và valaciclovir (đều phân loại B của FDA) chưa biết có gây hại ở phụ nữ mang thai, nhưng nhà sản xuất khuyên chỉ dùng khi lợi ích vượt trội nguy cơ. Không ghi nhận tăng tần suất bất thường bẩm sinh ở trẻ sinh ra từ mẹ dùng aciclovir khi mang thai, và thuốc đã được dùng an toàn ở trẻ sơ sinh."
           },
           {
             "type": "bullet",
-            "text": "Famciclovir (phân loại B của FDA): tránh dùng, chỉ sử dụng khi lợi ích"
-          },
-          {
-            "type": "paragraph",
-            "text": "vượt trội nguy cơ."
+            "text": "Famciclovir (phân loại B của FDA): tránh dùng, chỉ sử dụng khi lợi ích vượt trội nguy cơ."
           },
           {
             "type": "bullet",
@@ -5424,11 +4152,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Aciclovir và valaciclovir: tìm thấy lượng đáng kể trong sữa mẹ; chưa"
-          },
-          {
-            "type": "paragraph",
-            "text": "ghi nhận gây hại nhưng nên thận trọng khi sử dụng."
+            "text": "Aciclovir và valaciclovir: tìm thấy lượng đáng kể trong sữa mẹ; chưa ghi nhận gây hại nhưng nên thận trọng khi sử dụng."
           },
           {
             "type": "bullet",
@@ -5448,11 +4172,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Famciclovir chưa cấp phép cho trẻ em và thường không khuyến cáo do"
-          },
-          {
-            "type": "paragraph",
-            "text": "dữ liệu an toàn còn hạn chế."
+            "text": "Famciclovir chưa cấp phép cho trẻ em và thường không khuyến cáo do dữ liệu an toàn còn hạn chế."
           },
           {
             "type": "bullet",
@@ -5465,10 +4185,6 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "Trân trọng cảm ơn Stephen K. Tyring đã phản biện chương này dưới góc độ quốc tế."
-          },
-          {
-            "type": "paragraph",
-            "text": "Adv Pharmacol 2013;67:107–68."
           },
           {
             "type": "subheading",
@@ -5544,19 +4260,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Quá mẫn với AZA hoặc 6-MP là chống chỉ định tuyệt đối vì hội chứng quá"
-          },
-          {
-            "type": "paragraph",
-            "text": "mẫn với AZA có khả năng đe dọa tính mạng."
+            "text": "Quá mẫn với AZA hoặc 6-MP là chống chỉ định tuyệt đối vì hội chứng quá mẫn với AZA có khả năng đe dọa tính mạng."
           },
           {
             "type": "bullet",
-            "text": "Nồng độ TPMT rất thấp/không có hoặc chưa rõ (xem Thăm dò cận lâm sàng"
-          },
-          {
-            "type": "paragraph",
-            "text": "nền & lưu ý)."
+            "text": "Nồng độ TPMT rất thấp/không có hoặc chưa rõ (xem Thăm dò cận lâm sàng nền & lưu ý)."
           },
           {
             "type": "paragraph",
@@ -5584,18 +4292,14 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Bệnh ác tính là chống chỉ định với mọi hình thức ức chế miễn dịch bao"
-          },
-          {
-            "type": "paragraph",
-            "text": "gồm AZA, do nguy cơ có thể làm tăng tiến triển bệnh."
+            "text": "Bệnh ác tính là chống chỉ định với mọi hình thức ức chế miễn dịch bao gồm AZA, do nguy cơ có thể làm tăng tiến triển bệnh."
           }
         ]
       },
       {
         "id": "u6_s4",
         "code": "6.4",
-        "title": "Hgprt (tiếp 2)",
+        "title": "Tương tác thuốc quan trọng",
         "blocks": [
           {
             "type": "paragraph",
@@ -5607,51 +4311,27 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Thuốc ức chế men chuyển (ACE) có thể làm tăng nguy cơ thiếu máu hoặc"
-          },
-          {
-            "type": "paragraph",
-            "text": "giảm bạch cầu ở người suy thận."
+            "text": "Thuốc ức chế men chuyển (ACE) có thể làm tăng nguy cơ thiếu máu hoặc giảm bạch cầu ở người suy thận."
           },
           {
             "type": "bullet",
-            "text": "Allopurinol ức chế XO và dẫn đến tích tụ các chất chuyển hóa có hoạt"
-          },
-          {
-            "type": "paragraph",
-            "text": "tính với độc tính tủy xương có thể đe dọa tính mạng. Nếu bắt buộc phải phối hợp, khuyến cáo giảm liều AZA xuống còn một phần tư hoặc một phần ba liều thường quy, kèm theo dõi huyết học rất sát."
+            "text": "Allopurinol ức chế XO và dẫn đến tích tụ các chất chuyển hóa có hoạt tính với độc tính tủy xương có thể đe dọa tính mạng. Nếu bắt buộc phải phối hợp, khuyến cáo giảm liều AZA xuống còn một phần tư hoặc một phần ba liều thường quy, kèm theo dõi huyết học rất sát."
           },
           {
             "type": "bullet",
-            "text": "Không nên tiêm vaccine sống giảm độc lực (xem Bảng 2) cho bệnh nhân"
-          },
-          {
-            "type": "paragraph",
-            "text": "đang dùng AZA hoặc các thuốc ức chế miễn dịch khác. Vaccine bất hoạt là an toàn. (Xem Sổ xanh của Bộ Y tế để biết khuyến cáo mới nhất của Anh về vaccine và tiêm chủng.)"
+            "text": "Không nên tiêm vaccine sống giảm độc lực (xem Bảng 2) cho bệnh nhân đang dùng AZA hoặc các thuốc ức chế miễn dịch khác. Vaccine bất hoạt là an toàn. (Xem Sổ xanh của Bộ Y tế để biết khuyến cáo mới nhất của Anh về vaccine và tiêm chủng.)"
           },
           {
             "type": "bullet",
-            "text": "Ribavirin ức chế một enzyme trong con đường tận dụng purine và đã được"
-          },
-          {
-            "type": "paragraph",
-            "text": "báo cáo gây giảm ba dòng tế bào máu nặng."
+            "text": "Ribavirin ức chế một enzyme trong con đường tận dụng purine và đã được báo cáo gây giảm ba dòng tế bào máu nặng."
           },
           {
             "type": "bullet",
-            "text": "Kháng warfarin đã được báo cáo và có thể cần tăng liều warfarin kèm"
-          },
-          {
-            "type": "paragraph",
-            "text": "theo dõi sát tình trạng chống đông."
+            "text": "Kháng warfarin đã được báo cáo và có thể cần tăng liều warfarin kèm theo dõi sát tình trạng chống đông."
           },
           {
             "type": "bullet",
-            "text": "Cần tránh các thuốc khác có thể gây ức chế tủy xương, bao gồm các"
-          },
-          {
-            "type": "paragraph",
-            "text": "thuốc ức chế miễn dịch khác, trimethoprim, cotrimoxazole và clozapine. BẢNG 2 Vaccine sống giảm độc lực Vaccine cúm xịt mũi Sởi, quai bị, rubella Bại liệt đường uống Thương hàn đường uống Varicella zoster (thủy đậu) Sốt vàng + Thăm dò cận lâm sàng nền & lưu ý"
+            "text": "Cần tránh các thuốc khác có thể gây ức chế tủy xương, bao gồm các thuốc ức chế miễn dịch khác, trimethoprim, cotrimoxazole và clozapine. BẢNG 2 Vaccine sống giảm độc lực Vaccine cúm xịt mũi Sởi, quai bị, rubella Bại liệt đường uống Thương hàn đường uống Varicella zoster (thủy đậu) Sốt vàng + Thăm dò cận lâm sàng nền & lưu ý"
           },
           {
             "type": "bullet",
@@ -5679,99 +4359,51 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Huyết thanh học virus varicella zoster (VZV) ở bệnh nhân không có tiền sử"
-          },
-          {
-            "type": "paragraph",
-            "text": "thủy đậu đáng tin cậy. Lý tưởng nhất nên tiêm vắc-xin VZV cho người chưa có miễn dịch vài tuần trước khi bắt đầu dùng AZA (vì là vắc-xin sống), nhưng bất lợi của việc trì hoãn liệu pháp ức chế miễn dịch có thể không đáng."
+            "text": "Huyết thanh học virus varicella zoster (VZV) ở bệnh nhân không có tiền sử thủy đậu đáng tin cậy. Lý tưởng nhất nên tiêm vắc-xin VZV cho người chưa có miễn dịch vài tuần trước khi bắt đầu dùng AZA (vì là vắc-xin sống), nhưng bất lợi của việc trì hoãn liệu pháp ức chế miễn dịch có thể không đáng."
           },
           {
             "type": "bullet",
-            "text": "Khuyến cáo tiêm vắc-xin cúm và phế cầu cho những người"
-          },
-          {
-            "type": "paragraph",
-            "text": "đang dùng thuốc ức chế miễn dịch. Lý tưởng nhất nên tiêm các vắc-xin bất hoạt này ít nhất 2 tuần trước khi bắt đầu điều trị."
+            "text": "Khuyến cáo tiêm vắc-xin cúm và phế cầu cho những người đang dùng thuốc ức chế miễn dịch. Lý tưởng nhất nên tiêm các vắc-xin bất hoạt này ít nhất 2 tuần trước khi bắt đầu điều trị."
           },
           {
             "type": "bullet",
-            "text": "Cần cập nhật sàng lọc cổ tử cung. Khám phụ khoa trước điều trị"
-          },
-          {
-            "type": "paragraph",
-            "text": "được khuyến cáo ở phụ nữ có tiền sử tân sinh trong biểu mô cổ tử cung (CIN) vì thuốc ức chế miễn dịch làm tăng nguy cơ tiến triển thành bệnh xâm lấn và giảm thành công điều trị."
+            "text": "Cần cập nhật sàng lọc cổ tử cung. Khám phụ khoa trước điều trị được khuyến cáo ở phụ nữ có tiền sử tân sinh trong biểu mô cổ tử cung (CIN) vì thuốc ức chế miễn dịch làm tăng nguy cơ tiến triển thành bệnh xâm lấn và giảm thành công điều trị."
           },
           {
             "type": "bullet",
-            "text": "Khám da liễu và điều trị ung thư da cùng dày sừng"
-          },
-          {
-            "type": "paragraph",
-            "text": "ánh sáng được khuyến cáo cho người nhận ghép tạng và phù hợp với mọi bệnh nhân có khả năng điều trị dài hạn."
+            "text": "Khám da liễu và điều trị ung thư da cùng dày sừng ánh sáng được khuyến cáo cho người nhận ghép tạng và phù hợp với mọi bệnh nhân có khả năng điều trị dài hạn."
           },
           {
             "type": "bullet",
-            "text": "Xét nghiệm hoạt tính TPMT có thể không đáng tin cậy đến 60 ngày sau truyền"
-          },
-          {
-            "type": "paragraph",
-            "text": "hồng cầu do nhiễu từ hoạt tính TPMT của người hiến. Thuốc lợi tiểu, một số thuốc kháng viêm không steroid (NSAID) và aminosalicylate như sulfasalazine có thể ức chế TPMT nhưng ý nghĩa lâm sàng của các tương tác này chưa rõ. + Theo dõi"
+            "text": "Xét nghiệm hoạt tính TPMT có thể không đáng tin cậy đến 60 ngày sau truyền hồng cầu do nhiễu từ hoạt tính TPMT của người hiến. Thuốc lợi tiểu, một số thuốc kháng viêm không steroid (NSAID) và aminosalicylate như sulfasalazine có thể ức chế TPMT nhưng ý nghĩa lâm sàng của các tương tác này chưa rõ. + Theo dõi"
           },
           {
             "type": "bullet",
-            "text": "Xét nghiệm FBC hàng tuần trong 8 tuần đầu, sau đó hàng tháng hoặc ít nhất mỗi 3"
-          },
-          {
-            "type": "paragraph",
-            "text": "tháng (khuyến cáo của nhà sản xuất). Cần lưu ý mọi xu hướng giảm số lượng bạch cầu trung tính, vì mức giảm sớm dù vẫn trong giới hạn bình thường của tổng bạch cầu có thể báo hiệu giảm bạch cầu trung tính nặng hơn."
+            "text": "Xét nghiệm FBC hàng tuần trong 8 tuần đầu, sau đó hàng tháng hoặc ít nhất mỗi 3 tháng (khuyến cáo của nhà sản xuất). Cần lưu ý mọi xu hướng giảm số lượng bạch cầu trung tính, vì mức giảm sớm dù vẫn trong giới hạn bình thường của tổng bạch cầu có thể báo hiệu giảm bạch cầu trung tính nặng hơn."
           },
           {
             "type": "bullet",
-            "text": "Không có lịch khuyến cáo theo dõi chức năng thận hoặc gan,"
-          },
-          {
-            "type": "paragraph",
-            "text": "nhưng cần kiểm tra định kỳ trong vài tháng đầu điều trị (ví dụ mỗi 1–2 tuần) vì có thể gặp độc tính gan trong giai đoạn này. Ở bệnh nhân đã ổn định điều trị, nên kiểm tra FBC và xét nghiệm chức năng gan (LFT) ít nhất mỗi 3 tháng."
+            "text": "Không có lịch khuyến cáo theo dõi chức năng thận hoặc gan, nhưng cần kiểm tra định kỳ trong vài tháng đầu điều trị (ví dụ mỗi 1–2 tuần) vì có thể gặp độc tính gan trong giai đoạn này. Ở bệnh nhân đã ổn định điều trị, nên kiểm tra FBC và xét nghiệm chức năng gan (LFT) ít nhất mỗi 3 tháng."
           },
           {
             "type": "bullet",
-            "text": "Định lượng thioguanine nucleotide không được thực hiện thường quy"
-          },
-          {
-            "type": "paragraph",
-            "text": "trong da liễu nhưng có thể hữu ích để đánh giá tuân thủ điều trị và hướng dẫn chỉnh liều. Nồng độ thioguanine nucleotide cho thấy tương quan với tỷ lệ lui bệnh lâm sàng ở bệnh nhân bệnh viêm ruột mạn tính (IBD). + Tác dụng có hại và xử trí"
+            "text": "Định lượng thioguanine nucleotide không được thực hiện thường quy trong da liễu nhưng có thể hữu ích để đánh giá tuân thủ điều trị và hướng dẫn chỉnh liều. Nồng độ thioguanine nucleotide cho thấy tương quan với tỷ lệ lui bệnh lâm sàng ở bệnh nhân bệnh viêm ruột mạn tính (IBD). + Tác dụng có hại và xử trí"
           },
           {
             "type": "bullet",
-            "text": "Tiêu hóa: buồn nôn là tác dụng có hại phổ biến nhất của AZA và thường"
-          },
-          {
-            "type": "paragraph",
-            "text": "ổn định khi tiếp tục điều trị. Có thể cải thiện bằng cách chia liều hàng ngày và uống thuốc cùng thức ăn hoặc kê thêm thuốc chống nôn. Azathioprine"
+            "text": "Tiêu hóa: buồn nôn là tác dụng có hại phổ biến nhất của AZA và thường ổn định khi tiếp tục điều trị. Có thể cải thiện bằng cách chia liều hàng ngày và uống thuốc cùng thức ăn hoặc kê thêm thuốc chống nôn. Azathioprine"
           },
           {
             "type": "bullet",
-            "text": "Quá mẫn: quá mẫn thuốc đặc ứng với AZA ít gặp"
-          },
-          {
-            "type": "paragraph",
-            "text": "và thường khởi phát trong vài tuần đầu điều trị. Triệu chứng thường không đặc hiệu và giống cúm kèm buồn nôn, khó chịu, đau khớp. Có thể xuất hiện ban mày đay, dát sẩn và viêm mạch. Trường hợp nặng có thể tụt huyết áp, sốc và có nguy cơ tử vong. Cần ngừng điều trị nếu nghi ngờ quá mẫn. Mọi thử thách lại phải thực hiện tại bệnh viện với liều giảm. Một số bệnh nhân có thể dung nạp 6-MP làm liệu pháp thay thế."
+            "text": "Quá mẫn: quá mẫn thuốc đặc ứng với AZA ít gặp và thường khởi phát trong vài tuần đầu điều trị. Triệu chứng thường không đặc hiệu và giống cúm kèm buồn nôn, khó chịu, đau khớp. Có thể xuất hiện ban mày đay, dát sẩn và viêm mạch. Trường hợp nặng có thể tụt huyết áp, sốc và có nguy cơ tử vong. Cần ngừng điều trị nếu nghi ngờ quá mẫn. Mọi thử thách lại phải thực hiện tại bệnh viện với liều giảm. Một số bệnh nhân có thể dung nạp 6-MP làm liệu pháp thay thế."
           },
           {
             "type": "bullet",
-            "text": "Viêm gan: bất thường nhẹ transaminase (<2 lần giới hạn trên của"
-          },
-          {
-            "type": "paragraph",
-            "text": "mức bình thường) khá thường gặp và có thể ổn định khi tiếp tục điều trị. Tăng LFT xấu đi hoặc kéo dài đòi hỏi giảm liều hoặc ngừng thuốc. Tổn thương gan cấp do thuốc có thể là thể tế bào gan (tăng transaminase) hoặc thể ứ mật (tăng bilirubin và phosphatase kiềm). Thể sau thường mất nhiều thời gian hơn để hồi phục. Một dạng tổn thương gan mạn tính gọi là tăng sản nốt tái tạo đã được báo cáo ở người nhận ghép tạng và bệnh nhân IBD."
+            "text": "Viêm gan: bất thường nhẹ transaminase (<2 lần giới hạn trên của mức bình thường) khá thường gặp và có thể ổn định khi tiếp tục điều trị. Tăng LFT xấu đi hoặc kéo dài đòi hỏi giảm liều hoặc ngừng thuốc. Tổn thương gan cấp do thuốc có thể là thể tế bào gan (tăng transaminase) hoặc thể ứ mật (tăng bilirubin và phosphatase kiềm). Thể sau thường mất nhiều thời gian hơn để hồi phục. Một dạng tổn thương gan mạn tính gọi là tăng sản nốt tái tạo đã được báo cáo ở người nhận ghép tạng và bệnh nhân IBD."
           },
           {
             "type": "bullet",
-            "text": "Huyết học: ức chế tủy xương là một trong những tác dụng có hại"
-          },
-          {
-            "type": "paragraph",
-            "text": "nghiêm trọng nhất và có thể gây tử vong. Vì đo TPMT ban đầu không phát hiện được tất cả bệnh nhân có nguy cơ ức chế tủy xương nặng, nên cần theo dõi sát mọi bệnh nhân bằng xét nghiệm FBC định kỳ. Giảm bạch cầu phổ biến nhất, nhưng cũng có thể gặp thiếu máu hoặc giảm tiểu cầu. Các rối loạn này có thể xuất hiện đột ngột hoặc từ từ qua nhiều tháng. Giảm tế bào lympho nhẹ (0.5–1.0 × 109/L) thường gặp và thường không gây biến chứng. Hồng cầu to cũng phổ biến và có thể giúp theo dõi tuân thủ điều trị. Cần loại trừ thiếu B12 và folate."
+            "text": "Huyết học: ức chế tủy xương là một trong những tác dụng có hại nghiêm trọng nhất và có thể gây tử vong. Vì đo TPMT ban đầu không phát hiện được tất cả bệnh nhân có nguy cơ ức chế tủy xương nặng, nên cần theo dõi sát mọi bệnh nhân bằng xét nghiệm FBC định kỳ. Giảm bạch cầu phổ biến nhất, nhưng cũng có thể gặp thiếu máu hoặc giảm tiểu cầu. Các rối loạn này có thể xuất hiện đột ngột hoặc từ từ qua nhiều tháng. Giảm tế bào lympho nhẹ (0.5–1.0 × 109/L) thường gặp và thường không gây biến chứng. Hồng cầu to cũng phổ biến và có thể giúp theo dõi tuân thủ điều trị. Cần loại trừ thiếu B12 và folate."
           },
           {
             "type": "paragraph",
@@ -5779,11 +4411,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Bệnh ác tính: thiopurine đã được dùng trên lâm sàng nhiều thập kỷ,"
-          },
-          {
-            "type": "paragraph",
-            "text": "và có bằng chứng cho thấy chúng an toàn về mặt sinh ung thư. Ngoại lệ là ung thư da không phải u hắc tố (NMSC), khi chúng làm tăng nguy cơ sinh ung thư do ánh sáng. Ở người nhận ghép tạng, dùng AZA dài hạn phối hợp thuốc ức chế miễn dịch khác làm tăng nguy cơ phát triển NMSC hơn 200 lần. AZA có thể mang nguy cơ cao hơn tương đối so với thuốc ức chế miễn dịch khác do phổ hấp thụ của 6-TG đạt đỉnh ở 340 nm (trong phổ tia cực tím A [UVA])."
+            "text": "Bệnh ác tính: thiopurine đã được dùng trên lâm sàng nhiều thập kỷ, và có bằng chứng cho thấy chúng an toàn về mặt sinh ung thư. Ngoại lệ là ung thư da không phải u hắc tố (NMSC), khi chúng làm tăng nguy cơ sinh ung thư do ánh sáng. Ở người nhận ghép tạng, dùng AZA dài hạn phối hợp thuốc ức chế miễn dịch khác làm tăng nguy cơ phát triển NMSC hơn 200 lần. AZA có thể mang nguy cơ cao hơn tương đối so với thuốc ức chế miễn dịch khác do phổ hấp thụ của 6-TG đạt đỉnh ở 340 nm (trong phổ tia cực tím A [UVA])."
           },
           {
             "type": "paragraph",
@@ -5795,11 +4423,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Nhiễm trùng: AZA có thể làm tăng nguy cơ nhiễm trùng ngay cả khi không"
-          },
-          {
-            "type": "paragraph",
-            "text": "giảm bạch cầu trung tính. Trên thực tế, đây không phải vấn đề lâm sàng phổ biến ở bệnh nhân da liễu. Tuy nhiên, bệnh nhân dùng AZA có thể dễ nhiễm VZV nặng hơn. Người chưa có miễn dịch có thể cần immunoglobulin VZ hoặc aciclovir (acyclovir) dự phòng nếu phơi nhiễm đáng kể với thủy đậu hoặc zona thần kinh."
+            "text": "Nhiễm trùng: AZA có thể làm tăng nguy cơ nhiễm trùng ngay cả khi không giảm bạch cầu trung tính. Trên thực tế, đây không phải vấn đề lâm sàng phổ biến ở bệnh nhân da liễu. Tuy nhiên, bệnh nhân dùng AZA có thể dễ nhiễm VZV nặng hơn. Người chưa có miễn dịch có thể cần immunoglobulin VZ hoặc aciclovir (acyclovir) dự phòng nếu phơi nhiễm đáng kể với thủy đậu hoặc zona thần kinh."
           },
           {
             "type": "bullet",
@@ -5838,7 +4462,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u6_s5",
         "code": "6.5",
-        "title": "Hgprt (tiếp 3)",
+        "title": "Tài liệu đọc thêm Mahreen Ameen Thuốc giun sán",
         "blocks": [
           {
             "type": "paragraph",
@@ -5862,11 +4486,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Hội chứng ấu trùng di chuyển dưới da: đây là nhiễm giun sán phổ biến nhất ở"
-          },
-          {
-            "type": "paragraph",
-            "text": "da. Bệnh đặc trưng bởi phát ban ngoằn ngoèo và ngứa dữ dội và Thuốc diệt giun sán nhóm azole lây truyền qua tiếp xúc trực tiếp da với đất hoặc cát nhiễm giun móc chó, mèo,"
+            "text": "Hội chứng ấu trùng di chuyển dưới da: đây là nhiễm giun sán phổ biến nhất ở da. Bệnh đặc trưng bởi phát ban ngoằn ngoèo và ngứa dữ dội và Thuốc diệt giun sán nhóm azole lây truyền qua tiếp xúc trực tiếp da với đất hoặc cát nhiễm giun móc chó, mèo,"
           }
         ]
       }
@@ -5888,27 +4508,15 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Bệnh giun đầu gai: do giun tròn Gnathostoma sp. gây ra và"
-          },
-          {
-            "type": "paragraph",
-            "text": "lưu hành ở Đông Nam Á và Mỹ Latinh. Bệnh lây do ăn thịt hoặc cá sống hay nấu chưa chín kỹ. Ấu trùng ăn vào gây rối loạn ở da hoặc ít gặp hơn là ở nội tạng."
+            "text": "Bệnh giun đầu gai: do giun tròn Gnathostoma sp. gây ra và lưu hành ở Đông Nam Á và Mỹ Latinh. Bệnh lây do ăn thịt hoặc cá sống hay nấu chưa chín kỹ. Ấu trùng ăn vào gây rối loạn ở da hoặc ít gặp hơn là ở nội tạng."
           },
           {
             "type": "bullet",
-            "text": "Bệnh giun xoắn tương tự do ăn thịt lợn hoặc thịt thú rừng chưa nấu chín"
-          },
-          {
-            "type": "paragraph",
-            "text": "và do giun tròn Trichinella spiralis gây ra. Bệnh lưu hành toàn cầu, biểu hiện phù mặt, nhất là quanh ổ mắt, xuất huyết dạng vệt, sốt và đau cơ. + Dạng bào chế/Trình bày Tính sẵn có của thuốc tùy từng quốc gia. Nhìn chung, albendazole là điều trị lựa chọn đầu tay và mebendazole thường chỉ xem xét dùng hàng hai nếu không có albendazole. Albendazole (200 mg và 400 mg) và mebendazole (100 mg và 500 mg) được bào chế dạng viên nhai và hỗn dịch uống (100 mg/5 mL). + Liều dùng & phác đồ gợi ý"
+            "text": "Bệnh giun xoắn tương tự do ăn thịt lợn hoặc thịt thú rừng chưa nấu chín và do giun tròn Trichinella spiralis gây ra. Bệnh lưu hành toàn cầu, biểu hiện phù mặt, nhất là quanh ổ mắt, xuất huyết dạng vệt, sốt và đau cơ. + Dạng bào chế/Trình bày Tính sẵn có của thuốc tùy từng quốc gia. Nhìn chung, albendazole là điều trị lựa chọn đầu tay và mebendazole thường chỉ xem xét dùng hàng hai nếu không có albendazole. Albendazole (200 mg và 400 mg) và mebendazole (100 mg và 500 mg) được bào chế dạng viên nhai và hỗn dịch uống (100 mg/5 mL). + Liều dùng & phác đồ gợi ý"
           },
           {
             "type": "bullet",
-            "text": "Hội chứng ấu trùng di chuyển dưới da: albendazole 400 mg/ngày 3–5 ng. Ivermectin"
-          },
-          {
-            "type": "paragraph",
-            "text": "là điều trị thay thế (xem Ivermectin)."
+            "text": "Hội chứng ấu trùng di chuyển dưới da: albendazole 400 mg/ngày 3–5 ng. Ivermectin là điều trị thay thế (xem Ivermectin)."
           },
           {
             "type": "bullet",
@@ -5936,43 +4544,23 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "CTM và xét nghiệm chức năng gan nếu bất thường huyết học hay gan tiềm ẩn"
-          },
-          {
-            "type": "paragraph",
-            "text": "được nghi ngờ hoặc khi cân nhắc điều trị benzimidazole liều cao/kéo dài. Làm lại trong khi điều trị nếu bất thường. + Chống chỉ định & thận trọng"
+            "text": "CTM và xét nghiệm chức năng gan nếu bất thường huyết học hay gan tiềm ẩn được nghi ngờ hoặc khi cân nhắc điều trị benzimidazole liều cao/kéo dài. Làm lại trong khi điều trị nếu bất thường. + Chống chỉ định & thận trọng"
           },
           {
             "type": "bullet",
-            "text": "Không khuyến cáo dùng albendazole và mebendazole trong"
-          },
-          {
-            "type": "paragraph",
-            "text": "thai kỳ và ở trẻ em dưới 2 tuổi."
+            "text": "Không khuyến cáo dùng albendazole và mebendazole trong thai kỳ và ở trẻ em dưới 2 tuổi."
           },
           {
             "type": "bullet",
-            "text": "Suy gan: cần thận trọng khi dùng cả hai thuốc ở người"
-          },
-          {
-            "type": "paragraph",
-            "text": "suy gan vì thuốc được chuyển hóa ở gan và do đó Thuốc diệt giun sán nhóm azole bệnh gan nặng có thể làm tăng nồng độ thuốc gốc và các chất chuyển hóa trong huyết tương. Trong hội chứng ấu trùng di chuyển dưới da, nên cân nhắc các phương pháp điều trị tại chỗ thay thế để tránh nguy cơ của liệu pháp toàn thân. + Tương tác thuốc quan trọng"
+            "text": "Suy gan: cần thận trọng khi dùng cả hai thuốc ở người suy gan vì thuốc được chuyển hóa ở gan và do đó Thuốc diệt giun sán nhóm azole bệnh gan nặng có thể làm tăng nồng độ thuốc gốc và các chất chuyển hóa trong huyết tương. Trong hội chứng ấu trùng di chuyển dưới da, nên cân nhắc các phương pháp điều trị tại chỗ thay thế để tránh nguy cơ của liệu pháp toàn thân. + Tương tác thuốc quan trọng"
           },
           {
             "type": "bullet",
-            "text": "Cimetidine, chất ức chế CYP450, có thể ức chế chuyển hóa của các"
-          },
-          {
-            "type": "paragraph",
-            "text": "benzimidazole và làm tăng sinh khả dụng các chất chuyển hóa có hoạt tính của albendazole. Cimetidine không làm tăng đáng kể nồng độ mebendazole huyết thanh do thuốc này hấp thu toàn thân kém."
+            "text": "Cimetidine, chất ức chế CYP450, có thể ức chế chuyển hóa của các benzimidazole và làm tăng sinh khả dụng các chất chuyển hóa có hoạt tính của albendazole. Cimetidine không làm tăng đáng kể nồng độ mebendazole huyết thanh do thuốc này hấp thu toàn thân kém."
           },
           {
             "type": "bullet",
-            "text": "Chống động kinh: carbamazepine,"
-          },
-          {
-            "type": "paragraph",
-            "text": "phenytoin có thể làm giảm thời gian bán thải của albendazole và mebendazole, dẫn đến giảm nồng độ thuốc trong huyết thanh."
+            "text": "Chống động kinh: carbamazepine, phenytoin có thể làm giảm thời gian bán thải của albendazole và mebendazole, dẫn đến giảm nồng độ thuốc trong huyết thanh."
           },
           {
             "type": "bullet",
@@ -5980,19 +4568,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Metronidazole: đã có báo cáo về hội chứng Stevens–Johnson"
-          },
-          {
-            "type": "paragraph",
-            "text": "và hoại tử thượng bì nhiễm độc xảy ra khi dùng đồng thời metronidazole hoặc mebendazole liều cao. + Tác dụng có hại & xử trí Albendazole và mebendazole có hồ sơ tác dụng có hại tương tự nhau, trong đó mebendazole ít được báo cáo hơn, có lẽ do hấp thu rất thấp. Mặc dù vậy, albendazole được xem là thuốc an toàn nhờ kinh nghiệm lâm sàng rộng rãi qua nhiều thập kỷ."
+            "text": "Metronidazole: đã có báo cáo về hội chứng Stevens–Johnson và hoại tử thượng bì nhiễm độc xảy ra khi dùng đồng thời metronidazole hoặc mebendazole liều cao. + Tác dụng có hại & xử trí Albendazole và mebendazole có hồ sơ tác dụng có hại tương tự nhau, trong đó mebendazole ít được báo cáo hơn, có lẽ do hấp thu rất thấp. Mặc dù vậy, albendazole được xem là thuốc an toàn nhờ kinh nghiệm lâm sàng rộng rãi qua nhiều thập kỷ."
           },
           {
             "type": "bullet",
-            "text": "Tác dụng có hại tiêu hóa (>1%) gồm buồn nôn, nôn, tiêu chảy"
-          },
-          {
-            "type": "paragraph",
-            "text": "và đau bụng. Triệu chứng thường tự giới hạn và không cần điều trị đặc biệt."
+            "text": "Tác dụng có hại tiêu hóa (>1%) gồm buồn nôn, nôn, tiêu chảy và đau bụng. Triệu chứng thường tự giới hạn và không cần điều trị đặc biệt."
           },
           {
             "type": "paragraph",
@@ -6000,19 +4580,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Đau đầu và chóng mặt là các tác dụng phụ hay gặp tiếp theo"
-          },
-          {
-            "type": "paragraph",
-            "text": "và có thể xử trí bằng thuốc giảm đau thông thường."
+            "text": "Đau đầu và chóng mặt là các tác dụng phụ hay gặp tiếp theo và có thể xử trí bằng thuốc giảm đau thông thường."
           },
           {
             "type": "bullet",
-            "text": "Phản ứng quá mẫn gồm phát ban, ngứa và mày đay đã được"
-          },
-          {
-            "type": "paragraph",
-            "text": "báo cáo ít gặp hơn. Thường không nặng và có thể xử trí bằng thuốc kháng histamine và/hoặc steroid bôi tại chỗ. Rụng tóc thể telogen cũng có thể xảy ra."
+            "text": "Phản ứng quá mẫn gồm phát ban, ngứa và mày đay đã được báo cáo ít gặp hơn. Thường không nặng và có thể xử trí bằng thuốc kháng histamine và/hoặc steroid bôi tại chỗ. Rụng tóc thể telogen cũng có thể xảy ra."
           },
           {
             "type": "bullet",
@@ -6024,11 +4596,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Đã có báo cáo rất hiếm gặp về suy gan cấp tính, ức chế tủy xương"
-          },
-          {
-            "type": "paragraph",
-            "text": "kèm mất bạch cầu hạt và thiếu máu bất sản. phenobarbitone (phenobarbital) và Albanese G, Venturi C. Albendazole: a new drug for human parasitoses."
+            "text": "Đã có báo cáo rất hiếm gặp về suy gan cấp tính, ức chế tủy xương kèm mất bạch cầu hạt và thiếu máu bất sản. phenobarbitone (phenobarbital) và Albanese G, Venturi C. Albendazole: a new drug for human parasitoses."
           },
           {
             "type": "paragraph",
@@ -6037,10 +4605,6 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "Van den Bossche H, Rochette F, Hörig C. Mebendazole and related antihelmintics."
-          },
-          {
-            "type": "paragraph",
-            "text": "Adv Pharmacol Chemother 1982;19:67–128."
           },
           {
             "type": "paragraph",
@@ -6060,11 +4624,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Các chỉ định da liễu được cấp phép tại Anh cho ciclosporin"
-          },
-          {
-            "type": "paragraph",
-            "text": "là vảy nến nặng và chàm cơ địa nặng. Ciclosporin đã chứng minh giúp cải thiện rõ rệt chất lượng sống ở bệnh nhân vảy nến trong các thử nghiệm đối chứng ngẫu nhiên. Thuốc hiệu quả trong xử trí vảy nến thể mảng mạn tính nặng, vảy nến đỏ da toàn thân và vảy nến mụn mủ. Ngoài ra, thuốc cải thiện tổn thương khớp trong viêm khớp vảy nến. Tại Hoa Kỳ, ciclosporin được phê duyệt để điều trị bệnh nhân người lớn bị vảy nến nặng hoặc kháng trị. Thuốc đạt tỷ lệ PASI 75 xấp xỉ 70% sau 12 Ciclosporin ciclosporin 50 mg/mL."
+            "text": "Các chỉ định da liễu được cấp phép tại Anh cho ciclosporin là vảy nến nặng và chàm cơ địa nặng. Ciclosporin đã chứng minh giúp cải thiện rõ rệt chất lượng sống ở bệnh nhân vảy nến trong các thử nghiệm đối chứng ngẫu nhiên. Thuốc hiệu quả trong xử trí vảy nến thể mảng mạn tính nặng, vảy nến đỏ da toàn thân và vảy nến mụn mủ. Ngoài ra, thuốc cải thiện tổn thương khớp trong viêm khớp vảy nến. Tại Hoa Kỳ, ciclosporin được phê duyệt để điều trị bệnh nhân người lớn bị vảy nến nặng hoặc kháng trị. Thuốc đạt tỷ lệ PASI 75 xấp xỉ 70% sau 12 Ciclosporin ciclosporin 50 mg/mL."
           },
           {
             "type": "paragraph",
@@ -6095,11 +4655,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Các rối loạn bọng nước miễn dịch như pemphigus và dịch ly biểu bì"
-          },
-          {
-            "type": "paragraph",
-            "text": "bọng nước mắc phải."
+            "text": "Các rối loạn bọng nước miễn dịch như pemphigus và dịch ly biểu bì bọng nước mắc phải."
           },
           {
             "type": "bullet",
@@ -6143,11 +4699,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Dung dịch uống: dung dịch không đường chứa ciclosporin 100 mg/mL. Có thể"
-          },
-          {
-            "type": "paragraph",
-            "text": "pha với nước cam hoặc nước táo để dễ uống hơn nhưng không pha với nước ép bưởi chùm. Tránh pha với sữa vì có vị khó chịu"
+            "text": "Dung dịch uống: dung dịch không đường chứa ciclosporin 100 mg/mL. Có thể pha với nước cam hoặc nước táo để dễ uống hơn nhưng không pha với nước ép bưởi chùm. Tránh pha với sữa vì có vị khó chịu"
           },
           {
             "type": "bullet",
@@ -6155,11 +4707,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Ciclosporin nên chia làm hai lần uống mỗi ngày. Đối với vảy nến: với các trường"
-          },
-          {
-            "type": "paragraph",
-            "text": "hợp không khẩn cấp, liều khởi đầu khuyến cáo là 2.5–3.0 mg/kg/ngày, có thể tăng dần lên 5 mg/kg/ngày trong 6–8 tuần. Với các trường hợp nặng hoặc khẩn cấp cần tác dụng nhanh, nên khởi đầu ở liều 5 mg/kg/ngày. Cải thiện thường rõ trong vòng 6 tuần và nên ngừng thuốc nếu đáp ứng không đủ sau Ciclosporin 3 tháng điều trị. Khi đã cải thiện đầy đủ, nên giảm liều từ từ mỗi 0.5–1 mg/kg/ngày xuống liều thấp nhất có hiệu quả."
+            "text": "Ciclosporin nên chia làm hai lần uống mỗi ngày. Đối với vảy nến: với các trường hợp không khẩn cấp, liều khởi đầu khuyến cáo là 2.5–3.0 mg/kg/ngày, có thể tăng dần lên 5 mg/kg/ngày trong 6–8 tuần. Với các trường hợp nặng hoặc khẩn cấp cần tác dụng nhanh, nên khởi đầu ở liều 5 mg/kg/ngày. Cải thiện thường rõ trong vòng 6 tuần và nên ngừng thuốc nếu đáp ứng không đủ sau Ciclosporin 3 tháng điều trị. Khi đã cải thiện đầy đủ, nên giảm liều từ từ mỗi 0.5–1 mg/kg/ngày xuống liều thấp nhất có hiệu quả."
           },
           {
             "type": "paragraph",
@@ -6179,19 +4727,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Khuyên bệnh nhân tuân thủ hướng dẫn tầm soát ung thư, ví dụ phết tế bào cổ"
-          },
-          {
-            "type": "paragraph",
-            "text": "tử cung, chẩn đoán hình ảnh vú, tầm soát ung thư tuyến tiền liệt."
+            "text": "Khuyên bệnh nhân tuân thủ hướng dẫn tầm soát ung thư, ví dụ phết tế bào cổ tử cung, chẩn đoán hình ảnh vú, tầm soát ung thư tuyến tiền liệt."
           },
           {
             "type": "bullet",
-            "text": "Ghi nhận giá trị trung bình creatinine và eGFR ở 2 lần cách nhau 2"
-          },
-          {
-            "type": "paragraph",
-            "text": "tuần."
+            "text": "Ghi nhận giá trị trung bình creatinine và eGFR ở 2 lần cách nhau 2 tuần."
           },
           {
             "type": "bullet",
@@ -6203,27 +4743,15 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Khi đang điều trị ciclosporin, tiêm chủng có thể kém hiệu quả hơn nên"
-          },
-          {
-            "type": "paragraph",
-            "text": "cần tránh sử dụng vaccine sống giảm độc lực. + Theo dõi"
+            "text": "Khi đang điều trị ciclosporin, tiêm chủng có thể kém hiệu quả hơn nên cần tránh sử dụng vaccine sống giảm độc lực. + Theo dõi"
           },
           {
             "type": "bullet",
-            "text": "Cần theo dõi huyết áp mỗi 2 tuần trong 2 tháng đầu điều trị"
-          },
-          {
-            "type": "paragraph",
-            "text": "và mỗi tháng sau đó. Cần duy trì huyết áp dưới 140/90 mmHg."
+            "text": "Cần theo dõi huyết áp mỗi 2 tuần trong 2 tháng đầu điều trị và mỗi tháng sau đó. Cần duy trì huyết áp dưới 140/90 mmHg."
           },
           {
             "type": "bullet",
-            "text": "Cần định lượng creatinine huyết thanh, eGFR và điện giải mỗi 2 tuần"
-          },
-          {
-            "type": "paragraph",
-            "text": "trong 2 tháng đầu, sau đó mỗi 2 tháng. Creatinin tăng 25% so với mức nền/ giảm eGFR hơn 25% (trước đây khuyến cáo 30%), dù vẫn trong giới hạn bình thường, cần giảm liều 1 mg/kg/ngày và xét nghiệm lại sau 2 tuần. Nếu giá trị không cải thiện, nên ngừng điều trị. Ciclosporin"
+            "text": "Cần định lượng creatinine huyết thanh, eGFR và điện giải mỗi 2 tuần trong 2 tháng đầu, sau đó mỗi 2 tháng. Creatinin tăng 25% so với mức nền/ giảm eGFR hơn 25% (trước đây khuyến cáo 30%), dù vẫn trong giới hạn bình thường, cần giảm liều 1 mg/kg/ngày và xét nghiệm lại sau 2 tuần. Nếu giá trị không cải thiện, nên ngừng điều trị. Ciclosporin"
           },
           {
             "type": "bullet",
@@ -6231,11 +4759,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Không theo dõi nồng độ thuốc thường quy khi dùng ciclosporin ở liều lên"
-          },
-          {
-            "type": "paragraph",
-            "text": "đến 5 mg/kg/ngày. Tuy nhiên, điều này đôi khi hữu ích, ví dụ để đánh giá nghi ngờ không tuân thủ điều trị hoặc tương tác thuốc. Điểm đặc biệt Creatinin huyết thanh liên quan đến khối lượng cơ. Bệnh nhân có khối lượng cơ thấp có thể bị độc tính thận đáng kể dù creatinin huyết thanh vẫn trong giới hạn bình thường, vì vậy luôn phải xem xét giá trị nền. + Chống chỉ định & thận trọng Nhìn chung nên tránh dùng ciclosporin trong các trường hợp sau:"
+            "text": "Không theo dõi nồng độ thuốc thường quy khi dùng ciclosporin ở liều lên đến 5 mg/kg/ngày. Tuy nhiên, điều này đôi khi hữu ích, ví dụ để đánh giá nghi ngờ không tuân thủ điều trị hoặc tương tác thuốc. Điểm đặc biệt Creatinin huyết thanh liên quan đến khối lượng cơ. Bệnh nhân có khối lượng cơ thấp có thể bị độc tính thận đáng kể dù creatinin huyết thanh vẫn trong giới hạn bình thường, vì vậy luôn phải xem xét giá trị nền. + Chống chỉ định & thận trọng Nhìn chung nên tránh dùng ciclosporin trong các trường hợp sau:"
           },
           {
             "type": "bullet",
@@ -6263,27 +4787,15 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Suy giảm miễn dịch. Vảy nến liên quan đến HIV thường nặng và kháng trị với các liệu pháp"
-          },
-          {
-            "type": "paragraph",
-            "text": "bước một. Có thể dùng ciclosporin trong các trường hợp đặc biệt sau khi đánh giá kỹ và có ý kiến chuyên môn của bác sĩ chuyên khoa truyền nhiễm. Theo dõi chặt chẽ các tác dụng có hại là rất cần thiết. + Tương tác thuốc quan trọng Ciclosporin tương tác với rất nhiều thuốc và nên tra cứu cơ sở dữ liệu tương tác thuốc như Dược thư Quốc gia Anh (BNF) để có danh sách đầy đủ. Một số tương tác quan trọng được liệt kê dưới đây:"
+            "text": "Suy giảm miễn dịch. Vảy nến liên quan đến HIV thường nặng và kháng trị với các liệu pháp bước một. Có thể dùng ciclosporin trong các trường hợp đặc biệt sau khi đánh giá kỹ và có ý kiến chuyên môn của bác sĩ chuyên khoa truyền nhiễm. Theo dõi chặt chẽ các tác dụng có hại là rất cần thiết. + Tương tác thuốc quan trọng Ciclosporin tương tác với rất nhiều thuốc và nên tra cứu cơ sở dữ liệu tương tác thuốc như Dược thư Quốc gia Anh (BNF) để có danh sách đầy đủ. Một số tương tác quan trọng được liệt kê dưới đây:"
           },
           {
             "type": "bullet",
-            "text": "Thuốc gây độc thận: nên tránh tối đa các thuốc gây độc thận khác nếu"
-          },
-          {
-            "type": "paragraph",
-            "text": "có thể, dù việc dùng đồng thời thuốc kháng viêm không steroid (NSAID) vẫn thường xảy ra."
+            "text": "Thuốc gây độc thận: nên tránh tối đa các thuốc gây độc thận khác nếu có thể, dù việc dùng đồng thời thuốc kháng viêm không steroid (NSAID) vẫn thường xảy ra."
           },
           {
             "type": "bullet",
-            "text": "Nhìn chung không nên dùng đồng thời statin với ciclosporin, vì có"
-          },
-          {
-            "type": "paragraph",
-            "text": "các tương tác chuyển hóa bao gồm ức chế chuyển hóa statin qua CYP450, làm tăng nguy cơ bệnh cơ. Tuy nhiên, một số statin (ví dụ: pravastatin) không chuyển hóa qua CYP450 và việc dùng các thuốc này giúp giảm nguy cơ."
+            "text": "Nhìn chung không nên dùng đồng thời statin với ciclosporin, vì có các tương tác chuyển hóa bao gồm ức chế chuyển hóa statin qua CYP450, làm tăng nguy cơ bệnh cơ. Tuy nhiên, một số statin (ví dụ: pravastatin) không chuyển hóa qua CYP450 và việc dùng các thuốc này giúp giảm nguy cơ."
           },
           {
             "type": "bullet",
@@ -6295,43 +4807,23 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Nước ép bưởi chùm cũng là chất ức chế CYP450 và nên tránh khi"
-          },
-          {
-            "type": "paragraph",
-            "text": "đang dùng ciclosporin. Nó cũng làm tăng hấp thu ciclosporin từ ruột. Ciclosporin Rifampicin Phenobarbitol Ciprofloxacin Carbamazepine Fluoxetine Phenytoin Ketoconazole, itraconazole, fluconazole St John’s wort Omeprazole Cimetidine BẢNG 1 Các chất cảm ứng và ức chế Cytochrome P450 (CYP450) Chất cảm ứng CYP450 (làm giảm nồng độ ciclosporin)"
+            "text": "Nước ép bưởi chùm cũng là chất ức chế CYP450 và nên tránh khi đang dùng ciclosporin. Nó cũng làm tăng hấp thu ciclosporin từ ruột. Ciclosporin Rifampicin Phenobarbitol Ciprofloxacin Carbamazepine Fluoxetine Phenytoin Ketoconazole, itraconazole, fluconazole St John’s wort Omeprazole Cimetidine BẢNG 1 Các chất cảm ứng và ức chế Cytochrome P450 (CYP450) Chất cảm ứng CYP450 (làm giảm nồng độ ciclosporin)"
           },
           {
             "type": "bullet",
-            "text": "Không nên kê đơn đồng thời methotrexate và ciclosporin nếu có thể, vì"
-          },
-          {
-            "type": "paragraph",
-            "text": "mỗi thuốc có thể làm giảm thải trừ thuốc kia."
+            "text": "Không nên kê đơn đồng thời methotrexate và ciclosporin nếu có thể, vì mỗi thuốc có thể làm giảm thải trừ thuốc kia."
           },
           {
             "type": "bullet",
-            "text": "Aciclovir (acyclovir) và các thuốc kháng virus khác có thể làm tăng nguy cơ"
-          },
-          {
-            "type": "paragraph",
-            "text": "độc tính thận (xem Thuốc kháng virus cho virus Herpes)."
+            "text": "Aciclovir (acyclovir) và các thuốc kháng virus khác có thể làm tăng nguy cơ độc tính thận (xem Thuốc kháng virus cho virus Herpes)."
           },
           {
             "type": "bullet",
-            "text": "Thuốc chống sốt rét (chloroquine và hydroxychloroquine) làm tăng nồng độ"
-          },
-          {
-            "type": "paragraph",
-            "text": "ciclosporin trong huyết tương (xem Thuốc chống sốt rét). + Tác dụng có hại & xử trí"
+            "text": "Thuốc chống sốt rét (chloroquine và hydroxychloroquine) làm tăng nồng độ ciclosporin trong huyết tương (xem Thuốc chống sốt rét). + Tác dụng có hại & xử trí"
           },
           {
             "type": "bullet",
-            "text": "Tăng huyết áp: ciclosporin làm tăng huyết áp chủ yếu qua tác động mạch máu"
-          },
-          {
-            "type": "paragraph",
-            "text": "ngoại biên. Nếu huyết áp tâm thu tăng trên 140 mmHg hoặc huyết áp tâm trương tăng trên 90 mmHg, cần đo lại huyết áp sau 2 tuần. Nếu vẫn tăng, nên giảm liều ciclosporin 25–50% hoặc cân nhắc điều trị bằng thuốc hạ huyết áp."
+            "text": "Tăng huyết áp: ciclosporin làm tăng huyết áp chủ yếu qua tác động mạch máu ngoại biên. Nếu huyết áp tâm thu tăng trên 140 mmHg hoặc huyết áp tâm trương tăng trên 90 mmHg, cần đo lại huyết áp sau 2 tuần. Nếu vẫn tăng, nên giảm liều ciclosporin 25–50% hoặc cân nhắc điều trị bằng thuốc hạ huyết áp."
           },
           {
             "type": "paragraph",
@@ -6339,19 +4831,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Độc tính thận: ciclosporin gây độc thận qua các cơ chế được cho là"
-          },
-          {
-            "type": "paragraph",
-            "text": "bao gồm co mạch thận và thiếu oxy dẫn đến hình thành các gốc tự do. Tác dụng phụ thuộc vào liều lượng và thời gian điều trị nên ưu tiên các đợt ngắn gián đoạn. Thuốc cũng làm tăng biểu hiện yếu tố tăng trưởng chuyển dạng beta (TGF-b) ở tế bào cận cầu thận, thúc đẩy xơ hóa thận. Creatinin tăng >25% cần giảm liều (xem phần theo dõi). Nồng độ creatinin thường trở về bình thường trong vòng 4–8 tuần sau khi ngừng thuốc. Tiếp tục sử dụng có thể dẫn đến suy thận mạn không hồi phục."
+            "text": "Độc tính thận: ciclosporin gây độc thận qua các cơ chế được cho là bao gồm co mạch thận và thiếu oxy dẫn đến hình thành các gốc tự do. Tác dụng phụ thuộc vào liều lượng và thời gian điều trị nên ưu tiên các đợt ngắn gián đoạn. Thuốc cũng làm tăng biểu hiện yếu tố tăng trưởng chuyển dạng beta (TGF-b) ở tế bào cận cầu thận, thúc đẩy xơ hóa thận. Creatinin tăng >25% cần giảm liều (xem phần theo dõi). Nồng độ creatinin thường trở về bình thường trong vòng 4–8 tuần sau khi ngừng thuốc. Tiếp tục sử dụng có thể dẫn đến suy thận mạn không hồi phục."
           },
           {
             "type": "bullet",
-            "text": "Chuyển hóa: tăng kali máu, tăng canxi niệu và hạ magie máu (có thể"
-          },
-          {
-            "type": "paragraph",
-            "text": "gây chuột rút cơ). Tăng kali máu được cho là do ống thận kháng aldosterone."
+            "text": "Chuyển hóa: tăng kali máu, tăng canxi niệu và hạ magie máu (có thể gây chuột rút cơ). Tăng kali máu được cho là do ống thận kháng aldosterone."
           },
           {
             "type": "paragraph",
@@ -6363,7 +4847,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Bệnh ác tính: bệnh nhân điều trị bằng ciclosporin tăng nguy cơ ung thư da"
+            "text": "Bệnh ác tính: bệnh nhân điều trị bằng ciclosporin tăng nguy cơ ung thư da không phải u hắc tố ác tính, đặc biệt là ung thư biểu mô tế bào vảy. Nguy cơ này tăng đáng kể ở bệnh nhân từng điều trị PUVA trước đó. Một số nghiên cứu cũng ghi nhận tăng tỷ lệ mắc u lympho. Bệnh nhân dùng ciclosporin dài hạn nên được khám da, hạch bạch huyết và bụng mỗi 6 tháng."
           }
         ]
       },
@@ -6372,10 +4856,6 @@ window.BOOK_CHAPTERS = [
         "code": "7.3",
         "title": "Hgprt — Thăm dò cận lâm sàng ban đầu, lưu",
         "blocks": [
-          {
-            "type": "paragraph",
-            "text": "không phải u hắc tố ác tính, đặc biệt là ung thư biểu mô tế bào vảy. Nguy cơ này tăng đáng kể ở bệnh nhân từng điều trị PUVA trước đó. Một số nghiên cứu cũng ghi nhận tăng tỷ lệ mắc u lympho. Bệnh nhân dùng ciclosporin dài hạn nên được khám da, hạch bạch huyết và bụng mỗi 6 tháng."
-          },
           {
             "type": "bullet",
             "text": "Tăng sản lợi: phì đại lợi là tác dụng phụ đã biết của ciclosporin."
@@ -6386,19 +4866,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Thần kinh: bệnh nhân dùng ciclosporin thường báo cáo dị cảm hoặc"
-          },
-          {
-            "type": "paragraph",
-            "text": "run, và ngưỡng co giật có thể bị hạ thấp."
+            "text": "Thần kinh: bệnh nhân dùng ciclosporin thường báo cáo dị cảm hoặc run, và ngưỡng co giật có thể bị hạ thấp."
           },
           {
             "type": "bullet",
-            "text": "Độc tính gan: rối loạn chức năng gan đôi khi gặp ở bệnh nhân ghép tạng"
-          },
-          {
-            "type": "paragraph",
-            "text": "dùng ciclosporin và ít gặp ở liều thấp dùng trong vảy nến. Vì thuốc thải trừ chủ yếu qua mật, bất kỳ rối loạn gan nào cũng cần giảm liều hoặc ngừng thuốc."
+            "text": "Độc tính gan: rối loạn chức năng gan đôi khi gặp ở bệnh nhân ghép tạng dùng ciclosporin và ít gặp ở liều thấp dùng trong vảy nến. Vì thuốc thải trừ chủ yếu qua mật, bất kỳ rối loạn gan nào cũng cần giảm liều hoặc ngừng thuốc."
           },
           {
             "type": "bullet",
@@ -6406,15 +4878,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Khác: tăng sản tuyến bã chủ yếu được báo cáo ở bệnh nhân"
-          },
-          {
-            "type": "paragraph",
-            "text": "ghép tạng. Mệt mỏi, đau đầu, triệu chứng giả cúm và rối loạn tiêu hóa thỉnh thoảng xảy ra. Buồn nôn và trào ngược có thể cải thiện khi chuyển sang dạng lỏng. + Sử dụng trong các tình huống đặc biệt Thai kỳ (Phân loại C của FDA) Ciclosporin chưa được chứng minh gây quái thai ở người. Có nhiều kinh nghiệm sử dụng thuốc ở các bà mẹ sau ghép tạng mà không ghi nhận nguy hại nghiêm trọng nào cho thai nhi. Có một số báo cáo về mối liên quan với sinh non. Nhà sản xuất khuyến cáo tránh dùng ciclosporin trong thai kỳ trừ khi lợi ích cho người mẹ vượt trội hơn nguy cơ tiềm ẩn cho thai nhi. Cho con bú Ciclosporin bài tiết vào sữa mẹ và các bà mẹ đang dùng thuốc không nên cho con bú. miễn dịch Ciclosporin chưa được cấp phép tại Anh cho trẻ dưới 16 tuổi, hoặc FDA chấp thuận cho bệnh nhân vảy nến dưới 18 tuổi. Tuy nhiên, thuốc đã được dùng cho bệnh nhân nhỏ tới 1 tuổi trong hội chứng thận hư, viêm da cơ thiếu niên và ghép tạng mà không gây tác dụng phụ nghiêm trọng. Giống như ở người lớn, nguy cơ chính là độc tính thận và tăng huyết áp. Người cao tuổi Bệnh nhân cao tuổi cần được theo dõi đặc biệt cẩn thận về độc tính thận Ciclosporin Berth-Jones J, Henderson CA, Munro CS, et al. Treatment of psoriasis with intermittent short course cyclosporin (Neoral®). A multicentre study."
-          },
-          {
-            "type": "paragraph",
-            "text": "mechanisms of action. Eur J Dermatol 2002;12:618–622."
+            "text": "Khác: tăng sản tuyến bã chủ yếu được báo cáo ở bệnh nhân ghép tạng. Mệt mỏi, đau đầu, triệu chứng giả cúm và rối loạn tiêu hóa thỉnh thoảng xảy ra. Buồn nôn và trào ngược có thể cải thiện khi chuyển sang dạng lỏng. + Sử dụng trong các tình huống đặc biệt Thai kỳ (Phân loại C của FDA) Ciclosporin chưa được chứng minh gây quái thai ở người. Có nhiều kinh nghiệm sử dụng thuốc ở các bà mẹ sau ghép tạng mà không ghi nhận nguy hại nghiêm trọng nào cho thai nhi. Có một số báo cáo về mối liên quan với sinh non. Nhà sản xuất khuyến cáo tránh dùng ciclosporin trong thai kỳ trừ khi lợi ích cho người mẹ vượt trội hơn nguy cơ tiềm ẩn cho thai nhi. Cho con bú Ciclosporin bài tiết vào sữa mẹ và các bà mẹ đang dùng thuốc không nên cho con bú. miễn dịch Ciclosporin chưa được cấp phép tại Anh cho trẻ dưới 16 tuổi, hoặc FDA chấp thuận cho bệnh nhân vảy nến dưới 18 tuổi. Tuy nhiên, thuốc đã được dùng cho bệnh nhân nhỏ tới 1 tuổi trong hội chứng thận hư, viêm da cơ thiếu niên và ghép tạng mà không gây tác dụng phụ nghiêm trọng. Giống như ở người lớn, nguy cơ chính là độc tính thận và tăng huyết áp. Người cao tuổi Bệnh nhân cao tuổi cần được theo dõi đặc biệt cẩn thận về độc tính thận Ciclosporin Berth-Jones J, Henderson CA, Munro CS, et al. Treatment of psoriasis with intermittent short course cyclosporin (Neoral®). A multicentre study."
           },
           {
             "type": "paragraph",
@@ -6498,35 +4962,19 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Đổi màu da là tác dụng có hại rất thường gặp khi điều trị"
-          },
-          {
-            "type": "paragraph",
-            "text": "bằng clofazimine, gặp ở khoảng 80% bệnh nhân. Màu sắc có thể từ hồng đến nâu sẫm/đen. Tình trạng này có thể gây khó chịu nhiều cho một số bệnh nhân, nhưng sẽ hết dần sau khi ngừng thuốc. Ở bệnh nhân phong, tăng sắc tố thường rõ nhất ở mặt và tại các sang thương, có thể dẫn đến kỳ thị và trầm cảm. Niêm mạc, hầu hết dịch cơ thể và dịch tiết cũng bị đổi màu. Tóc có thể sẫm màu hơn."
+            "text": "Đổi màu da là tác dụng có hại rất thường gặp khi điều trị bằng clofazimine, gặp ở khoảng 80% bệnh nhân. Màu sắc có thể từ hồng đến nâu sẫm/đen. Tình trạng này có thể gây khó chịu nhiều cho một số bệnh nhân, nhưng sẽ hết dần sau khi ngừng thuốc. Ở bệnh nhân phong, tăng sắc tố thường rõ nhất ở mặt và tại các sang thương, có thể dẫn đến kỳ thị và trầm cảm. Niêm mạc, hầu hết dịch cơ thể và dịch tiết cũng bị đổi màu. Tóc có thể sẫm màu hơn."
           },
           {
             "type": "bullet",
-            "text": "Bệnh vảy cá, đặc biệt ở các chi, và khô da kèm ngứa cũng"
-          },
-          {
-            "type": "paragraph",
-            "text": "thường gặp và hết khi ngừng thuốc. Chất làm mềm da có thể hữu ích. Các tác dụng da liễu khác hiếm gặp được báo cáo gồm phát ban dạng mụn trứng cá và nhạy cảm ánh sáng."
+            "text": "Bệnh vảy cá, đặc biệt ở các chi, và khô da kèm ngứa cũng thường gặp và hết khi ngừng thuốc. Chất làm mềm da có thể hữu ích. Các tác dụng da liễu khác hiếm gặp được báo cáo gồm phát ban dạng mụn trứng cá và nhạy cảm ánh sáng."
           },
           {
             "type": "bullet",
-            "text": "Tác dụng có hại trên tiêu hóa (GI) thường gặp, ảnh hưởng đến 50%"
-          },
-          {
-            "type": "paragraph",
-            "text": "bệnh nhân, gồm buồn nôn, nôn, đau bụng và tiêu chảy. Hiếm gặp bệnh lý ruột nặng gây đau và đôi khi tử vong do hình thành tinh thể clofazimine trong mô (còn gọi là bệnh mô bào tích tụ tinh thể clofazimine). Có thể gặp hạch to và nhồi máu lách. Cần ngừng clofazimine ngay nếu bệnh nhân xuất hiện triệu chứng tiêu hóa nặng để tránh phẫu thuật không cần thiết."
+            "text": "Tác dụng có hại trên tiêu hóa (GI) thường gặp, ảnh hưởng đến 50% bệnh nhân, gồm buồn nôn, nôn, đau bụng và tiêu chảy. Hiếm gặp bệnh lý ruột nặng gây đau và đôi khi tử vong do hình thành tinh thể clofazimine trong mô (còn gọi là bệnh mô bào tích tụ tinh thể clofazimine). Có thể gặp hạch to và nhồi máu lách. Cần ngừng clofazimine ngay nếu bệnh nhân xuất hiện triệu chứng tiêu hóa nặng để tránh phẫu thuật không cần thiết."
           },
           {
             "type": "bullet",
-            "text": "Các tác dụng có hại không đặc hiệu khác gồm đau đầu và mệt mỏi. Nồng độ"
-          },
-          {
-            "type": "paragraph",
-            "text": "đường huyết có thể tăng. + Sử dụng trong các tình huống đặc biệt Thai kỳ (Phân loại C của FDA)/Cho con bú Clofazimine qua được nhau thai và bài tiết vào sữa mẹ với lượng tương đối lớn."
+            "text": "Các tác dụng có hại không đặc hiệu khác gồm đau đầu và mệt mỏi. Nồng độ đường huyết có thể tăng. + Sử dụng trong các tình huống đặc biệt Thai kỳ (Phân loại C của FDA)/Cho con bú Clofazimine qua được nhau thai và bài tiết vào sữa mẹ với lượng tương đối lớn."
           },
           {
             "type": "paragraph",
@@ -6546,10 +4994,6 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "J Drugs Dermatol 2009;8:846–51."
-          },
-          {
-            "type": "paragraph",
             "text": "Kumar B, Kaur S, Kaur I, Gangowar DN. More about clofazimine – 3 years WHO Guidelines for the management of severe erythema nodosum leprosum (ENL) reactions, http://www.who.int/lep/research/WHOenlguide.pdf (accessed 27th October 2014). + Tài liệu đọc thêm Malcolm W. Greaves Colchicine + Phân loại và cơ chế tác dụng Colchicine là một giả alkaloid chiết xuất từ cây nghệ tây đồng cỏ (nghệ tây mùa thu Colchicum autumnale) và các loài Colchicum khác, được dùng làm thuốc từ thời Hy Lạp cổ đại. Thuốc có dạng tinh thể màu vàng nhạt đến vàng lục và gây kích ứng da. Thuốc tan trong nước và bị oxy hóa nhanh khi tiếp xúc ánh sáng, nên phải bảo quản nơi tối."
           }
         ]
@@ -6557,7 +5001,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u7_s4",
         "code": "7.4",
-        "title": "Hgprt (tiếp 2)",
+        "title": "Chỉ định và ứng dụng trong da liễu Colchicine",
         "blocks": [
           {
             "type": "paragraph",
@@ -6581,19 +5025,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Bệnh da tăng bạch cầu trung tính gồm bệnh Sweet và viêm da mủ"
-          },
-          {
-            "type": "paragraph",
-            "text": "hoại thư."
+            "text": "Bệnh da tăng bạch cầu trung tính gồm bệnh Sweet và viêm da mủ hoại thư."
           },
           {
             "type": "bullet",
-            "text": "Viêm da dạng herpes (ở bệnh nhân không dung nạp dapsone), ly thượng bì"
-          },
-          {
-            "type": "paragraph",
-            "text": "bọng nước mắc phải và bệnh IgA tiêm theo đường."
+            "text": "Viêm da dạng herpes (ở bệnh nhân không dung nạp dapsone), ly thượng bì bọng nước mắc phải và bệnh IgA tiêm theo đường."
           },
           {
             "type": "bullet",
@@ -6641,27 +5077,15 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Bệnh nhân cao tuổi hoặc suy kiệt có thể đặc biệt nhạy cảm với độc tính"
-          },
-          {
-            "type": "paragraph",
-            "text": "tích lũy, dẫn đến biến chứng tiêu hóa, thận, gan, tim hoặc huyết học. Colchicine"
+            "text": "Bệnh nhân cao tuổi hoặc suy kiệt có thể đặc biệt nhạy cảm với độc tính tích lũy, dẫn đến biến chứng tiêu hóa, thận, gan, tim hoặc huyết học. Colchicine"
           },
           {
             "type": "bullet",
-            "text": "Bệnh tiêu hóa, gan hoặc tim, do làm tăng nguy cơ"
-          },
-          {
-            "type": "paragraph",
-            "text": "độc tính."
+            "text": "Bệnh tiêu hóa, gan hoặc tim, do làm tăng nguy cơ độc tính."
           },
           {
             "type": "bullet",
-            "text": "Suy thận hoặc dùng đồng thời thuốc độc thận, do tăng"
-          },
-          {
-            "type": "paragraph",
-            "text": "độc tính."
+            "text": "Suy thận hoặc dùng đồng thời thuốc độc thận, do tăng độc tính."
           },
           {
             "type": "paragraph",
@@ -6669,27 +5093,15 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Kháng sinh nhóm macrolide (erythromycin, clarithromycin và thuốc khác) làm tăng"
-          },
-          {
-            "type": "paragraph",
-            "text": "nguy cơ độc tính colchicine, do tương tác với hệ enzyme microsome cytochrome P450 (CYP450) 3A4."
+            "text": "Kháng sinh nhóm macrolide (erythromycin, clarithromycin và thuốc khác) làm tăng nguy cơ độc tính colchicine, do tương tác với hệ enzyme microsome cytochrome P450 (CYP450) 3A4."
           },
           {
             "type": "bullet",
-            "text": "Nồng độ ciclosporin (cyclosporine) bị colchicine làm tăng, kèm"
-          },
-          {
-            "type": "paragraph",
-            "text": "tăng nguy cơ độc tính thận và tác dụng có hại thần kinh cơ."
+            "text": "Nồng độ ciclosporin (cyclosporine) bị colchicine làm tăng, kèm tăng nguy cơ độc tính thận và tác dụng có hại thần kinh cơ."
           },
           {
             "type": "bullet",
-            "text": "Hấp thu vitamin B12 có thể bị suy giảm do colchicine, dẫn đến"
-          },
-          {
-            "type": "paragraph",
-            "text": "thiếu máu hồng cầu to."
+            "text": "Hấp thu vitamin B12 có thể bị suy giảm do colchicine, dẫn đến thiếu máu hồng cầu to."
           },
           {
             "type": "bullet",
@@ -6701,19 +5113,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Các tương tác tiềm ẩn khác gồm thuốc chuyển hóa qua CYP3A4 bao gồm"
-          },
-          {
-            "type": "paragraph",
-            "text": "thuốc kháng nấm nhóm azole, thuốc kháng virus và thuốc tim mạch. + Tác dụng có hại và xử trí Colchicine thường được dung nạp tốt."
+            "text": "Các tương tác tiềm ẩn khác gồm thuốc chuyển hóa qua CYP3A4 bao gồm thuốc kháng nấm nhóm azole, thuốc kháng virus và thuốc tim mạch. + Tác dụng có hại và xử trí Colchicine thường được dung nạp tốt."
           },
           {
             "type": "bullet",
-            "text": "Rối loạn tiêu hóa nhẹ thường gặp (nôn, tiêu chảy, đau"
-          },
-          {
-            "type": "paragraph",
-            "text": "bụng) và thường đáp ứng khi chỉnh liều; nếu không, nên ngừng thuốc."
+            "text": "Rối loạn tiêu hóa nhẹ thường gặp (nôn, tiêu chảy, đau bụng) và thường đáp ứng khi chỉnh liều; nếu không, nên ngừng thuốc."
           },
           {
             "type": "paragraph",
@@ -6721,27 +5125,15 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Ức chế tủy xương: mất bạch cầu hạt, giảm tiểu cầu và"
-          },
-          {
-            "type": "paragraph",
-            "text": "thiếu máu bất sản có thể xảy ra sau điều trị kéo dài. Nên cân nhắc dùng yếu tố kích thích tạo cụm bạch cầu hạt (G-CSF) trong các trường hợp này."
+            "text": "Ức chế tủy xương: mất bạch cầu hạt, giảm tiểu cầu và thiếu máu bất sản có thể xảy ra sau điều trị kéo dài. Nên cân nhắc dùng yếu tố kích thích tạo cụm bạch cầu hạt (G-CSF) trong các trường hợp này."
           },
           {
             "type": "bullet",
-            "text": "Bệnh cơ và bệnh thần kinh: đặc biệt xảy ra ở bệnh nhân suy"
-          },
-          {
-            "type": "paragraph",
-            "text": "thận. Bệnh cơ ở gốc chi, kèm tăng creatinine phosphokinase huyết thanh và bệnh thần kinh thuộc loại sợi trục. Bệnh cơ hồi phục khi ngừng colchicine, nhưng hồi phục thần kinh có thể chậm."
+            "text": "Bệnh cơ và bệnh thần kinh: đặc biệt xảy ra ở bệnh nhân suy thận. Bệnh cơ ở gốc chi, kèm tăng creatinine phosphokinase huyết thanh và bệnh thần kinh thuộc loại sợi trục. Bệnh cơ hồi phục khi ngừng colchicine, nhưng hồi phục thần kinh có thể chậm."
           },
           {
             "type": "bullet",
-            "text": "Da liễu: bao gồm mày đay và hiếm gặp hội chứng Stevens–Johnson,"
-          },
-          {
-            "type": "paragraph",
-            "text": "hoại tử thượng bì nhiễm độc và rụng tóc toàn thể, rất hiếm gặp porphyria da muộn."
+            "text": "Da liễu: bao gồm mày đay và hiếm gặp hội chứng Stevens–Johnson, hoại tử thượng bì nhiễm độc và rụng tóc toàn thể, rất hiếm gặp porphyria da muộn."
           },
           {
             "type": "paragraph",
@@ -6749,11 +5141,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Cần dặn bệnh nhân giảm liều colchicine nếu xuất hiện yếu cơ,"
-          },
-          {
-            "type": "paragraph",
-            "text": "chán ăn, buồn nôn, nôn hoặc tiêu chảy."
+            "text": "Cần dặn bệnh nhân giảm liều colchicine nếu xuất hiện yếu cơ, chán ăn, buồn nôn, nôn hoặc tiêu chảy."
           },
           {
             "type": "bullet",
@@ -6761,11 +5149,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Colchicine có thể ảnh hưởng xấu đến thai nhi, nên cần tránh mang thai"
-          },
-          {
-            "type": "paragraph",
-            "text": "trong thời gian điều trị."
+            "text": "Colchicine có thể ảnh hưởng xấu đến thai nhi, nên cần tránh mang thai trong thời gian điều trị."
           },
           {
             "type": "paragraph",
@@ -6788,7 +5172,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u7_s5",
         "code": "7.5",
-        "title": "Hgprt (tiếp 3)",
+        "title": "Chỉ định và ứng dụng trong da liễu Các cortico",
         "blocks": [
           {
             "type": "paragraph",
@@ -6816,11 +5200,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Triamcinolone. Hydrocortisone đường tiêm được chỉ định điều trị sốc phản vệ và"
-          },
-          {
-            "type": "paragraph",
-            "text": "phù mạch."
+            "text": "Triamcinolone. Hydrocortisone đường tiêm được chỉ định điều trị sốc phản vệ và phù mạch."
           },
           {
             "type": "paragraph",
@@ -6828,27 +5208,15 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Viêm da: viêm da tiếp xúc cấp, viêm da cơ địa, viêm da ánh sáng"
-          },
-          {
-            "type": "paragraph",
-            "text": "mạn tính, viêm da tróc vảy do thuốc."
+            "text": "Viêm da: viêm da tiếp xúc cấp, viêm da cơ địa, viêm da ánh sáng mạn tính, viêm da tróc vảy do thuốc."
           },
           {
             "type": "bullet",
-            "text": "Bệnh mô liên kết: lupus ban đỏ (mọi thể), viêm da cơ,"
-          },
-          {
-            "type": "paragraph",
-            "text": "bệnh mô liên kết hỗn hợp, viêm đa sụn tái phát, viêm cân mạc tăng bạch cầu ái toan."
+            "text": "Bệnh mô liên kết: lupus ban đỏ (mọi thể), viêm da cơ, bệnh mô liên kết hỗn hợp, viêm đa sụn tái phát, viêm cân mạc tăng bạch cầu ái toan."
           },
           {
             "type": "bullet",
-            "text": "Bệnh bọng nước tự miễn: pemphigus (mọi thể), pemphigoid bọng nước,"
-          },
-          {
-            "type": "paragraph",
-            "text": "pemphigoid tạo sẹo, pemphigoid thai kỳ, bệnh IgA tiêm theo đường, ly thượng bì bọng nước mắc phải."
+            "text": "Bệnh bọng nước tự miễn: pemphigus (mọi thể), pemphigoid bọng nước, pemphigoid tạo sẹo, pemphigoid thai kỳ, bệnh IgA tiêm theo đường, ly thượng bì bọng nước mắc phải."
           },
           {
             "type": "bullet",
@@ -6860,27 +5228,15 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Bệnh da tăng bạch cầu trung tính: hội chứng Sweet, viêm da mủ"
-          },
-          {
-            "type": "paragraph",
-            "text": "hoại thư, bệnh Behçet. Hiệu lực mineralocorticoid tương đối Liều chống viêm tương đương* (mg) Corticosteroid"
+            "text": "Bệnh da tăng bạch cầu trung tính: hội chứng Sweet, viêm da mủ hoại thư, bệnh Behçet. Hiệu lực mineralocorticoid tương đối Liều chống viêm tương đương* (mg) Corticosteroid"
           },
           {
             "type": "bullet",
-            "text": "Bệnh da khác: liken phẳng, bệnh sarcoid, mày đay cấp nặng,"
-          },
-          {
-            "type": "paragraph",
-            "text": "phù mạch, hội chứng Stevens–Johnson (nhưng không dùng cho hoại tử thượng bì nhiễm độc), u máu lớn. + Dạng bào chế/Trình bày Bao gồm các chế phẩm sau:"
+            "text": "Bệnh da khác: liken phẳng, bệnh sarcoid, mày đay cấp nặng, phù mạch, hội chứng Stevens–Johnson (nhưng không dùng cho hoại tử thượng bì nhiễm độc), u máu lớn. + Dạng bào chế/Trình bày Bao gồm các chế phẩm sau:"
           },
           {
             "type": "bullet",
-            "text": "Prednisolone: viên nén 1 mg, 2.5 mg, 5 mg và 25 mg; viên bao tan trong"
-          },
-          {
-            "type": "paragraph",
-            "text": "ruột 2.5 mg, 5 mg (lưu ý giảm hấp thu ở dạ dày); viên hòa tan có vạch chia 5 mg."
+            "text": "Prednisolone: viên nén 1 mg, 2.5 mg, 5 mg và 25 mg; viên bao tan trong ruột 2.5 mg, 5 mg (lưu ý giảm hấp thu ở dạ dày); viên hòa tan có vạch chia 5 mg."
           },
           {
             "type": "bullet",
@@ -6986,11 +5342,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Đo mật độ xương (DEXA) cột sống thắt lưng và khớp háng – nếu"
-          },
-          {
-            "type": "paragraph",
-            "text": "cần điều trị dài ngày."
+            "text": "Đo mật độ xương (DEXA) cột sống thắt lưng và khớp háng – nếu cần điều trị dài ngày."
           },
           {
             "type": "bullet",
@@ -7022,19 +5374,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Cân nhắc khám mắt tầm soát đục thủy tinh thể và tăng nhãn"
-          },
-          {
-            "type": "paragraph",
-            "text": "áp."
+            "text": "Cân nhắc khám mắt tầm soát đục thủy tinh thể và tăng nhãn áp."
           },
           {
             "type": "bullet",
-            "text": "Ciclosporin"
-          },
-          {
-            "type": "paragraph",
-            "text": "prednisolone. Corticosteroid + Chống chỉ định Nhiễm trùng toàn thân gồm bệnh lao tiềm ẩn (trừ khi dùng liệu pháp kháng sinh đặc hiệu). + Thận trọng Cần thận trọng khi dùng corticosteroid ở bệnh nhân có bệnh lý nền sau đây vì bệnh có thể nặng thêm:"
+            "text": "Ciclosporin prednisolone. Corticosteroid + Chống chỉ định Nhiễm trùng toàn thân gồm bệnh lao tiềm ẩn (trừ khi dùng liệu pháp kháng sinh đặc hiệu). + Thận trọng Cần thận trọng khi dùng corticosteroid ở bệnh nhân có bệnh lý nền sau đây vì bệnh có thể nặng thêm:"
           },
           {
             "type": "bullet",
@@ -7082,19 +5426,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Thuốc chống co giật: tăng độ thanh thải corticosteroid xảy ra khi dùng"
-          },
-          {
-            "type": "paragraph",
-            "text": "carbamazepine, phenytoin và phenobarbitone."
+            "text": "Thuốc chống co giật: tăng độ thanh thải corticosteroid xảy ra khi dùng carbamazepine, phenytoin và phenobarbitone."
           },
           {
             "type": "bullet",
-            "text": "Kháng sinh: tăng độ thanh thải corticosteroid xảy ra khi dùng rifampicin"
-          },
-          {
-            "type": "paragraph",
-            "text": "và isoniazid."
+            "text": "Kháng sinh: tăng độ thanh thải corticosteroid xảy ra khi dùng rifampicin và isoniazid."
           },
           {
             "type": "paragraph",
@@ -7102,75 +5438,39 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Hiệu quả thuốc chống đông coumarin có thể tăng khi dùng"
-          },
-          {
-            "type": "paragraph",
-            "text": "corticosteroid liều cao, nên cần theo dõi sát hơn để tránh chảy máu."
+            "text": "Hiệu quả thuốc chống đông coumarin có thể tăng khi dùng corticosteroid liều cao, nên cần theo dõi sát hơn để tránh chảy máu."
           },
           {
             "type": "bullet",
-            "text": "Tác dụng điều trị của thuốc hạ đường huyết (bao gồm insulin),"
-          },
-          {
-            "type": "paragraph",
-            "text": "thuốc hạ huyết áp và thuốc lợi tiểu bị đối kháng bởi corticosteroid."
+            "text": "Tác dụng điều trị của thuốc hạ đường huyết (bao gồm insulin), thuốc hạ huyết áp và thuốc lợi tiểu bị đối kháng bởi corticosteroid."
           },
           {
             "type": "bullet",
-            "text": "Corticosteroid có thể tăng nguy cơ tăng áp lực nội sọ lành tính nếu"
-          },
-          {
-            "type": "paragraph",
-            "text": "dùng cùng retinoid và tetracycline. + Tác dụng có hại và xử trí"
+            "text": "Corticosteroid có thể tăng nguy cơ tăng áp lực nội sọ lành tính nếu dùng cùng retinoid và tetracycline. + Tác dụng có hại và xử trí"
           },
           {
             "type": "bullet",
-            "text": "Tác dụng rối loạn dịch và điện giải (mineralocorticoid) nhẹ với"
-          },
-          {
-            "type": "paragraph",
-            "text": "prednisolone, methylprednisolone và triamcinolone, và không đáng kể với betamethasone và dexamethasone. Các tác dụng này gồm tăng huyết áp, giữ natri và nước, và mất kali. Nguy cơ hạ kali máu tăng lên khi dùng cùng acetazolomide, thuốc lợi tiểu quai và thuốc lợi tiểu thiazide. Corticosteroid"
+            "text": "Tác dụng rối loạn dịch và điện giải (mineralocorticoid) nhẹ với prednisolone, methylprednisolone và triamcinolone, và không đáng kể với betamethasone và dexamethasone. Các tác dụng này gồm tăng huyết áp, giữ natri và nước, và mất kali. Nguy cơ hạ kali máu tăng lên khi dùng cùng acetazolomide, thuốc lợi tiểu quai và thuốc lợi tiểu thiazide. Corticosteroid"
           },
           {
             "type": "bullet",
-            "text": "Đột tử và rối loạn nhịp thất đe dọa tính mạng đã được"
-          },
-          {
-            "type": "paragraph",
-            "text": "ghi nhận liên quan đến liệu pháp methylprednisolone liều xung, có thể do sự dịch chuyển điện giải nhanh. Tất cả bệnh nhân dùng liệu pháp này tốt nhất nên được theo dõi tim mạch và theo dõi điện giải hằng ngày."
+            "text": "Đột tử và rối loạn nhịp thất đe dọa tính mạng đã được ghi nhận liên quan đến liệu pháp methylprednisolone liều xung, có thể do sự dịch chuyển điện giải nhanh. Tất cả bệnh nhân dùng liệu pháp này tốt nhất nên được theo dõi tim mạch và theo dõi điện giải hằng ngày."
           },
           {
             "type": "bullet",
-            "text": "Tác dụng glucocorticoid là vấn đề chính liên quan đến liệu pháp"
-          },
-          {
-            "type": "paragraph",
-            "text": "corticosteroid dài hạn, bao gồm loãng xương, đái tháo đường và hội chứng Cushing."
+            "text": "Tác dụng glucocorticoid là vấn đề chính liên quan đến liệu pháp corticosteroid dài hạn, bao gồm loãng xương, đái tháo đường và hội chứng Cushing."
           },
           {
             "type": "bullet",
-            "text": "Bệnh cơ do corticosteroid thường ảnh hưởng các cơ gốc chi ở đai chậu"
-          },
-          {
-            "type": "paragraph",
-            "text": "rồi đến đai vai. Cần hỏi bệnh nhân có gặp khó khăn khi đứng dậy khỏi ghế và leo cầu thang không. Tập thể dục và giảm liều corticosteroid từ từ có thể giúp ích."
+            "text": "Bệnh cơ do corticosteroid thường ảnh hưởng các cơ gốc chi ở đai chậu rồi đến đai vai. Cần hỏi bệnh nhân có gặp khó khăn khi đứng dậy khỏi ghế và leo cầu thang không. Tập thể dục và giảm liều corticosteroid từ từ có thể giúp ích."
           },
           {
             "type": "bullet",
-            "text": "Bệnh loét dạ dày tá tràng: chưa chắc chắn liệu corticosteroid có làm tăng"
-          },
-          {
-            "type": "paragraph",
-            "text": "nguy cơ bệnh loét dạ dày tá tràng hay không, và nếu có thì mức độ ảnh hưởng cũng khiêm tốn. Có bằng chứng rõ hơn cho thấy chúng làm tăng nguy cơ loét dạ dày tá tràng khi dùng cùng thuốc kháng viêm không steroid (NSAID). Điều trị bằng thuốc ức chế bơm proton hoặc thuốc đối kháng H2 là phù hợp ở bệnh nhân có tiền sử bệnh loét dạ dày tá tràng hoặc có triệu chứng viêm dạ dày. Lợi ích tiềm năng của chế phẩm hòa tan hoặc bao tan trong ruột (giảm hấp thu tại dạ dày) so với viên nén thường nhằm giảm nguy cơ loét dạ dày tá tràng vẫn chưa chắc chắn. Vì liệu pháp corticosteroid có thể che lấp dấu hiệu thủng ổ loét dạ dày tá tràng hoặc thủng tạng khác, bệnh nhân dùng thuốc này nếu đau bụng đáng kể cần được bác sĩ chuyên khoa thăm khám khẩn cấp."
+            "text": "Bệnh loét dạ dày tá tràng: chưa chắc chắn liệu corticosteroid có làm tăng nguy cơ bệnh loét dạ dày tá tràng hay không, và nếu có thì mức độ ảnh hưởng cũng khiêm tốn. Có bằng chứng rõ hơn cho thấy chúng làm tăng nguy cơ loét dạ dày tá tràng khi dùng cùng thuốc kháng viêm không steroid (NSAID). Điều trị bằng thuốc ức chế bơm proton hoặc thuốc đối kháng H2 là phù hợp ở bệnh nhân có tiền sử bệnh loét dạ dày tá tràng hoặc có triệu chứng viêm dạ dày. Lợi ích tiềm năng của chế phẩm hòa tan hoặc bao tan trong ruột (giảm hấp thu tại dạ dày) so với viên nén thường nhằm giảm nguy cơ loét dạ dày tá tràng vẫn chưa chắc chắn. Vì liệu pháp corticosteroid có thể che lấp dấu hiệu thủng ổ loét dạ dày tá tràng hoặc thủng tạng khác, bệnh nhân dùng thuốc này nếu đau bụng đáng kể cần được bác sĩ chuyên khoa thăm khám khẩn cấp."
           },
           {
             "type": "bullet",
-            "text": "Tác dụng có hại tâm thần kinh gồm hưng phấn, dễ kích thích, lo âu, rối loạn"
-          },
-          {
-            "type": "paragraph",
-            "text": "giấc ngủ, suy giảm nhận thức, trầm cảm, khí sắc thất thường và ý nghĩ tự sát."
+            "text": "Tác dụng có hại tâm thần kinh gồm hưng phấn, dễ kích thích, lo âu, rối loạn giấc ngủ, suy giảm nhận thức, trầm cảm, khí sắc thất thường và ý nghĩ tự sát."
           },
           {
             "type": "paragraph",
@@ -7185,7 +5485,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u8_s2",
         "code": "8.2",
-        "title": "Hgprt (tiếp 2)",
+        "title": "Sử dụng trong các tình huống đặc biệt Thai kỳ",
         "blocks": [
           {
             "type": "paragraph",
@@ -7201,11 +5501,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Tác dụng có hại ở mắt gồm mỏng giác mạc, tăng nhãn áp và đục thủy tinh thể"
-          },
-          {
-            "type": "paragraph",
-            "text": "dưới bao sau. Trẻ em có nguy cơ đục thủy tinh thể cao hơn và nên cân nhắc khám đèn khe định kỳ ở trẻ điều trị dài hạn."
+            "text": "Tác dụng có hại ở mắt gồm mỏng giác mạc, tăng nhãn áp và đục thủy tinh thể dưới bao sau. Trẻ em có nguy cơ đục thủy tinh thể cao hơn và nên cân nhắc khám đèn khe định kỳ ở trẻ điều trị dài hạn."
           },
           {
             "type": "bullet",
@@ -7241,11 +5537,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Thiếu xương được định nghĩa là BMD thấp hơn 1–2,5 độ lệch chuẩn so với"
-          },
-          {
-            "type": "paragraph",
-            "text": "trung bình (điểm T −1 đến −2,5)."
+            "text": "Thiếu xương được định nghĩa là BMD thấp hơn 1–2,5 độ lệch chuẩn so với trung bình (điểm T −1 đến −2,5)."
           },
           {
             "type": "bullet",
@@ -7325,11 +5617,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Bệnh phổi tắc nghẽn mạn tính"
-          },
-          {
-            "type": "paragraph",
-            "text": "sữa chua là nguồn cung cấp calci tốt. Thực phẩm giàu vitamin D gồm cá hồi, cá thu và cá ngừ. Tiếp xúc tia cực tím cũng cần lưu ý, vì người tránh nắng hoặc ít để lộ da có nguy cơ thiếu hụt vitamin D cao hơn."
+            "text": "Bệnh phổi tắc nghẽn mạn tính sữa chua là nguồn cung cấp calci tốt. Thực phẩm giàu vitamin D gồm cá hồi, cá thu và cá ngừ. Tiếp xúc tia cực tím cũng cần lưu ý, vì người tránh nắng hoặc ít để lộ da có nguy cơ thiếu hụt vitamin D cao hơn."
           },
           {
             "type": "paragraph",
@@ -7341,11 +5629,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Hoại tử vô mạch (hoại tử xương) có thể xảy ra khi dùng corticosteroid"
-          },
-          {
-            "type": "paragraph",
-            "text": "liều cao hoặc kéo dài. Chỏm xương đùi thường bị ảnh hưởng nhất và có thể bị hai bên. Các vị trí khác gồm lồi cầu xương đùi và chỏm xương cánh tay. Triệu chứng đau hoặc hạn chế vận động ở một hay nhiều khớp cần được thăm dò thêm. Chụp cộng hưởng từ (MRI) nhạy hơn X-quang trong chẩn đoán hoại tử vô mạch giai đoạn sớm. Cần chuyển khám chuyên khoa trong các trường hợp nghi ngờ. Corticosteroid + Sử dụng trong các tình huống đặc biệt Thai kỳ & trước thụ thai (FDA Phân loại C) Tất cả corticosteroid đều qua nhau thai ở mức độ khác nhau. Betamethasone và dexamethasone qua nhau thai dễ dàng, trong khi 88% prednisolone bị bất hoạt. Ở người, không có bằng chứng thuyết phục cho thấy corticosteroid toàn thân làm tăng dị tật thai nhi như sứt môi. Nguy cơ chính khi dùng kéo dài hoặc lặp lại trong thai kỳ là chậm phát triển trong tử cung. Ngoài ra còn có nguy cơ ức chế thượng thận sơ sinh trên lý thuyết, nhưng thường tự hồi phục sau sinh."
+            "text": "Hoại tử vô mạch (hoại tử xương) có thể xảy ra khi dùng corticosteroid liều cao hoặc kéo dài. Chỏm xương đùi thường bị ảnh hưởng nhất và có thể bị hai bên. Các vị trí khác gồm lồi cầu xương đùi và chỏm xương cánh tay. Triệu chứng đau hoặc hạn chế vận động ở một hay nhiều khớp cần được thăm dò thêm. Chụp cộng hưởng từ (MRI) nhạy hơn X-quang trong chẩn đoán hoại tử vô mạch giai đoạn sớm. Cần chuyển khám chuyên khoa trong các trường hợp nghi ngờ. Corticosteroid + Sử dụng trong các tình huống đặc biệt Thai kỳ & trước thụ thai (FDA Phân loại C) Tất cả corticosteroid đều qua nhau thai ở mức độ khác nhau. Betamethasone và dexamethasone qua nhau thai dễ dàng, trong khi 88% prednisolone bị bất hoạt. Ở người, không có bằng chứng thuyết phục cho thấy corticosteroid toàn thân làm tăng dị tật thai nhi như sứt môi. Nguy cơ chính khi dùng kéo dài hoặc lặp lại trong thai kỳ là chậm phát triển trong tử cung. Ngoài ra còn có nguy cơ ức chế thượng thận sơ sinh trên lý thuyết, nhưng thường tự hồi phục sau sinh."
           },
           {
             "type": "paragraph",
@@ -7361,11 +5645,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Về việc tăng tính nhạy cảm với nhiễm trùng, đặc biệt là thủy đậu (xem"
-          },
-          {
-            "type": "paragraph",
-            "text": "ở trên)."
+            "text": "Về việc tăng tính nhạy cảm với nhiễm trùng, đặc biệt là thủy đậu (xem ở trên)."
           },
           {
             "type": "bullet",
@@ -7377,11 +5657,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Luôn mang theo Thẻ Điều trị Steroid và xuất trình cho bất kỳ nhân viên"
-          },
-          {
-            "type": "paragraph",
-            "text": "y tế nào tham gia điều trị. Bệnh nhân cũng có thể được khuyên đeo vòng tay Cảnh báo Y tế."
+            "text": "Luôn mang theo Thẻ Điều trị Steroid và xuất trình cho bất kỳ nhân viên y tế nào tham gia điều trị. Bệnh nhân cũng có thể được khuyên đeo vòng tay Cảnh báo Y tế."
           },
           {
             "type": "paragraph",
@@ -7409,19 +5685,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Viêm mạch: thể da kháng trị"
-          },
-          {
-            "type": "paragraph",
-            "text": "viêm mạch liên quan kháng thể kháng bào tương bạch cầu đa nhân trung tính (ANCA) (vd: u hạt Wegener), viêm mạch do cryoglobulin máu, viêm mạch liên quan bệnh mô liên kết tự miễn."
+            "text": "Viêm mạch: thể da kháng trị viêm mạch liên quan kháng thể kháng bào tương bạch cầu đa nhân trung tính (ANCA) (vd: u hạt Wegener), viêm mạch do cryoglobulin máu, viêm mạch liên quan bệnh mô liên kết tự miễn."
           },
           {
             "type": "bullet",
-            "text": "Bệnh mô liên kết: lupus ban đỏ hệ thống và lupus ban đỏ ở da,"
-          },
-          {
-            "type": "paragraph",
-            "text": "viêm da cơ, bệnh Behçet."
+            "text": "Bệnh mô liên kết: lupus ban đỏ hệ thống và lupus ban đỏ ở da, viêm da cơ, bệnh Behçet."
           },
           {
             "type": "bullet",
@@ -7433,11 +5701,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Lọ chứa 500 mg bột cyclophosphamide để hoàn nguyên cho"
-          },
-          {
-            "type": "paragraph",
-            "text": "tiêm và truyền tĩnh mạch. Có thể dùng để pha dung dịch uống. viêm mạch, viêm đa động mạch nút, Cyclophosphamide Or + Liều dùng & phác đồ khuyến nghị Liều cao và phác đồ phức tạp được dùng điều trị bệnh ác tính, trước ghép tủy xương và cho bệnh tự miễn nặng. Các bệnh lý da liễu thường được xử trí với liều thấp hơn 50–200 mg/ngày và hiếm khi cần quá 2,5 mg/kg/ngày."
+            "text": "Lọ chứa 500 mg bột cyclophosphamide để hoàn nguyên cho tiêm và truyền tĩnh mạch. Có thể dùng để pha dung dịch uống. viêm mạch, viêm đa động mạch nút, Cyclophosphamide Or + Liều dùng & phác đồ khuyến nghị Liều cao và phác đồ phức tạp được dùng điều trị bệnh ác tính, trước ghép tủy xương và cho bệnh tự miễn nặng. Các bệnh lý da liễu thường được xử trí với liều thấp hơn 50–200 mg/ngày và hiếm khi cần quá 2,5 mg/kg/ngày."
           },
           {
             "type": "paragraph",
@@ -7452,7 +5716,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u8_s3",
         "code": "8.3",
-        "title": "Hgprt (tiếp 3)",
+        "title": "Chống chỉ định",
         "blocks": [
           {
             "type": "paragraph",
@@ -7460,11 +5724,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Ngày 1–3: truyền tĩnh mạch 100 mg dexamethasone trong 500 mL glucose 5%"
-          },
-          {
-            "type": "paragraph",
-            "text": "trong 2 giờ."
+            "text": "Ngày 1–3: truyền tĩnh mạch 100 mg dexamethasone trong 500 mL glucose 5% trong 2 giờ."
           },
           {
             "type": "bullet",
@@ -7476,11 +5736,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Ngày 4–28: cyclophosphamide uống 50 mg/ngày cùng liều thường quy hàng ngày"
-          },
-          {
-            "type": "paragraph",
-            "text": "của corticosteroid đường uống."
+            "text": "Ngày 4–28: cyclophosphamide uống 50 mg/ngày cùng liều thường quy hàng ngày của corticosteroid đường uống."
           },
           {
             "type": "paragraph",
@@ -7500,19 +5756,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Cyclophosphamide uống 2 mg/kg/ngày (tối đa 200 mg/ngày) trong 3 tháng rồi"
-          },
-          {
-            "type": "paragraph",
-            "text": "duy trì hoặc giảm còn 1,5 mg/kg/ngày nếu đạt lui bệnh."
+            "text": "Cyclophosphamide uống 2 mg/kg/ngày (tối đa 200 mg/ngày) trong 3 tháng rồi duy trì hoặc giảm còn 1,5 mg/kg/ngày nếu đạt lui bệnh."
           },
           {
             "type": "bullet",
-            "text": "Cyclophosphamide tĩnh mạch 15 mg/kg (tối đa 1500 mg) pha trong 500 mL dung dịch 0.9%"
-          },
-          {
-            "type": "paragraph",
-            "text": "muối 0,9% hoặc dextrose 5% truyền trong 1 giờ. Cần bù dịch trước bằng 1 L nước muối sinh lý và uống 3 L/ngày trong 3 ngày. Ba xung đầu truyền cách mỗi 2 tuần, sau đó cách mỗi 3 tuần."
+            "text": "Cyclophosphamide tĩnh mạch 15 mg/kg (tối đa 1500 mg) pha trong 500 mL dung dịch 0.9% muối 0,9% hoặc dextrose 5% truyền trong 1 giờ. Cần bù dịch trước bằng 1 L nước muối sinh lý và uống 3 L/ngày trong 3 ngày. Ba xung đầu truyền cách mỗi 2 tuần, sau đó cách mỗi 3 tuần."
           },
           {
             "type": "paragraph",
@@ -7592,11 +5840,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Công thức máu toàn phần (CBC) và công thức bạch cầu để đảm bảo"
-          },
-          {
-            "type": "paragraph",
-            "text": "bạch cầu trung tính bình thường."
+            "text": "Công thức máu toàn phần (CBC) và công thức bạch cầu để đảm bảo bạch cầu trung tính bình thường."
           },
           {
             "type": "bullet",
@@ -7612,11 +5856,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Huyết thanh học viêm gan B (HBV) và C (HCV): người mang HBV và HCV có nguy cơ"
-          },
-          {
-            "type": "paragraph",
-            "text": "bùng phát bệnh khi điều trị ức chế miễn dịch. Người chưa có miễn dịch nên tiêm phòng HBV. Mọi bệnh nhân huyết thanh dương tính với HBV và HCV cần được hội chẩn với bác sĩ gan mật hoặc truyền nhiễm vì có thể cần điều trị kháng virus dự phòng."
+            "text": "Huyết thanh học viêm gan B (HBV) và C (HCV): người mang HBV và HCV có nguy cơ bùng phát bệnh khi điều trị ức chế miễn dịch. Người chưa có miễn dịch nên tiêm phòng HBV. Mọi bệnh nhân huyết thanh dương tính với HBV và HCV cần được hội chẩn với bác sĩ gan mật hoặc truyền nhiễm vì có thể cần điều trị kháng virus dự phòng."
           },
           {
             "type": "bullet",
@@ -7628,43 +5868,23 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Đánh giá nguy cơ lao ở mọi bệnh nhân qua khám lâm sàng, tiền sử"
-          },
-          {
-            "type": "paragraph",
-            "text": "nhiễm trùng trước đó, X-quang ngực và xét nghiệm tuberculin hoặc IGRA nếu phù hợp như khi sàng lọc điều trị kháng TNF (xem Thuốc đối kháng TNF)."
+            "text": "Đánh giá nguy cơ lao ở mọi bệnh nhân qua khám lâm sàng, tiền sử nhiễm trùng trước đó, X-quang ngực và xét nghiệm tuberculin hoặc IGRA nếu phù hợp như khi sàng lọc điều trị kháng TNF (xem Thuốc đối kháng TNF)."
           },
           {
             "type": "bullet",
-            "text": "Khuyến cáo tiêm vắc-xin cúm và phế cầu, nên"
-          },
-          {
-            "type": "paragraph",
-            "text": "tiêm ít nhất 2 tuần trước khi bắt đầu cyclophosphamide. Nên tiêm vắc-xin cúm hằng năm."
+            "text": "Khuyến cáo tiêm vắc-xin cúm và phế cầu, nên tiêm ít nhất 2 tuần trước khi bắt đầu cyclophosphamide. Nên tiêm vắc-xin cúm hằng năm."
           },
           {
             "type": "bullet",
-            "text": "Tránh thai: cần áp dụng ở cả nam và nữ trước khi điều trị"
-          },
-          {
-            "type": "paragraph",
-            "text": "và tiếp tục ít nhất 3 tháng sau khi ngừng điều trị."
+            "text": "Tránh thai: cần áp dụng ở cả nam và nữ trước khi điều trị và tiếp tục ít nhất 3 tháng sau khi ngừng điều trị."
           },
           {
             "type": "bullet",
-            "text": "Tầm soát cổ tử cung cần cập nhật và khám phụ khoa"
-          },
-          {
-            "type": "paragraph",
-            "text": "nên thực hiện ở phụ nữ có tiền sử tân sinh trong biểu mô cổ tử cung (CIN). + Theo dõi Cyclophosphamide đường uống:"
+            "text": "Tầm soát cổ tử cung cần cập nhật và khám phụ khoa nên thực hiện ở phụ nữ có tiền sử tân sinh trong biểu mô cổ tử cung (CIN). + Theo dõi Cyclophosphamide đường uống:"
           },
           {
             "type": "bullet",
-            "text": "Tổng phân tích tế bào máu hằng tuần trong tháng đầu, 2 tuần/lần trong 2 tháng"
-          },
-          {
-            "type": "paragraph",
-            "text": "tiếp, rồi hằng tháng; cân nhắc giảm còn 3 tháng/lần nếu ổn định sau 3–6 tháng."
+            "text": "Tổng phân tích tế bào máu hằng tuần trong tháng đầu, 2 tuần/lần trong 2 tháng tiếp, rồi hằng tháng; cân nhắc giảm còn 3 tháng/lần nếu ổn định sau 3–6 tháng."
           },
           {
             "type": "bullet",
@@ -7684,27 +5904,15 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Kiểm tra công thức máu và chức năng thận trước liều xung đầu mỗi chu kỳ (cùng"
-          },
-          {
-            "type": "paragraph",
-            "text": "hoặc ngày trước đó); chỉnh liều nếu giảm bạch cầu/bạch cầu trung tính (xem Tác dụng có hại & xử trí và Hình 1)."
+            "text": "Kiểm tra công thức máu và chức năng thận trước liều xung đầu mỗi chu kỳ (cùng hoặc ngày trước đó); chỉnh liều nếu giảm bạch cầu/bạch cầu trung tính (xem Tác dụng có hại & xử trí và Hình 1)."
           },
           {
             "type": "bullet",
-            "text": "Kiểm tra công thức máu ở mức đáy vào ngày 10–14 sau truyền xung (mức đáy"
-          },
-          {
-            "type": "paragraph",
-            "text": "bạch cầu thường vào ngày 8–14 và hồi phục sau 18–25 ngày)."
+            "text": "Kiểm tra công thức máu ở mức đáy vào ngày 10–14 sau truyền xung (mức đáy bạch cầu thường vào ngày 8–14 và hồi phục sau 18–25 ngày)."
           },
           {
             "type": "bullet",
-            "text": "Nếu thay đổi liều cyclophosphamide hoặc khoảng cách giữa các xung, cũng"
-          },
-          {
-            "type": "paragraph",
-            "text": "cần kiểm tra công thức máu đáy (ngày 10)."
+            "text": "Nếu thay đổi liều cyclophosphamide hoặc khoảng cách giữa các xung, cũng cần kiểm tra công thức máu đáy (ngày 10)."
           },
           {
             "type": "bullet",
@@ -7720,11 +5928,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Điều trị đái tháo đường: cyclophosphamide có thể tăng tác dụng hạ"
-          },
-          {
-            "type": "paragraph",
-            "text": "đường huyết của sulphonylurea và làm thay đổi kiểm soát đường huyết."
+            "text": "Điều trị đái tháo đường: cyclophosphamide có thể tăng tác dụng hạ đường huyết của sulphonylurea và làm thay đổi kiểm soát đường huyết."
           },
           {
             "type": "bullet",
@@ -7740,82 +5944,46 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Itraconazole và fluconazole có thể tăng nguy cơ tác dụng có hại khi dùng"
+            "text": "Itraconazole và fluconazole có thể tăng nguy cơ tác dụng có hại khi dùng với cyclophosphamide."
           }
         ]
       },
       {
         "id": "u8_s4",
         "code": "8.4",
-        "title": "Hgprt (tiếp 4)",
+        "title": "Tác dụng có hại & cách xử trí Các tác nhân alk",
         "blocks": [
           {
-            "type": "paragraph",
-            "text": "với cyclophosphamide."
+            "type": "bullet",
+            "text": "Gây mê toàn thân – báo bác sĩ gây mê nếu đã dùng cyclophosphamide trong 10 ngày qua (vì thuốc làm tăng tác dụng của suxamethonium)."
           },
           {
             "type": "bullet",
-            "text": "Gây mê toàn thân – báo bác sĩ gây mê nếu đã dùng cyclophosphamide"
-          },
-          {
-            "type": "paragraph",
-            "text": "trong 10 ngày qua (vì thuốc làm tăng tác dụng của suxamethonium)."
+            "text": "Chống chỉ định vắc-xin sống trong khi và trong 3 tháng sau điều trị cyclophosphamide. + Tác dụng có hại & cách xử trí Các tác nhân alkyl hóa là thuốc ức chế miễn dịch mạnh. Thuốc chỉ dành cho bệnh nặng do lo ngại các tác dụng phụ nghiêm trọng."
           },
           {
             "type": "bullet",
-            "text": "Chống chỉ định vắc-xin sống trong khi và trong 3 tháng sau"
-          },
-          {
-            "type": "paragraph",
-            "text": "điều trị cyclophosphamide. + Tác dụng có hại & cách xử trí Các tác nhân alkyl hóa là thuốc ức chế miễn dịch mạnh. Thuốc chỉ dành cho bệnh nặng do lo ngại các tác dụng phụ nghiêm trọng."
+            "text": "Huyết học: giảm bạch cầu phụ thuộc liều và có thể dùng để hướng dẫn chỉnh liều khi điều trị (Hình 1). Sau một liều đơn, hồi phục tự nhiên thường xảy ra trong 21 ngày. Có thể gặp thiếu máu và giảm tiểu cầu."
           },
           {
             "type": "bullet",
-            "text": "Huyết học: giảm bạch cầu phụ thuộc liều và có thể dùng để hướng dẫn"
-          },
-          {
-            "type": "paragraph",
-            "text": "chỉnh liều khi điều trị (Hình 1). Sau một liều đơn, hồi phục tự nhiên thường xảy ra trong 21 ngày. Có thể gặp thiếu máu và giảm tiểu cầu."
+            "text": "Độc tính bàng quang và viêm bàng quang xuất huyết được cho là do một chất chuyển hóa độc hại là acrolein, và dường như liên quan đến tổng liều tích lũy của cyclophosphamide. Sự tái hoạt của virus BK polyoma ở người cũng có thể đóng vai trò. Viêm bàng quang xuất huyết liên quan đến tăng nguy cơ ung thư bàng quang (xem bên dưới). Cần soi kính hiển vi nước tiểu định kỳ để phát hiện sớm bất thường. Tiểu máu vi thể không do cầu thận là yếu tố nguy cơ đáng kể gây ung thư bàng quang. Nếu có từ 5 hồng cầu/vi trường độ phóng đại cao trở lên trong nước tiểu, phải ngừng cyclophosphamide. Tiểu máu thường hết sau vài ngày nhưng nếu kéo dài hoặc là tiểu máu đại thể, cần chuyển khám tiết niệu. Bù dịch tích cực trước và suốt quá trình điều trị giúp giảm nguy cơ viêm bàng quang xuất huyết – mục tiêu đạt lượng nước tiểu tối thiểu 100 mL/giờ (2–3 L/ngày). Di chứng lâu dài của viêm bàng quang này là xơ hóa và co rút bàng quang. Mesna bảo vệ biểu mô đường niệu bằng cách phản ứng với chất chuyển hóa độc acrolein. Cần cân nhắc dùng cho bệnh nhân điều trị cyclophosphamide tĩnh mạch và dùng thường quy cho người dùng liều cao hoặc từng có độc tính biểu mô niệu. Mesna có thể dùng đường uống hoặc tĩnh mạch. Khi dùng cùng cyclophosphamide truyền xung tĩnh mạch, liều mesna đường uống bằng 40% liều cyclophosphamide tính theo mg, uống 2 giờ trước truyền xung và lặp lại sau truyền xung 2 giờ và 6 giờ. Liều Cyclophosphamide cyclophosphamide mesna tĩnh mạch bằng 20% liều cyclophosphamide tính theo mg, truyền cùng liều xung và lặp lại vào giờ thứ 2 và thứ 6."
           },
           {
             "type": "bullet",
-            "text": "Độc tính bàng quang và viêm bàng quang xuất huyết được cho là do một chất"
-          },
-          {
-            "type": "paragraph",
-            "text": "chuyển hóa độc hại là acrolein, và dường như liên quan đến tổng liều tích lũy của cyclophosphamide. Sự tái hoạt của virus BK polyoma ở người cũng có thể đóng vai trò. Viêm bàng quang xuất huyết liên quan đến tăng nguy cơ ung thư bàng quang (xem bên dưới). Cần soi kính hiển vi nước tiểu định kỳ để phát hiện sớm bất thường. Tiểu máu vi thể không do cầu thận là yếu tố nguy cơ đáng kể gây ung thư bàng quang. Nếu có từ 5 hồng cầu/vi trường độ phóng đại cao trở lên trong nước tiểu, phải ngừng cyclophosphamide. Tiểu máu thường hết sau vài ngày nhưng nếu kéo dài hoặc là tiểu máu đại thể, cần chuyển khám tiết niệu. Bù dịch tích cực trước và suốt quá trình điều trị giúp giảm nguy cơ viêm bàng quang xuất huyết – mục tiêu đạt lượng nước tiểu tối thiểu 100 mL/giờ (2–3 L/ngày). Di chứng lâu dài của viêm bàng quang này là xơ hóa và co rút bàng quang. Mesna bảo vệ biểu mô đường niệu bằng cách phản ứng với chất chuyển hóa độc acrolein. Cần cân nhắc dùng cho bệnh nhân điều trị cyclophosphamide tĩnh mạch và dùng thường quy cho người dùng liều cao hoặc từng có độc tính biểu mô niệu. Mesna có thể dùng đường uống hoặc tĩnh mạch. Khi dùng cùng cyclophosphamide truyền xung tĩnh mạch, liều mesna đường uống bằng 40% liều cyclophosphamide tính theo mg, uống 2 giờ trước truyền xung và lặp lại sau truyền xung 2 giờ và 6 giờ. Liều Cyclophosphamide cyclophosphamide mesna tĩnh mạch bằng 20% liều cyclophosphamide tính theo mg, truyền cùng liều xung và lặp lại vào giờ thứ 2 và thứ 6."
+            "text": "Ác tính: cyclophosphamide liên quan đặc hiệu đến tăng nguy cơ ung thư bàng quang. Các nghiên cứu cho thấy nguy cơ phụ thuộc liều, nhất là khi tổng liều tích lũy vượt quá 36 g. Nguy cơ bạch cầu cấp, ung thư da không hắc tố và các u đặc khác cũng có thể tăng. Các bệnh này có thể xuất hiện vài năm sau khi ngừng điều trị."
           },
           {
             "type": "bullet",
-            "text": "Ác tính: cyclophosphamide liên quan đặc hiệu đến tăng"
-          },
-          {
-            "type": "paragraph",
-            "text": "nguy cơ ung thư bàng quang. Các nghiên cứu cho thấy nguy cơ phụ thuộc liều, nhất là khi tổng liều tích lũy vượt quá 36 g. Nguy cơ bạch cầu cấp, ung thư da không hắc tố và các u đặc khác cũng có thể tăng. Các bệnh này có thể xuất hiện vài năm sau khi ngừng điều trị."
+            "text": "Nhiễm trùng: nguy cơ liên quan đến mức độ và thời gian giảm bạch cầu do thuốc. Mức đáy bạch cầu ≤3 × 109/L liên quan đến nhiễm trùng nặng và tử vong ở bệnh nhân dùng cyclophosphamide. Có thể xảy ra nhiễm trùng cơ hội như Pneumocystis jiroveci (carinii) và có thể cần kháng sinh dự phòng. Nguy cơ nhiễm trùng cao hơn ở người cao tuổi và người dùng đồng thời steroid liều cao."
           },
           {
             "type": "bullet",
-            "text": "Nhiễm trùng: nguy cơ liên quan đến mức độ và thời gian giảm"
-          },
-          {
-            "type": "paragraph",
-            "text": "bạch cầu do thuốc. Mức đáy bạch cầu ≤3 × 109/L liên quan đến nhiễm trùng nặng và tử vong ở bệnh nhân dùng cyclophosphamide. Có thể xảy ra nhiễm trùng cơ hội như Pneumocystis jiroveci (carinii) và có thể cần kháng sinh dự phòng. Nguy cơ nhiễm trùng cao hơn ở người cao tuổi và người dùng đồng thời steroid liều cao."
+            "text": "Tiếp xúc thủy đậu hoặc zona ở bệnh nhân chưa có miễn dịch có thể gây nhiễm trùng nặng, cần cân nhắc dùng immunoglobulin VZV."
           },
           {
             "type": "bullet",
-            "text": "Tiếp xúc thủy đậu hoặc zona ở bệnh nhân chưa có miễn dịch có thể gây"
-          },
-          {
-            "type": "paragraph",
-            "text": "nhiễm trùng nặng, cần cân nhắc dùng immunoglobulin VZV."
-          },
-          {
-            "type": "bullet",
-            "text": "Tiêu hóa: buồn nôn, nôn và chán ăn là biến chứng thường gặp"
-          },
-          {
-            "type": "paragraph",
-            "text": "và phụ thuộc liều khi điều trị cyclophosphamide. Có thể xử trí bằng giảm liều và thuốc chống nôn hiệu quả, ví dụ ondansetron tĩnh mạch trước liệu pháp xung tĩnh mạch. Có thể gặp đau bụng, tiêu chảy và viêm niêm mạc miệng."
+            "text": "Tiêu hóa: buồn nôn, nôn và chán ăn là biến chứng thường gặp và phụ thuộc liều khi điều trị cyclophosphamide. Có thể xử trí bằng giảm liều và thuốc chống nôn hiệu quả, ví dụ ondansetron tĩnh mạch trước liệu pháp xung tĩnh mạch. Có thể gặp đau bụng, tiêu chảy và viêm niêm mạc miệng."
           },
           {
             "type": "paragraph",
@@ -7823,27 +5991,15 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Da liễu: rụng tóc (rụng tóc anagen) gặp ở 5–30% bệnh nhân"
-          },
-          {
-            "type": "paragraph",
-            "text": "và phụ thuộc liều. Tóc mọc lại ở đa số bệnh nhân dù vẫn tiếp tục điều trị. Có thể tăng sắc tố lan tỏa, nhất là ở da lòng bàn tay, bàn chân và sắc tố móng. Đã có báo cáo phản ứng có hại của thuốc nặng trên da (gồm hội chứng Stevens–Johnson/hoại tử thượng bì nhiễm độc)."
+            "text": "Da liễu: rụng tóc (rụng tóc anagen) gặp ở 5–30% bệnh nhân và phụ thuộc liều. Tóc mọc lại ở đa số bệnh nhân dù vẫn tiếp tục điều trị. Có thể tăng sắc tố lan tỏa, nhất là ở da lòng bàn tay, bàn chân và sắc tố móng. Đã có báo cáo phản ứng có hại của thuốc nặng trên da (gồm hội chứng Stevens–Johnson/hoại tử thượng bì nhiễm độc)."
           },
           {
             "type": "bullet",
-            "text": "Tim mạch và hô hấp: xơ phổi, viêm phổi kẽ"
-          },
-          {
-            "type": "paragraph",
-            "text": "và bệnh cơ tim hiếm gặp, liên quan đến cyclophosphamide liều cao dùng điều trị bệnh ác tính. Phải ngừng thuốc nếu nghi ngờ độc tính tim hoặc phổi."
+            "text": "Tim mạch và hô hấp: xơ phổi, viêm phổi kẽ và bệnh cơ tim hiếm gặp, liên quan đến cyclophosphamide liều cao dùng điều trị bệnh ác tính. Phải ngừng thuốc nếu nghi ngờ độc tính tim hoặc phổi."
           },
           {
             "type": "bullet",
-            "text": "Quá mẫn với cyclophosphamide hiếm khi xảy ra, bao gồm"
-          },
-          {
-            "type": "paragraph",
-            "text": "phản vệ. Đã có báo cáo khả năng phản ứng chéo với các tác nhân alkyl hóa khác."
+            "text": "Quá mẫn với cyclophosphamide hiếm khi xảy ra, bao gồm phản vệ. Đã có báo cáo khả năng phản ứng chéo với các tác nhân alkyl hóa khác."
           },
           {
             "type": "bullet",
@@ -7855,11 +6011,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Đã ghi nhận các tác dụng có hại nhẹ với cyclophosphamide truyền xung"
-          },
-          {
-            "type": "paragraph",
-            "text": "và một số được cho là đặc trưng của đường dùng này. Chúng gồm đỏ bừng mặt, hồi hộp và nấc xảy ra khi truyền tĩnh mạch, trong khi mệt mỏi, đau đầu và rối loạn vị giác xuất hiện ngay sau DCP. gây rối loạn sinh tinh và Cyclophosphamide Bhat R, Sharma VK, Ramam M, et al. Cyclophosphamide pulses with oral prednisolone in the treatment of pemphigus: a pilot study. Dermatol Online J Cummins D, Mimouni D, Anhalt G. Oral cyclophosphamide for treatment of + Sử dụng trong các tình huống đặc biệt Thai kỳ (kê đơn cho thai kỳ loại D theo FDA) Cyclophosphamide là chất gây quái thai đã biết và không nên dùng trong thai kỳ trừ trường hợp đe dọa tính mạng. Phơi nhiễm trước sinh trong ba tháng đầu liên quan đến thiếu ngón, dị dạng mặt, khe hở vòm miệng và thoát vị. Cần tránh mang thai ít nhất 3 tháng sau điều trị cyclophosphamide ở cả nữ và nam. Cho con bú Chống chỉ định cyclophosphamide khi cho con bú vì lượng lớn chất chuyển hóa có hoạt tính bài tiết qua sữa. Không nên bắt đầu cho bú trong vòng 36 giờ sau khi ngừng điều trị. miễn dịch Không khuyến cáo dùng cyclophosphamide điều trị bệnh da ở trẻ em vì có thể gây mất khả năng sinh sản không hồi phục. + Thông tin thiết yếu cho bệnh nhân Bệnh nhân cần được thông báo lý do điều trị, tác dụng phụ có thể gặp và sự cần thiết của xét nghiệm máu định kỳ. Cần dặn dò cụ thể:"
+            "text": "Đã ghi nhận các tác dụng có hại nhẹ với cyclophosphamide truyền xung và một số được cho là đặc trưng của đường dùng này. Chúng gồm đỏ bừng mặt, hồi hộp và nấc xảy ra khi truyền tĩnh mạch, trong khi mệt mỏi, đau đầu và rối loạn vị giác xuất hiện ngay sau DCP. gây rối loạn sinh tinh và Cyclophosphamide Bhat R, Sharma VK, Ramam M, et al. Cyclophosphamide pulses with oral prednisolone in the treatment of pemphigus: a pilot study. Dermatol Online J Cummins D, Mimouni D, Anhalt G. Oral cyclophosphamide for treatment of + Sử dụng trong các tình huống đặc biệt Thai kỳ (kê đơn cho thai kỳ loại D theo FDA) Cyclophosphamide là chất gây quái thai đã biết và không nên dùng trong thai kỳ trừ trường hợp đe dọa tính mạng. Phơi nhiễm trước sinh trong ba tháng đầu liên quan đến thiếu ngón, dị dạng mặt, khe hở vòm miệng và thoát vị. Cần tránh mang thai ít nhất 3 tháng sau điều trị cyclophosphamide ở cả nữ và nam. Cho con bú Chống chỉ định cyclophosphamide khi cho con bú vì lượng lớn chất chuyển hóa có hoạt tính bài tiết qua sữa. Không nên bắt đầu cho bú trong vòng 36 giờ sau khi ngừng điều trị. miễn dịch Không khuyến cáo dùng cyclophosphamide điều trị bệnh da ở trẻ em vì có thể gây mất khả năng sinh sản không hồi phục. + Thông tin thiết yếu cho bệnh nhân Bệnh nhân cần được thông báo lý do điều trị, tác dụng phụ có thể gặp và sự cần thiết của xét nghiệm máu định kỳ. Cần dặn dò cụ thể:"
           },
           {
             "type": "bullet",
@@ -7871,19 +6023,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Đi khám ngay nếu xuất hiện các triệu chứng như đau"
-          },
-          {
-            "type": "paragraph",
-            "text": "họng, sốt, dễ bầm tím/chảy máu, da xanh, khó thở và ho."
+            "text": "Đi khám ngay nếu xuất hiện các triệu chứng như đau họng, sốt, dễ bầm tím/chảy máu, da xanh, khó thở và ho."
           },
           {
             "type": "bullet",
-            "text": "Dùng biện pháp tránh thai hiệu quả trong khi và ít nhất 3 tháng sau"
-          },
-          {
-            "type": "paragraph",
-            "text": "điều trị."
+            "text": "Dùng biện pháp tránh thai hiệu quả trong khi và ít nhất 3 tháng sau điều trị."
           },
           {
             "type": "bullet",
@@ -7900,10 +6044,6 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "Xin cảm ơn Harvey Smith và Martin Black, tác giả chương này trong ấn bản lần 1, cùng Robert A. Brodsky đã thẩm định chương ở góc độ quốc tế. + Tài liệu đọc thêm Cyclophosphamide Emadi A, Jones RJ, Brodsky RA. Cyclophosphamide and cancer: golden anniversary. Nat Rev Clin Oncol 2009;11:638–47."
-          },
-          {
-            "type": "paragraph",
-            "text": "Ann Rheum Dis 2012;71:955–60."
           }
         ]
       },
@@ -7938,27 +6078,15 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Bệnh da bọng nước tự miễn – bệnh IgA tiêm theo đường, bệnh da bọng nước mạn tính"
-          },
-          {
-            "type": "paragraph",
-            "text": "ở trẻ em, pemphigoid bọng nước và pemphigoid tạo sẹo."
+            "text": "Bệnh da bọng nước tự miễn – bệnh IgA tiêm theo đường, bệnh da bọng nước mạn tính ở trẻ em, pemphigoid bọng nước và pemphigoid tạo sẹo."
           },
           {
             "type": "bullet",
-            "text": "Bệnh da tăng bạch cầu trung tính – hồng ban nổi gồ kéo dài, hội chứng Sweet,"
-          },
-          {
-            "type": "paragraph",
-            "text": "bệnh da mụn mủ dưới lớp sừng, viêm mạch hủy bạch cầu, viêm da mủ hoại thư và mày đay do áp lực muộn."
+            "text": "Bệnh da tăng bạch cầu trung tính – hồng ban nổi gồ kéo dài, hội chứng Sweet, bệnh da mụn mủ dưới lớp sừng, viêm mạch hủy bạch cầu, viêm da mủ hoại thư và mày đay do áp lực muộn."
           },
           {
             "type": "bullet",
-            "text": "Các bệnh da viêm khác gồm mụn trứng cá, trứng cá đỏ, bệnh Behçet,"
-          },
-          {
-            "type": "paragraph",
-            "text": "viêm đa sụn tái phát và u hạt ở mặt."
+            "text": "Các bệnh da viêm khác gồm mụn trứng cá, trứng cá đỏ, bệnh Behçet, viêm đa sụn tái phát và u hạt ở mặt."
           },
           {
             "type": "bullet",
@@ -7988,11 +6116,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Bệnh phong nhiều vi khuẩn: khuyến cáo phác đồ phối hợp 3 thuốc để"
-          },
-          {
-            "type": "paragraph",
-            "text": "tránh phát triển chủng kháng thuốc, dùng dapsone cùng rifampicin và clofazimine trong ít nhất 2 năm."
+            "text": "Bệnh phong nhiều vi khuẩn: khuyến cáo phác đồ phối hợp 3 thuốc để tránh phát triển chủng kháng thuốc, dùng dapsone cùng rifampicin và clofazimine trong ít nhất 2 năm."
           },
           {
             "type": "bullet",
@@ -8020,19 +6144,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Nồng độ glucose-6phosphate dehydrogenase (G6PD) ở bệnh nhân thuộc nhóm"
-          },
-          {
-            "type": "paragraph",
-            "text": "dân tộc có nguy cơ thiếu hụt (xem bên dưới)."
+            "text": "Nồng độ glucose-6phosphate dehydrogenase (G6PD) ở bệnh nhân thuộc nhóm dân tộc có nguy cơ thiếu hụt (xem bên dưới)."
           },
           {
             "type": "bullet",
-            "text": "Đánh giá mọi bệnh lý (ví dụ: tim-hô hấp) ở bệnh nhân có thể"
-          },
-          {
-            "type": "paragraph",
-            "text": "nặng lên khi nồng độ haemoglobin giảm nhẹ."
+            "text": "Đánh giá mọi bệnh lý (ví dụ: tim-hô hấp) ở bệnh nhân có thể nặng lên khi nồng độ haemoglobin giảm nhẹ."
           },
           {
             "type": "bullet",
@@ -8040,11 +6156,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "CTM, hồng cầu lưới, urê, điện giải, XN chức năng gan mỗi tuần tháng đầu, rồi"
-          },
-          {
-            "type": "paragraph",
-            "text": "mỗi tháng trong 2 tháng, sau đó mỗi 3–6 tháng nếu không tăng liều."
+            "text": "CTM, hồng cầu lưới, urê, điện giải, XN chức năng gan mỗi tuần tháng đầu, rồi mỗi tháng trong 2 tháng, sau đó mỗi 3–6 tháng nếu không tăng liều."
           },
           {
             "type": "bullet",
@@ -8092,11 +6204,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Bệnh tim, mạch máu ngoại vi và bệnh lý phổi – đặc biệt ở"
-          },
-          {
-            "type": "paragraph",
-            "text": "người cao tuổi vốn có thể không dung nạp được mức giảm nhẹ nồng độ hemoglobin."
+            "text": "Bệnh tim, mạch máu ngoại vi và bệnh lý phổi – đặc biệt ở người cao tuổi vốn có thể không dung nạp được mức giảm nhẹ nồng độ hemoglobin."
           },
           {
             "type": "bullet",
@@ -8104,27 +6212,15 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Dapsone có thể làm giảm giả tạo nồng độ hemoglobin glycosyl hóa ở bệnh nhân"
-          },
-          {
-            "type": "paragraph",
-            "text": "đái tháo đường type II và làm sai lệch theo dõi bệnh."
+            "text": "Dapsone có thể làm giảm giả tạo nồng độ hemoglobin glycosyl hóa ở bệnh nhân đái tháo đường type II và làm sai lệch theo dõi bệnh."
           },
           {
             "type": "bullet",
-            "text": "Có thể dùng dapsone hết sức thận trọng ở liều thấp và theo dõi sát"
-          },
-          {
-            "type": "paragraph",
-            "text": "cho người thiếu G6PD mức độ nhẹ. + Tương tác thuốc quan trọng"
+            "text": "Có thể dùng dapsone hết sức thận trọng ở liều thấp và theo dõi sát cho người thiếu G6PD mức độ nhẹ. + Tương tác thuốc quan trọng"
           },
           {
             "type": "bullet",
-            "text": "Probenecid: làm giảm thải trừ dapsone qua nước tiểu, tăng nồng độ"
-          },
-          {
-            "type": "paragraph",
-            "text": "huyết tương."
+            "text": "Probenecid: làm giảm thải trừ dapsone qua nước tiểu, tăng nồng độ huyết tương."
           },
           {
             "type": "bullet",
@@ -8132,11 +6228,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Cimetidine: ức chế tạo các chất chuyển hóa hydroxylamine độc và"
-          },
-          {
-            "type": "paragraph",
-            "text": "làm tăng tỷ lệ điều trị/độc tính."
+            "text": "Cimetidine: ức chế tạo các chất chuyển hóa hydroxylamine độc và làm tăng tỷ lệ điều trị/độc tính."
           },
           {
             "type": "bullet",
@@ -8144,11 +6236,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Tan máu và thiếu máu tan máu phụ thuộc liều và do giảm"
-          },
-          {
-            "type": "paragraph",
-            "text": "đời sống hồng cầu. Tan máu nhẹ với mức giảm hemoglobin 1–2 g/dL (10–20 g/L) xảy ra ở đa số bệnh nhân dùng liều điều trị chuẩn. Các chất chuyển hóa hydroxyl hóa của dapsone gây oxy hóa glutathione, chất mà Dapsone Glucose-6-phosphate G6PD 6-phosphogluconate"
+            "text": "Tan máu và thiếu máu tan máu phụ thuộc liều và do giảm đời sống hồng cầu. Tan máu nhẹ với mức giảm hemoglobin 1–2 g/dL (10–20 g/L) xảy ra ở đa số bệnh nhân dùng liều điều trị chuẩn. Các chất chuyển hóa hydroxyl hóa của dapsone gây oxy hóa glutathione, chất mà Dapsone Glucose-6-phosphate G6PD 6-phosphogluconate"
           }
         ]
       },
@@ -8167,11 +6255,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Methemoglobin máu do phản ứng của các chất chuyển hóa hydroxyl hóa"
-          },
-          {
-            "type": "paragraph",
-            "text": "của dapsone với oxyhemoglobin (chứa Fe2+) khi có mặt oxy, tạo thành hợp chất sắt III (Fe3+) giảm khả năng vận chuyển oxy. Nồng độ methemoglobin tăng cao có thể gây đau đầu, khó thở, ngủ lịm và tím tái môi, đầu ngón tay."
+            "text": "Methemoglobin máu do phản ứng của các chất chuyển hóa hydroxyl hóa của dapsone với oxyhemoglobin (chứa Fe2+) khi có mặt oxy, tạo thành hợp chất sắt III (Fe3+) giảm khả năng vận chuyển oxy. Nồng độ methemoglobin tăng cao có thể gây đau đầu, khó thở, ngủ lịm và tím tái môi, đầu ngón tay."
           },
           {
             "type": "paragraph",
@@ -8187,11 +6271,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Mất bạch cầu hạt là tác dụng phụ hiếm gặp, tỷ lệ khoảng 1:10.000 đơn thuốc"
-          },
-          {
-            "type": "paragraph",
-            "text": "và do tác dụng độc trực tiếp của các chất chuyển hóa hydroxyl hóa. Bệnh thường khởi phát từ từ trong vòng 2–16 tuần sau khi bắt đầu điều trị, nhưng có thể đột ngột hoặc xuất hiện muộn trong quá trình điều trị. Giảm rõ rệt bạch cầu trung tính có thể biểu hiện bằng sốt, loét miệng và đau họng, đôi khi kèm giảm tiểu cầu. Do đó, bắt buộc theo dõi công thức máu định kỳ."
+            "text": "Mất bạch cầu hạt là tác dụng phụ hiếm gặp, tỷ lệ khoảng 1:10.000 đơn thuốc và do tác dụng độc trực tiếp của các chất chuyển hóa hydroxyl hóa. Bệnh thường khởi phát từ từ trong vòng 2–16 tuần sau khi bắt đầu điều trị, nhưng có thể đột ngột hoặc xuất hiện muộn trong quá trình điều trị. Giảm rõ rệt bạch cầu trung tính có thể biểu hiện bằng sốt, loét miệng và đau họng, đôi khi kèm giảm tiểu cầu. Do đó, bắt buộc theo dõi công thức máu định kỳ."
           },
           {
             "type": "subheading",
@@ -8203,35 +6283,19 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Sulfhemoglobin máu phát sinh do dapsone kết hợp trực tiếp với"
-          },
-          {
-            "type": "paragraph",
-            "text": "hemoglobin. Tình trạng này hiếm khi có ý nghĩa lâm sàng."
+            "text": "Sulfhemoglobin máu phát sinh do dapsone kết hợp trực tiếp với hemoglobin. Tình trạng này hiếm khi có ý nghĩa lâm sàng."
           },
           {
             "type": "bullet",
-            "text": "Hội chứng quá mẫn do dapsone là tác dụng phụ nặng và thường biểu hiện"
-          },
-          {
-            "type": "paragraph",
-            "text": "dưới dạng phản ứng kiểu DRESS (phản ứng thuốc kèm tăng bạch cầu ái toan và triệu chứng toàn thân). Tỷ lệ gặp ước tính khoảng 1% bệnh nhân. Khởi phát thường trong vòng 4–6 tuần sau khi bắt đầu điều trị, nhưng có thể muộn tới 6 tháng. Bệnh nhân biểu hiện sốt, ban dạng sởi tiến triển thành viêm da tróc vảy, bệnh hạch bạch huyết, viêm gan kèm tăng men gan, bạch cầu ái toan máu ngoại vi và tế bào lympho không điển hình. Nếu không được nhận biết, bệnh sẽ diễn tiến nặng và có nguy cơ tử vong đáng kể. Cần ngừng thuốc ngay lập tức."
+            "text": "Hội chứng quá mẫn do dapsone là tác dụng phụ nặng và thường biểu hiện dưới dạng phản ứng kiểu DRESS (phản ứng thuốc kèm tăng bạch cầu ái toan và triệu chứng toàn thân). Tỷ lệ gặp ước tính khoảng 1% bệnh nhân. Khởi phát thường trong vòng 4–6 tuần sau khi bắt đầu điều trị, nhưng có thể muộn tới 6 tháng. Bệnh nhân biểu hiện sốt, ban dạng sởi tiến triển thành viêm da tróc vảy, bệnh hạch bạch huyết, viêm gan kèm tăng men gan, bạch cầu ái toan máu ngoại vi và tế bào lympho không điển hình. Nếu không được nhận biết, bệnh sẽ diễn tiến nặng và có nguy cơ tử vong đáng kể. Cần ngừng thuốc ngay lập tức."
           },
           {
             "type": "bullet",
-            "text": "Các phản ứng trên da nặng bao gồm hoại tử thượng bì nhiễm độc và"
-          },
-          {
-            "type": "paragraph",
-            "text": "hội chứng Stevens–Johnson cũng đã được ghi nhận."
+            "text": "Các phản ứng trên da nặng bao gồm hoại tử thượng bì nhiễm độc và hội chứng Stevens–Johnson cũng đã được ghi nhận."
           },
           {
             "type": "bullet",
-            "text": "Các tác dụng có hại trên tiêu hóa như chán ăn, buồn nôn và nôn có thể"
-          },
-          {
-            "type": "paragraph",
-            "text": "xảy ra và hạn chế khả năng dung nạp cũng như tiếp tục điều trị. Viêm gan, vàng da, ứ mật và bất thường xét nghiệm chức năng gan có thể xảy ra."
+            "text": "Các tác dụng có hại trên tiêu hóa như chán ăn, buồn nôn và nôn có thể xảy ra và hạn chế khả năng dung nạp cũng như tiếp tục điều trị. Viêm gan, vàng da, ứ mật và bất thường xét nghiệm chức năng gan có thể xảy ra."
           },
           {
             "type": "bullet",
@@ -8259,11 +6323,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Đau họng, loét miệng, ban xuất huyết, chảy máu – gợi ý mất bạch cầu hạt/"
-          },
-          {
-            "type": "paragraph",
-            "text": "ức chế tủy xương."
+            "text": "Đau họng, loét miệng, ban xuất huyết, chảy máu – gợi ý mất bạch cầu hạt/ ức chế tủy xương."
           },
           {
             "type": "bullet",
@@ -8354,7 +6414,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u9_s3",
         "code": "9.3",
-        "title": "Napd [?] (tiếp 2)",
+        "title": "Chống chỉ định FAE chống chỉ định trong các tr",
         "blocks": [
           {
             "type": "paragraph",
@@ -8362,11 +6422,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Bệnh tiêu hóa mạn tính gồm viêm dạ dày mạn và tình trạng đang hoặc mới bị"
-          },
-          {
-            "type": "paragraph",
-            "text": "loét tiêu hóa."
+            "text": "Bệnh tiêu hóa mạn tính gồm viêm dạ dày mạn và tình trạng đang hoặc mới bị loét tiêu hóa."
           },
           {
             "type": "bullet",
@@ -8402,67 +6458,35 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Tiêu hóa: các triệu chứng như tiêu chảy, đau bụng, co thắt"
-          },
-          {
-            "type": "paragraph",
-            "text": "dạ dày và buồn nôn là những tác dụng có hại rất thường gặp của FAE và phụ thuộc liều. Chúng ảnh hưởng đến hai phần ba số bệnh nhân và nếu nặng có thể dẫn đến ngừng điều trị. Các triệu chứng này gây khó chịu nhất trong 3 tháng đầu điều trị và có xu hướng cải thiện theo thời gian. Uống thuốc cùng sữa hoặc các chế phẩm từ sữa, hoặc uống mebeverine hydrochloride 30 phút trước khi uống thuốc có thể cải thiện dung nạp tiêu hóa."
+            "text": "Tiêu hóa: các triệu chứng như tiêu chảy, đau bụng, co thắt dạ dày và buồn nôn là những tác dụng có hại rất thường gặp của FAE và phụ thuộc liều. Chúng ảnh hưởng đến hai phần ba số bệnh nhân và nếu nặng có thể dẫn đến ngừng điều trị. Các triệu chứng này gây khó chịu nhất trong 3 tháng đầu điều trị và có xu hướng cải thiện theo thời gian. Uống thuốc cùng sữa hoặc các chế phẩm từ sữa, hoặc uống mebeverine hydrochloride 30 phút trước khi uống thuốc có thể cải thiện dung nạp tiêu hóa."
           },
           {
             "type": "bullet",
-            "text": "Đỏ bừng mặt: 30–50% bệnh nhân bị đỏ bừng mặt sau khi dùng FAE. Tình trạng này"
-          },
-          {
-            "type": "paragraph",
-            "text": "có thể thay đổi từ đỏ nhẹ và cảm giác ấm tăng lên trong vài phút đến đỏ mặt nặng kéo dài kèm đau đầu. Có thể cần ngừng Các ester của acid fumaric thuốc trong các trường hợp nặng. Gần đây, người ta chứng minh chất chuyển hóa chính của DMF là MMF, một chất chủ vận mạnh thụ thể acid hydroxycarboxylic 2 biểu hiện trên tế bào langerhans và tế bào sừng ở thượng bì, kích thích tổng hợp các prostaglandin hoạt mạch D2 và E2 gây đỏ bừng mặt. Các thuốc ức chế cyclo-oxygenase như aspirin có thể giúp giảm triệu chứng."
+            "text": "Đỏ bừng mặt: 30–50% bệnh nhân bị đỏ bừng mặt sau khi dùng FAE. Tình trạng này có thể thay đổi từ đỏ nhẹ và cảm giác ấm tăng lên trong vài phút đến đỏ mặt nặng kéo dài kèm đau đầu. Có thể cần ngừng Các ester của acid fumaric thuốc trong các trường hợp nặng. Gần đây, người ta chứng minh chất chuyển hóa chính của DMF là MMF, một chất chủ vận mạnh thụ thể acid hydroxycarboxylic 2 biểu hiện trên tế bào langerhans và tế bào sừng ở thượng bì, kích thích tổng hợp các prostaglandin hoạt mạch D2 và E2 gây đỏ bừng mặt. Các thuốc ức chế cyclo-oxygenase như aspirin có thể giúp giảm triệu chứng."
           },
           {
             "type": "bullet",
-            "text": "Huyết học: bất thường"
-          },
-          {
-            "type": "paragraph",
-            "text": "giảm lympho bào và tăng bạch cầu ái toan thường gặp và hồi phục khi giảm liều hoặc ngừng thuốc (xem phần Theo dõi để biết hướng dẫn cụ thể)."
+            "text": "Huyết học: bất thường giảm lympho bào và tăng bạch cầu ái toan thường gặp và hồi phục khi giảm liều hoặc ngừng thuốc (xem phần Theo dõi để biết hướng dẫn cụ thể)."
           },
           {
             "type": "bullet",
-            "text": "Độc tính gan: thay đổi LFT hiếm gặp và nhanh chóng bình thường hóa sau giảm"
-          },
-          {
-            "type": "paragraph",
-            "text": "liều hoặc ngừng điều trị ở hầu hết bệnh nhân. Hiếm khi ghi nhận tăng đơn độc nồng độ ALT hoặc bilirubin khi bắt đầu điều trị. Cần cân nhắc giảm liều hoặc ngừng điều trị nếu transaminase hoặc GGT tăng vượt quá hai lần giới hạn trên của mức bình thường và không tìm thấy nguyên nhân nào khác."
+            "text": "Độc tính gan: thay đổi LFT hiếm gặp và nhanh chóng bình thường hóa sau giảm liều hoặc ngừng điều trị ở hầu hết bệnh nhân. Hiếm khi ghi nhận tăng đơn độc nồng độ ALT hoặc bilirubin khi bắt đầu điều trị. Cần cân nhắc giảm liều hoặc ngừng điều trị nếu transaminase hoặc GGT tăng vượt quá hai lần giới hạn trên của mức bình thường và không tìm thấy nguyên nhân nào khác."
           },
           {
             "type": "bullet",
-            "text": "Bệnh ác tính: không ghi nhận tăng nguy cơ bệnh ác tính chung"
-          },
-          {
-            "type": "paragraph",
-            "text": "khi dùng FAE ngắn hạn hoặc dài hạn. Có các dữ liệu trái ngược về khả năng xuất hiện u hắc tố ác tính vì hai báo cáo ca bệnh mô tả phát hiện u hắc tố ác tính ở bệnh nhân điều trị vảy nến bằng Fumaderm®. Mặt khác, dữ liệu thực nghiệm trên mô hình chuột về tăng trưởng và di căn u hắc tố ác tính cho thấy DMF có tác dụng ức chế và kéo dài sống còn toàn bộ."
+            "text": "Bệnh ác tính: không ghi nhận tăng nguy cơ bệnh ác tính chung khi dùng FAE ngắn hạn hoặc dài hạn. Có các dữ liệu trái ngược về khả năng xuất hiện u hắc tố ác tính vì hai báo cáo ca bệnh mô tả phát hiện u hắc tố ác tính ở bệnh nhân điều trị vảy nến bằng Fumaderm®. Mặt khác, dữ liệu thực nghiệm trên mô hình chuột về tăng trưởng và di căn u hắc tố ác tính cho thấy DMF có tác dụng ức chế và kéo dài sống còn toàn bộ."
           },
           {
             "type": "bullet",
-            "text": "Độc tính thận: tác dụng phụ trên thận hiếm gặp và thường hết sau khi giảm"
-          },
-          {
-            "type": "paragraph",
-            "text": "liều hoặc ngừng điều trị (xem phần Theo dõi). Có các báo cáo đơn lẻ hiếm gặp về hội chứng Fanconi thứ phát sau liệu pháp FAE. Hội chứng này đặc trưng bởi glucose niệu, protein niệu và tăng phosphat niệu, do rối loạn chức năng ống lượn gần gây ra. Tình trạng này hồi phục hoàn toàn khi ngừng thuốc."
+            "text": "Độc tính thận: tác dụng phụ trên thận hiếm gặp và thường hết sau khi giảm liều hoặc ngừng điều trị (xem phần Theo dõi). Có các báo cáo đơn lẻ hiếm gặp về hội chứng Fanconi thứ phát sau liệu pháp FAE. Hội chứng này đặc trưng bởi glucose niệu, protein niệu và tăng phosphat niệu, do rối loạn chức năng ống lượn gần gây ra. Tình trạng này hồi phục hoàn toàn khi ngừng thuốc."
           },
           {
             "type": "bullet",
-            "text": "Bệnh não chất trắng đa ổ tiến triển (PML) đã được báo cáo"
-          },
-          {
-            "type": "paragraph",
-            "text": "ở hai bệnh nhân điều trị bằng FAE. Tình trạng này phát triển khi nhiễm virus JC tiềm ẩn tái hoạt ở bệnh nhân suy giảm miễn dịch. Giảm lympho bào kéo dài có thể là yếu tố nguy cơ liên quan trong các trường hợp này. + Sử dụng trong các tình huống đặc biệt Thai kỳ (Phân loại C của FDA)/Cho con bú Các nghiên cứu trên động vật với DMF cho thấy bằng chứng độc tính phôi–thai."
+            "text": "Bệnh não chất trắng đa ổ tiến triển (PML) đã được báo cáo ở hai bệnh nhân điều trị bằng FAE. Tình trạng này phát triển khi nhiễm virus JC tiềm ẩn tái hoạt ở bệnh nhân suy giảm miễn dịch. Giảm lympho bào kéo dài có thể là yếu tố nguy cơ liên quan trong các trường hợp này. + Sử dụng trong các tình huống đặc biệt Thai kỳ (Phân loại C của FDA)/Cho con bú Các nghiên cứu trên động vật với DMF cho thấy bằng chứng độc tính phôi–thai."
           },
           {
             "type": "paragraph",
             "text": "Chưa có nghiên cứu đầy đủ trên người về FAE trong thai kỳ và nhà sản xuất khuyến cáo Fumaderm® chống chỉ định trong thai kỳ và cho con bú. miễn dịch FAE chưa được cấp phép sử dụng ở trẻ em và thanh thiếu niên, và kinh nghiệm ở nhóm tuổi này còn rất hạn chế. Tuy nhiên, thuốc đã được báo cáo trong các ca đơn lẻ và loạt ca nhỏ là hiệu quả và an toàn, có thể là lựa chọn điều trị thay thế hấp dẫn cho các thuốc ức chế miễn dịch toàn thân. Cần tư vấn kỹ lưỡng, cung cấp thông tin chi tiết cho cha mẹ và xin đồng thuận sau khi được giải thích đầy đủ. huyết học thông số đặc biệt Balak DM, Oostveen AM, Bousema MT, et al. Effectiveness and safety of fumaric acid esters in children with psoriasis: a retrospective analysis of 14 patients from Meissner M, Valesky EM, Kippenberger S, Kaufmann R. Dimethyl fumarate – only an anti-psoriatic medication? J Dtsch Dermatol Ges 2012;10:793–801."
-          },
-          {
-            "type": "paragraph",
-            "text": "Rostami Yazdi M, Mrowietz U. Fumaric acid esters. Clin Dermatol 2008;26:522–6."
           },
           {
             "type": "paragraph",
@@ -8521,11 +6545,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Bệnh hồng cầu hình liềm: giảm tần suất các cơn đau và nhu cầu"
-          },
-          {
-            "type": "paragraph",
-            "text": "truyền máu."
+            "text": "Bệnh hồng cầu hình liềm: giảm tần suất các cơn đau và nhu cầu truyền máu."
           },
           {
             "type": "paragraph",
@@ -8589,27 +6609,15 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Khám da ban đầu tìm bệnh ác tính và đảm bảo tầm soát cổ tử cung"
-          },
-          {
-            "type": "paragraph",
-            "text": "đã được cập nhật."
+            "text": "Khám da ban đầu tìm bệnh ác tính và đảm bảo tầm soát cổ tử cung đã được cập nhật."
           },
           {
             "type": "bullet",
-            "text": "Cân nhắc xét nghiệm kháng thể thủy đậu nếu tiền sử thủy đậu"
-          },
-          {
-            "type": "paragraph",
-            "text": "không rõ ràng. Cũng nên tiêm vắc-xin phòng thủy đậu – zona cho người chưa có miễn dịch trước khi điều trị. Người đủ điều kiện nên tiêm vắc-xin phòng zona trước khi bắt đầu liệu pháp. (Tại Mỹ khuyến cáo cho người trên 60 tuổi và tại Anh cho người 70–79 tuổi.)"
+            "text": "Cân nhắc xét nghiệm kháng thể thủy đậu nếu tiền sử thủy đậu không rõ ràng. Cũng nên tiêm vắc-xin phòng thủy đậu – zona cho người chưa có miễn dịch trước khi điều trị. Người đủ điều kiện nên tiêm vắc-xin phòng zona trước khi bắt đầu liệu pháp. (Tại Mỹ khuyến cáo cho người trên 60 tuổi và tại Anh cho người 70–79 tuổi.)"
           },
           {
             "type": "bullet",
-            "text": "Nên tiêm vắc-xin cúm và phế cầu trước khi bắt đầu dùng"
-          },
-          {
-            "type": "paragraph",
-            "text": "hydroxycarbamide, sau đó tiêm vắc-xin cúm hằng năm."
+            "text": "Nên tiêm vắc-xin cúm và phế cầu trước khi bắt đầu dùng hydroxycarbamide, sau đó tiêm vắc-xin cúm hằng năm."
           },
           {
             "type": "bullet",
@@ -8617,19 +6625,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Độc tính tủy xương có thể xảy ra ở mọi giai đoạn điều trị. Liệu"
-          },
-          {
-            "type": "paragraph",
-            "text": "pháp hydroxycarbamide cần được theo dõi chặt chẽ."
+            "text": "Độc tính tủy xương có thể xảy ra ở mọi giai đoạn điều trị. Liệu pháp hydroxycarbamide cần được theo dõi chặt chẽ."
           },
           {
             "type": "bullet",
-            "text": "Cần kiểm tra công thức máu và bạch cầu mỗi 1–2 tuần trong ít"
-          },
-          {
-            "type": "paragraph",
-            "text": "nhất 6 tuần đầu. Khoảng cách giữa các lần xét nghiệm có thể tăng dần mỗi 4 tuần đến tối đa 2–3 tháng khi dùng dài hạn."
+            "text": "Cần kiểm tra công thức máu và bạch cầu mỗi 1–2 tuần trong ít nhất 6 tuần đầu. Khoảng cách giữa các lần xét nghiệm có thể tăng dần mỗi 4 tuần đến tối đa 2–3 tháng khi dùng dài hạn."
           },
           {
             "type": "bullet",
@@ -8641,19 +6641,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Cần theo dõi xét nghiệm chức năng gan, ure, điện giải và"
-          },
-          {
-            "type": "paragraph",
-            "text": "creatinine định kỳ. Khi ổn định có thể giảm xuống mỗi 3–6 tháng. Cần khám toàn bộ da để tầm soát bệnh ác tính mỗi 6 tháng (xem bên dưới). + Chống chỉ định"
+            "text": "Cần theo dõi xét nghiệm chức năng gan, ure, điện giải và creatinine định kỳ. Khi ổn định có thể giảm xuống mỗi 3–6 tháng. Cần khám toàn bộ da để tầm soát bệnh ác tính mỗi 6 tháng (xem bên dưới). + Chống chỉ định"
           },
           {
             "type": "bullet",
-            "text": "Ức chế tủy xương. Hydroxycarbamide thường gây ức chế tủy"
-          },
-          {
-            "type": "paragraph",
-            "text": "xương (xem bên dưới) và do đó chống chỉ định ở bệnh nhân giảm bạch cầu:"
+            "text": "Ức chế tủy xương. Hydroxycarbamide thường gây ức chế tủy xương (xem bên dưới) và do đó chống chỉ định ở bệnh nhân giảm bạch cầu:"
           },
           {
             "type": "paragraph",
@@ -8689,27 +6681,15 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Nhiễm HIV: hydroxycarbamide có thể ảnh hưởng hiệu quả và độc tính"
-          },
-          {
-            "type": "paragraph",
-            "text": "của thuốc kháng retrovirus nên khuyến cáo phối hợp chặt chẽ với bác sĩ điều trị HIV."
+            "text": "Nhiễm HIV: hydroxycarbamide có thể ảnh hưởng hiệu quả và độc tính của thuốc kháng retrovirus nên khuyến cáo phối hợp chặt chẽ với bác sĩ điều trị HIV."
           },
           {
             "type": "bullet",
-            "text": "Tổn thương ánh sáng nặng, loạn sản ánh sáng hoặc tiền sử ung thư"
-          },
-          {
-            "type": "paragraph",
-            "text": "biểu mô tế bào vảy ở da. + Tương tác thuốc quan trọng"
+            "text": "Tổn thương ánh sáng nặng, loạn sản ánh sáng hoặc tiền sử ung thư biểu mô tế bào vảy ở da. + Tương tác thuốc quan trọng"
           },
           {
             "type": "bullet",
-            "text": "Thuốc kháng retrovirus. Nếu phối hợp với NRTI didanosine và"
-          },
-          {
-            "type": "paragraph",
-            "text": "stavudine, độc tính của chúng sẽ tăng lên (nguy cơ gồm viêm tụy, viêm gan và bệnh lý thần kinh ngoại biên), do đó cần giảm liều và xin ý kiến chuyên gia từ bác sĩ điều trị HIV."
+            "text": "Thuốc kháng retrovirus. Nếu phối hợp với NRTI didanosine và stavudine, độc tính của chúng sẽ tăng lên (nguy cơ gồm viêm tụy, viêm gan và bệnh lý thần kinh ngoại biên), do đó cần giảm liều và xin ý kiến chuyên gia từ bác sĩ điều trị HIV."
           },
           {
             "type": "bullet",
@@ -8717,11 +6697,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Liệu pháp tăng thải acid uric có thể cần điều chỉnh vì thuốc có"
-          },
-          {
-            "type": "paragraph",
-            "text": "thể làm tăng urate huyết thanh."
+            "text": "Liệu pháp tăng thải acid uric có thể cần điều chỉnh vì thuốc có thể làm tăng urate huyết thanh."
           },
           {
             "type": "bullet",
@@ -8729,27 +6705,15 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Dùng interferon-alpha có liên quan đến bệnh mạch máu bao gồm"
-          },
-          {
-            "type": "paragraph",
-            "text": "nhồi máu đầu chi và hoại tử ở bệnh nhân bệnh bạch cầu tủy mạn cũng đang dùng hydroxycarbamide."
+            "text": "Dùng interferon-alpha có liên quan đến bệnh mạch máu bao gồm nhồi máu đầu chi và hoại tử ở bệnh nhân bệnh bạch cầu tủy mạn cũng đang dùng hydroxycarbamide."
           },
           {
             "type": "bullet",
-            "text": "Bệnh nhân dùng hydroxycarbamide và người sống cùng nhà cần tránh"
-          },
-          {
-            "type": "paragraph",
-            "text": "vắc-xin sống. Các vắc-xin này gồm bại liệt đường uống, quai bị, sởi, rubella, BCG và sốt vàng. + Tác dụng có hại và xử trí"
+            "text": "Bệnh nhân dùng hydroxycarbamide và người sống cùng nhà cần tránh vắc-xin sống. Các vắc-xin này gồm bại liệt đường uống, quai bị, sởi, rubella, BCG và sốt vàng. + Tác dụng có hại và xử trí"
           },
           {
             "type": "bullet",
-            "text": "Ức chế tủy là mối lo ngại chính, phụ thuộc liều và thường"
-          },
-          {
-            "type": "paragraph",
-            "text": "biểu hiện đầu tiên bằng giảm bạch cầu trung tính, tiếp theo là giảm tiểu cầu và thiếu máu. Phải ngừng điều trị ngay nếu:"
+            "text": "Ức chế tủy là mối lo ngại chính, phụ thuộc liều và thường biểu hiện đầu tiên bằng giảm bạch cầu trung tính, tiếp theo là giảm tiểu cầu và thiếu máu. Phải ngừng điều trị ngay nếu:"
           },
           {
             "type": "bullet",
@@ -8780,43 +6744,23 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Hồng cầu to: tăng thể tích trung bình hồng cầu (MCV) và biến đổi"
-          },
-          {
-            "type": "paragraph",
-            "text": "nguyên hồng cầu khổng lồ thường gặp khi bắt đầu điều trị và thường tự giới hạn. Biến đổi hình thái tương tự thiếu máu ác tính nhưng không liên quan đến thiếu B12 hoặc acid folic."
+            "text": "Hồng cầu to: tăng thể tích trung bình hồng cầu (MCV) và biến đổi nguyên hồng cầu khổng lồ thường gặp khi bắt đầu điều trị và thường tự giới hạn. Biến đổi hình thái tương tự thiếu máu ác tính nhưng không liên quan đến thiếu B12 hoặc acid folic."
           },
           {
             "type": "bullet",
-            "text": "Độc tính da và niêm mạc là tác dụng có hại thường gặp ở bệnh nhân"
-          },
-          {
-            "type": "paragraph",
-            "text": "tân sinh tăng sinh tủy và có thể liên quan đến liều tích lũy. Đặc trưng là loét cẳng chân đau, giống viêm da mủ hoại thư, nhất là ở vùng mắt cá chân ở bệnh nhân bệnh đa hồng cầu nguyên phát. Hydroxycarbamide Có thể xuất hiện loét aphthous niêm mạc miệng, sinh dục và viêm miệng trợt đau, viêm lưỡi. Nên ngừng thuốc nếu xuất hiện loét. Loét cẳng chân thường khó điều trị và chậm lành. Biến đổi ở da dạng teo có thể khu trú ở đầu chi hoặc lan tỏa và có thể xảy ra phát ban giống viêm da cơ, có lẽ liên quan đến độc tính ánh sáng do thuốc. Hồng ban lòng bàn tay bàn chân là dấu hiệu thường gặp. Các tác dụng khác được báo cáo gồm tăng sắc tố lan tỏa, biến đổi dạng xơ cứng bì, viêm mạch hủy bạch cầu, hắc tố móng và rụng tóc."
+            "text": "Độc tính da và niêm mạc là tác dụng có hại thường gặp ở bệnh nhân tân sinh tăng sinh tủy và có thể liên quan đến liều tích lũy. Đặc trưng là loét cẳng chân đau, giống viêm da mủ hoại thư, nhất là ở vùng mắt cá chân ở bệnh nhân bệnh đa hồng cầu nguyên phát. Hydroxycarbamide Có thể xuất hiện loét aphthous niêm mạc miệng, sinh dục và viêm miệng trợt đau, viêm lưỡi. Nên ngừng thuốc nếu xuất hiện loét. Loét cẳng chân thường khó điều trị và chậm lành. Biến đổi ở da dạng teo có thể khu trú ở đầu chi hoặc lan tỏa và có thể xảy ra phát ban giống viêm da cơ, có lẽ liên quan đến độc tính ánh sáng do thuốc. Hồng ban lòng bàn tay bàn chân là dấu hiệu thường gặp. Các tác dụng khác được báo cáo gồm tăng sắc tố lan tỏa, biến đổi dạng xơ cứng bì, viêm mạch hủy bạch cầu, hắc tố móng và rụng tóc."
           },
           {
             "type": "bullet",
-            "text": "Bệnh ác tính: đã có báo cáo dày sừng ánh sáng và hiếm gặp ung thư"
-          },
-          {
-            "type": "paragraph",
-            "text": "biểu mô tế bào vảy ở da, nên khuyến cáo khám da định kỳ và tư vấn bảo vệ chống nắng, đồng thời là bắt buộc ở vùng địa lý có bức xạ tia cực tím (UV) cao. Dày sừng ánh sáng và ung thư biểu mô trong thượng bì liên quan đến điều trị sẽ thoái lui trong vài tháng sau khi ngừng hydroxycarbamide. Bệnh bạch cầu thứ phát đã được báo cáo ở bệnh nhân điều trị hydroxycarbamide dài hạn cho rối loạn tăng sinh tủy. Tình trạng này có thể do thuốc hoặc do bệnh."
+            "text": "Bệnh ác tính: đã có báo cáo dày sừng ánh sáng và hiếm gặp ung thư biểu mô tế bào vảy ở da, nên khuyến cáo khám da định kỳ và tư vấn bảo vệ chống nắng, đồng thời là bắt buộc ở vùng địa lý có bức xạ tia cực tím (UV) cao. Dày sừng ánh sáng và ung thư biểu mô trong thượng bì liên quan đến điều trị sẽ thoái lui trong vài tháng sau khi ngừng hydroxycarbamide. Bệnh bạch cầu thứ phát đã được báo cáo ở bệnh nhân điều trị hydroxycarbamide dài hạn cho rối loạn tăng sinh tủy. Tình trạng này có thể do thuốc hoặc do bệnh."
           },
           {
             "type": "bullet",
-            "text": "Nồng độ urate huyết thanh có thể tăng gây gout hoặc bệnh thận do"
-          },
-          {
-            "type": "paragraph",
-            "text": "acid uric, nhất là khi dùng cùng thuốc gây độc tế bào khác. Điều quan trọng là duy trì đủ lượng dịch nhập trong quá trình điều trị."
+            "text": "Nồng độ urate huyết thanh có thể tăng gây gout hoặc bệnh thận do acid uric, nhất là khi dùng cùng thuốc gây độc tế bào khác. Điều quan trọng là duy trì đủ lượng dịch nhập trong quá trình điều trị."
           },
           {
             "type": "bullet",
-            "text": "Độc tính tiêu hóa thường nhẹ, có thể biểu hiện chán ăn,"
-          },
-          {
-            "type": "paragraph",
-            "text": "buồn nôn, nôn, táo bón, tiêu chảy và đau bụng."
+            "text": "Độc tính tiêu hóa thường nhẹ, có thể biểu hiện chán ăn, buồn nôn, nôn, táo bón, tiêu chảy và đau bụng."
           },
           {
             "type": "bullet",
@@ -8824,11 +6768,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Phơi nhiễm zona thần kinh: có thể gây nhiễm trùng nặng ở người chưa"
-          },
-          {
-            "type": "paragraph",
-            "text": "có miễn dịch; những người này cần được tiêm globulin miễn dịch thủy đậu – zona nếu phơi nhiễm với thủy đậu và zona thần kinh. + Sử dụng trong các tình huống đặc biệt Trước khi thụ thai Sinh tinh: hydroxycarbamide có thể gây độc gen. Do đó nam giới đang điều trị được khuyên dùng bao cao su trong thời gian điều trị và ít nhất 3 tháng sau khi ngừng. Cần thông báo cho họ về khả năng lưu trữ tinh trùng trước khi bắt đầu điều trị. Thai kỳ (kê đơn cho thai kỳ loại D) Phụ nữ trong độ tuổi sinh đẻ nên tránh mang thai và sử dụng biện pháp tránh thai hiệu quả. Hydroxycarbamide qua được nhau thai và nghiên cứu trên động vật cho thấy đây là chất gây quái thai, tạo ra nhiều dị tật xương, dù nguy cơ ở người chưa rõ. Bệnh nhân đang dùng hydroxycarbamide muốn có con nên ngừng thuốc 3–6 tháng trước khi mang thai nếu có thể. Nếu phơi nhiễm hydroxycarbamide trong thai kỳ ở bệnh nhân nữ hoặc bạn tình mang thai của bệnh nhân nam đang điều trị bằng hydroxycarbamide, cần cân nhắc theo dõi sản khoa cẩn thận kèm siêu âm."
+            "text": "Phơi nhiễm zona thần kinh: có thể gây nhiễm trùng nặng ở người chưa có miễn dịch; những người này cần được tiêm globulin miễn dịch thủy đậu – zona nếu phơi nhiễm với thủy đậu và zona thần kinh. + Sử dụng trong các tình huống đặc biệt Trước khi thụ thai Sinh tinh: hydroxycarbamide có thể gây độc gen. Do đó nam giới đang điều trị được khuyên dùng bao cao su trong thời gian điều trị và ít nhất 3 tháng sau khi ngừng. Cần thông báo cho họ về khả năng lưu trữ tinh trùng trước khi bắt đầu điều trị. Thai kỳ (kê đơn cho thai kỳ loại D) Phụ nữ trong độ tuổi sinh đẻ nên tránh mang thai và sử dụng biện pháp tránh thai hiệu quả. Hydroxycarbamide qua được nhau thai và nghiên cứu trên động vật cho thấy đây là chất gây quái thai, tạo ra nhiều dị tật xương, dù nguy cơ ở người chưa rõ. Bệnh nhân đang dùng hydroxycarbamide muốn có con nên ngừng thuốc 3–6 tháng trước khi mang thai nếu có thể. Nếu phơi nhiễm hydroxycarbamide trong thai kỳ ở bệnh nhân nữ hoặc bạn tình mang thai của bệnh nhân nam đang điều trị bằng hydroxycarbamide, cần cân nhắc theo dõi sản khoa cẩn thận kèm siêu âm."
           },
           {
             "type": "paragraph",
@@ -8836,7 +6776,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Vassallo C, Passamonti F, Merante S, et al. Muco-cutaneous changes during long-term therapy with hydroxyurea in chronic myeloid leukaemia. Clin Exp Dermatol 2001;26:141–8. Cho con bú Hydroxycarbamide bài tiết qua sữa mẹ. Do nguy cơ phản ứng có hại nghiêm trọng ở trẻ bú mẹ, phải ngừng cho con bú. miễn dịch Hydroxycarbamide đã được sử dụng rộng rãi ở trẻ em trên 2 tuổi mắc bệnh hồng cầu hình liềm và thường dung nạp tốt ở liều tới 25–30 mg/kg/ngày. Người cao tuổi Người cao tuổi có thể nhạy cảm hơn với tác dụng có hại của hydroxycarbamide do suy giảm chức năng thận, do đó khuyến cáo giảm liều. + Thông tin thiết yếu cho bệnh nhân Cần dặn bệnh nhân đi khám khẩn cấp nếu có chảy máu không rõ nguyên nhân, bầm tím, đau họng, loét miệng hoặc sốt."
+            "text": "Cho con bú Hydroxycarbamide bài tiết qua sữa mẹ. Do nguy cơ phản ứng có hại nghiêm trọng ở trẻ bú mẹ, phải ngừng cho con bú. miễn dịch Hydroxycarbamide đã được sử dụng rộng rãi ở trẻ em trên 2 tuổi mắc bệnh hồng cầu hình liềm và thường dung nạp tốt ở liều tới 25–30 mg/kg/ngày. Người cao tuổi Người cao tuổi có thể nhạy cảm hơn với tác dụng có hại của hydroxycarbamide do suy giảm chức năng thận, do đó khuyến cáo giảm liều. + Thông tin thiết yếu cho bệnh nhân Cần dặn bệnh nhân đi khám khẩn cấp nếu có chảy máu không rõ nguyên nhân, bầm tím, đau họng, loét miệng hoặc sốt."
           },
           {
             "type": "paragraph",
@@ -8934,11 +6874,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "IFN-a2b có dạng lọ 1 mL và 2,5 mL chứa 10 triệu đơn vị/mL"
-          },
-          {
-            "type": "paragraph",
-            "text": "pha sẵn để tiêm và dạng bơm tiêm đóng sẵn cùng bút tiêm."
+            "text": "IFN-a2b có dạng lọ 1 mL và 2,5 mL chứa 10 triệu đơn vị/mL pha sẵn để tiêm và dạng bơm tiêm đóng sẵn cùng bút tiêm."
           },
           {
             "type": "bullet",
@@ -8990,11 +6926,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Công thức máu, bạch cầu và xét nghiệm chức năng gan hằng tuần ở pha tấn công rồi"
-          },
-          {
-            "type": "paragraph",
-            "text": "hằng tháng trong suốt quá trình điều trị."
+            "text": "Công thức máu, bạch cầu và xét nghiệm chức năng gan hằng tuần ở pha tấn công rồi hằng tháng trong suốt quá trình điều trị."
           },
           {
             "type": "bullet",
@@ -9002,11 +6934,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "CTM, U&E, urê, điện giải, creatinin, xét nghiệm chức năng gan, nước tiểu: mỗi 1–3"
-          },
-          {
-            "type": "paragraph",
-            "text": "tháng. + Chống chỉ định Để được hướng dẫn chi tiết, cần tham khảo tài liệu của từng sản phẩm. Chống chỉ định chung của liệu pháp IFN gồm:"
+            "text": "CTM, U&E, urê, điện giải, creatinin, xét nghiệm chức năng gan, nước tiểu: mỗi 1–3 tháng. + Chống chỉ định Để được hướng dẫn chi tiết, cần tham khảo tài liệu của từng sản phẩm. Chống chỉ định chung của liệu pháp IFN gồm:"
           },
           {
             "type": "bullet",
@@ -9022,107 +6950,55 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Metronidazole và atorvastatin: tăng nguy cơ bệnh lý thần kinh ngoại biên,"
-          },
-          {
-            "type": "paragraph",
-            "text": "tác dụng độc thần kinh."
+            "text": "Metronidazole và atorvastatin: tăng nguy cơ bệnh lý thần kinh ngoại biên, tác dụng độc thần kinh."
           },
           {
             "type": "bullet",
-            "text": "Theophylline: liên quan đến giảm độ thanh thải và tăng nồng độ huyết tương"
-          },
-          {
-            "type": "paragraph",
-            "text": "cùng thời gian bán thải của theophylline."
+            "text": "Theophylline: liên quan đến giảm độ thanh thải và tăng nồng độ huyết tương cùng thời gian bán thải của theophylline."
           },
           {
             "type": "bullet",
-            "text": "Zidovudine (AZT): có thể gây độc tính tủy xương nặng, thường biểu hiện"
-          },
-          {
-            "type": "paragraph",
-            "text": "bằng giảm bạch cầu hạt và/hoặc giảm tiểu cầu. Interferon + Tác dụng có hại và xử trí"
+            "text": "Zidovudine (AZT): có thể gây độc tính tủy xương nặng, thường biểu hiện bằng giảm bạch cầu hạt và/hoặc giảm tiểu cầu. Interferon + Tác dụng có hại và xử trí"
           },
           {
             "type": "bullet",
-            "text": "Triệu chứng giả cúm như mệt mỏi, sốt, đau cơ, đau khớp, đau đầu,"
-          },
-          {
-            "type": "paragraph",
-            "text": "vã mồ hôi và ớn lạnh gặp ở hầu hết bệnh nhân trong vài tuần đầu điều trị với mọi IFN. Thường xử trí được bằng thuốc giảm đau thông thường và tiêm IFN vào buổi tối. Triệu chứng có thể cải thiện khi tiếp tục điều trị nhờ xuất hiện dung nạp."
+            "text": "Triệu chứng giả cúm như mệt mỏi, sốt, đau cơ, đau khớp, đau đầu, vã mồ hôi và ớn lạnh gặp ở hầu hết bệnh nhân trong vài tuần đầu điều trị với mọi IFN. Thường xử trí được bằng thuốc giảm đau thông thường và tiêm IFN vào buổi tối. Triệu chứng có thể cải thiện khi tiếp tục điều trị nhờ xuất hiện dung nạp."
           },
           {
             "type": "bullet",
-            "text": "Tâm thần (mọi IFN nhưng chủ yếu IFN-a): tác dụng phụ thường gặp,"
-          },
-          {
-            "type": "paragraph",
-            "text": "đặc biệt là trầm cảm, hiếm hơn là ý nghĩ tự sát và toan tự sát. Cáu gắt, lo âu, mất ngủ và các rối loạn hành vi khác cũng đã được báo cáo; tác dụng có hại khác của IFN-a gồm thay đổi khí sắc và nhân cách. Triệu chứng trầm cảm do IFN-a có thể phát sinh do cạn kiệt 5-hydroxytryptamine (serotonin, 5-HT) trung ương và ngoại biên cùng giảm nồng độ tryptophan huyết tương. Cần xin ý kiến chuyên khoa tâm thần nếu xuất hiện triệu chứng nặng."
+            "text": "Tâm thần (mọi IFN nhưng chủ yếu IFN-a): tác dụng phụ thường gặp, đặc biệt là trầm cảm, hiếm hơn là ý nghĩ tự sát và toan tự sát. Cáu gắt, lo âu, mất ngủ và các rối loạn hành vi khác cũng đã được báo cáo; tác dụng có hại khác của IFN-a gồm thay đổi khí sắc và nhân cách. Triệu chứng trầm cảm do IFN-a có thể phát sinh do cạn kiệt 5-hydroxytryptamine (serotonin, 5-HT) trung ương và ngoại biên cùng giảm nồng độ tryptophan huyết tương. Cần xin ý kiến chuyên khoa tâm thần nếu xuất hiện triệu chứng nặng."
           },
           {
             "type": "bullet",
-            "text": "Tác dụng có hại đường tiêu hóa thường gặp, gồm buồn nôn,"
-          },
-          {
-            "type": "paragraph",
-            "text": "chán ăn, nôn và tiêu chảy, có thể dẫn đến giảm cân. Chảy máu nướu răng và xuất huyết tiêu hóa hiếm gặp hơn. Thuốc chống nôn và bù đủ dịch có thể cải thiện buồn nôn, nhất là khi tiêm truyền tĩnh mạch. Viêm tụy hiếm khi được báo cáo."
+            "text": "Tác dụng có hại đường tiêu hóa thường gặp, gồm buồn nôn, chán ăn, nôn và tiêu chảy, có thể dẫn đến giảm cân. Chảy máu nướu răng và xuất huyết tiêu hóa hiếm gặp hơn. Thuốc chống nôn và bù đủ dịch có thể cải thiện buồn nôn, nhất là khi tiêm truyền tĩnh mạch. Viêm tụy hiếm khi được báo cáo."
           },
           {
             "type": "bullet",
-            "text": "Thần kinh (mọi IFN nhưng chủ yếu IFN-a): đau đầu và chóng mặt"
-          },
-          {
-            "type": "paragraph",
-            "text": "rất thường gặp; các tác dụng thần kinh khác gồm giảm tập trung, ngủ lịm, rối loạn giấc ngủ, lú lẫn, dị cảm, run khi nghỉ và khi vận động, cùng các cử động không tự chủ. Phần lớn tác dụng có hại trên thần kinh trung ương nhẹ và hồi phục trong vài ngày đến 3 tuần sau khi giảm liều hoặc ngừng thuốc. Co giật có thể xảy ra ở tối đa 1% bệnh nhân và hồi phục khi ngừng điều trị."
+            "text": "Thần kinh (mọi IFN nhưng chủ yếu IFN-a): đau đầu và chóng mặt rất thường gặp; các tác dụng thần kinh khác gồm giảm tập trung, ngủ lịm, rối loạn giấc ngủ, lú lẫn, dị cảm, run khi nghỉ và khi vận động, cùng các cử động không tự chủ. Phần lớn tác dụng có hại trên thần kinh trung ương nhẹ và hồi phục trong vài ngày đến 3 tuần sau khi giảm liều hoặc ngừng thuốc. Co giật có thể xảy ra ở tối đa 1% bệnh nhân và hồi phục khi ngừng điều trị."
           },
           {
             "type": "bullet",
-            "text": "Da liễu (chủ yếu IFN-a và IFN-b): phản ứng tại chỗ tiêm"
-          },
-          {
-            "type": "paragraph",
-            "text": "thường gặp và nhiều dạng phát ban đã được báo cáo gồm ban dạng vảy nến, dạng chàm và dạng pemphigus. Có thể gặp tăng tiết bã nhờn, da khô ráp, ngứa và rụng tóc."
+            "text": "Da liễu (chủ yếu IFN-a và IFN-b): phản ứng tại chỗ tiêm thường gặp và nhiều dạng phát ban đã được báo cáo gồm ban dạng vảy nến, dạng chàm và dạng pemphigus. Có thể gặp tăng tiết bã nhờn, da khô ráp, ngứa và rụng tóc."
           },
           {
             "type": "bullet",
-            "text": "Hô hấp (mọi IFN): tác dụng có hại giả cúm thường gặp gồm ho, kích ứng"
-          },
-          {
-            "type": "paragraph",
-            "text": "họng và viêm mũi xoang. Có thể xảy ra khó thở và viêm phổi."
+            "text": "Hô hấp (mọi IFN): tác dụng có hại giả cúm thường gặp gồm ho, kích ứng họng và viêm mũi xoang. Có thể xảy ra khó thở và viêm phổi."
           },
           {
             "type": "bullet",
-            "text": "Tim mạch (mọi IFN): tác dụng có hại tim mạch có thể gồm"
-          },
-          {
-            "type": "paragraph",
-            "text": "tăng và hạ huyết áp, suy tim và hiếm gặp là nhồi máu cơ tim. Bệnh cơ tim cũng hiếm khi được báo cáo ở bệnh nhân điều trị bằng IFN-a."
+            "text": "Tim mạch (mọi IFN): tác dụng có hại tim mạch có thể gồm tăng và hạ huyết áp, suy tim và hiếm gặp là nhồi máu cơ tim. Bệnh cơ tim cũng hiếm khi được báo cáo ở bệnh nhân điều trị bằng IFN-a."
           },
           {
             "type": "bullet",
-            "text": "Gan (mọi IFN): tác dụng có hại gồm tăng thoáng qua transaminase"
-          },
-          {
-            "type": "paragraph",
-            "text": "gan hoặc phosphatase kiềm và phát triển viêm gan tự miễn."
+            "text": "Gan (mọi IFN): tác dụng có hại gồm tăng thoáng qua transaminase gan hoặc phosphatase kiềm và phát triển viêm gan tự miễn."
           },
           {
             "type": "bullet",
-            "text": "Huyết học (mọi IFN): có thể xảy ra ức chế tủy xương, đặc biệt"
-          },
-          {
-            "type": "paragraph",
-            "text": "là giảm bạch cầu hạt, do đó cần theo dõi công thức máu định kỳ trong suốt quá trình điều trị."
+            "text": "Huyết học (mọi IFN): có thể xảy ra ức chế tủy xương, đặc biệt là giảm bạch cầu hạt, do đó cần theo dõi công thức máu định kỳ trong suốt quá trình điều trị."
           },
           {
             "type": "bullet",
-            "text": "Tiêu cơ vân và suy đa tạng đã được báo cáo ngay sau khi"
-          },
-          {
-            "type": "paragraph",
-            "text": "bắt đầu dùng IFN liều cao."
+            "text": "Tiêu cơ vân và suy đa tạng đã được báo cáo ngay sau khi bắt đầu dùng IFN liều cao."
           },
           {
             "type": "bullet",
@@ -9134,19 +7010,15 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Bất thường tự miễn đã được báo cáo gồm viêm mạch, lupus"
+            "text": "Bất thường tự miễn đã được báo cáo gồm viêm mạch, lupus và bạch biến. + Sử dụng trong các tình huống đặc biệt Thai kỳ & trước thụ thai (FDA phân loại C) IFN chống chỉ định trong thai kỳ trừ khi thật sự cần thiết. Khả năng sinh sản có thể bị ảnh hưởng bởi IFN-a, thuốc này được biết gây sẩy thai ở linh trưởng. Khuyến cáo tránh thai cho cả nam và nữ trong khi điều trị. Sẩy thai tự nhiên đã được báo cáo ở nữ giới dùng IFN-b điều trị xơ cứng rải rác. Cho con bú Nên tránh dùng IFN do chưa có đủ dữ liệu về độ an toàn khi cho con bú. miễn dịch IFN-a đã được dùng an toàn ở trẻ em với liều lên đến 10 mlU/m2. IFN-g cũng đã được dùng ở trẻ em, nhưng độ an toàn và hiệu quả ở trẻ nhũ nhi dưới 6 tháng tuổi chưa rõ. + Thông tin thiết yếu cho bệnh nhân Cần tư vấn cho bệnh nhân về các tác dụng phụ thường gặp là triệu chứng giả cúm và mệt mỏi. Thông tin thêm có thể xem tại www.macmillan.org.uk."
           }
         ]
       },
       {
         "id": "u10_s2",
         "code": "10.2",
-        "title": "Iiic (tiếp 2)",
+        "title": "Sử dụng trong các tình huống đặc biệt Thai kỳ",
         "blocks": [
-          {
-            "type": "paragraph",
-            "text": "và bạch biến. + Sử dụng trong các tình huống đặc biệt Thai kỳ & trước thụ thai (FDA phân loại C) IFN chống chỉ định trong thai kỳ trừ khi thật sự cần thiết. Khả năng sinh sản có thể bị ảnh hưởng bởi IFN-a, thuốc này được biết gây sẩy thai ở linh trưởng. Khuyến cáo tránh thai cho cả nam và nữ trong khi điều trị. Sẩy thai tự nhiên đã được báo cáo ở nữ giới dùng IFN-b điều trị xơ cứng rải rác. Cho con bú Nên tránh dùng IFN do chưa có đủ dữ liệu về độ an toàn khi cho con bú. miễn dịch IFN-a đã được dùng an toàn ở trẻ em với liều lên đến 10 mlU/m2. IFN-g cũng đã được dùng ở trẻ em, nhưng độ an toàn và hiệu quả ở trẻ nhũ nhi dưới 6 tháng tuổi chưa rõ. + Thông tin thiết yếu cho bệnh nhân Cần tư vấn cho bệnh nhân về các tác dụng phụ thường gặp là triệu chứng giả cúm và mệt mỏi. Thông tin thêm có thể xem tại www.macmillan.org.uk."
-          },
           {
             "type": "paragraph",
             "text": "Xin trân trọng cảm ơn Katharine Acland, tác giả chương này trong ấn bản lần thứ 1. + Tài liệu đọc thêm Marsden JR, Newton-Bishop JA, Burrows L, et al.; British Association of Dermatologists Clinical Standards Unit. Revised UK guidelines for 56."
@@ -9229,19 +7101,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Khi truyền, dấu hiệu sinh tồn (HA, nhịp tim và nhiệt độ) phải được"
-          },
-          {
-            "type": "paragraph",
-            "text": "theo dõi mỗi 15–30 phút, đặc biệt trong lần truyền đầu tiên và suốt đợt điều trị đầu tiên."
+            "text": "Khi truyền, dấu hiệu sinh tồn (HA, nhịp tim và nhiệt độ) phải được theo dõi mỗi 15–30 phút, đặc biệt trong lần truyền đầu tiên và suốt đợt điều trị đầu tiên."
           },
           {
             "type": "bullet",
-            "text": "Sau truyền, cần làm công thức máu thường xuyên (ban đầu mỗi ngày rồi ít nhất"
-          },
-          {
-            "type": "paragraph",
-            "text": "mỗi tháng một lần) để phát hiện biến cố hiếm gặp là thiếu máu tan máu Coombs Immunoglobulin đường tĩnh mạch dương tính (hồng cầu lưới, haptoglobin) và giảm bạch cầu trung tính. Cần kiểm tra chức năng thận và xét nghiệm chức năng gan vào ngày thứ 2 hoặc 3 của điều trị. + Chống chỉ định"
+            "text": "Sau truyền, cần làm công thức máu thường xuyên (ban đầu mỗi ngày rồi ít nhất mỗi tháng một lần) để phát hiện biến cố hiếm gặp là thiếu máu tan máu Coombs Immunoglobulin đường tĩnh mạch dương tính (hồng cầu lưới, haptoglobin) và giảm bạch cầu trung tính. Cần kiểm tra chức năng thận và xét nghiệm chức năng gan vào ngày thứ 2 hoặc 3 của điều trị. + Chống chỉ định"
           },
           {
             "type": "bullet",
@@ -9253,19 +7117,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Thiếu hụt IgA chọn lọc kèm kháng thể kháng IgA được hầu hết nhà sản xuất"
-          },
-          {
-            "type": "paragraph",
-            "text": "nêu là chống chỉ định của sản phẩm. Tuy nhiên, có thể thận trọng dùng chế phẩm IVIg đã loại bỏ IgA. Thiếu hụt IgA chọn lọc gặp ở khoảng 1/700 dân số nên cần định lượng IgA trước điều trị."
+            "text": "Thiếu hụt IgA chọn lọc kèm kháng thể kháng IgA được hầu hết nhà sản xuất nêu là chống chỉ định của sản phẩm. Tuy nhiên, có thể thận trọng dùng chế phẩm IVIg đã loại bỏ IgA. Thiếu hụt IgA chọn lọc gặp ở khoảng 1/700 dân số nên cần định lượng IgA trước điều trị."
           },
           {
             "type": "bullet",
-            "text": "Mới tiêm hoặc sắp tiêm vắc-xin virus sống (chống chỉ định tương đối), do"
-          },
-          {
-            "type": "paragraph",
-            "text": "đáp ứng miễn dịch có thể bị ảnh hưởng. + Thận trọng"
+            "text": "Mới tiêm hoặc sắp tiêm vắc-xin virus sống (chống chỉ định tương đối), do đáp ứng miễn dịch có thể bị ảnh hưởng. + Thận trọng"
           },
           {
             "type": "bullet",
@@ -9273,11 +7129,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Bệnh nhân tăng nguy cơ thuyên tắc huyết khối (gồm béo phì, kéo dài bất động, tăng độ nhớt máu, chức"
-          },
-          {
-            "type": "paragraph",
-            "text": "năng)."
+            "text": "Bệnh nhân tăng nguy cơ thuyên tắc huyết khối (gồm béo phì, kéo dài bất động, tăng độ nhớt máu, chức năng)."
           },
           {
             "type": "bullet",
@@ -9297,35 +7149,19 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Người cao tuổi: Ở bệnh nhân trên 65 tuổi, không được vượt quá liều"
-          },
-          {
-            "type": "paragraph",
-            "text": "khuyến cáo. Cần truyền với tốc độ rất chậm. + Tương tác thuốc quan trọng Chưa có tương tác thuốc nào được báo cáo đến nay với các chế phẩm IVIg."
+            "text": "Người cao tuổi: Ở bệnh nhân trên 65 tuổi, không được vượt quá liều khuyến cáo. Cần truyền với tốc độ rất chậm. + Tương tác thuốc quan trọng Chưa có tương tác thuốc nào được báo cáo đến nay với các chế phẩm IVIg."
           },
           {
             "type": "bullet",
-            "text": "Các thuốc độc thận cần dùng hết sức thận trọng và phải hội chẩn"
-          },
-          {
-            "type": "paragraph",
-            "text": "với bác sĩ điều trị trong khi dùng IVIg. Điều này được nhấn mạnh nhằm giảm thiểu nguy cơ gây suy thận cấp."
+            "text": "Các thuốc độc thận cần dùng hết sức thận trọng và phải hội chẩn với bác sĩ điều trị trong khi dùng IVIg. Điều này được nhấn mạnh nhằm giảm thiểu nguy cơ gây suy thận cấp."
           },
           {
             "type": "bullet",
-            "text": "Vắc-xin virus sống như sởi, quai bị và rubella không được"
-          },
-          {
-            "type": "paragraph",
-            "text": "tiêm trong 12 ngày trước hoặc 3 tháng sau IVIg, vì chế phẩm có thể chứa kháng thể tương tác với các vắc-xin này. + Tác dụng có hại và xử trí Với việc sàng lọc kỹ người hiến huyết tương hiện nay cùng tiến bộ trong sản xuất và tinh chế IVIg, tỷ lệ các biến cố bất lợi cryoglobulin máu, suy giảm chức năng tim Immunoglobulin đường tĩnh mạch liên quan đến truyền IVIg đã giảm đáng kể. Phần lớn phản ứng nhẹ, tự giới hạn hoặc dễ điều trị. Chúng thường xảy ra trong chu kỳ đầu tiên và hay gặp trong vài giờ đầu truyền."
+            "text": "Vắc-xin virus sống như sởi, quai bị và rubella không được tiêm trong 12 ngày trước hoặc 3 tháng sau IVIg, vì chế phẩm có thể chứa kháng thể tương tác với các vắc-xin này. + Tác dụng có hại và xử trí Với việc sàng lọc kỹ người hiến huyết tương hiện nay cùng tiến bộ trong sản xuất và tinh chế IVIg, tỷ lệ các biến cố bất lợi cryoglobulin máu, suy giảm chức năng tim Immunoglobulin đường tĩnh mạch liên quan đến truyền IVIg đã giảm đáng kể. Phần lớn phản ứng nhẹ, tự giới hạn hoặc dễ điều trị. Chúng thường xảy ra trong chu kỳ đầu tiên và hay gặp trong vài giờ đầu truyền."
           },
           {
             "type": "bullet",
-            "text": "Đau đầu, sốt, ớn lạnh, buồn nôn, nôn, choáng váng, triệu chứng giả cúm,"
-          },
-          {
-            "type": "paragraph",
-            "text": "đau khớp, đau nửa đầu, hạ huyết áp và phát ban mày đay là một số tác dụng phụ thường gặp nhất. Thường có thể khắc phục bằng cách giảm tốc độ truyền, dùng thuốc kháng viêm không steroid (NSAID), acetaminophen, corticosteroid và/hoặc thuốc kháng histamin trước khi bắt đầu truyền."
+            "text": "Đau đầu, sốt, ớn lạnh, buồn nôn, nôn, choáng váng, triệu chứng giả cúm, đau khớp, đau nửa đầu, hạ huyết áp và phát ban mày đay là một số tác dụng phụ thường gặp nhất. Thường có thể khắc phục bằng cách giảm tốc độ truyền, dùng thuốc kháng viêm không steroid (NSAID), acetaminophen, corticosteroid và/hoặc thuốc kháng histamin trước khi bắt đầu truyền."
           },
           {
             "type": "paragraph",
@@ -9333,11 +7169,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Dù hiếm gặp, các biến cố bất lợi nặng vẫn có thể xảy ra, đặc biệt ở bệnh nhân"
-          },
-          {
-            "type": "paragraph",
-            "text": "có bệnh đồng mắc hoặc các yếu tố nguy cơ. Do đó, cần khai thác tiền sử bệnh đầy đủ và khám đánh giá toàn diện trước khi bắt đầu liệu pháp IVIg. Các biến cố bất lợi gồm viêm màng não vô khuẩn, suy thận cấp, huyết khối tĩnh mạch sâu và/hoặc thuyên tắc phổi, nhồi máu cơ tim, đột quỵ và sốc phản vệ."
+            "text": "Dù hiếm gặp, các biến cố bất lợi nặng vẫn có thể xảy ra, đặc biệt ở bệnh nhân có bệnh đồng mắc hoặc các yếu tố nguy cơ. Do đó, cần khai thác tiền sử bệnh đầy đủ và khám đánh giá toàn diện trước khi bắt đầu liệu pháp IVIg. Các biến cố bất lợi gồm viêm màng não vô khuẩn, suy thận cấp, huyết khối tĩnh mạch sâu và/hoặc thuyên tắc phổi, nhồi máu cơ tim, đột quỵ và sốc phản vệ."
           },
           {
             "type": "paragraph",
@@ -9352,15 +7184,11 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u10_s3",
         "code": "10.3",
-        "title": "Iiic (tiếp 3)",
+        "title": "Tài liệu đọc thêm Alison Layton Isotretinoin +",
         "blocks": [
           {
             "type": "paragraph",
             "text": "Ngừng truyền. Điều trị đặc hiệu MI."
-          },
-          {
-            "type": "paragraph",
-            "text": "Brit J Dermatol 2012;167:424–32."
           },
           {
             "type": "paragraph",
@@ -9380,11 +7208,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Mụn trứng cá nặng gồm thể nang, thể kết tụ và lan rộng"
-          },
-          {
-            "type": "paragraph",
-            "text": "mụn trứng cá ở thân mình."
+            "text": "Mụn trứng cá nặng gồm thể nang, thể kết tụ và lan rộng mụn trứng cá ở thân mình."
           },
           {
             "type": "bullet",
@@ -9392,11 +7216,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Mụn trứng cá dai dẳng không đáp ứng với kháng sinh đầy đủ,"
-          },
-          {
-            "type": "paragraph",
-            "text": "gồm mụn khởi phát muộn (thường ở nữ giới độ tuổi 20 và 30)."
+            "text": "Mụn trứng cá dai dẳng không đáp ứng với kháng sinh đầy đủ, gồm mụn khởi phát muộn (thường ở nữ giới độ tuổi 20 và 30)."
           },
           {
             "type": "bullet",
@@ -9416,19 +7236,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Viên nang mềm chứa 5 mg, 10 mg, 20 mg hoặc 40 mg isotretinoin,"
-          },
-          {
-            "type": "paragraph",
-            "text": "tùy theo nhà sản xuất."
+            "text": "Viên nang mềm chứa 5 mg, 10 mg, 20 mg hoặc 40 mg isotretinoin, tùy theo nhà sản xuất."
           },
           {
             "type": "bullet",
-            "text": "Tá dược có thể gồm dầu đậu nành (tinh luyện, hydro hóa toàn phần và"
-          },
-          {
-            "type": "paragraph",
-            "text": "hydro hóa một phần), gelatin, sáp ong và sorbitol (E420). Vỏ nang có nhiều chất tạo màu khác nhau. + Liều dùng và phác đồ đề xuất Đã làm rõ rằng liều isotretinoin 1 mg/kg/d giúp sạch tổn thương tốt hơn 0.5 mg/kg/ d trong 4 tháng, nhưng gây tăng tác dụng phụ trên da niêm mạc khiến người bệnh khó dung nạp. Do đó, Chỉ thị châu Âu khuyến cáo liều khởi đầu 0.5 mg/kg/d, sau đó chỉnh liều theo đáp ứng lâm sàng và tác dụng phụ. Dùng liều 0.5 mg/kg hoặc thấp hơn khi bắt đầu điều trị có thể giảm khả năng bùng phát mụn trứng cá."
+            "text": "Tá dược có thể gồm dầu đậu nành (tinh luyện, hydro hóa toàn phần và hydro hóa một phần), gelatin, sáp ong và sorbitol (E420). Vỏ nang có nhiều chất tạo màu khác nhau. + Liều dùng và phác đồ đề xuất Đã làm rõ rằng liều isotretinoin 1 mg/kg/d giúp sạch tổn thương tốt hơn 0.5 mg/kg/ d trong 4 tháng, nhưng gây tăng tác dụng phụ trên da niêm mạc khiến người bệnh khó dung nạp. Do đó, Chỉ thị châu Âu khuyến cáo liều khởi đầu 0.5 mg/kg/d, sau đó chỉnh liều theo đáp ứng lâm sàng và tác dụng phụ. Dùng liều 0.5 mg/kg hoặc thấp hơn khi bắt đầu điều trị có thể giảm khả năng bùng phát mụn trứng cá."
           },
           {
             "type": "paragraph",
@@ -9598,35 +7410,19 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Methotrexate có thể tăng nguy cơ độc gan do retinoid nên cần theo dõi"
-          },
-          {
-            "type": "paragraph",
-            "text": "cẩn thận."
+            "text": "Methotrexate có thể tăng nguy cơ độc gan do retinoid nên cần theo dõi cẩn thận."
           },
           {
             "type": "bullet",
-            "text": "Nồng độ carbamazepine bị giảm khi dùng đồng thời với isotretinoin,"
-          },
-          {
-            "type": "paragraph",
-            "text": "có thể gây mất kiểm soát cơn co giật, nên nồng độ carbamazepine cần Isotretinoin theo dõi sát khi dùng cả hai thuốc. Isotretinoin không tương tác với phenytoin."
+            "text": "Nồng độ carbamazepine bị giảm khi dùng đồng thời với isotretinoin, có thể gây mất kiểm soát cơn co giật, nên nồng độ carbamazepine cần Isotretinoin theo dõi sát khi dùng cả hai thuốc. Isotretinoin không tương tác với phenytoin."
           },
           {
             "type": "bullet",
-            "text": "Rượu: uống nhiều rượu được ghi nhận làm giảm hiệu quả của"
-          },
-          {
-            "type": "paragraph",
-            "text": "isotretinoin và có thể làm tăng nguy cơ độc gan."
+            "text": "Rượu: uống nhiều rượu được ghi nhận làm giảm hiệu quả của isotretinoin và có thể làm tăng nguy cơ độc gan."
           },
           {
             "type": "bullet",
-            "text": "Cần tránh dùng tetracycline trong khi điều trị isotretinoin vì cả hai thuốc"
-          },
-          {
-            "type": "paragraph",
-            "text": "có thể gây u giả não (PTC)/tăng áp lực nội sọ lành tính. Đã có báo cáo điều trị phối hợp dẫn đến PTC và dù điều này có thể mang tính đặc ứng ở cả hai nhóm thuốc, các chuyên gia khuyến cáo tránh dùng kết hợp."
+            "text": "Cần tránh dùng tetracycline trong khi điều trị isotretinoin vì cả hai thuốc có thể gây u giả não (PTC)/tăng áp lực nội sọ lành tính. Đã có báo cáo điều trị phối hợp dẫn đến PTC và dù điều này có thể mang tính đặc ứng ở cả hai nhóm thuốc, các chuyên gia khuyến cáo tránh dùng kết hợp."
           },
           {
             "type": "bullet",
@@ -9638,27 +7434,15 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Cây ban âu điều trị trầm cảm có thể làm giảm hiệu quả tránh thai nội tiết"
-          },
-          {
-            "type": "paragraph",
-            "text": "và nên tránh ở phụ nữ đang phụ thuộc vào biện pháp tránh thai này. + Tác dụng có hại & xử trí"
+            "text": "Cây ban âu điều trị trầm cảm có thể làm giảm hiệu quả tránh thai nội tiết và nên tránh ở phụ nữ đang phụ thuộc vào biện pháp tránh thai này. + Tác dụng có hại & xử trí"
           },
           {
             "type": "bullet",
-            "text": "Gây quái thai: đã xác định dùng isotretinoin toàn thân đầu"
-          },
-          {
-            "type": "paragraph",
-            "text": "thai kỳ thường gây dị tật thai nhi gồm các bất thường sọ mặt, tim, tuyến ức và thần kinh trung ương. Các nghiên cứu phơi nhiễm isotretinoin ở người cho thấy khoảng 30% trẻ sơ sinh bị dị tật nặng. Do đó, điều thiết yếu là mọi phụ nữ phải được tư vấn kỹ về nguy cơ này và tuân thủ PPP với biện pháp tránh thai đầy đủ trước, trong và sau điều trị."
+            "text": "Gây quái thai: đã xác định dùng isotretinoin toàn thân đầu thai kỳ thường gây dị tật thai nhi gồm các bất thường sọ mặt, tim, tuyến ức và thần kinh trung ương. Các nghiên cứu phơi nhiễm isotretinoin ở người cho thấy khoảng 30% trẻ sơ sinh bị dị tật nặng. Do đó, điều thiết yếu là mọi phụ nữ phải được tư vấn kỹ về nguy cơ này và tuân thủ PPP với biện pháp tránh thai đầy đủ trước, trong và sau điều trị."
           },
           {
             "type": "bullet",
-            "text": "Tăng lipid máu thường gặp ở 30–40% bệnh nhân, nhưng"
-          },
-          {
-            "type": "paragraph",
-            "text": "tăng cholesterol hoặc triglyceride do thuốc thường không cần điều trị và phụ thuộc liều, tự hết trong vòng 4–8 tuần sau khi ngừng điều trị. Tăng lipid máu do retinoid xảy ra thường xuyên hơn ở bệnh nhân có các yếu tố thuận lợi nền, ví dụ béo phì, lạm dụng rượu, đái tháo đường, tăng lipid máu gia đình và đang dùng thuốc tránh thai đường uống. Tình trạng này có thể là dấu hiệu dự báo tăng lipid máu vô căn về sau. Tăng cholesterol tỷ trọng thấp (LDL) và giảm cholesterol tỷ trọng cao (HDL) ở bệnh nhân dùng retinoid về mặt lý thuyết làm tăng nguy cơ xơ vữa động mạch tiến triển nhanh và bệnh tim thiếu máu cục bộ. Đây là điều cần cân nhắc ở bệnh nhân điều trị dài hạn hoặc có sẵn bệnh động mạch vành."
+            "text": "Tăng lipid máu thường gặp ở 30–40% bệnh nhân, nhưng tăng cholesterol hoặc triglyceride do thuốc thường không cần điều trị và phụ thuộc liều, tự hết trong vòng 4–8 tuần sau khi ngừng điều trị. Tăng lipid máu do retinoid xảy ra thường xuyên hơn ở bệnh nhân có các yếu tố thuận lợi nền, ví dụ béo phì, lạm dụng rượu, đái tháo đường, tăng lipid máu gia đình và đang dùng thuốc tránh thai đường uống. Tình trạng này có thể là dấu hiệu dự báo tăng lipid máu vô căn về sau. Tăng cholesterol tỷ trọng thấp (LDL) và giảm cholesterol tỷ trọng cao (HDL) ở bệnh nhân dùng retinoid về mặt lý thuyết làm tăng nguy cơ xơ vữa động mạch tiến triển nhanh và bệnh tim thiếu máu cục bộ. Đây là điều cần cân nhắc ở bệnh nhân điều trị dài hạn hoặc có sẵn bệnh động mạch vành."
           },
           {
             "type": "paragraph",
@@ -9666,11 +7450,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Tâm thần: thay đổi khí sắc, trầm cảm và tự sát đã được báo cáo là"
-          },
-          {
-            "type": "paragraph",
-            "text": "các tác dụng có hại có thể gặp của isotretinoin. Dù bản thân mụn trứng cá thường đi kèm lo âu và trầm cảm, vẫn có khả năng trong một số ít trường hợp trầm cảm xuất hiện như một phản ứng dị ứng đặc ứng với thuốc. Bệnh nhân có tiền sử rối loạn lưỡng cực hoặc tiền sử gia đình mắc các rối loạn tâm thần có thể có nguy cơ cao hơn. Trầm cảm có sẵn và tiền sử toan tự sát không phải là chống chỉ định của isotretinoin, nhưng cần theo dõi chặt chẽ những bệnh nhân này. Khả năng xảy ra các biến cố tâm thần có hại nên được trao đổi với bệnh nhân và gia đình nếu phù hợp. Nên yêu cầu bệnh nhân ký xác nhận vào hồ sơ bệnh án rằng họ đã hiểu và có cơ hội thảo luận, cân nhắc các vấn đề này."
+            "text": "Tâm thần: thay đổi khí sắc, trầm cảm và tự sát đã được báo cáo là các tác dụng có hại có thể gặp của isotretinoin. Dù bản thân mụn trứng cá thường đi kèm lo âu và trầm cảm, vẫn có khả năng trong một số ít trường hợp trầm cảm xuất hiện như một phản ứng dị ứng đặc ứng với thuốc. Bệnh nhân có tiền sử rối loạn lưỡng cực hoặc tiền sử gia đình mắc các rối loạn tâm thần có thể có nguy cơ cao hơn. Trầm cảm có sẵn và tiền sử toan tự sát không phải là chống chỉ định của isotretinoin, nhưng cần theo dõi chặt chẽ những bệnh nhân này. Khả năng xảy ra các biến cố tâm thần có hại nên được trao đổi với bệnh nhân và gia đình nếu phù hợp. Nên yêu cầu bệnh nhân ký xác nhận vào hồ sơ bệnh án rằng họ đã hiểu và có cơ hội thảo luận, cân nhắc các vấn đề này."
           },
           {
             "type": "paragraph",
@@ -9706,30 +7486,18 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Độc tính gan: tăng nhẹ thoáng qua transaminase gan không phải hiếm gặp"
+            "text": "Độc tính gan: tăng nhẹ thoáng qua transaminase gan không phải hiếm gặp nhưng viêm gan cấp và vàng da thì hiếm gặp. Bất thường dễ xảy ra nhất khi uống nhiều rượu, do đó cần hạn chế tối đa hoặc ngừng rượu trong thời gian dùng isotretinoin. Men gan tăng trên 2 lần giới hạn trên của mức bình thường cần phải ngừng điều trị. Nếu men gan tăng dưới 2 lần giới hạn trên của mức bình thường, có thể theo dõi sát hơn, ví dụ mỗi 2 tuần."
           }
         ]
       },
       {
         "id": "u11_s2",
         "code": "11.2",
-        "title": "Iiic (tiếp 2)",
+        "title": "Sử dụng trong các tình huống đặc biệt Thai kỳ",
         "blocks": [
           {
-            "type": "paragraph",
-            "text": "nhưng viêm gan cấp và vàng da thì hiếm gặp. Bất thường dễ xảy ra nhất khi uống nhiều rượu, do đó cần hạn chế tối đa hoặc ngừng rượu trong thời gian dùng isotretinoin. Men gan tăng trên 2 lần giới hạn trên của mức bình thường cần phải ngừng điều trị. Nếu men gan tăng dưới 2 lần giới hạn trên của mức bình thường, có thể theo dõi sát hơn, ví dụ mỗi 2 tuần."
-          },
-          {
             "type": "bullet",
-            "text": "Tác dụng có hại trên da niêm mạc, đặc biệt là viêm môi và khô da"
-          },
-          {
-            "type": "paragraph",
-            "text": "và niêm mạc ảnh hưởng đến hầu hết bệnh nhân dùng isotretinoin Isotretinoin isotretinoin."
-          },
-          {
-            "type": "paragraph",
-            "text": "và phụ thuộc liều, dễ kiểm soát bằng son dưỡng môi và chất làm mềm da. Có thể tăng tính dễ tổn thương của thượng bì nên bệnh nhân cần tránh tẩy lông bằng sáp. Do teo đơn vị nang lông tuyến bã, xảy ra tình trạng chậm lành vết thương và nên hoãn mài da hoặc tái tạo bề mặt bằng laser ít nhất 6 tháng sau khi ngừng isotretinoin. Hồng ban vùng mặt cũng thường gặp trong quá trình điều trị và có thể tăng nhạy cảm ánh sáng, do đó cần chống nắng đầy đủ. Các tác dụng trên da ít gặp hơn gồm hình thành u hạt sinh mủ, viêm quanh móng và rụng tóc lan tỏa. Các phản ứng da nặng (hồng ban đa dạng, hội chứng Stevens–Johnson và hoại tử thượng bì nhiễm độc) đã được báo cáo ở bệnh nhân dùng isotretinoin nhưng chưa xác lập được mối liên hệ nhân quả."
+            "text": "Tác dụng có hại trên da niêm mạc, đặc biệt là viêm môi và khô da và niêm mạc ảnh hưởng đến hầu hết bệnh nhân dùng isotretinoin Isotretinoin isotretinoin và phụ thuộc liều, dễ kiểm soát bằng son dưỡng môi và chất làm mềm da. Có thể tăng tính dễ tổn thương của thượng bì nên bệnh nhân cần tránh tẩy lông bằng sáp. Do teo đơn vị nang lông tuyến bã, xảy ra tình trạng chậm lành vết thương và nên hoãn mài da hoặc tái tạo bề mặt bằng laser ít nhất 6 tháng sau khi ngừng isotretinoin. Hồng ban vùng mặt cũng thường gặp trong quá trình điều trị và có thể tăng nhạy cảm ánh sáng, do đó cần chống nắng đầy đủ. Các tác dụng trên da ít gặp hơn gồm hình thành u hạt sinh mủ, viêm quanh móng và rụng tóc lan tỏa. Các phản ứng da nặng (hồng ban đa dạng, hội chứng Stevens–Johnson và hoại tử thượng bì nhiễm độc) đã được báo cáo ở bệnh nhân dùng isotretinoin nhưng chưa xác lập được mối liên hệ nhân quả."
           },
           {
             "type": "bullet",
@@ -9745,19 +7513,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Tác dụng có hại ở mắt gồm viêm kết mạc, khô mắt và giảm"
-          },
-          {
-            "type": "paragraph",
-            "text": "khả năng dung nạp kính áp tròng. Các biểu hiện này có thể thứ phát sau rối loạn chức năng tuyến Meibomius và thường giảm nhẹ nhờ thuốc nhỏ mắt (“nước mắt nhân tạo”) và đeo kính gọng thay cho kính áp tròng. Giảm thị lực ban đêm đôi khi được báo cáo và có thể kéo dài, đây là vấn đề quan trọng ở những người có nghề nghiệp phụ thuộc vào thị lực ban đêm tốt. Những người bị ảnh hưởng nên ngừng isotretinoin và kiểm tra nồng độ retinol huyết thanh, bổ sung retinol nếu cần. Phi công không nên dùng isotretinoin và nếu đã dùng, chỉ được phép bay trở lại sau khi khám mắt đạt yêu cầu. Không nên thực hiện phẫu thuật khúc xạ mắt trong vòng 6 tháng kể từ khi điều trị bằng isotretinoin vì có thể dẫn đến các di chứng nghiêm trọng như loét giác mạc, nhiễm trùng và mất thị lực."
+            "text": "Tác dụng có hại ở mắt gồm viêm kết mạc, khô mắt và giảm khả năng dung nạp kính áp tròng. Các biểu hiện này có thể thứ phát sau rối loạn chức năng tuyến Meibomius và thường giảm nhẹ nhờ thuốc nhỏ mắt (“nước mắt nhân tạo”) và đeo kính gọng thay cho kính áp tròng. Giảm thị lực ban đêm đôi khi được báo cáo và có thể kéo dài, đây là vấn đề quan trọng ở những người có nghề nghiệp phụ thuộc vào thị lực ban đêm tốt. Những người bị ảnh hưởng nên ngừng isotretinoin và kiểm tra nồng độ retinol huyết thanh, bổ sung retinol nếu cần. Phi công không nên dùng isotretinoin và nếu đã dùng, chỉ được phép bay trở lại sau khi khám mắt đạt yêu cầu. Không nên thực hiện phẫu thuật khúc xạ mắt trong vòng 6 tháng kể từ khi điều trị bằng isotretinoin vì có thể dẫn đến các di chứng nghiêm trọng như loét giác mạc, nhiễm trùng và mất thị lực."
           },
           {
             "type": "bullet",
-            "text": "Đau cơ và cứng cơ xảy ra ở một số ít bệnh nhân, đặc biệt là những người"
-          },
-          {
-            "type": "paragraph",
-            "text": "vận động gắng sức. Tăng nhẹ nồng độ creatine phosphokinase đã được ghi nhận ở bệnh nhân không triệu chứng nhưng không cần theo dõi thường quy."
+            "text": "Đau cơ và cứng cơ xảy ra ở một số ít bệnh nhân, đặc biệt là những người vận động gắng sức. Tăng nhẹ nồng độ creatine phosphokinase đã được ghi nhận ở bệnh nhân không triệu chứng nhưng không cần theo dõi thường quy."
           },
           {
             "type": "paragraph",
@@ -9765,19 +7525,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Biến đổi xương: trẻ em tiếp xúc liều cao isotretinoin có"
-          },
-          {
-            "type": "paragraph",
-            "text": "nguy cơ đóng sớm sụn tiếp hợp, trong khi người lớn điều trị dài hạn (>2 năm) có xu hướng dễ phát triển tăng sinh xương và các biến đổi xương khác, gồm vôi hóa gân và dây chằng ngoài cột sống, đặc biệt ở cổ chân, khung chậu và gối, cùng các biến đổi giống bệnh tăng sinh xương lan tỏa nguyên phát (DISH) ở cột sống. Tuy nhiên, nguy cơ này chưa được xác định rõ ràng. Có thể chỉ định chụp X-quang khu trú để khảo sát thêm khi đau cơ xương khớp không điển hình kéo dài."
+            "text": "Biến đổi xương: trẻ em tiếp xúc liều cao isotretinoin có nguy cơ đóng sớm sụn tiếp hợp, trong khi người lớn điều trị dài hạn (>2 năm) có xu hướng dễ phát triển tăng sinh xương và các biến đổi xương khác, gồm vôi hóa gân và dây chằng ngoài cột sống, đặc biệt ở cổ chân, khung chậu và gối, cùng các biến đổi giống bệnh tăng sinh xương lan tỏa nguyên phát (DISH) ở cột sống. Tuy nhiên, nguy cơ này chưa được xác định rõ ràng. Có thể chỉ định chụp X-quang khu trú để khảo sát thêm khi đau cơ xương khớp không điển hình kéo dài."
           },
           {
             "type": "bullet",
-            "text": "Tiêu hóa: mối liên quan giữa isotretinoin và bệnh viêm"
-          },
-          {
-            "type": "paragraph",
-            "text": "ruột mạn tính (IBD) (viêm loét đại tràng) đã được đề xuất và là đối tượng của các vụ kiện sai sót y khoa tại Hoa Kỳ. Tuy nhiên, một Isotretinoin nghiên cứu bệnh-chứng dựa trên quần thể tại Pháp báo cáo rằng isotretinoin không làm tăng nguy cơ viêm loét đại tràng và có liên quan đến giảm nguy cơ bệnh Crohn. Cho đến khi được làm rõ, cần tư vấn kỹ và phối hợp với bác sĩ tiêu hóa đối với bệnh nhân IBD trước khi bắt đầu điều trị. Cần dặn bệnh nhân ngừng thuốc ngay và đi khám khẩn cấp nếu xuất hiện các triệu chứng tiêu hóa nặng. + Sử dụng trong các tình huống đặc biệt Thai kỳ & trước khi thụ thai (Phân loại X của FDA) Isotretinoin chống chỉ định tuyệt đối trong thai kỳ và phụ nữ không được mang thai trong ít nhất 1 tháng sau ngừng thuốc (xem Điểm lưu ý đặc biệt ở trên). Chưa ghi nhận ảnh hưởng đến khả năng sinh sản. Không có bằng chứng suy giảm sinh sản hay nguy cơ đột biến ở nam giới dùng isotretinoin. Cho con bú Isotretinoin bài tiết qua sữa mẹ và không được dùng cho phụ nữ đang cho con bú. miễn dịch Isotretinoin chưa được cấp phép sử dụng cho trẻ em dưới 12 tuổi. Tuy nhiên, mụn trứng cá cục nặng ở trẻ nhỏ (mụn trứng cá ở trẻ nhũ nhi) có thể cân nhắc điều trị nếu không đáp ứng với liệu pháp thông thường. Ngoài ra, một số bệnh nhân ở giai đoạn đầu dậy thì có tăng tiết bã nhờn rõ rệt có thể không đáp ứng với điều trị thông thường và cần dùng isotretinoin. Nguy cơ để lại sẹo từ các dạng mụn trứng cá này rất cao nếu không được điều trị kịp thời. + Thông tin thiết yếu cho bệnh nhân Bệnh nhân cần được cảnh báo về các tác dụng phụ có thể gặp và được cung cấp Tờ thông tin dành cho bệnh nhân cập nhật của nhà sản xuất thuốc. Nữ giới cần được cung cấp thông tin cụ thể về nguy cơ gây quái thai, biện pháp tránh thai và các yêu cầu của PPP. Cần cung cấp thông tin về tần suất tái khám thông thường, yêu cầu theo dõi và thông tin liên hệ của điều dưỡng hoặc bác sĩ phụ trách khi bệnh nhân hoặc gia đình lo ngại về các tác dụng có hại nghiêm trọng."
+            "text": "Tiêu hóa: mối liên quan giữa isotretinoin và bệnh viêm ruột mạn tính (IBD) (viêm loét đại tràng) đã được đề xuất và là đối tượng của các vụ kiện sai sót y khoa tại Hoa Kỳ. Tuy nhiên, một Isotretinoin nghiên cứu bệnh-chứng dựa trên quần thể tại Pháp báo cáo rằng isotretinoin không làm tăng nguy cơ viêm loét đại tràng và có liên quan đến giảm nguy cơ bệnh Crohn. Cho đến khi được làm rõ, cần tư vấn kỹ và phối hợp với bác sĩ tiêu hóa đối với bệnh nhân IBD trước khi bắt đầu điều trị. Cần dặn bệnh nhân ngừng thuốc ngay và đi khám khẩn cấp nếu xuất hiện các triệu chứng tiêu hóa nặng. + Sử dụng trong các tình huống đặc biệt Thai kỳ & trước khi thụ thai (Phân loại X của FDA) Isotretinoin chống chỉ định tuyệt đối trong thai kỳ và phụ nữ không được mang thai trong ít nhất 1 tháng sau ngừng thuốc (xem Điểm lưu ý đặc biệt ở trên). Chưa ghi nhận ảnh hưởng đến khả năng sinh sản. Không có bằng chứng suy giảm sinh sản hay nguy cơ đột biến ở nam giới dùng isotretinoin. Cho con bú Isotretinoin bài tiết qua sữa mẹ và không được dùng cho phụ nữ đang cho con bú. miễn dịch Isotretinoin chưa được cấp phép sử dụng cho trẻ em dưới 12 tuổi. Tuy nhiên, mụn trứng cá cục nặng ở trẻ nhỏ (mụn trứng cá ở trẻ nhũ nhi) có thể cân nhắc điều trị nếu không đáp ứng với liệu pháp thông thường. Ngoài ra, một số bệnh nhân ở giai đoạn đầu dậy thì có tăng tiết bã nhờn rõ rệt có thể không đáp ứng với điều trị thông thường và cần dùng isotretinoin. Nguy cơ để lại sẹo từ các dạng mụn trứng cá này rất cao nếu không được điều trị kịp thời. + Thông tin thiết yếu cho bệnh nhân Bệnh nhân cần được cảnh báo về các tác dụng phụ có thể gặp và được cung cấp Tờ thông tin dành cho bệnh nhân cập nhật của nhà sản xuất thuốc. Nữ giới cần được cung cấp thông tin cụ thể về nguy cơ gây quái thai, biện pháp tránh thai và các yêu cầu của PPP. Cần cung cấp thông tin về tần suất tái khám thông thường, yêu cầu theo dõi và thông tin liên hệ của điều dưỡng hoặc bác sĩ phụ trách khi bệnh nhân hoặc gia đình lo ngại về các tác dụng có hại nghiêm trọng."
           },
           {
             "type": "paragraph",
@@ -9837,19 +7589,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Tại Anh, ivermectin uống chỉ được cấp theo đơn đích danh bệnh nhân do"
-          },
-          {
-            "type": "paragraph",
-            "text": "chưa được cấp phép."
+            "text": "Tại Anh, ivermectin uống chỉ được cấp theo đơn đích danh bệnh nhân do chưa được cấp phép."
           },
           {
             "type": "bullet",
-            "text": "Dung dịch bôi chứa 0,5% ivermectin trong 0,5% malathion được chứng minh"
-          },
-          {
-            "type": "paragraph",
-            "text": "hiệu quả trong điều trị chấy ở trẻ em."
+            "text": "Dung dịch bôi chứa 0,5% ivermectin trong 0,5% malathion được chứng minh hiệu quả trong điều trị chấy ở trẻ em."
           },
           {
             "type": "bullet",
@@ -9861,27 +7605,15 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Hội chứng ấu trùng di chuyển dưới da: liều đơn thường khỏi, nhưng nếu dấu hiệu"
-          },
-          {
-            "type": "paragraph",
-            "text": "lâm sàng và triệu chứng còn tồn tại, có thể lặp lại sau 3 tuần."
+            "text": "Hội chứng ấu trùng di chuyển dưới da: liều đơn thường khỏi, nhưng nếu dấu hiệu lâm sàng và triệu chứng còn tồn tại, có thể lặp lại sau 3 tuần."
           },
           {
             "type": "bullet",
-            "text": "Bệnh giun lươn: điều trị trong 2 ngày liên tiếp. Đợt điều trị 2 ngày này"
-          },
-          {
-            "type": "paragraph",
-            "text": "được lặp lại sau 2 tuần ở người suy giảm miễn dịch."
+            "text": "Bệnh giun lươn: điều trị trong 2 ngày liên tiếp. Đợt điều trị 2 ngày này được lặp lại sau 2 tuần ở người suy giảm miễn dịch."
           },
           {
             "type": "bullet",
-            "text": "Bệnh giun chỉ Onchocerca: liều đơn mỗi 6–12 tháng dùng để điều trị và"
-          },
-          {
-            "type": "paragraph",
-            "text": "trong các chương trình Cấp thuốc Hàng loạt (MDA)."
+            "text": "Bệnh giun chỉ Onchocerca: liều đơn mỗi 6–12 tháng dùng để điều trị và trong các chương trình Cấp thuốc Hàng loạt (MDA)."
           },
           {
             "type": "paragraph",
@@ -9904,35 +7636,19 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Bệnh giun chỉ Onchocerca được chẩn đoán khi tìm thấy ấu trùng ở mảnh cắt da,"
-          },
-          {
-            "type": "paragraph",
-            "text": "huyết thanh học dương tính, tăng bạch cầu ái toan và biểu hiện ở mắt ở người có tiền sử phơi nhiễm tại vùng dịch tễ. Bệnh nhân thường ngứa dữ dội, có thể kèm viêm da dạng sẩn, lichen hóa. Các biểu hiện khác gồm nốt dưới da (u giun chỉ) ở thân mình và/hoặc các chi Liều uống đơn (số viên 3 mg) 1 viên 2 viên 3 viên 4 viên 5 viên tính theo 200 µg/kg Ivermectin và biến đổi sắc tố mạn tính (tăng và giảm sắc tố dạng mảng) đặc biệt ở chi dưới. Có thể thấy thải trừ giun đũa Ascaris như một tác dụng thứ phát khi điều trị bằng ivermectin."
+            "text": "Bệnh giun chỉ Onchocerca được chẩn đoán khi tìm thấy ấu trùng ở mảnh cắt da, huyết thanh học dương tính, tăng bạch cầu ái toan và biểu hiện ở mắt ở người có tiền sử phơi nhiễm tại vùng dịch tễ. Bệnh nhân thường ngứa dữ dội, có thể kèm viêm da dạng sẩn, lichen hóa. Các biểu hiện khác gồm nốt dưới da (u giun chỉ) ở thân mình và/hoặc các chi Liều uống đơn (số viên 3 mg) 1 viên 2 viên 3 viên 4 viên 5 viên tính theo 200 µg/kg Ivermectin và biến đổi sắc tố mạn tính (tăng và giảm sắc tố dạng mảng) đặc biệt ở chi dưới. Có thể thấy thải trừ giun đũa Ascaris như một tác dụng thứ phát khi điều trị bằng ivermectin."
           },
           {
             "type": "bullet",
-            "text": "Hội chứng ấu trùng di chuyển dưới da được chẩn đoán lâm sàng theo tiền sử"
-          },
-          {
-            "type": "paragraph",
-            "text": "phơi nhiễm, ngứa khu trú dữ dội và ban đặc trưng gồm đường hầm ấu trùng hồng ban trên da thường có ‘dấu hiệu vòng lặp’ dương tính. Tăng bạch cầu ái toan và hội chứng Loeffler đã được mô tả, chẩn đoán dựa vào tổng phân tích tế bào máu (CBC) có công thức bạch cầu (WBC) và X-quang ngực."
+            "text": "Hội chứng ấu trùng di chuyển dưới da được chẩn đoán lâm sàng theo tiền sử phơi nhiễm, ngứa khu trú dữ dội và ban đặc trưng gồm đường hầm ấu trùng hồng ban trên da thường có ‘dấu hiệu vòng lặp’ dương tính. Tăng bạch cầu ái toan và hội chứng Loeffler đã được mô tả, chẩn đoán dựa vào tổng phân tích tế bào máu (CBC) có công thức bạch cầu (WBC) và X-quang ngực."
           },
           {
             "type": "bullet",
-            "text": "Bệnh giun lươn có thể được chẩn đoán tin cậy bằng xét nghiệm"
-          },
-          {
-            "type": "paragraph",
-            "text": "huyết thanh miễn dịch gắn men (ELISA) và giun trưởng thành có thể được phát hiện trong phân bằng nhiều phương pháp, dù một số phương pháp còn hạn chế khi phát hiện giai đoạn ấu trùng hoặc loài cụ thể. Bệnh nhân có thể biểu hiện ngứa toàn thân, ngứa hậu môn, mày đay và ít gặp hơn là triệu chứng ấu trùng di chuyển nhanh."
+            "text": "Bệnh giun lươn có thể được chẩn đoán tin cậy bằng xét nghiệm huyết thanh miễn dịch gắn men (ELISA) và giun trưởng thành có thể được phát hiện trong phân bằng nhiều phương pháp, dù một số phương pháp còn hạn chế khi phát hiện giai đoạn ấu trùng hoặc loài cụ thể. Bệnh nhân có thể biểu hiện ngứa toàn thân, ngứa hậu môn, mày đay và ít gặp hơn là triệu chứng ấu trùng di chuyển nhanh."
           },
           {
             "type": "bullet",
-            "text": "Ghẻ thường được chẩn đoán lâm sàng và biểu hiện ngứa dữ dội với"
-          },
-          {
-            "type": "paragraph",
-            "text": "ban sẩn có các đường hầm cái ghẻ nhỏ tiêm theo đường hoặc hình chữ S ở thượng bì, có thể quan sát dễ hơn qua soi da. Tổn thương mụn nước mủ và sẩn cục có thể chiếm ưu thế ở trẻ em. Soi kính hiển vi tìm cái ghẻ trong mẫu cạo da từ đường hầm giúp xác định chẩn đoán, nhưng tốn thời gian và không phải lúc nào cũng khả thi trong lâm sàng bận rộn. + Theo dõi"
+            "text": "Ghẻ thường được chẩn đoán lâm sàng và biểu hiện ngứa dữ dội với ban sẩn có các đường hầm cái ghẻ nhỏ tiêm theo đường hoặc hình chữ S ở thượng bì, có thể quan sát dễ hơn qua soi da. Tổn thương mụn nước mủ và sẩn cục có thể chiếm ưu thế ở trẻ em. Soi kính hiển vi tìm cái ghẻ trong mẫu cạo da từ đường hầm giúp xác định chẩn đoán, nhưng tốn thời gian và không phải lúc nào cũng khả thi trong lâm sàng bận rộn. + Theo dõi"
           },
           {
             "type": "bullet",
@@ -9944,11 +7660,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Bệnh nhân mắc bệnh giun chỉ Onchocerca thường được theo dõi mỗi 3–6 tháng để"
-          },
-          {
-            "type": "paragraph",
-            "text": "làm công thức máu, mảnh cắt da và đôi khi lặp lại huyết thanh học. + Chống chỉ định"
+            "text": "Bệnh nhân mắc bệnh giun chỉ Onchocerca thường được theo dõi mỗi 3–6 tháng để làm công thức máu, mảnh cắt da và đôi khi lặp lại huyết thanh học. + Chống chỉ định"
           },
           {
             "type": "bullet",
@@ -10004,11 +7716,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Bệnh mô liên kết (lupus ban đỏ ở da kháng trị,"
-          },
-          {
-            "type": "paragraph",
-            "text": "viêm da cơ, xơ cứng bì toàn thể và morphea) và các bệnh viêm mạch."
+            "text": "Bệnh mô liên kết (lupus ban đỏ ở da kháng trị, viêm da cơ, xơ cứng bì toàn thể và morphea) và các bệnh viêm mạch."
           },
           {
             "type": "bullet",
@@ -10024,19 +7732,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Viên nén có rãnh bẻ chứa 2,5 mg hoặc 10 mg MTX. (Lưu ý: Hàm lượng viên"
-          },
-          {
-            "type": "paragraph",
-            "text": "khác nhau có thể gây nhầm lẫn cho bệnh nhân và tăng nguy cơ quá liều ngoài ý muốn; nhiều bác sĩ da liễu chỉ kê loại viên 2,5 mg để tránh sai sót từ người bệnh.)"
+            "text": "Viên nén có rãnh bẻ chứa 2,5 mg hoặc 10 mg MTX. (Lưu ý: Hàm lượng viên khác nhau có thể gây nhầm lẫn cho bệnh nhân và tăng nguy cơ quá liều ngoài ý muốn; nhiều bác sĩ da liễu chỉ kê loại viên 2,5 mg để tránh sai sót từ người bệnh.)"
           },
           {
             "type": "bullet",
-            "text": "Chế phẩm đường tiêm (tiêm bắp, dưới da hoặc tĩnh mạch): bơm tiêm nạp sẵn chứa"
-          },
-          {
-            "type": "paragraph",
-            "text": "từ 7,5 mg đến 30 mg MTX. Thường do nhân viên y tế tiêm; tuy nhiên, nếu được hướng dẫn phù hợp, bệnh nhân có thể tự tiêm MTX dưới da. + Liều dùng và phác đồ đề xuất Nên dùng MTX liều duy nhất mỗi tuần một lần, trong hoặc sau bữa ăn, vào một ngày cố định trong tuần, kèm hướng dẫn rõ ràng bằng lời nói và văn bản cho Methotrexate bệnh nhân. Tránh phác đồ chia liều (tức 3 liều cách nhau 12 giờ) trừ khi buồn nôn là vấn đề đáng kể, vì nguy cơ bệnh nhân dùng sai liều cao hơn. Đường uống thuận tiện và được ưu tiên."
+            "text": "Chế phẩm đường tiêm (tiêm bắp, dưới da hoặc tĩnh mạch): bơm tiêm nạp sẵn chứa từ 7,5 mg đến 30 mg MTX. Thường do nhân viên y tế tiêm; tuy nhiên, nếu được hướng dẫn phù hợp, bệnh nhân có thể tự tiêm MTX dưới da. + Liều dùng và phác đồ đề xuất Nên dùng MTX liều duy nhất mỗi tuần một lần, trong hoặc sau bữa ăn, vào một ngày cố định trong tuần, kèm hướng dẫn rõ ràng bằng lời nói và văn bản cho Methotrexate bệnh nhân. Tránh phác đồ chia liều (tức 3 liều cách nhau 12 giờ) trừ khi buồn nôn là vấn đề đáng kể, vì nguy cơ bệnh nhân dùng sai liều cao hơn. Đường uống thuận tiện và được ưu tiên."
           },
           {
             "type": "paragraph",
@@ -10076,19 +7776,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Sinh thiết gan trước điều trị (xem Lưu ý đặc biệt): ở nhóm nguy cơ cao, nên"
-          },
-          {
-            "type": "paragraph",
-            "text": "sinh thiết gan trong 4–6 tháng đầu điều trị. Nguy cơ của sinh thiết gan có thể không hợp lý ở người cao tuổi, bệnh nhân vảy nến nặng mà các liệu pháp thay thế không phù hợp hoặc đã biết không hiệu quả, và những người dễ tổn thương đặc biệt nếu xảy ra biến chứng (ví dụ bệnh tim thiếu máu cục bộ nặng)."
+            "text": "Sinh thiết gan trước điều trị (xem Lưu ý đặc biệt): ở nhóm nguy cơ cao, nên sinh thiết gan trong 4–6 tháng đầu điều trị. Nguy cơ của sinh thiết gan có thể không hợp lý ở người cao tuổi, bệnh nhân vảy nến nặng mà các liệu pháp thay thế không phù hợp hoặc đã biết không hiệu quả, và những người dễ tổn thương đặc biệt nếu xảy ra biến chứng (ví dụ bệnh tim thiếu máu cục bộ nặng)."
           },
           {
             "type": "bullet",
-            "text": "Thăm dò cận lâm sàng bổ sung có thể gồm: ở bệnh nhân nam định lượng ferritin"
-          },
-          {
-            "type": "paragraph",
-            "text": "huyết thanh để loại trừ bệnh thừa sắt, và ở bệnh nhân nữ xét nghiệm tự kháng thể kháng ty thể để loại trừ xơ gan ứ mật nguyên phát. Lưu ý đặc biệt: Độc tính gan Độc tính gan, gồm xơ hóa gan và xơ gan, là biến chứng đã được ghi nhận khi điều trị MTX dài hạn. Độc tính gan do MTX hiếm khi gây suy gan nhưng là nguyên nhân quan trọng khiến phải ngưng điều trị. Cơ chế bệnh sinh của xơ hóa gan liên quan MTX chưa rõ và có thể do nhiều yếu tố. Bệnh nhân dùng MTX điều trị viêm khớp dạng thấp dường như ít nguy cơ độc tính gan hơn. Ở bệnh nhân vảy nến, liều MTX tích lũy (quá 1,5 g) và đái tháo đường típ 2, uống nhiều Methotrexate rượu bia, béo phì và nhiễm virus viêm gan B hoặc C được xem là các yếu tố nguy cơ gây độc tính gan. Tuy nhiên, chưa rõ liệu các bệnh đồng mắc này, thường gặp ở bệnh nhân vảy nến, có phải là yếu tố gây nhiễu tự thân làm tăng nguy cơ độc tính gan hay không. Cần xem chúng là ‘Thận trọng’ khi khởi trị MTX và tư vấn về các yếu tố nguy cơ có thể thay đổi trước khi bắt đầu MTX."
+            "text": "Thăm dò cận lâm sàng bổ sung có thể gồm: ở bệnh nhân nam định lượng ferritin huyết thanh để loại trừ bệnh thừa sắt, và ở bệnh nhân nữ xét nghiệm tự kháng thể kháng ty thể để loại trừ xơ gan ứ mật nguyên phát. Lưu ý đặc biệt: Độc tính gan Độc tính gan, gồm xơ hóa gan và xơ gan, là biến chứng đã được ghi nhận khi điều trị MTX dài hạn. Độc tính gan do MTX hiếm khi gây suy gan nhưng là nguyên nhân quan trọng khiến phải ngưng điều trị. Cơ chế bệnh sinh của xơ hóa gan liên quan MTX chưa rõ và có thể do nhiều yếu tố. Bệnh nhân dùng MTX điều trị viêm khớp dạng thấp dường như ít nguy cơ độc tính gan hơn. Ở bệnh nhân vảy nến, liều MTX tích lũy (quá 1,5 g) và đái tháo đường típ 2, uống nhiều Methotrexate rượu bia, béo phì và nhiễm virus viêm gan B hoặc C được xem là các yếu tố nguy cơ gây độc tính gan. Tuy nhiên, chưa rõ liệu các bệnh đồng mắc này, thường gặp ở bệnh nhân vảy nến, có phải là yếu tố gây nhiễu tự thân làm tăng nguy cơ độc tính gan hay không. Cần xem chúng là ‘Thận trọng’ khi khởi trị MTX và tư vấn về các yếu tố nguy cơ có thể thay đổi trước khi bắt đầu MTX."
           },
           {
             "type": "paragraph",
@@ -10124,11 +7816,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "X-quang ngực: hữu ích khi xuất hiện triệu chứng phổi và cũng giúp"
-          },
-          {
-            "type": "paragraph",
-            "text": "loại trừ các ổ bệnh lao cũ có thể tái hoạt động do tác dụng ức chế miễn dịch của liệu pháp MTX."
+            "text": "X-quang ngực: hữu ích khi xuất hiện triệu chứng phổi và cũng giúp loại trừ các ổ bệnh lao cũ có thể tái hoạt động do tác dụng ức chế miễn dịch của liệu pháp MTX."
           },
           {
             "type": "bullet",
@@ -10147,7 +7835,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u11_s4",
         "code": "11.4",
-        "title": "Mtxmtx Mtx (tiếp 2)",
+        "title": "Theo dõi",
         "blocks": [
           {
             "type": "paragraph",
@@ -10187,11 +7875,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Bất thường huyết học nặng – thiếu máu nặng, giảm bạch cầu hoặc"
-          },
-          {
-            "type": "paragraph",
-            "text": "giảm tiểu cầu."
+            "text": "Bất thường huyết học nặng – thiếu máu nặng, giảm bạch cầu hoặc giảm tiểu cầu."
           },
           {
             "type": "bullet",
@@ -10227,19 +7911,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Suy thận, tức GFR <50 mL/min: vì MTX thải trừ qua thận,"
-          },
-          {
-            "type": "paragraph",
-            "text": "nồng độ độc có thể tích lũy nhanh khi có suy thận, làm tăng nguy cơ ức chế tủy xương. Điều này đặc biệt dễ xảy ra ở người cao tuổi trong các đợt mất nước hoặc do dùng đồng thời với thuốc khác, ví dụ NSAID. Methotrexate MTX."
+            "text": "Suy thận, tức GFR <50 mL/min: vì MTX thải trừ qua thận, nồng độ độc có thể tích lũy nhanh khi có suy thận, làm tăng nguy cơ ức chế tủy xương. Điều này đặc biệt dễ xảy ra ở người cao tuổi trong các đợt mất nước hoặc do dùng đồng thời với thuốc khác, ví dụ NSAID. Methotrexate MTX."
           },
           {
             "type": "bullet",
-            "text": "Bệnh gan có sẵn hoặc uống rượu quá mức hiện tại có thể dẫn đến"
-          },
-          {
-            "type": "paragraph",
-            "text": "tác dụng độc gan của MTX."
+            "text": "Bệnh gan có sẵn hoặc uống rượu quá mức hiện tại có thể dẫn đến tác dụng độc gan của MTX."
           },
           {
             "type": "bullet",
@@ -10255,19 +7931,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Ciclosporin, leflunamide, azathioprine và sulfasalazine; không khuyến cáo dùng"
-          },
-          {
-            "type": "paragraph",
-            "text": "đồng thời với các thuốc độc thận, độc tủy xương hoặc độc gan."
+            "text": "Ciclosporin, leflunamide, azathioprine và sulfasalazine; không khuyến cáo dùng đồng thời với các thuốc độc thận, độc tủy xương hoặc độc gan."
           },
           {
             "type": "bullet",
-            "text": "NSAID, penicillin, colchicine và probenecid có thể làm giảm thải trừ MTX,"
-          },
-          {
-            "type": "paragraph",
-            "text": "dẫn đến tăng độc tính MTX. Khi NSAID thật sự cần thiết, chỉ định liều khởi đầu MTX thấp hơn là 2.5 mg kèm theo dõi chức năng thận sau 1 tuần và hàng tuần sau mỗi lần tăng liều hoặc thay đổi liệu pháp NSAID. Lý tưởng nhất là không dùng NSAID ngắt quãng vì khó dự đoán ảnh hưởng lên nồng độ MTX."
+            "text": "NSAID, penicillin, colchicine và probenecid có thể làm giảm thải trừ MTX, dẫn đến tăng độc tính MTX. Khi NSAID thật sự cần thiết, chỉ định liều khởi đầu MTX thấp hơn là 2.5 mg kèm theo dõi chức năng thận sau 1 tuần và hàng tuần sau mỗi lần tăng liều hoặc thay đổi liệu pháp NSAID. Lý tưởng nhất là không dùng NSAID ngắt quãng vì khó dự đoán ảnh hưởng lên nồng độ MTX."
           },
           {
             "type": "bullet",
@@ -10275,19 +7943,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Tetracycline và chloramphenicol đẩy MTX khỏi liên kết protein, làm tăng"
-          },
-          {
-            "type": "paragraph",
-            "text": "nồng độ huyết thanh, có thể dẫn đến tăng độc tính MTX."
+            "text": "Tetracycline và chloramphenicol đẩy MTX khỏi liên kết protein, làm tăng nồng độ huyết thanh, có thể dẫn đến tăng độc tính MTX."
           },
           {
             "type": "bullet",
-            "text": "Trimethoprim, sulphonamide và phenytoin là các chất đối kháng folate và"
-          },
-          {
-            "type": "paragraph",
-            "text": "có thể làm tăng độc tính MTX."
+            "text": "Trimethoprim, sulphonamide và phenytoin là các chất đối kháng folate và có thể làm tăng độc tính MTX."
           },
           {
             "type": "bullet",
@@ -10303,11 +7963,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Thiếu acid folic có thể xảy ra ở bệnh nhân dùng MTX và thường được phát hiện"
-          },
-          {
-            "type": "paragraph",
-            "text": "nhờ sự tăng thể tích trung bình hồng cầu (MCV). Tình trạng này có thể nặng"
+            "text": "Thiếu acid folic có thể xảy ra ở bệnh nhân dùng MTX và thường được phát hiện nhờ sự tăng thể tích trung bình hồng cầu (MCV). Tình trạng này có thể nặng"
           }
         ]
       }
@@ -10329,27 +7985,15 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Tiêu hóa: buồn nôn/nôn gặp ở khoảng 10% bệnh nhân, thường"
-          },
-          {
-            "type": "paragraph",
-            "text": "xảy ra sau uống 12 giờ và kéo dài tới 3 ngày sau điều trị. Các giải pháp khả dĩ (dù chưa được chứng minh) gồm giảm liều, thêm acid folic, uống MTX cùng thức ăn, dùng MTX tiêm bắp, tiêm dưới da và chia liều mỗi tuần một lần thành ba liều, uống cách nhau mỗi 12 giờ (xem Liều dùng và phác đồ gợi ý). Có thể gặp khó chịu, mệt mỏi, choáng váng và đau đầu."
+            "text": "Tiêu hóa: buồn nôn/nôn gặp ở khoảng 10% bệnh nhân, thường xảy ra sau uống 12 giờ và kéo dài tới 3 ngày sau điều trị. Các giải pháp khả dĩ (dù chưa được chứng minh) gồm giảm liều, thêm acid folic, uống MTX cùng thức ăn, dùng MTX tiêm bắp, tiêm dưới da và chia liều mỗi tuần một lần thành ba liều, uống cách nhau mỗi 12 giờ (xem Liều dùng và phác đồ gợi ý). Có thể gặp khó chịu, mệt mỏi, choáng váng và đau đầu."
           },
           {
             "type": "bullet",
-            "text": "Ức chế tủy xương có thể ảnh hưởng tới 20% bệnh nhân điều trị dài hạn"
-          },
-          {
-            "type": "paragraph",
-            "text": "bệnh vảy nến, biểu hiện bằng giảm bạch cầu, giảm tiểu cầu, thiếu máu hoặc giảm ba dòng tế bào máu. Ức chế tủy xương là nguyên nhân tử vong phổ biến nhất do MTX ở bệnh nhân vảy nến; 22 (85%) trong số 26 ca tử vong liên quan điều trị MTX cho vảy nến báo cáo tới Ủy ban An toàn Thuốc (Anh) từ năm 1969 đến 1995 có liên quan đến ức chế tủy xương. Nguy cơ tăng ở người suy thận, đặc biệt người cao tuổi, người dùng đồng thời thuốc làm giảm thải trừ MTX và người thiếu folate (xem ở trên). Phải ngừng MTX nếu xảy ra giảm bạch cầu, giảm tiểu cầu hoặc thiếu máu nặng."
+            "text": "Ức chế tủy xương có thể ảnh hưởng tới 20% bệnh nhân điều trị dài hạn bệnh vảy nến, biểu hiện bằng giảm bạch cầu, giảm tiểu cầu, thiếu máu hoặc giảm ba dòng tế bào máu. Ức chế tủy xương là nguyên nhân tử vong phổ biến nhất do MTX ở bệnh nhân vảy nến; 22 (85%) trong số 26 ca tử vong liên quan điều trị MTX cho vảy nến báo cáo tới Ủy ban An toàn Thuốc (Anh) từ năm 1969 đến 1995 có liên quan đến ức chế tủy xương. Nguy cơ tăng ở người suy thận, đặc biệt người cao tuổi, người dùng đồng thời thuốc làm giảm thải trừ MTX và người thiếu folate (xem ở trên). Phải ngừng MTX nếu xảy ra giảm bạch cầu, giảm tiểu cầu hoặc thiếu máu nặng."
           },
           {
             "type": "bullet",
-            "text": "Độc tính gan: MTX liên quan đến cả độc tính gan cấp tính và"
-          },
-          {
-            "type": "paragraph",
-            "text": "mạn tính (xem Điểm đặc biệt). Tăng cấp tính nồng độ aminotransferase huyết thanh thường xảy ra sau khi dùng thuốc 1–3 ngày. Những thay đổi này thường thoáng qua, không triệu chứng và dường như không tiên lượng được độc tính gan mạn tính về sau."
+            "text": "Độc tính gan: MTX liên quan đến cả độc tính gan cấp tính và mạn tính (xem Điểm đặc biệt). Tăng cấp tính nồng độ aminotransferase huyết thanh thường xảy ra sau khi dùng thuốc 1–3 ngày. Những thay đổi này thường thoáng qua, không triệu chứng và dường như không tiên lượng được độc tính gan mạn tính về sau."
           },
           {
             "type": "paragraph",
@@ -10361,19 +8005,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Độc tính phổi dường như phổ biến hơn ở bệnh nhân dùng MTX"
-          },
-          {
-            "type": "paragraph",
-            "text": "để điều trị bệnh lý dạng thấp và là một tác dụng có hại đặc ứng. Nếu xuất hiện triệu chứng hô hấp như ho khan kéo dài, cần ngừng MTX cho đến khi loại trừ được độc tính phổi do MTX."
+            "text": "Độc tính phổi dường như phổ biến hơn ở bệnh nhân dùng MTX để điều trị bệnh lý dạng thấp và là một tác dụng có hại đặc ứng. Nếu xuất hiện triệu chứng hô hấp như ho khan kéo dài, cần ngừng MTX cho đến khi loại trừ được độc tính phổi do MTX."
           },
           {
             "type": "bullet",
-            "text": "Khả năng gây ung thư: nguy cơ gây ung thư của MTX dường như thấp"
-          },
-          {
-            "type": "paragraph",
-            "text": "khi so với các thuốc ức chế miễn dịch khác dùng cho vảy nến như ciclosporin."
+            "text": "Khả năng gây ung thư: nguy cơ gây ung thư của MTX dường như thấp khi so với các thuốc ức chế miễn dịch khác dùng cho vảy nến như ciclosporin."
           },
           {
             "type": "bullet",
@@ -10385,11 +8021,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Bệnh xương do MTX là biến chứng ít được nhận biết của MTX liều thấp và"
-          },
-          {
-            "type": "paragraph",
-            "text": "đặc trưng bởi tam chứng đau dữ dội, loãng xương và gãy lún xương, chủ yếu ảnh hưởng đầu xa xương chày. + Sử dụng trong các tình huống đặc biệt Thai kỳ & trước khi thụ thai (Phân loại X của FDA) MTX chống chỉ định tuyệt đối trong thai kỳ vì vừa gây sảy thai vừa là chất gây quái thai."
+            "text": "Bệnh xương do MTX là biến chứng ít được nhận biết của MTX liều thấp và đặc trưng bởi tam chứng đau dữ dội, loãng xương và gãy lún xương, chủ yếu ảnh hưởng đầu xa xương chày. + Sử dụng trong các tình huống đặc biệt Thai kỳ & trước khi thụ thai (Phân loại X của FDA) MTX chống chỉ định tuyệt đối trong thai kỳ vì vừa gây sảy thai vừa là chất gây quái thai."
           },
           {
             "type": "paragraph",
@@ -10401,51 +8033,27 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Bệnh nhân phải hiểu và có khả năng tuân thủ xét nghiệm máu"
-          },
-          {
-            "type": "paragraph",
-            "text": "theo dõi định kỳ."
+            "text": "Bệnh nhân phải hiểu và có khả năng tuân thủ xét nghiệm máu theo dõi định kỳ."
           },
           {
             "type": "bullet",
-            "text": "Bệnh nhân cần đi khám cấp cứu ngay nếu xuất hiện"
-          },
-          {
-            "type": "paragraph",
-            "text": "triệu chứng nhiễm trùng nặng gồm sốt, đau họng, khó thở hoặc chảy máu, bầm tím không rõ nguyên nhân."
+            "text": "Bệnh nhân cần đi khám cấp cứu ngay nếu xuất hiện triệu chứng nhiễm trùng nặng gồm sốt, đau họng, khó thở hoặc chảy máu, bầm tím không rõ nguyên nhân."
           },
           {
             "type": "bullet",
-            "text": "Thông tin kê đơn rõ ràng là thiết yếu, đặc biệt khi acid folic"
-          },
-          {
-            "type": "paragraph",
-            "text": "được kê đồng thời với MTX, nhằm tránh nhầm lẫn giữa các thuốc này."
+            "text": "Thông tin kê đơn rõ ràng là thiết yếu, đặc biệt khi acid folic được kê đồng thời với MTX, nhằm tránh nhầm lẫn giữa các thuốc này."
           },
           {
             "type": "bullet",
-            "text": "Bệnh nhân chưa từng mắc thủy đậu nếu tiếp xúc với người bị"
-          },
-          {
-            "type": "paragraph",
-            "text": "thủy đậu hoặc zona cần xin tư vấn y tế khẩn cấp."
+            "text": "Bệnh nhân chưa từng mắc thủy đậu nếu tiếp xúc với người bị thủy đậu hoặc zona cần xin tư vấn y tế khẩn cấp."
           },
           {
             "type": "bullet",
-            "text": "Bệnh nhân cần thông báo cho bác sĩ/dược sĩ biết mình đang dùng MTX"
-          },
-          {
-            "type": "paragraph",
-            "text": "trước khi bắt đầu bất kỳ thuốc mới nào."
+            "text": "Bệnh nhân cần thông báo cho bác sĩ/dược sĩ biết mình đang dùng MTX trước khi bắt đầu bất kỳ thuốc mới nào."
           },
           {
             "type": "bullet",
-            "text": "Để giúp nâng cao an toàn khi kê đơn MTX, nên sử dụng ‘sổ điều trị MTX’"
-          },
-          {
-            "type": "paragraph",
-            "text": "cho bệnh nhân nhằm ghi lại mọi thay đổi liều và kết quả các thăm dò cận lâm sàng theo dõi. + Tài liệu đọc thêm scleroderma. Mycophenolate Mofetil Joey L. Chong & Jane Setterfield + Phân loại và cơ chế tác dụng Mycophenolate mofetil (MMF) là thuốc ức chế miễn dịch chọn lọc trên tế bào lympho. Thuốc ức chế tổng hợp purine mới thông qua chất chuyển hóa có hoạt tính là mycophenolic acid, một chất ức chế mạnh, chọn lọc và thuận nghịch inosine monophosphate dehydrogenase. Tế bào lympho phụ thuộc thiết yếu vào sự tổng hợp purine mới để tăng sinh, trong khi các loại tế bào khác có thể dùng con đường tái sử dụng. Nhờ đó, MMF ngăn chặn tăng sinh tế bào T, tế bào lympho và sự tạo kháng thể của tế bào B. Thuốc cũng có thể ức chế huy động bạch cầu đến vị trí viêm."
+            "text": "Để giúp nâng cao an toàn khi kê đơn MTX, nên sử dụng ‘sổ điều trị MTX’ cho bệnh nhân nhằm ghi lại mọi thay đổi liều và kết quả các thăm dò cận lâm sàng theo dõi. + Tài liệu đọc thêm scleroderma. Mycophenolate Mofetil Joey L. Chong & Jane Setterfield + Phân loại và cơ chế tác dụng Mycophenolate mofetil (MMF) là thuốc ức chế miễn dịch chọn lọc trên tế bào lympho. Thuốc ức chế tổng hợp purine mới thông qua chất chuyển hóa có hoạt tính là mycophenolic acid, một chất ức chế mạnh, chọn lọc và thuận nghịch inosine monophosphate dehydrogenase. Tế bào lympho phụ thuộc thiết yếu vào sự tổng hợp purine mới để tăng sinh, trong khi các loại tế bào khác có thể dùng con đường tái sử dụng. Nhờ đó, MMF ngăn chặn tăng sinh tế bào T, tế bào lympho và sự tạo kháng thể của tế bào B. Thuốc cũng có thể ức chế huy động bạch cầu đến vị trí viêm."
           },
           {
             "type": "paragraph",
@@ -10457,11 +8065,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Bệnh da bọng nước tự miễn: pemphigoid bọng nước, pemphigoid"
-          },
-          {
-            "type": "paragraph",
-            "text": "niêm mạc, dịch ly biểu bì bọng nước mắc phải, pemphigus cận ung thư, pemphigus vảy lá và pemphigus thông thường."
+            "text": "Bệnh da bọng nước tự miễn: pemphigoid bọng nước, pemphigoid niêm mạc, dịch ly biểu bì bọng nước mắc phải, pemphigus cận ung thư, pemphigus vảy lá và pemphigus thông thường."
           },
           {
             "type": "bullet",
@@ -10469,19 +8073,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Rối loạn mô liên kết: viêm da cơ, lupus ban đỏ, Mycophenolate Mofetil"
-          },
-          {
-            "type": "paragraph",
-            "text": "sarcoidosis."
+            "text": "Rối loạn mô liên kết: viêm da cơ, lupus ban đỏ, Mycophenolate Mofetil sarcoidosis."
           },
           {
             "type": "bullet",
-            "text": "Viêm mạch: viêm da mủ hoại thư, hội chứng Churg–Strauss, viêm mạch"
-          },
-          {
-            "type": "paragraph",
-            "text": "mày đay giảm bổ thể, viêm đa vi mạch, u hạt Wegener."
+            "text": "Viêm mạch: viêm da mủ hoại thư, hội chứng Churg–Strauss, viêm mạch mày đay giảm bổ thể, viêm đa vi mạch, u hạt Wegener."
           },
           {
             "type": "bullet",
@@ -10541,19 +8137,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Thử thai và biện pháp"
-          },
-          {
-            "type": "paragraph",
-            "text": "độ tuổi sinh sản."
+            "text": "Thử thai và biện pháp độ tuổi sinh sản."
           },
           {
             "type": "bullet",
-            "text": "Khám da kỹ lưỡng để loại trừ bệnh ác tính và khám lâm sàng phát hiện hạch to,"
-          },
-          {
-            "type": "paragraph",
-            "text": "u vú hoặc gan lách to."
+            "text": "Khám da kỹ lưỡng để loại trừ bệnh ác tính và khám lâm sàng phát hiện hạch to, u vú hoặc gan lách to."
           },
           {
             "type": "bullet",
@@ -10568,7 +8156,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u12_s2",
         "code": "12.2",
-        "title": "Mtxmtx Mtx (tiếp 2)",
+        "title": "Theo dõi Cần theo dõi công thức máu, ure, điện",
         "blocks": [
           {
             "type": "paragraph",
@@ -10612,19 +8200,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Thiếu hụt di truyền hiếm gặp enzyme hypoxanthine-guanine"
-          },
-          {
-            "type": "paragraph",
-            "text": "phosphoribosyl-transferase, như hội chứng Lesch–Nyhan và Kelley– Seegmiller, vì thuốc làm nặng thêm bất thường chuyển hóa acid uric nền. + Thận trọng"
+            "text": "Thiếu hụt di truyền hiếm gặp enzyme hypoxanthine-guanine phosphoribosyl-transferase, như hội chứng Lesch–Nyhan và Kelley– Seegmiller, vì thuốc làm nặng thêm bất thường chuyển hóa acid uric nền. + Thận trọng"
           },
           {
             "type": "bullet",
-            "text": "Bệnh loét dạ dày tá tràng (đang tiến triển hoặc tiền sử) và bệnh lý"
-          },
-          {
-            "type": "paragraph",
-            "text": "tiêu hóa (GI) nghiêm trọng, do nguy cơ xuất huyết, loét và thủng tiêu hóa liên quan đến điều trị MMF."
+            "text": "Bệnh loét dạ dày tá tràng (đang tiến triển hoặc tiền sử) và bệnh lý tiêu hóa (GI) nghiêm trọng, do nguy cơ xuất huyết, loét và thủng tiêu hóa liên quan đến điều trị MMF."
           },
           {
             "type": "bullet",
@@ -10636,19 +8216,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Thuốc kháng acid chứa magnesium và aluminium hydroxide: có thể làm giảm"
-          },
-          {
-            "type": "paragraph",
-            "text": "hấp thu MMF."
+            "text": "Thuốc kháng acid chứa magnesium và aluminium hydroxide: có thể làm giảm hấp thu MMF."
           },
           {
             "type": "bullet",
-            "text": "Cholestyramine và thuốc gắn acid mật: có thể làm giảm tuần hoàn"
-          },
-          {
-            "type": "paragraph",
-            "text": "gan ruột và hiệu quả của MMF."
+            "text": "Cholestyramine và thuốc gắn acid mật: có thể làm giảm tuần hoàn gan ruột và hiệu quả của MMF."
           },
           {
             "type": "bullet",
@@ -10656,19 +8228,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Kháng sinh phổ rộng như ciprofloxacin và amoxicillin phối hợp"
-          },
-          {
-            "type": "paragraph",
-            "text": "clavulanic acid: có thể làm giảm hiệu quả MMF do thay đổi hệ vi khuẩn đường ruột và giảm tái tuần hoàn thuốc gan ruột."
+            "text": "Kháng sinh phổ rộng như ciprofloxacin và amoxicillin phối hợp clavulanic acid: có thể làm giảm hiệu quả MMF do thay đổi hệ vi khuẩn đường ruột và giảm tái tuần hoàn thuốc gan ruột."
           },
           {
             "type": "bullet",
-            "text": "Azathioprine: cũng ức chế chuyển hóa purine, có nguy cơ tăng"
-          },
-          {
-            "type": "paragraph",
-            "text": "độc tính."
+            "text": "Azathioprine: cũng ức chế chuyển hóa purine, có nguy cơ tăng độc tính."
           },
           {
             "type": "bullet",
@@ -10680,19 +8244,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Hiệu quả thuốc tránh thai nội tiết có thể giảm: xem khuyến cáo cụ thể"
-          },
-          {
-            "type": "paragraph",
-            "text": "của nhà sản xuất. + Tác dụng có hại & cách xử trí MMF nhìn chung dung nạp tốt, ít tác dụng phụ độc thận, độc gan và độc thần kinh hơn các thuốc ức chế miễn dịch khác."
+            "text": "Hiệu quả thuốc tránh thai nội tiết có thể giảm: xem khuyến cáo cụ thể của nhà sản xuất. + Tác dụng có hại & cách xử trí MMF nhìn chung dung nạp tốt, ít tác dụng phụ độc thận, độc gan và độc thần kinh hơn các thuốc ức chế miễn dịch khác."
           },
           {
             "type": "bullet",
-            "text": "Tiêu hóa: tác dụng phụ thường gặp nhất là ở đường tiêu hóa và"
-          },
-          {
-            "type": "paragraph",
-            "text": "phụ thuộc liều, xảy ra ở tối đa 20% bệnh nhân dùng liều 2 g mỗi ngày. Bao gồm tiêu chảy, buồn nôn, nôn, đau bụng, đau rát hậu môn và táo bón. Các triệu chứng này thường nhẹ và hiếm khi nặng đến mức phải ngừng điều trị."
+            "text": "Tiêu hóa: tác dụng phụ thường gặp nhất là ở đường tiêu hóa và phụ thuộc liều, xảy ra ở tối đa 20% bệnh nhân dùng liều 2 g mỗi ngày. Bao gồm tiêu chảy, buồn nôn, nôn, đau bụng, đau rát hậu môn và táo bón. Các triệu chứng này thường nhẹ và hiếm khi nặng đến mức phải ngừng điều trị."
           },
           {
             "type": "paragraph",
@@ -10700,35 +8256,19 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Ức chế tủy xương: chủ yếu là thiếu máu và giảm bạch cầu trung tính,"
-          },
-          {
-            "type": "paragraph",
-            "text": "thường nhẹ, liên quan liều và hồi phục khi ngừng thuốc hoặc giảm liều. Có thể gặp bất thường hình thái bạch cầu trung tính với kiểu hình chuyển trái dù không có nhiễm trùng."
+            "text": "Ức chế tủy xương: chủ yếu là thiếu máu và giảm bạch cầu trung tính, thường nhẹ, liên quan liều và hồi phục khi ngừng thuốc hoặc giảm liều. Có thể gặp bất thường hình thái bạch cầu trung tính với kiểu hình chuyển trái dù không có nhiễm trùng."
           },
           {
             "type": "bullet",
-            "text": "Tiết niệu: gồm tiểu buốt, tiểu gấp, tiểu nhiều lần và tiểu mủ vô khuẩn,"
-          },
-          {
-            "type": "paragraph",
-            "text": "cũng như tiểu máu và nhiễm trùng đường tiết niệu."
+            "text": "Tiết niệu: gồm tiểu buốt, tiểu gấp, tiểu nhiều lần và tiểu mủ vô khuẩn, cũng như tiểu máu và nhiễm trùng đường tiết niệu."
           },
           {
             "type": "bullet",
-            "text": "Nhiễm trùng: nguy cơ nhiễm trùng thông thường và nhiễm trùng cơ hội tăng,"
-          },
-          {
-            "type": "paragraph",
-            "text": "nhất là ở liều cao. Bao gồm herpes simplex, zona thần kinh và nhiễm trùng da do tụ cầu ở bệnh nhân viêm da cơ địa, cũng như lao, nhiễm trùng do mycobacteria không điển hình và nhiễm trùng đường hô hấp dưới/viêm phổi."
+            "text": "Nhiễm trùng: nguy cơ nhiễm trùng thông thường và nhiễm trùng cơ hội tăng, nhất là ở liều cao. Bao gồm herpes simplex, zona thần kinh và nhiễm trùng da do tụ cầu ở bệnh nhân viêm da cơ địa, cũng như lao, nhiễm trùng do mycobacteria không điển hình và nhiễm trùng đường hô hấp dưới/viêm phổi."
           },
           {
             "type": "bullet",
-            "text": "Nguy cơ sinh ung thư: nghiên cứu trên động vật cho thấy tăng u lympho;"
-          },
-          {
-            "type": "paragraph",
-            "text": "việc dùng MMF ở người nhận ghép tạng liên quan đến tăng nguy cơ bệnh ác tính, nhất là u lympho, rối loạn tăng sinh lympho và ung thư da không phải u hắc tố. Nhìn chung, các nguy cơ này được cho là liên quan Mycophenolate Mofetil đến thời gian và cường độ ức chế miễn dịch hơn là tác động đặc hiệu của MMF. Tuy nhiên, MMF cũng có thể làm suy giảm sửa chữa tổn thương DNA và chết tế bào theo chương trình do UVB qua các cơ chế độc lập với ức chế miễn dịch. Có ít báo cáo bệnh ác tính ở bệnh nhân da liễu. Cũng đã ghi nhận các ca hiếm gặp u lympho TKTW nguyên phát và u lympho tế bào B TKTW liên quan virus Epstein–Barr (EBV) ở bệnh nhân không ghép tạng. + Sử dụng trong các tình huống đặc biệt Thai kỳ (FDA loại D) Cần tránh dùng MMF trong thai kỳ vì đã ghi nhận tăng tỷ lệ sảy thai tam cá nguyệt đầu và dị tật bẩm sinh gồm sứt môi, hở hàm ếch, bất thường đầu chi, tim, thực quản và thận. Nghiên cứu trên động vật cho thấy độc tính sinh sản ở mức liều tương đương và thấp hơn liều lâm sàng."
+            "text": "Nguy cơ sinh ung thư: nghiên cứu trên động vật cho thấy tăng u lympho; việc dùng MMF ở người nhận ghép tạng liên quan đến tăng nguy cơ bệnh ác tính, nhất là u lympho, rối loạn tăng sinh lympho và ung thư da không phải u hắc tố. Nhìn chung, các nguy cơ này được cho là liên quan Mycophenolate Mofetil đến thời gian và cường độ ức chế miễn dịch hơn là tác động đặc hiệu của MMF. Tuy nhiên, MMF cũng có thể làm suy giảm sửa chữa tổn thương DNA và chết tế bào theo chương trình do UVB qua các cơ chế độc lập với ức chế miễn dịch. Có ít báo cáo bệnh ác tính ở bệnh nhân da liễu. Cũng đã ghi nhận các ca hiếm gặp u lympho TKTW nguyên phát và u lympho tế bào B TKTW liên quan virus Epstein–Barr (EBV) ở bệnh nhân không ghép tạng. + Sử dụng trong các tình huống đặc biệt Thai kỳ (FDA loại D) Cần tránh dùng MMF trong thai kỳ vì đã ghi nhận tăng tỷ lệ sảy thai tam cá nguyệt đầu và dị tật bẩm sinh gồm sứt môi, hở hàm ếch, bất thường đầu chi, tim, thực quản và thận. Nghiên cứu trên động vật cho thấy độc tính sinh sản ở mức liều tương đương và thấp hơn liều lâm sàng."
           },
           {
             "type": "paragraph",
@@ -10736,11 +8276,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Cần thông báo đầy đủ cho bệnh nhân về chỉ định điều trị và việc"
-          },
-          {
-            "type": "paragraph",
-            "text": "dùng thuốc chưa được cấp phép."
+            "text": "Cần thông báo đầy đủ cho bệnh nhân về chỉ định điều trị và việc dùng thuốc chưa được cấp phép."
           },
           {
             "type": "bullet",
@@ -10756,27 +8292,15 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Cần thông báo cho bệnh nhân về nguy cơ tăng các bệnh"
-          },
-          {
-            "type": "paragraph",
-            "text": "nhiễm trùng thường gặp và bất thường, cũng như cần khám cấp cứu nếu thấy mệt kèm sốt cao."
+            "text": "Cần thông báo cho bệnh nhân về nguy cơ tăng các bệnh nhiễm trùng thường gặp và bất thường, cũng như cần khám cấp cứu nếu thấy mệt kèm sốt cao."
           },
           {
             "type": "bullet",
-            "text": "Phải trao đổi về nguy cơ tăng nhẹ ung thư da và nguy cơ tiềm ẩn"
-          },
-          {
-            "type": "paragraph",
-            "text": "mắc u lympho."
+            "text": "Phải trao đổi về nguy cơ tăng nhẹ ung thư da và nguy cơ tiềm ẩn mắc u lympho."
           },
           {
             "type": "bullet",
-            "text": "Phụ nữ trong độ tuổi sinh đẻ cần được tư vấn về nguy cơ gây quái thai"
-          },
-          {
-            "type": "paragraph",
-            "text": "trong thai kỳ và được hướng dẫn tránh thai hiệu quả trước khi bắt đầu điều trị. + Tài liệu đọc thêm Genevieve Osborne Kali iodid + Phân loại & cơ chế tác dụng Iod là khoáng chất thiết yếu trong chế độ ăn, cần cho quá trình sinh tổng hợp tri iodothyronin và thyroxin tại tuyến giáp. Thiếu iod dẫn đến ’bướu cổ địa phương’, khuyết tật trí tuệ và phát triển; có thể phòng ngừa bằng cách bổ sung thường quy iod vào muối ăn dưới dạng kali iodid (KI) hoặc kali iodat (KIO3). KI được phân lập lần đầu từ rong biển vào thế kỷ 19, sau đó được dùng để điều trị cả các rối loạn tuyến giáp lẫn nhiều bệnh lý da liễu và bệnh nhiễm trùng. Việc sử dụng thuốc sau đó giảm dần cho đến thập niên 1970, khi xuất hiện các báo cáo về lợi ích của thuốc trong điều trị bệnh da tăng bạch cầu trung tính, hồng ban nút và viêm mạch dạng nốt."
+            "text": "Phụ nữ trong độ tuổi sinh đẻ cần được tư vấn về nguy cơ gây quái thai trong thai kỳ và được hướng dẫn tránh thai hiệu quả trước khi bắt đầu điều trị. + Tài liệu đọc thêm Genevieve Osborne Kali iodid + Phân loại & cơ chế tác dụng Iod là khoáng chất thiết yếu trong chế độ ăn, cần cho quá trình sinh tổng hợp tri iodothyronin và thyroxin tại tuyến giáp. Thiếu iod dẫn đến ’bướu cổ địa phương’, khuyết tật trí tuệ và phát triển; có thể phòng ngừa bằng cách bổ sung thường quy iod vào muối ăn dưới dạng kali iodid (KI) hoặc kali iodat (KIO3). KI được phân lập lần đầu từ rong biển vào thế kỷ 19, sau đó được dùng để điều trị cả các rối loạn tuyến giáp lẫn nhiều bệnh lý da liễu và bệnh nhiễm trùng. Việc sử dụng thuốc sau đó giảm dần cho đến thập niên 1970, khi xuất hiện các báo cáo về lợi ích của thuốc trong điều trị bệnh da tăng bạch cầu trung tính, hồng ban nút và viêm mạch dạng nốt."
           },
           {
             "type": "paragraph",
@@ -10795,7 +8319,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u12_s3",
         "code": "12.3",
-        "title": "Mtxmtx Mtx (tiếp 3)",
+        "title": "Chỉ định & ứng dụng da liễu KI là thuốc ức chế",
         "blocks": [
           {
             "type": "paragraph",
@@ -10803,11 +8327,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Nhiễm nấm, cụ thể là bệnh nấm sporotrichosis ở da và da–bạch mạch"
-          },
-          {
-            "type": "paragraph",
-            "text": "và nhiễm nấm cryptococcus ở da. Đây có lẽ là ứng dụng chính của KI trên toàn cầu nhờ chi phí thấp so với thuốc kháng nấm toàn thân. Lợi ích cũng được ghi nhận ở các bệnh nấm dưới da khác như phycomycosis, bệnh nấm pythiosis ở người, Nocardia brasiliensis, nhiễm nấm cryptococcus ở da và bệnh nấm mũi–côn trùng (rhinophycomycosis)."
+            "text": "Nhiễm nấm, cụ thể là bệnh nấm sporotrichosis ở da và da–bạch mạch và nhiễm nấm cryptococcus ở da. Đây có lẽ là ứng dụng chính của KI trên toàn cầu nhờ chi phí thấp so với thuốc kháng nấm toàn thân. Lợi ích cũng được ghi nhận ở các bệnh nấm dưới da khác như phycomycosis, bệnh nấm pythiosis ở người, Nocardia brasiliensis, nhiễm nấm cryptococcus ở da và bệnh nấm mũi–côn trùng (rhinophycomycosis)."
           },
           {
             "type": "bullet",
@@ -10819,11 +8339,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Các bệnh khác: hồng ban đa dạng, hội chứng Behçet,"
-          },
-          {
-            "type": "paragraph",
-            "text": "u hạt hình nhẫn lan tỏa, u hạt Wegener. + Dạng bào chế/Quy cách"
+            "text": "Các bệnh khác: hồng ban đa dạng, hội chứng Behçet, u hạt hình nhẫn lan tỏa, u hạt Wegener. + Dạng bào chế/Quy cách"
           },
           {
             "type": "bullet",
@@ -10835,19 +8351,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Thực phẩm bổ sung chứa liều KI thấp hơn nhiều (ví dụ 150 µg) có thể"
-          },
-          {
-            "type": "paragraph",
-            "text": "mua tại các cửa hàng thực phẩm chức năng. + Liều dùng & phác đồ khuyến nghị"
+            "text": "Thực phẩm bổ sung chứa liều KI thấp hơn nhiều (ví dụ 150 µg) có thể mua tại các cửa hàng thực phẩm chức năng. + Liều dùng & phác đồ khuyến nghị"
           },
           {
             "type": "bullet",
-            "text": "Viên nén có vị đắng và nên nuốt nguyên viên với nhiều"
-          },
-          {
-            "type": "paragraph",
-            "text": "nước. Dung dịch KI có thể pha loãng với nước, nước trái cây hoặc sữa và uống bằng ống hút để hạn chế ố màu răng. Có thể chia liều hằng ngày để giảm tác dụng phụ đường tiêu hóa. Với các bệnh da viêm, liều thường dùng là 300 mg, 3 lần/ngày trong 2–4 tuần. Lui bệnh đã được ghi nhận trong vòng 2 tuần. Liều cao hơn được dùng cho nhiễm nấm: 600–2400 mg, 3 lần/ngày. Trẻ em thường dùng 1/3 đến 1/2 liều người lớn. + Thăm dò cận lâm sàng nền & lưu ý/Theo dõi Theo dõi ban đầu bao gồm:"
+            "text": "Viên nén có vị đắng và nên nuốt nguyên viên với nhiều nước. Dung dịch KI có thể pha loãng với nước, nước trái cây hoặc sữa và uống bằng ống hút để hạn chế ố màu răng. Có thể chia liều hằng ngày để giảm tác dụng phụ đường tiêu hóa. Với các bệnh da viêm, liều thường dùng là 300 mg, 3 lần/ngày trong 2–4 tuần. Lui bệnh đã được ghi nhận trong vòng 2 tuần. Liều cao hơn được dùng cho nhiễm nấm: 600–2400 mg, 3 lần/ngày. Trẻ em thường dùng 1/3 đến 1/2 liều người lớn. + Thăm dò cận lâm sàng nền & lưu ý/Theo dõi Theo dõi ban đầu bao gồm:"
           },
           {
             "type": "bullet",
@@ -10867,11 +8375,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "KI là nguồn cung cấp ion kali nên cần theo dõi kali huyết thanh nếu"
-          },
-          {
-            "type": "paragraph",
-            "text": "dùng cùng các thuốc gây tăng kali máu. Kali iodid + Chống chỉ định"
+            "text": "KI là nguồn cung cấp ion kali nên cần theo dõi kali huyết thanh nếu dùng cùng các thuốc gây tăng kali máu. Kali iodid + Chống chỉ định"
           },
           {
             "type": "bullet",
@@ -10919,11 +8423,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Cần thận trọng khi dùng KI ở bệnh nhân mắc bệnh Addison, bệnh tim,"
-          },
-          {
-            "type": "paragraph",
-            "text": "tăng trương lực cơ bẩm sinh hoặc suy thận."
+            "text": "Cần thận trọng khi dùng KI ở bệnh nhân mắc bệnh Addison, bệnh tim, tăng trương lực cơ bẩm sinh hoặc suy thận."
           },
           {
             "type": "bullet",
@@ -10931,11 +8431,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Các thuốc gây tăng kali máu, gồm spironolactone, thuốc lợi tiểu"
-          },
-          {
-            "type": "paragraph",
-            "text": "giữ kali, thuốc ức chế men chuyển angiotensin và ciclosporin."
+            "text": "Các thuốc gây tăng kali máu, gồm spironolactone, thuốc lợi tiểu giữ kali, thuốc ức chế men chuyển angiotensin và ciclosporin."
           },
           {
             "type": "bullet",
@@ -10955,47 +8451,23 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Rối loạn chức năng tuyến giáp: xảy ra do mất cơ chế tự điều hòa"
-          },
-          {
-            "type": "paragraph",
-            "text": "bình thường của tuyến giáp. Suy giáp dễ xảy ra hơn khi dùng KI kéo dài hoặc có bệnh tuyến giáp từ trước; nguyên nhân do ức chế tổng hợp hormon tuyến giáp khi thừa iod (hiệu ứng Wolff–Chaikoff), thường hồi phục được. Nhiễm độc giáp cũng có thể xảy ra khi dùng KI nếu có sẵn ổ tuyến giáp hoạt động chức năng, ví dụ bướu giáp đa nhân (hiệu ứng Jod–Basedow)."
+            "text": "Rối loạn chức năng tuyến giáp: xảy ra do mất cơ chế tự điều hòa bình thường của tuyến giáp. Suy giáp dễ xảy ra hơn khi dùng KI kéo dài hoặc có bệnh tuyến giáp từ trước; nguyên nhân do ức chế tổng hợp hormon tuyến giáp khi thừa iod (hiệu ứng Wolff–Chaikoff), thường hồi phục được. Nhiễm độc giáp cũng có thể xảy ra khi dùng KI nếu có sẵn ổ tuyến giáp hoạt động chức năng, ví dụ bướu giáp đa nhân (hiệu ứng Jod–Basedow)."
           },
           {
             "type": "bullet",
-            "text": "Chuyển hóa: tăng kali máu và nhiễm toan chuyển hóa có thể gây lú lẫn,"
-          },
-          {
-            "type": "paragraph",
-            "text": "loạn nhịp tim, yếu cơ, dị cảm. tự kháng thể tuyến giáp dương tính Cabezas C, Bustamante B, Holgado W, Begue RE. Treatment of cutaneous sporotrichosis with one daily dose of potassium iodide. Pediatr Infect Dis J 1996;15:352–4."
-          },
-          {
-            "type": "paragraph",
-            "text": "Morris Jones R. Sporotrichosis. Clin Exp Dermatol 2002;27:427–31."
+            "text": "Chuyển hóa: tăng kali máu và nhiễm toan chuyển hóa có thể gây lú lẫn, loạn nhịp tim, yếu cơ, dị cảm. tự kháng thể tuyến giáp dương tính Cabezas C, Bustamante B, Holgado W, Begue RE. Treatment of cutaneous sporotrichosis with one daily dose of potassium iodide. Pediatr Infect Dis J 1996;15:352–4."
           },
           {
             "type": "bullet",
-            "text": "Ngộ độc iod/KI thường xảy ra ở liều cao hoặc sau khi dùng kéo dài"
-          },
-          {
-            "type": "paragraph",
-            "text": "và có thể gây loét, đau rát miệng, chảy nước mắt, tăng tiết nước bọt, chảy mũi và nhìn mờ. Các tác dụng phụ này thường hết sau vài ngày ngừng KI."
+            "text": "Ngộ độc iod/KI thường xảy ra ở liều cao hoặc sau khi dùng kéo dài và có thể gây loét, đau rát miệng, chảy nước mắt, tăng tiết nước bọt, chảy mũi và nhìn mờ. Các tác dụng phụ này thường hết sau vài ngày ngừng KI."
           },
           {
             "type": "bullet",
-            "text": "Quá mẫn: phù mạch,"
-          },
-          {
-            "type": "paragraph",
-            "text": "phổi, đau đầu, sốt, đau khớp và viêm mạch."
+            "text": "Quá mẫn: phù mạch, phổi, đau đầu, sốt, đau khớp và viêm mạch."
           },
           {
             "type": "bullet",
-            "text": "Da liễu (iododerma): có thể xuất hiện phản ứng dạng mụn mủ, nang và"
-          },
-          {
-            "type": "paragraph",
-            "text": "dạng trứng cá. Các nốt và mảng loét có vẻ phổ biến hơn khi có bệnh toàn thân kèm theo."
+            "text": "Da liễu (iododerma): có thể xuất hiện phản ứng dạng mụn mủ, nang và dạng trứng cá. Các nốt và mảng loét có vẻ phổ biến hơn khi có bệnh toàn thân kèm theo."
           },
           {
             "type": "paragraph",
@@ -11035,11 +8507,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Khai thác kỹ bệnh sử lâm sàng và khám toàn diện, đặc biệt hệ tim–hô hấp"
-          },
-          {
-            "type": "paragraph",
-            "text": "gồm nhịp tim, huyết áp và độ bão hòa oxy qua mạch nảy (SpO2)."
+            "text": "Khai thác kỹ bệnh sử lâm sàng và khám toàn diện, đặc biệt hệ tim–hô hấp gồm nhịp tim, huyết áp và độ bão hòa oxy qua mạch nảy (SpO2)."
           },
           {
             "type": "bullet",
@@ -11059,7 +8527,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Chuyển chuyên khoa Tai Mũi Họng nếu nghi u máu đường thở và"
+            "text": "Chuyển chuyên khoa Tai Mũi Họng nếu nghi u máu đường thở và chuyên khoa Mắt đối với u máu quanh mắt. + Theo dõi"
           }
         ]
       },
@@ -11069,20 +8537,12 @@ window.BOOK_CHAPTERS = [
         "title": "Phaces",
         "blocks": [
           {
-            "type": "paragraph",
-            "text": "chuyên khoa Mắt đối với u máu quanh mắt. + Theo dõi"
-          },
-          {
             "type": "bullet",
             "text": "Theo dõi khi bắt đầu điều trị."
           },
           {
             "type": "bullet",
-            "text": "Nhịp tim và huyết áp mỗi 30–60 phút trong 4 giờ sau mỗi liều và"
-          },
-          {
-            "type": "paragraph",
-            "text": "trước liều kế tiếp."
+            "text": "Nhịp tim và huyết áp mỗi 30–60 phút trong 4 giờ sau mỗi liều và trước liều kế tiếp."
           },
           {
             "type": "bullet",
@@ -11094,11 +8554,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Với trẻ nặng dưới 3,5 kg hoặc có bệnh đồng mắc, có thể cần"
-          },
-          {
-            "type": "paragraph",
-            "text": "tiếp tục theo dõi trong 4 giờ hoặc lâu hơn khi bắt đầu điều trị và khi tăng gấp đôi liều."
+            "text": "Với trẻ nặng dưới 3,5 kg hoặc có bệnh đồng mắc, có thể cần tiếp tục theo dõi trong 4 giờ hoặc lâu hơn khi bắt đầu điều trị và khi tăng gấp đôi liều."
           },
           {
             "type": "paragraph",
@@ -11106,15 +8562,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Suy gan và suy thận, tăng áp lực tĩnh mạch cửa, đái tháo đường,"
-          },
-          {
-            "type": "paragraph",
-            "text": "co thắt phế quản, bệnh tim. Khuyến cáo hội chẩn thêm chuyên khoa đối với trường hợp nghi ngờ u máu đường thở (chuyên khoa Tai Mũi Họng) và đối với u máu quanh mắt cũng như hội chứng u máu dạng mảng/phân đoạn vùng đầu (PHACES) (chuyên khoa Mắt). Propranolol Leaute-Labreze C, Dumas de la Roque E, Hubiche T, et al. Propranolol for severe haemangiomas in infancy. N Engl J Med 2008;358:2649–51."
-          },
-          {
-            "type": "paragraph",
-            "text": "Arch Dis Child 2011;96:890–3."
+            "text": "Suy gan và suy thận, tăng áp lực tĩnh mạch cửa, đái tháo đường, co thắt phế quản, bệnh tim. Khuyến cáo hội chẩn thêm chuyên khoa đối với trường hợp nghi ngờ u máu đường thở (chuyên khoa Tai Mũi Họng) và đối với u máu quanh mắt cũng như hội chứng u máu dạng mảng/phân đoạn vùng đầu (PHACES) (chuyên khoa Mắt). Propranolol Leaute-Labreze C, Dumas de la Roque E, Hubiche T, et al. Propranolol for severe haemangiomas in infancy. N Engl J Med 2008;358:2649–51."
           },
           {
             "type": "paragraph",
@@ -11122,19 +8570,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Thuốc chứa lidocaine: cần thận trọng với thuốc bôi tại chỗ"
-          },
-          {
-            "type": "paragraph",
-            "text": "chứa lidocaine, bao gồm gel mọc răng (Bonjela, Dentinox và Calgel), vì dùng đồng thời propranolol làm tăng nguy cơ ngộ độc lidocaine."
+            "text": "Thuốc chứa lidocaine: cần thận trọng với thuốc bôi tại chỗ chứa lidocaine, bao gồm gel mọc răng (Bonjela, Dentinox và Calgel), vì dùng đồng thời propranolol làm tăng nguy cơ ngộ độc lidocaine."
           },
           {
             "type": "bullet",
-            "text": "Salbutamol hoặc bất kỳ thuốc chủ vận beta-2 chọn lọc nào khác: nếu cần giãn"
-          },
-          {
-            "type": "paragraph",
-            "text": "phế quản, nên dùng ipratropium bromide (Atrovent)."
+            "text": "Salbutamol hoặc bất kỳ thuốc chủ vận beta-2 chọn lọc nào khác: nếu cần giãn phế quản, nên dùng ipratropium bromide (Atrovent)."
           },
           {
             "type": "bullet",
@@ -11146,11 +8586,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Corticosteroid có thể làm tăng nguy cơ hạ đường huyết do ức chế"
-          },
-          {
-            "type": "paragraph",
-            "text": "thượng thận."
+            "text": "Corticosteroid có thể làm tăng nguy cơ hạ đường huyết do ức chế thượng thận."
           },
           {
             "type": "bullet",
@@ -11158,11 +8594,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Thường gặp: lạnh tay chân, co mạch ngoại biên, rối loạn"
-          },
-          {
-            "type": "paragraph",
-            "text": "tiêu hóa (tiêu chảy hoặc táo bón), chán ăn, kích động, rối loạn giấc ngủ, vã mồ hôi."
+            "text": "Thường gặp: lạnh tay chân, co mạch ngoại biên, rối loạn tiêu hóa (tiêu chảy hoặc táo bón), chán ăn, kích động, rối loạn giấc ngủ, vã mồ hôi."
           },
           {
             "type": "bullet",
@@ -11174,11 +8606,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Cần ngừng propranolol khi mắc bệnh gian phát kèm theo"
-          },
-          {
-            "type": "paragraph",
-            "text": "hạn chế ăn uống đường miệng và khi trẻ làm thủ thuật cần nhịn ăn, do làm tăng nguy cơ hạ đường huyết."
+            "text": "Cần ngừng propranolol khi mắc bệnh gian phát kèm theo hạn chế ăn uống đường miệng và khi trẻ làm thủ thuật cần nhịn ăn, do làm tăng nguy cơ hạ đường huyết."
           },
           {
             "type": "paragraph",
@@ -11198,43 +8626,23 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Viêm da cơ địa (chàm cơ địa); bệnh này khó điều trị hơn khi so"
-          },
-          {
-            "type": "paragraph",
-            "text": "với vảy nến và thường cần số lần điều trị nhiều hơn."
+            "text": "Viêm da cơ địa (chàm cơ địa); bệnh này khó điều trị hơn khi so với vảy nến và thường cần số lần điều trị nhiều hơn."
           },
           {
             "type": "bullet",
-            "text": "Bệnh da ánh sáng (sẩn ngứa đa dạng do ánh sáng, mày đay do nắng, viêm da ánh sáng"
-          },
-          {
-            "type": "paragraph",
-            "text": "mạn tính): cơ chế mà quang trị liệu tạo dung nạp ánh nắng có thể liên quan đến tăng sắc tố và dày lớp sừng cũng như điều hòa đáp ứng miễn dịch ở da."
+            "text": "Bệnh da ánh sáng (sẩn ngứa đa dạng do ánh sáng, mày đay do nắng, viêm da ánh sáng mạn tính): cơ chế mà quang trị liệu tạo dung nạp ánh nắng có thể liên quan đến tăng sắc tố và dày lớp sừng cũng như điều hòa đáp ứng miễn dịch ở da."
           },
           {
             "type": "bullet",
-            "text": "Các bệnh da khác: PUVA cũng được dùng với hiệu quả thay đổi trong các"
-          },
-          {
-            "type": "paragraph",
-            "text": "bệnh da như liken phẳng, u hạt hình nhẫn lan tỏa, bệnh mảnh ghép chống ký chủ mạn tính, mày đay sắc tố và sẩn ngứa cục. Psoralen + Dạng bào chế/Trình bày Hiện có hai loại psoralen đường uống:"
+            "text": "Các bệnh da khác: PUVA cũng được dùng với hiệu quả thay đổi trong các bệnh da như liken phẳng, u hạt hình nhẫn lan tỏa, bệnh mảnh ghép chống ký chủ mạn tính, mày đay sắc tố và sẩn ngứa cục. Psoralen + Dạng bào chế/Trình bày Hiện có hai loại psoralen đường uống:"
           },
           {
             "type": "bullet",
-            "text": "8-MOP (Methoxsalen) có hai dạng viên nang 10 mg"
-          },
-          {
-            "type": "paragraph",
-            "text": "khác nhau:"
+            "text": "8-MOP (Methoxsalen) có hai dạng viên nang 10 mg khác nhau:"
           },
           {
             "type": "bullet",
-            "text": "Viên nang mềm Oxsoralen-Ultra® uống 1,5–2 giờ trước khi chiếu UVA"
-          },
-          {
-            "type": "paragraph",
-            "text": "để điều trị vảy nến."
+            "text": "Viên nang mềm Oxsoralen-Ultra® uống 1,5–2 giờ trước khi chiếu UVA để điều trị vảy nến."
           }
         ]
       }
@@ -11252,11 +8660,7 @@ window.BOOK_CHAPTERS = [
         "blocks": [
           {
             "type": "bullet",
-            "text": "Viên nang cứng Puvasoralen® uống 2 giờ trước khi chiếu UVA"
-          },
-          {
-            "type": "paragraph",
-            "text": "đối với vảy nến và 2–4 giờ trước UVA trong điều trị bạch biến. Nếu buồn nôn, có thể chia liều và kéo dài tới 4 giờ trước điều trị ở cả hai bệnh."
+            "text": "Viên nang cứng Puvasoralen® uống 2 giờ trước khi chiếu UVA đối với vảy nến và 2–4 giờ trước UVA trong điều trị bạch biến. Nếu buồn nôn, có thể chia liều và kéo dài tới 4 giờ trước điều trị ở cả hai bệnh."
           },
           {
             "type": "paragraph",
@@ -11324,11 +8728,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Cần làm lại công thức máu, chức năng thận và gan sau 6–12 tháng kể từ khi bắt đầu"
-          },
-          {
-            "type": "paragraph",
-            "text": "điều trị."
+            "text": "Cần làm lại công thức máu, chức năng thận và gan sau 6–12 tháng kể từ khi bắt đầu điều trị."
           },
           {
             "type": "bullet",
@@ -11504,11 +8904,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Cần lưu ý các thuốc gây nhạy cảm ánh sáng dùng đồng thời, và nếu bắt đầu"
-          },
-          {
-            "type": "paragraph",
-            "text": "sau khi khởi trị PUVA, cần thử nghiệm MPD với liều UVA thích hợp để phòng ngừa phản ứng quang độc quá mức. Các thuốc này gồm retinoid, thuốc kháng viêm không steroid (NSAID), kháng sinh fluoroquinolon và tetracyclin, thuốc lợi tiểu thiazide, griseofulvin, phenothiazin và sulphonamid. Các tương tác khác gồm:"
+            "text": "Cần lưu ý các thuốc gây nhạy cảm ánh sáng dùng đồng thời, và nếu bắt đầu sau khi khởi trị PUVA, cần thử nghiệm MPD với liều UVA thích hợp để phòng ngừa phản ứng quang độc quá mức. Các thuốc này gồm retinoid, thuốc kháng viêm không steroid (NSAID), kháng sinh fluoroquinolon và tetracyclin, thuốc lợi tiểu thiazide, griseofulvin, phenothiazin và sulphonamid. Các tương tác khác gồm:"
           },
           {
             "type": "bullet",
@@ -11516,27 +8912,15 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Liệu pháp chống co giật có thể làm giảm nồng độ huyết thanh của psoralen"
-          },
-          {
-            "type": "paragraph",
-            "text": "đường uống do cảm ứng các men gan."
+            "text": "Liệu pháp chống co giật có thể làm giảm nồng độ huyết thanh của psoralen đường uống do cảm ứng các men gan."
           },
           {
             "type": "bullet",
-            "text": "Cytochrome 450 (CYP450) 1A2 ở gan bị ức chế bởi PUVA toàn thân và"
-          },
-          {
-            "type": "paragraph",
-            "text": "chuyển hóa của theophylline cùng các cơ chất CYP1A2 khác có thể bị ảnh hưởng (bao gồm thuốc chống trầm cảm ba vòng và propranolol). + Tác dụng có hại & xử trí Tác dụng có hại cấp tính"
+            "text": "Cytochrome 450 (CYP450) 1A2 ở gan bị ức chế bởi PUVA toàn thân và chuyển hóa của theophylline cùng các cơ chất CYP1A2 khác có thể bị ảnh hưởng (bao gồm thuốc chống trầm cảm ba vòng và propranolol). + Tác dụng có hại & xử trí Tác dụng có hại cấp tính"
           },
           {
             "type": "bullet",
-            "text": "Buồn nôn là tác dụng phụ khá thường gặp của psoralen đường uống và thường"
-          },
-          {
-            "type": "paragraph",
-            "text": "giảm khi uống psoralen cùng thức ăn. Khuyến cáo ăn nhẹ ít béo vì chế độ ăn giàu chất béo có thể làm giảm đáng kể hấp thu psoralen. Dời lịch chiếu UVA sang cuối ngày hoặc chia liều psoralen uống trong khoảng 30 phút có thể giúp ích. Buồn nôn nặng có thể điều trị bằng thuốc chống nôn kê đơn hoặc nếu khó kiểm soát, có thể giảm liều psoralen đi 10 mg và tăng liều UVA tương ứng."
+            "text": "Buồn nôn là tác dụng phụ khá thường gặp của psoralen đường uống và thường giảm khi uống psoralen cùng thức ăn. Khuyến cáo ăn nhẹ ít béo vì chế độ ăn giàu chất béo có thể làm giảm đáng kể hấp thu psoralen. Dời lịch chiếu UVA sang cuối ngày hoặc chia liều psoralen uống trong khoảng 30 phút có thể giúp ích. Buồn nôn nặng có thể điều trị bằng thuốc chống nôn kê đơn hoặc nếu khó kiểm soát, có thể giảm liều psoralen đi 10 mg và tăng liều UVA tương ứng."
           },
           {
             "type": "paragraph",
@@ -11544,19 +8928,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Hồng ban và bỏng có thể xảy ra do nhạy cảm rõ rệt với psoralen"
-          },
-          {
-            "type": "paragraph",
-            "text": "hoặc quá liều UVA. Nhận biết sớm và xử trí kịp thời bằng chất làm mềm da, corticosteroid bôi tại chỗ và NSAID đường uống có thể hữu ích. Nếu không quá nặng, sau khi hết hồng ban có thể khởi động lại PUVA ở liều UVA thấp hơn với mức tăng liều nhỏ hơn."
+            "text": "Hồng ban và bỏng có thể xảy ra do nhạy cảm rõ rệt với psoralen hoặc quá liều UVA. Nhận biết sớm và xử trí kịp thời bằng chất làm mềm da, corticosteroid bôi tại chỗ và NSAID đường uống có thể hữu ích. Nếu không quá nặng, sau khi hết hồng ban có thể khởi động lại PUVA ở liều UVA thấp hơn với mức tăng liều nhỏ hơn."
           },
           {
             "type": "bullet",
-            "text": "Ngứa có thể khu trú hoặc lan tỏa, và thường xảy ra ở bệnh nhân"
-          },
-          {
-            "type": "paragraph",
-            "text": "dùng psoralen đường uống. Hiếm khi ngứa nặng và dai dẳng, khi đó điều trị bằng steroid bôi và toàn thân, chất làm mềm da và thuốc kháng histamin thường không hiệu quả. Cơn ngứa có cảm giác châm chích và có thể kéo dài nhiều tuần đến nhiều tháng trước khi tự hết. Nếu sau đó vẫn cần PUVA, nên dùng 5-MOP đường uống. Tuy nhiên, nhìn chung nên tránh chiếu PUVA tiếp tục."
+            "text": "Ngứa có thể khu trú hoặc lan tỏa, và thường xảy ra ở bệnh nhân dùng psoralen đường uống. Hiếm khi ngứa nặng và dai dẳng, khi đó điều trị bằng steroid bôi và toàn thân, chất làm mềm da và thuốc kháng histamin thường không hiệu quả. Cơn ngứa có cảm giác châm chích và có thể kéo dài nhiều tuần đến nhiều tháng trước khi tự hết. Nếu sau đó vẫn cần PUVA, nên dùng 5-MOP đường uống. Tuy nhiên, nhìn chung nên tránh chiếu PUVA tiếp tục."
           },
           {
             "type": "bullet",
@@ -11564,27 +8940,15 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Sinh ung thư da và lão hóa da do ánh sáng là biến chứng"
-          },
-          {
-            "type": "paragraph",
-            "text": "dài hạn quan trọng nhất của PUVA. Tăng đáng kể ung thư biểu mô tế bào vảy (SCC) được ghi nhận ở bệnh nhân điều trị hơn 150 lần và cũng có sự gia tăng liên quan của ung thư biểu mô tế bào đáy. Tỷ lệ u hắc tố ác tính tăng đã được báo cáo với liều PUVA tích lũy cao, nhưng có thể có giai đoạn tiềm ẩn nhiều năm và mối liên quan vẫn cần làm rõ. Cần tránh ciclosporin ở người có tiền sử điều trị PUVA vì làm tăng nguy cơ phát triển SCC."
+            "text": "Sinh ung thư da và lão hóa da do ánh sáng là biến chứng dài hạn quan trọng nhất của PUVA. Tăng đáng kể ung thư biểu mô tế bào vảy (SCC) được ghi nhận ở bệnh nhân điều trị hơn 150 lần và cũng có sự gia tăng liên quan của ung thư biểu mô tế bào đáy. Tỷ lệ u hắc tố ác tính tăng đã được báo cáo với liều PUVA tích lũy cao, nhưng có thể có giai đoạn tiềm ẩn nhiều năm và mối liên quan vẫn cần làm rõ. Cần tránh ciclosporin ở người có tiền sử điều trị PUVA vì làm tăng nguy cơ phát triển SCC."
           },
           {
             "type": "bullet",
-            "text": "Đốm sắc tố do PUVA (dát tăng sắc tố hình sao) có thể phát triển ở"
-          },
-          {
-            "type": "paragraph",
-            "text": "người da sáng màu, đặc biệt sau số lần điều trị PUVA tích lũy cao. Các biến đổi ở da khác liên quan đến phơi nhiễm cao bao gồm loạn sắc tố da."
+            "text": "Đốm sắc tố do PUVA (dát tăng sắc tố hình sao) có thể phát triển ở người da sáng màu, đặc biệt sau số lần điều trị PUVA tích lũy cao. Các biến đổi ở da khác liên quan đến phơi nhiễm cao bao gồm loạn sắc tố da."
           },
           {
             "type": "bullet",
-            "text": "Đục thủy tinh thể: gây đục thủy tinh thể là nguy cơ trên lý thuyết nhưng hầu như"
-          },
-          {
-            "type": "paragraph",
-            "text": "không gặp trên thực tế. Đeo kính bảo hộ chống UVA trong buồng chiếu UVA và đeo kính chống tia UV vào ngày điều trị giúp phòng ngừa tác dụng phụ tiềm ẩn này, vốn hết sau 24 giờ. Không cần đeo kính bảo vệ sau PUVA ngâm tắm. + Sử dụng trong các tình huống đặc biệt Thai kỳ (FDA loại C) Các nghiên cứu nhỏ không cho thấy tỷ lệ dị tật bẩm sinh cao hơn, dù có sự gia tăng trẻ nhẹ cân sinh ra từ phụ nữ dùng PUVA trong thai kỳ. Cho con bú Có nguy cơ nhỏ psoralen bài tiết qua sữa mẹ, kéo theo khả năng nhẹ gây nhạy cảm ánh sáng ở trẻ nhũ nhi. Do đó, chống chỉ định PUVA dưới mọi hình thức khi đang cho con bú. miễn dịch Không nên dùng psoralen đường uống thường quy ở trẻ dưới 12 tuổi do nguy cơ sinh ung thư lâu dài. Có thể điều trị trong các trường hợp đặc biệt với sự thận trọng cao. + Thông tin thiết yếu cho bệnh nhân Trước khi bắt đầu PUVA, khuyến cáo lấy chấp thuận bằng văn bản của bệnh nhân. Việc này bổ sung cho giải thích kỹ bằng lời nói và giúp ghi nhận rằng bệnh nhân đã được thông báo về các nguy cơ tiềm ẩn của điều trị."
+            "text": "Đục thủy tinh thể: gây đục thủy tinh thể là nguy cơ trên lý thuyết nhưng hầu như không gặp trên thực tế. Đeo kính bảo hộ chống UVA trong buồng chiếu UVA và đeo kính chống tia UV vào ngày điều trị giúp phòng ngừa tác dụng phụ tiềm ẩn này, vốn hết sau 24 giờ. Không cần đeo kính bảo vệ sau PUVA ngâm tắm. + Sử dụng trong các tình huống đặc biệt Thai kỳ (FDA loại C) Các nghiên cứu nhỏ không cho thấy tỷ lệ dị tật bẩm sinh cao hơn, dù có sự gia tăng trẻ nhẹ cân sinh ra từ phụ nữ dùng PUVA trong thai kỳ. Cho con bú Có nguy cơ nhỏ psoralen bài tiết qua sữa mẹ, kéo theo khả năng nhẹ gây nhạy cảm ánh sáng ở trẻ nhũ nhi. Do đó, chống chỉ định PUVA dưới mọi hình thức khi đang cho con bú. miễn dịch Không nên dùng psoralen đường uống thường quy ở trẻ dưới 12 tuổi do nguy cơ sinh ung thư lâu dài. Có thể điều trị trong các trường hợp đặc biệt với sự thận trọng cao. + Thông tin thiết yếu cho bệnh nhân Trước khi bắt đầu PUVA, khuyến cáo lấy chấp thuận bằng văn bản của bệnh nhân. Việc này bổ sung cho giải thích kỹ bằng lời nói và giúp ghi nhận rằng bệnh nhân đã được thông báo về các nguy cơ tiềm ẩn của điều trị."
           },
           {
             "type": "paragraph",
@@ -11599,7 +8963,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u13_s2",
         "code": "13.2",
-        "title": "Phaces (tiếp 2)",
+        "title": "Chỉ định & ứng dụng da liễu Rituximab đã được",
         "blocks": [
           {
             "type": "paragraph",
@@ -11611,11 +8975,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Bệnh ác tính huyết học tế bào B: u lympho không Hodgkin CD20 dương tính"
-          },
-          {
-            "type": "paragraph",
-            "text": "dương tính CD20 (NHL), bạch cầu mạn dòng lympho."
+            "text": "Bệnh ác tính huyết học tế bào B: u lympho không Hodgkin CD20 dương tính dương tính CD20 (NHL), bạch cầu mạn dòng lympho."
           },
           {
             "type": "bullet",
@@ -11655,19 +9015,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Truyền 375 mg/m2 mỗi tuần trong 4–8 tuần liên tiếp, đơn trị"
-          },
-          {
-            "type": "paragraph",
-            "text": "hoặc phối hợp với hóa trị (phác đồ NHL)."
+            "text": "Truyền 375 mg/m2 mỗi tuần trong 4–8 tuần liên tiếp, đơn trị hoặc phối hợp với hóa trị (phác đồ NHL)."
           },
           {
             "type": "bullet",
-            "text": "Truyền 2 lần, mỗi lần 1000 mg, cách nhau 2 tuần (phác đồ"
-          },
-          {
-            "type": "paragraph",
-            "text": "viêm khớp dạng thấp)."
+            "text": "Truyền 2 lần, mỗi lần 1000 mg, cách nhau 2 tuần (phác đồ viêm khớp dạng thấp)."
           },
           {
             "type": "paragraph",
@@ -11783,43 +9135,23 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Suy tim nặng (Hội Tim mạch New York độ IV) hoặc bệnh tim nặng không"
-          },
-          {
-            "type": "paragraph",
-            "text": "kiểm soát."
+            "text": "Suy tim nặng (Hội Tim mạch New York độ IV) hoặc bệnh tim nặng không kiểm soát."
           },
           {
             "type": "bullet",
-            "text": "Bệnh nhân có huyết thanh học viêm gan B dương tính nhưng bệnh không hoạt động nên"
-          },
-          {
-            "type": "paragraph",
-            "text": "được chuyển đến bác sĩ chuyên khoa gan đánh giá trước khi bắt đầu rituximab, để tư vấn xử trí và theo dõi tiếp theo. + Tương tác thuốc quan trọng Dữ liệu về tương tác thuốc với rituximab còn hạn chế. Rituximab ít có khả năng ảnh hưởng đến dược động học của các thuốc dùng phối hợp."
+            "text": "Bệnh nhân có huyết thanh học viêm gan B dương tính nhưng bệnh không hoạt động nên được chuyển đến bác sĩ chuyên khoa gan đánh giá trước khi bắt đầu rituximab, để tư vấn xử trí và theo dõi tiếp theo. + Tương tác thuốc quan trọng Dữ liệu về tương tác thuốc với rituximab còn hạn chế. Rituximab ít có khả năng ảnh hưởng đến dược động học của các thuốc dùng phối hợp."
           },
           {
             "type": "bullet",
-            "text": "Dùng đồng thời các thuốc ức chế miễn dịch hoặc điều hòa miễn dịch khác"
-          },
-          {
-            "type": "paragraph",
-            "text": "có thể làm tăng mức độ ức chế miễn dịch và tăng nguy cơ nhiễm trùng nặng."
+            "text": "Dùng đồng thời các thuốc ức chế miễn dịch hoặc điều hòa miễn dịch khác có thể làm tăng mức độ ức chế miễn dịch và tăng nguy cơ nhiễm trùng nặng."
           },
           {
             "type": "bullet",
-            "text": "Bệnh nhân có thể tiêm vắc-xin không sống trong quá trình điều trị bằng"
-          },
-          {
-            "type": "paragraph",
-            "text": "rituximab. Tuy nhiên, đáp ứng vắc-xin có thể bị giảm. + Tác dụng có hại & xử trí Rituximab nhìn chung được dung nạp tốt. Rituximab"
+            "text": "Bệnh nhân có thể tiêm vắc-xin không sống trong quá trình điều trị bằng rituximab. Tuy nhiên, đáp ứng vắc-xin có thể bị giảm. + Tác dụng có hại & xử trí Rituximab nhìn chung được dung nạp tốt. Rituximab"
           },
           {
             "type": "bullet",
-            "text": "Phản ứng truyền dịch thường nhẹ đến trung bình và xảy ra trong vòng 30–120"
-          },
-          {
-            "type": "paragraph",
-            "text": "phút truyền. Biểu hiện gồm sốt, ớn lạnh, đau đầu, mệt mỏi, hạ huyết áp, buồn nôn, chóng mặt, ho, ngứa và mày đay. Đa số phản ứng xảy ra trong lần truyền rituximab đầu tiên và ít gặp hơn ở các lần truyền sau. Triệu chứng hồi phục khi ngừng truyền và thường phòng ngừa được bằng tiền mê với kháng histamin, corticosteroid và paracetamol. Khi xảy ra phản ứng truyền dịch, cần ngừng điều trị. Nếu triệu chứng hết, có thể truyền lại với tốc độ giảm (một nửa tốc độ truyền). Các phản ứng truyền dịch nặng hơn (đôi khi tử vong) hiếm gặp với hội chứng suy hô hấp cấp, nhồi máu cơ tim, rung thất, sốc tim và/hoặc phản vệ."
+            "text": "Phản ứng truyền dịch thường nhẹ đến trung bình và xảy ra trong vòng 30–120 phút truyền. Biểu hiện gồm sốt, ớn lạnh, đau đầu, mệt mỏi, hạ huyết áp, buồn nôn, chóng mặt, ho, ngứa và mày đay. Đa số phản ứng xảy ra trong lần truyền rituximab đầu tiên và ít gặp hơn ở các lần truyền sau. Triệu chứng hồi phục khi ngừng truyền và thường phòng ngừa được bằng tiền mê với kháng histamin, corticosteroid và paracetamol. Khi xảy ra phản ứng truyền dịch, cần ngừng điều trị. Nếu triệu chứng hết, có thể truyền lại với tốc độ giảm (một nửa tốc độ truyền). Các phản ứng truyền dịch nặng hơn (đôi khi tử vong) hiếm gặp với hội chứng suy hô hấp cấp, nhồi máu cơ tim, rung thất, sốc tim và/hoặc phản vệ."
           },
           {
             "type": "paragraph",
@@ -11827,19 +9159,15 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Nhiễm trùng có thể xảy ra do tác dụng ức chế miễn dịch. Thường gặp nhất là"
+            "text": "Nhiễm trùng có thể xảy ra do tác dụng ức chế miễn dịch. Thường gặp nhất là nhiễm trùng đường hô hấp, nhiễm trùng tiết niệu và viêm mũi họng. Nhiễm trùng nặng và tử vong đã được ghi nhận ở bệnh nhân điều trị bệnh da bọng nước tự miễn bằng rituximab. Ở các chỉ định khác, nhiễm trùng cơ hội, nhiễm khuẩn và nhiễm virus nặng như viêm phổi, viêm thận bể thận, nhiễm trùng da, nhiễm khuẩn huyết và nhiễm virus varicella zoster toàn thân đã gây tử vong."
           }
         ]
       },
       {
         "id": "u13_s3",
         "code": "13.3",
-        "title": "Phaces (tiếp 3)",
+        "title": "Sử dụng trong các tình huống đặc biệt Thai kỳ",
         "blocks": [
-          {
-            "type": "paragraph",
-            "text": "nhiễm trùng đường hô hấp, nhiễm trùng tiết niệu và viêm mũi họng. Nhiễm trùng nặng và tử vong đã được ghi nhận ở bệnh nhân điều trị bệnh da bọng nước tự miễn bằng rituximab. Ở các chỉ định khác, nhiễm trùng cơ hội, nhiễm khuẩn và nhiễm virus nặng như viêm phổi, viêm thận bể thận, nhiễm trùng da, nhiễm khuẩn huyết và nhiễm virus varicella zoster toàn thân đã gây tử vong."
-          },
           {
             "type": "paragraph",
             "text": "Tái hoạt viêm gan B có thể xảy ra (xem phần Thận trọng), dẫn đến viêm gan tối cấp."
@@ -11850,35 +9178,19 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Bệnh não chất trắng đa ổ tiến triển do tái hoạt"
-          },
-          {
-            "type": "paragraph",
-            "text": "virus JC tiềm ẩn đã được ghi nhận ở ít nhất 50 bệnh nhân điều trị bằng rituximab cho rối loạn tăng sinh lympho, viêm khớp dạng thấp hoặc lupus ban đỏ hệ thống. Đa số ca được chẩn đoán trong vòng 12 tháng điều trị. Lú lẫn, mất định hướng, yếu vận động, nhìn đôi, thay đổi giọng nói, khó nuốt và thất điều cần nghi ngờ bệnh não chất trắng đa ổ tiến triển. Khuyến cáo ngừng rituximab và đánh giá thần kinh khẩn cấp."
+            "text": "Bệnh não chất trắng đa ổ tiến triển do tái hoạt virus JC tiềm ẩn đã được ghi nhận ở ít nhất 50 bệnh nhân điều trị bằng rituximab cho rối loạn tăng sinh lympho, viêm khớp dạng thấp hoặc lupus ban đỏ hệ thống. Đa số ca được chẩn đoán trong vòng 12 tháng điều trị. Lú lẫn, mất định hướng, yếu vận động, nhìn đôi, thay đổi giọng nói, khó nuốt và thất điều cần nghi ngờ bệnh não chất trắng đa ổ tiến triển. Khuyến cáo ngừng rituximab và đánh giá thần kinh khẩn cấp."
           },
           {
             "type": "bullet",
-            "text": "Giảm gammaglobulin máu đã được ghi nhận ở một số ít trường hợp trẻ em"
-          },
-          {
-            "type": "paragraph",
-            "text": "điều trị bằng rituximab cho pemphigus thông thường và pemphigoid bọng nước cũng như ở người lớn. Giảm gammaglobulin máu có thể liên quan đến nhiễm trùng nặng ở bệnh nhân điều trị bằng rituximab."
+            "text": "Giảm gammaglobulin máu đã được ghi nhận ở một số ít trường hợp trẻ em điều trị bằng rituximab cho pemphigus thông thường và pemphigoid bọng nước cũng như ở người lớn. Giảm gammaglobulin máu có thể liên quan đến nhiễm trùng nặng ở bệnh nhân điều trị bằng rituximab."
           },
           {
             "type": "bullet",
-            "text": "Giảm bạch cầu, giảm bạch cầu trung tính và giảm tiểu cầu đã được ghi nhận ở"
-          },
-          {
-            "type": "paragraph",
-            "text": "khoảng 10% bệnh nhân. Cần theo dõi công thức máu sát hơn trong các trường hợp này. Giảm bạch cầu trung tính muộn có thể xảy ra đến 6 tháng sau điều trị. Cơ chế của các phản ứng này chưa rõ."
+            "text": "Giảm bạch cầu, giảm bạch cầu trung tính và giảm tiểu cầu đã được ghi nhận ở khoảng 10% bệnh nhân. Cần theo dõi công thức máu sát hơn trong các trường hợp này. Giảm bạch cầu trung tính muộn có thể xảy ra đến 6 tháng sau điều trị. Cơ chế của các phản ứng này chưa rõ."
           },
           {
             "type": "bullet",
-            "text": "Các tác dụng có hại trên tim như đau thắt ngực, loạn nhịp, suy tim và nhồi máu"
-          },
-          {
-            "type": "paragraph",
-            "text": "cơ tim đã được ghi nhận, nên cần theo dõi sát ở bệnh nhân có tiền sử bệnh tim."
+            "text": "Các tác dụng có hại trên tim như đau thắt ngực, loạn nhịp, suy tim và nhồi máu cơ tim đã được ghi nhận, nên cần theo dõi sát ở bệnh nhân có tiền sử bệnh tim."
           },
           {
             "type": "bullet",
@@ -11902,19 +9214,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Nên dặn bệnh nhân đi khám ngay lập tức nếu xuất hiện"
-          },
-          {
-            "type": "paragraph",
-            "text": "dấu hiệu hoặc triệu chứng nhiễm trùng."
+            "text": "Nên dặn bệnh nhân đi khám ngay lập tức nếu xuất hiện dấu hiệu hoặc triệu chứng nhiễm trùng."
           },
           {
             "type": "bullet",
-            "text": "Cần thông báo cho bệnh nhân về nguy cơ tiềm ẩn của bệnh não chất trắng đa ổ"
-          },
-          {
-            "type": "paragraph",
-            "text": "tiến triển, dù mức độ nguy cơ chưa rõ ở bệnh nhân bệnh da bọng nước tự miễn. + Tài liệu đọc thêm Rituximab Hertl M, Zillikens D, Borradori L, et al. Recommendations for the use of rituximab (anti-CD20 antibody) in the treatment of autoimmune bullous skin Joly P, Mouquet H, Roujeau JC, et al. A single cycle of rituximab for the Schmidt E, Bröcker EB, Goebeler M. Rituximab in treatment-resistant 56–64."
+            "text": "Cần thông báo cho bệnh nhân về nguy cơ tiềm ẩn của bệnh não chất trắng đa ổ tiến triển, dù mức độ nguy cơ chưa rõ ở bệnh nhân bệnh da bọng nước tự miễn. + Tài liệu đọc thêm Rituximab Hertl M, Zillikens D, Borradori L, et al. Recommendations for the use of rituximab (anti-CD20 antibody) in the treatment of autoimmune bullous skin Joly P, Mouquet H, Roujeau JC, et al. A single cycle of rituximab for the Schmidt E, Bröcker EB, Goebeler M. Rituximab in treatment-resistant 56–64."
           },
           {
             "type": "paragraph",
@@ -11962,11 +9266,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "SMP hiện có dạng viên nén 500 mg của HAUPT Pharma. Thuốc được sản xuất"
-          },
-          {
-            "type": "paragraph",
-            "text": "tại Đức dưới dạng chưa cấp phép và do IDIS nhập khẩu."
+            "text": "SMP hiện có dạng viên nén 500 mg của HAUPT Pharma. Thuốc được sản xuất tại Đức dưới dạng chưa cấp phép và do IDIS nhập khẩu."
           },
           {
             "type": "paragraph",
@@ -12014,11 +9314,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Nồng độ glucose-6phosphate dehydrogenase (G6PD) ở bệnh nhân thuộc nhóm"
-          },
-          {
-            "type": "paragraph",
-            "text": "sắc tộc có nguy cơ thiếu hụt (xem Dapsone)."
+            "text": "Nồng độ glucose-6phosphate dehydrogenase (G6PD) ở bệnh nhân thuộc nhóm sắc tộc có nguy cơ thiếu hụt (xem Dapsone)."
           },
           {
             "type": "bullet",
@@ -12033,7 +9329,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u13_s4",
         "code": "13.4",
-        "title": "Phaces (tiếp 4)",
+        "title": "Chống chỉ định",
         "blocks": [
           {
             "type": "paragraph",
@@ -12041,11 +9337,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Urê, điện giải và chức năng gan: nếu không có hướng dẫn riêng, lịch theo dõi"
-          },
-          {
-            "type": "paragraph",
-            "text": "tương tự là hợp lý, tức mỗi tháng trong 3 tháng đầu, sau đó mỗi 3–6 tháng. 500 mg cách ngày"
+            "text": "Urê, điện giải và chức năng gan: nếu không có hướng dẫn riêng, lịch theo dõi tương tự là hợp lý, tức mỗi tháng trong 3 tháng đầu, sau đó mỗi 3–6 tháng. 500 mg cách ngày"
           },
           {
             "type": "bullet",
@@ -12125,11 +9417,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Thuốc kháng viêm không steroid (NSAIDs): sulfonamide có thể bị"
-          },
-          {
-            "type": "paragraph",
-            "text": "đẩy khỏi vị trí gắn kết bởi các thuốc có tính acid mạnh như NSAIDs, làm tăng nguy cơ độc tính."
+            "text": "Thuốc kháng viêm không steroid (NSAIDs): sulfonamide có thể bị đẩy khỏi vị trí gắn kết bởi các thuốc có tính acid mạnh như NSAIDs, làm tăng nguy cơ độc tính."
           },
           {
             "type": "bullet",
@@ -12145,43 +9433,23 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Huyết học: tác dụng có hại gồm loạn tạo máu (giảm bạch cầu,"
-          },
-          {
-            "type": "paragraph",
-            "text": "mất bạch cầu hạt và thiếu máu bất sản), methemoglobin huyết và sulfhemoglobin huyết. Thường phòng ngừa được bằng theo dõi sát công thức máu và ngừng thuốc sớm. Tan máu đặc biệt ảnh hưởng đến người thiếu G6PD, nhưng có thể xảy ra ở mức G6PD bình thường. Hồng cầu to cũng có thể gặp dù không thiếu folate."
+            "text": "Huyết học: tác dụng có hại gồm loạn tạo máu (giảm bạch cầu, mất bạch cầu hạt và thiếu máu bất sản), methemoglobin huyết và sulfhemoglobin huyết. Thường phòng ngừa được bằng theo dõi sát công thức máu và ngừng thuốc sớm. Tan máu đặc biệt ảnh hưởng đến người thiếu G6PD, nhưng có thể xảy ra ở mức G6PD bình thường. Hồng cầu to cũng có thể gặp dù không thiếu folate."
           },
           {
             "type": "bullet",
-            "text": "Da liễu: phản ứng quá mẫn tức thì/mày đay"
-          },
-          {
-            "type": "paragraph",
-            "text": "và phản ứng quá mẫn muộn có thể xảy ra. Nhóm sau gồm các phản ứng có hại của thuốc nặng trên da (hội chứng Stevens–Johnson/hoại tử thượng bì nhiễm độc và viêm mạch quá mẫn). Xuất hiện bất kỳ biểu hiện nào trong số này cần ngừng thuốc ngay. Tác dụng có hại nhẹ hơn gồm ngoại ban không biến chứng và hồng ban nhiễm sắc cố định do thuốc. Có thể cân nhắc giải mẫn cảm trong tình huống đặc biệt ở bệnh nhân phát ban nhẹ hơn. Biện pháp này đã được báo cáo thành công ở bệnh nhân bệnh xơ nang và virus suy giảm miễn dịch ở người (HIV) cần điều trị bằng sulfonamide kháng khuẩn. Tăng nhạy cảm ánh sáng đã được báo cáo với nhiều sulfonamide, nhưng hiếm khi là vấn đề lâm sàng với SP và SMP."
+            "text": "Da liễu: phản ứng quá mẫn tức thì/mày đay và phản ứng quá mẫn muộn có thể xảy ra. Nhóm sau gồm các phản ứng có hại của thuốc nặng trên da (hội chứng Stevens–Johnson/hoại tử thượng bì nhiễm độc và viêm mạch quá mẫn). Xuất hiện bất kỳ biểu hiện nào trong số này cần ngừng thuốc ngay. Tác dụng có hại nhẹ hơn gồm ngoại ban không biến chứng và hồng ban nhiễm sắc cố định do thuốc. Có thể cân nhắc giải mẫn cảm trong tình huống đặc biệt ở bệnh nhân phát ban nhẹ hơn. Biện pháp này đã được báo cáo thành công ở bệnh nhân bệnh xơ nang và virus suy giảm miễn dịch ở người (HIV) cần điều trị bằng sulfonamide kháng khuẩn. Tăng nhạy cảm ánh sáng đã được báo cáo với nhiều sulfonamide, nhưng hiếm khi là vấn đề lâm sàng với SP và SMP."
           },
           {
             "type": "bullet",
-            "text": "Tiêu hóa: buồn nôn và nôn, viêm miệng (SP >SMP) và đau"
-          },
-          {
-            "type": "paragraph",
-            "text": "bụng thường nhẹ và có thể cải thiện khi giảm liều. Buồn nôn và nôn thường giảm dần khi tiếp tục điều trị, nên có thể chưa cần đổi liều thuốc ngay. Dạng bào chế bao tan trong ruột có thể hữu ích nếu có sẵn."
+            "text": "Tiêu hóa: buồn nôn và nôn, viêm miệng (SP >SMP) và đau bụng thường nhẹ và có thể cải thiện khi giảm liều. Buồn nôn và nôn thường giảm dần khi tiếp tục điều trị, nên có thể chưa cần đổi liều thuốc ngay. Dạng bào chế bao tan trong ruột có thể hữu ích nếu có sẵn."
           },
           {
             "type": "bullet",
-            "text": "Độc tính gan: dao động từ bất thường nhẹ xét nghiệm chức năng gan đến"
-          },
-          {
-            "type": "paragraph",
-            "text": "viêm gan quá mẫn kèm vàng da, sốt và phát ban. Bất thường thường xuất hiện trong tháng đầu điều trị, nhưng phản ứng muộn hơn cũng đã được mô tả nên việc theo dõi liên tục rất quan trọng. Viêm tụy cũng đã được báo cáo như một phản ứng dị ứng đặc ứng với SP."
+            "text": "Độc tính gan: dao động từ bất thường nhẹ xét nghiệm chức năng gan đến viêm gan quá mẫn kèm vàng da, sốt và phát ban. Bất thường thường xuất hiện trong tháng đầu điều trị, nhưng phản ứng muộn hơn cũng đã được mô tả nên việc theo dõi liên tục rất quan trọng. Viêm tụy cũng đã được báo cáo như một phản ứng dị ứng đặc ứng với SP."
           },
           {
             "type": "bullet",
-            "text": "Thận và tiết niệu: tinh thể niệu và sỏi thận thường gặp hơn với"
-          },
-          {
-            "type": "paragraph",
-            "text": "các sulfonamide thải trừ nhanh (SP >SMP) và liên quan đến giảm độ tan của thuốc trong pH acid đường tiết niệu. Có thể không triệu chứng hoặc gây cơn đau quặn thận, tiểu máu, suy thận mạn hoặc thậm chí suy thận cấp. Khuyến cáo uống 2.5–3.5 L dịch mỗi ngày để duy trì lượng nước tiểu cao. Các biện pháp khác giúp giảm kết tủa tinh thể gồm kiềm hóa nước tiểu và dùng phối hợp ba sulfonamide. Viêm thận và albumin niệu cũng hiếm khi được báo cáo."
+            "text": "Thận và tiết niệu: tinh thể niệu và sỏi thận thường gặp hơn với các sulfonamide thải trừ nhanh (SP >SMP) và liên quan đến giảm độ tan của thuốc trong pH acid đường tiết niệu. Có thể không triệu chứng hoặc gây cơn đau quặn thận, tiểu máu, suy thận mạn hoặc thậm chí suy thận cấp. Khuyến cáo uống 2.5–3.5 L dịch mỗi ngày để duy trì lượng nước tiểu cao. Các biện pháp khác giúp giảm kết tủa tinh thể gồm kiềm hóa nước tiểu và dùng phối hợp ba sulfonamide. Viêm thận và albumin niệu cũng hiếm khi được báo cáo."
           },
           {
             "type": "bullet",
@@ -12189,11 +9457,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Thần kinh: sốt, đau đầu, chóng mặt và buồn ngủ có thể đáp ứng khi"
-          },
-          {
-            "type": "paragraph",
-            "text": "giảm liều. Dị cảm và bệnh lý thần kinh vận động hiếm khi được báo cáo."
+            "text": "Thần kinh: sốt, đau đầu, chóng mặt và buồn ngủ có thể đáp ứng khi giảm liều. Dị cảm và bệnh lý thần kinh vận động hiếm khi được báo cáo."
           },
           {
             "type": "bullet",
@@ -12209,11 +9473,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Viêm cơ tim quá mẫn là một trong những tác dụng có hại nặng nhất, và"
-          },
-          {
-            "type": "paragraph",
-            "text": "biểu hiện bằng suy tim. + Sử dụng trong các tình huống đặc biệt Thai kỳ và trước khi thụ thai (Phân loại C của FDA) SP đã được chứng minh gây thiểu tinh và vô sinh ở nam giới. Sulfonamide có thể qua nhau thai và chống chỉ định tương đối trong thai kỳ, đặc biệt trong ba tháng cuối do nguy cơ gây độc cho trẻ sơ sinh. Cho con bú SMP chống chỉ định. Việc dùng SP còn tranh cãi: thuốc bài tiết vào sữa mẹ ở nồng độ bằng 30–60% nồng độ trong huyết thanh mẹ. Trẻ thiếu G6PD có thể bị thiếu máu tan máu. Vàng nhân não có thể xảy ra trên lý thuyết nhưng theo nhà sản xuất, cho con bú không gây nguy cơ đáng kể cho trẻ sơ sinh đủ tháng khỏe mạnh. Tuy nhiên, nên tránh dùng ở trẻ sinh non, bị stress hoặc đang bệnh. miễn dịch Cả hai thuốc đều đã được dùng an toàn ở một số ít trẻ em, đặc biệt trong bệnh bọng nước mạn tính ở trẻ em (bệnh IgA tiêm theo đường ở trẻ em) (Bảng 2)."
+            "text": "Viêm cơ tim quá mẫn là một trong những tác dụng có hại nặng nhất, và biểu hiện bằng suy tim. + Sử dụng trong các tình huống đặc biệt Thai kỳ và trước khi thụ thai (Phân loại C của FDA) SP đã được chứng minh gây thiểu tinh và vô sinh ở nam giới. Sulfonamide có thể qua nhau thai và chống chỉ định tương đối trong thai kỳ, đặc biệt trong ba tháng cuối do nguy cơ gây độc cho trẻ sơ sinh. Cho con bú SMP chống chỉ định. Việc dùng SP còn tranh cãi: thuốc bài tiết vào sữa mẹ ở nồng độ bằng 30–60% nồng độ trong huyết thanh mẹ. Trẻ thiếu G6PD có thể bị thiếu máu tan máu. Vàng nhân não có thể xảy ra trên lý thuyết nhưng theo nhà sản xuất, cho con bú không gây nguy cơ đáng kể cho trẻ sơ sinh đủ tháng khỏe mạnh. Tuy nhiên, nên tránh dùng ở trẻ sinh non, bị stress hoặc đang bệnh. miễn dịch Cả hai thuốc đều đã được dùng an toàn ở một số ít trẻ em, đặc biệt trong bệnh bọng nước mạn tính ở trẻ em (bệnh IgA tiêm theo đường ở trẻ em) (Bảng 2)."
           },
           {
             "type": "paragraph",
@@ -12247,11 +9507,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Cần khuyên bệnh nhân uống nhiều nước trong quá trình điều trị"
-          },
-          {
-            "type": "paragraph",
-            "text": "để giảm nguy cơ tinh thể niệu."
+            "text": "Cần khuyên bệnh nhân uống nhiều nước trong quá trình điều trị để giảm nguy cơ tinh thể niệu."
           },
           {
             "type": "bullet",
@@ -12263,11 +9519,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Do nguy cơ nhạy cảm ánh sáng, bệnh nhân dùng thuốc sulfonamide"
-          },
-          {
-            "type": "paragraph",
-            "text": "cần được khuyên tránh tiếp xúc ánh nắng quá mức."
+            "text": "Do nguy cơ nhạy cảm ánh sáng, bệnh nhân dùng thuốc sulfonamide cần được khuyên tránh tiếp xúc ánh nắng quá mức."
           },
           {
             "type": "paragraph",
@@ -12367,11 +9619,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Sàng lọc đông máu (INR, thời gian thromboplastin một phần hoạt hóa [APTT] và"
-          },
-          {
-            "type": "paragraph",
-            "text": "fibrinogen dẫn xuất)."
+            "text": "Sàng lọc đông máu (INR, thời gian thromboplastin một phần hoạt hóa [APTT] và fibrinogen dẫn xuất)."
           },
           {
             "type": "bullet",
@@ -12383,11 +9631,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Biện pháp tránh thai và chương trình phòng ngừa thai kỳ (gồm xét nghiệm"
-          },
-          {
-            "type": "paragraph",
-            "text": "thai) (Bảng 1)."
+            "text": "Biện pháp tránh thai và chương trình phòng ngừa thai kỳ (gồm xét nghiệm thai) (Bảng 1)."
           },
           {
             "type": "bullet",
@@ -12442,11 +9686,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Công thức máu, urê, điện giải đồ, creatinin và chức năng gan mỗi tháng trong 3"
-          },
-          {
-            "type": "paragraph",
-            "text": "tháng đầu, sau đó mỗi 3 tháng."
+            "text": "Công thức máu, urê, điện giải đồ, creatinin và chức năng gan mỗi tháng trong 3 tháng đầu, sau đó mỗi 3 tháng."
           },
           {
             "type": "bullet",
@@ -12486,11 +9726,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Bệnh nhân có các yếu tố nguy cơ nhồi máu cơ tim (MI), nhịp tim chậm,"
-          },
-          {
-            "type": "paragraph",
-            "text": "blốc nhĩ thất (AV) hoặc suy tim."
+            "text": "Bệnh nhân có các yếu tố nguy cơ nhồi máu cơ tim (MI), nhịp tim chậm, blốc nhĩ thất (AV) hoặc suy tim."
           },
           {
             "type": "bullet",
@@ -12498,19 +9734,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Tiền sử hoặc các yếu tố nguy cơ thuyên tắc huyết khối, gồm hút thuốc, tăng"
-          },
-          {
-            "type": "paragraph",
-            "text": "huyết áp và tăng lipid máu."
+            "text": "Tiền sử hoặc các yếu tố nguy cơ thuyên tắc huyết khối, gồm hút thuốc, tăng huyết áp và tăng lipid máu."
           },
           {
             "type": "bullet",
-            "text": "Người cao tuổi nhạy cảm hơn với các tác dụng có hại của thalidomide, nên"
-          },
-          {
-            "type": "paragraph",
-            "text": "cần cân nhắc dùng liều thấp hơn."
+            "text": "Người cao tuổi nhạy cảm hơn với các tác dụng có hại của thalidomide, nên cần cân nhắc dùng liều thấp hơn."
           },
           {
             "type": "bullet",
@@ -12526,19 +9754,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Thuốc chẹn beta hoặc thuốc kháng cholinesterase (ví dụ: neostigmine), do"
-          },
-          {
-            "type": "paragraph",
-            "text": "tăng nguy cơ nhịp tim chậm."
+            "text": "Thuốc chẹn beta hoặc thuốc kháng cholinesterase (ví dụ: neostigmine), do tăng nguy cơ nhịp tim chậm."
           },
           {
             "type": "bullet",
-            "text": "Thuốc an thần như giải lo âu, thuốc ngủ, chống loạn thần, kháng histamine,"
-          },
-          {
-            "type": "paragraph",
-            "text": "dẫn xuất opiate, barbiturate và rượu, do tác dụng an thần của thalidomide."
+            "text": "Thuốc an thần như giải lo âu, thuốc ngủ, chống loạn thần, kháng histamine, dẫn xuất opiate, barbiturate và rượu, do tác dụng an thần của thalidomide."
           },
           {
             "type": "bullet",
@@ -12546,19 +9766,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Thuốc tránh thai đường uống và liệu pháp thay thế hormone, do làm tăng"
-          },
-          {
-            "type": "paragraph",
-            "text": "nguy cơ bệnh lý thuyên tắc huyết khối tĩnh mạch."
+            "text": "Thuốc tránh thai đường uống và liệu pháp thay thế hormone, do làm tăng nguy cơ bệnh lý thuyên tắc huyết khối tĩnh mạch."
           },
           {
             "type": "bullet",
-            "text": "Thuốc kích thích tạo hồng cầu, do tăng nguy cơ phản ứng"
-          },
-          {
-            "type": "paragraph",
-            "text": "thuyên tắc huyết khối."
+            "text": "Thuốc kích thích tạo hồng cầu, do tăng nguy cơ phản ứng thuyên tắc huyết khối."
           },
           {
             "type": "bullet",
@@ -12566,35 +9778,19 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Gây quái thai: nguy cơ thai chết lưu hoặc dị tật bẩm sinh nặng,"
-          },
-          {
-            "type": "paragraph",
-            "text": "đặc biệt là dị tật chi hải cẩu, là cực kỳ cao. Tuyệt đối không dùng thalidomide ở bất kỳ thời điểm nào trong thai kỳ."
+            "text": "Gây quái thai: nguy cơ thai chết lưu hoặc dị tật bẩm sinh nặng, đặc biệt là dị tật chi hải cẩu, là cực kỳ cao. Tuyệt đối không dùng thalidomide ở bất kỳ thời điểm nào trong thai kỳ."
           },
           {
             "type": "bullet",
-            "text": "Biến cố thuyên tắc huyết khối tĩnh mạch và động mạch: tăng nguy cơ thuyên tắc"
-          },
-          {
-            "type": "paragraph",
-            "text": "huyết khối tĩnh mạch (như huyết khối tĩnh mạch sâu và thuyên tắc phổi) và thuyên tắc huyết khối động mạch (nhồi máu cơ tim và biến cố mạch máu não) đã được ghi nhận ở bệnh nhân điều trị bằng thalidomide, đặc biệt trong 5 tháng đầu điều trị. Mặc dù phần lớn dữ liệu liên quan đến việc sử dụng ở bệnh nhân mắc bệnh ác tính (đa u tủy xương), vẫn có những ca đơn lẻ được báo cáo ở nhóm không mắc ung thư. Cần dặn bệnh nhân đi khám cấp cứu ngay nếu xuất hiện khó thở hoặc đau/sưng chi."
+            "text": "Biến cố thuyên tắc huyết khối tĩnh mạch và động mạch: tăng nguy cơ thuyên tắc huyết khối tĩnh mạch (như huyết khối tĩnh mạch sâu và thuyên tắc phổi) và thuyên tắc huyết khối động mạch (nhồi máu cơ tim và biến cố mạch máu não) đã được ghi nhận ở bệnh nhân điều trị bằng thalidomide, đặc biệt trong 5 tháng đầu điều trị. Mặc dù phần lớn dữ liệu liên quan đến việc sử dụng ở bệnh nhân mắc bệnh ác tính (đa u tủy xương), vẫn có những ca đơn lẻ được báo cáo ở nhóm không mắc ung thư. Cần dặn bệnh nhân đi khám cấp cứu ngay nếu xuất hiện khó thở hoặc đau/sưng chi."
           },
           {
             "type": "bullet",
-            "text": "Tim mạch: nhịp tim chậm và block nhĩthất do thuốc, có thể biểu hiện bằng"
-          },
-          {
-            "type": "paragraph",
-            "text": "hạ huyết áp tư thế, ngất và các dấu hiệu suy tim. Cần theo dõi huyết áp và mạch thường xuyên."
+            "text": "Tim mạch: nhịp tim chậm và block nhĩthất do thuốc, có thể biểu hiện bằng hạ huyết áp tư thế, ngất và các dấu hiệu suy tim. Cần theo dõi huyết áp và mạch thường xuyên."
           },
           {
             "type": "bullet",
-            "text": "Thần kinh: bệnh lý thần kinh ngoại biên là tác dụng rất thường gặp, có thể nặng"
-          },
-          {
-            "type": "paragraph",
-            "text": "vì có thể không hồi phục. Thường xảy ra sau khi dùng kéo dài và nguy cơ dường như liên quan đến liều tích lũy và thời gian điều trị. Tuy nhiên, cũng có báo cáo sau khi dùng tương đối ngắn ngày, và triệu chứng có thể xuất hiện một thời gian sau khi đã ngừng thuốc. Biểu hiện điển hình là dị cảm đau đối xứng ở đầu chi. Nguy cơ có thể thay đổi tùy bệnh và cao hơn ở sẩn ngứa cục và bệnh Behçet. Nguy cơ cũng có thể cao hơn ở nữ giới và người cao tuổi."
+            "text": "Thần kinh: bệnh lý thần kinh ngoại biên là tác dụng rất thường gặp, có thể nặng vì có thể không hồi phục. Thường xảy ra sau khi dùng kéo dài và nguy cơ dường như liên quan đến liều tích lũy và thời gian điều trị. Tuy nhiên, cũng có báo cáo sau khi dùng tương đối ngắn ngày, và triệu chứng có thể xuất hiện một thời gian sau khi đã ngừng thuốc. Biểu hiện điển hình là dị cảm đau đối xứng ở đầu chi. Nguy cơ có thể thay đổi tùy bệnh và cao hơn ở sẩn ngứa cục và bệnh Behçet. Nguy cơ cũng có thể cao hơn ở nữ giới và người cao tuổi."
           },
           {
             "type": "paragraph",
@@ -12602,35 +9798,19 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "An thần: ngủ gà/buồn ngủ là tác dụng dự kiến trước, vì vậy nên uống thuốc"
-          },
-          {
-            "type": "paragraph",
-            "text": "trước khi đi ngủ. Cần tư vấn cho bệnh nhân về khả năng suy giảm năng lực tâm thần hoặc thể chất khi thực hiện các công việc nguy hiểm như lái xe hoặc vận hành máy móc."
+            "text": "An thần: ngủ gà/buồn ngủ là tác dụng dự kiến trước, vì vậy nên uống thuốc trước khi đi ngủ. Cần tư vấn cho bệnh nhân về khả năng suy giảm năng lực tâm thần hoặc thể chất khi thực hiện các công việc nguy hiểm như lái xe hoặc vận hành máy móc."
           },
           {
             "type": "bullet",
-            "text": "Huyết học: giảm bạch cầu trung tính, giảm lympho bào, giảm tiểu cầu và thiếu"
-          },
-          {
-            "type": "paragraph",
-            "text": "máu có thể xảy ra. Nếu bạch cầu (WBC) <3.5 × 109/L, bạch cầu trung tính <2.0 × 109/L, lympho bào <0.5 0 × 109/L, tiểu cầu <150 × 109/L, cần tạm ngừng thuốc cho đến khi hội chẩn bác sĩ huyết học."
+            "text": "Huyết học: giảm bạch cầu trung tính, giảm lympho bào, giảm tiểu cầu và thiếu máu có thể xảy ra. Nếu bạch cầu (WBC) <3.5 × 109/L, bạch cầu trung tính <2.0 × 109/L, lympho bào <0.5 0 × 109/L, tiểu cầu <150 × 109/L, cần tạm ngừng thuốc cho đến khi hội chẩn bác sĩ huyết học."
           },
           {
             "type": "bullet",
-            "text": "Viêm gan: bằng chứng hóa sinh của tổn thương tế bào gan, ứ mật và hỗn hợp"
-          },
-          {
-            "type": "paragraph",
-            "text": "có thể xảy ra, thường trong 2 tháng đầu điều trị. Hầu hết các phản ứng hồi phục khi giảm liều hoặc ngừng thuốc. Thalidomide Chỉ định theo dõi sát hơn ở bệnh nhân có bệnh gan từ trước hoặc dùng đồng thời thuốc gây độc gan."
+            "text": "Viêm gan: bằng chứng hóa sinh của tổn thương tế bào gan, ứ mật và hỗn hợp có thể xảy ra, thường trong 2 tháng đầu điều trị. Hầu hết các phản ứng hồi phục khi giảm liều hoặc ngừng thuốc. Thalidomide Chỉ định theo dõi sát hơn ở bệnh nhân có bệnh gan từ trước hoặc dùng đồng thời thuốc gây độc gan."
           },
           {
             "type": "bullet",
-            "text": "Da: các tác dụng có hại nặng gồm phù mạch, hội chứng Stevens–Johnson"
-          },
-          {
-            "type": "paragraph",
-            "text": "và hoại tử thượng bì nhiễm độc. Chỉ định ngừng thuốc ngay lập tức."
+            "text": "Da: các tác dụng có hại nặng gồm phù mạch, hội chứng Stevens–Johnson và hoại tử thượng bì nhiễm độc. Chỉ định ngừng thuốc ngay lập tức."
           },
           {
             "type": "bullet",
@@ -12638,67 +9818,35 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Nội tiết: hiếm gặp bất thường tuyến giáp. Các tác dụng phụ thường gặp"
-          },
-          {
-            "type": "paragraph",
-            "text": "của thalidomide (nhịp tim chậm, phù, tăng cân) có thể không phân biệt được với triệu chứng suy giáp, nên khuyến cáo theo dõi hóa sinh. + Sử dụng trong các tình huống đặc biệt Thai kỳ & trước khi thụ thai (Phân loại X của FDA)"
+            "text": "Nội tiết: hiếm gặp bất thường tuyến giáp. Các tác dụng phụ thường gặp của thalidomide (nhịp tim chậm, phù, tăng cân) có thể không phân biệt được với triệu chứng suy giáp, nên khuyến cáo theo dõi hóa sinh. + Sử dụng trong các tình huống đặc biệt Thai kỳ & trước khi thụ thai (Phân loại X của FDA)"
           },
           {
             "type": "bullet",
-            "text": "Thalidomide chống chỉ định tuyệt đối do nguy cơ cao"
-          },
-          {
-            "type": "paragraph",
-            "text": "gây quái thai."
+            "text": "Thalidomide chống chỉ định tuyệt đối do nguy cơ cao gây quái thai."
           },
           {
             "type": "bullet",
-            "text": "Thalidomide bài tiết qua tinh dịch; nam giới được khuyên không nên có con"
-          },
-          {
-            "type": "paragraph",
-            "text": "trong khi điều trị hoặc trong 1 tháng sau liều cuối. Cho con bú Tính an toàn của thalidomide khi cho con bú chưa được xác lập. Người mẹ đang dùng thalidomide không nên cho con bú. miễn dịch Thalidomide đã được sử dụng thành công ở trẻ em, đặc biệt trong sẩn ngứa do ánh sáng. Chỉ nên cân nhắc khi thật sự cần thiết về mặt lâm sàng và sau khi các phương pháp điều trị thay thế đã thất bại. + Thông tin thiết yếu cho bệnh nhân"
+            "text": "Thalidomide bài tiết qua tinh dịch; nam giới được khuyên không nên có con trong khi điều trị hoặc trong 1 tháng sau liều cuối. Cho con bú Tính an toàn của thalidomide khi cho con bú chưa được xác lập. Người mẹ đang dùng thalidomide không nên cho con bú. miễn dịch Thalidomide đã được sử dụng thành công ở trẻ em, đặc biệt trong sẩn ngứa do ánh sáng. Chỉ nên cân nhắc khi thật sự cần thiết về mặt lâm sàng và sau khi các phương pháp điều trị thay thế đã thất bại. + Thông tin thiết yếu cho bệnh nhân"
           },
           {
             "type": "bullet",
-            "text": "Cần thông báo cho bệnh nhân lý do điều trị và thuốc có đang được dùng"
-          },
-          {
-            "type": "paragraph",
-            "text": "theo chỉ định đã được cấp phép hay không."
+            "text": "Cần thông báo cho bệnh nhân lý do điều trị và thuốc có đang được dùng theo chỉ định đã được cấp phép hay không."
           },
           {
             "type": "bullet",
-            "text": "Cần giải thích rằng thuốc khởi phát tác dụng chậm và hiệu quả có thể"
-          },
-          {
-            "type": "paragraph",
-            "text": "chỉ xuất hiện sau 2–3 tháng điều trị."
+            "text": "Cần giải thích rằng thuốc khởi phát tác dụng chậm và hiệu quả có thể chỉ xuất hiện sau 2–3 tháng điều trị."
           },
           {
             "type": "bullet",
-            "text": "Mọi bệnh nhân phải nhận thức rõ nguy cơ gây quái thai cực kỳ cao khi"
-          },
-          {
-            "type": "paragraph",
-            "text": "dùng thalidomide trong thai kỳ hoặc quanh thời điểm thụ thai ở cả nam và nữ."
+            "text": "Mọi bệnh nhân phải nhận thức rõ nguy cơ gây quái thai cực kỳ cao khi dùng thalidomide trong thai kỳ hoặc quanh thời điểm thụ thai ở cả nam và nữ."
           },
           {
             "type": "bullet",
-            "text": "Bệnh nhân phải hiểu rõ sự cần thiết của việc theo dõi định kỳ nhằm"
-          },
-          {
-            "type": "paragraph",
-            "text": "giảm thiểu nguy cơ tác dụng có hại và có khả năng tuân thủ việc này."
+            "text": "Bệnh nhân phải hiểu rõ sự cần thiết của việc theo dõi định kỳ nhằm giảm thiểu nguy cơ tác dụng có hại và có khả năng tuân thủ việc này."
           },
           {
             "type": "bullet",
-            "text": "Cần tư vấn cho bệnh nhân rằng họ có nguy cơ cao hơn gặp biến cố thuyên tắc"
-          },
-          {
-            "type": "paragraph",
-            "text": "huyết khối và cần đi khám cấp cứu ngay nếu xuất hiện các triệu chứng và dấu hiệu sau: đau bắp chân, đau ngực, khó thở, ho ra máu."
+            "text": "Cần tư vấn cho bệnh nhân rằng họ có nguy cơ cao hơn gặp biến cố thuyên tắc huyết khối và cần đi khám cấp cứu ngay nếu xuất hiện các triệu chứng và dấu hiệu sau: đau bắp chân, đau ngực, khó thở, ho ra máu."
           },
           {
             "type": "bullet",
@@ -12709,7 +9857,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u14_s3",
         "code": "14.3",
-        "title": "Bệnh Nhân Nam (tiếp 2)",
+        "title": "Tài liệu đọc thêm Leena Chularojanamontri & Ch",
         "blocks": [
           {
             "type": "paragraph",
@@ -12717,11 +9865,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Phải giải thích rằng không được chia sẻ thuốc cho bất kỳ ai và"
-          },
-          {
-            "type": "paragraph",
-            "text": "bệnh nhân không được hiến máu/tinh dịch."
+            "text": "Phải giải thích rằng không được chia sẻ thuốc cho bất kỳ ai và bệnh nhân không được hiến máu/tinh dịch."
           },
           {
             "type": "paragraph",
@@ -12769,11 +9913,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Có bằng chứng không đáp ứng/không phù hợp với các liệu pháp"
-          },
-          {
-            "type": "paragraph",
-            "text": "toàn thân thông thường khác."
+            "text": "Có bằng chứng không đáp ứng/không phù hợp với các liệu pháp toàn thân thông thường khác."
           },
           {
             "type": "bullet",
@@ -12793,11 +9933,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "PASI 50: giảm ≥50% so với PASI ban đầu hoặc % diện tích"
-          },
-          {
-            "type": "paragraph",
-            "text": "bề mặt cơ thể khi không áp dụng PASI, và giảm ít nhất 5 điểm DLQI."
+            "text": "PASI 50: giảm ≥50% so với PASI ban đầu hoặc % diện tích bề mặt cơ thể khi không áp dụng PASI, và giảm ít nhất 5 điểm DLQI."
           },
           {
             "type": "paragraph",
@@ -12809,19 +9945,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Adalimumab cho viêm cột sống dính khớp, bệnh Crohn và viêm khớp"
-          },
-          {
-            "type": "paragraph",
-            "text": "dạng thấp."
+            "text": "Adalimumab cho viêm cột sống dính khớp, bệnh Crohn và viêm khớp dạng thấp."
           },
           {
             "type": "bullet",
-            "text": "Infliximab cho viêm cột sống dính khớp, bệnh Crohn, viêm khớp dạng thấp"
-          },
-          {
-            "type": "paragraph",
-            "text": "và viêm loét đại tràng."
+            "text": "Infliximab cho viêm cột sống dính khớp, bệnh Crohn, viêm khớp dạng thấp và viêm loét đại tràng."
           },
           {
             "type": "bullet",
@@ -12857,34 +9985,22 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Adalimumab: dung dịch 40 mg vô khuẩn, không chất bảo quản, dùng một lần"
-          },
-          {
-            "type": "paragraph",
-            "text": "trong bút tiêm tự động nạp sẵn hoặc bơm tiêm thủy tinh nạp sẵn để tiêm dưới da."
+            "text": "Adalimumab: dung dịch 40 mg vô khuẩn, không chất bảo quản, dùng một lần trong bút tiêm tự động nạp sẵn hoặc bơm tiêm thủy tinh nạp sẵn để tiêm dưới da."
           },
           {
             "type": "bullet",
-            "text": "Infliximab: bột đông khô trong lọ 100 mg để hoàn nguyên với"
+            "text": "Infliximab: bột đông khô trong lọ 100 mg để hoàn nguyên với nước vô khuẩn để truyền tĩnh mạch trong 2 giờ; thuốc phải được truyền trong vòng 3 giờ sau hoàn nguyên hoặc trong vòng 24 giờ nếu bảo quản lạnh."
           }
         ]
       },
       {
         "id": "u14_s4",
         "code": "14.4",
-        "title": "Bệnh Nhân Nam (tiếp 3)",
+        "title": "Liều dùng & phác đồ gợi ý",
         "blocks": [
           {
-            "type": "paragraph",
-            "text": "nước vô khuẩn để truyền tĩnh mạch trong 2 giờ; thuốc phải được truyền trong vòng 3 giờ sau hoàn nguyên hoặc trong vòng 24 giờ nếu bảo quản lạnh."
-          },
-          {
             "type": "bullet",
-            "text": "Etanercept: bột đông khô không chất bảo quản trong lọ 10 mg và 25 mg"
-          },
-          {
-            "type": "paragraph",
-            "text": "để hoàn nguyên với 1 mL nước vô khuẩn tiêm dưới da, bơm tiêm nạp sẵn 25 mg hoặc 50 mg etanercept và bút tiêm tự động nạp sẵn 50 mg."
+            "text": "Etanercept: bột đông khô không chất bảo quản trong lọ 10 mg và 25 mg để hoàn nguyên với 1 mL nước vô khuẩn tiêm dưới da, bơm tiêm nạp sẵn 25 mg hoặc 50 mg etanercept và bút tiêm tự động nạp sẵn 50 mg."
           },
           {
             "type": "bullet",
@@ -12940,11 +10056,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Mọi bệnh nhân cần được đánh giá lao; gồm khai thác kỹ"
-          },
-          {
-            "type": "paragraph",
-            "text": "tiền sử bệnh lao và khả năng phơi nhiễm với người đang nhiễm lao hoạt động."
+            "text": "Mọi bệnh nhân cần được đánh giá lao; gồm khai thác kỹ tiền sử bệnh lao và khả năng phơi nhiễm với người đang nhiễm lao hoạt động."
           },
           {
             "type": "paragraph",
@@ -12976,11 +10088,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Suy tim NYHA độ I hoặc II có phân suất tống máu < 50% qua"
-          },
-          {
-            "type": "paragraph",
-            "text": "siêu âm tim."
+            "text": "Suy tim NYHA độ I hoặc II có phân suất tống máu < 50% qua siêu âm tim."
           },
           {
             "type": "bullet",
@@ -13004,11 +10112,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Psoralen kết hợp tia cực tím A (PUVA) >200 lần (nhất là nếu dùng tiếp"
-          },
-          {
-            "type": "paragraph",
-            "text": "ciclosporin [cyclosporine])."
+            "text": "Psoralen kết hợp tia cực tím A (PUVA) >200 lần (nhất là nếu dùng tiếp ciclosporin [cyclosporine])."
           },
           {
             "type": "bullet",
@@ -13052,35 +10156,19 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Tăng ức chế miễn dịch dễ xảy ra hơn khi phối hợp thuốc đối kháng TNF với các thuốc ức"
-          },
-          {
-            "type": "paragraph",
-            "text": "chế miễn dịch khác như ciclosporin. + Tác dụng có hại & xử trí"
+            "text": "Tăng ức chế miễn dịch dễ xảy ra hơn khi phối hợp thuốc đối kháng TNF với các thuốc ức chế miễn dịch khác như ciclosporin. + Tác dụng có hại & xử trí"
           },
           {
             "type": "bullet",
-            "text": "Adalimumab. Tác dụng phụ thường gặp nhất được báo cáo là phản ứng tại"
-          },
-          {
-            "type": "paragraph",
-            "text": "chỗ tiêm, nhiễm virus, nấm Candida và nhiễm trùng do vi khuẩn, choáng váng, đau đầu, chóng mặt xoay, rối loạn tiêu hóa, đau cơ xương, phát ban, suy nhược và mệt mỏi. Phản ứng tại chỗ tiêm (hồng ban, ngứa, đau, sưng và xuất huyết) xảy ra ở 15% bệnh nhân nhưng thường không dẫn đến ngừng điều trị."
+            "text": "Adalimumab. Tác dụng phụ thường gặp nhất được báo cáo là phản ứng tại chỗ tiêm, nhiễm virus, nấm Candida và nhiễm trùng do vi khuẩn, choáng váng, đau đầu, chóng mặt xoay, rối loạn tiêu hóa, đau cơ xương, phát ban, suy nhược và mệt mỏi. Phản ứng tại chỗ tiêm (hồng ban, ngứa, đau, sưng và xuất huyết) xảy ra ở 15% bệnh nhân nhưng thường không dẫn đến ngừng điều trị."
           },
           {
             "type": "bullet",
-            "text": "Etanercept. Tác dụng phụ thường gặp nhất là phản ứng tại chỗ tiêm, phản ứng"
-          },
-          {
-            "type": "paragraph",
-            "text": "dị ứng, đau đầu và nhiễm trùng đường hô hấp trên. Phản ứng tại chỗ tiêm thường gặp nhưng thường giảm dần khi tiếp tục điều trị và không liên quan đến sự hình thành kháng thể."
+            "text": "Etanercept. Tác dụng phụ thường gặp nhất là phản ứng tại chỗ tiêm, phản ứng dị ứng, đau đầu và nhiễm trùng đường hô hấp trên. Phản ứng tại chỗ tiêm thường gặp nhưng thường giảm dần khi tiếp tục điều trị và không liên quan đến sự hình thành kháng thể."
           },
           {
             "type": "bullet",
-            "text": "Infliximab. Phản ứng tiêm truyền được định nghĩa là các biến cố bất lợi xảy ra"
-          },
-          {
-            "type": "paragraph",
-            "text": "trong khi truyền hoặc trong vòng 1 giờ sau khi truyền xong. Các phản ứng này gồm triệu chứng nhẹ đến vừa như đỏ bừng mặt, ngứa, ớn lạnh, đau đầu và mày đay. Phản ứng nhẹ đến vừa xảy ra ở 3–22% bệnh nhân vảy nến. Phản ứng tiêm truyền nặng gồm phản ứng phản vệ và phản ứng giống bệnh huyết thanh hiếm gặp. Nếu xảy ra phản ứng tiêm truyền nhẹ đến vừa, thường có thể tiếp tục điều trị bằng cách giảm tốc độ truyền hoặc tạm ngừng truyền. Dự phòng trước truyền bằng thuốc kháng histamin đường uống, Thuốc đối kháng yếu tố hoại tử u paracetamol (acetaminophen) và/hoặc glucocorticosteroid nên được cân nhắc cho các lần truyền tương lai. Phản ứng tiêm truyền nghiêm trọng dường như xảy ra thường xuyên hơn khi điều trị ngắt quãng so với liên tục. Tác dụng phụ thường gặp nhất là nhiễm trùng đường hô hấp trên, đau đầu, tăng men gan và nhiễm trùng. Tăng men gan thường thoáng qua và không triệu chứng. Đa số trường hợp có thể tiếp tục điều trị kèm theo dõi sát. Có thể áp dụng hướng dẫn sau đối với tình trạng tăng aminotransferase:"
+            "text": "Infliximab. Phản ứng tiêm truyền được định nghĩa là các biến cố bất lợi xảy ra trong khi truyền hoặc trong vòng 1 giờ sau khi truyền xong. Các phản ứng này gồm triệu chứng nhẹ đến vừa như đỏ bừng mặt, ngứa, ớn lạnh, đau đầu và mày đay. Phản ứng nhẹ đến vừa xảy ra ở 3–22% bệnh nhân vảy nến. Phản ứng tiêm truyền nặng gồm phản ứng phản vệ và phản ứng giống bệnh huyết thanh hiếm gặp. Nếu xảy ra phản ứng tiêm truyền nhẹ đến vừa, thường có thể tiếp tục điều trị bằng cách giảm tốc độ truyền hoặc tạm ngừng truyền. Dự phòng trước truyền bằng thuốc kháng histamin đường uống, Thuốc đối kháng yếu tố hoại tử u paracetamol (acetaminophen) và/hoặc glucocorticosteroid nên được cân nhắc cho các lần truyền tương lai. Phản ứng tiêm truyền nghiêm trọng dường như xảy ra thường xuyên hơn khi điều trị ngắt quãng so với liên tục. Tác dụng phụ thường gặp nhất là nhiễm trùng đường hô hấp trên, đau đầu, tăng men gan và nhiễm trùng. Tăng men gan thường thoáng qua và không triệu chứng. Đa số trường hợp có thể tiếp tục điều trị kèm theo dõi sát. Có thể áp dụng hướng dẫn sau đối với tình trạng tăng aminotransferase:"
           },
           {
             "type": "bullet",
@@ -13100,50 +10188,30 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Rối loạn mất myelin đã được báo cáo với cả ba thuốc đối kháng TNF;"
-          },
-          {
-            "type": "paragraph",
-            "text": "nguy cơ dường như nhỏ và bệnh nhân hồi phục một phần hoặc hoàn toàn khi ngừng thuốc."
+            "text": "Rối loạn mất myelin đã được báo cáo với cả ba thuốc đối kháng TNF; nguy cơ dường như nhỏ và bệnh nhân hồi phục một phần hoặc hoàn toàn khi ngừng thuốc."
           },
           {
             "type": "bullet",
-            "text": "Bệnh ác tính đã được báo cáo liên quan đến liệu pháp kháng TNF, bao gồm"
-          },
-          {
-            "type": "paragraph",
-            "text": "u đặc, u lympho không Hodgkin và u hắc tố ác tính: tuy nhiên, do nhiều bệnh nhân từng dùng các liệu pháp ức chế miễn dịch khác trước đây, rất khó xác định nguy cơ bệnh ác tính thực sự chỉ riêng với thuốc đối kháng TNF."
+            "text": "Bệnh ác tính đã được báo cáo liên quan đến liệu pháp kháng TNF, bao gồm u đặc, u lympho không Hodgkin và u hắc tố ác tính: tuy nhiên, do nhiều bệnh nhân từng dùng các liệu pháp ức chế miễn dịch khác trước đây, rất khó xác định nguy cơ bệnh ác tính thực sự chỉ riêng với thuốc đối kháng TNF."
           },
           {
             "type": "bullet",
-            "text": "Suy tim xung huyết là chống chỉ định của liệu pháp kháng TNF, nhưng"
+            "text": "Suy tim xung huyết là chống chỉ định của liệu pháp kháng TNF, nhưng báo cáo về tình trạng này xuất hiện mới khi điều trị kháng TNF rất hiếm."
           }
         ]
       },
       {
         "id": "u14_s5",
         "code": "14.5",
-        "title": "Bệnh Nhân Nam (tiếp 4)",
+        "title": "Sử dụng trong các tình huống đặc biệt Thai kỳ",
         "blocks": [
           {
-            "type": "paragraph",
-            "text": "báo cáo về tình trạng này xuất hiện mới khi điều trị kháng TNF rất hiếm."
+            "type": "bullet",
+            "text": "Lupus do thuốc đã được báo cáo liên quan đến liệu pháp kháng TNF; nên ngừng điều trị nếu xuất hiện triệu chứng, nhưng có thể tiếp tục ở bệnh nhân không triệu chứng có kháng thể kháng nhân dương tính."
           },
           {
             "type": "bullet",
-            "text": "Lupus do thuốc đã được báo cáo liên quan đến liệu pháp"
-          },
-          {
-            "type": "paragraph",
-            "text": "kháng TNF; nên ngừng điều trị nếu xuất hiện triệu chứng, nhưng có thể tiếp tục ở bệnh nhân không triệu chứng có kháng thể kháng nhân dương tính."
-          },
-          {
-            "type": "bullet",
-            "text": "Nặng lên nghịch thường hoặc khởi phát mới bệnh vảy nến: đã được báo cáo ở"
-          },
-          {
-            "type": "paragraph",
-            "text": "bệnh nhân điều trị kháng TNF cho các chỉ định ngoài da liễu, và hiếm gặp hơn là cho bệnh vảy nến. + Sử dụng trong các tình huống đặc biệt Thai kỳ & trước khi thụ thai (Phân loại B của FDA) Các thuốc kháng TNF qua được nhau thai và cả infliximab lẫn etanercept đều được phát hiện trong huyết thanh trẻ sơ sinh có mẹ dùng các thuốc này. Dù phần lớn trường hợp phơi nhiễm trước sinh đều sinh ra trẻ bình thường, vẫn chưa đủ dữ liệu an toàn để khuyến cáo sử dụng, và phụ nữ dùng thuốc kháng TNF nên sử dụng biện pháp tránh thai hiệu quả. Nếu có thai, cần cân nhắc tạm ngừng điều trị."
+            "text": "Nặng lên nghịch thường hoặc khởi phát mới bệnh vảy nến: đã được báo cáo ở bệnh nhân điều trị kháng TNF cho các chỉ định ngoài da liễu, và hiếm gặp hơn là cho bệnh vảy nến. + Sử dụng trong các tình huống đặc biệt Thai kỳ & trước khi thụ thai (Phân loại B của FDA) Các thuốc kháng TNF qua được nhau thai và cả infliximab lẫn etanercept đều được phát hiện trong huyết thanh trẻ sơ sinh có mẹ dùng các thuốc này. Dù phần lớn trường hợp phơi nhiễm trước sinh đều sinh ra trẻ bình thường, vẫn chưa đủ dữ liệu an toàn để khuyến cáo sử dụng, và phụ nữ dùng thuốc kháng TNF nên sử dụng biện pháp tránh thai hiệu quả. Nếu có thai, cần cân nhắc tạm ngừng điều trị."
           },
           {
             "type": "paragraph",
@@ -13167,67 +10235,35 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Cần theo dõi bệnh nhân về các dấu hiệu và triệu chứng sớm của nhiễm trùng"
-          },
-          {
-            "type": "paragraph",
-            "text": "trong suốt quá trình điều trị."
+            "text": "Cần theo dõi bệnh nhân về các dấu hiệu và triệu chứng sớm của nhiễm trùng trong suốt quá trình điều trị."
           },
           {
             "type": "bullet",
-            "text": "Tất cả bệnh nhân phải được đánh giá đầy đủ lao hoạt động và lao tiềm ẩn trước"
-          },
-          {
-            "type": "paragraph",
-            "text": "khi bắt đầu điều trị."
+            "text": "Tất cả bệnh nhân phải được đánh giá đầy đủ lao hoạt động và lao tiềm ẩn trước khi bắt đầu điều trị."
           },
           {
             "type": "bullet",
-            "text": "Tất cả bệnh nhân phải được đánh giá tiền sử và tình trạng bệnh ác tính hiện"
-          },
-          {
-            "type": "paragraph",
-            "text": "tại và/hoặc mọi nguy cơ bệnh ác tính trong tương lai trước khi bắt đầu và trong suốt quá trình điều trị."
+            "text": "Tất cả bệnh nhân phải được đánh giá tiền sử và tình trạng bệnh ác tính hiện tại và/hoặc mọi nguy cơ bệnh ác tính trong tương lai trước khi bắt đầu và trong suốt quá trình điều trị."
           },
           {
             "type": "bullet",
-            "text": "Bệnh nhân không được tiêm vắc-xin sống hoặc sống giảm độc lực trong vòng 2"
-          },
-          {
-            "type": "paragraph",
-            "text": "tuần trước, trong và 6 tháng sau khi ngừng thuốc."
+            "text": "Bệnh nhân không được tiêm vắc-xin sống hoặc sống giảm độc lực trong vòng 2 tuần trước, trong và 6 tháng sau khi ngừng thuốc."
           },
           {
             "type": "bullet",
-            "text": "Bệnh nhân có nguy cơ nhiễm viêm gan B cần được sàng lọc viêm gan B"
-          },
-          {
-            "type": "paragraph",
-            "text": "trước khi bắt đầu liệu pháp đối kháng TNF."
+            "text": "Bệnh nhân có nguy cơ nhiễm viêm gan B cần được sàng lọc viêm gan B trước khi bắt đầu liệu pháp đối kháng TNF."
           },
           {
             "type": "bullet",
-            "text": "Khuyến cáo tiêm vắc-xin phế cầu và vắc-xin cúm hàng năm"
-          },
-          {
-            "type": "paragraph",
-            "text": "trong khi bệnh nhân đang điều trị."
+            "text": "Khuyến cáo tiêm vắc-xin phế cầu và vắc-xin cúm hàng năm trong khi bệnh nhân đang điều trị."
           },
           {
             "type": "bullet",
-            "text": "Cần ngừng thuốc ít nhất bốn thời gian bán thải trước khi phẫu thuật"
-          },
-          {
-            "type": "paragraph",
-            "text": "lớn (2 tuần đối với etanercept, 4–6 tuần đối với infliximab, 6–8 tuần đối với adalimumab)."
+            "text": "Cần ngừng thuốc ít nhất bốn thời gian bán thải trước khi phẫu thuật lớn (2 tuần đối với etanercept, 4–6 tuần đối với infliximab, 6–8 tuần đối với adalimumab)."
           },
           {
             "type": "bullet",
-            "text": "Khi dùng liệu pháp đối kháng TNF ngoài chỉ định, cần lấy"
-          },
-          {
-            "type": "paragraph",
-            "text": "cam kết đồng ý bằng văn bản từ bệnh nhân."
+            "text": "Khi dùng liệu pháp đối kháng TNF ngoài chỉ định, cần lấy cam kết đồng ý bằng văn bản từ bệnh nhân."
           },
           {
             "type": "paragraph",
@@ -13281,11 +10317,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Cần giữ bơm tiêm nạp sẵn trong hộp carton ngoài để tránh"
-          },
-          {
-            "type": "paragraph",
-            "text": "ánh sáng."
+            "text": "Cần giữ bơm tiêm nạp sẵn trong hộp carton ngoài để tránh ánh sáng."
           },
           {
             "type": "bullet",
@@ -13305,11 +10337,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Bệnh nhân >100 kg: tiêm dưới da 90 mg vào tuần 0 và tuần 4,"
-          },
-          {
-            "type": "paragraph",
-            "text": "sau đó mỗi 12 tuần."
+            "text": "Bệnh nhân >100 kg: tiêm dưới da 90 mg vào tuần 0 và tuần 4, sau đó mỗi 12 tuần."
           },
           {
             "type": "paragraph",
@@ -13345,11 +10373,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Virus viêm gan B, virus viêm gan C, virus suy giảm miễn dịch ở người (HIV),"
-          },
-          {
-            "type": "paragraph",
-            "text": "tầm soát bệnh lao (TB) bao gồm X-quang ngực."
+            "text": "Virus viêm gan B, virus viêm gan C, virus suy giảm miễn dịch ở người (HIV), tầm soát bệnh lao (TB) bao gồm X-quang ngực."
           },
           {
             "type": "bullet",
@@ -13377,11 +10401,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Do các liệu pháp sinh học có khả năng làm tăng nguy cơ"
-          },
-          {
-            "type": "paragraph",
-            "text": "nhiễm trùng và tái hoạt động nhiễm trùng tiềm ẩn, cần thận trọng khi dùng ustekinumab ở bệnh nhân nhiễm trùng mạn tính hoặc có tiền sử nhiễm trùng tái phát, đặc biệt là bệnh lao."
+            "text": "Do các liệu pháp sinh học có khả năng làm tăng nguy cơ nhiễm trùng và tái hoạt động nhiễm trùng tiềm ẩn, cần thận trọng khi dùng ustekinumab ở bệnh nhân nhiễm trùng mạn tính hoặc có tiền sử nhiễm trùng tái phát, đặc biệt là bệnh lao."
           },
           {
             "type": "bullet",
@@ -13401,51 +10421,27 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Không nên dùng đồng thời vaccine sống với ustekinumab, và"
-          },
-          {
-            "type": "paragraph",
-            "text": "cần ngừng ít nhất 15 tuần sau liều ustekinumab cuối cùng; có thể dùng lại thuốc ít nhất 2 tuần sau khi tiêm vaccine sống."
+            "text": "Không nên dùng đồng thời vaccine sống với ustekinumab, và cần ngừng ít nhất 15 tuần sau liều ustekinumab cuối cùng; có thể dùng lại thuốc ít nhất 2 tuần sau khi tiêm vaccine sống."
           },
           {
             "type": "bullet",
-            "text": "Độ an toàn và hiệu quả của ustekinumab khi phối hợp với các"
-          },
-          {
-            "type": "paragraph",
-            "text": "thuốc ức chế miễn dịch khác bao gồm thuốc sinh học hoặc quang trị liệu chưa được đánh giá. + Tác dụng có hại & cách xử trí"
+            "text": "Độ an toàn và hiệu quả của ustekinumab khi phối hợp với các thuốc ức chế miễn dịch khác bao gồm thuốc sinh học hoặc quang trị liệu chưa được đánh giá. + Tác dụng có hại & cách xử trí"
           },
           {
             "type": "bullet",
-            "text": "Các phản ứng bất lợi phổ biến nhất (>5%) là viêm mũi họng, đau đầu"
-          },
-          {
-            "type": "paragraph",
-            "text": "và nhiễm trùng đường hô hấp trên. Các phản ứng này thường nhẹ và có thể tiếp tục điều trị."
+            "text": "Các phản ứng bất lợi phổ biến nhất (>5%) là viêm mũi họng, đau đầu và nhiễm trùng đường hô hấp trên. Các phản ứng này thường nhẹ và có thể tiếp tục điều trị."
           },
           {
             "type": "bullet",
-            "text": "Phản ứng tại chỗ tiêm ít phổ biến hơn so với thuốc đối kháng TNF, có thể"
-          },
-          {
-            "type": "paragraph",
-            "text": "do tần suất tiêm thưa. Các phản ứng này dường như không tương quan với sự hiện diện của kháng thể trung hòa (có thể làm giảm hiệu quả điều trị)."
+            "text": "Phản ứng tại chỗ tiêm ít phổ biến hơn so với thuốc đối kháng TNF, có thể do tần suất tiêm thưa. Các phản ứng này dường như không tương quan với sự hiện diện của kháng thể trung hòa (có thể làm giảm hiệu quả điều trị)."
           },
           {
             "type": "bullet",
-            "text": "Phản ứng quá mẫn thường nhẹ và bao gồm phát ban và"
-          },
-          {
-            "type": "paragraph",
-            "text": "mày đay (<1 trên 10 bệnh nhân). Phản ứng quá mẫn nghiêm trọng (phản vệ, phù mạch) và liệt Bell hiếm gặp (<1 trên 1000 bệnh nhân). Nắp kim của bơm tiêm nạp sẵn chứa mủ cao su tự nhiên và có thể gây các phản ứng dị ứng ở người dị ứng latex."
+            "text": "Phản ứng quá mẫn thường nhẹ và bao gồm phát ban và mày đay (<1 trên 10 bệnh nhân). Phản ứng quá mẫn nghiêm trọng (phản vệ, phù mạch) và liệt Bell hiếm gặp (<1 trên 1000 bệnh nhân). Nắp kim của bơm tiêm nạp sẵn chứa mủ cao su tự nhiên và có thể gây các phản ứng dị ứng ở người dị ứng latex."
           },
           {
             "type": "bullet",
-            "text": "Nhiễm trùng và tái hoạt động nhiễm trùng tiềm ẩn: nhiễm vi khuẩn, nấm và"
-          },
-          {
-            "type": "paragraph",
-            "text": "nhiễm virus nghiêm trọng như zona thần kinh và viêm gan virus đã được ghi nhận ở bệnh nhân dùng ustekinumab. Nếu bệnh nhân bị nhiễm trùng nghiêm trọng, Ustekinumab cần ngừng ustekinumab cho đến khi nhiễm trùng đã khỏi. Tầm soát ban đầu trước khi bắt đầu ustekinumab bao gồm đánh giá kỹ bệnh lao và cần cân nhắc điều trị kháng lao trước khi khởi trị ustekinumab ở bệnh nhân có tiền sử lao tiềm ẩn hoặc lao hoạt động. Bệnh nhân cần tiếp tục được theo dõi chặt chẽ các triệu chứng và dấu hiệu lao hoạt động trong và sau khi điều trị ustekinumab (xem Thuốc đối kháng yếu tố hoại tử khối u)."
+            "text": "Nhiễm trùng và tái hoạt động nhiễm trùng tiềm ẩn: nhiễm vi khuẩn, nấm và nhiễm virus nghiêm trọng như zona thần kinh và viêm gan virus đã được ghi nhận ở bệnh nhân dùng ustekinumab. Nếu bệnh nhân bị nhiễm trùng nghiêm trọng, Ustekinumab cần ngừng ustekinumab cho đến khi nhiễm trùng đã khỏi. Tầm soát ban đầu trước khi bắt đầu ustekinumab bao gồm đánh giá kỹ bệnh lao và cần cân nhắc điều trị kháng lao trước khi khởi trị ustekinumab ở bệnh nhân có tiền sử lao tiềm ẩn hoặc lao hoạt động. Bệnh nhân cần tiếp tục được theo dõi chặt chẽ các triệu chứng và dấu hiệu lao hoạt động trong và sau khi điều trị ustekinumab (xem Thuốc đối kháng yếu tố hoại tử khối u)."
           },
           {
             "type": "paragraph",
@@ -13456,39 +10452,23 @@ window.BOOK_CHAPTERS = [
             "text": "Cần tránh mang thai. Khuyến cáo sử dụng biện pháp tránh thai hiệu quả trong quá trình điều trị và ít nhất 15 tuần sau điều trị. Hướng dẫn BAD năm 2009 khuyến cáo nên tránh và/hoặc ngừng trước các thuốc sinh học ở phụ nữ đang lập kế hoạch mang thai, và nên tránh dùng thuốc sinh học để thai nhi không bị phơi nhiễm thuốc trong giai đoạn phát triển quan trọng 12 tuần đầu. Cho con bú Chưa rõ ustekinumab có bài tiết qua sữa mẹ ở người hay không. Các nghiên cứu trên động vật cho thấy ustekinumab bài tiết ở mức thấp vào sữa, nhưng chưa rõ thuốc có hấp thu toàn thân sau khi uống hay không. Khuyến cáo ngừng cho con bú trong thời gian điều trị và trong 15 tuần sau điều trị. miễn dịch Ustekinumab hiện chưa được cấp phép cho bệnh nhân dưới 18 tuổi và kinh nghiệm ở bệnh nhân trẻ tuổi hơn chỉ giới hạn ở các báo cáo ca bệnh. Người cao tuổi Không ghi nhận khác biệt đáng kể chung về hiệu quả hoặc độ an toàn của ustekinumab ở bệnh nhân từ 65 tuổi trở lên so với bệnh nhân trẻ hơn. Tuy nhiên, do suy giảm chức năng miễn dịch và tăng nguy cơ nhiễm trùng ở người cao tuổi, cần thận trọng khi điều trị cho nhóm tuổi này bằng thuốc sinh học bao gồm ustekinumab. Ustekinumab Kimball AB, Papp KA, Wasfi Y, et al. Long-term efficacy of ustekinumab in patients with moderate-to-severe psoriasis treated for up to 5 years in the PHOENIX 1 study. J Eur Acad Dermatol Venereol 2013;27:1535–45."
           },
           {
-            "type": "paragraph",
-            "text": "Ann NY Acad Sci 2011;1222:30–39."
+            "type": "bullet",
+            "text": "Bệnh nhân cần được thông báo về nguy cơ và lợi ích của điều trị thông qua thảo luận chi tiết kèm theo tài liệu cung cấp thông tin bằng văn bản."
           },
           {
             "type": "bullet",
-            "text": "Bệnh nhân cần được thông báo về nguy cơ và lợi ích của điều trị thông qua"
-          },
-          {
-            "type": "paragraph",
-            "text": "thảo luận chi tiết kèm theo tài liệu cung cấp thông tin bằng văn bản."
-          },
-          {
-            "type": "bullet",
-            "text": "Do ustekinumab mới hơn các liệu pháp sinh học khác, dữ liệu an toàn hiện có"
+            "text": "Do ustekinumab mới hơn các liệu pháp sinh học khác, dữ liệu an toàn hiện có có thời gian theo dõi ngắn hơn so với thuốc đối kháng TNF."
           }
         ]
       },
       {
         "id": "u15_s2",
         "code": "15.2",
-        "title": "Bệnh Nhân Nam (tiếp 2)",
+        "title": "Tài liệu đọc thêm Vismodegib Faisal R",
         "blocks": [
           {
-            "type": "paragraph",
-            "text": "có thời gian theo dõi ngắn hơn so với thuốc đối kháng TNF."
-          },
-          {
             "type": "bullet",
-            "text": "Cần cung cấp thông tin về nguy cơ nhiễm trùng và hướng dẫn tiêm chủng,"
-          },
-          {
-            "type": "paragraph",
-            "text": "đồng thời tư vấn phụ nữ trong độ tuổi sinh đẻ tránh mang thai."
+            "text": "Cần cung cấp thông tin về nguy cơ nhiễm trùng và hướng dẫn tiêm chủng, đồng thời tư vấn phụ nữ trong độ tuổi sinh đẻ tránh mang thai."
           },
           {
             "type": "paragraph",
@@ -13568,11 +10548,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Thuốc kháng acid, thuốc ức chế bơm proton và kháng thụ thể H2 có thể làm giảm"
-          },
-          {
-            "type": "paragraph",
-            "text": "độ hòa tan và sinh khả dụng của vismodegib."
+            "text": "Thuốc kháng acid, thuốc ức chế bơm proton và kháng thụ thể H2 có thể làm giảm độ hòa tan và sinh khả dụng của vismodegib."
           },
           {
             "type": "bullet",
@@ -13584,11 +10560,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Vismodegib là cơ chất của chất vận chuyển đẩy P-glycoprotein và các"
-          },
-          {
-            "type": "paragraph",
-            "text": "enzyme chuyển hóa CYP2C9 và CYP3A4."
+            "text": "Vismodegib là cơ chất của chất vận chuyển đẩy P-glycoprotein và các enzyme chuyển hóa CYP2C9 và CYP3A4."
           },
           {
             "type": "bullet",
@@ -13600,43 +10572,23 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Các tác dụng phụ thường gặp nhất của vismodegib là: chuột rút (72%),"
-          },
-          {
-            "type": "paragraph",
-            "text": "rụng tóc (64%) và rối loạn vị giác (55%), gồm cả loạn vị giác và mất vị giác."
+            "text": "Các tác dụng phụ thường gặp nhất của vismodegib là: chuột rút (72%), rụng tóc (64%) và rối loạn vị giác (55%), gồm cả loạn vị giác và mất vị giác."
           },
           {
             "type": "bullet",
-            "text": "Các tác dụng phụ thường gặp khác gồm: giảm cân, mệt mỏi, buồn nôn, tiêu chảy,"
-          },
-          {
-            "type": "paragraph",
-            "text": "chán ăn, táo bón, đau khớp và nôn. Vismodegib"
+            "text": "Các tác dụng phụ thường gặp khác gồm: giảm cân, mệt mỏi, buồn nôn, tiêu chảy, chán ăn, táo bón, đau khớp và nôn. Vismodegib"
           },
           {
             "type": "bullet",
-            "text": "Viêm gan kèm tăng nồng độ transaminase và/hoặc phosphatase kiềm đã được"
-          },
-          {
-            "type": "paragraph",
-            "text": "ghi nhận."
+            "text": "Viêm gan kèm tăng nồng độ transaminase và/hoặc phosphatase kiềm đã được ghi nhận."
           },
           {
             "type": "bullet",
-            "text": "Hiện tượng tái phát bùng phát BCC trong hội chứng bớt tế bào đáy di truyền đã"
-          },
-          {
-            "type": "paragraph",
-            "text": "được mô tả khi ngừng điều trị."
+            "text": "Hiện tượng tái phát bùng phát BCC trong hội chứng bớt tế bào đáy di truyền đã được mô tả khi ngừng điều trị."
           },
           {
             "type": "bullet",
-            "text": "Các u tân sinh tế bào vảy đã được báo cáo phát triển trong quá trình"
-          },
-          {
-            "type": "paragraph",
-            "text": "điều trị bằng vismodegib, gồm u quá sản sừng và ung thư biểu mô tế bào vảy biệt hóa vừa đến cao. + Sử dụng trong các tình huống đặc biệt Thai kỳ & trước thụ thai (FDA kê đơn cho thai kỳ loại D) Các nghiên cứu trên động vật cho thấy mất khả năng sinh sản không hồi phục sau điều trị vismodegib. Phụ nữ dùng vismodegib có thể bị vô kinh. Cần thảo luận các chiến lược bảo tồn khả năng sinh sản với những người có mong muốn sinh con sau khi hoàn tất điều trị."
+            "text": "Các u tân sinh tế bào vảy đã được báo cáo phát triển trong quá trình điều trị bằng vismodegib, gồm u quá sản sừng và ung thư biểu mô tế bào vảy biệt hóa vừa đến cao. + Sử dụng trong các tình huống đặc biệt Thai kỳ & trước thụ thai (FDA kê đơn cho thai kỳ loại D) Các nghiên cứu trên động vật cho thấy mất khả năng sinh sản không hồi phục sau điều trị vismodegib. Phụ nữ dùng vismodegib có thể bị vô kinh. Cần thảo luận các chiến lược bảo tồn khả năng sinh sản với những người có mong muốn sinh con sau khi hoàn tất điều trị."
           },
           {
             "type": "paragraph",
@@ -13652,50 +10604,30 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Bệnh nhân và người chăm sóc cần được tư vấn về các tác dụng có hại thường gặp"
-          },
-          {
-            "type": "paragraph",
-            "text": "như nêu trên."
+            "text": "Bệnh nhân và người chăm sóc cần được tư vấn về các tác dụng có hại thường gặp như nêu trên."
           },
           {
             "type": "bullet",
-            "text": "Phụ nữ có khả năng mang thai phải tuân thủ PPP của nhà sản xuất"
-          },
-          {
-            "type": "paragraph",
-            "text": "trong khi điều trị và ít nhất 24 tháng sau liều cuối cùng."
+            "text": "Phụ nữ có khả năng mang thai phải tuân thủ PPP của nhà sản xuất trong khi điều trị và ít nhất 24 tháng sau liều cuối cùng."
           },
           {
             "type": "bullet",
-            "text": "Nam giới (kể cả sau thắt ống dẫn tinh) nên dùng biện pháp tránh thai màng chắn"
+            "text": "Nam giới (kể cả sau thắt ống dẫn tinh) nên dùng biện pháp tránh thai màng chắn kèm chất diệt tinh trùng và không được hiến tinh trùng trong khi điều trị và 2 tháng sau liều cuối."
           }
         ]
       },
       {
         "id": "u15_s3",
         "code": "15.3",
-        "title": "Bệnh Nhân Nam (tiếp 3)",
+        "title": "Tài liệu đọc thêm Susannah Baron Liệu pháp toà",
         "blocks": [
           {
-            "type": "paragraph",
-            "text": "kèm chất diệt tinh trùng và không được hiến tinh trùng trong khi điều trị và 2 tháng sau liều cuối."
+            "type": "bullet",
+            "text": "Bệnh nhân không được hiến máu hoặc chế phẩm máu trong khi dùng vismodegib và ít nhất 24 tháng sau liều cuối cùng."
           },
           {
             "type": "bullet",
-            "text": "Bệnh nhân không được hiến máu hoặc chế phẩm máu trong khi dùng vismodegib"
-          },
-          {
-            "type": "paragraph",
-            "text": "và ít nhất 24 tháng sau liều cuối cùng."
-          },
-          {
-            "type": "bullet",
-            "text": "Bệnh nhân phải báo cho nhân viên y tế nếu bản thân hoặc bạn tình"
-          },
-          {
-            "type": "paragraph",
-            "text": "mang thai trong khi dùng vismodegib, dự định mang thai hoặc dự định cho con bú. + Tài liệu đọc thêm Susannah Baron Liệu pháp toàn thân ở trẻ em + Nguyên tắc điều trị Kê đơn các liệu pháp toàn thân ở trẻ em đặt ra nhiều thách thức, chủ yếu vì nhiều thuốc chưa được cấp phép dùng cho trẻ em. Dù đa số trẻ dung nạp tốt thuốc toàn thân, trẻ sơ sinh có nguy cơ đặc biệt gặp phản ứng có hại của thuốc do chức năng gan và thận chưa trưởng thành. Thông tin tin cậy về kê đơn cho trẻ em có thể tìm thấy trong Dược thư Quốc gia Anh cho Trẻ em (BNFC). + Sử dụng thuốc chưa cấp phép & ngoài nhãn Khi một sản phẩm dược được cấp phép lưu hành (‘giấy phép sản phẩm’), các điều kiện sử dụng được quy định rõ trong Tóm tắt Đặc tính Sản phẩm: liều, phác đồ, đường dùng, đối tượng bệnh nhân, v.v. Việc dùng sản phẩm ngoài các điều kiện này gọi là ‘ngoài nhãn’. Phần lớn việc kê đơn ở trẻ em là ngoài nhãn, do các hãng dược thường chưa có đủ dữ liệu tại thời điểm cấp phép lưu hành. Có rất ít động lực để làm điều này trừ khi thuốc chủ yếu dành cho trẻ em."
+            "text": "Bệnh nhân phải báo cho nhân viên y tế nếu bản thân hoặc bạn tình mang thai trong khi dùng vismodegib, dự định mang thai hoặc dự định cho con bú. + Tài liệu đọc thêm Susannah Baron Liệu pháp toàn thân ở trẻ em + Nguyên tắc điều trị Kê đơn các liệu pháp toàn thân ở trẻ em đặt ra nhiều thách thức, chủ yếu vì nhiều thuốc chưa được cấp phép dùng cho trẻ em. Dù đa số trẻ dung nạp tốt thuốc toàn thân, trẻ sơ sinh có nguy cơ đặc biệt gặp phản ứng có hại của thuốc do chức năng gan và thận chưa trưởng thành. Thông tin tin cậy về kê đơn cho trẻ em có thể tìm thấy trong Dược thư Quốc gia Anh cho Trẻ em (BNFC). + Sử dụng thuốc chưa cấp phép & ngoài nhãn Khi một sản phẩm dược được cấp phép lưu hành (‘giấy phép sản phẩm’), các điều kiện sử dụng được quy định rõ trong Tóm tắt Đặc tính Sản phẩm: liều, phác đồ, đường dùng, đối tượng bệnh nhân, v.v. Việc dùng sản phẩm ngoài các điều kiện này gọi là ‘ngoài nhãn’. Phần lớn việc kê đơn ở trẻ em là ngoài nhãn, do các hãng dược thường chưa có đủ dữ liệu tại thời điểm cấp phép lưu hành. Có rất ít động lực để làm điều này trừ khi thuốc chủ yếu dành cho trẻ em."
           },
           {
             "type": "paragraph",
@@ -13719,35 +10651,19 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Được cấp phép dùng ở trẻ em trong trường hợp ngoại lệ, ví dụ thể nặng"
-          },
-          {
-            "type": "paragraph",
-            "text": "của bệnh vảy cá."
+            "text": "Được cấp phép dùng ở trẻ em trong trường hợp ngoại lệ, ví dụ thể nặng của bệnh vảy cá."
           },
           {
             "type": "bullet",
-            "text": "Trẻ 1 tháng–12 tuổi: 0.5 mg/kg 1 lần/ngày cùng thức ăn hoặc sữa (đôi khi"
-          },
-          {
-            "type": "paragraph",
-            "text": "lên đến 1 mg/kg/ngày) tối đa 35 mg/ngày."
+            "text": "Trẻ 1 tháng–12 tuổi: 0.5 mg/kg 1 lần/ngày cùng thức ăn hoặc sữa (đôi khi lên đến 1 mg/kg/ngày) tối đa 35 mg/ngày."
           },
           {
             "type": "bullet",
-            "text": "Trẻ 12–18 tuổi: bệnh Darier 10 mg/ngày, các tình trạng khác lên"
-          },
-          {
-            "type": "paragraph",
-            "text": "đến 25–30 mg/ngày trong 2–4 tuần rồi điều chỉnh theo đáp ứng. Có thể tăng liều đến 75 mg trong thời gian ngắn ở bệnh vảy cá nặng."
+            "text": "Trẻ 12–18 tuổi: bệnh Darier 10 mg/ngày, các tình trạng khác lên đến 25–30 mg/ngày trong 2–4 tuần rồi điều chỉnh theo đáp ứng. Có thể tăng liều đến 75 mg trong thời gian ngắn ở bệnh vảy cá nặng."
           },
           {
             "type": "bullet",
-            "text": "Thận trọng: cần theo dõi tăng trưởng để phát hiện sụn tiếp hợp"
-          },
-          {
-            "type": "paragraph",
-            "text": "đóng sớm. Cần tránh dùng đồng thời các thuốc tiêu sừng."
+            "text": "Thận trọng: cần theo dõi tăng trưởng để phát hiện sụn tiếp hợp đóng sớm. Cần tránh dùng đồng thời các thuốc tiêu sừng."
           },
           {
             "type": "paragraph",
@@ -13759,11 +10675,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Ở trẻ <12 tuổi: erythromycin uống là điều trị hàng đầu, kèm"
-          },
-          {
-            "type": "paragraph",
-            "text": "trimethoprim uống cho mụn trứng cá kháng trị."
+            "text": "Ở trẻ <12 tuổi: erythromycin uống là điều trị hàng đầu, kèm trimethoprim uống cho mụn trứng cá kháng trị."
           },
           {
             "type": "bullet",
@@ -13830,7 +10742,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u15_s4",
         "code": "15.4",
-        "title": "Bệnh Nhân Nam (tiếp 4)",
+        "title": "Tài liệu đọc thêm Lindell-Osuagwu L, Korhonen",
         "blocks": [
           {
             "type": "paragraph",
@@ -13936,19 +10848,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Bệnh sử lâm sàng: uống rượu, dùng ma túy, thuốc đang dùng và tiền sử"
-          },
-          {
-            "type": "paragraph",
-            "text": "gia đình mắc bệnh gan."
+            "text": "Bệnh sử lâm sàng: uống rượu, dùng ma túy, thuốc đang dùng và tiền sử gia đình mắc bệnh gan."
           },
           {
             "type": "bullet",
-            "text": "Khám lâm sàng: dấu hiệu bệnh gan mạn (vàng da, bớt hình sao,"
-          },
-          {
-            "type": "paragraph",
-            "text": "gan to, lách to hoặc cổ trướng)."
+            "text": "Khám lâm sàng: dấu hiệu bệnh gan mạn (vàng da, bớt hình sao, gan to, lách to hoặc cổ trướng)."
           },
           {
             "type": "bullet",
@@ -13956,19 +10860,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Aminotransferase: các enzym aspartate aminotransferase (AST) và"
-          },
-          {
-            "type": "paragraph",
-            "text": "alanine aminotransferase (ALT) có trong tế bào gan và rò rỉ vào máu khi tế bào gan bị tổn thương/viêm."
+            "text": "Aminotransferase: các enzym aspartate aminotransferase (AST) và alanine aminotransferase (ALT) có trong tế bào gan và rò rỉ vào máu khi tế bào gan bị tổn thương/viêm."
           },
           {
             "type": "bullet",
-            "text": "Phosphatase kiềm (ALP): tăng ALP xảy ra do ứ mật (tức là"
-          },
-          {
-            "type": "paragraph",
-            "text": "suy giảm bài tiết hoặc dẫn lưu mật) thứ phát do nguyên nhân trong hoặc ngoài gan. Tăng ALP đơn độc không kèm tăng gamma-glutamyl transferase (GGT) cần nghi ngờ bệnh lý xương. Nồng độ ALP tăng trong thai kỳ do sản xuất isoenzyme nhau thai và ngưỡng bình thường ở trẻ em cao hơn."
+            "text": "Phosphatase kiềm (ALP): tăng ALP xảy ra do ứ mật (tức là suy giảm bài tiết hoặc dẫn lưu mật) thứ phát do nguyên nhân trong hoặc ngoài gan. Tăng ALP đơn độc không kèm tăng gamma-glutamyl transferase (GGT) cần nghi ngờ bệnh lý xương. Nồng độ ALP tăng trong thai kỳ do sản xuất isoenzyme nhau thai và ngưỡng bình thường ở trẻ em cao hơn."
           },
           {
             "type": "bullet",
@@ -13980,35 +10876,19 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Bilirubin: bilirubin được tạo ra từ sự phân hủy hồng cầu tại"
-          },
-          {
-            "type": "paragraph",
-            "text": "gan và hệ thống bạch huyết/hệ võng nội mô. Bilirubin được liên hợp với acid glucuronic tại gan và bài tiết qua mật. Tăng bilirubin gián tiếp bắt nguồn từ phân hủy hồng cầu ngoài gan, tức tan máu hoặc khiếm khuyết liên hợp, ví dụ hội chứng Gilbert. Tăng bilirubin trực tiếp biểu thị bệnh gan và có thể do tổn thương tế bào gan, ứ mật hoặc suy chức năng tổng hợp của gan. Liệu pháp toàn thân và bệnh gan"
+            "text": "Bilirubin: bilirubin được tạo ra từ sự phân hủy hồng cầu tại gan và hệ thống bạch huyết/hệ võng nội mô. Bilirubin được liên hợp với acid glucuronic tại gan và bài tiết qua mật. Tăng bilirubin gián tiếp bắt nguồn từ phân hủy hồng cầu ngoài gan, tức tan máu hoặc khiếm khuyết liên hợp, ví dụ hội chứng Gilbert. Tăng bilirubin trực tiếp biểu thị bệnh gan và có thể do tổn thương tế bào gan, ứ mật hoặc suy chức năng tổng hợp của gan. Liệu pháp toàn thân và bệnh gan"
           },
           {
             "type": "bullet",
-            "text": "Albumin huyết thanh: albumin được tổng hợp tại gan nên nồng độ"
-          },
-          {
-            "type": "paragraph",
-            "text": "albumin giảm có thể gợi ý suy chức năng tổng hợp gan, tức xơ gan."
+            "text": "Albumin huyết thanh: albumin được tổng hợp tại gan nên nồng độ albumin giảm có thể gợi ý suy chức năng tổng hợp gan, tức xơ gan."
           },
           {
             "type": "bullet",
-            "text": "Thời gian prothrombin (PT): đây là dấu ấn chức năng tổng hợp gan do"
-          },
-          {
-            "type": "paragraph",
-            "text": "thời gian bán thải ngắn của prothrombin. PT có thể kéo dài trong tổn thương gan cấp và bệnh gan mạn (xơ gan)."
+            "text": "Thời gian prothrombin (PT): đây là dấu ấn chức năng tổng hợp gan do thời gian bán thải ngắn của prothrombin. PT có thể kéo dài trong tổn thương gan cấp và bệnh gan mạn (xơ gan)."
           },
           {
             "type": "bullet",
-            "text": "Siêu âm: thăm dò không xâm lấn, an toàn và chi phí thấp này"
-          },
-          {
-            "type": "paragraph",
-            "text": "cần được thực hiện ở mọi bệnh nhân nghi ngờ bệnh gan. Siêu âm giúp phát hiện bệnh nhu mô gan, tắc mật, tăng áp lực tĩnh mạch cửa, bệnh lý mạch máu và tổn thương gan."
+            "text": "Siêu âm: thăm dò không xâm lấn, an toàn và chi phí thấp này cần được thực hiện ở mọi bệnh nhân nghi ngờ bệnh gan. Siêu âm giúp phát hiện bệnh nhu mô gan, tắc mật, tăng áp lực tĩnh mạch cửa, bệnh lý mạch máu và tổn thương gan."
           },
           {
             "type": "paragraph",
@@ -14020,11 +10900,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Bệnh gan nền nặng đến mức nào? Bệnh nhân có bị xơ hóa gan/"
-          },
-          {
-            "type": "paragraph",
-            "text": "xơ gan không?"
+            "text": "Bệnh gan nền nặng đến mức nào? Bệnh nhân có bị xơ hóa gan/ xơ gan không?"
           },
           {
             "type": "bullet",
@@ -14032,11 +10908,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Tác động của thuốc lên chức năng gan là gì? Thuốc có khả năng"
-          },
-          {
-            "type": "paragraph",
-            "text": "làm nặng thêm bệnh gan có sẵn không? Đây là tác dụng phụ thuộc liều hay đặc ứng?"
+            "text": "Tác động của thuốc lên chức năng gan là gì? Thuốc có khả năng làm nặng thêm bệnh gan có sẵn không? Đây là tác dụng phụ thuộc liều hay đặc ứng?"
           },
           {
             "type": "bullet",
@@ -14183,11 +11055,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Hydroxychloroquine và chloroquine: các thuốc này và chất chuyển hóa của chúng"
-          },
-          {
-            "type": "paragraph",
-            "text": "thải trừ qua thận nên cần giảm liều và cân nhắc giới hạn thời gian điều trị."
+            "text": "Hydroxychloroquine và chloroquine: các thuốc này và chất chuyển hóa của chúng thải trừ qua thận nên cần giảm liều và cân nhắc giới hạn thời gian điều trị."
           },
           {
             "type": "paragraph",
@@ -14195,35 +11063,19 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Mepacrine: không cần giảm liều nhưng chức năng thận cần được"
-          },
-          {
-            "type": "paragraph",
-            "text": "theo dõi vì có thể xảy ra suy thận đặc ứng."
+            "text": "Mepacrine: không cần giảm liều nhưng chức năng thận cần được theo dõi vì có thể xảy ra suy thận đặc ứng."
           },
           {
             "type": "bullet",
-            "text": "Kháng sinh: hầu hết kháng sinh không cần giảm liều nhưng tetracycline"
-          },
-          {
-            "type": "paragraph",
-            "text": "nên tránh, dù doxycycline, minocycline và lymecycline an toàn. Nhóm macrolide an toàn, nhưng liều erythromycin cần giảm ở bệnh nhân lọc máu và bệnh nhân CKD5. Chúng cũng ức chế cytochrome P450 (CYP450) 3A4 và làm tăng nồng độ chất ức chế calcineurin."
+            "text": "Kháng sinh: hầu hết kháng sinh không cần giảm liều nhưng tetracycline nên tránh, dù doxycycline, minocycline và lymecycline an toàn. Nhóm macrolide an toàn, nhưng liều erythromycin cần giảm ở bệnh nhân lọc máu và bệnh nhân CKD5. Chúng cũng ức chế cytochrome P450 (CYP450) 3A4 và làm tăng nồng độ chất ức chế calcineurin."
           },
           {
             "type": "bullet",
-            "text": "Retinoid: isotretinoin và acitretin an toàn khi GFR trên 10–15 mL/min"
-          },
-          {
-            "type": "paragraph",
-            "text": "nhưng ở mức thấp hơn (và ở bệnh nhân lọc máu) tình trạng chưa rõ ràng và nên chỉnh liều thận trọng kèm theo dõi. Có báo cáo chúng gây viêm cầu thận và viêm mạch, nhưng rất hiếm gặp."
+            "text": "Retinoid: isotretinoin và acitretin an toàn khi GFR trên 10–15 mL/min nhưng ở mức thấp hơn (và ở bệnh nhân lọc máu) tình trạng chưa rõ ràng và nên chỉnh liều thận trọng kèm theo dõi. Có báo cáo chúng gây viêm cầu thận và viêm mạch, nhưng rất hiếm gặp."
           },
           {
             "type": "bullet",
-            "text": "Thuốc chống tăng sinh: azathioprine và mycophenolate không cần"
-          },
-          {
-            "type": "paragraph",
-            "text": "giảm liều nhưng cyclophosphamide và đặc biệt methotrexate thì cần. Tốt nhất tránh dùng methotrexate khi eGFR <20 mL/min."
+            "text": "Thuốc chống tăng sinh: azathioprine và mycophenolate không cần giảm liều nhưng cyclophosphamide và đặc biệt methotrexate thì cần. Tốt nhất tránh dùng methotrexate khi eGFR <20 mL/min."
           },
           {
             "type": "paragraph",
@@ -14231,31 +11083,19 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Results of a multidose, double-blind trial. N Engl J Med 1991;324:277–84. Liệu pháp toàn thân và bệnh thận"
+            "text": "Liệu pháp toàn thân và bệnh thận:"
           },
           {
             "type": "bullet",
-            "text": "Thuốc sinh học: nhìn chung không cần chỉnh liều nhưng các SPC"
-          },
-          {
-            "type": "paragraph",
-            "text": "thường khuyên thận trọng."
+            "text": "Thuốc sinh học: nhìn chung không cần chỉnh liều nhưng các SPC thường khuyên thận trọng."
           },
           {
             "type": "bullet",
-            "text": "Thuốc kháng nấm triazole: không cần giảm liều ở bệnh nhân CKD nhưng chúng"
-          },
-          {
-            "type": "paragraph",
-            "text": "ức chế mạnh CYP3A4 nên tương tác thuốc rất thường gặp."
+            "text": "Thuốc kháng nấm triazole: không cần giảm liều ở bệnh nhân CKD nhưng chúng ức chế mạnh CYP3A4 nên tương tác thuốc rất thường gặp."
           },
           {
             "type": "bullet",
-            "text": "Thuốc ức chế calcineurin (tacrolimus và ciclosporin) Chắc chắn rằng"
-          },
-          {
-            "type": "paragraph",
-            "text": "các thuốc này gây độc thận. Bệnh nhân ghép tạng đặc không phải thận có tần suất mắc CKD4–5 cao (6–21%) ở thời điểm 5 năm sau ghép, với tần suất mắc chung ước tính của suy thận cần lọc máu hoặc ghép thận là 1–1.5% mỗi năm."
+            "text": "Thuốc ức chế calcineurin (tacrolimus và ciclosporin) Chắc chắn rằng các thuốc này gây độc thận. Bệnh nhân ghép tạng đặc không phải thận có tần suất mắc CKD4–5 cao (6–21%) ở thời điểm 5 năm sau ghép, với tần suất mắc chung ước tính của suy thận cần lọc máu hoặc ghép thận là 1–1.5% mỗi năm."
           },
           {
             "type": "paragraph",

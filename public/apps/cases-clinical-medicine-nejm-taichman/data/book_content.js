@@ -93,19 +93,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Xác nhận tình trạng hạ natri máu do giảm trương lực bằng cách loại trừ tăng đường huyết và các nguyên nhân khác gây hạ natri máu không do giảm trương lực. natri huyết Hạ natri máu do giảm trương lực Đánh giá tình trạng thể tích dịch trong cơ thể bệnh nhân trên lâm sàng, xác định xem bệnh nhân có đang ở trạng thái thể tích bình thường hay không. bằng cách loại trừ tình trạng giảm thể tích máu và tăng thể tích máu Hạ natri máu do giảm trương lực và thể tích tuần hoàn bình thường Xác định sự hiện diện của hiện tượng bài tiết natri qua nước tiểu (natri trong nước tiểu, >30 mmol/lít) và nồng độ nước tiểu không phù hợp (độ thẩm thấu của nước tiểu >100 mOsm/kg nước; Tỷ trọng riêng của nước tiểu (>1,003) Loại trừ suy tuyến thượng thận thứ phát (nồng độ cortisol huyết thanh buổi sáng sớm bình thường và nếu không rõ ràng, xét nghiệm kích thích corti-co tropin bình thường) và suy giáp nặng. (hormone kích thích tuyến giáp bình thường) Chẩn đoán SIAD Xem xét lại tiền sử bệnh án để tìm các loại thuốc có khả năng gây ra triệu chứng."
+            "text": "Xác nhận tình trạng hạ natri máu do giảm trương lực bằng cách loại trừ tăng đường huyết và các nguyên nhân khác gây hạ natri máu không do giảm trương lực. natri huyết Hạ natri máu do giảm trương lực Đánh giá tình trạng thể tích dịch trong cơ thể bệnh nhân trên lâm sàng, xác định xem bệnh nhân có đang ở trạng thái thể tích bình thường hay không. bằng cách loại trừ tình trạng giảm thể tích máu và tăng thể tích máu Hạ natri máu do giảm trương lực và thể tích tuần hoàn bình thường Xác định sự hiện diện của hiện tượng bài tiết natri qua nước tiểu (natri trong nước tiểu, >30 mmol/lít) và nồng độ nước tiểu không phù hợp (độ thẩm thấu của nước tiểu >100 mOsm/kg nước; Tỷ trọng riêng của nước tiểu (>1,003) Loại trừ suy tuyến thượng thận thứ phát (nồng độ cortisol huyết thanh buổi sáng sớm bình thường và nếu không rõ ràng, xét nghiệm kích thích corti-co tropin bình thường) và suy giáp nặng. (hormone kích thích tuyến giáp bình thường) Chẩn đoán SIAD Xem xét lại tiền sử bệnh án để tìm các loại thuốc có khả năng gây ra triệu chứng và manh mối về nguyên nhân hoặc các nguyên nhân tiềm ẩn; hình ảnh phụ thuộc vào các dấu hiệu lâm sàng Nếu không có dấu hiệu lâm sàng, cần chụp CT vùng đầu và ngực; Nếu kết quả âm tính, hãy cân nhắc chụp CT vùng bụng. và xương chậu Hình 1. Thuật toán chẩn đoán hội chứng tiết hormone chống bài niệu không phù hợp (SIAD)."
           },
           {
             "type": "paragraph",
-            "text": "và manh mối về nguyên nhân hoặc các nguyên nhân tiềm ẩn; hình ảnh phụ thuộc vào các dấu hiệu lâm sàng Nếu không có dấu hiệu lâm sàng, cần chụp CT vùng đầu và ngực; Nếu kết quả âm tính, hãy cân nhắc chụp CT vùng bụng. và xương chậu Hình 1. Thuật toán chẩn đoán hội chứng tiết hormone chống bài niệu không phù hợp (SIAD)."
-          },
-          {
-            "type": "paragraph",
-            "text": "AVP là viết tắt của arginine vasopressin, và CT là viết tắt của chụp cắt lớp vi tính."
-          },
-          {
-            "type": "paragraph",
-            "text": "các biến thể tăng chức năng của gen mã hóa thụ thể vasopressin 2 (trong SIAD do thận). Thường có nhiều hơn một nguyên nhân cùng xuất hiện. Thuốc chống trầm cảm là loại thuốc thường gây ra hội chứng này nhất, đặc biệt là ở phụ nữ lớn tuổi thiếu cân22; nguy cơ liên quan đến việc sử dụng thuốc chống trầm cảm được báo cáo là cao nhất khi sử dụng thuốc ức chế tái hấp thu serotonin có chọn lọc và thấp nhất khi sử dụng mirtazapine. Không xác định được nguyên nhân ở 17 đến 60% bệnh nhân mắc SIAD, tùy thuộc vào mức độ đánh giá và tuổi của bệnh nhân (tỷ lệ mắc cao nhất ở người lớn tuổi). Khắc phục tình trạng hạ natri máu khi ngừng sử dụng thuốc."
+            "text": "AVP là viết tắt của arginine vasopressin, và CT là viết tắt của chụp cắt lớp vi tính các biến thể tăng chức năng của gen mã hóa thụ thể vasopressin 2 (trong SIAD do thận). Thường có nhiều hơn một nguyên nhân cùng xuất hiện. Thuốc chống trầm cảm là loại thuốc thường gây ra hội chứng này nhất, đặc biệt là ở phụ nữ lớn tuổi thiếu cân22; nguy cơ liên quan đến việc sử dụng thuốc chống trầm cảm được báo cáo là cao nhất khi sử dụng thuốc ức chế tái hấp thu serotonin có chọn lọc và thấp nhất khi sử dụng mirtazapine. Không xác định được nguyên nhân ở 17 đến 60% bệnh nhân mắc SIAD, tùy thuộc vào mức độ đánh giá và tuổi của bệnh nhân (tỷ lệ mắc cao nhất ở người lớn tuổi). Khắc phục tình trạng hạ natri máu khi ngừng sử dụng thuốc."
           },
           {
             "type": "paragraph",
@@ -113,11 +105,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Hạ natri máu ưu trương (do chuyển vị), bao gồm tăng đường huyết hoặc giữ lại mannitol ưu trương Hạ natri máu đẳng trương, bao gồm cả tình trạng giữ lại natri đẳng trương."
-          },
-          {
-            "type": "paragraph",
-            "text": "các chất lỏng không chứa natri (ví dụ: dung dịch rửa) giải pháp) Hạ natri máu giả, một hiện tượng giả tạo trong phòng thí nghiệm có thể là quan sát thấy ở những trường hợp tăng protein máu nặng hoặc cực độ tăng triglyceride máu Việc phân biệt giữa giảm thể tích máu và thể tích máu bình thường có thể được thực hiện như sau:"
+            "text": "Hạ natri máu ưu trương (do chuyển vị), bao gồm tăng đường huyết hoặc giữ lại mannitol ưu trương Hạ natri máu đẳng trương, bao gồm cả tình trạng giữ lại natri đẳng trương các chất lỏng không chứa natri (ví dụ: dung dịch rửa) giải pháp) Hạ natri máu giả, một hiện tượng giả tạo trong phòng thí nghiệm có thể là quan sát thấy ở những trường hợp tăng protein máu nặng hoặc cực độ tăng triglyceride máu Việc phân biệt giữa giảm thể tích máu và thể tích máu bình thường có thể được thực hiện như sau:"
           },
           {
             "type": "paragraph",
@@ -295,7 +283,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u2_s1",
         "code": "2.1",
-        "title": "Patrick G",
+        "title": "Quản lý Hen phế quản ở Người lớn",
         "blocks": [
           {
             "type": "paragraph",
@@ -395,7 +383,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Xác nhận chẩn đoán nếu cần thiết. Kiểm soát triệu chứng và các yếu tố nguy cơ A có thể điều chỉnh Các tình trạng cùng tồn tại Kỹ thuật sử dụng thuốc hít và sự tuân thủ Sở thích và mục tiêu của bệnh nhân s s e u j d A Điều trị rủi ro có thể điều chỉnh các yếu tố và tình trạng cùng tồn tại Các chiến lược không dùng thuốc Thuốc hen suyễn (giảm liều, (lên hoặc giữa các đường ray) Giáo dục và đào tạo kỹ năng Bước 5 Phần bổ sung LAMA Yêu cầu đánh giá Bước 4 Liều trung bình kiểu hình Cân nhắc liều cao BẢO TRÌ ICS–formoterol Bước 3 ICS liều thấp duy trì BẢO TRÌ ICS–formoterol, có hoặc không kháng IgE, kháng IL-5 hoặc kháng IL-5R, kháng thể chống IL-4Rα, chống TSLP – formoterol Xem GINA hướng dẫn Thuốc giảm triệu chứng: ICS liều thấp – formoterol (AIR) vì nghiêm trọng hen suyễn Bước 5 Phần bổ sung LAMA Yêu cầu đánh giá Bước 4 ICS–LABA duy trì kiểu hình Cân nhắc liều cao liều trung bình hoặc cao Bước 3 Liều duy trì thấp- BẢO TRÌ ICS–LABA, có hoặc không kháng IgE, kháng IL-5 hoặc kháng IL-5R, kháng thể chống IL-4Rα, chống TSLP nance ICS–LABA Thuốc giảm triệu chứng: SABA dùng khi cần hoặc ICS–SABA (AIR) dùng khi cần ICS liều trung bình Thêm LAMA hoặc LTRA Thêm azithromycin hoặc hoặc thêm LTRA, hoặc thêm khe cắm HDMI HDM SLIT, hoặc chuyển sang chế độ cao hoặc LTRA liều ICS (ở bệnh nhân trưởng thành) Trong trường hợp bất đắc dĩ, hãy cân nhắc bổ sung OCS liều thấp. xem xét khía cạnh các hiệu ứng Glucocorticoid dạng hít – formoterol khi cần thiết để giảm triệu chứng; điều trị kiểm soát không còn được khuyến cáo như một phần của bước một (Bảng 1)."
+            "text": "Xác nhận chẩn đoán nếu cần thiết. Kiểm soát triệu chứng và các yếu tố nguy cơ A có thể điều chỉnh Các tình trạng cùng tồn tại Kỹ thuật sử dụng thuốc hít và sự tuân thủ Sở thích và mục tiêu của bệnh nhân Điều trị rủi ro có thể điều chỉnh các yếu tố và tình trạng cùng tồn tại Các chiến lược không dùng thuốc Thuốc hen suyễn (giảm liều, (lên hoặc giữa các đường ray) Giáo dục và đào tạo kỹ năng Bước 5 Phần bổ sung LAMA Yêu cầu đánh giá Bước 4 Liều trung bình kiểu hình Cân nhắc liều cao BẢO TRÌ ICS–formoterol Bước 3 ICS liều thấp duy trì BẢO TRÌ ICS–formoterol, có hoặc không kháng IgE, kháng IL-5 hoặc kháng IL-5R, kháng thể chống IL-4Rα, chống TSLP – formoterol Xem GINA hướng dẫn Thuốc giảm triệu chứng: ICS liều thấp – formoterol (AIR) vì nghiêm trọng hen suyễn Bước 5 Phần bổ sung LAMA Yêu cầu đánh giá Bước 4 ICS–LABA duy trì kiểu hình Cân nhắc liều cao liều trung bình hoặc cao Bước 3 Liều duy trì thấp- BẢO TRÌ ICS–LABA, có hoặc không kháng IgE, kháng IL-5 hoặc kháng IL-5R, kháng thể chống IL-4Rα, chống TSLP nance ICS–LABA Thuốc giảm triệu chứng: SABA dùng khi cần hoặc ICS–SABA (AIR) dùng khi cần ICS liều trung bình Thêm LAMA hoặc LTRA Thêm azithromycin hoặc hoặc thêm LTRA, hoặc thêm khe cắm HDMI HDM SLIT, hoặc chuyển sang chế độ cao hoặc LTRA liều ICS (ở bệnh nhân trưởng thành) Trong trường hợp bất đắc dĩ, hãy cân nhắc bổ sung OCS liều thấp. xem xét khía cạnh các hiệu ứng Glucocorticoid dạng hít – formoterol khi cần thiết để giảm triệu chứng; điều trị kiểm soát không còn được khuyến cáo như một phần của bước một (Bảng 1)."
           },
           {
             "type": "paragraph",
@@ -490,7 +478,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Phù hợp với các báo cáo và cập nhật mới nhất của GINA và Chương trình Giáo dục và Phòng ngừa Hen suyễn Quốc gia. Kết luận và Các khuyến nghị Đối với người phụ nữ 47 tuổi được mô tả trong đoạn văn, tình trạng suy giảm chức năng (các triệu chứng ban ngày) và nguy cơ (các đợt hen suyễn cấp tính) của bà ấy cần được nâng cao mức độ điều trị. Do vị trí của các triệu chứng và thời điểm xảy ra các đợt cấp tính, tôi nghi ngờ bà ấy bị hen suyễn dị ứng và viêm mũi dị ứng đồng thời do phấn hoa, và tôi sẽ tiến hành xét nghiệm da để tìm các chất gây dị ứng trong không khí và cung cấp kiến thức về các biện pháp kiểm soát môi trường và quản lý y tế có liên quan. Tôi khuyên nên thay đổi phương pháp điều trị của bà ấy từ phác đồ GINA track 2 (alter- Bản quyền © 2023 Hội Y khoa Massachusetts."
+            "text": "Phù hợp với các báo cáo và cập nhật mới nhất của GINA và Chương trình Giáo dục và Phòng ngừa Hen suyễn Quốc gia. Kết luận và Các khuyến nghị Đối với người phụ nữ 47 tuổi được mô tả trong đoạn văn, tình trạng suy giảm chức năng (các triệu chứng ban ngày) và nguy cơ (các đợt hen suyễn cấp tính) của bà ấy cần được nâng cao mức độ điều trị. Do vị trí của các triệu chứng và thời điểm xảy ra các đợt cấp tính, tôi nghi ngờ bà ấy bị hen suyễn dị ứng và viêm mũi dị ứng đồng thời do phấn hoa, và tôi sẽ tiến hành xét nghiệm da để tìm các chất gây dị ứng trong không khí và cung cấp kiến thức về các biện pháp kiểm soát môi trường và quản lý y tế có liên quan. Tôi khuyên nên thay đổi phương pháp điều trị của bà ấy từ phác đồ GINA track 2"
           }
         ]
       }
@@ -777,7 +765,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u4_s1",
         "code": "4.1",
-        "title": "Alexander J",
+        "title": "Đánh giá Lâm sàng & Chẩn đoán phân biệt",
         "blocks": [
           {
             "type": "paragraph",
@@ -900,7 +888,7 @@ window.BOOK_CHAPTERS = [
             "width": 379,
             "height": 829,
             "figureCode": "Hình tr.35",
-            "caption": "Hình minh họa: Những câu hỏi về độ an toàn của nội soi phế quản là hoàn toàn hợp (tr. 35)",
+            "caption": "Minh họa lâm sàng: Đánh giá an toàn nội soi phế quản",
             "chapter": "4",
             "source": "Tài liệu dịch tiếng Việt — Ca Lâm sàng Y học Nội khoa NEJM (Darren Taichman)."
           },
@@ -1144,11 +1132,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Kháng insulin giả Ở những bệnh nhân nghi ngờ kháng insulin, tôi trước tiên xem xét các nguyên nhân có thể gây nhầm lẫn. Việc không tuân thủ điều trị insulin hoặc tiêu thụ quá nhiều carbohydrate có thể che giấu tình trạng giảm nhạy cảm với insulin. Ngoài ra, khi insulin được tiêm dưới da, mô sẹo hoặc phù nề mô mềm tại vị trí tiêm có thể dẫn đến giảm lượng insulin được cung cấp đến các mô ngoại vi. Hơn nữa, việc sử dụng insulin ngoại sinh đã hết hạn hoặc không được bảo quản đúng cách (ví dụ: tiếp xúc với ánh nắng mặt trời hoặc không được làm lạnh) có thể làm giảm hiệu quả. Bệnh nhân này đã được truyền liều insulin cao cả qua đường tĩnh mạch và dưới da trong thời gian nằm viện được theo dõi chặt chẽ."
-          },
-          {
-            "type": "paragraph",
-            "text": "trong bối cảnh đó, chẩn đoán giả kháng insulin trở nên không chắc chắn. Ngoài ra, bệnh nhân còn có các dấu hiệu và 1). Bác sĩ Lindsay T. Fourman: Tôi đã tham gia vào việc chăm sóc bệnh nhân này và tôi biết chẩn đoán cuối cùng là do phản Sinh lý và bệnh lý Điều kiện Tuổi dậy thì, mang thai và tuổi già là những yếu tố nguy cơ liên quan đến kháng insulin, nhưng không yếu tố nào trong số này áp dụng cho bệnh nhân này."
+            "text": "Kháng insulin giả Ở những bệnh nhân nghi ngờ kháng insulin, tôi trước tiên xem xét các nguyên nhân có thể gây nhầm lẫn. Việc không tuân thủ điều trị insulin hoặc tiêu thụ quá nhiều carbohydrate có thể che giấu tình trạng giảm nhạy cảm với insulin. Ngoài ra, khi insulin được tiêm dưới da, mô sẹo hoặc phù nề mô mềm tại vị trí tiêm có thể dẫn đến giảm lượng insulin được cung cấp đến các mô ngoại vi. Hơn nữa, việc sử dụng insulin ngoại sinh đã hết hạn hoặc không được bảo quản đúng cách (ví dụ: tiếp xúc với ánh nắng mặt trời hoặc không được làm lạnh) có thể làm giảm hiệu quả. Bệnh nhân này đã được truyền liều insulin cao cả qua đường tĩnh mạch và dưới da trong thời gian nằm viện được theo dõi chặt chẽ trong bối cảnh đó, chẩn đoán giả kháng insulin trở nên không chắc chắn. Ngoài ra, bệnh nhân còn có các dấu hiệu và 1). Bác sĩ Lindsay T. Fourman: Tôi đã tham gia vào việc chăm sóc bệnh nhân này và tôi biết chẩn đoán cuối cùng là do phản Sinh lý và bệnh lý Điều kiện Tuổi dậy thì, mang thai và tuổi già là những yếu tố nguy cơ liên quan đến kháng insulin, nhưng không yếu tố nào trong số này áp dụng cho bệnh nhân này."
           },
           {
             "type": "paragraph",
@@ -1488,10 +1472,6 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "divide by 0.1110. CICU denotes cardiac intensive care unit."
-          },
-          {
-            "type": "paragraph",
             "text": "Tắc nghẽn động mạch vành phải gây khó khăn trong việc luồn dây dẫn và vượt qua. Can thiệp mạch vành qua da (PCI) được thực hiện bằng cách sử dụng hai stent phủ thuốc ở phần giữa và phần xa của động mạch vành phải. Nhịp nhanh thất tái phát trước khi tái tưới máu, và bệnh nhân đã trải qua hai lần sốc điện chuyển nhịp. Bệnh nhân được truyền tĩnh mạch cangrelor, heparin, amiodarone, vancomycin và cefepime. Dữ liệu từ đặt catheter động mạch phổi, được thực hiện sau PCI, được trình bày trong Bảng 2. Sau khi bắt đầu điều trị bằng LVAD qua da và tái tưới máu động mạch vành phải, bệnh nhân được dùng norepinephrine liều thấp. Nước tiểu Bác sĩ Wong: Bệnh nhân đã được nhập viện. 14 Hr after CICU Admission, Hospital Day 2 Central venous pressure (mm Hg) 0–6 — 18 17 17 15 6 Hr after CICU Admission, Hospital Day 2 Hospital Day 2 Admission, On CICU Catheterization, During Cardiac Hospital Day 1 Hospital Day 1 Evaluation, On Initial Variable Reference Range, Table 2. Data from Invasive Hemodynamic Monitoring and Pulse Oximetry. Adults* Right ventricular pressure (mm Hg) Cardiac index by thermodilution (liters/min/m2) 2.4–4.0 — — — 1.7 3.0† Arterial oxygen saturation (%) 94.0–99.0 91.5 93.0 94.2 96.9 99.1 Mixed venous oxygen saturation (%) 65.0–75.0 — 76.8 — 76.5 90.1 Cardiac output by thermodilution (liters/min) 4.0–8.0 — — — 3.0 5.4 Pulmonary artery pulsatility index — — 2.2 1.8 0.9 2.1 Central venous oxygen saturation (%) 70.0–80.0 — 56.6 — — — Mean 8–20 — 44 33 22 22 Pulmonary capillary wedge pressure (mm Hg) 6–14 — 20 — — — End diastolic 0–6 — 15 — — — Systolic 15–30 — 69 52 30 42 Diastolic 6–15 — 29 22 15 11 Systolic 20–30 — 68 — — — † The measurement was obtained while the patient was receiving intravenous epinephrine at a rate of 5 μg per minute."
           },
           {
@@ -1579,7 +1559,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Có một lỗ thông hình rắn dài 16 mm ở vách liên thất dưới với luồng thông liên thất từ trái sang phải (Hình 2A và 2B; và Video 1 và 2, có sẵn cùng với toàn văn bài báo này tại NEJM). (org). Kết quả này chẩn đoán xác định vỡ vách liên thất. Vận tốc dòng chảy giữa hai tâm thất đạt đỉnh ít nhất 2,7 m/ giây. Tâm thất phải giãn rộng và giảm vận động, và Đầu của thiết bị hỗ trợ tâm thất trái qua da (LVAD) có thể nhìn thấy ở vị trí cách van động mạch chủ 39 mm. Phát hiện thấy hở van hai lá nhẹ, hở van ba lá vừa, áp lực tâm thu thất phải tăng nhẹ và tràn dịch màng ngoài tim phía trước mức độ nhẹ."
+            "text": "Có một lỗ thông hình rắn dài 16 mm ở vách liên thất dưới với luồng thông liên thất từ trái sang phải (Hình 2A và 2B; và Video 1 và 2, có sẵn cùng với toàn văn bài báo này Kết quả này chẩn đoán xác định vỡ vách liên thất. Vận tốc dòng chảy giữa hai tâm thất đạt đỉnh ít nhất 2,7 m/ giây. Tâm thất phải giãn rộng và giảm vận động, và Đầu của thiết bị hỗ trợ tâm thất trái qua da (LVAD) có thể nhìn thấy ở vị trí cách van động mạch chủ 39 mm. Phát hiện thấy hở van hai lá nhẹ, hở van ba lá vừa, áp lực tâm thu thất phải tăng nhẹ và tràn dịch màng ngoài tim phía trước mức độ nhẹ."
           },
           {
             "type": "paragraph",
@@ -1599,11 +1579,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Các video minh họa kết quả siêu âm tim có sẵn tại."
-          },
-          {
-            "type": "paragraph",
-            "text": "A B C D I aVR II aVL III aVF V1 II V5 E F *."
+            "text": "Các video minh họa kết quả siêu âm tim có sẵn tại có giá trị trong việc khắc phục sự suy giảm đáng kể chức năng tâm thất phải và trái do nhồi máu cơ tim. Phân suất tống máu tâm thất trái có thể gây hiểu nhầm khi dùng làm chỉ số đo khả năng co bóp của tâm thất trái vì tâm thất trái đang tống máu. −63 cm V1 V4 V2 V5 V3 V6 Trong điều kiện hậu tải giảm đáng kể, tim đang nhận tiền tải cao hơn từ máu tuần hoàn. Vì các phương pháp điều trị y tế thường không đủ hiệu quả đối với bệnh nhân bị nhồi máu cơ tim cấp tính."
           },
           {
             "type": "image",
@@ -1611,13 +1587,9 @@ window.BOOK_CHAPTERS = [
             "width": 971,
             "height": 1100,
             "figureCode": "Hình tr.59",
-            "caption": "Hình minh họa: Sốc tim thường gặp nhất của hội chứng mạch vành cấp tính (tr. 59)",
+            "caption": "Minh họa lâm sàng: Sốc tim do nhồi máu cơ tim cấp",
             "chapter": "6",
             "source": "Tài liệu dịch tiếng Việt — Ca Lâm sàng Y học Nội khoa NEJM (Darren Taichman)."
-          },
-          {
-            "type": "paragraph",
-            "text": "có giá trị trong việc khắc phục sự suy giảm đáng kể chức năng tâm thất phải và trái do nhồi máu cơ tim. Phân suất tống máu tâm thất trái có thể gây hiểu nhầm khi dùng làm chỉ số đo khả năng co bóp của tâm thất trái vì tâm thất trái đang tống máu. −63 cm V1 V4 V2 V5 V3 V6 Trong điều kiện hậu tải giảm đáng kể, tim đang nhận tiền tải cao hơn từ máu tuần hoàn. Vì các phương pháp điều trị y tế thường không đủ hiệu quả đối với bệnh nhân bị nhồi máu cơ tim cấp tính."
           },
           {
             "type": "paragraph",
@@ -1633,11 +1605,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Hình ảnh siêu âm tim qua thực quản (TEE) thu được từ mặt cắt bốn buồng tim giữa thực quản (Hình E) cho thấy cơ nhú van hai lá bị vỡ, được chứng minh bằng sự hiện diện của các nhú- Mô cơ thanh quản ở tâm nhĩ trái (dấu sao) trong thì tâm thu. Hình ảnh TEE thu được với Doppler màu từ mặt cắt trục dọc giữa thực quản, ở góc nhìn đa hướng khác nhau. Góc mặt phẳng (Hình F), cho thấy hở van hai lá nghiêm trọng. sự tắc nghẽn do vỡ cơ nhú."
-          },
-          {
-            "type": "paragraph",
-            "text": "nên việc hỗ trợ tuần hoàn cơ học tạm thời thường được xem xét. Các báo cáo ca bệnh và loạt ca bệnh nhỏ về hỗ trợ tuần hoàn cơ học đã được thực hiện. Các biện pháp hỗ trợ11 bao gồm sử dụng bơm bóng nội động mạch chủ,12,13 thiết bị hỗ trợ tĩnh mạch xuyên động mạch chủ qua da,14 hệ thống bắc cầu xuyên vách ngăn từ tâm nhĩ trái đến động mạch đùi (ví dụ: TandemHeart),15 hoặc ECMO. Do thiếu dữ liệu, không có phương pháp thống nhất nào để điều trị vỡ vách ngăn thất như một biến chứng nhồi máu cơ tim. Do đó, lựa chọn phần lớn phụ thuộc vào khả năng, chuyên môn địa phương và mức độ nghiêm trọng của xuất huyết."
+            "text": "Hình ảnh siêu âm tim qua thực quản (TEE) thu được từ mặt cắt bốn buồng tim giữa thực quản (Hình E) cho thấy cơ nhú van hai lá bị vỡ, được chứng minh bằng sự hiện diện của các nhú- Mô cơ thanh quản ở tâm nhĩ trái (dấu sao) trong thì tâm thu. Hình ảnh TEE thu được với Doppler màu từ mặt cắt trục dọc giữa thực quản, ở góc nhìn đa hướng khác nhau. Góc mặt phẳng (Hình F), cho thấy hở van hai lá nghiêm trọng. sự tắc nghẽn do vỡ cơ nhú nên việc hỗ trợ tuần hoàn cơ học tạm thời thường được xem xét. Các báo cáo ca bệnh và loạt ca bệnh nhỏ về hỗ trợ tuần hoàn cơ học đã được thực hiện. Các biện pháp hỗ trợ11 bao gồm sử dụng bơm bóng nội động mạch chủ,12,13 thiết bị hỗ trợ tĩnh mạch xuyên động mạch chủ qua da,14 hệ thống bắc cầu xuyên vách ngăn từ tâm nhĩ trái đến động mạch đùi (ví dụ: TandemHeart),15 hoặc ECMO. Do thiếu dữ liệu, không có phương pháp thống nhất nào để điều trị vỡ vách ngăn thất như một biến chứng nhồi máu cơ tim. Do đó, lựa chọn phần lớn phụ thuộc vào khả năng, chuyên môn địa phương và mức độ nghiêm trọng của xuất huyết."
           },
           {
             "type": "paragraph",
@@ -1770,13 +1738,13 @@ window.BOOK_CHAPTERS = [
             "width": 1016,
             "height": 627,
             "figureCode": "Hình tr.65",
-            "caption": "Hình minh họa: Khám Phá Một Mối Đe Dọa Ẩn Giấu (tr. 65)",
+            "caption": "Ca bệnh tương tác: Khám phá một mối đe dọa ẩn giấu",
             "chapter": "7",
             "source": "Tài liệu dịch tiếng Việt — Ca Lâm sàng Y học Nội khoa NEJM (Darren Taichman)."
           },
           {
             "type": "paragraph",
-            "text": "Chơi ngay Ca bệnh tương tác. Cần có kết nối internet. Đoạn văn sau đây tóm tắt thông tin được cung cấp trong Hồ sơ bệnh án tương tác."
+            "text": "Đoạn văn sau đây tóm tắt thông tin được cung cấp trong Hồ sơ bệnh án tương tác."
           },
           {
             "type": "paragraph",
@@ -1792,7 +1760,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Ông ấy không báo cáo bất kỳ triệu chứng nào như đau đầu, thay đổi thị lực, yếu hoặc tê cục bộ, khó nuốt, đau họng, đau ngực, khó thở, ho, đau bụng, buồn nôn, nôn mửa, tiêu chảy, tiểu khó hoặc phát ban. Chơi ngay tại"
+            "text": "Ông ấy không báo cáo bất kỳ triệu chứng nào như đau đầu, thay đổi thị lực, yếu hoặc tê cục bộ, khó nuốt, đau họng, đau ngực, khó thở, ho, đau bụng, buồn nôn, nôn mửa, tiêu chảy, tiểu khó hoặc phát ban."
           },
           {
             "type": "subheading",
@@ -1804,13 +1772,13 @@ window.BOOK_CHAPTERS = [
             "width": 1010,
             "height": 626,
             "figureCode": "Hình tr.66",
-            "caption": "Hình minh họa: Khám Phá Một Mối Đe Dọa Ẩn Giấu (tr. 66)",
+            "caption": "Ca bệnh tương tác: Từ trái tim",
             "chapter": "7",
             "source": "Tài liệu dịch tiếng Việt — Ca Lâm sàng Y học Nội khoa NEJM (Darren Taichman)."
           },
           {
             "type": "paragraph",
-            "text": "Chơi ngay Ca bệnh tương tác. Cần có kết nối internet. Đoạn văn sau đây tóm tắt thông tin được cung cấp trong Hồ sơ bệnh án tương tác."
+            "text": "Đoạn văn sau đây tóm tắt thông tin được cung cấp trong Hồ sơ bệnh án tương tác."
           },
           {
             "type": "paragraph",
@@ -1818,7 +1786,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Ông ấy không bị buồn nôn, nôn mửa, tiêu chảy hay táo bón. Chơi ngay tại"
+            "text": "Ông ấy không bị buồn nôn, nôn mửa, tiêu chảy hay táo bón."
           }
         ]
       }
@@ -1834,7 +1802,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u8_s1",
         "code": "8.1",
-        "title": "Quyết định lâm sàng Tương tác tại nejm",
+        "title": "Quyết định lâm sàng: Chống đông cho Rung nhĩ Thứ phát",
         "blocks": [
           {
             "type": "paragraph",
@@ -1846,11 +1814,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Vào ngày đầu tiên nhập viện, bệnh nhân được..."
-          },
-          {
-            "type": "paragraph",
-            "text": "chọn nào được coi là đúng hay sai. Sau đó, các chuyên gia trong lĩnh vực này sẽ trình bày lập luận cho từng lựa chọn được chỉ định trong các bài luận ngắn."
+            "text": "Vào ngày đầu tiên nhập viện, bệnh nhân được chọn nào được coi là đúng hay sai. Sau đó, các chuyên gia trong lĩnh vực này sẽ trình bày lập luận cho từng lựa chọn được chỉ định trong các bài luận ngắn."
           },
           {
             "type": "paragraph",
@@ -1874,7 +1838,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Đọc bài viết tại Phương án 1 Khuyến nghị sử dụng thuốc chống đông máu Liệu pháp Gregory YH Lip, MD Bệnh nhân bị rung nhĩ mới phát triển do nguyên nhân thứ phát có nguy cơ cao mắc các biến cố tim mạch trong tương lai, lợi nghiêm trọng - viêm phổi mắc phải trong cộng đồng - có thể chưa được phát hiện và cần áp dụng phương pháp quản lý toàn diện và tuân thủ hướng dẫn Chăm sóc Tốt hơn (ABC) được khuyến nghị. Mặc dù cần can thiệp bằng thuốc chống đông máu nghiêm trọng - viêm phổi mắc phải trong cộng đồng - có thể chưa được phát hiện ở bệnh nhân này và tử vong."
+            "text": "Phương án 1 Khuyến nghị sử dụng thuốc chống đông máu Liệu pháp Gregory YH Lip, MD Bệnh nhân bị rung nhĩ mới phát triển do nguyên nhân thứ phát có nguy cơ cao mắc các biến cố tim mạch trong tương lai, lợi nghiêm trọng - viêm phổi mắc phải trong cộng đồng - có thể chưa được phát hiện và cần áp dụng phương pháp quản lý toàn diện và tuân thủ hướng dẫn Chăm sóc Tốt hơn (ABC) được khuyến nghị. Mặc dù cần can thiệp bằng thuốc chống đông máu nghiêm trọng - viêm phổi mắc phải trong cộng đồng - có thể chưa được phát hiện ở bệnh nhân này và tử vong."
           },
           {
             "type": "paragraph",
@@ -1886,11 +1850,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Nguy cơ liên quan đến các cơn rung nhĩ không triệu chứng tương tự như..."
-          },
-          {
-            "type": "paragraph",
-            "text": "với các đợt triệu chứng khi bệnh nhân có các yếu tố nguy cơ đột quỵ."
+            "text": "Nguy cơ liên quan đến các cơn rung nhĩ không triệu chứng tương tự như với các đợt triệu chứng khi bệnh nhân có các yếu tố nguy cơ đột quỵ."
           },
           {
             "type": "paragraph",
@@ -1950,7 +1910,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u9_s1",
         "code": "9.1",
-        "title": "Quyết định lâm sàng Tương tác tại nejm",
+        "title": "Quyết định lâm sàng: Hạn chế Protein ở Bệnh thận Mạn",
         "blocks": [
           {
             "type": "paragraph",
@@ -1994,7 +1954,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Đọc bài viết tại Quyết định lâm sàng Trong một thử nghiệm hiện đại hơn về bệnh thận mạn tính (CKD) không phụ thuộc vào lọc máu, trong đó bệnh nhân được chọn ngẫu nhiên để đáp ứng nhu cầu protein trong chế độ ăn và được chỉ định chế độ ăn chay bổ sung rất ít protein hoặc chế độ ăn ít protein, những người trong nhóm ăn kiêng rất ít protein ít có khả năng đạt đến điểm cuối chính là bắt đầu liệu pháp thay thế thận hoặc giảm hơn 50% tốc độ lọc cầu thận (GFR); và ngày càng có nhiều lợi ích hơn đối với kết quả CKD. phẩm ngày càng thấp hơn."
+            "text": "Quyết định lâm sàng Trong một thử nghiệm hiện đại hơn về bệnh thận mạn tính (CKD) không phụ thuộc vào lọc máu, trong đó bệnh nhân được chọn ngẫu nhiên để đáp ứng nhu cầu protein trong chế độ ăn và được chỉ định chế độ ăn chay bổ sung rất ít protein hoặc chế độ ăn ít protein, những người trong nhóm ăn kiêng rất ít protein ít có khả năng đạt đến điểm cuối chính là bắt đầu liệu pháp thay thế thận hoặc giảm hơn 50% tốc độ lọc cầu thận (GFR); và ngày càng có nhiều lợi ích hơn đối với kết quả CKD. phẩm ngày càng thấp hơn."
           },
           {
             "type": "paragraph",
@@ -2066,10 +2026,6 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "Thật vậy, sự không chắc chắn về lợi ích và mối lo ngại về tác dụng phụ của chế độ ăn rất ít protein các nghiên cứu tích cực. Các mẫu Tuyên bố công khai lớn nhất và đầy đủ nhất do tác giả cung cấp có sẵn cùng với toàn văn bài báo này tại."
-          },
-          {
-            "type": "paragraph",
-            "text": "Quyết định lâm sàng ease: một đánh giá có hệ thống và phân tích tổng hợp các thử nghiệm đối chứng. J Cachexia Sarcopenia Muscle 2018;9:235-45. 4. Klahr S, Levey AS, Beck GJ, et al. Tác động của việc hạn chế protein trong chế độ ăn và kiểm soát huyết áp đối với sự tiến triển của bệnh thận mãn tính. N Engl J Med 1994;330:877-84. 5. Garneata L, Stancu A, Dragomir D, Stefan G, Mircescu G. Chế độ ăn chay ít protein bổ sung ketonatri và sự tiến triển của bệnh thận mạn tính. Tạp chí Hiệp hội Thận học Hoa Kỳ 2016;27:2164-76. 6. Brunori G, Viola BF, Parrinello G, et al. Hiệu quả và độ an toàn của chế độ ăn rất ít protein khi trì hoãn lọc máu ở người cao tuổi: một nghiên cứu đối chứng đa trung tâm ngẫu nhiên có triển vọng. Am J Kidney Dis 2007;49:569-80. 7. Woodrow G. Con: Vai trò của chế độ ăn uống đối với người mắc bệnh thận mạn giai đoạn 5. Nephrol Dial Transplant 2018;33:380-4."
           }
         ]
       }
@@ -2085,7 +2041,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u10_s1",
         "code": "10.1",
-        "title": "Hình ảnh trong y học lâm sàng Stephanie V",
+        "title": "Bệnh Bạch cầu Tiền tủy Cấp tính (APL)",
         "blocks": [
           {
             "type": "paragraph",
@@ -2097,13 +2053,13 @@ window.BOOK_CHAPTERS = [
             "width": 708,
             "height": 379,
             "figureCode": "Hình tr.75",
-            "caption": "Hình minh họa: Hình ảnh trong y học lâm sàng Stephanie V (tr. 75)",
+            "caption": "Hình ảnh lâm sàng: Bệnh bạch cầu tiền tủy cấp tính (APL)",
             "chapter": "10",
             "source": "Tài liệu dịch tiếng Việt — Ca Lâm sàng Y học Nội khoa NEJM (Darren Taichman)."
           },
           {
             "type": "paragraph",
-            "text": "Triệu chứng: suy yếu và sốt. Huyết áp của ông là 64/47 mm Hg, nhịp tim: Một người đàn ông 47 tuổi nhập viện với tiền sử bệnh kéo dài 2 ngày. Nhịp tim 110 nhịp/phút, nhiệt độ 39,0°C. Khám thực thể cho thấy bệnh nhân bị sưng và đỏ ở đùi trái, làm dấy lên lo ngại về sự hiện diện của áp xe. Bài viết này được đăng tải vào ngày 27 tháng 4 năm 2024 trên."
+            "text": "Triệu chứng: suy yếu và sốt. Huyết áp của ông là 64/47 mm Hg, nhịp tim: Một người đàn ông 47 tuổi nhập viện với tiền sử bệnh kéo dài 2 ngày. Nhịp tim 110 nhịp/phút, nhiệt độ 39,0°C. Khám thực thể cho thấy bệnh nhân bị sưng và đỏ ở đùi trái, làm dấy lên lo ngại về sự hiện diện của áp xe."
           },
           {
             "type": "paragraph",
@@ -2115,7 +2071,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Christoph Winkler, MD Tirol Kliniken Innsbruck, Áo christoph. winkler@tirol-kliniken. Tại Đọc bài viết tại"
+            "text": "Christoph Winkler, MD Tirol Kliniken Innsbruck, Áo christoph."
           }
         ]
       }
@@ -2131,7 +2087,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u11_s1",
         "code": "11.1",
-        "title": "B C Một",
+        "title": "Viêm da Mủ Hoại thư & Tổn thương Lưỡi do Mpox",
         "blocks": [
           {
             "type": "paragraph",
@@ -2163,21 +2119,17 @@ window.BOOK_CHAPTERS = [
             "width": 565,
             "height": 721,
             "figureCode": "Hình tr.76",
-            "caption": "Hình minh họa: B C Một (tr. 76)",
+            "caption": "Hình ảnh lâm sàng: Tổn thương loét da trong viêm da mủ hoại thư",
             "chapter": "11",
             "source": "Tài liệu dịch tiếng Việt — Ca Lâm sàng Y học Nội khoa NEJM (Darren Taichman)."
           },
           {
             "type": "paragraph",
-            "text": "Ngày hôm sau, vết loét đã to hơn (Hình E, ngày thứ 5). Phân tích mô bệnh học mẫu sinh thiết da lấy từ rìa tổn thương cho thấy thâm nhiễm bạch cầu trung tính lan tỏa mà không có vi sinh vật. Nội soi đại tràng không phát hiện dấu hiệu của bệnh viêm ruột. Bệnh nhân được chẩn đoán mắc bệnh viêm da hoại tử kèm theo hội chứng áp xe vô trùng – một rối loạn tự viêm. Việc điều trị được bắt đầu bằng colchicine và liệu trình giảm dần liều glucocorticoid đường uống. Tổn thương da bắt đầu giảm dần 1 ngày sau khi bắt đầu điều trị (Hình F, ngày thứ 6; Hình G, ngày thứ 8; và Hình H, ngày thứ 14). Tại thời điểm theo dõi 3 tháng, vết loét (Hình I) và các ổ áp xe đã biến mất. DOI: 10.1056/NEJMicm2311165 Bản quyền © 2024 Hội Y khoa Massachusetts. Đọc bài viết tại David Dickson, MD, Ph.D."
-          },
-          {
-            "type": "subheading",
-            "text": "Bài viết này được đăng tải vào ngày 24 tháng 2 năm 2024 trên."
+            "text": "Ngày hôm sau, vết loét đã to hơn (Hình E, ngày thứ 5). Phân tích mô bệnh học mẫu sinh thiết da lấy từ rìa tổn thương cho thấy thâm nhiễm bạch cầu trung tính lan tỏa mà không có vi sinh vật. Nội soi đại tràng không phát hiện dấu hiệu của bệnh viêm ruột. Bệnh nhân được chẩn đoán mắc bệnh viêm da hoại tử kèm theo hội chứng áp xe vô trùng – một rối loạn tự viêm. Việc điều trị được bắt đầu bằng colchicine và liệu trình giảm dần liều glucocorticoid đường uống. Tổn thương da bắt đầu giảm dần 1 ngày sau khi bắt đầu điều trị (Hình F, ngày thứ 6; Hình G, ngày thứ 8; và Hình H, ngày thứ 14). Tại thời điểm theo dõi 3 tháng, vết loét (Hình I) và các ổ áp xe đã biến mất. David Dickson, MD, Ph.D."
           },
           {
             "type": "paragraph",
-            "text": "Đọc bài viết tại Hình ảnh trong y học lâm sàng Stephanie V. Sherman, MD, Biên tập viên Tổn thương lưỡi do Mpox"
+            "text": "Hình ảnh trong y học lâm sàng Stephanie V. Sherman, MD, Biên tập viên Tổn thương lưỡi do Mpox"
           },
           {
             "type": "image",
@@ -2185,7 +2137,7 @@ window.BOOK_CHAPTERS = [
             "width": 709,
             "height": 638,
             "figureCode": "Hình tr.77",
-            "caption": "Hình minh họa: B C Một (tr. 77)",
+            "caption": "Hình ảnh lâm sàng: Tổn thương loét lưỡi do virus Mpox",
             "chapter": "11",
             "source": "Tài liệu dịch tiếng Việt — Ca Lâm sàng Y học Nội khoa NEJM (Darren Taichman)."
           },
@@ -2199,7 +2151,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Bệnh nhân đã không tiếp tục theo dõi tại cơ sở chăm sóc sức khỏe ban đầu sau khi được chẩn đoán, vì vậy không được điều trị bằng thuốc kháng virus. Trong cuộc hẹn qua điện thoại với một phòng khám khác 2 tuần sau đó, ông cho biết sức khỏe của mình vẫn bình thường. DOI: 10.1056/NEJMicm2307920 Bản quyền © 2024 Hội Y khoa Massachusetts."
+            "text": "Bệnh nhân đã không tiếp tục theo dõi tại cơ sở chăm sóc sức khỏe ban đầu sau khi được chẩn đoán, vì vậy không được điều trị bằng thuốc kháng virus. Trong cuộc hẹn qua điện thoại với một phòng khám khác 2 tuần sau đó, ông cho biết sức khỏe của mình vẫn bình thường."
           }
         ]
       }

@@ -125,7 +125,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u1_s2",
         "code": "1.2",
-        "title": "Phẫu thuật tạo hình và đổi mới sáng tạo trong y học (Phần 2)",
+        "title": "Các động lực thúc đẩy sự đổi mới",
         "blocks": [
           {
             "type": "subheading",
@@ -228,7 +228,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u1_s3",
         "code": "1.3",
-        "title": "Phẫu thuật tạo hình và đổi mới sáng tạo trong y học (Phần 3)",
+        "title": "Các yếu tố tác động bên ngoài và sự đổi mới",
         "blocks": [
           {
             "type": "paragraph",
@@ -430,7 +430,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u1_s5",
         "code": "1.5",
-        "title": "Lịch sử phẫu thuật tạo hình và thẩm mỹ (Phần 2)",
+        "title": "Phẫu thuật tạo hình sau sự suy tàn của Đế chế La Mã",
         "blocks": [
           {
             "type": "paragraph",
@@ -494,7 +494,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Tiếp theo đó là phần mô tả quy trình thủ thuật vạt da (flap) cánh tay. Có khả năng cuốn sách của Fioravanti đã lọt vào mắt của Gaspare Tagliacozzi (1544–1599) đến từ Bologna, Giáo sư Phẫu thuật tại Đại học Bologna, người đã áp dụng thành công kỹ thuật này trên một số bệnh nhân. Năm 1597, ông đã xuất bản tại Venice cuốn sách giáo khoa De Curtorum Chirurgia per Insitionem (Về phẫu thuật các tổn thương bằng phương pháp ghép), trong đó ca phẫu thuật tái tạo mũi được trình bày Hình 2-8: Tái tạo mũi bằng vạt da cánh tay. (A) Hình ảnh trước phẫu thuật của bệnh nhân. Phần mũi bị khuyết và vạt da được phác thảo; (B) vạt da được khâu vào vị trí; (C) kết quả cuối cùng. (Tái bản từ Tagliacozzi G. *De Curtorum Chirurgia per Insitionem*. Venice: Bindoni, 1597.) Nhãn trong sơ đồ: A, B, C (xem sơ đồ gốc) từng bước và được minh họa một cách khéo léo."
+            "text": "Tiếp theo đó là phần mô tả quy trình thủ thuật vạt da (flap) cánh tay. Có khả năng cuốn sách của Fioravanti đã lọt vào mắt của Gaspare Tagliacozzi (1544–1599) đến từ Bologna, Giáo sư Phẫu thuật tại Đại học Bologna, người đã áp dụng thành công kỹ thuật này trên một số bệnh nhân. Năm 1597, ông đã xuất bản tại Venice cuốn sách giáo khoa De Curtorum Chirurgia per Insitionem (Về phẫu thuật các tổn thương bằng phương pháp ghép), trong đó ca phẫu thuật tái tạo mũi được trình bày Hình 2-8: Tái tạo mũi bằng vạt da cánh tay. (A) Hình ảnh trước phẫu thuật của bệnh nhân. Phần mũi bị khuyết và vạt da được phác thảo; (B) vạt da được khâu vào vị trí; (C) kết quả cuối cùng. (Tái bản từ Tagliacozzi G. De Curtorum Chirurgia per Insitionem. Venice: Bindoni, 1597.) Nhãn trong sơ đồ: A, B, C (xem sơ đồ gốc) từng bước và được minh họa một cách khéo léo."
           },
           {
             "type": "paragraph",
@@ -533,7 +533,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u1_s6",
         "code": "1.6",
-        "title": "Lịch sử phẫu thuật tạo hình và thẩm mỹ (Phần 3)",
+        "title": "Thế kỷ 19",
         "blocks": [
           {
             "type": "subheading",
@@ -613,7 +613,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Hình 2-15: Di chứng bỏng vùng mặt từ Chiến tranh Thế giới thứ nhất. Phục hồi bằng vạt ống: (A) hình ảnh bệnh nhân trước phẫu thuật; (B) vẽ đường vạt ống; (C) vạt ở vị trí ghép; (D) kết quả cuối cùng. (In lại từ Gillies H. *Plastic Surgery of the Face*."
+            "text": "Hình 2-15: Di chứng bỏng vùng mặt từ Chiến tranh Thế giới thứ nhất. Phục hồi bằng vạt ống: (A) hình ảnh bệnh nhân trước phẫu thuật; (B) vẽ đường vạt ống; (C) vạt ở vị trí ghép; (D) kết quả cuối cùng. (In lại từ Gillies H. Plastic Surgery of the Face."
           },
           {
             "type": "paragraph",
@@ -632,7 +632,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u1_s7",
         "code": "1.7",
-        "title": "Lịch sử phẫu thuật tạo hình và thẩm mỹ (Phần 4)",
+        "title": "Các chương trình đào tạo",
         "blocks": [
           {
             "type": "subheading",
@@ -732,7 +732,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Hình 2-23: Jacques Joseph (1865–1934) đang gọt một mảnh ngà voi trước khi đặt vào sống mũi. (Tái bản từ Joseph J. *Nasenplastik und sonstige Gesichtsplastik nebst einem Anhang über Mammaplastik*. Leipzig: Kabitzsch, 1931.) Tầm quan trọng được đặt vào ngoại hình cá nhân đã sản sinh ra, vào đầu thế kỷ 20 và đặc biệt là trong giai đoạn giữa hai cuộc chiến tranh, một đám đông những kẻ lang băm, thầy lang giả mạo và các “bác sĩ làm đẹp” thường làm việc tại các thẩm mỹ viện, hoạt động hoàn toàn vì mục đích thương mại. Họ quảng cáo trên báo chí, tạp chí phụ nữ và danh bạ trang vàng với danh nghĩa bác sĩ phẫu thuật thẩm mỹ."
+            "text": "Hình 2-23: Jacques Joseph (1865–1934) đang gọt một mảnh ngà voi trước khi đặt vào sống mũi. (Tái bản từ Joseph J. Nasenplastik und sonstige Gesichtsplastik nebst einem Anhang über Mammaplastik. Leipzig: Kabitzsch, 1931.) Tầm quan trọng được đặt vào ngoại hình cá nhân đã sản sinh ra, vào đầu thế kỷ 20 và đặc biệt là trong giai đoạn giữa hai cuộc chiến tranh, một đám đông những kẻ lang băm, thầy lang giả mạo và các “bác sĩ làm đẹp” thường làm việc tại các thẩm mỹ viện, hoạt động hoàn toàn vì mục đích thương mại. Họ quảng cáo trên báo chí, tạp chí phụ nữ và danh bạ trang vàng với danh nghĩa bác sĩ phẫu thuật thẩm mỹ."
           },
           {
             "type": "paragraph",
@@ -751,7 +751,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u1_s8",
         "code": "1.8",
-        "title": "Lịch sử phẫu thuật tạo hình và thẩm mỹ (Phần 5)",
+        "title": "Phẫu thuật thẩm mỹ thời kỳ hậu chiến",
         "blocks": [
           {
             "type": "paragraph",
@@ -917,7 +917,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u1_s10",
         "code": "1.10",
-        "title": "Các khía cạnh tâm lý của phẫu thuật tạo hình (Phần 2)",
+        "title": "Sự hình thành nhân cách và tính cách",
         "blocks": [
           {
             "type": "subheading",
@@ -1012,7 +1012,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u1_s11",
         "code": "1.11",
-        "title": "Các khía cạnh tâm lý của phẫu thuật tạo hình (Phần 3)",
+        "title": "Các kiểu nhân cách và các rối loạn nhân cách",
         "blocks": [
           {
             "type": "subheading",
@@ -1111,7 +1111,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u1_s12",
         "code": "1.12",
-        "title": "Các khía cạnh tâm lý của phẫu thuật tạo hình (Phần 4)",
+        "title": "Các chiến lược xử trí bệnh nhân khó tính",
         "blocks": [
           {
             "type": "subheading",
@@ -1210,7 +1210,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u1_s13",
         "code": "1.13",
-        "title": "Các khía cạnh tâm lý của phẫu thuật tạo hình (Phần 5)",
+        "title": "Các quy trình thủ thuật phẫu thuật và các vấn đề tâm lý liên quan",
         "blocks": [
           {
             "type": "paragraph",
@@ -1316,7 +1316,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u1_s14",
         "code": "1.14",
-        "title": "Các khía cạnh tâm lý của phẫu thuật tạo hình (Phần 6)",
+        "title": "Chấn thương: các khiếm khuyết mắc phải",
         "blocks": [
           {
             "type": "paragraph",
@@ -1419,7 +1419,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u1_s15",
         "code": "1.15",
-        "title": "Các khía cạnh tâm lý của phẫu thuật tạo hình (Phần 7)",
+        "title": "Phẫu thuật tạo hình ở trẻ em",
         "blocks": [
           {
             "type": "paragraph",
@@ -1522,7 +1522,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u1_s16",
         "code": "1.16",
-        "title": "Các khía cạnh tâm lý của phẫu thuật tạo hình (Phần 8)",
+        "title": "Lựa chọn bệnh nhân: nguy cơ và cạm bẫy",
         "blocks": [
           {
             "type": "paragraph",
@@ -1621,7 +1621,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u1_s17",
         "code": "1.17",
-        "title": "Các khía cạnh tâm lý của phẫu thuật tạo hình (Phần 9)",
+        "title": "Tương tự, những thay đổi này được tìm thấy ở những bệnh nhân có",
         "blocks": [
           {
             "type": "paragraph",
@@ -1674,10 +1674,6 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "E. Các triệu chứng không được giải thích thỏa đáng hơn bởi sự tang chế, nghĩa là sau khi mất người thân, các triệu chứng kéo dài hơn 2 tháng hoặc có đặc điểm là suy giảm chức năng rõ rệt, bận tâm bệnh lý về sự vô dụng, ý tưởng tự sát, các triệu chứng loạn thần hoặc chậm chạp tâm thần vận động."
-          },
-          {
-            "type": "paragraph",
-            "text": "In lại với sự cho phép từ Diagnostic and Statistical Manual of Mental Disorders, © 2000 Hiệp hội Tâm thần Hoa Kỳ."
           },
           {
             "type": "paragraph",
@@ -1746,12 +1742,8 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u1_s18",
         "code": "1.18",
-        "title": "Các khía cạnh tâm lý của phẫu thuật tạo hình (Phần 10)",
+        "title": "Các rối loạn lo âu lan tỏa và hoảng sợ",
         "blocks": [
-          {
-            "type": "paragraph",
-            "text": "In lại với sự cho phép từ Diagnostic and Statistical Manual of Mental Disorders, © 2000 Hiệp hội Tâm thần Hoa Kỳ."
-          },
           {
             "type": "subheading",
             "text": "Các rối loạn lo âu lan tỏa và hoảng sợ"
@@ -1798,10 +1790,6 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "In lại với sự cho phép từ Diagnostic and Statistical Manual of Mental Disorders, © 2000 Hiệp hội Tâm thần Hoa Kỳ."
-          },
-          {
-            "type": "paragraph",
             "text": "Hộp 3.5: Ăn vô độ tâm thần (Bulimia nervosa): Tiêu chuẩn chẩn đoán DSM-IV A. Các giai đoạn tái diễn của hành vi ăn uống vô độ. Một giai đoạn ăn uống vô độ được đặc trưng bởi cả hai yếu tố sau: 1. Ăn, trong một khoảng thời gian riêng biệt (ví dụ: trong bất kỳ khoảng thời gian 2 giờ nào), một lượng thực phẩm chắc chắn lớn hơn mức hầu hết mọi người sẽ ăn trong một khoảng thời gian tương tự và trong những hoàn cảnh tương tự."
           },
           {
@@ -1841,7 +1829,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u1_s19",
         "code": "1.19",
-        "title": "Các khía cạnh tâm lý của phẫu thuật tạo hình (Phần 11)",
+        "title": "Lạm dụng chất",
         "blocks": [
           {
             "type": "subheading",
@@ -1870,10 +1858,6 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "2. Sự bận tâm gây ra đau khổ đáng kể về mặt lâm sàng hoặc suy giảm chức năng trong lĩnh vực xã hội, nghề nghiệp hoặc các lĩnh vực hoạt động quan trọng khác. 3. Sự bận tâm không được giải thích thỏa đáng hơn bởi một rối loạn tâm thần khác (ví dụ: sự không hài lòng với hình dáng hoặc kích thước cơ thể đặc trưng cho chứng chán ăn tâm thần)."
-          },
-          {
-            "type": "paragraph",
-            "text": "In lại với sự cho phép từ Diagnostic and Statistical Manual of Mental Disorders, © 2000 Hiệp hội Tâm thần Hoa Kỳ."
           },
           {
             "type": "paragraph",
@@ -1952,7 +1936,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u1_s20",
         "code": "1.20",
-        "title": "Các khía cạnh tâm lý của phẫu thuật tạo hình (Phần 12)",
+        "title": "Một trong những quyết định quan trọng nhất mà bác sĩ phẫu thuật tạo",
         "blocks": [
           {
             "type": "paragraph",
@@ -2142,7 +2126,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u1_s22",
         "code": "1.22",
-        "title": "Vai trò của đạo đức trong phẫu thuật tạo hình (Phần 2)",
+        "title": "Mối quan hệ đạo đức với bệnh nhân",
         "blocks": [
           {
             "type": "subheading",
@@ -2249,7 +2233,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u1_s23",
         "code": "1.23",
-        "title": "Vai trò của đạo đức trong phẫu thuật tạo hình (Phần 3)",
+        "title": "Đạo đức trong phòng mổ",
         "blocks": [
           {
             "type": "subheading",
@@ -2439,7 +2423,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u1_s25",
         "code": "1.25",
-        "title": "Các nguyên tắc kinh doanh dành cho bác sĩ phẫu thuật tạo hình (Phần 2)",
+        "title": "Kế toán (Accounting)",
         "blocks": [
           {
             "type": "paragraph",
@@ -2545,7 +2529,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u1_s26",
         "code": "1.26",
-        "title": "Các nguyên tắc kinh doanh dành cho bác sĩ phẫu thuật tạo hình (Phần 3)",
+        "title": "Tài chính (Finance)",
         "blocks": [
           {
             "type": "paragraph",
@@ -2664,7 +2648,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u1_s27",
         "code": "1.27",
-        "title": "Các nguyên tắc kinh doanh dành cho bác sĩ phẫu thuật tạo hình (Phần 4)",
+        "title": "Tiếp thị (Marketing)",
         "blocks": [
           {
             "type": "paragraph",
@@ -2767,7 +2751,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u1_s28",
         "code": "1.28",
-        "title": "Các nguyên tắc kinh doanh dành cho bác sĩ phẫu thuật tạo hình (Phần 5)",
+        "title": "Đổi mới sáng tạo (Innovation)",
         "blocks": [
           {
             "type": "paragraph",
@@ -2866,7 +2850,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u1_s29",
         "code": "1.29",
-        "title": "Các nguyên tắc kinh doanh dành cho bác sĩ phẫu thuật tạo hình (Phần 6)",
+        "title": "Tinh thần khởi nghiệp (Entrepreneurship)",
         "blocks": [
           {
             "type": "paragraph",
@@ -2965,7 +2949,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u1_s30",
         "code": "1.30",
-        "title": "Các nguyên tắc kinh doanh dành cho bác sĩ phẫu thuật tạo hình (Phần 7)",
+        "title": "Doanh nghiệp bền vững (Sustainable enterprise)",
         "blocks": [
           {
             "type": "subheading",
@@ -3068,7 +3052,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u1_s31",
         "code": "1.31",
-        "title": "Các nguyên tắc kinh doanh dành cho bác sĩ phẫu thuật tạo hình (Phần 8)",
+        "title": "Các cân nhắc về pháp lý và quy định (Legal and regulatory",
         "blocks": [
           {
             "type": "subheading",
@@ -3171,7 +3155,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u1_s32",
         "code": "1.32",
-        "title": "Các nguyên tắc kinh doanh dành cho bác sĩ phẫu thuật tạo hình (Phần 9)",
+        "title": "Đạo đức nghề nghiệp (Ethics)",
         "blocks": [
           {
             "type": "subheading",
@@ -3274,7 +3258,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u1_s33",
         "code": "1.33",
-        "title": "Các nguyên tắc kinh doanh dành cho bác sĩ phẫu thuật tạo hình (Phần 10)",
+        "title": "Kouzes và Posner đưa ra một mô hình lãnh đạo đơn giản nhưng vô cùng",
         "blocks": [
           {
             "type": "paragraph",
@@ -3453,7 +3437,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u1_s35",
         "code": "1.35",
-        "title": "Các vấn đề y pháp trong phẫu thuật tạo hình (Phần 2)",
+        "title": "Trách nhiệm sản phẩm",
         "blocks": [
           {
             "type": "paragraph",
@@ -3556,7 +3540,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u1_s36",
         "code": "1.36",
-        "title": "Các vấn đề y pháp trong phẫu thuật tạo hình (Phần 3)",
+        "title": "Luật hợp đồng",
         "blocks": [
           {
             "type": "paragraph",
@@ -3667,7 +3651,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u1_s37",
         "code": "1.37",
-        "title": "Các vấn đề y pháp trong phẫu thuật tạo hình (Phần 4)",
+        "title": "Các bước cơ bản của một vụ kiện sai sót chuyên môn (hướng dẫn)",
         "blocks": [
           {
             "type": "subheading",
@@ -3789,7 +3773,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u1_s38",
         "code": "1.38",
-        "title": "Các vấn đề y pháp trong phẫu thuật tạo hình (Phần 5)",
+        "title": "Lựa chọn bệnh nhân",
         "blocks": [
           {
             "type": "paragraph",
@@ -3939,7 +3923,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u1_s40",
         "code": "1.40",
-        "title": "Chụp ảnh trong phẫu thuật tạo hình (Phần 2)",
+        "title": "Ánh sáng đầy đủ là yếu tố thiết yếu",
         "blocks": [
           {
             "type": "paragraph",
@@ -4034,7 +4018,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u1_s41",
         "code": "1.41",
-        "title": "Chụp ảnh trong phẫu thuật tạo hình (Phần 3)",
+        "title": "Bàn tay và bàn chân",
         "blocks": [
           {
             "type": "paragraph",
@@ -4141,7 +4125,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u1_s42",
         "code": "1.42",
-        "title": "Chụp ảnh trong phẫu thuật tạo hình (Phần 4)",
+        "title": "Định dạng",
         "blocks": [
           {
             "type": "subheading",
@@ -4248,7 +4232,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u1_s43",
         "code": "1.43",
-        "title": "Chụp ảnh trong phẫu thuật tạo hình (Phần 5)",
+        "title": "Trong các quy trình thủ thuật y khoa thông thường, việc chẩn đoán",
         "blocks": [
           {
             "type": "paragraph",
@@ -4359,7 +4343,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Ngay cả khi đã rà soát kho tàng y văn đồ sộ, việc dự đoán chính xác nguy cơ cho bất kỳ bệnh nhân cụ thể nào sắp trải qua bất kỳ thủ thuật phẫu thuật cụ thể nào vẫn cực kỳ khó khăn. Chúng ta có thể khẳng định một cách chắc chắn rằng các biến chứng từ gây mê/gây tê đã giảm đi đáng kể kể từ khi các kỹ thuật gây mê/gây tê được chấp nhận rộng rãi. Năm 1954, Beecher và Todd công bố rằng, trong những trường hợp gây mê/gây tê là một yếu tố góp phần rất quan trọng, tử vong xảy ra ở tỷ lệ 1 : 1560 ca phẫu thuật. Ngày nay, bệnh nhân muốn biết thực trạng hiện tại của khoa học y khoa liên quan đến nguy cơ và biến chứng chu phẫu. Một trong những cách hữu ích và phổ biến nhất để đánh giá nguy cơ ở quần thể bệnh nhân phẫu thuật là thông qua tình trạng thể chất theo Hiệp hội Bác sĩ Gây mê Hoa Kỳ (American Society of Anesthesiologists - ASA)."
+            "text": "Ngay cả khi đã rà soát kho tàng y văn đồ sộ, việc dự đoán chính xác nguy cơ cho bất kỳ bệnh nhân cụ thể nào sắp trải qua bất kỳ thủ thuật phẫu thuật cụ thể nào vẫn cực kỳ khó khăn. Chúng ta có thể khẳng định một cách chắc chắn rằng các biến chứng từ gây mê/gây tê đã giảm đi đáng kể kể từ khi các kỹ thuật gây mê/gây tê được chấp nhận rộng rãi. Năm 1954, Beecher và Todd công bố rằng, trong những trường hợp gây mê/gây tê là một yếu tố góp phần rất quan trọng, tử vong xảy ra ở tỷ lệ 1: 1560 ca phẫu thuật. Ngày nay, bệnh nhân muốn biết thực trạng hiện tại của khoa học y khoa liên quan đến nguy cơ và biến chứng chu phẫu. Một trong những cách hữu ích và phổ biến nhất để đánh giá nguy cơ ở quần thể bệnh nhân phẫu thuật là thông qua tình trạng thể chất theo Hiệp hội Bác sĩ Gây mê Hoa Kỳ (American Society of Anesthesiologists - ASA)."
           },
           {
             "type": "paragraph",
@@ -4375,7 +4359,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "thủ thuật, khi đánh giá tất cả bệnh nhân đến thực hiện một thủ thuật phẫu thuật. Một điểm rất đáng quan tâm, nhưng không mấy ngạc nhiên đối với bác sĩ gây mê đang hành nghề, là tỷ lệ tử vong liên quan đến gây mê/gây tê tăng lên cùng với sự gia tăng của phân loại ASA. Các báo cáo khác từ tận năm 1987 ghi nhận tỷ lệ tử vong liên quan đến gây mê/gây tê ở mức 1 : 185 000. Nghiên cứu của Buck và cộng sự được thực hiện trước khi có sự chấp nhận rộng rãi của các hệ thống theo dõi công nghệ mới (đo độ bão hòa oxy qua mạch nảy [pulse oximetry] và đo thán đồ [capnography]) vốn đóng vai trò là hệ thống cảnh báo sớm cho tình trạng suy giảm hô hấp. Các nghiên cứu gần đây hơn đã cho thấy kết quả an toàn thậm chí còn tốt hơn nữa cho bệnh nhân trải qua phẫu thuật."
+            "text": "thủ thuật, khi đánh giá tất cả bệnh nhân đến thực hiện một thủ thuật phẫu thuật. Một điểm rất đáng quan tâm, nhưng không mấy ngạc nhiên đối với bác sĩ gây mê đang hành nghề, là tỷ lệ tử vong liên quan đến gây mê/gây tê tăng lên cùng với sự gia tăng của phân loại ASA. Các báo cáo khác từ tận năm 1987 ghi nhận tỷ lệ tử vong liên quan đến gây mê/gây tê ở mức 1: 185 000. Nghiên cứu của Buck và cộng sự được thực hiện trước khi có sự chấp nhận rộng rãi của các hệ thống theo dõi công nghệ mới (đo độ bão hòa oxy qua mạch nảy [pulse oximetry] và đo thán đồ [capnography]) vốn đóng vai trò là hệ thống cảnh báo sớm cho tình trạng suy giảm hô hấp. Các nghiên cứu gần đây hơn đã cho thấy kết quả an toàn thậm chí còn tốt hơn nữa cho bệnh nhân trải qua phẫu thuật."
           },
           {
             "type": "paragraph",
@@ -4406,7 +4390,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u1_s45",
         "code": "1.45",
-        "title": "An toàn người bệnh trong phẫu thuật tạo hình (Phần 2)",
+        "title": "Xử trí trong mổ đối với người bệnh phẫu thuật tạo hình",
         "blocks": [
           {
             "type": "paragraph",
@@ -4454,7 +4438,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Việc rà soát các cơ sở dữ liệu lớn đánh giá tính an toàn của phẫu thuật đã cho thấy phẫu thuật và gây tê/gây mê rất an toàn. Nguy cơ gây mê là nguyên nhân gây tử vong ở nhóm người bệnh phân loại ASA I và ASA II nằm trong khoảng 1 : 150 000–1 : 300 000 người bệnh. Do đó, không có gì ngạc nhiên khi các ấn phẩm y khoa trình bày một loạt ca bệnh nhỏ trải qua phẫu thuật ngoại trú tại một trung tâm phẫu thuật tại phòng khám ghi nhận tỷ lệ biến chứng và tử vong rất thấp. Trong một nghiên cứu về phẫu thuật tại phòng khám, 84,3% người bệnh thuộc phân loại ASA độ I, 15,6% thuộc ASA II, và chỉ 0,1% thuộc ASA độ III. Sẽ cần một tập dữ liệu rất lớn gồm các người bệnh ASA I và II để cung cấp bằng chứng về sự gia tăng nguy cơ hoặc một kết quả được cải tiến tại một cơ sở phẫu thuật cụ thể hoặc khi sử dụng một kỹ thuật gây mê cụ thể ở phân nhóm người bệnh này."
+            "text": "Việc rà soát các cơ sở dữ liệu lớn đánh giá tính an toàn của phẫu thuật đã cho thấy phẫu thuật và gây tê/gây mê rất an toàn. Nguy cơ gây mê là nguyên nhân gây tử vong ở nhóm người bệnh phân loại ASA I và ASA II nằm trong khoảng 1: 150 000–1: 300 000 người bệnh. Do đó, không có gì ngạc nhiên khi các ấn phẩm y khoa trình bày một loạt ca bệnh nhỏ trải qua phẫu thuật ngoại trú tại một trung tâm phẫu thuật tại phòng khám ghi nhận tỷ lệ biến chứng và tử vong rất thấp. Trong một nghiên cứu về phẫu thuật tại phòng khám, 84,3% người bệnh thuộc phân loại ASA độ I, 15,6% thuộc ASA II, và chỉ 0,1% thuộc ASA độ III. Sẽ cần một tập dữ liệu rất lớn gồm các người bệnh ASA I và II để cung cấp bằng chứng về sự gia tăng nguy cơ hoặc một kết quả được cải tiến tại một cơ sở phẫu thuật cụ thể hoặc khi sử dụng một kỹ thuật gây mê cụ thể ở phân nhóm người bệnh này."
           },
           {
             "type": "paragraph",
@@ -4505,7 +4489,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u1_s46",
         "code": "1.46",
-        "title": "An toàn người bệnh trong phẫu thuật tạo hình (Phần 3)",
+        "title": "Huyết khối tĩnh mạch sâu/thuyên tắc phổi ở bệnh nhân hút mỡ",
         "blocks": [
           {
             "type": "paragraph",
@@ -4596,7 +4580,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u1_s47",
         "code": "1.47",
-        "title": "An toàn người bệnh trong phẫu thuật tạo hình (Phần 4)",
+        "title": "Phẫu thuật thẩm mỹ vùng mặt",
         "blocks": [
           {
             "type": "subheading",
@@ -4703,7 +4687,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u1_s48",
         "code": "1.48",
-        "title": "An toàn người bệnh trong phẫu thuật tạo hình (Phần 5)",
+        "title": "Xã hội học của phòng mổ phẫu thuật tạo hình (The sociology of the",
         "blocks": [
           {
             "type": "paragraph",
@@ -4945,7 +4929,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u2_s2",
         "code": "2.2",
-        "title": "Thuốc tê tại chỗ trong phẫu thuật tạo hình (Phần 2)",
+        "title": "Lựa chọn an thần",
         "blocks": [
           {
             "type": "subheading",
@@ -5037,7 +5021,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "1 : 100 000, 1 : 500 000 hoặc 1 : 1 000 000. Tác dụng co mạch của thuốc này kéo dài 1–6 giờ và gây ra các tác dụng trung ương như nhịp tim nhanh và tăng huyết áp (hypertension)."
+            "text": "1: 100 000, 1: 500 000 hoặc 1: 1 000 000. Tác dụng co mạch của thuốc này kéo dài 1–6 giờ và gây ra các tác dụng trung ương như nhịp tim nhanh và tăng huyết áp (hypertension)."
           },
           {
             "type": "paragraph",
@@ -5048,7 +5032,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u2_s3",
         "code": "2.3",
-        "title": "Thuốc tê tại chỗ trong phẫu thuật tạo hình (Phần 3)",
+        "title": "Lựa chọn kỹ thuật",
         "blocks": [
           {
             "type": "paragraph",
@@ -5056,7 +5040,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Có nhiều công thức phối hợp các thuốc tê và thuốc co mạch khác nhau. Đối với các phẫu thuật thẩm mỹ lớn, công thức của Mottura là phối hợp 20 mL lidocaine 2% (7 mg/kg), 20 mL bupivacaine (1,5 mg/kg) và 1 mL epinephrine 1 : 1000. Các thuốc này có thể được pha loãng trong 400–1000 mL dung dịch nước muối sinh lý hoặc dung dịch Ringer lactat (Hình 9-1)."
+            "text": "Có nhiều công thức phối hợp các thuốc tê và thuốc co mạch khác nhau. Đối với các phẫu thuật thẩm mỹ lớn, công thức của Mottura là phối hợp 20 mL lidocaine 2% (7 mg/kg), 20 mL bupivacaine (1,5 mg/kg) và 1 mL epinephrine 1: 1000. Các thuốc này có thể được pha loãng trong 400–1000 mL dung dịch nước muối sinh lý hoặc dung dịch Ringer lactat (Hình 9-1)."
           },
           {
             "type": "subheading",
@@ -5147,7 +5131,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u2_s4",
         "code": "2.4",
-        "title": "Thuốc tê tại chỗ trong phẫu thuật tạo hình (Phần 4)",
+        "title": "Các vấn đề hoặc biến chứng",
         "blocks": [
           {
             "type": "paragraph",
@@ -5246,7 +5230,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u2_s5",
         "code": "2.5",
-        "title": "Thuốc tê tại chỗ trong phẫu thuật tạo hình (Phần 5)",
+        "title": "Ngộ độc tim mạch Ngộ độc tim mạch (cardiovascular) là do làm chậm",
         "blocks": [
           {
             "type": "paragraph",
@@ -5322,7 +5306,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Epinephrine 1 : 1000 được thêm vào hầu hết mọi dung dịch thuốc tê. Thuốc luôn được sử dụng ở nồng độ rất loãng và tiêm ngấm vào lớp dưới da. Trong hút mỡ (liposuction), nồng độ 1/1 000 000 được sử dụng. Có vẻ như trong hút mỡ, liều 7,5 mg hoặc 10 mg có thể được sử dụng một cách an toàn."
+            "text": "Epinephrine 1: 1000 được thêm vào hầu hết mọi dung dịch thuốc tê. Thuốc luôn được sử dụng ở nồng độ rất loãng và tiêm ngấm vào lớp dưới da. Trong hút mỡ (liposuction), nồng độ 1/1 000 000 được sử dụng. Có vẻ như trong hút mỡ, liều 7,5 mg hoặc 10 mg có thể được sử dụng một cách an toàn."
           },
           {
             "type": "paragraph",
@@ -5340,7 +5324,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u2_s6",
         "code": "2.6",
-        "title": "Thuốc tê tại chỗ trong phẫu thuật tạo hình (Phần 6)",
+        "title": "Gây tê có carbonate hóa (Carbonated anesthesia)",
         "blocks": [
           {
             "type": "subheading",
@@ -5385,10 +5369,6 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "Với phương pháp tiêm ngấm thuốc tê tại chỗ, các cuộc phẫu thuật trở nên nhẹ nhàng hơn, ít chảy máu hơn và giai đoạn hậu phẫu tức thì hoàn toàn không đau, điều này mang lại kết quả rất đáng hài lòng."
-          },
-          {
-            "type": "paragraph",
-            "text": "Đây là hướng dẫn thực hành lâm sàng về gây tê trong bối cảnh các quy trình thủ thuật phẫu thuật tạo hình ngoại trú. Tài liệu cung cấp một cẩm nang thực hành bao quát các chủ đề từ dược lý học đến xử trí hậu phẫu."
           },
           {
             "type": "paragraph",
@@ -5499,7 +5479,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Nhãn trong sơ đồ: Hệ gen người 177.e1 / 1865 George Mendel: Khám phá ra di truyền đơn nhân tố / 1882 Walther Flemming: Quan sát thấy nhiễm sắc thể / 1911 Thomas Hunt Morgan: Các gen nằm trên nhiễm sắc thể / 1924 Theophilus Painter: Khám phá bộ nhiễm sắc thể lưỡng bội của người / 1928 Frederick Griffith: Chuyển giao vật chất di truyền bởi vi khuẩn chết / 1944 Oswald Theodor Avery, Colin Mcleod, Maclyn McCarthy: Nhân tố biến nạp là DNA / 1949 Murray Barr: Khám phá chất nhiễm sắc X / 1953 James Watson, Francis Crick: Cấu trúc hóa học của DNA / 1977 Frederick Sanger: Giải trình tự DNA / 1983 Kary Banks Mullis: Phản ứng chuỗi polymerase / 1990: Dự án Hệ gen Người (xem sơ đồ gốc)."
+            "text": "Nhãn trong sơ đồ: Hệ gen người / 1865 George Mendel: Khám phá ra di truyền đơn nhân tố / 1882 Walther Flemming: Quan sát thấy nhiễm sắc thể / 1911 Thomas Hunt Morgan: Các gen nằm trên nhiễm sắc thể / 1924 Theophilus Painter: Khám phá bộ nhiễm sắc thể lưỡng bội của người / 1928 Frederick Griffith: Chuyển giao vật chất di truyền bởi vi khuẩn chết / 1944 Oswald Theodor Avery, Colin Mcleod, Maclyn McCarthy: Nhân tố biến nạp là DNA / 1949 Murray Barr: Khám phá chất nhiễm sắc X / 1953 James Watson, Francis Crick: Cấu trúc hóa học của DNA / 1977 Frederick Sanger: Giải trình tự DNA / 1983 Kary Banks Mullis: Phản ứng chuỗi polymerase / 1990: Dự án Hệ gen Người (xem sơ đồ gốc)."
           },
           {
             "type": "paragraph",
@@ -5514,7 +5494,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u2_s8",
         "code": "2.8",
-        "title": "Di truyền học và chẩn đoán trước sinh (Phần 2)",
+        "title": "Tổ chức của DNA bộ gen",
         "blocks": [
           {
             "type": "paragraph",
@@ -5613,7 +5593,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u2_s9",
         "code": "2.9",
-        "title": "Di truyền học và chẩn đoán trước sinh (Phần 3)",
+        "title": "Cơ chế biểu sinh",
         "blocks": [
           {
             "type": "subheading",
@@ -5649,7 +5629,15 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Sự điều hòa gen có thể phụ thuộc vào giới tính của cha hoặc mẹ nơi gen đó được di truyền. Dấu ấn hệ gen (genomic imprinting) là một hiện tượng biểu sinh thúc đẩy sự biểu hiện của chỉ một allele từ cha hoặc mẹ. Điều này chủ yếu được thực hiện thông qua sự methyl hóa DNA khác biệt giữa các allele Hình 11-6: (A) Kiểu di truyền trội nhiễm sắc thể thường; (B) kiểu di truyền lặn nhiễm sắc thể thường. (Tái bản với sự cho phép từ Cohen MM. Dysmorphology, syndromology, and genetics. Trong: McCarthy JG (chủ biên) Plastic Surgery. Philadelphia: WB Saunders, 1990:105, 106.) Nhãn trong sơ đồ: • 11 Di truyền học và chẩn đoán trước sinh / 182 • / A (xem sơ đồ gốc) theo một mô hình đặc hiệu cho cha hoặc mẹ truyền lại. Do đó, một gen di truyền bị in dấu sẽ không được biểu hiện, dẫn đến sự sai lệch khỏi kiểu di truyền đơn yếu tố, kiểu Mendel đối với tính trạng do gen đó chi phối."
+            "text": "Sự điều hòa gen có thể phụ thuộc vào giới tính của cha hoặc mẹ nơi gen đó được di truyền. Dấu ấn hệ gen (genomic imprinting) là một hiện tượng biểu sinh thúc đẩy sự biểu hiện của chỉ một allele từ cha hoặc mẹ. Điều này chủ yếu được thực hiện thông qua sự methyl hóa DNA khác biệt giữa các allele Hình 11-6: (A) Kiểu di truyền trội nhiễm sắc thể thường; (B) kiểu di truyền lặn nhiễm sắc thể thường. (Tái bản với sự cho phép từ Cohen MM. Dysmorphology, syndromology, and genetics. Trong: McCarthy JG (chủ biên) Plastic Surgery. Philadelphia: WB Saunders, 1990:105, 106.) Nhãn trong sơ đồ:"
+          },
+          {
+            "type": "bullet",
+            "text": "11 Di truyền học và chẩn đoán trước sinh / 182"
+          },
+          {
+            "type": "bullet",
+            "text": "/ A (xem sơ đồ gốc) theo một mô hình đặc hiệu cho cha hoặc mẹ truyền lại. Do đó, một gen di truyền bị in dấu sẽ không được biểu hiện, dẫn đến sự sai lệch khỏi kiểu di truyền đơn yếu tố, kiểu Mendel đối với tính trạng do gen đó chi phối."
           },
           {
             "type": "paragraph",
@@ -5716,7 +5704,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u2_s10",
         "code": "2.10",
-        "title": "Di truyền học và chẩn đoán trước sinh (Phần 4)",
+        "title": "Đột biến",
         "blocks": [
           {
             "type": "subheading",
@@ -5776,7 +5764,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Bất kể mục đích điều trị là gì, liệu pháp gen đều dựa vào phương pháp đưa gen vào tế bào và mô một cách hiệu quả. Liệu pháp gen có thể được kết hợp với liệu pháp tế bào (cell therapy), trong đó quá trình chuyển nạp được thực hiện ngoài cơ thể (ex vivo) theo sau bởi việc ghép các tế bào đã được chuyển nạp trở lại cho bệnh nhân (Hình 11-8). Cách tiếp cận liệu pháp tế bào ex vivo mang lại nhiều ưu điểm như chuyển nạp hiệu quả hơn, giảm nguy cơ xảy ra các phản ứng tại chỗ và toàn thân không mong muốn đối với vector, và cải thiện khả năng nhắm trúng mục tiêu (targeting) các loại tế bào đặc hiệu. Mặc dù Hình 11-8: Liệu pháp gen *ex vivo*. Các tế bào bia, chẳng hạn như tế bào gốc trung mô (mesenchymal stem cells) có nguồn gốc từ tủy xương (bone marrow), tế bào đầu dòng (progenitor cells) nội mô, hoặc nguyên bào sợi da, có thể được thu nhận từ bệnh nhân cho liệu pháp gen *ex vivo*."
+            "text": "Bất kể mục đích điều trị là gì, liệu pháp gen đều dựa vào phương pháp đưa gen vào tế bào và mô một cách hiệu quả. Liệu pháp gen có thể được kết hợp với liệu pháp tế bào (cell therapy), trong đó quá trình chuyển nạp được thực hiện ngoài cơ thể (ex vivo) theo sau bởi việc ghép các tế bào đã được chuyển nạp trở lại cho bệnh nhân (Hình 11-8). Cách tiếp cận liệu pháp tế bào ex vivo mang lại nhiều ưu điểm như chuyển nạp hiệu quả hơn, giảm nguy cơ xảy ra các phản ứng tại chỗ và toàn thân không mong muốn đối với vector, và cải thiện khả năng nhắm trúng mục tiêu (targeting) các loại tế bào đặc hiệu. Mặc dù Hình 11-8: Liệu pháp gen ex vivo. Các tế bào bia, chẳng hạn như tế bào gốc trung mô (mesenchymal stem cells) có nguồn gốc từ tủy xương (bone marrow), tế bào đầu dòng (progenitor cells) nội mô, hoặc nguyên bào sợi da, có thể được thu nhận từ bệnh nhân cho liệu pháp gen ex vivo."
           },
           {
             "type": "paragraph",
@@ -5812,7 +5800,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Nhãn trong sơ đồ: Chất đánh dấu hoặc vector gen biểu hiện / điều trị / DNA / Liposome mang điện tích dương / Phức hợp liposome-DNA / Dung hợp / Tích hợp vào nhân / ? / Nội thể (Endosome) / RNA / Protein (xem sơ đồ gốc) DNA chuỗi kép và gen chuyển được tích hợp vào DNA bộ gen của tế bào vật chủ. Điều này mang lại khả năng chuyển nạp ổn định, tuy nhiên kèm theo nguy cơ gây đột biến chèn đoạn (Hình 11-10). Nguy cơ độc tính của liệu pháp gen bằng virus đã được minh chứng rõ ràng qua cái chết thương tâm của một bệnh nhân nam 18 tuổi được điều trị bệnh thiếu hụt ornithine transcarbamylase."
+            "text": "Nhãn trong sơ đồ: Chất đánh dấu hoặc vector gen biểu hiện / điều trị / DNA / Liposome mang điện tích dương / Phức hợp liposome-DNA / Dung hợp / Tích hợp vào nhân /? / Nội thể (Endosome) / RNA / Protein (xem sơ đồ gốc) DNA chuỗi kép và gen chuyển được tích hợp vào DNA bộ gen của tế bào vật chủ. Điều này mang lại khả năng chuyển nạp ổn định, tuy nhiên kèm theo nguy cơ gây đột biến chèn đoạn (Hình 11-10). Nguy cơ độc tính của liệu pháp gen bằng virus đã được minh chứng rõ ràng qua cái chết thương tâm của một bệnh nhân nam 18 tuổi được điều trị bệnh thiếu hụt ornithine transcarbamylase."
           },
           {
             "type": "paragraph",
@@ -5835,7 +5823,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u2_s11",
         "code": "2.11",
-        "title": "Di truyền học và chẩn đoán trước sinh (Phần 5)",
+        "title": "Liệu pháp gen trong sửa chữa, tái tạo và tái sinh mô",
         "blocks": [
           {
             "type": "paragraph",
@@ -5934,7 +5922,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u2_s12",
         "code": "2.12",
-        "title": "Di truyền học và chẩn đoán trước sinh (Phần 6)",
+        "title": "Tái tạo và phục hồi mô",
         "blocks": [
           {
             "type": "paragraph",
@@ -6041,7 +6029,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u2_s13",
         "code": "2.13",
-        "title": "Di truyền học và chẩn đoán trước sinh (Phần 7)",
+        "title": "Các bất thường bẩm sinh chọn lọc",
         "blocks": [
           {
             "type": "paragraph",
@@ -6140,7 +6128,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u2_s14",
         "code": "2.14",
-        "title": "Di truyền học và chẩn đoán trước sinh (Phần 8)",
+        "title": "Dính khớp sọ sớm dạng hội chứng",
         "blocks": [
           {
             "type": "paragraph",
@@ -6247,7 +6235,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u2_s15",
         "code": "2.15",
-        "title": "Di truyền học và chẩn đoán trước sinh (Phần 9)",
+        "title": "Xét nghiệm xâm lấn (Invasive testing) Khi có một đột biến di truyền",
         "blocks": [
           {
             "type": "paragraph",
@@ -6396,7 +6384,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u2_s17",
         "code": "2.17",
-        "title": "Nguyên tắc xử trí ung thư (Phần 2)",
+        "title": "Hóa trị",
         "blocks": [
           {
             "type": "subheading",
@@ -6495,7 +6483,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u2_s18",
         "code": "2.18",
-        "title": "Nguyên tắc xử trí ung thư (Phần 3)",
+        "title": "Liệu pháp quang động (PDT)",
         "blocks": [
           {
             "type": "subheading",
@@ -6602,7 +6590,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u2_s19",
         "code": "2.19",
-        "title": "Nguyên tắc xử trí ung thư (Phần 4)",
+        "title": "Sự ra đời của khái niệm hạch lính gác (sentinel lymph node) bởi",
         "blocks": [
           {
             "type": "paragraph",
@@ -6818,7 +6806,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u3_s2",
         "code": "3.2",
-        "title": "Lành thương (Phần 2)",
+        "title": "Viêm (Inflammation)",
         "blocks": [
           {
             "type": "paragraph",
@@ -6917,7 +6905,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u3_s3",
         "code": "3.3",
-        "title": "Lành thương (Phần 3)",
+        "title": "Nhiễm trùng",
         "blocks": [
           {
             "type": "paragraph",
@@ -7012,7 +7000,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u3_s4",
         "code": "3.4",
-        "title": "Lành thương (Phần 4)",
+        "title": "Sự hình thành mạch máu",
         "blocks": [
           {
             "type": "subheading",
@@ -7111,7 +7099,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u3_s5",
         "code": "3.5",
-        "title": "Lành thương (Phần 5)",
+        "title": "Vết thương mạn tính",
         "blocks": [
           {
             "type": "subheading",
@@ -7210,7 +7198,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u3_s6",
         "code": "3.6",
-        "title": "Lành thương (Phần 6)",
+        "title": "Tùy thuộc vào các yếu tố như vậy, điều quan trọng là phải nhận ra",
         "blocks": [
           {
             "type": "paragraph",
@@ -7309,7 +7297,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u3_s7",
         "code": "3.7",
-        "title": "Lành thương (Phần 7)",
+        "title": "Tế bào gốc",
         "blocks": [
           {
             "type": "paragraph",
@@ -7415,7 +7403,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u3_s8",
         "code": "3.8",
-        "title": "Lành thương (Phần 8)",
+        "title": "Tế bào gốc vạn năng cảm ứng (Induced pluripotent stem cells)",
         "blocks": [
           {
             "type": "paragraph",
@@ -7518,7 +7506,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u3_s9",
         "code": "3.9",
-        "title": "Lành thương (Phần 9)",
+        "title": "MicroRNAs (MiRNAs) là các phân tử RNA nội sinh nhỏ dài khoảng 22",
         "blocks": [
           {
             "type": "paragraph",
@@ -7537,7 +7525,7 @@ window.BOOK_CHAPTERS = [
         "blocks": [
           {
             "type": "paragraph",
-            "text": "...lành thương: Sinh học sửa chữa, điều trị vết thương và sẹo ...irastschijski, Andreas Jokuszies, và Peter M. Vogt các quá trình trong kịch bản lành thương (wound healing) chỉ phát sinh khi quá trình sửa chữa vết thương bị rối loạn."
+            "text": "...lành thương: Sinh học sửa chữa, điều trị vết thương và sẹo...irastschijski, Andreas Jokuszies, và Peter M. Vogt các quá trình trong kịch bản lành thương (wound healing) chỉ phát sinh khi quá trình sửa chữa vết thương bị rối loạn."
           },
           {
             "type": "paragraph",
@@ -7636,7 +7624,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u3_s11",
         "code": "3.11",
-        "title": "Lành thương da: Sinh học sửa chữa, điều trị vết thương và sẹo (Phần 2)",
+        "title": "Giai đoạn tái cấu trúc (Remodeling phase)",
         "blocks": [
           {
             "type": "paragraph",
@@ -7644,7 +7632,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "chất nền tạm thời giàu axit hyaluronic, và các glycosaminoglycan sulfat hóa lớn hơn sau đó được lắng đọng. Đồng thời, collagen mới được nguyên bào sợi lắng đọng lên khung giá đỡ fibronectin và glycosaminoglycan theo một cách thức vô tổ chức, dẫn đến sự hình thành sẹo. Các collagen dạng sợi chính cấu thành ECM ở da và sẹo là collagen týp I và týp III. Tỷ lệ giữa collagen týp I và týp III là 4 : 1 ở cả da bình thường và sẹo vết thương. Mặc dù collagen týp III ban đầu được lắng đọng với lượng tương đối lớn hơn trong các vết thương, nhưng lượng của nó luôn ít hơn collagen týp I trong sẹo trưởng thành."
+            "text": "chất nền tạm thời giàu axit hyaluronic, và các glycosaminoglycan sulfat hóa lớn hơn sau đó được lắng đọng. Đồng thời, collagen mới được nguyên bào sợi lắng đọng lên khung giá đỡ fibronectin và glycosaminoglycan theo một cách thức vô tổ chức, dẫn đến sự hình thành sẹo. Các collagen dạng sợi chính cấu thành ECM ở da và sẹo là collagen týp I và týp III. Tỷ lệ giữa collagen týp I và týp III là 4: 1 ở cả da bình thường và sẹo vết thương. Mặc dù collagen týp III ban đầu được lắng đọng với lượng tương đối lớn hơn trong các vết thương, nhưng lượng của nó luôn ít hơn collagen týp I trong sẹo trưởng thành."
           },
           {
             "type": "paragraph",
@@ -7731,7 +7719,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u3_s12",
         "code": "3.12",
-        "title": "Lành thương da: Sinh học sửa chữa, điều trị vết thương và sẹo (Phần 3)",
+        "title": "Điều hòa (Regulation)",
         "blocks": [
           {
             "type": "subheading",
@@ -7830,7 +7818,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u3_s13",
         "code": "3.13",
-        "title": "Lành thương da: Sinh học sửa chữa, điều trị vết thương và sẹo (Phần 4)",
+        "title": "Sự chuyển tiếp từ lành thương không sẹo sang hình thành sẹo",
         "blocks": [
           {
             "type": "subheading",
@@ -7949,7 +7937,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u3_s14",
         "code": "3.14",
-        "title": "Lành thương da: Sinh học sửa chữa, điều trị vết thương và sẹo (Phần 5)",
+        "title": "Điều trị bắt đầu bằng việc xác định và kiểm soát các yếu tố dẫn đến",
         "blocks": [
           {
             "type": "paragraph",
@@ -8044,7 +8032,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u3_s15",
         "code": "3.15",
-        "title": "Lành thương da: Sinh học sửa chữa, điều trị vết thương và sẹo (Phần 6)",
+        "title": "Xử trí vết thương trên lâm sàng",
         "blocks": [
           {
             "type": "paragraph",
@@ -8143,7 +8131,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u3_s16",
         "code": "3.16",
-        "title": "Lành thương da: Sinh học sửa chữa, điều trị vết thương và sẹo (Phần 7)",
+        "title": "Giường móng Chỉ tự tiêu 6-0 hoặc 7-0 Khép mép tỉ mỉ bằng các mũi rời",
         "blocks": [
           {
             "type": "paragraph",
@@ -8238,7 +8226,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u3_s17",
         "code": "3.17",
-        "title": "Lành thương da: Sinh học sửa chữa, điều trị vết thương và sẹo (Phần 8)",
+        "title": "Điều trị sẹo quá phát (Excessive scar treatment)",
         "blocks": [
           {
             "type": "paragraph",
@@ -8326,7 +8314,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Liệu pháp Ưu điểm Nhược điểm Phẫu thuật cắt bỏ Loại bỏ được sẹo quá mức Tỷ lệ tái phát cao nếu không có điều trị bổ trợ, chi phí Phẫu thuật kéo dài (tạo hình chữ Z, tạo hình chữ W) Tăng khả năng vận động và tầm vận động Vẫn còn một phần sẹo quá mức, đôi khi tính thẩm mỹ kém hơn Tiêm steroid nội tổn thương Chi phí, dễ thực hiện Cần điều trị nhiều lần; giãn mao mạch, giảm sắc tố Tấm gel silicone Chi phí, dễ sử dụng, không xâm lấn Khó dán ở vùng đầu, cổ, qua các khớp Liệu pháp áp lực Không xâm lấn, có một số bằng chứng về hiệu quả Quần áo cồng kềnh, chi phí cao nếu may đo riêng, sử dụng liên tục trong nhiều tháng đến nhiều năm Xạ trị sau phẫu thuật Có một số bằng chứng về hiệu quả Nguy cơ quá trình sinh ung, chi phí Laser Laser xung màu 585 hoặc 595 nm tốt nhất để giảm màu đỏ; laser carbon dioxide, Nd : YAG, Erb : YAG xung có một số hiệu quả; quang nhiệt phân chọn lọc bằng laser sợi pha tạp erbium (1550 nm) Chi phí, cần điều trị nhiều lần; laser xung màu: giảm hiệu quả ở bệnh nhân có màu da sẫm hơn và sẹo phì đại dày (>1 cm); tỷ lệ tái phát 50% với laser carbon dioxide Liệu pháp áp lạnh Có một số bằng chứng về hiệu quả trong việc giảm sẹo lồi Giảm sắc tố, đau, teo da Băng dính vi lỗ Dễ thực hiện, chi phí thấp Không có lợi ích được chứng minh, ngoại trừ các báo cáo không có đối chứng Các phương pháp điều trị phổ biến (α-tocopherol, chiết xuất hành tây và các loại kem thực vật khác) Dễ thực hiện, chi phí thấp Không có lợi ích được chứng minh Các phương pháp vật lý trị liệu: siêu âm, kích thích điện xung, thủy trị liệu, xoa bóp Có sự tham gia của bệnh nhân; tăng tầm vận động khớp; có thể giảm đau sẹo, ngứa Không có hiệu quả định lượng được chứng minh, chi phí TGF-β3 người tái tổ hợp (avotermin), rh Il-10 (ilodecakin), các chất ức chế TGF-β1 Đang trong các thử nghiệm giai đoạn lâm sàng Đang thử nghiệm, chi phí cao, thiếu hiệu quả Tiêm thuốc chống viêm/chống tăng sinh (5-fluorouracil, interferon, retinoid, thuốc đối kháng histamin) Fluorouracil: cần áp dụng lặp lại, không có tác dụng toàn thân; Retinoid: vẫn đang thử nghiệm, làm giảm mô sẹo và sự tiết bã nhờn Fluorouracil: dùng một lần duy nhất gây tái phát; Interferon: tỷ lệ tái phát cao, tác dụng có hại toàn thân; Retinoid: tác dụng có hại với tăng nhạy cảm ánh sáng và kích ứng da Thuốc chẹn kênh calci (verapamil) Đang tiến hành thử nghiệm lâm sàng, hiệu quả tốt Vẫn đang thử nghiệm Các liệu pháp thử nghiệm (bleomycin, imiquimod, cyclosporine) Đang thử nghiệm, có một số hiệu quả Không có lợi ích được chứng minh, có thể có tác dụng phụ toàn thân?"
+            "text": "Liệu pháp Ưu điểm Nhược điểm Phẫu thuật cắt bỏ Loại bỏ được sẹo quá mức Tỷ lệ tái phát cao nếu không có điều trị bổ trợ, chi phí Phẫu thuật kéo dài (tạo hình chữ Z, tạo hình chữ W) Tăng khả năng vận động và tầm vận động Vẫn còn một phần sẹo quá mức, đôi khi tính thẩm mỹ kém hơn Tiêm steroid nội tổn thương Chi phí, dễ thực hiện Cần điều trị nhiều lần; giãn mao mạch, giảm sắc tố Tấm gel silicone Chi phí, dễ sử dụng, không xâm lấn Khó dán ở vùng đầu, cổ, qua các khớp Liệu pháp áp lực Không xâm lấn, có một số bằng chứng về hiệu quả Quần áo cồng kềnh, chi phí cao nếu may đo riêng, sử dụng liên tục trong nhiều tháng đến nhiều năm Xạ trị sau phẫu thuật Có một số bằng chứng về hiệu quả Nguy cơ quá trình sinh ung, chi phí Laser Laser xung màu 585 hoặc 595 nm tốt nhất để giảm màu đỏ; laser carbon dioxide, Nd: YAG, Erb: YAG xung có một số hiệu quả; quang nhiệt phân chọn lọc bằng laser sợi pha tạp erbium (1550 nm) Chi phí, cần điều trị nhiều lần; laser xung màu: giảm hiệu quả ở bệnh nhân có màu da sẫm hơn và sẹo phì đại dày (>1 cm); tỷ lệ tái phát 50% với laser carbon dioxide Liệu pháp áp lạnh Có một số bằng chứng về hiệu quả trong việc giảm sẹo lồi Giảm sắc tố, đau, teo da Băng dính vi lỗ Dễ thực hiện, chi phí thấp Không có lợi ích được chứng minh, ngoại trừ các báo cáo không có đối chứng Các phương pháp điều trị phổ biến (α-tocopherol, chiết xuất hành tây và các loại kem thực vật khác) Dễ thực hiện, chi phí thấp Không có lợi ích được chứng minh Các phương pháp vật lý trị liệu: siêu âm, kích thích điện xung, thủy trị liệu, xoa bóp Có sự tham gia của bệnh nhân; tăng tầm vận động khớp; có thể giảm đau sẹo, ngứa Không có hiệu quả định lượng được chứng minh, chi phí TGF-β3 người tái tổ hợp (avotermin), rh Il-10 (ilodecakin), các chất ức chế TGF-β1 Đang trong các thử nghiệm giai đoạn lâm sàng Đang thử nghiệm, chi phí cao, thiếu hiệu quả Tiêm thuốc chống viêm/chống tăng sinh (5-fluorouracil, interferon, retinoid, thuốc đối kháng histamin) Fluorouracil: cần áp dụng lặp lại, không có tác dụng toàn thân; Retinoid: vẫn đang thử nghiệm, làm giảm mô sẹo và sự tiết bã nhờn Fluorouracil: dùng một lần duy nhất gây tái phát; Interferon: tỷ lệ tái phát cao, tác dụng có hại toàn thân; Retinoid: tác dụng có hại với tăng nhạy cảm ánh sáng và kích ứng da Thuốc chẹn kênh calci (verapamil) Đang tiến hành thử nghiệm lâm sàng, hiệu quả tốt Vẫn đang thử nghiệm Các liệu pháp thử nghiệm (bleomycin, imiquimod, cyclosporine) Đang thử nghiệm, có một số hiệu quả Không có lợi ích được chứng minh, có thể có tác dụng phụ toàn thân?"
           },
           {
             "type": "paragraph",
@@ -8337,7 +8325,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u3_s18",
         "code": "3.18",
-        "title": "Lành thương da: Sinh học sửa chữa, điều trị vết thương và sẹo (Phần 9)",
+        "title": "Triển vọng tương lai",
         "blocks": [
           {
             "type": "paragraph",
@@ -8365,7 +8353,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Sẹo lồi nhỏ (đỏ, gồ cao) Hiện chưa có phương pháp điều trị nào mang lại hiệu quả đồng nhất cho sẹo lồi (keloid). Phẫu thuật cắt bỏ và đóng kín thì đầu luôn dẫn đến tái phát. Do đó, cần có liệu pháp bổ sung và hiệu quả của nó phụ thuộc vào thời điểm bệnh nhân đến khám. Tiêm steroid trực tiếp vào trong tổn thương sẹo lồi mang lại lợi ích cao nhất ở giai đoạn sớm trong diễn tiến của sẹo lồi. Steroid đã được chứng minh là làm giảm biểu hiện gen (gene expression) collagen. Phối hợp với lidocaine nguyên chất 2% theo tỷ lệ 50 : 50, triamcinolone acetonide nồng độ 10 mg/mL thường được sử dụng ban đầu; nếu không có đáp ứng, sẽ thử dùng nồng độ 40 mg/mL. Cần sử dụng đồng thời tấm dán gel silicone. Những bệnh nhân đến khám với tổn thương sẹo lồi trưởng thành đã tồn tại nhiều tháng đến nhiều năm và thay đổi chậm thường đáp ứng kém với tiêm steroid và tấm dán silicone."
+            "text": "Sẹo lồi nhỏ (đỏ, gồ cao) Hiện chưa có phương pháp điều trị nào mang lại hiệu quả đồng nhất cho sẹo lồi (keloid). Phẫu thuật cắt bỏ và đóng kín thì đầu luôn dẫn đến tái phát. Do đó, cần có liệu pháp bổ sung và hiệu quả của nó phụ thuộc vào thời điểm bệnh nhân đến khám. Tiêm steroid trực tiếp vào trong tổn thương sẹo lồi mang lại lợi ích cao nhất ở giai đoạn sớm trong diễn tiến của sẹo lồi. Steroid đã được chứng minh là làm giảm biểu hiện gen (gene expression) collagen. Phối hợp với lidocaine nguyên chất 2% theo tỷ lệ 50: 50, triamcinolone acetonide nồng độ 10 mg/mL thường được sử dụng ban đầu; nếu không có đáp ứng, sẽ thử dùng nồng độ 40 mg/mL. Cần sử dụng đồng thời tấm dán gel silicone. Những bệnh nhân đến khám với tổn thương sẹo lồi trưởng thành đã tồn tại nhiều tháng đến nhiều năm và thay đổi chậm thường đáp ứng kém với tiêm steroid và tấm dán silicone."
           },
           {
             "type": "paragraph",
@@ -8436,7 +8424,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u3_s19",
         "code": "3.19",
-        "title": "Lành thương da: Sinh học sửa chữa, điều trị vết thương và sẹo (Phần 10)",
+        "title": "Liệu pháp tế bào gốc Tế bào gốc (stem cells) trưởng thành đa năng",
         "blocks": [
           {
             "type": "paragraph",
@@ -8573,7 +8561,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u3_s21",
         "code": "3.21",
-        "title": "Phòng ngừa, điều trị và sửa sẹo (Phần 2)",
+        "title": "Các tình trạng tạo sẹo quá mức (Conditions of excessive scarring)",
         "blocks": [
           {
             "type": "paragraph",
@@ -8680,7 +8668,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u3_s22",
         "code": "3.22",
-        "title": "Phòng ngừa, điều trị và sửa sẹo (Phần 3)",
+        "title": "và phản ứng dị vật và phản ứng dị vật có thể dẫn đến toác vết mổ và",
         "blocks": [
           {
             "type": "paragraph",
@@ -8748,7 +8736,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Các điều trị bổ trợ bao gồm tiêm steroid, xạ trị, liệu pháp áp lạnh (cryotherapy), laser và các tác nhân chống khối u hoặc ức chế miễn dịch. Liệu pháp tiêm corticosteroid nội tổn thương là điều trị bước một (first line) trong điều trị sẹo lồi. Ngoài ra, liệu pháp steroid đã cho thấy lợi ích hiệp đồng với các phương thức khác, bao gồm laser, xạ trị và liệu pháp áp lạnh. Triamcinolone acetonide ở nồng độ 10 mg/mL thường được thử ban đầu, và nếu không xảy ra đáp ứng, khi đó nồng độ 40 mg/mL sẽ được thử nghiệm. Triamcinolone được pha với lidocaine nguyên chất 2% theo tỷ lệ 50 : 50. Việc tiêm vào mô sẹo đặc thường gây đau và tiềm ẩn nguy cơ tiêm ngấm vào mô bình thường xung quanh. Các tổn thương sớm, tăng sinh nhanh đáp ứng tốt nhất với tiêm steroid trong khi các sẹo lồi trưởng thành, phát triển chậm đáp ứng kém."
+            "text": "Các điều trị bổ trợ bao gồm tiêm steroid, xạ trị, liệu pháp áp lạnh (cryotherapy), laser và các tác nhân chống khối u hoặc ức chế miễn dịch. Liệu pháp tiêm corticosteroid nội tổn thương là điều trị bước một (first line) trong điều trị sẹo lồi. Ngoài ra, liệu pháp steroid đã cho thấy lợi ích hiệp đồng với các phương thức khác, bao gồm laser, xạ trị và liệu pháp áp lạnh. Triamcinolone acetonide ở nồng độ 10 mg/mL thường được thử ban đầu, và nếu không xảy ra đáp ứng, khi đó nồng độ 40 mg/mL sẽ được thử nghiệm. Triamcinolone được pha với lidocaine nguyên chất 2% theo tỷ lệ 50: 50. Việc tiêm vào mô sẹo đặc thường gây đau và tiềm ẩn nguy cơ tiêm ngấm vào mô bình thường xung quanh. Các tổn thương sớm, tăng sinh nhanh đáp ứng tốt nhất với tiêm steroid trong khi các sẹo lồi trưởng thành, phát triển chậm đáp ứng kém."
           },
           {
             "type": "paragraph",
@@ -8775,7 +8763,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u3_s23",
         "code": "3.23",
-        "title": "Phòng ngừa, điều trị và sửa sẹo (Phần 4)",
+        "title": "Chỉnh sửa sẹo",
         "blocks": [
           {
             "type": "paragraph",
@@ -8870,7 +8858,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u3_s24",
         "code": "3.24",
-        "title": "Phòng ngừa, điều trị và sửa sẹo (Phần 5)",
+        "title": "Nguyên tắc tái sắp xếp mô (Principles of tissue rearrangement)",
         "blocks": [
           {
             "type": "subheading",
@@ -8926,7 +8914,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Các tạo hình chữ Z lệch có các nhánh bên tách ra theo những góc khác nhau so với nhau (Hình 16-10). Vạt da này đã được đề xuất khi các mốc giải phẫu đòi hỏi sự di chuyển bất đối xứng của một vạt da. Nghiên cứu địa hình học của Furnas và Fischer trên chó đã cho thấy rằng vạt da hẹp ...xoay chuyển dễ dàng nhưng có khả năng tạo thành “tai chó” (dog ear), trong khi vạt rộng hơn khó xoay chuyển hơn và gây căng nhiều hơn ở phần nền vạt. Điều này ở một mức độ nào đó đi ngược lại trực giác vì vạt hẹp phải di chuyển qua một cung xoay lớn hơn để đi ngang qua vạt rộng. Vì lý do này, các lực biến dạng do các vạt tạo hình chữ Z (Z-plasty) lệch tạo ra có thể khó dự đoán và nên tránh sử dụng kỹ thuật này."
+            "text": "Các tạo hình chữ Z lệch có các nhánh bên tách ra theo những góc khác nhau so với nhau (Hình 16-10). Vạt da này đã được đề xuất khi các mốc giải phẫu đòi hỏi sự di chuyển bất đối xứng của một vạt da. Nghiên cứu địa hình học của Furnas và Fischer trên chó đã cho thấy rằng vạt da hẹp...xoay chuyển dễ dàng nhưng có khả năng tạo thành “tai chó” (dog ear), trong khi vạt rộng hơn khó xoay chuyển hơn và gây căng nhiều hơn ở phần nền vạt. Điều này ở một mức độ nào đó đi ngược lại trực giác vì vạt hẹp phải di chuyển qua một cung xoay lớn hơn để đi ngang qua vạt rộng. Vì lý do này, các lực biến dạng do các vạt tạo hình chữ Z (Z-plasty) lệch tạo ra có thể khó dự đoán và nên tránh sử dụng kỹ thuật này."
           },
           {
             "type": "paragraph",
@@ -9103,7 +9091,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u4_s2",
         "code": "4.2",
-        "title": "Ghép da (Phần 2)",
+        "title": "Cấp máu cho da (Blood vessel supply of the skin)",
         "blocks": [
           {
             "type": "subheading",
@@ -9218,7 +9206,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u4_s3",
         "code": "4.3",
-        "title": "Ghép da (Phần 3)",
+        "title": "Converse và Ballantyne đã tiếp tục khảo sát sự mọc vào của tế bào",
         "blocks": [
           {
             "type": "paragraph",
@@ -9306,14 +9294,14 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Hình 17-4: Chuẩn bị vùng cho. Chảy máu là một trong những biến chứng quan trọng nhất của việc cắt lọc và ghép da. Để giảm mức độ nghiêm trọng của tình trạng chảy máu trong khi cắt lọc, mô mỡ dưới mảnh ghép có thể được tiêm thấm bằng dung dịch epinephrine pha loãng trong nước muối sinh lý (“kỹ thuật gây tê phồng” [tumescent technique]). (Chỉnh sửa từ King M, Bewes P. Skin grafts and flaps: The general method for split skin grafting. Trong Primary Surgery, Tập 2. Trauma. Oxford: Oxford University Press, 2009. Được phép của Oxford University Press Inc.) Nhãn trong sơ đồ: Các sẩn phù ở rìa / của vùng lấy mảnh ghép (xem sơ đồ gốc) nhược điểm của ghép da lấy bằng tay là khó đạt được độ dày đồng đều, điều này có thể dẫn đến hình thái da kém thẩm mỹ ở vùng cho và vùng nhận."
+            "text": "Hình 17-4: Chuẩn bị vùng cho. Chảy máu là một trong những biến chứng quan trọng nhất của việc cắt lọc và ghép da. Để giảm mức độ nghiêm trọng của tình trạng chảy máu trong khi cắt lọc, mô mỡ dưới mảnh ghép có thể được tiêm thấm bằng dung dịch epinephrine pha loãng trong nước muối sinh lý (“kỹ thuật gây tê phồng” [tumescent technique]). Nhãn trong sơ đồ: Các sẩn phù ở rìa / của vùng lấy mảnh ghép (xem sơ đồ gốc) nhược điểm của ghép da lấy bằng tay là khó đạt được độ dày đồng đều, điều này có thể dẫn đến hình thái da kém thẩm mỹ ở vùng cho và vùng nhận."
           }
         ]
       },
       {
         "id": "u4_s4",
         "code": "4.4",
-        "title": "Ghép da (Phần 4)",
+        "title": "Ghép da mỏng dạng lưới (Meshed skin graft)",
         "blocks": [
           {
             "type": "paragraph",
@@ -9325,7 +9313,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Kích thước của mảnh ghép cần thiết phải được đo đạc chính xác trước khi lấy. Độ dày mảnh ghép có thể được điều chỉnh bằng một cần gạt gần đầu máy lấy da trong khoảng từ 0,1 Hình 17-5: Lấy mảnh ghép da mỏng bằng dao cắt da cầm tay. Ngoài ra, nếu không có máy lấy da chạy điện, có thể cẩn thận lấy mảnh ghép da bằng dao cắt da cầm tay. Thủ thuật này đòi hỏi kinh nghiệm và rất khó lấy được độ dày đồng đều. (Chỉnh sửa từ Knipper, P. Mission: Plastic surgery under challenging conditions. Maîtrise Orthopédique, 2002:118 và 2003:112.) và 1,0 mm. Phẫu thuật viên ấn máy lấy da ở góc 45° so với bề mặt da lên mô và di chuyển thiết bị từ đầu xa đến đầu gần với áp lực và tốc độ đồng đều (Hình 17-6). Một người phụ mổ thứ hai có thể dùng hai kẹp phẫu tích giải phẫu nâng mảnh ghép da lên trong quá trình lấy để tránh làm tổn thương mảnh ghép."
+            "text": "Kích thước của mảnh ghép cần thiết phải được đo đạc chính xác trước khi lấy. Độ dày mảnh ghép có thể được điều chỉnh bằng một cần gạt gần đầu máy lấy da trong khoảng từ 0,1 Hình 17-5: Lấy mảnh ghép da mỏng bằng dao cắt da cầm tay. Ngoài ra, nếu không có máy lấy da chạy điện, có thể cẩn thận lấy mảnh ghép da bằng dao cắt da cầm tay. Thủ thuật này đòi hỏi kinh nghiệm và rất khó lấy được độ dày đồng đều. và 1,0 mm. Phẫu thuật viên ấn máy lấy da ở góc 45° so với bề mặt da lên mô và di chuyển thiết bị từ đầu xa đến đầu gần với áp lực và tốc độ đồng đều (Hình 17-6). Một người phụ mổ thứ hai có thể dùng hai kẹp phẫu tích giải phẫu nâng mảnh ghép da lên trong quá trình lấy để tránh làm tổn thương mảnh ghép."
           },
           {
             "type": "paragraph",
@@ -9349,11 +9337,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Việc sử dụng các khuôn mẫu tạo lưới khác nhau, từ 1 : 1 đến 1 : 9, có thể điều chỉnh mức độ mở rộng của các mảnh ghép dạng lưới. Tỷ lệ lưới được sử dụng phổ biến nhất là 1 : 1,5 ở các vết thương nhỏ hơn, trong khi tỷ lệ lưới 1 : 3 và 1 : 6 thường cần thiết để che phủ các vết bỏng lớn."
+            "text": "Việc sử dụng các khuôn mẫu tạo lưới khác nhau, từ 1: 1 đến 1: 9, có thể điều chỉnh mức độ mở rộng của các mảnh ghép dạng lưới. Tỷ lệ lưới được sử dụng phổ biến nhất là 1: 1,5 ở các vết thương nhỏ hơn, trong khi tỷ lệ lưới 1: 3 và 1: 6 thường cần thiết để che phủ các vết bỏng lớn."
           },
           {
             "type": "paragraph",
-            "text": "Hình 17-7: Ghép da mỏng dạng lưới (STSG) và quá trình tái biểu mô hóa. Hình thái của mảnh ghép da mỏng dạng lưới vẫn hiện rõ ngay cả sau khi da đã lành hoàn toàn và càng rõ hơn theo tỷ lệ mở rộng được sử dụng. Do đó, các phẫu thuật viên có thể ưu tiên mở rộng với tỷ lệ tối đa từ 1 : 1,5–1 : 2. (A) Mảnh ghép da dạng lưới có thể được cố định bằng ghim bấm hoặc chỉ khâu. (B) Các bề mặt hở sẽ được tái biểu mô hóa dần dần từ các dải da. Ở những mảnh ghép được mở rộng lớn, sự kích thích nền vết thương từ các tế bào được ghép dẫn đến tình trạng tăng sinh mô hạt quá mức, tạo ra hình thái kém thẩm mỹ. (Chỉnh sửa từ Orgill, D. P. Excision and skin grafting of thermal burns. N Engl J Med 360: 893–901, 2009.) Nhãn trong sơ đồ: Mảnh ghép dạng lưới / Hướng tái biểu mô hóa (xem sơ đồ gốc) Các dụng cụ tạo lưới là dụng cụ cơ học và đi kèm với các khuôn mẫu bằng nhựa khác nhau, nơi mảnh ghép da được đặt úp mặt xuống."
+            "text": "Hình 17-7: Ghép da mỏng dạng lưới (STSG) và quá trình tái biểu mô hóa. Hình thái của mảnh ghép da mỏng dạng lưới vẫn hiện rõ ngay cả sau khi da đã lành hoàn toàn và càng rõ hơn theo tỷ lệ mở rộng được sử dụng. Do đó, các phẫu thuật viên có thể ưu tiên mở rộng với tỷ lệ tối đa từ 1: 1,5–1: 2. (A) Mảnh ghép da dạng lưới có thể được cố định bằng ghim bấm hoặc chỉ khâu. (B) Các bề mặt hở sẽ được tái biểu mô hóa dần dần từ các dải da. Ở những mảnh ghép được mở rộng lớn, sự kích thích nền vết thương từ các tế bào được ghép dẫn đến tình trạng tăng sinh mô hạt quá mức, tạo ra hình thái kém thẩm mỹ. Nhãn trong sơ đồ: Mảnh ghép dạng lưới / Hướng tái biểu mô hóa (xem sơ đồ gốc) Các dụng cụ tạo lưới là dụng cụ cơ học và đi kèm với các khuôn mẫu bằng nhựa khác nhau, nơi mảnh ghép da được đặt úp mặt xuống."
           },
           {
             "type": "paragraph",
@@ -9361,7 +9349,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Vùng lý tưởng để tái tạo bàn tay là vùng mô út và nếp cổ tay trước. Trục chính của mảnh ghép vùng mô út hình elip nên được đặt hơi lệch về phía mu tay so với ranh giới da không có lông để tránh tạo thành sẹo quá nhạy cảm. Đối với tái tạo vùng mặt, FTSG được lấy từ vùng sau tai hoặc vùng trên cung mày (thường dùng ở trẻ em) để có sự tương đồng màu sắc tối ưu. Nếp bẹn thường được sử dụng vì kết quả thẩm mỹ tốt tại vùng cho. Các vùng khác là vùng dưới đòn, nếp dưới bụng, nếp khuỷu tay cũng như mặt trong cánh tay trên. (Chỉnh sửa từ Knipper, P: Mission: Plastic surgery under challenging conditions. Maîtrise Orthopédique, 2002:118 và 2003:112.) cần được cân nhắc khi lựa chọn kỹ thuật này."
+            "text": "Vùng lý tưởng để tái tạo bàn tay là vùng mô út và nếp cổ tay trước. Trục chính của mảnh ghép vùng mô út hình elip nên được đặt hơi lệch về phía mu tay so với ranh giới da không có lông để tránh tạo thành sẹo quá nhạy cảm. Đối với tái tạo vùng mặt, FTSG được lấy từ vùng sau tai hoặc vùng trên cung mày (thường dùng ở trẻ em) để có sự tương đồng màu sắc tối ưu. Nếp bẹn thường được sử dụng vì kết quả thẩm mỹ tốt tại vùng cho. Các vùng khác là vùng dưới đòn, nếp dưới bụng, nếp khuỷu tay cũng như mặt trong cánh tay trên. cần được cân nhắc khi lựa chọn kỹ thuật này."
           },
           {
             "type": "paragraph",
@@ -9405,11 +9393,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Mảnh ghép da toàn bộ độ dày nên được thiết kế theo hình elip để đạt được sự đóng vết thương thì đầu mà không làm biến dạng các mô xung quanh. Điều này thường đạt được nếu tuân thủ tỷ lệ chiều dài : chiều rộng là 1 : 3. A. Sau khi rạch tách sắc gọn mảnh ghép, phẫu thuật viên nên nâng mảnh ghép lên, nếu có thể thì không lấy kèm mô mỡ, và bảo vệ mảnh ghép bằng cách thao tác với móc kéo da (skin hook) hoặc kẹp phẫu tích giải phẫu. B. Việc loại bỏ mỡ (defatting) là một quá trình quan trọng nhằm tránh hoại tử mỡ sau khi ghép và tạo điều kiện thuận lợi cho quá trình tái thông mạch máu trực tiếp từ nền vết thương. Có thể dễ dàng loại bỏ mỡ của mảnh ghép bằng kéo thông qua việc kéo căng mảnh ghép lật ngược trên ngón tay trỏ. C. Để cho phép dịch thoát ra từ nền vết thương, mảnh ghép da toàn bộ độ dày nên được rạch thủng tại nhiều vị trí bằng dao sắc. (Chỉnh sửa từ Knipper, P: Mission: Plastic surgery under challenging conditions."
+            "text": "Mảnh ghép da toàn bộ độ dày nên được thiết kế theo hình elip để đạt được sự đóng vết thương thì đầu mà không làm biến dạng các mô xung quanh. Điều này thường đạt được nếu tuân thủ tỷ lệ chiều dài: chiều rộng là 1: 3. A. Sau khi rạch tách sắc gọn mảnh ghép, phẫu thuật viên nên nâng mảnh ghép lên, nếu có thể thì không lấy kèm mô mỡ, và bảo vệ mảnh ghép bằng cách thao tác với móc kéo da (skin hook) hoặc kẹp phẫu tích giải phẫu. B. Việc loại bỏ mỡ (defatting) là một quá trình quan trọng nhằm tránh hoại tử mỡ sau khi ghép và tạo điều kiện thuận lợi cho quá trình tái thông mạch máu trực tiếp từ nền vết thương. Có thể dễ dàng loại bỏ mỡ của mảnh ghép bằng kéo thông qua việc kéo căng mảnh ghép lật ngược trên ngón tay trỏ. C. Để cho phép dịch thoát ra từ nền vết thương, mảnh ghép da toàn bộ độ dày nên được rạch thủng tại nhiều vị trí bằng dao sắc. (Chỉnh sửa từ Knipper, P: Mission: Plastic surgery under challenging conditions."
           },
           {
             "type": "paragraph",
-            "text": "Maîtrise Orthopédique, 2002:118 và 2003:112.) Nhãn trong sơ đồ: A / B / C (xem sơ đồ gốc) ...trong số những yếu tố quan trọng nhất để đạt được sự bám sống ổn định là sự bất động của mảnh ghép trong quá trình tái thông mạch máu. Kỹ thuật hở đòi hỏi việc theo dõi mảnh ghép tốn nhiều công sức và bất kỳ lượng dịch nào hình thành bên dưới mảnh ghép đều phải được lăn ép đẩy ra ngoài bằng tăm bông. Phổ biến hơn, các mảnh ghép da được cố định thông qua một loạt mũi khâu và các vật liệu băng ép phủ lên trên (băng chèn ép [bolster]: Hình 17-10). Các mũi khâu rải rác xuyên qua mảnh ghép xuống nền vết thương có thể giúp bất động thêm cho những mảnh ghép da lớn hơn. Nếu đặt các mảnh ghép da lớn và nhiều mảnh ghép như thường cần thiết ở các nạn nhân bỏng, việc cố định có thể được thực hiện bằng ghim bấm da (staplers) để rút ngắn thời gian phẫu thuật. Ghim bấm gây đau khi tháo bỏ và có thể bị da mọc trùm lên, đặc biệt là ở các mảnh ghép da lớn."
+            "text": "Maîtrise Orthopédique, 2002:118 và 2003:112.) Nhãn trong sơ đồ: A / B / C (xem sơ đồ gốc)...trong số những yếu tố quan trọng nhất để đạt được sự bám sống ổn định là sự bất động của mảnh ghép trong quá trình tái thông mạch máu. Kỹ thuật hở đòi hỏi việc theo dõi mảnh ghép tốn nhiều công sức và bất kỳ lượng dịch nào hình thành bên dưới mảnh ghép đều phải được lăn ép đẩy ra ngoài bằng tăm bông. Phổ biến hơn, các mảnh ghép da được cố định thông qua một loạt mũi khâu và các vật liệu băng ép phủ lên trên (băng chèn ép [bolster]: Hình 17-10). Các mũi khâu rải rác xuyên qua mảnh ghép xuống nền vết thương có thể giúp bất động thêm cho những mảnh ghép da lớn hơn. Nếu đặt các mảnh ghép da lớn và nhiều mảnh ghép như thường cần thiết ở các nạn nhân bỏng, việc cố định có thể được thực hiện bằng ghim bấm da (staplers) để rút ngắn thời gian phẫu thuật. Ghim bấm gây đau khi tháo bỏ và có thể bị da mọc trùm lên, đặc biệt là ở các mảnh ghép da lớn."
           },
           {
             "type": "paragraph",
@@ -9431,7 +9419,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u4_s5",
         "code": "4.5",
-        "title": "Ghép da (Phần 5)",
+        "title": "Các yếu tố cần cân nhắc tại vị trí nhận mảnh ghép (Recipient site",
         "blocks": [
           {
             "type": "paragraph",
@@ -9447,7 +9435,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Các mảnh ghép da đòi hỏi sự tiếp xúc chính xác với bề mặt vết thương, đồng thời phải tránh tình trạng tụ dịch và các vi chuyển động. Băng chèn ép (bolster dressing) là một phương pháp tuyệt vời để ép và ổn định các mảnh ghép da nhỏ hơn lên vết thương, đặc biệt ở vùng mặt hoặc bàn tay. A. Mảnh ghép được đặt và khâu vào vết thương, các sợi chỉ khâu được chủ ý để dài. (Chỉnh sửa từ Knipper, P: Mission: Plastic surgery under challenging conditions. Maîtrise Orthopédique, 2002:118 và 2003:112.) B. Một lớp gạc mỡ không dính đầu tiên được đặt lên mảnh ghép và phủ bằng một cuộn chèn ép bằng bông hoặc gạc được khâu buộc đối diện nhau qua lớp thứ hai. (Chỉnh sửa từ Chase RA, Atlas of Hand Surgery. Philadelphia, WB Saunders, 1974.) C. Lớp thứ hai sẽ tạo ra một áp lực nhẹ lên mảnh ghép giúp ổn định mảnh ghép và cho phép dịch thoát vào trong băng chèn ép. (Chỉnh sửa từ Knipper, P: Mission: Plastic surgery under challenging conditions."
+            "text": "Các mảnh ghép da đòi hỏi sự tiếp xúc chính xác với bề mặt vết thương, đồng thời phải tránh tình trạng tụ dịch và các vi chuyển động. Băng chèn ép (bolster dressing) là một phương pháp tuyệt vời để ép và ổn định các mảnh ghép da nhỏ hơn lên vết thương, đặc biệt ở vùng mặt hoặc bàn tay. A. Mảnh ghép được đặt và khâu vào vết thương, các sợi chỉ khâu được chủ ý để dài. B. Một lớp gạc mỡ không dính đầu tiên được đặt lên mảnh ghép và phủ bằng một cuộn chèn ép bằng bông hoặc gạc được khâu buộc đối diện nhau qua lớp thứ hai. C. Lớp thứ hai sẽ tạo ra một áp lực nhẹ lên mảnh ghép giúp ổn định mảnh ghép và cho phép dịch thoát vào trong băng chèn ép. (Chỉnh sửa từ Knipper, P: Mission: Plastic surgery under challenging conditions."
           },
           {
             "type": "paragraph",
@@ -9538,7 +9526,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u4_s6",
         "code": "4.6",
-        "title": "Ghép da (Phần 6)",
+        "title": "Các vùng phổ biến khác bao gồm nếp bẹn, nơi thường được sử dụng để",
         "blocks": [
           {
             "type": "paragraph",
@@ -9633,7 +9621,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u4_s7",
         "code": "4.7",
-        "title": "Ghép da (Phần 7)",
+        "title": "Nuôi cấy tế bào (Cell cultures)",
         "blocks": [
           {
             "type": "paragraph",
@@ -9649,7 +9637,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Hình 17-11: Tái tạo da bằng các chất thay thế trung bì (dermal substitutes). Nếu các khuyết hổng da lớn, sâu phải được che phủ bằng mảnh ghép da mỏng (split-thickness skin grafts), có thể sử dụng các chất thay thế trung bì để tăng cường lớp trung bì và qua đó cải thiện kết quả thẩm mỹ và chức năng. (Chỉnh sửa từ www.integra-ls.com.) các phẫu thuật viên đã gieo tế bào sừng (keratinocytes) thành công lên các chất thay thế da (skin substitutes) lớp trung bì. Các nghiên cứu lâm sàng (clinical studies) mới hơn cho thấy những vùng nhỏ bị lộ gân hoặc lộ xương không còn bao gân hay màng xương vẫn có thể được ghép thành công bằng Integra."
+            "text": "Hình 17-11: Tái tạo da bằng các chất thay thế trung bì (dermal substitutes). Nếu các khuyết hổng da lớn, sâu phải được che phủ bằng mảnh ghép da mỏng (split-thickness skin grafts), có thể sử dụng các chất thay thế trung bì để tăng cường lớp trung bì và qua đó cải thiện kết quả thẩm mỹ và chức năng. các phẫu thuật viên đã gieo tế bào sừng (keratinocytes) thành công lên các chất thay thế da (skin substitutes) lớp trung bì. Các nghiên cứu lâm sàng (clinical studies) mới hơn cho thấy những vùng nhỏ bị lộ gân hoặc lộ xương không còn bao gân hay màng xương vẫn có thể được ghép thành công bằng Integra."
           },
           {
             "type": "paragraph",
@@ -9677,7 +9665,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Sau khi đạt được sự nhân rộng, các tế bào sừng tự thân có thể được chuyển ghép trở lại cho bệnh nhân. (Chỉnh sửa từ Autologous Cultured Epidermis, www.jpte.co.jp.) Nhãn trong sơ đồ: Vùng tổn thương / Ghép da / Sinh thiết da (skin biopsy) / Tạo tấm tế bào Mẫu bệnh phẩm da / Phân lập tế bào sừng / Nuôi cấy / Gieo/cấy tế bào / Tế bào nuôi dưỡng (xem sơ đồ gốc) thời gian trong ống nghiệm xuống chỉ còn 5–7 ngày. Gần đây, Recell, do Fiona Wood và cộng sự phát minh, đã giới thiệu một phương pháp thậm chí còn nhanh hơn nữa, sử dụng các tế bào sừng không qua nuôi cấy trong một quy trình một bước. Vì ở các vết thương sâu, thời gian là một vấn đề tối quan trọng, nên chiến lược (strategy) này, với khả năng chuyển ghép nhanh hơn, rất hứa hẹn mặc dù vẫn chưa được mô tả đầy đủ đặc tính. Một mối lo ngại lớn là liệu các tế bào được phun trực tiếp lên bề mặt vết thương có thể tìm được vị trí bám dính để ghép bám và sống sót hay không."
+            "text": "Sau khi đạt được sự nhân rộng, các tế bào sừng tự thân có thể được chuyển ghép trở lại cho bệnh nhân. Nhãn trong sơ đồ: Vùng tổn thương / Ghép da / Sinh thiết da (skin biopsy) / Tạo tấm tế bào Mẫu bệnh phẩm da / Phân lập tế bào sừng / Nuôi cấy / Gieo/cấy tế bào / Tế bào nuôi dưỡng (xem sơ đồ gốc) thời gian trong ống nghiệm xuống chỉ còn 5–7 ngày. Gần đây, Recell, do Fiona Wood và cộng sự phát minh, đã giới thiệu một phương pháp thậm chí còn nhanh hơn nữa, sử dụng các tế bào sừng không qua nuôi cấy trong một quy trình một bước. Vì ở các vết thương sâu, thời gian là một vấn đề tối quan trọng, nên chiến lược (strategy) này, với khả năng chuyển ghép nhanh hơn, rất hứa hẹn mặc dù vẫn chưa được mô tả đầy đủ đặc tính. Một mối lo ngại lớn là liệu các tế bào được phun trực tiếp lên bề mặt vết thương có thể tìm được vị trí bám dính để ghép bám và sống sót hay không."
           },
           {
             "type": "paragraph",
@@ -9843,7 +9831,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u4_s9",
         "code": "4.9",
-        "title": "Ghép mô, sửa chữa mô và tái tạo mô (Phần 2)",
+        "title": "Ghép cân và sửa chữa cân",
         "blocks": [
           {
             "type": "paragraph",
@@ -9859,7 +9847,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Hình 18-8: Sơ đồ cấy ghép mỡ có hỗ trợ tế bào (CAL). Mỡ hút ra tương đối nghèo tế bào gốc/tế bào đệm có nguồn gốc từ mô mỡ (ASC) được chuyển đổi thành mỡ giàu tế bào ASC bằng cách bổ sung các tế bào ASC được phân lập từ nửa còn lại của lượng mỡ hút ra. Các tế bào ASC được gắn vào lượng mỡ hút ra, vốn được sử dụng như một khung giá đỡ (scaffold) trong chiến lược này. *SVF, phân đoạn mạch máu đệm (stromal vascular fraction).* *(In lại từ Yoshimura K, Sato K, Aoi N, et al. Cell-assisted lipotransfer for cosmetic breast augmentation: supportive use of adipose-derived stem/stromal cells. Aesthet Plast Surg."
+            "text": "Hình 18-8: Sơ đồ cấy ghép mỡ có hỗ trợ tế bào (CAL). Mỡ hút ra tương đối nghèo tế bào gốc/tế bào đệm có nguồn gốc từ mô mỡ (ASC) được chuyển đổi thành mỡ giàu tế bào ASC bằng cách bổ sung các tế bào ASC được phân lập từ nửa còn lại của lượng mỡ hút ra. Các tế bào ASC được gắn vào lượng mỡ hút ra, vốn được sử dụng như một khung giá đỡ (scaffold) trong chiến lược này. SVF, phân đoạn mạch máu đệm (stromal vascular fraction). *(In lại từ Yoshimura K, Sato K, Aoi N, et al. Cell-assisted lipotransfer for cosmetic breast augmentation: supportive use of adipose-derived stem/stromal cells. Aesthet Plast Surg."
           },
           {
             "type": "paragraph",
@@ -9919,18 +9907,26 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Ghép và sửa chữa cân 348.e1 Ghép và sửa chữa cân 349 Hình 18-12: Phương pháp lấy dải cân đùi (*fascia latae*). (A) Dụng cụ tuốt cân. (B) Giải phẫu cân đùi và vị trí đường rạch. Lưu ý sự bắt chéo của các sợi cân. (C) Một vạt cân được bóc tách song song với hướng của các sợi. (D) Vạt cân được đưa vào dụng cụ tuốt cân và được giữ bằng kẹp nặng. (E) Dụng cụ tuốt cân được đẩy tiến lên trong khi duy trì lực kéo xuống trên kẹp. Khớp gối nên được gập lại, nhờ đó duy trì cân đùi ở trạng thái căng. Khi thu được dải cân có chiều dài đủ, đầu trên của dải cân được cắt đứt bằng dao cắt kiểu máy chém (*guillotine*). (In lại từ Chiu DWT, Bradford WE. Repair and grafting of dermis, fat and fascia. Trong: McCarthy JC, chủ biên. *Plastic surgery*."
+            "text": "Ghép và sửa chữa cân Ghép và sửa chữa cân 349 Hình 18-12: Phương pháp lấy dải cân đùi (fascia latae). (A) Dụng cụ tuốt cân. (B) Giải phẫu cân đùi và vị trí đường rạch. Lưu ý sự bắt chéo của các sợi cân. (C) Một vạt cân được bóc tách song song với hướng của các sợi. (D) Vạt cân được đưa vào dụng cụ tuốt cân và được giữ bằng kẹp nặng. (E) Dụng cụ tuốt cân được đẩy tiến lên trong khi duy trì lực kéo xuống trên kẹp. Khớp gối nên được gập lại, nhờ đó duy trì cân đùi ở trạng thái căng. Khi thu được dải cân có chiều dài đủ, đầu trên của dải cân được cắt đứt bằng dao cắt kiểu máy chém (guillotine). (In lại từ Chiu DWT, Bradford WE. Repair and grafting of dermis, fat and fascia. Trong: McCarthy JC, chủ biên. Plastic surgery."
           },
           {
             "type": "paragraph",
-            "text": "Nhãn trong sơ đồ: • 18 Ghép mô, sửa chữa và tái tạo mô / 350 • (xem sơ đồ gốc) tế bào vệ tinh, có thể tạo thành một \"sửa chữa sống\", và phương pháp đã được thiết lập này có khả năng được ứng dụng cho điều trị lâm sàng. Ngoài ra, cân khử tế bào có thể là một chiến lược tiềm năng."
+            "text": "Nhãn trong sơ đồ:"
+          },
+          {
+            "type": "bullet",
+            "text": "18 Ghép mô, sửa chữa và tái tạo mô / 350"
+          },
+          {
+            "type": "bullet",
+            "text": "(xem sơ đồ gốc) tế bào vệ tinh, có thể tạo thành một \"sửa chữa sống\", và phương pháp đã được thiết lập này có khả năng được ứng dụng cho điều trị lâm sàng. Ngoài ra, cân khử tế bào có thể là một chiến lược tiềm năng."
           }
         ]
       },
       {
         "id": "u4_s10",
         "code": "4.10",
-        "title": "Ghép mô, sửa chữa mô và tái tạo mô (Phần 3)",
+        "title": "Ghép và sửa chữa gân",
         "blocks": [
           {
             "type": "subheading",
@@ -10044,7 +10040,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u4_s11",
         "code": "4.11",
-        "title": "Ghép mô, sửa chữa mô và tái tạo mô (Phần 4)",
+        "title": "Các tác giả khuyến nghị sử dụng một dụng cụ tách gân nhỏ mảnh, điều",
         "blocks": [
           {
             "type": "paragraph",
@@ -10139,7 +10135,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u4_s12",
         "code": "4.12",
-        "title": "Ghép mô, sửa chữa mô và tái tạo mô (Phần 5)",
+        "title": "Ghép và sửa chữa cơ vân (Skeletal muscle graft and repair)",
         "blocks": [
           {
             "type": "paragraph",
@@ -10207,7 +10203,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Ghép và sửa chữa cơ vân (skeletal muscle) 364.e1 Ghép và sửa chữa cơ vân 365 Hình 18-29: Thiết diện dọc của bộ cấy (implant) bao gồm chất nền (matrix) vô bào được cấy nguyên bào cơ tự thân 60 ngày sau phẫu thuật (A) (× 100), và bản ghi điện cơ đồ tương ứng (B). (In lại từ Conconi MT, De Coppi P, Bellini S, et al. Homologous muscle acellular matrix seeded with autologous myoblasts as a tissue-engineering approach to abdominal wall-defect repair. Biomaterials."
+            "text": "Ghép và sửa chữa cơ vân (skeletal muscle) Ghép và sửa chữa cơ vân 365 Hình 18-29: Thiết diện dọc của bộ cấy (implant) bao gồm chất nền (matrix) vô bào được cấy nguyên bào cơ tự thân 60 ngày sau phẫu thuật (A) (× 100), và bản ghi điện cơ đồ tương ứng (B). (In lại từ Conconi MT, De Coppi P, Bellini S, et al. Homologous muscle acellular matrix seeded with autologous myoblasts as a tissue-engineering approach to abdominal wall-defect repair. Biomaterials."
           },
           {
             "type": "paragraph",
@@ -10242,7 +10238,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u4_s13",
         "code": "4.13",
-        "title": "Ghép mô, sửa chữa mô và tái tạo mô (Phần 6)",
+        "title": "Các tác giả báo cáo một phương pháp giúp biệt hóa (differentiation)",
         "blocks": [
           {
             "type": "paragraph",
@@ -10331,7 +10327,51 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Nhãn trong sơ đồ: Vạn năng (Pluripotent) | Đa năng (Multipotent) | Đơn năng (Unipotent) / Ngoại bì (Ectoderm): • Da (Skin) • Lông tóc (Hair) • Thần kinh (Nerves) / Trung bì (Mesoderm): • Cơ (Muscle) • Xương (Bone) • Sụn (Cartilage) • Mỡ (Fat) • Mạch máu (Blood vessels) / Nội bì (Endoderm): • Ruột (Gut) • Phổi (Lung) • Tuyến giáp (Thyroid) (xem sơ đồ gốc) khả năng biệt hóa của chúng. Tế bào gốc vạn năng (phôi) có thể biệt hóa thành bất kỳ loại tế bào nào trong cơ thể, trong khi các tế bào gốc đa năng (người trưởng thành) có thể biệt hóa thành nhiều dòng tế bào, nhưng không phải là tất cả các dòng tế bào. Ngoài phân loại tế bào gốc truyền thống, một nhóm tế bào gốc mới gần đây đã được mô tả – các tế bào gốc vạn năng cảm ứng (iPS) – có nguồn gốc từ các tế bào trưởng thành được tái lập trình gen và được tin là sở hữu tiềm năng của các tế bào gốc phôi."
+            "text": "Nhãn trong sơ đồ: Vạn năng (Pluripotent) | Đa năng (Multipotent) | Đơn năng (Unipotent) / Ngoại bì (Ectoderm):"
+          },
+          {
+            "type": "bullet",
+            "text": "Da (Skin)"
+          },
+          {
+            "type": "bullet",
+            "text": "Lông tóc (Hair)"
+          },
+          {
+            "type": "bullet",
+            "text": "Thần kinh (Nerves) / Trung bì (Mesoderm):"
+          },
+          {
+            "type": "bullet",
+            "text": "Cơ (Muscle)"
+          },
+          {
+            "type": "bullet",
+            "text": "Xương (Bone)"
+          },
+          {
+            "type": "bullet",
+            "text": "Sụn (Cartilage)"
+          },
+          {
+            "type": "bullet",
+            "text": "Mỡ (Fat)"
+          },
+          {
+            "type": "bullet",
+            "text": "Mạch máu (Blood vessels) / Nội bì (Endoderm):"
+          },
+          {
+            "type": "bullet",
+            "text": "Ruột (Gut)"
+          },
+          {
+            "type": "bullet",
+            "text": "Phổi (Lung)"
+          },
+          {
+            "type": "bullet",
+            "text": "Tuyến giáp (Thyroid) (xem sơ đồ gốc) khả năng biệt hóa của chúng. Tế bào gốc vạn năng (phôi) có thể biệt hóa thành bất kỳ loại tế bào nào trong cơ thể, trong khi các tế bào gốc đa năng (người trưởng thành) có thể biệt hóa thành nhiều dòng tế bào, nhưng không phải là tất cả các dòng tế bào. Ngoài phân loại tế bào gốc truyền thống, một nhóm tế bào gốc mới gần đây đã được mô tả – các tế bào gốc vạn năng cảm ứng (iPS) – có nguồn gốc từ các tế bào trưởng thành được tái lập trình gen và được tin là sở hữu tiềm năng của các tế bào gốc phôi."
           },
           {
             "type": "paragraph",
@@ -10362,7 +10402,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u5_s2",
         "code": "5.2",
-        "title": "Tế bào gốc và y học tái tạo (Phần 2)",
+        "title": "Tế bào gốc phôi người (Human embryonic stem cells)",
         "blocks": [
           {
             "type": "subheading",
@@ -10465,7 +10505,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u5_s3",
         "code": "5.3",
-        "title": "Tế bào gốc và y học tái tạo (Phần 3)",
+        "title": "Các khái niệm và nghiên cứu hiện tại",
         "blocks": [
           {
             "type": "subheading",
@@ -10549,7 +10589,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Nhãn trong sơ đồ: Tế bào mỡ (Adipocyte) / ASC / ? / Nguyên bào sợi (Fibroblast) / ? / ? / Tế bào quanh mạch (Pericyte) (xem sơ đồ gốc) như trải qua quá trình biệt hóa tạo xương, tạo sụn, tạo cơ và tạo mỡ. Quần thể này cũng có thể được xác định bằng các dấu ấn bề mặt tế bào vốn đã được chứng minh là dương tính với CD105, STRO-1, CD29, CD144 và CD166 và âm tính với CD3, CD4, CD11c, CD14, CD15, CD16, CD19, CD31, CD33, CD38, CD56, CD62p, CD104 và CD144."
+            "text": "Nhãn trong sơ đồ: Tế bào mỡ (Adipocyte) / ASC /? / Nguyên bào sợi (Fibroblast) /? /? / Tế bào quanh mạch (Pericyte) (xem sơ đồ gốc) như trải qua quá trình biệt hóa tạo xương, tạo sụn, tạo cơ và tạo mỡ. Quần thể này cũng có thể được xác định bằng các dấu ấn bề mặt tế bào vốn đã được chứng minh là dương tính với CD105, STRO-1, CD29, CD144 và CD166 và âm tính với CD3, CD4, CD11c, CD14, CD15, CD16, CD19, CD31, CD33, CD38, CD56, CD62p, CD104 và CD144."
           },
           {
             "type": "paragraph",
@@ -10568,7 +10608,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u5_s4",
         "code": "5.4",
-        "title": "Tế bào gốc và y học tái tạo (Phần 4)",
+        "title": "Các khái niệm hiện nay và nghiên cứu (Current concepts and research)",
         "blocks": [
           {
             "type": "paragraph",
@@ -10667,7 +10707,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u5_s5",
         "code": "5.5",
-        "title": "Tế bào gốc và y học tái tạo (Phần 5)",
+        "title": "Quá trình sinh mỡ (Adipogenesis)",
         "blocks": [
           {
             "type": "paragraph",
@@ -10770,7 +10810,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u5_s6",
         "code": "5.6",
-        "title": "Tế bào gốc và y học tái tạo (Phần 6)",
+        "title": "Khi việc mô tả đặc điểm của MSCs trong ống nghiệm đã có những bước",
         "blocks": [
           {
             "type": "paragraph",
@@ -10865,7 +10905,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u5_s7",
         "code": "5.7",
-        "title": "Tế bào gốc và y học tái tạo (Phần 7)",
+        "title": "Tế bào gốc đặc hiệu mô (Tissue-specific stem cells)",
         "blocks": [
           {
             "type": "paragraph",
@@ -10971,7 +11011,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u5_s8",
         "code": "5.8",
-        "title": "Tế bào gốc và y học tái tạo (Phần 8)",
+        "title": "Các tương quan lâm sàng (Clinical correlates)",
         "blocks": [
           {
             "type": "paragraph",
@@ -11074,7 +11114,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u5_s9",
         "code": "5.9",
-        "title": "Tế bào gốc và y học tái tạo (Phần 9)",
+        "title": "Các liệu pháp cảm ứng di truyền (Genetic induction therapies)",
         "blocks": [
           {
             "type": "paragraph",
@@ -11177,7 +11217,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u5_s10",
         "code": "5.10",
-        "title": "Tế bào gốc và y học tái tạo (Phần 10)",
+        "title": "Trong ống nghiệm (In vitro)",
         "blocks": [
           {
             "type": "paragraph",
@@ -11197,7 +11237,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Biệt hóa trong ống nghiệm Các tế bào iPS nuôi cấy trên Matrigel được xử lý bằng collagenase týp IV (Invitrogen) và chuyển sang đĩa nuôi cấy siêu ít bám dính (Corning Life Sciences) ở dạng nuôi cấy huyền phù trong 8 ngày với môi trường DMEM/F12 (1 : 1) chứa 20% huyết thanh knockout (Invitrogen), 4,5 g/dL glucose, L-glutamine, 1% acid amin không thiết yếu, 0,1 mM 2-mercaptoethanol, 50 U/mL penicillin và 50 µg/mL streptomycin để cho phép hình thành các thể phôi (embryoid bodies – EBs). Các thể phôi sau đó được gieo vào đĩa nuôi cấy mô phủ gelatin 0,25% trong 3–8 ngày tiếp theo. Sự biệt hóa tự phát của các tế bào iPS thành các tế bào thuộc dòng trung bì (mesoderm) và nội bì (endoderm) có thể được phát hiện bằng các chất đánh dấu phù hợp thông qua phương pháp miễn dịch huỳnh quang (immunofluorescence)."
+            "text": "Biệt hóa trong ống nghiệm Các tế bào iPS nuôi cấy trên Matrigel được xử lý bằng collagenase týp IV (Invitrogen) và chuyển sang đĩa nuôi cấy siêu ít bám dính (Corning Life Sciences) ở dạng nuôi cấy huyền phù trong 8 ngày với môi trường DMEM/F12 (1: 1) chứa 20% huyết thanh knockout (Invitrogen), 4,5 g/dL glucose, L-glutamine, 1% acid amin không thiết yếu, 0,1 mM 2-mercaptoethanol, 50 U/mL penicillin và 50 µg/mL streptomycin để cho phép hình thành các thể phôi (embryoid bodies – EBs). Các thể phôi sau đó được gieo vào đĩa nuôi cấy mô phủ gelatin 0,25% trong 3–8 ngày tiếp theo. Sự biệt hóa tự phát của các tế bào iPS thành các tế bào thuộc dòng trung bì (mesoderm) và nội bì (endoderm) có thể được phát hiện bằng các chất đánh dấu phù hợp thông qua phương pháp miễn dịch huỳnh quang (immunofluorescence)."
           },
           {
             "type": "paragraph",
@@ -11379,7 +11419,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u5_s12",
         "code": "5.12",
-        "title": "Kỹ thuật mô (Phần 2)",
+        "title": "Tín hiệu sinh hóa",
         "blocks": [
           {
             "type": "paragraph",
@@ -11470,7 +11510,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u5_s13",
         "code": "5.13",
-        "title": "Kỹ thuật mô (Phần 3)",
+        "title": "Đồng nuôi cấy (Co-culture)",
         "blocks": [
           {
             "type": "subheading",
@@ -11581,7 +11621,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u5_s14",
         "code": "5.14",
-        "title": "Kỹ thuật mô (Phần 4)",
+        "title": "Chế tạo cấu trúc trong kỹ thuật mô",
         "blocks": [
           {
             "type": "paragraph",
@@ -11669,7 +11709,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Các vi cầu gelatin liên kết chéo lơ lửng trong collagen đã được sử dụng để phân phối yếu tố tăng trưởng nguyên bào sợi-2 (fibroblast growth factor-2, FGF-2) trong một buồng kỹ thuật mô dạng ống ở chuột nhắt bao quanh các mạch thượng vị nông tại vùng bẹn của chuột, có (+) hoặc không có (−) mảnh ghép mỡ tự thân. (Theo Vashi AV, Abberton KM, Thomas GP, và cs. Adipose tissue engineering based on the controlled release of fibroblast growth factor-2(FGF-2) in a collagen matrix. Tissue Engineering. 2006;12:3035–3043.) Nhãn trong sơ đồ: 0.008 / 70.00 / 0.006 / 0.005 / 0.004 / 0.003 / 0.002 / 0.001 / 0.000 (xem sơ đồ gốc) ...từ các polymer phân hủy sinh học dưới dạng vi hạt hoặc hạt nano hay viên nang, hoặc được tích hợp vào các cấu trúc vật liệu sinh học khác như bên trong thành hoặc trên bề mặt của các khung giá đỡ (scaffold) hay hydrogel."
+            "text": "Các vi cầu gelatin liên kết chéo lơ lửng trong collagen đã được sử dụng để phân phối yếu tố tăng trưởng nguyên bào sợi-2 (fibroblast growth factor-2, FGF-2) trong một buồng kỹ thuật mô dạng ống ở chuột nhắt bao quanh các mạch thượng vị nông tại vùng bẹn của chuột, có (+) hoặc không có (−) mảnh ghép mỡ tự thân. (Theo Vashi AV, Abberton KM, Thomas GP, và cs. Adipose tissue engineering based on the controlled release of fibroblast growth factor-2(FGF-2) in a collagen matrix. Tissue Engineering. 2006;12:3035–3043.) Nhãn trong sơ đồ: 0.008 / 70.00 / 0.006 / 0.005 / 0.004 / 0.003 / 0.002 / 0.001 / 0.000 (xem sơ đồ gốc)...từ các polymer phân hủy sinh học dưới dạng vi hạt hoặc hạt nano hay viên nang, hoặc được tích hợp vào các cấu trúc vật liệu sinh học khác như bên trong thành hoặc trên bề mặt của các khung giá đỡ (scaffold) hay hydrogel."
           },
           {
             "type": "paragraph",
@@ -11716,7 +11756,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u5_s15",
         "code": "5.15",
-        "title": "Kỹ thuật mô (Phần 5)",
+        "title": "Mạch máu: sự hình thành mạch – dinh dưỡng",
         "blocks": [
           {
             "type": "paragraph",
@@ -11815,7 +11855,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u5_s16",
         "code": "5.16",
-        "title": "Kỹ thuật mô (Phần 6)",
+        "title": "Thử nghiệm và xác định đặc tính của các phương pháp tiếp cận kỹ",
         "blocks": [
           {
             "type": "paragraph",
@@ -11922,7 +11962,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u5_s17",
         "code": "5.17",
-        "title": "Kỹ thuật mô (Phần 7)",
+        "title": "Kỹ thuật mô cơ (Muscle tissue engineering)",
         "blocks": [
           {
             "type": "paragraph",
@@ -12013,7 +12053,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u5_s18",
         "code": "5.18",
-        "title": "Kỹ thuật mô (Phần 8)",
+        "title": "Kỹ thuật mô mạch máu (Tissue engineering of blood vessels)",
         "blocks": [
           {
             "type": "subheading",
@@ -12077,7 +12117,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Các cấu trúc nâng đỡ bằng vật liệu sinh học có thể được sử dụng để điều trị các khuyết hổng sụn lớn hơn, vận chuyển tế bào và cung cấp sự nâng đỡ cơ học thiết yếu cho đến khi mô phát triển đầy đủ. Một mốc thời gian khả dĩ cho quá trình sửa chữa sụn bằng khối cấy ghép vật liệu sinh học được minh họa trong sơ đồ lý tưởng hóa ở Hình 19-26. Sự sắp xếp không gian ba chiều (3D) của các tế bào sụn rất quan trọng đối với chức năng của chúng và quá trình tổng hợp ECM cần thiết cho sự phát triển mô, và điều này có thể được thúc đẩy bằng thiết kế khung giá thể vật liệu sinh học phù hợp. Sụn khớp tự nhiên không có tính đẳng hướng mà chứa các vùng có sự tổ chức ECM và tế bào khác nhau cũng như Hình 19-26: Mốc thời gian cho kỹ thuật mô sụn từ khi cấy ghép trong cơ thể sống (*in vivo*) cho đến khi hình thành mô hoàn chỉnh. (Theo Palsson BO, Bhatia SN. *Tissue Engineering*."
+            "text": "Các cấu trúc nâng đỡ bằng vật liệu sinh học có thể được sử dụng để điều trị các khuyết hổng sụn lớn hơn, vận chuyển tế bào và cung cấp sự nâng đỡ cơ học thiết yếu cho đến khi mô phát triển đầy đủ. Một mốc thời gian khả dĩ cho quá trình sửa chữa sụn bằng khối cấy ghép vật liệu sinh học được minh họa trong sơ đồ lý tưởng hóa ở Hình 19-26. Sự sắp xếp không gian ba chiều (3D) của các tế bào sụn rất quan trọng đối với chức năng của chúng và quá trình tổng hợp ECM cần thiết cho sự phát triển mô, và điều này có thể được thúc đẩy bằng thiết kế khung giá thể vật liệu sinh học phù hợp. Sụn khớp tự nhiên không có tính đẳng hướng mà chứa các vùng có sự tổ chức ECM và tế bào khác nhau cũng như Hình 19-26: Mốc thời gian cho kỹ thuật mô sụn từ khi cấy ghép trong cơ thể sống (in vivo) cho đến khi hình thành mô hoàn chỉnh. (Theo Palsson BO, Bhatia SN. Tissue Engineering."
           },
           {
             "type": "paragraph",
@@ -12116,11 +12156,11 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u5_s19",
         "code": "5.19",
-        "title": "Kỹ thuật mô (Phần 9)",
+        "title": "Đáng chú ý, nghiên cứu của Atala và cs",
         "blocks": [
           {
             "type": "paragraph",
-            "text": "Đáng chú ý, nghiên cứu của Atala và cs. về kỹ thuật mô hệ tiết niệu đã tiến triển từ các nghiên cứu trên động vật sang các thử nghiệm lâm sàng. Các chất nền collagen vô bào thu nhận từ mô bàng quang người đã được sử dụng thành công trên lâm sàng để sửa chữa niệu đạo dạng mảnh ghép phủ trên (onlay) ở hơn 200 bệnh nhân. Tuy nhiên, các nỗ lực tái tạo dạng ống Hình 19-27: Kỹ thuật mô bàng quang: (A) khung giá đỡ phân hủy sinh học được gieo cấy tế bào tự thân, (B) nối vào bàng quang tự nhiên của bệnh nhân, và (C) phủ bằng keo fibrin và mạc nối lớn. (Theo Atala A, Bauer SB, Soker S, và cs. Tissue-engineered autologous bladders for patients needing cystoplasty. *Lancet* 2006;367:1241–1246. Bản quyền Elsevier 2006.) Nhãn trong sơ đồ: A, B, C (xem sơ đồ gốc) bằng lớp dưới niêm mạc ruột non đã không cho thấy sự tái tạo mô đầy đủ trên lâm sàng."
+            "text": "Đáng chú ý, nghiên cứu của Atala và cs. về kỹ thuật mô hệ tiết niệu đã tiến triển từ các nghiên cứu trên động vật sang các thử nghiệm lâm sàng. Các chất nền collagen vô bào thu nhận từ mô bàng quang người đã được sử dụng thành công trên lâm sàng để sửa chữa niệu đạo dạng mảnh ghép phủ trên (onlay) ở hơn 200 bệnh nhân. Tuy nhiên, các nỗ lực tái tạo dạng ống Hình 19-27: Kỹ thuật mô bàng quang: (A) khung giá đỡ phân hủy sinh học được gieo cấy tế bào tự thân, (B) nối vào bàng quang tự nhiên của bệnh nhân, và (C) phủ bằng keo fibrin và mạc nối lớn. (Theo Atala A, Bauer SB, Soker S, và cs. Tissue-engineered autologous bladders for patients needing cystoplasty. Lancet 2006;367:1241–1246. Bản quyền Elsevier 2006.) Nhãn trong sơ đồ: A, B, C (xem sơ đồ gốc) bằng lớp dưới niêm mạc ruột non đã không cho thấy sự tái tạo mô đầy đủ trên lâm sàng."
           },
           {
             "type": "paragraph",
@@ -12155,7 +12195,7 @@ window.BOOK_CHAPTERS = [
         "blocks": [
           {
             "type": "paragraph",
-            "text": "...và kỹ nghệ mô sụn Wei Liu và Yilin Cao ...của sụn sắp xếp thành các chuỗi nhỏ. Nhờ cấu trúc độc đáo này, sụn xơ (fibrocartilage) có thể tạo ra độ bền kéo (tensile strength) cao và chức năng nâng đỡ, do đó hiện diện ở những vùng chịu áp lực cơ học thường xuyên nhất, như sụn chêm, đĩa đệm gian đốt sống, khớp bán động (symphyseal joints) và phần khớp nối giữa xương với gân/dây chằng. Khác với các loại sụn khác, sụn xơ còn chứa collagen type I. Ngoài ra, nó có lượng proteoglycan ở mức trung bình nhưng rất ít glycosaminoglycan."
+            "text": "...và kỹ nghệ mô sụn Wei Liu và Yilin Cao...của sụn sắp xếp thành các chuỗi nhỏ. Nhờ cấu trúc độc đáo này, sụn xơ (fibrocartilage) có thể tạo ra độ bền kéo (tensile strength) cao và chức năng nâng đỡ, do đó hiện diện ở những vùng chịu áp lực cơ học thường xuyên nhất, như sụn chêm, đĩa đệm gian đốt sống, khớp bán động (symphyseal joints) và phần khớp nối giữa xương với gân/dây chằng. Khác với các loại sụn khác, sụn xơ còn chứa collagen type I. Ngoài ra, nó có lượng proteoglycan ở mức trung bình nhưng rất ít glycosaminoglycan."
           },
           {
             "type": "paragraph",
@@ -12250,7 +12290,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u5_s21",
         "code": "5.21",
-        "title": "Sửa chữa, ghép và kỹ nghệ mô sụn (Phần 2)",
+        "title": "Kỹ nghệ mô sụn (Cartilage engineering)",
         "blocks": [
           {
             "type": "paragraph",
@@ -12306,7 +12346,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Ứng dụng lâm sàng quan trọng khác có thể là tái tạo mũi dưới dạng mảnh ghép màng sụn hoặc Hình 20-17: (A) Tái tạo đầu mũi bằng các mảnh ghép trụ ngoài (lateral crural) và mảnh ghép khiên (shield graft, kiểu Sheen) được lấy từ sụn xoắn tai (auricular concha). (B) Mảnh ghép màng sụn (perichondrium) được kéo căng phủ lên trên và cố định vào các mảnh ghép sụn để làm mịn các đường viền và che giấu các mảnh ghép đầu mũi. (C) Góc nhìn nghiêng của cùng mảnh ghép đó. (D) Hình minh họa sơ đồ vị trí đặt và cố định mảnh ghép màng sụn. Sự hiện diện của nhiều mảnh ghép chắc chắn sẽ dẫn đến các gờ sắc và sự không đều trên đường viền sụn, vốn có thể được loại bỏ nhờ mảnh ghép màng sụn. (Chỉnh sửa từ Boccieri A, Marianetti TM. Perichondrium graft: harvesting and indications in nasal surgery. J Craniofac Surg 2010;21:40–44.) Nhãn trong sơ đồ: A, B, C, D (xem sơ đồ gốc) như một mảnh ghép màng sụn–da (perichondrocutaneous graft)."
+            "text": "Ứng dụng lâm sàng quan trọng khác có thể là tái tạo mũi dưới dạng mảnh ghép màng sụn hoặc Hình 20-17: (A) Tái tạo đầu mũi bằng các mảnh ghép trụ ngoài (lateral crural) và mảnh ghép khiên (shield graft, kiểu Sheen) được lấy từ sụn xoắn tai (auricular concha). (B) Mảnh ghép màng sụn (perichondrium) được kéo căng phủ lên trên và cố định vào các mảnh ghép sụn để làm mịn các đường viền và che giấu các mảnh ghép đầu mũi. (C) Góc nhìn nghiêng của cùng mảnh ghép đó. (D) Hình minh họa sơ đồ vị trí đặt và cố định mảnh ghép màng sụn. Sự hiện diện của nhiều mảnh ghép chắc chắn sẽ dẫn đến các gờ sắc và sự không đều trên đường viền sụn, vốn có thể được loại bỏ nhờ mảnh ghép màng sụn. Nhãn trong sơ đồ: A, B, C, D (xem sơ đồ gốc) như một mảnh ghép màng sụn–da (perichondrocutaneous graft)."
           },
           {
             "type": "paragraph",
@@ -12356,7 +12396,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u5_s22",
         "code": "5.22",
-        "title": "Sửa chữa, ghép và kỹ nghệ mô sụn (Phần 3)",
+        "title": "Để tạo ra sụn hình dạng tai người, việc lựa chọn tế bào mầm, vật",
         "blocks": [
           {
             "type": "paragraph",
@@ -12439,7 +12479,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u5_s23",
         "code": "5.23",
-        "title": "Sửa chữa, ghép và kỹ nghệ mô sụn (Phần 4)",
+        "title": "Sụn kỹ thuật mô cho phẫu thuật tạo hình mũi và tạo đường nét khuôn",
         "blocks": [
           {
             "type": "subheading",
@@ -12542,7 +12582,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u5_s24",
         "code": "5.24",
-        "title": "Sửa chữa, ghép và kỹ nghệ mô sụn (Phần 5)",
+        "title": "Một kỹ thuật tạo sụn trong cơ thể sống tại một túi bụng lạc chỗ",
         "blocks": [
           {
             "type": "paragraph",
@@ -12601,11 +12641,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Nguyên bào xương (Osteoblast) Các tế bào tròn, bắt màu kiềm. Bắt màu mạnh với phosphatase kiềm (alkaline phosphatase) Các bề mặt ngoài của xương tại những vùng đang tái cấu trúc và tạo xương hoạt động. Các bề mặt xương trong gãy xương Sản xuất chất nền xương Màng ngoài xương (Periosteum); Nội cốt mạc (Endosteum); Tủy xương; ? Các nguồn khác Tiền nguyên bào xương (Preosteoblast) Tế bào xương (Osteocyte); Các tế bào lót xương (Bone-lining cells) Tế bào xương (Osteocyte) Các tế bào hình sao với các nhánh bào tương mảnh Nằm vùi trong các ổ xương (lacunae) Chưa rõ chức năng chính xác. Các chức năng tiềm năng: Cảm nhận cơ học (Mechanosensory); Cân bằng nội môi khoáng chất (Mineral homeostasis); Tiêu xương (Bone resorption) Các nguyên bào xương Các nguyên bào xương bị vùi trong chất dạng xương (osteoid) Tế bào biệt hóa tận cùng Hủy cốt bào (Osteoclast) Các tế bào lớn, đa nhân có bờ bàn chải gấp nếp (ruffled border)."
+            "text": "Nguyên bào xương (Osteoblast) Các tế bào tròn, bắt màu kiềm. Bắt màu mạnh với phosphatase kiềm (alkaline phosphatase) Các bề mặt ngoài của xương tại những vùng đang tái cấu trúc và tạo xương hoạt động. Các bề mặt xương trong gãy xương Sản xuất chất nền xương Màng ngoài xương (Periosteum); Nội cốt mạc (Endosteum); Tủy xương;? Các nguồn khác Tiền nguyên bào xương (Preosteoblast) Tế bào xương (Osteocyte); Các tế bào lót xương (Bone-lining cells) Tế bào xương (Osteocyte) Các tế bào hình sao với các nhánh bào tương mảnh Nằm vùi trong các ổ xương (lacunae) Chưa rõ chức năng chính xác. Các chức năng tiềm năng: Cảm nhận cơ học (Mechanosensory); Cân bằng nội môi khoáng chất (Mineral homeostasis); Tiêu xương (Bone resorption) Các nguyên bào xương Các nguyên bào xương bị vùi trong chất dạng xương (osteoid) Tế bào biệt hóa tận cùng Hủy cốt bào (Osteoclast) Các tế bào lớn, đa nhân có bờ bàn chải gấp nếp (ruffled border)."
           },
           {
             "type": "paragraph",
-            "text": "Nhuộm dương tính với phosphatase acid kháng tartrate (tartrate-resistant acid phosphatase) Các bề mặt nội cốt mạc và màng ngoài xương tại những vùng đang tái cấu trúc hoạt động. Trên các bề mặt xương bị gãy Tiêu xương (Bone resorption) Tủy xương; Lách; ? Phổi, phúc mạc, máu ngoại vi Tế bào gốc tạo máu (Hematopoietic stem cell) Không có collagen týp I, nhưng cũng bao gồm gần 30 loại protein không phải collagen. Collagen là một protein cấu trúc ba chuỗi bao gồm hai chuỗi α1 và một chuỗi α2 tương tác với nhau để tạo thành một cấu trúc xoắn phải đặc trưng. Bên trong lưới nội chất hạt (rough endoplasmic reticulum) của nguyên bào xương, tiền chất procollagen trải qua quá trình hydroxyl hóa và glycosyl hóa trước khi được vận chuyển đến bộ máy Golgi, nơi nó được đóng gói và bài tiết. Bên ngoài màng tế bào, các peptide của procollagen được cắt bỏ để tạo thành tropocollagen."
+            "text": "Nhuộm dương tính với phosphatase acid kháng tartrate (tartrate-resistant acid phosphatase) Các bề mặt nội cốt mạc và màng ngoài xương tại những vùng đang tái cấu trúc hoạt động. Trên các bề mặt xương bị gãy Tiêu xương (Bone resorption) Tủy xương; Lách;? Phổi, phúc mạc, máu ngoại vi Tế bào gốc tạo máu (Hematopoietic stem cell) Không có collagen týp I, nhưng cũng bao gồm gần 30 loại protein không phải collagen. Collagen là một protein cấu trúc ba chuỗi bao gồm hai chuỗi α1 và một chuỗi α2 tương tác với nhau để tạo thành một cấu trúc xoắn phải đặc trưng. Bên trong lưới nội chất hạt (rough endoplasmic reticulum) của nguyên bào xương, tiền chất procollagen trải qua quá trình hydroxyl hóa và glycosyl hóa trước khi được vận chuyển đến bộ máy Golgi, nơi nó được đóng gói và bài tiết. Bên ngoài màng tế bào, các peptide của procollagen được cắt bỏ để tạo thành tropocollagen."
           },
           {
             "type": "paragraph",
@@ -12664,7 +12704,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u5_s26",
         "code": "5.26",
-        "title": "Sửa chữa và ghép xương (Phần 2)",
+        "title": "Cốt bào (Osteocytes)",
         "blocks": [
           {
             "type": "paragraph",
@@ -12767,7 +12807,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u5_s27",
         "code": "5.27",
-        "title": "Sửa chữa và ghép xương (Phần 3)",
+        "title": "Nguyên lý cân bằng nội môi và luân chuyển xương (Principles of bone",
         "blocks": [
           {
             "type": "paragraph",
@@ -12870,7 +12910,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u5_s28",
         "code": "5.28",
-        "title": "Sửa chữa và ghép xương (Phần 4)",
+        "title": "BMP là phân tử tín hiệu duy nhất có khả năng đơn độc cảm ứng sự",
         "blocks": [
           {
             "type": "paragraph",
@@ -12922,7 +12962,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Ngoài ra, TGF-β1 điều hòa các quá trình tạo hủy cốt bào (osteoclastogenesis) và tiêu xương. Ở nồng độ TGF-β1 cao (0,1–10 ng/mL), quá trình tạo hủy cốt bào dường như bị điều hòa giảm. TGF-β1 gắn vào thụ thể của nó trên tạo cốt bào và làm tăng biểu hiện của OPG đồng thời làm giảm biểu hiện RANKL. Tỷ lệ RANKL : OPG thấp hơn dẫn đến việc RANKL bị OPG chiếm giữ tối đa, từ đó làm giảm sự trưởng thành của hủy cốt bào (osteoclast). Tuy nhiên, TGF-β1 dường như đóng vai trò lưỡng năng, vì nồng độ thấp có liên quan đến mức độ cao của cả RANKL và RANK, và sau đó là quá trình tạo hủy cốt bào."
+            "text": "Ngoài ra, TGF-β1 điều hòa các quá trình tạo hủy cốt bào (osteoclastogenesis) và tiêu xương. Ở nồng độ TGF-β1 cao (0,1–10 ng/mL), quá trình tạo hủy cốt bào dường như bị điều hòa giảm. TGF-β1 gắn vào thụ thể của nó trên tạo cốt bào và làm tăng biểu hiện của OPG đồng thời làm giảm biểu hiện RANKL. Tỷ lệ RANKL: OPG thấp hơn dẫn đến việc RANKL bị OPG chiếm giữ tối đa, từ đó làm giảm sự trưởng thành của hủy cốt bào (osteoclast). Tuy nhiên, TGF-β1 dường như đóng vai trò lưỡng năng, vì nồng độ thấp có liên quan đến mức độ cao của cả RANKL và RANK, và sau đó là quá trình tạo hủy cốt bào."
           },
           {
             "type": "paragraph",
@@ -12977,7 +13017,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u5_s29",
         "code": "5.29",
-        "title": "Sửa chữa và ghép xương (Phần 5)",
+        "title": "Quá trình lành xương gãy (Healing of fractures)",
         "blocks": [
           {
             "type": "paragraph",
@@ -13068,7 +13108,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u5_s30",
         "code": "5.30",
-        "title": "Sửa chữa và ghép xương (Phần 6)",
+        "title": "Các yếu tố ảnh hưởng đến quá trình sửa chữa xương",
         "blocks": [
           {
             "type": "subheading",
@@ -13175,7 +13215,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u5_s31",
         "code": "5.31",
-        "title": "Sửa chữa và ghép xương (Phần 7)",
+        "title": "Kéo giãn tạo xương (Distraction osteogenesis)",
         "blocks": [
           {
             "type": "paragraph",
@@ -13274,7 +13314,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u5_s32",
         "code": "5.32",
-        "title": "Sửa chữa và ghép xương (Phần 8)",
+        "title": "Ứng dụng lâm sàng của chuyển ghép xương",
         "blocks": [
           {
             "type": "paragraph",
@@ -13385,7 +13425,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u5_s33",
         "code": "5.33",
-        "title": "Sửa chữa và ghép xương (Phần 9)",
+        "title": "Vạt xương có cuống mạch (Vascularized bone flaps)",
         "blocks": [
           {
             "type": "paragraph",
@@ -13484,7 +13524,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u5_s34",
         "code": "5.34",
-        "title": "Sửa chữa và ghép xương (Phần 10)",
+        "title": "Nguyên tắc chuyển xương",
         "blocks": [
           {
             "type": "paragraph",
@@ -13583,7 +13623,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u5_s35",
         "code": "5.35",
-        "title": "Sửa chữa và ghép xương (Phần 11)",
+        "title": "Mảnh ghép xương dị loại",
         "blocks": [
           {
             "type": "subheading",
@@ -13619,7 +13659,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "BoneSource Là loại xi măng canxi phosphat thương mại đầu tiên, BoneSource (Stryker Leibinger, Inc.) dựa trên hỗn hợp tetracalcium phosphate và dicalcium phosphate dehydrate và được hoạt hóa với nước theo tỷ lệ 4 : 1 trước khi sử dụng. Sau một phản ứng đẳng nhiệt, khối bột nhão thu được có thể được tạo hình ngay tại trường mổ, đông cứng thành hydroxyapatite nguyên chất trong vòng 20–25 phút. Thời gian đông cứng hoàn toàn là 4–6 giờ. Một trường mổ khô ráo là bắt buộc để vật liệu sinh học này đạt được trạng thái đóng rắn cuối cùng. Ở trạng thái này, BoneSource đạt được cường độ chịu nén là 50 MPa và cường độ chịu kéo đường kính là 8 MPa."
+            "text": "BoneSource Là loại xi măng canxi phosphat thương mại đầu tiên, BoneSource (Stryker Leibinger, Inc.) dựa trên hỗn hợp tetracalcium phosphate và dicalcium phosphate dehydrate và được hoạt hóa với nước theo tỷ lệ 4: 1 trước khi sử dụng. Sau một phản ứng đẳng nhiệt, khối bột nhão thu được có thể được tạo hình ngay tại trường mổ, đông cứng thành hydroxyapatite nguyên chất trong vòng 20–25 phút. Thời gian đông cứng hoàn toàn là 4–6 giờ. Một trường mổ khô ráo là bắt buộc để vật liệu sinh học này đạt được trạng thái đóng rắn cuối cùng. Ở trạng thái này, BoneSource đạt được cường độ chịu nén là 50 MPa và cường độ chịu kéo đường kính là 8 MPa."
           },
           {
             "type": "paragraph",
@@ -13693,7 +13733,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u5_s36",
         "code": "5.36",
-        "title": "Sửa chữa và ghép xương (Phần 12)",
+        "title": "Bài báo này điểm lại việc sử dụng xương chậu để lấy mảnh ghép xương",
         "blocks": [
           {
             "type": "paragraph",
@@ -13811,7 +13851,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "→ Có: Khâu nối thì đầu / Không: Ghép thần kinh (xem sơ đồ gốc) ...bị tổn thương, chấn thương thần kinh hỗn hợp thường có thể xảy ra. Một chấn thương đụng dập lan rộng hơn có thể gây tổn thương mô tại chỗ, góp phần vào tình trạng mất chức năng (loss of function) nhiều hơn cả tổn thương thần kinh. Mô cơ là mô nhạy cảm nhất với các lực tác động từ bên ngoài. Ngay cả khi chấn thương không đủ nghiêm trọng để gây ra hội chứng chèn ép khoang, sự phá hủy cơ tại chỗ vẫn có thể dẫn đến hoại tử cơ. Gân và da có sức chịu đựng tốt hơn và có thể chịu được các lực ép cao hơn trước khi dẫn đến tổn thương không hồi phục đối với các tế bào."
+            "text": "→ Có: Khâu nối thì đầu / Không: Ghép thần kinh (xem sơ đồ gốc)...bị tổn thương, chấn thương thần kinh hỗn hợp thường có thể xảy ra. Một chấn thương đụng dập lan rộng hơn có thể gây tổn thương mô tại chỗ, góp phần vào tình trạng mất chức năng (loss of function) nhiều hơn cả tổn thương thần kinh. Mô cơ là mô nhạy cảm nhất với các lực tác động từ bên ngoài. Ngay cả khi chấn thương không đủ nghiêm trọng để gây ra hội chứng chèn ép khoang, sự phá hủy cơ tại chỗ vẫn có thể dẫn đến hoại tử cơ. Gân và da có sức chịu đựng tốt hơn và có thể chịu được các lực ép cao hơn trước khi dẫn đến tổn thương không hồi phục đối với các tế bào."
           },
           {
             "type": "paragraph",
@@ -13906,7 +13946,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u5_s39",
         "code": "5.39",
-        "title": "Khâu nối và ghép thần kinh ngoại biên (Phần 2)",
+        "title": "Kiểu khâu nối: tận-tận so với tận-bên",
         "blocks": [
           {
             "type": "paragraph",
@@ -14017,7 +14057,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u5_s40",
         "code": "5.40",
-        "title": "Khâu nối và ghép thần kinh ngoại biên (Phần 3)",
+        "title": "Chuyển thần kinh: giải pháp thay thế ống dẫn",
         "blocks": [
           {
             "type": "paragraph",
@@ -14108,7 +14148,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u5_s41",
         "code": "5.41",
-        "title": "Khâu nối và ghép thần kinh ngoại biên (Phần 4)",
+        "title": "Xử trí sau phẫu thuật",
         "blocks": [
           {
             "type": "subheading",
@@ -14314,7 +14354,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u6_s2",
         "code": "6.2",
-        "title": "Các vùng mạch máu (Phần 2)",
+        "title": "Các vùng cấp máu động mạch",
         "blocks": [
           {
             "type": "paragraph",
@@ -14413,7 +14453,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u6_s3",
         "code": "6.3",
-        "title": "Các vùng mạch máu (Phần 3)",
+        "title": "Dẫn lưu tĩnh mạch",
         "blocks": [
           {
             "type": "paragraph",
@@ -14516,7 +14556,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u6_s4",
         "code": "6.4",
-        "title": "Các vùng mạch máu (Phần 4)",
+        "title": "Khái niệm vùng mạch máu (The angiosome concept)",
         "blocks": [
           {
             "type": "paragraph",
@@ -14612,14 +14652,14 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Nhãn trong sơ đồ: 23 Các vùng mạch máu / 491.e2 (xem sơ đồ gốc) nửa thân mình) đến lớp da di động của thỏ, trong đó bốn mạch máu lớn cấp máu cho phần lớn vùng này. Không có gì đáng ngạc nhiên khi vịt cho thấy sự đa dạng đáng kể về hệ mạch máu của lớp da. Tuy nhiên, các kiểu hình cơ bản vẫn hiện rõ, vốn đã được biến đổi bởi sự tăng trưởng và các nhu cầu chức năng của loài."
+            "text": "Nhãn trong sơ đồ: 23 Các vùng mạch máu / (xem sơ đồ gốc) nửa thân mình) đến lớp da di động của thỏ, trong đó bốn mạch máu lớn cấp máu cho phần lớn vùng này. Không có gì đáng ngạc nhiên khi vịt cho thấy sự đa dạng đáng kể về hệ mạch máu của lớp da. Tuy nhiên, các kiểu hình cơ bản vẫn hiện rõ, vốn đã được biến đổi bởi sự tăng trưởng và các nhu cầu chức năng của loài."
           }
         ]
       },
       {
         "id": "u6_s5",
         "code": "6.5",
-        "title": "Các vùng mạch máu (Phần 5)",
+        "title": "Các vùng mạch máu của cơ thể",
         "blocks": [
           {
             "type": "paragraph",
@@ -14627,7 +14667,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Nhãn trong sơ đồ: Nghiên cứu giải phẫu mạch máu 491.e3 (xem sơ đồ gốc) hằng định. Nó chỉ đơn giản là mở rộng kích thước từ bào thai đến cá thể trưởng thành và từ các loài động vật có vú nhỏ đến lớn. Lý do cho điều này có thể là vì các yêu cầu chức năng của thân mình là giống nhau ở mỗi loài động vật có vú, tức là hô hấp, bảo vệ các tạng và hỗ trợ tống xuất các chất chứa bên trong. Ngoài các mô sâu của thân mình, có vẻ như hệ mạch máu của lớp da phủ bên ngoài, vùng đầu và cổ, cũng như các chi đã được biến đổi để đáp ứng các nhu cầu chức năng của từng loài, như Hunter77 đã dự đoán hơn 200 năm trước."
+            "text": "Nhãn trong sơ đồ: Nghiên cứu giải phẫu mạch máu (xem sơ đồ gốc) hằng định. Nó chỉ đơn giản là mở rộng kích thước từ bào thai đến cá thể trưởng thành và từ các loài động vật có vú nhỏ đến lớn. Lý do cho điều này có thể là vì các yêu cầu chức năng của thân mình là giống nhau ở mỗi loài động vật có vú, tức là hô hấp, bảo vệ các tạng và hỗ trợ tống xuất các chất chứa bên trong. Ngoài các mô sâu của thân mình, có vẻ như hệ mạch máu của lớp da phủ bên ngoài, vùng đầu và cổ, cũng như các chi đã được biến đổi để đáp ứng các nhu cầu chức năng của từng loài, như Hunter77 đã dự đoán hơn 200 năm trước."
           },
           {
             "type": "paragraph",
@@ -14663,7 +14703,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Nhãn trong sơ đồ: Nghiên cứu giải phẫu mạch máu 491.e5 / Động mạch cánh tay / Động mạch quặt ngược quay / Động mạch cánh tay sâu / Động mạch quay / BR / APB / FPB / FCR / PT / FDS / PL / FDM / FCU / ADM / A / Động mạch trụ / Động mạch quặt ngược trụ / Động mạch bên trụ / Động mạch quay / Động mạch giữa / BR / APB / FPB / FDS (xem sơ đồ gốc) Nhóm cơ sau một lần nữa có thể được chia thành các cơ lớp nông và các cơ lớp sâu. Các cơ lớp nông nhận máu từ động mạch quặt ngược quay, nhánh này cấp máu cho nửa gần và nửa ngoài của bụng cơ của chúng. Nửa xa và nửa trong của các cơ này nhận nguồn cấp máu từ động mạch gian cốt sau và các động mạch quặt ngược gian cốt (Hình 23-27). Các cơ lớp sâu nhận nguồn cấp máu từ động mạch quặt ngược quay, động mạch quặt ngược gian cốt, động mạch gian cốt sau và động mạch gian cốt trước."
+            "text": "Nhãn trong sơ đồ: Nghiên cứu giải phẫu mạch máu / Động mạch cánh tay / Động mạch quặt ngược quay / Động mạch cánh tay sâu / Động mạch quay / BR / APB / FPB / FCR / PT / FDS / PL / FDM / FCU / ADM / A / Động mạch trụ / Động mạch quặt ngược trụ / Động mạch bên trụ / Động mạch quay / Động mạch giữa / BR / APB / FPB / FDS (xem sơ đồ gốc) Nhóm cơ sau một lần nữa có thể được chia thành các cơ lớp nông và các cơ lớp sâu. Các cơ lớp nông nhận máu từ động mạch quặt ngược quay, nhánh này cấp máu cho nửa gần và nửa ngoài của bụng cơ của chúng. Nửa xa và nửa trong của các cơ này nhận nguồn cấp máu từ động mạch gian cốt sau và các động mạch quặt ngược gian cốt (Hình 23-27). Các cơ lớp sâu nhận nguồn cấp máu từ động mạch quặt ngược quay, động mạch quặt ngược gian cốt, động mạch gian cốt sau và động mạch gian cốt trước."
           },
           {
             "type": "paragraph",
@@ -14718,7 +14758,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u6_s6",
         "code": "6.6",
-        "title": "Các vùng mạch máu (Phần 6)",
+        "title": "Các vùng mạch máu của cẳng chân",
         "blocks": [
           {
             "type": "subheading",
@@ -14734,7 +14774,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Nhãn trong sơ đồ: 23 Các vùng mạch máu / 491.e8 / Động mạch khoeo / Động mạch khoeo / Động mạch chày trước / Động mạch cơ bụng chân trong / Động mạch quặt ngược / Động mạch cơ bụng chân ngoài / EDL / PL / Động mạch chày trước / Động mạch chày sau / TA FDL / PB / GAS / Động mạch mác / Động mạch chày sau / Động mạch mác / SO PB / PT (xem sơ đồ gốc) các nhánh xuyên này thường đi ra giữa cơ chày trước và cơ duỗi các ngón chân dài, nơi chúng bắt nguồn từ động mạch chày trước, hoặc giữa cơ gấp các ngón chân dài và cơ dép, nơi chúng xuất phát từ động mạch chày sau (Hình 23-29). Các nhánh cũng được thấy đi ra giữa xương chày và cơ chày trước, và giữa cơ duỗi các ngón chân dài và các cơ mác, những nhánh này bắt nguồn từ động mạch chày trước. Ở đoạn xa, các mạch máu xuất hiện giữa các bụng cơ hoặc giữa các gân của cơ duỗi các ngón chân dài, cơ duỗi ngón cái dài hoặc các cơ mác, nhận nguồn cấp máu từ động mạch chày trước."
+            "text": "Nhãn trong sơ đồ: 23 Các vùng mạch máu / / Động mạch khoeo / Động mạch khoeo / Động mạch chày trước / Động mạch cơ bụng chân trong / Động mạch quặt ngược / Động mạch cơ bụng chân ngoài / EDL / PL / Động mạch chày trước / Động mạch chày sau / TA FDL / PB / GAS / Động mạch mác / Động mạch chày sau / Động mạch mác / SO PB / PT (xem sơ đồ gốc) các nhánh xuyên này thường đi ra giữa cơ chày trước và cơ duỗi các ngón chân dài, nơi chúng bắt nguồn từ động mạch chày trước, hoặc giữa cơ gấp các ngón chân dài và cơ dép, nơi chúng xuất phát từ động mạch chày sau (Hình 23-29). Các nhánh cũng được thấy đi ra giữa xương chày và cơ chày trước, và giữa cơ duỗi các ngón chân dài và các cơ mác, những nhánh này bắt nguồn từ động mạch chày trước. Ở đoạn xa, các mạch máu xuất hiện giữa các bụng cơ hoặc giữa các gân của cơ duỗi các ngón chân dài, cơ duỗi ngón cái dài hoặc các cơ mác, nhận nguồn cấp máu từ động mạch chày trước."
           },
           {
             "type": "paragraph",
@@ -14817,7 +14857,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u6_s7",
         "code": "6.7",
-        "title": "Các vùng mạch máu (Phần 7)",
+        "title": "Các vùng mạch máu của đầu và cổ",
         "blocks": [
           {
             "type": "paragraph",
@@ -14841,7 +14881,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Các cơ nhai Một vùng Cơ chân bướm ngoài (Lateral pterygoid)Cơ chân bướm trong (Medial pterygoid) Hai vùng Cơ mút (Buccinator)Cơ thái dương (Temporalis)Cơ cắn (Masseter) Các cơ vùng cổ sau Một vùng Cơ chéo đầu trên (Obliquus capitis superior) Hai vùng Cơ nâng vai (Levator scapulae)Cơ thẳng đầu sau lớn (Rectus capitis posterior major)Cơ thẳng đầu sau nhỏ (Rectus capitis posterior minor) Ba vùng Cơ gối đầu (Splenius capitis)Cơ gối cổ (Splenius cervicis)Cơ bán gai đầu (Semispinalis capitis)Cơ bán gai cổ (Semispinalis cervicis)Cơ chéo đầu dưới (Obliquus capitis inferior)Cơ cực dài cổ (Longissimus cervicis) Bốn vùng Cơ thang (Trapezius) Năm vùng Cơ thang* (Trapezius*)Cơ cực dài đầu (Longissimus capitis) Các cơ vùng cổ bên Hai vùng Cơ bậc thang trước (Scalene anterior)Cơ bậc thang giữa (Scalene medius)Cơ bậc thang sau (Scalene posterior) Bốn vùng Cơ ức-đòn-chũm (Sternocleidomastoid) Các cơ vùng cổ trước Một vùng Cơ giáp-móng (Thyrohyoid) Hai vùng Cơ ức-móng (Sternohyoid)Cơ dài cổ (Longus cervicis)Cơ dài đầu (Longus capitis) Ba vùng Cơ nhị thân (Digastric)Cơ vai-móng (Omohyoid) Lưu ý (Table 23.3): Sự biến thiên về số lượng vùng mạch máu của cơ thang là do sự biến thiên ở nguyên ủy của động mạch vai lưng (dorsal scapular artery)."
+            "text": "Các cơ nhai Một vùng Cơ chân bướm ngoài (Lateral pterygoid)Cơ chân bướm trong (Medial pterygoid) Hai vùng Cơ mút (Buccinator)Cơ thái dương (Temporalis)Cơ cắn (Masseter) Các cơ vùng cổ sau Một vùng Cơ chéo đầu trên (Obliquus capitis superior) Hai vùng Cơ nâng vai (Levator scapulae)Cơ thẳng đầu sau lớn (Rectus capitis posterior major)Cơ thẳng đầu sau nhỏ (Rectus capitis posterior minor) Ba vùng Cơ gối đầu (Splenius capitis)Cơ gối cổ (Splenius cervicis)Cơ bán gai đầu (Semispinalis capitis)Cơ bán gai cổ (Semispinalis cervicis)Cơ chéo đầu dưới (Obliquus capitis inferior)Cơ cực dài cổ (Longissimus cervicis) Bốn vùng Cơ thang (Trapezius) Năm vùng Cơ thang (Trapezius)Cơ cực dài đầu (Longissimus capitis) Các cơ vùng cổ bên Hai vùng Cơ bậc thang trước (Scalene anterior)Cơ bậc thang giữa (Scalene medius)Cơ bậc thang sau (Scalene posterior) Bốn vùng Cơ ức-đòn-chũm (Sternocleidomastoid) Các cơ vùng cổ trước Một vùng Cơ giáp-móng (Thyrohyoid) Hai vùng Cơ ức-móng (Sternohyoid)Cơ dài cổ (Longus cervicis)Cơ dài đầu (Longus capitis) Ba vùng Cơ nhị thân (Digastric)Cơ vai-móng (Omohyoid) Lưu ý (Table 23.3): Sự biến thiên về số lượng vùng mạch máu của cơ thang là do sự biến thiên ở nguyên ủy của động mạch vai lưng (dorsal scapular artery)."
           },
           {
             "type": "subheading",
@@ -14881,7 +14921,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Nhãn trong sơ đồ: Nghiên cứu giải phẫu mạch máu 491.e15 / 1 / 2 / A B (xem sơ đồ gốc) mà từ đó chúng nhận được nguồn cấp máu (Bảng 23-3). Các cơ này được phân thành các tiểu nhóm theo từng vùng giải phẫu. Cùng nhau, chúng tạo thành một cầu nối mạch máu quan trọng thông qua các thông nối mạch trong cơ giữa các nhánh của các mạch máu thuộc hệ động mạch cảnh trong, động mạch cảnh ngoài và động mạch dưới đòn."
+            "text": "Nhãn trong sơ đồ: Nghiên cứu giải phẫu mạch máu / 1 / 2 / A B (xem sơ đồ gốc) mà từ đó chúng nhận được nguồn cấp máu (Bảng 23-3). Các cơ này được phân thành các tiểu nhóm theo từng vùng giải phẫu. Cùng nhau, chúng tạo thành một cầu nối mạch máu quan trọng thông qua các thông nối mạch trong cơ giữa các nhánh của các mạch máu thuộc hệ động mạch cảnh trong, động mạch cảnh ngoài và động mạch dưới đòn."
           },
           {
             "type": "paragraph",
@@ -14916,7 +14956,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u6_s8",
         "code": "6.8",
-        "title": "Các vùng mạch máu (Phần 8)",
+        "title": "Các khái niệm giải phẫu liên quan đến thiết kế vạt da",
         "blocks": [
           {
             "type": "paragraph",
@@ -15022,7 +15062,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u6_s9",
         "code": "6.9",
-        "title": "Các vùng mạch máu (Phần 9)",
+        "title": "Động mạch tỏa ra từ vùng cố định đến vùng di động và tĩnh mạch hội",
         "blocks": [
           {
             "type": "paragraph",
@@ -15129,7 +15169,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u6_s10",
         "code": "6.10",
-        "title": "Các vùng mạch máu (Phần 10)",
+        "title": "Nghiên cứu giải phẫu mạch máu 497 Khái niệm này có tính chất ba",
         "blocks": [
           {
             "type": "paragraph",
@@ -15149,7 +15189,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "The vascular territories [angiosomes] of the body: experimental study and clinical applications. Br J Plast Surg. 1987;40:113.) Nhãn trong sơ đồ: Nghiên cứu giải phẫu mạch máu 497.e1 (xem sơ đồ gốc) 497.e2 - 23 - Vùng mạch máu Các cung động mạch trong mạc treo ruột là một ví dụ kinh điển về các cung mạch máu trong cơ thể (Hình 23-41). Các động mạch nhỏ hơn và nhiều hơn về số lượng khi chúng tiến gần đến ruột. Kiểu mẫu cơ bản này tồn tại trong tất cả các mô và được biến đổi bởi hình thái và chức năng của mô đó. Ngay cả trong quá trình sửa chữa mô, kiểu mẫu của các cung mạch máu cũng được tái tạo trong mô hạt (granulation tissue). Chắc chắn có nhiều lý do cho sự tồn tại của các kết nối giữa các động mạch, nhưng gần như chắc chắn một trong số đó là để cho phép cân bằng áp lực qua các cung trước khi giường mao mạch được tưới máu."
+            "text": "The vascular territories [angiosomes] of the body: experimental study and clinical applications. Br J Plast Surg. 1987;40:113.) Nhãn trong sơ đồ: Nghiên cứu giải phẫu mạch máu (xem sơ đồ gốc) - 23 - Vùng mạch máu Các cung động mạch trong mạc treo ruột là một ví dụ kinh điển về các cung mạch máu trong cơ thể (Hình 23-41). Các động mạch nhỏ hơn và nhiều hơn về số lượng khi chúng tiến gần đến ruột. Kiểu mẫu cơ bản này tồn tại trong tất cả các mô và được biến đổi bởi hình thái và chức năng của mô đó. Ngay cả trong quá trình sửa chữa mô, kiểu mẫu của các cung mạch máu cũng được tái tạo trong mô hạt (granulation tissue). Chắc chắn có nhiều lý do cho sự tồn tại của các kết nối giữa các động mạch, nhưng gần như chắc chắn một trong số đó là để cho phép cân bằng áp lực qua các cung trước khi giường mao mạch được tưới máu."
           },
           {
             "type": "paragraph",
@@ -15216,7 +15256,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u6_s11",
         "code": "6.11",
-        "title": "Các vùng mạch máu (Phần 11)",
+        "title": "Các ứng dụng của khái niệm vùng mạch máu (angiosome)",
         "blocks": [
           {
             "type": "subheading",
@@ -15315,7 +15355,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u6_s12",
         "code": "6.12",
-        "title": "Các vùng mạch máu (Phần 12)",
+        "title": "Vạt cân-da (Fasciocutaneous flaps)",
         "blocks": [
           {
             "type": "subheading",
@@ -15418,7 +15458,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u6_s13",
         "code": "6.13",
-        "title": "Các vùng mạch máu (Phần 13)",
+        "title": "Vạt phức hợp (Composite flaps)",
         "blocks": [
           {
             "type": "subheading",
@@ -15584,7 +15624,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u6_s15",
         "code": "6.15",
-        "title": "Phân loại vạt và các ứng dụng (Phần 2)",
+        "title": "Vạt cơ và vạt cơ-da (Muscle and musculocutaneous flaps)",
         "blocks": [
           {
             "type": "paragraph",
@@ -15624,7 +15664,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Quan niệm sai lầm rằng tuần hoàn da chỉ dựa trên một mạng lưới mạch máu dọc độc lập với các cấu trúc sâu hơn đã làm chậm tiến trình phát hiện các loại vạt. Một vài vùng biệt lập có các mạch máu da trực tiếp cho phép nâng vạt mà không bị giới hạn bởi tỷ lệ chiều dài trên chiều rộng 2 : 1 (ví dụ: vạt trán giữa). Tuy nhiên, nhu cầu về các vạt dài hơn mà không cần thủ thuật trì hoãn bắt buộc đã dẫn đến việc xác định các vạt có vùng cấp máu đặc hiệu dựa trên đường đi của các cuống mạch lớp nông có hướng trục mạch (Hình 24-3). Các vạt trục mạch dựa trên khái niệm này bao gồm vạt trán ngoài (động mạch thái dương nông), vạt ngực-delta (các nhánh vú trong), vạt bẹn nông (động mạch mũ chậu nông) và vạt mu bàn chân (động mạch mu chân). Sự phát triển của các vạt trục mạch này đã tạo ra một tác động to lớn, đặc biệt là trong tái tạo vùng đầu cổ và chi trên."
+            "text": "Quan niệm sai lầm rằng tuần hoàn da chỉ dựa trên một mạng lưới mạch máu dọc độc lập với các cấu trúc sâu hơn đã làm chậm tiến trình phát hiện các loại vạt. Một vài vùng biệt lập có các mạch máu da trực tiếp cho phép nâng vạt mà không bị giới hạn bởi tỷ lệ chiều dài trên chiều rộng 2: 1 (ví dụ: vạt trán giữa). Tuy nhiên, nhu cầu về các vạt dài hơn mà không cần thủ thuật trì hoãn bắt buộc đã dẫn đến việc xác định các vạt có vùng cấp máu đặc hiệu dựa trên đường đi của các cuống mạch lớp nông có hướng trục mạch (Hình 24-3). Các vạt trục mạch dựa trên khái niệm này bao gồm vạt trán ngoài (động mạch thái dương nông), vạt ngực-delta (các nhánh vú trong), vạt bẹn nông (động mạch mũ chậu nông) và vạt mu bàn chân (động mạch mu chân). Sự phát triển của các vạt trục mạch này đã tạo ra một tác động to lớn, đặc biệt là trong tái tạo vùng đầu cổ và chi trên."
           },
           {
             "type": "paragraph",
@@ -15687,7 +15727,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u6_s16",
         "code": "6.16",
-        "title": "Phân loại vạt và các ứng dụng (Phần 3)",
+        "title": "Vạt cân và vạt cân-da (Fascia and fasciocutaneous flaps)",
         "blocks": [
           {
             "type": "subheading",
@@ -15782,7 +15822,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u6_s17",
         "code": "6.17",
-        "title": "Phân loại vạt và các ứng dụng (Phần 4)",
+        "title": "Giãn mô (Tissue expansion)",
         "blocks": [
           {
             "type": "subheading",
@@ -15881,7 +15921,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u6_s18",
         "code": "6.18",
-        "title": "Phân loại vạt và các ứng dụng (Phần 5)",
+        "title": "Vạt cảm giác",
         "blocks": [
           {
             "type": "subheading",
@@ -15988,7 +16028,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u6_s19",
         "code": "6.19",
-        "title": "Phân loại vạt và các ứng dụng (Phần 6)",
+        "title": "Ứng dụng vạt (Flap application)",
         "blocks": [
           {
             "type": "paragraph",
@@ -16087,7 +16127,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u6_s20",
         "code": "6.20",
-        "title": "Phân loại vạt và các ứng dụng (Phần 7)",
+        "title": "Ưu điểm và nhược điểm của vạt cơ và vạt cơ-da",
         "blocks": [
           {
             "type": "paragraph",
@@ -16186,7 +16226,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u6_s21",
         "code": "6.21",
-        "title": "Phân loại vạt và các ứng dụng (Phần 8)",
+        "title": "Dự đoán vùng da",
         "blocks": [
           {
             "type": "subheading",
@@ -16297,7 +16337,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u6_s22",
         "code": "6.22",
-        "title": "Phân loại vạt và các ứng dụng (Phần 9)",
+        "title": "Tái tạo vú (Breast reconstruction)",
         "blocks": [
           {
             "type": "paragraph",
@@ -16403,7 +16443,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u6_s23",
         "code": "6.23",
-        "title": "Phân loại vạt và các ứng dụng (Phần 10)",
+        "title": "Trung thất (Mediastinum)",
         "blocks": [
           {
             "type": "paragraph",
@@ -16502,7 +16542,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u6_s24",
         "code": "6.24",
-        "title": "Phân loại vạt và các ứng dụng (Phần 11)",
+        "title": "Thành bụng (Abdominal wall)",
         "blocks": [
           {
             "type": "paragraph",
@@ -16601,7 +16641,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u6_s25",
         "code": "6.25",
-        "title": "Phân loại vạt và các ứng dụng (Phần 12)",
+        "title": "Chi dưới",
         "blocks": [
           {
             "type": "subheading",
@@ -16704,7 +16744,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u6_s26",
         "code": "6.26",
-        "title": "Phân loại vạt và các ứng dụng (Phần 13)",
+        "title": "Vết thương do tì đè (Pressure wounds)",
         "blocks": [
           {
             "type": "paragraph",
@@ -16807,7 +16847,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u6_s27",
         "code": "6.27",
-        "title": "Phân loại vạt và các ứng dụng (Phần 14)",
+        "title": "Tư thế bệnh nhân",
         "blocks": [
           {
             "type": "paragraph",
@@ -16902,7 +16942,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u6_s28",
         "code": "6.28",
-        "title": "Phân loại vạt và các ứng dụng (Phần 15)",
+        "title": "Các kỹ thuật theo dõi vạt",
         "blocks": [
           {
             "type": "subheading",
@@ -17043,7 +17083,15 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Nhãn trong sơ đồ: Thiếu máu cục bộ mô / (Dị hóa ATP) / ATP / AMP / Xanthine dehydrogenase / Adenosine / Tổn thương sinh học / Protease (bởi các superoxide và dẫn xuất) / Inosine / H2O2 / •OH / Xanthine oxidase / Xanthine / Hypoxanthine + O2 / Tổn thương mô / RO2• / Superoxide / O2• / Từ quá trình tái tưới máu / 1O2 / ROOH (xem sơ đồ gốc) Hệ enzyme xanthine dehydrogenase/xanthine oxidase trong cơ chế bệnh sinh của tổn thương thiếu máu cục bộ–tái tưới máu ở phẫu thuật vạt tự do Trong phẫu thuật vạt tự do, da (skin) và cơ phải chịu tình trạng thiếu máu cục bộ dạng toàn bộ (global ischemia) ấm (ở nhiệt độ phòng) dưới sự kiểm soát của kẹp mạch máu trong quá trình chuyển từ nơi cho sang nơi nhận trước khi nối lại mạch máu. Cơ và da ở người có thể chịu đựng được lần lượt là 2–2,5 giờ và 6–8 giờ thiếu máu cục bộ toàn bộ ấm."
+            "text": "Nhãn trong sơ đồ: Thiếu máu cục bộ mô / (Dị hóa ATP) / ATP / AMP / Xanthine dehydrogenase / Adenosine / Tổn thương sinh học / Protease (bởi các superoxide và dẫn xuất) / Inosine / H2O2 / •OH / Xanthine oxidase / Xanthine / Hypoxanthine + O2 / Tổn thương mô / RO2"
+          },
+          {
+            "type": "bullet",
+            "text": "/ Superoxide / O2"
+          },
+          {
+            "type": "bullet",
+            "text": "/ Từ quá trình tái tưới máu / 1O2 / ROOH (xem sơ đồ gốc) Hệ enzyme xanthine dehydrogenase/xanthine oxidase trong cơ chế bệnh sinh của tổn thương thiếu máu cục bộ–tái tưới máu ở phẫu thuật vạt tự do Trong phẫu thuật vạt tự do, da (skin) và cơ phải chịu tình trạng thiếu máu cục bộ dạng toàn bộ (global ischemia) ấm (ở nhiệt độ phòng) dưới sự kiểm soát của kẹp mạch máu trong quá trình chuyển từ nơi cho sang nơi nhận trước khi nối lại mạch máu. Cơ và da ở người có thể chịu đựng được lần lượt là 2–2,5 giờ và 6–8 giờ thiếu máu cục bộ toàn bộ ấm."
           },
           {
             "type": "paragraph",
@@ -17135,7 +17183,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u7_s2",
         "code": "7.2",
-        "title": "Sinh lý bệnh và dược lý học của vạt (Phần 2)",
+        "title": "Cơ chế bệnh sinh của hiện tượng không tái tưới máu trong phẫu thuật",
         "blocks": [
           {
             "type": "subheading",
@@ -17245,7 +17293,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u7_s3",
         "code": "7.3",
-        "title": "Sinh lý bệnh và dược lý học của vạt (Phần 3)",
+        "title": "Điều trị bằng thuốc để tăng cường khả năng sống của vạt có cuống",
         "blocks": [
           {
             "type": "paragraph",
@@ -17360,7 +17408,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u7_s4",
         "code": "7.4",
-        "title": "Sinh lý bệnh và dược lý học của vạt (Phần 4)",
+        "title": "Kết luận và hướng đi tương lai",
         "blocks": [
           {
             "type": "paragraph",
@@ -17384,11 +17432,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Nhãn trong sơ đồ: 25 Sinh lý bệnh và dược lý học vạt / 584 / 60 / 50 / 40 / * / * / 30 * / * * * / * / 20 / 10 / 0 / Garô Nhóm chứng 1 giờ 4 giờ 6 giờ 12 giờ 24 giờ 28 giờ 36 giờ 48 giờ 72 giờ 96 giờ / Thời gian sau tiền điều hòa thiếu máu cục bộ từ xa (xem sơ đồ gốc) Hình 25-7: Diễn biến thời gian hai pha của tác dụng bảo vệ chống nhồi máu của điều hòa thiếu máu cục bộ từ xa. Các vạt cơ ở nhóm chứng và nhóm điều trị chịu 4 giờ thiếu máu cục bộ và 48 giờ tái tưới máu. Ở các nhóm điều trị, 4 giờ thiếu máu cục bộ bắt đầu tại thời điểm 0, 4, 6, 8, 24, 28, 36, 48, 72 hoặc 96 giờ sau điều hòa thiếu máu cục bộ từ xa. Tác dụng bảo vệ chống nhồi máu xảy ra ở 0–4 giờ và 24–72 giờ sau điều hòa thiếu máu cục bộ từ xa. Các giá trị là trung bình ± SEM; n = 8 vạt. Các giá trị trung bình có dấu hoa thị là tương tự nhau và khác biệt có ý nghĩa thống kê so với các giá trị trung bình không có dấu hoa thị (n = 8 vạt, P < 0,05)."
+            "text": "Nhãn trong sơ đồ: 25 Sinh lý bệnh và dược lý học vạt / 584 / 60 / 50 / 40 / / / 30 / * / / 20 / 10 / 0 / Garô Nhóm chứng 1 giờ 4 giờ 6 giờ 12 giờ 24 giờ 28 giờ 36 giờ 48 giờ 72 giờ 96 giờ / Thời gian sau tiền điều hòa thiếu máu cục bộ từ xa (xem sơ đồ gốc) Hình 25-7: Diễn biến thời gian hai pha của tác dụng bảo vệ chống nhồi máu của điều hòa thiếu máu cục bộ từ xa. Các vạt cơ ở nhóm chứng và nhóm điều trị chịu 4 giờ thiếu máu cục bộ và 48 giờ tái tưới máu. Ở các nhóm điều trị, 4 giờ thiếu máu cục bộ bắt đầu tại thời điểm 0, 4, 6, 8, 24, 28, 36, 48, 72 hoặc 96 giờ sau điều hòa thiếu máu cục bộ từ xa. Tác dụng bảo vệ chống nhồi máu xảy ra ở 0–4 giờ và 24–72 giờ sau điều hòa thiếu máu cục bộ từ xa. Các giá trị là trung bình ± SEM; n = 8 vạt. Các giá trị trung bình có dấu hoa thị là tương tự nhau và khác biệt có ý nghĩa thống kê so với các giá trị trung bình không có dấu hoa thị (n = 8 vạt, P < 0,05)."
           },
           {
             "type": "paragraph",
-            "text": "Nhãn trong sơ đồ: 25 Sinh lý bệnh và dược lý học vạt / 584 / 60 / 50 / 40 / * / * / 30 * / * * * / * / 20 / 10 / 0 / Garô Nhóm chứng 1 giờ 4 giờ 6 giờ 12 giờ 24 giờ 28 giờ 36 giờ 48 giờ 72 giờ 96 giờ / Thời gian sau tiền điều hòa thiếu máu cục bộ từ xa (xem sơ đồ gốc) khỏi nhồi máu khi các cơ này sau đó chịu 4 giờ thiếu máu cục bộ và 48 giờ tái tưới máu (Hình 25-6). Các nhà nghiên cứu này cũng quan sát thấy rằng các kênh K_ATP ty thể đóng vai trò trung tâm trong cơ chế khởi phát và trung gian của điều hòa trước thiếu máu cục bộ từ xa ở chi sau đối với cơ vân lợn chống lại nhồi máu."
+            "text": "Nhãn trong sơ đồ: 25 Sinh lý bệnh và dược lý học vạt / 584 / 60 / 50 / 40 / / / 30 / * / / 20 / 10 / 0 / Garô Nhóm chứng 1 giờ 4 giờ 6 giờ 12 giờ 24 giờ 28 giờ 36 giờ 48 giờ 72 giờ 96 giờ / Thời gian sau tiền điều hòa thiếu máu cục bộ từ xa (xem sơ đồ gốc) khỏi nhồi máu khi các cơ này sau đó chịu 4 giờ thiếu máu cục bộ và 48 giờ tái tưới máu (Hình 25-6). Các nhà nghiên cứu này cũng quan sát thấy rằng các kênh K_ATP ty thể đóng vai trò trung tâm trong cơ chế khởi phát và trung gian của điều hòa trước thiếu máu cục bộ từ xa ở chi sau đối với cơ vân lợn chống lại nhồi máu."
           },
           {
             "type": "paragraph",
@@ -17466,7 +17514,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u7_s5",
         "code": "7.5",
-        "title": "Sinh lý bệnh và dược lý học của vạt (Phần 5)",
+        "title": "Trước đây đã có chứng minh rằng việc sử dụng VEGF làm tăng tỷ lệ",
         "blocks": [
           {
             "type": "paragraph",
@@ -17606,7 +17654,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u8_s2",
         "code": "8.2",
-        "title": "Nguyên lý và kỹ thuật phẫu thuật vi mạch (Phần 2)",
+        "title": "Dụng cụ vi phẫu (Microsurgical instruments)",
         "blocks": [
           {
             "type": "paragraph",
@@ -17618,7 +17666,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Hộp 26.1: Mẹo sử dụng (Tips for use) Làm quen với kính hiển vi Dành thời gian để chỉnh đúng tư thế, đảm bảo rằng khoảng cách giữa hai đồng tử và độ điều chỉnh đi-ốp (diopter) là chính xác Sử dụng ghế có thể điều chỉnh độ cao nếu bạn dự định ngồi Ngồi thoải mái với hai bàn chân đặt phẳng trên mặt sàn để tạo tư thế vững chắc Chi trên cần được nâng đỡ tốt, tựa trên các săng mổ gấp lại khi cần thiết, nhằm giảm thiểu sự mệt mỏi và run tay Tiêu cự nên được điều chỉnh với kính hiển vi ở độ phóng đại cao nhất trước khi bắt đầu ...tỷ lệ 99% cho cả hai nhóm dùng kính phóng đại (loupe) và kính hiển vi. Tuy nhiên, kính hiển vi là bắt buộc khi thực hiện các miệng nối ở trẻ em và trên các mạch máu có đường kính từ 1,5 mm trở xuống. Bất chấp những nghiên cứu này, hầu hết các trung tâm vẫn sử dụng kính hiển vi nhờ phạm vi phóng đại lớn hơn và các nguồn ánh sáng (light sources) của nó."
+            "text": "Hộp 26.1: Mẹo sử dụng (Tips for use) Làm quen với kính hiển vi Dành thời gian để chỉnh đúng tư thế, đảm bảo rằng khoảng cách giữa hai đồng tử và độ điều chỉnh đi-ốp (diopter) là chính xác Sử dụng ghế có thể điều chỉnh độ cao nếu bạn dự định ngồi Ngồi thoải mái với hai bàn chân đặt phẳng trên mặt sàn để tạo tư thế vững chắc Chi trên cần được nâng đỡ tốt, tựa trên các săng mổ gấp lại khi cần thiết, nhằm giảm thiểu sự mệt mỏi và run tay Tiêu cự nên được điều chỉnh với kính hiển vi ở độ phóng đại cao nhất trước khi bắt đầu...tỷ lệ 99% cho cả hai nhóm dùng kính phóng đại (loupe) và kính hiển vi. Tuy nhiên, kính hiển vi là bắt buộc khi thực hiện các miệng nối ở trẻ em và trên các mạch máu có đường kính từ 1,5 mm trở xuống. Bất chấp những nghiên cứu này, hầu hết các trung tâm vẫn sử dụng kính hiển vi nhờ phạm vi phóng đại lớn hơn và các nguồn ánh sáng (light sources) của nó."
           },
           {
             "type": "paragraph",
@@ -17705,7 +17753,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u8_s3",
         "code": "8.3",
-        "title": "Nguyên lý và kỹ thuật phẫu thuật vi mạch (Phần 3)",
+        "title": "Nguyên tắc chung của vi phẫu thuật mạch máu (General principles of",
         "blocks": [
           {
             "type": "paragraph",
@@ -17741,7 +17789,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Mặc dù chủ yếu được sử dụng cho nối tĩnh mạch, dụng cụ nối cơ học này cũng đã được sử dụng thành công trong việc thực hiện nối động mạch, với tỷ lệ thông mạch lên tới 100%, chứng tỏ tính nhanh chóng, an toàn và đáng tin cậy. Các chống chỉ định khi sử dụng dụng cụ này trên miệng nối động mạch bao gồm các mạch máu thành dày không thể lộn ra ngoài đầy đủ, sự chênh lệch đường kính lớn hơn tỷ lệ 1,5 : 1, các mạch máu không còn mềm mại (pliable) bị xơ cứng do xạ trị hoặc vôi hóa trước đó, và bất kỳ động mạch nào có đường kính nhỏ hơn 1,5 mm."
+            "text": "Mặc dù chủ yếu được sử dụng cho nối tĩnh mạch, dụng cụ nối cơ học này cũng đã được sử dụng thành công trong việc thực hiện nối động mạch, với tỷ lệ thông mạch lên tới 100%, chứng tỏ tính nhanh chóng, an toàn và đáng tin cậy. Các chống chỉ định khi sử dụng dụng cụ này trên miệng nối động mạch bao gồm các mạch máu thành dày không thể lộn ra ngoài đầy đủ, sự chênh lệch đường kính lớn hơn tỷ lệ 1,5: 1, các mạch máu không còn mềm mại (pliable) bị xơ cứng do xạ trị hoặc vôi hóa trước đó, và bất kỳ động mạch nào có đường kính nhỏ hơn 1,5 mm."
           },
           {
             "type": "paragraph",
@@ -17769,7 +17817,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Phương pháp hàn bằng năng lượng nhiệt hoặc laser đã được ủng hộ từ lâu nhưng, bất chấp các nghiên cứu thực nghiệm chuyên sâu, ứng dụng lâm sàng của nó vẫn còn khan hiếm. Cho đến nay chưa có báo cáo lâm sàng nào về phương pháp hàn nhiệt. Các loại laser khác nhau (neodymium : yttrium-aluminum garnet, carbon dioxide, argon và gần đây nhất là laser diode) đã được sử dụng, cho thấy tỷ lệ thông mạch lên tới 100% và lưu lượng máu tốt hơn ở tĩnh mạch khi so sánh với các kỹ thuật khâu thông thường. Các chất hàn protein hoạt hóa bằng laser đã được đưa vào sử dụng để đạt được độ bền cao hơn. Trong một bối cảnh thực nghiệm, một miệng nối vi phẫu tận–tận động mạch cảnh được hỗ trợ bằng laser diode mang lại tỷ lệ sống sót tương đương với miệng nối khâu ở bên đối diện, với thời gian nối mạch ngắn hơn, và kính hiển vi điện tử quét cho thấy sự lành thương nhanh hơn ở phía dùng laser."
+            "text": "Phương pháp hàn bằng năng lượng nhiệt hoặc laser đã được ủng hộ từ lâu nhưng, bất chấp các nghiên cứu thực nghiệm chuyên sâu, ứng dụng lâm sàng của nó vẫn còn khan hiếm. Cho đến nay chưa có báo cáo lâm sàng nào về phương pháp hàn nhiệt. Các loại laser khác nhau (neodymium: yttrium-aluminum garnet, carbon dioxide, argon và gần đây nhất là laser diode) đã được sử dụng, cho thấy tỷ lệ thông mạch lên tới 100% và lưu lượng máu tốt hơn ở tĩnh mạch khi so sánh với các kỹ thuật khâu thông thường. Các chất hàn protein hoạt hóa bằng laser đã được đưa vào sử dụng để đạt được độ bền cao hơn. Trong một bối cảnh thực nghiệm, một miệng nối vi phẫu tận–tận động mạch cảnh được hỗ trợ bằng laser diode mang lại tỷ lệ sống sót tương đương với miệng nối khâu ở bên đối diện, với thời gian nối mạch ngắn hơn, và kính hiển vi điện tử quét cho thấy sự lành thương nhanh hơn ở phía dùng laser."
           },
           {
             "type": "paragraph",
@@ -17811,7 +17859,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u8_s4",
         "code": "8.4",
-        "title": "Nguyên lý và kỹ thuật phẫu thuật vi mạch (Phần 4)",
+        "title": "Chuẩn bị mạch máu",
         "blocks": [
           {
             "type": "paragraph",
@@ -17910,7 +17958,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u8_s5",
         "code": "8.5",
-        "title": "Nguyên lý và kỹ thuật phẫu thuật vi mạch (Phần 5)",
+        "title": "Trình tự miệng nối",
         "blocks": [
           {
             "type": "subheading",
@@ -18001,7 +18049,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u8_s6",
         "code": "8.6",
-        "title": "Nguyên lý và kỹ thuật phẫu thuật vi mạch (Phần 6)",
+        "title": "Tận - bên (End-to-side)",
         "blocks": [
           {
             "type": "subheading",
@@ -18049,11 +18097,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Nối vi mạch khó và ít gặp hơn Khâu nối giữa các mạch máu có chênh lệch kích thước Mặc dù đã lập kế hoạch cẩn thận, các mạch máu có chênh lệch kích thước vẫn thường xuyên gặp phải. Ít vấn đề gặp phải hơn nếu dòng vào từ mạch nhận nhỏ và động mạch vạt lớn, hoặc nếu dòng ra của vạt nhỏ và tĩnh mạch nhận lớn; tuy nhiên, sự thay đổi khẩu kính đột ngột vẫn có thể gây ra dòng chảy xoáy dẫn đến nguy cơ hình thành huyết khối. Nhiều kỹ thuật khác nhau được sử dụng để xử lý vấn đề này, và sự bất tương xứng mạch máu lên tới 4 : 1 có thể được khâu nối tận - tận một cách an toàn. Phương pháp đơn giản nhất là nhẹ nhàng kéo giãn cơ học mạch máu nhỏ hơn để phù hợp với mạch lớn hơn, đặt các mũi khâu rời cách xa nhau hơn ở mạch máu lớn hơn. Ngoài ra, việc rạch miệng cá (fishmouth incision) hoặc cắt vát chéo mạch máu nhỏ hơn có thể làm giảm bớt sự chênh lệch. Các góc cắt vát lớn hơn 30° có thể gây gập góc, và cần phải tránh."
+            "text": "Nối vi mạch khó và ít gặp hơn Khâu nối giữa các mạch máu có chênh lệch kích thước Mặc dù đã lập kế hoạch cẩn thận, các mạch máu có chênh lệch kích thước vẫn thường xuyên gặp phải. Ít vấn đề gặp phải hơn nếu dòng vào từ mạch nhận nhỏ và động mạch vạt lớn, hoặc nếu dòng ra của vạt nhỏ và tĩnh mạch nhận lớn; tuy nhiên, sự thay đổi khẩu kính đột ngột vẫn có thể gây ra dòng chảy xoáy dẫn đến nguy cơ hình thành huyết khối. Nhiều kỹ thuật khác nhau được sử dụng để xử lý vấn đề này, và sự bất tương xứng mạch máu lên tới 4: 1 có thể được khâu nối tận - tận một cách an toàn. Phương pháp đơn giản nhất là nhẹ nhàng kéo giãn cơ học mạch máu nhỏ hơn để phù hợp với mạch lớn hơn, đặt các mũi khâu rời cách xa nhau hơn ở mạch máu lớn hơn. Ngoài ra, việc rạch miệng cá (fishmouth incision) hoặc cắt vát chéo mạch máu nhỏ hơn có thể làm giảm bớt sự chênh lệch. Các góc cắt vát lớn hơn 30° có thể gây gập góc, và cần phải tránh."
           },
           {
             "type": "paragraph",
-            "text": "Một kỹ thuật khác bao gồm thực hiện miệng nối ngay ở đoạn xa của một nhánh bên và mở rộng thành mạch ở đoạn xa sao cho hình chữ V của nhánh bên lúc này trở thành đầu tận của mạch máu. Khi sự chênh lệch lớn hơn 3 : 1, hãy cân nhắc một miệng nối tận - bên, một cầu ghép tĩnh mạch để điều chỉnh dần độ chênh lệch, hoặc sử dụng một nhánh bên của mạch máu lớn hơn vốn có thể tương thích kích thước tốt hơn. Như một giải pháp cuối cùng, mạch máu nhỏ hơn được nong tối đa và khâu rộng nhất có thể vào mạch máu lớn hơn. Phần mạch máu còn lại có thể được khâu trực tiếp vào chính nó và một kẹp phẫu thuật đặt chéo sẽ thu hẹp dần mạch máu và giảm thiểu dòng chảy xoáy (Hình 26-19)."
+            "text": "Một kỹ thuật khác bao gồm thực hiện miệng nối ngay ở đoạn xa của một nhánh bên và mở rộng thành mạch ở đoạn xa sao cho hình chữ V của nhánh bên lúc này trở thành đầu tận của mạch máu. Khi sự chênh lệch lớn hơn 3: 1, hãy cân nhắc một miệng nối tận - bên, một cầu ghép tĩnh mạch để điều chỉnh dần độ chênh lệch, hoặc sử dụng một nhánh bên của mạch máu lớn hơn vốn có thể tương thích kích thước tốt hơn. Như một giải pháp cuối cùng, mạch máu nhỏ hơn được nong tối đa và khâu rộng nhất có thể vào mạch máu lớn hơn. Phần mạch máu còn lại có thể được khâu trực tiếp vào chính nó và một kẹp phẫu thuật đặt chéo sẽ thu hẹp dần mạch máu và giảm thiểu dòng chảy xoáy (Hình 26-19)."
           },
           {
             "type": "paragraph",
@@ -18107,7 +18155,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u8_s7",
         "code": "8.7",
-        "title": "Nguyên lý và kỹ thuật phẫu thuật vi mạch (Phần 7)",
+        "title": "Các khía cạnh chung của phẫu thuật vạt tự do",
         "blocks": [
           {
             "type": "paragraph",
@@ -18206,7 +18254,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u8_s8",
         "code": "8.8",
-        "title": "Nguyên lý và kỹ thuật phẫu thuật vi mạch (Phần 8)",
+        "title": "Một cân nhắc quan trọng là vùng hiến tiềm năng, chẳng hạn như kết",
         "blocks": [
           {
             "type": "paragraph",
@@ -18250,7 +18298,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Hình 26-23: Thu hoạch vạt nhánh xuyên thông qua phẫu tích các nhánh xuyên trong cơ. * Nhánh xuyên. * Động mạch nguồn của các nhánh xuyên: nhánh xuống của động mạch mũ chậu [circumflex iliac artery]. ----- Bờ của cơ rộng ngoài đã được phẫu tích."
+            "text": "Hình 26-23: Thu hoạch vạt nhánh xuyên thông qua phẫu tích các nhánh xuyên trong cơ. Nhánh xuyên. Động mạch nguồn của các nhánh xuyên: nhánh xuống của động mạch mũ chậu [circumflex iliac artery]. ----- Bờ của cơ rộng ngoài đã được phẫu tích."
           },
           {
             "type": "paragraph",
@@ -18301,7 +18349,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u8_s9",
         "code": "8.9",
-        "title": "Nguyên lý và kỹ thuật phẫu thuật vi mạch (Phần 9)",
+        "title": "Đầu dò Doppler hình bút cầm tay (siêu âm liên tục tần số thấp) áp",
         "blocks": [
           {
             "type": "paragraph",
@@ -18313,7 +18361,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Các phương tiện hỗ trợ sẵn có khác ít được sử dụng phổ biến hơn bao gồm độ bão hòa oxy qua mạch nảy để xác định cả dòng chảy theo nhịp mạch và độ bão hòa oxy động mạch ở các ngón tay được trồng lại hoặc tái lập tuần hoàn máu ...hoặc chuyển ngón chân lên bàn tay (toe-to-hand transfers), chụp ảnh, đo phân áp oxy mô, nồng độ pH mô, vi thẩm tách (microdialysis), lập bản đồ thuốc nhuộm fluorescein, quang phổ cận hồng ngoại (near-infrared spectroscopy), kỹ thuật pha loãng nhiệt (thermodilution technology), ghi biến đổi thể tích thể quang học (photoplethysmography), và các nghiên cứu y học hạt nhân. Theo dõi lâm sàng hiện là tiêu chuẩn vàng (gold standard) và, bất kể phương tiện bổ trợ nào được sử dụng thêm, việc theo dõi sát vạt phải là một phần tiêu chuẩn trong chăm sóc hậu phẫu (postoperative care) của những bệnh nhân này tối thiểu trong suốt 72 giờ đầu sau phẫu thuật."
+            "text": "Các phương tiện hỗ trợ sẵn có khác ít được sử dụng phổ biến hơn bao gồm độ bão hòa oxy qua mạch nảy để xác định cả dòng chảy theo nhịp mạch và độ bão hòa oxy động mạch ở các ngón tay được trồng lại hoặc tái lập tuần hoàn máu...hoặc chuyển ngón chân lên bàn tay (toe-to-hand transfers), chụp ảnh, đo phân áp oxy mô, nồng độ pH mô, vi thẩm tách (microdialysis), lập bản đồ thuốc nhuộm fluorescein, quang phổ cận hồng ngoại (near-infrared spectroscopy), kỹ thuật pha loãng nhiệt (thermodilution technology), ghi biến đổi thể tích thể quang học (photoplethysmography), và các nghiên cứu y học hạt nhân. Theo dõi lâm sàng hiện là tiêu chuẩn vàng (gold standard) và, bất kể phương tiện bổ trợ nào được sử dụng thêm, việc theo dõi sát vạt phải là một phần tiêu chuẩn trong chăm sóc hậu phẫu (postoperative care) của những bệnh nhân này tối thiểu trong suốt 72 giờ đầu sau phẫu thuật."
           },
           {
             "type": "paragraph",
@@ -18403,7 +18451,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u8_s10",
         "code": "8.10",
-        "title": "Nguyên lý và kỹ thuật phẫu thuật vi mạch (Phần 10)",
+        "title": "Các biến chứng tại vị trí cho – lại phụ thuộc vào sự lựa chọn vạt",
         "blocks": [
           {
             "type": "paragraph",
@@ -18498,7 +18546,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u8_s11",
         "code": "8.11",
-        "title": "Nguyên lý và kỹ thuật phẫu thuật vi mạch (Phần 11)",
+        "title": "Xử trí các vạt thất bại (Management of failed flaps)",
         "blocks": [
           {
             "type": "subheading",
@@ -18714,7 +18762,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u9_s2",
         "code": "9.2",
-        "title": "Các nguyên lý và ứng dụng của giãn mô (Phần 2)",
+        "title": "Tình trạng cấp máu của mô giãn",
         "blocks": [
           {
             "type": "paragraph",
@@ -18821,7 +18869,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u9_s3",
         "code": "9.3",
-        "title": "Các nguyên lý và ứng dụng của giãn mô (Phần 3)",
+        "title": "Các nguyên lý cơ bản (Basic principles)",
         "blocks": [
           {
             "type": "paragraph",
@@ -18931,7 +18979,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u9_s4",
         "code": "9.4",
-        "title": "Các nguyên lý và ứng dụng của giãn mô (Phần 4)",
+        "title": "Giãn vạt cơ-da, vạt cân và vạt tự do",
         "blocks": [
           {
             "type": "paragraph",
@@ -19038,7 +19086,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u9_s5",
         "code": "9.5",
-        "title": "Các nguyên lý và ứng dụng của giãn mô (Phần 5)",
+        "title": "Có thể không thể thu được một lượng mô thỏa đáng chỉ với một lần",
         "blocks": [
           {
             "type": "paragraph",
@@ -19133,7 +19181,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u9_s6",
         "code": "9.6",
-        "title": "Các nguyên lý và ứng dụng của giãn mô (Phần 6)",
+        "title": "Tái tạo ở tuyến vú, ngực, thân mình và các chi (Reconstruction in",
         "blocks": [
           {
             "type": "paragraph",
@@ -19239,7 +19287,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u9_s7",
         "code": "9.7",
-        "title": "Các nguyên lý và ứng dụng của giãn mô (Phần 7)",
+        "title": "Tái tạo vú thì hai bằng giãn mô (Secondary breast reconstruction",
         "blocks": [
           {
             "type": "paragraph",
@@ -19338,7 +19386,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u9_s8",
         "code": "9.8",
-        "title": "Các nguyên lý và ứng dụng của giãn mô (Phần 8)",
+        "title": "Giãn mô trong các trường hợp xạ trị thành ngực (Tissue expansion in",
         "blocks": [
           {
             "type": "paragraph",
@@ -19448,7 +19496,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u9_s9",
         "code": "9.9",
-        "title": "Các nguyên lý và ứng dụng của giãn mô (Phần 9)",
+        "title": "Phẫu thuật sửa chữa hội chứng Poland (Correction of Poland syndrome)",
         "blocks": [
           {
             "type": "subheading",
@@ -19559,7 +19607,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u9_s10",
         "code": "9.10",
-        "title": "Các nguyên lý và ứng dụng của giãn mô (Phần 10)",
+        "title": "Lộ túi cấy Lộ túi cấy có thể xảy ra ở cả giai đoạn sớm sau mổ lẫn",
         "blocks": [
           {
             "type": "paragraph",
@@ -19668,7 +19716,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Kết luận và các xu hướng tương lai 654.e1 (Conclusion and future trends 654.e1) Cho đến những năm 1950, hầu hết các máy phát xạ đều rất giống với các máy chẩn đoán hình ảnh, và tạo ra tia X ở các điện thế lên đến 300 kV. Xạ trị nông (50–150 kV) có thể điều trị tới độ sâu 5 mm, và do đó rất hữu ích đối với các ung thư da nông. Xạ trị orthovolt (hoặc xạ trị sâu) (150–500 kV) mang lại độ xuyên sâu lớn hơn, nhưng không có khả năng điều trị sâu hơn 3 cm bên dưới da, với 100% liều nằm tại bề mặt da."
+            "text": "Kết luận và các xu hướng tương lai (Conclusion and future trends ) Cho đến những năm 1950, hầu hết các máy phát xạ đều rất giống với các máy chẩn đoán hình ảnh, và tạo ra tia X ở các điện thế lên đến 300 kV. Xạ trị nông (50–150 kV) có thể điều trị tới độ sâu 5 mm, và do đó rất hữu ích đối với các ung thư da nông. Xạ trị orthovolt (hoặc xạ trị sâu) (150–500 kV) mang lại độ xuyên sâu lớn hơn, nhưng không có khả năng điều trị sâu hơn 3 cm bên dưới da, với 100% liều nằm tại bề mặt da."
           },
           {
             "type": "paragraph",
@@ -19748,7 +19796,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u10_s2",
         "code": "10.2",
-        "title": "Xạ trị trong điều trị: Nguyên lý, tác động và biến chứng (Phần 2)",
+        "title": "Liệu pháp hạt (Particle therapy)",
         "blocks": [
           {
             "type": "subheading",
@@ -19764,7 +19812,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Một chỉ định khác cho proton là ...nhằm thực hiện xạ trị trục sọ - tủy ở trẻ em đối với các bệnh ung thư như u nguyên bào tủy (medulloblastoma), bởi vì sự phân bố liều proton làm giảm đáng kể liều lối ra qua các cấu trúc nằm ở phía trước cột sống (thận, ruột, phổi) khi so sánh với điều trị thông thường bằng photon."
+            "text": "Một chỉ định khác cho proton là...nhằm thực hiện xạ trị trục sọ - tủy ở trẻ em đối với các bệnh ung thư như u nguyên bào tủy (medulloblastoma), bởi vì sự phân bố liều proton làm giảm đáng kể liều lối ra qua các cấu trúc nằm ở phía trước cột sống (thận, ruột, phổi) khi so sánh với điều trị thông thường bằng photon."
           },
           {
             "type": "paragraph",
@@ -19855,7 +19903,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u10_s3",
         "code": "10.3",
-        "title": "Xạ trị trong điều trị: Nguyên lý, tác động và biến chứng (Phần 3)",
+        "title": "Sinh học phóng xạ (Radiobiology)",
         "blocks": [
           {
             "type": "paragraph",
@@ -19891,7 +19939,15 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Nhãn trong sơ đồ: • 28 Therapeutic radiation: Principles, / 660 • / 100 / Tumor Normal tissue / 0 / Liều / A / 100 / Tumor Normal tissue / 50% / 0 / B / Liều / 100 / Tumor Normal tissue / Xác suất biến chứng mô bình thường (Probability of NTC) / 5% / 0 / Liều / C (xem sơ đồ gốc) theo truyền thống, nguy cơ biến chứng mô bình thường ở mức 5% được chấp nhận (Hình 28-5C), có tính đến các nguy cơ cụ thể của từng tình huống."
+            "text": "Nhãn trong sơ đồ:"
+          },
+          {
+            "type": "bullet",
+            "text": "28 Therapeutic radiation: Principles, / 660"
+          },
+          {
+            "type": "bullet",
+            "text": "/ 100 / Tumor Normal tissue / 0 / Liều / A / 100 / Tumor Normal tissue / 50% / 0 / B / Liều / 100 / Tumor Normal tissue / Xác suất biến chứng mô bình thường (Probability of NTC) / 5% / 0 / Liều / C (xem sơ đồ gốc) theo truyền thống, nguy cơ biến chứng mô bình thường ở mức 5% được chấp nhận (Hình 28-5C), có tính đến các nguy cơ cụ thể của từng tình huống."
           },
           {
             "type": "paragraph",
@@ -19923,7 +19979,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Bức xạ ion hóa tiêu diệt các tế bào bằng cách làm tổn thương DNA một cách trực tiếp hoặc gián tiếp. Sự bắn phá trực tiếp có thể gây ra các đứt gãy sợi đôi gây chết tế bào, hoặc, phổ biến hơn, tổn thương được gây ra bởi sự giải phóng các gốc tự do có nguồn gốc từ oxy phát sinh từ nước liên quan đến sự hấp thu năng lượng vào trong mô tế bào. Chết tế bào có thể diễn ra dưới nhiều hình thức. Tổn thương nhiễm sắc thể gây chết có thể dẫn đến chết tế bào theo chương trình (apoptosis), đây là một dạng chết tế bào theo chương trình liên quan đến sự hoạt hóa của gen ức chế khối u p53. Hiện tượng chết tế bào theo chương trình (apoptosis) diễn ra nhanh chóng, không gây ra đáp ứng viêm, và mặc dù nó đã được mô tả ở nhiều loại mô khác nhau, nhưng chỉ một số loại khối u nhất định, ví dụ như các khối u tạo máu, ...trải qua cái chết tế bào theo chương trình (apoptotic death)."
+            "text": "Bức xạ ion hóa tiêu diệt các tế bào bằng cách làm tổn thương DNA một cách trực tiếp hoặc gián tiếp. Sự bắn phá trực tiếp có thể gây ra các đứt gãy sợi đôi gây chết tế bào, hoặc, phổ biến hơn, tổn thương được gây ra bởi sự giải phóng các gốc tự do có nguồn gốc từ oxy phát sinh từ nước liên quan đến sự hấp thu năng lượng vào trong mô tế bào. Chết tế bào có thể diễn ra dưới nhiều hình thức. Tổn thương nhiễm sắc thể gây chết có thể dẫn đến chết tế bào theo chương trình (apoptosis), đây là một dạng chết tế bào theo chương trình liên quan đến sự hoạt hóa của gen ức chế khối u p53. Hiện tượng chết tế bào theo chương trình (apoptosis) diễn ra nhanh chóng, không gây ra đáp ứng viêm, và mặc dù nó đã được mô tả ở nhiều loại mô khác nhau, nhưng chỉ một số loại khối u nhất định, ví dụ như các khối u tạo máu,...trải qua cái chết tế bào theo chương trình (apoptotic death)."
           },
           {
             "type": "paragraph",
@@ -19954,7 +20010,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u10_s4",
         "code": "10.4",
-        "title": "Xạ trị trong điều trị: Nguyên lý, tác động và biến chứng (Phần 4)",
+        "title": "Các ứng dụng (Applications)",
         "blocks": [
           {
             "type": "paragraph",
@@ -20064,7 +20120,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u10_s5",
         "code": "10.5",
-        "title": "Xạ trị trong điều trị: Nguyên lý, tác động và biến chứng (Phần 5)",
+        "title": "Bảo tồn tuyến vú (Breast conservation)",
         "blocks": [
           {
             "type": "paragraph",
@@ -20171,7 +20227,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u10_s6",
         "code": "10.6",
-        "title": "Xạ trị trong điều trị: Nguyên lý, tác động và biến chứng (Phần 6)",
+        "title": "Ung thư đầu cổ (Head and neck cancer)",
         "blocks": [
           {
             "type": "subheading",
@@ -20278,7 +20334,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u10_s7",
         "code": "10.7",
-        "title": "Xạ trị trong điều trị: Nguyên lý, tác động và biến chứng (Phần 7)",
+        "title": "Các rối loạn lành tính (Benign disorders)",
         "blocks": [
           {
             "type": "paragraph",
@@ -20388,7 +20444,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u10_s8",
         "code": "10.8",
-        "title": "Xạ trị trong điều trị: Nguyên lý, tác động và biến chứng (Phần 8)",
+        "title": "Kết luận và các xu hướng tương lai (Conclusion and future trends)",
         "blocks": [
           {
             "type": "paragraph",
@@ -20538,7 +20594,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u10_s10",
         "code": "10.10",
-        "title": "Bất thường mạch máu (Phần 2)",
+        "title": "Các khối u mạch máu (Vascular tumors)",
         "blocks": [
           {
             "type": "subheading",
@@ -20578,7 +20634,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Đặc điểm lâm sàng (Clinical features) U mạch máu ở trẻ nhũ nhi xảy ra ở khoảng 4–5% trẻ nhũ nhi da trắng (Caucasian). IH thường gặp hơn ở trẻ sinh non và ở bé gái (tỷ lệ 4 : 1). Khối u thường đơn độc (80%) và khu trú ở vùng đầu và cổ (60%), thân mình (25%), hoặc chi (15%). Độ tuổi xuất hiện trung vị là 2 tuần tuổi; 30–50% được ghi nhận lúc sinh dưới dạng vết bớt giãn mao mạch (telangiectatic stain), đốm nhạt màu hoặc vùng vết bầm máu (ecchymotic area)."
+            "text": "Đặc điểm lâm sàng (Clinical features) U mạch máu ở trẻ nhũ nhi xảy ra ở khoảng 4–5% trẻ nhũ nhi da trắng (Caucasian). IH thường gặp hơn ở trẻ sinh non và ở bé gái (tỷ lệ 4: 1). Khối u thường đơn độc (80%) và khu trú ở vùng đầu và cổ (60%), thân mình (25%), hoặc chi (15%). Độ tuổi xuất hiện trung vị là 2 tuần tuổi; 30–50% được ghi nhận lúc sinh dưới dạng vết bớt giãn mao mạch (telangiectatic stain), đốm nhạt màu hoặc vùng vết bầm máu (ecchymotic area)."
           },
           {
             "type": "paragraph",
@@ -20640,7 +20696,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u10_s11",
         "code": "10.11",
-        "title": "Bất thường mạch máu (Phần 3)",
+        "title": "Điều trị không phẫu thuật (Nonoperative management)",
         "blocks": [
           {
             "type": "subheading",
@@ -20739,7 +20795,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u10_s12",
         "code": "10.12",
-        "title": "Bất thường mạch máu (Phần 4)",
+        "title": "U hạt sinh mủ (Pyogenic granuloma)",
         "blocks": [
           {
             "type": "paragraph",
@@ -20775,7 +20831,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "U hạt sinh mủ (pyogenic granuloma - PG) thực chất không phải là “sinh mủ” cũng không phải là “dạng u hạt”. Một số nhà giải phẫu bệnh gọi tổn thương này là u mạch máu mao mạch dạng tiểu thùy (lobular capillary hemangioma). PG là một sẩn (papule) đơn độc, màu đỏ, phát triển nhanh trên một cuống. Tổn thương có kích thước nhỏ, với đường kính trung bình là 6,5 mm; độ tuổi khởi phát trung bình là 6,7 tuổi. Tỷ lệ nam so với nữ là 2 : 1. PG thường có biến chứng chảy máu (64%) và loét (36%). PG chủ yếu ảnh hưởng đến da (88%), nhưng cũng có thể ảnh hưởng đến niêm mạc (mucous membranes) (11%). Tổn thương phân bố ở đầu hoặc cổ (62%), thân mình (19%), chi trên (13%), hoặc chi dưới (5%). Ở vùng đầu và cổ, các vị trí bị ảnh hưởng bao gồm: má (29%), khoang miệng (14%), da đầu (11%), trán (10%), mí mắt (9%), hoặc môi (9%). Một khi đã hình thành, PG hiếm khi tự thoái lui."
+            "text": "U hạt sinh mủ (pyogenic granuloma - PG) thực chất không phải là “sinh mủ” cũng không phải là “dạng u hạt”. Một số nhà giải phẫu bệnh gọi tổn thương này là u mạch máu mao mạch dạng tiểu thùy (lobular capillary hemangioma). PG là một sẩn (papule) đơn độc, màu đỏ, phát triển nhanh trên một cuống. Tổn thương có kích thước nhỏ, với đường kính trung bình là 6,5 mm; độ tuổi khởi phát trung bình là 6,7 tuổi. Tỷ lệ nam so với nữ là 2: 1. PG thường có biến chứng chảy máu (64%) và loét (36%). PG chủ yếu ảnh hưởng đến da (88%), nhưng cũng có thể ảnh hưởng đến niêm mạc (mucous membranes) (11%). Tổn thương phân bố ở đầu hoặc cổ (62%), thân mình (19%), chi trên (13%), hoặc chi dưới (5%). Ở vùng đầu và cổ, các vị trí bị ảnh hưởng bao gồm: má (29%), khoang miệng (14%), da đầu (11%), trán (10%), mí mắt (9%), hoặc môi (9%). Một khi đã hình thành, PG hiếm khi tự thoái lui."
           },
           {
             "type": "paragraph",
@@ -20842,7 +20898,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u10_s13",
         "code": "10.13",
-        "title": "Bất thường mạch máu (Phần 5)",
+        "title": "CMTC xảy ra một cách lẻ tẻ với tỷ lệ phân bố đồng đều giữa hai giới",
         "blocks": [
           {
             "type": "paragraph",
@@ -20948,7 +21004,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u10_s14",
         "code": "10.14",
-        "title": "Bất thường mạch máu (Phần 6)",
+        "title": "Các mức độ phát triển nội mô xơ mạch khác nhau có thể được ghi nhận",
         "blocks": [
           {
             "type": "paragraph",
@@ -21032,7 +21088,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Hầu như tất cả các dị dạng tĩnh mạch đều nên được áp dụng liệu pháp gây xơ trước khi can thiệp phẫu thuật. Sau liệu pháp gây xơ thích hợp, dị dạng tĩnh mạch được thay thế bằng mô sẹo và do đó nguy cơ mất máu, tổn thương do thủ thuật can thiệp và tái phát được giảm bớt. Ngoài ra, hiện tượng xơ hóa tạo điều kiện thuận lợi cho phẫu thuật cắt bỏ và tái tạo. Do GVM thường nhỏ và ít đáp ứng với liệu pháp gây xơ hơn, liệu pháp hàng đầu cho các tổn thương gây đau có thể là phẫu thuật cắt bỏ. Quang đông bằng laser Nd : YAG có thể là một biện pháp bổ trợ cho liệu pháp gây xơ trong xử trí các tổn thương đường thở khó tiếp cận. Dị dạng tĩnh mạch đường tiêu hóa kèm theo chảy máu mạn tính, thiếu máu và nhu cầu truyền máu điển hình được xử trí bằng phẫu thuật cắt bỏ. Các tổn thương đơn độc có thể được điều trị bằng thắt vòng nội soi hoặc liệu pháp gây xơ."
+            "text": "Hầu như tất cả các dị dạng tĩnh mạch đều nên được áp dụng liệu pháp gây xơ trước khi can thiệp phẫu thuật. Sau liệu pháp gây xơ thích hợp, dị dạng tĩnh mạch được thay thế bằng mô sẹo và do đó nguy cơ mất máu, tổn thương do thủ thuật can thiệp và tái phát được giảm bớt. Ngoài ra, hiện tượng xơ hóa tạo điều kiện thuận lợi cho phẫu thuật cắt bỏ và tái tạo. Do GVM thường nhỏ và ít đáp ứng với liệu pháp gây xơ hơn, liệu pháp hàng đầu cho các tổn thương gây đau có thể là phẫu thuật cắt bỏ. Quang đông bằng laser Nd: YAG có thể là một biện pháp bổ trợ cho liệu pháp gây xơ trong xử trí các tổn thương đường thở khó tiếp cận. Dị dạng tĩnh mạch đường tiêu hóa kèm theo chảy máu mạn tính, thiếu máu và nhu cầu truyền máu điển hình được xử trí bằng phẫu thuật cắt bỏ. Các tổn thương đơn độc có thể được điều trị bằng thắt vòng nội soi hoặc liệu pháp gây xơ."
           },
           {
             "type": "paragraph",
@@ -21043,7 +21099,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u10_s15",
         "code": "10.15",
-        "title": "Bất thường mạch máu (Phần 7)",
+        "title": "Dị dạng động tĩnh mạch (Arteriovenous malformation)",
         "blocks": [
           {
             "type": "subheading",
@@ -21055,7 +21111,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "(Được in lại từ Greene AK, Alomari AI, Management of venous malformations, Clinics in Plastic Surgery , 2011:38(1):87, với sự cho phép từ Elsevier.) 698 - 29 - Bất thường mạch máu Hình 29-11: Xử trí dị dạng tĩnh mạch bằng liệu pháp gây xơ tiếp theo sau bởi phẫu thuật cắt bỏ. (A) Bệnh nhân nữ 2,5 tuổi có dị dạng tĩnh mạch tăng dần kích thước ở môi trên. (B) Giảm kích thước dị dạng tĩnh mạch sau hai đợt liệu pháp gây xơ. Liệu pháp gây xơ tiếp theo không thể thực hiện được vì các khoang tĩnh mạch đã bị thay thế bởi mô xơ. (C) Cải thiện đường viền ba tháng sau khi cắt bỏ dị dạng tĩnh mạch xơ hóa còn lại bằng một đường rạch niêm mạc nằm ngang."
+            "text": "(Được in lại từ Greene AK, Alomari AI, Management of venous malformations, Clinics in Plastic Surgery, 2011:38(1):87, với sự cho phép từ Elsevier.) 698 - 29 - Bất thường mạch máu Hình 29-11: Xử trí dị dạng tĩnh mạch bằng liệu pháp gây xơ tiếp theo sau bởi phẫu thuật cắt bỏ. (A) Bệnh nhân nữ 2,5 tuổi có dị dạng tĩnh mạch tăng dần kích thước ở môi trên. (B) Giảm kích thước dị dạng tĩnh mạch sau hai đợt liệu pháp gây xơ. Liệu pháp gây xơ tiếp theo không thể thực hiện được vì các khoang tĩnh mạch đã bị thay thế bởi mô xơ. (C) Cải thiện đường viền ba tháng sau khi cắt bỏ dị dạng tĩnh mạch xơ hóa còn lại bằng một đường rạch niêm mạc nằm ngang."
           },
           {
             "type": "paragraph",
@@ -21142,7 +21198,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u10_s16",
         "code": "10.16",
-        "title": "Bất thường mạch máu (Phần 8)",
+        "title": "Hội chứng Klippel–Trénaunay",
         "blocks": [
           {
             "type": "paragraph",
@@ -21256,7 +21312,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u10_s17",
         "code": "10.17",
-        "title": "Bất thường mạch máu (Phần 9)",
+        "title": "Hội chứng CLOVES",
         "blocks": [
           {
             "type": "subheading",
@@ -21402,7 +21458,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u10_s19",
         "code": "10.19",
-        "title": "Các khối u lành tính và ác tính không phải tế bào hắc tố của da và mô mềm (Phần 2)",
+        "title": "Nạo vét hạch bạch huyết (Lymph node dissection)",
         "blocks": [
           {
             "type": "paragraph",
@@ -21454,7 +21510,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Các cấu trúc Bảng 30-3: Các hệ thống phân loại TNM cho mi mắt, âm hộ, dương vật và sarcoma mô mềm (Hiệp hội Quốc tế Chống Ung thư) (The TNM classification systems for eyelid, vulva, penis, and soft-tissue sarcomas (International Union for Cancer)) Nhóm / Mục Tiêu chuẩn phân loại Ung thư biểu mô da mi mắt (Carcinoma of the skin of the eyelid) TX Khối u nguyên phát không thể đánh giá được T0 Không có bằng chứng về khối u nguyên phát Tis Ung thư biểu mô tại chỗ (Carcinoma in situ) T1 Khối u có kích thước bất kỳ và không xâm lấn sụn mi; hoặc khối u nằm ở bờ mi và có kích thước lớn nhất từ 5,0 mm trở xuống T2 Khối u xâm lấn sụn mi; hoặc khối u nằm ở bờ mi và có kích thước lớn nhất trên 5,0 mm nhưng dưới 10,0 mm T3 Khối u tổn thương toàn bộ bề dày của mi mắt; hoặc khối u nằm ở bờ mi và có kích thước lớn nhất trên 10,0 mm T4 Khối u xâm lấn các cấu trúc lân cận, bao gồm kết mạc nhãn cầu, củng mạc/nhãn cầu, các mô mềm của ổ mắt, xâm lấn quanh dây thần kinh, xương/màng xương của ổ mắt, hốc mũi/các xoang cạnh mũi, và hệ thần kinh trung ương N1 Di căn hạch bạch huyết vùng Ung thư biểu mô da âm hộ (Carcinoma of the skin of the vulva) TX Khối u nguyên phát không thể đánh giá được T0 Không có bằng chứng về khối u nguyên phát Tis Ung thư biểu mô tại chỗ (Carcinoma in situ) T1 Khối u khu trú ở âm hộ, hoặc âm hộ và đáy chậu, và có kích thước lớn nhất từ 2 cm trở xuống T1a Khối u khu trú ở âm hộ, hoặc âm hộ và đáy chậu, có kích thước lớn nhất từ 2 cm trở xuống, và biểu hiện xâm lấn chất đệm không quá 1,0 mm T1b Khối u khu trú ở âm hộ, hoặc âm hộ và đáy chậu, có kích thước lớn nhất từ 2 cm trở xuống, và biểu hiện xâm lấn chất đệm lớn hơn 1,0 mm T2 Khối u khu trú ở âm hộ, hoặc âm hộ và đáy chậu, và có kích thước lớn nhất trên 2 cm T3 Khối u xâm lấn phần dưới niệu đạo, âm đạo, và/hoặc hậu môn T4 Khối u xâm lấn niêm mạc bàng quang, niêm mạc trực tràng, và/hoặc niêm mạc phần trên niệu đạo, hoặc cố định vào xương mu NX Các hạch bạch huyết vùng không thể đánh giá được N0 Không có di căn hạch bạch huyết vùng N1 Di căn hạch bạch huyết vùng một bên N2 Di căn hạch bạch huyết vùng hai bên Ung thư biểu mô da dương vật (Carcinoma of the skin of the penis) TX Khối u nguyên phát không thể đánh giá được T0 Không có bằng chứng về khối u nguyên phát Tis Ung thư biểu mô tại chỗ (Carcinoma in situ) Ta Ung thư biểu mô dạng sùi không xâm lấn (Noninvasive verrucous carcinoma) T1 Khối u xâm lấn mô liên kết dưới biểu mô T2 Khối u xâm lấn thể xốp hoặc thể hang T3 Khối u xâm lấn niệu đạo hoặc tuyến tiền liệt T4 Khối u xâm lấn các cấu trúc lân cận khác NX Các hạch bạch huyết vùng không thể đánh giá được N0 Không có di căn hạch bạch huyết vùng N1 Di căn trong một hạch bạch huyết bẹn nông đơn độc N2 Di căn trong nhiều hạch hoặc hai bên hạch bạch huyết bẹn nông N3 Di căn trong các hạch bạch huyết bẹn sâu hoặc hạch chậu, một bên hoặc hai bên Sarcoma mô mềm (Soft-tissue sarcoma) TX Khối u nguyên phát không thể đánh giá được T0 Không có bằng chứng về khối u nguyên phát T1 Kích thước lớn nhất của khối u từ 5 cm trở xuống T1a Khối u ở lớp nông* T1b Khối u ở lớp sâu* T2 Kích thước lớn nhất của khối u trên 5 cm T2a Khối u ở lớp nông T2b Khối u ở lớp sâu N1 Di căn hạch bạch huyết vùng \\* Các khối u nông nằm hoàn toàn phía trên mạc nông và không xâm lấn vào mạc, trong khi các khối u sâu hoặc nằm hoàn toàn phía dưới mạc nông, hoặc nằm nông hơn so với mạc nhưng xâm lấn vào trong hoặc xuyên qua mạc."
+            "text": "Các cấu trúc Bảng 30-3: Các hệ thống phân loại TNM cho mi mắt, âm hộ, dương vật và sarcoma mô mềm (Hiệp hội Quốc tế Chống Ung thư) (The TNM classification systems for eyelid, vulva, penis, and soft-tissue sarcomas (International Union for Cancer)) Nhóm / Mục Tiêu chuẩn phân loại Ung thư biểu mô da mi mắt (Carcinoma of the skin of the eyelid) TX Khối u nguyên phát không thể đánh giá được T0 Không có bằng chứng về khối u nguyên phát Tis Ung thư biểu mô tại chỗ (Carcinoma in situ) T1 Khối u có kích thước bất kỳ và không xâm lấn sụn mi; hoặc khối u nằm ở bờ mi và có kích thước lớn nhất từ 5,0 mm trở xuống T2 Khối u xâm lấn sụn mi; hoặc khối u nằm ở bờ mi và có kích thước lớn nhất trên 5,0 mm nhưng dưới 10,0 mm T3 Khối u tổn thương toàn bộ bề dày của mi mắt; hoặc khối u nằm ở bờ mi và có kích thước lớn nhất trên 10,0 mm T4 Khối u xâm lấn các cấu trúc lân cận, bao gồm kết mạc nhãn cầu, củng mạc/nhãn cầu, các mô mềm của ổ mắt, xâm lấn quanh dây thần kinh, xương/màng xương của ổ mắt, hốc mũi/các xoang cạnh mũi, và hệ thần kinh trung ương N1 Di căn hạch bạch huyết vùng Ung thư biểu mô da âm hộ (Carcinoma of the skin of the vulva) TX Khối u nguyên phát không thể đánh giá được T0 Không có bằng chứng về khối u nguyên phát Tis Ung thư biểu mô tại chỗ (Carcinoma in situ) T1 Khối u khu trú ở âm hộ, hoặc âm hộ và đáy chậu, và có kích thước lớn nhất từ 2 cm trở xuống T1a Khối u khu trú ở âm hộ, hoặc âm hộ và đáy chậu, có kích thước lớn nhất từ 2 cm trở xuống, và biểu hiện xâm lấn chất đệm không quá 1,0 mm T1b Khối u khu trú ở âm hộ, hoặc âm hộ và đáy chậu, có kích thước lớn nhất từ 2 cm trở xuống, và biểu hiện xâm lấn chất đệm lớn hơn 1,0 mm T2 Khối u khu trú ở âm hộ, hoặc âm hộ và đáy chậu, và có kích thước lớn nhất trên 2 cm T3 Khối u xâm lấn phần dưới niệu đạo, âm đạo, và/hoặc hậu môn T4 Khối u xâm lấn niêm mạc bàng quang, niêm mạc trực tràng, và/hoặc niêm mạc phần trên niệu đạo, hoặc cố định vào xương mu NX Các hạch bạch huyết vùng không thể đánh giá được N0 Không có di căn hạch bạch huyết vùng N1 Di căn hạch bạch huyết vùng một bên N2 Di căn hạch bạch huyết vùng hai bên Ung thư biểu mô da dương vật (Carcinoma of the skin of the penis) TX Khối u nguyên phát không thể đánh giá được T0 Không có bằng chứng về khối u nguyên phát Tis Ung thư biểu mô tại chỗ (Carcinoma in situ) Ta Ung thư biểu mô dạng sùi không xâm lấn (Noninvasive verrucous carcinoma) T1 Khối u xâm lấn mô liên kết dưới biểu mô T2 Khối u xâm lấn thể xốp hoặc thể hang T3 Khối u xâm lấn niệu đạo hoặc tuyến tiền liệt T4 Khối u xâm lấn các cấu trúc lân cận khác NX Các hạch bạch huyết vùng không thể đánh giá được N0 Không có di căn hạch bạch huyết vùng N1 Di căn trong một hạch bạch huyết bẹn nông đơn độc N2 Di căn trong nhiều hạch hoặc hai bên hạch bạch huyết bẹn nông N3 Di căn trong các hạch bạch huyết bẹn sâu hoặc hạch chậu, một bên hoặc hai bên Sarcoma mô mềm (Soft-tissue sarcoma) TX Khối u nguyên phát không thể đánh giá được T0 Không có bằng chứng về khối u nguyên phát T1 Kích thước lớn nhất của khối u từ 5 cm trở xuống T1a Khối u ở lớp nông T1b Khối u ở lớp sâu T2 Kích thước lớn nhất của khối u trên 5 cm T2a Khối u ở lớp nông T2b Khối u ở lớp sâu N1 Di căn hạch bạch huyết vùng \\* Các khối u nông nằm hoàn toàn phía trên mạc nông và không xâm lấn vào mạc, trong khi các khối u sâu hoặc nằm hoàn toàn phía dưới mạc nông, hoặc nằm nông hơn so với mạc nhưng xâm lấn vào trong hoặc xuyên qua mạc."
           },
           {
             "type": "paragraph",
@@ -21500,7 +21556,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u10_s20",
         "code": "10.20",
-        "title": "Các khối u lành tính và ác tính không phải tế bào hắc tố của da và mô mềm (Phần 3)",
+        "title": "Phẫu thuật tái tạo (Reconstructive surgery)",
         "blocks": [
           {
             "type": "subheading",
@@ -21619,7 +21675,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u10_s21",
         "code": "10.21",
-        "title": "Các khối u lành tính và ác tính không phải tế bào hắc tố của da và mô mềm (Phần 4)",
+        "title": "Các khối u lành tính có nguồn gốc từ mào thần kinh (Benign neural",
         "blocks": [
           {
             "type": "paragraph",
@@ -21718,7 +21774,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u10_s22",
         "code": "10.22",
-        "title": "Các khối u lành tính và ác tính không phải tế bào hắc tố của da và mô mềm (Phần 5)",
+        "title": "của các tế bào hắc tố ở trung bì, biểu hiện dưới dạng các vết đốm",
         "blocks": [
           {
             "type": "paragraph",
@@ -21816,7 +21872,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u10_s23",
         "code": "10.23",
-        "title": "Các khối u lành tính và ác tính không phải tế bào hắc tố của da và mô mềm (Phần 6)",
+        "title": "U mỡ (Lipoma)",
         "blocks": [
           {
             "type": "subheading",
@@ -21935,7 +21991,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u10_s24",
         "code": "10.24",
-        "title": "Các khối u lành tính và ác tính không phải tế bào hắc tố của da và mô mềm (Phần 7)",
+        "title": "Các khối u ác tính của da và mô mềm (Malignant cutaneous and",
         "blocks": [
           {
             "type": "paragraph",
@@ -22034,7 +22090,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u10_s25",
         "code": "10.25",
-        "title": "Các khối u lành tính và ác tính không phải tế bào hắc tố của da và mô mềm (Phần 8)",
+        "title": "Sarcoma cơ vân (Rhabdomyosarcoma) Sarcoma cơ vân được cho là phát",
         "blocks": [
           {
             "type": "paragraph",
@@ -22171,11 +22227,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Góc nhìn lịch sử 744.e1 Hình 31-1: Các phát hiện khi khám nghiệm tử thi của một bệnh nhân có u hắc tố ác tính ở mắt cá chân phải lan tràn theo hướng hướng tâm về vùng bẹn phải và phần còn lại của cơ thể trong khi không gây tổn thương chân trái. (Vẽ lại từ Handley WS. The pathology of melanotic growths in relation to their operative treatment. Lecture I. Lancet. 1907;1:927.) Tuy vậy, bởi vì vị trí tái phát ở bẹn đã cho thấy \"sự thâm nhiễm lan rộng ly tâm trong mạng lưới mạch bạch huyết của cân sâu (deep fascia) và xâm lấn thứ phát vào da và cơ trên một diện tích nhỏ hơn\", ông đã chủ trương phẫu thuật cắt rộng triệt để đối với một khối u hắc tố ác tính nguyên phát (Hình 31-2): Một đường rạch tròn nên được thực hiện xuyên qua da xung quanh khối u… theo quy tắc nằm cách bờ khối u khoảng 1 inch, chỉ nên đủ sâu để làm bộc lộ lớp mỡ dưới da (subcutaneous fat). . . ."
+            "text": "Góc nhìn lịch sử Hình 31-1: Các phát hiện khi khám nghiệm tử thi của một bệnh nhân có u hắc tố ác tính ở mắt cá chân phải lan tràn theo hướng hướng tâm về vùng bẹn phải và phần còn lại của cơ thể trong khi không gây tổn thương chân trái. (Vẽ lại từ Handley WS. The pathology of melanotic growths in relation to their operative treatment. Lecture I. Lancet. 1907;1:927.) Tuy vậy, bởi vì vị trí tái phát ở bẹn đã cho thấy \"sự thâm nhiễm lan rộng ly tâm trong mạng lưới mạch bạch huyết của cân sâu (deep fascia) và xâm lấn thứ phát vào da và cơ trên một diện tích nhỏ hơn\", ông đã chủ trương phẫu thuật cắt rộng triệt để đối với một khối u hắc tố ác tính nguyên phát (Hình 31-2): Một đường rạch tròn nên được thực hiện xuyên qua da xung quanh khối u… theo quy tắc nằm cách bờ khối u khoảng 1 inch, chỉ nên đủ sâu để làm bộc lộ lớp mỡ dưới da (subcutaneous fat)...."
           },
           {
             "type": "paragraph",
-            "text": "Phần da với một lớp mỡ dưới da mỏng bám kèm giờ đây sẽ được bóc tách khỏi các cấu trúc sâu hơn khoảng 2 inch về mọi hướng xung quanh đường rạch da…. Cuối cùng, toàn bộ khối cùng với Hình 31-2: Handley khuyến cáo cắt bỏ u hắc tố ác tính (melanoma) (a) cùng với 1 inch (2,5 cm) (f) da (b) và 2 inch (5 cm) (g) mỡ dưới da ở phía dưới (c), cân cơ (d), và cơ (e); (h) đường rạch da. (Vẽ lại từ Handley WS. The pathology of melanotic growths in relation to their operative treatment. Lecture I. Lancet . 1907;1:927.) khối phát triển ở trung tâm của nó được loại bỏ bằng cách dùng dao khoét một vùng cơ hình tròn ngay phía dưới tổn thương phát triển."
+            "text": "Phần da với một lớp mỡ dưới da mỏng bám kèm giờ đây sẽ được bóc tách khỏi các cấu trúc sâu hơn khoảng 2 inch về mọi hướng xung quanh đường rạch da…. Cuối cùng, toàn bộ khối cùng với Hình 31-2: Handley khuyến cáo cắt bỏ u hắc tố ác tính (melanoma) (a) cùng với 1 inch (2,5 cm) (f) da (b) và 2 inch (5 cm) (g) mỡ dưới da ở phía dưới (c), cân cơ (d), và cơ (e); (h) đường rạch da. (Vẽ lại từ Handley WS. The pathology of melanotic growths in relation to their operative treatment. Lecture I. Lancet. 1907;1:927.) khối phát triển ở trung tâm của nó được loại bỏ bằng cách dùng dao khoét một vùng cơ hình tròn ngay phía dưới tổn thương phát triển."
           },
           {
             "type": "paragraph",
@@ -22231,7 +22287,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u11_s2",
         "code": "11.2",
-        "title": "U hắc tố ác tính (Phần 2)",
+        "title": "Pringle đã kết luận trong báo cáo của mình rằng “tất cả những gì",
         "blocks": [
           {
             "type": "paragraph",
@@ -22326,7 +22382,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u11_s3",
         "code": "11.3",
-        "title": "U hắc tố ác tính (Phần 3)",
+        "title": "Phân loại / phân chia giai đoạn bệnh (Classification/staging of",
         "blocks": [
           {
             "type": "paragraph",
@@ -22418,7 +22474,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Phân loại T Độ dày Tình trạng loét Tis Không áp dụng Không áp dụng T1 ≤1.0 mm a: không loét và chỉ số phân bào <1/mm²b: loét hoặc chỉ số phân bào ≥1/mm² T2 1.01–2.0 mm a: không loétb: loét T3 2.01–4.0 mm a: không loétb: loét T4 >4.0 mm a: không loétb: loét Phân loại N Số lượng hạch di căn Khối hạch di căn N1 1 hạch a: di căn vi thể*b: di căn đại thể† N2 2–3 hạch a: di căn vi thể*b: di căn đại thể†c: tổn thương di căn chuyển tiếp/tổn thương vệ tinh không kèm theo hạch di căn N3 4 hoặc nhiều hơn hạch di căn, hoặc hạch dính thành đám, hoặc tổn thương di căn chuyển tiếp/tổn thương vệ tinh có kèm theo hạch di căn Phân loại M Vị trí Lactate dehydrogenase huyết thanh M1a Di căn da xa, dưới da, hoặc hạch Bình thường M1b Di căn phổi Bình thường M1c Tất cả các di căn tạng khácBất kỳ di căn xa nào Bình thườngTăng cao \\* Di căn vi thể được chẩn đoán sau khi sinh thiết hạch gác hoặc nạo vét hạch bạch huyết dự phòng."
+            "text": "Phân loại T Độ dày Tình trạng loét Tis Không áp dụng Không áp dụng T1 ≤1.0 mm a: không loét và chỉ số phân bào <1/mm²b: loét hoặc chỉ số phân bào ≥1/mm² T2 1.01–2.0 mm a: không loétb: loét T3 2.01–4.0 mm a: không loétb: loét T4 >4.0 mm a: không loétb: loét Phân loại N Số lượng hạch di căn Khối hạch di căn N1 1 hạch a: di căn vi thểb: di căn đại thể† N2 2–3 hạch a: di căn vi thểb: di căn đại thể†c: tổn thương di căn chuyển tiếp/tổn thương vệ tinh không kèm theo hạch di căn N3 4 hoặc nhiều hơn hạch di căn, hoặc hạch dính thành đám, hoặc tổn thương di căn chuyển tiếp/tổn thương vệ tinh có kèm theo hạch di căn Phân loại M Vị trí Lactate dehydrogenase huyết thanh M1a Di căn da xa, dưới da, hoặc hạch Bình thường M1b Di căn phổi Bình thường M1c Tất cả các di căn tạng khácBất kỳ di căn xa nào Bình thườngTăng cao \\* Di căn vi thể được chẩn đoán sau khi sinh thiết hạch gác hoặc nạo vét hạch bạch huyết dự phòng."
           },
           {
             "type": "image",
@@ -22432,7 +22488,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u11_s4",
         "code": "11.4",
-        "title": "U hắc tố ác tính (Phần 4)",
+        "title": "Phân loại/phân chia giai đoạn bệnh (Classification/staging of",
         "blocks": [
           {
             "type": "paragraph",
@@ -22531,7 +22587,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u11_s5",
         "code": "11.5",
-        "title": "U hắc tố ác tính (Phần 5)",
+        "title": "Xạ hình mạch bạch huyết (thiết lập bản đồ bạch huyết) và sinh thiết",
         "blocks": [
           {
             "type": "paragraph",
@@ -22551,7 +22607,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Các vị trí lan rộng theo đường bạch huyết từ u hắc tố ở các vị trí khác, bao gồm cả vùng thân mình và vùng đầu cổ, cũng có thể được đánh giá bằng xạ hình mạch bạch huyết bằng đồng vị phóng xạ. Một số chất keo phóng xạ đã được sử dụng cho xạ hình mạch bạch huyết, bao gồm vàng, lưu huỳnh, và antimon. Keo antimon sulfide và technetium 758 - 31 - U hắc tố ác tính Hình 31-16: (A, B) Dẫn lưu bạch huyết theo dự đoán của các đường Sappey (Sappey’s lines). (Vẽ lại từ Sugarbaker EV, McBride CM. Melanoma of the trunk: the results of surgical excision and anatomic guidelines for predicting nodal metastasis. Surgery ."
+            "text": "Các vị trí lan rộng theo đường bạch huyết từ u hắc tố ở các vị trí khác, bao gồm cả vùng thân mình và vùng đầu cổ, cũng có thể được đánh giá bằng xạ hình mạch bạch huyết bằng đồng vị phóng xạ. Một số chất keo phóng xạ đã được sử dụng cho xạ hình mạch bạch huyết, bao gồm vàng, lưu huỳnh, và antimon. Keo antimon sulfide và technetium 758 - 31 - U hắc tố ác tính Hình 31-16: (A, B) Dẫn lưu bạch huyết theo dự đoán của các đường Sappey (Sappey’s lines). (Vẽ lại từ Sugarbaker EV, McBride CM. Melanoma of the trunk: the results of surgical excision and anatomic guidelines for predicting nodal metastasis. Surgery."
           },
           {
             "type": "paragraph",
@@ -22626,7 +22682,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u11_s6",
         "code": "11.6",
-        "title": "U hắc tố ác tính (Phần 6)",
+        "title": "Đánh giá bệnh lý toàn thân (Evaluation of systemic disease)",
         "blocks": [
           {
             "type": "subheading",
@@ -22638,7 +22694,63 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Nhóm / Mục Nội dung chi tiết U nguyên phát (không có bằng chứng lâm sàng về các tổn thương khác) • Khám thực thể• X-quang ngực• Xét nghiệm chức năng gan• Xạ hình mạch bạch huyết để xác định vị trí của hạch lính gác (nếu u nguyên phát dày từ 1 mm trở lên) Bệnh tại chỗ và tại vùng (tổn thương di căn chuyển tiếp hoặc tổn thương hạch) • Khám thực thể• Xét nghiệm chức năng gan• Chụp cắt lớp vi tính: - ngực và bụng (để kiểm tra phổi và gan) - vùng chậu nếu khối u liên quan đến chi dưới - vùng cổ nếu khối u liên quan đến đầu và cổ• Xạ hình mạch bạch huyết để xác định vị trí của hạch lính gác• Chụp thêm các phim cắt lớp bổ sung theo chỉ định của các dấu hiệu hoặc triệu chứng lâm sàng Di căn cơ quan xa • Khám thực thể• Xét nghiệm chức năng gan và nồng độ lactate dehydrogenase huyết thanh• Chụp cắt lớp vi tính, như đã chỉ định ở trên• Chụp cộng hưởng từ nếu cần thiết để phát hiện mức độ xâm lấn mô mềm• Chụp cắt lớp phát xạ positron để phát hiện mức độ khối u xâm lấn các cơ quan sinh tồn (phổi, gan, não) và khi các kết quả âm tính, chúng có thể đóng vai trò như một mốc tham chiếu nền cho các lần thăm khám theo dõi định kỳ hàng năm sau đó."
+            "text": "Nhóm / Mục Nội dung chi tiết U nguyên phát (không có bằng chứng lâm sàng về các tổn thương khác)"
+          },
+          {
+            "type": "bullet",
+            "text": "Khám thực thể"
+          },
+          {
+            "type": "bullet",
+            "text": "X-quang ngực"
+          },
+          {
+            "type": "bullet",
+            "text": "Xét nghiệm chức năng gan"
+          },
+          {
+            "type": "bullet",
+            "text": "Xạ hình mạch bạch huyết để xác định vị trí của hạch lính gác (nếu u nguyên phát dày từ 1 mm trở lên) Bệnh tại chỗ và tại vùng (tổn thương di căn chuyển tiếp hoặc tổn thương hạch)"
+          },
+          {
+            "type": "bullet",
+            "text": "Khám thực thể"
+          },
+          {
+            "type": "bullet",
+            "text": "Xét nghiệm chức năng gan"
+          },
+          {
+            "type": "bullet",
+            "text": "Chụp cắt lớp vi tính: - ngực và bụng (để kiểm tra phổi và gan) - vùng chậu nếu khối u liên quan đến chi dưới - vùng cổ nếu khối u liên quan đến đầu và cổ"
+          },
+          {
+            "type": "bullet",
+            "text": "Xạ hình mạch bạch huyết để xác định vị trí của hạch lính gác"
+          },
+          {
+            "type": "bullet",
+            "text": "Chụp thêm các phim cắt lớp bổ sung theo chỉ định của các dấu hiệu hoặc triệu chứng lâm sàng Di căn cơ quan xa"
+          },
+          {
+            "type": "bullet",
+            "text": "Khám thực thể"
+          },
+          {
+            "type": "bullet",
+            "text": "Xét nghiệm chức năng gan và nồng độ lactate dehydrogenase huyết thanh"
+          },
+          {
+            "type": "bullet",
+            "text": "Chụp cắt lớp vi tính, như đã chỉ định ở trên"
+          },
+          {
+            "type": "bullet",
+            "text": "Chụp cộng hưởng từ nếu cần thiết để phát hiện mức độ xâm lấn mô mềm"
+          },
+          {
+            "type": "bullet",
+            "text": "Chụp cắt lớp phát xạ positron để phát hiện mức độ khối u xâm lấn các cơ quan sinh tồn (phổi, gan, não) và khi các kết quả âm tính, chúng có thể đóng vai trò như một mốc tham chiếu nền cho các lần thăm khám theo dõi định kỳ hàng năm sau đó."
           },
           {
             "type": "paragraph",
@@ -22736,7 +22848,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u11_s7",
         "code": "11.7",
-        "title": "U hắc tố ác tính (Phần 7)",
+        "title": "Trong một nghiên cứu trên 598 bệnh nhân mắc u hắc tố ác tính giai",
         "blocks": [
           {
             "type": "paragraph",
@@ -22831,7 +22943,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u11_s8",
         "code": "11.8",
-        "title": "U hắc tố ác tính (Phần 8)",
+        "title": "Điều trị bổ trợ cho u hắc tố ác tính (Adjuvant treatment for",
         "blocks": [
           {
             "type": "paragraph",
@@ -22883,7 +22995,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Phẫu tích các cấu trúc trong vùng bẹn xuống đến mạc của cơ chéo bụng ngoài và theo hướng về phía đuôi để nối thông với vùng phẫu tích đùi. Không cắt bỏ mạc cơ hoặc chuyển dịch các cơ liền kề các mạch máu đùi để che phủ các mạch máu này: các quy trình thủ thuật như vậy làm tăng nguy cơ phù mạch bạch huyết. Đóng vết mổ trên các ống thông dẫn lưu hút kín kích thước lớn, các ống này được lưu tại chỗ trong 3–10 ngày. Bệnh nhân được Điều trị bổ trợ cho u hắc tố ác tính 777 ...tĩnh mạch (vein) ...động mạch (artery) Hình 31-33: Các hạch đùi được tiếp cận thông qua một đường rạch dọc phía trên vùng mạch máu đùi. Sau khi bóc tách nâng các vạt trong và ngoài (trái), lớp mỡ dưới da chứa các hạch bạch huyết được phẫu tích tách khỏi lớp cân cơ ở sâu hơn (phải)."
+            "text": "Phẫu tích các cấu trúc trong vùng bẹn xuống đến mạc của cơ chéo bụng ngoài và theo hướng về phía đuôi để nối thông với vùng phẫu tích đùi. Không cắt bỏ mạc cơ hoặc chuyển dịch các cơ liền kề các mạch máu đùi để che phủ các mạch máu này: các quy trình thủ thuật như vậy làm tăng nguy cơ phù mạch bạch huyết. Đóng vết mổ trên các ống thông dẫn lưu hút kín kích thước lớn, các ống này được lưu tại chỗ trong 3–10 ngày. Bệnh nhân được Điều trị bổ trợ cho u hắc tố ác tính 777...tĩnh mạch (vein)...động mạch (artery) Hình 31-33: Các hạch đùi được tiếp cận thông qua một đường rạch dọc phía trên vùng mạch máu đùi. Sau khi bóc tách nâng các vạt trong và ngoài (trái), lớp mỡ dưới da chứa các hạch bạch huyết được phẫu tích tách khỏi lớp cân cơ ở sâu hơn (phải)."
           },
           {
             "type": "paragraph",
@@ -22941,7 +23053,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u11_s9",
         "code": "11.9",
-        "title": "U hắc tố ác tính (Phần 9)",
+        "title": "Truyền hóa chất tưới máu chi phân lập (Isolated limb perfusion)",
         "blocks": [
           {
             "type": "paragraph",
@@ -23044,7 +23156,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u11_s10",
         "code": "11.10",
-        "title": "U hắc tố ác tính (Phần 10)",
+        "title": "Điều trị u hắc tố ác tính nhắm trúng đích phân tử (Molecularly",
         "blocks": [
           {
             "type": "paragraph",
@@ -23272,7 +23384,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u12_s2",
         "code": "12.2",
-        "title": "Bộ cấy và vật liệu sinh học (Phần 2)",
+        "title": "Bạch kim (Platinum)",
         "blocks": [
           {
             "type": "paragraph",
@@ -23371,7 +23483,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u12_s3",
         "code": "12.3",
-        "title": "Bộ cấy và vật liệu sinh học (Phần 3)",
+        "title": "Polytetrafluoroethylen (PTFE), còn được gọi là Teflon, được Roy",
         "blocks": [
           {
             "type": "subheading",
@@ -23431,7 +23543,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Canxi phosphat có hai dạng công thức dùng trong y tế: hydroxyapatite ($\\text{Ca}_{10}(\\text{PO}_4)_6(\\text{OH})_2$) và tricalcium phosphat ($\\text{Ca}_3(\\text{PO}_4)_2$). Tricalcium phosphat có tốc độ tái hấp thu và thay thế bởi xương nhanh hơn khi so sánh với hydroxyapatite. Chúng có sẵn dưới dạng hạt để tiêm, dạng khối, cả thể đặc và thể xốp, đồng thời hydroxyapatite cũng có sẵn dưới dạng bột nhão xi măng. Các bộ cấy này thường được sử dụng để tái tạo các xương không chịu lực của vùng mặt và hộp sọ. Dạng bột nhão xi măng rất có lợi trong các trường hợp được chọn lọc, chẳng hạn như tạo hình hộp sọ (cranioplasty), vì nó mềm dẻo và có thể được nặn tạo hình trong suốt quá trình phẫu thuật."
+            "text": "Canxi phosphat có hai dạng công thức dùng trong y tế: hydroxyapatite (Ca₁₀(PO₄)₆(OH)₂) và tricalcium phosphat ($\\text{Ca}_3(\\text{PO}_4)_2$). Tricalcium phosphat có tốc độ tái hấp thu và thay thế bởi xương nhanh hơn khi so sánh với hydroxyapatite. Chúng có sẵn dưới dạng hạt để tiêm, dạng khối, cả thể đặc và thể xốp, đồng thời hydroxyapatite cũng có sẵn dưới dạng bột nhão xi măng. Các bộ cấy này thường được sử dụng để tái tạo các xương không chịu lực của vùng mặt và hộp sọ. Dạng bột nhão xi măng rất có lợi trong các trường hợp được chọn lọc, chẳng hạn như tạo hình hộp sọ (cranioplasty), vì nó mềm dẻo và có thể được nặn tạo hình trong suốt quá trình phẫu thuật."
           },
           {
             "type": "paragraph",
@@ -23470,7 +23582,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u12_s4",
         "code": "12.4",
-        "title": "Bộ cấy và vật liệu sinh học (Phần 4)",
+        "title": "Các nghiên cứu được thực hiện so sánh giữa khâu truyền thống với",
         "blocks": [
           {
             "type": "paragraph",
@@ -23478,7 +23590,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Các chất thay thế da (Skin substitutes) Trong vòng 20 năm qua, các chất thay thế da kỹ thuật sinh học đã trở thành một liệu pháp chủ đạo trong điều trị vết thương ...xử trí. Ban đầu được thiết kế để thay thế mảnh ghép da cho các bệnh nhân bỏng nặng, việc sử dụng chúng đã được mở rộng để bao gồm cả điều trị các vết loét tĩnh mạch mạn tính và vết loét đái tháo đường mạn tính. Khi các công nghệ này tiếp tục tiến bộ, ứng dụng của chúng sẽ còn mở rộng hơn nữa (Hộp 32-3)."
+            "text": "Các chất thay thế da (Skin substitutes) Trong vòng 20 năm qua, các chất thay thế da kỹ thuật sinh học đã trở thành một liệu pháp chủ đạo trong điều trị vết thương...xử trí. Ban đầu được thiết kế để thay thế mảnh ghép da cho các bệnh nhân bỏng nặng, việc sử dụng chúng đã được mở rộng để bao gồm cả điều trị các vết loét tĩnh mạch mạn tính và vết loét đái tháo đường mạn tính. Khi các công nghệ này tiếp tục tiến bộ, ứng dụng của chúng sẽ còn mở rộng hơn nữa (Hộp 32-3)."
           },
           {
             "type": "paragraph",
@@ -23565,7 +23677,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u12_s5",
         "code": "12.5",
-        "title": "Bộ cấy và vật liệu sinh học (Phần 5)",
+        "title": "Các sản phẩm lưới sinh học nhân tạo khác Khuôn collagen màng ngoài",
         "blocks": [
           {
             "type": "paragraph",
@@ -23577,7 +23689,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Các vật liệu trong tương lai Vật liệu sinh học và vật liệu cấy ghép đã tạo ra những tác động to lớn đối với y học và phẫu thuật. Một số vật liệu cấy ghép được thiết kế để... ...có càng ít tác động hoặc tương tác với cơ thể càng tốt. Những vật liệu khác được thiết kế để tương tác với cơ thể theo một cách thụ động (ví dụ: các polymer PLGA phân hủy sinh học). Các vật liệu sinh học gần đây nhất đang được thiết kế để điều biến môi trường của chúng nhằm tạo ra một đáp ứng đặc hiệu cho từng mô. Hơn nữa, các vật liệu sinh học lai chứa tế bào, polymer và các yếu tố tăng trưởng hiện đang được phát triển trong các mô hình in vivo. Các vật liệu sinh học này cuối cùng sẽ có khả năng “cảm nhận” môi trường xung quanh chúng và thay đổi các đặc tính hóa sinh và cơ học nhằm đáp ứng với các nhu cầu của môi trường."
+            "text": "Các vật liệu trong tương lai Vật liệu sinh học và vật liệu cấy ghép đã tạo ra những tác động to lớn đối với y học và phẫu thuật. Một số vật liệu cấy ghép được thiết kế để......có càng ít tác động hoặc tương tác với cơ thể càng tốt. Những vật liệu khác được thiết kế để tương tác với cơ thể theo một cách thụ động (ví dụ: các polymer PLGA phân hủy sinh học). Các vật liệu sinh học gần đây nhất đang được thiết kế để điều biến môi trường của chúng nhằm tạo ra một đáp ứng đặc hiệu cho từng mô. Hơn nữa, các vật liệu sinh học lai chứa tế bào, polymer và các yếu tố tăng trưởng hiện đang được phát triển trong các mô hình in vivo. Các vật liệu sinh học này cuối cùng sẽ có khả năng “cảm nhận” môi trường xung quanh chúng và thay đổi các đặc tính hóa sinh và cơ học nhằm đáp ứng với các nhu cầu của môi trường."
           },
           {
             "type": "paragraph",
@@ -23700,7 +23812,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Nhãn trong sơ đồ: Góc nhìn lịch sử 799.e1 (xem sơ đồ gốc) Nhãn trong sơ đồ: Tích hợp xương trong miệng (xem sơ đồ gốc) Nhãn trong sơ đồ: 1965, 1971: Giai đoạn phát triển (xem sơ đồ gốc) Nhãn trong sơ đồ: 1983: Giai đoạn tiêu chuẩn hóa (xem sơ đồ gốc) Nhãn trong sơ đồ: 1990: Giai đoạn đổi mới sáng tạo (xem sơ đồ gốc) Nhãn trong sơ đồ: Tích hợp xương ngoài miệng (xem sơ đồ gốc) Nhãn trong sơ đồ: 1977: Bộ cấy máy trợ thính dẫn truyền đường xương đầu tiên (xem sơ đồ gốc) Nhãn trong sơ đồ: 1979: Bộ cấy khí cụ giả tai đầu tiên (xem sơ đồ gốc) Nhãn trong sơ đồ: 1984: Đào tạo quốc tế, sẵn có các bộ cấy ngoài miệng (EO) (xem sơ đồ gốc) Cục Quản lý Thực phẩm và Dược phẩm Hoa Kỳ đã chấp thuận khái niệm neo giữ máy trợ thính trên các bộ cấy ở người lớn vào năm 1995 và ở trẻ em vào năm 1998."
+            "text": "Nhãn trong sơ đồ: Góc nhìn lịch sử (xem sơ đồ gốc) Nhãn trong sơ đồ: Tích hợp xương trong miệng (xem sơ đồ gốc) Nhãn trong sơ đồ: 1965, 1971: Giai đoạn phát triển (xem sơ đồ gốc) Nhãn trong sơ đồ: 1983: Giai đoạn tiêu chuẩn hóa (xem sơ đồ gốc) Nhãn trong sơ đồ: 1990: Giai đoạn đổi mới sáng tạo (xem sơ đồ gốc) Nhãn trong sơ đồ: Tích hợp xương ngoài miệng (xem sơ đồ gốc) Nhãn trong sơ đồ: 1977: Bộ cấy máy trợ thính dẫn truyền đường xương đầu tiên (xem sơ đồ gốc) Nhãn trong sơ đồ: 1979: Bộ cấy khí cụ giả tai đầu tiên (xem sơ đồ gốc) Nhãn trong sơ đồ: 1984: Đào tạo quốc tế, sẵn có các bộ cấy ngoài miệng (EO) (xem sơ đồ gốc) Cục Quản lý Thực phẩm và Dược phẩm Hoa Kỳ đã chấp thuận khái niệm neo giữ máy trợ thính trên các bộ cấy ở người lớn vào năm 1995 và ở trẻ em vào năm 1998."
           },
           {
             "type": "paragraph",
@@ -23711,7 +23823,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u12_s7",
         "code": "12.7",
-        "title": "Khí cụ giả vùng mặt trong phẫu thuật tạo hình (Phần 2)",
+        "title": "Tái tạo tai (Ear reconstruction)",
         "blocks": [
           {
             "type": "paragraph",
@@ -23833,7 +23945,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u12_s8",
         "code": "12.8",
-        "title": "Khí cụ giả vùng mặt trong phẫu thuật tạo hình (Phần 3)",
+        "title": "Kỹ thuật phẫu thuật (Surgical Technique)",
         "blocks": [
           {
             "type": "paragraph",
@@ -23932,7 +24044,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u12_s9",
         "code": "12.9",
-        "title": "Khí cụ giả vùng mặt trong phẫu thuật tạo hình (Phần 4)",
+        "title": "Chế tạo phục hình (Prosthetic Construction)",
         "blocks": [
           {
             "type": "subheading",
@@ -24051,7 +24163,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u12_s10",
         "code": "12.10",
-        "title": "Khí cụ giả vùng mặt trong phẫu thuật tạo hình (Phần 5)",
+        "title": "Sự hiểu biết được nâng cao về bề mặt tiếp xúc mô mềm này sẽ cho",
         "blocks": [
           {
             "type": "paragraph",
@@ -24193,7 +24305,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u12_s12",
         "code": "12.12",
-        "title": "Ghép mô trong phẫu thuật tạo hình (Phần 2)",
+        "title": "Bạch cầu hạt (Granulocyte)",
         "blocks": [
           {
             "type": "paragraph",
@@ -24308,7 +24420,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u12_s13",
         "code": "12.13",
-        "title": "Ghép mô trong phẫu thuật tạo hình (Phần 3)",
+        "title": "Nhận diện kháng nguyên và thải ghép (Antigen recognition and graft",
         "blocks": [
           {
             "type": "subheading",
@@ -24356,7 +24468,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Các phân tử CAM đóng vai trò trong sự di chuyển của bạch cầu từ hệ tuần hoàn vào các mô. Ba loại CAM tham gia vào ...trong quá trình xuyên mạch: các selectin (L-, E-, và P-selectin) làm trung gian cho hiện tượng lăn của bạch cầu dọc theo nội mô mạch máu, các integrin (phân tử kết dính gian bào-1 [intercellular adhesion molecule-1 - ICAM-1], phân tử kết dính tế bào mạch máu-1 [vascular CAM-1 - VCAM-1], phân tử kết dính tế bào địa chỉ niêm mạc-1 [mucosal addressin cellular adhesion molecule-1 - MAdCAM-1]) dẫn đến sự bám dính của bạch cầu vào nội mô, và cuối cùng là phân tử kết dính tế bào nội mô tiểu cầu thuộc siêu họ globulin miễn dịch (platelet endothelial CAM-1 - PECAM-1), chịu trách nhiệm cho sự xuyên mạch của bạch cầu. Sự di chuyển đặc hiệu phức tạp của các bạch cầu đến mô đích đòi hỏi một quá trình phối hợp của các chất trung gian tiền viêm (proinflammatory mediators)."
+            "text": "Các phân tử CAM đóng vai trò trong sự di chuyển của bạch cầu từ hệ tuần hoàn vào các mô. Ba loại CAM tham gia vào...trong quá trình xuyên mạch: các selectin (L-, E-, và P-selectin) làm trung gian cho hiện tượng lăn của bạch cầu dọc theo nội mô mạch máu, các integrin (phân tử kết dính gian bào-1 [intercellular adhesion molecule-1 - ICAM-1], phân tử kết dính tế bào mạch máu-1 [vascular CAM-1 - VCAM-1], phân tử kết dính tế bào địa chỉ niêm mạc-1 [mucosal addressin cellular adhesion molecule-1 - MAdCAM-1]) dẫn đến sự bám dính của bạch cầu vào nội mô, và cuối cùng là phân tử kết dính tế bào nội mô tiểu cầu thuộc siêu họ globulin miễn dịch (platelet endothelial CAM-1 - PECAM-1), chịu trách nhiệm cho sự xuyên mạch của bạch cầu. Sự di chuyển đặc hiệu phức tạp của các bạch cầu đến mô đích đòi hỏi một quá trình phối hợp của các chất trung gian tiền viêm (proinflammatory mediators)."
           },
           {
             "type": "paragraph",
@@ -24419,7 +24531,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u12_s14",
         "code": "12.14",
-        "title": "Ghép mô trong phẫu thuật tạo hình (Phần 4)",
+        "title": "Thuốc ức chế calcineurin (Calcineurin inhibitors)",
         "blocks": [
           {
             "type": "paragraph",
@@ -24529,7 +24641,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u12_s15",
         "code": "12.15",
-        "title": "Ghép mô trong phẫu thuật tạo hình (Phần 5)",
+        "title": "Dung nạp miễn dịch (Immunologic tolerance)",
         "blocks": [
           {
             "type": "paragraph",
@@ -24628,7 +24740,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u12_s16",
         "code": "12.16",
-        "title": "Ghép mô trong phẫu thuật tạo hình (Phần 6)",
+        "title": "Ghép trong phẫu thuật tạo hình (Transplantation in plastic surgery)",
         "blocks": [
           {
             "type": "paragraph",
@@ -24652,7 +24764,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Da (Skin) Ghép da tự thân (Skin autograft) Các mảnh ghép da tự thân có thể là toàn bộ bề dày (toàn phần) hoặc một phần bề dày. Mảnh ghép da toàn phần mang lại kết quả thẩm mỹ tuyệt vời với sự co rút mảnh ghép hạn chế nhưng lại có nhược điểm là sự “bám sống” của mảnh ghép không đáng tin cậy. Số lượng mảnh ghép da toàn phần cũng bị giới hạn bởi sự sẵn có của vùng cho. Trong những trường hợp cần che phủ những vùng diện tích lớn, ghép da mỏng (split-thickness skin grafting) được sử dụng và là hình thức ghép mô được thực hiện phổ biến nhất trong phẫu thuật tạo hình. Nó có ưu điểm là diện tích vùng cho có sẵn lớn và tỷ lệ bám sống của mảnh ghép tốt hơn nhưng lại có nhược điểm là tăng co rút mảnh ghép. Sự làm giãn mảnh ghép da mỏng bằng cách tạo lưới với tỷ lệ giãn từ 1 : 1,5 đến 1 : 9 vừa hữu ích vừa thường là điều thiết yếu trong các trường hợp bỏng diện tích lớn."
+            "text": "Da (Skin) Ghép da tự thân (Skin autograft) Các mảnh ghép da tự thân có thể là toàn bộ bề dày (toàn phần) hoặc một phần bề dày. Mảnh ghép da toàn phần mang lại kết quả thẩm mỹ tuyệt vời với sự co rút mảnh ghép hạn chế nhưng lại có nhược điểm là sự “bám sống” của mảnh ghép không đáng tin cậy. Số lượng mảnh ghép da toàn phần cũng bị giới hạn bởi sự sẵn có của vùng cho. Trong những trường hợp cần che phủ những vùng diện tích lớn, ghép da mỏng (split-thickness skin grafting) được sử dụng và là hình thức ghép mô được thực hiện phổ biến nhất trong phẫu thuật tạo hình. Nó có ưu điểm là diện tích vùng cho có sẵn lớn và tỷ lệ bám sống của mảnh ghép tốt hơn nhưng lại có nhược điểm là tăng co rút mảnh ghép. Sự làm giãn mảnh ghép da mỏng bằng cách tạo lưới với tỷ lệ giãn từ 1: 1,5 đến 1: 9 vừa hữu ích vừa thường là điều thiết yếu trong các trường hợp bỏng diện tích lớn."
           },
           {
             "type": "paragraph",
@@ -24735,7 +24847,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u12_s17",
         "code": "12.17",
-        "title": "Ghép mô trong phẫu thuật tạo hình (Phần 7)",
+        "title": "Sụn (Cartilage)",
         "blocks": [
           {
             "type": "subheading",
@@ -24854,7 +24966,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u12_s18",
         "code": "12.18",
-        "title": "Ghép mô trong phẫu thuật tạo hình (Phần 8)",
+        "title": "Ghép bàn tay",
         "blocks": [
           {
             "type": "subheading",
@@ -24961,7 +25073,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u12_s19",
         "code": "12.19",
-        "title": "Ghép mô trong phẫu thuật tạo hình (Phần 9)",
+        "title": "Tương lai của ghép mô trong phẫu thuật tạo hình (Future of",
         "blocks": [
           {
             "type": "paragraph",
@@ -25060,7 +25172,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u12_s20",
         "code": "12.20",
-        "title": "Ghép mô trong phẫu thuật tạo hình (Phần 10)",
+        "title": "Một ca ghép gần như toàn bộ (80%) khuôn mặt người cho một bệnh nhân",
         "blocks": [
           {
             "type": "paragraph",
@@ -25159,7 +25271,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Hình 36-1: Bàn tay cơ học từ bộ áo giáp. (Được tái bản từ Paré A. Instrumenta chyrurgiae et icones anathomicae, 1564. Xuất bản trong Arnold K, Olsen D. Medicine Man, The Forgotten Museum of Henry Wellcome. London, British Museum Press, 2003:236.) Hình 36-2: Hệ thống phẫu thuật bằng robot độ nét cao da Vinci Si, thể hiện hai bàn điều khiển của phẫu thuật viên, xe đỡ bệnh nhân và xe hệ thống thị giác. (Ảnh do Intuitive Surgical cung cấp và ©2012 Intuitive Surgical, Inc.) ...các robot phẫu thuật, da Vinci là thương hiệu dẫn đầu thị trường, với hơn 2000 hệ thống được lắp đặt trên toàn thế giới."
+            "text": "Hình 36-1: Bàn tay cơ học từ bộ áo giáp. (Được tái bản từ Paré A. Instrumenta chyrurgiae et icones anathomicae, 1564. Xuất bản trong Arnold K, Olsen D. Medicine Man, The Forgotten Museum of Henry Wellcome. London, British Museum Press, 2003:236.) Hình 36-2: Hệ thống phẫu thuật bằng robot độ nét cao da Vinci Si, thể hiện hai bàn điều khiển của phẫu thuật viên, xe đỡ bệnh nhân và xe hệ thống thị giác. (Ảnh do Intuitive Surgical cung cấp và ©2012 Intuitive Surgical, Inc.)...các robot phẫu thuật, da Vinci là thương hiệu dẫn đầu thị trường, với hơn 2000 hệ thống được lắp đặt trên toàn thế giới."
           },
           {
             "type": "paragraph",
@@ -25177,7 +25289,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u12_s22",
         "code": "12.22",
-        "title": "Phẫu thuật bằng robot, mô phỏng và y tế từ xa trong phẫu thuật tạo hình (Phần 2)",
+        "title": "Ưu điểm và nhược điểm của phẫu thuật bằng robot so với phẫu thuật",
         "blocks": [
           {
             "type": "subheading",
@@ -25284,7 +25396,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u12_s23",
         "code": "12.23",
-        "title": "Phẫu thuật bằng robot, mô phỏng và y tế từ xa trong phẫu thuật tạo hình (Phần 3)",
+        "title": "Bàn tay i-LIMB ultra có hình dáng và hoạt động giống như bàn tay",
         "blocks": [
           {
             "type": "paragraph",
@@ -25379,7 +25491,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u12_s24",
         "code": "12.24",
-        "title": "Phẫu thuật bằng robot, mô phỏng và y tế từ xa trong phẫu thuật tạo hình (Phần 4)",
+        "title": "Mô phỏng (Simulation)",
         "blocks": [
           {
             "type": "paragraph",
@@ -25478,7 +25590,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u12_s25",
         "code": "12.25",
-        "title": "Phẫu thuật bằng robot, mô phỏng và y tế từ xa trong phẫu thuật tạo hình (Phần 5)",
+        "title": "Góc nhìn lịch sử Mô phỏng đã được sử dụng trong nhiều thế kỷ trên",
         "blocks": [
           {
             "type": "paragraph",
@@ -25486,7 +25598,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Những công cụ này đã trở nên gắn liền sâu sắc trong các chế độ huấn luyện cho cả phi công lẫn các thành viên khác của phi hành đoàn, đồng thời cũng đóng vai trò như một phương pháp đánh giá nhân sự. Trong thời đại ngày nay, các thiết bị mô phỏng chuyến bay đã chứng minh không chỉ an toàn mà còn hiệu quả về mặt chi phí, với tỷ lệ chi phí ước tính là 1 : 40 cho việc đào tạo bằng hệ thống mô phỏng so với việc đào tạo trên máy bay thực tế."
+            "text": "Những công cụ này đã trở nên gắn liền sâu sắc trong các chế độ huấn luyện cho cả phi công lẫn các thành viên khác của phi hành đoàn, đồng thời cũng đóng vai trò như một phương pháp đánh giá nhân sự. Trong thời đại ngày nay, các thiết bị mô phỏng chuyến bay đã chứng minh không chỉ an toàn mà còn hiệu quả về mặt chi phí, với tỷ lệ chi phí ước tính là 1: 40 cho việc đào tạo bằng hệ thống mô phỏng so với việc đào tạo trên máy bay thực tế."
           },
           {
             "type": "paragraph",
@@ -25573,7 +25685,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u12_s26",
         "code": "12.26",
-        "title": "Phẫu thuật bằng robot, mô phỏng và y tế từ xa trong phẫu thuật tạo hình (Phần 6)",
+        "title": "Y tế từ xa (Telemedicine)",
         "blocks": [
           {
             "type": "paragraph",
@@ -25597,7 +25709,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Khi các trung tâm mô phỏng được phát triển ...tại số lượng ngày càng tăng các trung tâm y tế, và các chương trình giảng dạy phẫu thuật tiếp tục kết hợp mô phỏng như một công cụ hữu ích cho đào tạo, mô phỏng sẽ ngày càng trở nên gắn liền sâu sắc hơn trong lĩnh vực phẫu thuật tạo hình phục vụ cho đào tạo bác sĩ nội trú, duy trì chứng nhận chuyên khoa, và thực hành chuyên biệt theo từng bệnh nhân. Khi các thiết bị mô phỏng ngày càng trở nên tiên tiến hơn, chúng sẽ được sử dụng ở nhiều cấp độ khác nhau trong thực hành, và thậm chí có thể tích hợp một mô hình vật lý – hành vi – hệ gen học (physical–behavioral–genomics model) của một con người, mô hình này kết hợp thông tin về các tế bào, mô và cơ quan của một người, các dấu hiệu sinh tồn, cơ sinh học, sinh lý học, hành vi và các đặc điểm di truyền, kết hợp với dịch tễ học của một quần thể lớn hơn."
+            "text": "Khi các trung tâm mô phỏng được phát triển...tại số lượng ngày càng tăng các trung tâm y tế, và các chương trình giảng dạy phẫu thuật tiếp tục kết hợp mô phỏng như một công cụ hữu ích cho đào tạo, mô phỏng sẽ ngày càng trở nên gắn liền sâu sắc hơn trong lĩnh vực phẫu thuật tạo hình phục vụ cho đào tạo bác sĩ nội trú, duy trì chứng nhận chuyên khoa, và thực hành chuyên biệt theo từng bệnh nhân. Khi các thiết bị mô phỏng ngày càng trở nên tiên tiến hơn, chúng sẽ được sử dụng ở nhiều cấp độ khác nhau trong thực hành, và thậm chí có thể tích hợp một mô hình vật lý – hành vi – hệ gen học (physical–behavioral–genomics model) của một con người, mô hình này kết hợp thông tin về các tế bào, mô và cơ quan của một người, các dấu hiệu sinh tồn, cơ sinh học, sinh lý học, hành vi và các đặc điểm di truyền, kết hợp với dịch tễ học của một quần thể lớn hơn."
           },
           {
             "type": "paragraph",
@@ -25672,7 +25784,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u12_s27",
         "code": "12.27",
-        "title": "Phẫu thuật bằng robot, mô phỏng và y tế từ xa trong phẫu thuật tạo hình (Phần 7)",
+        "title": "Một lĩnh vực lớn khác mà y tế từ xa tác động đến phẫu thuật tạo",
         "blocks": [
           {
             "type": "paragraph",
@@ -25700,7 +25812,15 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Nhãn trong sơ đồ: • 36 Phẫu thuật bằng robot, mô phỏng và y tế từ xa trong phẫu thuật tạo hình / 872 • / Vị trí từ xa / Phẫu thuật từ xa / (phẫu thuật bằng robot từ xa) / Phòng mổ thực tế / Phẫu thuật viên có thể quan sát phòng mổ thực tế / và điều khiển robot từ xa / Hiện diện từ xa / Người hướng dẫn phẫu thuật có thể quan sát phòng mổ thực tế, / và phòng mổ thực tế có thể nhìn thấy và nghe thấy người hướng dẫn / phẫu thuật thông qua hội nghị truyền hình 2 chiều (xem sơ đồ gốc) sẽ chiếu vào phòng mổ thực tế để giúp hướng dẫn các phẫu thuật viên (Hình 36-15)."
+            "text": "Nhãn trong sơ đồ:"
+          },
+          {
+            "type": "bullet",
+            "text": "36 Phẫu thuật bằng robot, mô phỏng và y tế từ xa trong phẫu thuật tạo hình / 872"
+          },
+          {
+            "type": "bullet",
+            "text": "/ Vị trí từ xa / Phẫu thuật từ xa / (phẫu thuật bằng robot từ xa) / Phòng mổ thực tế / Phẫu thuật viên có thể quan sát phòng mổ thực tế / và điều khiển robot từ xa / Hiện diện từ xa / Người hướng dẫn phẫu thuật có thể quan sát phòng mổ thực tế, / và phòng mổ thực tế có thể nhìn thấy và nghe thấy người hướng dẫn / phẫu thuật thông qua hội nghị truyền hình 2 chiều (xem sơ đồ gốc) sẽ chiếu vào phòng mổ thực tế để giúp hướng dẫn các phẫu thuật viên (Hình 36-15)."
           },
           {
             "type": "paragraph",

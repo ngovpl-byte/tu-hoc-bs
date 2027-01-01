@@ -527,11 +527,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Dựa trên các tiêu chí này, tỷ lệ tử vong tại bệnh viện có thể lên tới 40% (Bảng 1.1)."
-          },
-          {
-            "type": "paragraph",
-            "text": "với nhiễm trùng bị rối loạn."
+            "text": "Dựa trên các tiêu chí này, tỷ lệ tử vong tại bệnh viện có thể lên tới 40% (Bảng 1.1) với nhiễm trùng bị rối loạn."
           },
           {
             "type": "paragraph",
@@ -888,11 +884,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Đảm bảo đường thở không bị tắc nghẽn, thiết lập đường truyền tĩnh mạch và lấy mẫu khí máu, đường huyết."
-          },
-          {
-            "type": "paragraph",
-            "text": "và máu và nước tiểu để xét nghiệm độc tố. Kết quả phân tích khí máu động mạch cho thấy pH 7.2, PaO2 6.4, PaCO2 2.5 và lactate 4.1 mmol/L."
+            "text": "Đảm bảo đường thở không bị tắc nghẽn, thiết lập đường truyền tĩnh mạch và lấy mẫu khí máu, đường huyết và máu và nước tiểu để xét nghiệm độc tố. Kết quả phân tích khí máu động mạch cho thấy pH 7.2, PaO2 6.4, PaCO2 2.5 và lactate 4.1 mmol/L."
           },
           {
             "type": "subheading",
@@ -1076,7 +1068,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u1_s8",
         "code": "1.8",
-        "title": "Y học Cấp cứu và Độc chất học: Triển Vọng",
+        "title": "Y học Cấp cứu và Độc chất học: Tiên Lượng",
         "blocks": [
           {
             "type": "subheading",
@@ -1659,11 +1651,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Điều trị bằng acetylcysteine ngay lập tức."
-          },
-          {
-            "type": "paragraph",
-            "text": "cho phép xuất viện sau khi kết thúc truyền dịch nếu kết quả xét nghiệm máu bình thường."
+            "text": "Điều trị bằng acetylcysteine ngay lập tức cho phép xuất viện sau khi kết thúc truyền dịch nếu kết quả xét nghiệm máu bình thường."
           },
           {
             "type": "paragraph",
@@ -2885,7 +2873,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Kumar and Clark's Clinical Medicine, ấn bản thứ 10. Elsevier, 2021; Hộp 30.15.) Điểm số/Điểm Đặc điểm lâm sàng 1 Tăng huyết áp (huyết áp tâm thu ≥160 mm Hg) Chức năng thận bất thường 1 Chức năng gan bất thường 1 Đột quỵ trong quá khứ 1 Chảy máu 1 1 INR không ổn định 1 Người cao tuổi: từ 65 tuổi trở lên 1 Thuốc cũng vậy Uống rượu cùng lúc 1 INR, Tỷ lệ chuẩn hóa quốc tế. (Trích từ Feather A, Randall D, Waterhouse M, eds. Kumar and Clark's) Y học lâm sàng, ấn bản thứ 10. Elsevier, 2021; Hộp 30.16. Trích từ Hướng dẫn thực hành lâm sàng của Hiệp hội Tim mạch Châu Âu. Tạp chí Tim mạch Châu Âu. 2012;33:2719–2747.)"
+            "text": "Kumar and Clark's Clinical Medicine, ấn bản thứ 10. Điểm số/Điểm Đặc điểm lâm sàng 1 Tăng huyết áp (huyết áp tâm thu ≥160 mm Hg) Chức năng thận bất thường 1 Chức năng gan bất thường 1 Đột quỵ trong quá khứ 1 Chảy máu 1 1 INR không ổn định 1 Người cao tuổi: từ 65 tuổi trở lên 1 Thuốc cũng vậy Uống rượu cùng lúc 1 INR, Tỷ lệ chuẩn hóa quốc tế. (Trích từ Feather A, Randall D, Waterhouse M, eds. Kumar and Clark's) Y học lâm sàng, ấn bản thứ 10. Trích từ Hướng dẫn thực hành lâm sàng của Hiệp hội Tim mạch Châu Âu. Tạp chí Tim mạch Châu Âu. 2012;33:2719–2747.)"
           },
           {
             "type": "subheading",
@@ -3111,11 +3099,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Tụ máu có thể làm tăng nguy cơ nhiễm trùng hoặc các vấn đề kỹ thuật."
-          },
-          {
-            "type": "paragraph",
-            "text": "có thể ảnh hưởng đến chức năng của máy tạo nhịp tim Hiện tượng này thường gặp nhất trong 6 tuần đầu sau khi cấy phôi."
+            "text": "Tụ máu có thể làm tăng nguy cơ nhiễm trùng hoặc các vấn đề kỹ thuật có thể ảnh hưởng đến chức năng của máy tạo nhịp tim Hiện tượng này thường gặp nhất trong 6 tuần đầu sau khi cấy phôi."
           },
           {
             "type": "paragraph",
@@ -3534,11 +3518,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Lý tưởng nhất là bệnh nhân bị nhồi máu cơ tim cấp ST chênh lên (STEMI) nên bắt đầu điều trị bằng thuốc chẹn beta và thuốc ức chế men chuyển ACE."
-          },
-          {
-            "type": "paragraph",
-            "text": "hoặc thuốc đối kháng thụ thể angiotensin-II ngay khi bệnh nhân ổn định về huyết động; nếu có bất kỳ nghi ngờ nào, hãy đợi cho đến khi bệnh nhân ổn định để tránh nguy cơ sốc tim."
+            "text": "Lý tưởng nhất là bệnh nhân bị nhồi máu cơ tim cấp ST chênh lên (STEMI) nên bắt đầu điều trị bằng thuốc chẹn beta và thuốc ức chế men chuyển ACE hoặc thuốc đối kháng thụ thể angiotensin-II ngay khi bệnh nhân ổn định về huyết động; nếu có bất kỳ nghi ngờ nào, hãy đợi cho đến khi bệnh nhân ổn định để tránh nguy cơ sốc tim."
           },
           {
             "type": "bullet",
@@ -3760,7 +3740,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "nguy cơ chảy máu cao hoặc dự kiến chụp mạch vành ngay lập tức Chảy máu vào vết nứt tấm bảng dẫn đầu crack in plaque leading để mở rộng UA MI Vết nứt trên mảng bám với phần phồng lên không gây cản trở huyết khối thrombus Huyết khối tắc nghẽn"
+            "text": "nguy cơ chảy máu cao hoặc dự kiến chụp mạch vành ngay lập tức Chảy máu vào vết nứt tấm bảng dẫn đầu crack in plaque leading để mở rộng UA MI Vết nứt trên mảng bám với phần phồng lên không gây cản trở huyết khối thrombus Huyết khối tắc nghẽn so với bệnh nhân có sự thay đổi troponin động học, cho thấy có nguy cơ nhồi máu cơ tim, thì họ có nguy cơ thấp hơn. Do đó, họ ít được hưởng lợi từ phương pháp can thiệp xâm lấn mạnh."
           },
           {
             "type": "image",
@@ -3771,10 +3751,6 @@ window.BOOK_CHAPTERS = [
             "caption": "Hình 2.12 Bệnh lý của đau thắt ngực không ổn định (UA) so với nhồi máu cơ tim cấp tính (MI).",
             "chapter": "2",
             "source": "Tài liệu dịch tiếng Việt — Ca Lâm sàng Nội khoa Kumar & Clark (Ấn bản 5)."
-          },
-          {
-            "type": "paragraph",
-            "text": "so với bệnh nhân có sự thay đổi troponin động học, cho thấy có nguy cơ nhồi máu cơ tim, thì họ có nguy cơ thấp hơn. Do đó, họ ít được hưởng lợi từ phương pháp can thiệp xâm lấn mạnh."
           },
           {
             "type": "bullet",
@@ -5068,7 +5044,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u2_s23",
         "code": "2.23",
-        "title": "Bằng",
+        "title": "Hở Van Động Mạch Chủ (Ar)",
         "blocks": [
           {
             "type": "subheading",
@@ -5230,11 +5206,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Thúc đẩy quan điểm cho rằng cần phải phẫu thuật, điều lẽ ra có thể tránh được nếu việc điều trị được bắt đầu sớm hơn."
-          },
-          {
-            "type": "paragraph",
-            "text": "trước đó Do đó, viêm nội tâm mạc là một chẩn đoán cần được lưu ý khi điều trị bất kỳ bệnh lý nào. Bệnh sốt hoặc bệnh toàn thân ở bệnh nhân mắc bệnh van tim hoặc bệnh tim bẩm sinh. NHỚ Vấn đề chính của viêm nội tâm mạc là sự chậm trễ trong chẩn đoán. Không bao giờ được trì hoãn việc điều trị kháng sinh theo kinh nghiệm; hãy lấy mẫu cấy vi khuẩn thích hợp và bắt đầu điều trị."
+            "text": "Thúc đẩy quan điểm cho rằng cần phải phẫu thuật, điều lẽ ra có thể tránh được nếu việc điều trị được bắt đầu sớm hơn trước đó Do đó, viêm nội tâm mạc là một chẩn đoán cần được lưu ý khi điều trị bất kỳ bệnh lý nào. Bệnh sốt hoặc bệnh toàn thân ở bệnh nhân mắc bệnh van tim hoặc bệnh tim bẩm sinh. NHỚ Vấn đề chính của viêm nội tâm mạc là sự chậm trễ trong chẩn đoán. Không bao giờ được trì hoãn việc điều trị kháng sinh theo kinh nghiệm; hãy lấy mẫu cấy vi khuẩn thích hợp và bắt đầu điều trị."
           }
         ]
       },
@@ -5682,11 +5654,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Một phụ nữ 42 tuổi lo lắng đến phòng cấp cứu với chứng đau nửa đầu dữ dội. Huyết áp của bà đã được ghi nhận ở mức 180/120 nhiều lần trong khi bà đang chờ được đội ngũ y tế khám. tử vong đột ngột sẽ được hưởng lợi từ máy khử rung tim cấy ghép (AICD)."
-          },
-          {
-            "type": "paragraph",
-            "text": "qua da hoặc phẫu thuật cắt bỏ u xơ tử cung."
+            "text": "Một phụ nữ 42 tuổi lo lắng đến phòng cấp cứu với chứng đau nửa đầu dữ dội. Huyết áp của bà đã được ghi nhận ở mức 180/120 nhiều lần trong khi bà đang chờ được đội ngũ y tế khám. tử vong đột ngột sẽ được hưởng lợi từ máy khử rung tim cấy ghép (AICD) qua da hoặc phẫu thuật cắt bỏ u xơ tử cung."
           },
           {
             "type": "image",
@@ -7188,11 +7156,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "X quang ngực có thể bình thường, ví dụ như thuyên tắc phổi (PE) • Vùng mờ lớn: cần xem xét khả năng ung thư hoặc lao Nhiễm"
-          },
-          {
-            "type": "paragraph",
-            "text": "phim X-quang ngực ở đáy phổi ở một số nhưng không phải tất cả bệnh nhân"
+            "text": "X quang ngực có thể bình thường, ví dụ như thuyên tắc phổi (PE) • Vùng mờ lớn: cần xem xét khả năng ung thư hoặc lao Nhiễm phim X-quang ngực ở đáy phổi ở một số nhưng không phải tất cả bệnh nhân"
           },
           {
             "type": "bullet",
@@ -9427,7 +9391,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Khoang thành mỏng chứa chất lỏng mức độ ở thùy dưới bên phải"
+            "text": "Khoang thành mỏng chứa chất lỏng mức độ ở thùy dưới bên phải nhiễm trùng nặng) (LMWH) được kê đơn Bệnh lao (TB)"
           },
           {
             "type": "image",
@@ -9438,10 +9402,6 @@ window.BOOK_CHAPTERS = [
             "caption": "Hình 3.9 Sơ đồ chụp X-quang ngực cho thấy một khoang (áp xe phổi).",
             "chapter": "3",
             "source": "Tài liệu dịch tiếng Việt — Ca Lâm sàng Nội khoa Kumar & Clark (Ấn bản 5)."
-          },
-          {
-            "type": "paragraph",
-            "text": "nhiễm trùng nặng) (LMWH) được kê đơn Bệnh lao (TB)"
           },
           {
             "type": "subheading",
@@ -9725,7 +9685,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Kết quả xét nghiệm độ nhạy cảm với kháng sinh có thể phải đến 12 tuần mới có"
+            "text": "Kết quả xét nghiệm độ nhạy cảm với kháng sinh có thể phải đến 12 tuần mới có phổi là một chẩn đoán có thể xảy ra."
           },
           {
             "type": "image",
@@ -9736,10 +9696,6 @@ window.BOOK_CHAPTERS = [
             "caption": "Hình 3.11 Sơ đồ chụp X-quang ngực – tổn thương đông đặc thùy trên bên phải với một hốc nhỏ ở đỉnh phổi. Có thể tổn thương này đã bị xương đòn che khuất trên phim X-quang ngực trước đó.",
             "chapter": "3",
             "source": "Tài liệu dịch tiếng Việt — Ca Lâm sàng Nội khoa Kumar & Clark (Ấn bản 5)."
-          },
-          {
-            "type": "paragraph",
-            "text": "phổi là một chẩn đoán có thể xảy ra."
           },
           {
             "type": "bullet",
@@ -10351,11 +10307,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Chẩn đoán chính: X-quang ngực (Hình 3.14), cho thấy tràn khí màng phổi = 1/2 khoang ngực. Chẩn đoán – tràn khí màng phổi tự phát bên phải peutic (INR 2–3) với LMWH with LMWH nhân đã được điều trị chống đông máu đầy đủ. NHỚ Các nguyên nhân phổ biến gây đau ngực và khó thở do viêm màng phổi là tràn khí màng phổi, thuyên tắc phổi và viêm phổi."
-          },
-          {
-            "type": "paragraph",
-            "text": "bị viêm màng phổi. BẠN SẼ XỬ LÝ BỆNH NHÂN NÀY NHƯ THẾ"
+            "text": "Chẩn đoán chính: X-quang ngực (Hình 3.14), cho thấy tràn khí màng phổi = 1/2 khoang ngực. Chẩn đoán – tràn khí màng phổi tự phát bên phải peutic (INR 2–3) với LMWH with LMWH nhân đã được điều trị chống đông máu đầy đủ. NHỚ Các nguyên nhân phổ biến gây đau ngực và khó thở do viêm màng phổi là tràn khí màng phổi, thuyên tắc phổi và viêm phổi bị viêm màng phổi. BẠN SẼ XỬ LÝ BỆNH NHÂN NÀY NHƯ THẾ"
           },
           {
             "type": "bullet",
@@ -11187,7 +11139,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Bạn được bác sĩ nội trú chuyên khoa Tai Mũi Họng liên lạc vì ông ấy vừa khám cho một bệnh nhân 48 tuổi bị nghẹt mũi và tắc mũi. Ông ấy cũng ghi nhận có dịch mũi lẫn máu. Chụp X-quang xoang của bệnh nhân cho thấy sự phá hủy xương mũi. Ông ấy muốn bạn đến khám cho bệnh nhân này vì phát hiện ra người đàn ông này đã mắc bệnh sarcoidosis phổi lâu năm. Khi bạn đi đến khoa Tai Mũi Họng, bạn..."
+            "text": "Bạn được bác sĩ nội trú chuyên khoa Tai Mũi Họng liên lạc vì ông ấy vừa khám cho một bệnh nhân 48 tuổi bị nghẹt mũi và tắc mũi. Ông ấy cũng ghi nhận có dịch mũi lẫn máu. Chụp X-quang xoang của bệnh nhân cho thấy sự phá hủy xương mũi. Ông ấy muốn bạn đến khám cho bệnh nhân này vì phát hiện ra người đàn ông này đã mắc bệnh sarcoidosis phổi lâu năm. Khi bạn đi đến khoa Tai Mũi Họng, bạn các hạt được nhìn thấy ■ Tăng canxi huyết do rối loạn chuyển hóa: gặp ở 10% trường hợp nhưng hiếm khi nghiêm trọng."
           },
           {
             "type": "image",
@@ -11198,10 +11150,6 @@ window.BOOK_CHAPTERS = [
             "caption": "Hình 3.19. Sưng hạch rốn phổi hai bên trong bệnh sarcoidosis.",
             "chapter": "3",
             "source": "Tài liệu dịch tiếng Việt — Ca Lâm sàng Nội khoa Kumar & Clark (Ấn bản 5)."
-          },
-          {
-            "type": "paragraph",
-            "text": "các hạt được nhìn thấy ■ Tăng canxi huyết do rối loạn chuyển hóa: gặp ở 10% trường hợp nhưng hiếm khi nghiêm trọng."
           },
           {
             "type": "bullet",
@@ -11294,10 +11242,6 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "Nguồn: https://www.brit-thoracic.org.uk/quality-improvement/guidelines/copd/. Sáng kiến toàn cầu về bệnh phổi tắc nghẽn mãn tính, 2023. Chiến lược toàn cầu về chẩn đoán, quản lý, và phòng ngừa bệnh phổi tắc nghẽn mãn tính: Báo cáo năm 2023."
-          },
-          {
-            "type": "paragraph",
-            "text": "Bệnh lao Bloom, BR, 2018. Một dịch bệnh bị bỏ quên. N. Engl. J. Med. 378 (3), 291–293. Bracchi, M., và cộng sự, 2019. Hướng dẫn của Hiệp hội HIV Anh về quản lý bệnh lao ở người lớn Sống chung với HIV 2019. HIV Med. 20 (Phụ lục 6), s2–s83. Tổ chức Y tế Thế giới (WHO), Báo cáo toàn cầu về bệnh lao năm 2019. Có thể xem tại: https://www.who.int/tb/publications/ global_report/en/."
           },
           {
             "type": "paragraph",
@@ -12294,7 +12238,7 @@ window.BOOK_CHAPTERS = [
             "width": 259,
             "height": 359,
             "figureCode": "Hình 4.3",
-            "caption": "Hình 4.3 Viêm da hoại tử mủ. (Trích từ James G. Marks, Jeffrey J. Miller, L. Claire Hollins. Nguyên tắc Da liễu của Lookingbill & Marks, ấn bản thứ 7, Hình 19.5, New Delhi, Elsevier INC, 2025.)",
+            "caption": "Hình 4.3 Viêm da hoại tử mủ. (Trích từ James G. Marks, Jeffrey J. Miller, L. Claire Hollins. Nguyên tắc Da liễu của Lookingbill & Marks, ấn bản thứ 7, Hình 19.5, New Delhi, INC, 2025.)",
             "chapter": "4",
             "source": "Tài liệu dịch tiếng Việt — Ca Lâm sàng Nội khoa Kumar & Clark (Ấn bản 5)."
           },
@@ -13686,10 +13630,6 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Elsevier, Edinburgh, Hộp 34.9."
-          },
-          {
-            "type": "paragraph",
             "text": "Với kết quả xét nghiệm HCV trong tay, bạn thảo luận về việc sử dụng ma túy tiêm tĩnh mạch với bệnh nhân, người này sau đó thừa nhận thỉnh thoảng có sử dụng ma túy tiêm tĩnh mạch khi còn ở độ tuổi hai mươi."
           },
           {
@@ -14007,7 +13947,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u5_s4",
         "code": "5.4",
-        "title": "Chẩn Đoán",
+        "title": "Bệnh Sử Ca Lâm Sàng (1)",
         "blocks": [
           {
             "type": "subheading",
@@ -14250,11 +14190,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Giãn tĩnh mạch thực quản Sự quản lý Kết quả xét nghiệm Hb của bệnh nhân là 90 g/L và urê tăng cao ở mức 10 mmol/L. Bệnh nhân được truyền máu để hồi sức (Hình 5.3). Sau khi tình trạng cải thiện, bệnh nhân được nội soi, và kết quả cho thấy..."
-          },
-          {
-            "type": "paragraph",
-            "text": "áp lực tĩnh mạch trung tâm) Thuốc (NSAIDs) Trào ngược viêm thực quản (2–5%) Mallory–Weiss hội chứng (5–10%) Loét dạ dày 50% Loét tá tràng Các nguyên nhân hiếm gặp khác Giãn mạch máu vùng hang vị dạ dày (ĐÃ ĐƯA CHO) Bệnh giãn mao mạch di truyền (Hội chứng Osler–Weber–Rendu) Pseudoxanthoma elasticum Rối loạn máu dị tật mạch máu dạ dày Dieulafoy bệnh lý dạ dày do tắc nghẽn tĩnh mạch cửa Phẫu thuật ghép động mạch chủ có lỗ rò Hình 5.2. Các nguyên nhân gây chảy máu đường tiêu hóa trên."
+            "text": "Giãn tĩnh mạch thực quản Sự quản lý Kết quả xét nghiệm Hb của bệnh nhân là 90 g/L và urê tăng cao ở mức 10 mmol/L. Bệnh nhân được truyền máu để hồi sức (Hình 5.3). Sau khi tình trạng cải thiện, bệnh nhân được nội soi, và kết quả cho thấy áp lực tĩnh mạch trung tâm) Thuốc (NSAIDs) Trào ngược viêm thực quản (2–5%) Mallory–Weiss hội chứng (5–10%) Loét dạ dày 50% Loét tá tràng Các nguyên nhân hiếm gặp khác Giãn mạch máu vùng hang vị dạ dày (ĐÃ ĐƯA CHO) Bệnh giãn mao mạch di truyền (Hội chứng Osler–Weber–Rendu) Pseudoxanthoma elasticum Rối loạn máu dị tật mạch máu dạ dày Dieulafoy bệnh lý dạ dày do tắc nghẽn tĩnh mạch cửa Phẫu thuật ghép động mạch chủ có lỗ rò Hình 5.2. Các nguyên nhân gây chảy máu đường tiêu hóa trên."
           },
           {
             "type": "paragraph",
@@ -15453,11 +15389,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "(ATN); cần phải tìm kiếm bằng chứng về những điều kiện này. ■ Sốc: Bảng 6.3 Duy trì nồng độ kali ở mức 1 mmol/kg/ngày trừ trường hợp tăng kali máu."
-          },
-          {
-            "type": "paragraph",
-            "text": "sự cạn kiệt biểu đồ dịch. put on the fluid chart BẢNG 6.4 ■ Thay dịch Na+ (mmol/L) K+ (mmol/L) Truyền dịch tĩnh mạch Giá trị huyết tương bình thường HCO3 hoặc Tương đương (mmol/L) Cl (mmol/L) Ca2+ (mmol/L) Chỉ định (Xem bên dưới) 142 4.5 26 103 2.5 – – – – 1. Natri clorua 0,9% 150 150 1 2. Natri clorua 0,18% + glucose 4% 3. Glucose 5% + kali clorua 0,3% 4. Natri bicacbonat 1,26% 5. Natri lactat phức hợp (Hartmann) 30 – – 30 – 2 – 40 – 40 – 3 150 – 150 – – 4 131 5 29 111 2 5 – – – 6. Plasma-Lyte 148 140 5 98 1. Bù dịch ở bệnh nhân giảm thể tích tuần hoàn."
+            "text": "(ATN); cần phải tìm kiếm bằng chứng về những điều kiện này. ■ Sốc: Bảng 6.3 Duy trì nồng độ kali ở mức 1 mmol/kg/ngày trừ trường hợp tăng kali máu sự cạn kiệt biểu đồ dịch. put on the fluid chart BẢNG 6.4 ■ Thay dịch Na+ (mmol/L) K+ (mmol/L) Truyền dịch tĩnh mạch Giá trị huyết tương bình thường HCO3 hoặc Tương đương (mmol/L) Cl (mmol/L) Ca2+ (mmol/L) Chỉ định (Xem bên dưới) 142 4.5 26 103 2.5 – – – – 1. Natri clorua 0,9% 150 150 1 2. Natri clorua 0,18% + glucose 4% 3. Glucose 5% + kali clorua 0,3% 4. Natri bicacbonat 1,26% 5. Natri lactat phức hợp (Hartmann) 30 – – 30 – 2 – 40 – 40 – 3 150 – 150 – – 4 131 5 29 111 2 5 – – – 6. Plasma-Lyte 148 140 5 98 1. Bù dịch ở bệnh nhân giảm thể tích tuần hoàn."
           },
           {
             "type": "paragraph",
@@ -15469,7 +15401,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Trích từ Kumar, P., Clark, M., eds., 2017. Kumar and Clark's Clinical Medicine, ấn bản thứ chín. Elsevier, Edinburgh."
+            "text": "Trích từ Kumar, P., Clark, M., eds., 2017. Kumar and Clark's Clinical Medicine, ấn bản thứ chín."
           },
           {
             "type": "paragraph",
@@ -16605,7 +16537,7 @@ window.BOOK_CHAPTERS = [
             "width": 172,
             "height": 341,
             "figureCode": "Hình 6.10",
-            "caption": "Hình 6.10 Triệu chứng và dấu hiệu của bệnh thận mãn tính. (Trích từ Kumar, P., Clark, M., eds., 2017. Kumar and Clark's Clinical Medicine, ấn bản thứ chín. Elsevier, Edinburgh.)",
+            "caption": "Hình 6.10 Triệu chứng và dấu hiệu của bệnh thận mãn tính. (Trích từ Kumar, P., Clark, M., eds., 2017. Kumar and Clark's Clinical Medicine, ấn bản thứ chín.",
             "chapter": "6",
             "source": "Tài liệu dịch tiếng Việt — Ca Lâm sàng Nội khoa Kumar & Clark (Ấn bản 5)."
           },
@@ -17221,11 +17153,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Hãy nhớ rằng bệnh thận liên quan đến HIV (HIVAN) ở những bệnh nhân có nguy cơ cao là nguyên nhân gây suy thận không rõ nguyên nhân. Bệnh nhân HIV cũng có thể bị nhiễm độc thận do thuốc và hội chứng tán huyết urê huyết (HUS). Các liệu pháp kháng retrovirus hiện đại đã mang lại kết quả tốt về chức năng thận ở những bệnh nhân mắc hội chứng thận hư do HIVAN. NHỚ Việc sử dụng albumin truyền tĩnh mạch còn gây tranh cãi nhưng đang giảm dần. Tuy nhiên, trong trường hợp giảm thể tích tuần hoàn nghiêm trọng đe dọa chức năng thận, nó có thể giúp ngăn ngừa bệnh thận cấp tính."
-          },
-          {
-            "type": "paragraph",
-            "text": "được bổ sung bằng quá trình tổng hợp protein tăng lên:"
+            "text": "Hãy nhớ rằng bệnh thận liên quan đến HIV (HIVAN) ở những bệnh nhân có nguy cơ cao là nguyên nhân gây suy thận không rõ nguyên nhân. Bệnh nhân HIV cũng có thể bị nhiễm độc thận do thuốc và hội chứng tán huyết urê huyết (HUS). Các liệu pháp kháng retrovirus hiện đại đã mang lại kết quả tốt về chức năng thận ở những bệnh nhân mắc hội chứng thận hư do HIVAN. NHỚ Việc sử dụng albumin truyền tĩnh mạch còn gây tranh cãi nhưng đang giảm dần. Tuy nhiên, trong trường hợp giảm thể tích tuần hoàn nghiêm trọng đe dọa chức năng thận, nó có thể giúp ngăn ngừa bệnh thận cấp tính được bổ sung bằng quá trình tổng hợp protein tăng lên:"
           },
           {
             "type": "paragraph",
@@ -17380,11 +17308,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Bạn được gọi đến khám cho một bệnh nhân nữ 19 tuổi, đến khám với các triệu chứng kéo dài 2 ngày bao gồm tiểu nhiều lần, tiểu khó, tiểu gấp và đau vùng thắt lưng bên phải. Cô ấy có nhiệt độ 39,8°C và nhịp tim 118 nhịp/phút. Hôm qua cô ấy bị rét run. Bạn nghi ngờ cô ấy bị nhiễm trùng đường tiết niệu (UTI) và có thể là viêm thận bể thận cấp tính do sốt cao và đau vùng thắt lưng bên phải. Cô ấy nói với bạn rằng đây là lần đầu tiên cô ấy bị UTI. Gần đây cô ấy bắt đầu quan hệ tình dục thường xuyên với một người bạn tình mới. Cô ấy không có dịch tiết âm đạo và chưa từng có tiền sử mắc các bệnh lây truyền qua đường tình dục. Khám tổng quát không phát hiện bất thường nào, ngoại trừ đau vùng thắt lưng bên phải. Không có hiện tượng căng bàng quang hoặc đau vùng trên xương mu."
-          },
-          {
-            "type": "paragraph",
-            "text": "có liên quan đến bệnh lý tuyến tiền liệt hoặc bàng quang."
+            "text": "Bạn được gọi đến khám cho một bệnh nhân nữ 19 tuổi, đến khám với các triệu chứng kéo dài 2 ngày bao gồm tiểu nhiều lần, tiểu khó, tiểu gấp và đau vùng thắt lưng bên phải. Cô ấy có nhiệt độ 39,8°C và nhịp tim 118 nhịp/phút. Hôm qua cô ấy bị rét run. Bạn nghi ngờ cô ấy bị nhiễm trùng đường tiết niệu (UTI) và có thể là viêm thận bể thận cấp tính do sốt cao và đau vùng thắt lưng bên phải. Cô ấy nói với bạn rằng đây là lần đầu tiên cô ấy bị UTI. Gần đây cô ấy bắt đầu quan hệ tình dục thường xuyên với một người bạn tình mới. Cô ấy không có dịch tiết âm đạo và chưa từng có tiền sử mắc các bệnh lây truyền qua đường tình dục. Khám tổng quát không phát hiện bất thường nào, ngoại trừ đau vùng thắt lưng bên phải. Không có hiện tượng căng bàng quang hoặc đau vùng trên xương mu có liên quan đến bệnh lý tuyến tiền liệt hoặc bàng quang."
           },
           {
             "type": "paragraph",
@@ -17594,11 +17518,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Có thể thực hiện phân tích hình thái và sinh hóa đối với sỏi đã đào thải."
-          },
-          {
-            "type": "paragraph",
-            "text": "sự giãn nở) phổ biến."
+            "text": "Có thể thực hiện phân tích hình thái và sinh hóa đối với sỏi đã đào thải sự giãn nở) phổ biến."
           },
           {
             "type": "paragraph",
@@ -17753,7 +17673,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u7_s2",
         "code": "7.2",
-        "title": "Thần kinh học: Một B",
+        "title": "Bạn Sẽ Điều Trị Bệnh Nhân Này Như Thế Nào?",
         "blocks": [
           {
             "type": "subheading",
@@ -18179,7 +18099,7 @@ window.BOOK_CHAPTERS = [
             "width": 457,
             "height": 345,
             "figureCode": "Hình 7.4",
-            "caption": "Hình 7.4 Bệnh võng mạc tiểu đường nền. Có thể thấy dịch tiết, vi phình mạch và xuất huyết nhỏ ở cực sau. (Trích từ Goldman, L., Cooney, KA, 2024. Goldman-Cecil Medicine, ấn bản thứ 27). Bệnh lý hệ thống thị giác, Hình 391.22, Philadelphia, PA, Elsevier INC.)",
+            "caption": "Hình 7.4 Bệnh võng mạc tiểu đường nền. Có thể thấy dịch tiết, vi phình mạch và xuất huyết nhỏ ở cực sau. (Trích từ Goldman, L., Cooney, KA, 2024. Goldman-Cecil Medicine, ấn bản thứ 27). Bệnh lý hệ thống thị giác, Hình 391.22, Philadelphia, PA, INC.)",
             "chapter": "7",
             "source": "Tài liệu dịch tiếng Việt — Ca Lâm sàng Nội khoa Kumar & Clark (Ấn bản 5)."
           },
@@ -18375,11 +18295,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "(khoảng 1-2 tuần) dụng cho trường hợp liệt nặng (các thử nghiệm ngẫu nhiên vẫn chưa đưa ra kết luận rõ ràng)."
-          },
-          {
-            "type": "paragraph",
-            "text": "hoặc tuyến lệ. Tình trạng tái phát là điều thường gặp."
+            "text": "(khoảng 1-2 tuần) dụng cho trường hợp liệt nặng (các thử nghiệm ngẫu nhiên vẫn chưa đưa ra kết luận rõ ràng) hoặc tuyến lệ. Tình trạng tái phát là điều thường gặp."
           },
           {
             "type": "subheading",
@@ -18687,7 +18603,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Chụp cắt lớp vi tính (CT) có thể phân biệt xuất huyết, nhưng không thể nhìn thấy nhồi máu ở giai đoạn sớm (xem Hình 7.8A). Chụp CT sớm cũng hữu ích trong trường hợp đột quỵ để kiểm tra xuất huyết dưới màng não hoặc A B"
+            "text": "Chụp cắt lớp vi tính (CT) có thể phân biệt xuất huyết, nhưng không thể nhìn thấy nhồi máu ở giai đoạn sớm (xem Hình 7.8A). Chụp CT sớm cũng hữu ích trong trường hợp đột quỵ để kiểm tra xuất huyết dưới màng não hoặc A B xuất huyết nội sọ và giúp loại trừ các bệnh lý khác có thể gây nhầm lẫn với đột quỵ, chẳng hạn như u não, áp xe não và huyết khối xoang tĩnh mạch não."
           },
           {
             "type": "image",
@@ -18698,10 +18614,6 @@ window.BOOK_CHAPTERS = [
             "caption": "Hình 7.8 (A) Hình ảnh chụp cắt lớp vi tính (CT) của một vùng nhồi máu não giữa được thực hiện ở giai đoạn sớm, cho thấy những thay đổi nhỏ ở vùng động mạch não giữa bên phải; (B) Hình ảnh cộng hưởng từ (MRI) của cùng vùng đó được thực hiện cùng lúc với chụp CT",
             "chapter": "7",
             "source": "Tài liệu dịch tiếng Việt — Ca Lâm sàng Nội khoa Kumar & Clark (Ấn bản 5)."
-          },
-          {
-            "type": "paragraph",
-            "text": "xuất huyết nội sọ và giúp loại trừ các bệnh lý khác có thể gây nhầm lẫn với đột quỵ, chẳng hạn như u não, áp xe não và huyết khối xoang tĩnh mạch não."
           },
           {
             "type": "bullet",
@@ -19721,7 +19633,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Một số tế bào đa nhân có thể được quan sát thấy trong giai đoạn đầu của viêm màng não và viêm não do virus. (London, Elsevier, 2021; Hộp 26.58.) Lưu ý: Vi khuẩn lao chỉ thỉnh thoảng được tìm thấy trong dịch não tủy, và dịch não tủy phải được gửi đi nuôi cấy, quá trình này mất 6 tuần."
+            "text": "Một số tế bào đa nhân có thể được quan sát thấy trong giai đoạn đầu của viêm màng não và viêm não do virus. Lưu ý: Vi khuẩn lao chỉ thỉnh thoảng được tìm thấy trong dịch não tủy, và dịch não tủy phải được gửi đi nuôi cấy, quá trình này mất 6 tuần."
           },
           {
             "type": "subheading",
@@ -19872,7 +19784,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Thang điểm hôn mê Glasgow (GCS) Tham số Điểm Mở rộng tầm mắt (E) 4 Tự phát Để nói 3 Đau đớn 2 Không có phản hồi 1 Phản ứng vận động (M) 6 Tuân lệnh Bản địa hóa 5 Rút lui 4 Gập 3 Sự mở rộng 2 Không có phản hồi 1 Phản hồi bằng lời nói (V) Định hướng 5 Cuộc trò chuyện khó hiểu 4 3 Những từ ngữ không phù hợp Âm thanh không thể hiểu được 2 Không có phản hồi 1 Thang điểm hôn mê Glasgow = E + M + V (GCS tối thiểu = 3; tối đa = 15.) (London, Elsevier, 2021; Hộp 26.28.)"
+            "text": "Thang điểm hôn mê Glasgow (GCS) Tham số Điểm Mở rộng tầm mắt (E) 4 Tự phát Để nói 3 Đau đớn 2 Không có phản hồi 1 Phản ứng vận động (M) 6 Tuân lệnh Bản địa hóa 5 Rút lui 4 Gập 3 Sự mở rộng 2 Không có phản hồi 1 Phản hồi bằng lời nói (V) Định hướng 5 Cuộc trò chuyện khó hiểu 4 3 Những từ ngữ không phù hợp Âm thanh không thể hiểu được 2 Không có phản hồi 1 Thang điểm hôn mê Glasgow = E + M + V (GCS tối thiểu = 3; tối đa = 15.)"
           },
           {
             "type": "subheading",
@@ -21373,11 +21285,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Đo chức năng hô hấp: theo dõi dung tích sống gắng sức"
-          },
-          {
-            "type": "paragraph",
-            "text": "ngoại trú mắc bệnh đa xơ cứng tái phát thuyên giảm – tương tự như beta-interferon. hoạt động bệnh Thuốc này có khả năng gây độc cho tim và ức chế tủy xương."
+            "text": "Đo chức năng hô hấp: theo dõi dung tích sống gắng sức ngoại trú mắc bệnh đa xơ cứng tái phát thuyên giảm – tương tự như beta-interferon. hoạt động bệnh Thuốc này có khả năng gây độc cho tim và ức chế tủy xương."
           },
           {
             "type": "subheading",
@@ -21504,15 +21412,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "J. Infect. 72 (4), 405–438. Đau đầu Lawton, MT, Vates, GE, 2017. Xuất huyết dưới màng não. N. Engl. J. Med. 377, 257–266. NICE, CKS,, 2022. Xuất huyết dưới màng não do vỡ phình mạch: chẩn đoán và điều trị."
-          },
-          {
-            "type": "paragraph",
             "text": "ĐẸP."
-          },
-          {
-            "type": "paragraph",
-            "text": "Chèn ép tủy sống Al-Qurainy, R., Collis, E., 2016. Chèn ép tủy sống do di căn: chẩn đoán và điều trị. BMJ 353, i2539. NICE, CKS, 2023. Di căn cột sống và chèn ép tủy sống do di căn. NICE. Ropper, AE, Ropper, AH, 2017. Chèn ép tủy sống cấp tính. N. Engl. J. Med. 376, 1358–1369."
           }
         ]
       }
@@ -21880,11 +21780,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Hãy chú ý đến các biểu hiện trầm cảm."
-          },
-          {
-            "type": "paragraph",
-            "text": "các nguyên nhân khác có thể đảo ngược gây ra chứng tiểu không tự chủ nhập học admission Mê sảng do cai rượu Mê sảng do cai rượu (Delirium tremens - DTs) là dạng nặng nhất của hội chứng cai rượu và là một trường hợp cấp cứu y tế do những biến chứng nghiêm trọng có thể xảy ra. Tình trạng này thường xảy ra vào ngày thứ hai hoặc thứ ba sau khi nhập viện do ngừng uống rượu đột ngột, mặc dù nó cũng có thể xảy ra sau khi giảm đáng kể lượng rượu uống ở những người nghiện rượu nặng."
+            "text": "Hãy chú ý đến các biểu hiện trầm cảm các nguyên nhân khác có thể đảo ngược gây ra chứng tiểu không tự chủ nhập học admission Mê sảng do cai rượu Mê sảng do cai rượu (Delirium tremens - DTs) là dạng nặng nhất của hội chứng cai rượu và là một trường hợp cấp cứu y tế do những biến chứng nghiêm trọng có thể xảy ra. Tình trạng này thường xảy ra vào ngày thứ hai hoặc thứ ba sau khi nhập viện do ngừng uống rượu đột ngột, mặc dù nó cũng có thể xảy ra sau khi giảm đáng kể lượng rượu uống ở những người nghiện rượu nặng."
           }
         ]
       },
@@ -23788,7 +23684,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u8_s13",
         "code": "8.13",
-        "title": "nhất là dùng đường uống và ở dạng lỏng trong giai đoạn đầu",
+        "title": "Tâm thần học Lâm sàng",
         "blocks": [
           {
             "type": "bullet",
@@ -23966,11 +23862,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "chỉ định); tuy nhiên, các thử nghiệm đã cho thấy ít hoặc không có tác dụng giảm đau trong bệnh thoái hóa khớp."
-          },
-          {
-            "type": "paragraph",
-            "text": "được xem xét sử dụng cho bệnh thoái hóa khớp ở các khớp khác. nhầm lẫn và táo bón $ %"
+            "text": "chỉ định); tuy nhiên, các thử nghiệm đã cho thấy ít hoặc không có tác dụng giảm đau trong bệnh thoái hóa khớp được xem xét sử dụng cho bệnh thoái hóa khớp ở các khớp khác. nhầm lẫn và táo bón $ %"
           }
         ]
       },
@@ -24359,11 +24251,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "BẢNG 9.1 ■ Các xét nghiệm chẩn đoán SLE và viêm mạch máu Cuộc điều tra Kết quả điển hình FBC Các bệnh giảm tế bào máu do miễn dịch, đặc biệt là giảm bạch cầu trung tính và giảm tiểu cầu, rất phổ biến."
-          },
-          {
-            "type": "paragraph",
-            "text": "trong SLE Có thể bị thiếu máu do bệnh mãn tính hoặc thiếu máu tán huyết – hãy kiểm tra."
+            "text": "BẢNG 9.1 ■ Các xét nghiệm chẩn đoán SLE và viêm mạch máu Cuộc điều tra Kết quả điển hình FBC Các bệnh giảm tế bào máu do miễn dịch, đặc biệt là giảm bạch cầu trung tính và giảm tiểu cầu, rất phổ biến trong SLE Có thể bị thiếu máu do bệnh mãn tính hoặc thiếu máu tán huyết – hãy kiểm tra."
           },
           {
             "type": "paragraph",
@@ -24610,10 +24498,6 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "Trích từ Feather, A., Randall, D., Waterhouse, M., eds., 2021. Y học lâm sàng của Kumar và Clark, ấn bản thứ mười."
-          },
-          {
-            "type": "paragraph",
-            "text": "Elsevier, London; Hộp 18.38."
           },
           {
             "type": "bullet",
@@ -25802,11 +25686,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Chụp xạ hình xương có thể giúp xác định mức độ lan rộng của bệnh lý chuyển hóa."
-          },
-          {
-            "type": "paragraph",
-            "text": "bằng các chất chuyển hóa vitamin D hoạt hóa: A B"
+            "text": "Chụp xạ hình xương có thể giúp xác định mức độ lan rộng của bệnh lý chuyển hóa bằng các chất chuyển hóa vitamin D hoạt hóa: A B"
           },
           {
             "type": "image",
@@ -25837,14 +25717,6 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "Bệnh lupus ban đỏ hệ thống và viêm mạch máu Hội Thấp khớp Anh, 2018. Hướng dẫn của Hội Thấp khớp Anh về quản lý bệnh lupus ban đỏ hệ thống ở người lớn."
-          },
-          {
-            "type": "paragraph",
-            "text": "Salmon, JE, Niewold, TB, 2020. Một thử nghiệm thành công cho bệnh lupus. N. Engl. J. Med. 382, 287–288. Tsokos, GC, 2011. Bệnh lupus ban đỏ hệ thống. N. Engl. J. Med. 378, 1949–1961."
-          },
-          {
-            "type": "paragraph",
-            "text": "Viêm khớp tinh thể Mulay, SR, Anders, HJ, 2016. Bệnh lý tinh thể. N. Engl. J. Med. 374, 2465–2476."
           }
         ]
       }
@@ -26835,11 +26707,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Kiểm tra xem mẫu máu xét nghiệm đường huyết đã được gửi đi để xác nhận chẩn đoán đái tháo đường hay chưa (đường huyết Cose đánh giá mức độ hiệu quả của liều thuốc trước đó."
-          },
-          {
-            "type": "paragraph",
-            "text": "vì insulin tiêm tĩnh mạch chỉ có thời gian bán hủy là 3 phút. ngẫu nhiên 13,4 mmol/L) ■ Thảo luận về các triệu chứng đau thắt ngực của bệnh nhân và mức độ cấp thiết của phẫu thuật bắc cầu động mạch vành (CABG) với..."
+            "text": "Kiểm tra xem mẫu máu xét nghiệm đường huyết đã được gửi đi để xác nhận chẩn đoán đái tháo đường hay chưa (đường huyết Cose đánh giá mức độ hiệu quả của liều thuốc trước đó vì insulin tiêm tĩnh mạch chỉ có thời gian bán hủy là 3 phút. ngẫu nhiên 13,4 mmol/L) ■ Thảo luận về các triệu chứng đau thắt ngực của bệnh nhân và mức độ cấp thiết của phẫu thuật bắc cầu động mạch vành (CABG) với..."
           },
           {
             "type": "bullet",
@@ -27516,7 +27384,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Tránh sử dụng amiodarone, vì thuốc này có thể gây cản trở quá trình điều trị tiếp theo. I I Hình 10.3 Điện tâm đồ cho thấy rung nhĩ. Lưu ý sự bất thường về nhịp điệu tuyệt đối và các gợn sóng đường nền (sóng f). (Trích từ Kumar, P., Clark, M. (Eds.), 2017. Y học lâm sàng của Kumar và Clark, ấn bản thứ chín.) Elsevier, Edinburgh; Hình 23.46A.) trạng giảm kali huyết thanh."
+            "text": "Tránh sử dụng amiodarone, vì thuốc này có thể gây cản trở quá trình điều trị tiếp theo. I I Hình 10.3 Điện tâm đồ cho thấy rung nhĩ. Lưu ý sự bất thường về nhịp điệu tuyệt đối và các gợn sóng đường nền (sóng f). (Trích từ Kumar, P., Clark, M. (Eds.), 2017. Y học lâm sàng của Kumar và Clark, ấn bản thứ chín.) A.) trạng giảm kali huyết thanh."
           },
           {
             "type": "paragraph",
@@ -28340,7 +28208,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Hình 10.6. Xử lý suy tuyến thượng thận cấp tính. (Trích từ Kumar, P., Clark, M. (Eds.), 2011. Kumar and Clark's Medical Management & Therapeutics. Elsevier, Edinburgh; Hình 20.19.) Cụ thể"
+            "text": "Hình 10.6. Xử lý suy tuyến thượng thận cấp tính. (Trích từ Kumar, P., Clark, M. (Eds.), 2011. Kumar and Clark's Medical Management & Therapeutics. Cụ thể"
           },
           {
             "type": "bullet",
@@ -29438,11 +29306,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "lông trên cơ thể, giảm ham muốn tình dục và các triệu chứng của suy giáp."
-          },
-          {
-            "type": "paragraph",
-            "text": "các chất điện giải, vì hormone mineralocorticoid tuyến thượng thận (aldosterone) không bị ảnh hưởng."
+            "text": "lông trên cơ thể, giảm ham muốn tình dục và các triệu chứng của suy giáp các chất điện giải, vì hormone mineralocorticoid tuyến thượng thận (aldosterone) không bị ảnh hưởng."
           }
         ]
       },
@@ -30625,11 +30489,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Hb được biểu thị dưới dạng nồng độ, tức là g/L máu, nhưng máu = huyết tương + chất rắn (hồng cầu)."
-          },
-          {
-            "type": "paragraph",
-            "text": "làm giảm sản xuất kháng thể và cũng phá hủy các tế bào hồng cầu được bao phủ bởi kháng thể."
+            "text": "Hb được biểu thị dưới dạng nồng độ, tức là g/L máu, nhưng máu = huyết tương + chất rắn (hồng cầu) làm giảm sản xuất kháng thể và cũng phá hủy các tế bào hồng cầu được bao phủ bởi kháng thể."
           },
           {
             "type": "paragraph",
@@ -31217,7 +31077,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Dùng hydroxycarbamide đường uống để ức chế sản xuất tiểu cầu của tủy xương (nhưng cần thận trọng với tình"
+            "text": "Dùng hydroxycarbamide đường uống để ức chế sản xuất tiểu cầu của tủy xương (nhưng cần thận trọng với tình in platelet count is needed trạng giảm bạch cầu trung tính nếu liều quá cao). Anagrelide và busulfan cũng có thể được sử dụng."
           },
           {
             "type": "image",
@@ -31228,10 +31088,6 @@ window.BOOK_CHAPTERS = [
             "caption": "Hình 11.5 Tủy xương trong bệnh tăng tiểu cầu vô căn: các cụm tế bào megakaryocyte (từ đó tiểu cầu tách ra) được nhìn thấy ở trung tâm trường ảnh (mũi tên).",
             "chapter": "11",
             "source": "Tài liệu dịch tiếng Việt — Ca Lâm sàng Nội khoa Kumar & Clark (Ấn bản 5)."
-          },
-          {
-            "type": "paragraph",
-            "text": "in platelet count is needed trạng giảm bạch cầu trung tính nếu liều quá cao). Anagrelide và busulfan cũng có thể được sử dụng."
           },
           {
             "type": "image",
@@ -32603,11 +32459,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "huyết nặng, đặc biệt là do vi khuẩn Streptococcus pneumoniae."
-          },
-          {
-            "type": "paragraph",
-            "text": "và viêm màng não do não mô cầu."
+            "text": "huyết nặng, đặc biệt là do vi khuẩn Streptococcus pneumoniae và viêm màng não do não mô cầu."
           },
           {
             "type": "paragraph",
@@ -33019,11 +32871,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Bệnh nhân bị thiếu máu hồng cầu bình thường kèm tăng hồng cầu lưới, gợi ý tan máu cấp tính."
-          },
-          {
-            "type": "paragraph",
-            "text": "hoặc xuất huyết. Hiện tượng đa sắc tố đề cập đến sự xuất hiện của hồng cầu lưới, hay hồng cầu chưa trưởng thành, khi được nhuộm màu. bằng cách sử dụng các loại thuốc nhuộm thông thường."
+            "text": "Bệnh nhân bị thiếu máu hồng cầu bình thường kèm tăng hồng cầu lưới, gợi ý tan máu cấp tính hoặc xuất huyết. Hiện tượng đa sắc tố đề cập đến sự xuất hiện của hồng cầu lưới, hay hồng cầu chưa trưởng thành, khi được nhuộm màu. bằng cách sử dụng các loại thuốc nhuộm thông thường."
           },
           {
             "type": "paragraph",
@@ -33214,7 +33062,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u11_s22",
         "code": "11.22",
-        "title": "Huyết học và Ung bướu: Sự Đối Đãi",
+        "title": "Huyết học và Ung bướu: Điều Trị",
         "blocks": [
           {
             "type": "subheading",
@@ -33587,7 +33435,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u11_s25",
         "code": "11.25",
-        "title": "Chẩn Đoán",
+        "title": "Bệnh Sử Ca Lâm Sàng (2)",
         "blocks": [
           {
             "type": "subheading",
@@ -33965,11 +33813,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Báo cáo cho Ủy ban Điều tra các Nguy cơ Nghiêm trọng trong Truyền máu (SHOT), một cuộc điều tra bí mật về các sai Diễn biến. Một sai sót trong quá trình lấy mẫu máu tại phòng thí nghiệm đã dẫn đến việc truyền nhầm loại máu cho bệnh nhân này. Sai sót này đã được báo cáo cho bệnh viện như một sự cố nghiêm trọng."
-          },
-          {
-            "type": "paragraph",
-            "text": "các mẫu song song trên tế bào hồng cầu của bệnh nhân on the patient’s red cells ■ Màn hình như trên sót nghiêm trọng trong truyền máu ở Vương quốc Anh."
+            "text": "Báo cáo cho Ủy ban Điều tra các Nguy cơ Nghiêm trọng trong Truyền máu (SHOT), một cuộc điều tra bí mật về các sai Diễn biến. Một sai sót trong quá trình lấy mẫu máu tại phòng thí nghiệm đã dẫn đến việc truyền nhầm loại máu cho bệnh nhân này. Sai sót này đã được báo cáo cho bệnh viện như một sự cố nghiêm trọng các mẫu song song trên tế bào hồng cầu của bệnh nhân on the patient’s red cells ■ Màn hình như trên sót nghiêm trọng trong truyền máu ở Vương quốc Anh."
           },
           {
             "type": "paragraph",
@@ -34770,7 +34614,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Low-grade lymphomas and chronic lymphoid leukaemias are similar Tiến triển. Bệnh nhân mắc bệnh bạch cầu mãn tính này đã được chuyển đến các bác sĩ huyết học để điều trị bằng imatinib. Bệnh nhân đã đạt được đáp ứng huyết học hoàn toàn. WCC high Mainly lymphocytes, ‘mature’ cells Lymphoid cells, immature blast cells Likely CLL/low- Likely ALL/highgrade NHL, often elderly, grade NHL, children>adult, unwell, anaemia, not unwell, ±lymphadenopathy, ↓platelets, lymphadenopathy, hepatosplenomegaly ±splenomegaly Non-urgent, Urgent, chronic, incurable acute, curable WCC normal/low Well Unwell Hb/platelets ∼normal No other physical findings Probably non-urgent REFER for further investigation Non-lymphoid cells, (myeloid), immature blast cells, likely AML, Myeloid cells, neutrophils, eosinophils, adult>children, ±gum swelling, anaemia,↓platelets, hepatosplenomegaly basophils plus immature granulocytes, large spleen, hepatomegaly ±leucostasis WCC very high CML, Non-urgent, Urgent, acute, curable chronic, incurable Occasional blasts on film, lymphadenopathy, hepatosplenomegaly, gum swelling, bleeding URGENT REFER asap"
+            "text": "Low-grade lymphomas and chronic lymphoid leukaemias are similar Tiến triển. Bệnh nhân mắc bệnh bạch cầu mãn tính này đã được chuyển đến các bác sĩ huyết học để điều trị bằng imatinib. Bệnh nhân đã đạt được đáp ứng huyết học hoàn toàn. WCC high Mainly lymphocytes, ‘mature’ cells Lymphoid cells, immature blast cells Likely CLL/low- Likely ALL/highgrade NHL, often elderly, grade NHL, children>adult, unwell, anaemia, not unwell, ±lymphadenopathy, ↓platelets, lymphadenopathy, hepatosplenomegaly ±splenomegaly Non-urgent, Urgent, chronic, incurable acute, curable WCC normal/low Well Unwell Hb/platelets ∼normal No other physical findings Probably non-urgent REFER for further investigation Non-lymphoid cells, (myeloid), immature blast cells, likely AML, Myeloid cells, neutrophils, eosinophils, adult>children, ±gum swelling, anaemia,↓platelets, hepatosplenomegaly basophils plus immature granulocytes, large spleen, hepatomegaly ±leucostasis WCC very high CML, Non-urgent, Urgent, acute, curable chronic, incurable Occasional blasts on film, lymphadenopathy, hepatosplenomegaly, gum swelling, bleeding URGENT REFER asap có thể liên quan đến tủy xương (đặc biệt là u lympho độ thấp) ■ U lympho độ cao và bệnh bạch Thiếu máu trong viêm khớp dạng thấp, bệnh thận mãn tính Bệnh tật và bệnh gan"
           },
           {
             "type": "image",
@@ -34781,10 +34625,6 @@ window.BOOK_CHAPTERS = [
             "caption": "Hình 11.18 Tóm tắt các bệnh lý ác tính về huyết học nghi ngờ. ALL, bệnh bạch cầu cấp dòng lympho; AML, bệnh bạch cầu cấp dòng tủy; CLL, bệnh bạch cầu mạn tính dòng lympho; NHL, u lympho không Hodgkin.",
             "chapter": "11",
             "source": "Tài liệu dịch tiếng Việt — Ca Lâm sàng Nội khoa Kumar & Clark (Ấn bản 5)."
-          },
-          {
-            "type": "paragraph",
-            "text": "có thể liên quan đến tủy xương (đặc biệt là u lympho độ thấp) ■ U lympho độ cao và bệnh bạch Thiếu máu trong viêm khớp dạng thấp, bệnh thận mãn tính Bệnh tật và bệnh gan"
           },
           {
             "type": "subheading",
@@ -35247,14 +35087,6 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "N. Anh. J. Med. 365 (5), 734–741. Provan, D., Newland, A., 2002. Năm mươi năm bệnh xuất huyết giảm tiểu cầu vô căn (ITP): quản lý ITP kháng trị ở người lớn. Br. J. Haematol. 118 (4), 933–944."
-          },
-          {
-            "type": "paragraph",
-            "text": "Truyền máu Hướng dẫn của Ủy ban Tư vấn Chuyên nghiệp về Dịch vụ Truyền máu và Cấy ghép Mô của Vương quốc Anh (UK) transfusionguidelines.org."
-          },
-          {
-            "type": "paragraph",
-            "text": "Murphy, MF, Roberts, DJ, 2022. Truyền máu thực hành. Wiley–Blackwell, Oxford. Ung thư huyết học Devereaux, S., Cuthill, K., 2017. Bệnh bạch cầu lympho mạn tính. Y học 45, 292–296. Longo, DL, 2017. Imatinib đã thay đổi mọi thứ. N. Engl. J. Med. 376 (10), 982–983."
           }
         ]
       }
@@ -35581,11 +35413,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Theo dõi thường xuyên (mỗi giờ), ví dụ: huyết áp, mạch, biểu đồ lượng dịch vào/ra, nhiệt độ cơ thể..."
-          },
-          {
-            "type": "paragraph",
-            "text": "nhiệt độ, trọng lượng Tìm hiểu nguyên nhân và điều trị phù hợp, tùy thuộc vào bệnh lý da chính."
+            "text": "Theo dõi thường xuyên (mỗi giờ), ví dụ: huyết áp, mạch, biểu đồ lượng dịch vào/ra, nhiệt độ cơ thể nhiệt độ, trọng lượng Tìm hiểu nguyên nhân và điều trị phù hợp, tùy thuộc vào bệnh lý da chính."
           },
           {
             "type": "subheading",
@@ -36018,7 +35846,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u12_s5",
         "code": "12.5",
-        "title": "Phân Loại",
+        "title": "Điều Tra",
         "blocks": [
           {
             "type": "subheading",
@@ -36979,7 +36807,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Oozing or bleeding cảm giác bất thường Trích từ Kumar, P., Clark, M., eds., 2017. Agnosis, ấn bản thứ chín. Elsevier, Edinburgh; Hộp 31.8."
+            "text": "Oozing or bleeding cảm giác bất thường Trích từ Kumar, P., Clark, M., eds., 2017. Agnosis, ấn bản thứ chín."
           },
           {
             "type": "image",
@@ -36987,7 +36815,7 @@ window.BOOK_CHAPTERS = [
             "width": 457,
             "height": 352,
             "figureCode": "Hình 12.6",
-            "caption": "Hình 12.6 Tổn thương da của trường hợp 1. (Trích từ Peter, CN, 2024. Phẫu thuật thẩm mỹ, ấn bản thứ năm. Khối u ở bàn tay, Hình.) 16.18, Elsevier INC, Philadelphia, PA.)",
+            "caption": "Hình 12.6 Tổn thương da của trường hợp 1. (Trích từ Peter, CN, 2024. Phẫu thuật thẩm mỹ, ấn bản thứ năm. Khối u ở bàn tay, Hình.) 16.18, INC, Philadelphia, PA.)",
             "chapter": "12",
             "source": "Tài liệu dịch tiếng Việt — Ca Lâm sàng Nội khoa Kumar & Clark (Ấn bản 5)."
           },
@@ -37100,7 +36928,7 @@ window.BOOK_CHAPTERS = [
             "width": 455,
             "height": 307,
             "figureCode": "Hình 12.7",
-            "caption": "Hình 12.7 Tổn thương da của trường hợp 2. (Trích từ Zenith. 2050. Sách giáo khoa Mô-đun Hỗ trợ Y tế A, ấn bản thứ hai. Hệ thống da liễu, Hình 1.26, Elsevier INC, St. Louis, MO.)",
+            "caption": "Hình 12.7 Tổn thương da của trường hợp 2. (Trích từ Zenith. 2050. Sách giáo khoa Mô-đun Hỗ trợ Y tế A, ấn bản thứ hai. Hệ thống da liễu, Hình 1.26, INC, St. Louis, MO.)",
             "chapter": "12",
             "source": "Tài liệu dịch tiếng Việt — Ca Lâm sàng Nội khoa Kumar & Clark (Ấn bản 5)."
           },
@@ -37158,7 +36986,7 @@ window.BOOK_CHAPTERS = [
             "width": 457,
             "height": 305,
             "figureCode": "Hình 12.8",
-            "caption": "Hình 12.8 Tổn thương da của trường hợp 3. (Trích từ Peter, CN, 2024. Phẫu thuật thẩm mỹ, ấn bản thứ năm. Khối u ở bàn tay, Hình.) 16.14, Elsevier INC, Philadelphia, PA.)",
+            "caption": "Hình 12.8 Tổn thương da của trường hợp 3. (Trích từ Peter, CN, 2024. Phẫu thuật thẩm mỹ, ấn bản thứ năm. Khối u ở bàn tay, Hình.) 16.14, INC, Philadelphia, PA.)",
             "chapter": "12",
             "source": "Tài liệu dịch tiếng Việt — Ca Lâm sàng Nội khoa Kumar & Clark (Ấn bản 5)."
           },
@@ -37229,10 +37057,6 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "Tiến triển. Sau khi đánh giá ban đầu, bác sĩ đa khoa đã giới thiệu cô đến bác sĩ da liễu, nghi ngờ mắc ung thư biểu bì tế bào đáy (BCC). Bác sĩ da liễu nhận thấy hình ảnh điển hình của BCC dạng nốt với viền trong suốt và giãn mao mạch trên bề mặt. Sinh thiết đã xác nhận chẩn đoán. Cô được điều trị bằng phẫu thuật vi mô Mohs để đảm bảo loại bỏ hoàn toàn tế bào ung thư đồng thời bảo tồn tối đa mô khỏe mạnh. Ca phẫu thuật thành công, và hiện tại cô được kiểm tra da định kỳ 6 tháng một lần để theo dõi các tổn thương mới."
-          },
-          {
-            "type": "paragraph",
-            "text": "Mề đay và phù mạch Longhurst, HJ, 2017. Ức chế Kallikrein đối với bệnh phù mạch di truyền. N. Engl. J. Med. 376, 788–789."
           },
           {
             "type": "paragraph",
@@ -37878,11 +37702,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Xét nghiệm máu toàn phần (cả dày và mỏng) cho thấy bệnh nhân này bị sốt rét với tỷ lệ ký sinh trùng trong máu là 5%. Loại sốt rét này do Plasmodium falciparum gây ra. Đây là một bệnh nhiễm trùng nghiêm trọng và cần được điều trị cấp cứu ngay lập tức tại phòng chăm sóc đặc biệt (ICU)."
-          },
-          {
-            "type": "paragraph",
-            "text": "các bệnh lây truyền qua đường tình dục (STIs) Chẩn đoán phân biệt được trình bày trong Khung 13.2. NHỚ Nên nghi ngờ mắc bệnh sốt rét ở bất kỳ người nào bị sốt và gần đây đã đến/trở về từ các vùng có dịch sốt rét trên thế giới. Giảm tiểu cầu là một triệu chứng thường gặp đi kèm với nhiễm trùng sốt rét và có thể dẫn đến thiếu máu tán huyết, đặc biệt nếu người đó cũng bị thiếu men G6PD."
+            "text": "Xét nghiệm máu toàn phần (cả dày và mỏng) cho thấy bệnh nhân này bị sốt rét với tỷ lệ ký sinh trùng trong máu là 5%. Loại sốt rét này do Plasmodium falciparum gây ra. Đây là một bệnh nhiễm trùng nghiêm trọng và cần được điều trị cấp cứu ngay lập tức tại phòng chăm sóc đặc biệt (ICU) các bệnh lây truyền qua đường tình dục (STIs) Chẩn đoán phân biệt được trình bày trong Khung 13.2. NHỚ Nên nghi ngờ mắc bệnh sốt rét ở bất kỳ người nào bị sốt và gần đây đã đến/trở về từ các vùng có dịch sốt rét trên thế giới. Giảm tiểu cầu là một triệu chứng thường gặp đi kèm với nhiễm trùng sốt rét và có thể dẫn đến thiếu máu tán huyết, đặc biệt nếu người đó cũng bị thiếu men G6PD."
           },
           {
             "type": "subheading",
@@ -39103,7 +38923,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u14_s7",
         "code": "14.7",
-        "title": "Cuộc Điều Tra",
+        "title": "Bệnh Sử Ca Lâm Sàng",
         "blocks": [
           {
             "type": "subheading",
@@ -39358,7 +39178,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u15_s2",
         "code": "15.2",
-        "title": "Lão khoa và Chăm sóc Giảm nhẹ: Sự Đối Đãi",
+        "title": "Lão khoa và Chăm sóc Giảm nhẹ: Điều Trị",
         "blocks": [
           {
             "type": "subheading",
@@ -39866,11 +39686,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Chứng mê sảng có thể xuất hiện ở những người có sẵn các yếu tố dễ bị tổn thương – chẳng hạn như trẻ nhỏ hoặc người già, những người bị chấn thương sọ não hoặc suy giảm nhận thức từ trước – khi kết hợp với các yếu tố kích hoạt như thuốc mới, phẫu thuật hoặc thay đổi môi trường."
-          },
-          {
-            "type": "paragraph",
-            "text": "trong trạng thái nửa tỉnh nửa mê."
+            "text": "Chứng mê sảng có thể xuất hiện ở những người có sẵn các yếu tố dễ bị tổn thương – chẳng hạn như trẻ nhỏ hoặc người già, những người bị chấn thương sọ não hoặc suy giảm nhận thức từ trước – khi kết hợp với các yếu tố kích hoạt như thuốc mới, phẫu thuật hoặc thay đổi môi trường trong trạng thái nửa tỉnh nửa mê."
           },
           {
             "type": "subheading",
@@ -40001,11 +39817,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Phòng ngừa mê sảng bao gồm tránh dùng các loại thuốc đã biết gây ra mê sảng, tối ưu hóa môi trường của bệnh nhân và giải quyết các khiếm khuyết về giác quan. Chẩn đoán phân biệt Sa sút trí tuệ: Mê sảng có khởi phát cấp tính và diễn biến thất thường, trong khi sa sút trí tuệ có đặc điểm riêng biệt."
-          },
-          {
-            "type": "paragraph",
-            "text": "được đặc trưng bởi sự suy giảm chức năng nhận thức dần dần hơn. Rối loạn tâm thần: Mê sảng có thể hồi phục, trong khi các rối loạn tâm thần thường có..."
+            "text": "Phòng ngừa mê sảng bao gồm tránh dùng các loại thuốc đã biết gây ra mê sảng, tối ưu hóa môi trường của bệnh nhân và giải quyết các khiếm khuyết về giác quan. Chẩn đoán phân biệt Sa sút trí tuệ: Mê sảng có khởi phát cấp tính và diễn biến thất thường, trong khi sa sút trí tuệ có đặc điểm riêng biệt được đặc trưng bởi sự suy giảm chức năng nhận thức dần dần hơn. Rối loạn tâm thần: Mê sảng có thể hồi phục, trong khi các rối loạn tâm thần thường có..."
           },
           {
             "type": "paragraph",
@@ -40013,11 +39825,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Tình trạng tâm thần tương tự như mê sảng. Rối loạn chuyển hóa: Mất cân bằng điện giải và rối loạn chức năng các cơ quan có thể dẫn đến mê sảng."
-          },
-          {
-            "type": "paragraph",
-            "text": "như các triệu chứng. Nhiễm trùng: Nhiễm trùng toàn thân có thể gây mê sảng do phản ứng viêm và Tác động lên hệ thần kinh trung ương. Các bệnh lý thần kinh: Bất thường cấu trúc não và các biến cố thần kinh cấp tính có thể Dẫn đến mê sảng. Tác dụng phụ của thuốc: Một số loại thuốc có thể gây ra các triệu chứng giống như mê sảng như một tác dụng phụ."
+            "text": "Tình trạng tâm thần tương tự như mê sảng. Rối loạn chuyển hóa: Mất cân bằng điện giải và rối loạn chức năng các cơ quan có thể dẫn đến mê sảng như các triệu chứng. Nhiễm trùng: Nhiễm trùng toàn thân có thể gây mê sảng do phản ứng viêm và Tác động lên hệ thần kinh trung ương. Các bệnh lý thần kinh: Bất thường cấu trúc não và các biến cố thần kinh cấp tính có thể Dẫn đến mê sảng. Tác dụng phụ của thuốc: Một số loại thuốc có thể gây ra các triệu chứng giống như mê sảng như một tác dụng phụ."
           },
           {
             "type": "paragraph",
@@ -40420,7 +40228,7 @@ window.BOOK_CHAPTERS = [
             "width": 507,
             "height": 516,
             "figureCode": "Hình 15.2",
-            "caption": "Hình 15.2 X quang ngực cho thấy viêm phổi thùy. (Từ Feather, A., Randall, D., Waterhouse, M., 2021.) (Sách Y học lâm sàng của Kumar và Clark, ấn bản thứ mười. Bệnh hô hấp, Hình 28.28, Elsevier Ltd, Edinburgh.)",
+            "caption": "Hình 15.2 X quang ngực cho thấy viêm phổi thùy. (Từ Feather, A., Randall, D., Waterhouse, M., 2021.) (Sách Y học lâm sàng của Kumar và Clark, ấn bản thứ mười. Bệnh hô hấp, Hình 28.28, Ltd, Edinburgh.)",
             "chapter": "15",
             "source": "Tài liệu dịch tiếng Việt — Ca Lâm sàng Nội khoa Kumar & Clark (Ấn bản 5)."
           },
@@ -40521,11 +40329,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Thang đo trầm cảm ở người cao tuổi: công cụ sàng lọc để kiểm tra chứng trầm cảm (xem Bảng 15.1) các triệu chứng bao gồm: lú lẫn, té ngã/mất thăng bằng và tiểu không tự chủ."
-          },
-          {
-            "type": "paragraph",
-            "text": "nhưng bệnh nhân trở nên ốm không rõ nguyên nhân, chán ăn và nằm liệt giường."
+            "text": "Thang đo trầm cảm ở người cao tuổi: công cụ sàng lọc để kiểm tra chứng trầm cảm (xem Bảng 15.1) các triệu chứng bao gồm: lú lẫn, té ngã/mất thăng bằng và tiểu không tự chủ nhưng bệnh nhân trở nên ốm không rõ nguyên nhân, chán ăn và nằm liệt giường."
           },
           {
             "type": "bullet",
@@ -41497,7 +41301,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Elsevier, Edinburgh; Hộp 26.33. Hạ thân nhiệt"
+            "text": "Hạ thân nhiệt."
           }
         ]
       },

@@ -718,7 +718,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Các quá trình chính của dược động học là hấp thu, phân bố, chuyển hóa và bài tiết thuốc (xem Hình 3.2). Các quá trình này có thành phần chung... nent, tức là sự di chuyển của thuốc. Thuốc có thể di chuyển"
+            "text": "Các quá trình chính của dược động học là hấp thu, phân bố, chuyển hóa và bài tiết thuốc (xem Hình 3.2). Các quá trình này có thành phần chung... nent, tức là sự di chuyển của thuốc. Thuốc có thể di chuyển đến các vị trí đích hoặc ra khỏi cơ thể. Hấp thu là quá trình di chuyển của thuốc từ vị trí đưa thuốc vào cơ thể. Từ vị trí tiêm đến máu. Phân bố là cách thuốc được vận chuyển khắp cơ thể. Chuyển hóa là quá trình làm thay đổi hoạt tính của thuốc, còn được gọi là quá trình chuyển hóa sinh học. Bài tiết là quá trình loại bỏ thuốc ra khỏi cơ thể."
           },
           {
             "type": "image",
@@ -729,10 +729,6 @@ window.BOOK_CHAPTERS = [
             "caption": "HÌNH 3.2 Bốn bước của dược động học.",
             "chapter": "3",
             "source": "Tài liệu dịch tiếng Việt — Nguyên lý Dược lý học Lâm sàng (Jahangir Moini 2026)."
-          },
-          {
-            "type": "paragraph",
-            "text": "đến các vị trí đích hoặc ra khỏi cơ thể. Hấp thu là quá trình di chuyển của thuốc từ vị trí đưa thuốc vào cơ thể. Từ vị trí tiêm đến máu. Phân bố là cách thuốc được vận chuyển khắp cơ thể. Chuyển hóa là quá trình làm thay đổi hoạt tính của thuốc, còn được gọi là quá trình chuyển hóa sinh học. Bài tiết là quá trình loại bỏ thuốc ra khỏi cơ thể."
           },
           {
             "type": "subheading",
@@ -855,7 +851,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Tuy nhiên, các tác nhân có độ hòa tan trong lipid cao có thể dễ dàng vượt qua rào cản này. Ví dụ về các tác nhân này bao gồm: thuốc gây mê toàn thân, thuốc chống lo âu, thuốc an thần và thuốc chống co giật- các chất gây tổn thương. Các loại thuốc không thể dễ dàng vượt qua rào cản này bao gồm thuốc chống ung thư và thuốc kháng sinh. Kết quả là, khối u não"
+            "text": "Tuy nhiên, các tác nhân có độ hòa tan trong lipid cao có thể dễ dàng vượt qua rào cản này. Ví dụ về các tác nhân này bao gồm: thuốc gây mê toàn thân, thuốc chống lo âu, thuốc an thần và thuốc chống co giật- các chất gây tổn thương. Các loại thuốc không thể dễ dàng vượt qua rào cản này bao gồm thuốc chống ung thư và thuốc kháng sinh. Kết quả là, khối u não và các bệnh nhiễm trùng rất khó điều trị theo cách này. Khi một Nhiễm trùng như viêm màng não làm viêm hàng rào máu não, khiến nó trở nên... dễ thấm hơn. Cũng như các mối nối chặt chẽ, hàng rào máu não (BBB) có tính chất thúc đẩy... được bảo vệ bởi P-glycoprotein. Trong hệ thần kinh trung ương, chất này bơm Các chất này được đưa trở lại vào máu, hạn chế khả năng tiếp cận não bộ của chúng. Thuốc đi qua hàng rào máu não của trẻ sơ sinh nhanh hơn vì... Chưa phát triển hoàn toàn. Hàng rào nhau thai, hay hàng rào thai nhi-nhau thai, ngăn cách máu của mẹ và máu của thai nhi. Nó ngăn chặn sự truyền máu có hại..."
           },
           {
             "type": "image",
@@ -866,10 +862,6 @@ window.BOOK_CHAPTERS = [
             "caption": "HÌNH 3.6 Hàng rào máu não.",
             "chapter": "3",
             "source": "Tài liệu dịch tiếng Việt — Nguyên lý Dược lý học Lâm sàng (Jahangir Moini 2026)."
-          },
-          {
-            "type": "paragraph",
-            "text": "và các bệnh nhiễm trùng rất khó điều trị theo cách này. Khi một Nhiễm trùng như viêm màng não làm viêm hàng rào máu não, khiến nó trở nên... dễ thấm hơn. Cũng như các mối nối chặt chẽ, hàng rào máu não (BBB) có tính chất thúc đẩy... được bảo vệ bởi P-glycoprotein. Trong hệ thần kinh trung ương, chất này bơm Các chất này được đưa trở lại vào máu, hạn chế khả năng tiếp cận não bộ của chúng. Thuốc đi qua hàng rào máu não của trẻ sơ sinh nhanh hơn vì... Chưa phát triển hoàn toàn. Hàng rào nhau thai, hay hàng rào thai nhi-nhau thai, ngăn cách máu của mẹ và máu của thai nhi. Nó ngăn chặn sự truyền máu có hại..."
           },
           {
             "type": "paragraph",
@@ -1017,7 +1009,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Đáp ứng điều trị của thuốc được xác định bởi mối quan hệ thời gian-đáp ứng. mối quan hệ. Phản ứng điều trị của hầu hết các loại thuốc phụ thuộc vào về nồng độ của chúng trong huyết tương. Nồng độ- Sự tác dụng của thuốc trong mô đích là một yếu tố dự báo tốt hơn về... Tác dụng của thuốc, nhưng không thể đo lường trực tiếp. Lượng thuốc trong mẫu máu không giống với"
+            "text": "Đáp ứng điều trị của thuốc được xác định bởi mối quan hệ thời gian-đáp ứng. mối quan hệ. Phản ứng điều trị của hầu hết các loại thuốc phụ thuộc vào về nồng độ của chúng trong huyết tương. Nồng độ- Sự tác dụng của thuốc trong mô đích là một yếu tố dự báo tốt hơn về... Tác dụng của thuốc, nhưng không thể đo lường trực tiếp. Lượng thuốc trong mẫu máu không giống với trong mô đích. Theo dõi nồng độ thuốc trong huyết tương là rất quan trọng khi nó có biên độ an toàn thấp. Liệu pháp này-- Việc theo dõi thuốc trong huyết thanh cho phép dự đoán tác dụng của thuốc. và độc tính. Nhờ đó, liều lượng thuốc có thể được giữ trong phạm vi đã định trước. phạm vi điều trị được khai thác. Chúng có thể được điều chỉnh tăng lên. hoặc giảm xuống dựa trên việc theo dõi này và tình trạng của bệnh nhân. phản hồi. Sau khi dùng một liều thuốc uống duy nhất, đo... Việc đo nồng độ thuốc trong huyết tương có thể minh họa nhiều nguyên tắc dược động học quan trọng (xem Hình 3.8). Nó cho thấy nồng độ hiệu quả tối thiểu của thuốc mẫu, nồng độ điều trị... phạm vi hoạt động và nồng độ gây độc."
           },
           {
             "type": "image",
@@ -1028,10 +1020,6 @@ window.BOOK_CHAPTERS = [
             "caption": "HÌNH 3.8 Mối quan hệ liều lượng - đáp ứng của thuốc.",
             "chapter": "3",
             "source": "Tài liệu dịch tiếng Việt — Nguyên lý Dược lý học Lâm sàng (Jahangir Moini 2026)."
-          },
-          {
-            "type": "paragraph",
-            "text": "trong mô đích. Theo dõi nồng độ thuốc trong huyết tương là rất quan trọng khi nó có biên độ an toàn thấp. Liệu pháp này-- Việc theo dõi thuốc trong huyết thanh cho phép dự đoán tác dụng của thuốc. và độc tính. Nhờ đó, liều lượng thuốc có thể được giữ trong phạm vi đã định trước. phạm vi điều trị được khai thác. Chúng có thể được điều chỉnh tăng lên. hoặc giảm xuống dựa trên việc theo dõi này và tình trạng của bệnh nhân. phản hồi. Sau khi dùng một liều thuốc uống duy nhất, đo... Việc đo nồng độ thuốc trong huyết tương có thể minh họa nhiều nguyên tắc dược động học quan trọng (xem Hình 3.8). Nó cho thấy nồng độ hiệu quả tối thiểu của thuốc mẫu, nồng độ điều trị... phạm vi hoạt động và nồng độ gây độc."
           },
           {
             "type": "subheading",
@@ -1190,14 +1178,6 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "CÂU HỎI TƯ DUY PHÊ PHÁN 1. Quá trình bài tiết thuốc diễn ra chủ yếu ở đâu và yếu tố nào ảnh hưởng đến điều đó? Tors ảnh hưởng đến khoảng hở? 2. Ba quá trình bài tiết thuốc qua nước tiểu là gì? 3. Độ thanh thải ở người giảm đi bao nhiêu theo độ tuổi? của 80?"
-          },
-          {
-            "type": "paragraph",
-            "text": "Niazi, SK (2014). Sổ tay kiểm nghiệm tương đương sinh học (Thuốc) và Khoa học Dược phẩm Tập 213), Ấn bản thứ 2. Nhà xuất bản CRC. Peters, SA (2012). Mô hình hóa và mô phỏng dược động học dựa trên sinh lý (PBPK): Nguyên tắc, phương pháp và ứng dụng trong ngành dược phẩm. Wiley. Rosenbaum, SE (2016). Dược động học và dược lực học cơ bản: Sách giáo khoa tích hợp và mô phỏng máy tính, ấn bản thứ 2. Wiley. Rowland, M., và Tozer, TN (2010). Dược động học và dược lực học lâm sàng: Khái niệm và ứng dụng, ấn bản thứ 4. Nhà xuất bản Lippincott, Williams & Wilkins. Rudek, MA, Chau, CH, Figg, WD, và McLeod, HL (2016). Cẩm nang Dược động học và Dược lực học chống ung thư: Khám phá và phát triển thuốc điều trị ung thư, ấn bản thứ 2. Nhà xuất bản Humana Press."
-          },
-          {
-            "type": "paragraph",
-            "text": "Springer."
           }
         ]
       }
@@ -1533,11 +1513,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Pentazocine và nalbuphine hiệu quả hơn nhiều ở phụ nữ so với nam giới, có nghĩa là có thể giảm đau với liều lượng thấp hơn nhiều. Quinidine có tác dụng khác nhau lên tim ở phụ nữ so với nam giới. cân nặng Người trưởng thành trung bình được cho là nặng 150 pound, nhưng Có sự khác biệt đáng kể về cân nặng giữa các cá nhân. thuộc mọi chủng tộc, chiều cao, v.v. Do đó, bệnh nhân nặng cân hơn cần Liều lượng lớn hơn đối với bệnh nhân yếu ớt. Liều lượng của nhiều loại thuốc. được tính toán dựa trên trọng lượng. Điều này thường được tính toán như sau: với số gam hoặc miligam cụ thể cần dùng."
-          },
-          {
-            "type": "paragraph",
-            "text": "được tính theo pound hoặc kilogram trọng lượng cơ thể. Càng lớn thì càng tốt. Khối lượng cơ thể của bệnh nhân càng lớn, thuốc càng dễ bị pha loãng. trên toàn hệ thống. Các bác sĩ kê đơn thường điều chỉnh liều lượng dựa trên tình trạng sức khỏe của cơ thể. Diện tích khuôn mặt để tính đến sự khác biệt về cân nặng. Diện tích bề mặt cơ thể Diện tích này tính đến trọng lượng của bệnh nhân và lượng chất. mô mỡ mà họ có. Tỷ lệ mỡ cơ thể rất lớn. ảnh hưởng đến sự hấp thu thuốc, làm thay đổi nồng độ thuốc. Thuốc tác động lên các vị trí tác dụng của nó. Do đó, cần điều chỉnh liều lượng."
+            "text": "Pentazocine và nalbuphine hiệu quả hơn nhiều ở phụ nữ so với nam giới, có nghĩa là có thể giảm đau với liều lượng thấp hơn nhiều. Quinidine có tác dụng khác nhau lên tim ở phụ nữ so với nam giới. cân nặng Người trưởng thành trung bình được cho là nặng 150 pound, nhưng Có sự khác biệt đáng kể về cân nặng giữa các cá nhân. thuộc mọi chủng tộc, chiều cao, v.v. Do đó, bệnh nhân nặng cân hơn cần Liều lượng lớn hơn đối với bệnh nhân yếu ớt. Liều lượng của nhiều loại thuốc. được tính toán dựa trên trọng lượng. Điều này thường được tính toán như sau: với số gam hoặc miligam cụ thể cần dùng được tính theo pound hoặc kilogram trọng lượng cơ thể. Càng lớn thì càng tốt. Khối lượng cơ thể của bệnh nhân càng lớn, thuốc càng dễ bị pha loãng. trên toàn hệ thống. Các bác sĩ kê đơn thường điều chỉnh liều lượng dựa trên tình trạng sức khỏe của cơ thể. Diện tích khuôn mặt để tính đến sự khác biệt về cân nặng. Diện tích bề mặt cơ thể Diện tích này tính đến trọng lượng của bệnh nhân và lượng chất. mô mỡ mà họ có. Tỷ lệ mỡ cơ thể rất lớn. ảnh hưởng đến sự hấp thu thuốc, làm thay đổi nồng độ thuốc. Thuốc tác động lên các vị trí tác dụng của nó. Do đó, cần điều chỉnh liều lượng."
           },
           {
             "type": "paragraph",
@@ -1596,11 +1572,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Hiện tượng dung nạp thuốc khiến thuốc không còn khả năng gây ra phản ứng tương tự như ban đầu. Cần liều lượng lớn hơn để đạt được hiệu quả điều trị. Có thể tránh hiện tượng dung nạp bằng cách dùng liều nhỏ hơn hoặc sử dụng thuốc kết hợp với các loại thuốc khác. Kháng thuốc trong cùng một nhóm được gọi là dung nạp chéo. Hiện tượng dung nạp dược động học liên quan đến việc sử dụng thuốc lâu dài. Đó là sự giảm đáp ứng với thuốc do tác động của các cơ chế tế bào. Các bệnh lý liên quan đến thuốc. Thường thì, nguyên nhân là do sự giảm số lượng thụ thể. Ví dụ như heroin và morphine. Bệnh nhân cần nồng độ thuốc cao hơn để tạo ra tác dụng."
-          },
-          {
-            "type": "paragraph",
-            "text": "trước đây được sản xuất ở mức độ thấp hơn. Hiệu quả tối thiểu- Nồng độ thụ thể cao bất thường. Các quá trình thích nghi gây ra loại dung nạp này để đáp ứng với sự chiếm giữ thụ thể mãn tính. Hiện tượng dung nạp chuyển hóa là kết quả của quá trình chuyển hóa thuốc tăng tốc. Nó được gây ra bởi một số loại thuốc (ví dụ: barbiturat) có thể kích thích tổng hợp các enzyme chuyển hóa thuốc ở gan. Điều này làm tăng tốc độ chuyển hóa thuốc. Liều lượng phải được tăng lên để duy trì nồng độ thuốc điều trị. Không giống như dung nạp dược động học, dung nạp chuyển hóa không ảnh hưởng đến nồng độ hiệu quả tối thiểu."
+            "text": "Hiện tượng dung nạp thuốc khiến thuốc không còn khả năng gây ra phản ứng tương tự như ban đầu. Cần liều lượng lớn hơn để đạt được hiệu quả điều trị. Có thể tránh hiện tượng dung nạp bằng cách dùng liều nhỏ hơn hoặc sử dụng thuốc kết hợp với các loại thuốc khác. Kháng thuốc trong cùng một nhóm được gọi là dung nạp chéo. Hiện tượng dung nạp dược động học liên quan đến việc sử dụng thuốc lâu dài. Đó là sự giảm đáp ứng với thuốc do tác động của các cơ chế tế bào. Các bệnh lý liên quan đến thuốc. Thường thì, nguyên nhân là do sự giảm số lượng thụ thể. Ví dụ như heroin và morphine. Bệnh nhân cần nồng độ thuốc cao hơn để tạo ra tác dụng trước đây được sản xuất ở mức độ thấp hơn. Hiệu quả tối thiểu- Nồng độ thụ thể cao bất thường. Các quá trình thích nghi gây ra loại dung nạp này để đáp ứng với sự chiếm giữ thụ thể mãn tính. Hiện tượng dung nạp chuyển hóa là kết quả của quá trình chuyển hóa thuốc tăng tốc. Nó được gây ra bởi một số loại thuốc (ví dụ: barbiturat) có thể kích thích tổng hợp các enzyme chuyển hóa thuốc ở gan. Điều này làm tăng tốc độ chuyển hóa thuốc. Liều lượng phải được tăng lên để duy trì nồng độ thuốc điều trị. Không giống như dung nạp dược động học, dung nạp chuyển hóa không ảnh hưởng đến nồng độ hiệu quả tối thiểu."
           },
           {
             "type": "paragraph",
@@ -2359,11 +2331,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Hoa cúc La Mã được... Thuốc này không được chỉ định ở những bệnh nhân có tiền sử hoặc đang mắc ung thư vú, tử cung hoặc buồng trứng. Phụ nữ bị lạc nội mạc tử cung hoặc u xơ tử cung cũng nên tránh sử dụng. quế Quế là một loại gia vị thu được từ một số loại cây nhất định. Có thể chiết xuất từ vỏ cây quế, rễ cây, lá cây. hoa và quả (xem Hình 7.2). Có nhiều loại Quế. Quế Ceylon, được trồng chủ yếu ở Sri Lanka, là Được biết đến như là quế \"thật\". Quế Cassia (Cinnamomum) Quế (Aromaticum) được trồng ở Đông Nam Á. Quế có đặc điểm... Có lịch sử lâu đời được sử dụng trong y học cổ truyền ở nhiều nơi."
-          },
-          {
-            "type": "paragraph",
-            "text": "các khu vực trên thế giới, bao gồm Trung Quốc, Ấn Độ và Iran. Nó được sử dụng Trong nấu nướng và làm bánh hoặc được thêm vào nhiều loại thực phẩm. Quế giúp giảm cholesterol trong máu, tăng sản xuất insulin và giảm lượng đường trong máu. Đặc điểm riêng biệt của quế là... Những đặc tính của quế xuất phát từ tinh dầu và thành phần chính của nó, cinnamaldehyde. Quế được trồng trọt... Quế được sử dụng rộng rãi ở Việt Nam, Trung Quốc, Sri Lanka, Indonesia và các nước khác ở Đông Nam Á."
+            "text": "Hoa cúc La Mã được... Thuốc này không được chỉ định ở những bệnh nhân có tiền sử hoặc đang mắc ung thư vú, tử cung hoặc buồng trứng. Phụ nữ bị lạc nội mạc tử cung hoặc u xơ tử cung cũng nên tránh sử dụng. quế Quế là một loại gia vị thu được từ một số loại cây nhất định. Có thể chiết xuất từ vỏ cây quế, rễ cây, lá cây. hoa và quả (xem Hình 7.2). Có nhiều loại Quế. Quế Ceylon, được trồng chủ yếu ở Sri Lanka, là Được biết đến như là quế \"thật\". Quế Cassia (Cinnamomum) Quế (Aromaticum) được trồng ở Đông Nam Á. Quế có đặc điểm... Có lịch sử lâu đời được sử dụng trong y học cổ truyền ở nhiều nơi các khu vực trên thế giới, bao gồm Trung Quốc, Ấn Độ và Iran. Nó được sử dụng Trong nấu nướng và làm bánh hoặc được thêm vào nhiều loại thực phẩm. Quế giúp giảm cholesterol trong máu, tăng sản xuất insulin và giảm lượng đường trong máu. Đặc điểm riêng biệt của quế là... Những đặc tính của quế xuất phát từ tinh dầu và thành phần chính của nó, cinnamaldehyde. Quế được trồng trọt... Quế được sử dụng rộng rãi ở Việt Nam, Trung Quốc, Sri Lanka, Indonesia và các nước khác ở Đông Nam Á."
           },
           {
             "type": "paragraph",
@@ -2917,11 +2885,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Hầu hết các cơ sở chăm sóc sức khỏe đều lưu trữ thuốc trong tủ khóa tự động. các tủ ghép nối và tủ điều khiển bằng máy tính yêu cầu một mã cụ thể để truy cập. Tự động hóa giúp duy trì kho hàng chính xác. kho dự trữ thuốc. Tại các cơ sở lớn hơn, quản lý rủi ro... các khoa y tế nỗ lực giảm thiểu sai sót trong việc dùng thuốc và Đánh giá các rủi ro liên quan. Các chuyên gia quản lý rủi ro theo dõi thu thập thông tin, điều tra sự cố, xác định vấn đề và Đưa ra các khuyến nghị để cải thiện độ chính xác trong chăm sóc bệnh nhân. Đối chiếu thuốc, một chiến lược an toàn bao gồm... Việc đối chiếu danh sách thuốc của bệnh nhân với danh sách thuốc do các nhà cung cấp dịch vụ chăm sóc sức khỏe điều trị cho họ quản lý có thể làm giảm nguy cơ tương tác thuốc. Sự hợp tác giữa các nhân viên y tế là rất quan trọng."
-          },
-          {
-            "type": "paragraph",
-            "text": "các thành viên và chuyên gia quản lý rủi ro hỗ trợ trong việc điều chỉnh- tuân thủ các chính sách và quy trình. Sai sót có thể được giảm thiểu bằng cách bảo quản thuốc đúng cách, cập nhật tài liệu tham khảo và tránh những điều sau:"
+            "text": "Hầu hết các cơ sở chăm sóc sức khỏe đều lưu trữ thuốc trong tủ khóa tự động. các tủ ghép nối và tủ điều khiển bằng máy tính yêu cầu một mã cụ thể để truy cập. Tự động hóa giúp duy trì kho hàng chính xác. kho dự trữ thuốc. Tại các cơ sở lớn hơn, quản lý rủi ro... các khoa y tế nỗ lực giảm thiểu sai sót trong việc dùng thuốc và Đánh giá các rủi ro liên quan. Các chuyên gia quản lý rủi ro theo dõi thu thập thông tin, điều tra sự cố, xác định vấn đề và Đưa ra các khuyến nghị để cải thiện độ chính xác trong chăm sóc bệnh nhân. Đối chiếu thuốc, một chiến lược an toàn bao gồm... Việc đối chiếu danh sách thuốc của bệnh nhân với danh sách thuốc do các nhà cung cấp dịch vụ chăm sóc sức khỏe điều trị cho họ quản lý có thể làm giảm nguy cơ tương tác thuốc. Sự hợp tác giữa các nhân viên y tế là rất quan trọng các thành viên và chuyên gia quản lý rủi ro hỗ trợ trong việc điều chỉnh- tuân thủ các chính sách và quy trình. Sai sót có thể được giảm thiểu bằng cách bảo quản thuốc đúng cách, cập nhật tài liệu tham khảo và tránh những điều sau:"
           },
           {
             "type": "paragraph",
@@ -3436,14 +3400,6 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Lindop, F., và Skelly, R. (2022). Bệnh Parkinson: Một Cẩm nang quản lý đa ngành. Nhà xuất bản Elsevier. Maassen van den Brink, A. và MacGregor, EA (2019). Giới tính và chứng đau nửa đầu (Loạt phim đau đầu). Springer/Châu Âu Hiệp hội Đau đầu. Obeso, JA, Horowski, R., và Marsden, CD (2013). Liên tục Kích thích dopaminergic trong bệnh Parkinson. Tạp chí Truyền dẫn thần kinh – Phụ lục 27. Okun, MS (2015). 10 liệu pháp đột phá cho bệnh Parkinson Bệnh tật. Sách dành cho bệnh nhân."
-          },
-          {
-            "type": "paragraph",
-            "text": "Patsalos, PN, và St. Louis, EK (2018). Cẩm nang kê đơn thuốc chống động kinh dành cho người điều trị động kinh, ấn bản thứ 3. Nhà xuất bản Đại học Cambridge. Tiberi, M. (2015). Công nghệ thụ thể Dopamine (Neuromethods, 96). Nhà xuất bản Humana. Vine, JM (2017). Cẩm nang về bệnh Parkinson: Hướng dẫn thiết yếu về bệnh Parkinson dành cho bệnh nhân và gia đình họ. Paul Sách khô. Weiner, WJ, Shulman, LM, và Lang, AE (2013). Bệnh Parkinson: Hướng dẫn đầy đủ cho bệnh nhân và gia đình (Nhà xuất bản Press) Sách Sức khỏe, ấn bản lần thứ 3."
-          },
-          {
-            "type": "paragraph",
             "text": "Nhà xuất bản Đại học Johns Hopkins."
           }
         ]
@@ -3875,11 +3831,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Thuốc đối kháng thụ thể tinic ban đầu được sử dụng cho chứng tăng huyết áp nặng. Các loại thuốc hạ huyết áp an toàn hơn đã thay thế thuốc này trong thực tiễn lâm sàng. Mecamylamine gần đây đã được phê duyệt để điều trị chứng nicotine-... Thuốc này giúp giảm sự phụ thuộc vào nicotine vì nó làm giảm tác dụng gây hưng phấn về mặt tâm lý của nicotine đối với não bộ. Nó cũng được sử dụng để điều trị hội chứng Tourette. hội chứng khi tình trạng đó không đáp ứng với các phương pháp điều trị khác."
-          },
-          {
-            "type": "paragraph",
-            "text": "các loại thuốc. Các tác dụng phụ thường gặp bao gồm mệt mỏi, suy nhược, đau đầu, nhìn mờ, giãn đồng tử, buồn ngủ. tion, giảm ham muốn tình dục, liệt dương và bí tiểu. Các tác dụng phụ nghiêm trọng của mecamylamine bao gồm ortho- Hạ huyết áp tĩnh, khởi phát đau thắt ngực, liệt ruột không động và các cử động múa giật. Chống chỉ định ở những bệnh nhân đã biết mắc bệnh này. quá mẫn, suy tim mạch vành, bệnh tăng nhãn áp, hẹp môn vị và tăng urê huyết. Thuốc phong bế thần kinh cơ Thuốc phong bế thần kinh cơ rất cần thiết cho nhiều bệnh nhân nhập viện. bệnh nhân, nhưng việc sử dụng chúng gây tranh cãi."
+            "text": "Thuốc đối kháng thụ thể tinic ban đầu được sử dụng cho chứng tăng huyết áp nặng. Các loại thuốc hạ huyết áp an toàn hơn đã thay thế thuốc này trong thực tiễn lâm sàng. Mecamylamine gần đây đã được phê duyệt để điều trị chứng nicotine-... Thuốc này giúp giảm sự phụ thuộc vào nicotine vì nó làm giảm tác dụng gây hưng phấn về mặt tâm lý của nicotine đối với não bộ. Nó cũng được sử dụng để điều trị hội chứng Tourette. hội chứng khi tình trạng đó không đáp ứng với các phương pháp điều trị khác các loại thuốc. Các tác dụng phụ thường gặp bao gồm mệt mỏi, suy nhược, đau đầu, nhìn mờ, giãn đồng tử, buồn ngủ. tion, giảm ham muốn tình dục, liệt dương và bí tiểu. Các tác dụng phụ nghiêm trọng của mecamylamine bao gồm ortho- Hạ huyết áp tĩnh, khởi phát đau thắt ngực, liệt ruột không động và các cử động múa giật. Chống chỉ định ở những bệnh nhân đã biết mắc bệnh này. quá mẫn, suy tim mạch vành, bệnh tăng nhãn áp, hẹp môn vị và tăng urê huyết. Thuốc phong bế thần kinh cơ Thuốc phong bế thần kinh cơ rất cần thiết cho nhiều bệnh nhân nhập viện. bệnh nhân, nhưng việc sử dụng chúng gây tranh cãi."
           },
           {
             "type": "paragraph",
@@ -3938,19 +3890,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Collins, WJ (2013). Tác động của một số chất kích thích hệ thần kinh phó giao cảm lên cảm xúc của người bình thường và người mắc bệnh tâm thần. Literary Licensing, LLC. Cozart, D. (2017). Điều trị bệnh Alzheimer: Acetylcholinesterase Chất ức chế. Cozart. Dauncey, EA, và Larsson, S. (2018). Thực vật gây chết người: Lịch sử tự nhiên của những loài thực vật độc hại nhất thế giới. Nhà xuất bản Đại học Princeton. Delius, W., Gerlach, E., Grobecker, H., và Kubler, W. (2011). Catecholamine và Tim: Những tiến bộ gần đây trong nghiên cứu thực nghiệm và lâm sàng. Nhà xuất bản Springer-Verlag. Dos Santos, GAA (2021)."
-          },
-          {
-            "type": "paragraph",
             "text": "Điều trị dược lý bệnh Alzheimer: Các khía cạnh khoa học và lâm sàng. Springer. Eiden, LE (2013). Nghiên cứu về Catecholamine trong thế kỷ 21: Tóm tắt và Tóm tắt đồ họa, Hội nghị chuyên đề quốc tế về Catecholamine lần thứ 10, 2012. Nhà xuất bản Academic Press. Elisa, S., Nagelhout, JJ, và Heiner, JS (2020). Thực hành gây mê hiện nay: Đánh giá và xem xét chứng nhận. Elsevier. Fung, A. (2010). Khám lâm sàng nhãn khoa – Sổ tay hướng dẫn dành cho bác sĩ nội trú Bệnh viện Mắt Sydney."
           },
           {
             "type": "paragraph",
             "text": "Fung."
-          },
-          {
-            "type": "paragraph",
-            "text": "Mdpi AG."
           }
         ]
       }
@@ -4317,11 +4261,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Điều trị bằng thuốc là rất cần thiết để điều trị các triệu chứng cấp tính. Gây thuyên giảm và ngăn ngừa tái phát. Tâm thần phân liệt Cần điều trị suốt đời, ngay cả khi các triệu chứng đã giảm nhẹ. Điều trị bằng thuốc và liệu pháp tâm lý xã hội. có thể giúp kiểm soát tình trạng bệnh. Trong một số trường hợp, tác dụng tạm thời hoặc Việc nhập viện lâu dài có thể là cần thiết. Thuốc men bao gồm..."
-          },
-          {
-            "type": "paragraph",
-            "text": "nền tảng của điều trị tâm thần phân liệt, với ba loại. được sử dụng: thuốc thế hệ thứ nhất, thuốc thế hệ thứ hai và các loại thuốc mới hơn. Thuốc thế hệ đầu tiên Thuốc chống loạn thần thế hệ đầu tiên được phân loại thành hai loại. Các loại: phenothiazine và nonphenothiazine."
+            "text": "Điều trị bằng thuốc là rất cần thiết để điều trị các triệu chứng cấp tính. Gây thuyên giảm và ngăn ngừa tái phát. Tâm thần phân liệt Cần điều trị suốt đời, ngay cả khi các triệu chứng đã giảm nhẹ. Điều trị bằng thuốc và liệu pháp tâm lý xã hội. có thể giúp kiểm soát tình trạng bệnh. Trong một số trường hợp, tác dụng tạm thời hoặc Việc nhập viện lâu dài có thể là cần thiết. Thuốc men bao gồm nền tảng của điều trị tâm thần phân liệt, với ba loại. được sử dụng: thuốc thế hệ thứ nhất, thuốc thế hệ thứ hai và các loại thuốc mới hơn. Thuốc thế hệ đầu tiên Thuốc chống loạn thần thế hệ đầu tiên được phân loại thành hai loại. Các loại: phenothiazine và nonphenothiazine."
           },
           {
             "type": "paragraph",
@@ -4472,7 +4412,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Gây tê ngoài màng cứng Thuốc được tiêm vào khoang ngoài màng cứng bao quanh tủy sống, làm tê liệt cảm giác ở nhiều rễ thần kinh chi phối một số vùng BẢNG 12.3 Tên chung và tên thương mại của thuốc gây tê tại chỗ Tên chung Tên thương mại Articaine Septocaine Benzocaine Dendracin Marcaine Bupivacaine Nesacaine Chloroprocaine Cocaine Goprelto Dibucaine Nupercainal Etidocaine Duranest Lidocaine Xylocaine Carbocaine Mepivacaine Prilocaine Thành phố Procaine Novocaine Proparacaine Alcaine Ropivacaine Naropin Tetracaine Niphanoid"
+            "text": "Gây tê ngoài màng cứng Thuốc được tiêm vào khoang ngoài màng cứng bao quanh tủy sống, làm tê liệt cảm giác ở nhiều rễ thần kinh chi phối một số vùng BẢNG 12.3 Tên chung và tên thương mại của thuốc gây tê tại chỗ Tên chung Tên thương mại Articaine Septocaine Benzocaine Dendracin Marcaine Bupivacaine Nesacaine Chloroprocaine Cocaine Goprelto Dibucaine Nupercainal Etidocaine Duranest Lidocaine Xylocaine Carbocaine Mepivacaine Prilocaine Thành phố Procaine Novocaine Proparacaine Alcaine Ropivacaine Naropin Tetracaine Niphanoid nhất định của ngực, tứ chi, bụng hoặc xương chậu; phương pháp này thường được sử dụng trong các thủ thuật tiết niệu và sản khoa. Cơ chế hành động Thuốc gây tê tại chỗ ức chế natri phụ thuộc điện thế các kênh, làm giảm sự xâm nhập của các ion natri và tiền- sự khử cực màng thông khí trong khi ngăn chặn sự dẫn truyền điện thế hoạt động. Vì các phân tử thuốc phải vượt qua màng lipid để đến được tế bào chất, hơn nữa Các dạng tan trong lipid đạt được hiệu quả nội bào. Nồng độ tăng nhanh hơn so với dạng ion hóa."
           },
           {
             "type": "image",
@@ -4483,10 +4423,6 @@ window.BOOK_CHAPTERS = [
             "caption": "HÌNH 12.1 Tiêm thuốc gây tê thần kinh.",
             "chapter": "12",
             "source": "Tài liệu dịch tiếng Việt — Nguyên lý Dược lý học Lâm sàng (Jahangir Moini 2026)."
-          },
-          {
-            "type": "paragraph",
-            "text": "nhất định của ngực, tứ chi, bụng hoặc xương chậu; phương pháp này thường được sử dụng trong các thủ thuật tiết niệu và sản khoa. Cơ chế hành động Thuốc gây tê tại chỗ ức chế natri phụ thuộc điện thế các kênh, làm giảm sự xâm nhập của các ion natri và tiền- sự khử cực màng thông khí trong khi ngăn chặn sự dẫn truyền điện thế hoạt động. Vì các phân tử thuốc phải vượt qua màng lipid để đến được tế bào chất, hơn nữa Các dạng tan trong lipid đạt được hiệu quả nội bào. Nồng độ tăng nhanh hơn so với dạng ion hóa."
           },
           {
             "type": "paragraph",
@@ -4643,14 +4579,6 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "1. Thuốc remifentanil được chỉ định sử dụng trong những trường hợp nào? Midazolam? 2. Những loại thuốc nào có thể gây giãn cơ để đặt ống nội khí quản? 3. Thuốc methohexital có những tác dụng phụ nào? Propofol?"
-          },
-          {
-            "type": "paragraph",
-            "text": "Huntoon, M., Benzon, H., Nauroze, S., và Deer, TR (2011). Tiêm tủy sống và phong bế thần kinh ngoại biên, Tập 4. Elsevier. Malamed, SF (2019). Cẩm nang gây tê tại chỗ, ấn bản thứ 7. Elsevier. Parmley, RT, và Adriani, J. (2013). Gây tê vùng yên ngựa: Loạt bài giảng Mỹ, Số 258. Cấp phép văn học, Công ty TNHH Sairyo, K. (2021). Phẫu thuật cột sống thắt lưng nội soi toàn phần qua lỗ liên đốt sống dưới gây tê tại chỗ – Tình trạng hiện tại. Springer. Silvestri, E., Martino, F., và Puntillo, F. (2018). Gây tê thần kinh ngoại biên dưới hướng dẫn siêu âm."
-          },
-          {
-            "type": "paragraph",
-            "text": "Springer."
           }
         ]
       }
@@ -5972,14 +5900,6 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "Bí mật, ấn bản lần thứ 2. Nhà xuất bản Elsevier."
-          },
-          {
-            "type": "paragraph",
-            "text": "Libby, P., Bonow, RO, Mann, DL, Tomaselli, GF, Bhatt, DL, và Solomon, SD (2020). Bệnh tim của Braunwald—Sách giáo khoa về Y học tim mạch, ấn bản thứ 12. Elsevier. Lilly, LS (2020). Sinh lý bệnh của bệnh tim—Giới thiệu về Y học tim mạch, ấn bản thứ 7. Lippincott, Williams và Wilkins. Nadar, S., và Lip, GH (2023). Tăng huyết áp, ấn bản thứ 3. Nhà xuất bản Đại học Oxford. Rodriguez, K. (2023). Tăng huyết áp phổi: Tìm đường đến sức khỏe với hướng dẫn toàn diện về hiểu biết, điều trị và vượt qua tăng huyết áp phổi để cải thiện sức khỏe hô hấp và chất lượng cuộc sống. Rodriguez. Salvetti, M. (2016). Tăng huyết áp kháng trị—Các nghiên cứu trường hợp thực tiễn trong quản lý tăng huyết áp."
-          },
-          {
-            "type": "paragraph",
-            "text": "Springer."
           }
         ]
       }
@@ -6190,11 +6110,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Acebutolol Acebutolol là thuốc chẹn beta-adrenergic chọn lọc tim được sử dụng để điều trị tăng huyết áp và rối loạn nhịp tim. Thuốc này ngăn chặn các thụ thể beta-adrenergic đặc hiệu... các thụ thể beta đặc hiệu trong mạch máu và cơ tim- Acebutolol hoạt động như một chất ức chế hoạt động của adrenaline. Các tác dụng phụ thường gặp của acebutolol bao gồm đau đầu, buồn nôn, tiêu chảy, chóng mặt, nhịp tim chậm, khó thở, mệt mỏi, đau cơ và..."
-          },
-          {
-            "type": "paragraph",
-            "text": "ác mộng. Thuốc này chống chỉ định ở những bệnh nhân bị nhịp tim chậm nghiêm trọng kéo dài, sốc tim hoặc suy tim."
+            "text": "Acebutolol Acebutolol là thuốc chẹn beta-adrenergic chọn lọc tim được sử dụng để điều trị tăng huyết áp và rối loạn nhịp tim. Thuốc này ngăn chặn các thụ thể beta-adrenergic đặc hiệu... các thụ thể beta đặc hiệu trong mạch máu và cơ tim- Acebutolol hoạt động như một chất ức chế hoạt động của adrenaline. Các tác dụng phụ thường gặp của acebutolol bao gồm đau đầu, buồn nôn, tiêu chảy, chóng mặt, nhịp tim chậm, khó thở, mệt mỏi, đau cơ và ác mộng. Thuốc này chống chỉ định ở những bệnh nhân bị nhịp tim chậm nghiêm trọng kéo dài, sốc tim hoặc suy tim."
           },
           {
             "type": "paragraph",
@@ -6328,19 +6244,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Kowey, PR, và Naccarelli, GV (2010). Những tiến bộ trong điều trị bằng thuốc chống loạn nhịp tim – Một vấn đề của Tạp chí Điện sinh lý tim mạch (Tập 2–3) (Tạp chí Nội khoa). Saunders. Kowey, P., Piccini, JP, Naccarelli, G. và Reiffel, JA (2017). Rối loạn nhịp tim, đặt máy tạo nhịp và đột tử. Nhà xuất bản Springer. Martinez‑Rubio, A., Tamargo, J. và Dan, GA (2020). Chống loạn nhịp tim Thuốc (Điều trị tim mạch hiện nay). Nhà xuất bản Springer. Murray, D. (2023). Một cách tiếp cận lâm sàng đối với thuốc chống loạn nhịp tim. Nhà xuất bản Y khoa Hoa Kỳ. NEDU. (2021). Giải thích điện tâm đồ (EKG/ECG) dễ dàng – Hướng dẫn học tập minh họa giúp sinh viên dễ dàng học cách đọc và giải thích các dải điện tâm đồ."
-          },
-          {
-            "type": "paragraph",
             "text": "NEDU LLC."
-          },
-          {
-            "type": "paragraph",
-            "text": "Stone, B. (2023). Thuốc điều trị hồi sức cấp cứu – Dược lý của các thuốc chống loạn nhịp tim thường dùng trong hồi sức cấp cứu – Sách hướng dẫn và tài liệu tham khảo dành cho điều dưỡng, bác sĩ và nhiều đối tượng khác. Stone. Walraven, G. (2016). Rối loạn nhịp tim cơ bản với điện tâm đồ 12 đạo trình, ấn bản thứ 8. Nhà xuất bản Pearson. Wang, P., và Al-Ahmad, A. (2011). Những tiến bộ trong điều trị thuốc chống loạn nhịp tim – Một vấn đề về điện sinh lý tim (Sách Y học Nội khoa – Tập 3)."
-          },
-          {
-            "type": "paragraph",
-            "text": "Saunders."
           }
         ]
       }
@@ -6412,7 +6316,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Các yếu tố nguy cơ bao gồm béo phì, thiếu vận động, di truyền, tuổi tác, giới tính, chủng tộc và dân tộc, căng thẳng và ngưng thở khi ngủ. Triệu chứng bao gồm tê bì ở mặt, cánh tay hoặc chân, đặc biệt là ở một bên cơ thể. Bệnh nhân có thể bị nhìn đôi, mất thăng bằng hoặc thiếu phối hợp. Các dấu hiệu cảnh báo khác bao gồm buồn ngủ, đau đầu dữ dội và buồn nôn hoặc nôn mửa. Điều trị đột quỵ phụ thuộc vào nhiều yếu tố. Đối với đột quỵ thiếu máu cục bộ, ưu tiên hàng đầu là khôi phục tuần hoàn máu."
+            "text": "Các yếu tố nguy cơ bao gồm béo phì, thiếu vận động, di truyền, tuổi tác, giới tính, chủng tộc và dân tộc, căng thẳng và ngưng thở khi ngủ. Triệu chứng bao gồm tê bì ở mặt, cánh tay hoặc chân, đặc biệt là ở một bên cơ thể. Bệnh nhân có thể bị nhìn đôi, mất thăng bằng hoặc thiếu phối hợp. Các dấu hiệu cảnh báo khác bao gồm buồn ngủ, đau đầu dữ dội và buồn nôn hoặc nôn mửa. Điều trị đột quỵ phụ thuộc vào nhiều yếu tố. Đối với đột quỵ thiếu máu cục bộ, ưu tiên hàng đầu là khôi phục tuần hoàn máu các vùng não bị ảnh hưởng. Nếu điều này xảy ra đủ nhanh, nó có thể ngăn ngừa tổn thương vĩnh viễn hoặc hạn chế mức độ nghiêm trọng của đột quỵ. Việc khôi phục tuần hoàn thường bao gồm sử dụng thuốc tiêu huyết khối nhưng cũng có thể cần đến thủ thuật đặt ống thông. Thuyên tắc phổi Thuyên tắc phổi (PE) là cục máu đông làm tắc nghẽn và ngăn chặn dòng chảy máu đến động mạch trong phổi. Trong hầu hết các trường hợp, cục máu đông bắt nguồn từ tĩnh mạch sâu ở chân và di chuyển đến phổi. Hiếm khi, cục máu đông hình thành do huyết khối tĩnh mạch sâu (DVT)."
           },
           {
             "type": "image",
@@ -6423,10 +6327,6 @@ window.BOOK_CHAPTERS = [
             "caption": "HÌNH 18.1 Sự hình thành huyết khối.",
             "chapter": "18",
             "source": "Tài liệu dịch tiếng Việt — Nguyên lý Dược lý học Lâm sàng (Jahangir Moini 2026)."
-          },
-          {
-            "type": "paragraph",
-            "text": "các vùng não bị ảnh hưởng. Nếu điều này xảy ra đủ nhanh, nó có thể ngăn ngừa tổn thương vĩnh viễn hoặc hạn chế mức độ nghiêm trọng của đột quỵ. Việc khôi phục tuần hoàn thường bao gồm sử dụng thuốc tiêu huyết khối nhưng cũng có thể cần đến thủ thuật đặt ống thông. Thuyên tắc phổi Thuyên tắc phổi (PE) là cục máu đông làm tắc nghẽn và ngăn chặn dòng chảy máu đến động mạch trong phổi. Trong hầu hết các trường hợp, cục máu đông bắt nguồn từ tĩnh mạch sâu ở chân và di chuyển đến phổi. Hiếm khi, cục máu đông hình thành do huyết khối tĩnh mạch sâu (DVT)."
           },
           {
             "type": "paragraph",
@@ -6461,11 +6361,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Bảng 18.1 liệt kê các thuốc chống đông máu được sử dụng tại Hoa Kỳ. wArFArin Warfarin là thuốc chống đông máu dạng uống được sử dụng để điều trị và ngăn ngừa hình thành cục máu đông. Đây là loại thuốc được kê đơn ngoại trú rộng rãi nhất. BẢNG 18.1 Thuốc chống đông máu Tên chung Tên thương hiệu Warfarin Coumadin, Jantoven Rivaroxaban Xarelto Apixaban Eliquis Enoxaparin Lovenox Dalteparin Fragmin Tinzaparin Innohep Arixtra Fondaparinux Dabigatran Etexilate Pradaxa Bivalirudin Angiomax Desirudin Iprivask Argatroban Argatroban, Acova Thuốc chống đông máu. Warfarin hoạt động bằng cách ức chế quá trình tổng hợp..."
-          },
-          {
-            "type": "paragraph",
-            "text": "ức chế các yếu tố đông máu phụ thuộc vitamin K, làm giảm khả năng đông máu của máu."
+            "text": "Bảng 18.1 liệt kê các thuốc chống đông máu được sử dụng tại Hoa Kỳ. wArFArin Warfarin là thuốc chống đông máu dạng uống được sử dụng để điều trị và ngăn ngừa hình thành cục máu đông. Đây là loại thuốc được kê đơn ngoại trú rộng rãi nhất. BẢNG 18.1 Thuốc chống đông máu Tên chung Tên thương hiệu Warfarin Coumadin, Jantoven Rivaroxaban Xarelto Apixaban Eliquis Enoxaparin Lovenox Dalteparin Fragmin Tinzaparin Innohep Arixtra Fondaparinux Dabigatran Etexilate Pradaxa Bivalirudin Angiomax Desirudin Iprivask Argatroban Argatroban, Acova Thuốc chống đông máu. Warfarin hoạt động bằng cách ức chế quá trình tổng hợp ức chế các yếu tố đông máu phụ thuộc vitamin K, làm giảm khả năng đông máu của máu."
           },
           {
             "type": "paragraph",
@@ -6897,15 +6793,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Hooper, M. (2012). Thiếu máu ác tính—Căn bệnh bị lãng quên— Nguyên nhân và hậu quả của thiếu hụt vitamin B12. Sách Y tế Hammersmith. Hooper, M. (2015). Những điều bạn cần biết về bệnh thiếu máu ác tính và thiếu hụt vitamin B12. Nhà xuất bản Hammersmith Health Books. Jeon, KW (2011). Tạp chí quốc tế về sinh học tế bào và phân tử. Nhà xuất bản Academic Press. Jean, R. (2022). Rối loạn máu—Cẩm nang toàn diện về các rối loạn máu: Nguyên nhân, triệu chứng, điều trị và biện pháp khắc phục để có sức khỏe toàn diện."
-          },
-          {
-            "type": "paragraph",
             "text": "Jean."
-          },
-          {
-            "type": "paragraph",
-            "text": "Maheshwari, N. (2018). Bệnh lý lâm sàng, Huyết học và Ngân hàng máu, Ấn bản thứ 3. Jaypee. McCandless, DW (2010). Bệnh não chuyển hóa. Springer. Meselson, A. (2013). Cẩm nang toàn diện về bệnh thiếu máu—Tìm hiểu các triệu chứng, nguyên nhân và phương pháp điều trị bệnh thiếu máu. Meselson. Pratt, M. (2022). Thiếu máu—Các khía cạnh lâm sàng. Y học Hoa Kỳ Các nhà xuất bản."
           }
         ]
       }
@@ -7490,7 +7378,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Bệnh tiểu đường là một bệnh phổ biến ảnh hưởng đến mọi lứa tuổi. Có nhiều dạng tiểu đường, trong đó tiểu đường 2 là phổ biến nhất. Tiền tiểu đường là giai đoạn trước khi tiến triển thành tiểu đường loại 2 (T2D), trong đó lượng đường trong máu cao hơn bình thường nhưng chưa đủ cao để được chẩn đoán chính thức. Việc kết hợp các chiến lược điều trị có thể giúp bệnh nhân kiểm soát bệnh, từ đó giúp họ có một cuộc sống khỏe mạnh."
+            "text": "Bệnh tiểu đường là một bệnh phổ biến ảnh hưởng đến mọi lứa tuổi. Có nhiều dạng tiểu đường, trong đó tiểu đường 2 là phổ biến nhất. Tiền tiểu đường là giai đoạn trước khi tiến triển thành tiểu đường loại 2 (T2D), trong đó lượng đường trong máu cao hơn bình thường nhưng chưa đủ cao để được chẩn đoán chính thức. Việc kết hợp các chiến lược điều trị có thể giúp bệnh nhân kiểm soát bệnh, từ đó giúp họ có một cuộc sống khỏe mạnh và ngăn ngừa các biến chứng. Bệnh tiểu đường xảy ra khi cơ thể không thể điều chỉnh lượng đường trong máu một cách hiệu quả. Bệnh nhân mắc bệnh tiểu đường loại 1 (T1D) không sản xuất đủ insulin… Trong khi đó, những người mắc bệnh tiểu đường loại 2 lại không thể sử dụng insulin một cách hiệu quả. Tiểu đường thai kỳ phát triển ở một số người trong thời kỳ mang thai và thường tự khỏi sau khi sinh. Tuy nhiên, những người bị tiểu đường thai kỳ có nguy cơ cao hơn mắc bệnh tiểu đường 2 (T2D) sau này trong cuộc sống. Các yếu tố nguy cơ của T2D bao gồm thừa cân hoặc béo phì, ít vận động và... tiền sử gia đình mắc bệnh tiểu đường. Những người mắc bệnh tiểu đường loại 1 (T1D) có gen... Những người bình thường không sản xuất đủ insulin, trong khi những người mắc bệnh tiểu đường loại 2 lại gặp khó khăn trong việc sử dụng insulin một cách hiệu quả."
           },
           {
             "type": "image",
@@ -7501,10 +7389,6 @@ window.BOOK_CHAPTERS = [
             "caption": "HÌNH 21.1 Tế bào tuyến tụy.",
             "chapter": "21",
             "source": "Tài liệu dịch tiếng Việt — Nguyên lý Dược lý học Lâm sàng (Jahangir Moini 2026)."
-          },
-          {
-            "type": "paragraph",
-            "text": "và ngăn ngừa các biến chứng. Bệnh tiểu đường xảy ra khi cơ thể không thể điều chỉnh lượng đường trong máu một cách hiệu quả. Bệnh nhân mắc bệnh tiểu đường loại 1 (T1D) không sản xuất đủ insulin… Trong khi đó, những người mắc bệnh tiểu đường loại 2 lại không thể sử dụng insulin một cách hiệu quả. Tiểu đường thai kỳ phát triển ở một số người trong thời kỳ mang thai và thường tự khỏi sau khi sinh. Tuy nhiên, những người bị tiểu đường thai kỳ có nguy cơ cao hơn mắc bệnh tiểu đường 2 (T2D) sau này trong cuộc sống. Các yếu tố nguy cơ của T2D bao gồm thừa cân hoặc béo phì, ít vận động và... tiền sử gia đình mắc bệnh tiểu đường. Những người mắc bệnh tiểu đường loại 1 (T1D) có gen... Những người bình thường không sản xuất đủ insulin, trong khi những người mắc bệnh tiểu đường loại 2 lại gặp khó khăn trong việc sử dụng insulin một cách hiệu quả."
           },
           {
             "type": "subheading",
@@ -8680,7 +8564,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Bộ đôi này... Ruột già và ruột non chịu trách nhiệm tiết ra cholecystokinin, secretin, peptide ức chế dạ dày và motilin. Cholecystokinin điều chỉnh quá trình ăn uống, tiêu hóa,"
+            "text": "Bộ đôi này... Ruột già và ruột non chịu trách nhiệm tiết ra cholecystokinin, secretin, peptide ức chế dạ dày và motilin. Cholecystokinin điều chỉnh quá trình ăn uống, tiêu hóa, và sự hấp thụ chất dinh dưỡng. Sự hấp thụ chủ yếu của hầu hết các loại thuốc diễn ra ở ruột non thông qua đường uống. Phần đầu tiên của ruột già là manh tràng. Đại tràng bao gồm các phần lên, ngang, xuống và sigma (xem Hình 24.3). Manh tràng nối với hồi tràng, và van hồi manh tràng cho phép chất thải đi vào ruột già. Ruột già hấp thụ nước và chất điện giải, sản sinh ra vitamin B, K và biotin. Trực tràng giữ phân cho đến khi đại tiện xảy ra. Sự hấp thụ thuốc ở trực tràng dưới được vận chuyển trực tiếp vào hệ tuần hoàn máu. Tuy nhiên, sự hấp thụ thuốc ở đại tràng đi đến gan thông qua hệ thống tĩnh mạch cửa. Kiểm tra kiến thức của bạn 1. Những cơ quan nào được coi là một phần của hệ tiêu hóa? hệ thống? 2. Những chất hóa học nào được giải phóng bởi... cái bụng? 3. Chức năng của các nhung mao trong ruột non là gì? ruột?"
           },
           {
             "type": "image",
@@ -8691,10 +8575,6 @@ window.BOOK_CHAPTERS = [
             "caption": "HÌNH 24.3 Ruột già.",
             "chapter": "24",
             "source": "Tài liệu dịch tiếng Việt — Nguyên lý Dược lý học Lâm sàng (Jahangir Moini 2026)."
-          },
-          {
-            "type": "paragraph",
-            "text": "và sự hấp thụ chất dinh dưỡng. Sự hấp thụ chủ yếu của hầu hết các loại thuốc diễn ra ở ruột non thông qua đường uống. Phần đầu tiên của ruột già là manh tràng. Đại tràng bao gồm các phần lên, ngang, xuống và sigma (xem Hình 24.3). Manh tràng nối với hồi tràng, và van hồi manh tràng cho phép chất thải đi vào ruột già. Ruột già hấp thụ nước và chất điện giải, sản sinh ra vitamin B, K và biotin. Trực tràng giữ phân cho đến khi đại tiện xảy ra. Sự hấp thụ thuốc ở trực tràng dưới được vận chuyển trực tiếp vào hệ tuần hoàn máu. Tuy nhiên, sự hấp thụ thuốc ở đại tràng đi đến gan thông qua hệ thống tĩnh mạch cửa. Kiểm tra kiến thức của bạn 1. Những cơ quan nào được coi là một phần của hệ tiêu hóa? hệ thống? 2. Những chất hóa học nào được giải phóng bởi... cái bụng? 3. Chức năng của các nhung mao trong ruột non là gì? ruột?"
           }
         ]
       },
@@ -9085,7 +8965,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "RA là một rối loạn tự miễn dịch tiến triển dẫn đến viêm khớp, đau, sưng, cứng khớp và mất chức năng. Đây là dạng viêm khớp phổ biến nhất. Trong RA, hệ thống miễn dịch... Bệnh viêm khớp dạng thấp tấn công các mô, dẫn đến viêm nhiễm nghiêm trọng ở các khớp và các cơ quan khác. Theo thời gian, viêm khớp dạng thấp gây tổn thương dần dần các khớp và sụn. Bệnh cũng có thể ảnh hưởng đến mạch máu, tim, phổi và da. Do đó, các triệu chứng lâm sàng tương tự như các bệnh tự miễn dịch toàn thân. các bệnh lý khác, chẳng hạn như lupus ban đỏ hệ thống. Bệnh này phổ biến hơn ở phụ nữ, với khoảng 75% bệnh nhân RA mắc phải."
+            "text": "RA là một rối loạn tự miễn dịch tiến triển dẫn đến viêm khớp, đau, sưng, cứng khớp và mất chức năng. Đây là dạng viêm khớp phổ biến nhất. Trong RA, hệ thống miễn dịch... Bệnh viêm khớp dạng thấp tấn công các mô, dẫn đến viêm nhiễm nghiêm trọng ở các khớp và các cơ quan khác. Theo thời gian, viêm khớp dạng thấp gây tổn thương dần dần các khớp và sụn. Bệnh cũng có thể ảnh hưởng đến mạch máu, tim, phổi và da. Do đó, các triệu chứng lâm sàng tương tự như các bệnh tự miễn dịch toàn thân. các bệnh lý khác, chẳng hạn như lupus ban đỏ hệ thống. Bệnh này phổ biến hơn ở phụ nữ, với khoảng 75% bệnh nhân RA mắc phải là nữ giới. Các triệu chứng thường bắt đầu ở độ tuổi từ... Bệnh viêm khớp dạng thấp thường gặp ở độ tuổi từ 30 đến 50 nhưng có thể xảy ra ở bất kỳ độ tuổi nào. Đây là một bệnh mãn tính. và hiện tại chưa có phương pháp chữa trị; tuy nhiên, nhiều phương pháp điều trị và Có nhiều chiến lược điều trị để làm giảm các triệu chứng. Chẩn đoán sớm và điều trị thích hợp có thể làm giảm các triệu chứng. và giúp ngăn ngừa tổn thương hoặc tàn tật khớp. RA gây ra biến dạng khớp, bắt đầu từ bàn tay và cổ tay. Những biến dạng này cũng ảnh hưởng đến các dây chằng nâng đỡ. các mô, gân và cơ, dẫn đến đau dữ dội."
           },
           {
             "type": "image",
@@ -9096,10 +8976,6 @@ window.BOOK_CHAPTERS = [
             "caption": "HÌNH 25.1 Cấu trúc xương.",
             "chapter": "25",
             "source": "Tài liệu dịch tiếng Việt — Nguyên lý Dược lý học Lâm sàng (Jahangir Moini 2026)."
-          },
-          {
-            "type": "paragraph",
-            "text": "là nữ giới. Các triệu chứng thường bắt đầu ở độ tuổi từ... Bệnh viêm khớp dạng thấp thường gặp ở độ tuổi từ 30 đến 50 nhưng có thể xảy ra ở bất kỳ độ tuổi nào. Đây là một bệnh mãn tính. và hiện tại chưa có phương pháp chữa trị; tuy nhiên, nhiều phương pháp điều trị và Có nhiều chiến lược điều trị để làm giảm các triệu chứng. Chẩn đoán sớm và điều trị thích hợp có thể làm giảm các triệu chứng. và giúp ngăn ngừa tổn thương hoặc tàn tật khớp. RA gây ra biến dạng khớp, bắt đầu từ bàn tay và cổ tay. Những biến dạng này cũng ảnh hưởng đến các dây chằng nâng đỡ. các mô, gân và cơ, dẫn đến đau dữ dội."
           },
           {
             "type": "paragraph",
@@ -9164,11 +9040,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Liệu pháp vàng được sử dụng để điều trị viêm khớp dạng thấp; muối vàng giúp kiểm soát bệnh và giảm đau nhức, cứng khớp. Liệu pháp này được coi là độc hại và có nhiều tác dụng phụ, nhưng nó có thể hiệu quả đối với một số bệnh nhân. Kiểm tra kiến thức của bạn 1. Mục tiêu chính của điều trị viêm khớp dạng thấp là gì? 2. Phương pháp điều trị đầu tiên cho bệnh viêm khớp dạng thấp là gì? 3. Thuốc MTX có những chống chỉ định nào? ADAlimumAB Adalimumab là một kháng thể đơn dòng tái tổ hợp có ái lực cao. Kháng thể ức chế TNF-alpha (TNF-α). Nó điều trị nhiều bệnh khác nhau."
-          },
-          {
-            "type": "paragraph",
-            "text": "các bệnh tự miễn dịch, chẳng hạn như viêm khớp dạng thấp, viêm cột sống dính khớp... tis, bệnh vảy nến, viêm khớp vảy nến, bệnh Crohn và loét- viêm đại tràng hoạt dịch."
+            "text": "Liệu pháp vàng được sử dụng để điều trị viêm khớp dạng thấp; muối vàng giúp kiểm soát bệnh và giảm đau nhức, cứng khớp. Liệu pháp này được coi là độc hại và có nhiều tác dụng phụ, nhưng nó có thể hiệu quả đối với một số bệnh nhân. Kiểm tra kiến thức của bạn 1. Mục tiêu chính của điều trị viêm khớp dạng thấp là gì? 2. Phương pháp điều trị đầu tiên cho bệnh viêm khớp dạng thấp là gì? 3. Thuốc MTX có những chống chỉ định nào? ADAlimumAB Adalimumab là một kháng thể đơn dòng tái tổ hợp có ái lực cao. Kháng thể ức chế TNF-alpha (TNF-α). Nó điều trị nhiều bệnh khác nhau các bệnh tự miễn dịch, chẳng hạn như viêm khớp dạng thấp, viêm cột sống dính khớp... tis, bệnh vảy nến, viêm khớp vảy nến, bệnh Crohn và loét- viêm đại tràng hoạt dịch."
           },
           {
             "type": "paragraph",
@@ -9793,22 +9665,6 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "1. Cơ chế hoạt động của ibuprofen là gì? 2. Ibuprofen có những tác dụng phụ nào? 3. Thuốc ibuprofen có những chống chỉ định nào?"
-          },
-          {
-            "type": "paragraph",
-            "text": "Saraf, S. (2019). Thuốc chống viêm không steroid (NSAIDs) – Tổng quan. Nhà xuất bản BSP Books. Sinatra, RS, Jahr, JS, và Watkins‑Pitchford, JM (2010). Bản chất của giảm đau và thuốc giảm đau. Nhà xuất bản Đại học Cambridge. Terkeltaub, R., và Edwards, NL (2016). Bệnh gút – Chẩn đoán và điều trị viêm khớp gút và tăng acid uric máu, ấn bản thứ 4."
-          },
-          {
-            "type": "paragraph",
-            "text": "Nhà xuất bản Professional Communications, Inc."
-          },
-          {
-            "type": "paragraph",
-            "text": "Tsagareli, MG, và Tisklauri, N. (2012). Nghiên cứu hành vi về 'Dung nạp thuốc không opioid' (Đau và nguồn gốc, chẩn đoán và điều trị - Nghiên cứu và công nghệ quản lý đau). Nova Biomedical. Wesson, DE (2016). Nhiễm toan chuyển hóa – Hướng dẫn đánh giá và quản lý lâm sàng."
-          },
-          {
-            "type": "paragraph",
-            "text": "Springer."
           }
         ]
       }
@@ -10114,14 +9970,6 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "Đau cấp tính. Nhà xuất bản Springer/Birkhauser."
-          },
-          {
-            "type": "paragraph",
-            "text": "Sinatra, RS, Jahr, JS, và Watkins‑Pitchford, JM (2010). Bản chất của giảm đau và thuốc giảm đau. Nhà xuất bản Đại học Cambridge. Stolberg, VB (2016). Thuốc giảm đau: Lịch sử, khoa học và các vấn đề (Câu chuyện về một loại thuốc). Greenwood. Bộ Y tế và Dịch vụ Nhân sinh Hoa Kỳ, Cơ quan Quản lý Lạm dụng Chất gây nghiện và Sức khỏe Tâm thần. (2020). Thuốc điều trị rối loạn sử dụng opioid – Dành cho các chuyên gia chăm sóc sức khỏe và cai nghiện, các nhà hoạch định chính sách, bệnh nhân và gia đình. Lulu. com Wakeman, SE, và Rich, JD (2021). Điều trị rối loạn sử dụng opioid trong môi trường y tế tổng quát."
-          },
-          {
-            "type": "paragraph",
-            "text": "Springer."
           }
         ]
       }
@@ -10173,11 +10021,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "U bướu, hay tân sinh, là một khối tế bào bất thường trong cơ thể phát sinh khi các tế bào phân chia quá mức hoặc không chết đúng thời điểm. U bướu có thể là lành tính hoặc ác tính. U lành tính vẫn nằm ở vị trí ban đầu. không xâm lấn các vùng cơ thể khác và không lây lan sang các vùng khác."
-          },
-          {
-            "type": "paragraph",
-            "text": "các cấu trúc gần đó hoặc các vị trí xa. Thông thường, các khối u lành tính phát triển chậm và có ranh giới rõ ràng. U ác tính là các khối u ung thư, đặc trưng bởi các tế bào phát triển không kiểm soát, lan rộng tại chỗ và sang các vùng khác. Di căn có thể lan đến các vùng xa thông qua đường máu hoặc hệ bạch huyết. Di căn có thể xảy ra ở bất cứ đâu trong cơ thể nhưng thường gặp nhất ở phổi, não, gan và xương. Các phương pháp điều trị ung thư có thể bao gồm phẫu thuật, hóa trị liệu... Liệu pháp miễn dịch, xạ trị, liệu pháp nhắm đích và liệu pháp điều trị nhắm mục tiêu."
+            "text": "U bướu, hay tân sinh, là một khối tế bào bất thường trong cơ thể phát sinh khi các tế bào phân chia quá mức hoặc không chết đúng thời điểm. U bướu có thể là lành tính hoặc ác tính. U lành tính vẫn nằm ở vị trí ban đầu. không xâm lấn các vùng cơ thể khác và không lây lan sang các vùng khác các cấu trúc gần đó hoặc các vị trí xa. Thông thường, các khối u lành tính phát triển chậm và có ranh giới rõ ràng. U ác tính là các khối u ung thư, đặc trưng bởi các tế bào phát triển không kiểm soát, lan rộng tại chỗ và sang các vùng khác. Di căn có thể lan đến các vùng xa thông qua đường máu hoặc hệ bạch huyết. Di căn có thể xảy ra ở bất cứ đâu trong cơ thể nhưng thường gặp nhất ở phổi, não, gan và xương. Các phương pháp điều trị ung thư có thể bao gồm phẫu thuật, hóa trị liệu... Liệu pháp miễn dịch, xạ trị, liệu pháp nhắm đích và liệu pháp điều trị nhắm mục tiêu."
           },
           {
             "type": "paragraph",
@@ -10197,7 +10041,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Ví dụ về các phương pháp điều trị ung thư truyền thống bao gồm hóa trị, xạ trị và phẫu thuật. Mỗi khi một tế bào mới được tạo ra, nó trải qua một quá trình điển hình để trưởng thành hoàn toàn. Quá trình này bao gồm một số giai đoạn được gọi là chu kỳ tế bào (xem Hình 29.1). Chu kỳ tế bào bao gồm bốn pha: G1, S, G2 và M. Pha G1 liên quan đến việc tế bào chuẩn bị DNA của nó để tổng hợp trong pha S. Pha G2 là khi tế bào chuẩn bị cho quá trình nguyên phân bằng cách sản xuất RNA và protein, tiếp theo là pha M, trong đó sự phân chia tế bào xảy ra, dẫn đến..."
+            "text": "Ví dụ về các phương pháp điều trị ung thư truyền thống bao gồm hóa trị, xạ trị và phẫu thuật. Mỗi khi một tế bào mới được tạo ra, nó trải qua một quá trình điển hình để trưởng thành hoàn toàn. Quá trình này bao gồm một số giai đoạn được gọi là chu kỳ tế bào (xem Hình 29.1). Chu kỳ tế bào bao gồm bốn pha: G1, S, G2 và M. Pha G1 liên quan đến việc tế bào chuẩn bị DNA của nó để tổng hợp trong pha S. Pha G2 là khi tế bào chuẩn bị cho quá trình nguyên phân bằng cách sản xuất RNA và protein, tiếp theo là pha M, trong đó sự phân chia tế bào xảy ra, dẫn đến hai tế bào. Tùy thuộc vào cơ chế hoạt động, các tác nhân hóa trị liệu có thể ảnh hưởng đến nhiều giai đoạn khác nhau trong chu kỳ tế bào, một số tác nhân thậm chí ảnh hưởng đến tất cả các giai đoạn."
           },
           {
             "type": "image",
@@ -10208,10 +10052,6 @@ window.BOOK_CHAPTERS = [
             "caption": "HÌNH 29.1 Chu kỳ tế bào.",
             "chapter": "29",
             "source": "Tài liệu dịch tiếng Việt — Nguyên lý Dược lý học Lâm sàng (Jahangir Moini 2026)."
-          },
-          {
-            "type": "paragraph",
-            "text": "hai tế bào. Tùy thuộc vào cơ chế hoạt động, các tác nhân hóa trị liệu có thể ảnh hưởng đến nhiều giai đoạn khác nhau trong chu kỳ tế bào, một số tác nhân thậm chí ảnh hưởng đến tất cả các giai đoạn."
           }
         ]
       },
@@ -11039,7 +10879,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u31_s3",
         "code": "31.3",
-        "title": "Các Chất Kháng khuẩn: Bạn Nên Nhớ (tiếp 2)",
+        "title": "Tetracycline được phân loại là kháng sinh ức chế tổng hợp",
         "blocks": [
           {
             "type": "subheading",
@@ -12005,11 +11845,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Chống chỉ định Có những chống chỉ định cụ thể đối với việc sử dụng itracon. azole. Chống chỉ định chính là suy tim hoặc tiền sử suy tim do tác dụng gây độc tim tiềm tàng của itraconazole. Một chống chỉ định khác là suy gan hoặc bệnh gan, vì itra- Corticosteroid có thể gây độc cho gan. Thuốc này cũng... Thuốc này không được chỉ định cho phụ nữ mang thai vì đã cho thấy tác dụng gây quái thai và độc hại đối với phôi thai trong các nghiên cứu trên động vật. Các nhà nghiên cứu đã phát hiện ra rằng itraconazole có thể gây ra dị tật mắt ở trẻ sơ sinh."
-          },
-          {
-            "type": "paragraph",
-            "text": "những người mẹ đã sử dụng thuốc này trong thời kỳ mang thai. Hạng mục Nancy là C. ketoconazole Ketoconazole là một loại thuốc kháng nấm thuộc nhóm imidazole được sử dụng. Quản lý và điều trị các bệnh nhiễm trùng do nấm. Hoạt động này nêu rõ... Chỉ định, tác dụng và chống chỉ định của ketoconazole như một công cụ thiết yếu trong quá trình điều trị này."
+            "text": "Chống chỉ định Có những chống chỉ định cụ thể đối với việc sử dụng itracon. azole. Chống chỉ định chính là suy tim hoặc tiền sử suy tim do tác dụng gây độc tim tiềm tàng của itraconazole. Một chống chỉ định khác là suy gan hoặc bệnh gan, vì itra- Corticosteroid có thể gây độc cho gan. Thuốc này cũng... Thuốc này không được chỉ định cho phụ nữ mang thai vì đã cho thấy tác dụng gây quái thai và độc hại đối với phôi thai trong các nghiên cứu trên động vật. Các nhà nghiên cứu đã phát hiện ra rằng itraconazole có thể gây ra dị tật mắt ở trẻ sơ sinh những người mẹ đã sử dụng thuốc này trong thời kỳ mang thai. Hạng mục Nancy là C. ketoconazole Ketoconazole là một loại thuốc kháng nấm thuộc nhóm imidazole được sử dụng. Quản lý và điều trị các bệnh nhiễm trùng do nấm. Hoạt động này nêu rõ... Chỉ định, tác dụng và chống chỉ định của ketoconazole như một công cụ thiết yếu trong quá trình điều trị này."
           },
           {
             "type": "paragraph",
@@ -12642,10 +12478,6 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Lu, PX, Lu, HZ, và Yi, YX (2024). Chẩn đoán hình ảnh bệnh lao phổi kháng thuốc. Springer. Riccardi, G., và Sala, C. (2019). Khám phá và phát triển thuốc điều trị bệnh lao. MDPI. Sardana, K., và Khurana, A. (2022). Sổ tay bệnh phong của Jopling, ấn bản thứ 6. Nhà xuất bản và phân phối CPS Pvt Ltd. Schlossberg, DL (2017). Bệnh lao và các bệnh nhiễm trùng do vi khuẩn Mycobacterium không phải lao (Tập 36), Ấn bản thứ 7. Nhà xuất bản ASM Books. Teixeira Soares, C. (2021). Chẩn đoán mô bệnh học bệnh phong. Nhà xuất bản Bentham Books."
-          },
-          {
-            "type": "paragraph",
             "text": "Leprosy. Bentham Books."
           }
         ]
@@ -13153,11 +12985,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Mặc dù hầu hết bệnh nhân có thể chỉ gặp các triệu chứng nhẹ hoặc không có triệu chứng nào, nhưng nó có thể gây ra các biến chứng nghiêm trọng cho thai nhi."
-          },
-          {
-            "type": "paragraph",
-            "text": "bị nhiễm trùng trong thời kỳ mang thai. Do đó, con-- Trẻ sơ sinh có thể bị dị tật ở bộ phận sinh dục, bao gồm các bất thường về mắt, tim và thần kinh. Vắc xin sởi/quai bị/rubella (MMR) là một loại vắc xin virus sống giảm độc lực. Một loại vắc xin virus sống giảm độc lực khác. Vắc xin này bao gồm kháng nguyên sởi/quai bị/rubella và thủy đậu (MMRV). Trẻ em từ 12 tháng tuổi trở lên nên được tiêm vắc xin MMR, sau đó tiêm nhắc lại ở độ tuổi 4-6."
+            "text": "Mặc dù hầu hết bệnh nhân có thể chỉ gặp các triệu chứng nhẹ hoặc không có triệu chứng nào, nhưng nó có thể gây ra các biến chứng nghiêm trọng cho thai nhi bị nhiễm trùng trong thời kỳ mang thai. Do đó, con-- Trẻ sơ sinh có thể bị dị tật ở bộ phận sinh dục, bao gồm các bất thường về mắt, tim và thần kinh. Vắc xin sởi/quai bị/rubella (MMR) là một loại vắc xin virus sống giảm độc lực. Một loại vắc xin virus sống giảm độc lực khác. Vắc xin này bao gồm kháng nguyên sởi/quai bị/rubella và thủy đậu (MMRV). Trẻ em từ 12 tháng tuổi trở lên nên được tiêm vắc xin MMR, sau đó tiêm nhắc lại ở độ tuổi 4-6."
           },
           {
             "type": "paragraph",
@@ -13666,14 +13494,6 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "Các thuốc giải độc đặc hiệu, cùng với các chất độc tương ứng, là: được liệt kê trong Bảng 37.1."
-          },
-          {
-            "type": "paragraph",
-            "text": "Hoffman, RS, Gosselin, S., Nelson, LS, Howland, MA, Lewin, NA, Smith, SW, và Goldfrank, LR (2023). Sổ tay lâm sàng về các trường hợp cấp cứu độc chất của Goldfrank, ấn bản thứ 2. McGraw Hill/Y tế. Katz, KD (2022). Cẩm nang Độc chất học Y khoa EMRA và AMCT, ấn bản thứ 2. Hiệp hội Bác sĩ Nội trú Y khoa Cấp cứu. Klaassen, CD (2018). Độc chất học Casarett & Doull –– Khoa học cơ bản về chất độc, ấn bản thứ 9. McGraw Hill/Medical. Levine, BS, và Kerrigan, S. (2020). Nguyên tắc Độc chất học Pháp y, Ấn bản thứ 5. Springer. McQueen, C. (2018). Độc chất học toàn diện, ấn bản thứ 3."
-          },
-          {
-            "type": "paragraph",
-            "text": "Nhà xuất bản Elsevier Science."
           },
           {
             "type": "paragraph",

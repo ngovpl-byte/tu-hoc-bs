@@ -6,7 +6,7 @@ window.BOOK_CHAPTERS = [
     "sections": [
       {
         "id": "u1_part1",
-        "code": "P1",
+        "code": "1.1",
         "title": "Phần I: Cách tiếp cận Các vấn đề Lâm sàng",
         "blocks": [
           {
@@ -43,11 +43,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Y học gia đình minh họa tầm quan trọng của việc chăm sóc lâu dài, tức là theo dõi"
-          },
-          {
-            "type": "paragraph",
-            "text": "bệnh nhân ở các giai đoạn khác nhau của cuộc đời."
+            "text": "Y học gia đình minh họa tầm quan trọng của việc chăm sóc lâu dài, tức là theo dõi bệnh nhân ở các giai đoạn khác nhau của cuộc đời."
           },
           {
             "type": "paragraph",
@@ -123,18 +119,14 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "carbon dioxide, and pH readings."
-          },
-          {
-            "type": "paragraph",
             "text": "13. Các công cụ hỗ trợ chẩn đoán: a. Điện tâm đồ nếu nghi ngờ thiếu máu cơ tim, rối loạn nhịp tim hoặc các rối loạn chức năng tim khác. b. Siêu âm rất hữu ích trong việc đánh giá các bệnh lý vùng chậu ở bệnh nhân nữ (ví dụ: viêm vùng chậu, áp xe buồng trứng-ống dẫn trứng) và trong chẩn đoán sỏi mật và các bệnh lý khác về túi mật. Với việc bổ sung Doppler màu, có thể phát hiện huyết khối tĩnh mạch sâu và xoắn buồng trứng hoặc xoắn tinh hoàn. c. Chụp cắt lớp vi tính (CT) hữu ích trong việc đánh giá não bộ về các khối u, chảy máu, đột quỵ và gãy xương sọ. Chụp CT ngực có thể đánh giá các khối u, dịch tụ, bóc tách động mạch chủ và tắc mạch phổi. Chụp CT bụng có thể phát hiện nhiễm trùng (áp xe, viêm ruột thừa, viêm túi thừa), khối u, phình động mạch chủ và sỏi niệu quản. d. Chụp cộng hưởng từ (MRI) giúp xác định rất rõ các lớp mô mềm. Mặc dù đây không phải là xét nghiệm đầu tiên được chỉ định, nhưng bác sĩ gia đình thường xuyên chỉ định chụp MRI để hỗ trợ chẩn đoán các bệnh lý về hệ cơ xương khớp hoặc hệ thần kinh trung ương. e. Các xét nghiệm sàng lọc: Xét nghiệm mỡ máu có thể cho thấy mức cholesterol, bao gồm cả mức lipoprotein mật độ thấp (LDL), có ý nghĩa tiên lượng trong bệnh tim mạch vành; xét nghiệm đường huyết lúc đói và xét nghiệm tuyến giáp cũng có thể quan trọng; tại nhiều trung tâm, đo mật độ khoáng xương bằng tia X năng lượng kép (DEXA) là xét nghiệm được lựa chọn để theo dõi mật độ khoáng xương; chụp nhũ ảnh là phương pháp được lựa chọn để sàng lọc ung thư vú giai đoạn tiền lâm sàng; xét nghiệm miễn dịch phân, nội soi đại tràng sigma mềm và nội soi đại tràng được sử dụng để sàng lọc ung thư đại tràng."
           }
         ]
       },
       {
         "id": "u1_part1_p2",
-        "code": "P1.2",
-        "title": "Phần I: Cách tiếp cận Các vấn đề Lâm sàng (Phần 2)",
+        "code": "1.2",
+        "title": "Phần I: Giải quyết Vấn đề Lâm sàng & Phương pháp Đọc",
         "blocks": [
           {
             "type": "subheading",
@@ -170,7 +162,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Bước thứ hai trong việc giải quyết vấn đề lâm sàng là xác định mức độ nghiêm trọng hoặc giai đoạn của bệnh. Điều này thường ảnh hưởng đến phương pháp điều trị và/hoặc tiên lượng bệnh ."
+            "text": "Bước thứ hai trong việc giải quyết vấn đề lâm sàng là xác định mức độ nghiêm trọng hoặc giai đoạn của bệnh. Điều này thường ảnh hưởng đến phương pháp điều trị và/hoặc tiên lượng bệnh."
           },
           {
             "type": "paragraph",
@@ -182,7 +174,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Bước thứ ba trong việc giải quyết vấn đề lâm sàng là điều chỉnh phương pháp điều trị cho phù hợp với mức độ nghiêm trọng hoặc “giai đoạn” của bệnh ."
+            "text": "Bước thứ ba trong việc giải quyết vấn đề lâm sàng là điều chỉnh phương pháp điều trị cho phù hợp với mức độ nghiêm trọng hoặc “giai đoạn” của bệnh."
           },
           {
             "type": "paragraph",
@@ -278,10 +270,6 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "differential diagnosis."
-          },
-          {
-            "type": "paragraph",
             "text": "QUÁ TRÌNH NÀY GẶP PHẢI NHỮNG KHÓ KHĂN GÌ? Các bác sĩ lâm sàng cần phải nhận thức được các biến chứng của bệnh để hiểu cách theo dõi và giám sát bệnh nhân. Đôi khi, sinh viên phải chẩn đoán dựa trên các dấu hiệu lâm sàng và sau đó áp dụng kiến thức của mình về hậu quả của quá trình bệnh lý. Ví dụ: “Một người đàn ông 26 tuổi phàn nàn về sưng và đau ở chi dưới bên phải sau chuyến bay xuyên Đại Tây Dương”, và siêu âm Doppler cho thấy anh ta bị huyết khối tĩnh mạch sâu. Biến chứng của quá trình này bao gồm thuyên tắc phổi (PE). Hiểu được các loại hậu quả cũng giúp bác sĩ lâm sàng nhận thức được những nguy hiểm đối với bệnh nhân. Nếu bệnh nhân có bất kỳ triệu chứng nào phù hợp với PE, có thể cần phải thực hiện chụp xạ hình tưới máu phổi hoặc chụp CT với hình ảnh chụp mạch máu ngực."
           },
           {
@@ -318,7 +306,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Rakel RE, Rakel D, biên tập. Sách giáo khoa Y học gia đình. Philadelphia, PA: Elsevier; 2016. Clinical Cases"
+            "text": "Rakel RE, Rakel D, biên tập. Sách giáo khoa Y học gia đình. Philadelphia, PA: Elsevier; 2016."
           },
           {
             "type": "subheading",
@@ -328,7 +316,7 @@ window.BOOK_CHAPTERS = [
       },
       {
         "id": "u1_c1",
-        "code": "Ca 1",
+        "code": "1.3",
         "title": "Ca 1: Duy trì sức khỏe nam giới trưởng thành",
         "blocks": [
           {
@@ -401,7 +389,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Sàng lọc bệnh hiệu quả cần đáp ứng một số tiêu chí đã được thiết lập. Nhìn chung, bệnh đó phải có tỷ lệ mắc đủ cao trong cộng đồng để việc sàng lọc mang lại hiệu quả. Cần có một khoảng thời gian mà người bệnh không có triệu chứng, nhưng trong thời gian đó bệnh hoặc yếu tố nguy cơ vẫn có thể được xác định. Cần có các xét nghiệm sàng lọc bệnh có độ nhạy và độ đặc hiệu đủ cao, hiệu quả về chi phí và được bệnh nhân chấp nhận . Các xét nghiệm sàng lọc cần có độ nhạy cao để giảm thiểu nguy cơ kết quả âm tính giả. Cuối cùng, cần có biện pháp can thiệp có thể thực hiện trong giai đoạn không có triệu chứng để ngăn ngừa sự phát triển của bệnh hoặc giảm tỷ lệ mắc bệnh và tử vong do bệnh gây ra. USPSTF là một hội đồng chuyên gia xem xét các bằng chứng hiện có và đưa ra các khuyến nghị về hiệu quả của các dịch vụ phòng ngừa lâm sàng, đặc biệt là trong các lĩnh vực sàng lọc, tiêm chủng, thuốc phòng ngừa và tư vấn. Các khuyến nghị của USPSTF được coi là \"tiêu chuẩn vàng\" cho y học dự phòng lâm sàng trên năm hạng mục phản ánh độ mạnh của bằng chứng và lợi ích tổng thể của một biện pháp can thiệp (xem Bảng 1-1)."
+            "text": "Sàng lọc bệnh hiệu quả cần đáp ứng một số tiêu chí đã được thiết lập. Nhìn chung, bệnh đó phải có tỷ lệ mắc đủ cao trong cộng đồng để việc sàng lọc mang lại hiệu quả. Cần có một khoảng thời gian mà người bệnh không có triệu chứng, nhưng trong thời gian đó bệnh hoặc yếu tố nguy cơ vẫn có thể được xác định. Cần có các xét nghiệm sàng lọc bệnh có độ nhạy và độ đặc hiệu đủ cao, hiệu quả về chi phí và được bệnh nhân chấp nhận. Các xét nghiệm sàng lọc cần có độ nhạy cao để giảm thiểu nguy cơ kết quả âm tính giả. Cuối cùng, cần có biện pháp can thiệp có thể thực hiện trong giai đoạn không có triệu chứng để ngăn ngừa sự phát triển của bệnh hoặc giảm tỷ lệ mắc bệnh và tử vong do bệnh gây ra. USPSTF là một hội đồng chuyên gia xem xét các bằng chứng hiện có và đưa ra các khuyến nghị về hiệu quả của các dịch vụ phòng ngừa lâm sàng, đặc biệt là trong các lĩnh vực sàng lọc, tiêm chủng, thuốc phòng ngừa và tư vấn. Các khuyến nghị của USPSTF được coi là \"tiêu chuẩn vàng\" cho y học dự phòng lâm sàng trên năm hạng mục phản ánh độ mạnh của bằng chứng và lợi ích tổng thể của một biện pháp can thiệp (xem Bảng 1-1)."
           },
           {
             "type": "subheading",
@@ -430,10 +418,6 @@ window.BOOK_CHAPTERS = [
           {
             "type": "subheading",
             "text": "CÁC BÀI KIỂM TRA SÀNG LỌC"
-          },
-          {
-            "type": "paragraph",
-            "text": "Cung cấp hoặc chào mời dịch vụ này."
           },
           {
             "type": "paragraph",
@@ -491,8 +475,8 @@ window.BOOK_CHAPTERS = [
       },
       {
         "id": "u1_c1_p2",
-        "code": "Ca 1.2",
-        "title": "Ca 1: Duy trì sức khỏe nam giới trưởng thành (Phần 2)",
+        "code": "1.4",
+        "title": "Ca 1: Duy trì sức khỏe nam giới trưởng thành — Câu hỏi Lượng giá & Kinh nghiệm",
         "blocks": [
           {
             "type": "subheading",
@@ -500,7 +484,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "1.1 Một người đàn ông 24 tuổi có quan hệ tình dục đồng giới đến khám sức khỏe định kỳ hàng năm. Anh ta muốn được “kiểm tra mọi thứ” nhưng hoàn toàn không có triệu chứng gì. Chỉ số BMI của anh ta là 22 kg/m2 , huyết áp là 125/76 mm Hg, và anh ta không có tiền sử bệnh lý đáng kể. Theo USPSTF, người đàn ông này nên được sàng lọc những gì sau đây? A. Ung thư tinh hoàn B. Lạm dụng cần sa C. Bệnh tiểu đường D. Tăng lipid máu E. Trầm cảm 1.2 Một người đàn ông 49 tuổi, ít vận động, đã đặt lịch hẹn vì người bạn thân nhất của ông qua đời vì nhồi máu cơ tim ở tuổi 50. Ông ấy hỏi ý kiến của bạn về việc tập thể dục và giảm cân để phòng ngừa bệnh tim mạch. Khi tư vấn cho ông ấy, phát biểu nào sau đây về tập thể dục là chính xác nhất? A. Để có hiệu quả, cần tập thể dục ít nhất 15 phút. mỗi ngày. B. Việc đi bộ để tập thể dục chưa được chứng minh là mang lại những cải thiện đáng kể về mặt lâm sàng. kết quả. C. Việc tư vấn cho bệnh nhân chưa được chứng minh là làm tăng số lượng bệnh nhân. những người tập thể dục. D. Tập thể dục cường độ cao không mang lại lợi ích sức khỏe nào so với tập luyện ở mức độ nhẹ đến vừa phải."
+            "text": "1.1 Một người đàn ông 24 tuổi có quan hệ tình dục đồng giới đến khám sức khỏe định kỳ hàng năm. Anh ta muốn được “kiểm tra mọi thứ” nhưng hoàn toàn không có triệu chứng gì. Chỉ số BMI của anh ta là 22 kg/m2, huyết áp là 125/76 mm Hg, và anh ta không có tiền sử bệnh lý đáng kể. Theo USPSTF, người đàn ông này nên được sàng lọc những gì sau đây? A. Ung thư tinh hoàn B. Lạm dụng cần sa C. Bệnh tiểu đường D. Tăng lipid máu E. Trầm cảm 1.2 Một người đàn ông 49 tuổi, ít vận động, đã đặt lịch hẹn vì người bạn thân nhất của ông qua đời vì nhồi máu cơ tim ở tuổi 50. Ông ấy hỏi ý kiến của bạn về việc tập thể dục và giảm cân để phòng ngừa bệnh tim mạch. Khi tư vấn cho ông ấy, phát biểu nào sau đây về tập thể dục là chính xác nhất? A. Để có hiệu quả, cần tập thể dục ít nhất 15 phút. mỗi ngày. B. Việc đi bộ để tập thể dục chưa được chứng minh là mang lại những cải thiện đáng kể về mặt lâm sàng. kết quả. C. Việc tư vấn cho bệnh nhân chưa được chứng minh là làm tăng số lượng bệnh nhân. những người tập thể dục. D. Tập thể dục cường độ cao không mang lại lợi ích sức khỏe nào so với tập luyện ở mức độ nhẹ đến vừa phải."
           },
           {
             "type": "paragraph",
@@ -554,7 +538,7 @@ window.BOOK_CHAPTERS = [
       },
       {
         "id": "u1_c2",
-        "code": "Ca 2",
+        "code": "1.5",
         "title": "Ca 2: Khó thở (Bệnh phổi tắc nghẽn mãn tính)",
         "blocks": [
           {
@@ -611,7 +595,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "ĐỊNH NGHĨA VIÊM PHẾ QUẢN MÃN TÍNH: Ho và khạc đờm hầu hết các ngày trong ít nhất 3 tháng, kéo dài ít nhất 2 năm liên tiếp. Khí phế thũng: Khó thở do sự giãn nở của các tiểu phế quản và phế nang hô hấp do sự phá hủy mô phổi. FEV1 : FEV là viết tắt của thể tích thở ra gắng sức; FEV1 là một giá trị có thể được sử dụng để đánh giá chức năng phổi, được xác định bằng lượng thể tích thở ra gắng sức trong giây đầu tiên của quá trình thở ra. FVC: Viết tắt của dung tích sống gắng sức, là thước đo tổng lượng không khí có thể thở ra sau khi hít vào tối đa."
+            "text": "ĐỊNH NGHĨA VIÊM PHẾ QUẢN MÃN TÍNH: Ho và khạc đờm hầu hết các ngày trong ít nhất 3 tháng, kéo dài ít nhất 2 năm liên tiếp. Khí phế thũng: Khó thở do sự giãn nở của các tiểu phế quản và phế nang hô hấp do sự phá hủy mô phổi. FEV1: FEV là viết tắt của thể tích thở ra gắng sức; FEV1 là một giá trị có thể được sử dụng để đánh giá chức năng phổi, được xác định bằng lượng thể tích thở ra gắng sức trong giây đầu tiên của quá trình thở ra. FVC: Viết tắt của dung tích sống gắng sức, là thước đo tổng lượng không khí có thể thở ra sau khi hít vào tối đa."
           },
           {
             "type": "subheading",
@@ -623,7 +607,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Sinh lý bệnh Bệnh phổi tắc nghẽn mãn tính là một bệnh viêm đường thở, mô phổi và mạch máu. Các thay đổi bệnh lý bao gồm phì đại tuyến nhầy kèm tăng tiết, rối loạn chức năng lông mao, phá hủy nhu mô phổi, phá hủy sợi elastin và tái cấu trúc đường thở. Những thay đổi này dẫn đến hẹp đường thở, gây tắc nghẽn đường thở cố định, khả năng làm sạch chất nhầy kém, ho, thở khò khè, khó thở và dễ bị nhiễm trùng phổi. Xét nghiệm chẩn đoán chính về chức năng phổi là phép đo phế dung. Trong quá trình lão hóa bình thường, cả FVC và FEV1 đều giảm dần và tỷ lệ thuận theo thời gian. Ở phổi hoạt động bình thường, tỷ lệ FEV1 /FVC lớn hơn 0,7. Ở bệnh phổi tắc nghẽn mãn tính (COPD), cả FVC và FEV1 đều giảm, và tỷ lệ FEV1 /FVC nhỏ hơn 0,7. Điều này cho thấy có sự tắc nghẽn đường thở. Khả năng hồi phục được định nghĩa là sự tăng FEV1. lớn hơn 12% hoặc 200 mL khi sử dụng thuốc giãn phế quản tác dụng ngắn. Sử dụng thuốc giãn phế quản có thể dẫn đến một số cải thiện về cả FVC và FEV1 , nhưng cả hai sẽ không trở lại bình thường, khiến chẩn đoán là tắc nghẽn cố định. Mức độ nghiêm trọng của COPD, có thể giúp xác định phương pháp điều trị, có thể được đánh giá bằng các phép đo được thiết lập bởi Viện Sức khỏe và Chăm sóc Xuất sắc Quốc gia và Sáng kiến Toàn cầu về Bệnh Phổi Tắc nghẽn Mạn tính (xem Bảng 2–1)."
+            "text": "Sinh lý bệnh Bệnh phổi tắc nghẽn mãn tính là một bệnh viêm đường thở, mô phổi và mạch máu. Các thay đổi bệnh lý bao gồm phì đại tuyến nhầy kèm tăng tiết, rối loạn chức năng lông mao, phá hủy nhu mô phổi, phá hủy sợi elastin và tái cấu trúc đường thở. Những thay đổi này dẫn đến hẹp đường thở, gây tắc nghẽn đường thở cố định, khả năng làm sạch chất nhầy kém, ho, thở khò khè, khó thở và dễ bị nhiễm trùng phổi. Xét nghiệm chẩn đoán chính về chức năng phổi là phép đo phế dung. Trong quá trình lão hóa bình thường, cả FVC và FEV1 đều giảm dần và tỷ lệ thuận theo thời gian. Ở phổi hoạt động bình thường, tỷ lệ FEV1 /FVC lớn hơn 0,7. Ở bệnh phổi tắc nghẽn mãn tính (COPD), cả FVC và FEV1 đều giảm, và tỷ lệ FEV1 /FVC nhỏ hơn 0,7. Điều này cho thấy có sự tắc nghẽn đường thở. Khả năng hồi phục được định nghĩa là sự tăng FEV1. lớn hơn 12% hoặc 200 mL khi sử dụng thuốc giãn phế quản tác dụng ngắn. Sử dụng thuốc giãn phế quản có thể dẫn đến một số cải thiện về cả FVC và FEV1, nhưng cả hai sẽ không trở lại bình thường, khiến chẩn đoán là tắc nghẽn cố định. Mức độ nghiêm trọng của COPD, có thể giúp xác định phương pháp điều trị, có thể được đánh giá bằng các phép đo được thiết lập bởi Viện Sức khỏe và Chăm sóc Xuất sắc Quốc gia và Sáng kiến Toàn cầu về Bệnh Phổi Tắc nghẽn Mạn tính (xem Bảng 2–1)."
           },
           {
             "type": "paragraph",
@@ -669,8 +653,8 @@ window.BOOK_CHAPTERS = [
       },
       {
         "id": "u1_c2_p2",
-        "code": "Ca 2.2",
-        "title": "Ca 2: Khó thở (Bệnh phổi tắc nghẽn mãn tính) (Phần 2)",
+        "code": "1.6",
+        "title": "Ca 2: Khó thở (Bệnh phổi tắc nghẽn mãn tính) — Câu hỏi Lượng giá & Kinh nghiệm",
         "blocks": [
           {
             "type": "subheading",
@@ -717,16 +701,8 @@ window.BOOK_CHAPTERS = [
             "text": "Luôn nhớ đánh giá ABCs—Đường thở, Hô hấp, Tuần hoàn— khi đánh giá bệnh nhân khó thở."
           },
           {
-            "type": "paragraph",
-            "text": "when evaluating a dyspneic patient."
-          },
-          {
             "type": "bullet",
             "text": "Tất cả các đợt cấp tính nên được điều trị bằng thuốc giãn phế quản tác dụng ngắn."
-          },
-          {
-            "type": "paragraph",
-            "text": "bronchodilators."
           },
           {
             "type": "bullet",
@@ -739,16 +715,12 @@ window.BOOK_CHAPTERS = [
           {
             "type": "bullet",
             "text": "Liệu pháp oxy được khuyến cáo trong trường hợp COPD rất nặng nếu có bằng chứng về tình trạng thiếu oxy máu."
-          },
-          {
-            "type": "paragraph",
-            "text": "dence of hypoxemia."
           }
         ]
       },
       {
         "id": "u1_c3",
-        "code": "Ca 3",
+        "code": "1.7",
         "title": "Ca 3: Đau khớp",
         "blocks": [
           {
@@ -887,8 +859,8 @@ window.BOOK_CHAPTERS = [
       },
       {
         "id": "u1_c3_p2",
-        "code": "Ca 3.2",
-        "title": "Ca 3: Đau khớp (Phần 2)",
+        "code": "1.8",
+        "title": "Ca 3: Đau khớp — Câu hỏi Lượng giá & Kinh nghiệm",
         "blocks": [
           {
             "type": "subheading",
@@ -896,7 +868,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "3.1 Một người đàn ông 26 tuổi đến khám với các triệu chứng sốt, tiểu khó và đau đầu gối trái kéo dài 3 ngày. Anh ta cho biết có quan hệ tình dục với một người bạn tình mới cách đây khoảng 2 tuần. Khi khám thực thể, nhiệt độ của anh ta là 39,9°C (102°F). Đầu gối trái của anh ta đỏ, ấm, sưng và đau. Anh ta phủ nhận tiền sử bị viêm khớp. Bước tiếp theo tốt nhất là gì? A. Xét nghiệm công thức máu toàn phần kèm phân tích bạch cầu B. Ảnh chụp X-quang khớp gối C. Hút dịch khớp D. Nồng độ axit uric trong huyết thanh 3.2 Một phụ nữ 44 tuổi có tiền sử 5 tháng bị mệt mỏi và cứng tay vào buổi sáng, tình trạng này cải thiện dần trong ngày. Bà cho biết cả hai tay đều bị ảnh hưởng ở cổ tay. Các xét nghiệm ban đầu cho thấy tốc độ lắng máu (ESR) tăng cao và kháng thể anti-CCP dương tính mạnh. Phương pháp điều trị nào sau đây có khả năng mang lại kết quả điều trị lâu dài tốt nhất cho bệnh nhân này? A. Allopurinol B. Ibuprofen C. Naproxen D. Methotrexate E. Ceftriaxone tiêm tĩnh mạch 3.3 Một người đàn ông 52 tuổi than phiền về tình trạng đau cả hai đầu gối trong khoảng 1 năm. Ông được ghi nhận có chỉ số khối cơ thể (BMI) là 40 kg/m2 . Phương pháp điều trị nào sau đây là tốt nhất? A. Allopurinol B. Ibuprofen C. Methotrexate D. Ceftriaxone tiêm tĩnh mạch E. Glucocorticoid đường uống 3.4 Một người đàn ông 35 tuổi bị tăng huyết áp đến khám với triệu chứng đau đột ngột ở ngón chân cái bên phải. Anh ta phủ nhận việc bị chấn thương ở bàn chân. Khi khám, người ta nhận thấy phần gốc ngón chân cái bên phải của anh ta bị sưng, đỏ và đau. Phương pháp điều trị nào sau đây là tốt nhất cho tình trạng có thể xảy ra này? A. Ibuprofen B. Methotrexate C. Colchicine D. Thuốc kháng sinh đường tĩnh mạch"
+            "text": "3.1 Một người đàn ông 26 tuổi đến khám với các triệu chứng sốt, tiểu khó và đau đầu gối trái kéo dài 3 ngày. Anh ta cho biết có quan hệ tình dục với một người bạn tình mới cách đây khoảng 2 tuần. Khi khám thực thể, nhiệt độ của anh ta là 39,9°C (102°F). Đầu gối trái của anh ta đỏ, ấm, sưng và đau. Anh ta phủ nhận tiền sử bị viêm khớp. Bước tiếp theo tốt nhất là gì? A. Xét nghiệm công thức máu toàn phần kèm phân tích bạch cầu B. Ảnh chụp X-quang khớp gối C. Hút dịch khớp D. Nồng độ axit uric trong huyết thanh 3.2 Một phụ nữ 44 tuổi có tiền sử 5 tháng bị mệt mỏi và cứng tay vào buổi sáng, tình trạng này cải thiện dần trong ngày. Bà cho biết cả hai tay đều bị ảnh hưởng ở cổ tay. Các xét nghiệm ban đầu cho thấy tốc độ lắng máu (ESR) tăng cao và kháng thể anti-CCP dương tính mạnh. Phương pháp điều trị nào sau đây có khả năng mang lại kết quả điều trị lâu dài tốt nhất cho bệnh nhân này? A. Allopurinol B. Ibuprofen C. Naproxen D. Methotrexate E. Ceftriaxone tiêm tĩnh mạch 3.3 Một người đàn ông 52 tuổi than phiền về tình trạng đau cả hai đầu gối trong khoảng 1 năm. Ông được ghi nhận có chỉ số khối cơ thể (BMI) là 40 kg/m2. Phương pháp điều trị nào sau đây là tốt nhất? A. Allopurinol B. Ibuprofen C. Methotrexate D. Ceftriaxone tiêm tĩnh mạch E. Glucocorticoid đường uống 3.4 Một người đàn ông 35 tuổi bị tăng huyết áp đến khám với triệu chứng đau đột ngột ở ngón chân cái bên phải. Anh ta phủ nhận việc bị chấn thương ở bàn chân. Khi khám, người ta nhận thấy phần gốc ngón chân cái bên phải của anh ta bị sưng, đỏ và đau. Phương pháp điều trị nào sau đây là tốt nhất cho tình trạng có thể xảy ra này? A. Ibuprofen B. Methotrexate C. Colchicine D. Thuốc kháng sinh đường tĩnh mạch"
           },
           {
             "type": "subheading",
@@ -919,10 +891,6 @@ window.BOOK_CHAPTERS = [
             "text": "Khớp bị nhiễm trùng cần được điều trị kịp thời vì nếu trì hoãn quá 24 giờ có thể dẫn đến phá hủy khớp."
           },
           {
-            "type": "paragraph",
-            "text": "associated with joint destruction."
-          },
-          {
             "type": "bullet",
             "text": "Chấn thương, nhiễm trùng và tinh thể là những nguyên nhân phổ biến nhất gây ra viêm cấp tính."
           },
@@ -936,19 +904,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Phương pháp điều trị ưu tiên cho viêm khớp nhiễm khuẩn bao gồm dùng thuốc kháng sinh đường tĩnh mạch"
-          },
-          {
-            "type": "paragraph",
-            "text": "và phẫu thuật dẫn lưu dịch từ khớp bị nhiễm trùng."
+            "text": "Phương pháp điều trị ưu tiên cho viêm khớp nhiễm khuẩn bao gồm dùng thuốc kháng sinh đường tĩnh mạch và phẫu thuật dẫn lưu dịch từ khớp bị nhiễm trùng."
           },
           {
             "type": "bullet",
-            "text": "Trong trường hợp bị cơn gút cấp tính, colchicine, thuốc kháng viêm không steroid (NSAID) và"
-          },
-          {
-            "type": "paragraph",
-            "text": "glucocorticoid là những loại thuốc thường được sử dụng."
+            "text": "Trong trường hợp bị cơn gút cấp tính, colchicine, thuốc kháng viêm không steroid (NSAID) và glucocorticoid là những loại thuốc thường được sử dụng."
           },
           {
             "type": "bullet",
@@ -957,16 +917,12 @@ window.BOOK_CHAPTERS = [
           {
             "type": "bullet",
             "text": "Thuốc điều trị thấp khớp có tác dụng làm thay đổi tiến trình bệnh là thuốc điều trị hàng đầu cho bệnh viêm khớp dạng thấp."
-          },
-          {
-            "type": "paragraph",
-            "text": "treatment of RA."
           }
         ]
       },
       {
         "id": "u1_c4",
-        "code": "Ca 4",
+        "code": "1.9",
         "title": "Ca 4: Chăm sóc trước sinh",
         "blocks": [
           {
@@ -1129,8 +1085,8 @@ window.BOOK_CHAPTERS = [
       },
       {
         "id": "u1_c4_p2",
-        "code": "Ca 4.2",
-        "title": "Ca 4: Chăm sóc trước sinh (Phần 2)",
+        "code": "1.10",
+        "title": "Ca 4: Chăm sóc trước sinh — Tương quan Ca bệnh & Lượng giá",
         "blocks": [
           {
             "type": "paragraph",
@@ -1154,7 +1110,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Các từ viết tắt: ADA, Hiệp hội Đái tháo đường Hoa Kỳ; ASC-US, tế bào vảy không điển hình có ý nghĩa không chắc chắn; DM, đái tháo đường; ELISA, xét nghiệm miễn dịch liên kết enzyme; GBS, liên cầu khuẩn nhóm B; GCT, xét nghiệm dung nạp glucose; HBIG, globulin miễn dịch viêm gan B; HPV, virus gây u nhú ở người; HSIL, tổn thương biểu mô vảy nội mạc độ cao; IM, tiêm bắp; LFT, xét nghiệm chức năng gan; LGSIL, tổn thương biểu mô vảy nội mạc độ thấp; MHA-TP, xét nghiệm ngưng kết hồng cầu vi mô đối với Treponema pallidum; NTD, dị tật ống thần kinh; PCR, phản ứng chuỗi polymerase; PO, uống (qua đường miệng). Được phép sao chép từ Toy EC, Baker B, Ross P, Jennings J. Case Files: Obstetrics and Gynecology. Ấn bản thứ 3. 2009. Bản quyền © McGraw Hill LLC. Mọi quyền được bảo lưu."
+            "text": "Các từ viết tắt: ADA, Hiệp hội Đái tháo đường Hoa Kỳ; ASC-US, tế bào vảy không điển hình có ý nghĩa không chắc chắn; DM, đái tháo đường; ELISA, xét nghiệm miễn dịch liên kết enzyme; GBS, liên cầu khuẩn nhóm B; GCT, xét nghiệm dung nạp glucose; HBIG, globulin miễn dịch viêm gan B; HPV, virus gây u nhú ở người; HSIL, tổn thương biểu mô vảy nội mạc độ cao; IM, tiêm bắp; LFT, xét nghiệm chức năng gan; LGSIL, tổn thương biểu mô vảy nội mạc độ thấp; MHA-TP, xét nghiệm ngưng kết hồng cầu vi mô đối với Treponema pallidum; NTD, dị tật ống thần kinh; PCR, phản ứng chuỗi polymerase; PO, uống (qua đường miệng). Được phép sao chép từ Toy EC, Baker B, Ross P, Jennings J. Case Files: Obstetrics and Gynecology. Ấn bản thứ 3. 2009."
           },
           {
             "type": "paragraph",
@@ -1241,10 +1197,6 @@ window.BOOK_CHAPTERS = [
             "text": "Khi kê đơn thuốc, các bác sĩ lâm sàng phải cân nhắc khả năng bất kỳ phụ nữ nào trong độ tuổi sinh sản đều có thể mang thai."
           },
           {
-            "type": "paragraph",
-            "text": "that any woman of reproductive age may become pregnant."
-          },
-          {
             "type": "bullet",
             "text": "Tư vấn di truyền nên được cung cấp cho bất kỳ phụ nữ nào sắp bước sang tuổi 35."
           },
@@ -1264,7 +1216,7 @@ window.BOOK_CHAPTERS = [
       },
       {
         "id": "u1_c5",
-        "code": "Ca 5",
+        "code": "1.11",
         "title": "Ca 5: Chăm sóc sức khỏe trẻ em",
         "blocks": [
           {
@@ -1389,7 +1341,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "(tiếp theo) Xã hội Tuổi tác vận động Ngôn ngữ Phương pháp ghi nhớ 5 năm Sao chép một hình tam giác Bắt một quả bóng Tự mặc quần áo một phần Viết tên Đếm được 10 đối tượng Vẽ một người gồm 6 phần. 6 năm Giày buộc dây Nhảy bước luân phiên bằng hai chân Xác định bên trái và bên phải Một đứa trẻ 4 tuổi có thể sao chép 2 đường thẳng để vẽ một hình chữ thập và một hình vuông có 4 cạnh. Bỏ qua, giày dép, người có các bộ phận Được chỉnh sửa với sự cho phép từ Hay WW, Hayword AR, Levin MJ, Sondheimer JM. Chẩn đoán và điều trị nhi khoa hiện hành. Ấn bản thứ 17. 2005. Bản quyền © McGraw Hill LLC. Bảo lưu mọi quyền."
+            "text": "(tiếp theo) Xã hội Tuổi tác vận động Ngôn ngữ Phương pháp ghi nhớ 5 năm Sao chép một hình tam giác Bắt một quả bóng Tự mặc quần áo một phần Viết tên Đếm được 10 đối tượng Vẽ một người gồm 6 phần. 6 năm Giày buộc dây Nhảy bước luân phiên bằng hai chân Xác định bên trái và bên phải Một đứa trẻ 4 tuổi có thể sao chép 2 đường thẳng để vẽ một hình chữ thập và một hình vuông có 4 cạnh. Bỏ qua, giày dép, người có các bộ phận Được chỉnh sửa với sự cho phép từ Hay WW, Hayword AR, Levin MJ, Sondheimer JM. Chẩn đoán và điều trị nhi khoa hiện hành. Ấn bản thứ 17. 2005."
           },
           {
             "type": "paragraph",
@@ -1401,11 +1353,39 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Câu hỏi được đề xuất • Con bạn có sống hoặc thường xuyên đến thăm một ngôi nhà được xây dựng trước năm 1950 không? Điều này có thể bao gồm trung tâm giữ trẻ, trường mẫu giáo, nhà của người giữ trẻ hoặc người thân, v.v. • Con bạn có sống hoặc thường xuyên đến thăm một ngôi nhà được xây dựng trước năm 1978 mà có vấn đề gần đây, đang diễn ra hoặc Bạn có kế hoạch cải tạo hoặc sửa chữa nhà cửa không? • Con bạn có anh/chị/em ruột, bạn cùng nhà hoặc bạn chơi nào đang bị theo dõi không? Ngộ độc chì?"
+            "text": "Câu hỏi được đề xuất:"
+          },
+          {
+            "type": "bullet",
+            "text": "Con bạn có sống hoặc thường xuyên đến thăm một ngôi nhà được xây dựng trước năm 1950 không? Điều này có thể bao gồm trung tâm giữ trẻ, trường mẫu giáo, nhà của người giữ trẻ hoặc người thân, v.v."
+          },
+          {
+            "type": "bullet",
+            "text": "Con bạn có sống hoặc thường xuyên đến thăm một ngôi nhà được xây dựng trước năm 1978 mà có vấn đề gần đây, đang diễn ra hoặc Bạn có kế hoạch cải tạo hoặc sửa chữa nhà cửa không?"
+          },
+          {
+            "type": "bullet",
+            "text": "Con bạn có anh/chị/em ruột, bạn cùng nhà hoặc bạn chơi nào đang bị theo dõi không? Ngộ độc chì?"
           },
           {
             "type": "paragraph",
-            "text": "Các câu hỏi có thể được xem xét theo khu vực hoặc địa phương • Con bạn có sống cùng người lớn nào mà công việc (ví dụ: tại xưởng đúc đồng thau/đồng, trường bắn, cửa hàng sửa chữa ô tô hoặc thuyền, hoặc cửa hàng tân trang đồ nội thất) hoặc sở thích (ví dụ: điện tử, câu cá, làm kính màu, làm gốm) có liên quan đến việc tiếp xúc với chì không? • Con bạn có sống gần khu vực làm việc hoặc công nghiệp (ví dụ: nhà máy luyện kim, nhà máy tái chế pin) nào không? Có liên quan đến việc sử dụng chì không? • Con bạn có sử dụng đồ gốm hoặc uống thuốc nào bị nghi ngờ có nguy cơ cao không? Nội dung dẫn dắt? • Con bạn có tiếp xúc với gỗ được sơn bằng chì khi đang cháy không?"
+            "text": "Các câu hỏi có thể được xem xét theo khu vực hoặc địa phương"
+          },
+          {
+            "type": "bullet",
+            "text": "Con bạn có sống cùng người lớn nào mà công việc (ví dụ: tại xưởng đúc đồng thau/đồng, trường bắn, cửa hàng sửa chữa ô tô hoặc thuyền, hoặc cửa hàng tân trang đồ nội thất) hoặc sở thích (ví dụ: điện tử, câu cá, làm kính màu, làm gốm) có liên quan đến việc tiếp xúc với chì không?"
+          },
+          {
+            "type": "bullet",
+            "text": "Con bạn có sống gần khu vực làm việc hoặc công nghiệp (ví dụ: nhà máy luyện kim, nhà máy tái chế pin) nào không? Có liên quan đến việc sử dụng chì không?"
+          },
+          {
+            "type": "bullet",
+            "text": "Con bạn có sử dụng đồ gốm hoặc uống thuốc nào bị nghi ngờ có nguy cơ cao không? Nội dung dẫn dắt?"
+          },
+          {
+            "type": "bullet",
+            "text": "Con bạn có tiếp xúc với gỗ được sơn bằng chì khi đang cháy không?"
           },
           {
             "type": "paragraph",
@@ -1417,7 +1397,43 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Thực hiện xét nghiệm mỡ máu lần đầu tiên ở trẻ em từ 2-10 tuổi nếu • Tiền sử gia đình mắc chứng rối loạn lipid máu • Tiền sử gia đình mắc bệnh tim mạch hoặc rối loạn lipid máu sớm (nam dưới 55 tuổi hoặc nữ dưới 65 tuổi). • Cha mẹ có tổng lượng cholesterol ≥ 240 mg/dL • Bệnh nhân có các yếu tố nguy cơ tim mạch khác: • Thừa cân (chỉ số BMI > bách phân vị thứ 85 và < bách phân vị thứ 95) • Béo phì (chỉ số BMI > bách phân vị thứ 95) • Tăng huyết áp (huyết áp > bách phân vị thứ 95) • Hút thuốc lá • Bệnh tiểu đường Dữ liệu từ Hội đồng chuyên gia về Hướng dẫn tích hợp về sức khỏe tim mạch và giảm thiểu rủi ro ở trẻ em và thanh thiếu niên. Viện Tim, Phổi và Máu Quốc gia, 2011. Có thể truy cập tại: https://www.nhlbi.nih.gov/files/docs/peds_guidelines_ sum.pdf."
+            "text": "Thực hiện xét nghiệm mỡ máu lần đầu tiên ở trẻ em từ 2-10 tuổi nếu"
+          },
+          {
+            "type": "bullet",
+            "text": "Tiền sử gia đình mắc chứng rối loạn lipid máu"
+          },
+          {
+            "type": "bullet",
+            "text": "Tiền sử gia đình mắc bệnh tim mạch hoặc rối loạn lipid máu sớm (nam dưới 55 tuổi hoặc nữ dưới 65 tuổi)."
+          },
+          {
+            "type": "bullet",
+            "text": "Cha mẹ có tổng lượng cholesterol ≥ 240 mg/dL"
+          },
+          {
+            "type": "bullet",
+            "text": "Bệnh nhân có các yếu tố nguy cơ tim mạch khác:"
+          },
+          {
+            "type": "bullet",
+            "text": "Thừa cân (chỉ số BMI > bách phân vị thứ 85 và < bách phân vị thứ 95)"
+          },
+          {
+            "type": "bullet",
+            "text": "Béo phì (chỉ số BMI > bách phân vị thứ 95)"
+          },
+          {
+            "type": "bullet",
+            "text": "Tăng huyết áp (huyết áp > bách phân vị thứ 95)"
+          },
+          {
+            "type": "bullet",
+            "text": "Hút thuốc lá"
+          },
+          {
+            "type": "bullet",
+            "text": "Bệnh tiểu đường Dữ liệu từ Hội đồng chuyên gia về Hướng dẫn tích hợp về sức khỏe tim mạch và giảm thiểu rủi ro ở trẻ em và thanh thiếu niên. Viện Tim, Phổi và Máu Quốc gia, 2011. Có thể truy cập tại: https://www.nhlbi.nih.gov/files/docs/peds_guidelines_ sum.pdf."
           },
           {
             "type": "paragraph",
@@ -1459,8 +1475,8 @@ window.BOOK_CHAPTERS = [
       },
       {
         "id": "u1_c5_p2",
-        "code": "Ca 5.2",
-        "title": "Ca 5: Chăm sóc sức khỏe trẻ em (Phần 2)",
+        "code": "1.12",
+        "title": "Ca 5: Chăm sóc sức khỏe trẻ em — Tương quan Ca bệnh & Lượng giá",
         "blocks": [
           {
             "type": "paragraph",
@@ -1512,11 +1528,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Các chống chỉ định thực sự đối với việc tiêm chủng rất hiếm; các lần khám"
-          },
-          {
-            "type": "paragraph",
-            "text": "bệnh cấp cứu là cơ hội tuyệt vời để tiêm chủng cho trẻ em."
+            "text": "Các chống chỉ định thực sự đối với việc tiêm chủng rất hiếm; các lần khám bệnh cấp cứu là cơ hội tuyệt vời để tiêm chủng cho trẻ em."
           },
           {
             "type": "bullet",
@@ -1542,7 +1554,7 @@ window.BOOK_CHAPTERS = [
       },
       {
         "id": "u1_c6",
-        "code": "Ca 6",
+        "code": "1.13",
         "title": "Ca 6: Rối loạn dị ứng, sốc phản vệ và viêm kết mạc",
         "blocks": [
           {
@@ -1556,10 +1568,6 @@ window.BOOK_CHAPTERS = [
           {
             "type": "subheading",
             "text": "Những điểm cần lưu ý quan trọng và các biến chứng tiềm ẩn của sự quản lý?"
-          },
-          {
-            "type": "paragraph",
-            "text": "management?"
           },
           {
             "type": "subheading",
@@ -1607,7 +1615,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Sinh lý bệnh Viêm mũi dị ứng là tình trạng viêm niêm mạc của mũi, mắt, ống Eustachian, tai giữa, xoang và họng. Viêm niêm mạc được đặc trưng bởi sự tương tác phức tạp của các chất trung gian gây viêm, nhưng cuối cùng được kích hoạt bởi phản ứng qua trung gian IgE với một protein ngoại sinh. Sản sinh IgE. Ở những người mẫn cảm, việc tiếp xúc với một số protein lạ dẫn đến phản ứng dị ứng, đặc trưng bởi sự sản sinh IgE đặc hiệu chống lại các protein này. IgE đặc hiệu này bao phủ bề mặt của các tế bào mast, có trong niêm mạc mũi. Khi chất gây dị ứng cụ thể được hít vào mũi, nó có thể liên kết với IgE trong các tế bào mast, dẫn đến sự giải phóng chậm một số chất trung gian. Các chất trung gian. Các chất trung gian được giải phóng ngay lập tức bao gồm histamine, tryptase, chymase và kinase. Tế bào mast nhanh chóng tổng hợp các chất trung gian khác, bao gồm leukotriene và prostaglandin D2 . Các triệu chứng có thể xuất hiện nhanh chóng sau khi tiếp xúc. Các tuyến nhầy cũng bị kích thích, dẫn đến tăng tiết dịch. Đáp lại phản ứng viêm tăng lên, hiện tượng giãn mạch xảy ra, gây sung huyết. Kích thích các dây thần kinh cảm giác dẫn đến hắt hơi và ngứa. Các triệu chứng khác bao gồm đỏ mắt và chảy nước mắt, chảy dịch mũi sau và cảm giác áp lực trong tai. Trong vòng 4 đến 8 giờ tiếp theo, các chất trung gian này, thông qua một chuỗi phản ứng phức tạp, sẽ thu hút bạch cầu trung tính, bạch cầu ái toan, tế bào lympho và đại thực bào đến niêm mạc. Các tế bào viêm này gây ra tình trạng sung huyết và sản sinh chất nhầy nhiều hơn, có thể kéo dài hàng giờ hoặc thậm chí nhiều ngày. Các tác dụng toàn thân, bao gồm mệt mỏi, buồn ngủ và khó chịu, cũng có thể là hậu quả của phản ứng viêm. Tiền sử bệnh. Việc thu thập tiền sử bệnh chi tiết rất quan trọng trong việc đánh giá viêm mũi dị ứng, vì có thể xác định được các tác nhân gây bệnh cụ thể. Quá trình đánh giá nên bao gồm bản chất, thời gian và diễn biến của các triệu chứng. Việc sử dụng thuốc gần đây cũng là một yếu tố cần xem xét."
+            "text": "Sinh lý bệnh Viêm mũi dị ứng là tình trạng viêm niêm mạc của mũi, mắt, ống Eustachian, tai giữa, xoang và họng. Viêm niêm mạc được đặc trưng bởi sự tương tác phức tạp của các chất trung gian gây viêm, nhưng cuối cùng được kích hoạt bởi phản ứng qua trung gian IgE với một protein ngoại sinh. Sản sinh IgE. Ở những người mẫn cảm, việc tiếp xúc với một số protein lạ dẫn đến phản ứng dị ứng, đặc trưng bởi sự sản sinh IgE đặc hiệu chống lại các protein này. IgE đặc hiệu này bao phủ bề mặt của các tế bào mast, có trong niêm mạc mũi. Khi chất gây dị ứng cụ thể được hít vào mũi, nó có thể liên kết với IgE trong các tế bào mast, dẫn đến sự giải phóng chậm một số chất trung gian. Các chất trung gian. Các chất trung gian được giải phóng ngay lập tức bao gồm histamine, tryptase, chymase và kinase. Tế bào mast nhanh chóng tổng hợp các chất trung gian khác, bao gồm leukotriene và prostaglandin D2. Các triệu chứng có thể xuất hiện nhanh chóng sau khi tiếp xúc. Các tuyến nhầy cũng bị kích thích, dẫn đến tăng tiết dịch. Đáp lại phản ứng viêm tăng lên, hiện tượng giãn mạch xảy ra, gây sung huyết. Kích thích các dây thần kinh cảm giác dẫn đến hắt hơi và ngứa. Các triệu chứng khác bao gồm đỏ mắt và chảy nước mắt, chảy dịch mũi sau và cảm giác áp lực trong tai. Trong vòng 4 đến 8 giờ tiếp theo, các chất trung gian này, thông qua một chuỗi phản ứng phức tạp, sẽ thu hút bạch cầu trung tính, bạch cầu ái toan, tế bào lympho và đại thực bào đến niêm mạc. Các tế bào viêm này gây ra tình trạng sung huyết và sản sinh chất nhầy nhiều hơn, có thể kéo dài hàng giờ hoặc thậm chí nhiều ngày. Các tác dụng toàn thân, bao gồm mệt mỏi, buồn ngủ và khó chịu, cũng có thể là hậu quả của phản ứng viêm. Tiền sử bệnh. Việc thu thập tiền sử bệnh chi tiết rất quan trọng trong việc đánh giá viêm mũi dị ứng, vì có thể xác định được các tác nhân gây bệnh cụ thể. Quá trình đánh giá nên bao gồm bản chất, thời gian và diễn biến của các triệu chứng. Việc sử dụng thuốc gần đây cũng là một yếu tố cần xem xét."
           },
           {
             "type": "paragraph",
@@ -1665,8 +1673,8 @@ window.BOOK_CHAPTERS = [
       },
       {
         "id": "u1_c6_p2",
-        "code": "Ca 6.2",
-        "title": "Ca 6: Rối loạn dị ứng, sốc phản vệ và viêm kết mạc (Phần 2)",
+        "code": "1.14",
+        "title": "Ca 6: Rối loạn dị ứng, sốc phản vệ và viêm kết mạc — Câu hỏi Lượng giá & Kinh nghiệm",
         "blocks": [
           {
             "type": "subheading",
@@ -1702,17 +1710,13 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Nguyên nhân phổ biến nhất gây viêm kết mạc là nhiễm trùng do vi khuẩn hoặc virus; các"
-          },
-          {
-            "type": "paragraph",
-            "text": "nguyên nhân khác bao gồm dị ứng và các chất gây kích ứng hóa học."
+            "text": "Nguyên nhân phổ biến nhất gây viêm kết mạc là nhiễm trùng do vi khuẩn hoặc virus; các nguyên nhân khác bao gồm dị ứng và các chất gây kích ứng hóa học."
           }
         ]
       },
       {
         "id": "u1_c7",
-        "code": "Ca 7",
+        "code": "1.15",
         "title": "Ca 7: Sử dụng thuốc lá và cai thuốc lá",
         "blocks": [
           {
@@ -1843,8 +1847,8 @@ window.BOOK_CHAPTERS = [
       },
       {
         "id": "u1_c7_p2",
-        "code": "Ca 7.2",
-        "title": "Ca 7: Sử dụng thuốc lá và cai thuốc lá (Phần 2)",
+        "code": "1.16",
+        "title": "Ca 7: Sử dụng thuốc lá và cai thuốc lá — Câu hỏi Lượng giá & Kinh nghiệm",
         "blocks": [
           {
             "type": "subheading",
@@ -1856,15 +1860,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "to adverse outcomes."
-          },
-          {
-            "type": "paragraph",
             "text": "7.2 Phát biểu nào sau đây liên quan đến các phương pháp điều trị cai thuốc lá hiện có là đúng? Việc ngừng sử dụng thuốc có chính xác không? A. Bupropion có thể được sử dụng kết hợp với các chất bổ sung nicotine. B. Kẹo cao su nicotine phát huy hiệu quả tốt nhất khi được nhai liên tục để thúc đẩy sự giải phóng nicotine đều đặn. C. Thuốc bổ sung nicotine hiệu quả nhất khi được sử dụng khi cần thiết để giảm các triệu chứng cai nghiện. D. Tất cả các tác nhân hiện có đều hiệu quả hơn khi được sử dụng kết hợp với nhau."
-          },
-          {
-            "type": "paragraph",
-            "text": "with each other."
           },
           {
             "type": "paragraph",
@@ -1891,10 +1887,6 @@ window.BOOK_CHAPTERS = [
             "text": "Hãy sử dụng năm nguyên tắc A—hỏi, tư vấn, đánh giá, hỗ trợ và sắp xếp theo dõi—để giúp bệnh nhân của bạn bỏ thuốc lá."
           },
           {
-            "type": "paragraph",
-            "text": "help your patients quit smoking."
-          },
-          {
             "type": "bullet",
             "text": "Các triệu chứng cai thuốc lá thường gặp bao gồm thay đổi tâm trạng (dễ cáu gắt, lo lắng, thất vọng), khó tập trung, tăng cảm giác đói và bồn chồn."
           },
@@ -1910,7 +1902,7 @@ window.BOOK_CHAPTERS = [
       },
       {
         "id": "u1_c8",
-        "code": "Ca 8",
+        "code": "1.17",
         "title": "Ca 8: Sức khỏe của người làm lâm sàng",
         "blocks": [
           {
@@ -2017,8 +2009,8 @@ window.BOOK_CHAPTERS = [
       },
       {
         "id": "u1_c8_p2",
-        "code": "Ca 8.2",
-        "title": "Ca 8: Sức khỏe của người làm lâm sàng (Phần 2)",
+        "code": "1.18",
+        "title": "Ca 8: Sức khỏe của người làm lâm sàng — Câu hỏi Lượng giá & Kinh nghiệm",
         "blocks": [
           {
             "type": "subheading",
@@ -2078,11 +2070,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Việc giải quyết tình trạng kiệt sức rất quan trọng để chúng ta có thể trải nghiệm trọn vẹn niềm"
-          },
-          {
-            "type": "paragraph",
-            "text": "vui, ý nghĩa và phần thưởng vốn có trong nghề chữa bệnh này."
+            "text": "Việc giải quyết tình trạng kiệt sức rất quan trọng để chúng ta có thể trải nghiệm trọn vẹn niềm vui, ý nghĩa và phần thưởng vốn có trong nghề chữa bệnh này."
           },
           {
             "type": "bullet",
@@ -2104,7 +2092,7 @@ window.BOOK_CHAPTERS = [
       },
       {
         "id": "u1_c9",
-        "code": "Ca 9",
+        "code": "1.19",
         "title": "Ca 9: Thiếu máu ở bệnh nhân cao tuổi",
         "blocks": [
           {
@@ -2173,7 +2161,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Nên tiến hành xét nghiệm này, vì thiếu máu do thiếu sắt có thể là biểu hiện ban đầu của bệnh ác tính đường tiêu hóa. Thiếu máu hồng cầu to. Thiếu máu với chỉ số MCV tăng cao, hay còn gọi là thiếu máu hồng cầu to, thường là biểu hiện của sự thiếu hụt folate hoặc vitamin B12 ; các nguyên nhân khác bao gồm tác dụng phụ của thuốc, bệnh gan và suy giáp. Sự hiện diện của thiếu máu hồng cầu to, có hoặc không kèm theo các triệu chứng đã đề cập trước đó, cần được xét nghiệm thêm để xác định nồng độ B12 và folate. Nồng độ axit methylmalonic (MMA) tăng cao có thể được sử dụng để xác nhận sự thiếu hụt vitamin B12 ; nồng độ homocysteine tăng cao có thể được sử dụng để xác nhận sự thiếu hụt folate. Thiếu máu do thiếu folate thường thấy ở người nghiện rượu, trong khi thiếu máu do thiếu B12 chủ yếu xảy ra ở những người bị thiếu máu ác tính, có tiền sử cắt bỏ dạ dày và các bệnh liên quan đến kém hấp thu (ví dụ: nhiễm trùng do vi khuẩn, bệnh Crohn, bệnh celiac). Việc sử dụng lâu dài một số loại thuốc, bao gồm thuốc ức chế bơm proton và thuốc chẹn H2 , cũng có thể dẫn đến ức chế hấp thu B12 . Trong điều kiện bình thường, cơ thể dự trữ 50% lượng B12 (tổng cộng 2–5 mg ở người lớn) trong gan trong 3 đến 5 năm. Một lượng nhỏ vitamin B12 bị mất đi hàng ngày qua dịch tiết đường tiêu hóa. Thiếu máu do thiếu vitamin B12 hiếm gặp nhưng có thể xảy ra ở những người ăn chay và ăn thuần chay lâu năm. Về mặt lâm sàng, có thể phân biệt thiếu vitamin B12 với thiếu axit folic bằng sự xuất hiện của các triệu chứng thần kinh ở người thiếu vitamin B12 Thiếu máu hồng cầu bình thường. Ở người cao tuổi, thiếu máu do viêm mạn tính (trước đây gọi là thiếu máu do bệnh mạn tính) là nguyên nhân phổ biến nhất gây ra thiếu máu hồng cầu bình thường. Thiếu máu do viêm mạn tính là thiếu máu thứ phát do một số bệnh lý tiềm ẩn khác dẫn đến tăng viêm và ức chế tủy xương. Bên cạnh việc gây ra thiếu máu hồng cầu bình thường, thiếu máu do viêm mạn tính cũng có thể biểu hiện dưới dạng thiếu máu hồng cầu nhỏ. Loại thiếu máu này dễ bị nhầm lẫn với thiếu máu do thiếu sắt vì hình ảnh xét nghiệm ban đầu tương tự. Trong thiếu máu do viêm mạn tính, lượng sắt dự trữ trong cơ thể (đo bằng ferritin huyết thanh) bình thường, nhưng khả năng sử dụng sắt dự trữ trong hệ lưới nội mô bị giảm. Việc không cải thiện các triệu chứng và mức hemoglobin khi bổ sung sắt là một manh mối quan trọng cho thấy nguyên nhân là do bệnh mạn tính chứ không phải do thiếu sắt, bất kể hình ảnh xét nghiệm như thế nào. Một nguyên nhân khác gây ra thiếu máu hồng cầu bình thường là suy thận do giảm sản xuất erythropoietin. Mặc dù lượng sắt dự trữ trong tủy xương vẫn là tiêu chuẩn vàng để phân biệt giữa thiếu máu do thiếu sắt và thiếu máu do viêm mãn tính, nhưng xét nghiệm huyết thanh đơn giản vẫn được sử dụng để chẩn đoán và phân biệt hai loại thiếu máu này (Bảng 9–1)."
+            "text": "Nên tiến hành xét nghiệm này, vì thiếu máu do thiếu sắt có thể là biểu hiện ban đầu của bệnh ác tính đường tiêu hóa. Thiếu máu hồng cầu to. Thiếu máu với chỉ số MCV tăng cao, hay còn gọi là thiếu máu hồng cầu to, thường là biểu hiện của sự thiếu hụt folate hoặc vitamin B12; các nguyên nhân khác bao gồm tác dụng phụ của thuốc, bệnh gan và suy giáp. Sự hiện diện của thiếu máu hồng cầu to, có hoặc không kèm theo các triệu chứng đã đề cập trước đó, cần được xét nghiệm thêm để xác định nồng độ B12 và folate. Nồng độ axit methylmalonic (MMA) tăng cao có thể được sử dụng để xác nhận sự thiếu hụt vitamin B12; nồng độ homocysteine tăng cao có thể được sử dụng để xác nhận sự thiếu hụt folate. Thiếu máu do thiếu folate thường thấy ở người nghiện rượu, trong khi thiếu máu do thiếu B12 chủ yếu xảy ra ở những người bị thiếu máu ác tính, có tiền sử cắt bỏ dạ dày và các bệnh liên quan đến kém hấp thu (ví dụ: nhiễm trùng do vi khuẩn, bệnh Crohn, bệnh celiac). Việc sử dụng lâu dài một số loại thuốc, bao gồm thuốc ức chế bơm proton và thuốc chẹn H2, cũng có thể dẫn đến ức chế hấp thu B12. Trong điều kiện bình thường, cơ thể dự trữ 50% lượng B12 (tổng cộng 2–5 mg ở người lớn) trong gan trong 3 đến 5 năm. Một lượng nhỏ vitamin B12 bị mất đi hàng ngày qua dịch tiết đường tiêu hóa. Thiếu máu do thiếu vitamin B12 hiếm gặp nhưng có thể xảy ra ở những người ăn chay và ăn thuần chay lâu năm. Về mặt lâm sàng, có thể phân biệt thiếu vitamin B12 với thiếu axit folic bằng sự xuất hiện của các triệu chứng thần kinh ở người thiếu vitamin B12 Thiếu máu hồng cầu bình thường. Ở người cao tuổi, thiếu máu do viêm mạn tính (trước đây gọi là thiếu máu do bệnh mạn tính) là nguyên nhân phổ biến nhất gây ra thiếu máu hồng cầu bình thường. Thiếu máu do viêm mạn tính là thiếu máu thứ phát do một số bệnh lý tiềm ẩn khác dẫn đến tăng viêm và ức chế tủy xương. Bên cạnh việc gây ra thiếu máu hồng cầu bình thường, thiếu máu do viêm mạn tính cũng có thể biểu hiện dưới dạng thiếu máu hồng cầu nhỏ. Loại thiếu máu này dễ bị nhầm lẫn với thiếu máu do thiếu sắt vì hình ảnh xét nghiệm ban đầu tương tự. Trong thiếu máu do viêm mạn tính, lượng sắt dự trữ trong cơ thể (đo bằng ferritin huyết thanh) bình thường, nhưng khả năng sử dụng sắt dự trữ trong hệ lưới nội mô bị giảm. Việc không cải thiện các triệu chứng và mức hemoglobin khi bổ sung sắt là một manh mối quan trọng cho thấy nguyên nhân là do bệnh mạn tính chứ không phải do thiếu sắt, bất kể hình ảnh xét nghiệm như thế nào. Một nguyên nhân khác gây ra thiếu máu hồng cầu bình thường là suy thận do giảm sản xuất erythropoietin. Mặc dù lượng sắt dự trữ trong tủy xương vẫn là tiêu chuẩn vàng để phân biệt giữa thiếu máu do thiếu sắt và thiếu máu do viêm mãn tính, nhưng xét nghiệm huyết thanh đơn giản vẫn được sử dụng để chẩn đoán và phân biệt hai loại thiếu máu này (Bảng 9–1)."
           },
           {
             "type": "subheading",
@@ -2203,8 +2191,8 @@ window.BOOK_CHAPTERS = [
       },
       {
         "id": "u1_c9_p2",
-        "code": "Ca 9.2",
-        "title": "Ca 9: Thiếu máu ở bệnh nhân cao tuổi (Phần 2)",
+        "code": "1.20",
+        "title": "Ca 9: Thiếu máu ở bệnh nhân cao tuổi — Câu hỏi Lượng giá & Kinh nghiệm",
         "blocks": [
           {
             "type": "subheading",
@@ -2220,10 +2208,6 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "alcohol abuse."
-          },
-          {
-            "type": "paragraph",
             "text": "9.5 Một người đàn ông 67 tuổi đến khám với triệu chứng chóng mặt và kết quả xét nghiệm phân tìm đờm dương tính."
           },
           {
@@ -2232,11 +2216,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "9.1 A. Biểu hiện lâm sàng của chứng dị cảm và kết quả xét nghiệm công thức máu phù hợp với bệnh thiếu máu hồng cầu to do thiếu vitamin B12 . Thiếu máu ác tính (thiếu yếu tố nội tại) là nguyên nhân phổ biến nhất; cần nhớ rằng yếu tố nội tại rất quan trọng đối với việc liên kết vitamin B12 và hấp thu ở hồi tràng cuối. Ngoài ra, B12 Tình trạng thiếu hụt này hiếm khi được thấy ở những bệnh nhân tuân thủ chế độ ăn chay nghiêm ngặt (đáp án C); tuy nhiên, lượng dự trữ vitamin B12 trong cơ thể có thể kéo dài vài năm trước khi cạn kiệt. Đáp án B (thiếu folate) là một nguyên nhân khác gây thiếu máu hồng cầu to, nhưng thường không có triệu chứng thần kinh. Đáp án D (mất máu đường tiêu hóa mãn tính) có thể dẫn đến thiếu máu do thiếu sắt, nhưng thường biểu hiện bằng thiếu máu hồng cầu nhỏ và không có triệu chứng thần kinh. 9.2 B. Thiếu máu do viêm mạn tính có thể gây thiếu máu hồng cầu bình thường hoặc hồng cầu nhỏ và có thể là thứ phát do viêm khớp dạng thấp ở bệnh nhân. Thiếu máu do thiếu sắt (đáp án A) ít có khả năng là nguyên nhân nếu nội soi đại tràng bình thường và xét nghiệm phân tìm máu ẩn âm tính, và các xét nghiệm sắt huyết thanh có thể được sử dụng để giúp phân biệt hai trường hợp này. Đáp án C (thiếu máu ác tính) và đáp án D (thiếu folate) sẽ dẫn đến thiếu vitamin B12 và thiếu máu hồng cầu to."
+            "text": "9.1 A. Biểu hiện lâm sàng của chứng dị cảm và kết quả xét nghiệm công thức máu phù hợp với bệnh thiếu máu hồng cầu to do thiếu vitamin B12. Thiếu máu ác tính (thiếu yếu tố nội tại) là nguyên nhân phổ biến nhất; cần nhớ rằng yếu tố nội tại rất quan trọng đối với việc liên kết vitamin B12 và hấp thu ở hồi tràng cuối. Ngoài ra, B12 Tình trạng thiếu hụt này hiếm khi được thấy ở những bệnh nhân tuân thủ chế độ ăn chay nghiêm ngặt (đáp án C); tuy nhiên, lượng dự trữ vitamin B12 trong cơ thể có thể kéo dài vài năm trước khi cạn kiệt. Đáp án B (thiếu folate) là một nguyên nhân khác gây thiếu máu hồng cầu to, nhưng thường không có triệu chứng thần kinh. Đáp án D (mất máu đường tiêu hóa mãn tính) có thể dẫn đến thiếu máu do thiếu sắt, nhưng thường biểu hiện bằng thiếu máu hồng cầu nhỏ và không có triệu chứng thần kinh. 9.2 B. Thiếu máu do viêm mạn tính có thể gây thiếu máu hồng cầu bình thường hoặc hồng cầu nhỏ và có thể là thứ phát do viêm khớp dạng thấp ở bệnh nhân. Thiếu máu do thiếu sắt (đáp án A) ít có khả năng là nguyên nhân nếu nội soi đại tràng bình thường và xét nghiệm phân tìm máu ẩn âm tính, và các xét nghiệm sắt huyết thanh có thể được sử dụng để giúp phân biệt hai trường hợp này. Đáp án C (thiếu máu ác tính) và đáp án D (thiếu folate) sẽ dẫn đến thiếu vitamin B12 và thiếu máu hồng cầu to."
           },
           {
             "type": "paragraph",
-            "text": "9.3 A. Lạm dụng rượu, có thể được đánh giá bằng bảng câu hỏi CAGE, là một nguyên nhân phổ biến gây thiếu folate. CAGE là từ viết tắt của “Bạn đã bao giờ cảm thấy mình nên giảm bớt chưa?”, “Bạn có cảm thấy khó chịu khi người khác chỉ trích việc uống rượu của bạn không?”, “Bạn có cảm thấy tội lỗi về việc uống rượu của mình không?”, và “Bạn có bao giờ cần uống một ly vào buổi sáng để tỉnh táo (mở mắt) không?”. Mức MMA bình thường về cơ bản loại trừ tình trạng thiếu vitamin B12 đồng thời . Nội soi đường tiêu hóa trên (đáp án B) để tìm viêm teo dạ dày sẽ được chỉ định đối với bệnh thiếu máu ác tính. Xét nghiệm sắt huyết thanh (đáp án C) có thể cho kết quả cao do sự chuyển hóa sắt tăng lên ở bệnh nhân thiếu máu hồng cầu khổng lồ do thiếu vitamin B12 hoặc folate. Cần tham khảo ý kiến bác sĩ thần kinh (đáp án D) nếu bệnh nhân có các dấu hiệu hoặc triệu chứng thần kinh của thiếu vitamin B12 . 9.4 A. Lạm dụng rượu là nguyên nhân phổ biến gây thiếu folate. Mức MMA bình thường về cơ bản loại trừ khả năng thiếu vitamin B12 đồng thời . 9.5 D. Nồng độ sắt huyết thanh thấp, MCV thấp và ferritin thấp, cùng với việc phát hiện máu trong phân, phù hợp với tình trạng thiếu máu do thiếu sắt. Cần tiến hành các xét nghiệm để tìm ra nguyên nhân gây mất máu đường tiêu hóa."
+            "text": "9.3 A. Lạm dụng rượu, có thể được đánh giá bằng bảng câu hỏi CAGE, là một nguyên nhân phổ biến gây thiếu folate. CAGE là từ viết tắt của “Bạn đã bao giờ cảm thấy mình nên giảm bớt chưa?”, “Bạn có cảm thấy khó chịu khi người khác chỉ trích việc uống rượu của bạn không?”, “Bạn có cảm thấy tội lỗi về việc uống rượu của mình không?”, và “Bạn có bao giờ cần uống một ly vào buổi sáng để tỉnh táo (mở mắt) không?”. Mức MMA bình thường về cơ bản loại trừ tình trạng thiếu vitamin B12 đồng thời. Nội soi đường tiêu hóa trên (đáp án B) để tìm viêm teo dạ dày sẽ được chỉ định đối với bệnh thiếu máu ác tính. Xét nghiệm sắt huyết thanh (đáp án C) có thể cho kết quả cao do sự chuyển hóa sắt tăng lên ở bệnh nhân thiếu máu hồng cầu khổng lồ do thiếu vitamin B12 hoặc folate. Cần tham khảo ý kiến bác sĩ thần kinh (đáp án D) nếu bệnh nhân có các dấu hiệu hoặc triệu chứng thần kinh của thiếu vitamin B12. 9.4 A. Lạm dụng rượu là nguyên nhân phổ biến gây thiếu folate. Mức MMA bình thường về cơ bản loại trừ khả năng thiếu vitamin B12 đồng thời. 9.5 D. Nồng độ sắt huyết thanh thấp, MCV thấp và ferritin thấp, cùng với việc phát hiện máu trong phân, phù hợp với tình trạng thiếu máu do thiếu sắt. Cần tiến hành các xét nghiệm để tìm ra nguyên nhân gây mất máu đường tiêu hóa."
           },
           {
             "type": "subheading",
@@ -2256,17 +2240,13 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Việc kiểm tra tình trạng thiếu vitamin B12 và folate rất quan trọng ở những bệnh nhân có"
-          },
-          {
-            "type": "paragraph",
-            "text": "tiền sử uống nhiều rượu và/hoặc lạm dụng rượu."
+            "text": "Việc kiểm tra tình trạng thiếu vitamin B12 và folate rất quan trọng ở những bệnh nhân có tiền sử uống nhiều rượu và/hoặc lạm dụng rượu."
           }
         ]
       },
       {
         "id": "u1_c10",
-        "code": "Ca 10",
+        "code": "1.21",
         "title": "Ca 10: Tiêu chảy cấp tính",
         "blocks": [
           {
@@ -2311,7 +2291,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "1. Hiểu rõ khi nào và làm thế nào để tiến hành xét nghiệm chẩn đoán tiêu chảy cấp, xem xét các nguyên nhân gây tiêu chảy có khả năng nhất. (EPA 1, 2) 2. Hiểu rõ vai trò của bạch cầu trong phân và máu ẩn trong phân trong quá trình đánh giá. tiêu chảy cấp. (EPA 3, 10) 3. Hiểu rằng việc bù dịch và điều chỉnh các bất thường về điện giải là những thành phần quan trọng trong điều trị và phòng ngừa các biến chứng của tiêu chảy. (EPA 4) Những điều cần cân nhắc Người đàn ông 40 tuổi này bị tiêu chảy nặng, buồn nôn và nôn mửa. Vấn đề cấp bách nhất của ông là mất nước, biểu hiện bằng niêm mạc khô. Ưu tiên hàng đầu là bù lại lượng dịch đã mất trong mạch máu. Đối với những người không bị mất nước nghiêm trọng, nên ưu tiên bù nước bằng đường uống. Nếu bệnh nhân không dung nạp được chất lỏng hoặc bị mất nước nghiêm trọng, cần truyền dịch tĩnh mạch, thường là dung dịch muối sinh lý. Cần đánh giá điện giải và chức năng thận, và điều chỉnh các bất thường. Trong khi điều trị và/hoặc ngăn ngừa tình trạng mất nước thêm, việc xác định nguyên nhân gây tiêu chảy là vô cùng quan trọng. Có đến 90% trường hợp tiêu chảy cấp tính là do nhiễm trùng . Bệnh nhân này không có tiền sử mắc bệnh tiêu chảy mãn tính, các nguyên nhân bao gồm bệnh Crohn, viêm loét đại tràng, không dung nạp gluten, hội chứng ruột kích thích và ký sinh trùng. Gần đây ông ấy đã đến Mexico, điều này làm tăng nguy cơ nhiễm các tác nhân gây bệnh khác nhau, bao gồm Escherichia coli, Campylobacter, Shigella, Salmonella và Giardia. Nhiễm trùng do vi khuẩn có nhiều khả năng là nguyên nhân gây tiêu chảy cấp ở những người mới đi du lịch, ăn phải thực phẩm bị ô nhiễm hoặc có các bệnh lý khác. Anh ấy không bị đi ngoài ra máu. Sự hiện diện của máu trong phân cho thấy có thể bị nhiễm trùng do vi khuẩn xâm lấn, chẳng hạn như các loài E. coli gây xuất huyết hoặc xâm lấn đường ruột, các loài Yersinia, Shigella và Entamoeba histolytica. Đa số các trường hợp tiêu chảy là do virus, tự khỏi và không cần đánh giá thêm. Tuy nhiên, ở bệnh nhân này, do mới đi du lịch Mexico, cần xem xét khả năng mắc tiêu chảy do du lịch và điều trị bằng kháng sinh thích hợp."
+            "text": "1. Hiểu rõ khi nào và làm thế nào để tiến hành xét nghiệm chẩn đoán tiêu chảy cấp, xem xét các nguyên nhân gây tiêu chảy có khả năng nhất. (EPA 1, 2) 2. Hiểu rõ vai trò của bạch cầu trong phân và máu ẩn trong phân trong quá trình đánh giá. tiêu chảy cấp. (EPA 3, 10) 3. Hiểu rằng việc bù dịch và điều chỉnh các bất thường về điện giải là những thành phần quan trọng trong điều trị và phòng ngừa các biến chứng của tiêu chảy. (EPA 4) Những điều cần cân nhắc Người đàn ông 40 tuổi này bị tiêu chảy nặng, buồn nôn và nôn mửa. Vấn đề cấp bách nhất của ông là mất nước, biểu hiện bằng niêm mạc khô. Ưu tiên hàng đầu là bù lại lượng dịch đã mất trong mạch máu. Đối với những người không bị mất nước nghiêm trọng, nên ưu tiên bù nước bằng đường uống. Nếu bệnh nhân không dung nạp được chất lỏng hoặc bị mất nước nghiêm trọng, cần truyền dịch tĩnh mạch, thường là dung dịch muối sinh lý. Cần đánh giá điện giải và chức năng thận, và điều chỉnh các bất thường. Trong khi điều trị và/hoặc ngăn ngừa tình trạng mất nước thêm, việc xác định nguyên nhân gây tiêu chảy là vô cùng quan trọng. Có đến 90% trường hợp tiêu chảy cấp tính là do nhiễm trùng. Bệnh nhân này không có tiền sử mắc bệnh tiêu chảy mãn tính, các nguyên nhân bao gồm bệnh Crohn, viêm loét đại tràng, không dung nạp gluten, hội chứng ruột kích thích và ký sinh trùng. Gần đây ông ấy đã đến Mexico, điều này làm tăng nguy cơ nhiễm các tác nhân gây bệnh khác nhau, bao gồm Escherichia coli, Campylobacter, Shigella, Salmonella và Giardia. Nhiễm trùng do vi khuẩn có nhiều khả năng là nguyên nhân gây tiêu chảy cấp ở những người mới đi du lịch, ăn phải thực phẩm bị ô nhiễm hoặc có các bệnh lý khác. Anh ấy không bị đi ngoài ra máu. Sự hiện diện của máu trong phân cho thấy có thể bị nhiễm trùng do vi khuẩn xâm lấn, chẳng hạn như các loài E. coli gây xuất huyết hoặc xâm lấn đường ruột, các loài Yersinia, Shigella và Entamoeba histolytica. Đa số các trường hợp tiêu chảy là do virus, tự khỏi và không cần đánh giá thêm. Tuy nhiên, ở bệnh nhân này, do mới đi du lịch Mexico, cần xem xét khả năng mắc tiêu chảy do du lịch và điều trị bằng kháng sinh thích hợp."
           },
           {
             "type": "subheading",
@@ -2335,7 +2315,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Vi khuẩn Virus Ký sinh trùng Vi khuẩn Escherichia coli (loại sinh độc tố ruột là phổ biến nhất, nhưng tất cả các loại đều có thể gặp) Vi khuẩn Salmonella Shigella Vi khuẩn Vibrio không gây bệnh tả Campylobacter Rotavirus Virus Norovirus Giardia lamblia Entamoeba histolytica Cryptosporidium parvum Tiêu thụ thực phẩm. Việc tiêu thụ thực phẩm cũng thường là nguyên nhân gây ra vấn đề. Salmonella Vi khuẩn Shigella có thể được tìm thấy trong thịt gà chưa chín kỹ, E. coli gây xuất huyết đường ruột trong thịt bò xay chưa chín kỹ, và Staphylococcus aureus hoặc Salmonella trong các món ăn nhiều kem. Hải sản sống có thể chứa Vibrio, Salmonella hoặc vi khuẩn gây viêm gan A. Đôi khi , thời điểm xuất hiện tiêu chảy sau khi ăn cũng rất hữu ích. Ví dụ, nếu bị bệnh trong vòng 6 giờ sau khi ăn thức ăn có chứa mayonnaise thì có thể là do S. aureus, trong vòng 8 đến 12 giờ thì có thể là do Clostridium perfringens, và trong vòng 12 đến 14 giờ thì có thể là do E. coli. Các nguyên nhân khác. Môi trường chăm sóc trẻ ban ngày đặc biệt dễ lây truyền Shigella, Giardia và rotavirus. Bệnh nhân vừa được điều trị bằng kháng sinh có thể bị viêm đại tràng do Clostridium difficile. Ăn thịt nguội, sữa tươi và pho mát mềm làm tăng nguy cơ mắc bệnh listeriosis. Phụ nữ mang thai được khuyên nên tránh các thực phẩm có liên quan đến bệnh listeriosis vì họ có nguy cơ nhiễm trùng cao hơn đáng kể. Bệnh nhân suy giảm miễn dịch (ví dụ: những người mắc AIDS) dễ bị nhiễm trùng đường tiêu hóa do ký sinh trùng hơn."
+            "text": "Vi khuẩn Virus Ký sinh trùng Vi khuẩn Escherichia coli (loại sinh độc tố ruột là phổ biến nhất, nhưng tất cả các loại đều có thể gặp) Vi khuẩn Salmonella Shigella Vi khuẩn Vibrio không gây bệnh tả Campylobacter Rotavirus Virus Norovirus Giardia lamblia Entamoeba histolytica Cryptosporidium parvum Tiêu thụ thực phẩm. Việc tiêu thụ thực phẩm cũng thường là nguyên nhân gây ra vấn đề. Salmonella Vi khuẩn Shigella có thể được tìm thấy trong thịt gà chưa chín kỹ, E. coli gây xuất huyết đường ruột trong thịt bò xay chưa chín kỹ, và Staphylococcus aureus hoặc Salmonella trong các món ăn nhiều kem. Hải sản sống có thể chứa Vibrio, Salmonella hoặc vi khuẩn gây viêm gan A. Đôi khi, thời điểm xuất hiện tiêu chảy sau khi ăn cũng rất hữu ích. Ví dụ, nếu bị bệnh trong vòng 6 giờ sau khi ăn thức ăn có chứa mayonnaise thì có thể là do S. aureus, trong vòng 8 đến 12 giờ thì có thể là do Clostridium perfringens, và trong vòng 12 đến 14 giờ thì có thể là do E. coli. Các nguyên nhân khác. Môi trường chăm sóc trẻ ban ngày đặc biệt dễ lây truyền Shigella, Giardia và rotavirus. Bệnh nhân vừa được điều trị bằng kháng sinh có thể bị viêm đại tràng do Clostridium difficile. Ăn thịt nguội, sữa tươi và pho mát mềm làm tăng nguy cơ mắc bệnh listeriosis. Phụ nữ mang thai được khuyên nên tránh các thực phẩm có liên quan đến bệnh listeriosis vì họ có nguy cơ nhiễm trùng cao hơn đáng kể. Bệnh nhân suy giảm miễn dịch (ví dụ: những người mắc AIDS) dễ bị nhiễm trùng đường tiêu hóa do ký sinh trùng hơn."
           },
           {
             "type": "paragraph",
@@ -2365,8 +2345,8 @@ window.BOOK_CHAPTERS = [
       },
       {
         "id": "u1_c10_p2",
-        "code": "Ca 10.2",
-        "title": "Ca 10: Tiêu chảy cấp tính (Phần 2)",
+        "code": "1.22",
+        "title": "Ca 10: Tiêu chảy cấp tính — Câu hỏi Lượng giá & Kinh nghiệm",
         "blocks": [
           {
             "type": "subheading",
@@ -2441,20 +2421,12 @@ window.BOOK_CHAPTERS = [
             "text": "Cần thận trọng khi đánh giá tình trạng tiêu chảy ở trẻ em, bệnh nhân cao tuổi hoặc người bị suy giảm miễn dịch."
           },
           {
-            "type": "paragraph",
-            "text": "nosuppressed host."
-          },
-          {
             "type": "bullet",
             "text": "Mất nước, tiêu chảy ra máu, sốt cao và tiêu chảy không đáp ứng điều trị sau 48 giờ là những dấu hiệu cảnh báo về khả năng tiêu chảy biến chứng."
           },
           {
             "type": "paragraph",
             "text": "Nhìn chung, tiêu chảy cấp tính, không biến chứng có thể được điều trị bằng cách bổ sung chất điện giải và dịch truyền qua đường uống."
-          },
-          {
-            "type": "paragraph",
-            "text": "electrolyte and fluid replacement."
           }
         ]
       }
@@ -2467,12 +2439,12 @@ window.BOOK_CHAPTERS = [
     "sections": [
       {
         "id": "u2_c11",
-        "code": "Ca 11",
+        "code": "2.1",
         "title": "Ca 11: Chăm sóc sức khỏe phụ nữ trưởng thành",
         "blocks": [
           {
             "type": "paragraph",
-            "text": "Một phụ nữ 45 tuổi đến phòng khám của bạn để \"khám sức khỏe định kỳ hàng năm\". Bà ấy cho biết mình rất khỏe mạnh và không có bất kỳ triệu chứng khó chịu nào. Tiền sử bệnh lý của bệnh nhân đáng chú ý là dị ứng theo mùa và hen suyễn nhẹ, không thường xuyên, được kiểm soát tốt. Cô đã kết hôn và có hai con sinh thường qua đường âm đạo không biến chứng. Cô uống vitamin tổng hợp hàng ngày, thuốc kháng histamine (khi cần) và thỉnh thoảng hít thuốc albuterol. Tiền sử gia đình đáng chú ý là cha cô bị tăng huyết áp và đái tháo đường type 2, mẹ và chị gái bị trầm cảm, và bà ngoại cô được chẩn đoán mắc ung thư vú ở tuổi 72. Bệnh nhân đã kết hôn và chung thủy, thường xuyên tập thể dục, không hút thuốc lá, uống rượu hay sử dụng ma túy bất hợp pháp. Khi khám, huyết áp của cô là 129/79 mmHg, mạch 74 nhịp/phút và đều, chiều cao 67 inch, cân nặng 152 pound, chỉ số khối cơ thể là 23,8 kg/m2 , và vòng eo 32 inch. Khám tổng quát không có gì bất thường."
+            "text": "Một phụ nữ 45 tuổi đến phòng khám của bạn để \"khám sức khỏe định kỳ hàng năm\". Bà ấy cho biết mình rất khỏe mạnh và không có bất kỳ triệu chứng khó chịu nào. Tiền sử bệnh lý của bệnh nhân đáng chú ý là dị ứng theo mùa và hen suyễn nhẹ, không thường xuyên, được kiểm soát tốt. Cô đã kết hôn và có hai con sinh thường qua đường âm đạo không biến chứng. Cô uống vitamin tổng hợp hàng ngày, thuốc kháng histamine (khi cần) và thỉnh thoảng hít thuốc albuterol. Tiền sử gia đình đáng chú ý là cha cô bị tăng huyết áp và đái tháo đường type 2, mẹ và chị gái bị trầm cảm, và bà ngoại cô được chẩn đoán mắc ung thư vú ở tuổi 72. Bệnh nhân đã kết hôn và chung thủy, thường xuyên tập thể dục, không hút thuốc lá, uống rượu hay sử dụng ma túy bất hợp pháp. Khi khám, huyết áp của cô là 129/79 mmHg, mạch 74 nhịp/phút và đều, chiều cao 67 inch, cân nặng 152 pound, chỉ số khối cơ thể là 23,8 kg/m2, và vòng eo 32 inch. Khám tổng quát không có gì bất thường."
           },
           {
             "type": "paragraph",
@@ -2580,7 +2552,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Sàng lọc bệnh trầm cảm và bạo lực gia đình Nên sàng lọc trầm cảm nếu có hệ thống đảm bảo chẩn đoán, điều trị và theo dõi chính xác (Mức độ B). Do tính phổ biến của các rối loạn này, việc sàng lọc và hỗ trợ là rất quan trọng. Ước tính cho thấy mỗi năm có từ 1 đến 4 triệu phụ nữ bị lạm dụng tình dục, thể chất hoặc tinh thần bởi bạn đời thân thiết . Phụ nữ cũng có nguy cơ bị lạm dụng bởi bạn đời thân thiết cao hơn nhiều so với nam giới. Nhiều yếu tố liên quan đến bạo lực trong mối quan hệ thân mật, bao gồm tuổi trẻ, thu nhập thấp, mang thai, bệnh tâm thần, lạm dụng rượu hoặc chất gây nghiện của nạn nhân hoặc bạn đời, tình trạng ly thân hoặc ly hôn, và tiền sử bị lạm dụng tình dục/thể chất thời thơ ấu. USPSTF khuyến nghị các nhà cung cấp dịch vụ nên sàng lọc phụ nữ từ 14 đến 46 tuổi để tìm bằng chứng về lạm dụng thể chất, tình dục hoặc tâm lý bởi bạn đời hiện tại hoặc trước đây và chuyển những người có kết quả sàng lọc dương tính đến các dịch vụ can thiệp (Mức độ B). Có nhiều công cụ sàng lọc khác nhau, bao gồm HITS (Hurt, Insult, Threaten, Screen), HARK (Humiliation, Afraid, Rape, Kick) và STaT (Slapped, Things, and Threaten). Hầu hết các công cụ này là bảng câu hỏi gồm ba đến bốn mục với độ nhạy và độ đặc hiệu rất cao và có sẵn bằng cả tiếng Anh và tiếng Tây Ban Nha. Khi nghi ngờ có bạo lực gia đình, cần phải lập hồ sơ và điều trị các thương tích, tư vấn và cung cấp thông tin về các dịch vụ bảo vệ. Báo cáo bạo lực gia đình là bắt buộc ở một số tiểu bang; hãy nắm rõ các quy định của tiểu bang nơi bạn sinh sống."
+            "text": "Sàng lọc bệnh trầm cảm và bạo lực gia đình Nên sàng lọc trầm cảm nếu có hệ thống đảm bảo chẩn đoán, điều trị và theo dõi chính xác (Mức độ B). Do tính phổ biến của các rối loạn này, việc sàng lọc và hỗ trợ là rất quan trọng. Ước tính cho thấy mỗi năm có từ 1 đến 4 triệu phụ nữ bị lạm dụng tình dục, thể chất hoặc tinh thần bởi bạn đời thân thiết. Phụ nữ cũng có nguy cơ bị lạm dụng bởi bạn đời thân thiết cao hơn nhiều so với nam giới. Nhiều yếu tố liên quan đến bạo lực trong mối quan hệ thân mật, bao gồm tuổi trẻ, thu nhập thấp, mang thai, bệnh tâm thần, lạm dụng rượu hoặc chất gây nghiện của nạn nhân hoặc bạn đời, tình trạng ly thân hoặc ly hôn, và tiền sử bị lạm dụng tình dục/thể chất thời thơ ấu. USPSTF khuyến nghị các nhà cung cấp dịch vụ nên sàng lọc phụ nữ từ 14 đến 46 tuổi để tìm bằng chứng về lạm dụng thể chất, tình dục hoặc tâm lý bởi bạn đời hiện tại hoặc trước đây và chuyển những người có kết quả sàng lọc dương tính đến các dịch vụ can thiệp (Mức độ B). Có nhiều công cụ sàng lọc khác nhau, bao gồm HITS (Hurt, Insult, Threaten, Screen), HARK (Humiliation, Afraid, Rape, Kick) và STaT (Slapped, Things, and Threaten). Hầu hết các công cụ này là bảng câu hỏi gồm ba đến bốn mục với độ nhạy và độ đặc hiệu rất cao và có sẵn bằng cả tiếng Anh và tiếng Tây Ban Nha. Khi nghi ngờ có bạo lực gia đình, cần phải lập hồ sơ và điều trị các thương tích, tư vấn và cung cấp thông tin về các dịch vụ bảo vệ. Báo cáo bạo lực gia đình là bắt buộc ở một số tiểu bang; hãy nắm rõ các quy định của tiểu bang nơi bạn sinh sống."
           },
           {
             "type": "subheading",
@@ -2594,8 +2566,8 @@ window.BOOK_CHAPTERS = [
       },
       {
         "id": "u2_c11_p2",
-        "code": "Ca 11.2",
-        "title": "Ca 11: Chăm sóc sức khỏe phụ nữ trưởng thành (Phần 2)",
+        "code": "2.2",
+        "title": "Ca 11: Chăm sóc sức khỏe phụ nữ trưởng thành — Câu hỏi Lượng giá & Kinh nghiệm",
         "blocks": [
           {
             "type": "subheading",
@@ -2651,10 +2623,6 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "aggressively as they are in men."
-          },
-          {
-            "type": "paragraph",
             "text": "Nhiễm virus gây u nhú ở người ( HPV) là nguyên nhân quan trọng nhất gây ra tất cả các loại ung thư cổ tử cung. Hiện đã có vắc-xin HPV; tuy nhiên, tình trạng tiêm chủng không ảnh hưởng đến các khuyến nghị sàng lọc ung thư cổ tử cung."
           },
           {
@@ -2669,7 +2637,7 @@ window.BOOK_CHAPTERS = [
       },
       {
         "id": "u2_c12",
-        "code": "Ca 12",
+        "code": "2.3",
         "title": "Ca 12: Chấn thương hệ cơ xương khớp",
         "blocks": [
           {
@@ -2832,8 +2800,8 @@ window.BOOK_CHAPTERS = [
       },
       {
         "id": "u2_c12_p2",
-        "code": "Ca 12.2",
-        "title": "Ca 12: Chấn thương hệ cơ xương khớp (Phần 2)",
+        "code": "2.4",
+        "title": "Ca 12: Chấn thương hệ cơ xương khớp — Tương quan Ca bệnh & Lượng giá",
         "blocks": [
           {
             "type": "paragraph",
@@ -2956,16 +2924,8 @@ window.BOOK_CHAPTERS = [
             "text": "Hãy yêu cầu chụp X-quang ít nhất hai tư thế vuông góc với nhau; nếu không, bạn có thể bỏ sót vết gãy xương."
           },
           {
-            "type": "paragraph",
-            "text": "wise, you may miss a fracture."
-          },
-          {
             "type": "bullet",
-            "text": "Phương pháp điều trị chủ yếu là phục hồi chức năng sớm và vật lý trị liệu để cải thiện"
-          },
-          {
-            "type": "paragraph",
-            "text": "sức mạnh cơ bắp, độ linh hoạt, sức bền và khả năng cảm nhận vị trí cơ thể."
+            "text": "Phương pháp điều trị chủ yếu là phục hồi chức năng sớm và vật lý trị liệu để cải thiện sức mạnh cơ bắp, độ linh hoạt, sức bền và khả năng cảm nhận vị trí cơ thể."
           },
           {
             "type": "bullet",
@@ -2975,7 +2935,7 @@ window.BOOK_CHAPTERS = [
       },
       {
         "id": "u2_c13",
-        "code": "Ca 13",
+        "code": "2.5",
         "title": "Ca 13: Tổn thương da",
         "blocks": [
           {
@@ -3084,7 +3044,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Sự đối đãi Các nốt ruồi lành tính chỉ cần được theo dõi bằng mắt thường. Bệnh nhân có thể tự thực hiện việc này sau khi được hướng dẫn về những dấu hiệu cần chú ý và thời điểm cần quay lại tái khám. Cắt bỏ. Nói chung, bất kỳ nốt ruồi nào đã tồn tại từ trước mà thay đổi hoặc bất kỳ tổn thương sắc tố mới nào có biểu hiện của bất kỳ dấu hiệu ABCDE nào đều nên được cắt bỏ hoàn toàn với đường viền 2 đến 3 mm xung quanh tổn thương. Các tổn thương lớn hơn, có thể khó cắt bỏ hoàn toàn về mặt thẩm mỹ, có thể được sinh thiết ở nhiều vùng. Nếu kết quả giải phẫu bệnh cho thấy ác tính, tổn thương sau đó nên được cắt bỏ hoàn toàn với đường viền thích hợp bởi bác sĩ được đào tạo về kỹ thuật phẫu thuật thẩm mỹ. Việc cắt bỏ hoàn toàn u hắc tố ác tính đòi hỏi đường viền ít nhất 5 mm, và đôi khi lớn hơn. Khi bệnh nhân được chẩn đoán mắc tổn thương da ác tính, cần theo dõi bệnh nhân hàng năm để phát hiện bất kỳ tổn thương da mới hoặc thay đổi nào. Đối với các tổn thương nghi ngờ, cần thực hiện sinh thiết cắt bỏ với đường viền hẹp. Nếu không thể loại bỏ toàn bộ tổn thương do kích thước hoặc vị trí, cần lấy mẫu sinh thiết từ những phần nghi ngờ nhất của tổn thương. Tiên lượng. Tiên lượng của bệnh nhân mắc ung thư hắc tố da dựa trên giai đoạn TNM của bệnh. T biểu thị độ dày tính bằng milimét, N biểu thị sự hiện diện của hạch bạch huyết di căn , và M biểu thị sự hiện diện của di căn xa . Phòng ngừa. Phòng ngừa nhằm mục đích giảm tiếp xúc với tia cực tím. Khi có thể, hãy tránh ánh nắng mặt trời từ 10 giờ sáng đến 4 giờ chiều; mặc quần áo chống nắng khi tiếp xúc với ánh nắng mặt trời; sử dụng kem chống nắng có chỉ số chống nắng (SPF) ít nhất là 15; và tránh các nguồn bức xạ tia cực tím nhân tạo. Lực lượng đặc nhiệm về dịch vụ phòng ngừa của Hoa Kỳ (USPSTF) khuyến nghị tư vấn hành vi cho thanh thiếu niên, trẻ em và cha mẹ của trẻ nhỏ về việc giảm thiểu tiếp xúc với tia cực tím để giảm nguy cơ ung thư da (Mức độ B). Đối với người lớn trên 24 tuổi, USPSTF khuyến nghị tư vấn chọn lọc cho những người có làn da trắng."
+            "text": "Sự đối đãi Các nốt ruồi lành tính chỉ cần được theo dõi bằng mắt thường. Bệnh nhân có thể tự thực hiện việc này sau khi được hướng dẫn về những dấu hiệu cần chú ý và thời điểm cần quay lại tái khám. Cắt bỏ. Nói chung, bất kỳ nốt ruồi nào đã tồn tại từ trước mà thay đổi hoặc bất kỳ tổn thương sắc tố mới nào có biểu hiện của bất kỳ dấu hiệu ABCDE nào đều nên được cắt bỏ hoàn toàn với đường viền 2 đến 3 mm xung quanh tổn thương. Các tổn thương lớn hơn, có thể khó cắt bỏ hoàn toàn về mặt thẩm mỹ, có thể được sinh thiết ở nhiều vùng. Nếu kết quả giải phẫu bệnh cho thấy ác tính, tổn thương sau đó nên được cắt bỏ hoàn toàn với đường viền thích hợp bởi bác sĩ được đào tạo về kỹ thuật phẫu thuật thẩm mỹ. Việc cắt bỏ hoàn toàn u hắc tố ác tính đòi hỏi đường viền ít nhất 5 mm, và đôi khi lớn hơn. Khi bệnh nhân được chẩn đoán mắc tổn thương da ác tính, cần theo dõi bệnh nhân hàng năm để phát hiện bất kỳ tổn thương da mới hoặc thay đổi nào. Đối với các tổn thương nghi ngờ, cần thực hiện sinh thiết cắt bỏ với đường viền hẹp. Nếu không thể loại bỏ toàn bộ tổn thương do kích thước hoặc vị trí, cần lấy mẫu sinh thiết từ những phần nghi ngờ nhất của tổn thương. Tiên lượng. Tiên lượng của bệnh nhân mắc ung thư hắc tố da dựa trên giai đoạn TNM của bệnh. T biểu thị độ dày tính bằng milimét, N biểu thị sự hiện diện của hạch bạch huyết di căn, và M biểu thị sự hiện diện của di căn xa. Phòng ngừa. Phòng ngừa nhằm mục đích giảm tiếp xúc với tia cực tím. Khi có thể, hãy tránh ánh nắng mặt trời từ 10 giờ sáng đến 4 giờ chiều; mặc quần áo chống nắng khi tiếp xúc với ánh nắng mặt trời; sử dụng kem chống nắng có chỉ số chống nắng (SPF) ít nhất là 15; và tránh các nguồn bức xạ tia cực tím nhân tạo. Lực lượng đặc nhiệm về dịch vụ phòng ngừa của Hoa Kỳ (USPSTF) khuyến nghị tư vấn hành vi cho thanh thiếu niên, trẻ em và cha mẹ của trẻ nhỏ về việc giảm thiểu tiếp xúc với tia cực tím để giảm nguy cơ ung thư da (Mức độ B). Đối với người lớn trên 24 tuổi, USPSTF khuyến nghị tư vấn chọn lọc cho những người có làn da trắng."
           },
           {
             "type": "paragraph",
@@ -3112,8 +3072,8 @@ window.BOOK_CHAPTERS = [
       },
       {
         "id": "u2_c13_p2",
-        "code": "Ca 13.2",
-        "title": "Ca 13: Tổn thương da (Phần 2)",
+        "code": "2.6",
+        "title": "Ca 13: Tổn thương da — Câu hỏi Lượng giá & Kinh nghiệm",
         "blocks": [
           {
             "type": "subheading",
@@ -3134,10 +3094,6 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "Bạn nhận thấy một tổn thương đường kính 9 mm trên lòng bàn tay phải của cô ấy, màu đen sẫm, hơi nổi lên và có viền khía. Khi được hỏi về nó, cô ấy nói rằng nó đã xuất hiện khoảng một năm và đang phát triển. Một người bạn nói với cô ấy rằng đừng lo lắng vì, “Người da đen không bị ung thư da.” Lời khuyên của bạn là gì? A. Bạn của cô ấy nói đúng, và điều này không có gì đáng lo ngại. B. Mặc dù bất cứ ai cũng có thể bị ung thư da, nhưng tổn thương này chủ yếu có đặc điểm lành tính và có thể được theo dõi một cách an toàn. C. Tổn thương này có dấu hiệu nghi ngờ ung thư, nhưng nhiều khả năng đây là di căn từ ung thư vú. D. Tổn thương này có khả năng là u hắc tố nguyên phát và cần được đánh giá thêm ngay lập tức."
-          },
-          {
-            "type": "paragraph",
-            "text": "uation immediately."
           },
           {
             "type": "paragraph",
@@ -3173,7 +3129,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Việc sử dụng giường tắm nắng là một yếu tố nguy cơ gây ung thư da ."
+            "text": "Việc sử dụng giường tắm nắng là một yếu tố nguy cơ gây ung thư da."
           },
           {
             "type": "paragraph",
@@ -3191,7 +3147,7 @@ window.BOOK_CHAPTERS = [
       },
       {
         "id": "u2_c14",
-        "code": "Ca 14",
+        "code": "2.7",
         "title": "Ca 14: Tiểu máu",
         "blocks": [
           {
@@ -3284,7 +3240,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Kiểm tra trực tiếp cặn lắng nước tiểu sau khi ly tâm (đếm cặn) Xét nghiệm nước tiểu gián tiếp bằng que thử (cách đơn giản nhất để phát hiện tiểu máu vi thể) Do độ đặc hiệu của phương pháp que thử nước tiểu còn hạn chế (65% đến 99% đối với 2-5 hồng cầu trên mỗi trường quan sát dưới kính hiển vi độ phóng đại cao), kết quả ban đầu về tiểu máu bằng phương pháp que thử cần được xác nhận bằng cách đánh giá cặn nước tiểu dưới kính hiển vi ."
+            "text": "Kiểm tra trực tiếp cặn lắng nước tiểu sau khi ly tâm (đếm cặn) Xét nghiệm nước tiểu gián tiếp bằng que thử (cách đơn giản nhất để phát hiện tiểu máu vi thể) Do độ đặc hiệu của phương pháp que thử nước tiểu còn hạn chế (65% đến 99% đối với 2-5 hồng cầu trên mỗi trường quan sát dưới kính hiển vi độ phóng đại cao), kết quả ban đầu về tiểu máu bằng phương pháp que thử cần được xác nhận bằng cách đánh giá cặn nước tiểu dưới kính hiển vi."
           },
           {
             "type": "paragraph",
@@ -3310,8 +3266,8 @@ window.BOOK_CHAPTERS = [
       },
       {
         "id": "u2_c14_p2",
-        "code": "Ca 14.2",
-        "title": "Ca 14: Tiểu máu (Phần 2)",
+        "code": "2.8",
+        "title": "Ca 14: Tiểu máu — Câu hỏi Lượng giá & Kinh nghiệm",
         "blocks": [
           {
             "type": "subheading",
@@ -3370,10 +3326,6 @@ window.BOOK_CHAPTERS = [
             "text": "Tiểu máu được chia thành tiểu máu đại thể (có thể nhìn thấy bằng mắt thường) và tiểu máu vi thể."
           },
           {
-            "type": "paragraph",
-            "text": "versus microscopic hematuria."
-          },
-          {
             "type": "bullet",
             "text": "Tiểu máu vi thể được định nghĩa là có hơn 3 tế bào hồng cầu/trường nhìn trên tiêu bản đúng cách."
           },
@@ -3401,7 +3353,7 @@ window.BOOK_CHAPTERS = [
       },
       {
         "id": "u2_c15",
-        "code": "Ca 15",
+        "code": "2.9",
         "title": "Ca 15: Rối loạn tuyến giáp",
         "blocks": [
           {
@@ -3490,8 +3442,8 @@ window.BOOK_CHAPTERS = [
       },
       {
         "id": "u2_c15_p2",
-        "code": "Ca 15.2",
-        "title": "Ca 15: Rối loạn tuyến giáp (Phần 2)",
+        "code": "2.10",
+        "title": "Ca 15: Rối loạn tuyến giáp — Tương quan Ca bệnh & Lượng giá",
         "blocks": [
           {
             "type": "subheading",
@@ -3507,15 +3459,15 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Sinh lý bệnh Nguyên nhân phổ biến nhất gây cường giáp không do điều trị là bệnh Graves, một rối loạn tuyến giáp tự miễn dịch. Kháng thể tự sinh chống lại thụ thể TSH trên tuyến giáp gây ra tình trạng hoạt động quá mức của tuyến giáp, dẫn đến việc tuyến giáp hoạt động ngoài sự kiểm soát thông thường của trục dưới đồi-tuyến yên. Bệnh Graves thường xảy ra ở phụ nữ trong độ tuổi sinh sản và phổ biến hơn nhiều ở phụ nữ so với nam giới. Nguyên nhân phổ biến thứ hai gây cường giáp là u tuyến giáp lành tính, tự chủ tiết ra thyroxine (T4 ). Những u này không phụ thuộc vào sự kích thích của TSH và tiếp tục tiết ra một lượng lớn T4 mặc dù nồng độ TSH trong máu thấp hoặc không có. Cường giáp cũng có thể do sự giải phóng đột ngột hormone tuyến giáp trong giai đoạn đầu của viêm tuyến giáp. Trong những trường hợp như vậy, các triệu chứng thường thoáng qua và tự khỏi trong vòng vài tuần sau khi khởi phát. Cường giáp do điều trị có thể xảy ra do lạm dụng thuốc bổ sung T4 ."
+            "text": "Sinh lý bệnh Nguyên nhân phổ biến nhất gây cường giáp không do điều trị là bệnh Graves, một rối loạn tuyến giáp tự miễn dịch. Kháng thể tự sinh chống lại thụ thể TSH trên tuyến giáp gây ra tình trạng hoạt động quá mức của tuyến giáp, dẫn đến việc tuyến giáp hoạt động ngoài sự kiểm soát thông thường của trục dưới đồi-tuyến yên. Bệnh Graves thường xảy ra ở phụ nữ trong độ tuổi sinh sản và phổ biến hơn nhiều ở phụ nữ so với nam giới. Nguyên nhân phổ biến thứ hai gây cường giáp là u tuyến giáp lành tính, tự chủ tiết ra thyroxine (T4 ). Những u này không phụ thuộc vào sự kích thích của TSH và tiếp tục tiết ra một lượng lớn T4 mặc dù nồng độ TSH trong máu thấp hoặc không có. Cường giáp cũng có thể do sự giải phóng đột ngột hormone tuyến giáp trong giai đoạn đầu của viêm tuyến giáp. Trong những trường hợp như vậy, các triệu chứng thường thoáng qua và tự khỏi trong vòng vài tuần sau khi khởi phát. Cường giáp do điều trị có thể xảy ra do lạm dụng thuốc bổ sung T4."
           },
           {
             "type": "paragraph",
-            "text": "Biểu hiện lâm sàng Dấu hiệu và triệu chứng. Bệnh cường giáp thường biểu hiện bằng các triệu chứng như bồn chồn lo lắng ngày càng tăng, đánh trống ngực, sụt cân, run nhẹ khi nghỉ ngơi, tiêu chảy (tăng đại tiện), khó thở khi gắng sức, khó tập trung và không chịu được nhiệt. Các dấu hiệu thực thể bao gồm nhịp tim nhanh và huyết áp cao, trong đó huyết áp tâm thu tăng nhiều hơn huyết áp tâm trương, tạo ra sự chênh lệch áp suất giữa tâm thu và tâm trương. Các dấu hiệu khi khám có thể bao gồm rung nhĩ, run nhẹ khi nghỉ ngơi và tăng phản xạ. Khoảng 50% bệnh nhân mắc bệnh Graves cũng bị lồi mắt. Các giá trị xét nghiệm và chẩn đoán hình ảnh. Bệnh cường giáp có thể được chẩn đoán bằng mức TSH giảm kèm theo mức T4 tự do tăng cao . Sau khi đã xác định được bệnh, việc xét nghiệm thêm kháng thể tự miễn và chụp xạ hình tuyến giáp có thể giúp xác định xem vấn đề là bệnh Graves, u tự chủ hay viêm tuyến giáp. Chụp xạ hình cung cấp hình ảnh trực tiếp của tuyến giáp và cho biết chức năng của nó. Chụp ảnh được thực hiện bằng cách sử dụng đồng vị technetium-99m (99mTc) hoặc iodine-123 (123I). Sau khi tiêm một trong hai chất này, chụp xạ hình tuyến giáp cho phép hình dung các vùng hoạt động và không hoạt động, cũng như cho biết mức độ hoạt động ở một vùng cụ thể. Ở bệnh nhân mắc bệnh Graves, sẽ có sự hoạt động quá mức lan tỏa với lượng hấp thụ lớn. Ngược lại, viêm tuyến giáp cho thấy sự hấp thụ không đồng đều với hoạt động tổng thể giảm, phản ánh sự giải phóng hormone hiện có hơn là sự sản xuất quá mức T4 mới . Việc phát hiện kháng thể thụ thể tuyến giáp trong huyết thanh là một xét nghiệm chẩn đoán đặc hiệu cho bệnh Graves."
+            "text": "Biểu hiện lâm sàng Dấu hiệu và triệu chứng. Bệnh cường giáp thường biểu hiện bằng các triệu chứng như bồn chồn lo lắng ngày càng tăng, đánh trống ngực, sụt cân, run nhẹ khi nghỉ ngơi, tiêu chảy (tăng đại tiện), khó thở khi gắng sức, khó tập trung và không chịu được nhiệt. Các dấu hiệu thực thể bao gồm nhịp tim nhanh và huyết áp cao, trong đó huyết áp tâm thu tăng nhiều hơn huyết áp tâm trương, tạo ra sự chênh lệch áp suất giữa tâm thu và tâm trương. Các dấu hiệu khi khám có thể bao gồm rung nhĩ, run nhẹ khi nghỉ ngơi và tăng phản xạ. Khoảng 50% bệnh nhân mắc bệnh Graves cũng bị lồi mắt. Các giá trị xét nghiệm và chẩn đoán hình ảnh. Bệnh cường giáp có thể được chẩn đoán bằng mức TSH giảm kèm theo mức T4 tự do tăng cao. Sau khi đã xác định được bệnh, việc xét nghiệm thêm kháng thể tự miễn và chụp xạ hình tuyến giáp có thể giúp xác định xem vấn đề là bệnh Graves, u tự chủ hay viêm tuyến giáp. Chụp xạ hình cung cấp hình ảnh trực tiếp của tuyến giáp và cho biết chức năng của nó. Chụp ảnh được thực hiện bằng cách sử dụng đồng vị technetium-99m (99mTc) hoặc iodine-123 (123I). Sau khi tiêm một trong hai chất này, chụp xạ hình tuyến giáp cho phép hình dung các vùng hoạt động và không hoạt động, cũng như cho biết mức độ hoạt động ở một vùng cụ thể. Ở bệnh nhân mắc bệnh Graves, sẽ có sự hoạt động quá mức lan tỏa với lượng hấp thụ lớn. Ngược lại, viêm tuyến giáp cho thấy sự hấp thụ không đồng đều với hoạt động tổng thể giảm, phản ánh sự giải phóng hormone hiện có hơn là sự sản xuất quá mức T4 mới. Việc phát hiện kháng thể thụ thể tuyến giáp trong huyết thanh là một xét nghiệm chẩn đoán đặc hiệu cho bệnh Graves."
           },
           {
             "type": "paragraph",
-            "text": "Sự đối đãi Việc điều trị bệnh Graves bao gồm sử dụng thuốc kháng tuyến giáp và/hoặc thuốc chẹn beta để ngăn chặn một số tác dụng ngoại biên của lượng T4 dư thừa . Tuy nhiên, đây chỉ là những biện pháp tạm thời nhằm giúp bệnh nhân giảm nhẹ triệu chứng. Iốt phóng xạ. Phương pháp điều trị dứt điểm là sử dụng iốt phóng xạ, chất này phá hủy tuyến giáp. Iốt phóng xạ là phương pháp điều trị được lựa chọn cho bệnh Graves ở bệnh nhân trưởng thành không mang thai. Liệu pháp iốt phóng xạ chống chỉ định ở phụ nữ mang thai, vì đồng vị này có thể đi qua nhau thai và gây tổn thương tuyến giáp ở thai nhi. Nó cũng không nên được sử dụng cho trẻ em hoặc phụ nữ đang cho con bú. Ít nhất 40% bệnh nhân được điều trị bằng iốt phóng xạ cuối cùng sẽ bị suy giáp và cần phải thay thế hormone tuyến giáp. Thuốc kháng tuyến giáp. Thuốc kháng tuyến giáp cũng được dung nạp tốt và có hiệu quả trong việc ngăn chặn sản xuất và giải phóng hormone tuyến giáp ở bệnh nhân mắc bệnh Graves. Một số ví dụ về các loại thuốc này bao gồm propylthiouracil (PTU), methimazole và carbimazole. Các thuốc này hoạt động bằng cách ức chế quá trình gắn kết iốt vào các hợp chất hữu cơ, và PTU cũng ngăn chặn sự chuyển đổi ngoại vi của T4 thành triiodothyronine (T3 ). hình thức năng động hơn của nó. Vào tháng 4 năm 2010, Cục Quản lý Thực phẩm và Dược phẩm Hoa Kỳ (FDA) đã thêm cảnh báo \"hộp đen\" vào nhãn thuốc PTU do nguy cơ gây độc cho gan. Vì lý do này, methimazole nên được coi là thuốc điều trị đầu tay, trừ trường hợp bệnh nhân đang mang thai. Do tác dụng phụ đối với sự phát triển của thai nhi, methimazole không được sử dụng trong ba tháng đầu của thai kỳ. Hầu hết các chuyên gia đều đồng ý rằng nên sử dụng PTU."
+            "text": "Sự đối đãi Việc điều trị bệnh Graves bao gồm sử dụng thuốc kháng tuyến giáp và/hoặc thuốc chẹn beta để ngăn chặn một số tác dụng ngoại biên của lượng T4 dư thừa. Tuy nhiên, đây chỉ là những biện pháp tạm thời nhằm giúp bệnh nhân giảm nhẹ triệu chứng. Iốt phóng xạ. Phương pháp điều trị dứt điểm là sử dụng iốt phóng xạ, chất này phá hủy tuyến giáp. Iốt phóng xạ là phương pháp điều trị được lựa chọn cho bệnh Graves ở bệnh nhân trưởng thành không mang thai. Liệu pháp iốt phóng xạ chống chỉ định ở phụ nữ mang thai, vì đồng vị này có thể đi qua nhau thai và gây tổn thương tuyến giáp ở thai nhi. Nó cũng không nên được sử dụng cho trẻ em hoặc phụ nữ đang cho con bú. Ít nhất 40% bệnh nhân được điều trị bằng iốt phóng xạ cuối cùng sẽ bị suy giáp và cần phải thay thế hormone tuyến giáp. Thuốc kháng tuyến giáp. Thuốc kháng tuyến giáp cũng được dung nạp tốt và có hiệu quả trong việc ngăn chặn sản xuất và giải phóng hormone tuyến giáp ở bệnh nhân mắc bệnh Graves. Một số ví dụ về các loại thuốc này bao gồm propylthiouracil (PTU), methimazole và carbimazole. Các thuốc này hoạt động bằng cách ức chế quá trình gắn kết iốt vào các hợp chất hữu cơ, và PTU cũng ngăn chặn sự chuyển đổi ngoại vi của T4 thành triiodothyronine (T3 ). hình thức năng động hơn của nó. Vào tháng 4 năm 2010, Cục Quản lý Thực phẩm và Dược phẩm Hoa Kỳ (FDA) đã thêm cảnh báo \"hộp đen\" vào nhãn thuốc PTU do nguy cơ gây độc cho gan. Vì lý do này, methimazole nên được coi là thuốc điều trị đầu tay, trừ trường hợp bệnh nhân đang mang thai. Do tác dụng phụ đối với sự phát triển của thai nhi, methimazole không được sử dụng trong ba tháng đầu của thai kỳ. Hầu hết các chuyên gia đều đồng ý rằng nên sử dụng PTU."
           },
           {
             "type": "paragraph",
@@ -3607,7 +3559,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "15.1 B. Suy giáp được đặc trưng bởi nồng độ hormone tuyến giáp lưu hành thấp. Trong trường hợp này, thyroxine, chất thường có tác dụng phản hồi âm tính với TSH, bị thiếu; điều này dẫn đến sự tăng tiết TSH từ tuyến yên. Do đó, suy giáp biểu hiện với TSH tăng cao và T3 /T4 huyết thanh thấp. Các giá trị xét nghiệm khác (đáp án tăng cao và T3 / A, TSH bình thường và T3 /T4 huyết thanh tăng cao ; đáp án C, TSH T4 bình thường ; và đáp án D, TSH thấp và T3 /T4 tăng cao ) không thấy ở bệnh suy giáp. 15.2 A. Các chuyên gia đồng ý rằng do tác dụng phụ của methimazole (đáp án D) đối với sự phát triển của thai nhi, nên PTU chỉ được sử dụng trong ba tháng đầu của thai kỳ và methimazole trong ba tháng giữa và ba tháng cuối. Đáp án B (thuốc đối kháng thụ thể alpha-adrenergic) không được sử dụng cho bệnh cường giáp, mà thay vào đó, các thuốc chẹn beta được sử dụng để kiểm soát nhịp tim nhanh, run rẩy và lo lắng. Đáp án C (levothyroxine) điều trị suy giáp, không phải cường giáp. 15.3 C. Ung thư tuyến giáp được phát hiện trong thai kỳ thường có thể được theo dõi cho đến khi thai kỳ kết thúc. Nếu cần, phẫu thuật tuyến giáp (đáp án B) có thể được thực hiện an toàn trong tam cá nguyệt thứ hai và thứ ba. Việc sử dụng iốt phóng xạ (đáp án A và D) chống chỉ định trong thai kỳ. 15.4 C. Đối với các khối u tuyến giáp có kích thước < 1 cm, hình thái lành tính và không có tiền sử ung thư tuyến giáp, việc theo dõi và siêu âm tuyến giáp lại sau 6 tháng là phù hợp. Các khối u tuyến giáp > 1 cm nên được chọc hút tế bào bằng kim nhỏ (FNA) (đáp án B), vì đây là xét nghiệm nhạy và đặc hiệu đối với các khối u tuyến giáp và có thể giúp xác định xem chúng có ác tính hay không. Việc đánh giá chức năng (đáp án A) hoặc chuyển bệnh nhân đi phẫu thuật (đáp án D) không được chỉ định đối với khối u nhỏ có hình thái lành tính."
+            "text": "15.1 B. Suy giáp được đặc trưng bởi nồng độ hormone tuyến giáp lưu hành thấp. Trong trường hợp này, thyroxine, chất thường có tác dụng phản hồi âm tính với TSH, bị thiếu; điều này dẫn đến sự tăng tiết TSH từ tuyến yên. Do đó, suy giáp biểu hiện với TSH tăng cao và T3 /T4 huyết thanh thấp. Các giá trị xét nghiệm khác (đáp án tăng cao và T3 / A, TSH bình thường và T3 /T4 huyết thanh tăng cao; đáp án C, TSH T4 bình thường; và đáp án D, TSH thấp và T3 /T4 tăng cao ) không thấy ở bệnh suy giáp. 15.2 A. Các chuyên gia đồng ý rằng do tác dụng phụ của methimazole (đáp án D) đối với sự phát triển của thai nhi, nên PTU chỉ được sử dụng trong ba tháng đầu của thai kỳ và methimazole trong ba tháng giữa và ba tháng cuối. Đáp án B (thuốc đối kháng thụ thể alpha-adrenergic) không được sử dụng cho bệnh cường giáp, mà thay vào đó, các thuốc chẹn beta được sử dụng để kiểm soát nhịp tim nhanh, run rẩy và lo lắng. Đáp án C (levothyroxine) điều trị suy giáp, không phải cường giáp. 15.3 C. Ung thư tuyến giáp được phát hiện trong thai kỳ thường có thể được theo dõi cho đến khi thai kỳ kết thúc. Nếu cần, phẫu thuật tuyến giáp (đáp án B) có thể được thực hiện an toàn trong tam cá nguyệt thứ hai và thứ ba. Việc sử dụng iốt phóng xạ (đáp án A và D) chống chỉ định trong thai kỳ. 15.4 C. Đối với các khối u tuyến giáp có kích thước < 1 cm, hình thái lành tính và không có tiền sử ung thư tuyến giáp, việc theo dõi và siêu âm tuyến giáp lại sau 6 tháng là phù hợp. Các khối u tuyến giáp > 1 cm nên được chọc hút tế bào bằng kim nhỏ (FNA) (đáp án B), vì đây là xét nghiệm nhạy và đặc hiệu đối với các khối u tuyến giáp và có thể giúp xác định xem chúng có ác tính hay không. Việc đánh giá chức năng (đáp án A) hoặc chuyển bệnh nhân đi phẫu thuật (đáp án D) không được chỉ định đối với khối u nhỏ có hình thái lành tính."
           },
           {
             "type": "subheading",
@@ -3638,24 +3590,12 @@ window.BOOK_CHAPTERS = [
             "text": "Nếu nồng độ TSH bình thường hoặc cao, cần sinh thiết các khối u tuyến giáp có kích thước lớn hơn 1 cm."
           },
           {
-            "type": "paragraph",
-            "text": "level is normal or high."
-          },
-          {
             "type": "bullet",
             "text": "Khoảng 50% bệnh nhân mắc bệnh Graves cũng bị lồi mắt."
           },
           {
-            "type": "paragraph",
-            "text": "exophthalmos."
-          },
-          {
             "type": "bullet",
             "text": "Iốt phóng xạ là phương pháp điều trị được lựa chọn cho bệnh Graves ở bệnh nhân trưởng thành không mang thai."
-          },
-          {
-            "type": "paragraph",
-            "text": "patients who are not pregnant."
           },
           {
             "type": "bullet",
@@ -3677,7 +3617,7 @@ window.BOOK_CHAPTERS = [
       },
       {
         "id": "u2_c16",
-        "code": "Ca 16",
+        "code": "2.11",
         "title": "Ca 16: Các bệnh lý tiết niệu sinh dục nam",
         "blocks": [
           {
@@ -3762,7 +3702,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Hội chứng bàng quang thần kinh biểu hiện bằng tình trạng bí tiểu và tiểu không tự chủ , thường liên quan đến tiền sử bệnh đa xơ cứng hoặc chấn thương tủy sống."
+            "text": "Hội chứng bàng quang thần kinh biểu hiện bằng tình trạng bí tiểu và tiểu không tự chủ, thường liên quan đến tiền sử bệnh đa xơ cứng hoặc chấn thương tủy sống."
           },
           {
             "type": "paragraph",
@@ -3806,7 +3746,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Rối loạn cương dương Sinh lý bệnh. Rối loạn cương dương (ED) là hiện tượng phổ biến ở nam giới, với tỷ lệ mắc tăng theo tuổi. Có nhiều nguyên nhân gây ra tình trạng này, bao gồm các yếu tố mạch máu, tâm lý, thần kinh và nội tiết tố. Có thể nhanh chóng đánh giá lâm sàng ED bằng bảng câu hỏi gồm năm câu hỏi về chức năng cương dương quốc tế (IIEF-5), bao gồm các câu hỏi về sự tự tin, khả năng thâm nhập, duy trì cương cứng, khả năng xuất tinh và sự thỏa mãn. Việc làm rõ hơn nguyên nhân gây ra ED dựa trên tiền sử bệnh và khám thực thể, bao gồm khám bộ phận sinh dục và đánh giá các đặc điểm sinh dục thứ phát. Việc hỏi bệnh sử có thể giúp phân biệt nguyên nhân tâm lý với nguyên nhân thực thể. Tuổi trẻ, khả năng cương cứng về đêm được duy trì và mâu thuẫn với bạn đời là những dấu hiệu ủng hộ chẩn đoán rối loạn cương dương có nguồn gốc tâm lý. Xét nghiệm cương cứng dương vật về đêm, một xét nghiệm qua đêm để kiểm tra khả năng cương cứng khi ngủ, có thể giúp làm rõ điều này. Nam giới bị rối loạn cương dương nên được đánh giá về khả năng mắc bệnh tim mạch tiềm ẩn do nguyên nhân sinh lý bệnh phổ biến là rối loạn chức năng nội mô. Việc xét nghiệm cận lâm sàng ở bệnh nhân rối loạn cương dương nên bao gồm xét nghiệm đường huyết lúc đói hoặc hemoglobin A1c , xét nghiệm mỡ máu và xét nghiệm testosterone buổi sáng. Điều trị. Điều trị bao gồm tối ưu hóa việc quản lý các chẩn đoán bệnh lý đi kèm, chẳng hạn như đái tháo đường, tăng lipid máu, suy sinh dục và hội chứng chuyển hóa, đồng thời loại bỏ thuốc lá và giảm thiểu rượu. Các loại thuốc có thể góp phần gây rối loạn cương dương bao gồm thuốc chẹn beta, thuốc chẹn kênh canxi, thuốc chống trầm cảm, thuốc kháng histamine, thuốc chống loạn thần và một số thuốc lợi tiểu. Liệu pháp điều trị đầu tay bao gồm thay đổi lối sống, thay đổi thuốc và thuốc ức chế phosphodiesterase loại 5 (thuốc ức chế PDE-5; ví dụ: sildenafil). Các liệu pháp khác bao gồm alprostadil dạng tiêm hoặc đặt trong niệu đạo, thiết bị hỗ trợ cương dương bằng bơm chân không hoặc cấy ghép dương vật nhân tạo bằng phẫu thuật. Liệu pháp thay thế testosterone có thể cải thiện chức năng cương dương ở một số bệnh nhân. Thuốc ức chế PDE-5 chống chỉ định ở những bệnh nhân đang dùng nitrat, vì có thể xảy ra hạ huyết áp đe dọa tính mạng."
+            "text": "Rối loạn cương dương Sinh lý bệnh. Rối loạn cương dương (ED) là hiện tượng phổ biến ở nam giới, với tỷ lệ mắc tăng theo tuổi. Có nhiều nguyên nhân gây ra tình trạng này, bao gồm các yếu tố mạch máu, tâm lý, thần kinh và nội tiết tố. Có thể nhanh chóng đánh giá lâm sàng ED bằng bảng câu hỏi gồm năm câu hỏi về chức năng cương dương quốc tế (IIEF-5), bao gồm các câu hỏi về sự tự tin, khả năng thâm nhập, duy trì cương cứng, khả năng xuất tinh và sự thỏa mãn. Việc làm rõ hơn nguyên nhân gây ra ED dựa trên tiền sử bệnh và khám thực thể, bao gồm khám bộ phận sinh dục và đánh giá các đặc điểm sinh dục thứ phát. Việc hỏi bệnh sử có thể giúp phân biệt nguyên nhân tâm lý với nguyên nhân thực thể. Tuổi trẻ, khả năng cương cứng về đêm được duy trì và mâu thuẫn với bạn đời là những dấu hiệu ủng hộ chẩn đoán rối loạn cương dương có nguồn gốc tâm lý. Xét nghiệm cương cứng dương vật về đêm, một xét nghiệm qua đêm để kiểm tra khả năng cương cứng khi ngủ, có thể giúp làm rõ điều này. Nam giới bị rối loạn cương dương nên được đánh giá về khả năng mắc bệnh tim mạch tiềm ẩn do nguyên nhân sinh lý bệnh phổ biến là rối loạn chức năng nội mô. Việc xét nghiệm cận lâm sàng ở bệnh nhân rối loạn cương dương nên bao gồm xét nghiệm đường huyết lúc đói hoặc hemoglobin A1c, xét nghiệm mỡ máu và xét nghiệm testosterone buổi sáng. Điều trị. Điều trị bao gồm tối ưu hóa việc quản lý các chẩn đoán bệnh lý đi kèm, chẳng hạn như đái tháo đường, tăng lipid máu, suy sinh dục và hội chứng chuyển hóa, đồng thời loại bỏ thuốc lá và giảm thiểu rượu. Các loại thuốc có thể góp phần gây rối loạn cương dương bao gồm thuốc chẹn beta, thuốc chẹn kênh canxi, thuốc chống trầm cảm, thuốc kháng histamine, thuốc chống loạn thần và một số thuốc lợi tiểu. Liệu pháp điều trị đầu tay bao gồm thay đổi lối sống, thay đổi thuốc và thuốc ức chế phosphodiesterase loại 5 (thuốc ức chế PDE-5; ví dụ: sildenafil). Các liệu pháp khác bao gồm alprostadil dạng tiêm hoặc đặt trong niệu đạo, thiết bị hỗ trợ cương dương bằng bơm chân không hoặc cấy ghép dương vật nhân tạo bằng phẫu thuật. Liệu pháp thay thế testosterone có thể cải thiện chức năng cương dương ở một số bệnh nhân. Thuốc ức chế PDE-5 chống chỉ định ở những bệnh nhân đang dùng nitrat, vì có thể xảy ra hạ huyết áp đe dọa tính mạng."
           },
           {
             "type": "subheading",
@@ -3820,8 +3760,8 @@ window.BOOK_CHAPTERS = [
       },
       {
         "id": "u2_c16_p2",
-        "code": "Ca 16.2",
-        "title": "Ca 16: Các bệnh lý tiết niệu sinh dục nam (Phần 2)",
+        "code": "2.12",
+        "title": "Ca 16: Các bệnh lý tiết niệu sinh dục nam — Câu hỏi Lượng giá & Kinh nghiệm",
         "blocks": [
           {
             "type": "subheading",
@@ -3888,22 +3828,14 @@ window.BOOK_CHAPTERS = [
             "text": "Bệnh nhân bị viêm mào tinh hoàn có dấu hiệu Prehn dương tính và phản xạ cơ bìu, cả hai dấu hiệu này đều không có ở bệnh xoắn tinh hoàn."
           },
           {
-            "type": "paragraph",
-            "text": "cremasteric reflex, which are both absent in testicular torsion."
-          },
-          {
             "type": "bullet",
-            "text": "Rối loạn cương dương do tâm lý thường có thể được phân biệt với rối loạn cương dương do nguyên nhân"
-          },
-          {
-            "type": "paragraph",
-            "text": "bệnh lý thực thể bằng tiền sử bệnh nhân vẫn có khả năng cương cứng về đêm."
+            "text": "Rối loạn cương dương do tâm lý thường có thể được phân biệt với rối loạn cương dương do nguyên nhân bệnh lý thực thể bằng tiền sử bệnh nhân vẫn có khả năng cương cứng về đêm."
           }
         ]
       },
       {
         "id": "u2_c17",
-        "code": "Ca 17",
+        "code": "2.13",
         "title": "Ca 17: Rối loạn điện giải",
         "blocks": [
           {
@@ -4004,7 +3936,15 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Tăng canxi huyết Những cân nhắc lịch sử quan trọng • Xác nhận xem có tình trạng tăng Ca2+ mạn tính hay không. • Các manh mối từ lịch sử và phát hiện vật lý Thời gian cấp tính (hoặc không xác định) Thời gian mãn tính (tháng) PTH cao PTH thấp PTH thấp PTH cao 1˚ Siêu cận- bệnh tuyến giáp Hãy xem xét ĐÀN ÔNG hội chứng Màn hình tiêu cực Các nguyên nhân khác U hạt bệnh FHH Hội chứng kiềm sữa Thuốc (lithium, thiazides) Sự bất động Vitamin D hoặc Vitamin A say xỉn Suy tuyến thượng thận Cường giáp Hyperpara- bệnh tuyến giáp Hãy xem xét ĐÀN ÔNG hội chứng Coi như bệnh ác tính Xét nghiệm PTHrP Đánh giá lâm sàng Hình 17–1. Thuật toán đánh giá tăng canxi máu."
+            "text": "Tăng canxi huyết Những cân nhắc lịch sử quan trọng"
+          },
+          {
+            "type": "bullet",
+            "text": "Xác nhận xem có tình trạng tăng Ca2+ mạn tính hay không."
+          },
+          {
+            "type": "bullet",
+            "text": "Các manh mối từ lịch sử và phát hiện vật lý Thời gian cấp tính (hoặc không xác định) Thời gian mãn tính (tháng) PTH cao PTH thấp PTH thấp PTH cao 1˚ Siêu cận- bệnh tuyến giáp Hãy xem xét ĐÀN ÔNG hội chứng Màn hình tiêu cực Các nguyên nhân khác U hạt bệnh FHH Hội chứng kiềm sữa Thuốc (lithium, thiazides) Sự bất động Vitamin D hoặc Vitamin A say xỉn Suy tuyến thượng thận Cường giáp Hyperpara- bệnh tuyến giáp Hãy xem xét ĐÀN ÔNG hội chứng Coi như bệnh ác tính Xét nghiệm PTHrP Đánh giá lâm sàng Hình 17–1. Thuật toán đánh giá tăng canxi máu."
           },
           {
             "type": "paragraph",
@@ -4082,8 +4022,8 @@ window.BOOK_CHAPTERS = [
       },
       {
         "id": "u2_c17_p2",
-        "code": "Ca 17.2",
-        "title": "Ca 17: Rối loạn điện giải (Phần 2)",
+        "code": "2.14",
+        "title": "Ca 17: Rối loạn điện giải — Tương quan Ca bệnh & Lượng giá",
         "blocks": [
           {
             "type": "paragraph",
@@ -4164,16 +4104,8 @@ window.BOOK_CHAPTERS = [
             "text": "Tăng canxi máu kèm theo giảm PTH nên được xem là dấu hiệu của bệnh ác tính cho đến khi có bằng chứng ngược lại."
           },
           {
-            "type": "paragraph",
-            "text": "until you can prove otherwise."
-          },
-          {
             "type": "bullet",
             "text": "Đánh giá tình trạng thể tích dịch trong cơ thể bệnh nhân bị hạ natri máu để giúp xác định nguyên nhân và định hướng điều trị."
-          },
-          {
-            "type": "paragraph",
-            "text": "mine the cause and guide therapy."
           },
           {
             "type": "bullet",
@@ -4183,7 +4115,7 @@ window.BOOK_CHAPTERS = [
       },
       {
         "id": "u2_c18",
-        "code": "Ca 18",
+        "code": "2.15",
         "title": "Ca 18: Chăm sóc sức khỏe người cao tuổi và các vấn đề cuối đời",
         "blocks": [
           {
@@ -4360,8 +4292,8 @@ window.BOOK_CHAPTERS = [
       },
       {
         "id": "u2_c18_p2",
-        "code": "Ca 18.2",
-        "title": "Ca 18: Chăm sóc sức khỏe người cao tuổi và các vấn đề cuối đời (Phần 2)",
+        "code": "2.16",
+        "title": "Ca 18: Chăm sóc sức khỏe người cao tuổi và các vấn đề cuối đời — Câu hỏi Lượng giá & Kinh nghiệm",
         "blocks": [
           {
             "type": "subheading",
@@ -4429,19 +4361,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "cognitive impairment or an affective disorder."
-          },
-          {
-            "type": "paragraph",
-            "text": "Viễn thị , thoái hóa điểm vàng, bệnh tăng nhãn áp, đục thủy tinh thể và bệnh võng mạc do tiểu đường là những nguyên nhân chính dẫn đến suy giảm thị lực ở người cao tuổi."
+            "text": "Viễn thị, thoái hóa điểm vàng, bệnh tăng nhãn áp, đục thủy tinh thể và bệnh võng mạc do tiểu đường là những nguyên nhân chính dẫn đến suy giảm thị lực ở người cao tuổi."
           },
           {
             "type": "bullet",
             "text": "Giấy ủy quyền lâu dài về chăm sóc sức khỏe cho phép bệnh nhân chỉ định người đại diện đưa ra quyết định."
-          },
-          {
-            "type": "paragraph",
-            "text": "nate a surrogate decision-maker."
           },
           {
             "type": "paragraph",
@@ -4455,7 +4379,7 @@ window.BOOK_CHAPTERS = [
       },
       {
         "id": "u2_c19",
-        "code": "Ca 19",
+        "code": "2.17",
         "title": "Ca 19: Nhiễm trùng đường hô hấp trên và tai",
         "blocks": [
           {
@@ -4602,8 +4526,8 @@ window.BOOK_CHAPTERS = [
       },
       {
         "id": "u2_c19_p2",
-        "code": "Ca 19.2",
-        "title": "Ca 19: Nhiễm trùng đường hô hấp trên và tai (Phần 2)",
+        "code": "2.18",
+        "title": "Ca 19: Nhiễm trùng đường hô hấp trên và tai — Câu hỏi Lượng giá & Kinh nghiệm",
         "blocks": [
           {
             "type": "subheading",
@@ -4654,10 +4578,6 @@ window.BOOK_CHAPTERS = [
             "text": "UACS là thuật ngữ chung bao gồm nhiều bệnh lý đường hô hấp trên, trong đó có viêm mũi và viêm xoang."
           },
           {
-            "type": "paragraph",
-            "text": "tory conditions, including rhinitis and sinusitis."
-          },
-          {
             "type": "bullet",
             "text": "Dịch tiết amidan họng không phân biệt được nhiễm trùng do virus và vi khuẩn."
           },
@@ -4689,12 +4609,12 @@ window.BOOK_CHAPTERS = [
       },
       {
         "id": "u2_c20",
-        "code": "Ca 20",
+        "code": "2.19",
         "title": "Ca 20: Đau ngực",
         "blocks": [
           {
             "type": "paragraph",
-            "text": "Một người đàn ông 56 tuổi được đưa đến phòng cấp cứu với triệu chứng khó chịu ở ngực kéo dài khoảng 90 phút. Ông đã có các triệu chứng này thỉnh thoảng trong một tháng nay, nhưng hôm nay thì nặng hơn. Các triệu chứng hôm nay bắt đầu khi ông đang dắt chó đi dạo và giảm nhẹ khi nghỉ ngơi nhưng không hết hẳn. Ông mô tả cảm giác như một áp lực ở vùng dưới xương ức bên trái ngực, kèm theo khó thở và đổ mồ hôi nhẹ. Hôm nay ông không bị đau lan ra các vùng khác, nhưng trước đây ông từng bị đau lan đến chi trên bên trái. Bệnh nhân phủ nhận mọi vấn đề sức khỏe, nhưng vợ ông cho biết ông đã không đi khám bác sĩ trong nhiều năm. Vợ ông bắt ông đến khám vì em trai ông bị đau tim cách đây 6 tháng. Bệnh nhân là phó chủ tịch ngân hàng và sống cùng vợ và ba con gái. Ông hút 1,5 gói thuốc lá mỗi ngày trong hơn 30 năm và phủ nhận việc uống rượu hoặc sử dụng bất kỳ loại ma túy nào. Khi khám thực thể, ông là một người đàn ông béo phì, lo lắng, trông xanh xao và trán ẩm ướt. Nhiệt độ của ông là 98,8 °F (37,1 °C), mạch 105 nhịp/phút, nhịp thở 18 nhịp/phút, huyết áp 190/95 mmHg, chiều cao 74 inch, cân nặng 250 lb, và độ bão hòa oxy 97%. Khám tim cho thấy nhịp tim đều, không có tiếng thổi, nhưng có tiếng ngựa phi S4 . Phổi nghe rõ, cổ không có tiếng thổi động mạch cảnh hoặc giãn tĩnh mạch cảnh. Bụng bình thường. Ông có tiếng thổi động mạch đùi phải. Các chi có phù nhẹ nhưng không có ngón tay dùi trống hoặc tím tái. Bệnh nhân có mạch đập 2+ ở động mạch quay và động mạch mu bàn chân. Khám trực tràng không phát hiện khối u hay đau, tuyến tiền liệt bình thường, và xét nghiệm guaiac âm tính."
+            "text": "Một người đàn ông 56 tuổi được đưa đến phòng cấp cứu với triệu chứng khó chịu ở ngực kéo dài khoảng 90 phút. Ông đã có các triệu chứng này thỉnh thoảng trong một tháng nay, nhưng hôm nay thì nặng hơn. Các triệu chứng hôm nay bắt đầu khi ông đang dắt chó đi dạo và giảm nhẹ khi nghỉ ngơi nhưng không hết hẳn. Ông mô tả cảm giác như một áp lực ở vùng dưới xương ức bên trái ngực, kèm theo khó thở và đổ mồ hôi nhẹ. Hôm nay ông không bị đau lan ra các vùng khác, nhưng trước đây ông từng bị đau lan đến chi trên bên trái. Bệnh nhân phủ nhận mọi vấn đề sức khỏe, nhưng vợ ông cho biết ông đã không đi khám bác sĩ trong nhiều năm. Vợ ông bắt ông đến khám vì em trai ông bị đau tim cách đây 6 tháng. Bệnh nhân là phó chủ tịch ngân hàng và sống cùng vợ và ba con gái. Ông hút 1,5 gói thuốc lá mỗi ngày trong hơn 30 năm và phủ nhận việc uống rượu hoặc sử dụng bất kỳ loại ma túy nào. Khi khám thực thể, ông là một người đàn ông béo phì, lo lắng, trông xanh xao và trán ẩm ướt. Nhiệt độ của ông là 98,8 °F (37,1 °C), mạch 105 nhịp/phút, nhịp thở 18 nhịp/phút, huyết áp 190/95 mmHg, chiều cao 74 inch, cân nặng 250 lb, và độ bão hòa oxy 97%. Khám tim cho thấy nhịp tim đều, không có tiếng thổi, nhưng có tiếng ngựa phi S4. Phổi nghe rõ, cổ không có tiếng thổi động mạch cảnh hoặc giãn tĩnh mạch cảnh. Bụng bình thường. Ông có tiếng thổi động mạch đùi phải. Các chi có phù nhẹ nhưng không có ngón tay dùi trống hoặc tím tái. Bệnh nhân có mạch đập 2+ ở động mạch quay và động mạch mu bàn chân. Khám trực tràng không phát hiện khối u hay đau, tuyến tiền liệt bình thường, và xét nghiệm guaiac âm tính."
           },
           {
             "type": "paragraph",
@@ -4726,7 +4646,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Tăng huyết áp, nhịp tim nhanh và tiếng tim bất thường Có dấu hiệu phù nhẹ ở chi dưới và tiếng thổi ở động mạch đùi. Béo phì Chẩn đoán có khả năng nhất: Đau thắt ngực không ổn định; cần loại trừ nhồi máu cơ tim (MI). Bước chẩn đoán tiếp theo: Xét nghiệm công thức máu toàn phần (CBC), điện giải, nitơ urê máu (BUN), creatinine, thời gian prothrombin (PT), thời gian thromboplastin một phần (PTT), tỷ lệ chuẩn hóa quốc tế (INR), glucose, điện tâm đồ 12 chuyển đạo (ECG) và chụp X-quang ngực (CXR); các chỉ số tổn thương cơ tim, bao gồm creatine kinase (CK) và isoenzyme MB (CK-MB), troponin T và troponin I cần được thực hiện ngay lập tức và cứ sau 6 đến 10 giờ trong ba chu kỳ; độ bão hòa oxy cũng cần được theo dõi. Các xét nghiệm có thể được thực hiện sau đó bao gồm lipid lúc đói, xét nghiệm chức năng gan, magiê, nồng độ homocysteine, xét nghiệm ma túy trong nước tiểu, phân tích nước tiểu và myoglobin. Bước tiếp theo trong liệu pháp: Liệu pháp MONA : Morphine, Oxy, Nitroglycerin, Aspirin."
+            "text": "Tăng huyết áp, nhịp tim nhanh và tiếng tim bất thường Có dấu hiệu phù nhẹ ở chi dưới và tiếng thổi ở động mạch đùi. Béo phì Chẩn đoán có khả năng nhất: Đau thắt ngực không ổn định; cần loại trừ nhồi máu cơ tim (MI). Bước chẩn đoán tiếp theo: Xét nghiệm công thức máu toàn phần (CBC), điện giải, nitơ urê máu (BUN), creatinine, thời gian prothrombin (PT), thời gian thromboplastin một phần (PTT), tỷ lệ chuẩn hóa quốc tế (INR), glucose, điện tâm đồ 12 chuyển đạo (ECG) và chụp X-quang ngực (CXR); các chỉ số tổn thương cơ tim, bao gồm creatine kinase (CK) và isoenzyme MB (CK-MB), troponin T và troponin I cần được thực hiện ngay lập tức và cứ sau 6 đến 10 giờ trong ba chu kỳ; độ bão hòa oxy cũng cần được theo dõi. Các xét nghiệm có thể được thực hiện sau đó bao gồm lipid lúc đói, xét nghiệm chức năng gan, magiê, nồng độ homocysteine, xét nghiệm ma túy trong nước tiểu, phân tích nước tiểu và myoglobin. Bước tiếp theo trong liệu pháp: Liệu pháp MONA: Morphine, Oxy, Nitroglycerin, Aspirin."
           },
           {
             "type": "subheading",
@@ -4802,7 +4722,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Các chữ viết tắt: , giảm; , tăng; CAD, bệnh động mạch vành; CT, chụp cắt lớp vi tính; CXR, chụp X-quang ngực; ECG, điện tâm đồ; JVD, giãn tĩnh mạch cảnh; MI, nhồi máu cơ tim; MRI, chụp cộng hưởng từ; NTG, nitroglycerin; N/V, buồn nôn và nôn; PPI, thuốc ức chế bơm proton; SOB, khó thở; TEE, siêu âm tim qua thực quản."
+            "text": "Các chữ viết tắt:, giảm;, tăng; CAD, bệnh động mạch vành; CT, chụp cắt lớp vi tính; CXR, chụp X-quang ngực; ECG, điện tâm đồ; JVD, giãn tĩnh mạch cảnh; MI, nhồi máu cơ tim; MRI, chụp cộng hưởng từ; NTG, nitroglycerin; N/V, buồn nôn và nôn; PPI, thuốc ức chế bơm proton; SOB, khó thở; TEE, siêu âm tim qua thực quản."
           },
           {
             "type": "paragraph",
@@ -4822,15 +4742,47 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Morphine • Có thể đạt được hiệu quả giảm đau thích hợp, làm giảm nồng độ catecholamine trong máu, từ đó giảm tiêu thụ oxy cơ tim. • Phải tiến hành nhanh chóng nếu nitroglycerin không làm giảm bớt sự khó chịu."
+            "text": "Morphine:"
+          },
+          {
+            "type": "bullet",
+            "text": "Có thể đạt được hiệu quả giảm đau thích hợp, làm giảm nồng độ catecholamine trong máu, từ đó giảm tiêu thụ oxy cơ tim."
+          },
+          {
+            "type": "bullet",
+            "text": "Phải tiến hành nhanh chóng nếu nitroglycerin không làm giảm bớt sự khó chịu."
           },
           {
             "type": "paragraph",
-            "text": "Ôxy • Tốc độ truyền là 2 đến 4 lít/phút qua ống thông mũi. • Có thể ngừng sử dụng sau 6 giờ nếu độ bão hòa oxy vẫn ở mức bình thường. không có biến chứng nào khác Nitroglycerin • Dùng dưới lưỡi ban đầu, cứ 5 phút một lần, tổng cộng ba liều (trong trường hợp không bị hạ huyết áp hoặc chống chỉ định như sử dụng sildenafil [Viagra]) • Sau đó, phương pháp này được chuyển sang đường tiêm tĩnh mạch hoặc đường bôi ngoài da."
+            "text": "Ôxy:"
+          },
+          {
+            "type": "bullet",
+            "text": "Tốc độ truyền là 2 đến 4 lít/phút qua ống thông mũi."
+          },
+          {
+            "type": "bullet",
+            "text": "Có thể ngừng sử dụng sau 6 giờ nếu độ bão hòa oxy vẫn ở mức bình thường. không có biến chứng nào khác Nitroglycerin"
+          },
+          {
+            "type": "bullet",
+            "text": "Dùng dưới lưỡi ban đầu, cứ 5 phút một lần, tổng cộng ba liều (trong trường hợp không bị hạ huyết áp hoặc chống chỉ định như sử dụng sildenafil [Viagra])"
+          },
+          {
+            "type": "bullet",
+            "text": "Sau đó, phương pháp này được chuyển sang đường tiêm tĩnh mạch hoặc đường bôi ngoài da."
           },
           {
             "type": "paragraph",
-            "text": "Aspirin • Nên nhai và nuốt viên 325 mg. • Có thể sử dụng Clopidogrel nếu bị dị ứng với aspirin."
+            "text": "Aspirin:"
+          },
+          {
+            "type": "bullet",
+            "text": "Nên nhai và nuốt viên 325 mg."
+          },
+          {
+            "type": "bullet",
+            "text": "Có thể sử dụng Clopidogrel nếu bị dị ứng với aspirin."
           },
           {
             "type": "paragraph",
@@ -4860,8 +4812,8 @@ window.BOOK_CHAPTERS = [
       },
       {
         "id": "u2_c20_p2",
-        "code": "Ca 20.2",
-        "title": "Ca 20: Đau ngực (Phần 2)",
+        "code": "2.20",
+        "title": "Ca 20: Đau ngực — Câu hỏi Lượng giá & Kinh nghiệm",
         "blocks": [
           {
             "type": "paragraph",
@@ -4933,10 +4885,6 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "soon as possible."
-          },
-          {
-            "type": "paragraph",
             "text": "Cần lưu ý đến việc sử dụng nhiều loại thuốc cùng lúc, vì nhiều loại thuốc có tác dụng phụ có thể làm trầm trọng thêm tổn thương cơ tim."
           },
           {
@@ -4954,7 +4902,7 @@ window.BOOK_CHAPTERS = [
     "sections": [
       {
         "id": "u3_c21",
-        "code": "Ca 21",
+        "code": "3.1",
         "title": "Ca 21: Bệnh thận mãn tính",
         "blocks": [
           {
@@ -5061,8 +5009,8 @@ window.BOOK_CHAPTERS = [
       },
       {
         "id": "u3_c21_p2",
-        "code": "Ca 21.2",
-        "title": "Ca 21: Bệnh thận mãn tính (Phần 2)",
+        "code": "3.2",
+        "title": "Ca 21: Bệnh thận mãn tính — Câu hỏi Lượng giá & Kinh nghiệm",
         "blocks": [
           {
             "type": "subheading",
@@ -5098,7 +5046,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "21.1 B. Bệnh nhân này bị bệnh thận mạn tính (CKD) kèm theo quá tải thể tích, được biểu hiện bằng các triệu chứng khó thở, tăng cân, có tiếng thổi tâm thu (S3) , ran nổ ở phổi và tĩnh mạch cổ nổi vừa phải. Vì việc cung cấp oxy là ưu tiên hàng đầu, nên cần phải giải quyết tình trạng hô hấp trước tiên. Bước đầu tiên nhanh chóng và đơn giản là chụp X- quang ngực để xác nhận những gì bạn đã nghi ngờ - phù phổi. Sau khi bắt đầu điều trị bằng furosemide (Lasix), có thể chụp lại X-quang ngực để xem mức độ lợi tiểu đã cải thiện tình trạng quá tải đến mức nào. Siêu âm tim (đáp án A) có thể được chỉ định nhưng không phải là xét nghiệm đầu tiên được thực hiện. Đáp án C (đo nồng độ Cr đến...) Tính toán tốc độ lọc cầu thận (GFR) cũng là một điểm quan trọng, nhưng không quan trọng bằng việc đánh giá tình trạng hô hấp. Thay vì chỉ đơn thuần là quá tải dịch, một vấn đề tiềm ẩn khác là nhồi máu cơ tim cấp tính, vì vậy cần thực hiện điện tâm đồ và xét nghiệm men tim. 21.2 C. Kiểm soát tối ưu huyết áp cao, nhiễm toan, giảm thể tích tuần hoàn và cholesterol rất quan trọng để ngăn ngừa suy giảm chức năng thận. Bệnh tiểu đường là nguyên nhân hàng đầu gây suy thận giai đoạn cuối (ESRD). Kiểm soát đường huyết chặt chẽ có thể ngăn ngừa các biến chứng vi mạch của bệnh tiểu đường, chẳng hạn như bệnh thận do tiểu đường, mặc dù chưa được chứng minh là làm giảm đáng kể tỷ lệ mắc các biến chứng mạch máu lớn của bệnh tiểu đường, chẳng hạn như bệnh động mạch vành hoặc bệnh mạch máu ngoại biên. Điều trị cường tuyến cận giáp thứ phát ngăn ngừa các biến chứng như loạn dưỡng xương do thận. Cân nặng của bệnh nhân (đáp án D) không ảnh hưởng đáng kể đến chức năng thận. Hút thuốc (đáp án A) có nhiều rủi ro cho sức khỏe nhưng không ảnh hưởng trực tiếp đến chức năng thận; tuy nhiên, tác động của nó đến hệ tim mạch có thể ảnh hưởng đến thận. Đáp án B (kiểm soát triglyceride) không quan trọng bằng kiểm soát huyết áp và tiểu đường; ngoài ra, cholesterol LDL có mối tương quan chặt chẽ hơn với các biến cố tim mạch. Đáp án E (lượng natri trong chế độ ăn) có thể giúp tránh quá tải dịch, nhưng việc kiểm soát protein trong chế độ ăn quan trọng hơn trong việc làm chậm tiến triển của bệnh thận. 21.3 D. Bệnh nhân này bị phì đại tuyến tiền liệt gây tắc nghẽn đường tiết niệu và có khả năng suy thận có thể hồi phục, tùy thuộc vào thời điểm tắc nghẽn được giải quyết. Đặt ống thông Foley thường giúp giảm đáng kể nồng độ creatinine huyết thanh tăng cao. Sau khi đặt ống thông, cần theo dõi cẩn thận lượng nước tiểu và kiểm tra lại nồng độ creatinine sau đó. Một dấu hiệu khác giúp chẩn đoán tắc nghẽn đường tiết niệu là bụng dưới căng cứng, do bàng quang giãn rất to. Khi đánh giá nguyên nhân, điều đặc biệt quan trọng là phải dựa vào kỹ năng khám lâm sàng ở những bệnh nhân cao tuổi có khả năng giao tiếp kém do sa sút trí tuệ hoặc có tiền sử đột quỵ. Điều quan trọng là, khi tình trạng suy thận sau tắc nghẽn được cải thiện, hiện tượng lợi tiểu nhiều thường xảy ra. Đáp án A (truyền dịch tĩnh mạch) sẽ được chỉ định trong trường hợp suy thận trước thận, khi bệnh nhân bị thiếu dịch, nhưng truyền dịch tĩnh mạch chỉ làm cho bàng quang căng phồng hơn nữa trong trường hợp này. Phương án B (thực hiện siêu âm thận tại phòng cấp cứu) là việc nên làm trong vòng 24 giờ tới, nhưng không quan trọng bằng việc giải quyết tắc nghẽn đường tiết niệu. Đáp án C (kiểm soát huyết áp) rất quan trọng trong việc bảo tồn chức năng thận về lâu dài. 21.4 A. Thuốc ức chế ACE sẽ giúp điều trị tăng huyết áp và bảo vệ chức năng thận ở bệnh nhân này. Cả bệnh tiểu đường và bệnh thận mạn tính đều được biết là có nguy cơ tim mạch tương đương. Các yếu tố khác, chẳng hạn như huyết áp và cholesterol không được kiểm soát, làm tăng nguy cơ cao cho bệnh nhân, đó là lý do tại sao việc cải thiện tất cả các yếu tố nguy cơ có thể điều chỉnh được lại rất quan trọng đối với tất cả bệnh nhân tiểu đường và bệnh thận mạn tính. Các mục tiêu trở nên nghiêm ngặt hơn nhiều khi xem xét hai nhóm bệnh nhân này. Đáp án B (hydralazine) sẽ không giúp giảm nguy cơ tim mạch và sẽ không Bảo vệ thận. Đáp án C (nitrat đường uống) có thể giúp giảm đau ngực không thường xuyên nhưng sẽ không ảnh hưởng đến khả năng sống sót. Bệnh nhân nên được làm xét nghiệm gắng sức tim để đánh giá cơn đau ngực. Đáp án D (thuốc lợi tiểu thiazide) có thể làm trầm trọng thêm tình trạng suy thận, làm nặng thêm bệnh tiểu đường và không bảo vệ thận."
+            "text": "21.1 B. Bệnh nhân này bị bệnh thận mạn tính (CKD) kèm theo quá tải thể tích, được biểu hiện bằng các triệu chứng khó thở, tăng cân, có tiếng thổi tâm thu (S3), ran nổ ở phổi và tĩnh mạch cổ nổi vừa phải. Vì việc cung cấp oxy là ưu tiên hàng đầu, nên cần phải giải quyết tình trạng hô hấp trước tiên. Bước đầu tiên nhanh chóng và đơn giản là chụp X- quang ngực để xác nhận những gì bạn đã nghi ngờ - phù phổi. Sau khi bắt đầu điều trị bằng furosemide (Lasix), có thể chụp lại X-quang ngực để xem mức độ lợi tiểu đã cải thiện tình trạng quá tải đến mức nào. Siêu âm tim (đáp án A) có thể được chỉ định nhưng không phải là xét nghiệm đầu tiên được thực hiện. Đáp án C (đo nồng độ Cr đến...) Tính toán tốc độ lọc cầu thận (GFR) cũng là một điểm quan trọng, nhưng không quan trọng bằng việc đánh giá tình trạng hô hấp. Thay vì chỉ đơn thuần là quá tải dịch, một vấn đề tiềm ẩn khác là nhồi máu cơ tim cấp tính, vì vậy cần thực hiện điện tâm đồ và xét nghiệm men tim. 21.2 C. Kiểm soát tối ưu huyết áp cao, nhiễm toan, giảm thể tích tuần hoàn và cholesterol rất quan trọng để ngăn ngừa suy giảm chức năng thận. Bệnh tiểu đường là nguyên nhân hàng đầu gây suy thận giai đoạn cuối (ESRD). Kiểm soát đường huyết chặt chẽ có thể ngăn ngừa các biến chứng vi mạch của bệnh tiểu đường, chẳng hạn như bệnh thận do tiểu đường, mặc dù chưa được chứng minh là làm giảm đáng kể tỷ lệ mắc các biến chứng mạch máu lớn của bệnh tiểu đường, chẳng hạn như bệnh động mạch vành hoặc bệnh mạch máu ngoại biên. Điều trị cường tuyến cận giáp thứ phát ngăn ngừa các biến chứng như loạn dưỡng xương do thận. Cân nặng của bệnh nhân (đáp án D) không ảnh hưởng đáng kể đến chức năng thận. Hút thuốc (đáp án A) có nhiều rủi ro cho sức khỏe nhưng không ảnh hưởng trực tiếp đến chức năng thận; tuy nhiên, tác động của nó đến hệ tim mạch có thể ảnh hưởng đến thận. Đáp án B (kiểm soát triglyceride) không quan trọng bằng kiểm soát huyết áp và tiểu đường; ngoài ra, cholesterol LDL có mối tương quan chặt chẽ hơn với các biến cố tim mạch. Đáp án E (lượng natri trong chế độ ăn) có thể giúp tránh quá tải dịch, nhưng việc kiểm soát protein trong chế độ ăn quan trọng hơn trong việc làm chậm tiến triển của bệnh thận. 21.3 D. Bệnh nhân này bị phì đại tuyến tiền liệt gây tắc nghẽn đường tiết niệu và có khả năng suy thận có thể hồi phục, tùy thuộc vào thời điểm tắc nghẽn được giải quyết. Đặt ống thông Foley thường giúp giảm đáng kể nồng độ creatinine huyết thanh tăng cao. Sau khi đặt ống thông, cần theo dõi cẩn thận lượng nước tiểu và kiểm tra lại nồng độ creatinine sau đó. Một dấu hiệu khác giúp chẩn đoán tắc nghẽn đường tiết niệu là bụng dưới căng cứng, do bàng quang giãn rất to. Khi đánh giá nguyên nhân, điều đặc biệt quan trọng là phải dựa vào kỹ năng khám lâm sàng ở những bệnh nhân cao tuổi có khả năng giao tiếp kém do sa sút trí tuệ hoặc có tiền sử đột quỵ. Điều quan trọng là, khi tình trạng suy thận sau tắc nghẽn được cải thiện, hiện tượng lợi tiểu nhiều thường xảy ra. Đáp án A (truyền dịch tĩnh mạch) sẽ được chỉ định trong trường hợp suy thận trước thận, khi bệnh nhân bị thiếu dịch, nhưng truyền dịch tĩnh mạch chỉ làm cho bàng quang căng phồng hơn nữa trong trường hợp này. Phương án B (thực hiện siêu âm thận tại phòng cấp cứu) là việc nên làm trong vòng 24 giờ tới, nhưng không quan trọng bằng việc giải quyết tắc nghẽn đường tiết niệu. Đáp án C (kiểm soát huyết áp) rất quan trọng trong việc bảo tồn chức năng thận về lâu dài. 21.4 A. Thuốc ức chế ACE sẽ giúp điều trị tăng huyết áp và bảo vệ chức năng thận ở bệnh nhân này. Cả bệnh tiểu đường và bệnh thận mạn tính đều được biết là có nguy cơ tim mạch tương đương. Các yếu tố khác, chẳng hạn như huyết áp và cholesterol không được kiểm soát, làm tăng nguy cơ cao cho bệnh nhân, đó là lý do tại sao việc cải thiện tất cả các yếu tố nguy cơ có thể điều chỉnh được lại rất quan trọng đối với tất cả bệnh nhân tiểu đường và bệnh thận mạn tính. Các mục tiêu trở nên nghiêm ngặt hơn nhiều khi xem xét hai nhóm bệnh nhân này. Đáp án B (hydralazine) sẽ không giúp giảm nguy cơ tim mạch và sẽ không Bảo vệ thận. Đáp án C (nitrat đường uống) có thể giúp giảm đau ngực không thường xuyên nhưng sẽ không ảnh hưởng đến khả năng sống sót. Bệnh nhân nên được làm xét nghiệm gắng sức tim để đánh giá cơn đau ngực. Đáp án D (thuốc lợi tiểu thiazide) có thể làm trầm trọng thêm tình trạng suy thận, làm nặng thêm bệnh tiểu đường và không bảo vệ thận."
           },
           {
             "type": "subheading",
@@ -5114,19 +5062,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Tình trạng thể tích dịch cơ thể được đánh giá trên lâm sàng thông qua độ đàn hồi của"
-          },
-          {
-            "type": "paragraph",
-            "text": "da, niêm mạc, tỷ trọng trong xét nghiệm nước tiểu và huyết áp tư thế đứng."
+            "text": "Tình trạng thể tích dịch cơ thể được đánh giá trên lâm sàng thông qua độ đàn hồi của da, niêm mạc, tỷ trọng trong xét nghiệm nước tiểu và huyết áp tư thế đứng."
           },
           {
             "type": "bullet",
             "text": "Các nguyên nhân phổ biến nhất gây ra bệnh thận mãn tính là đái tháo đường, tăng huyết áp và viêm cầu thận."
-          },
-          {
-            "type": "paragraph",
-            "text": "glomerulonephritis."
           },
           {
             "type": "bullet",
@@ -5136,7 +5076,7 @@ window.BOOK_CHAPTERS = [
       },
       {
         "id": "u3_c22",
-        "code": "Ca 22",
+        "code": "3.3",
         "title": "Ca 22: Viêm âm đạo và các bệnh nhiễm trùng âm đạo khác",
         "blocks": [
           {
@@ -5215,8 +5155,8 @@ window.BOOK_CHAPTERS = [
       },
       {
         "id": "u3_c22_p2",
-        "code": "Ca 22.2",
-        "title": "Ca 22: Viêm âm đạo và các bệnh nhiễm trùng âm đạo khác (Phần 2)",
+        "code": "3.4",
+        "title": "Ca 22: Viêm âm đạo và các bệnh nhiễm trùng âm đạo khác — Tương quan Ca bệnh & Lượng giá",
         "blocks": [
           {
             "type": "subheading",
@@ -5264,7 +5204,35 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Dùng đường uống và tiêm bắp • Ceftriaxone 250 mg tiêm bắp một liều duy nhất hoặc cefoxitin 2 g tiêm bắp kết hợp với probenecid 1 g uống đồng thời. • Cộng thêm doxycycline 100 mg uống hai lần mỗi ngày trong 14 ngày • Dùng kèm hoặc không kèm metronidazole 500 mg đường uống hai lần mỗi ngày trong 14 ngày Đường tiêm Chế độ A • Cefotetan 2 g tiêm tĩnh mạch mỗi 12 giờ hoặc cefoxitin 2 g tiêm tĩnh mạch mỗi 6 giờ • Cộng thêm doxycycline 100 mg uống hoặc tiêm tĩnh mạch mỗi 12 giờ Chế độ B • Clindamycin 900 mg tiêm tĩnh mạch mỗi 8 giờ • Cộng thêm liều khởi đầu gentamicin 2 mg/kg (tiêm tĩnh mạch hoặc tiêm bắp) tiếp theo là 1,5 mg/kg tiêm tĩnh mạch mỗi 8 giờ. Có thể thay thế bằng liều dùng một lần mỗi ngày (3-5 mg/kg)."
+            "text": "Dùng đường uống và tiêm bắp:"
+          },
+          {
+            "type": "bullet",
+            "text": "Ceftriaxone 250 mg tiêm bắp một liều duy nhất hoặc cefoxitin 2 g tiêm bắp kết hợp với probenecid 1 g uống đồng thời."
+          },
+          {
+            "type": "bullet",
+            "text": "Cộng thêm doxycycline 100 mg uống hai lần mỗi ngày trong 14 ngày"
+          },
+          {
+            "type": "bullet",
+            "text": "Dùng kèm hoặc không kèm metronidazole 500 mg đường uống hai lần mỗi ngày trong 14 ngày Đường tiêm Chế độ A"
+          },
+          {
+            "type": "bullet",
+            "text": "Cefotetan 2 g tiêm tĩnh mạch mỗi 12 giờ hoặc cefoxitin 2 g tiêm tĩnh mạch mỗi 6 giờ"
+          },
+          {
+            "type": "bullet",
+            "text": "Cộng thêm doxycycline 100 mg uống hoặc tiêm tĩnh mạch mỗi 12 giờ Chế độ B"
+          },
+          {
+            "type": "bullet",
+            "text": "Clindamycin 900 mg tiêm tĩnh mạch mỗi 8 giờ"
+          },
+          {
+            "type": "bullet",
+            "text": "Cộng thêm liều khởi đầu gentamicin 2 mg/kg (tiêm tĩnh mạch hoặc tiêm bắp) tiếp theo là 1,5 mg/kg tiêm tĩnh mạch mỗi 8 giờ. Có thể thay thế bằng liều dùng một lần mỗi ngày (3-5 mg/kg)."
           },
           {
             "type": "paragraph",
@@ -5348,7 +5316,7 @@ window.BOOK_CHAPTERS = [
       },
       {
         "id": "u3_c23",
-        "code": "Ca 23",
+        "code": "3.5",
         "title": "Ca 23: Chảy máu đường tiêu hóa dưới",
         "blocks": [
           {
@@ -5483,12 +5451,12 @@ window.BOOK_CHAPTERS = [
       },
       {
         "id": "u3_c24",
-        "code": "Ca 24",
+        "code": "3.6",
         "title": "Ca 24: Viêm phổi",
         "blocks": [
           {
             "type": "paragraph",
-            "text": "Một phụ nữ 61 tuổi đến phòng cấp cứu với triệu chứng ho kéo dài 2 tuần. Cơn ho có đờm màu xanh, kèm theo đổ mồ hôi, ớn lạnh và sốt lên đến 38,8°C (102°F). Bà đã tiếp xúc với các cháu của mình, những người được cho biết là đã bị nhiễm trùng đường hô hấp trên cách đây 2 tuần nhưng hiện tại đã khỏe mạnh. Tiền sử bệnh của bà đáng chú ý là mắc bệnh tiểu đường 10 năm, hiện đang được kiểm soát tốt bằng thuốc hạ đường huyết đường uống. Bà không hút thuốc lá, uống rượu hay sử dụng ma túy. Khi khám, bà trông ốm yếu và khó chịu, ho liên tục và ớn lạnh. Hiện tại, huyết áp của bà là 100/80 mmHg, mạch 110 nhịp/phút, nhiệt độ 38,3°C (101°F), nhịp thở 24 nhịp/phút. Nhịp tim tối thiểu, và độ bão hòa oxy là 97% trong không khí phòng. Khám đầu và cổ không có gì bất thường. Phổi có tiếng ran và giảm âm thanh hô hấp, gõ đục ở đáy phổi hai bên. Tim đập nhanh nhưng đều. Các chi của bệnh nhân không có dấu hiệu tím tái hoặc phù nề. Các phần khám còn lại đều bình thường. Xét nghiệm công thức máu toàn phần (CBC) cho thấy số lượng bạch cầu cao, lên đến 17.000 tế bào/mm3. , với tỷ lệ bạch cầu trung tính là 85% và bạch cầu đa nhân trung tính là 20% Tế bào lympho. Lượng đường trong máu của cô ấy là 120 mg/dL."
+            "text": "Một phụ nữ 61 tuổi đến phòng cấp cứu với triệu chứng ho kéo dài 2 tuần. Cơn ho có đờm màu xanh, kèm theo đổ mồ hôi, ớn lạnh và sốt lên đến 38,8°C (102°F). Bà đã tiếp xúc với các cháu của mình, những người được cho biết là đã bị nhiễm trùng đường hô hấp trên cách đây 2 tuần nhưng hiện tại đã khỏe mạnh. Tiền sử bệnh của bà đáng chú ý là mắc bệnh tiểu đường 10 năm, hiện đang được kiểm soát tốt bằng thuốc hạ đường huyết đường uống. Bà không hút thuốc lá, uống rượu hay sử dụng ma túy. Khi khám, bà trông ốm yếu và khó chịu, ho liên tục và ớn lạnh. Hiện tại, huyết áp của bà là 100/80 mmHg, mạch 110 nhịp/phút, nhiệt độ 38,3°C (101°F), nhịp thở 24 nhịp/phút. Nhịp tim tối thiểu, và độ bão hòa oxy là 97% trong không khí phòng. Khám đầu và cổ không có gì bất thường. Phổi có tiếng ran và giảm âm thanh hô hấp, gõ đục ở đáy phổi hai bên. Tim đập nhanh nhưng đều. Các chi của bệnh nhân không có dấu hiệu tím tái hoặc phù nề. Các phần khám còn lại đều bình thường. Xét nghiệm công thức máu toàn phần (CBC) cho thấy số lượng bạch cầu cao, lên đến 17.000 tế bào/mm3., với tỷ lệ bạch cầu trung tính là 85% và bạch cầu đa nhân trung tính là 20% Tế bào lympho. Lượng đường trong máu của cô ấy là 120 mg/dL."
           },
           {
             "type": "paragraph",
@@ -5590,8 +5558,8 @@ window.BOOK_CHAPTERS = [
       },
       {
         "id": "u3_c24_p2",
-        "code": "Ca 24.2",
-        "title": "Ca 24: Viêm phổi (Phần 2)",
+        "code": "3.7",
+        "title": "Ca 24: Viêm phổi — Câu hỏi Lượng giá & Kinh nghiệm",
         "blocks": [
           {
             "type": "subheading",
@@ -5635,7 +5603,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Việc sử dụng đúng cách vắc-xin cúm và vắc-xin phế cầu khuẩn giúp giảm nguy cơ viêm phổi ở những nhóm dân số dễ mắc bệnh. Hướng dẫn tiêm chủng hiện hành khuyến cáo tiêm cả hai loại vắc-xin phế cầu khuẩn 23 chủng và 13 chủng theo liệu trình cho tất cả bệnh nhân từ 65 tuổi trở lên ."
+            "text": "Việc sử dụng đúng cách vắc-xin cúm và vắc-xin phế cầu khuẩn giúp giảm nguy cơ viêm phổi ở những nhóm dân số dễ mắc bệnh. Hướng dẫn tiêm chủng hiện hành khuyến cáo tiêm cả hai loại vắc-xin phế cầu khuẩn 23 chủng và 13 chủng theo liệu trình cho tất cả bệnh nhân từ 65 tuổi trở lên."
           },
           {
             "type": "bullet",
@@ -5657,7 +5625,7 @@ window.BOOK_CHAPTERS = [
       },
       {
         "id": "u3_c25",
-        "code": "Ca 25",
+        "code": "3.8",
         "title": "Ca 25: Trầm cảm nặng và các rối loạn tâm trạng khác",
         "blocks": [
           {
@@ -5746,10 +5714,6 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "or a generalized medical condition."
-          },
-          {
-            "type": "paragraph",
             "text": "Chưa từng có giai đoạn hưng cảm hoặc hưng cảm nhẹ nào."
           },
           {
@@ -5828,8 +5792,8 @@ window.BOOK_CHAPTERS = [
       },
       {
         "id": "u3_c25_p2",
-        "code": "Ca 25.2",
-        "title": "Ca 25: Trầm cảm nặng và các rối loạn tâm trạng khác (Phần 2)",
+        "code": "3.9",
+        "title": "Ca 25: Trầm cảm nặng và các rối loạn tâm trạng khác — Tương quan Ca bệnh & Lượng giá",
         "blocks": [
           {
             "type": "paragraph",
@@ -5900,10 +5864,6 @@ window.BOOK_CHAPTERS = [
             "text": "Luôn luôn điều tra việc sử dụng rượu và ma túy khi đánh giá các rối loạn tâm trạng."
           },
           {
-            "type": "paragraph",
-            "text": "mood disorders."
-          },
-          {
             "type": "bullet",
             "text": "Khi đánh giá chứng trầm cảm, cần phải điều tra và xử lý triệt để các ý nghĩ tự sát và giết người."
           },
@@ -5919,7 +5879,7 @@ window.BOOK_CHAPTERS = [
       },
       {
         "id": "u3_c26",
-        "code": "Ca 26",
+        "code": "3.10",
         "title": "Ca 26: Chăm sóc sau sinh",
         "blocks": [
           {
@@ -6054,8 +6014,8 @@ window.BOOK_CHAPTERS = [
       },
       {
         "id": "u3_c26_p2",
-        "code": "Ca 26.2",
-        "title": "Ca 26: Chăm sóc sau sinh (Phần 2)",
+        "code": "3.11",
+        "title": "Ca 26: Chăm sóc sau sinh — Câu hỏi Lượng giá & Kinh nghiệm",
         "blocks": [
           {
             "type": "subheading",
@@ -6149,7 +6109,7 @@ window.BOOK_CHAPTERS = [
       },
       {
         "id": "u3_c27",
-        "code": "Ca 27",
+        "code": "3.12",
         "title": "Ca 27: Suy tim",
         "blocks": [
           {
@@ -6234,7 +6194,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Biểu hiện lâm sàng Biểu hiện của suy tim phải. Các triệu chứng và dấu hiệu xuất hiện là đặc trưng của sự thay đổi chức năng sinh lý bình thường của tim. Các dấu hiệu và triệu chứng của suy tim phải xuất phát từ sự gia tăng áp lực trong các tĩnh mạch hệ thống, gây ra tắc nghẽn gan, ứ huyết tĩnh mạch và phù nội tạng. Các triệu chứng bao gồm buồn nôn, nôn mửa, chướng bụng, chán ăn, nhanh no và đau bụng, đặc biệt là ở vùng thượng vị bên phải (do sung huyết gan và căng giãn bao gan). Các dấu hiệu của suy gan phải bao gồm giãn tĩnh mạch cảnh, phù ngoại biên, gan to, đau vùng thượng vị bên phải, trào ngược gan tĩnh mạch cảnh, cổ trướng và vàng da. Biểu hiện của suy tim trái. Suy tim trái biểu hiện bằng tình trạng tăng áp lực trong tĩnh mạch phổi, dẫn đến các triệu chứng khó thở khi gắng sức, khó thở kịch phát về đêm, khó thở khi nằm, thở khò khè, thở nhanh và ho. Các dấu hiệu của sung huyết phổi là ran phổi hai bên, nhịp tim S3 , thở Cheyne-Stokes (liên quan đến giảm cung lượng tim), tràn dịch màng phổi và phù phổi. Phù phổi thường là biểu hiện đầu tiên của suy tim, nhưng nó cũng có thể do nhiều bệnh lý không liên quan đến tim gây ra. Biểu hiện của cả suy tim phải và suy tim trái. Khó thở khi gắng sức là triệu chứng nhạy cảm nhất để chẩn đoán suy tim, nhưng độ đặc hiệu lại thấp hơn nhiều. Khó thở khi nằm và khó thở kịch phát về đêm đặc hiệu hơn đối với suy tim, nhưng độ nhạy lại không cao bằng. Các triệu chứng thường thấy ở cả suy tim phải và suy tim trái bao gồm yếu sức, mệt mỏi, tiểu đêm do tăng tiền tải tim và giảm co mạch thận ở tư thế nằm, suy giảm trí nhớ, mất ngủ, giảm khả năng gắng sức, đau đầu, hôn mê, khó thở kịch phát về đêm và suy giảm chức năng. Các dấu hiệu thường gặp ở cả suy tim trái và phải bao gồm nhịp tim nhanh, điểm xung động tối đa bị dịch chuyển, tiếng thổi tâm thu (van hai lá hoặc van ba lá), tiếng tim thứ ba (S3 , tiếng ngựa phi khi tâm thất đầy) liên quan đến quá tải thể tích, tiếng tim thứ tư (S4 , tiếng ngựa phi khi tâm nhĩ) liên quan đến rối loạn chức năng tâm trương, mạch xen kẽ, áp lực mạch giảm, tím tái, thiểu niệu, phù ngoại biên phụ thuộc trọng lực và suy mòn cơ tim. Xét nghiệm công thức máu toàn phần. Số lượng bạch cầu cao có thể giúp xác định sự hiện diện của nhiễm trùng tiềm ẩn, một yếu tố thường gặp gây ra suy tim. Thiếu máu cũng là một yếu tố thường gặp gây suy tim. Ở bệnh nhân thiếu máu, khả năng vận chuyển oxy của máu bị giảm, và cung lượng tim phải tăng lên để bù đắp cho điều này. Nếu thiếu máu nhẹ hoặc tim bình thường, sự bù trừ này có thể xảy ra mà không gây ra triệu chứng; nếu thiếu máu nặng hoặc có bất thường về tim tiềm ẩn (do thiếu máu cục bộ trước đó, tăng huyết áp, bất thường van tim, v.v.), suy tim có thể xảy ra. Bệnh tiểu đường và suy giáp hoặc cường giáp cũng có thể gây ra suy tim. Giá trị điện giải. Rối loạn điện giải thường gặp ở bệnh nhân suy tim. Các phản ứng thần kinh nội tiết đối với suy tim dẫn đến giữ nước và natri, đồng thời bài tiết kali. Hạ natri máu là một dấu hiệu tiên lượng xấu, cho thấy sự hoạt hóa của hệ reninaldosterone-angiotensin. Các loại thuốc được bệnh nhân mắc bệnh tim mãn tính sử dụng (thuốc lợi tiểu, thuốc ức chế men chuyển angiotensin, thuốc chẹn thụ thể angiotensin II và thuốc đối kháng aldosterone) cũng có thể dẫn đến rối loạn điện giải. Một số rối loạn điện giải, Cụ thể, tình trạng hạ hoặc tăng kali máu, hạ magie máu và hạ canxi máu có thể dẫn đến rối loạn nhịp tim, gây ra suy tim hoặc dẫn đến bệnh tật nghiêm trọng ở bệnh nhân suy tim. Tăng áp lực tĩnh mạch có thể dẫn đến ứ đọng thụ động ở gan, làm tăng men gan trong huyết thanh. Suy tim nặng có thể dẫn đến vàng da do chức năng gan bị suy giảm do ứ đọng. Men tim. Việc đo men tim là cần thiết để đánh giá xem có nhồi máu cơ tim cấp tính là nguyên nhân gây bệnh hay không. Tăng men tim nhưng chưa đạt đến mức độ phù hợp với nhồi máu cơ tim cấp tính được thấy ở khoảng một nửa số bệnh nhân suy tim tâm thu và cho thấy áp lực đổ đầy thất trái tăng cao do quá tải thể tích. Giá trị peptide lợi niệu natri loại B (BNP). Một trong những phản ứng thần kinh nội tiết đối với tình trạng suy tim là giải phóng BNP. BNP và tiền hormone của nó (pro-BNP) có thể được sử dụng để hỗ trợ chẩn đoán suy tim như một nguyên nhân gây khó thở cấp tính. Nồng độ BNP và pro-BNP tăng cao là những dấu hiệu nhạy cảm và đặc hiệu để chẩn đoán suy tim. Tuy nhiên, BNP không được khuyến cáo sử dụng như một xét nghiệm sàng lọc hoặc phương pháp theo dõi sự tiến triển của suy tim, vì nồng độ này có thể tăng lên do tuổi tác, suy thận, thiếu máu cơ tim và thuyên tắc phổi, và có thể giảm xuống do phù phổi cấp tính, hở van hai lá cấp tính và hẹp van hai lá. Kết quả điện tâm đồ. Kết quả điện tâm đồ trong suy tim rất đa dạng nhưng có thể giúp xác định nguyên nhân gây suy tim. Điện tâm đồ hữu ích để đánh giá các dấu hiệu thiếu máu cục bộ cấp tính hoặc rối loạn nhịp tim là nguyên nhân gây suy tim và cũng có thể cho thấy sự hiện diện của phì đại thất, thường thấy ở bệnh tăng huyết áp mạn tính. Block nhánh bó trái trong bối cảnh suy tim cho thấy tỷ lệ tử vong do mọi nguyên nhân trong vòng 1 năm cao hơn. Chụp X-quang ngực. Chụp X-quang ngực có thể giúp đánh giá các nguyên nhân khác gây khó thở, chẳng hạn như viêm phổi, bệnh phổi tắc nghẽn mãn tính, tràn khí màng phổi hoặc ung thư phổi. Hình ảnh X-quang ngực cho thấy tim to, sung huyết tĩnh mạch phổi, phù phổi hoặc tràn dịch màng phổi làm tăng khả năng mắc suy tim ở bệnh nhân khó thở. Tỷ lệ tim-lồng ngực lớn hơn 50% cho thấy rối loạn chức năng tâm thu. Một trong những dấu hiệu sớm nhất trên phim X-quang ngực ở bệnh suy tim là hiện tượng tập trung mạch máu phổi ở vùng đầu phổi. (Giãn tĩnh mạch phổi thùy trên kèm theo co thắt tĩnh mạch phổi thùy dưới), cho thấy tăng tiền tải. Khi suy tim tiến triển, phù phổi kẽ có thể được nhìn thấy dưới dạng thâm nhiễm quanh rốn phổi, thường có hình dạng cánh bướm. Các đường Kerley, là những vùng mờ hình thoi ở ngoại vi đáy phổi, cũng xuất hiện ở giai đoạn muộn của suy tim. Tràn dịch màng phổi cũng có thể được tìm thấy. Tràn dịch thường xảy ra ở cả hai bên, nhưng nếu chỉ xảy ra ở một bên, thì thường thấy ở nửa ngực phải nhiều hơn nửa ngực trái. Siêu âm tim. Siêu âm tim là phương pháp chẩn đoán tiêu chuẩn vàng khi có suy tim. Nó có thể đánh giá phân suất tống máu thất trái, kích thước tâm thất, độ dày thành tim, áp lực đổ đầy tâm thất, chức năng van tim, bất thường chuyển động thành tim do bệnh tim thiếu máu cục bộ và bệnh cơ tim. Nó cũng có thể phát hiện tràn dịch màng ngoài tim, hẹp màng ngoài tim hoặc chèn ép tim. Siêu âm tim hữu ích trong việc xác định hẹp hoặc hở van tim, cả hai đều có thể dẫn đến suy tim. Những phát hiện này giúp xác định xem suy tim có phân suất tống máu được bảo tồn hay phân suất tống máu giảm, những điểm khác biệt quan trọng khi quyết định phương pháp điều trị thích hợp."
+            "text": "Biểu hiện lâm sàng Biểu hiện của suy tim phải. Các triệu chứng và dấu hiệu xuất hiện là đặc trưng của sự thay đổi chức năng sinh lý bình thường của tim. Các dấu hiệu và triệu chứng của suy tim phải xuất phát từ sự gia tăng áp lực trong các tĩnh mạch hệ thống, gây ra tắc nghẽn gan, ứ huyết tĩnh mạch và phù nội tạng. Các triệu chứng bao gồm buồn nôn, nôn mửa, chướng bụng, chán ăn, nhanh no và đau bụng, đặc biệt là ở vùng thượng vị bên phải (do sung huyết gan và căng giãn bao gan). Các dấu hiệu của suy gan phải bao gồm giãn tĩnh mạch cảnh, phù ngoại biên, gan to, đau vùng thượng vị bên phải, trào ngược gan tĩnh mạch cảnh, cổ trướng và vàng da. Biểu hiện của suy tim trái. Suy tim trái biểu hiện bằng tình trạng tăng áp lực trong tĩnh mạch phổi, dẫn đến các triệu chứng khó thở khi gắng sức, khó thở kịch phát về đêm, khó thở khi nằm, thở khò khè, thở nhanh và ho. Các dấu hiệu của sung huyết phổi là ran phổi hai bên, nhịp tim S3, thở Cheyne-Stokes (liên quan đến giảm cung lượng tim), tràn dịch màng phổi và phù phổi. Phù phổi thường là biểu hiện đầu tiên của suy tim, nhưng nó cũng có thể do nhiều bệnh lý không liên quan đến tim gây ra. Biểu hiện của cả suy tim phải và suy tim trái. Khó thở khi gắng sức là triệu chứng nhạy cảm nhất để chẩn đoán suy tim, nhưng độ đặc hiệu lại thấp hơn nhiều. Khó thở khi nằm và khó thở kịch phát về đêm đặc hiệu hơn đối với suy tim, nhưng độ nhạy lại không cao bằng. Các triệu chứng thường thấy ở cả suy tim phải và suy tim trái bao gồm yếu sức, mệt mỏi, tiểu đêm do tăng tiền tải tim và giảm co mạch thận ở tư thế nằm, suy giảm trí nhớ, mất ngủ, giảm khả năng gắng sức, đau đầu, hôn mê, khó thở kịch phát về đêm và suy giảm chức năng. Các dấu hiệu thường gặp ở cả suy tim trái và phải bao gồm nhịp tim nhanh, điểm xung động tối đa bị dịch chuyển, tiếng thổi tâm thu (van hai lá hoặc van ba lá), tiếng tim thứ ba (S3, tiếng ngựa phi khi tâm thất đầy) liên quan đến quá tải thể tích, tiếng tim thứ tư (S4, tiếng ngựa phi khi tâm nhĩ) liên quan đến rối loạn chức năng tâm trương, mạch xen kẽ, áp lực mạch giảm, tím tái, thiểu niệu, phù ngoại biên phụ thuộc trọng lực và suy mòn cơ tim. Xét nghiệm công thức máu toàn phần. Số lượng bạch cầu cao có thể giúp xác định sự hiện diện của nhiễm trùng tiềm ẩn, một yếu tố thường gặp gây ra suy tim. Thiếu máu cũng là một yếu tố thường gặp gây suy tim. Ở bệnh nhân thiếu máu, khả năng vận chuyển oxy của máu bị giảm, và cung lượng tim phải tăng lên để bù đắp cho điều này. Nếu thiếu máu nhẹ hoặc tim bình thường, sự bù trừ này có thể xảy ra mà không gây ra triệu chứng; nếu thiếu máu nặng hoặc có bất thường về tim tiềm ẩn (do thiếu máu cục bộ trước đó, tăng huyết áp, bất thường van tim, v.v.), suy tim có thể xảy ra. Bệnh tiểu đường và suy giáp hoặc cường giáp cũng có thể gây ra suy tim. Giá trị điện giải. Rối loạn điện giải thường gặp ở bệnh nhân suy tim. Các phản ứng thần kinh nội tiết đối với suy tim dẫn đến giữ nước và natri, đồng thời bài tiết kali. Hạ natri máu là một dấu hiệu tiên lượng xấu, cho thấy sự hoạt hóa của hệ reninaldosterone-angiotensin. Các loại thuốc được bệnh nhân mắc bệnh tim mãn tính sử dụng (thuốc lợi tiểu, thuốc ức chế men chuyển angiotensin, thuốc chẹn thụ thể angiotensin II và thuốc đối kháng aldosterone) cũng có thể dẫn đến rối loạn điện giải. Một số rối loạn điện giải, Cụ thể, tình trạng hạ hoặc tăng kali máu, hạ magie máu và hạ canxi máu có thể dẫn đến rối loạn nhịp tim, gây ra suy tim hoặc dẫn đến bệnh tật nghiêm trọng ở bệnh nhân suy tim. Tăng áp lực tĩnh mạch có thể dẫn đến ứ đọng thụ động ở gan, làm tăng men gan trong huyết thanh. Suy tim nặng có thể dẫn đến vàng da do chức năng gan bị suy giảm do ứ đọng. Men tim. Việc đo men tim là cần thiết để đánh giá xem có nhồi máu cơ tim cấp tính là nguyên nhân gây bệnh hay không. Tăng men tim nhưng chưa đạt đến mức độ phù hợp với nhồi máu cơ tim cấp tính được thấy ở khoảng một nửa số bệnh nhân suy tim tâm thu và cho thấy áp lực đổ đầy thất trái tăng cao do quá tải thể tích. Giá trị peptide lợi niệu natri loại B (BNP). Một trong những phản ứng thần kinh nội tiết đối với tình trạng suy tim là giải phóng BNP. BNP và tiền hormone của nó (pro-BNP) có thể được sử dụng để hỗ trợ chẩn đoán suy tim như một nguyên nhân gây khó thở cấp tính. Nồng độ BNP và pro-BNP tăng cao là những dấu hiệu nhạy cảm và đặc hiệu để chẩn đoán suy tim. Tuy nhiên, BNP không được khuyến cáo sử dụng như một xét nghiệm sàng lọc hoặc phương pháp theo dõi sự tiến triển của suy tim, vì nồng độ này có thể tăng lên do tuổi tác, suy thận, thiếu máu cơ tim và thuyên tắc phổi, và có thể giảm xuống do phù phổi cấp tính, hở van hai lá cấp tính và hẹp van hai lá. Kết quả điện tâm đồ. Kết quả điện tâm đồ trong suy tim rất đa dạng nhưng có thể giúp xác định nguyên nhân gây suy tim. Điện tâm đồ hữu ích để đánh giá các dấu hiệu thiếu máu cục bộ cấp tính hoặc rối loạn nhịp tim là nguyên nhân gây suy tim và cũng có thể cho thấy sự hiện diện của phì đại thất, thường thấy ở bệnh tăng huyết áp mạn tính. Block nhánh bó trái trong bối cảnh suy tim cho thấy tỷ lệ tử vong do mọi nguyên nhân trong vòng 1 năm cao hơn. Chụp X-quang ngực. Chụp X-quang ngực có thể giúp đánh giá các nguyên nhân khác gây khó thở, chẳng hạn như viêm phổi, bệnh phổi tắc nghẽn mãn tính, tràn khí màng phổi hoặc ung thư phổi. Hình ảnh X-quang ngực cho thấy tim to, sung huyết tĩnh mạch phổi, phù phổi hoặc tràn dịch màng phổi làm tăng khả năng mắc suy tim ở bệnh nhân khó thở. Tỷ lệ tim-lồng ngực lớn hơn 50% cho thấy rối loạn chức năng tâm thu. Một trong những dấu hiệu sớm nhất trên phim X-quang ngực ở bệnh suy tim là hiện tượng tập trung mạch máu phổi ở vùng đầu phổi. (Giãn tĩnh mạch phổi thùy trên kèm theo co thắt tĩnh mạch phổi thùy dưới), cho thấy tăng tiền tải. Khi suy tim tiến triển, phù phổi kẽ có thể được nhìn thấy dưới dạng thâm nhiễm quanh rốn phổi, thường có hình dạng cánh bướm. Các đường Kerley, là những vùng mờ hình thoi ở ngoại vi đáy phổi, cũng xuất hiện ở giai đoạn muộn của suy tim. Tràn dịch màng phổi cũng có thể được tìm thấy. Tràn dịch thường xảy ra ở cả hai bên, nhưng nếu chỉ xảy ra ở một bên, thì thường thấy ở nửa ngực phải nhiều hơn nửa ngực trái. Siêu âm tim. Siêu âm tim là phương pháp chẩn đoán tiêu chuẩn vàng khi có suy tim. Nó có thể đánh giá phân suất tống máu thất trái, kích thước tâm thất, độ dày thành tim, áp lực đổ đầy tâm thất, chức năng van tim, bất thường chuyển động thành tim do bệnh tim thiếu máu cục bộ và bệnh cơ tim. Nó cũng có thể phát hiện tràn dịch màng ngoài tim, hẹp màng ngoài tim hoặc chèn ép tim. Siêu âm tim hữu ích trong việc xác định hẹp hoặc hở van tim, cả hai đều có thể dẫn đến suy tim. Những phát hiện này giúp xác định xem suy tim có phân suất tống máu được bảo tồn hay phân suất tống máu giảm, những điểm khác biệt quan trọng khi quyết định phương pháp điều trị thích hợp."
           },
           {
             "type": "subheading",
@@ -6300,8 +6260,8 @@ window.BOOK_CHAPTERS = [
       },
       {
         "id": "u3_c27_p2",
-        "code": "Ca 27.2",
-        "title": "Ca 27: Suy tim (Phần 2)",
+        "code": "3.13",
+        "title": "Ca 27: Suy tim — Câu hỏi Lượng giá & Kinh nghiệm",
         "blocks": [
           {
             "type": "subheading",
@@ -6329,7 +6289,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Ông bị khó thở ngay cả khi gắng sức nhẹ, ví dụ như đi bộ 6 mét trên mặt đất bằng phẳng. Bệnh nhân cho biết ông tuân thủ đúng phác đồ điều trị, bao gồm lisinopril 40 mg hai lần mỗi ngày, carvedilol 25 mg hai lần mỗi ngày, furosemide 80 mg mỗi ngày và spironolactone 25 mg mỗi ngày. Huyết áp của ông là 100/60 mmHg, nhịp tim 70 nhịp/phút và đều. Khám phổi cho thấy một vài tiếng ran rải rác ở đáy phổi hai bên. Khám tim cho thấy tiếng tim S1 và S2 bình thường và tiếng ngựa phi S3 . Không có phù ngoại biên. Điện tâm đồ cho thấy blốc nhánh bó His trái, và siêu âm tim cho thấy phân suất tống máu là 25%. Bước tiếp theo tốt nhất trong việc điều trị bệnh nhân này là gì? A. Tăng liều furosemide lên 80 mg, hai lần mỗi ngày. B. Chuyển bệnh nhân đi chụp mạch vành. C. Tăng liều lisinopril lên 80 mg, hai lần mỗi ngày. D. Tăng liều carvedilol lên 50 mg, hai lần mỗi ngày. E. Chuyển đến để điều trị tái đồng bộ hóa tim."
+            "text": "Ông bị khó thở ngay cả khi gắng sức nhẹ, ví dụ như đi bộ 6 mét trên mặt đất bằng phẳng. Bệnh nhân cho biết ông tuân thủ đúng phác đồ điều trị, bao gồm lisinopril 40 mg hai lần mỗi ngày, carvedilol 25 mg hai lần mỗi ngày, furosemide 80 mg mỗi ngày và spironolactone 25 mg mỗi ngày. Huyết áp của ông là 100/60 mmHg, nhịp tim 70 nhịp/phút và đều. Khám phổi cho thấy một vài tiếng ran rải rác ở đáy phổi hai bên. Khám tim cho thấy tiếng tim S1 và S2 bình thường và tiếng ngựa phi S3. Không có phù ngoại biên. Điện tâm đồ cho thấy blốc nhánh bó His trái, và siêu âm tim cho thấy phân suất tống máu là 25%. Bước tiếp theo tốt nhất trong việc điều trị bệnh nhân này là gì? A. Tăng liều furosemide lên 80 mg, hai lần mỗi ngày. B. Chuyển bệnh nhân đi chụp mạch vành. C. Tăng liều lisinopril lên 80 mg, hai lần mỗi ngày. D. Tăng liều carvedilol lên 50 mg, hai lần mỗi ngày. E. Chuyển đến để điều trị tái đồng bộ hóa tim."
           },
           {
             "type": "subheading",
@@ -6387,7 +6347,7 @@ window.BOOK_CHAPTERS = [
       },
       {
         "id": "u3_c28",
-        "code": "Ca 28",
+        "code": "3.14",
         "title": "Ca 28: Kế hoạch hóa gia đình - Biện pháp tránh thai",
         "blocks": [
           {
@@ -6456,7 +6416,35 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Nhược điểm/ Chống chỉ định Danh mục/Đại lý Cơ chế Phù hợp nhất cho Rào cản • Cơ hoành • Mũ chụp cổ tử cung • Bao cao su (nam và nữ) Vật cản cơ học- sự liên quan đến tinh trùng hormone kết hợp (estrogen và progestin) • Kết hợp đường uống biện pháp tránh thai • Miếng dán tránh thai • Vòng đặt âm đạo Ức chế sự rụng trứng Làm đặc dịch nhầy cổ tử cung để ức chế sự thâm nhập của tinh trùng Thay đổi quá trình vận chuyển trong ống dẫn trứng Làm mỏng niêm mạc tử cung Thuốc uống chỉ chứa progestin Làm đặc dịch nhầy cổ • Micronor và các hãng khác tử cung để ức chế sự thâm nhập của tinh trùng Thay đổi quá trình vận chuyển trong ống dẫn trứng Làm mỏng niêm mạc tử cung Tránh sử dụng hormone Giảm nguy cơ mắc các bệnh lây truyền qua đường tình dục (sử dụng bao cao su) Sa tạng vùng chậu Bệnh nhân cảm thấy khó chịu khi đặt thiết bị lên bộ phận sinh dục. Thiếu tính tự phát Dị ứng với chất liệu Cơ hoành có thể liên quan đến nhiều vấn đề khác. Nhiễm trùng đường tiết niệu Thiếu sắt thiếu máu Đau bụng kinh U nang buồng trứng Lạc nội mạc tử cung OCP—uống một viên mỗi ngày Patch—ít thứ để nhớ hơn nhưng có thể gây buồn nôn nhiều hơn Vòng tránh thai - ít gây nhớ hơn nhưng có thể gây kích ứng và tiết dịch âm đạo."
+            "text": "Nhược điểm/ Chống chỉ định Danh mục/Đại lý Cơ chế Phù hợp nhất cho Rào cản"
+          },
+          {
+            "type": "bullet",
+            "text": "Cơ hoành"
+          },
+          {
+            "type": "bullet",
+            "text": "Mũ chụp cổ tử cung"
+          },
+          {
+            "type": "bullet",
+            "text": "Bao cao su (nam và nữ) Vật cản cơ học- sự liên quan đến tinh trùng hormone kết hợp (estrogen và progestin)"
+          },
+          {
+            "type": "bullet",
+            "text": "Kết hợp đường uống biện pháp tránh thai"
+          },
+          {
+            "type": "bullet",
+            "text": "Miếng dán tránh thai"
+          },
+          {
+            "type": "bullet",
+            "text": "Vòng đặt âm đạo Ức chế sự rụng trứng Làm đặc dịch nhầy cổ tử cung để ức chế sự thâm nhập của tinh trùng Thay đổi quá trình vận chuyển trong ống dẫn trứng Làm mỏng niêm mạc tử cung Thuốc uống chỉ chứa progestin Làm đặc dịch nhầy cổ"
+          },
+          {
+            "type": "bullet",
+            "text": "Micronor và các hãng khác tử cung để ức chế sự thâm nhập của tinh trùng Thay đổi quá trình vận chuyển trong ống dẫn trứng Làm mỏng niêm mạc tử cung Tránh sử dụng hormone Giảm nguy cơ mắc các bệnh lây truyền qua đường tình dục (sử dụng bao cao su) Sa tạng vùng chậu Bệnh nhân cảm thấy khó chịu khi đặt thiết bị lên bộ phận sinh dục. Thiếu tính tự phát Dị ứng với chất liệu Cơ hoành có thể liên quan đến nhiều vấn đề khác. Nhiễm trùng đường tiết niệu Thiếu sắt thiếu máu Đau bụng kinh U nang buồng trứng Lạc nội mạc tử cung OCP—uống một viên mỗi ngày Patch—ít thứ để nhớ hơn nhưng có thể gây buồn nôn nhiều hơn Vòng tránh thai - ít gây nhớ hơn nhưng có thể gây kích ứng và tiết dịch âm đạo."
           },
           {
             "type": "paragraph",
@@ -6472,7 +6460,15 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Cấy ghép (dưới da ở cánh tay) • Etonogestrel (Implanon, (Nexplanon) Ức chế sự rụng trứng Làm mỏng niêm mạc tử cung Làm đặc dịch nhầy cổ tử cung để ức chế sự thâm nhập của tinh trùng vòng tránh thai • Thuốc tránh thai chứa levonorgestrel (Mirena và các loại khác) Cổ tử cung dày lên chất nhầy Làm mỏng niêm mạc tử cung Cho con bú Mong muốn sử dụng biện pháp tránh thai lâu dài Thiếu sắt thiếu máu Bệnh hồng cầu hình liềm Bệnh động kinh Đau bụng kinh U nang buồng trứng Lạc nội mạc tử cung Trầm cảm Loãng xương/ loãng xương— có thể hồi phục một phần khi ngừng lại Kích thích sự thèm ăn dẫn đến tăng cân Chảy máu tử cung không rõ nguyên nhân Ung thư vú Mắc bệnh huyết khối tắc mạch hiện tại hoặc có tiền sử mắc bệnh này. Bệnh lý mạch máu não U gan (lành tính hoặc ác tính), bệnh gan hoạt động Đã biết hoặc nghi ngờ có thai Cho con bú Mong muốn sử dụng biện pháp tránh thai dài hạn, có thể đảo ngược (3 năm) Thiếu sắt thiếu máu Đau bụng kinh U nang buồng trứng Lạc nội mạc tử cung Mắc bệnh huyết khối tắc mạch hiện tại hoặc tiền sử bệnh (chống chỉ định tương đối) U gan (lành tính hoặc ác tính), bệnh gan hoạt động Chảy máu tử cung không rõ nguyên nhân Ung thư vú Mẫn cảm với bất kỳ thành phần nào của Cấy ghép Etonogestrel Có thể dẫn đến chảy máu âm đạo bất thường Mong muốn sử dụng biện pháp tránh thai dài hạn, có thể đảo ngược (3 hoặc 5 năm) Mối quan hệ ổn định, chung thủy lẫn nhau Rong kinh Đau bụng kinh (Lưu ý: giảm chảy máu) Bệnh lây truyền qua đường tình dục hiện tại hoặc PID gần đây Chảy máu tử cung không rõ nguyên nhân Ung thư cổ tử cung hoặc ung thư nội mạc tử cung chưa được điều trị Ung thư vú Các bất thường về mặt giải phẫu hoặc u xơ tử cung làm biến dạng khoang tử cung."
+            "text": "Cấy ghép (dưới da ở cánh tay):"
+          },
+          {
+            "type": "bullet",
+            "text": "Etonogestrel (Implanon, (Nexplanon) Ức chế sự rụng trứng Làm mỏng niêm mạc tử cung Làm đặc dịch nhầy cổ tử cung để ức chế sự thâm nhập của tinh trùng vòng tránh thai"
+          },
+          {
+            "type": "bullet",
+            "text": "Thuốc tránh thai chứa levonorgestrel (Mirena và các loại khác) Cổ tử cung dày lên chất nhầy Làm mỏng niêm mạc tử cung Cho con bú Mong muốn sử dụng biện pháp tránh thai lâu dài Thiếu sắt thiếu máu Bệnh hồng cầu hình liềm Bệnh động kinh Đau bụng kinh U nang buồng trứng Lạc nội mạc tử cung Trầm cảm Loãng xương/ loãng xương— có thể hồi phục một phần khi ngừng lại Kích thích sự thèm ăn dẫn đến tăng cân Chảy máu tử cung không rõ nguyên nhân Ung thư vú Mắc bệnh huyết khối tắc mạch hiện tại hoặc có tiền sử mắc bệnh này. Bệnh lý mạch máu não U gan (lành tính hoặc ác tính), bệnh gan hoạt động Đã biết hoặc nghi ngờ có thai Cho con bú Mong muốn sử dụng biện pháp tránh thai dài hạn, có thể đảo ngược (3 năm) Thiếu sắt thiếu máu Đau bụng kinh U nang buồng trứng Lạc nội mạc tử cung Mắc bệnh huyết khối tắc mạch hiện tại hoặc tiền sử bệnh (chống chỉ định tương đối) U gan (lành tính hoặc ác tính), bệnh gan hoạt động Chảy máu tử cung không rõ nguyên nhân Ung thư vú Mẫn cảm với bất kỳ thành phần nào của Cấy ghép Etonogestrel Có thể dẫn đến chảy máu âm đạo bất thường Mong muốn sử dụng biện pháp tránh thai dài hạn, có thể đảo ngược (3 hoặc 5 năm) Mối quan hệ ổn định, chung thủy lẫn nhau Rong kinh Đau bụng kinh (Lưu ý: giảm chảy máu) Bệnh lây truyền qua đường tình dục hiện tại hoặc PID gần đây Chảy máu tử cung không rõ nguyên nhân Ung thư cổ tử cung hoặc ung thư nội mạc tử cung chưa được điều trị Ung thư vú Các bất thường về mặt giải phẫu hoặc u xơ tử cung làm biến dạng khoang tử cung."
           },
           {
             "type": "subheading",
@@ -6562,8 +6558,8 @@ window.BOOK_CHAPTERS = [
       },
       {
         "id": "u3_c28_p2",
-        "code": "Ca 28.2",
-        "title": "Ca 28: Kế hoạch hóa gia đình - Biện pháp tránh thai (Phần 2)",
+        "code": "3.15",
+        "title": "Ca 28: Kế hoạch hóa gia đình - Biện pháp tránh thai — Câu hỏi Lượng giá & Kinh nghiệm",
         "blocks": [
           {
             "type": "subheading",
@@ -6575,7 +6571,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Cô ấy không sử dụng bất kỳ biện pháp tránh thai nào khác. Bệnh nhân cho biết từ năm 14 tuổi đã có kinh nguyệt đều đặn, ra nhiều và thường kéo dài hơn 7 ngày. Chỉ số khối cơ thể (BMI) của cô ấy là 25 kg/m2 . Cô ấy chơi ở vị trí tiền đạo trong đội bóng rổ của trường trung học và lo lắng về việc mang thai. Phương pháp nào sau đây là phương pháp “tránh thai khẩn cấp” phù hợp nhất? A. Phương pháp Yuzpe B. Phương án B C. Đặt vòng tránh thai bằng đồng. D. Methotrexate tiêm bắp 28.3 Một thiếu nữ 16 tuổi đến phòng khám của bạn để kiểm tra sức khỏe định kỳ. Cô ấy đã có kinh nguyệt đều đặn hơn 2 năm, không uống rượu hay hút thuốc, sống lành mạnh."
+            "text": "Cô ấy không sử dụng bất kỳ biện pháp tránh thai nào khác. Bệnh nhân cho biết từ năm 14 tuổi đã có kinh nguyệt đều đặn, ra nhiều và thường kéo dài hơn 7 ngày. Chỉ số khối cơ thể (BMI) của cô ấy là 25 kg/m2. Cô ấy chơi ở vị trí tiền đạo trong đội bóng rổ của trường trung học và lo lắng về việc mang thai. Phương pháp nào sau đây là phương pháp “tránh thai khẩn cấp” phù hợp nhất? A. Phương pháp Yuzpe B. Phương án B C. Đặt vòng tránh thai bằng đồng. D. Methotrexate tiêm bắp 28.3 Một thiếu nữ 16 tuổi đến phòng khám của bạn để kiểm tra sức khỏe định kỳ. Cô ấy đã có kinh nguyệt đều đặn hơn 2 năm, không uống rượu hay hút thuốc, sống lành mạnh."
           },
           {
             "type": "paragraph",
@@ -6645,7 +6641,7 @@ window.BOOK_CHAPTERS = [
       },
       {
         "id": "u3_c29",
-        "code": "Ca 29",
+        "code": "3.16",
         "title": "Ca 29: Chăm sóc sức khỏe vị thành niên",
         "blocks": [
           {
@@ -6784,8 +6780,8 @@ window.BOOK_CHAPTERS = [
       },
       {
         "id": "u3_c29_p2",
-        "code": "Ca 29.2",
-        "title": "Ca 29: Chăm sóc sức khỏe vị thành niên (Phần 2)",
+        "code": "3.17",
+        "title": "Ca 29: Chăm sóc sức khỏe vị thành niên — Câu hỏi Lượng giá & Kinh nghiệm",
         "blocks": [
           {
             "type": "subheading",
@@ -6810,10 +6806,6 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "Gần đây, đứa trẻ yêu cầu được gọi là \"cô ấy\" và được dùng tên nữ. Người mẹ cần lời khuyên về cách trả lời. Câu trả lời nào sau đây là tốt nhất? A. Hãy khuyên người mẹ rằng việc khám phá giới tính là điều phổ biến ở tuổi vị thành niên, nhưng đó thường là một giai đoạn tự giới hạn và sẽ tự kết thúc. B. Khuyên người mẹ rằng việc khám phá giới tính là điều phổ biến ở tuổi vị thành niên, nhưng điều quan trọng là phải khẳng định bản dạng giới của con bằng tên gọi và đại từ nhân xưng chính xác, đồng thời tôn trọng sự thể hiện giới tính của con. C. Chuyển bệnh nhân đến bác sĩ tâm thần để đánh giá tình trạng bệnh tâm thần. D. Khuyến khích người mẹ sử dụng đại từ chỉ nam giới và khuyến khích các hoạt động truyền thống dành cho nam giới như thể thao."
-          },
-          {
-            "type": "paragraph",
-            "text": "masculine activities such as sports."
           },
           {
             "type": "subheading",
@@ -6855,7 +6847,7 @@ window.BOOK_CHAPTERS = [
       },
       {
         "id": "u3_c30",
-        "code": "Ca 30",
+        "code": "3.18",
         "title": "Ca 30: Tăng huyết áp",
         "blocks": [
           {
@@ -6966,8 +6958,8 @@ window.BOOK_CHAPTERS = [
       },
       {
         "id": "u3_c30_p2",
-        "code": "Ca 30.2",
-        "title": "Ca 30: Tăng huyết áp (Phần 2)",
+        "code": "3.19",
+        "title": "Ca 30: Tăng huyết áp — Câu hỏi Lượng giá & Kinh nghiệm",
         "blocks": [
           {
             "type": "subheading",
@@ -6979,11 +6971,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Huyết áp của bà được đo hai lần là 145/85 mm Hg, và chỉ số BMI là 29 kg/m2 . Xem lại hồ sơ bệnh án cho thấy huyết áp của bà là 143/84 mm Hg trong lần khám cách đây 4 tháng vì nhiễm trùng đường tiết niệu. Phát biểu nào sau đây là chính xác nhất về huyết áp của bà? A. Huyết áp của cô ấy bình thường và cô ấy có nguy cơ mắc bệnh tăng huyết áp ở mức trung bình. B. Cô ấy có nguy cơ cần điều trị bằng thuốc cho bệnh tăng huyết áp. C. Cô ấy bị cao huyết áp và nên được bắt đầu điều trị bằng thuốc lợi tiểu thiazide. D. Cô ấy bị cao huyết áp và nên được bắt đầu điều trị bằng nhiều loại thuốc. (tiếp theo) 30.2 Một phụ nữ da trắng 66 tuổi có huyết áp trung bình là 155/70 mm Hg mặc dù đã nỗ lực thay đổi lối sống phù hợp."
+            "text": "Huyết áp của bà được đo hai lần là 145/85 mm Hg, và chỉ số BMI là 29 kg/m2. Xem lại hồ sơ bệnh án cho thấy huyết áp của bà là 143/84 mm Hg trong lần khám cách đây 4 tháng vì nhiễm trùng đường tiết niệu. Phát biểu nào sau đây là chính xác nhất về huyết áp của bà? A. Huyết áp của cô ấy bình thường và cô ấy có nguy cơ mắc bệnh tăng huyết áp ở mức trung bình. B. Cô ấy có nguy cơ cần điều trị bằng thuốc cho bệnh tăng huyết áp. C. Cô ấy bị cao huyết áp và nên được bắt đầu điều trị bằng thuốc lợi tiểu thiazide. D. Cô ấy bị cao huyết áp và nên được bắt đầu điều trị bằng nhiều loại thuốc. (tiếp theo) 30.2 Một phụ nữ da trắng 66 tuổi có huyết áp trung bình là 155/70 mm Hg mặc dù đã nỗ lực thay đổi lối sống phù hợp."
           },
           {
             "type": "paragraph",
-            "text": "Các vấn đề sức khỏe khác của bà chỉ bao gồm loãng xương, sỏi thận và trầm cảm nhẹ. Kết quả xét nghiệm mỡ máu gần đây nhất cho thấy tổng cholesterol là 160 mg/dL, lipoprotein mật độ cao (HDL) là 40 mg/dL và lipoprotein mật độ thấp (LDL) là 90 mg/dL. Phương pháp điều trị nào sau đây sẽ là phù hợp nhất vào thời điểm này? A. Lisinopril (Prinivil, Zestril) B. Propranolol (Inderal) C. Amlodipine (Norvasc) D. Chlorthalidone E. Losartan (Cozaar) 30.3 Một người đàn ông da trắng 48 tuổi mắc bệnh tiểu đường loại 2 có huyết áp luôn ở mức 150/95 mm Hg trong 6 tháng qua. Các loại thuốc hiện đang sử dụng bao gồm glyburide và metformin. Chỉ số hemoglobin A1c gần nhất của ông là 7,9%, và chỉ số BMI của bệnh nhân là 24 kg/m2 . Khi khám thực thể, cảm giác về tư thế vẫn còn nguyên vẹn nhưng phát hiện thấy bệnh lý thần kinh ngoại biên theo kiểu \"tất và găng tay\". Cảm giác rung giảm ở cả hai chi dưới. Khám mắt cho thấy phù gai thị nhẹ nhưng không có đốm bông. Khi được hỏi, ông ấy nói rằng thỉnh thoảng vẫn lén ăn bánh quy sau bữa tối và uống rượu mỗi tối. Phương pháp điều trị nào sau đây là phù hợp nhất cho ông ấy? A. Chế độ ăn DASH và kiểm tra lại huyết áp sau 3 tháng. B. Thuốc lợi tiểu thiazide đơn độc C. Thuốc ức chế ACE đơn độc D. Phối hợp thuốc ức chế ACE và thuốc lợi tiểu thiazide 30.4 Trong một lần khám sức khỏe định kỳ, một cậu bé 6 tuổi được phát hiện có huyết áp 150/90 mm Hg."
+            "text": "Các vấn đề sức khỏe khác của bà chỉ bao gồm loãng xương, sỏi thận và trầm cảm nhẹ. Kết quả xét nghiệm mỡ máu gần đây nhất cho thấy tổng cholesterol là 160 mg/dL, lipoprotein mật độ cao (HDL) là 40 mg/dL và lipoprotein mật độ thấp (LDL) là 90 mg/dL. Phương pháp điều trị nào sau đây sẽ là phù hợp nhất vào thời điểm này? A. Lisinopril (Prinivil, Zestril) B. Propranolol (Inderal) C. Amlodipine (Norvasc) D. Chlorthalidone E. Losartan (Cozaar) 30.3 Một người đàn ông da trắng 48 tuổi mắc bệnh tiểu đường loại 2 có huyết áp luôn ở mức 150/95 mm Hg trong 6 tháng qua. Các loại thuốc hiện đang sử dụng bao gồm glyburide và metformin. Chỉ số hemoglobin A1c gần nhất của ông là 7,9%, và chỉ số BMI của bệnh nhân là 24 kg/m2. Khi khám thực thể, cảm giác về tư thế vẫn còn nguyên vẹn nhưng phát hiện thấy bệnh lý thần kinh ngoại biên theo kiểu \"tất và găng tay\". Cảm giác rung giảm ở cả hai chi dưới. Khám mắt cho thấy phù gai thị nhẹ nhưng không có đốm bông. Khi được hỏi, ông ấy nói rằng thỉnh thoảng vẫn lén ăn bánh quy sau bữa tối và uống rượu mỗi tối. Phương pháp điều trị nào sau đây là phù hợp nhất cho ông ấy? A. Chế độ ăn DASH và kiểm tra lại huyết áp sau 3 tháng. B. Thuốc lợi tiểu thiazide đơn độc C. Thuốc ức chế ACE đơn độc D. Phối hợp thuốc ức chế ACE và thuốc lợi tiểu thiazide 30.4 Trong một lần khám sức khỏe định kỳ, một cậu bé 6 tuổi được phát hiện có huyết áp 150/90 mm Hg."
           },
           {
             "type": "paragraph",
@@ -7019,11 +7011,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Bệnh nhân có huyết áp > 160/90 mm Hg rất có thể cần hai loại thuốc trở lên để đạt được"
-          },
-          {
-            "type": "paragraph",
-            "text": "mức kiểm soát theo khuyến cáo của JNC 8."
+            "text": "Bệnh nhân có huyết áp > 160/90 mm Hg rất có thể cần hai loại thuốc trở lên để đạt được mức kiểm soát theo khuyến cáo của JNC 8."
           },
           {
             "type": "bullet",
@@ -7043,11 +7031,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Tất cả bệnh nhân mắc bệnh thận mãn tính nên được điều trị bằng thuốc ức chế men chuyển ACE hoặc thuốc chẹn thụ"
-          },
-          {
-            "type": "paragraph",
-            "text": "thể angiotensin ARB như thuốc điều trị đầu tay hoặc điều trị bổ sung."
+            "text": "Tất cả bệnh nhân mắc bệnh thận mãn tính nên được điều trị bằng thuốc ức chế men chuyển ACE hoặc thuốc chẹn thụ thể angiotensin ARB như thuốc điều trị đầu tay hoặc điều trị bổ sung."
           },
           {
             "type": "bullet",
@@ -7064,7 +7048,7 @@ window.BOOK_CHAPTERS = [
     "sections": [
       {
         "id": "u4_c31",
-        "code": "Ca 31",
+        "code": "4.1",
         "title": "Ca 31: Đau bụng và nôn ở trẻ em",
         "blocks": [
           {
@@ -7187,8 +7171,8 @@ window.BOOK_CHAPTERS = [
       },
       {
         "id": "u4_c31_p2",
-        "code": "Ca 31.2",
-        "title": "Ca 31: Đau bụng và nôn ở trẻ em (Phần 2)",
+        "code": "4.2",
+        "title": "Ca 31: Đau bụng và nôn ở trẻ em — Câu hỏi Lượng giá & Kinh nghiệm",
         "blocks": [
           {
             "type": "subheading",
@@ -7201,10 +7185,6 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "A. Rối loạn xoay ruột kèm xoắn ruột gián đoạn B. Lồng ruột C. Nuốt phải thuốc trừ sâu D. Dị vật thực quản E. Hẹp môn vị F. Volvulus 31.1 Một bé trai 6 tuổi bị bỏ lại một mình trong 10 giờ, hiện đang bị nôn ra máu và có hình ảnh tràn khí trung thất trên phim chụp X-quang ngực."
-          },
-          {
-            "type": "paragraph",
-            "text": "mediastinum on chest x-ray."
           },
           {
             "type": "paragraph",
@@ -7266,7 +7246,7 @@ window.BOOK_CHAPTERS = [
       },
       {
         "id": "u4_c32",
-        "code": "Ca 32",
+        "code": "4.3",
         "title": "Ca 32: Chứng mất trí nhớ",
         "blocks": [
           {
@@ -7327,7 +7307,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "1. Lập chẩn đoán phân biệt cho chứng mất trí nhớ. (EPA 1, 2) 2. Mô tả cách đánh giá chính xác một lời phàn nàn về chứng mất trí nhớ. (EPA 1, 3) 3. Liệt kê các phương pháp điều trị chứng mất trí nhớ Alzheimer, chẩn đoán cụ thể phổ biến nhất về chứng mất trí nhớ. (EPA 4) Những điều cần cân nhắc Người phụ nữ 83 tuổi này được gia đình ghi nhận có sự suy giảm chức năng nhận thức ngày càng trầm trọng. Bà hay quên và dễ bị lạc đường, tình trạng của bà ngày càng xấu đi một cách chậm rãi nhưng đều đặn. Chẩn đoán có khả năng nhất là chứng mất trí nhớ; tuy nhiên, cần xem xét các bệnh lý khác trong chẩn đoán phân biệt, chẳng hạn như thuốc, đột quỵ, rối loạn tuyến giáp, giang mai mãn tính hoặc các bệnh lý chuyển hóa khác. Trầm cảm đôi khi cũng có thể biểu hiện như chứng mất trí nhớ. Quá trình thăm khám cho bệnh nhân này bao gồm hỏi bệnh sử và khám thực thể cẩn thận, chụp ảnh não và các xét nghiệm cận lâm sàng chọn lọc như TSH, nồng độ vitamin B12 , xét nghiệm công thức máu toàn phần (CBC) và xét nghiệm chuyển hóa toàn diện. Cần xem xét sàng lọc giang mai."
+            "text": "1. Lập chẩn đoán phân biệt cho chứng mất trí nhớ. (EPA 1, 2) 2. Mô tả cách đánh giá chính xác một lời phàn nàn về chứng mất trí nhớ. (EPA 1, 3) 3. Liệt kê các phương pháp điều trị chứng mất trí nhớ Alzheimer, chẩn đoán cụ thể phổ biến nhất về chứng mất trí nhớ. (EPA 4) Những điều cần cân nhắc Người phụ nữ 83 tuổi này được gia đình ghi nhận có sự suy giảm chức năng nhận thức ngày càng trầm trọng. Bà hay quên và dễ bị lạc đường, tình trạng của bà ngày càng xấu đi một cách chậm rãi nhưng đều đặn. Chẩn đoán có khả năng nhất là chứng mất trí nhớ; tuy nhiên, cần xem xét các bệnh lý khác trong chẩn đoán phân biệt, chẳng hạn như thuốc, đột quỵ, rối loạn tuyến giáp, giang mai mãn tính hoặc các bệnh lý chuyển hóa khác. Trầm cảm đôi khi cũng có thể biểu hiện như chứng mất trí nhớ. Quá trình thăm khám cho bệnh nhân này bao gồm hỏi bệnh sử và khám thực thể cẩn thận, chụp ảnh não và các xét nghiệm cận lâm sàng chọn lọc như TSH, nồng độ vitamin B12, xét nghiệm công thức máu toàn phần (CBC) và xét nghiệm chuyển hóa toàn diện. Cần xem xét sàng lọc giang mai."
           },
           {
             "type": "subheading",
@@ -7425,8 +7405,8 @@ window.BOOK_CHAPTERS = [
       },
       {
         "id": "u4_c32_p2",
-        "code": "Ca 32.2",
-        "title": "Ca 32: Chứng mất trí nhớ (Phần 2)",
+        "code": "4.4",
+        "title": "Ca 32: Chứng mất trí nhớ — Câu hỏi Lượng giá & Kinh nghiệm",
         "blocks": [
           {
             "type": "subheading",
@@ -7443,10 +7423,6 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "Gia đình cô cho biết cô thường xuyên bị lẫn, ngủ gật và ảo giác – nói chuyện với những người không có mặt trong phòng. Gia đình cho biết trước khi mắc bệnh, bệnh nhân rất tự lập và minh mẫn. Kết quả xét nghiệm nước tiểu cho thấy cô ấy bị nhiễm trùng đường tiết niệu. Phương pháp điều trị nào sau đây là phù hợp nhất? A. Bắt đầu điều trị bằng rivastigmine (Exelon) khi bệnh Alzheimer trở nặng. B. Bắt đầu sử dụng thuốc kích thích tỉnh táo như modafinil (Provigil) để điều trị triệu chứng chứng ngủ nhiều của cô ấy."
-          },
-          {
-            "type": "paragraph",
-            "text": "treatment of her hypersomnia."
           },
           {
             "type": "paragraph",
@@ -7490,17 +7466,13 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Bệnh Alzheimer là bệnh của cả gia đình, chứ không chỉ của riêng cá nhân. Điều quan trọng"
-          },
-          {
-            "type": "paragraph",
-            "text": "là phải điều trị cho bệnh nhân đồng thời hỗ trợ người chăm sóc."
+            "text": "Bệnh Alzheimer là bệnh của cả gia đình, chứ không chỉ của riêng cá nhân. Điều quan trọng là phải điều trị cho bệnh nhân đồng thời hỗ trợ người chăm sóc."
           }
         ]
       },
       {
         "id": "u4_c33",
-        "code": "Ca 33",
+        "code": "4.5",
         "title": "Ca 33: Béo phì",
         "blocks": [
           {
@@ -7510,10 +7482,6 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "Những vấn đề lâm sàng nào cần được giải quyết trong lần khám phòng ngừa này?"
-          },
-          {
-            "type": "paragraph",
-            "text": "preventive visit?"
           },
           {
             "type": "paragraph",
@@ -7565,7 +7533,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Béo phì ĐỊNH NGHĨA CHỈ SỐ KHỐI LƯỢNG CƠ THỂ (BMI): Là thước đo tỷ lệ giữa khối lượng cơ nạc và mỡ cơ thể; được tính bằng công thức: (Cân nặng (kilogram) / (Chiều cao (mét))² . HỘI CHỨNG CHUYỂN HÓA (HỘI CHỨNG X, HỘI CHỨNG KHÁNG INSULIN): Tập hợp các bất thường chuyển hóa làm tăng nguy cơ mắc bệnh tim mạch và đái tháo đường. Các đặc điểm chính bao gồm béo phì trung tâm, tăng triglyceride máu, cholesterol HDL thấp, tăng đường huyết và tăng huyết áp. BÉO PHÌ: Tình trạng dư thừa mô mỡ. Hầu hết các chuyên gia định nghĩa béo phì là chỉ số BMI ≥ 30 kg/m2 . Béo phì bệnh lý được định nghĩa là BMI ≥ 40 kg/m2 . Béo phì cực độ được định nghĩa là BMI ≥ 50 kg/m2 . THỪA CÂN: Được định nghĩa là chỉ số BMI ≥ 25 kg/m2 , điểm mà tại đó tỷ lệ mắc các bệnh do mọi nguyên nhân, bệnh chuyển hóa, ung thư và tim mạch bắt đầu tăng lên."
+            "text": "Béo phì ĐỊNH NGHĨA CHỈ SỐ KHỐI LƯỢNG CƠ THỂ (BMI): Là thước đo tỷ lệ giữa khối lượng cơ nạc và mỡ cơ thể; được tính bằng công thức: (Cân nặng (kilogram) / (Chiều cao (mét))². HỘI CHỨNG CHUYỂN HÓA (HỘI CHỨNG X, HỘI CHỨNG KHÁNG INSULIN): Tập hợp các bất thường chuyển hóa làm tăng nguy cơ mắc bệnh tim mạch và đái tháo đường. Các đặc điểm chính bao gồm béo phì trung tâm, tăng triglyceride máu, cholesterol HDL thấp, tăng đường huyết và tăng huyết áp. BÉO PHÌ: Tình trạng dư thừa mô mỡ. Hầu hết các chuyên gia định nghĩa béo phì là chỉ số BMI ≥ 30 kg/m2. Béo phì bệnh lý được định nghĩa là BMI ≥ 40 kg/m2. Béo phì cực độ được định nghĩa là BMI ≥ 50 kg/m2. THỪA CÂN: Được định nghĩa là chỉ số BMI ≥ 25 kg/m2, điểm mà tại đó tỷ lệ mắc các bệnh do mọi nguyên nhân, bệnh chuyển hóa, ung thư và tim mạch bắt đầu tăng lên."
           },
           {
             "type": "paragraph",
@@ -7617,7 +7585,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "> 40 Béo phì cực độ (còn gọi là béo phì bệnh lý hoặc béo phì nghiêm trọng) III Béo phì cực độ > 50 III Chỉ số BMI là thước đo tình trạng cân nặng và là công cụ dự đoán nguy cơ mắc bệnh, vì nó thường tương quan tốt với ước tính tổng lượng mỡ cơ thể. Tuy nhiên, BMI không phải là thước đo chính xác về tình trạng thừa cân/béo phì ở bệnh nhân suy tim, phụ nữ mang thai, vận động viên thể hình, vận động viên chuyên nghiệp, bệnh nhân cao tuổi và một số nhóm dân tộc nhất định. Hơn nữa, béo phì vùng bụng có liên quan đến tăng nguy cơ tăng huyết áp, bệnh tim, rối loạn lipid máu và tiểu đường. Cần sử dụng các phép đo bổ sung, như chu vi vòng eo và tỷ lệ vòng eo/vòng hông, để xác định chính xác nhóm người có nguy cơ. Đo trực tiếp tỷ lệ phần trăm mỡ cơ thể cũng có thể cung cấp thêm thông tin. Bảng 33–2 liệt kê phân loại tình trạng thừa cân/béo phì dựa trên chỉ số BMI. Cùng với các phép đo đã đề cập, cần thực hiện khai thác tiền sử bệnh, khám sức khỏe tổng quát và xét nghiệm chuyên sâu để tìm kiếm các biến chứng và bệnh lý đi kèm. Bất kỳ nỗ lực giảm cân nào trước đây, việc bỏ thuốc lá gần đây, mức độ hoạt động thể chất hàng ngày và thói quen ăn uống cũng cần được đánh giá để xác định các yếu tố có thể góp phần gây tăng cân và béo phì. Xét nghiệm cận lâm sàng. Cần đo nồng độ glucose lúc đói và hemoglobin glycosyl hóa để đánh giá bệnh tiểu đường và tình trạng rối loạn dung nạp glucose. Sự hiện diện của chứng gai đen (acanthosis nigricans) – một tình trạng dày da sẫm màu, mịn như nhung thường thấy ở vùng cổ và nách – cũng có thể là dấu hiệu của kháng insulin. Cần đo cả nồng độ lipid lúc đói để đánh giá sự hiện diện của hội chứng chuyển hóa và nguy cơ mắc bệnh tim mạch của bệnh nhân. Nên đo nồng độ TSH để sàng lọc bệnh suy giáp. Cần yêu cầu xét nghiệm men gan , vì kết quả bất thường có thể cho thấy sự phát triển của gan nhiễm mỡ."
+            "text": "> 40 Béo phì cực độ (còn gọi là béo phì bệnh lý hoặc béo phì nghiêm trọng) III Béo phì cực độ > 50 III Chỉ số BMI là thước đo tình trạng cân nặng và là công cụ dự đoán nguy cơ mắc bệnh, vì nó thường tương quan tốt với ước tính tổng lượng mỡ cơ thể. Tuy nhiên, BMI không phải là thước đo chính xác về tình trạng thừa cân/béo phì ở bệnh nhân suy tim, phụ nữ mang thai, vận động viên thể hình, vận động viên chuyên nghiệp, bệnh nhân cao tuổi và một số nhóm dân tộc nhất định. Hơn nữa, béo phì vùng bụng có liên quan đến tăng nguy cơ tăng huyết áp, bệnh tim, rối loạn lipid máu và tiểu đường. Cần sử dụng các phép đo bổ sung, như chu vi vòng eo và tỷ lệ vòng eo/vòng hông, để xác định chính xác nhóm người có nguy cơ. Đo trực tiếp tỷ lệ phần trăm mỡ cơ thể cũng có thể cung cấp thêm thông tin. Bảng 33–2 liệt kê phân loại tình trạng thừa cân/béo phì dựa trên chỉ số BMI. Cùng với các phép đo đã đề cập, cần thực hiện khai thác tiền sử bệnh, khám sức khỏe tổng quát và xét nghiệm chuyên sâu để tìm kiếm các biến chứng và bệnh lý đi kèm. Bất kỳ nỗ lực giảm cân nào trước đây, việc bỏ thuốc lá gần đây, mức độ hoạt động thể chất hàng ngày và thói quen ăn uống cũng cần được đánh giá để xác định các yếu tố có thể góp phần gây tăng cân và béo phì. Xét nghiệm cận lâm sàng. Cần đo nồng độ glucose lúc đói và hemoglobin glycosyl hóa để đánh giá bệnh tiểu đường và tình trạng rối loạn dung nạp glucose. Sự hiện diện của chứng gai đen (acanthosis nigricans) – một tình trạng dày da sẫm màu, mịn như nhung thường thấy ở vùng cổ và nách – cũng có thể là dấu hiệu của kháng insulin. Cần đo cả nồng độ lipid lúc đói để đánh giá sự hiện diện của hội chứng chuyển hóa và nguy cơ mắc bệnh tim mạch của bệnh nhân. Nên đo nồng độ TSH để sàng lọc bệnh suy giáp. Cần yêu cầu xét nghiệm men gan, vì kết quả bất thường có thể cho thấy sự phát triển của gan nhiễm mỡ."
           },
           {
             "type": "paragraph",
@@ -7675,8 +7643,8 @@ window.BOOK_CHAPTERS = [
       },
       {
         "id": "u4_c33_p2",
-        "code": "Ca 33.2",
-        "title": "Ca 33: Béo phì (Phần 2)",
+        "code": "4.6",
+        "title": "Ca 33: Béo phì — Tương quan Ca bệnh & Lượng giá",
         "blocks": [
           {
             "type": "paragraph",
@@ -7724,7 +7692,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "33.1 C. Bằng chứng tốt nhất cho phẫu thuật giảm béo là dành cho những người có chỉ số BMI lớn hơn 40 kg/m2 đã thất bại với chế độ ăn kiêng và tập thể dục (có hoặc không dùng thuốc), hoặc những người có chỉ số BMI lớn hơn 35 kg/m2 và các biến chứng liên quan đến béo phì. Đáp án A (BMI 32 kg/m2 và viêm khớp gối) không phải là chỉ định vì BMI không lớn hơn 35 kg/m2 . Bệnh nhân béo phì độ I kèm theo đái tháo đường (đáp án B) hoặc các bệnh lý nghiêm trọng khác có thể được xem xét phẫu thuật giảm béo, nhưng bằng chứng về lợi ích vượt trội so với rủi ro thì chưa đủ mạnh. Phẫu thuật giảm béo có thể hiệu quả nhưng tiềm ẩn nhiều rủi ro và không nên tự động áp dụng cho tất cả bệnh nhân béo phì khi họ yêu cầu (đáp án D). 33.2 D. Chỉ số BMI sẽ không đánh giá chính xác tỷ lệ khối lượng cơ nạc so với lượng mỡ cơ thể ở những người có nhiều cơ bắp như vận động viên cử tạ và vận động viên thể thao (đáp án A), những người có khối lượng cơ giảm như người cao tuổi, phụ nữ mang thai do tử cung và thai nhi to (đáp án B), và bệnh nhân suy tim sung huyết có triệu chứng do phù chân (đáp án C)."
+            "text": "33.1 C. Bằng chứng tốt nhất cho phẫu thuật giảm béo là dành cho những người có chỉ số BMI lớn hơn 40 kg/m2 đã thất bại với chế độ ăn kiêng và tập thể dục (có hoặc không dùng thuốc), hoặc những người có chỉ số BMI lớn hơn 35 kg/m2 và các biến chứng liên quan đến béo phì. Đáp án A (BMI 32 kg/m2 và viêm khớp gối) không phải là chỉ định vì BMI không lớn hơn 35 kg/m2. Bệnh nhân béo phì độ I kèm theo đái tháo đường (đáp án B) hoặc các bệnh lý nghiêm trọng khác có thể được xem xét phẫu thuật giảm béo, nhưng bằng chứng về lợi ích vượt trội so với rủi ro thì chưa đủ mạnh. Phẫu thuật giảm béo có thể hiệu quả nhưng tiềm ẩn nhiều rủi ro và không nên tự động áp dụng cho tất cả bệnh nhân béo phì khi họ yêu cầu (đáp án D). 33.2 D. Chỉ số BMI sẽ không đánh giá chính xác tỷ lệ khối lượng cơ nạc so với lượng mỡ cơ thể ở những người có nhiều cơ bắp như vận động viên cử tạ và vận động viên thể thao (đáp án A), những người có khối lượng cơ giảm như người cao tuổi, phụ nữ mang thai do tử cung và thai nhi to (đáp án B), và bệnh nhân suy tim sung huyết có triệu chứng do phù chân (đáp án C)."
           },
           {
             "type": "paragraph",
@@ -7752,11 +7720,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Việc điều trị béo phì luôn cần bao gồm điều chỉnh chế độ ăn uống và kiểm soát"
-          },
-          {
-            "type": "paragraph",
-            "text": "khẩu phần ăn, tăng cường hoạt động thể chất và thay đổi hành vi."
+            "text": "Việc điều trị béo phì luôn cần bao gồm điều chỉnh chế độ ăn uống và kiểm soát khẩu phần ăn, tăng cường hoạt động thể chất và thay đổi hành vi."
           },
           {
             "type": "bullet",
@@ -7770,7 +7734,7 @@ window.BOOK_CHAPTERS = [
       },
       {
         "id": "u4_c34",
-        "code": "Ca 34",
+        "code": "4.7",
         "title": "Ca 34: Chứng đau nửa đầu và các hội chứng đau đầu khác",
         "blocks": [
           {
@@ -7931,14 +7895,14 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Dữ liệu từ South-Paul JE, Matheny SC, Lewis EL, et al. Chẩn đoán và điều trị hiện tại trong y học gia đình. 2004. Bản quyền © McGraw Hill LLC. Mọi quyền được bảo lưu."
+            "text": "Dữ liệu từ South-Paul JE, Matheny SC, Lewis EL, et al. Chẩn đoán và điều trị hiện tại trong y học gia đình. 2004."
           }
         ]
       },
       {
         "id": "u4_c34_p2",
-        "code": "Ca 34.2",
-        "title": "Ca 34: Chứng đau nửa đầu và các hội chứng đau đầu khác (Phần 2)",
+        "code": "4.8",
+        "title": "Ca 34: Chứng đau nửa đầu và các hội chứng đau đầu khác — Tương quan Ca bệnh & Lượng giá",
         "blocks": [
           {
             "type": "paragraph",
@@ -8054,7 +8018,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Thuốc phiện Generica Nhiều chế phẩm và liều lượng khác nhau Các từ viết tắt: 5-HT, 5-hydroxytryptamine; IV, tiêm tĩnh mạch; IM, tiêm bắp; max, tối đa; NSAIDs, thuốc chống viêm không steroid; SC, tiêm dưới da. Lưu ý: Thuốc chống nôn (ví dụ: domperidone 10 mg hoặc ondansetron 4 hoặc 8 mg) hoặc thuốc tăng nhu động ruột (ví dụ: metoclopramide 10 mg) đôi khi là những biện pháp hỗ trợ hữu ích. Không phải tất cả các loại thuốc đều được FDA chỉ định cụ thể để điều trị chứng đau nửa đầu. Nên tham khảo các quy định và hướng dẫn địa phương. Trích dẫn lại với sự cho phép từ Kasper D, Fauci A, Hauser S, et al, eds. Harrison's Principles of Internal Medicine. Ấn bản thứ 19. 2015. Bản quyền © McGraw Hill LLC. Mọi quyền được bảo lưu."
+            "text": "Thuốc phiện Generica Nhiều chế phẩm và liều lượng khác nhau Các từ viết tắt: 5-HT, 5-hydroxytryptamine; IV, tiêm tĩnh mạch; IM, tiêm bắp; max, tối đa; NSAIDs, thuốc chống viêm không steroid; SC, tiêm dưới da. Lưu ý: Thuốc chống nôn (ví dụ: domperidone 10 mg hoặc ondansetron 4 hoặc 8 mg) hoặc thuốc tăng nhu động ruột (ví dụ: metoclopramide 10 mg) đôi khi là những biện pháp hỗ trợ hữu ích. Không phải tất cả các loại thuốc đều được FDA chỉ định cụ thể để điều trị chứng đau nửa đầu. Nên tham khảo các quy định và hướng dẫn địa phương. Trích dẫn lại với sự cho phép từ Kasper D, Fauci A, Hauser S, et al, eds. Harrison's Principles of Internal Medicine. Ấn bản thứ 19. 2015."
           },
           {
             "type": "paragraph",
@@ -8116,8 +8080,8 @@ window.BOOK_CHAPTERS = [
       },
       {
         "id": "u4_c34_p3",
-        "code": "Ca 34.3",
-        "title": "Ca 34: Chứng đau nửa đầu và các hội chứng đau đầu khác (Phần 3)",
+        "code": "4.9",
+        "title": "Ca 34: Chứng đau nửa đầu và các hội chứng đau đầu khác — Câu hỏi Lượng giá & Kinh nghiệm",
         "blocks": [
           {
             "type": "subheading",
@@ -8168,10 +8132,6 @@ window.BOOK_CHAPTERS = [
             "text": "Chứng đau nửa đầu có thể xảy ra ở trẻ em và thanh thiếu niên cũng như người lớn."
           },
           {
-            "type": "paragraph",
-            "text": "adults."
-          },
-          {
             "type": "bullet",
             "text": "Hầu hết bệnh nhân đến khám vì đau đầu không cần xét nghiệm chẩn đoán nào ngoài việc hỏi bệnh sử và khám thực thể. Tuy nhiên, sự hiện diện của các thiếu hụt thần kinh khu trú hoặc các triệu chứng/dấu hiệu cảnh báo khác cần được tiến hành thăm khám hoặc chuyển tuyến ngay lập tức."
           },
@@ -8195,7 +8155,7 @@ window.BOOK_CHAPTERS = [
       },
       {
         "id": "u4_c35",
-        "code": "Ca 35",
+        "code": "4.10",
         "title": "Ca 35: Tăng lipid máu",
         "blocks": [
           {
@@ -8344,7 +8304,43 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Nhóm thuốc/ Thuốc Tác dụng phụ Chống chỉ định Các hiệu ứng LDL giảm 18% xuống 55%; HDL 5% đến 15%; triglyceride (TG) 7% đến 30% Chất hấp thụ axit mật • Cholestyramine • Colestipol • Colesevelam LDL giảm 15% xuống 30%; HDL tăng 3% lên 5%; TG không thay đổi; hoặc tăng Axit nicotinic • Axit nicotinic dạng giải phóng tức thì, giải phóng kéo dài hoặc giải phóng chậm LDL giảm từ 5% đến 25%; HDL tăng 15% lên 35%; TG 20% đến 50% Axit xơ • Gemfibrozil • Fenofibrate LDL giảm từ 5% đến 20%; HDL tăng 10% lên 20%; TG 20% thành 50% Chất ức chế hấp thụ cholesterol • Ezetimibe LDL giảm 13% xuống 25%; HDL tăng 3% đến 5%; TG giảm 5% đến 14% Kháng thể đơn dòng, Thuốc ức chế PCSK9 • Evolocumab • Alirocumab LDL giảm 50% 82,3% LDL < 70 Viết tắt: PCSK9: Proprotein convertase subtilisin/kexin type 9. Dữ liệu từ báo cáo ATP III, thông tin sản phẩm ezetimibe và Sullivan et al. Bệnh cơ, đau cơ, tăng men gan Bệnh gan cấp tính hoặc mãn tính; chống chỉ định tương đối với các thuốc ức chế cytochrome P-450, cyclosporine, macrolide, thuốc chống nấm."
+            "text": "Nhóm thuốc/ Thuốc Tác dụng phụ Chống chỉ định Các hiệu ứng LDL giảm 18% xuống 55%; HDL 5% đến 15%; triglyceride (TG) 7% đến 30% Chất hấp thụ axit mật"
+          },
+          {
+            "type": "bullet",
+            "text": "Cholestyramine"
+          },
+          {
+            "type": "bullet",
+            "text": "Colestipol"
+          },
+          {
+            "type": "bullet",
+            "text": "Colesevelam LDL giảm 15% xuống 30%; HDL tăng 3% lên 5%; TG không thay đổi; hoặc tăng Axit nicotinic"
+          },
+          {
+            "type": "bullet",
+            "text": "Axit nicotinic dạng giải phóng tức thì, giải phóng kéo dài hoặc giải phóng chậm LDL giảm từ 5% đến 25%; HDL tăng 15% lên 35%; TG 20% đến 50% Axit xơ"
+          },
+          {
+            "type": "bullet",
+            "text": "Gemfibrozil"
+          },
+          {
+            "type": "bullet",
+            "text": "Fenofibrate LDL giảm từ 5% đến 20%; HDL tăng 10% lên 20%; TG 20% thành 50% Chất ức chế hấp thụ cholesterol"
+          },
+          {
+            "type": "bullet",
+            "text": "Ezetimibe LDL giảm 13% xuống 25%; HDL tăng 3% đến 5%; TG giảm 5% đến 14% Kháng thể đơn dòng, Thuốc ức chế PCSK9"
+          },
+          {
+            "type": "bullet",
+            "text": "Evolocumab"
+          },
+          {
+            "type": "bullet",
+            "text": "Alirocumab LDL giảm 50% 82,3% LDL < 70 Viết tắt: PCSK9: Proprotein convertase subtilisin/kexin type 9. Dữ liệu từ báo cáo ATP III, thông tin sản phẩm ezetimibe và Sullivan et al. Bệnh cơ, đau cơ, tăng men gan Bệnh gan cấp tính hoặc mãn tính; chống chỉ định tương đối với các thuốc ức chế cytochrome P-450, cyclosporine, macrolide, thuốc chống nấm."
           },
           {
             "type": "paragraph",
@@ -8366,8 +8362,8 @@ window.BOOK_CHAPTERS = [
       },
       {
         "id": "u4_c35_p2",
-        "code": "Ca 35.2",
-        "title": "Ca 35: Tăng lipid máu (Phần 2)",
+        "code": "4.11",
+        "title": "Ca 35: Tăng lipid máu — Câu hỏi Lượng giá & Kinh nghiệm",
         "blocks": [
           {
             "type": "paragraph",
@@ -8429,7 +8425,7 @@ window.BOOK_CHAPTERS = [
       },
       {
         "id": "u4_c36",
-        "code": "Ca 36",
+        "code": "4.12",
         "title": "Ca 36: Bạo lực gia đình",
         "blocks": [
           {
@@ -8522,7 +8518,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Dữ liệu từ Tintinalli JE, Ma O, Yealy DM, et al, eds. Tintinalli's Emergency Medicine: A Comprehensive Study Guide, ấn bản thứ 9. 2020. Bản quyền © McGraw Hill LLC. Mọi quyền được bảo lưu."
+            "text": "Dữ liệu từ Tintinalli JE, Ma O, Yealy DM, et al, eds. Tintinalli's Emergency Medicine: A Comprehensive Study Guide, ấn bản thứ 9. 2020."
           },
           {
             "type": "paragraph",
@@ -8534,7 +8530,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Bỏng do tiếp xúc với tất và găng tay ở các chi (ngâm trong nước sôi) Bỏng ở mông và háng nhưng không ảnh hưởng đến các vùng nếp gấp da (do ngâm trong nước sôi). Vết cháy hình tròn kích thước centimet (thuốc lá) Nhiều vết bầm tím ở các độ tuổi khác nhau (biểu hiện phổ biến nhất của bạo hành trẻ em) Sự tách rời đầu xương Gãy xương nhiều vị trí và/hoặc gãy xương ở các giai đoạn lành khác nhau Chấn thương không rõ nguyên nhân ở mông, đùi, tai hoặc cổ. vết cắn Vết bầm tím có hình dạng bàn tay, khóa thắt lưng hoặc các vòng dây. Xuất huyết võng mạc (\"hội chứng trẻ sơ sinh bị lắc\") Gãy góc hoặc gãy kiểu \"tay xô\" ở vùng hành xương của xương dài Gãy xương xoắn ốc ở xương đùi hoặc xương cánh tay Gãy xương sườn, đặc biệt là gãy xương sườn phía sau trong. Gãy thân đốt sống và trật khớp đốt sống Gãy xương ngón tay Gãy xương bả vai Gãy mỏm gai Gãy xương ức Gãy xương sọ phức tạp, hai bên hoặc rộng Tổn thương bộ phận sinh dục ngoài Các bệnh lây truyền qua đường tình dục, mụn cóc sinh dục Tụ máu quanh hậu môn (do xâm nhập cưỡng bức) Dữ liệu từ Tintinalli JE, Ma O, Yealy DM, et al, eds. Tintinalli's Emergency Medicine: A Comprehensive Study Guide, ấn bản thứ 9. 2020. Bản quyền © McGraw Hill LLC. Mọi quyền được bảo lưu."
+            "text": "Bỏng do tiếp xúc với tất và găng tay ở các chi (ngâm trong nước sôi) Bỏng ở mông và háng nhưng không ảnh hưởng đến các vùng nếp gấp da (do ngâm trong nước sôi). Vết cháy hình tròn kích thước centimet (thuốc lá) Nhiều vết bầm tím ở các độ tuổi khác nhau (biểu hiện phổ biến nhất của bạo hành trẻ em) Sự tách rời đầu xương Gãy xương nhiều vị trí và/hoặc gãy xương ở các giai đoạn lành khác nhau Chấn thương không rõ nguyên nhân ở mông, đùi, tai hoặc cổ. vết cắn Vết bầm tím có hình dạng bàn tay, khóa thắt lưng hoặc các vòng dây. Xuất huyết võng mạc (\"hội chứng trẻ sơ sinh bị lắc\") Gãy góc hoặc gãy kiểu \"tay xô\" ở vùng hành xương của xương dài Gãy xương xoắn ốc ở xương đùi hoặc xương cánh tay Gãy xương sườn, đặc biệt là gãy xương sườn phía sau trong. Gãy thân đốt sống và trật khớp đốt sống Gãy xương ngón tay Gãy xương bả vai Gãy mỏm gai Gãy xương ức Gãy xương sọ phức tạp, hai bên hoặc rộng Tổn thương bộ phận sinh dục ngoài Các bệnh lây truyền qua đường tình dục, mụn cóc sinh dục Tụ máu quanh hậu môn (do xâm nhập cưỡng bức) Dữ liệu từ Tintinalli JE, Ma O, Yealy DM, et al, eds. Tintinalli's Emergency Medicine: A Comprehensive Study Guide, ấn bản thứ 9. 2020."
           },
           {
             "type": "paragraph",
@@ -8560,8 +8556,8 @@ window.BOOK_CHAPTERS = [
       },
       {
         "id": "u4_c36_p2",
-        "code": "Ca 36.2",
-        "title": "Ca 36: Bạo lực gia đình (Phần 2)",
+        "code": "4.13",
+        "title": "Ca 36: Bạo lực gia đình — Câu hỏi Lượng giá & Kinh nghiệm",
         "blocks": [
           {
             "type": "subheading",
@@ -8643,7 +8639,7 @@ window.BOOK_CHAPTERS = [
       },
       {
         "id": "u4_c37",
-        "code": "Ca 37",
+        "code": "4.14",
         "title": "Ca 37: Trẻ em đi khập khiễng",
         "blocks": [
           {
@@ -8724,7 +8720,87 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Chỉnh hình • Gãy xương • Gãy xương do căng thẳng • Gãy xương bệnh lý do khối u hoặc nang • Bong gân/ căng cơ/chấn thương bầm tím • Trật khớp chỏm xương đùi • Bệnh Legg-Calvé- Perthes giai đoạn sớm Hồi đáp nhanh • Viêm màng hoạt dịch do độc tố • Viêm màng hoạt dịch thoáng qua sau nhiễm virus • Sốt thấp khớp Truyền nhiễm • Viêm khớp nhiễm khuẩn • Viêm tủy xương • Viêm mô tế bào • Viêm đĩa đệm • Viêm khớp do lậu cầu Bệnh lý thấp khớp • Viêm khớp dạng thấp ở trẻ em • Bệnh lupus ban đỏ hệ thống Khối u • U lành tính (u xương dạng sụn, u nguyên bào xương) • Sarcoma Ewing • U xương ác tính Khác • “Những khó khăn trong giai đoạn trưởng thành” Để hiểu về dáng đi khập khiễng, trước tiên điều quan trọng là phải hiểu về dáng đi bình thường. Dáng đi gồm hai giai đoạn: giai đoạn \"đung đưa\" và giai đoạn \"đứng vững\". Giai đoạn đứng vững là giai đoạn chịu trọng lượng cơ thể. Giai đoạn đung đưa là giai đoạn không chịu trọng lượng, khi bàn chân nhấc khỏi mặt đất và được đẩy về phía trước. Dáng đi giảm đau xảy ra khi giai đoạn đứng vững của dáng đi bị rút ngắn ở bên bị đau, thường là do đau khi chịu trọng lượng cơ thể. Dáng đi giảm đau là loại khập khiễng phổ biến nhất và là loại dáng đi được mô tả trong trường hợp này. Viêm khớp nhiễm khuẩn, gãy xương, rối loạn thần kinh cơ và khối u có thể gây ra chứng đi khập khiễng ở trẻ em mọi lứa tuổi. Đổ mồ hôi đêm, chán ăn, sụt cân và đau khiến trẻ thức giấc vào ban đêm là những dấu hiệu nghi ngờ ung thư. \"Đau do phát triển\" là một chẩn đoán loại trừ. Cần xem xét chẩn đoán này nếu cơn đau chỉ xảy ra vào ban đêm, đau cả hai bên, không xuất hiện vào ban ngày và không tìm thấy bệnh lý nào khác."
+            "text": "Chỉnh hình:"
+          },
+          {
+            "type": "bullet",
+            "text": "Gãy xương"
+          },
+          {
+            "type": "bullet",
+            "text": "Gãy xương do căng thẳng"
+          },
+          {
+            "type": "bullet",
+            "text": "Gãy xương bệnh lý do khối u hoặc nang"
+          },
+          {
+            "type": "bullet",
+            "text": "Bong gân/ căng cơ/chấn thương bầm tím"
+          },
+          {
+            "type": "bullet",
+            "text": "Trật khớp chỏm xương đùi"
+          },
+          {
+            "type": "bullet",
+            "text": "Bệnh Legg-Calvé- Perthes giai đoạn sớm Hồi đáp nhanh"
+          },
+          {
+            "type": "bullet",
+            "text": "Viêm màng hoạt dịch do độc tố"
+          },
+          {
+            "type": "bullet",
+            "text": "Viêm màng hoạt dịch thoáng qua sau nhiễm virus"
+          },
+          {
+            "type": "bullet",
+            "text": "Sốt thấp khớp Truyền nhiễm"
+          },
+          {
+            "type": "bullet",
+            "text": "Viêm khớp nhiễm khuẩn"
+          },
+          {
+            "type": "bullet",
+            "text": "Viêm tủy xương"
+          },
+          {
+            "type": "bullet",
+            "text": "Viêm mô tế bào"
+          },
+          {
+            "type": "bullet",
+            "text": "Viêm đĩa đệm"
+          },
+          {
+            "type": "bullet",
+            "text": "Viêm khớp do lậu cầu Bệnh lý thấp khớp"
+          },
+          {
+            "type": "bullet",
+            "text": "Viêm khớp dạng thấp ở trẻ em"
+          },
+          {
+            "type": "bullet",
+            "text": "Bệnh lupus ban đỏ hệ thống Khối u"
+          },
+          {
+            "type": "bullet",
+            "text": "U lành tính (u xương dạng sụn, u nguyên bào xương)"
+          },
+          {
+            "type": "bullet",
+            "text": "Sarcoma Ewing"
+          },
+          {
+            "type": "bullet",
+            "text": "U xương ác tính Khác"
+          },
+          {
+            "type": "bullet",
+            "text": "“Những khó khăn trong giai đoạn trưởng thành” Để hiểu về dáng đi khập khiễng, trước tiên điều quan trọng là phải hiểu về dáng đi bình thường. Dáng đi gồm hai giai đoạn: giai đoạn \"đung đưa\" và giai đoạn \"đứng vững\". Giai đoạn đứng vững là giai đoạn chịu trọng lượng cơ thể. Giai đoạn đung đưa là giai đoạn không chịu trọng lượng, khi bàn chân nhấc khỏi mặt đất và được đẩy về phía trước. Dáng đi giảm đau xảy ra khi giai đoạn đứng vững của dáng đi bị rút ngắn ở bên bị đau, thường là do đau khi chịu trọng lượng cơ thể. Dáng đi giảm đau là loại khập khiễng phổ biến nhất và là loại dáng đi được mô tả trong trường hợp này. Viêm khớp nhiễm khuẩn, gãy xương, rối loạn thần kinh cơ và khối u có thể gây ra chứng đi khập khiễng ở trẻ em mọi lứa tuổi. Đổ mồ hôi đêm, chán ăn, sụt cân và đau khiến trẻ thức giấc vào ban đêm là những dấu hiệu nghi ngờ ung thư. \"Đau do phát triển\" là một chẩn đoán loại trừ. Cần xem xét chẩn đoán này nếu cơn đau chỉ xảy ra vào ban đêm, đau cả hai bên, không xuất hiện vào ban ngày và không tìm thấy bệnh lý nào khác."
           },
           {
             "type": "paragraph",
@@ -8744,7 +8820,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Trật khớp hông bẩm sinh (loạn sản phát triển) Liệt nửa người co cứng (bệnh bại não) Bệnh Legg-Calvé-Perthes (bán cấp tính và mãn tính) sự chênh lệch chiều dài chân Loạn sản xương đùi khu trú gần Xương đùi ngắn bẩm sinh Cong vẹo bẩm sinh xương chày Dữ liệu từ Hay WW, Levin MJ, Sondheimer JM, et al, eds. Chẩn đoán và điều trị nhi khoa hiện hành. Ấn bản thứ 15. 2001. Bản quyền © McGraw Hill LLC. Bảo lưu mọi quyền; Leet AI, Skaggs DL. Đánh giá trẻ bị khập khiễng cấp tính. Am Fam Physician. 2000;61:1011–1018; và Rudolph CD, Rudolph AM, Hostetter MK, eds. Nhi khoa Rudolph. Ấn bản thứ 21. 2003. Bản quyền © McGraw Hill LLC. Mọi quyền được bảo lưu."
+            "text": "Trật khớp hông bẩm sinh (loạn sản phát triển) Liệt nửa người co cứng (bệnh bại não) Bệnh Legg-Calvé-Perthes (bán cấp tính và mãn tính) sự chênh lệch chiều dài chân Loạn sản xương đùi khu trú gần Xương đùi ngắn bẩm sinh Cong vẹo bẩm sinh xương chày Dữ liệu từ Hay WW, Levin MJ, Sondheimer JM, et al, eds. Chẩn đoán và điều trị nhi khoa hiện hành. Ấn bản thứ 15. 2001. Bảo lưu mọi quyền; Leet AI, Skaggs DL. Đánh giá trẻ bị khập khiễng cấp tính. Am Fam Physician. 2000;61:1011–1018; và Rudolph CD, Rudolph AM, Hostetter MK, eds. Nhi khoa Rudolph. Ấn bản thứ 21. 2003."
           },
           {
             "type": "paragraph",
@@ -8756,7 +8832,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Trẻ nhỏ Viêm màng hoạt dịch thoáng qua là một phản ứng viêm tự giới hạn , là nguyên nhân phổ biến gây đau hông ở trẻ em. Bệnh thường xảy ra ở trẻ từ 3 đến 10 tuổi, phổ biến hơn ở bé trai so với bé gái, và thường xảy ra sau một nhiễm trùng do virus. Triệu chứng thường là đau hông tăng dần, dẫn đến đi khập khiễng hoặc không muốn đi lại. Trẻ thường không sốt nhẹ hoặc sốt nhẹ, số lượng bạch cầu bình thường và tốc độ lắng máu bình thường. Khi khám, bệnh nhân đau khi xoay khớp háng vào trong, và phạm vi chuyển động tổng thể bị hạn chế do đau. Chụp X-quang cho kết quả bình thường hoặc chỉ thấy một số sưng không đặc hiệu. Trong trường hợp bệnh nhân không sốt; xoay khớp háng không đau trên 30 độ; số lượng bạch cầu bình thường, tốc độ lắng máu (ESR) và protein phản ứng C (CRP) bình thường; và có thể đảm bảo theo dõi ngắn hạn, bệnh nhân có thể được theo dõi lâm sàng và sẽ cải thiện trong vài ngày. Nếu các điều kiện này không được đáp ứng và nghi ngờ viêm khớp nhiễm trùng hoặc nếu bệnh nhân được theo dõi mà tình trạng tiếp tục xấu đi, cần phải chọc hút dịch khớp. Tiêu chí Kocher thường được sử dụng để đánh giá nguy cơ viêm khớp nhiễm trùng ở trẻ em. Bốn tiêu chí là sốt > 38,5 °C (101,3 °F), không… Tình trạng chịu trọng lượng, tốc độ lắng máu (ESR) > 40 mm/giờ và số lượng bạch cầu (WBC) > 12.000 tế bào/mm3 . Không có tiêu chí nào hiện diện tương đương với nguy cơ < 0,2%, một tiêu chí hiện diện là 3%, hai tiêu chí hiện diện là 40%, ba tiêu chí hiện diện là 93%, và bốn tiêu chí hiện diện gần như 100% khả năng bị viêm khớp nhiễm khuẩn. Khớp bị nhiễm khuẩn sẽ có dịch hút mủ với số lượng bạch cầu lớn hơn 50.000 tế bào/mm3 ; viêm màng hoạt dịch thoáng qua sẽ có dịch hút màu vàng/ trong với số lượng bạch cầu thấp hơn (< 10.000 tế bào/mm3 ). Bệnh Legg-Calvé-Perthes (LCP) là một dạng hoại tử vô mạch của chỏm xương đùi. Bệnh này thường xảy ra ở trẻ em từ 4 đến 8 tuổi. Bệnh phổ biến hơn ở bé trai so với bé gái. Bất kỳ sự gián đoạn nào trong lưu lượng máu đến đầu xương đùi, chẳng hạn như chấn thương hoặc nhiễm trùng, đều có thể gây hoại tử vô mạch. Trong bệnh LCP, nguyên nhân gây gián đoạn lưu lượng máu vẫn chưa được biết rõ. Trẻ em thường có triệu chứng đau hông, đùi hoặc đầu gối và đi khập khiễng từ từ trong vài tháng. Ở giai đoạn đầu, phim chụp X-quang khớp háng có thể bình thường. Các phát hiện X-quang muộn hơn bao gồm sự sụp đổ, làm phẳng và giãn rộng đầu xương đùi. Có thể cần chụp xạ hình xương hoặc chụp cộng hưởng từ (MRI) để xác nhận chẩn đoán. Điều trị thường là bảo tồn, với việc bảo vệ khớp và cố gắng duy trì phạm vi chuyển động. Trẻ em bị hoại tử nặng hơn hoặc mắc bệnh ở độ tuổi lớn hơn có thể có tiên lượng xấu hơn và nguy cơ mắc viêm khớp thoái hóa cao hơn."
+            "text": "Trẻ nhỏ Viêm màng hoạt dịch thoáng qua là một phản ứng viêm tự giới hạn, là nguyên nhân phổ biến gây đau hông ở trẻ em. Bệnh thường xảy ra ở trẻ từ 3 đến 10 tuổi, phổ biến hơn ở bé trai so với bé gái, và thường xảy ra sau một nhiễm trùng do virus. Triệu chứng thường là đau hông tăng dần, dẫn đến đi khập khiễng hoặc không muốn đi lại. Trẻ thường không sốt nhẹ hoặc sốt nhẹ, số lượng bạch cầu bình thường và tốc độ lắng máu bình thường. Khi khám, bệnh nhân đau khi xoay khớp háng vào trong, và phạm vi chuyển động tổng thể bị hạn chế do đau. Chụp X-quang cho kết quả bình thường hoặc chỉ thấy một số sưng không đặc hiệu. Trong trường hợp bệnh nhân không sốt; xoay khớp háng không đau trên 30 độ; số lượng bạch cầu bình thường, tốc độ lắng máu (ESR) và protein phản ứng C (CRP) bình thường; và có thể đảm bảo theo dõi ngắn hạn, bệnh nhân có thể được theo dõi lâm sàng và sẽ cải thiện trong vài ngày. Nếu các điều kiện này không được đáp ứng và nghi ngờ viêm khớp nhiễm trùng hoặc nếu bệnh nhân được theo dõi mà tình trạng tiếp tục xấu đi, cần phải chọc hút dịch khớp. Tiêu chí Kocher thường được sử dụng để đánh giá nguy cơ viêm khớp nhiễm trùng ở trẻ em. Bốn tiêu chí là sốt > 38,5 °C (101,3 °F), không… Tình trạng chịu trọng lượng, tốc độ lắng máu (ESR) > 40 mm/giờ và số lượng bạch cầu (WBC) > 12.000 tế bào/mm3. Không có tiêu chí nào hiện diện tương đương với nguy cơ < 0,2%, một tiêu chí hiện diện là 3%, hai tiêu chí hiện diện là 40%, ba tiêu chí hiện diện là 93%, và bốn tiêu chí hiện diện gần như 100% khả năng bị viêm khớp nhiễm khuẩn. Khớp bị nhiễm khuẩn sẽ có dịch hút mủ với số lượng bạch cầu lớn hơn 50.000 tế bào/mm3; viêm màng hoạt dịch thoáng qua sẽ có dịch hút màu vàng/ trong với số lượng bạch cầu thấp hơn (< 10.000 tế bào/mm3 ). Bệnh Legg-Calvé-Perthes (LCP) là một dạng hoại tử vô mạch của chỏm xương đùi. Bệnh này thường xảy ra ở trẻ em từ 4 đến 8 tuổi. Bệnh phổ biến hơn ở bé trai so với bé gái. Bất kỳ sự gián đoạn nào trong lưu lượng máu đến đầu xương đùi, chẳng hạn như chấn thương hoặc nhiễm trùng, đều có thể gây hoại tử vô mạch. Trong bệnh LCP, nguyên nhân gây gián đoạn lưu lượng máu vẫn chưa được biết rõ. Trẻ em thường có triệu chứng đau hông, đùi hoặc đầu gối và đi khập khiễng từ từ trong vài tháng. Ở giai đoạn đầu, phim chụp X-quang khớp háng có thể bình thường. Các phát hiện X-quang muộn hơn bao gồm sự sụp đổ, làm phẳng và giãn rộng đầu xương đùi. Có thể cần chụp xạ hình xương hoặc chụp cộng hưởng từ (MRI) để xác nhận chẩn đoán. Điều trị thường là bảo tồn, với việc bảo vệ khớp và cố gắng duy trì phạm vi chuyển động. Trẻ em bị hoại tử nặng hơn hoặc mắc bệnh ở độ tuổi lớn hơn có thể có tiên lượng xấu hơn và nguy cơ mắc viêm khớp thoái hóa cao hơn."
           },
           {
             "type": "paragraph",
@@ -8778,8 +8854,8 @@ window.BOOK_CHAPTERS = [
       },
       {
         "id": "u4_c37_p2",
-        "code": "Ca 37.2",
-        "title": "Ca 37: Trẻ em đi khập khiễng (Phần 2)",
+        "code": "4.15",
+        "title": "Ca 37: Trẻ em đi khập khiễng — Câu hỏi Lượng giá & Kinh nghiệm",
         "blocks": [
           {
             "type": "subheading",
@@ -8861,7 +8937,7 @@ window.BOOK_CHAPTERS = [
       },
       {
         "id": "u4_c38",
-        "code": "Ca 38",
+        "code": "4.16",
         "title": "Ca 38: Sốt sau phẫu thuật",
         "blocks": [
           {
@@ -8946,11 +9022,55 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Các biện pháp can thiệp trước phẫu thuật • Tối ưu hóa tình trạng dinh dưỡng. • Khuyên bệnh nhân bỏ thuốc lá. • Điều trị mọi nhiễm trùng đang hoạt động. • Tối ưu hóa việc quản lý các bệnh lý hiện có (ví dụ: tiểu đường). • Giảm liều các liệu pháp ức chế miễn dịch (khi cần thiết)."
+            "text": "Các biện pháp can thiệp trước phẫu thuật:"
+          },
+          {
+            "type": "bullet",
+            "text": "Tối ưu hóa tình trạng dinh dưỡng."
+          },
+          {
+            "type": "bullet",
+            "text": "Khuyên bệnh nhân bỏ thuốc lá."
+          },
+          {
+            "type": "bullet",
+            "text": "Điều trị mọi nhiễm trùng đang hoạt động."
+          },
+          {
+            "type": "bullet",
+            "text": "Tối ưu hóa việc quản lý các bệnh lý hiện có (ví dụ: tiểu đường)."
+          },
+          {
+            "type": "bullet",
+            "text": "Giảm liều các liệu pháp ức chế miễn dịch (khi cần thiết)."
           },
           {
             "type": "paragraph",
-            "text": "Các can thiệp trong giai đoạn phẫu thuật • Sử dụng kháng sinh trước và sau phẫu thuật. • Sử dụng phương pháp thông khí không xâm lấn. • Nếu cần đặt ống nội khí quản, hãy áp dụng các phác đồ phòng ngừa viêm phổi. • Tháo bỏ ống thông tiểu, dây truyền tĩnh mạch, ống dẫn và ống thoát dịch ngay khi an toàn. • Thay dây truyền dịch sau 72-96 giờ nếu vẫn cần thiết. • Phòng ngừa huyết khối tĩnh mạch sâu (DVT) bằng cách vận động sớm, sử dụng thiết bị nén tuần tự, tiêm heparin dưới da hoặc heparin trọng lượng phân tử thấp."
+            "text": "Các can thiệp trong giai đoạn phẫu thuật:"
+          },
+          {
+            "type": "bullet",
+            "text": "Sử dụng kháng sinh trước và sau phẫu thuật."
+          },
+          {
+            "type": "bullet",
+            "text": "Sử dụng phương pháp thông khí không xâm lấn."
+          },
+          {
+            "type": "bullet",
+            "text": "Nếu cần đặt ống nội khí quản, hãy áp dụng các phác đồ phòng ngừa viêm phổi."
+          },
+          {
+            "type": "bullet",
+            "text": "Tháo bỏ ống thông tiểu, dây truyền tĩnh mạch, ống dẫn và ống thoát dịch ngay khi an toàn."
+          },
+          {
+            "type": "bullet",
+            "text": "Thay dây truyền dịch sau 72-96 giờ nếu vẫn cần thiết."
+          },
+          {
+            "type": "bullet",
+            "text": "Phòng ngừa huyết khối tĩnh mạch sâu (DVT) bằng cách vận động sớm, sử dụng thiết bị nén tuần tự, tiêm heparin dưới da hoặc heparin trọng lượng phân tử thấp."
           },
           {
             "type": "paragraph",
@@ -8982,7 +9102,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Truyền nhiễm Không lây nhiễm Áp xe Viêm xoang Viêm tai giữa Viêm tuyến mang tai Viêm màng não Viêm túi mật không do sỏi Viêm xương tủy Nhiễm khuẩn huyết tràn dịch mủ Nhiễm trùng huyết do nấm Viêm gan Loét do nằm lâu Nhiễm trùng tầng sinh môn Viêm phúc mạc Viêm họng Viêm khí phế quản Phản ứng cai nghiện ma túy/rượu Xuất huyết dưới màng nhện Nhồi máu ruột Viêm tụy Cường giáp/cơn bão giáp Mất nước Hoại tử gan cấp tính Suy tuyến thượng thận/Cơn khủng hoảng Addison/Suy tuyến thượng thận cấp tính sốt do khối u Phản ứng khâu Hội chứng đáp ứng viêm toàn thân (SIRS) U tủy thượng thận U lympho khối máu tụ Seroma Nhồi máu cơ tim/đột quỵ Bệnh gút/giả gút Phản ứng truyền máu Nhiễm trùng liên quan đến cấy ghép nội tạng Hội chứng ác tính do thuốc an thần Trong vòng 30 đến 45 phút, bệnh nhân sẽ bị ớn lạnh và sốt, có thể lên tới hơn 40°C (104°F). Các triệu chứng đi kèm như nhịp tim nhanh, thở nhanh, thiểu niệu và hạ huyết áp thường gặp. Nếu sốt xảy ra trong vòng 36 giờ sau phẫu thuật mở bụng, cần lưu ý đến hai nguyên nhân nhiễm trùng quan trọng : tổn thương ruột với sự rò rỉ dịch tiêu hóa vào phúc mạc và nhiễm trùng vết thương mô mềm xâm lấn do liên cầu khuẩn tan máu beta hoặc vi khuẩn Clostridium. Trường hợp đầu tiên thường đi kèm với tình trạng huyết động không ổn định. Hội chứng sốc nhiễm độc ít phổ biến hơn trong trường hợp này. Gây ra bởi vi khuẩn Staphylococcus aureus."
+            "text": "Truyền nhiễm Không lây nhiễm Áp xe Viêm xoang Viêm tai giữa Viêm tuyến mang tai Viêm màng não Viêm túi mật không do sỏi Viêm xương tủy Nhiễm khuẩn huyết tràn dịch mủ Nhiễm trùng huyết do nấm Viêm gan Loét do nằm lâu Nhiễm trùng tầng sinh môn Viêm phúc mạc Viêm họng Viêm khí phế quản Phản ứng cai nghiện ma túy/rượu Xuất huyết dưới màng nhện Nhồi máu ruột Viêm tụy Cường giáp/cơn bão giáp Mất nước Hoại tử gan cấp tính Suy tuyến thượng thận/Cơn khủng hoảng Addison/Suy tuyến thượng thận cấp tính sốt do khối u Phản ứng khâu Hội chứng đáp ứng viêm toàn thân (SIRS) U tủy thượng thận U lympho khối máu tụ Seroma Nhồi máu cơ tim/đột quỵ Bệnh gút/giả gút Phản ứng truyền máu Nhiễm trùng liên quan đến cấy ghép nội tạng Hội chứng ác tính do thuốc an thần Trong vòng 30 đến 45 phút, bệnh nhân sẽ bị ớn lạnh và sốt, có thể lên tới hơn 40°C (104°F). Các triệu chứng đi kèm như nhịp tim nhanh, thở nhanh, thiểu niệu và hạ huyết áp thường gặp. Nếu sốt xảy ra trong vòng 36 giờ sau phẫu thuật mở bụng, cần lưu ý đến hai nguyên nhân nhiễm trùng quan trọng: tổn thương ruột với sự rò rỉ dịch tiêu hóa vào phúc mạc và nhiễm trùng vết thương mô mềm xâm lấn do liên cầu khuẩn tan máu beta hoặc vi khuẩn Clostridium. Trường hợp đầu tiên thường đi kèm với tình trạng huyết động không ổn định. Hội chứng sốc nhiễm độc ít phổ biến hơn trong trường hợp này. Gây ra bởi vi khuẩn Staphylococcus aureus."
           },
           {
             "type": "paragraph",
@@ -9032,8 +9152,8 @@ window.BOOK_CHAPTERS = [
       },
       {
         "id": "u4_c38_p2",
-        "code": "Ca 38.2",
-        "title": "Ca 38: Sốt sau phẫu thuật (Phần 2)",
+        "code": "4.17",
+        "title": "Ca 38: Sốt sau phẫu thuật — Câu hỏi Lượng giá & Kinh nghiệm",
         "blocks": [
           {
             "type": "subheading",
@@ -9045,7 +9165,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Ba mươi giờ sau phẫu thuật, ông được phát hiện bị sốt 38,8°C (102°F), huyết áp 90/60 mmHg, nhịp tim 140 nhịp/phút, nhịp thở 24 nhịp/phút và lượng nước tiểu thấp. Khám lâm sàng cho thấy đau lan tỏa vùng bụng. Vết mổ sạch sẽ và không bị đỏ. Kết quả xét nghiệm nước tiểu âm tính, và xét nghiệm công thức máu toàn phần cho thấy số lượng bạch cầu là 11.000 tế bào/mm3 .Nguyên nhân nào sau đây có khả năng nhất gây ra cơn sốt ở bệnh nhân này? A. Viêm phổi B. Rò rỉ dịch trong khoang phúc mạc do tổn thương ruột C. Nhiễm trùng vết mổ D. Áp xe mô sâu 38.2 Một cụ bà 84 tuổi đang sống tại viện dưỡng lão đã được phẫu thuật cắt túi mật khẩn cấp dưới gây mê toàn thân."
+            "text": "Ba mươi giờ sau phẫu thuật, ông được phát hiện bị sốt 38,8°C (102°F), huyết áp 90/60 mmHg, nhịp tim 140 nhịp/phút, nhịp thở 24 nhịp/phút và lượng nước tiểu thấp. Khám lâm sàng cho thấy đau lan tỏa vùng bụng. Vết mổ sạch sẽ và không bị đỏ. Kết quả xét nghiệm nước tiểu âm tính, và xét nghiệm công thức máu toàn phần cho thấy số lượng bạch cầu là 11.000 tế bào/mm3.Nguyên nhân nào sau đây có khả năng nhất gây ra cơn sốt ở bệnh nhân này? A. Viêm phổi B. Rò rỉ dịch trong khoang phúc mạc do tổn thương ruột C. Nhiễm trùng vết mổ D. Áp xe mô sâu 38.2 Một cụ bà 84 tuổi đang sống tại viện dưỡng lão đã được phẫu thuật cắt túi mật khẩn cấp dưới gây mê toàn thân."
           },
           {
             "type": "paragraph",
@@ -9096,10 +9216,6 @@ window.BOOK_CHAPTERS = [
             "text": "Thời điểm xuất hiện sốt rất hữu ích trong việc lập chẩn đoán phân biệt hiệu quả đối với sốt sau phẫu thuật."
           },
           {
-            "type": "paragraph",
-            "text": "nosis for postoperative fever."
-          },
-          {
             "type": "bullet",
             "text": "Tất cả các loại thuốc, ống thông, dây truyền và ống dẫn không cần thiết nên được ngừng sử dụng."
           },
@@ -9111,7 +9227,7 @@ window.BOOK_CHAPTERS = [
       },
       {
         "id": "u4_c39",
-        "code": "Ca 39",
+        "code": "4.18",
         "title": "Ca 39: Các nguyên nhân cấp tính gây thở khò khè và rít ở trẻ em",
         "blocks": [
           {
@@ -9208,7 +9324,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "bệnh viêm thanh quản cấp tính Sinh lý bệnh. Viêm thanh quản cấp là một nguyên nhân rất phổ biến gây tắc nghẽn đường thở ở trẻ em từ 6 tháng đến 6 tuổi, và là nguyên nhân hàng đầu gây nhập viện ở trẻ em dưới 4 tuổi. Đây là một bệnh nhiễm virus gây viêm vùng dưới thanh quản , dẫn đến các triệu chứng đặc trưng như ho sủa, khàn giọng, thở rít và các mức độ khó thở khác nhau, nặng hơn vào ban đêm. Hội chứng croup bao gồm viêm thanh quản khí quản, viêm thanh quản khí quản phế quản, viêm thanh quản khí quản phế quản phổi và croup co thắt. Viêm thanh quản cấp thường xảy ra vào mùa thu và mùa đông. Virus á cúm (I, II, III) chịu trách nhiệm cho đến 80% các trường hợp viêm thanh quản cấp, trong đó virus á cúm I chiếm phần lớn các trường hợp và nhập viện. Các tác nhân gây bệnh khác bao gồm enterovirus, human bocavirus, virus cúm A và B, RSV, rhinovirus và adenovirus theo thứ tự tần suất gần đúng. Ở những cộng đồng có tỷ lệ tiêm chủng sởi thấp, sởi nên được liệt kê là một nguyên nhân hiếm gặp nhưng có thể xảy ra. Virus cúm A có liên quan đến các trường hợp suy hô hấp nặng ở trẻ em."
+            "text": "bệnh viêm thanh quản cấp tính Sinh lý bệnh. Viêm thanh quản cấp là một nguyên nhân rất phổ biến gây tắc nghẽn đường thở ở trẻ em từ 6 tháng đến 6 tuổi, và là nguyên nhân hàng đầu gây nhập viện ở trẻ em dưới 4 tuổi. Đây là một bệnh nhiễm virus gây viêm vùng dưới thanh quản, dẫn đến các triệu chứng đặc trưng như ho sủa, khàn giọng, thở rít và các mức độ khó thở khác nhau, nặng hơn vào ban đêm. Hội chứng croup bao gồm viêm thanh quản khí quản, viêm thanh quản khí quản phế quản, viêm thanh quản khí quản phế quản phổi và croup co thắt. Viêm thanh quản cấp thường xảy ra vào mùa thu và mùa đông. Virus á cúm (I, II, III) chịu trách nhiệm cho đến 80% các trường hợp viêm thanh quản cấp, trong đó virus á cúm I chiếm phần lớn các trường hợp và nhập viện. Các tác nhân gây bệnh khác bao gồm enterovirus, human bocavirus, virus cúm A và B, RSV, rhinovirus và adenovirus theo thứ tự tần suất gần đúng. Ở những cộng đồng có tỷ lệ tiêm chủng sởi thấp, sởi nên được liệt kê là một nguyên nhân hiếm gặp nhưng có thể xảy ra. Virus cúm A có liên quan đến các trường hợp suy hô hấp nặng ở trẻ em."
           },
           {
             "type": "paragraph",
@@ -9242,8 +9358,8 @@ window.BOOK_CHAPTERS = [
       },
       {
         "id": "u4_c39_p2",
-        "code": "Ca 39.2",
-        "title": "Ca 39: Các nguyên nhân cấp tính gây thở khò khè và rít ở trẻ em (Phần 2)",
+        "code": "4.19",
+        "title": "Ca 39: Các nguyên nhân cấp tính gây thở khò khè và rít ở trẻ em — Câu hỏi Lượng giá & Kinh nghiệm",
         "blocks": [
           {
             "type": "subheading",
@@ -9308,16 +9424,12 @@ window.BOOK_CHAPTERS = [
           {
             "type": "bullet",
             "text": "Viêm nắp thanh quản và viêm khí quản là những trường hợp cấp cứu y tế đòi hỏi khả năng nhanh chóng đảm bảo đường thở thông thoáng."
-          },
-          {
-            "type": "paragraph",
-            "text": "ability to rapidly secure airways."
           }
         ]
       },
       {
         "id": "u4_c40",
-        "code": "Ca 40",
+        "code": "4.20",
         "title": "Ca 40: Hội chứng ruột kích thích",
         "blocks": [
           {
@@ -9398,11 +9510,23 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Đau bụng tái phát, trung bình ít nhất 1 ngày/tuần trong 3 tháng gần đây, kèm theo hai hoặc nhiều tiêu chí sau: • Liên quan đến việc đại tiện • Có liên quan đến sự thay đổi về tần suất đi ngoài • Liên quan đến sự thay đổi về hình dạng (ngoại hình) của phân Các tiêu chí được đáp ứng trong 3 tháng gần đây với thời điểm khởi phát triệu chứng ít nhất 6 tháng trước khi chẩn đoán."
+            "text": "Đau bụng tái phát, trung bình ít nhất 1 ngày/tuần trong 3 tháng gần đây, kèm theo hai hoặc nhiều tiêu chí sau:"
+          },
+          {
+            "type": "bullet",
+            "text": "Liên quan đến việc đại tiện"
+          },
+          {
+            "type": "bullet",
+            "text": "Có liên quan đến sự thay đổi về tần suất đi ngoài"
+          },
+          {
+            "type": "bullet",
+            "text": "Liên quan đến sự thay đổi về hình dạng (ngoại hình) của phân Các tiêu chí được đáp ứng trong 3 tháng gần đây với thời điểm khởi phát triệu chứng ít nhất 6 tháng trước khi chẩn đoán."
           },
           {
             "type": "paragraph",
-            "text": "Dữ liệu từ Drossman, DA, biên tập. Rome IV: Rối loạn chức năng đường tiêu hóa, ấn bản thứ 4. 2016. Bản quyền © thuộc về Quỹ Rome. Mọi quyền được bảo lưu."
+            "text": "Dữ liệu từ Drossman, DA, biên tập. Rome IV: Rối loạn chức năng đường tiêu hóa, ấn bản thứ 4. 2016."
           },
           {
             "type": "subheading",
@@ -9484,8 +9608,8 @@ window.BOOK_CHAPTERS = [
       },
       {
         "id": "u4_c40_p2",
-        "code": "Ca 40.2",
-        "title": "Ca 40: Hội chứng ruột kích thích (Phần 2)",
+        "code": "4.21",
+        "title": "Ca 40: Hội chứng ruột kích thích — Câu hỏi Lượng giá & Kinh nghiệm",
         "blocks": [
           {
             "type": "subheading",
@@ -9554,7 +9678,7 @@ window.BOOK_CHAPTERS = [
     "sections": [
       {
         "id": "u5_c41",
-        "code": "Ca 41",
+        "code": "5.1",
         "title": "Ca 41: Rối loạn sử dụng chất gây nghiện",
         "blocks": [
           {
@@ -9627,7 +9751,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Danh mục và Tên Thương mại và Tên đường phố Cannabinoids Hashish Bùm, mãn tính, gangster, hash, dầu hash, cây gai dầu Cần sa Thuốc lá cuốn, cần sa, cỏ, thảo dược, điếu cần sa. Mary Jane, nồi, lạnh, sinemilla, chồn hôi, cỏ dại Thuốc an thần Barbiturat Amytal, Nembutal, Seconal, Phenobarbital và ong bắp cày, ong đỏ, ong vàng, ong vò vẽ Các loại thuốc nhóm Benzodiazepine: Ativan, Halcion, Librium. Valium, Xanax và kẹo, thuốc an thần, thuốc ngủ, thuốc kích thích. GHB γ-Hydroxybutyrate và G, anh bạn ở Georgia, gây thương tích nghiêm trọng, thuốc lắc dạng lỏng Methaqualone Quaalude, Sopor, Parest và ludes, mandrex, quad, quay Thuốc gây mê phân ly Ketamine Ketalar SV và mèo Valium, K, Special K, vitamin K PCP và các chất tương tự Phencyclidine và angel dust, thuyền, lợn, thuyền tình yêu, viên thuốc hòa bình Tác dụng gây say và Sức khỏe tiềm năng Hậu quả Tuyến đường của Sự quản lý Các triệu chứng thường gặp: hưng phấn, suy nghĩ và phản xạ chậm, lú lẫn, mất thăng bằng và phối hợp vận động, ho, nhiễm trùng đường hô hấp thường xuyên; suy giảm trí nhớ và khả năng học tập; nhịp tim nhanh, lo lắng; các cơn hoảng loạn; nhờn thuốc, nghiện thuốc. Nuốt chửng, hút thuốc Nuốt chửng, hút thuốc Các triệu chứng thường gặp: giảm lo âu; cảm giác khỏe khoắn; giảm sự tự ti; nhịp tim và nhịp thở chậm lại; huyết áp thấp; khó tập trung và mệt mỏi; suy giảm khả năng phối hợp, trí nhớ, phán đoán; nghiện ngập; Suy hô hấp và ngừng thở; tử vong. Ngoài ra, đối với barbiturat: an thần, buồn ngủ . và các triệu chứng như trầm cảm, hưng phấn, khả năng phán đoán kém, chóng mặt, hội chứng cai thuốc đe dọa tính mạng . Đối với Benzodiazepine: an thần, buồn ngủ và chóng mặt. Đối với GHB: buồn ngủ, buồn nôn. và nôn mửa, đau đầu, mất ý thức, mất phản xạ, co giật, hôn mê, tử vong. Ngoài ra, đối với Methaqualone: hưng phấn và trầm cảm, phản xạ kém. Tiêm, nuốt Nuốt, tiêm Nuốt Tiêm, nuốt Các triệu chứng thường gặp: nhịp tim nhanh, tăng huyết áp, suy giảm chức năng vận động và mất trí nhớ; tê bì; nôn mửa. Ngoài ra, đối với Ketamine: ở liều cao, gây mê sảng, trầm cảm, suy hô hấp và ngừng tim. Thêm vào đó, đối với PCP và các thuốc tương tự: có thể gây giảm huyết áp và nhịp tim, hoảng loạn, hung hăng và chán ăn, trầm cảm, rung giật nhãn cầu. Tiêm, hít, hút Tiêm, nuốt, hút"
+            "text": "Danh mục và Tên Thương mại và Tên đường phố Cannabinoids Hashish Bùm, mãn tính, gangster, hash, dầu hash, cây gai dầu Cần sa Thuốc lá cuốn, cần sa, cỏ, thảo dược, điếu cần sa. Mary Jane, nồi, lạnh, sinemilla, chồn hôi, cỏ dại Thuốc an thần Barbiturat Amytal, Nembutal, Seconal, Phenobarbital và ong bắp cày, ong đỏ, ong vàng, ong vò vẽ Các loại thuốc nhóm Benzodiazepine: Ativan, Halcion, Librium. Valium, Xanax và kẹo, thuốc an thần, thuốc ngủ, thuốc kích thích. GHB γ-Hydroxybutyrate và G, anh bạn ở Georgia, gây thương tích nghiêm trọng, thuốc lắc dạng lỏng Methaqualone Quaalude, Sopor, Parest và ludes, mandrex, quad, quay Thuốc gây mê phân ly Ketamine Ketalar SV và mèo Valium, K, Special K, vitamin K PCP và các chất tương tự Phencyclidine và angel dust, thuyền, lợn, thuyền tình yêu, viên thuốc hòa bình Tác dụng gây say và Sức khỏe tiềm năng Hậu quả Tuyến đường của Sự quản lý Các triệu chứng thường gặp: hưng phấn, suy nghĩ và phản xạ chậm, lú lẫn, mất thăng bằng và phối hợp vận động, ho, nhiễm trùng đường hô hấp thường xuyên; suy giảm trí nhớ và khả năng học tập; nhịp tim nhanh, lo lắng; các cơn hoảng loạn; nhờn thuốc, nghiện thuốc. Nuốt chửng, hút thuốc Nuốt chửng, hút thuốc Các triệu chứng thường gặp: giảm lo âu; cảm giác khỏe khoắn; giảm sự tự ti; nhịp tim và nhịp thở chậm lại; huyết áp thấp; khó tập trung và mệt mỏi; suy giảm khả năng phối hợp, trí nhớ, phán đoán; nghiện ngập; Suy hô hấp và ngừng thở; tử vong. Ngoài ra, đối với barbiturat: an thần, buồn ngủ. và các triệu chứng như trầm cảm, hưng phấn, khả năng phán đoán kém, chóng mặt, hội chứng cai thuốc đe dọa tính mạng. Đối với Benzodiazepine: an thần, buồn ngủ và chóng mặt. Đối với GHB: buồn ngủ, buồn nôn. và nôn mửa, đau đầu, mất ý thức, mất phản xạ, co giật, hôn mê, tử vong. Ngoài ra, đối với Methaqualone: hưng phấn và trầm cảm, phản xạ kém. Tiêm, nuốt Nuốt, tiêm Nuốt Tiêm, nuốt Các triệu chứng thường gặp: nhịp tim nhanh, tăng huyết áp, suy giảm chức năng vận động và mất trí nhớ; tê bì; nôn mửa. Ngoài ra, đối với Ketamine: ở liều cao, gây mê sảng, trầm cảm, suy hô hấp và ngừng tim. Thêm vào đó, đối với PCP và các thuốc tương tự: có thể gây giảm huyết áp và nhịp tim, hoảng loạn, hung hăng và chán ăn, trầm cảm, rung giật nhãn cầu. Tiêm, hít, hút Tiêm, nuốt, hút"
           },
           {
             "type": "subheading",
@@ -9737,8 +9861,8 @@ window.BOOK_CHAPTERS = [
       },
       {
         "id": "u5_c41_p2",
-        "code": "Ca 41.2",
-        "title": "Ca 41: Rối loạn sử dụng chất gây nghiện (Phần 2)",
+        "code": "5.2",
+        "title": "Ca 41: Rối loạn sử dụng chất gây nghiện — Tương quan Ca bệnh & Lượng giá",
         "blocks": [
           {
             "type": "paragraph",
@@ -9814,11 +9938,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Giải độc y tế chỉ là giai đoạn đầu tiên của điều trị rối loạn sử dụng chất gây nghiện và bản thân nó không có"
-          },
-          {
-            "type": "paragraph",
-            "text": "nhiều tác dụng trong việc thay đổi thói quen sử dụng ma túy lâu dài."
+            "text": "Giải độc y tế chỉ là giai đoạn đầu tiên của điều trị rối loạn sử dụng chất gây nghiện và bản thân nó không có nhiều tác dụng trong việc thay đổi thói quen sử dụng ma túy lâu dài."
           },
           {
             "type": "bullet",
@@ -9828,12 +9948,12 @@ window.BOOK_CHAPTERS = [
       },
       {
         "id": "u5_c42",
-        "code": "Ca 42",
+        "code": "5.3",
         "title": "Ca 42: Tim đập nhanh",
         "blocks": [
           {
             "type": "paragraph",
-            "text": "Một phụ nữ 35 tuổi đến phòng khám của bạn với triệu chứng tim đập không đều hoặc bỏ nhịp trong vài tuần qua. Ban đầu, cô ấy cho rằng các triệu chứng này là do căng thẳng công việc và nghĩ rằng chúng sẽ tự biến mất. Thay vào đó, tần suất tim bỏ nhịp ngày càng tăng, lên đến hai lần một ngày, mỗi lần kéo dài đến 2 phút. Cha cô, người mắc bệnh tim mạch vành, đã khuyên cô nên đi khám bác sĩ. Cô ấy phủ nhận các triệu chứng đau ngực, khó thở hoặc tiền ngất xỉu. Cô ấy uống hai tách cà phê có caffeine mỗi ngày, không hút thuốc và hiếm khi uống rượu. Gần đây, cô ấy đã thử một số loại thuốc giảm cân không cần kê đơn nhưng đã ngừng sử dụng khi các triệu chứng trở nên thường xuyên hơn. Khi khám, nhiệt độ của cô ấy là 98,6 °F (37 °C), huyết áp là 130/85 mm Hg, nhịp tim là 92 nhịp/phút, nhịp thở là 16 nhịp/phút và chỉ số khối cơ thể (BMI) là 27 kg/m2 . Khám vùng cổ không thấy phì đại tuyến giáp, nốt sần hoặc khối u, cũng không có giãn tĩnh mạch cảnh hoặc tiếng thổi mạch máu. Khám phổi hai bên nghe rõ tiếng phổi bình thường. Khám tim cho thấy nhịp tim đều đặn, tiếng tim S1 và S2 bình thường . Nghe thấy tiếng click giữa thì tâm thu, tiếp theo là tiếng thổi tăng dần cuối thì tâm thu ở khoang liên sườn thứ năm, ngang đường giữa xương đòn. Khám bụng không phát hiện bất thường. Khám các chi cho thấy mạch ngoại vi đối xứng, sờ thấy rõ ở cả bốn chi. Khám thần kinh không phát hiện run khi nghỉ ngơi, và phản xạ nằm trong giới hạn bình thường."
+            "text": "Một phụ nữ 35 tuổi đến phòng khám của bạn với triệu chứng tim đập không đều hoặc bỏ nhịp trong vài tuần qua. Ban đầu, cô ấy cho rằng các triệu chứng này là do căng thẳng công việc và nghĩ rằng chúng sẽ tự biến mất. Thay vào đó, tần suất tim bỏ nhịp ngày càng tăng, lên đến hai lần một ngày, mỗi lần kéo dài đến 2 phút. Cha cô, người mắc bệnh tim mạch vành, đã khuyên cô nên đi khám bác sĩ. Cô ấy phủ nhận các triệu chứng đau ngực, khó thở hoặc tiền ngất xỉu. Cô ấy uống hai tách cà phê có caffeine mỗi ngày, không hút thuốc và hiếm khi uống rượu. Gần đây, cô ấy đã thử một số loại thuốc giảm cân không cần kê đơn nhưng đã ngừng sử dụng khi các triệu chứng trở nên thường xuyên hơn. Khi khám, nhiệt độ của cô ấy là 98,6 °F (37 °C), huyết áp là 130/85 mm Hg, nhịp tim là 92 nhịp/phút, nhịp thở là 16 nhịp/phút và chỉ số khối cơ thể (BMI) là 27 kg/m2. Khám vùng cổ không thấy phì đại tuyến giáp, nốt sần hoặc khối u, cũng không có giãn tĩnh mạch cảnh hoặc tiếng thổi mạch máu. Khám phổi hai bên nghe rõ tiếng phổi bình thường. Khám tim cho thấy nhịp tim đều đặn, tiếng tim S1 và S2 bình thường. Nghe thấy tiếng click giữa thì tâm thu, tiếp theo là tiếng thổi tăng dần cuối thì tâm thu ở khoang liên sườn thứ năm, ngang đường giữa xương đòn. Khám bụng không phát hiện bất thường. Khám các chi cho thấy mạch ngoại vi đối xứng, sờ thấy rõ ở cả bốn chi. Khám thần kinh không phát hiện run khi nghỉ ngơi, và phản xạ nằm trong giới hạn bình thường."
           },
           {
             "type": "paragraph",
@@ -9967,8 +10087,8 @@ window.BOOK_CHAPTERS = [
       },
       {
         "id": "u5_c42_p2",
-        "code": "Ca 42.2",
-        "title": "Ca 42: Tim đập nhanh (Phần 2)",
+        "code": "5.4",
+        "title": "Ca 42: Tim đập nhanh — Câu hỏi Lượng giá & Kinh nghiệm",
         "blocks": [
           {
             "type": "subheading",
@@ -10028,11 +10148,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Việc chẩn đoán chứng hồi hộp bao gồm xét nghiệm máu để tìm các nguyên nhân rối loạn chuyển"
-          },
-          {
-            "type": "paragraph",
-            "text": "hóa thường gặp và điện tâm đồ 12 chuyển đạo."
+            "text": "Việc chẩn đoán chứng hồi hộp bao gồm xét nghiệm máu để tìm các nguyên nhân rối loạn chuyển hóa thường gặp và điện tâm đồ 12 chuyển đạo."
           },
           {
             "type": "bullet",
@@ -10046,7 +10162,7 @@ window.BOOK_CHAPTERS = [
       },
       {
         "id": "u5_c43",
-        "code": "Ca 43",
+        "code": "5.5",
         "title": "Ca 43: Vết thương do côn trùng đốt và cắn",
         "blocks": [
           {
@@ -10131,7 +10247,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Những phản ứng này không lây nhiễm và sẽ không đáp ứng với thuốc kháng sinh. Cách điều trị tốt nhất là dùng thuốc kháng histamine đường uống và trong một số trường hợp, dùng corticosteroid đường uống trong thời gian ngắn , bắt đầu ngay sau khi bị ong đốt, vì những phản ứng này có thể kéo dài từ 5 đến 10 ngày. Người từng có phản ứng cục bộ mạnh khi bị ong đốt có khả năng sẽ có phản ứng tương tự hoặc nghiêm trọng hơn với những lần bị đốt sau đó. Tuy nhiên, tiền sử phản ứng loại này không làm tăng nguy cơ sốc phản vệ với những lần bị đốt sau. Nguy cơ phản ứng toàn thân không phải sốc phản vệ với những lần bị đốt trong tương lai là 4% đến 10%, trong khi nguy cơ sốc phản vệ là 1% đến 3%; tuy nhiên, nguy cơ sốc phản vệ ở người từng có phản ứng toàn thân trước đó là cao."
+            "text": "Những phản ứng này không lây nhiễm và sẽ không đáp ứng với thuốc kháng sinh. Cách điều trị tốt nhất là dùng thuốc kháng histamine đường uống và trong một số trường hợp, dùng corticosteroid đường uống trong thời gian ngắn, bắt đầu ngay sau khi bị ong đốt, vì những phản ứng này có thể kéo dài từ 5 đến 10 ngày. Người từng có phản ứng cục bộ mạnh khi bị ong đốt có khả năng sẽ có phản ứng tương tự hoặc nghiêm trọng hơn với những lần bị đốt sau đó. Tuy nhiên, tiền sử phản ứng loại này không làm tăng nguy cơ sốc phản vệ với những lần bị đốt sau. Nguy cơ phản ứng toàn thân không phải sốc phản vệ với những lần bị đốt trong tương lai là 4% đến 10%, trong khi nguy cơ sốc phản vệ là 1% đến 3%; tuy nhiên, nguy cơ sốc phản vệ ở người từng có phản ứng toàn thân trước đó là cao."
           },
           {
             "type": "paragraph",
@@ -10177,8 +10293,8 @@ window.BOOK_CHAPTERS = [
       },
       {
         "id": "u5_c43_p2",
-        "code": "Ca 43.2",
-        "title": "Ca 43: Vết thương do côn trùng đốt và cắn (Phần 2)",
+        "code": "5.6",
+        "title": "Ca 43: Vết thương do côn trùng đốt và cắn — Câu hỏi Lượng giá & Kinh nghiệm",
         "blocks": [
           {
             "type": "subheading",
@@ -10248,7 +10364,7 @@ window.BOOK_CHAPTERS = [
       },
       {
         "id": "u5_c44",
-        "code": "Ca 44",
+        "code": "5.7",
         "title": "Ca 44: Tai biến mạch máu não/Cơn thiếu máu cục bộ thoáng qua",
         "blocks": [
           {
@@ -10387,8 +10503,8 @@ window.BOOK_CHAPTERS = [
       },
       {
         "id": "u5_c44_p2",
-        "code": "Ca 44.2",
-        "title": "Ca 44: Tai biến mạch máu não/Cơn thiếu máu cục bộ thoáng qua (Phần 2)",
+        "code": "5.8",
+        "title": "Ca 44: Tai biến mạch máu não/Cơn thiếu máu cục bộ thoáng qua — Câu hỏi Lượng giá & Kinh nghiệm",
         "blocks": [
           {
             "type": "subheading",
@@ -10419,10 +10535,6 @@ window.BOOK_CHAPTERS = [
             "text": "Một đồng nghiệp cho rằng chân phải của ông có vẻ yếu. Nhiệt độ của ông là 97,4 °F (36,3 °C), mạch 118 nhịp/phút và huyết áp 90/65 mmHg. Bệnh nhân có thể tỉnh táo nhưng không làm theo mệnh lệnh và không định hướng được. Ông đeo vòng tay cảnh báo y tế trên tay cho biết ông bị tiểu đường và dị ứng với penicillin. Nồng độ glucose huyết thanh đo được tại giường là 50 mg/dL. Bước đầu tiên bạn nên thực hiện ngay lập tức trong việc xử lý tình huống này là gì? A. Truyền tĩnh mạch D50 hoặc glucagon cho bệnh nhân ngay lập tức. B. Lập tức tiến hành chụp CT để đánh giá khả năng sử dụng rtPA. C. Tiến hành chọc dò tủy sống ngay lập tức để đánh giá tình trạng có dịch dưới màng cứng. xuất huyết. D. Cho bệnh nhân uống mannitol ngay lập tức. E. Tiến hành hồi sức tim phổi (CPR) ngay lập tức bằng cách ép ngực."
           },
           {
-            "type": "paragraph",
-            "text": "compressions."
-          },
-          {
             "type": "subheading",
             "text": "CÂU TRẢ LỜI"
           },
@@ -10437,10 +10549,6 @@ window.BOOK_CHAPTERS = [
           {
             "type": "bullet",
             "text": "Tăng huyết áp là yếu tố nguy cơ có thể điều chỉnh quan trọng nhất đối với đột quỵ."
-          },
-          {
-            "type": "paragraph",
-            "text": "stroke."
           },
           {
             "type": "paragraph",
@@ -10466,7 +10574,7 @@ window.BOOK_CHAPTERS = [
       },
       {
         "id": "u5_c45",
-        "code": "Ca 45",
+        "code": "5.9",
         "title": "Ca 45: HIV, AIDS và các bệnh lây truyền qua đường tình dục khác",
         "blocks": [
           {
@@ -10539,11 +10647,43 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Dành cho bệnh nhân ở mọi cơ sở chăm sóc sức khỏe. • Việc sàng lọc HIV được khuyến nghị cho bệnh nhân ở tất cả các cơ sở chăm sóc sức khỏe sau khi bệnh nhân được thông báo rằng xét nghiệm sẽ được thực hiện, trừ khi bệnh nhân từ chối (sàng lọc tự nguyện). • Những người có nguy cơ cao nhiễm HIV nên được xét nghiệm HIV ít nhất mỗi năm một lần. • Không nên yêu cầu sự đồng ý bằng văn bản riêng biệt cho việc xét nghiệm HIV; sự đồng ý chung cho việc chăm sóc y tế nên được coi là đủ để bao gồm sự đồng ý cho việc xét nghiệm HIV. • Tư vấn phòng ngừa không nên là yêu cầu bắt buộc khi xét nghiệm chẩn đoán HIV hoặc là một phần của chương trình sàng lọc HIV tại các cơ sở chăm sóc sức khỏe."
+            "text": "Dành cho bệnh nhân ở mọi cơ sở chăm sóc sức khỏe."
+          },
+          {
+            "type": "bullet",
+            "text": "Việc sàng lọc HIV được khuyến nghị cho bệnh nhân ở tất cả các cơ sở chăm sóc sức khỏe sau khi bệnh nhân được thông báo rằng xét nghiệm sẽ được thực hiện, trừ khi bệnh nhân từ chối (sàng lọc tự nguyện)."
+          },
+          {
+            "type": "bullet",
+            "text": "Những người có nguy cơ cao nhiễm HIV nên được xét nghiệm HIV ít nhất mỗi năm một lần."
+          },
+          {
+            "type": "bullet",
+            "text": "Không nên yêu cầu sự đồng ý bằng văn bản riêng biệt cho việc xét nghiệm HIV; sự đồng ý chung cho việc chăm sóc y tế nên được coi là đủ để bao gồm sự đồng ý cho việc xét nghiệm HIV."
+          },
+          {
+            "type": "bullet",
+            "text": "Tư vấn phòng ngừa không nên là yêu cầu bắt buộc khi xét nghiệm chẩn đoán HIV hoặc là một phần của chương trình sàng lọc HIV tại các cơ sở chăm sóc sức khỏe."
           },
           {
             "type": "paragraph",
-            "text": "Dành cho phụ nữ mang thai • Xét nghiệm HIV nên được đưa vào danh sách các xét nghiệm sàng lọc trước sinh thường quy cho tất cả phụ nữ mang thai. phụ nữ. • Nên thực hiện xét nghiệm HIV sau khi bệnh nhân được thông báo rằng sẽ tiến hành xét nghiệm, trừ trường hợp... Bệnh nhân từ chối (sàng lọc tự động). • Không nên yêu cầu sự đồng ý bằng văn bản riêng biệt cho việc xét nghiệm HIV; sự đồng ý chung cho việc chăm sóc y tế nên được coi là đủ để bao gồm sự đồng ý cho việc xét nghiệm HIV. • Việc sàng lọc lại trong ba tháng cuối thai kỳ được khuyến cáo ở một số khu vực có tỷ lệ nhiễm HIV cao ở phụ nữ mang thai."
+            "text": "Dành cho phụ nữ mang thai:"
+          },
+          {
+            "type": "bullet",
+            "text": "Xét nghiệm HIV nên được đưa vào danh sách các xét nghiệm sàng lọc trước sinh thường quy cho tất cả phụ nữ mang thai. phụ nữ."
+          },
+          {
+            "type": "bullet",
+            "text": "Nên thực hiện xét nghiệm HIV sau khi bệnh nhân được thông báo rằng sẽ tiến hành xét nghiệm, trừ trường hợp... Bệnh nhân từ chối (sàng lọc tự động)."
+          },
+          {
+            "type": "bullet",
+            "text": "Không nên yêu cầu sự đồng ý bằng văn bản riêng biệt cho việc xét nghiệm HIV; sự đồng ý chung cho việc chăm sóc y tế nên được coi là đủ để bao gồm sự đồng ý cho việc xét nghiệm HIV."
+          },
+          {
+            "type": "bullet",
+            "text": "Việc sàng lọc lại trong ba tháng cuối thai kỳ được khuyến cáo ở một số khu vực có tỷ lệ nhiễm HIV cao ở phụ nữ mang thai."
           },
           {
             "type": "paragraph",
@@ -10637,8 +10777,8 @@ window.BOOK_CHAPTERS = [
       },
       {
         "id": "u5_c45_p2",
-        "code": "Ca 45.2",
-        "title": "Ca 45: HIV, AIDS và các bệnh lây truyền qua đường tình dục khác (Phần 2)",
+        "code": "5.10",
+        "title": "Ca 45: HIV, AIDS và các bệnh lây truyền qua đường tình dục khác — Tương quan Ca bệnh & Lượng giá",
         "blocks": [
           {
             "type": "paragraph",
@@ -10690,7 +10830,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Với mức độ tế bào này 45.1 C. Bệnh nhân này có số lượng tế bào CD4 là 125 tế bào/mm3 . (dưới 200 tế bào/mm3 ), bệnh nhân nên tiếp tục điều trị kháng virus và bắt đầu điều trị dự phòng viêm phổi do P. jirovecii bằng TMP-SMX. Mức CD4 vẫn chưa đủ thấp, mức mà hầu hết các chuyên gia xác định là dưới 50 tế bào/mm3. , Khuyến nghị sử dụng phức hợp M. avium–intracellulare để phòng ngừa (đáp án D). Fluconazole để phòng ngừa nhiễm nấm Candida (đáp án A) không được chỉ định trừ khi bệnh nặng hoặc tái phát, vì có thể xảy ra tình trạng kháng thuốc. Không cần thiết phải dùng thuốc kháng virus để phòng ngừa bệnh zona (đáp án B), mà thay vào đó là dùng thuốc kháng virus herpes simplex để phòng ngừa nhiễm trùng tái phát. 45.2 E. U lympho não nguyên phát là một bệnh xác định AIDS. U nguyên bào thần kinh đệm đa dạng (đáp án A) và xuất huyết dưới màng não (đáp án B) có thể biểu hiện các triệu chứng này nhưng không phải là bệnh xác định AIDS. Bệnh nhiễm khuẩn Listeria (đáp án D) và viêm não do zona (đáp án C) có thể liên quan đến HIV, nhưng chúng không phải là bệnh xác định AIDS. 45.3 D. Bệnh nhân có kết quả xét nghiệm dương tính với bệnh lậu cần được điều trị cả bệnh lậu và bệnh chlamydia. Ceftriaxone 250 mg tiêm bắp kết hợp với azithromycin là phương pháp điều trị thích hợp cho bệnh lậu, có hoặc không có bằng chứng nhiễm chlamydia. Một số quốc gia đang báo cáo tình trạng kháng thuốc ngày càng gia tăng và khuyến cáo chỉ dùng ceftriaxone 500 mg tiêm bắp, nhưng hiện tại phương pháp này chưa được coi là phác đồ điều trị chuẩn. Bạn tình của cô ấy cũng nên được điều trị. Penicillin (đáp án A) là thuốc điều trị giang mai và không hiệu quả đối với bệnh lậu. Ceftriaxone 250 mg tiêm bắp đơn độc (đáp án B) dễ gây kháng thuốc và thất bại trong điều trị bệnh lậu. Ciprofloxacin đường uống (đáp án C) đã từng được sử dụng trước đây, nhưng hiện không còn được khuyến cáo do tình trạng kháng thuốc. 45.4 B. Bệnh nhân này có kết quả dương tính trong xét nghiệm sàng lọc ban đầu bệnh giang mai bằng xét nghiệm không đặc hiệu (nontreponemal test). Hầu hết các xét nghiệm sàng lọc ban đầu này đều đánh giá kháng thể chống lại phospholipid và có thể cho kết quả dương tính giả; điều này có thể do nhiễm virus gần đây hoặc các bệnh tự miễn dịch như lupus ban đỏ hệ thống. Cần thực hiện xét nghiệm xác nhận bằng xét nghiệm đặc hiệu (FTA-ABS) trước khi chẩn đoán hoặc điều trị. Nếu kết quả dương tính, bệnh nhân cần được điều trị bằng penicillin (đáp án A) và cần thông báo cho sở y tế (đáp án C)."
+            "text": "Với mức độ tế bào này 45.1 C. Bệnh nhân này có số lượng tế bào CD4 là 125 tế bào/mm3. (dưới 200 tế bào/mm3 ), bệnh nhân nên tiếp tục điều trị kháng virus và bắt đầu điều trị dự phòng viêm phổi do P. jirovecii bằng TMP-SMX. Mức CD4 vẫn chưa đủ thấp, mức mà hầu hết các chuyên gia xác định là dưới 50 tế bào/mm3., Khuyến nghị sử dụng phức hợp M. avium–intracellulare để phòng ngừa (đáp án D). Fluconazole để phòng ngừa nhiễm nấm Candida (đáp án A) không được chỉ định trừ khi bệnh nặng hoặc tái phát, vì có thể xảy ra tình trạng kháng thuốc. Không cần thiết phải dùng thuốc kháng virus để phòng ngừa bệnh zona (đáp án B), mà thay vào đó là dùng thuốc kháng virus herpes simplex để phòng ngừa nhiễm trùng tái phát. 45.2 E. U lympho não nguyên phát là một bệnh xác định AIDS. U nguyên bào thần kinh đệm đa dạng (đáp án A) và xuất huyết dưới màng não (đáp án B) có thể biểu hiện các triệu chứng này nhưng không phải là bệnh xác định AIDS. Bệnh nhiễm khuẩn Listeria (đáp án D) và viêm não do zona (đáp án C) có thể liên quan đến HIV, nhưng chúng không phải là bệnh xác định AIDS. 45.3 D. Bệnh nhân có kết quả xét nghiệm dương tính với bệnh lậu cần được điều trị cả bệnh lậu và bệnh chlamydia. Ceftriaxone 250 mg tiêm bắp kết hợp với azithromycin là phương pháp điều trị thích hợp cho bệnh lậu, có hoặc không có bằng chứng nhiễm chlamydia. Một số quốc gia đang báo cáo tình trạng kháng thuốc ngày càng gia tăng và khuyến cáo chỉ dùng ceftriaxone 500 mg tiêm bắp, nhưng hiện tại phương pháp này chưa được coi là phác đồ điều trị chuẩn. Bạn tình của cô ấy cũng nên được điều trị. Penicillin (đáp án A) là thuốc điều trị giang mai và không hiệu quả đối với bệnh lậu. Ceftriaxone 250 mg tiêm bắp đơn độc (đáp án B) dễ gây kháng thuốc và thất bại trong điều trị bệnh lậu. Ciprofloxacin đường uống (đáp án C) đã từng được sử dụng trước đây, nhưng hiện không còn được khuyến cáo do tình trạng kháng thuốc. 45.4 B. Bệnh nhân này có kết quả dương tính trong xét nghiệm sàng lọc ban đầu bệnh giang mai bằng xét nghiệm không đặc hiệu (nontreponemal test). Hầu hết các xét nghiệm sàng lọc ban đầu này đều đánh giá kháng thể chống lại phospholipid và có thể cho kết quả dương tính giả; điều này có thể do nhiễm virus gần đây hoặc các bệnh tự miễn dịch như lupus ban đỏ hệ thống. Cần thực hiện xét nghiệm xác nhận bằng xét nghiệm đặc hiệu (FTA-ABS) trước khi chẩn đoán hoặc điều trị. Nếu kết quả dương tính, bệnh nhân cần được điều trị bằng penicillin (đáp án A) và cần thông báo cho sở y tế (đáp án C)."
           },
           {
             "type": "paragraph",
@@ -10728,7 +10868,7 @@ window.BOOK_CHAPTERS = [
       },
       {
         "id": "u5_c46",
-        "code": "Ca 46",
+        "code": "5.11",
         "title": "Ca 46: Vàng da",
         "blocks": [
           {
@@ -10899,8 +11039,8 @@ window.BOOK_CHAPTERS = [
       },
       {
         "id": "u5_c46_p2",
-        "code": "Ca 46.2",
-        "title": "Ca 46: Vàng da (Phần 2)",
+        "code": "5.12",
+        "title": "Ca 46: Vàng da — Câu hỏi Lượng giá & Kinh nghiệm",
         "blocks": [
           {
             "type": "subheading",
@@ -10924,7 +11064,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Cô có tiền sử suy giáp, và các loại thuốc hiện đang dùng bao gồm levothyroxine và thuốc tránh thai. Cô không uống rượu; cô có tiền sử hút thuốc 10 gói/năm, mặc dù đã bỏ thuốc 5 năm trước; và cô thừa nhận đã sử dụng ma túy tiêm tĩnh mạch khi còn ở tuổi thiếu niên. Nhiệt độ cơ thể của cô ấy là 98,4 °F, huyết áp là 123/82 mm Hg, mạch là 70 nhịp/phút Mắt và da của bệnh nhân bị và chỉ số khối cơ thể là 31 kg/m2 . vàng da. Kết quả xét nghiệm cho thấy bilirubin toàn phần tăng cao ở mức 10 mg/dL (bình thường 1 mg/dL) với bilirubin trực tiếp là 7 mg/dL (bình thường 0-0,3 mg/dL), phosphatase kiềm tăng cao gấp bảy lần giới hạn trên của bình thường, trong khi albumin, AST, ALT và PT ở mức bình thường. Bước tiếp theo tốt nhất để chẩn đoán bệnh là gì? A. Xét nghiệm viêm gan virus B. Siêu âm ổ bụng C. Sinh thiết gan D. Đánh giá phết máu ngoại vi E. Chụp mật tụy ngược dòng nội soi 46.4 Một sinh viên đại học 21 tuổi dự định đi du lịch Thái Lan với bạn bè; chuyến đi dự kiến diễn ra sau 2 tháng nữa."
+            "text": "Cô có tiền sử suy giáp, và các loại thuốc hiện đang dùng bao gồm levothyroxine và thuốc tránh thai. Cô không uống rượu; cô có tiền sử hút thuốc 10 gói/năm, mặc dù đã bỏ thuốc 5 năm trước; và cô thừa nhận đã sử dụng ma túy tiêm tĩnh mạch khi còn ở tuổi thiếu niên. Nhiệt độ cơ thể của cô ấy là 98,4 °F, huyết áp là 123/82 mm Hg, mạch là 70 nhịp/phút Mắt và da của bệnh nhân bị và chỉ số khối cơ thể là 31 kg/m2. vàng da. Kết quả xét nghiệm cho thấy bilirubin toàn phần tăng cao ở mức 10 mg/dL (bình thường 1 mg/dL) với bilirubin trực tiếp là 7 mg/dL (bình thường 0-0,3 mg/dL), phosphatase kiềm tăng cao gấp bảy lần giới hạn trên của bình thường, trong khi albumin, AST, ALT và PT ở mức bình thường. Bước tiếp theo tốt nhất để chẩn đoán bệnh là gì? A. Xét nghiệm viêm gan virus B. Siêu âm ổ bụng C. Sinh thiết gan D. Đánh giá phết máu ngoại vi E. Chụp mật tụy ngược dòng nội soi 46.4 Một sinh viên đại học 21 tuổi dự định đi du lịch Thái Lan với bạn bè; chuyến đi dự kiến diễn ra sau 2 tháng nữa."
           },
           {
             "type": "paragraph",
@@ -10936,7 +11076,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "46.1 A. Bệnh nhân này có biểu hiện điển hình của bệnh Gilbert, một bệnh lành tính liên quan đến quá trình chuyển hóa bilirubin (giảm hoạt động của enzyme bilirubin uridine diphosphate glucuronosyltransferase). Thông thường, bệnh nhân có sự tăng nhẹ lành tính của bilirubin không liên hợp , được kích hoạt bởi các yếu tố gây căng thẳng như tập thể dục hoặc nhịn ăn. Với tiền sử bệnh, khám lâm sàng và men gan bình thường, không cần thiết phải thực hiện thêm xét nghiệm nào khác. Người mắc hội chứng Gilbert có thể bị vàng mắt và vàng da, tình trạng này sẽ nặng hơn khi..."
+            "text": "46.1 A. Bệnh nhân này có biểu hiện điển hình của bệnh Gilbert, một bệnh lành tính liên quan đến quá trình chuyển hóa bilirubin (giảm hoạt động của enzyme bilirubin uridine diphosphate glucuronosyltransferase). Thông thường, bệnh nhân có sự tăng nhẹ lành tính của bilirubin không liên hợp, được kích hoạt bởi các yếu tố gây căng thẳng như tập thể dục hoặc nhịn ăn. Với tiền sử bệnh, khám lâm sàng và men gan bình thường, không cần thiết phải thực hiện thêm xét nghiệm nào khác. Người mắc hội chứng Gilbert có thể bị vàng mắt và vàng da, tình trạng này sẽ nặng hơn khi..."
           },
           {
             "type": "paragraph",
@@ -10967,10 +11107,6 @@ window.BOOK_CHAPTERS = [
             "text": "Các yếu tố nguy cơ chính dẫn đến xơ gan bao gồm lạm dụng rượu, viêm gan C và bệnh gan nhiễm mỡ không do rượu (NAFLD)."
           },
           {
-            "type": "paragraph",
-            "text": "tis C, and NAFLD."
-          },
-          {
             "type": "bullet",
             "text": "Bất kỳ ai mắc viêm gan C mãn tính nên được khuyên tránh hoàn toàn rượu."
           },
@@ -10986,7 +11122,7 @@ window.BOOK_CHAPTERS = [
       },
       {
         "id": "u5_c47",
-        "code": "Ca 47",
+        "code": "5.13",
         "title": "Ca 47: Chứng khó tiêu và bệnh loét dạ dày tá tràng",
         "blocks": [
           {
@@ -11063,7 +11199,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "BỆNH TRÀO NGƯỢC DẠ DÀY THỰC QUẢN (GERD): Axit dạ dày trào ngược lên thực quản dẫn đến chứng ợ nóng, viêm thực quản và tăng nguy cơ ung thư biểu mô tuyến thực quản. CHẤT ĐỐI KHÁNG THỤ THỂ H2 : Các chất đối kháng cạnh tranh với sự gắn kết của histamine với thụ thể H2 trên tế bào thành dạ dày , ngăn chặn sự hoạt hóa con đường trung gian giải phóng axit vào lòng dạ dày. BỆNH LOÉT DẠ DÀY TÁ TRÀNG (PUD): Tổn thương niêm mạc dạ dày hoặc tá tràng với đường kính từ 0,5 cm trở lên, thường do tăng độ axit, nhưng cũng có thể do suy giảm khả năng bảo vệ của niêm mạc. Thường liên quan đến nhiễm trùng do vi khuẩn H. pylori. THUỐC ỨC CHẾ BƠM PROTON (PPI): Ức chế sản sinh axit dạ dày bằng cách ức chế không hồi phục bơm proton H+/K+ adenosine triphosphatase (ATPase) trong tế bào thành dạ dày."
+            "text": "BỆNH TRÀO NGƯỢC DẠ DÀY THỰC QUẢN (GERD): Axit dạ dày trào ngược lên thực quản dẫn đến chứng ợ nóng, viêm thực quản và tăng nguy cơ ung thư biểu mô tuyến thực quản. CHẤT ĐỐI KHÁNG THỤ THỂ H2: Các chất đối kháng cạnh tranh với sự gắn kết của histamine với thụ thể H2 trên tế bào thành dạ dày, ngăn chặn sự hoạt hóa con đường trung gian giải phóng axit vào lòng dạ dày. BỆNH LOÉT DẠ DÀY TÁ TRÀNG (PUD): Tổn thương niêm mạc dạ dày hoặc tá tràng với đường kính từ 0,5 cm trở lên, thường do tăng độ axit, nhưng cũng có thể do suy giảm khả năng bảo vệ của niêm mạc. Thường liên quan đến nhiễm trùng do vi khuẩn H. pylori. THUỐC ỨC CHẾ BƠM PROTON (PPI): Ức chế sản sinh axit dạ dày bằng cách ức chế không hồi phục bơm proton H+/K+ adenosine triphosphatase (ATPase) trong tế bào thành dạ dày."
           },
           {
             "type": "subheading",
@@ -11095,11 +11231,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Đau bụng. Hầu hết bệnh nhân bị khó tiêu và trào ngược dạ dày thực quản (GERD) sẽ có kết quả khám bụng bình thường, và những người bị loét dạ dày tá tràng (PUD) có thể chỉ có dấu hiệu đau nhẹ đến vừa ở vùng thượng vị. Bụng đau dữ dội và cứng gợi ý thủng dạ dày. Có thể xác định chảy máu đường tiêu hóa trên bằng xét nghiệm máu ẩn trong phân (FOBT) dựa trên phương pháp guaiac; tuy nhiên, chảy máu do PUD có thể xảy ra từng đợt, và một kết quả FOBT âm tính duy nhất không loại trừ hoàn toàn khả năng chảy máu đường tiêu hóa trên. Các dấu hiệu thiếu máu (ví dụ: kết mạc và da nhợt nhạt, nhịp tim nhanh, hạ huyết áp tư thế đứng) cần được đánh giá và điều trị tùy theo mức độ nghiêm trọng và các yếu tố nguy cơ tiềm ẩn. Nếu bệnh nhân mắc bệnh động mạch vành đã biết xuất hiện triệu chứng và có mức hemoglobin dưới 7 g/dL, thì nên xem xét truyền máu. Xét nghiệm trong phòng thí nghiệm. Xét nghiệm huyết thanh tìm kháng thể IgG kháng H. pylori không tốn kém, không xâm lấn và dễ thực hiện, và nên là xét nghiệm đầu tiên được thực hiện ở bệnh nhân chưa được xét nghiệm trước đó. Đây là một xét nghiệm có độ nhạy và độ đặc hiệu cao, tuy nhiên nó không thể phân biệt được nhiễm trùng đang hoạt động với nhiễm trùng đã được điều trị. Một khi xét nghiệm dương tính, nó hầu như luôn luôn dương tính và không nên lặp lại. Xét nghiệm kháng nguyên trong phân. Xét nghiệm này có giá trị dự đoán dương tính rất tốt và thường được sử dụng từ 8 đến 14 tuần sau điều trị trong các trường hợp nghi ngờ kháng thuốc. Để xét nghiệm này chính xác nhất, bệnh nhân không được điều trị bằng thuốc ức chế bơm proton (PPI) trong ít nhất 2 tuần trước khi lấy mẫu phân. Nhiễm H. pylori hoạt động có thể được xác nhận bằng xét nghiệm hơi thở urê 13C . Xét nghiệm này có độ nhạy và độ đặc hiệu cao nhưng là lựa chọn đắt nhất, vì vậy nó chỉ nên được dành cho những bệnh nhân đã được điều trị và có kết quả xét nghiệm kháng nguyên trong phân không rõ ràng."
+            "text": "Đau bụng. Hầu hết bệnh nhân bị khó tiêu và trào ngược dạ dày thực quản (GERD) sẽ có kết quả khám bụng bình thường, và những người bị loét dạ dày tá tràng (PUD) có thể chỉ có dấu hiệu đau nhẹ đến vừa ở vùng thượng vị. Bụng đau dữ dội và cứng gợi ý thủng dạ dày. Có thể xác định chảy máu đường tiêu hóa trên bằng xét nghiệm máu ẩn trong phân (FOBT) dựa trên phương pháp guaiac; tuy nhiên, chảy máu do PUD có thể xảy ra từng đợt, và một kết quả FOBT âm tính duy nhất không loại trừ hoàn toàn khả năng chảy máu đường tiêu hóa trên. Các dấu hiệu thiếu máu (ví dụ: kết mạc và da nhợt nhạt, nhịp tim nhanh, hạ huyết áp tư thế đứng) cần được đánh giá và điều trị tùy theo mức độ nghiêm trọng và các yếu tố nguy cơ tiềm ẩn. Nếu bệnh nhân mắc bệnh động mạch vành đã biết xuất hiện triệu chứng và có mức hemoglobin dưới 7 g/dL, thì nên xem xét truyền máu. Xét nghiệm trong phòng thí nghiệm. Xét nghiệm huyết thanh tìm kháng thể IgG kháng H. pylori không tốn kém, không xâm lấn và dễ thực hiện, và nên là xét nghiệm đầu tiên được thực hiện ở bệnh nhân chưa được xét nghiệm trước đó. Đây là một xét nghiệm có độ nhạy và độ đặc hiệu cao, tuy nhiên nó không thể phân biệt được nhiễm trùng đang hoạt động với nhiễm trùng đã được điều trị. Một khi xét nghiệm dương tính, nó hầu như luôn luôn dương tính và không nên lặp lại. Xét nghiệm kháng nguyên trong phân. Xét nghiệm này có giá trị dự đoán dương tính rất tốt và thường được sử dụng từ 8 đến 14 tuần sau điều trị trong các trường hợp nghi ngờ kháng thuốc. Để xét nghiệm này chính xác nhất, bệnh nhân không được điều trị bằng thuốc ức chế bơm proton (PPI) trong ít nhất 2 tuần trước khi lấy mẫu phân. Nhiễm H. pylori hoạt động có thể được xác nhận bằng xét nghiệm hơi thở urê 13C. Xét nghiệm này có độ nhạy và độ đặc hiệu cao nhưng là lựa chọn đắt nhất, vì vậy nó chỉ nên được dành cho những bệnh nhân đã được điều trị và có kết quả xét nghiệm kháng nguyên trong phân không rõ ràng."
           },
           {
             "type": "paragraph",
-            "text": "Nội soi. Tiêu chuẩn vàng để chẩn đoán nhiễm H. pylori là nội soi kèm sinh thiết niêm mạc dạ dày; tuy nhiên, điều này thường không cần thiết trừ khi có xuất huyết đường tiêu hóa trên. Nội soi cũng cho phép quan sát trực tiếp các vết loét và đánh giá sự hiện diện của khối u ác tính hoặc các bệnh lý khác ở thực quản, dạ dày hoặc tá tràng. Nên xem xét nội soi khi bệnh nhân nghi ngờ cao mắc các biến chứng ở thực quản hoặc dạ dày do loét dạ dày tá tràng hoặc trào ngược dạ dày thực quản, chứ không chỉ đơn thuần để chẩn đoán nhiễm H. pylori. Sự đối đãi Quản lý tại bệnh viện. Cần làm xét nghiệm công thức máu toàn phần (CBC) để xác định giá trị hemoglobin cơ bản và nên lặp lại mỗi 6 đến 8 giờ ở bệnh nhân nội trú để theo dõi tình trạng thiếu máu và mất máu đường tiêu hóa, ngay cả khi xét nghiệm máu ẩn trong phân âm tính. Cần xét nghiệm men gan, amylase huyết thanh và lipase khi nghi ngờ mắc bệnh lý đường mật hoặc tuyến tụy. Cần xem xét và loại trừ các nguyên nhân khác gây đau thượng vị, chẳng hạn như nhồi máu cơ tim hoặc viêm túi mật, bằng các xét nghiệm thích hợp. Có thể chụp X-quang ngực để loại trừ thủng nội tạng ổ bụng, đặc trưng bởi khí tự do dưới cơ hoành. Bệnh nhân bị thiếu máu đáng kể, rối loạn huyết động (ví dụ: hạ huyết áp, nhịp tim nhanh, hạ huyết áp tư thế đứng) hoặc nghi ngờ đau bụng cấp tính cần được nhập viện ngay lập tức. Cần tiến hành đánh giá phẫu thuật khẩn cấp nếu có tình trạng đau bụng cấp tính. Điều trị bằng thuốc. Chứng khó tiêu ở bệnh nhân dưới 60 tuổi không có triệu chứng báo động có thể được điều trị bằng phác đồ “xét nghiệm và điều trị” H. pylori không xâm lấn, bao gồm xét nghiệm huyết thanh, sau đó là ức chế axit bằng thuốc ức chế bơm proton (PPI) nếu triệu chứng vẫn còn. Nhìn chung, PPI có hiệu quả hơn trong việc ức chế sản xuất axit và thúc đẩy lành vết loét so với thuốc chẹn H2 . Nếu các triệu chứng thuyên giảm, không cần xét nghiệm thêm. Cùng với điều trị, cần ngừng sử dụng thuốc chống viêm không steroid (NSAID), thuốc lá và rượu. Điều trị. Nếu xét nghiệm H. pylori dương tính, cần kê đơn điều trị thích hợp để diệt trừ nhiễm trùng, cùng với thuốc ức chế bơm proton (PPI) để ức chế sản sinh axit (Bảng 47–3 liệt kê các phác đồ điều trị H. pylori). Cần hỏi bệnh nhân về tiền sử sử dụng kháng sinh trước đó khi quyết định phác đồ kháng sinh nào nên bắt đầu. Điều trị dài hạn. Hầu hết bệnh nhân nhiễm H. pylori được điều trị thành công sẽ cần liệu pháp ức chế axit mãn tính để chống lại các triệu chứng khó tiêu. Liệu pháp ức chế axit mãn tính bằng PPI có liên quan đến tăng nguy cơ hạ magiê máu và thiếu vitamin B12 và sắt. Các nghiên cứu đã chỉ ra mối liên hệ với viêm phổi mắc phải trong cộng đồng, tiêu chảy do Clostridium difficile, loãng xương và suy thận, tuy nhiên các nghiên cứu tiền cứu vẫn chưa chứng minh được mối quan hệ nhân quả hoặc kết quả nhất quán."
+            "text": "Nội soi. Tiêu chuẩn vàng để chẩn đoán nhiễm H. pylori là nội soi kèm sinh thiết niêm mạc dạ dày; tuy nhiên, điều này thường không cần thiết trừ khi có xuất huyết đường tiêu hóa trên. Nội soi cũng cho phép quan sát trực tiếp các vết loét và đánh giá sự hiện diện của khối u ác tính hoặc các bệnh lý khác ở thực quản, dạ dày hoặc tá tràng. Nên xem xét nội soi khi bệnh nhân nghi ngờ cao mắc các biến chứng ở thực quản hoặc dạ dày do loét dạ dày tá tràng hoặc trào ngược dạ dày thực quản, chứ không chỉ đơn thuần để chẩn đoán nhiễm H. pylori. Sự đối đãi Quản lý tại bệnh viện. Cần làm xét nghiệm công thức máu toàn phần (CBC) để xác định giá trị hemoglobin cơ bản và nên lặp lại mỗi 6 đến 8 giờ ở bệnh nhân nội trú để theo dõi tình trạng thiếu máu và mất máu đường tiêu hóa, ngay cả khi xét nghiệm máu ẩn trong phân âm tính. Cần xét nghiệm men gan, amylase huyết thanh và lipase khi nghi ngờ mắc bệnh lý đường mật hoặc tuyến tụy. Cần xem xét và loại trừ các nguyên nhân khác gây đau thượng vị, chẳng hạn như nhồi máu cơ tim hoặc viêm túi mật, bằng các xét nghiệm thích hợp. Có thể chụp X-quang ngực để loại trừ thủng nội tạng ổ bụng, đặc trưng bởi khí tự do dưới cơ hoành. Bệnh nhân bị thiếu máu đáng kể, rối loạn huyết động (ví dụ: hạ huyết áp, nhịp tim nhanh, hạ huyết áp tư thế đứng) hoặc nghi ngờ đau bụng cấp tính cần được nhập viện ngay lập tức. Cần tiến hành đánh giá phẫu thuật khẩn cấp nếu có tình trạng đau bụng cấp tính. Điều trị bằng thuốc. Chứng khó tiêu ở bệnh nhân dưới 60 tuổi không có triệu chứng báo động có thể được điều trị bằng phác đồ “xét nghiệm và điều trị” H. pylori không xâm lấn, bao gồm xét nghiệm huyết thanh, sau đó là ức chế axit bằng thuốc ức chế bơm proton (PPI) nếu triệu chứng vẫn còn. Nhìn chung, PPI có hiệu quả hơn trong việc ức chế sản xuất axit và thúc đẩy lành vết loét so với thuốc chẹn H2. Nếu các triệu chứng thuyên giảm, không cần xét nghiệm thêm. Cùng với điều trị, cần ngừng sử dụng thuốc chống viêm không steroid (NSAID), thuốc lá và rượu. Điều trị. Nếu xét nghiệm H. pylori dương tính, cần kê đơn điều trị thích hợp để diệt trừ nhiễm trùng, cùng với thuốc ức chế bơm proton (PPI) để ức chế sản sinh axit (Bảng 47–3 liệt kê các phác đồ điều trị H. pylori). Cần hỏi bệnh nhân về tiền sử sử dụng kháng sinh trước đó khi quyết định phác đồ kháng sinh nào nên bắt đầu. Điều trị dài hạn. Hầu hết bệnh nhân nhiễm H. pylori được điều trị thành công sẽ cần liệu pháp ức chế axit mãn tính để chống lại các triệu chứng khó tiêu. Liệu pháp ức chế axit mãn tính bằng PPI có liên quan đến tăng nguy cơ hạ magiê máu và thiếu vitamin B12 và sắt. Các nghiên cứu đã chỉ ra mối liên hệ với viêm phổi mắc phải trong cộng đồng, tiêu chảy do Clostridium difficile, loãng xương và suy thận, tuy nhiên các nghiên cứu tiền cứu vẫn chưa chứng minh được mối quan hệ nhân quả hoặc kết quả nhất quán."
           },
           {
             "type": "paragraph",
@@ -11124,10 +11260,6 @@ window.BOOK_CHAPTERS = [
           {
             "type": "subheading",
             "text": "7 ĐẤU THẦU"
-          },
-          {
-            "type": "subheading",
-            "text": "5-7 ĐẤU THẦU KHÔNG"
           },
           {
             "type": "subheading",
@@ -11177,8 +11309,8 @@ window.BOOK_CHAPTERS = [
       },
       {
         "id": "u5_c47_p2",
-        "code": "Ca 47.2",
-        "title": "Ca 47: Chứng khó tiêu và bệnh loét dạ dày tá tràng (Phần 2)",
+        "code": "5.14",
+        "title": "Ca 47: Chứng khó tiêu và bệnh loét dạ dày tá tràng — Câu hỏi Lượng giá & Kinh nghiệm",
         "blocks": [
           {
             "type": "subheading",
@@ -11226,11 +11358,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Những người cần điều trị bằng thuốc NSAID dài hạn và/hoặc aspirin cần được theo dõi"
-          },
-          {
-            "type": "paragraph",
-            "text": "các dấu hiệu và triệu chứng khó tiêu và loét dạ dày tá tràng."
+            "text": "Những người cần điều trị bằng thuốc NSAID dài hạn và/hoặc aspirin cần được theo dõi các dấu hiệu và triệu chứng khó tiêu và loét dạ dày tá tràng."
           },
           {
             "type": "bullet",
@@ -11252,7 +11380,7 @@ window.BOOK_CHAPTERS = [
       },
       {
         "id": "u5_c48",
-        "code": "Ca 48",
+        "code": "5.15",
         "title": "Ca 48: Sốt và phát ban",
         "blocks": [
           {
@@ -11353,7 +11481,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Các vùng da bị phát ban xuất hiện, tạo nên vẻ ngoài điển hình của \"má bị tát\" . Hai đến bốn ngày sau khi phát ban trên mặt, một loại phát ban dạng lưới, ngứa ngáy lan rộng ra thân và tứ chi. Tình trạng này thường kéo dài từ 1 đến 2 tuần nhưng có thể tái phát trong vài tháng. Virus Parvovirus B19 ở người lớn và thanh thiếu niên lớn tuổi thường gây ra bệnh nặng hơn, với các triệu chứng thấp khớp, bao gồm đau khớp. Ở bệnh nhân mắc bệnh thiếu máu hồng cầu hình liềm, nhiễm virus Parvovirus B19 có thể dẫn đến cơn suy tủy với thiếu máu và giảm bạch cầu. Virus này cũng có thể lây truyền từ mẹ sang thai nhi trong thai kỳ, dẫn đến phù thai và sảy thai. Đáng tiếc là hiện chưa có phương pháp điều trị nào khác ngoài các biện pháp hỗ trợ. Nếu thai nhi bị thiếu máu nghiêm trọng, có thể xem xét truyền máu trong tử cung nếu cần thiết."
+            "text": "Các vùng da bị phát ban xuất hiện, tạo nên vẻ ngoài điển hình của \"má bị tát\". Hai đến bốn ngày sau khi phát ban trên mặt, một loại phát ban dạng lưới, ngứa ngáy lan rộng ra thân và tứ chi. Tình trạng này thường kéo dài từ 1 đến 2 tuần nhưng có thể tái phát trong vài tháng. Virus Parvovirus B19 ở người lớn và thanh thiếu niên lớn tuổi thường gây ra bệnh nặng hơn, với các triệu chứng thấp khớp, bao gồm đau khớp. Ở bệnh nhân mắc bệnh thiếu máu hồng cầu hình liềm, nhiễm virus Parvovirus B19 có thể dẫn đến cơn suy tủy với thiếu máu và giảm bạch cầu. Virus này cũng có thể lây truyền từ mẹ sang thai nhi trong thai kỳ, dẫn đến phù thai và sảy thai. Đáng tiếc là hiện chưa có phương pháp điều trị nào khác ngoài các biện pháp hỗ trợ. Nếu thai nhi bị thiếu máu nghiêm trọng, có thể xem xét truyền máu trong tử cung nếu cần thiết."
           },
           {
             "type": "subheading",
@@ -11435,8 +11563,8 @@ window.BOOK_CHAPTERS = [
       },
       {
         "id": "u5_c48_p2",
-        "code": "Ca 48.2",
-        "title": "Ca 48: Sốt và phát ban (Phần 2)",
+        "code": "5.16",
+        "title": "Ca 48: Sốt và phát ban — Câu hỏi Lượng giá & Kinh nghiệm",
         "blocks": [
           {
             "type": "paragraph",
@@ -11519,10 +11647,6 @@ window.BOOK_CHAPTERS = [
             "text": "Nhiễm trùng huyết do não mô cầu có thể gây viêm màng não và phát ban toàn thân dẫn đến đông máu nội mạch lan tỏa (DIC) và xuất huyết dưới da."
           },
           {
-            "type": "paragraph",
-            "text": "to DIC and petechiae."
-          },
-          {
             "type": "bullet",
             "text": "Bệnh Lyme bắt đầu từ vết cắn của ve và phát ban đặc trưng là ban đỏ."
           },
@@ -11534,7 +11658,7 @@ window.BOOK_CHAPTERS = [
       },
       {
         "id": "u5_c49",
-        "code": "Ca 49",
+        "code": "5.17",
         "title": "Ca 49: Bệnh lý tuyến vú",
         "blocks": [
           {
@@ -11643,7 +11767,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Đặc điểm Nghi ngờ ác tính Nhiều khả năng là lành tính Cứng/chắc Tính nhất quán Mềm mại Bề mặt Mịn, đều Không đều Di động Di chuyển Cố định hoặc có dây Mềm Không đau Triệu chứng Tuổi < 30 tuổi > 50 tuổi Dữ liệu từ Fauci AS, Braunwald E, Kasper DL, et al., eds. Harrison's Principles of Internal Medicine. Ấn bản thứ 17. 2008. Bản quyền © McGraw Hill LLC. Mọi quyền được bảo lưu."
+            "text": "Đặc điểm Nghi ngờ ác tính Nhiều khả năng là lành tính Cứng/chắc Tính nhất quán Mềm mại Bề mặt Mịn, đều Không đều Di động Di chuyển Cố định hoặc có dây Mềm Không đau Triệu chứng Tuổi < 30 tuổi > 50 tuổi Dữ liệu từ Fauci AS, Braunwald E, Kasper DL, et al., eds. Harrison's Principles of Internal Medicine. Ấn bản thứ 17. 2008."
           },
           {
             "type": "paragraph",
@@ -11673,8 +11797,8 @@ window.BOOK_CHAPTERS = [
       },
       {
         "id": "u5_c49_p2",
-        "code": "Ca 49.2",
-        "title": "Ca 49: Bệnh lý tuyến vú (Phần 2)",
+        "code": "5.18",
+        "title": "Ca 49: Bệnh lý tuyến vú — Câu hỏi Lượng giá & Kinh nghiệm",
         "blocks": [
           {
             "type": "subheading",
@@ -11687,10 +11811,6 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "Khám tổng quát không phát hiện các triệu chứng về vú, nội tiết hoặc thần kinh. Cô ấy được kê đơn risperidone 2 tháng trước do mới được chẩn đoán mắc bệnh tâm thần phân liệt. Khám vú cho thấy có dịch sữa tiết ra. Tuyến giáp không sờ thấy. Xét nghiệm thử thai bằng nước tiểu âm tính. Nồng độ TSH và T4 tự do trong huyết thanh nằm trong giới hạn bình thường. Lời khuyên nào sau đây là chính xác nhất dành cho người phụ nữ này? A. Dịch tiết từ núm vú có thể chứa máu ẩn do u vú lành tính. bệnh. B. Các biểu hiện lâm sàng của bệnh nhân rất đáng nghi ngờ mắc ung thư vú. C. Tình trạng này có thể là do thuốc chống loạn thần mà cô ấy đang dùng. D. Kết quả khám sức khỏe và xét nghiệm huyết thanh bình thường của cô ấy cho thấy đó là một quá trình sinh lý bình thường."
-          },
-          {
-            "type": "paragraph",
-            "text": "physiologic process."
           },
           {
             "type": "paragraph",
@@ -11752,12 +11872,12 @@ window.BOOK_CHAPTERS = [
       },
       {
         "id": "u5_c50",
-        "code": "Ca 50",
+        "code": "5.19",
         "title": "Ca 50: Chu kỳ kinh nguyệt không đều",
         "blocks": [
           {
             "type": "paragraph",
-            "text": "Một phụ nữ 28 tuổi, chưa từng sinh con, đến khám vì chu kỳ kinh nguyệt không đều trong năm qua. Trung bình, chu kỳ kinh nguyệt của cô chỉ xảy ra 2 hoặc 3 tháng một lần, và có những tháng dài đến 4 tháng cô không có kinh. Hiện tại, cô cho biết chu kỳ kinh nguyệt cuối cùng của mình xảy ra cách đây 11 tuần. Chu kỳ kinh nguyệt của cô trước đây “hầu hết” đều đặn, thường xảy ra 30 ngày một lần. Cô có kinh nguyệt lần đầu năm 13 tuổi và chưa bao giờ sử dụng thuốc tránh thai nội tiết tố. Cô không hút thuốc, không uống rượu và không tập thể dục. Cô có quan hệ tình dục một vợ một chồng với bạn tình nam, người sử dụng bao cao su để tránh thai. Khi hỏi về các hệ cơ quan, cô cho biết đã tăng 13,6 kg trong 18 tháng qua nhưng không có các triệu chứng toàn thân nào khác. Khi khám, cô được ghi nhận là béo phì, với chỉ số khối cơ thể là 36 kg/m2 , và các chỉ số sinh tồn khác nằm trong giới hạn bình thường. Cô có lông tơ mọc trên mặt và da vùng cổ dày lên như nhung. Khám tổng quát không có gì bất thường. Khám vùng chậu cho thấy bộ phận sinh dục ngoài bình thường, không có dịch tiết âm đạo hoặc cổ tử cung, không đau khi cử động cổ tử cung và không có khối u ở tử cung hoặc phần phụ."
+            "text": "Một phụ nữ 28 tuổi, chưa từng sinh con, đến khám vì chu kỳ kinh nguyệt không đều trong năm qua. Trung bình, chu kỳ kinh nguyệt của cô chỉ xảy ra 2 hoặc 3 tháng một lần, và có những tháng dài đến 4 tháng cô không có kinh. Hiện tại, cô cho biết chu kỳ kinh nguyệt cuối cùng của mình xảy ra cách đây 11 tuần. Chu kỳ kinh nguyệt của cô trước đây “hầu hết” đều đặn, thường xảy ra 30 ngày một lần. Cô có kinh nguyệt lần đầu năm 13 tuổi và chưa bao giờ sử dụng thuốc tránh thai nội tiết tố. Cô không hút thuốc, không uống rượu và không tập thể dục. Cô có quan hệ tình dục một vợ một chồng với bạn tình nam, người sử dụng bao cao su để tránh thai. Khi hỏi về các hệ cơ quan, cô cho biết đã tăng 13,6 kg trong 18 tháng qua nhưng không có các triệu chứng toàn thân nào khác. Khi khám, cô được ghi nhận là béo phì, với chỉ số khối cơ thể là 36 kg/m2, và các chỉ số sinh tồn khác nằm trong giới hạn bình thường. Cô có lông tơ mọc trên mặt và da vùng cổ dày lên như nhung. Khám tổng quát không có gì bất thường. Khám vùng chậu cho thấy bộ phận sinh dục ngoài bình thường, không có dịch tiết âm đạo hoặc cổ tử cung, không đau khi cử động cổ tử cung và không có khối u ở tử cung hoặc phần phụ."
           },
           {
             "type": "paragraph",
@@ -11867,8 +11987,8 @@ window.BOOK_CHAPTERS = [
       },
       {
         "id": "u5_c50_p2",
-        "code": "Ca 50.2",
-        "title": "Ca 50: Chu kỳ kinh nguyệt không đều (Phần 2)",
+        "code": "5.20",
+        "title": "Ca 50: Chu kỳ kinh nguyệt không đều — Câu hỏi Lượng giá & Kinh nghiệm",
         "blocks": [
           {
             "type": "subheading",
@@ -11923,10 +12043,6 @@ window.BOOK_CHAPTERS = [
             "text": "Phương pháp ghi nhớ PALM COEIN là một mô hình hữu ích trong việc phân loại chảy máu tử cung bất thường (AUB) và xác định mức độ nghiêm trọng."
           },
           {
-            "type": "paragraph",
-            "text": "determining severity."
-          },
-          {
             "type": "bullet",
             "text": "Chảy máu kinh nguyệt nhiều là thuật ngữ mới hơn cho chứng rong kinh và"
           },
@@ -11957,7 +12073,7 @@ window.BOOK_CHAPTERS = [
     "sections": [
       {
         "id": "u6_c51",
-        "code": "Ca 51",
+        "code": "6.1",
         "title": "Ca 51: Bệnh đái tháo đường",
         "blocks": [
           {
@@ -11971,10 +12087,6 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "Những dấu hiệu lâm sàng nào gợi ý chẩn đoán và có ý nghĩa gì đối với việc điều trị?"
-          },
-          {
-            "type": "paragraph",
-            "text": "for management?"
           },
           {
             "type": "paragraph",
@@ -12070,7 +12182,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Loại insulin Sự khởi phát của Hoạt động Đỉnh điểm của Hoạt động Khoảng thời gian Hành động 15 phút 30-90 phút 3-5 giờ Tác dụng nhanh (insulin lispro hoặc aspart) Tác dụng ngắn (insulin thông thường) 30-60 phút 60-120 phút 5-8 giờ Tác dụng trung gian (protamine trung tính) Insulin Hagedorn [NPH] 13 giờ 7-15 giờ 18-24 giờ Tác dụng kéo dài (insulin glargine; insulin detemir) 1 giờ Không có 24 giờ Dữ liệu từ Viện Y tế Quốc gia. https://www.diabetes.org/diabetes/medication-management/insulin-other-injectables/ insulin-basics . Truy cập ngày 10 tháng 6 năm 2020."
+            "text": "Loại insulin Sự khởi phát của Hoạt động Đỉnh điểm của Hoạt động Khoảng thời gian Hành động 15 phút 30-90 phút 3-5 giờ Tác dụng nhanh (insulin lispro hoặc aspart) Tác dụng ngắn (insulin thông thường) 30-60 phút 60-120 phút 5-8 giờ Tác dụng trung gian (protamine trung tính) Insulin Hagedorn [NPH] 13 giờ 7-15 giờ 18-24 giờ Tác dụng kéo dài (insulin glargine; insulin detemir) 1 giờ Không có 24 giờ Dữ liệu từ Viện Y tế Quốc gia. https://www.diabetes.org/diabetes/medication-management/insulin-other-injectables/ insulin-basics. Truy cập ngày 10 tháng 6 năm 2020."
           },
           {
             "type": "paragraph",
@@ -12078,11 +12190,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "secretagogues: Sulfonylureasc* Insulin Insulin that also slow GI motility; hypoglycemia with insulin Agents that also slow GI insufficiency, insulin- Renal disease, agents Moderate renal HF, liver disease deficient DM motility tions, polyuria, dehydration, hypoglycemia with insulin glycemia, weight loss Injection, nausea, ↑ risk of Injection, nausea, ↑ risk of Urinary and genital infec exacerbate tendency to hyperkalemia and DKA; weight gain, fractures, requirements Peripheral edema, HF, macular edema see text BP; acute kidney injury, 0.5-1.0 Do not cause hypogly cause hypoglycemia; tying, ↓ glucagon Pramlintide 0.25-0.5 Reduce postprandial cemia, ↓ weight and UTI’s, bone fractures 0.5-1.0 Weight loss, do not rosiglitazone 0.5-1.4 Lower insulin gliflozin, ertugliflozin excretion Canagliflozin, dapa glutide, exenatide, Albiglutide, dula gliflozin, empa Pioglitazone, Amylin agonistsc,d*** Slow gastric emp agonistsc*** ↑ Insulin, ↓ gluca gon, slow gastric tance, ↑ glucose ↑ Renal glucose Thiazolidinedionesc*** ↓ Insulin resis utilization Sodium-glucose cotransporter 2 GLP-1 receptor inhibitors*** Parenteral thyroid, pancreatic disease medullary carcinoma of diet, exercise 1-3 Other health benefits Compliance difficult, long- Table 51–1 Not limited Known safety profile Injection, weight gain, term success low secretagogues hypoglycemia rarely pancreatitis, thy roid cancers Low-calorie, low-fat Note: Some agents used to treat type 2 DM are not included in table (see text). liraglutide, lixisena tide, semaglutide See text and bHbA1c reduction (absolute) depends partly on starting HbA1c. emptying, satiety Insulinc,d**** ↑ Glucose utiliza anabolic actions glucose produc tance, ↑ insulin tion, ↓ hepatic tion and other ↓ Insulin resis GI, gastrointestinal; HbA1c, hemoglobin A1c. secretion cUsed for treatment of type 2 diabetes. therapy and physi Medical nutrition cal activityc* Metformin được xếp vào nhóm thuốc loại B trong thai kỳ và được cho là an toàn cho phụ nữ đang cho con bú. Đây là thuốc uống được lựa chọn hàng đầu trong điều trị đái tháo đường type 2 ở trẻ em trên 10 tuổi. Sulfonylureas. Sulfonylureas là những thuốc uống đầu tiên được sử dụng để điều trị bệnh tiểu đường loại 2. Tác dụng chính của chúng là kích thích tiết insulin. Các thuốc này kích thích tế bào beta tuyến tụy tiết insulin. Nhược điểm bao gồm nguy cơ hạ đường huyết đáng kể, tăng cân, đáp ứng kém ở 20% bệnh nhân và xu hướng thuốc mất hiệu quả theo thời gian. Thuốc chủ vận peptide giống glucagon-1 (GLP-1). Thuốc chủ vận peptide giống glucagon-1 (GLP-1), hay còn gọi là chất bắt chước incretin GLP-1, là các peptide tổng hợp kích thích giải phóng insulin. Nhóm thuốc này có thể được sử dụng như liệu pháp bổ trợ cho bệnh nhân tiểu đường type 2 có kiểm soát đường huyết không đầy đủ trong khi đang dùng metformin, sulfonylurea và/hoặc thiazolidinedione (TZD). Một lợi ích rõ rệt của nhóm thuốc này là cảm giác no sớm và giảm cân sau đó, giúp cải thiện việc kiểm soát chế độ ăn uống. Nên tránh sử dụng nhóm thuốc này ở bệnh nhân bị liệt dạ dày do tiểu đường. Tác dụng phụ bao gồm hạ đường huyết khi dùng cùng với sulfonylurea (nhưng không xảy ra khi dùng cùng với metformin), buồn nôn, nôn mửa, tiêu chảy và viêm tụy cấp tính. Thuốc ức chế Dipeptidyl Peptidase-4. Thuốc ức chế dipeptidyl peptidase-4 (DPP-4) hoạt động thông qua một loại enzyme làm bất hoạt các hormone incretin GLP-1 và polypeptide kích thích tiết insulin phụ thuộc glucose (GIP). GIP và GLP-1 kích thích tổng hợp và giải phóng insulin từ các tế bào beta tuyến tụy theo cách phụ thuộc vào glucose. GLP-1 cũng làm giảm tiết glucagon từ các tế bào alpha tuyến tụy theo cơ chế phụ thuộc glucose, dẫn đến giảm sản xuất glucose ở gan. Nhóm thuốc này có thể được sử dụng đơn độc hoặc kết hợp với metformin, sulfonylurea hoặc TZD như liệu pháp điều trị bậc hai . Tác dụng phụ bao gồm các triệu chứng đường hô hấp trên và phản ứng quá mẫn nghiêm trọng (ví dụ: cần điều chỉnh liều để cân bằng giữa hạ đường huyết và kiểm soát đường huyết trước bữa ăn, sốc phản vệ và/hoặc phù mạch). Các thuốc nhóm thiazolidinedione (TZD) hay glitazone kích hoạt các thụ thể PPAR (thụ thể kích hoạt tăng sinh peroxisome), dẫn đến cải thiện độ nhạy insulin trong cơ và mô mỡ. Tác dụng phụ bao gồm giảm quá trình tân tạo glucose ở gan và tăng cường sử dụng glucose ở ngoại vi. Kể từ khi được đưa ra thị trường, một số thuốc thuộc nhóm này đã bị rút khỏi thị trường do làm tăng nguy cơ mắc các biến cố tim mạch. Các loại thuốc khác. Meglitinides là thuốc kích thích tiết insulin tác dụng ngắn, làm tăng tiết insulin từ tuyến tụy và hoạt động tương tự như sulfonylureas. Thuốc ức chế alpha-glucosidase (ví dụ: acarbose) làm chậm quá trình hấp thu carbohydrate bằng cách ức chế alpha-glucosidase trong ruột non, làm giảm tình trạng tăng đường huyết sau bữa ăn. Pramlintide là một chất bắt chước amylin có tác dụng sinh lý tương đương với amylin ở người, một hormone điều hòa đường huyết được tổng hợp bởi các tế bào beta tuyến tụy và được giải phóng cùng với insulin để đáp ứng với bữa ăn. Nó ức chế sự tiết glucagon quá mức trong các đợt tăng đường huyết (ví dụ: sau bữa ăn) ở bệnh nhân đái tháo đường loại 1 hoặc loại 2 và không làm suy giảm phản ứng glucagon bình thường đối với hạ đường huyết."
+            "text": "secretagogues: Sulfonylureasc* Insulin Insulin that also slow GI motility; hypoglycemia with insulin Agents that also slow GI insufficiency, insulin- Renal disease, agents Moderate renal HF, liver disease deficient DM motility tions, polyuria, dehydration, hypoglycemia with insulin glycemia, weight loss Injection, nausea, ↑ risk of Injection, nausea, ↑ risk of Urinary and genital infec exacerbate tendency to hyperkalemia and DKA; weight gain, fractures, requirements Peripheral edema, HF, macular edema see text BP; acute kidney injury, 0.5-1.0 Do not cause hypogly cause hypoglycemia; tying, ↓ glucagon Pramlintide 0.25-0.5 Reduce postprandial cemia, ↓ weight and UTI’s, bone fractures 0.5-1.0 Weight loss, do not rosiglitazone 0.5-1.4 Lower insulin gliflozin, ertugliflozin excretion Canagliflozin, dapa glutide, exenatide, Albiglutide, dula gliflozin, empa Pioglitazone, Amylin agonistsc,d*** Slow gastric emp agonistsc*** ↑ Insulin, ↓ gluca gon, slow gastric tance, ↑ glucose ↑ Renal glucose Thiazolidinedionesc*** ↓ Insulin resis utilization Sodium-glucose cotransporter 2 GLP-1 receptor inhibitors*** Parenteral thyroid, pancreatic disease medullary carcinoma of diet, exercise 1-3 Other health benefits Compliance difficult, long- Table 51–1 Not limited Known safety profile Injection, weight gain, term success low secretagogues hypoglycemia rarely pancreatitis, thy roid cancers Low-calorie, low-fat Note: Some agents used to treat type 2 DM are not included in table (see text). liraglutide, lixisena tide, semaglutide See text and bHbA1c reduction (absolute) depends partly on starting HbA1c. emptying, satiety Insulinc,d**** ↑ Glucose utiliza anabolic actions glucose produc tance, ↑ insulin tion, ↓ hepatic tion and other ↓ Insulin resis GI, gastrointestinal; HbA1c, hemoglobin A1c. secretion cUsed for treatment of type 2 diabetes. therapy and physi Medical nutrition cal activityc* Metformin được xếp vào nhóm thuốc loại B trong thai kỳ và được cho là an toàn cho phụ nữ đang cho con bú. Đây là thuốc uống được lựa chọn hàng đầu trong điều trị đái tháo đường type 2 ở trẻ em trên 10 tuổi. Sulfonylureas. Sulfonylureas là những thuốc uống đầu tiên được sử dụng để điều trị bệnh tiểu đường loại 2. Tác dụng chính của chúng là kích thích tiết insulin. Các thuốc này kích thích tế bào beta tuyến tụy tiết insulin. Nhược điểm bao gồm nguy cơ hạ đường huyết đáng kể, tăng cân, đáp ứng kém ở 20% bệnh nhân và xu hướng thuốc mất hiệu quả theo thời gian. Thuốc chủ vận peptide giống glucagon-1 (GLP-1). Thuốc chủ vận peptide giống glucagon-1 (GLP-1), hay còn gọi là chất bắt chước incretin GLP-1, là các peptide tổng hợp kích thích giải phóng insulin. Nhóm thuốc này có thể được sử dụng như liệu pháp bổ trợ cho bệnh nhân tiểu đường type 2 có kiểm soát đường huyết không đầy đủ trong khi đang dùng metformin, sulfonylurea và/hoặc thiazolidinedione (TZD). Một lợi ích rõ rệt của nhóm thuốc này là cảm giác no sớm và giảm cân sau đó, giúp cải thiện việc kiểm soát chế độ ăn uống. Nên tránh sử dụng nhóm thuốc này ở bệnh nhân bị liệt dạ dày do tiểu đường. Tác dụng phụ bao gồm hạ đường huyết khi dùng cùng với sulfonylurea (nhưng không xảy ra khi dùng cùng với metformin), buồn nôn, nôn mửa, tiêu chảy và viêm tụy cấp tính. Thuốc ức chế Dipeptidyl Peptidase-4. Thuốc ức chế dipeptidyl peptidase-4 (DPP-4) hoạt động thông qua một loại enzyme làm bất hoạt các hormone incretin GLP-1 và polypeptide kích thích tiết insulin phụ thuộc glucose (GIP). GIP và GLP-1 kích thích tổng hợp và giải phóng insulin từ các tế bào beta tuyến tụy theo cách phụ thuộc vào glucose. GLP-1 cũng làm giảm tiết glucagon từ các tế bào alpha tuyến tụy theo cơ chế phụ thuộc glucose, dẫn đến giảm sản xuất glucose ở gan. Nhóm thuốc này có thể được sử dụng đơn độc hoặc kết hợp với metformin, sulfonylurea hoặc TZD như liệu pháp điều trị bậc hai. Tác dụng phụ bao gồm các triệu chứng đường hô hấp trên và phản ứng quá mẫn nghiêm trọng (ví dụ: cần điều chỉnh liều để cân bằng giữa hạ đường huyết và kiểm soát đường huyết trước bữa ăn, sốc phản vệ và/hoặc phù mạch). Các thuốc nhóm thiazolidinedione (TZD) hay glitazone kích hoạt các thụ thể PPAR (thụ thể kích hoạt tăng sinh peroxisome), dẫn đến cải thiện độ nhạy insulin trong cơ và mô mỡ. Tác dụng phụ bao gồm giảm quá trình tân tạo glucose ở gan và tăng cường sử dụng glucose ở ngoại vi. Kể từ khi được đưa ra thị trường, một số thuốc thuộc nhóm này đã bị rút khỏi thị trường do làm tăng nguy cơ mắc các biến cố tim mạch. Các loại thuốc khác. Meglitinides là thuốc kích thích tiết insulin tác dụng ngắn, làm tăng tiết insulin từ tuyến tụy và hoạt động tương tự như sulfonylureas. Thuốc ức chế alpha-glucosidase (ví dụ: acarbose) làm chậm quá trình hấp thu carbohydrate bằng cách ức chế alpha-glucosidase trong ruột non, làm giảm tình trạng tăng đường huyết sau bữa ăn. Pramlintide là một chất bắt chước amylin có tác dụng sinh lý tương đương với amylin ở người, một hormone điều hòa đường huyết được tổng hợp bởi các tế bào beta tuyến tụy và được giải phóng cùng với insulin để đáp ứng với bữa ăn. Nó ức chế sự tiết glucagon quá mức trong các đợt tăng đường huyết (ví dụ: sau bữa ăn) ở bệnh nhân đái tháo đường loại 1 hoặc loại 2 và không làm suy giảm phản ứng glucagon bình thường đối với hạ đường huyết."
           },
           {
             "type": "paragraph",
-            "text": "Điều trị và phòng ngừa các bệnh đồng mắc. Các phương pháp điều trị khác cũng quan trọng không kém việc kiểm soát đường huyết chặt chẽ trong nỗ lực giảm các biến cố bất lợi, bao gồm đau tim và đột quỵ. Kiểm soát huyết áp nghiêm ngặt là rất quan trọng. Bệnh nhân tiểu đường có huyết áp cao cần được điều trị, thường bằng thuốc ức chế men chuyển angiotensin hoặc thuốc chẹn thụ thể angiotensin là thuốc điều trị đầu tay. Bệnh tiểu đường được coi là yếu tố nguy cơ tương đương với bệnh tim mạch vành khi đưa ra quyết định về quản lý lipid. Mục tiêu LDL-C là dưới 100 mg/dL, và tất cả bệnh nhân tiểu đường, trừ một số trường hợp ngoại lệ, nên dùng thuốc statin liều cao. Tất cả bệnh nhân tiểu đường nên được khuyên tiêm vắc xin phế cầu 23 chủng (PPSV23) và tiêm phòng cúm hàng năm . Bệnh nhân tiểu đường nên được sàng lọc hàng năm về bệnh thần kinh tiểu đường bằng cách kiểm tra bàn chân bằng sợi đơn, nên được sàng lọc microalbumin hàng năm để phát hiện bệnh thận do tiểu đường, và nên được khám mắt giãn đồng tử hàng năm để sàng lọc bệnh võng mạc do tiểu đường. Nên khuyến khích bệnh nhân tiểu đường bỏ hút thuốc, theo dõi cân nặng hàng tuần và thường xuyên kiểm tra bàn chân."
+            "text": "Điều trị và phòng ngừa các bệnh đồng mắc. Các phương pháp điều trị khác cũng quan trọng không kém việc kiểm soát đường huyết chặt chẽ trong nỗ lực giảm các biến cố bất lợi, bao gồm đau tim và đột quỵ. Kiểm soát huyết áp nghiêm ngặt là rất quan trọng. Bệnh nhân tiểu đường có huyết áp cao cần được điều trị, thường bằng thuốc ức chế men chuyển angiotensin hoặc thuốc chẹn thụ thể angiotensin là thuốc điều trị đầu tay. Bệnh tiểu đường được coi là yếu tố nguy cơ tương đương với bệnh tim mạch vành khi đưa ra quyết định về quản lý lipid. Mục tiêu LDL-C là dưới 100 mg/dL, và tất cả bệnh nhân tiểu đường, trừ một số trường hợp ngoại lệ, nên dùng thuốc statin liều cao. Tất cả bệnh nhân tiểu đường nên được khuyên tiêm vắc xin phế cầu 23 chủng (PPSV23) và tiêm phòng cúm hàng năm. Bệnh nhân tiểu đường nên được sàng lọc hàng năm về bệnh thần kinh tiểu đường bằng cách kiểm tra bàn chân bằng sợi đơn, nên được sàng lọc microalbumin hàng năm để phát hiện bệnh thận do tiểu đường, và nên được khám mắt giãn đồng tử hàng năm để sàng lọc bệnh võng mạc do tiểu đường. Nên khuyến khích bệnh nhân tiểu đường bỏ hút thuốc, theo dõi cân nặng hàng tuần và thường xuyên kiểm tra bàn chân."
           },
           {
             "type": "paragraph",
@@ -12100,8 +12212,8 @@ window.BOOK_CHAPTERS = [
       },
       {
         "id": "u6_c51_p2",
-        "code": "Ca 51.2",
-        "title": "Ca 51: Bệnh đái tháo đường (Phần 2)",
+        "code": "6.2",
+        "title": "Ca 51: Bệnh đái tháo đường — Câu hỏi Lượng giá & Kinh nghiệm",
         "blocks": [
           {
             "type": "subheading",
@@ -12125,7 +12237,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Cô ấy được biết là mắc bệnh tiểu đường loại 2 và hiện đang dùng metformin. Chỉ số HbA1c gần nhất của cô ấy là 10,4% cách đây một tháng. Kết quả xét nghiệm nước tiểu của cô ấy âm tính với ketone và bạch cầu, chỉ phát hiện một lượng nhỏ protein. Cô ấy không có vấn đề sức khỏe nào khác và không uống rượu hay hút thuốc. Khi khám sức khỏe, bệnh nhân cao 1m63 và nặng 92 kg với chỉ số BMI là 34,7 kg/m2 . Cô ấy hỏi bạn về nguy cơ mắc bệnh tiểu đường ở thai nhi. So với tiểu đường thai kỳ (GDM), bệnh nhân này có nguy cơ mắc bệnh nào cao hơn? A. Dị tật thai nhi B. Thai nhi quá lớn C. Đa ối D. Loạn sản vai E. Chuyển dạ sinh non 51.5 Một người đàn ông 56 tuổi mắc bệnh tiểu đường loại 2 đến để thảo luận về cách quản lý bệnh của mình."
+            "text": "Cô ấy được biết là mắc bệnh tiểu đường loại 2 và hiện đang dùng metformin. Chỉ số HbA1c gần nhất của cô ấy là 10,4% cách đây một tháng. Kết quả xét nghiệm nước tiểu của cô ấy âm tính với ketone và bạch cầu, chỉ phát hiện một lượng nhỏ protein. Cô ấy không có vấn đề sức khỏe nào khác và không uống rượu hay hút thuốc. Khi khám sức khỏe, bệnh nhân cao 1m63 và nặng 92 kg với chỉ số BMI là 34,7 kg/m2. Cô ấy hỏi bạn về nguy cơ mắc bệnh tiểu đường ở thai nhi. So với tiểu đường thai kỳ (GDM), bệnh nhân này có nguy cơ mắc bệnh nào cao hơn? A. Dị tật thai nhi B. Thai nhi quá lớn C. Đa ối D. Loạn sản vai E. Chuyển dạ sinh non 51.5 Một người đàn ông 56 tuổi mắc bệnh tiểu đường loại 2 đến để thảo luận về cách quản lý bệnh của mình."
           },
           {
             "type": "paragraph",
@@ -12149,11 +12261,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Bệnh tiểu đường loại 1 là vấn đề thiếu hụt insulin, thường gặp nhất là do sự phá hủy tự"
-          },
-          {
-            "type": "paragraph",
-            "text": "miễn dịch các tế bào beta của tuyến tụy."
+            "text": "Bệnh tiểu đường loại 1 là vấn đề thiếu hụt insulin, thường gặp nhất là do sự phá hủy tự miễn dịch các tế bào beta của tuyến tụy."
           },
           {
             "type": "bullet",
@@ -12179,7 +12287,7 @@ window.BOOK_CHAPTERS = [
       },
       {
         "id": "u6_c52",
-        "code": "Ca 52",
+        "code": "6.3",
         "title": "Ca 52: Phản ứng và tương tác thuốc bất lợi",
         "blocks": [
           {
@@ -12197,10 +12305,6 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "Tại sao người cao tuổi lại có nguy cơ cao hơn bị phản ứng bất lợi với thuốc?"
-          },
-          {
-            "type": "paragraph",
-            "text": "drug reactions?"
           },
           {
             "type": "subheading",
@@ -12322,8 +12426,8 @@ window.BOOK_CHAPTERS = [
       },
       {
         "id": "u6_c52_p2",
-        "code": "Ca 52.2",
-        "title": "Ca 52: Phản ứng và tương tác thuốc bất lợi (Phần 2)",
+        "code": "6.4",
+        "title": "Ca 52: Phản ứng và tương tác thuốc bất lợi — Câu hỏi Lượng giá & Kinh nghiệm",
         "blocks": [
           {
             "type": "subheading",
@@ -12389,7 +12493,7 @@ window.BOOK_CHAPTERS = [
       },
       {
         "id": "u6_c53",
-        "code": "Ca 53",
+        "code": "6.5",
         "title": "Ca 53: Đau lưng cấp tính",
         "blocks": [
           {
@@ -12462,7 +12566,63 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Tình trạng (Tỷ lệ mắc bệnh) Đau lưng dưới do cơ học (97%) • Căng cơ, bong gân vùng thắt lưng (70%) • Thoái hóa khớp hoặc đĩa đệm (10%) • Thoát vị đĩa đệm (4%) • Gãy xương do chèn ép (4%) • Hẹp ống sống (3%) • Trượt đốt sống (2%) • Thoái hóa đốt sống (<1%) Các bệnh lý cột sống không do cơ học (1%) • Ung thư (nguyên phát hoặc di căn) (0,7%) • Viêm khớp (0,3%) • Nhiễm trùng (0,01%) Bệnh lý nội tạng (2%) • Cơ quan vùng chậu: viêm tuyến tiền liệt, viêm vùng chậu, lạc nội mạc tử cung • Bệnh lý thận: sỏi thận, viêm bể thận, áp xe quanh thận • Phình động mạch chủ • Bệnh lý đường tiêu hóa: viêm tụy, viêm túi mật, loét dạ dày tá tràng hoặc chuyển tuyến. Bước đầu tiên là lập chẩn đoán phân biệt (Bảng 53–2) và hiểu rõ các dấu hiệu và triệu chứng phổ biến của các thành phần của nó. Tiền sử bệnh ở bệnh nhân bị đau lưng cấp tính cần phân biệt các tình trạng đau lưng nhẹ với những tình trạng cần được đánh giá khẩn cấp thông qua phương pháp tiếp cận có hệ thống. Hội chứng chùm rễ thần kinh đuôi ngựa. Bệnh nhân mắc hội chứng chùm rễ thần kinh đuôi ngựa có các triệu chứng thần kinh ngày càng trầm trọng và yếu chân, đại tiện và/hoặc tiểu không tự chủ, tê hoặc dị cảm ở vùng đáy chậu, và đau thần kinh tọa hai bên. Các dấu hiệu thực thể bao gồm đau khi thực hiện nghiệm pháp nâng chân thẳng, giảm trương lực cơ vòng hậu môn và giảm phản xạ mắt cá chân hai bên. Những bệnh nhân này cần được đánh giá ngay lập tức bằng chụp cộng hưởng từ (MRI) vùng thắt lưng cùng, sử dụng corticosteroid để giảm đau và viêm, đánh giá phẫu thuật thần kinh, và thường là phẫu thuật giải áp ngay lập tức chùm rễ thần kinh đuôi ngựa bị chèn ép để ngăn ngừa sự suy giảm thần kinh hơn nữa. Nhiễm trùng. Sốt, đau nhạy cảm trực tiếp trên đốt sống, nhiễm trùng gần đây và tiền sử sử dụng ma túy đường tĩnh mạch có thể là dấu hiệu của quá trình nhiễm trùng như viêm tủy xương, viêm đĩa đệm nhiễm khuẩn, áp xe cạnh cột sống hoặc áp xe ngoài màng cứng. Cần nhanh chóng xem xét và đánh giá các nhiễm trùng này bằng xét nghiệm công thức máu toàn phần (CBC), tốc độ lắng máu (ESR), protein phản ứng C (CRP) và nuôi cấy từ máu, dịch trong ổ áp xe và dịch não tủy. Cần chụp cộng hưởng từ (MRI) hoặc chụp cắt lớp vi tính (CT). Điều trị thường cần các đợt điều trị dài ngày bằng kháng sinh đường tĩnh mạch và đôi khi cần dẫn lưu bằng phẫu thuật. Ung thư. Khả năng mắc ung thư tiềm ẩn cao hơn nhiều nếu bệnh nhân có tiền sử ung thư có khả năng di căn đến xương (ví dụ: ung thư tuyến tiền liệt, ung thư máu, ung thư vú, ung thư phổi); sụt cân không rõ nguyên nhân; đau tăng lên vào ban đêm; không cải thiện sau khi điều trị."
+            "text": "Tình trạng (Tỷ lệ mắc bệnh) Đau lưng dưới do cơ học (97%)"
+          },
+          {
+            "type": "bullet",
+            "text": "Căng cơ, bong gân vùng thắt lưng (70%)"
+          },
+          {
+            "type": "bullet",
+            "text": "Thoái hóa khớp hoặc đĩa đệm (10%)"
+          },
+          {
+            "type": "bullet",
+            "text": "Thoát vị đĩa đệm (4%)"
+          },
+          {
+            "type": "bullet",
+            "text": "Gãy xương do chèn ép (4%)"
+          },
+          {
+            "type": "bullet",
+            "text": "Hẹp ống sống (3%)"
+          },
+          {
+            "type": "bullet",
+            "text": "Trượt đốt sống (2%)"
+          },
+          {
+            "type": "bullet",
+            "text": "Thoái hóa đốt sống (<1%) Các bệnh lý cột sống không do cơ học (1%)"
+          },
+          {
+            "type": "bullet",
+            "text": "Ung thư (nguyên phát hoặc di căn) (0,7%)"
+          },
+          {
+            "type": "bullet",
+            "text": "Viêm khớp (0,3%)"
+          },
+          {
+            "type": "bullet",
+            "text": "Nhiễm trùng (0,01%) Bệnh lý nội tạng (2%)"
+          },
+          {
+            "type": "bullet",
+            "text": "Cơ quan vùng chậu: viêm tuyến tiền liệt, viêm vùng chậu, lạc nội mạc tử cung"
+          },
+          {
+            "type": "bullet",
+            "text": "Bệnh lý thận: sỏi thận, viêm bể thận, áp xe quanh thận"
+          },
+          {
+            "type": "bullet",
+            "text": "Phình động mạch chủ"
+          },
+          {
+            "type": "bullet",
+            "text": "Bệnh lý đường tiêu hóa: viêm tụy, viêm túi mật, loét dạ dày tá tràng hoặc chuyển tuyến. Bước đầu tiên là lập chẩn đoán phân biệt (Bảng 53–2) và hiểu rõ các dấu hiệu và triệu chứng phổ biến của các thành phần của nó. Tiền sử bệnh ở bệnh nhân bị đau lưng cấp tính cần phân biệt các tình trạng đau lưng nhẹ với những tình trạng cần được đánh giá khẩn cấp thông qua phương pháp tiếp cận có hệ thống. Hội chứng chùm rễ thần kinh đuôi ngựa. Bệnh nhân mắc hội chứng chùm rễ thần kinh đuôi ngựa có các triệu chứng thần kinh ngày càng trầm trọng và yếu chân, đại tiện và/hoặc tiểu không tự chủ, tê hoặc dị cảm ở vùng đáy chậu, và đau thần kinh tọa hai bên. Các dấu hiệu thực thể bao gồm đau khi thực hiện nghiệm pháp nâng chân thẳng, giảm trương lực cơ vòng hậu môn và giảm phản xạ mắt cá chân hai bên. Những bệnh nhân này cần được đánh giá ngay lập tức bằng chụp cộng hưởng từ (MRI) vùng thắt lưng cùng, sử dụng corticosteroid để giảm đau và viêm, đánh giá phẫu thuật thần kinh, và thường là phẫu thuật giải áp ngay lập tức chùm rễ thần kinh đuôi ngựa bị chèn ép để ngăn ngừa sự suy giảm thần kinh hơn nữa. Nhiễm trùng. Sốt, đau nhạy cảm trực tiếp trên đốt sống, nhiễm trùng gần đây và tiền sử sử dụng ma túy đường tĩnh mạch có thể là dấu hiệu của quá trình nhiễm trùng như viêm tủy xương, viêm đĩa đệm nhiễm khuẩn, áp xe cạnh cột sống hoặc áp xe ngoài màng cứng. Cần nhanh chóng xem xét và đánh giá các nhiễm trùng này bằng xét nghiệm công thức máu toàn phần (CBC), tốc độ lắng máu (ESR), protein phản ứng C (CRP) và nuôi cấy từ máu, dịch trong ổ áp xe và dịch não tủy. Cần chụp cộng hưởng từ (MRI) hoặc chụp cắt lớp vi tính (CT). Điều trị thường cần các đợt điều trị dài ngày bằng kháng sinh đường tĩnh mạch và đôi khi cần dẫn lưu bằng phẫu thuật. Ung thư. Khả năng mắc ung thư tiềm ẩn cao hơn nhiều nếu bệnh nhân có tiền sử ung thư có khả năng di căn đến xương (ví dụ: ung thư tuyến tiền liệt, ung thư máu, ung thư vú, ung thư phổi); sụt cân không rõ nguyên nhân; đau tăng lên vào ban đêm; không cải thiện sau khi điều trị."
           },
           {
             "type": "paragraph",
@@ -12517,10 +12677,6 @@ window.BOOK_CHAPTERS = [
             "text": "Các triệu chứng cảnh báo về đau lưng dưới cần được chẩn đoán ngay lập tức."
           },
           {
-            "type": "paragraph",
-            "text": "nostic workup."
-          },
-          {
             "type": "bullet",
             "text": "Hội chứng chèn ép tủy sống đuôi ngựa là một trường hợp cấp cứu cần được đánh giá ngay lập tức bằng chụp cộng hưởng từ (MRI) và điều trị bằng cách nhanh chóng sử dụng corticosteroid."
           },
@@ -12544,7 +12700,7 @@ window.BOOK_CHAPTERS = [
       },
       {
         "id": "u6_c54",
-        "code": "Ca 54",
+        "code": "6.6",
         "title": "Ca 54: Rối loạn phổ tự kỷ",
         "blocks": [
           {
@@ -12703,8 +12859,8 @@ window.BOOK_CHAPTERS = [
       },
       {
         "id": "u6_c54_p2",
-        "code": "Ca 54.2",
-        "title": "Ca 54: Rối loạn phổ tự kỷ (Phần 2)",
+        "code": "6.7",
+        "title": "Ca 54: Rối loạn phổ tự kỷ — Tương quan Ca bệnh & Lượng giá",
         "blocks": [
           {
             "type": "paragraph",
@@ -12737,10 +12893,6 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "Giáo viên nhận thấy cậu bé thường xuyên nói lan man về thuyền trong lớp và thường xuyên lắc lư qua lại trên ghế. Qua tìm hiểu thêm, mẹ cậu bé cho biết cậu rất tự lập, ít bạn bè và luôn thích thuyền, thích chúng hơn tất cả các loại đồ chơi khác. Bạn quan sát thấy giọng nói của cậu bé đều đều, âm lượng và tốc độ nói hạn chế, và cậu bé không bao giờ nhìn vào mắt bạn hoặc mẹ. Phát biểu nào sau đây là chính xác nhất về đứa trẻ này? A. Bước tiếp theo quan trọng là sử dụng công cụ sàng lọc chuyên biệt cho chứng tự kỷ phù hợp với độ tuổi của trẻ. B. Vấn đề quan trọng nhất trong chuyến thăm hôm nay là sàng lọc xem trẻ có bị lạm dụng hay không. và sự thờ ơ. C. Nên bắt đầu cho trẻ dùng thuốc amphetamine dạng muối uống, điều này sẽ giúp cải thiện hành vi của trẻ. D. Phụ huynh nên yên tâm vì hành vi và sự phát triển của đứa trẻ này... ment rất có thể là một biến thể bình thường. E. Có khả năng một trong những mũi tiêm phòng của cậu bé là nguyên nhân gây ra các triệu chứng lâm sàng của đứa trẻ này."
-          },
-          {
-            "type": "paragraph",
-            "text": "clinical findings."
           },
           {
             "type": "paragraph",
@@ -12788,11 +12940,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Các đặc điểm chung của tất cả những người mắc chứng rối loạn phổ tự kỷ bao gồm sự thiếu hụt nghiêm trọng về"
-          },
-          {
-            "type": "paragraph",
-            "text": "kỹ năng xã hội và các kiểu hành vi hạn chế, lặp đi lặp lại và rập khuôn."
+            "text": "Các đặc điểm chung của tất cả những người mắc chứng rối loạn phổ tự kỷ bao gồm sự thiếu hụt nghiêm trọng về kỹ năng xã hội và các kiểu hành vi hạn chế, lặp đi lặp lại và rập khuôn."
           },
           {
             "type": "bullet",
@@ -12810,7 +12958,7 @@ window.BOOK_CHAPTERS = [
       },
       {
         "id": "u6_c55",
-        "code": "Ca 55",
+        "code": "6.8",
         "title": "Ca 55: Rối loạn vận động",
         "blocks": [
           {
@@ -12889,8 +13037,8 @@ window.BOOK_CHAPTERS = [
       },
       {
         "id": "u6_c55_p2",
-        "code": "Ca 55.2",
-        "title": "Ca 55: Rối loạn vận động (Phần 2)",
+        "code": "6.9",
+        "title": "Ca 55: Rối loạn vận động — Tương quan Ca bệnh & Lượng giá",
         "blocks": [
           {
             "type": "subheading",
@@ -12998,11 +13146,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Bệnh Huntington biểu hiện bằng chứng múa giật (các cử động giống như đang nhảy"
-          },
-          {
-            "type": "paragraph",
-            "text": "múa) và suy giảm nhận thức tiến triển khi bệnh nhân ở độ tuổi 20 hoặc 30."
+            "text": "Bệnh Huntington biểu hiện bằng chứng múa giật (các cử động giống như đang nhảy múa) và suy giảm nhận thức tiến triển khi bệnh nhân ở độ tuổi 20 hoặc 30."
           },
           {
             "type": "bullet",
@@ -13020,12 +13164,12 @@ window.BOOK_CHAPTERS = [
       },
       {
         "id": "u6_c56",
-        "code": "Ca 56",
+        "code": "6.10",
         "title": "Ca 56: Thở khò khè và hen suyễn",
         "blocks": [
           {
             "type": "paragraph",
-            "text": "Một người đàn ông 28 tuổi đến phòng khám của bạn với các triệu chứng chảy nước mũi, ngứa mắt, ho và thở khò khè khi gắng sức kéo dài 3 tháng. Các triệu chứng này ngày càng trở nặng trong vài tháng qua. Tiền sử bệnh của anh ta đáng chú ý là dị ứng theo mùa với phấn hoa và cỏ phấn hương. Tiền sử gia đình chỉ có tiền sử tăng huyết áp ở cả bố và mẹ. Anh chị em và con cái của anh ta đều khỏe mạnh, không bị dị ứng hoặc bệnh hô hấp. Anh ta không hút thuốc lá hay sử dụng ma túy bất hợp pháp và chỉ uống rượu rất hiếm khi. Anh ta đã làm kỹ thuật viên phòng thí nghiệm động vật trong 6 tháng qua. Khi được hỏi, các triệu chứng của anh ta ban đầu nghiêm trọng hơn vào cuối tuần làm việc nhưng hiện nay đã kéo dài liên tục. Anh ta có Ông ấy đã dùng thuốc kháng histamine không cần kê đơn, ban đầu có hiệu quả nhưng hiện tại không còn làm giảm các triệu chứng dị ứng nữa. Khi kiểm tra toàn thân, ông ấy nhận thấy các vết mẩn ngứa đã giảm bớt kể từ khi ông ấy dùng thuốc kháng histamine thường xuyên. Khi khám, bệnh nhân không sốt, chỉ số khối cơ thể là 23 kg/m2 , huyết áp 120/75 mmHg, mạch 72 nhịp/ phút, nhịp thở 18 nhịp/phút. Kết mạc mắt của bệnh nhân bị sung huyết, có dịch tiết mắt trong suốt nhẹ, và xoang mũi bị phù nề nhưng không thấy polyp. Khám phổi cho thấy tỷ lệ thì thở ra/hít vào kéo dài và có tiếng thở khò khè cuối thì thở ra ở đáy phổi hai bên. Khám tim không có gì bất thường, và không có phù ngoại biên."
+            "text": "Một người đàn ông 28 tuổi đến phòng khám của bạn với các triệu chứng chảy nước mũi, ngứa mắt, ho và thở khò khè khi gắng sức kéo dài 3 tháng. Các triệu chứng này ngày càng trở nặng trong vài tháng qua. Tiền sử bệnh của anh ta đáng chú ý là dị ứng theo mùa với phấn hoa và cỏ phấn hương. Tiền sử gia đình chỉ có tiền sử tăng huyết áp ở cả bố và mẹ. Anh chị em và con cái của anh ta đều khỏe mạnh, không bị dị ứng hoặc bệnh hô hấp. Anh ta không hút thuốc lá hay sử dụng ma túy bất hợp pháp và chỉ uống rượu rất hiếm khi. Anh ta đã làm kỹ thuật viên phòng thí nghiệm động vật trong 6 tháng qua. Khi được hỏi, các triệu chứng của anh ta ban đầu nghiêm trọng hơn vào cuối tuần làm việc nhưng hiện nay đã kéo dài liên tục. Anh ta có Ông ấy đã dùng thuốc kháng histamine không cần kê đơn, ban đầu có hiệu quả nhưng hiện tại không còn làm giảm các triệu chứng dị ứng nữa. Khi kiểm tra toàn thân, ông ấy nhận thấy các vết mẩn ngứa đã giảm bớt kể từ khi ông ấy dùng thuốc kháng histamine thường xuyên. Khi khám, bệnh nhân không sốt, chỉ số khối cơ thể là 23 kg/m2, huyết áp 120/75 mmHg, mạch 72 nhịp/ phút, nhịp thở 18 nhịp/phút. Kết mạc mắt của bệnh nhân bị sung huyết, có dịch tiết mắt trong suốt nhẹ, và xoang mũi bị phù nề nhưng không thấy polyp. Khám phổi cho thấy tỷ lệ thì thở ra/hít vào kéo dài và có tiếng thở khò khè cuối thì thở ra ở đáy phổi hai bên. Khám tim không có gì bất thường, và không có phù ngoại biên."
           },
           {
             "type": "paragraph",
@@ -13097,7 +13241,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Viêm mũi dị ứng và viêm xoang Dị vật trong khí quản hoặc phế quản Rối loạn chức năng dây thanh quản Vòng mạch máu hoặc màng thanh quản Hẹp thanh quản khí quản, hẹp khí quản hoặc hẹp phế quản Hạch bạch huyết sưng to hoặc khối u (lành tính hoặc ác tính) Giãn phế quản do nhiều nguyên nhân khác nhau, bao gồm cả xơ nang. Viêm tiểu phế quản do virus hoặc viêm tiểu phế quản tắc nghẽn Bệnh xơ nang loạn sản phế quản phổi Tổn thương phổi kèm tăng bạch cầu ái toan Bệnh phổi tắc nghẽn mãn tính (viêm phế quản mãn tính hoặc khí phế thủng) Thuyên tắc phổi Suy tim Ho do thuốc (thuốc ức chế men chuyển angiotensin [ACE]) Hít sặc do rối loạn chức năng cơ chế nuốt hoặc trào ngược dạ dày thực quản Ho tái phát không phải do hen suyễn Dữ liệu từ Hướng dẫn Chăm sóc Sức khỏe: Chẩn đoán và Quản lý Bệnh Hen suyễn. Ấn bản thứ 9. 2010. Bản quyền © Viện Cải tiến Hệ thống Lâm sàng."
+            "text": "Viêm mũi dị ứng và viêm xoang Dị vật trong khí quản hoặc phế quản Rối loạn chức năng dây thanh quản Vòng mạch máu hoặc màng thanh quản Hẹp thanh quản khí quản, hẹp khí quản hoặc hẹp phế quản Hạch bạch huyết sưng to hoặc khối u (lành tính hoặc ác tính) Giãn phế quản do nhiều nguyên nhân khác nhau, bao gồm cả xơ nang. Viêm tiểu phế quản do virus hoặc viêm tiểu phế quản tắc nghẽn Bệnh xơ nang loạn sản phế quản phổi Tổn thương phổi kèm tăng bạch cầu ái toan Bệnh phổi tắc nghẽn mãn tính (viêm phế quản mãn tính hoặc khí phế thủng) Thuyên tắc phổi Suy tim Ho do thuốc (thuốc ức chế men chuyển angiotensin [ACE]) Hít sặc do rối loạn chức năng cơ chế nuốt hoặc trào ngược dạ dày thực quản Ho tái phát không phải do hen suyễn Dữ liệu từ Hướng dẫn Chăm sóc Sức khỏe: Chẩn đoán và Quản lý Bệnh Hen suyễn. Ấn bản thứ 9. 2010."
           },
           {
             "type": "paragraph",
@@ -13109,27 +13253,51 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Phân loại mức độ nghiêm trọng của bệnh hen suyễn (Trẻ em 5-11 tuổi) Kiên trì Các yếu tố mức độ nghiêm trọng: Không liên tục, Nhẹ Mức độ vừa phải đến nặng ≤ 2 ngày/tuần Triệu chứng suy giảm > 2 ngày/tuần nhưng không phải mỗi ngày Thức giấc giữa đêm Sử dụng thuốc chủ vận beta-2 tác dụng ngắn để kiểm soát triệu chứng (không phải để phòng ngừa EIB) Gây cản trở hoạt động bình thường Chức năng phổi • FEV1 bình thường giữa các đợt bùng phát • FEV1 > 80% dự đoán • FEV1 /FVC > 85% Rủi ro Các đợt bùng phát bệnh cần dùng corticosteroid đường uống toàn thân. Hằng ngày Suốt cả ngày ≤2 lần/tháng 3-4 lần/tháng > 1 lần/tuần nhưng không phải mỗi đêm Thường 7 lần/tuần ≤ 2 ngày/tuần > 2 ngày/tuần nhưng không phải mỗi ngày Nhiều Hằng ngày lần mỗi ngày Không có Hạn chế nhỏ Một số hạn chế Cực kỳ hạn chế"
+            "text": "Phân loại mức độ nghiêm trọng của bệnh hen suyễn (Trẻ em 5-11 tuổi) Kiên trì Các yếu tố mức độ nghiêm trọng: Không liên tục, Nhẹ Mức độ vừa phải đến nặng ≤ 2 ngày/tuần Triệu chứng suy giảm > 2 ngày/tuần nhưng không phải mỗi ngày Thức giấc giữa đêm Sử dụng thuốc chủ vận beta-2 tác dụng ngắn để kiểm soát triệu chứng (không phải để phòng ngừa EIB) Gây cản trở hoạt động bình thường Chức năng phổi"
           },
           {
             "type": "bullet",
-            "text": "FEV1 = > 80% dự đoán • FEV1 /FVC > 80%"
+            "text": "FEV1 bình thường giữa các đợt bùng phát"
           },
           {
             "type": "bullet",
-            "text": "FEV1 = 60% đến 80% so với dự đoán • FEV1 /FVC = 75% đến 80%"
+            "text": "FEV1 > 80% dự đoán"
           },
           {
             "type": "bullet",
-            "text": "FEV1 < 60% dự đoán • FEV1 /FVC < 75%"
+            "text": "FEV1 /FVC > 85% Rủi ro Các đợt bùng phát bệnh cần dùng corticosteroid đường uống toàn thân. Hằng ngày Suốt cả ngày ≤2 lần/tháng 3-4 lần/tháng > 1 lần/tuần nhưng không phải mỗi đêm Thường 7 lần/tuần ≤ 2 ngày/tuần > 2 ngày/tuần nhưng không phải mỗi ngày Nhiều Hằng ngày lần mỗi ngày Không có Hạn chế nhỏ Một số hạn chế Cực kỳ hạn chế"
+          },
+          {
+            "type": "bullet",
+            "text": "FEV1 = > 80% dự đoán"
+          },
+          {
+            "type": "bullet",
+            "text": "FEV1 /FVC > 80%"
+          },
+          {
+            "type": "bullet",
+            "text": "FEV1 = 60% đến 80% so với dự đoán"
+          },
+          {
+            "type": "bullet",
+            "text": "FEV1 /FVC = 75% đến 80%"
+          },
+          {
+            "type": "bullet",
+            "text": "FEV1 < 60% dự đoán"
+          },
+          {
+            "type": "bullet",
+            "text": "FEV1 /FVC < 75%"
           },
           {
             "type": "paragraph",
-            "text": "0-1/năm ≥ 2 trong 1 năm Cần xem xét mức độ nghiêm trọng và khoảng thời gian kể từ lần bùng phát gần nhất; tần suất và mức độ nghiêm trọng có thể dao động theo thời gian đối với bệnh nhân ở bất kỳ mức độ nghiêm trọng nào. Nguy cơ tái phát hàng năm tương đối có thể liên quan đến FEV1 ."
+            "text": "0-1/năm ≥ 2 trong 1 năm Cần xem xét mức độ nghiêm trọng và khoảng thời gian kể từ lần bùng phát gần nhất; tần suất và mức độ nghiêm trọng có thể dao động theo thời gian đối với bệnh nhân ở bất kỳ mức độ nghiêm trọng nào. Nguy cơ tái phát hàng năm tương đối có thể liên quan đến FEV1."
           },
           {
             "type": "paragraph",
-            "text": "Các từ viết tắt: EIB, co thắt phế quản do gắng sức; FEV1 , thể tích thở ra gắng sức trong 1 giây; FVC, dung tích sống gắng sức. Nguồn:"
+            "text": "Các từ viết tắt: EIB, co thắt phế quản do gắng sức; FEV1, thể tích thở ra gắng sức trong 1 giây; FVC, dung tích sống gắng sức. Nguồn:"
           },
           {
             "type": "paragraph",
@@ -13157,27 +13325,51 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "≤ 2 ngày/tuần > 2 ngày/tuần nhưng không quá 1 lần/ngày Gây cản trở hoạt động bình thường Không có Hạn chế nhỏ Chức năng phổi • FEV1 bình thường giữa các đợt bùng phát • FEV1 > 80% dự đoán • FEV1 /FVC bình thường Rủi ro Các đợt bùng phát bệnh cần dùng corticosteroid đường uống toàn thân. 0-1/năm ≥ 2/năm Hằng ngày Suốt cả ngày ≤ 2 lần/tháng 3-4 lần/tháng > 1 lần/tuần nhưng không phải mỗi đêm Thường 7 lần/tuần Nhiều Hằng ngày lần mỗi ngày Một số hạn chế Cực kỳ hạn chế"
+            "text": "≤ 2 ngày/tuần > 2 ngày/tuần nhưng không quá 1 lần/ngày Gây cản trở hoạt động bình thường Không có Hạn chế nhỏ Chức năng phổi"
           },
           {
             "type": "bullet",
-            "text": "FEV1 ≥ 80% dự đoán • FEV1 /FVC bình thường"
+            "text": "FEV1 bình thường giữa các đợt bùng phát"
           },
           {
             "type": "bullet",
-            "text": "FEV1 > 60% nhưng < 80% so với dự đoán • Tỷ lệ FEV1 / FVC giảm 5%"
+            "text": "FEV1 > 80% dự đoán"
           },
           {
             "type": "bullet",
-            "text": "FEV1 < 60% dự đoán • Tỷ lệ FEV1 / FVC giảm > 5%"
+            "text": "FEV1 /FVC bình thường Rủi ro Các đợt bùng phát bệnh cần dùng corticosteroid đường uống toàn thân. 0-1/năm ≥ 2/năm Hằng ngày Suốt cả ngày ≤ 2 lần/tháng 3-4 lần/tháng > 1 lần/tuần nhưng không phải mỗi đêm Thường 7 lần/tuần Nhiều Hằng ngày lần mỗi ngày Một số hạn chế Cực kỳ hạn chế"
+          },
+          {
+            "type": "bullet",
+            "text": "FEV1 ≥ 80% dự đoán"
+          },
+          {
+            "type": "bullet",
+            "text": "FEV1 /FVC bình thường"
+          },
+          {
+            "type": "bullet",
+            "text": "FEV1 > 60% nhưng < 80% so với dự đoán"
+          },
+          {
+            "type": "bullet",
+            "text": "Tỷ lệ FEV1 / FVC giảm 5%"
+          },
+          {
+            "type": "bullet",
+            "text": "FEV1 < 60% dự đoán"
+          },
+          {
+            "type": "bullet",
+            "text": "Tỷ lệ FEV1 / FVC giảm > 5%"
           },
           {
             "type": "paragraph",
-            "text": "Cần xem xét mức độ nghiêm trọng và khoảng thời gian kể từ lần bùng phát gần nhất; tần suất và mức độ nghiêm trọng có thể dao động theo thời gian đối với bệnh nhân ở bất kỳ mức độ nghiêm trọng nào. Nguy cơ tái phát hàng năm tương đối có thể liên quan đến FEV1 ."
+            "text": "Cần xem xét mức độ nghiêm trọng và khoảng thời gian kể từ lần bùng phát gần nhất; tần suất và mức độ nghiêm trọng có thể dao động theo thời gian đối với bệnh nhân ở bất kỳ mức độ nghiêm trọng nào. Nguy cơ tái phát hàng năm tương đối có thể liên quan đến FEV1."
           },
           {
             "type": "paragraph",
-            "text": "Các từ viết tắt: EIB, co thắt phế quản do gắng sức; FEV1 , thể tích thở ra gắng sức trong 1 giây; FVC, dung tích sống gắng sức. Nguồn: Được phép sao chép từ Báo cáo số 3 của Hội đồng chuyên gia Chương trình Giáo dục và Phòng ngừa Hen suyễn Quốc gia. Hướng dẫn chẩn đoán và điều trị hen suyễn. Viện Tim, Phổi và Huyết học Quốc gia. Ấn phẩm NIH số 08-5846. Tháng 10 năm 2007."
+            "text": "Các từ viết tắt: EIB, co thắt phế quản do gắng sức; FEV1, thể tích thở ra gắng sức trong 1 giây; FVC, dung tích sống gắng sức. Nguồn: Được phép sao chép từ Báo cáo số 3 của Hội đồng chuyên gia Chương trình Giáo dục và Phòng ngừa Hen suyễn Quốc gia. Hướng dẫn chẩn đoán và điều trị hen suyễn. Viện Tim, Phổi và Huyết học Quốc gia. Ấn phẩm NIH số 08-5846. Tháng 10 năm 2007."
           },
           {
             "type": "subheading",
@@ -13189,11 +13381,47 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Tiền sử nhập viện chăm sóc đặc biệt hoặc đặt ống nội khí quản • Có từ ba lần trở lên đến phòng cấp cứu vì hen suyễn trong năm qua. • Sử dụng hai hoặc nhiều hơn hai bình thuốc chủ vận beta tác dụng ngắn trong một tháng • Không sử dụng thuốc kiểm soát (corticosteroid dạng hít) mặc dù có triệu chứng. • Đang sử dụng hoặc mới ngừng sử dụng corticosteroid đường uống • Đã sử dụng nhiều đợt corticosteroid đường uống trong năm qua để điều trị các đợt hen suyễn cấp tính. • Biến động lớn về lưu lượng đỉnh"
+            "text": "Tiền sử nhập viện chăm sóc đặc biệt hoặc đặt ống nội khí quản"
           },
           {
             "type": "bullet",
-            "text": "Khám phổi cho thấy âm thanh tối thiểu khi nghe phổi. • Lo lắng và khó nói trong khi làm bài kiểm tra • Nhịp tim nhanh • Nồng độ carbon dioxide (CO2 ) tăng cao trong xét nghiệm khí máu động mạch kèm theo tình trạng thiếu oxy. Thông thường, nồng độ carbon dioxide trong máu động mạch thấp trong cơn hen suyễn do nhịp thở tăng. Sự trở lại bình thường của nồng độ carbon dioxide có thể là dấu hiệu của một đợt cấp nặng, cho thấy tình trạng ứ đọng CO2 và nguy cơ suy hô hấp sắp xảy ra, cần phải đặt nội khí quản."
+            "text": "Có từ ba lần trở lên đến phòng cấp cứu vì hen suyễn trong năm qua."
+          },
+          {
+            "type": "bullet",
+            "text": "Sử dụng hai hoặc nhiều hơn hai bình thuốc chủ vận beta tác dụng ngắn trong một tháng"
+          },
+          {
+            "type": "bullet",
+            "text": "Không sử dụng thuốc kiểm soát (corticosteroid dạng hít) mặc dù có triệu chứng."
+          },
+          {
+            "type": "bullet",
+            "text": "Đang sử dụng hoặc mới ngừng sử dụng corticosteroid đường uống"
+          },
+          {
+            "type": "bullet",
+            "text": "Đã sử dụng nhiều đợt corticosteroid đường uống trong năm qua để điều trị các đợt hen suyễn cấp tính."
+          },
+          {
+            "type": "bullet",
+            "text": "Biến động lớn về lưu lượng đỉnh"
+          },
+          {
+            "type": "bullet",
+            "text": "Khám phổi cho thấy âm thanh tối thiểu khi nghe phổi."
+          },
+          {
+            "type": "bullet",
+            "text": "Lo lắng và khó nói trong khi làm bài kiểm tra"
+          },
+          {
+            "type": "bullet",
+            "text": "Nhịp tim nhanh"
+          },
+          {
+            "type": "bullet",
+            "text": "Nồng độ carbon dioxide (CO2 ) tăng cao trong xét nghiệm khí máu động mạch kèm theo tình trạng thiếu oxy. Thông thường, nồng độ carbon dioxide trong máu động mạch thấp trong cơn hen suyễn do nhịp thở tăng. Sự trở lại bình thường của nồng độ carbon dioxide có thể là dấu hiệu của một đợt cấp nặng, cho thấy tình trạng ứ đọng CO2 và nguy cơ suy hô hấp sắp xảy ra, cần phải đặt nội khí quản."
           },
           {
             "type": "paragraph",
@@ -13223,8 +13451,8 @@ window.BOOK_CHAPTERS = [
       },
       {
         "id": "u6_c56_p2",
-        "code": "Ca 56.2",
-        "title": "Ca 56: Thở khò khè và hen suyễn (Phần 2)",
+        "code": "6.11",
+        "title": "Ca 56: Thở khò khè và hen suyễn — Tương quan Ca bệnh & Lượng giá",
         "blocks": [
           {
             "type": "paragraph",
@@ -13233,10 +13461,6 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "Bảng 56–5 • ĐIỀU TRỊ HEN PHẾ QUẢN THEO MỨC ĐỘ NẶNG (cho người >= 12 tuổi; mọi bệnh nhân đều dùng thuốc giãn phế quản tác dụng ngắn khi cần): (1) Hen nhẹ dai dẳng (triệu chứng > 2 ngày/tuần nhưng không hàng ngày, PEF hoặc FEV1 >= 80% dự đoán): Ưu tiên corticosteroid hít (ICS) liều thấp; thay thế cromolyn, nedocromil, thuốc điều biến leukotriene hoặc theophylline. (2) Hen trung bình dai dẳng (triệu chứng hàng ngày, > 1 lần/tuần nhưng không hàng đêm, 3–4 lần/tháng, cần thuốc cắt cơn hàng ngày): Ưu tiên ICS liều trung bình hoặc ICS liều thấp + LABA; có thể tăng ICS trong ngưỡng trung bình và thêm thuốc điều biến leukotriene, LABA hoặc theophylline. (3) Hen nặng dai dẳng (triệu chứng liên tục, giới hạn hoạt động thể lực, cơn kịch phát nặng tái diễn): Ưu tiên ICS liều cao + LABA + corticosteroid đường uống nếu cần; cân nhắc omalizumab ở bệnh nhân có cơ địa dị ứng. Moderate persistent Daily > 1×/wk but not Severe exacerbations may occur, separated by long periods of normal Alternative: increase inhaled steroid within medium-dose range function and no symptoms; a course of systemic corticosteroids is and add leukotriene modifier, theophylline, or zileuton Alternative: cromolyn, nedocromil, leukotriene modifier, not daily 3-4/mo ≥ 80% Preferred: low-dose inhaled steroid long-acting beta-agonist or theophylline recommended for symptoms aAll patients: short-acting bronchodilator as needed for symptoms. Mild persistent > 2 d/wk but *PEF is % of Personal Best; FEV1 is % of Predicted."
-          },
-          {
-            "type": "paragraph",
-            "text": "tion number 08-5846. October 2007."
           },
           {
             "type": "paragraph",
@@ -13300,19 +13524,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Các nguyên nhân chính dẫn đến việc kiểm soát bệnh không hiệu quả là do bệnh nhân không tuân thủ đúng phác"
-          },
-          {
-            "type": "paragraph",
-            "text": "đồ điều trị, không sử dụng bình xịt định liều (MDI) đúng cách và không kiểm soát môi trường tốt."
+            "text": "Các nguyên nhân chính dẫn đến việc kiểm soát bệnh không hiệu quả là do bệnh nhân không tuân thủ đúng phác đồ điều trị, không sử dụng bình xịt định liều (MDI) đúng cách và không kiểm soát môi trường tốt."
           },
           {
             "type": "bullet",
             "text": "Cũng như bất kỳ bệnh mãn tính nào, việc giáo dục và theo dõi liên tục là rất cần thiết để quản lý bệnh một cách tối ưu."
-          },
-          {
-            "type": "paragraph",
-            "text": "essential for optimal management."
           },
           {
             "type": "bullet",
@@ -13325,21 +13541,17 @@ window.BOOK_CHAPTERS = [
           {
             "type": "bullet",
             "text": "Ở người lớn mắc bệnh hen suyễn khởi phát mới, điều quan trọng là phải thu thập kỹ thông tin về tiền sử nghề nghiệp và tiền sử dị ứng."
-          },
-          {
-            "type": "paragraph",
-            "text": "tional and allergy exposure history."
           }
         ]
       },
       {
         "id": "u6_c57",
-        "code": "Ca 57",
+        "code": "6.12",
         "title": "Ca 57: Ngưng thở khi ngủ do tắc nghẽn",
         "blocks": [
           {
             "type": "paragraph",
-            "text": "Một người đàn ông 55 tuổi đến phòng khám của bạn cùng với vợ. Bà cho biết chồng mình đã ngáy rất to trong nhiều năm, nhưng gần đây bà tin rằng ông ấy ngừng thở trong khi ngủ vài lần mỗi đêm. Trong năm qua, ông ấy cho biết tình trạng buồn ngủ ban ngày ngày càng tăng và phụ thuộc nhiều hơn vào caffeine, kèm theo khó tập trung vào công việc. Ông thừa nhận đã suýt ngủ gật khi lái xe vài lần. Ông ngủ từ 6 đến 8 tiếng mỗi đêm nhưng không cảm thấy tỉnh táo vào buổi sáng. Ông hút một gói thuốc lá mỗi ngày và uống vài lon bia vào cuối tuần. Khi khám, ông là một người đàn ông béo phì với cổ ngắn và rộng. Chỉ số khối cơ thể (BMI) của ông là 36 kg/m2 , huyết áp là 167/96 mmHg, mạch là 88 nhịp/phút và nhịp thở là 16 nhịp/phút. Khi khám vùng đầu, tai, mắt, mũi và họng (HEENT), chỉ có thể nhìn thấy vòm miệng cứng của anh ấy khi anh ấy mở miệng và nói \"ahhh\". Khám tim, phổi, bụng và tứ chi không có gì bất thường."
+            "text": "Một người đàn ông 55 tuổi đến phòng khám của bạn cùng với vợ. Bà cho biết chồng mình đã ngáy rất to trong nhiều năm, nhưng gần đây bà tin rằng ông ấy ngừng thở trong khi ngủ vài lần mỗi đêm. Trong năm qua, ông ấy cho biết tình trạng buồn ngủ ban ngày ngày càng tăng và phụ thuộc nhiều hơn vào caffeine, kèm theo khó tập trung vào công việc. Ông thừa nhận đã suýt ngủ gật khi lái xe vài lần. Ông ngủ từ 6 đến 8 tiếng mỗi đêm nhưng không cảm thấy tỉnh táo vào buổi sáng. Ông hút một gói thuốc lá mỗi ngày và uống vài lon bia vào cuối tuần. Khi khám, ông là một người đàn ông béo phì với cổ ngắn và rộng. Chỉ số khối cơ thể (BMI) của ông là 36 kg/m2, huyết áp là 167/96 mmHg, mạch là 88 nhịp/phút và nhịp thở là 16 nhịp/phút. Khi khám vùng đầu, tai, mắt, mũi và họng (HEENT), chỉ có thể nhìn thấy vòm miệng cứng của anh ấy khi anh ấy mở miệng và nói \"ahhh\". Khám tim, phổi, bụng và tứ chi không có gì bất thường."
           },
           {
             "type": "paragraph",
@@ -13419,7 +13631,39 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Cấu trúc giải phẫu dễ dẫn đến hẹp đường thở và tắc nghẽn đường thở. • Chứng hàm nhỏ (Micrognathia) - hàm dưới nhỏ bất thường. • Chứng hàm dưới lùi ra sau — hàm dưới bị đẩy ra phía sau • Amidan hoặc VA (adenoid) bị phì đại • Béo phì, gây tăng lượng mô mỡ • Polyp mũi • Phì đại tuyến giáp và bệnh to đầu chi, cả hai đều làm hẹp đường thở trên kèm theo tăng áp lực nội khí quản. mô • Giảm trương lực cơ đường hô hấp trên, giãn cơ. • Ngưỡng kích thích: việc tỉnh giấc là một cơ chế bảo vệ để khôi phục sự thông thoáng đường thở; bệnh nhân mắc chứng ngưng thở khi ngủ khó có thể khôi phục luồng khí mà không cần kích thích."
+            "text": "Cấu trúc giải phẫu dễ dẫn đến hẹp đường thở và tắc nghẽn đường thở."
+          },
+          {
+            "type": "bullet",
+            "text": "Chứng hàm nhỏ (Micrognathia) - hàm dưới nhỏ bất thường."
+          },
+          {
+            "type": "bullet",
+            "text": "Chứng hàm dưới lùi ra sau — hàm dưới bị đẩy ra phía sau"
+          },
+          {
+            "type": "bullet",
+            "text": "Amidan hoặc VA (adenoid) bị phì đại"
+          },
+          {
+            "type": "bullet",
+            "text": "Béo phì, gây tăng lượng mô mỡ"
+          },
+          {
+            "type": "bullet",
+            "text": "Polyp mũi"
+          },
+          {
+            "type": "bullet",
+            "text": "Phì đại tuyến giáp và bệnh to đầu chi, cả hai đều làm hẹp đường thở trên kèm theo tăng áp lực nội khí quản. mô"
+          },
+          {
+            "type": "bullet",
+            "text": "Giảm trương lực cơ đường hô hấp trên, giãn cơ."
+          },
+          {
+            "type": "bullet",
+            "text": "Ngưỡng kích thích: việc tỉnh giấc là một cơ chế bảo vệ để khôi phục sự thông thoáng đường thở; bệnh nhân mắc chứng ngưng thở khi ngủ khó có thể khôi phục luồng khí mà không cần kích thích."
           },
           {
             "type": "paragraph",
@@ -13447,7 +13691,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Khám lâm sàng. Khám lâm sàng cần bao gồm đánh giá các dấu hiệu gợi ý sự hiện diện của hội chứng ngưng thở khi ngủ (OSA). Các dấu hiệu này bao gồm chỉ số khối cơ thể (BMI) trên 30 kg/m2 , tăng huyết áp, chứng hàm dưới lùi ra sau (vị trí bất thường của xương hàm dưới), béo phì, cổ dày (có thể tương quan với điểm Mallampati loại 3 hoặc 4), lưỡi to (lưỡi to), bệnh to đầu chi, phì đại tuyến giáp, phì đại amidan, lưỡi gà to, cuốn mũi to hoặc polyp mũi, và vòm miệng hẹp hoặc cao. Có thể đánh giá hình dạng của hầu họng bằng cách sử dụng Phân loại Mallampati (Hình 57–1). Đo đa ký giấc ngủ (Polysomnography - PSG). Theo Học viện Y học Giấc ngủ Hoa Kỳ, cả PSG trong phòng thí nghiệm và xét nghiệm tại nhà bằng máy theo dõi di động đều là những xét nghiệm khách quan được chấp nhận để chẩn đoán hội chứng ngưng thở khi ngủ (OSA). PSG bao gồm các đánh giá sinh lý sau: điện não đồ, đo từ xa liên tục, điện nhãn đồ, điện cơ cằm (EMG), lưu lượng khí và độ bão hòa oxy. Ngoài ra, điện cơ cơ chày trước có thể giúp đánh giá..."
+            "text": "Khám lâm sàng. Khám lâm sàng cần bao gồm đánh giá các dấu hiệu gợi ý sự hiện diện của hội chứng ngưng thở khi ngủ (OSA). Các dấu hiệu này bao gồm chỉ số khối cơ thể (BMI) trên 30 kg/m2, tăng huyết áp, chứng hàm dưới lùi ra sau (vị trí bất thường của xương hàm dưới), béo phì, cổ dày (có thể tương quan với điểm Mallampati loại 3 hoặc 4), lưỡi to (lưỡi to), bệnh to đầu chi, phì đại tuyến giáp, phì đại amidan, lưỡi gà to, cuốn mũi to hoặc polyp mũi, và vòm miệng hẹp hoặc cao. Có thể đánh giá hình dạng của hầu họng bằng cách sử dụng Phân loại Mallampati (Hình 57–1). Đo đa ký giấc ngủ (Polysomnography - PSG). Theo Học viện Y học Giấc ngủ Hoa Kỳ, cả PSG trong phòng thí nghiệm và xét nghiệm tại nhà bằng máy theo dõi di động đều là những xét nghiệm khách quan được chấp nhận để chẩn đoán hội chứng ngưng thở khi ngủ (OSA). PSG bao gồm các đánh giá sinh lý sau: điện não đồ, đo từ xa liên tục, điện nhãn đồ, điện cơ cằm (EMG), lưu lượng khí và độ bão hòa oxy. Ngoài ra, điện cơ cơ chày trước có thể giúp đánh giá..."
           },
           {
             "type": "subheading",
@@ -13495,8 +13739,8 @@ window.BOOK_CHAPTERS = [
       },
       {
         "id": "u6_c57_p2",
-        "code": "Ca 57.2",
-        "title": "Ca 57: Ngưng thở khi ngủ do tắc nghẽn (Phần 2)",
+        "code": "6.13",
+        "title": "Ca 57: Ngưng thở khi ngủ do tắc nghẽn — Câu hỏi Lượng giá & Kinh nghiệm",
         "blocks": [
           {
             "type": "subheading",
@@ -13553,21 +13797,17 @@ window.BOOK_CHAPTERS = [
           {
             "type": "bullet",
             "text": "Cần thực hiện đo đa ký giấc ngủ để xác nhận chẩn đoán hội chứng ngưng thở khi ngủ, xác định mức độ nghiêm trọng và hướng dẫn điều trị."
-          },
-          {
-            "type": "paragraph",
-            "text": "the severity, and guide treatment."
           }
         ]
       },
       {
         "id": "u6_c58",
-        "code": "Ca 58",
+        "code": "6.14",
         "title": "Ca 58: Loãng xương",
         "blocks": [
           {
             "type": "paragraph",
-            "text": "Một phụ nữ 72 tuổi đến khám với triệu chứng đau ngực bên phải mức độ vừa phải và khó thở sâu sau khi vô tình vấp ngã vào lan can khi đang đi bộ vào ngày hôm trước. Bà không có tiền sử bệnh lý đáng kể hay nhập viện và không dùng bất kỳ loại thuốc hoặc thực phẩm chức năng nào. Cha mẹ bà qua đời vì \"tuổi già\" ở độ tuổi ngoài 90, còn anh chị em và con cái của bà đều có sức khỏe tốt. Cô ấy chưa bao giờ hút thuốc, chỉ uống rượu rất hiếm khi, bị không dung nạp lactose, ăn chay và tập thể dục vài lần một tuần bằng cách đi bộ. Cô ấy phủ nhận việc bị bệnh gần đây và các hệ cơ quan khác đều bình thường. Khi khám, huyết áp của cô ấy là 108/75 mmHg, mạch 72 nhịp/phút, nhịp thở 15 nhịp/phút, độ bão hòa oxy trong máu là 97%, và chỉ số khối cơ thể (BMI) là 19,5 kg/m2 . Khám tổng quát; đầu, tai, mắt, mũi, họng; cổ; tim; bụng; và tứ chi đều bình thường, mặc dù cô ấy trông khá yếu. Khám ngực cho thấy âm phổi bình thường ở cả hai bên, nhưng hít vào bị hạn chế do đau. Có điểm đau rõ rệt và một vết bầm tím kích thước trung bình ở vùng xương sườn trước và dưới bên phải nơi cô ấy bị chấn thương. Điện tâm đồ (ECG) cho thấy nhịp xoang bình thường không có bất thường. Chụp X-quang ngực và xương sườn cho thấy gãy không di lệch ở xương sườn thứ chín và thứ mười bên phải phía trước bên ngoài tương ứng với vị trí chấn thương."
+            "text": "Một phụ nữ 72 tuổi đến khám với triệu chứng đau ngực bên phải mức độ vừa phải và khó thở sâu sau khi vô tình vấp ngã vào lan can khi đang đi bộ vào ngày hôm trước. Bà không có tiền sử bệnh lý đáng kể hay nhập viện và không dùng bất kỳ loại thuốc hoặc thực phẩm chức năng nào. Cha mẹ bà qua đời vì \"tuổi già\" ở độ tuổi ngoài 90, còn anh chị em và con cái của bà đều có sức khỏe tốt. Cô ấy chưa bao giờ hút thuốc, chỉ uống rượu rất hiếm khi, bị không dung nạp lactose, ăn chay và tập thể dục vài lần một tuần bằng cách đi bộ. Cô ấy phủ nhận việc bị bệnh gần đây và các hệ cơ quan khác đều bình thường. Khi khám, huyết áp của cô ấy là 108/75 mmHg, mạch 72 nhịp/phút, nhịp thở 15 nhịp/phút, độ bão hòa oxy trong máu là 97%, và chỉ số khối cơ thể (BMI) là 19,5 kg/m2. Khám tổng quát; đầu, tai, mắt, mũi, họng; cổ; tim; bụng; và tứ chi đều bình thường, mặc dù cô ấy trông khá yếu. Khám ngực cho thấy âm phổi bình thường ở cả hai bên, nhưng hít vào bị hạn chế do đau. Có điểm đau rõ rệt và một vết bầm tím kích thước trung bình ở vùng xương sườn trước và dưới bên phải nơi cô ấy bị chấn thương. Điện tâm đồ (ECG) cho thấy nhịp xoang bình thường không có bất thường. Chụp X-quang ngực và xương sườn cho thấy gãy không di lệch ở xương sườn thứ chín và thứ mười bên phải phía trước bên ngoài tương ứng với vị trí chấn thương."
           },
           {
             "type": "paragraph",
@@ -13685,8 +13925,8 @@ window.BOOK_CHAPTERS = [
       },
       {
         "id": "u6_c58_p2",
-        "code": "Ca 58.2",
-        "title": "Ca 58: Loãng xương (Phần 2)",
+        "code": "6.15",
+        "title": "Ca 58: Loãng xương — Câu hỏi Lượng giá & Kinh nghiệm",
         "blocks": [
           {
             "type": "subheading",
@@ -13718,7 +13958,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Chỉ số BMI của bà là 20,9 kg/m2 , và bà có tiền sử không dung nạp lactose và đã sử dụng corticosteroid dạng hít liều thấp trong 15 năm để điều trị hen suyễn do dị ứng. Bà không có tiền sử gãy xương, sử dụng steroid đường uống, uống nhiều rượu hoặc hút thuốc. Dựa trên các khuyến nghị của USPSTF và NOF và các tính toán của FRAX, phát biểu nào sau đây là đúng đối với bệnh nhân này? A. Nguy cơ mắc bệnh của cô ấy, với tư cách là người châu Á, cao hơn nguy cơ mắc bệnh của cô ấy, với tư cách là người da trắng. B. Nên thực hiện quét DEXA. C. Thuốc steroid dạng hít làm tăng đáng kể nguy cơ loãng xương của cô ấy. D. Nên bổ sung canxi và vitamin D. E. Liệu pháp bisphosphonate liều thấp được khuyến cáo."
+            "text": "Chỉ số BMI của bà là 20,9 kg/m2, và bà có tiền sử không dung nạp lactose và đã sử dụng corticosteroid dạng hít liều thấp trong 15 năm để điều trị hen suyễn do dị ứng. Bà không có tiền sử gãy xương, sử dụng steroid đường uống, uống nhiều rượu hoặc hút thuốc. Dựa trên các khuyến nghị của USPSTF và NOF và các tính toán của FRAX, phát biểu nào sau đây là đúng đối với bệnh nhân này? A. Nguy cơ mắc bệnh của cô ấy, với tư cách là người châu Á, cao hơn nguy cơ mắc bệnh của cô ấy, với tư cách là người da trắng. B. Nên thực hiện quét DEXA. C. Thuốc steroid dạng hít làm tăng đáng kể nguy cơ loãng xương của cô ấy. D. Nên bổ sung canxi và vitamin D. E. Liệu pháp bisphosphonate liều thấp được khuyến cáo."
           },
           {
             "type": "subheading",
@@ -13738,7 +13978,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Việc bổ sung canxi được coi là khuyến nghị chung để phòng ngừa và điều trị loãng xương ở phụ nữ sau mãn kinh ."
+            "text": "Việc bổ sung canxi được coi là khuyến nghị chung để phòng ngừa và điều trị loãng xương ở phụ nữ sau mãn kinh."
           },
           {
             "type": "bullet",
@@ -13764,7 +14004,7 @@ window.BOOK_CHAPTERS = [
       },
       {
         "id": "u6_c59",
-        "code": "Ca 59",
+        "code": "6.16",
         "title": "Ca 59: Rối loạn sử dụng opioid và quản lý đau mãn tính",
         "blocks": [
           {
@@ -13809,7 +14049,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "1. Mô tả các cách mà các nhà cung cấp dịch vụ chăm sóc sức khỏe có thể giảm thiểu nguy cơ gây ra, cũng như quản lý, chứng rối loạn sử dụng opioid (OUD). (EPA 12) 2. Mô tả quy trình đánh giá phù hợp đối với bệnh nhân bị đau mãn tính. (EPA 1, 2) 3. Liệt kê các phương pháp điều trị hội chứng đau mãn tính ác tính và không ác tính. (EPA 4) Những điều cần cân nhắc Trường hợp này thể hiện một tình huống chăm sóc sức khỏe ban đầu phổ biến trong việc quản lý bệnh nhân bị đau mãn tính do chấn thương dẫn đến rối loạn sử dụng opioid (OUD). Đối với những bệnh nhân không có tiền sử nghiện (bao gồm cả thuốc lá) hoặc tiền sử gia đình mắc các rối loạn sử dụng chất gây nghiện (xem Trường hợp 41), nguy cơ phát triển OUD thấp khi sử dụng opioid trong thời gian ngắn để kiểm soát cơn đau. Tuy nhiên, khoảng một phần tư bệnh nhân bị đau mãn tính có tiền sử mắc các rối loạn sử dụng chất gây nghiện và được coi là có nguy cơ cao hơn mắc OUD. Bệnh nhân này thể hiện bốn chữ C của nghiện: (1) mất kiểm soát việc sử dụng, (2) thèm muốn chất gây nghiện, (3) sử dụng cưỡng chế , và (4) tiếp tục sử dụng bất chấp..."
+            "text": "1. Mô tả các cách mà các nhà cung cấp dịch vụ chăm sóc sức khỏe có thể giảm thiểu nguy cơ gây ra, cũng như quản lý, chứng rối loạn sử dụng opioid (OUD). (EPA 12) 2. Mô tả quy trình đánh giá phù hợp đối với bệnh nhân bị đau mãn tính. (EPA 1, 2) 3. Liệt kê các phương pháp điều trị hội chứng đau mãn tính ác tính và không ác tính. (EPA 4) Những điều cần cân nhắc Trường hợp này thể hiện một tình huống chăm sóc sức khỏe ban đầu phổ biến trong việc quản lý bệnh nhân bị đau mãn tính do chấn thương dẫn đến rối loạn sử dụng opioid (OUD). Đối với những bệnh nhân không có tiền sử nghiện (bao gồm cả thuốc lá) hoặc tiền sử gia đình mắc các rối loạn sử dụng chất gây nghiện (xem Trường hợp 41), nguy cơ phát triển OUD thấp khi sử dụng opioid trong thời gian ngắn để kiểm soát cơn đau. Tuy nhiên, khoảng một phần tư bệnh nhân bị đau mãn tính có tiền sử mắc các rối loạn sử dụng chất gây nghiện và được coi là có nguy cơ cao hơn mắc OUD. Bệnh nhân này thể hiện bốn chữ C của nghiện: (1) mất kiểm soát việc sử dụng, (2) thèm muốn chất gây nghiện, (3) sử dụng cưỡng chế, và (4) tiếp tục sử dụng bất chấp..."
           },
           {
             "type": "paragraph",
@@ -13905,7 +14145,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Được chuyển thể với sự cho phép từ Usatine RP, Smith MA, Mayeaux EJ, et al. Tập bản đồ màu và tóm tắt Y học gia đình, ấn bản thứ 3. 2019. Bản quyền © McGraw Hill LLC. Mọi quyền được bảo lưu. Các từ viết tắt: ASU, chất không xà phòng hóa từ bơ và đậu nành; CBT, liệu pháp nhận thức hành vi; IBS, hội chứng ruột kích thích; MSG, bột ngọt; PPD, rối loạn tâm sinh lý; PT, vật lý trị liệu; SNRI, thuốc ức chế tái hấp thu serotoninnorepinephrine; TCA, thuốc chống trầm cảm ba vòng; TENS, kích thích thần kinh điện xuyên da; TMJ, khớp thái dương hàm."
+            "text": "Được chuyển thể với sự cho phép từ Usatine RP, Smith MA, Mayeaux EJ, et al. Tập bản đồ màu và tóm tắt Y học gia đình, ấn bản thứ 3. 2019. Các từ viết tắt: ASU, chất không xà phòng hóa từ bơ và đậu nành; CBT, liệu pháp nhận thức hành vi; IBS, hội chứng ruột kích thích; MSG, bột ngọt; PPD, rối loạn tâm sinh lý; PT, vật lý trị liệu; SNRI, thuốc ức chế tái hấp thu serotoninnorepinephrine; TCA, thuốc chống trầm cảm ba vòng; TENS, kích thích thần kinh điện xuyên da; TMJ, khớp thái dương hàm."
           },
           {
             "type": "paragraph",
@@ -13935,16 +14175,72 @@ window.BOOK_CHAPTERS = [
       },
       {
         "id": "u6_c59_p2",
-        "code": "Ca 59.2",
-        "title": "Ca 59: Rối loạn sử dụng opioid và quản lý đau mãn tính (Phần 2)",
+        "code": "6.17",
+        "title": "Ca 59: Rối loạn sử dụng opioid và quản lý đau mãn tính — Tương quan Ca bệnh & Lượng giá",
         "blocks": [
           {
             "type": "paragraph",
-            "text": "Methadone • Dạng dung dịch uống, thường là 60-120 mg/ngày • Không được bác sĩ kê đơn cho chứng rối loạn sử dụng opioid; chỉ được cấp phát thông qua... chương trình điều trị opioid được cấp phép • Yêu cầu tham gia chương trình hàng ngày trong giai đoạn đầu điều trị. • Là phương pháp điều trị tiêu chuẩn trong thai kỳ nhưng có thể gây hội chứng cai nghiện ở trẻ sơ sinh."
+            "text": "Methadone:"
+          },
+          {
+            "type": "bullet",
+            "text": "Dạng dung dịch uống, thường là 60-120 mg/ngày"
+          },
+          {
+            "type": "bullet",
+            "text": "Không được bác sĩ kê đơn cho chứng rối loạn sử dụng opioid; chỉ được cấp phát thông qua... chương trình điều trị opioid được cấp phép"
+          },
+          {
+            "type": "bullet",
+            "text": "Yêu cầu tham gia chương trình hàng ngày trong giai đoạn đầu điều trị."
+          },
+          {
+            "type": "bullet",
+            "text": "Là phương pháp điều trị tiêu chuẩn trong thai kỳ nhưng có thể gây hội chứng cai nghiện ở trẻ sơ sinh."
           },
           {
             "type": "paragraph",
-            "text": "Buprenorphine–naloxone • Viên nén hoặc màng ngậm dưới lưỡi, hoặc dạng màng đặt trong khoang miệng • Liều dùng thông thường là 4-24 mg/ngày • Có thể có sẵn tại các phòng khám của nhà cung cấp dịch vụ và tại các chương trình điều trị nghiện opioid. • Phải được kê đơn bởi bác sĩ đã được cấp giấy miễn trừ và đào tạo từ Cục Quản lý Dược phẩm. Cơ quan thực thi pháp luật (DEA) • Yêu cầu bệnh nhân không sử dụng opioid trong vòng 8-12 giờ trước khi dùng opioid tác dụng ngắn và hơn 36 giờ trước khi dùng opioid tác dụng dài. • Chống chỉ định trong thai kỳ (tuy nhiên, buprenorphine đơn độc có thể được sử dụng trong trường hợp này) Naltrexone • Viên nén uống (50-100 mg/ngày) hoặc tiêm bắp (380 mg/tháng) • Thuốc viên không phải là chất bị kiểm soát; có thể được kê đơn bởi bác sĩ, y tá chuyên khoa hoặc trợ lý bác sĩ • Tiêm chích: Cần có giấy phép của DEA. • Chỉ được bắt đầu điều trị ở những bệnh nhân đã không sử dụng opioid trong vòng 7-10 ngày."
+            "text": "Buprenorphine–naloxone:"
+          },
+          {
+            "type": "bullet",
+            "text": "Viên nén hoặc màng ngậm dưới lưỡi, hoặc dạng màng đặt trong khoang miệng"
+          },
+          {
+            "type": "bullet",
+            "text": "Liều dùng thông thường là 4-24 mg/ngày"
+          },
+          {
+            "type": "bullet",
+            "text": "Có thể có sẵn tại các phòng khám của nhà cung cấp dịch vụ và tại các chương trình điều trị nghiện opioid."
+          },
+          {
+            "type": "bullet",
+            "text": "Phải được kê đơn bởi bác sĩ đã được cấp giấy miễn trừ và đào tạo từ Cục Quản lý Dược phẩm. Cơ quan thực thi pháp luật (DEA)"
+          },
+          {
+            "type": "bullet",
+            "text": "Yêu cầu bệnh nhân không sử dụng opioid trong vòng 8-12 giờ trước khi dùng opioid tác dụng ngắn và hơn 36 giờ trước khi dùng opioid tác dụng dài."
+          },
+          {
+            "type": "bullet",
+            "text": "Chống chỉ định trong thai kỳ (tuy nhiên, buprenorphine đơn độc có thể được sử dụng trong trường hợp này) Naltrexone"
+          },
+          {
+            "type": "bullet",
+            "text": "Viên nén uống (50-100 mg/ngày) hoặc tiêm bắp (380 mg/tháng)"
+          },
+          {
+            "type": "bullet",
+            "text": "Thuốc viên không phải là chất bị kiểm soát; có thể được kê đơn bởi bác sĩ, y tá chuyên khoa hoặc trợ lý bác sĩ"
+          },
+          {
+            "type": "bullet",
+            "text": "Tiêm chích: Cần có giấy phép của DEA."
+          },
+          {
+            "type": "bullet",
+            "text": "Chỉ được bắt đầu điều trị ở những bệnh nhân đã không sử dụng opioid trong vòng 7-10 ngày."
           },
           {
             "type": "paragraph",
@@ -14004,11 +14300,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Trước khi chỉ định thuốc giảm đau opioid , cần sàng lọc nguy cơ nghiện và kiểm tra các chương trình giám sát kê đơn."
-          },
-          {
-            "type": "paragraph",
-            "text": "ing addiction and check prescription monitoring programs."
+            "text": "Trước khi chỉ định thuốc giảm đau opioid, cần sàng lọc nguy cơ nghiện và kiểm tra các chương trình giám sát kê đơn."
           },
           {
             "type": "bullet",
@@ -14018,12 +14310,12 @@ window.BOOK_CHAPTERS = [
       },
       {
         "id": "u6_c60",
-        "code": "Ca 60",
+        "code": "6.18",
         "title": "Ca 60: Phù nề chi dưới",
         "blocks": [
           {
             "type": "paragraph",
-            "text": "Một người đàn ông 52 tuổi, khỏe mạnh, đến phòng khám của bạn với triệu chứng sưng phù cả hai chân và cảm giác nặng nề không liên tục kéo dài 2 năm, tình trạng này ngày càng trở nên khó chịu hơn trong 3 tháng gần đây. Ông làm việc trong một nhà máy và cho biết cảm giác nặng nề này ngày càng ảnh hưởng đến khả năng hoàn thành ca làm việc 10 tiếng của ông. Ông nói với bạn: “Chân tôi bị sưng nặng hơn vào buổi tối, đặc biệt là sau khi tôi đứng cả ngày.” Đến cuối ngày, chân ông bị sưng đến giữa bắp chân, và phần trên của tất để lại những vết hằn sâu trên da Ông ấy phàn nàn về các đốm nâu, khô da và ngứa ở bàn chân và mắt cá chân. Ông ấy phủ nhận việc khó thở khi gắng sức, mệt mỏi hoặc rối loạn giấc ngủ nhưng cho biết đã sử dụng ibuprofen không cần kê đơn trong vài tháng để giảm đau đầu gối. Khi khám, huyết áp của bệnh nhân là 130/85 mmHg, mạch 72 nhịp/phút, nhịp thở 16 nhịp/phút, chỉ số khối cơ thể (BMI) là 23 kg/m2 . Khám tim, phổi và bụng không có gì bất thường. Khám các chi, bệnh nhân bị phù đối xứng hai bên đến giữa bắp chân với vết lõm, tĩnh mạch giãn nổi rõ, và các đốm sắc tố nâu kích thước 2 mm ở bàn chân và mắt cá chân. Mạch chày sau và mạch mu bàn chân hai bên đều 2+, và bàn chân ấm."
+            "text": "Một người đàn ông 52 tuổi, khỏe mạnh, đến phòng khám của bạn với triệu chứng sưng phù cả hai chân và cảm giác nặng nề không liên tục kéo dài 2 năm, tình trạng này ngày càng trở nên khó chịu hơn trong 3 tháng gần đây. Ông làm việc trong một nhà máy và cho biết cảm giác nặng nề này ngày càng ảnh hưởng đến khả năng hoàn thành ca làm việc 10 tiếng của ông. Ông nói với bạn: “Chân tôi bị sưng nặng hơn vào buổi tối, đặc biệt là sau khi tôi đứng cả ngày.” Đến cuối ngày, chân ông bị sưng đến giữa bắp chân, và phần trên của tất để lại những vết hằn sâu trên da Ông ấy phàn nàn về các đốm nâu, khô da và ngứa ở bàn chân và mắt cá chân. Ông ấy phủ nhận việc khó thở khi gắng sức, mệt mỏi hoặc rối loạn giấc ngủ nhưng cho biết đã sử dụng ibuprofen không cần kê đơn trong vài tháng để giảm đau đầu gối. Khi khám, huyết áp của bệnh nhân là 130/85 mmHg, mạch 72 nhịp/phút, nhịp thở 16 nhịp/phút, chỉ số khối cơ thể (BMI) là 23 kg/m2. Khám tim, phổi và bụng không có gì bất thường. Khám các chi, bệnh nhân bị phù đối xứng hai bên đến giữa bắp chân với vết lõm, tĩnh mạch giãn nổi rõ, và các đốm sắc tố nâu kích thước 2 mm ở bàn chân và mắt cá chân. Mạch chày sau và mạch mu bàn chân hai bên đều 2+, và bàn chân ấm."
           },
           {
             "type": "paragraph",
@@ -14137,8 +14429,8 @@ window.BOOK_CHAPTERS = [
       },
       {
         "id": "u6_c60_p2",
-        "code": "Ca 60.2",
-        "title": "Ca 60: Phù nề chi dưới (Phần 2)",
+        "code": "6.19",
+        "title": "Ca 60: Phù nề chi dưới — Câu hỏi Lượng giá & Kinh nghiệm",
         "blocks": [
           {
             "type": "subheading",
@@ -14154,7 +14446,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "A. Một phụ nữ 35 tuổi bị sưng mắt cá chân hai bên theo chu kỳ mà không đau đáng kể. Cô ấy đang dùng ibuprofen không cần kê đơn để giảm đau bụng kinh. Khi khám, cô ấy có dấu hiệu ấn lõm độ +1 ở mắt cá chân. B. Một phụ nữ 42 tuổi có tiền sử 3 năm bị sưng vừa phải, không đau, ở cả hai bên bắp chân, tình trạng này nặng hơn vào cuối ngày. Cô ấy có chỉ số BMI bình thường, không buồn ngủ ban ngày và không có triệu chứng toàn thân nào khác. Cô ấy không dùng bất kỳ loại thuốc không kê đơn hoặc thuốc kê đơn nào. Khi khám, cô ấy có chứng giãn tĩnh mạch nhẹ và lắng đọng hemosiderin trên da ở cả hai chân, kèm theo phù nề không đau độ +1. C. Một người đàn ông 58 tuổi bị phù hai chân độ +2, tình trạng này ngày càng nặng hơn trong năm qua. Ông có tiền sử tăng huyết áp và đang dùng hydrochlorothiazide, lisinopril và amlodipine. Khi khám tổng quát, ông than phiền về tình trạng mệt mỏi, buồn ngủ và táo bón hàng ngày. Chỉ số BMI của ông là 32 kg/m2 . D. Một người đàn ông 55 tuổi làm việc trong một nhà máy bị sưng cả hai chân vào cuối ca làm việc sau khi phải đứng cả ngày. Tình trạng sưng thường giảm dần qua đêm. 60.3 Một người đàn ông 65 tuổi, có tiền sử ung thư tuyến tiền liệt và xạ trị 3 năm trước, đến khám với triệu chứng sưng phù chân trái mãn tính."
+            "text": "A. Một phụ nữ 35 tuổi bị sưng mắt cá chân hai bên theo chu kỳ mà không đau đáng kể. Cô ấy đang dùng ibuprofen không cần kê đơn để giảm đau bụng kinh. Khi khám, cô ấy có dấu hiệu ấn lõm độ +1 ở mắt cá chân. B. Một phụ nữ 42 tuổi có tiền sử 3 năm bị sưng vừa phải, không đau, ở cả hai bên bắp chân, tình trạng này nặng hơn vào cuối ngày. Cô ấy có chỉ số BMI bình thường, không buồn ngủ ban ngày và không có triệu chứng toàn thân nào khác. Cô ấy không dùng bất kỳ loại thuốc không kê đơn hoặc thuốc kê đơn nào. Khi khám, cô ấy có chứng giãn tĩnh mạch nhẹ và lắng đọng hemosiderin trên da ở cả hai chân, kèm theo phù nề không đau độ +1. C. Một người đàn ông 58 tuổi bị phù hai chân độ +2, tình trạng này ngày càng nặng hơn trong năm qua. Ông có tiền sử tăng huyết áp và đang dùng hydrochlorothiazide, lisinopril và amlodipine. Khi khám tổng quát, ông than phiền về tình trạng mệt mỏi, buồn ngủ và táo bón hàng ngày. Chỉ số BMI của ông là 32 kg/m2. D. Một người đàn ông 55 tuổi làm việc trong một nhà máy bị sưng cả hai chân vào cuối ca làm việc sau khi phải đứng cả ngày. Tình trạng sưng thường giảm dần qua đêm. 60.3 Một người đàn ông 65 tuổi, có tiền sử ung thư tuyến tiền liệt và xạ trị 3 năm trước, đến khám với triệu chứng sưng phù chân trái mãn tính."
           },
           {
             "type": "paragraph",
@@ -14166,7 +14458,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "60.1 A. Trong điều trị phù bạch huyết mạn tính, các lựa chọn bao gồm tập thể dục, nâng cao chi, mang vớ nén, thiết bị nén khí gián đoạn, xoa bóp dẫn lưu bạch huyết bằng tay và các thủ thuật phẫu thuật. Thuốc lợi tiểu (đáp án C và D) thường không được sử dụng riêng lẻ trong trường hợp suy tĩnh mạch mạn tính; chúng có thể được sử dụng ở những bệnh nhân có các bệnh lý kèm theo. Thuốc chống đông máu (đáp án B) được chỉ định cho bệnh nhân bị huyết khối tĩnh mạch sâu (DVT). 60.2 C. Bệnh nhân lớn tuổi bị phù chi dưới và các triệu chứng toàn thân như mệt mỏi, buồn ngủ và táo bón cần được đánh giá xem có bệnh lý toàn thân nào gây phù chi dưới hay không. Xét nghiệm công thức máu toàn phần (CBC), xét nghiệm chuyển hóa toàn diện, xét nghiệm nước tiểu, TSH và nồng độ albumin huyết thanh là hợp lý đối với bệnh nhân này. Nghiên cứu giấc ngủ và siêu âm tim cũng hữu ích do nguy cơ tăng cao mắc tăng áp phổi như một nguyên nhân gây phù ở bệnh nhân có chu vi cổ lớn và chỉ số BMI > 30 kg/ m2 . Các loại thuốc có liên quan đến phù bao gồm thuốc chống viêm không steroid (NSAID) (nguy cơ phù 5%), thuốc chẹn kênh canxi (nguy cơ phù 50%) và thuốc tránh thai đường uống. Đáp án A (người 35 tuổi bị phù mắt cá chân hai bên theo chu kỳ) có thể có các triệu chứng do hormone kinh nguyệt chứ không phải do huyết khối tĩnh mạch sâu (DVT). Đáp án D (công nhân nhà máy 55 tuổi) có thể bị phù chi dưới do tư thế nằm. Đáp án B (một phụ nữ 42 tuổi, có tiền sử lâu năm bị sưng nhẹ không đau ở bắp chân, nặng hơn vào cuối ngày, tiền sử bệnh không có biến chứng nào khác và giãn tĩnh mạch nhẹ) rất có thể bị suy tĩnh mạch chứ không phải bệnh hệ thống. 60.3 B. Nguyên nhân phổ biến nhất gây phù bạch huyết là do các bệnh ác tính (tuyến tiền liệt, buồng trứng, u lympho); phẫu thuật; và xạ trị. Tình trạng sưng phù mạn tính ở cả hai chi dưới khó có thể là do huyết khối tĩnh mạch sâu (đáp án A). Bệnh phù niêm (đáp án C) có liên quan đến rối loạn tuyến giáp. Tình trạng giảm albumin máu (đáp án E) thường gặp ở các bệnh ác tính giai đoạn cuối, hội chứng thận hư, bệnh lý ruột gây mất protein và bệnh gan."
+            "text": "60.1 A. Trong điều trị phù bạch huyết mạn tính, các lựa chọn bao gồm tập thể dục, nâng cao chi, mang vớ nén, thiết bị nén khí gián đoạn, xoa bóp dẫn lưu bạch huyết bằng tay và các thủ thuật phẫu thuật. Thuốc lợi tiểu (đáp án C và D) thường không được sử dụng riêng lẻ trong trường hợp suy tĩnh mạch mạn tính; chúng có thể được sử dụng ở những bệnh nhân có các bệnh lý kèm theo. Thuốc chống đông máu (đáp án B) được chỉ định cho bệnh nhân bị huyết khối tĩnh mạch sâu (DVT). 60.2 C. Bệnh nhân lớn tuổi bị phù chi dưới và các triệu chứng toàn thân như mệt mỏi, buồn ngủ và táo bón cần được đánh giá xem có bệnh lý toàn thân nào gây phù chi dưới hay không. Xét nghiệm công thức máu toàn phần (CBC), xét nghiệm chuyển hóa toàn diện, xét nghiệm nước tiểu, TSH và nồng độ albumin huyết thanh là hợp lý đối với bệnh nhân này. Nghiên cứu giấc ngủ và siêu âm tim cũng hữu ích do nguy cơ tăng cao mắc tăng áp phổi như một nguyên nhân gây phù ở bệnh nhân có chu vi cổ lớn và chỉ số BMI > 30 kg/ m2. Các loại thuốc có liên quan đến phù bao gồm thuốc chống viêm không steroid (NSAID) (nguy cơ phù 5%), thuốc chẹn kênh canxi (nguy cơ phù 50%) và thuốc tránh thai đường uống. Đáp án A (người 35 tuổi bị phù mắt cá chân hai bên theo chu kỳ) có thể có các triệu chứng do hormone kinh nguyệt chứ không phải do huyết khối tĩnh mạch sâu (DVT). Đáp án D (công nhân nhà máy 55 tuổi) có thể bị phù chi dưới do tư thế nằm. Đáp án B (một phụ nữ 42 tuổi, có tiền sử lâu năm bị sưng nhẹ không đau ở bắp chân, nặng hơn vào cuối ngày, tiền sử bệnh không có biến chứng nào khác và giãn tĩnh mạch nhẹ) rất có thể bị suy tĩnh mạch chứ không phải bệnh hệ thống. 60.3 B. Nguyên nhân phổ biến nhất gây phù bạch huyết là do các bệnh ác tính (tuyến tiền liệt, buồng trứng, u lympho); phẫu thuật; và xạ trị. Tình trạng sưng phù mạn tính ở cả hai chi dưới khó có thể là do huyết khối tĩnh mạch sâu (đáp án A). Bệnh phù niêm (đáp án C) có liên quan đến rối loạn tuyến giáp. Tình trạng giảm albumin máu (đáp án E) thường gặp ở các bệnh ác tính giai đoạn cuối, hội chứng thận hư, bệnh lý ruột gây mất protein và bệnh gan."
           },
           {
             "type": "subheading",
@@ -14174,11 +14466,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Suy tĩnh mạch và phù nề vô căn là những nguyên nhân phổ biến nhất gây phù nề chi dưới ở những bệnh nhân không mắc bệnh hệ thống và thường có thể được chẩn đoán chỉ dựa vào tiền sử bệnh ."
+            "text": "Suy tĩnh mạch và phù nề vô căn là những nguyên nhân phổ biến nhất gây phù nề chi dưới ở những bệnh nhân không mắc bệnh hệ thống và thường có thể được chẩn đoán chỉ dựa vào tiền sử bệnh."
           },
           {
             "type": "bullet",
-            "text": "Tăng áp phổi thứ phát do ngưng thở khi ngủ nên được xem xét ở những bệnh nhân lớn tuổi có triệu chứng phù chân, chỉ số BMI > 30 kg/m2 , chu vi cổ > 17 inch (42 cm), buồn ngủ ban ngày và tiền sử ngáy."
+            "text": "Tăng áp phổi thứ phát do ngưng thở khi ngủ nên được xem xét ở những bệnh nhân lớn tuổi có triệu chứng phù chân, chỉ số BMI > 30 kg/m2, chu vi cổ > 17 inch (42 cm), buồn ngủ ban ngày và tiền sử ngáy."
           },
           {
             "type": "bullet",
@@ -14192,7 +14484,7 @@ window.BOOK_CHAPTERS = [
       },
       {
         "id": "u6_part3",
-        "code": "P3",
+        "code": "6.20",
         "title": "Phần III: Câu hỏi Ôn tập & Đáp án Tổng hợp",
         "blocks": [
           {
@@ -14238,10 +14530,6 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "ánh nhìn chăm chú. D. Rất có thể đứa trẻ sẽ cần phẫu thuật để khắc phục vấn đề này. E. Hiện tại chưa cần can thiệp gì, nhưng trẻ có thể sẽ cần đeo kính khi bắt đầu đi học."
-          },
-          {
-            "type": "paragraph",
-            "text": "glasses when she starts school."
           },
           {
             "type": "paragraph",
@@ -14324,10 +14612,6 @@ window.BOOK_CHAPTERS = [
             "text": "Ngày mai. E. Kích hoạt dịch vụ cấp cứu y tế để sắp xếp xe cứu thương vận chuyển bệnh nhân đến khoa cấp cứu."
           },
           {
-            "type": "paragraph",
-            "text": "to the emergency department."
-          },
-          {
             "type": "subheading",
             "text": "CÂU TRẢ LỜI"
           }
@@ -14335,8 +14619,8 @@ window.BOOK_CHAPTERS = [
       },
       {
         "id": "u6_part3_p2",
-        "code": "P3.2",
-        "title": "Phần III: Câu hỏi Ôn tập & Đáp án Tổng hợp (Phần 2)",
+        "code": "6.21",
+        "title": "Để chẩn đoán bệnh tiểu đường, chỉ cần một xét nghiệm duy nhất",
         "blocks": [
           {
             "type": "paragraph",

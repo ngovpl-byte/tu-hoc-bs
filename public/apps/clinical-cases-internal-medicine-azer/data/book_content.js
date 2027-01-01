@@ -210,7 +210,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Không xác định (I) cấp tính viêm Sự tạo hạt mô Thiếu máu cục bộ Sốc Dạ dày bị trì hoãn làm trống Các yếu tố chủ thể (G) (S) Xơ hóa Hình 1.1.1 Cơ chế bệnh sinh của loét dạ dày tá tràng. Các cơ chế gây hại và bảo vệ. Loét dạ dày tá tràng được đặc trưng bởi các mô hoại tử (N), các thay đổi viêm cấp tính (I), mô hạt (G) và xơ hóa (S). (Nguồn: Kumar V, Abbas AK, Fausto N, Mitchell R. Robbins Basic Pathology, ấn bản thứ 8. London, Anh: Elsevier; 2007.)"
+            "text": "Không xác định (I) cấp tính viêm Sự tạo hạt mô Thiếu máu cục bộ Sốc Dạ dày bị trì hoãn làm trống Các yếu tố chủ thể (G) (S) Xơ hóa Hình 1.1.1 Cơ chế bệnh sinh của loét dạ dày tá tràng. Các cơ chế gây hại và bảo vệ. Loét dạ dày tá tràng được đặc trưng bởi các mô hoại tử (N), các thay đổi viêm cấp tính (I), mô hạt (G) và xơ hóa (S)."
           },
           {
             "type": "image",
@@ -218,7 +218,7 @@ window.BOOK_CHAPTERS = [
             "width": 385,
             "height": 247,
             "figureCode": "Hình tr.26",
-            "caption": "Hình 1.1.2 Nhuộm bạc H. pylori cho thấy các sinh vật hình xoắn ốc bám vào niêm mạc dạ dày. (Nguồn: Goering R, Dockrell N, Zuckerman M, Wakelin D, Roitt I, Mims C, Chiodini P. Vi sinh y học của Mims. Ấn bản thứ 4. London, Anh: Elsevier; 2007.)",
+            "caption": "Hình 1.1.2 Nhuộm bạc H. pylori cho thấy các sinh vật hình xoắn ốc bám vào niêm mạc dạ dày.",
             "chapter": "1",
             "source": "Tài liệu dịch tiếng Việt — Các Trường hợp Lâm sàng trong Nội khoa (Samy Azer)."
           },
@@ -959,7 +959,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "NIÊM MẠC ĐẠI TRÀNG BÌNH THƯỜNG CÓ NGUY CƠ u tuyến UNG THƯ Niêm mạc Lớp dưới niêm mạc cơ riêng Di truyền (dòng tế bào mầm) hoặc bệnh lý thể chất (mắc phải) đột biến ung thư gen ức chế ('lượt truy cập đầu tiên') Sự metyl hóa bất thường Vô hiệu hóa alen bình thường ('bản hit thứ hai') Gen tiền ung thư đột biến APC APC vào quý 5 năm 2021 β-catenin K-RAS tại 12p12 Mất đồng hợp tử ung thư bổ sung gen ức chế Sự biểu hiện quá mức của COX-2 Các đột biến bổ sung Nhiễm sắc thể tổng thể sự thay đổi trang 53 lúc 17 trang 13 LOH vào quý 18 năm 2021 (SMAD 2 và 4) Telomerase Nhiều người khác gen Hình 1.3.1 Những thay đổi bệnh lý và phân tử trong chuỗi tiến triển u tuyến - ung thư ruột kết. (Nguồn: Kumar V, Abbas AK, Fausto N, Mitchell R. Robbins Basic Pathology, ấn bản thứ 8. London, Anh: Elsevier; 2007.) – Các nghiên cứu chẩn đoán hình ảnh: Bao gồm (i) chụp X-quang đại tràng cản quang hoặc chụp CT đại tràng; (ii) chụp CT ngực, bụng và vùng chậu (để phân giai đoạn); và (iii) chụp cộng hưởng từ (MRI) vùng chậu và siêu âm nội trực tràng. – Quy trình: Bao gồm nội soi đại tràng (quan sát toàn bộ đại tràng và cho phép) (Người kiểm tra lấy mẫu mô để xét nghiệm mô học). 5. Mục tiêu quản lý:"
+            "text": "NIÊM MẠC ĐẠI TRÀNG BÌNH THƯỜNG CÓ NGUY CƠ u tuyến UNG THƯ Niêm mạc Lớp dưới niêm mạc cơ riêng Di truyền (dòng tế bào mầm) hoặc bệnh lý thể chất (mắc phải) đột biến ung thư gen ức chế ('lượt truy cập đầu tiên') Sự metyl hóa bất thường Vô hiệu hóa alen bình thường ('bản hit thứ hai') Gen tiền ung thư đột biến APC APC vào quý 5 năm 2021 β-catenin K-RAS tại 12p12 Mất đồng hợp tử ung thư bổ sung gen ức chế Sự biểu hiện quá mức của COX-2 Các đột biến bổ sung Nhiễm sắc thể tổng thể sự thay đổi trang 53 lúc 17 trang 13 LOH vào quý 18 năm 2021 (SMAD 2 và 4) Telomerase Nhiều người khác gen Hình 1.3.1 Những thay đổi bệnh lý và phân tử trong chuỗi tiến triển u tuyến - ung thư ruột kết. – Các nghiên cứu chẩn đoán hình ảnh: Bao gồm (i) chụp X-quang đại tràng cản quang hoặc chụp CT đại tràng; (ii) chụp CT ngực, bụng và vùng chậu (để phân giai đoạn); và (iii) chụp cộng hưởng từ (MRI) vùng chậu và siêu âm nội trực tràng. – Quy trình: Bao gồm nội soi đại tràng (quan sát toàn bộ đại tràng và cho phép) (Người kiểm tra lấy mẫu mô để xét nghiệm mô học). 5. Mục tiêu quản lý:"
           },
           {
             "type": "paragraph",
@@ -1211,18 +1211,14 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "v. Theo dõi bệnh nhân sau phẫu thuật và thực hiện hóa trị theo định kỳ."
-          },
-          {
-            "type": "paragraph",
-            "text": "sự điều chỉnh của CEA."
+            "text": "v. Theo dõi bệnh nhân sau phẫu thuật và thực hiện hóa trị theo định kỳ sự điều chỉnh của CEA."
           }
         ]
       },
       {
         "id": "u1_s6",
         "code": "1.6",
-        "title": "Ca 1: Câu Hỏi Ôn Tập (tiếp 2)",
+        "title": "Câu 1",
         "blocks": [
           {
             "type": "subheading",
@@ -1814,7 +1810,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Không có protein dài hạn sự hạn chế Hình 1.4.1 Quản lý bệnh xơ gan. AFP, alpha-fetoprotein; BM, đi tiêu; d/c, ngừng điều trị; EGD, nội soi thực quản dạ dày tá tràng; GI, đường tiêu hóa; HCC, ung thư biểu mô tế bào gan; INR, tỷ lệ chuẩn hóa quốc tế; Na, natri; NSAIDs, thuốc chống viêm không steroid; r/o, loại trừ; SBP, viêm phúc mạc do vi khuẩn tự phát; US, siêu âm. (Nguồn: Goldman L, Schafer AI. Goldman-Cecil Medicine. Ấn bản thứ 25. Elsevier; 2016.)"
+            "text": "Không có protein dài hạn sự hạn chế Hình 1.4.1 Quản lý bệnh xơ gan. AFP, alpha-fetoprotein; BM, đi tiêu; d/c, ngừng điều trị; EGD, nội soi thực quản dạ dày tá tràng; GI, đường tiêu hóa; HCC, ung thư biểu mô tế bào gan; INR, tỷ lệ chuẩn hóa quốc tế; Na, natri; NSAIDs, thuốc chống viêm không steroid; r/o, loại trừ; SBP, viêm phúc mạc do vi khuẩn tự phát; US, siêu âm."
           },
           {
             "type": "bullet",
@@ -2057,7 +2053,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u1_s7",
         "code": "1.7",
-        "title": "Ca 1: Câu Hỏi Ôn Tập (tiếp 3)",
+        "title": "Câu 1 — Phần 2",
         "blocks": [
           {
             "type": "subheading",
@@ -2277,7 +2273,7 @@ window.BOOK_CHAPTERS = [
             "width": 797,
             "height": 665,
             "figureCode": "Hình tr.63",
-            "caption": "Hình 1.5.1 Biến chứng của bệnh viêm ruột. (Nguồn: Ralston S, Penman I, Strachan M, Hobson R. Nguyên tắc và thực hành y học của Davidson. Ấn bản thứ 23. Anh: Elsevier; 2018.)",
+            "caption": "Hình 1.5.1 Biến chứng của bệnh viêm ruột.",
             "chapter": "1",
             "source": "Tài liệu dịch tiếng Việt — Các Trường hợp Lâm sàng trong Nội khoa (Samy Azer)."
           },
@@ -2327,11 +2323,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Điều trị bằng phẫu thuật đối với bệnh nhân có biến chứng hoặc bệnh nhân không đáp ứng điều trị. đáp ứng với điều trị y tế A. Gây thuyên giảm bệnh: Được quản lý theo mức độ hoạt động lâm sàng."
-          },
-          {
-            "type": "paragraph",
-            "text": "và mức độ của bệnh – 5-Aminosalicylates (dùng đường uống, đường trực tràng) – Glucocorticoid (dạng bôi ngoài da, dạng uống) – Thuốc ức chế miễn dịch (cyclosporine, azathioprine, 6-mercaptopurine) – Infliximab (một kháng thể đơn dòng chống lại yếu tố hoại tử khối u alpha) [TNF-α]) B. Duy trì tình trạng thuyên giảm – Không nên sử dụng glucocorticoid để duy trì tình trạng thuyên giảm bệnh vì những tác dụng phụ rõ rệt khi sử dụng lâu dài. – Việc duy trì tình trạng thuyên giảm bệnh thường đạt được bằng cách sử dụng 5-aminosalicylat được dùng đường uống và/hoặc đường trực tràng. – Azathioprine và 6-mercaptopurine có thể được sử dụng để duy trì tình trạng thuyên giảm bệnh nếu 5-aminosalicylat không hiệu quả."
+            "text": "Điều trị bằng phẫu thuật đối với bệnh nhân có biến chứng hoặc bệnh nhân không đáp ứng điều trị. đáp ứng với điều trị y tế A. Gây thuyên giảm bệnh: Được quản lý theo mức độ hoạt động lâm sàng và mức độ của bệnh – 5-Aminosalicylates (dùng đường uống, đường trực tràng) – Glucocorticoid (dạng bôi ngoài da, dạng uống) – Thuốc ức chế miễn dịch (cyclosporine, azathioprine, 6-mercaptopurine) – Infliximab (một kháng thể đơn dòng chống lại yếu tố hoại tử khối u alpha) [TNF-α]) B. Duy trì tình trạng thuyên giảm – Không nên sử dụng glucocorticoid để duy trì tình trạng thuyên giảm bệnh vì những tác dụng phụ rõ rệt khi sử dụng lâu dài. – Việc duy trì tình trạng thuyên giảm bệnh thường đạt được bằng cách sử dụng 5-aminosalicylat được dùng đường uống và/hoặc đường trực tràng. – Azathioprine và 6-mercaptopurine có thể được sử dụng để duy trì tình trạng thuyên giảm bệnh nếu 5-aminosalicylat không hiệu quả."
           },
           {
             "type": "paragraph",
@@ -2649,7 +2641,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u1_s9",
         "code": "1.9",
-        "title": "Ca 1: Câu Hỏi Ôn Tập (tiếp 4)",
+        "title": "Liều dùng trong bệnh đang hoạt động BẢO TRÌ liều lượng Tác dụng",
         "blocks": [
           {
             "type": "subheading",
@@ -2869,7 +2861,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Bảng 1.6.1 Các vi rút gây viêm gan virus cấp tính và khả năng tiến triển thành mãn tính Vi-rút Diễn tiến thành viêm gan virus mãn tính Virus viêm gan A Không bao giờ Virus viêm gan B 0,90% (lây nhiễm trong giai đoạn chu sinh) đến 0,1% (nhiễm trùng ở người lớn) 50%–80% Virus viêm gan C Viêm gan D hoặc vi rút delta Từ 2% (nhiễm trùng kép) đến 90% (nhiễm trùng bội nhiễm) Virus viêm gan E Thỉnh thoảng ở những bệnh nhân bị suy giảm miễn dịch Các loại virus khác Virus cytomegalovirus ở người Virus Epstein-Barr Virus Herpes simplex Virus herpes ở người 6 Parvovirus B19 Nguồn: Goldman L, Schafer AI. Goldman-Cecil Medicine. Ấn bản thứ 25. Elsevier; 2016."
+            "text": "Bảng 1.6.1 Các vi rút gây viêm gan virus cấp tính và khả năng tiến triển thành mãn tính Vi-rút Diễn tiến thành viêm gan virus mãn tính Virus viêm gan A Không bao giờ Virus viêm gan B 0,90% (lây nhiễm trong giai đoạn chu sinh) đến 0,1% (nhiễm trùng ở người lớn) 50%–80% Virus viêm gan C Viêm gan D hoặc vi rút delta Từ 2% (nhiễm trùng kép) đến 90% (nhiễm trùng bội nhiễm) Virus viêm gan E Thỉnh thoảng ở những bệnh nhân bị suy giảm miễn dịch Các loại virus khác Virus cytomegalovirus ở người Virus Epstein-Barr Virus Herpes simplex Virus herpes ở người 6 Parvovirus B19"
           },
           {
             "type": "paragraph",
@@ -2932,7 +2924,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u1_s10",
         "code": "1.10",
-        "title": "Ca 1: Trở Lại Với Khoa Học Cơ Bản (tiếp 2)",
+        "title": "Câu 1 — Phần 3",
         "blocks": [
           {
             "type": "subheading",
@@ -3343,7 +3335,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Hình 1.7.1 Cơ chế bệnh sinh của viêm tụy cấp. (Nguồn: Kumar V, Abbas AK, Fausto N, Mitchell R.) (Robbins Basic Pathology. Ấn bản thứ 8. London, Anh: Elsevier; 2007.)"
+            "text": "Hình 1.7.1 Cơ chế bệnh sinh của viêm tụy cấp. (Nguồn: Kumar V, Abbas AK, Fausto N, Mitchell R.) (Robbins Basic Pathology. Ấn bản thứ 8."
           },
           {
             "type": "paragraph",
@@ -3594,7 +3586,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u1_s12",
         "code": "1.12",
-        "title": "Ca 1: Câu Hỏi Ôn Tập (tiếp 5)",
+        "title": "Câu 1 — Phần 4",
         "blocks": [
           {
             "type": "subheading",
@@ -3733,7 +3725,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u1_s13",
         "code": "1.13",
-        "title": "Ca 1: Câu Trả Lời (tiếp 2)",
+        "title": "1",
         "blocks": [
           {
             "type": "subheading",
@@ -3834,10 +3826,6 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "Bảng 1.8.1 Đặc điểm lâm sàng của tiêu chảy nhiễm khuẩn Ủ Giai đoạn Khoảng thời gian Tác nhân gây bệnh Triệu chứng Bụng Tiêu chảy Nôn mửa Sốt chuột rút 1 1 1 Vi khuẩn Salmonella 6 giờ Từ 48 giờ loãng đến 2 ngày đến 7 ngày Campylobacter 2–11 ngày Từ 3 ngày đến 3 tuần 1 1 Đẫm máu 2 1 1 Shigella 1–4 ngày 2-3 ngày Có máu, 2 1 1 Vi khuẩn Vibrio cholerae kéo dài 2-3 ngày, hoặc lên đến 7 ngày. Có nước. 2 1 Clostridium perfringens 8 giờ đến 1 ngày 12 giờ đến 1 ngày Dạng lỏng 2 2 8–12 giờ 1 Vi khuẩn Bacillus cereus 12 giờ đến 2 ngày Dạng lỏng 2 2 Tiêu chảy gây nôn 1 1 15 phút đến 12 giờ đến 1 ngày Dạng lỏng 2 4 giờ 1-2 tuần 1 1 Yersinia enterocolitica 4–7 Đẫm máu 2 ngày Enteropathogenic 1–2 ngày E. coli (EPEC) Vi khuẩn E. coli sinh độc tố ruột (ETEC) Vi khuẩn E. coli gây xuất huyết đường ruột (EHEC) Vi khuẩn E. coli xâm nhập đường ruột (EIEC) 1 1 1 Từ vài ngày đến vài tuần, triệu chứng loãng. 1–7 ngày 2–6 ngày loãng 1 1 2 3–4 ngày 5–10 ngày Đẫm máu 1 1 2 1–3 ngày 7–10 ngày Đẫm máu 1 1 1 Nguồn: Goering R, Dockrell N, Zuckerman M, Wakelin D, Roitt I, Mims C, Chiodini P. Sách Vi sinh y học của Mims, ấn bản thứ 4."
-          },
-          {
-            "type": "paragraph",
-            "text": "London, Anh: Elsevier; 2007."
           },
           {
             "type": "paragraph",
@@ -4032,7 +4020,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u1_s14",
         "code": "1.14",
-        "title": "Ca 1: Câu Trả Lời (tiếp 3)",
+        "title": "A1",
         "blocks": [
           {
             "type": "subheading",
@@ -4267,7 +4255,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u1_s15",
         "code": "1.15",
-        "title": "Ca 1: Trở Lại Với Khoa Học Cơ Bản (tiếp 3)",
+        "title": "Các lựa chọn điều trị bao gồm tập thể dục, thay đổi chế độ ăn",
         "blocks": [
           {
             "type": "paragraph",
@@ -4645,7 +4633,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "ABPA, bệnh nấm phổi dị ứng; FEV1, thể tích thở ra gắng sức trong 1 giây; IgE, globulin miễn dịch E. (Nguồn: Andreoli TE, Benjamin IJ, Griggs RC, Wing EJ. Andreoli and Carpenter's Cecil Essentials of Medicine. Ấn bản thứ 8.) Philadelphia, PA: Elsevier; 2010.) Các yếu tố gây ra bệnh hen suyễn:"
+            "text": "ABPA, bệnh nấm phổi dị ứng; FEV1, thể tích thở ra gắng sức trong 1 giây; IgE, globulin miễn dịch E. (Nguồn: Andreoli TE, Benjamin IJ, Griggs RC, Wing EJ. Andreoli and Carpenter's Cecil Essentials of Medicine. Ấn bản thứ 8.) Các yếu tố gây ra bệnh hen suyễn:"
           },
           {
             "type": "bullet",
@@ -4718,18 +4706,6 @@ window.BOOK_CHAPTERS = [
           {
             "type": "bullet",
             "text": "Điều trị hen suyễn cấp tính nặng (oxy nồng độ cao, liều cao thuốc chủ vận beta2 bằng máy phun khí dung, corticosteroid toàn thân, ipratropium bromide bằng máy phun khí dung hoặc aminophylline 250 mg tiêm tĩnh mạch trong 20 phút, theo dõi điều trị, máy đo độ bão hòa oxy trong máu, hỗ trợ thở máy khi cần). Các loại thuốc được sử dụng trong điều trị hen suyễn được tóm tắt trong Bảng 2.1.2. lessness, vomiting, ness, throat irritalessness, nervous- Palpitation, rest- Palpitation, rest- Drug group Examples (brand name) Mechanisms of action Advantages Side effects tion, ankle oedema. receptor agonist used in Selective b2-adrenergic acute episodes and proasthma, bronchospasm (COPD). It is used in phylactically for exer- Used in treatment of treatment of asthma, cise-induced asthma. chronic obstructive bronchospasm and pulmonary disease cAMP-dependent protein kinase A, which bronchoconstrictor agents from mast cells cAMP production by activating adenylate nucleotide phosphodiesterase n prevent cholinergic (chất đối kháng thụ thể muscarinic) and lowers intracellular calcium concenconcentration leads to a smooth muscle trations. A lowered intracellular calcium relaxation and bronchodilation. In addiinhibits the phosphorylation of myosin receptors in the lungs n relaxation of nồng độ nội bào thích tim. Các loại thuốc này ngăn chặn acetylcholine (thuốc kháng cholinergic) trong quá trình giãn phế quản và giảm tiết dịch đường hô hấp. Tác dụng của chúng kém hơn so với các chất kích thích hệ thần kinh giao cảm. bronchial smooth muscles. It increases tion, salbutamol inhibits the release of cyclase n increases the activity of and inhibits microvascular leakage."
-          },
-          {
-            "type": "paragraph",
-            "text": "discomfort."
-          },
-          {
-            "type": "paragraph",
-            "text": "ipratropium."
-          },
-          {
-            "type": "paragraph",
-            "text": "and COPD."
           },
           {
             "type": "paragraph",
@@ -4995,11 +4971,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Triệu chứng và dấu hiệu: - Ho - Sốt – Giảm cân – Sản sinh đờm (ban đầu thường là ho khan nhưng theo thời gian sẽ có đờm) (trở nên mủ) – Ho ra máu – Có khả năng xuất hiện đau ngực do viêm màng phổi – Khó thở (thường chỉ xuất hiện muộn hơn khi bệnh tiến triển) – Mệt mỏi, kiệt sức và suy nhược cơ thể ngày càng trầm trọng – Ngoài ra, bệnh nhân có thể xuất hiện các dấu hiệu và triệu chứng gợi ý sự liên quan đến các hệ"
-          },
-          {
-            "type": "paragraph",
-            "text": "thống cơ quan khác trong cơ thể: – Hệ thần kinh trung ương:"
+            "text": "Triệu chứng và dấu hiệu: - Ho - Sốt – Giảm cân – Sản sinh đờm (ban đầu thường là ho khan nhưng theo thời gian sẽ có đờm) (trở nên mủ) – Ho ra máu – Có khả năng xuất hiện đau ngực do viêm màng phổi – Khó thở (thường chỉ xuất hiện muộn hơn khi bệnh tiến triển) – Mệt mỏi, kiệt sức và suy nhược cơ thể ngày càng trầm trọng – Ngoài ra, bệnh nhân có thể xuất hiện các dấu hiệu và triệu chứng gợi ý sự liên quan đến các hệ thống cơ quan khác trong cơ thể: – Hệ thần kinh trung ương:"
           },
           {
             "type": "bullet",
@@ -5019,11 +4991,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "ngay cả khi kết quả xét nghiệm AFB âm tính. – Xét nghiệm huyết thanh học virus gây suy giảm miễn dịch ở người (HIV) được thực hiện trên tất cả bệnh nhân."
-          },
-          {
-            "type": "paragraph",
-            "text": "có kết quả xét nghiệm dương tính với bệnh lao. – Xét nghiệm cấy máu được thực hiện. – Xét nghiệm khuếch đại axit nucleic (PCR) được thực hiện. – Xét nghiệm ELISpot (enzyme-linked immunospot) đặc hiệu được thực hiện. – Đối với bệnh nhân kháng rifampicin, xét nghiệm Xpert MTB/RIF hiện đang được WHO khuyến nghị như một xét nghiệm chính xác hơn để chẩn đoán lao phổi và phát hiện tình trạng kháng rifampicin."
+            "text": "ngay cả khi kết quả xét nghiệm AFB âm tính. – Xét nghiệm huyết thanh học virus gây suy giảm miễn dịch ở người (HIV) được thực hiện trên tất cả bệnh nhân có kết quả xét nghiệm dương tính với bệnh lao. – Xét nghiệm cấy máu được thực hiện. – Xét nghiệm khuếch đại axit nucleic (PCR) được thực hiện. – Xét nghiệm ELISpot (enzyme-linked immunospot) đặc hiệu được thực hiện. – Đối với bệnh nhân kháng rifampicin, xét nghiệm Xpert MTB/RIF hiện đang được WHO khuyến nghị như một xét nghiệm chính xác hơn để chẩn đoán lao phổi và phát hiện tình trạng kháng rifampicin."
           },
           {
             "type": "paragraph",
@@ -5067,7 +5035,7 @@ window.BOOK_CHAPTERS = [
             "width": 386,
             "height": 261,
             "figureCode": "Hình tr.121",
-            "caption": "Hình 2.2.1 Thay đổi viêm mô bệnh học và sự hình thành hoại tử bã đậu trong bệnh lao phổi. (Nguồn: Goering R, Dockrell N, Zuckerman M, Wakelin D, Roitt I, Mims C, Chiodini P.) (Sách Vi sinh y học của Mims. Ấn bản thứ 4. London, Anh: Elsevier; 2007.)",
+            "caption": "Hình 2.2.1 Thay đổi viêm mô bệnh học và sự hình thành hoại tử bã đậu trong bệnh lao phổi. (Nguồn: Goering R, Dockrell N, Zuckerman M, Wakelin D, Roitt I, Mims C, Chiodini P.) (Sách Vi sinh y học của Mims. Ấn bản thứ 4.",
             "chapter": "2",
             "source": "Tài liệu dịch tiếng Việt — Các Trường hợp Lâm sàng trong Nội khoa (Samy Azer)."
           },
@@ -5343,7 +5311,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u2_s5",
         "code": "2.5",
-        "title": "Ca 2: Câu Trả Lời (tiếp 2)",
+        "title": "1",
         "blocks": [
           {
             "type": "subheading",
@@ -5479,7 +5447,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "MERS, hội chứng hô hấp Trung Đông; SARS, hội chứng hô hấp cấp tính nặng. (Nguồn: Ralston S, Penman I, Strachan M, Hobson R. Nguyên tắc và thực hành y học của Davidson. Ấn bản thứ 23. Vương quốc Anh: (Elsevier; 2018.) Bạch cầu, 4 hoặc 0,20 3 109 /L Tình trạng thiếu oxy nghiêm trọng Bệnh lý hai bên hoặc bệnh ảnh hưởng đến nhiều thùy não."
+            "text": "MERS, hội chứng hô hấp Trung Đông; SARS, hội chứng hô hấp cấp tính nặng. Bạch cầu, 4 hoặc 0,20 3 109 /L Tình trạng thiếu oxy nghiêm trọng Bệnh lý hai bên hoặc bệnh ảnh hưởng đến nhiều thùy não."
           },
           {
             "type": "bullet",
@@ -5854,11 +5822,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "– Đo độ bão hòa oxy trong máu có thể dẫn đến việc chỉ định bệnh nhân đi đánh giá nhu cầu oxy tại nhà."
-          },
-          {
-            "type": "paragraph",
-            "text": "nếu 93%. (vi) Chụp CT ngực:"
+            "text": "– Đo độ bão hòa oxy trong máu có thể dẫn đến việc chỉ định bệnh nhân đi đánh giá nhu cầu oxy tại nhà nếu 93%. (vi) Chụp CT ngực:"
           },
           {
             "type": "paragraph",
@@ -5933,7 +5897,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u2_s7",
         "code": "2.7",
-        "title": "Ca 2: Trở Lại Với Khoa Học Cơ Bản (tiếp 2)",
+        "title": "Điều quan trọng là phải giáo dục bệnh nhân về vai trò của việc",
         "blocks": [
           {
             "type": "paragraph",
@@ -6124,7 +6088,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u2_s8",
         "code": "2.8",
-        "title": "Ca 2: Thông Điệp Quan Trọng (tiếp 2)",
+        "title": "Bệnh này được đặc trưng bởi tình trạng khó thở ngày càng trầm",
         "blocks": [
           {
             "type": "subheading",
@@ -6296,11 +6260,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "– Phương pháp này được khuyến cáo sử dụng cho bệnh nhân có nghi ngờ lâm sàng về chẩn đoán thuyên tắc phổi. – Nồng độ D-dimer < 0,5 mg/L loại trừ sự hiện diện của fibrin trong máu."
-          },
-          {
-            "type": "paragraph",
-            "text": "và huyết khối nội mạch. – Kết quả xét nghiệm D-dimer âm tính có thể giúp loại bỏ nhu cầu xét nghiệm thêm ở khoảng 30% bệnh nhân nghi ngờ mắc chứng thuyên tắc phổi."
+            "text": "– Phương pháp này được khuyến cáo sử dụng cho bệnh nhân có nghi ngờ lâm sàng về chẩn đoán thuyên tắc phổi. – Nồng độ D-dimer < 0,5 mg/L loại trừ sự hiện diện của fibrin trong máu và huyết khối nội mạch. – Kết quả xét nghiệm D-dimer âm tính có thể giúp loại bỏ nhu cầu xét nghiệm thêm ở khoảng 30% bệnh nhân nghi ngờ mắc chứng thuyên tắc phổi."
           },
           {
             "type": "paragraph",
@@ -6328,11 +6288,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "– Chụp xạ hình tưới máu/thông khí (V/Q scan) là một phương pháp thay thế cho chụp CT mạch phổi (CTPA) khi cần tiêm thuốc cản quang."
-          },
-          {
-            "type": "paragraph",
-            "text": "một mối lo ngại. – Kết quả siêu âm bình thường loại trừ chẩn đoán, đặc biệt khi các bằng chứng lâm sàng..."
+            "text": "– Chụp xạ hình tưới máu/thông khí (V/Q scan) là một phương pháp thay thế cho chụp CT mạch phổi (CTPA) khi cần tiêm thuốc cản quang một mối lo ngại. – Kết quả siêu âm bình thường loại trừ chẩn đoán, đặc biệt khi các bằng chứng lâm sàng..."
           },
           {
             "type": "paragraph",
@@ -6345,10 +6301,6 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "– Siêu âm tim tại giường có thể hữu ích nếu không có sẵn máy chụp CT hoặc nếu tình trạng bệnh nhân không ổn định."
-          },
-          {
-            "type": "paragraph",
-            "text": "if the patient is unstable."
           },
           {
             "type": "paragraph",
@@ -6379,7 +6331,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u2_s9",
         "code": "2.9",
-        "title": "Ca 2: Trở Lại Với Khoa Học Cơ Bản (tiếp 3)",
+        "title": "Câu 1",
         "blocks": [
           {
             "type": "subheading",
@@ -6507,10 +6459,6 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "for diagnosing pulmonary embolism."
-          },
-          {
-            "type": "paragraph",
             "text": "Câu 6. Về việc quét V/Q, phát biểu nào sau đây không đúng? A. Thử nghiệm gồm hai phần, giai đoạn thông khí và giai đoạn tưới máu. B. Bằng cách so sánh vùng có lưu lượng máu bất thường do thuyên tắc phổi và tình trạng thông khí, có thể đưa ra chẩn đoán."
           },
           {
@@ -6550,7 +6498,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u2_s10",
         "code": "2.10",
-        "title": "Ca 2: Thông Điệp Quan Trọng (tiếp 3)",
+        "title": "Những người có nguy cơ cao mắc thuyên tắc phổi và huyết khối",
         "blocks": [
           {
             "type": "subheading",
@@ -6746,7 +6694,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "– Các dạng đồng phân I và T là các dấu ấn sinh học chẩn đoán được ưu tiên lựa chọn. – Chúng có độ nhạy và độ đặc hiệu cao đối với nhồi máu cơ tim trong vòng 2–3 giờ và đạt đỉnh 10 mm/mV 25 mm/s Bộ lọc BẬT 10 mm/mV aVR aVL aVF V4-V5-V6 1-11-111 V1-V2-V3 Hình 2.6.1 Thay đổi điện tâm đồ ở bệnh nhân bị nhồi máu cơ tim cấp tính vùng trước bên. (Nguồn: Andreoli TE, Benjamin IJ, Griggs RC, Wing EJ. Andreoli and Carpenter's Cecil Essentials of Medicine. Ấn bản thứ 8.) Philadelphia, PA: Elsevier; 2010.) CPK Serum enzyme level AST Bình thường 5 cTnI, cTnT LDH 10 15 Vài ngày sau cơn nhồi máu cơ tim Hình 2.6.2. Diễn biến thời gian điển hình để phát hiện enzyme được giải phóng sau nhồi máu cơ tim. (Nguồn: Andreoli TE, Benjamin IJ, Griggs RC, Wing EJ. Andreoli and Carpenter's Cecil Essentials of Medicine. Ấn bản thứ 8.) Philadelphia, PA: Elsevier; 2010.) chẩn đoán. – Hạn chế là nồng độ cao trong máu kéo dài đến 10 ngày."
+            "text": "– Các dạng đồng phân I và T là các dấu ấn sinh học chẩn đoán được ưu tiên lựa chọn. – Chúng có độ nhạy và độ đặc hiệu cao đối với nhồi máu cơ tim trong vòng 2–3 giờ và đạt đỉnh 10 mm/mV 25 mm/s Bộ lọc BẬT 10 mm/mV aVR aVL aVF V4-V5-V6 1-11-111 V1-V2-V3 Hình 2.6.1 Thay đổi điện tâm đồ ở bệnh nhân bị nhồi máu cơ tim cấp tính vùng trước bên. (Nguồn: Andreoli TE, Benjamin IJ, Griggs RC, Wing EJ. Andreoli and Carpenter's Cecil Essentials of Medicine. Ấn bản thứ 8.) CPK Serum enzyme level AST Bình thường 5 cTnI, cTnT LDH 10 15 Vài ngày sau cơn nhồi máu cơ tim Hình 2.6.2. Diễn biến thời gian điển hình để phát hiện enzyme được giải phóng sau nhồi máu cơ tim. (Nguồn: Andreoli TE, Benjamin IJ, Griggs RC, Wing EJ. Andreoli and Carpenter's Cecil Essentials of Medicine. Ấn bản thứ 8.) chẩn đoán. – Hạn chế là nồng độ cao trong máu kéo dài đến 10 ngày."
           },
           {
             "type": "paragraph",
@@ -6825,7 +6773,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u2_s11",
         "code": "2.11",
-        "title": "Ca 2: Trở Lại Với Khoa Học Cơ Bản (tiếp 4)",
+        "title": "Câu 1 — Phần 2",
         "blocks": [
           {
             "type": "subheading",
@@ -7108,7 +7056,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u2_s12",
         "code": "2.12",
-        "title": "Ca 2: Câu Trả Lời (tiếp 3)",
+        "title": "1 — Phần 2",
         "blocks": [
           {
             "type": "subheading",
@@ -7268,7 +7216,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "ADH Sự tái hấp thu Na+ ở thận Renal Na+ reabsorption Giữ lại Na+ + H2O Giữ nước ở thận ở thận of water Thể tích huyết tương Sự thấm lọc PHÙ Hình 2.7.1 Cơ chế bệnh sinh của phù toàn thân do suy tim nguyên phát. (Nguồn: Kumar V, Abbas AK, Fausto N, Mitchell R. Robbins Basic Pathology. Ấn bản thứ 8. London, Anh: Elsevier; 2007.) – Trong nhịp xoang, sóng P ở chuyển đạo II (P van hai lá) có thể có dạng chữ M rộng."
+            "text": "ADH Sự tái hấp thu Na+ ở thận Renal Na+ reabsorption Giữ lại Na+ + H2O Giữ nước ở thận ở thận of water Thể tích huyết tương Sự thấm lọc PHÙ Hình 2.7.1 Cơ chế bệnh sinh của phù toàn thân do suy tim nguyên phát. – Trong nhịp xoang, sóng P ở chuyển đạo II (P van hai lá) có thể có dạng chữ M rộng."
           },
           {
             "type": "paragraph",
@@ -7359,7 +7307,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u2_s13",
         "code": "2.13",
-        "title": "Ca 2: Trở Lại Với Khoa Học Cơ Bản (tiếp 5)",
+        "title": "Câu 1 — Phần 3",
         "blocks": [
           {
             "type": "subheading",
@@ -7368,10 +7316,6 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "Câu 1. Nguyên nhân gây ra hẹp van hai lá là gì? (1) Sốt thấp khớp: Bệnh này phổ biến ở các nước đang phát triển. Không phải bệnh nhân nào cũng nhớ hoặc biết rằng mình đã bị sốt thấp khớp. Người ta ước tính rằng chỉ có 50% bệnh nhân bị sốt thấp khớp sẽ báo cáo điều này trong bệnh sử. (2) Nguyên nhân thoái hóa: Thường gặp ở các nước phát triển. (3) Các nguyên nhân hiếm gặp khác bao gồm dị tật bẩm sinh (thường xuất hiện ở trẻ sơ sinh hoặc thời thơ ấu)."
-          },
-          {
-            "type": "paragraph",
-            "text": "childhood)."
           },
           {
             "type": "paragraph",
@@ -7654,7 +7598,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u2_s14",
         "code": "2.14",
-        "title": "Ca 2: Câu Trả Lời (tiếp 4)",
+        "title": "1 — Phần 3",
         "blocks": [
           {
             "type": "subheading",
@@ -7699,10 +7643,6 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "Tùy thuộc vào mức độ hở van và sự hiện diện hoặc không có các bất thường đó. Bất thường tâm nhĩ phải Rung tâm nhĩ chung RA lớn Bất thường RA; các phát hiện thường liên quan đến nguyên nhân của tricus- trào ngược pid RA và RV là phóng đại; các phát hiện thường liên quan đến nguyên nhân gây hở van ba lá Nguồn: Andreoli TE, Benjamin IJ, Griggs RC, Wing EJ. Andreoli and Carpenter's Cecil Essentials of Medicine. Ấn bản thứ 8."
-          },
-          {
-            "type": "paragraph",
-            "text": "Philadelphia, PA: Elsevier; 2010."
           },
           {
             "type": "paragraph",
@@ -8380,7 +8320,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u2_s16",
         "code": "2.16",
-        "title": "Ca 2: Thông Điệp Quan Trọng (tiếp 4)",
+        "title": "Rối loạn nhịp tim nhanh có thể bao gồm (i) hội chứng WPW, (ii)",
         "blocks": [
           {
             "type": "subheading",
@@ -8560,10 +8500,6 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Philadelphia, PA: Elsevier; 2010."
-          },
-          {
-            "type": "paragraph",
             "text": "Ung thư phổi không tế bào nhỏ bao gồm (i) ung thư biểu mô tế bào vảy, (ii) ung thư biểu mô tuyến, (iii) ung thư biểu mô phế quản phế nang, (iv) ung thư tế bào lớn, (v) u carcinoid và (vi) các loại khác."
           },
           {
@@ -8595,7 +8531,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u2_s17",
         "code": "2.17",
-        "title": "Ca 2: Trở Lại Với Khoa Học Cơ Bản (tiếp 6)",
+        "title": "Câu 1 — Phần 4",
         "blocks": [
           {
             "type": "subheading",
@@ -8877,7 +8813,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Chi tiết về các loại thuốc được tóm tắt trong Bảng 3.1.1. All: (i) dopaminergic adverse confusion, psychosis, sedation Ergot – pulmonary fibrosis, psychosis, impulse control effects (nausea, vomiting, orthostatic hypotension), (ii) neuropsychiatric side effects (hallucinations, cardiac valve fibrosis, Dyskinesia, dystonia, erythromelalgia Group Examples Mechanisms of action Advantages Side effects Can be used as monotherapy Less risk of developing motor disability, improves patient’s Most effective, improves Or added to levodopa in early disease daily activities complications the primary action responsible for the Levodopa, the metabolic precursor of barrier and is converted to dopamine The postsynaptic D2 stimulation is dopamine, crosses the blood–brain Bromocriptine stimulates centrally located dopaminergic receptors Table 3.1.1 Drugs used to treat patients with Parkinson disease parkinsonian effect in the brain and sustained bromocriptine Nonergot – levodopa Immediate pramipexole agonists Ergot – release Carbidopa/ Dopamine Tremor in hands 171 Tolcapone. severe diarrhoea Continued Dopaminergic adverse effects (nausea, vomiting, orthostatic Amphetamine and methamphetamine metabolites may Discolouration of urine Serotonin syndrome and liver toxicity cause side effects hypotension) disorders) Can be used as monotherapy Can treat motor complications Mild improvement in daily Decreased ‘off timea’ in early disease Well tolerated No titration Once daily activities n changing the plasma pharmacoki- One possible mechanism is related to trong giai đoạn đầu của bệnh. Một lần mỗi ngày Được dung nạp tốt Có thể điều trị các biến chứng vận động. Giảm thời gian \"nghỉ việc\" Không chuẩn độ Các hoạt động hàng ngày có sự cải thiện nhẹ. increased extracellular levels of dopamine in the striatum n increased its MAO-B inhibitory activity n dopaminergic activity netics of levodopa Rasagiline Unknown Entacapone Selegiline O-methyltransferase Monoamine oxidase B Catechol inhibitors inhibitors Clinical cases in internal medicine 172 reticularis, oedema, development of tolerance, potential Anticholinergic side effects Ví dụ Benztropin Apomorphine chưa rõ a. Các triệu chứng suy nhược nghiêm trọng với những giai đoạn suy giảm chức năng vận động và không vận động. for withdrawal Group Examples Mechanisms of action Advantages Side effects Useful in treating tremor in Can treat dyskinesias in late Thuốc chủ vận dopamine patients younger than brain cells together with the stimulation Anticholinergics Benztropine Benztropine is selectively M1 muscarinic activity in the CNS which is responsible for symptoms in Parkinson disease dopamine from nerve endings in the It is possibly related to the release of It also partially blocks cholinergic Table 3.1.1 Drugs used to treat patients with Parkinson disease—cont'd Amantadine Mechanism not fully known acetylcholine aspartate receptor N-methyl-o- inhibitor Cơ chế hoạt động Benztropine là chất đối kháng chọn lọc với thụ thể acetylcholine muscarinic M1. Nó cũng ngăn chặn một phần hoạt động cholinergic trong hệ thần kinh trung ương, vốn là nguyên nhân gây ra các triệu chứng trong bệnh Parkinson. Cơ chế hoạt động của Amantadine chưa được hiểu rõ hoàn toàn. Điều này có thể liên quan đến sự giải phóng dopamine từ các đầu dây thần kinh trong tế bào não cùng với sự kích thích phản ứng norepinephrine. Kích thích các thụ thể D2 hậu synap trong subcutaneous injections Reduces ‘off timea’ in late Stimulation of postsynaptic D2-type aSevere debilitating symptoms with periods of decreased motor and nonmotor functions. of the norepinephrine response receptors within the brain agonists Apomorphine Unknown Injectable dopamine B. Phẫu thuật: Hầu hết bệnh nhân cuối cùng sẽ phát triển các triệu chứng gây tàn tật bất chấp việc sử dụng thuốc tối ưu và trở thành ứng cử viên cho kích thích não sâu, nhắm vào nhân dưới đồi hoặc cầu nhạt trong (globus pallidus interna)."
+            "text": "Chi tiết về các loại thuốc được tóm tắt trong Bảng 3.1.1. All: (i) dopaminergic adverse confusion, psychosis, sedation Ergot – pulmonary fibrosis, psychosis, impulse control effects (nausea, vomiting, orthostatic hypotension), (ii) neuropsychiatric side effects (hallucinations, cardiac valve fibrosis, Dyskinesia, dystonia, erythromelalgia Group Examples Mechanisms of action Advantages Side effects Can be used as monotherapy Less risk of developing motor disability, improves patient’s Most effective, improves Or added to levodopa in early disease daily activities complications the primary action responsible for the Levodopa, the metabolic precursor of barrier and is converted to dopamine The postsynaptic D2 stimulation is dopamine, crosses the blood–brain Bromocriptine stimulates centrally located dopaminergic receptors Table 3.1.1 Drugs used to treat patients with Parkinson disease parkinsonian effect in the brain and sustained bromocriptine Nonergot – levodopa Immediate pramipexole agonists Ergot – release Carbidopa/ Dopamine Tremor in hands 171 Tolcapone. severe diarrhoea Continued Dopaminergic adverse effects (nausea, vomiting, orthostatic Amphetamine and methamphetamine metabolites may Discolouration of urine Serotonin syndrome and liver toxicity cause side effects hypotension) disorders) Can be used as monotherapy Can treat motor complications Mild improvement in daily Decreased ‘off timea’ in early disease Well tolerated No titration Once daily activities n changing the plasma pharmacoki- One possible mechanism is related to trong giai đoạn đầu của bệnh. Một lần mỗi ngày Được dung nạp tốt Có thể điều trị các biến chứng vận động. Giảm thời gian \"nghỉ việc\" Không chuẩn độ Các hoạt động hàng ngày có sự cải thiện nhẹ. increased extracellular levels of dopamine in the striatum n increased its MAO-B inhibitory activity n dopaminergic activity netics of levodopa Rasagiline Unknown Entacapone Selegiline O-methyltransferase Monoamine oxidase B Catechol inhibitors inhibitors reticularis, oedema, development of tolerance, potential Anticholinergic side effects Ví dụ Benztropin Apomorphine chưa rõ a. Các triệu chứng suy nhược nghiêm trọng với những giai đoạn suy giảm chức năng vận động và không vận động. for withdrawal Group Examples Mechanisms of action Advantages Side effects Useful in treating tremor in Can treat dyskinesias in late Thuốc chủ vận dopamine patients younger than brain cells together with the stimulation Anticholinergics Benztropine Benztropine is selectively M1 muscarinic activity in the CNS which is responsible for symptoms in Parkinson disease dopamine from nerve endings in the It is possibly related to the release of It also partially blocks cholinergic Table 3.1.1 Drugs used to treat patients with Parkinson disease—cont'd Amantadine Mechanism not fully known acetylcholine aspartate receptor N-methyl-o- inhibitor Cơ chế hoạt động Benztropine là chất đối kháng chọn lọc với thụ thể acetylcholine muscarinic M1. Nó cũng ngăn chặn một phần hoạt động cholinergic trong hệ thần kinh trung ương, vốn là nguyên nhân gây ra các triệu chứng trong bệnh Parkinson. Cơ chế hoạt động của Amantadine chưa được hiểu rõ hoàn toàn. Điều này có thể liên quan đến sự giải phóng dopamine từ các đầu dây thần kinh trong tế bào não cùng với sự kích thích phản ứng norepinephrine. Kích thích các thụ thể D2 hậu synap trong subcutaneous injections Reduces ‘off timea’ in late Stimulation of postsynaptic D2-type aSevere debilitating symptoms with periods of decreased motor and nonmotor functions. of the norepinephrine response receptors within the brain agonists Apomorphine Unknown Injectable dopamine B. Phẫu thuật: Hầu hết bệnh nhân cuối cùng sẽ phát triển các triệu chứng gây tàn tật bất chấp việc sử dụng thuốc tối ưu và trở thành ứng cử viên cho kích thích não sâu, nhắm vào nhân dưới đồi hoặc cầu nhạt trong (globus pallidus interna)."
           },
           {
             "type": "subheading",
@@ -9127,7 +9063,7 @@ window.BOOK_CHAPTERS = [
             "width": 369,
             "height": 543,
             "figureCode": "Hình tr.200",
-            "caption": "Hình 3.2.1 Hệ thống mạch máu não ngoài sọ và trong sọ. (Nguồn: Andreoli TE, Benjamin IJ, Griggs RC, Wing EJ. Andreoli and Carpenter's Cecil Essentials of Medicine. Ấn bản thứ 8. Philadelphia, PA: Elsevier; 2010.)",
+            "caption": "Hình 3.2.1 Hệ thống mạch máu não ngoài sọ và trong sọ.",
             "chapter": "3",
             "source": "Tài liệu dịch tiếng Việt — Các Trường hợp Lâm sàng trong Nội khoa (Samy Azer)."
           },
@@ -9136,16 +9072,8 @@ window.BOOK_CHAPTERS = [
             "text": "Bảng 3.2.1 Các loại chứng mất ngôn ngữ chính Lưu loát, Hiểu, Lặp lại, Gọi tên, Các dấu hiệu khác Loại tổn thương Vị trí tổn thương Broca Thùy trán dưới Wernicke Sau thùy thái dương trên Dẫn truyền trên rìa hồi não Toàn cầu Thùy trán (lớn) g Tốt g g Yếu cơ đối bên Tốt g g g Bán manh đồng âm Tốt Tốt g g Không có Liệt nửa người Hemiplegia Nguồn: Andreoli TE, Benjamin IJ, Griggs RC, Wing EJ. Andreoli and Carpenter's Cecil Essentials of Medicine. Ấn bản thứ 8."
           },
           {
-            "type": "paragraph",
-            "text": "Philadelphia, PA: Elsevier; 2010."
-          },
-          {
             "type": "bullet",
-            "text": "Điện tâm đồ (ECG): Có thể cho thấy nhồi máu cơ tim, đoạn ST. những thay đổi, rung nhĩ và các loại rối loạn nhịp tim khác. • Chẩn đoán hình ảnh: Chụp CT não hoặc chụp MRI não: – Thông thường chúng tôi bắt đầu bằng chụp CT và nó có thể giúp chúng tôi trong việc (i) xác"
-          },
-          {
-            "type": "paragraph",
-            "text": "định vị trí vùng tổn thương, (ii) phân biệt xuất huyết não với đột quỵ thiếu máu cục bộ, (iii) xác định khối u/khối u khu trú và (iv) xác định tụ máu dưới màng cứng (Hình 3.2.2)."
+            "text": "Điện tâm đồ (ECG): Có thể cho thấy nhồi máu cơ tim, đoạn ST. những thay đổi, rung nhĩ và các loại rối loạn nhịp tim khác. • Chẩn đoán hình ảnh: Chụp CT não hoặc chụp MRI não: – Thông thường chúng tôi bắt đầu bằng chụp CT và nó có thể giúp chúng tôi trong việc (i) xác định vị trí vùng tổn thương, (ii) phân biệt xuất huyết não với đột quỵ thiếu máu cục bộ, (iii) xác định khối u/khối u khu trú và (iv) xác định tụ máu dưới màng cứng (Hình 3.2.2)."
           },
           {
             "type": "image",
@@ -9153,7 +9081,7 @@ window.BOOK_CHAPTERS = [
             "width": 744,
             "height": 497,
             "figureCode": "Hình tr.201",
-            "caption": "Hình 3.2.2 (A và B) Các dấu hiệu sớm của nhồi máu não trên phim CT. (Nguồn: Andreoli TE, Benjamin IJ, Griggs RC, Wing EJ. Andreoli and Carpenter's Cecil Essentials of Medicine. Ấn bản thứ 8. Philadelphia, PA: Elsevier; 2010.)",
+            "caption": "Hình 3.2.2 (A và B) Các dấu hiệu sớm của nhồi máu não trên phim CT.",
             "chapter": "3",
             "source": "Tài liệu dịch tiếng Việt — Các Trường hợp Lâm sàng trong Nội khoa (Samy Azer)."
           },
@@ -9730,7 +9658,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u3_s6",
         "code": "3.6",
-        "title": "Ca 3: Câu Hỏi Ôn Tập (tiếp 2)",
+        "title": "Tramadol và chất chuyển hóa của nó là các chất chủ vận thụ thể",
         "blocks": [
           {
             "type": "subheading",
@@ -9861,7 +9789,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u3_s7",
         "code": "3.7",
-        "title": "Ca 3: Câu Trả Lời (tiếp 2)",
+        "title": "1",
         "blocks": [
           {
             "type": "subheading",
@@ -10559,7 +10487,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u3_s9",
         "code": "3.9",
-        "title": "Ca 3: Câu Hỏi Ôn Tập (tiếp 3)",
+        "title": "Câu 1",
         "blocks": [
           {
             "type": "subheading",
@@ -10834,7 +10762,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u3_s10",
         "code": "3.10",
-        "title": "Ca 3: Trở Lại Với Khoa Học Cơ Bản (tiếp 2)",
+        "title": "Câu 1 — Phần 2",
         "blocks": [
           {
             "type": "subheading",
@@ -10917,7 +10845,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u3_s11",
         "code": "3.11",
-        "title": "Ca 3: Thông Điệp Quan Trọng (tiếp 2)",
+        "title": "Say nắng là một tình trạng đe dọa tính mạng, trong đó nhiệt độ",
         "blocks": [
           {
             "type": "subheading",
@@ -11160,7 +11088,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u3_s12",
         "code": "3.12",
-        "title": "Ca 3: Trở Lại Với Khoa Học Cơ Bản (tiếp 3)",
+        "title": "Câu 1 — Phần 3",
         "blocks": [
           {
             "type": "subheading",
@@ -11275,10 +11203,6 @@ window.BOOK_CHAPTERS = [
             "text": "Câu 5. Các xét nghiệm đóng vai trò gì trong việc chẩn đoán bệnh nhân bị chóng mặt? 1. Nghiệm pháp Dix-Hallpike là một thủ thuật lâm sàng hữu ích được sử dụng trong chẩn đoán chóng mặt tư thế kịch phát lành tính. 2. Đo thính lực có thể giúp chẩn đoán bệnh Meniere và u thần kinh thính giác. 3. Chụp cộng hưởng từ (mặt cắt ngang) có thể giúp chẩn đoán u vùng góc tiểu não - cầu não (u thần kinh thính giác) và đột quỵ."
           },
           {
-            "type": "paragraph",
-            "text": "tumour (acoustic neuroma) and stroke."
-          },
-          {
             "type": "subheading",
             "text": "CÂU HỎI ÔN TẬP"
           },
@@ -11387,7 +11311,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u3_s13",
         "code": "3.13",
-        "title": "Ca 3: Câu Trả Lời (tiếp 3)",
+        "title": "1 — Phần 2",
         "blocks": [
           {
             "type": "subheading",
@@ -11698,7 +11622,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u3_s14",
         "code": "3.14",
-        "title": "Ca 3: Câu Hỏi Ôn Tập (tiếp 4)",
+        "title": "Câu 1 — Phần 4",
         "blocks": [
           {
             "type": "subheading",
@@ -11979,10 +11903,6 @@ window.BOOK_CHAPTERS = [
             "text": "khớp lang Sự bào mòn xương và sụn Trật khớp bán phần và lệch trụ Dịch khớp bị viêm Hội chứng ống cổ tay U nang Baker Không liên quan đến khớp Nốt thấp khớp: Dưới da, phổi, củng mạc Bệnh phổi Viêm mạch máu, đặc biệt là ở da và dây thần kinh ngoại biên. Viêm màng phổi và màng tim Viêm củng mạc và viêm thượng củng mạc Loét chân Hội chứng Felty Nguồn: Andreoli TE, Benjamin IJ, Griggs RC, Wing EJ. Andreoli and Carpenter's Cecil Essentials of Medicine. Ấn bản thứ 8."
           },
           {
-            "type": "paragraph",
-            "text": "Philadelphia, PA: Elsevier; 2010."
-          },
-          {
             "type": "bullet",
             "text": "Các cơ liền kề với khớp bị ảnh hưởng bị viêm và teo. • Có thể tìm thấy các nốt thấp khớp ở phổi, màng phổi, màng ngoài tim và củng mạc. 5. Mục tiêu quản lý: Mục tiêu của việc điều trị là làm giảm các triệu chứng của bệnh nhân, ức chế viêm nhiễm và phục hồi chức năng một cách bảo tồn ở các khớp bị ảnh hưởng, đồng thời phát hiện sớm bất kỳ biến chứng nào. Do đó, các mục tiêu như sau: – Nghỉ ngơi thể chất – Điều trị chống viêm – Tập thể dục thụ động – Theo dõi"
           }
@@ -12083,7 +12003,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Methotrexate Câu 5. Thảo luận về thuốc DMARDs. Bảng 4.1.4 tóm tắt các loại thuốc DMARD được sử dụng trong điều trị viêm khớp dạng thấp. Clinical cases in internal medicine 240 Thiopurine methinteractions, e.g. Complete blood Watch for drug (TPMT) testing yltransferase Drug group Mechanism of action Disease indication Adverse effects Monitoring/ allopurinol frequency Cơ chế tác dụng"
+            "text": "Methotrexate Câu 5. Thảo luận về thuốc DMARDs. Bảng 4.1.4 tóm tắt các loại thuốc DMARD được sử dụng trong điều trị viêm khớp dạng thấp. Thiopurine methinteractions, e.g. Complete blood Watch for drug (TPMT) testing yltransferase Drug group Mechanism of action Disease indication Adverse effects Monitoring/ allopurinol frequency Cơ chế tác dụng"
           },
           {
             "type": "bullet",
@@ -12091,11 +12011,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Cytopenia – leukopenia, thrombocytopenia,"
-          },
-          {
-            "type": "paragraph",
-            "text": "trình tổng hợp DNA và RNA."
+            "text": "Cytopenia – leukopenia, thrombocytopenia, trình tổng hợp DNA và RNA."
           },
           {
             "type": "bullet",
@@ -12658,7 +12574,7 @@ window.BOOK_CHAPTERS = [
             "width": 280,
             "height": 338,
             "figureCode": "Hình tr.268",
-            "caption": "Hình 4.2.1 Sự khác biệt về hình thái giữa viêm khớp dạng thấp và thoái hóa khớp. (Nguồn: Kumar V, Abbas AK, Fausto N, Mitchell R. Robbins Basic Pathology, ấn bản thứ 8. London, Anh: Elsevier; 2007.)",
+            "caption": "Hình 4.2.1 Sự khác biệt về hình thái giữa viêm khớp dạng thấp và thoái hóa khớp.",
             "chapter": "4",
             "source": "Tài liệu dịch tiếng Việt — Các Trường hợp Lâm sàng trong Nội khoa (Samy Azer)."
           },
@@ -12995,11 +12911,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Các nguyên nhân phổ biến gây loãng xương thứ phát như sau: – Nguyên nhân do hormone: Suy giảm chức năng sinh dục (giảm estrogen ở nữ và giảm androgen ở nam), tăng"
-          },
-          {
-            "type": "paragraph",
-            "text": "hormone tăng trưởng, tăng hormone tuyến cận giáp và cường giáp."
+            "text": "Các nguyên nhân phổ biến gây loãng xương thứ phát như sau: – Nguyên nhân do hormone: Suy giảm chức năng sinh dục (giảm estrogen ở nữ và giảm androgen ở nam), tăng hormone tăng trưởng, tăng hormone tuyến cận giáp và cường giáp."
           },
           {
             "type": "paragraph",
@@ -13051,14 +12963,14 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Philadelphia, PA: Elsevier; 2010. PO, đường uống; PTH, hormone tuyến cận giáp; SC, tiêm dưới da."
+            "text": "PO, đường uống; PTH, hormone tuyến cận giáp; SC, tiêm dưới da."
           }
         ]
       },
       {
         "id": "u4_s5",
         "code": "4.5",
-        "title": "Ca 4: Trở Lại Với Khoa Học Cơ Bản (tiếp 2)",
+        "title": "Câu 1",
         "blocks": [
           {
             "type": "subheading",
@@ -13377,7 +13289,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u4_s6",
         "code": "4.6",
-        "title": "Ca 4: Thông Điệp Quan Trọng (tiếp 2)",
+        "title": "Theo Viện Y tế Quốc gia Hoa Kỳ, loãng xương được định nghĩa là",
         "blocks": [
           {
             "type": "subheading",
@@ -13724,7 +13636,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u4_s7",
         "code": "4.7",
-        "title": "Ca 4: Trở Lại Với Khoa Học Cơ Bản (tiếp 3)",
+        "title": "Câu 1 — Phần 2",
         "blocks": [
           {
             "type": "subheading",
@@ -14110,7 +14022,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u4_s9",
         "code": "4.9",
-        "title": "Ca 4: Thông Điệp Quan Trọng (tiếp 3)",
+        "title": "Viêm khớp hậu nhiễm trùng nghĩa là viêm khớp xảy ra sau một bệnh",
         "blocks": [
           {
             "type": "subheading",
@@ -14390,7 +14302,7 @@ window.BOOK_CHAPTERS = [
             "width": 205,
             "height": 153,
             "figureCode": "Hình tr.298",
-            "caption": "Hình 4.6.1 Cơ chế bệnh sinh của bệnh gút cấp tính. (Nguồn: Andreoli TE, Benjamin IJ, Griggs RC, Wing EJ. Andreoli and Carpenter's Cecil Essentials of Medicine. Ấn bản thứ 8. Philadelphia, PA: Elsevier; 2010.)",
+            "caption": "Hình 4.6.1 Cơ chế bệnh sinh của bệnh gút cấp tính.",
             "chapter": "4",
             "source": "Tài liệu dịch tiếng Việt — Các Trường hợp Lâm sàng trong Nội khoa (Samy Azer)."
           },
@@ -14443,7 +14355,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u4_s10",
         "code": "4.10",
-        "title": "Ca 4: Câu Hỏi Ôn Tập (tiếp 2)",
+        "title": "Câu 1 — Phần 3",
         "blocks": [
           {
             "type": "subheading",
@@ -14574,7 +14486,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u4_s11",
         "code": "4.11",
-        "title": "Ca 4: Câu Trả Lời (tiếp 2)",
+        "title": "1",
         "blocks": [
           {
             "type": "subheading",
@@ -14853,7 +14765,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u4_s12",
         "code": "4.12",
-        "title": "Ca 4: Câu Trả Lời (tiếp 3)",
+        "title": "A1",
         "blocks": [
           {
             "type": "subheading",
@@ -15449,7 +15361,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u5_s3",
         "code": "5.3",
-        "title": "Ca 5: Câu Trả Lời (tiếp 2)",
+        "title": "1",
         "blocks": [
           {
             "type": "subheading",
@@ -15541,7 +15453,7 @@ window.BOOK_CHAPTERS = [
             "width": 386,
             "height": 372,
             "figureCode": "Hình tr.321",
-            "caption": "Hình 5.2.1 Những thay đổi ở mắt trong bệnh lý mắt Graves. (Nguồn: Goldman L, Schafer AI. Goldman-Cecil Medicine. Ấn bản thứ 25. Elsevier; 2016.)",
+            "caption": "Hình 5.2.1 Những thay đổi ở mắt trong bệnh lý mắt Graves.",
             "chapter": "5",
             "source": "Tài liệu dịch tiếng Việt — Các Trường hợp Lâm sàng trong Nội khoa (Samy Azer)."
           },
@@ -15711,7 +15623,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Sự mẫn cảm của tế bào T với kháng nguyên tuyến giáp Tế bào huyết tương CD4+ Tế bào TH1 tuyến giáp IFN-γ Tế bào T gây độc tế bào CD8+ Tổn thương tế bào bào T trung gian tuyến giáp Tế bào NK thụ thể Fc Đại thực bào được hoạt hóa Độc tính tế bào do tế Độc tính tế bào phụ thuộc kháng thể Hình 5.2.2 Cơ chế miễn dịch trong bệnh Graves và viêm tuyến giáp Hashimoto. (Nguồn: Kumar V, Abbas AK, Fausto N, Mitchell R. Robbins Basic Pathology, ấn bản thứ 8. London, Anh: Elsevier; 2007.) 5. Mục tiêu và các lựa chọn điều trị:"
+            "text": "Sự mẫn cảm của tế bào T với kháng nguyên tuyến giáp Tế bào huyết tương CD4+ Tế bào TH1 tuyến giáp IFN-γ Tế bào T gây độc tế bào CD8+ Tổn thương tế bào bào T trung gian tuyến giáp Tế bào NK thụ thể Fc Đại thực bào được hoạt hóa Độc tính tế bào do tế Độc tính tế bào phụ thuộc kháng thể Hình 5.2.2 Cơ chế miễn dịch trong bệnh Graves và viêm tuyến giáp Hashimoto. 5. Mục tiêu và các lựa chọn điều trị:"
           },
           {
             "type": "bullet",
@@ -16102,11 +16014,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Xét nghiệm ức chế dexamethasone liều cao: Nếu không ức chế được cortisol trong huyết tương thì có thể là do tiết ACTH lạc chỗ hoặc u tuyến thượng thận. Tóc mỏng chứng rậm lông Hirsutism Mụn trứng cá Một số lượng rất lớn Mặt trăng"
-          },
-          {
-            "type": "paragraph",
-            "text": "loét dạ dày Giảm chiều cao và đau lưng do gãy xương nén. fracture Tăng đường huyết Rối loạn kinh nguyệt Có thể xuất hiện hiện tượng chai sần quá mức kèm theo gãy xương. Loãng xương Dễ bị nhiễm trùng, vết thương khó lành và phản ứng viêm yếu. response Loạn thần Đục thủy tinh thể Lồi mắt nhẹ Tăng huyết áp B Béo phì hướng tâm"
+            "text": "Xét nghiệm ức chế dexamethasone liều cao: Nếu không ức chế được cortisol trong huyết tương thì có thể là do tiết ACTH lạc chỗ hoặc u tuyến thượng thận. Tóc mỏng chứng rậm lông Hirsutism Mụn trứng cá Một số lượng rất lớn Mặt trăng loét dạ dày Giảm chiều cao và đau lưng do gãy xương nén. fracture Tăng đường huyết Rối loạn kinh nguyệt Có thể xuất hiện hiện tượng chai sần quá mức kèm theo gãy xương. Loãng xương Dễ bị nhiễm trùng, vết thương khó lành và phản ứng viêm yếu. response Loạn thần Đục thủy tinh thể Lồi mắt nhẹ Tăng huyết áp B Béo phì hướng tâm"
           },
           {
             "type": "image",
@@ -16128,7 +16036,7 @@ window.BOOK_CHAPTERS = [
             "width": 183,
             "height": 277,
             "figureCode": "Hình tr.332",
-            "caption": "Hình 5.3.1 (A và B) Các biểu hiện lâm sàng chính của hội chứng Cushing. (C) Cùng một bệnh nhân trước khi phát triển hội chứng Cushing. (Nguồn: Ralston S, Penman I, Strachan M, Hobson R. Nguyên tắc và thực hành y học của Davidson. Ấn bản thứ 23. Anh: Elsevier;",
+            "caption": "Hình 5.3.1 (A và B) Các biểu hiện lâm sàng chính của hội chứng Cushing. (C) Cùng một bệnh nhân trước khi phát triển hội chứng Cushing.",
             "chapter": "5",
             "source": "Tài liệu dịch tiếng Việt — Các Trường hợp Lâm sàng trong Nội khoa (Samy Azer)."
           },
@@ -16205,7 +16113,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Cortisol ACTH Ung thư phổi (hoặc các bệnh không liên quan đến nội tiết khác) bệnh ung thư) cancer) Tăng sản tuyến thượng thận Nồng độ ACTH trong huyết thanh thấp. Tiền sử điều trị mãn tính bằng corticosteroid Cortisol Cortisol Khối u Tăng sản dạng nốt Hội chứng Cushing Thuốc steroid Tuyến thượng thận teo Hình 5.3.2 Các nguyên nhân có thể gây ra hội chứng Cushing và cơ chế bệnh sinh tiềm ẩn. Các trường hợp do u tuyến yên được gọi là bệnh Cushing. Đây là bệnh điển hình được bác sĩ Harvey Cushing (1869-1939) mô tả lần đầu tiên. Bệnh Cushing là một dạng của hội chứng Cushing. ACTH, hormone vỏ thượng thận. (Nguồn: Ralston S, Penman I, Strachan M, Hobson R. Nguyên tắc và thực hành y học của Davidson. Ấn bản thứ 23. Anh: Elsevier; 2018.) 1. Điều trị bằng phẫu thuật:"
+            "text": "Cortisol ACTH Ung thư phổi (hoặc các bệnh không liên quan đến nội tiết khác) bệnh ung thư) cancer) Tăng sản tuyến thượng thận Nồng độ ACTH trong huyết thanh thấp. Tiền sử điều trị mãn tính bằng corticosteroid Cortisol Cortisol Khối u Tăng sản dạng nốt Hội chứng Cushing Thuốc steroid Tuyến thượng thận teo Hình 5.3.2 Các nguyên nhân có thể gây ra hội chứng Cushing và cơ chế bệnh sinh tiềm ẩn. Các trường hợp do u tuyến yên được gọi là bệnh Cushing. Đây là bệnh điển hình được bác sĩ Harvey Cushing (1869-1939) mô tả lần đầu tiên. Bệnh Cushing là một dạng của hội chứng Cushing. ACTH, hormone vỏ thượng thận. 1. Điều trị bằng phẫu thuật:"
           },
           {
             "type": "bullet",
@@ -16384,7 +16292,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u5_s6",
         "code": "5.6",
-        "title": "Ca 5: Thảo Luận Trường Hợp (tiếp 2)",
+        "title": "Câu 1",
         "blocks": [
           {
             "type": "subheading",
@@ -16600,11 +16508,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Khám nghiệm hình ảnh X-quang: – Chụp X-quang ngực: Lao phổi, nhiễm nấm hoặc ung thư – Chụp CT vùng bụng: Tuyến thượng thận không vôi hóa trong bệnh Addison tự miễn"
-          },
-          {
-            "type": "paragraph",
-            "text": "dịch; vôi hóa tuyến thượng thận được ghi nhận trong bệnh lao, xuất huyết, nhiễm nấm và u tế bào ưa crom."
+            "text": "Khám nghiệm hình ảnh X-quang: – Chụp X-quang ngực: Lao phổi, nhiễm nấm hoặc ung thư – Chụp CT vùng bụng: Tuyến thượng thận không vôi hóa trong bệnh Addison tự miễn dịch; vôi hóa tuyến thượng thận được ghi nhận trong bệnh lao, xuất huyết, nhiễm nấm và u tế bào ưa crom."
           },
           {
             "type": "paragraph",
@@ -16923,7 +16827,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "aTime profiles depend on several factors, including dose, anatomic site of injection, method (subcutaneous, intramuscular or intravenous; above-mentioned profiles are for subcu- Thời điểm tiêm trước bữa ăn (giờ) 0–0,25 (15 phút trước bữa ăn hoặc trong vòng 20 phút kể từ khi bắt đầu bữa ăn) Uống một lần mỗi ngày; bữa tối hoặc trước khi đi ngủ: hai lần mỗi ngày; cách 12 giờ. Detemir: Uống một lần mỗi ngày; bữa tối hoặc trước khi đi ngủ: uống hai lần mỗi ngày; cách 12 tiếng."
+            "text": "Thời điểm tiêm trước bữa ăn (giờ) 0–0,25 (15 phút trước bữa ăn hoặc trong vòng 20 phút kể từ khi bắt đầu bữa ăn) Uống một lần mỗi ngày; bữa tối hoặc trước khi đi ngủ: hai lần mỗi ngày; cách 12 giờ. Detemir: Uống một lần mỗi ngày; bữa tối hoặc trước khi đi ngủ: uống hai lần mỗi ngày; cách 12 tiếng."
           }
         ]
       },
@@ -17181,7 +17085,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u5_s9",
         "code": "5.9",
-        "title": "Ca 5: Câu Trả Lời (tiếp 3)",
+        "title": "1 — Phần 2",
         "blocks": [
           {
             "type": "subheading",
@@ -17345,7 +17249,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Các tác nhân môi trường phần lớn chưa được biết đến Béo phì, lối sống ít vận động Yêu cầu điều trị bằng insulin Tần suất xuất hiện ở người mắc bệnh tiểu đường Các rối loạn liên quan Bệnh tự miễn dịch, đặc biệt là bệnh tuyến giáp, và các rối loạn nội tiết khác. Biến Phổ quát 5%–10%,90% Tăng huyết áp, rối loạn lipid máu, hội chứng chuyển hóa, hội chứng buồng trứng đa nang Clinical cases in internal medicine 334 d-Phenyl alanine insulin secretion hh Pancreatic Sulfonylureas Glimepiride Glyburide: dạng vi hạt, dạng không vi hạt Glipizide, glipizide XL Chlorpropamide Tolbutamide hh Sự tiết insulin của tuyến tụy trong thời gian dài h Độ nhạy cảm insulin của mô derivatives Biguanides Metformin Metformin XR hh Pancreatic insulin secreinhibitors Thiazolidinediones Meglitinides tion acutely hh Glucose disposal gg Peripheral IR Chẩn đoán ở độ tuổi 30, thể trạng gầy, mắc bệnh tiểu đường 5 năm, thiếu insulin. 1–2 loạn lipid máu absorption of glucose of carbohydrates and leading to gg PP hy- Delays PP digestion Sulphonylureas Biguanides a-Glucosidase perglycaemia 50–70 290 Table 5.6.3 Oral hypoglycaemic agents used in managing type 2 diabetes g Intestinal glucose ab- g Peripheral IR Metformin gg HGP sorption Glyburide: micronised, Glipizide, glipizide XL action hh Pancreatic insulin secretion chronically Chlorpropamide h Tissue insulin nonmicronised Tolbutamide Generic name Glimepiride sensitivity Mode of mia, insulinopenic PP hyperglycae- 40–80 30 h 1–2 1–2 h PP hyperglycaemia, insulinopenic 40–80 30 h h dyslipidaemia, renal tiêu hóa carbohydrate và hấp thu glucose, dẫn đến tăng đường huyết sau ăn. 0,5–1 15–30 40–50 2 – g TG gg TG (pioglitazone) LDL3, TG (rosiglinewly diagnosed) PP hyperglycaemia Overweight, IR, h HDL (both) dysfunction tazone) 25–50 2 2 h 15–30 40–50 2 – mới được chẩn đoán) 25–50 2 2 h HDL (cả hai) Overweight, IR, fasting hyperglycaemia, dyslipidaemia g LDL gg TG 50–80 80 2 g diabetes,5 years,.30 years, lean, patient type Diagnosis age insulinopenic 50–70 290 h h g PPGb (mg/dL) g FPGb (mg/dL) Therapeutic g HbA1ca (%) Insulin levels Preferred Weight effects Lipids Hypoglycaemia ate/severe liver (low risk), caution if moderdisease Dose(s)/day 1–3 2–3 1–3 1–2 1–41 1–41 g Sự tăng đột biến đường huyết g Sự tiết glucagon PP Làm chậm quá trình làm rỗng dạ dày Maximum daily Depends on agent 2550 150 (.60 kg BW) 45 (pioglitazone) 16 360 disease, slight risk), caution if moderate/ Hypoglycaeweight gain severe liver mia (low Oedema, anaemia, Mức tối đa hàng ngày tùy thuộc vào đại lý. Chất bắt chước Amylin NYHA class 3 or ALT.2.5 upper Contraindicated: limit of normal, Dose (mg) 300 (.60 kg BW) 8 (rosiglitazone) weight gain obstruction, cirrhosis, inflammatory bowel bloating, flatulence, Contraindicated: Abdominal pain, Cr.2.0 mg/dL disease, bowel diarrhoea Cr.1.5 mg/dL (men),.1.4 mg/dL (women); gain, GI side effects Diarrhoea, abdominal hepatic disease; CHF; discomfort, lactic Contraindicated: alcoholism acidosis Side effects Hypoglycaemia, weight Route of ‘Trying hard to lose weight …’ 335 Đau bụng, đầy hơi, chướng bụng, tiêu chảy Chống chỉ định: bệnh viêm ruột, tắc ruột, xơ gan, creatinin huyết thanh >2,0 mg/dL Continued Rosiglitazone/ glimepiride agents tazone/met- Miệng 1–3 150 (0,60 kg trọng lượng cơ thể) 45 (pioglitazone) 300 (0,60 kg trọng lượng cơ thể) 8 (rosiglitazone) Chế phẩm kết hợp Chất bắt chước incretin formin Glyburide/ metformin Đối với từng cá nhân các đại lý Exenatide (chất chủ h. Sự tổng hợp và tiết insulin của tế bào beta tuyến tụy phụ thuộc sự tiết glucagon Khôi phục sự giải phóng insulin giai đoạn đầu g Tốc độ làm rỗng dạ Bảo tồn tế bào B (kích thích sự hình thành tế bào trì khối lượng tế bào B) As for individual B mới, chống apoptosis, và duy genesis n Anti apoptosis b-cell preservation (in- h Glucose-dependent duction of b-cell neoinsulin synthesis and Restores first-phase g Glucagon secretion phate Pramlintide Exenatide (GLP-1 g Gastric emptying pancreatic b-cell n b-cell mass) insulin release secretion g PPG g FPG Delays gastric emptying g PP glucagon secretion g Glycaemic surges Inhibits ghrelin g TG fluxes levels of incretins Sitagliptin phos- Inhibits DPP-4"
+            "text": "Các tác nhân môi trường phần lớn chưa được biết đến Béo phì, lối sống ít vận động Yêu cầu điều trị bằng insulin Tần suất xuất hiện ở người mắc bệnh tiểu đường Các rối loạn liên quan Bệnh tự miễn dịch, đặc biệt là bệnh tuyến giáp, và các rối loạn nội tiết khác. Biến Phổ quát 5%–10%,90% Tăng huyết áp, rối loạn lipid máu, hội chứng chuyển hóa, hội chứng buồng trứng đa nang d-Phenyl alanine insulin secretion hh Pancreatic Sulfonylureas Glimepiride Glyburide: dạng vi hạt, dạng không vi hạt Glipizide, glipizide XL Chlorpropamide Tolbutamide hh Sự tiết insulin của tuyến tụy trong thời gian dài h Độ nhạy cảm insulin của mô derivatives Biguanides Metformin Metformin XR hh Pancreatic insulin secreinhibitors Thiazolidinediones Meglitinides tion acutely hh Glucose disposal gg Peripheral IR Chẩn đoán ở độ tuổi 30, thể trạng gầy, mắc bệnh tiểu đường 5 năm, thiếu insulin. 1–2 loạn lipid máu absorption of glucose of carbohydrates and leading to gg PP hy- Delays PP digestion Sulphonylureas Biguanides a-Glucosidase perglycaemia 50–70 290 Table 5.6.3 Oral hypoglycaemic agents used in managing type 2 diabetes g Intestinal glucose ab- g Peripheral IR Metformin gg HGP sorption Glyburide: micronised, Glipizide, glipizide XL action hh Pancreatic insulin secretion chronically Chlorpropamide h Tissue insulin nonmicronised Tolbutamide Generic name Glimepiride sensitivity Mode of mia, insulinopenic PP hyperglycae- 40–80 30 h 1–2 1–2 h PP hyperglycaemia, insulinopenic 40–80 30 h h dyslipidaemia, renal tiêu hóa carbohydrate và hấp thu glucose, dẫn đến tăng đường huyết sau ăn. 0,5–1 15–30 40–50 2 – g TG gg TG (pioglitazone) LDL3, TG (rosiglinewly diagnosed) PP hyperglycaemia Overweight, IR, h HDL (both) dysfunction tazone) 25–50 2 2 h 15–30 40–50 2 – mới được chẩn đoán) 25–50 2 2 h HDL (cả hai) Overweight, IR, fasting hyperglycaemia, dyslipidaemia g LDL gg TG 50–80 80 2 g diabetes,5 years,.30 years, lean, patient type Diagnosis age insulinopenic 50–70 290 h h g PPGb (mg/dL) g FPGb (mg/dL) Therapeutic g HbA1ca (%) Insulin levels Preferred Weight effects Lipids Hypoglycaemia ate/severe liver (low risk), caution if moderdisease Dose(s)/day 1–3 2–3 1–3 1–2 1–41 1–41 g Sự tăng đột biến đường huyết g Sự tiết glucagon PP Làm chậm quá trình làm rỗng dạ dày Maximum daily Depends on agent 2550 150 (.60 kg BW) 45 (pioglitazone) 16 360 disease, slight risk), caution if moderate/ Hypoglycaeweight gain severe liver mia (low Oedema, anaemia, Mức tối đa hàng ngày tùy thuộc vào đại lý. Chất bắt chước Amylin NYHA class 3 or ALT.2.5 upper Contraindicated: limit of normal, Dose (mg) 300 (.60 kg BW) 8 (rosiglitazone) weight gain obstruction, cirrhosis, inflammatory bowel bloating, flatulence, Contraindicated: Abdominal pain, Cr.2.0 mg/dL disease, bowel diarrhoea Cr.1.5 mg/dL (men),.1.4 mg/dL (women); gain, GI side effects Diarrhoea, abdominal hepatic disease; CHF; discomfort, lactic Contraindicated: alcoholism acidosis Side effects Hypoglycaemia, weight Route of ‘Trying hard to lose weight …’ 335 Đau bụng, đầy hơi, chướng bụng, tiêu chảy Chống chỉ định: bệnh viêm ruột, tắc ruột, xơ gan, creatinin huyết thanh >2,0 mg/dL Continued Rosiglitazone/ glimepiride agents tazone/met- Miệng 1–3 150 (0,60 kg trọng lượng cơ thể) 45 (pioglitazone) 300 (0,60 kg trọng lượng cơ thể) 8 (rosiglitazone) Chế phẩm kết hợp Chất bắt chước incretin formin Glyburide/ metformin Đối với từng cá nhân các đại lý Exenatide (chất chủ h. Sự tổng hợp và tiết insulin của tế bào beta tuyến tụy phụ thuộc sự tiết glucagon Khôi phục sự giải phóng insulin giai đoạn đầu g Tốc độ làm rỗng dạ Bảo tồn tế bào B (kích thích sự hình thành tế bào trì khối lượng tế bào B) As for individual B mới, chống apoptosis, và duy genesis n Anti apoptosis b-cell preservation (in- h Glucose-dependent duction of b-cell neoinsulin synthesis and Restores first-phase g Glucagon secretion phate Pramlintide Exenatide (GLP-1 g Gastric emptying pancreatic b-cell n b-cell mass) insulin release secretion g PPG g FPG Delays gastric emptying g PP glucagon secretion g Glycaemic surges Inhibits ghrelin g TG fluxes levels of incretins Sitagliptin phos- Inhibits DPP-4"
           },
           {
             "type": "subheading",
@@ -17353,7 +17257,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "resulting in h DPP-4 Clinical cases in internal medicine 336 As for individual d-Phenyl alanine derivatives 1.5 2.1 1.2 1.6 inhibitors Thiazolidinediones Meglitinides As for indi- As for individual As for individual Sulphonylureas Biguanides a-Glucosidase Table 5.6.3 Oral hypoglycaemic agents used in managing type 2 diabetes—cont'd Inadequate response to Nausea, vomiting, diarmetformin and/or sul- Adjunct to oral medi- Advanced T2DM KHÔNG sử dụng trong Đái tháo đường type 1 hoặc nhiễm toan ceton do đái tháo đường phonylurea 0.6–1.4 0.6–0.9 0.8–1.3 cations Obese g Insulin-treated DM (as ations, insulin resistant, wide glycaemic fluctuadjunctive therapy) Nausea, headache, predominant PPG, obese g TG 2 g g g exercise, metfor- In combination Nasopharyngitis (Thiazolidinewith diet and known as glimin or TZD diones, also tazones) 25 51 h of lower individreduced because agents (may be ual component doses) ponent doses) vidual agents vidual comlower indibecause of (may be reduced reduced because of component doses) lower individual agents (may be reduced because of component doses) lower individual agents (may be food intake, weight loss sulphonylurea (dose derhoea, headache, dosedependent anorexia, g Hypoglycaemia when in combination with DO NOT use in T1DM or DKA pendent) ness, hypoglycaemia (in CHO), vomiting, indianorexia, early satiety, weight loss (g calorie combination with inintake; g fat, protein, pain, tiredness, dizzisulin and/or sulphogestion, abdominal More common in nylurea) T1DM tory tract infec- Upper respira- Headache tions Preferably,15 min premeal 0.5–4 60–120 Loại 1 (180 µg) Loại 2 (360 µg) Tùy thuộc vào người đại lý. khác dùng khi bụng đói) Nguồn: Andreoli TE, Benjamin IJ, Griggs RC, Wing EJ. Andreoli and Carpenter's Cecil Essentials of Medicine. Ấn bản thứ 8. Philadelphia, PA: Elsevier; 2010. h, tăng; g, giảm; –, không thay đổi; ALT, alanine aminotransferase; BW, trọng lượng cơ thể; CHF, suy tim sung huyết; CHO, carbohydrate; Cr, creatinine; DKA, nhiễm toan ceton do tiểu đường; DM, đái tháo đường; DPP, Chương trình Phòng ngừa Đái tháo đường; FPG, glucose huyết tương lúc đói; GIP, peptide ức chế dạ dày; GLP-1, peptide giống glucagon-1; HbA1c, hemoglobin glycosyl hóa; HDL, lipoprotein mật độ cao; HGP, sản xuất glucose ở gan; IR, kháng insulin; LDL, lipoprotein mật độ thấp; LDL3, LDL nổi lớn; NYHA, Hiệp hội Tim mạch New York; PP, sau bữa ăn; PPG, glucose huyết tương sau bữa ăn; T1DM, đái tháo đường type 1; T2DM, đái tháo đường type 2; TG, triglyceride; XR và XL, giải phóng kéo dài. Các giá trị được tổng hợp từ nhiều nghiên cứu; các giá trị này cũng phụ thuộc vào liều lượng. 1 1–3 1–2 1–2 2 2 1 10 µg 500–1000 Kèm bữa ăn,15 min meal With/without meal 4–8 (rosiglitazone) 30 phút trước bữa ăn (một số người dùng kèm thức ăn, số Gan/thận, phân. Không chuyển hóa/bài tiết qua thận. With meal With first bite of (mg) Depends on agent 500–1000 25–50 (.60 kg BW) of dose injection (abdomen, Chưa được FDA phê duyệt. thigh, arm) Oral Subcutaneous injection 30 min premeal (some with food, others on 100 Type 1 (180 µg) administration Range/dose Optimal ‘Trying hard to lose weight …’ 337 (omit if no meal) DM, diabetes mellitus; DPP, Diabetes Prevention Program; FPG, fasting plasma glucose; GIP, gastric inhibiting peptide; GLP-1, glucagon-like peptide-1; HbA1c, glycosylated haemoglobin; h, increased; g, decreased; –, unchanged; ALT, alanine aminotransferase; BW, body weight, CHF, congestive heart failure; CHO, carbohydrate; Cr, creatinine; DKA, diabetic ketoacidosis; HDL, high-density lipoprotein; HGP, hepatic glucose production; IR, insulin resistance; LDL, low-density lipoprotein; LDL3, large buoyant LDL; NYHA, New York Heart Association; hepatic/faecal faecal, renal Renal 80%. 10% PP, postprandial; PPG, postprandial plasma glucose; T1DM, type 1 diabetes mellitus; T2DM, type 2 diabetes mellitus; TG, triglyceride; XR and XL, extended release. (omit if no Hepatic/faecal Hepatic/ premeal meal) Source: Andreoli TE, Benjamin IJ, Griggs RC, Wing EJ. Andreoli and Carpenter’s Cecil Essentials of Medicine. 8th ed. Philadelphia, PA: Elsevier; 2010."
+            "text": "DPP-4 As for individual d-Phenyl alanine derivatives 1.5 2.1 1.2 1.6 inhibitors Thiazolidinediones Meglitinides As for indi- As for individual As for individual Sulphonylureas Biguanides a-Glucosidase Table 5.6.3 Oral hypoglycaemic agents used in managing type 2 diabetes—cont'd Inadequate response to Nausea, vomiting, diarmetformin and/or sul- Adjunct to oral medi- Advanced T2DM KHÔNG sử dụng trong Đái tháo đường type 1 hoặc nhiễm toan ceton do đái tháo đường phonylurea 0.6–1.4 0.6–0.9 0.8–1.3 cations Obese g Insulin-treated DM (as ations, insulin resistant, wide glycaemic fluctuadjunctive therapy) Nausea, headache, predominant PPG, obese g TG 2 g g g exercise, metfor- In combination Nasopharyngitis (Thiazolidinewith diet and known as glimin or TZD diones, also tazones) 25 51 h of lower individreduced because agents (may be ual component doses) ponent doses) vidual agents vidual comlower indibecause of (may be reduced reduced because of component doses) lower individual agents (may be reduced because of component doses) lower individual agents (may be food intake, weight loss sulphonylurea (dose derhoea, headache, dosedependent anorexia, g Hypoglycaemia when in combination with DO NOT use in T1DM or DKA pendent) ness, hypoglycaemia (in CHO), vomiting, indianorexia, early satiety, weight loss (g calorie combination with inintake; g fat, protein, pain, tiredness, dizzisulin and/or sulphogestion, abdominal More common in nylurea) T1DM tory tract infec- Upper respira- Headache tions Preferably,15 min premeal 0.5–4 60–120 Loại 1 (180 µg) Loại 2 (360 µg) Tùy thuộc vào người đại lý. khác dùng khi bụng đói) trọng lượng cơ thể; CHF, suy tim sung huyết; CHO, carbohydrate; Cr, creatinine; DKA, nhiễm toan ceton do tiểu đường; DM, đái tháo đường; DPP, Chương trình Phòng ngừa Đái tháo đường; FPG, glucose huyết tương lúc đói; GIP, peptide ức chế dạ dày; GLP-1, peptide giống glucagon-1; HbA1c, hemoglobin glycosyl hóa; HDL, lipoprotein mật độ cao; HGP, sản xuất glucose ở gan; IR, kháng insulin; LDL, lipoprotein mật độ thấp; LDL3, LDL nổi lớn; NYHA, Hiệp hội Tim mạch New York; PP, sau bữa ăn; PPG, glucose huyết tương sau bữa ăn; T1DM, đái tháo đường type 1; T2DM, đái tháo đường type 2; TG, triglyceride; XR và XL, giải phóng kéo dài. Các giá trị được tổng hợp từ nhiều nghiên cứu; các giá trị này cũng phụ thuộc vào liều lượng. 1 1–3 1–2 1–2 2 2 1 10 µg 500–1000 Kèm bữa ăn,15 min meal With/without meal 4–8 (rosiglitazone) 30 phút trước bữa ăn (một số người dùng kèm thức ăn, số Gan/thận, phân. Không chuyển hóa/bài tiết qua thận. With meal With first bite of (mg) Depends on agent 500–1000 25–50 (.60 kg BW) of dose injection (abdomen, Chưa được FDA phê duyệt. thigh, arm) Oral Subcutaneous injection 30 min premeal (some with food, others on 100 Type 1 (180 µg) administration Range/dose Optimal ‘Trying hard to lose weight …’ 337 (omit if no meal) DM, diabetes mellitus; DPP, Diabetes Prevention Program; FPG, fasting plasma glucose; GIP, gastric inhibiting peptide; GLP-1, glucagon-like peptide-1; HbA1c, glycosylated haemoglobin; h, increased; g, decreased; –, unchanged; ALT, alanine aminotransferase; BW, body weight, CHF, congestive heart failure; CHO, carbohydrate; Cr, creatinine; DKA, diabetic ketoacidosis; HDL, high-density lipoprotein; HGP, hepatic glucose production; IR, insulin resistance; LDL, low-density lipoprotein; LDL3, large buoyant LDL; NYHA, New York Heart Association; hepatic/faecal faecal, renal Renal 80%. 10% PP, postprandial; PPG, postprandial plasma glucose; T1DM, type 1 diabetes mellitus; T2DM, type 2 diabetes mellitus; TG, triglyceride; XR and XL, extended release. (omit if no Hepatic/faecal Hepatic/ premeal meal)"
           },
           {
             "type": "paragraph",
@@ -17444,7 +17348,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u5_s10",
         "code": "5.10",
-        "title": "Ca 5: Câu Trả Lời (tiếp 4)",
+        "title": "D",
         "blocks": [
           {
             "type": "paragraph",
@@ -17670,7 +17574,7 @@ window.BOOK_CHAPTERS = [
             "width": 385,
             "height": 284,
             "figureCode": "Hình tr.368",
-            "caption": "Hình 6.1.1. Tiêu bản máu của bệnh nhân thiếu máu hồng cầu nhỏ, nhược sắc. (Nguồn: Kumar V, Abbas AK, Fausto N, Mitchell R. Robbins Basic Pathology, ấn bản thứ 8. London, UK: Elsevier; 2007.)",
+            "caption": "Hình 6.1.1. Tiêu bản máu của bệnh nhân thiếu máu hồng cầu nhỏ, nhược sắc.",
             "chapter": "6",
             "source": "Tài liệu dịch tiếng Việt — Các Trường hợp Lâm sàng trong Nội khoa (Samy Azer)."
           },
@@ -18678,7 +18582,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u6_s5",
         "code": "6.5",
-        "title": "Ca 6: Câu Hỏi Ôn Tập (tiếp 2)",
+        "title": "Câu 1",
         "blocks": [
           {
             "type": "subheading",
@@ -18934,7 +18838,7 @@ window.BOOK_CHAPTERS = [
             "width": 385,
             "height": 252,
             "figureCode": "Hình tr.390",
-            "caption": "Hình 6.4.1. Những thay đổi ở tủy xương trong bệnh bạch cầu tủy mãn tính. (Nguồn: Kumar V, Abbas AK, Fausto N, Mitchell R. Robbins Basic Pathology, ấn bản thứ 8. London, Anh: Elsevier; 2007.)",
+            "caption": "Hình 6.4.1. Những thay đổi ở tủy xương trong bệnh bạch cầu tủy mãn tính.",
             "chapter": "6",
             "source": "Tài liệu dịch tiếng Việt — Các Trường hợp Lâm sàng trong Nội khoa (Samy Azer)."
           },
@@ -19126,7 +19030,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u6_s7",
         "code": "6.7",
-        "title": "Ca 6: Câu Trả Lời (tiếp 2)",
+        "title": "1",
         "blocks": [
           {
             "type": "subheading",
@@ -19349,7 +19253,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u6_s8",
         "code": "6.8",
-        "title": "Ca 6: Câu Hỏi Ôn Tập (tiếp 3)",
+        "title": "Câu 1 — Phần 2",
         "blocks": [
           {
             "type": "subheading",
@@ -19685,7 +19589,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Hình 6.6.1 Chu kỳ sống của bệnh sốt rét ở người và muỗi. Phần dưới – Chu kỳ trong cơ thể người: 1. Các bào tử được tiêm vào lớp hạ bì của người qua vết cắn của muỗi Anopheles bị nhiễm bệnh; 2. Các bào tử di chuyển trong máu và lây nhiễm vào các tế bào gan; 3. Biến đổi thành thể ngủ đông; 4. Hình thành thể phân bào ở gan, sau đó là thể phân chia; 5. Giải phóng thể phân chia từ các tế bào gan bị vỡ; 6. Thể phân chia xâm nhập vào hồng cầu; 7, 8 và 9. Sinh sản vô tính; 10. Lây nhiễm thêm nhiều hồng cầu; 11. Phát triển thành giao tử đực và cái. Phần trên – Chu kỳ sống trong muỗi: 12. Trong dạ dày của muỗi, một giao tử đực (microgamete) đi vào giao tử cái (macrogamete) và tạo thành hợp tử; 13. Hợp tử trở nên di động, dài ra và phát triển thành ookinete; 14. Ookinete xâm nhập vào thành ruột giữa của muỗi; 15. Ookinete biến đổi thành nang trứng (oocyst); 16. Nang trứng phát triển; 17. Vỡ và giải phóng bào tử (sporozoites); 18. Bào tử di chuyển đến tuyến nước bọt của muỗi. (Nguồn: Kumar V, Abbas AK, Fausto N, Mitchell R. Robbins Basic Pathology, ấn bản thứ 8. London, Anh: Elsevier; 2007.)"
+            "text": "Hình 6.6.1 Chu kỳ sống của bệnh sốt rét ở người và muỗi. Phần dưới – Chu kỳ trong cơ thể người: 1. Các bào tử được tiêm vào lớp hạ bì của người qua vết cắn của muỗi Anopheles bị nhiễm bệnh; 2. Các bào tử di chuyển trong máu và lây nhiễm vào các tế bào gan; 3. Biến đổi thành thể ngủ đông; 4. Hình thành thể phân bào ở gan, sau đó là thể phân chia; 5. Giải phóng thể phân chia từ các tế bào gan bị vỡ; 6. Thể phân chia xâm nhập vào hồng cầu; 7, 8 và 9. Sinh sản vô tính; 10. Lây nhiễm thêm nhiều hồng cầu; 11. Phát triển thành giao tử đực và cái. Phần trên – Chu kỳ sống trong muỗi: 12. Trong dạ dày của muỗi, một giao tử đực (microgamete) đi vào giao tử cái (macrogamete) và tạo thành hợp tử; 13. Hợp tử trở nên di động, dài ra và phát triển thành ookinete; 14. Ookinete xâm nhập vào thành ruột giữa của muỗi; 15. Ookinete biến đổi thành nang trứng (oocyst); 16. Nang trứng phát triển; 17. Vỡ và giải phóng bào tử (sporozoites); 18. Bào tử di chuyển đến tuyến nước bọt của muỗi."
           },
           {
             "type": "bullet",
@@ -19696,7 +19600,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u6_s9",
         "code": "6.9",
-        "title": "Ca 6: Trở Lại Với Khoa Học Cơ Bản (tiếp 2)",
+        "title": "Câu 1 — Phần 3",
         "blocks": [
           {
             "type": "subheading",
@@ -20182,7 +20086,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "O2 đến tủy ngoài Rối loạn chức năng nội mô CO MẠCH MÁU Hệ renin-angiotensin Endothelin KHÔNG PGI2 Có thể đảo ngược Không thể đảo ngược Mất cực Hoại tử Sự chết tế bào theo chương trình (Apoptosis) tính Đội biệt phái Cung cấp natri ở xa Sự cản trở do Rò rỉ ngược dạng ống bó bột Phản hồi ống cầu thận Trong ống Dòng chảy feedback áp lực trong ống Giảm GFR, thiểu niệu Hình 7.1.2 Cơ chế bệnh sinh của suy thận cấp. (Nguồn: Kumar V, Abbas AK, Fausto N, Mitchell R.) (Robbins Basic Pathology, ấn bản thứ 8. London, Anh: Elsevier; 2007.)"
+            "text": "O2 đến tủy ngoài Rối loạn chức năng nội mô CO MẠCH MÁU Hệ renin-angiotensin Endothelin KHÔNG PGI2 Có thể đảo ngược Không thể đảo ngược Mất cực Hoại tử Sự chết tế bào theo chương trình (Apoptosis) tính Đội biệt phái Cung cấp natri ở xa Sự cản trở do Rò rỉ ngược dạng ống bó bột Phản hồi ống cầu thận Trong ống Dòng chảy feedback áp lực trong ống Giảm GFR, thiểu niệu Hình 7.1.2 Cơ chế bệnh sinh của suy thận cấp. (Nguồn: Kumar V, Abbas AK, Fausto N, Mitchell R.) (Robbins Basic Pathology, ấn bản thứ 8."
           },
           {
             "type": "paragraph",
@@ -20637,7 +20541,7 @@ window.BOOK_CHAPTERS = [
             "width": 423,
             "height": 709,
             "figureCode": "Hình tr.423",
-            "caption": "Hình 7.2.1 Bệnh thay đổi tối thiểu. (A) ảnh hiển vi quang học, (B) sơ đồ hai chiều. (Nguồn: Kumar V, Abbas AK, Fausto N, Mitchell R. Robbins Basic Pathology, ấn bản thứ 8. London, Anh: Elsevier; 2007.)",
+            "caption": "Hình 7.2.1 Bệnh thay đổi tối thiểu. (A) ảnh hiển vi quang học, (B) sơ đồ hai chiều.",
             "chapter": "7",
             "source": "Tài liệu dịch tiếng Việt — Các Trường hợp Lâm sàng trong Nội khoa (Samy Azer)."
           },
@@ -20647,7 +20551,7 @@ window.BOOK_CHAPTERS = [
             "width": 367,
             "height": 245,
             "figureCode": "Hình tr.424",
-            "caption": "Hình 7.2.2 Xơ hóa cầu thận khu trú từng phần; hình ảnh hiển vi quang học. (Nguồn: Kumar V, Abbas AK, Fausto N, Mitchell R. Robbins Basic Pathology, ấn bản thứ 8. London, Anh: Elsevier; 2007.)",
+            "caption": "Hình 7.2.2 Xơ hóa cầu thận khu trú từng phần; hình ảnh hiển vi quang học.",
             "chapter": "7",
             "source": "Tài liệu dịch tiếng Việt — Các Trường hợp Lâm sàng trong Nội khoa (Samy Azer)."
           },
@@ -20663,7 +20567,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "A Tế bào chân giả với các nhánh chân bị biến dạng Màng đáy dày Lớp lắng đọng dưới biểu mô 'Đinh nhọn' B Hình 7.2.3 Bệnh cầu thận màng. (A) ảnh hiển vi quang học, (B) sơ đồ hai chiều. (Nguồn: Kumar V, Abbas AK, Fausto N, Mitchell R. Robbins Basic Pathology, ấn bản thứ 8. London, Anh: Elsevier; 2007.) 5. Mục tiêu quản lý:"
+            "text": "A Tế bào chân giả với các nhánh chân bị biến dạng Màng đáy dày Lớp lắng đọng dưới biểu mô 'Đinh nhọn' B Hình 7.2.3 Bệnh cầu thận màng. (A) ảnh hiển vi quang học, (B) sơ đồ hai chiều. 5. Mục tiêu quản lý:"
           },
           {
             "type": "paragraph",
@@ -21437,7 +21341,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Viêm màng phổi Hình 7.3.1 Các biểu hiện chính của suy thận mạn tính. (Nguồn: Andreoli TE, Benjamin IJ, Griggs RC, Wing EJ. Andreoli and Carpenter's Cecil Essentials of Medicine. Ấn bản thứ 8. Philadelphia, PA: Elsevier; 2010.)"
+            "text": "Viêm màng phổi Hình 7.3.1 Các biểu hiện chính của suy thận mạn tính."
           },
           {
             "type": "paragraph",
@@ -21915,11 +21819,11 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u7_s6",
         "code": "7.6",
-        "title": "Ca 7: Trở Lại Với Khoa Học Cơ Bản (tiếp 2)",
+        "title": "Một số loại thuốc kháng khuẩn khác nhau [CE6] có sẵn dưới dạng",
         "blocks": [
           {
             "type": "paragraph",
-            "text": "Ấn bản thứ 4. London, Anh: Elsevier; 2007."
+            "text": "Ấn bản thứ 4."
           },
           {
             "type": "paragraph",
