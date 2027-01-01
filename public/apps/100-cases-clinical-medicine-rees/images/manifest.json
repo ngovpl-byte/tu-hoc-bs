@@ -1,0 +1,326 @@
+[
+  {
+    "file": "fig_001.jpg",
+    "width": 288,
+    "height": 285,
+    "chapter": "1",
+    "figureCode": "Hình 3.1.",
+    "caption": "Hình 3.1. Ảnh chụp X-quang ngực.",
+    "source": "Tài liệu dịch tiếng Việt — 100 Ca Lâm sàng Nội khoa (P. John Rees & James M. Pattison)."
+  },
+  {
+    "file": "fig_002.jpg",
+    "width": 216,
+    "height": 273,
+    "chapter": "1",
+    "figureCode": "Hình 5.1",
+    "caption": "Hình 5.1 cho thấy ảnh chụp X-quang bụng thông thường.",
+    "source": "Tài liệu dịch tiếng Việt — 100 Ca Lâm sàng Nội khoa (P. John Rees & James M. Pattison)."
+  },
+  {
+    "file": "fig_003.jpg",
+    "width": 652,
+    "height": 1200,
+    "chapter": "2",
+    "figureCode": "Hình 11.1.",
+    "caption": "Hình 11.1. Hình ảnh cộng hưởng từ quét qua tuyến yên.",
+    "source": "Tài liệu dịch tiếng Việt — 100 Ca Lâm sàng Nội khoa (P. John Rees & James M. Pattison)."
+  },
+  {
+    "file": "fig_004.jpg",
+    "width": 300,
+    "height": 229,
+    "chapter": "2",
+    "figureCode": "Hình 12.1",
+    "caption": "Hình 12.1 Ảnh chụp X-quang hộp sọ",
+    "source": "Tài liệu dịch tiếng Việt — 100 Ca Lâm sàng Nội khoa (P. John Rees & James M. Pattison)."
+  },
+  {
+    "file": "fig_005.jpg",
+    "width": 1200,
+    "height": 861,
+    "chapter": "2",
+    "figureCode": "Hình 16.1.",
+    "caption": "Hình 16.1. Ảnh chụp X-quang cả hai đầu gối.",
+    "source": "Tài liệu dịch tiếng Việt — 100 Ca Lâm sàng Nội khoa (P. John Rees & James M. Pattison)."
+  },
+  {
+    "file": "fig_006.jpg",
+    "width": 693,
+    "height": 612,
+    "chapter": "2",
+    "figureCode": "Hình 20.1.",
+    "caption": "Hình 20.1. Ảnh chụp X-quang ngực.",
+    "source": "Tài liệu dịch tiếng Việt — 100 Ca Lâm sàng Nội khoa (P. John Rees & James M. Pattison)."
+  },
+  {
+    "file": "fig_007.jpg",
+    "width": 586,
+    "height": 1200,
+    "chapter": "3",
+    "figureCode": "Hình 22.1.",
+    "caption": "Hình 22.1. Hình ảnh quét protein amyloid P trong huyết thanh cho thấy sự hấp thụ chủ yếu ở lá lách.",
+    "source": "Tài liệu dịch tiếng Việt — 100 Ca Lâm sàng Nội khoa (P. John Rees & James M. Pattison)."
+  },
+  {
+    "file": "fig_008.jpg",
+    "width": 1125,
+    "height": 1013,
+    "chapter": "3",
+    "figureCode": "Hình 24.1",
+    "caption": "Hình 24.1 Ảnh chụp X-quang ngực.",
+    "source": "Tài liệu dịch tiếng Việt — 100 Ca Lâm sàng Nội khoa (P. John Rees & James M. Pattison)."
+  },
+  {
+    "file": "fig_009.jpg",
+    "width": 695,
+    "height": 639,
+    "chapter": "3",
+    "figureCode": "Hình 25.1",
+    "caption": "Hình 25.1 Ảnh chụp X-quang ngực.",
+    "source": "Tài liệu dịch tiếng Việt — 100 Ca Lâm sàng Nội khoa (P. John Rees & James M. Pattison)."
+  },
+  {
+    "file": "fig_010.jpg",
+    "width": 1115,
+    "height": 1200,
+    "chapter": "3",
+    "figureCode": "Hình 26.1",
+    "caption": "Hình 26.1 Siêu âm thận cho thấy nhiều nang.",
+    "source": "Tài liệu dịch tiếng Việt — 100 Ca Lâm sàng Nội khoa (P. John Rees & James M. Pattison)."
+  },
+  {
+    "file": "fig_011.jpg",
+    "width": 486,
+    "height": 1200,
+    "chapter": "3",
+    "figureCode": "Hình 27.1",
+    "caption": "Hình 27.1 Ảnh chụp X-quang bàn chân.",
+    "source": "Tài liệu dịch tiếng Việt — 100 Ca Lâm sàng Nội khoa (P. John Rees & James M. Pattison)."
+  },
+  {
+    "file": "fig_012.jpg",
+    "width": 151,
+    "height": 322,
+    "chapter": "4",
+    "figureCode": "Hình 31.1",
+    "caption": "Hình 31.1 Ảnh chụp X-quang cột sống thắt lưng.",
+    "source": "Tài liệu dịch tiếng Việt — 100 Ca Lâm sàng Nội khoa (P. John Rees & James M. Pattison)."
+  },
+  {
+    "file": "fig_013.jpg",
+    "width": 900,
+    "height": 900,
+    "chapter": "4",
+    "figureCode": "Hình 33.1",
+    "caption": "Hình 33.1 hiển thị kết quả chụp cắt lớp vi tính (CT).",
+    "source": "Tài liệu dịch tiếng Việt — 100 Ca Lâm sàng Nội khoa (P. John Rees & James M. Pattison)."
+  },
+  {
+    "file": "fig_014.jpg",
+    "width": 1200,
+    "height": 1036,
+    "chapter": "4",
+    "figureCode": "Hình 35.1",
+    "caption": "Hình 35.1 Hình ảnh CT-PET cho thấy hoạt động tăng lên ở các hạch bạch huyết phì đại, đặc biệt là",
+    "source": "Tài liệu dịch tiếng Việt — 100 Ca Lâm sàng Nội khoa (P. John Rees & James M. Pattison)."
+  },
+  {
+    "file": "fig_015.jpg",
+    "width": 900,
+    "height": 1101,
+    "chapter": "4",
+    "figureCode": "Hình 36.1",
+    "caption": "Hình 36.1 Chụp X-quang đại tràng bằng thuốc cản quang bari.",
+    "source": "Tài liệu dịch tiếng Việt — 100 Ca Lâm sàng Nội khoa (P. John Rees & James M. Pattison)."
+  },
+  {
+    "file": "fig_016.jpg",
+    "width": 1125,
+    "height": 890,
+    "chapter": "4",
+    "figureCode": "Hình 37.1.",
+    "caption": "Hình 37.1. Chụp mạch thận.",
+    "source": "Tài liệu dịch tiếng Việt — 100 Ca Lâm sàng Nội khoa (P. John Rees & James M. Pattison)."
+  },
+  {
+    "file": "fig_017.jpg",
+    "width": 1125,
+    "height": 980,
+    "chapter": "5",
+    "figureCode": "Hình 43.1.",
+    "caption": "Hình 43.1.",
+    "source": "Tài liệu dịch tiếng Việt — 100 Ca Lâm sàng Nội khoa (P. John Rees & James M. Pattison)."
+  },
+  {
+    "file": "fig_018.jpg",
+    "width": 1125,
+    "height": 1023,
+    "chapter": "5",
+    "figureCode": "Hình 49.1",
+    "caption": "Hình 49.1 Ảnh chụp X-quang ngực.",
+    "source": "Tài liệu dịch tiếng Việt — 100 Ca Lâm sàng Nội khoa (P. John Rees & James M. Pattison)."
+  },
+  {
+    "file": "fig_019.jpg",
+    "width": 226,
+    "height": 224,
+    "chapter": "5",
+    "figureCode": "Hình 50.1",
+    "caption": "Hình 50.1 Điện tâm đồ.",
+    "source": "Tài liệu dịch tiếng Việt — 100 Ca Lâm sàng Nội khoa (P. John Rees & James M. Pattison)."
+  },
+  {
+    "file": "fig_020.jpg",
+    "width": 1125,
+    "height": 792,
+    "chapter": "5",
+    "figureCode": "Hình 50.3",
+    "caption": "Hình 50.3 Chụp mạch phổi bằng chụp cắt lớp vi tính.",
+    "source": "Tài liệu dịch tiếng Việt — 100 Ca Lâm sàng Nội khoa (P. John Rees & James M. Pattison)."
+  },
+  {
+    "file": "fig_021.jpg",
+    "width": 225,
+    "height": 225,
+    "chapter": "6",
+    "figureCode": "Hình 51.1",
+    "caption": "Hình 51.1 Điện tâm đồ.",
+    "source": "Tài liệu dịch tiếng Việt — 100 Ca Lâm sàng Nội khoa (P. John Rees & James M. Pattison)."
+  },
+  {
+    "file": "fig_022.jpg",
+    "width": 900,
+    "height": 917,
+    "chapter": "6",
+    "figureCode": "Hình 55.1",
+    "caption": "Hình 55.1 Ảnh chụp X-quang ngực. (Được phép tái bản từ Curtis và Whitehouse,",
+    "source": "Tài liệu dịch tiếng Việt — 100 Ca Lâm sàng Nội khoa (P. John Rees & James M. Pattison)."
+  },
+  {
+    "file": "fig_023.jpg",
+    "width": 226,
+    "height": 240,
+    "chapter": "6",
+    "figureCode": "Hình 57.1",
+    "caption": "Hình 57.1 Ảnh chụp X-quang ngực.",
+    "source": "Tài liệu dịch tiếng Việt — 100 Ca Lâm sàng Nội khoa (P. John Rees & James M. Pattison)."
+  },
+  {
+    "file": "fig_024.jpg",
+    "width": 609,
+    "height": 1200,
+    "chapter": "6",
+    "figureCode": "Hình 58.1.",
+    "caption": "Hình 58.1. Hình ảnh cộng hưởng từ quét qua tuyến yên.",
+    "source": "Tài liệu dịch tiếng Việt — 100 Ca Lâm sàng Nội khoa (P. John Rees & James M. Pattison)."
+  },
+  {
+    "file": "fig_025.jpg",
+    "width": 352,
+    "height": 171,
+    "chapter": "7",
+    "figureCode": "Hình tr.180",
+    "caption": "Hình minh họa trang 180 — 100 Ca Lâm sàng Nội khoa (P. John Rees & James M. Pattison)",
+    "source": "Tài liệu dịch tiếng Việt — 100 Ca Lâm sàng Nội khoa (P. John Rees & James M. Pattison)."
+  },
+  {
+    "file": "fig_026.jpg",
+    "width": 1125,
+    "height": 1051,
+    "chapter": "7",
+    "figureCode": "Hình 65.1",
+    "caption": "Hình 65.1 Ảnh chụp X-quang ngực.",
+    "source": "Tài liệu dịch tiếng Việt — 100 Ca Lâm sàng Nội khoa (P. John Rees & James M. Pattison)."
+  },
+  {
+    "file": "fig_027.jpg",
+    "width": 897,
+    "height": 1200,
+    "chapter": "7",
+    "figureCode": "Hình 66.1",
+    "caption": "Hình 66.1 Ảnh chụp X-quang khớp gối phải.",
+    "source": "Tài liệu dịch tiếng Việt — 100 Ca Lâm sàng Nội khoa (P. John Rees & James M. Pattison)."
+  },
+  {
+    "file": "fig_028.jpg",
+    "width": 226,
+    "height": 365,
+    "chapter": "7",
+    "figureCode": "Hình 67.1",
+    "caption": "Hình 67.1 Ảnh chụp X-quang tư thế nghiêng của cột sống ngực.",
+    "source": "Tài liệu dịch tiếng Việt — 100 Ca Lâm sàng Nội khoa (P. John Rees & James M. Pattison)."
+  },
+  {
+    "file": "fig_029.jpg",
+    "width": 1125,
+    "height": 1130,
+    "chapter": "8",
+    "figureCode": "Hình 73.1",
+    "caption": "Hình 73.1 Ảnh chụp X-quang ngực.",
+    "source": "Tài liệu dịch tiếng Việt — 100 Ca Lâm sàng Nội khoa (P. John Rees & James M. Pattison)."
+  },
+  {
+    "file": "fig_030.jpg",
+    "width": 1200,
+    "height": 652,
+    "chapter": "8",
+    "figureCode": "Hình 79.1",
+    "caption": "Hình 79.1 Đo nồng độ oxy trong máu qua đêm.",
+    "source": "Tài liệu dịch tiếng Việt — 100 Ca Lâm sàng Nội khoa (P. John Rees & James M. Pattison)."
+  },
+  {
+    "file": "fig_031.jpg",
+    "width": 600,
+    "height": 582,
+    "chapter": "8",
+    "figureCode": "Hình 80.1",
+    "caption": "Hình 80.1 Ảnh chụp X-quang ngực của bệnh nhân.",
+    "source": "Tài liệu dịch tiếng Việt — 100 Ca Lâm sàng Nội khoa (P. John Rees & James M. Pattison)."
+  },
+  {
+    "file": "fig_032.jpg",
+    "width": 226,
+    "height": 216,
+    "chapter": "9",
+    "figureCode": "Hình 90.1",
+    "caption": "Hình 90.1 Ảnh chụp X-quang ngực.",
+    "source": "Tài liệu dịch tiếng Việt — 100 Ca Lâm sàng Nội khoa (P. John Rees & James M. Pattison)."
+  },
+  {
+    "file": "fig_033.jpg",
+    "width": 277,
+    "height": 226,
+    "chapter": "10",
+    "figureCode": "Hình 96.1",
+    "caption": "Hình 96.1 hiển thị ảnh chụp X-quang ngực của cô ấy và hình 96.2 hiển thị ảnh chụp cắt",
+    "source": "Tài liệu dịch tiếng Việt — 100 Ca Lâm sàng Nội khoa (P. John Rees & James M. Pattison)."
+  },
+  {
+    "file": "fig_034.jpg",
+    "width": 226,
+    "height": 227,
+    "chapter": "10",
+    "figureCode": "Hình 96.1",
+    "caption": "Hình 96.1 Ảnh chụp X-quang ngực. Hình 96.2. Hình ảnh chụp cắt lớp vi tính độ phân giải cao.",
+    "source": "Tài liệu dịch tiếng Việt — 100 Ca Lâm sàng Nội khoa (P. John Rees & James M. Pattison)."
+  },
+  {
+    "file": "fig_035.jpg",
+    "width": 226,
+    "height": 194,
+    "chapter": "10",
+    "figureCode": "Hình 98.1",
+    "caption": "Hình 98.1 Ảnh chụp X-quang ngực.",
+    "source": "Tài liệu dịch tiếng Việt — 100 Ca Lâm sàng Nội khoa (P. John Rees & James M. Pattison)."
+  },
+  {
+    "file": "fig_036.jpg",
+    "width": 846,
+    "height": 1200,
+    "chapter": "10",
+    "figureCode": "Hình tr.268",
+    "caption": "Hình minh họa trang 268 — 100 Ca Lâm sàng Nội khoa (P. John Rees & James M. Pattison)",
+    "source": "Tài liệu dịch tiếng Việt — 100 Ca Lâm sàng Nội khoa (P. John Rees & James M. Pattison)."
+  }
+]

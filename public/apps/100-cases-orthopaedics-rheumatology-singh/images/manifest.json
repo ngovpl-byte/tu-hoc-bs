@@ -1,0 +1,704 @@
+[
+  {
+    "file": "fig_001.jpg",
+    "width": 378,
+    "height": 284,
+    "chapter": "1",
+    "figureCode": "Hình 1.1",
+    "caption": "Hình 1.1",
+    "source": "Tài liệu dịch tiếng Việt — 100 Ca Lâm sàng Chỉnh hình & Thấp khớp học (Parminder J. Singh)."
+  },
+  {
+    "file": "fig_002.jpg",
+    "width": 249,
+    "height": 397,
+    "chapter": "1",
+    "figureCode": "Hình 2.1",
+    "caption": "Hình 2.1",
+    "source": "Tài liệu dịch tiếng Việt — 100 Ca Lâm sàng Chỉnh hình & Thấp khớp học (Parminder J. Singh)."
+  },
+  {
+    "file": "fig_003.jpg",
+    "width": 378,
+    "height": 310,
+    "chapter": "1",
+    "figureCode": "Hình 3.1",
+    "caption": "Hình 3.1",
+    "source": "Tài liệu dịch tiếng Việt — 100 Ca Lâm sàng Chỉnh hình & Thấp khớp học (Parminder J. Singh)."
+  },
+  {
+    "file": "fig_004.jpg",
+    "width": 266,
+    "height": 429,
+    "chapter": "1",
+    "figureCode": "Hình 4.1",
+    "caption": "Hình 4.1 Hình 4.2",
+    "source": "Tài liệu dịch tiếng Việt — 100 Ca Lâm sàng Chỉnh hình & Thấp khớp học (Parminder J. Singh)."
+  },
+  {
+    "file": "fig_005.jpg",
+    "width": 237,
+    "height": 424,
+    "chapter": "1",
+    "figureCode": "Hình tr.20",
+    "caption": "Hình minh họa trang 20 — 100 Ca Lâm sàng Chỉnh hình & Thấp khớp học (Parminder J. Singh)",
+    "source": "Tài liệu dịch tiếng Việt — 100 Ca Lâm sàng Chỉnh hình & Thấp khớp học (Parminder J. Singh)."
+  },
+  {
+    "file": "fig_006.jpg",
+    "width": 266,
+    "height": 457,
+    "chapter": "1",
+    "figureCode": "Hình 5.1",
+    "caption": "Hình 5.1",
+    "source": "Tài liệu dịch tiếng Việt — 100 Ca Lâm sàng Chỉnh hình & Thấp khớp học (Parminder J. Singh)."
+  },
+  {
+    "file": "fig_007.jpg",
+    "width": 414,
+    "height": 257,
+    "chapter": "1",
+    "figureCode": "Hình 6.1",
+    "caption": "Hình 6.1",
+    "source": "Tài liệu dịch tiếng Việt — 100 Ca Lâm sàng Chỉnh hình & Thấp khớp học (Parminder J. Singh)."
+  },
+  {
+    "file": "fig_008.jpg",
+    "width": 327,
+    "height": 445,
+    "chapter": "1",
+    "figureCode": "Hình 7.1",
+    "caption": "Hình 7.1 Hình 7.2",
+    "source": "Tài liệu dịch tiếng Việt — 100 Ca Lâm sàng Chỉnh hình & Thấp khớp học (Parminder J. Singh)."
+  },
+  {
+    "file": "fig_009.jpg",
+    "width": 278,
+    "height": 443,
+    "chapter": "1",
+    "figureCode": "Hình tr.30",
+    "caption": "Hình minh họa trang 30 — 100 Ca Lâm sàng Chỉnh hình & Thấp khớp học (Parminder J. Singh)",
+    "source": "Tài liệu dịch tiếng Việt — 100 Ca Lâm sàng Chỉnh hình & Thấp khớp học (Parminder J. Singh)."
+  },
+  {
+    "file": "fig_010.jpg",
+    "width": 249,
+    "height": 417,
+    "chapter": "1",
+    "figureCode": "Hình 8.1",
+    "caption": "Hình 8.1",
+    "source": "Tài liệu dịch tiếng Việt — 100 Ca Lâm sàng Chỉnh hình & Thấp khớp học (Parminder J. Singh)."
+  },
+  {
+    "file": "fig_011.jpg",
+    "width": 414,
+    "height": 348,
+    "chapter": "1",
+    "figureCode": "Hình 9.1",
+    "caption": "Hình 9.1",
+    "source": "Tài liệu dịch tiếng Việt — 100 Ca Lâm sàng Chỉnh hình & Thấp khớp học (Parminder J. Singh)."
+  },
+  {
+    "file": "fig_012.jpg",
+    "width": 355,
+    "height": 473,
+    "chapter": "1",
+    "figureCode": "Hình 10.1",
+    "caption": "Hình 10.1",
+    "source": "Tài liệu dịch tiếng Việt — 100 Ca Lâm sàng Chỉnh hình & Thấp khớp học (Parminder J. Singh)."
+  },
+  {
+    "file": "fig_013.jpg",
+    "width": 296,
+    "height": 423,
+    "chapter": "2",
+    "figureCode": "Hình 11.1",
+    "caption": "Hình 11.1",
+    "source": "Tài liệu dịch tiếng Việt — 100 Ca Lâm sàng Chỉnh hình & Thấp khớp học (Parminder J. Singh)."
+  },
+  {
+    "file": "fig_014.jpg",
+    "width": 284,
+    "height": 480,
+    "chapter": "2",
+    "figureCode": "Hình 12.1",
+    "caption": "Hình 12.1 Hình 12.2",
+    "source": "Tài liệu dịch tiếng Việt — 100 Ca Lâm sàng Chỉnh hình & Thấp khớp học (Parminder J. Singh)."
+  },
+  {
+    "file": "fig_015.jpg",
+    "width": 331,
+    "height": 393,
+    "chapter": "2",
+    "figureCode": "Hình tr.40",
+    "caption": "Hình minh họa trang 40 — 100 Ca Lâm sàng Chỉnh hình & Thấp khớp học (Parminder J. Singh)",
+    "source": "Tài liệu dịch tiếng Việt — 100 Ca Lâm sàng Chỉnh hình & Thấp khớp học (Parminder J. Singh)."
+  },
+  {
+    "file": "fig_016.jpg",
+    "width": 269,
+    "height": 432,
+    "chapter": "2",
+    "figureCode": "Hình 13.1",
+    "caption": "Hình 13.1 Hình 13.2",
+    "source": "Tài liệu dịch tiếng Việt — 100 Ca Lâm sàng Chỉnh hình & Thấp khớp học (Parminder J. Singh)."
+  },
+  {
+    "file": "fig_017.jpg",
+    "width": 485,
+    "height": 277,
+    "chapter": "2",
+    "figureCode": "Hình tr.44",
+    "caption": "Hình minh họa trang 44 — 100 Ca Lâm sàng Chỉnh hình & Thấp khớp học (Parminder J. Singh)",
+    "source": "Tài liệu dịch tiếng Việt — 100 Ca Lâm sàng Chỉnh hình & Thấp khớp học (Parminder J. Singh)."
+  },
+  {
+    "file": "fig_018.jpg",
+    "width": 249,
+    "height": 469,
+    "chapter": "2",
+    "figureCode": "Hình 14.1",
+    "caption": "Hình 14.1 Hình 14.2",
+    "source": "Tài liệu dịch tiếng Việt — 100 Ca Lâm sàng Chỉnh hình & Thấp khớp học (Parminder J. Singh)."
+  },
+  {
+    "file": "fig_019.jpg",
+    "width": 473,
+    "height": 361,
+    "chapter": "2",
+    "figureCode": "Hình tr.48",
+    "caption": "Hình minh họa trang 48 — 100 Ca Lâm sàng Chỉnh hình & Thấp khớp học (Parminder J. Singh)",
+    "source": "Tài liệu dịch tiếng Việt — 100 Ca Lâm sàng Chỉnh hình & Thấp khớp học (Parminder J. Singh)."
+  },
+  {
+    "file": "fig_020.jpg",
+    "width": 284,
+    "height": 372,
+    "chapter": "2",
+    "figureCode": "Hình 15.1",
+    "caption": "Hình 15.1",
+    "source": "Tài liệu dịch tiếng Việt — 100 Ca Lâm sàng Chỉnh hình & Thấp khớp học (Parminder J. Singh)."
+  },
+  {
+    "file": "fig_021.jpg",
+    "width": 274,
+    "height": 417,
+    "chapter": "2",
+    "figureCode": "Hình 16.1",
+    "caption": "Hình 16.1 Hình 16.2",
+    "source": "Tài liệu dịch tiếng Việt — 100 Ca Lâm sàng Chỉnh hình & Thấp khớp học (Parminder J. Singh)."
+  },
+  {
+    "file": "fig_022.jpg",
+    "width": 206,
+    "height": 634,
+    "chapter": "2",
+    "figureCode": "Hình tr.54",
+    "caption": "Hình minh họa trang 54 — 100 Ca Lâm sàng Chỉnh hình & Thấp khớp học (Parminder J. Singh)",
+    "source": "Tài liệu dịch tiếng Việt — 100 Ca Lâm sàng Chỉnh hình & Thấp khớp học (Parminder J. Singh)."
+  },
+  {
+    "file": "fig_023.jpg",
+    "width": 260,
+    "height": 439,
+    "chapter": "2",
+    "figureCode": "Hình 17.1",
+    "caption": "Hình 17.1 Hình 17.2",
+    "source": "Tài liệu dịch tiếng Việt — 100 Ca Lâm sàng Chỉnh hình & Thấp khớp học (Parminder J. Singh)."
+  },
+  {
+    "file": "fig_024.jpg",
+    "width": 296,
+    "height": 390,
+    "chapter": "2",
+    "figureCode": "Hình tr.58",
+    "caption": "Hình minh họa trang 58 — 100 Ca Lâm sàng Chỉnh hình & Thấp khớp học (Parminder J. Singh)",
+    "source": "Tài liệu dịch tiếng Việt — 100 Ca Lâm sàng Chỉnh hình & Thấp khớp học (Parminder J. Singh)."
+  },
+  {
+    "file": "fig_025.jpg",
+    "width": 343,
+    "height": 321,
+    "chapter": "2",
+    "figureCode": "Hình 19.1",
+    "caption": "Hình 19.1 Hình 19.2",
+    "source": "Tài liệu dịch tiếng Việt — 100 Ca Lâm sàng Chỉnh hình & Thấp khớp học (Parminder J. Singh)."
+  },
+  {
+    "file": "fig_026.jpg",
+    "width": 390,
+    "height": 302,
+    "chapter": "2",
+    "figureCode": "Hình tr.66",
+    "caption": "Hình minh họa trang 66 — 100 Ca Lâm sàng Chỉnh hình & Thấp khớp học (Parminder J. Singh)",
+    "source": "Tài liệu dịch tiếng Việt — 100 Ca Lâm sàng Chỉnh hình & Thấp khớp học (Parminder J. Singh)."
+  },
+  {
+    "file": "fig_027.jpg",
+    "width": 414,
+    "height": 305,
+    "chapter": "2",
+    "figureCode": "Hình 20.1",
+    "caption": "Hình 20.1",
+    "source": "Tài liệu dịch tiếng Việt — 100 Ca Lâm sàng Chỉnh hình & Thấp khớp học (Parminder J. Singh)."
+  },
+  {
+    "file": "fig_028.jpg",
+    "width": 272,
+    "height": 409,
+    "chapter": "3",
+    "figureCode": "Hình 21.1",
+    "caption": "Hình 21.1 Hình 21.2",
+    "source": "Tài liệu dịch tiếng Việt — 100 Ca Lâm sàng Chỉnh hình & Thấp khớp học (Parminder J. Singh)."
+  },
+  {
+    "file": "fig_029.jpg",
+    "width": 473,
+    "height": 317,
+    "chapter": "3",
+    "figureCode": "Hình tr.70",
+    "caption": "Hình minh họa trang 70 — 100 Ca Lâm sàng Chỉnh hình & Thấp khớp học (Parminder J. Singh)",
+    "source": "Tài liệu dịch tiếng Việt — 100 Ca Lâm sàng Chỉnh hình & Thấp khớp học (Parminder J. Singh)."
+  },
+  {
+    "file": "fig_030.jpg",
+    "width": 355,
+    "height": 299,
+    "chapter": "3",
+    "figureCode": "Hình 23.1",
+    "caption": "Hình 23.1 Hình 23.2",
+    "source": "Tài liệu dịch tiếng Việt — 100 Ca Lâm sàng Chỉnh hình & Thấp khớp học (Parminder J. Singh)."
+  },
+  {
+    "file": "fig_031.jpg",
+    "width": 331,
+    "height": 408,
+    "chapter": "3",
+    "figureCode": "Hình tr.74",
+    "caption": "Hình minh họa trang 74 — 100 Ca Lâm sàng Chỉnh hình & Thấp khớp học (Parminder J. Singh)",
+    "source": "Tài liệu dịch tiếng Việt — 100 Ca Lâm sàng Chỉnh hình & Thấp khớp học (Parminder J. Singh)."
+  },
+  {
+    "file": "fig_032.jpg",
+    "width": 355,
+    "height": 287,
+    "chapter": "3",
+    "figureCode": "Hình 24.1",
+    "caption": "Hình 24.1",
+    "source": "Tài liệu dịch tiếng Việt — 100 Ca Lâm sàng Chỉnh hình & Thấp khớp học (Parminder J. Singh)."
+  },
+  {
+    "file": "fig_033.jpg",
+    "width": 378,
+    "height": 282,
+    "chapter": "3",
+    "figureCode": "Hình 25.1",
+    "caption": "Hình 25.1 Hình 25.2",
+    "source": "Tài liệu dịch tiếng Việt — 100 Ca Lâm sàng Chỉnh hình & Thấp khớp học (Parminder J. Singh)."
+  },
+  {
+    "file": "fig_034.jpg",
+    "width": 378,
+    "height": 249,
+    "chapter": "3",
+    "figureCode": "Hình tr.80",
+    "caption": "Hình minh họa trang 80 — 100 Ca Lâm sàng Chỉnh hình & Thấp khớp học (Parminder J. Singh)",
+    "source": "Tài liệu dịch tiếng Việt — 100 Ca Lâm sàng Chỉnh hình & Thấp khớp học (Parminder J. Singh)."
+  },
+  {
+    "file": "fig_035.jpg",
+    "width": 378,
+    "height": 306,
+    "chapter": "3",
+    "figureCode": "Hình 26.1",
+    "caption": "Hình 26.1 Hình 26.2",
+    "source": "Tài liệu dịch tiếng Việt — 100 Ca Lâm sàng Chỉnh hình & Thấp khớp học (Parminder J. Singh)."
+  },
+  {
+    "file": "fig_036.jpg",
+    "width": 378,
+    "height": 344,
+    "chapter": "3",
+    "figureCode": "Hình tr.82",
+    "caption": "Hình minh họa trang 82 — 100 Ca Lâm sàng Chỉnh hình & Thấp khớp học (Parminder J. Singh)",
+    "source": "Tài liệu dịch tiếng Việt — 100 Ca Lâm sàng Chỉnh hình & Thấp khớp học (Parminder J. Singh)."
+  },
+  {
+    "file": "fig_037.jpg",
+    "width": 502,
+    "height": 349,
+    "chapter": "3",
+    "figureCode": "Hình 27.1",
+    "caption": "Hình 27.1",
+    "source": "Tài liệu dịch tiếng Việt — 100 Ca Lâm sàng Chỉnh hình & Thấp khớp học (Parminder J. Singh)."
+  },
+  {
+    "file": "fig_038.jpg",
+    "width": 390,
+    "height": 293,
+    "chapter": "3",
+    "figureCode": "Hình 28.1",
+    "caption": "Hình 28.1",
+    "source": "Tài liệu dịch tiếng Việt — 100 Ca Lâm sàng Chỉnh hình & Thấp khớp học (Parminder J. Singh)."
+  },
+  {
+    "file": "fig_039.jpg",
+    "width": 390,
+    "height": 357,
+    "chapter": "3",
+    "figureCode": "Hình 29.1",
+    "caption": "Hình 29.1 Hình 29.2",
+    "source": "Tài liệu dịch tiếng Việt — 100 Ca Lâm sàng Chỉnh hình & Thấp khớp học (Parminder J. Singh)."
+  },
+  {
+    "file": "fig_040.jpg",
+    "width": 366,
+    "height": 368,
+    "chapter": "3",
+    "figureCode": "Hình tr.90",
+    "caption": "Hình minh họa trang 90 — 100 Ca Lâm sàng Chỉnh hình & Thấp khớp học (Parminder J. Singh)",
+    "source": "Tài liệu dịch tiếng Việt — 100 Ca Lâm sàng Chỉnh hình & Thấp khớp học (Parminder J. Singh)."
+  },
+  {
+    "file": "fig_041.jpg",
+    "width": 366,
+    "height": 244,
+    "chapter": "3",
+    "figureCode": "Hình 30.1",
+    "caption": "Hình 30.1",
+    "source": "Tài liệu dịch tiếng Việt — 100 Ca Lâm sàng Chỉnh hình & Thấp khớp học (Parminder J. Singh)."
+  },
+  {
+    "file": "fig_042.jpg",
+    "width": 266,
+    "height": 363,
+    "chapter": "4",
+    "figureCode": "Hình 31.1",
+    "caption": "Hình 31.1 Hình 31.2",
+    "source": "Tài liệu dịch tiếng Việt — 100 Ca Lâm sàng Chỉnh hình & Thấp khớp học (Parminder J. Singh)."
+  },
+  {
+    "file": "fig_043.jpg",
+    "width": 237,
+    "height": 372,
+    "chapter": "4",
+    "figureCode": "Hình tr.96",
+    "caption": "Hình minh họa trang 96 — 100 Ca Lâm sàng Chỉnh hình & Thấp khớp học (Parminder J. Singh)",
+    "source": "Tài liệu dịch tiếng Việt — 100 Ca Lâm sàng Chỉnh hình & Thấp khớp học (Parminder J. Singh)."
+  },
+  {
+    "file": "fig_044.jpg",
+    "width": 355,
+    "height": 363,
+    "chapter": "4",
+    "figureCode": "Hình 32.1",
+    "caption": "Hình 32.1",
+    "source": "Tài liệu dịch tiếng Việt — 100 Ca Lâm sàng Chỉnh hình & Thấp khớp học (Parminder J. Singh)."
+  },
+  {
+    "file": "fig_045.jpg",
+    "width": 414,
+    "height": 291,
+    "chapter": "4",
+    "figureCode": "Hình 34.1",
+    "caption": "Hình 34.1",
+    "source": "Tài liệu dịch tiếng Việt — 100 Ca Lâm sàng Chỉnh hình & Thấp khớp học (Parminder J. Singh)."
+  },
+  {
+    "file": "fig_046.jpg",
+    "width": 390,
+    "height": 258,
+    "chapter": "4",
+    "figureCode": "Hình 35.1",
+    "caption": "Hình 35.1",
+    "source": "Tài liệu dịch tiếng Việt — 100 Ca Lâm sàng Chỉnh hình & Thấp khớp học (Parminder J. Singh)."
+  },
+  {
+    "file": "fig_047.jpg",
+    "width": 402,
+    "height": 310,
+    "chapter": "4",
+    "figureCode": "Hình 36.1",
+    "caption": "Hình 36.1 Hình 36.2",
+    "source": "Tài liệu dịch tiếng Việt — 100 Ca Lâm sàng Chỉnh hình & Thấp khớp học (Parminder J. Singh)."
+  },
+  {
+    "file": "fig_048.jpg",
+    "width": 343,
+    "height": 363,
+    "chapter": "4",
+    "figureCode": "Hình 36.3",
+    "caption": "Hình 36.3",
+    "source": "Tài liệu dịch tiếng Việt — 100 Ca Lâm sàng Chỉnh hình & Thấp khớp học (Parminder J. Singh)."
+  },
+  {
+    "file": "fig_049.jpg",
+    "width": 449,
+    "height": 201,
+    "chapter": "4",
+    "figureCode": "Hình tr.110",
+    "caption": "Hình minh họa trang 110 — 100 Ca Lâm sàng Chỉnh hình & Thấp khớp học (Parminder J. Singh)",
+    "source": "Tài liệu dịch tiếng Việt — 100 Ca Lâm sàng Chỉnh hình & Thấp khớp học (Parminder J. Singh)."
+  },
+  {
+    "file": "fig_050.jpg",
+    "width": 272,
+    "height": 348,
+    "chapter": "4",
+    "figureCode": "Hình 37.1",
+    "caption": "Hình 37.1",
+    "source": "Tài liệu dịch tiếng Việt — 100 Ca Lâm sàng Chỉnh hình & Thấp khớp học (Parminder J. Singh)."
+  },
+  {
+    "file": "fig_051.jpg",
+    "width": 378,
+    "height": 284,
+    "chapter": "4",
+    "figureCode": "Hình 38.1",
+    "caption": "Hình 38.1 Hình 38.2",
+    "source": "Tài liệu dịch tiếng Việt — 100 Ca Lâm sàng Chỉnh hình & Thấp khớp học (Parminder J. Singh)."
+  },
+  {
+    "file": "fig_052.jpg",
+    "width": 355,
+    "height": 288,
+    "chapter": "4",
+    "figureCode": "Hình tr.116",
+    "caption": "Hình minh họa trang 116 — 100 Ca Lâm sàng Chỉnh hình & Thấp khớp học (Parminder J. Singh)",
+    "source": "Tài liệu dịch tiếng Việt — 100 Ca Lâm sàng Chỉnh hình & Thấp khớp học (Parminder J. Singh)."
+  },
+  {
+    "file": "fig_053.jpg",
+    "width": 378,
+    "height": 378,
+    "chapter": "4",
+    "figureCode": "Hình 39.1",
+    "caption": "Hình 39.1 Hình 39.2",
+    "source": "Tài liệu dịch tiếng Việt — 100 Ca Lâm sàng Chỉnh hình & Thấp khớp học (Parminder J. Singh)."
+  },
+  {
+    "file": "fig_054.jpg",
+    "width": 378,
+    "height": 300,
+    "chapter": "4",
+    "figureCode": "Hình tr.118",
+    "caption": "Hình minh họa trang 118 — 100 Ca Lâm sàng Chỉnh hình & Thấp khớp học (Parminder J. Singh)",
+    "source": "Tài liệu dịch tiếng Việt — 100 Ca Lâm sàng Chỉnh hình & Thấp khớp học (Parminder J. Singh)."
+  },
+  {
+    "file": "fig_055.jpg",
+    "width": 414,
+    "height": 279,
+    "chapter": "4",
+    "figureCode": "Hình 40.1",
+    "caption": "Hình 40.1",
+    "source": "Tài liệu dịch tiếng Việt — 100 Ca Lâm sàng Chỉnh hình & Thấp khớp học (Parminder J. Singh)."
+  },
+  {
+    "file": "fig_056.jpg",
+    "width": 390,
+    "height": 293,
+    "chapter": "4",
+    "figureCode": "Hình 41.1",
+    "caption": "Hình 41.1",
+    "source": "Tài liệu dịch tiếng Việt — 100 Ca Lâm sàng Chỉnh hình & Thấp khớp học (Parminder J. Singh)."
+  },
+  {
+    "file": "fig_057.jpg",
+    "width": 409,
+    "height": 337,
+    "chapter": "4",
+    "figureCode": "Hình 42.1",
+    "caption": "Hình 42.1",
+    "source": "Tài liệu dịch tiếng Việt — 100 Ca Lâm sàng Chỉnh hình & Thấp khớp học (Parminder J. Singh)."
+  },
+  {
+    "file": "fig_058.jpg",
+    "width": 325,
+    "height": 432,
+    "chapter": "5",
+    "figureCode": "Hình 43.1",
+    "caption": "Hình 43.1 Hình 43.2",
+    "source": "Tài liệu dịch tiếng Việt — 100 Ca Lâm sàng Chỉnh hình & Thấp khớp học (Parminder J. Singh)."
+  },
+  {
+    "file": "fig_059.jpg",
+    "width": 419,
+    "height": 328,
+    "chapter": "5",
+    "figureCode": "Hình tr.130",
+    "caption": "Hình minh họa trang 130 — 100 Ca Lâm sàng Chỉnh hình & Thấp khớp học (Parminder J. Singh)",
+    "source": "Tài liệu dịch tiếng Việt — 100 Ca Lâm sàng Chỉnh hình & Thấp khớp học (Parminder J. Singh)."
+  },
+  {
+    "file": "fig_060.jpg",
+    "width": 378,
+    "height": 297,
+    "chapter": "5",
+    "figureCode": "Hình 48.1",
+    "caption": "Hình 48.1",
+    "source": "Tài liệu dịch tiếng Việt — 100 Ca Lâm sàng Chỉnh hình & Thấp khớp học (Parminder J. Singh)."
+  },
+  {
+    "file": "fig_061.jpg",
+    "width": 390,
+    "height": 246,
+    "chapter": "5",
+    "figureCode": "Hình 49.1",
+    "caption": "Hình 49.1",
+    "source": "Tài liệu dịch tiếng Việt — 100 Ca Lâm sàng Chỉnh hình & Thấp khớp học (Parminder J. Singh)."
+  },
+  {
+    "file": "fig_062.jpg",
+    "width": 591,
+    "height": 470,
+    "chapter": "5",
+    "figureCode": "Hình 50.1",
+    "caption": "Hình 50.1",
+    "source": "Tài liệu dịch tiếng Việt — 100 Ca Lâm sàng Chỉnh hình & Thấp khớp học (Parminder J. Singh)."
+  },
+  {
+    "file": "fig_063.jpg",
+    "width": 260,
+    "height": 404,
+    "chapter": "5",
+    "figureCode": "Hình 52.1",
+    "caption": "Hình 52.1",
+    "source": "Tài liệu dịch tiếng Việt — 100 Ca Lâm sàng Chỉnh hình & Thấp khớp học (Parminder J. Singh)."
+  },
+  {
+    "file": "fig_064.jpg",
+    "width": 177,
+    "height": 383,
+    "chapter": "6",
+    "figureCode": "Hình 53.1",
+    "caption": "Hình 53.1 Hình 53.2",
+    "source": "Tài liệu dịch tiếng Việt — 100 Ca Lâm sàng Chỉnh hình & Thấp khớp học (Parminder J. Singh)."
+  },
+  {
+    "file": "fig_065.jpg",
+    "width": 370,
+    "height": 378,
+    "chapter": "6",
+    "figureCode": "Hình tr.152",
+    "caption": "Hình minh họa trang 152 — 100 Ca Lâm sàng Chỉnh hình & Thấp khớp học (Parminder J. Singh)",
+    "source": "Tài liệu dịch tiếng Việt — 100 Ca Lâm sàng Chỉnh hình & Thấp khớp học (Parminder J. Singh)."
+  },
+  {
+    "file": "fig_066.jpg",
+    "width": 225,
+    "height": 399,
+    "chapter": "6",
+    "figureCode": "Hình 55.1",
+    "caption": "Hình 55.1 Hình 55.2",
+    "source": "Tài liệu dịch tiếng Việt — 100 Ca Lâm sàng Chỉnh hình & Thấp khớp học (Parminder J. Singh)."
+  },
+  {
+    "file": "fig_067.jpg",
+    "width": 384,
+    "height": 374,
+    "chapter": "6",
+    "figureCode": "Hình tr.159",
+    "caption": "Hình minh họa trang 159 — 100 Ca Lâm sàng Chỉnh hình & Thấp khớp học (Parminder J. Singh)",
+    "source": "Tài liệu dịch tiếng Việt — 100 Ca Lâm sàng Chỉnh hình & Thấp khớp học (Parminder J. Singh)."
+  },
+  {
+    "file": "fig_068.jpg",
+    "width": 260,
+    "height": 362,
+    "chapter": "6",
+    "figureCode": "Hình 56.1",
+    "caption": "Hình 56.1",
+    "source": "Tài liệu dịch tiếng Việt — 100 Ca Lâm sàng Chỉnh hình & Thấp khớp học (Parminder J. Singh)."
+  },
+  {
+    "file": "fig_069.jpg",
+    "width": 355,
+    "height": 300,
+    "chapter": "6",
+    "figureCode": "Hình 58.1",
+    "caption": "Hình 58.1",
+    "source": "Tài liệu dịch tiếng Việt — 100 Ca Lâm sàng Chỉnh hình & Thấp khớp học (Parminder J. Singh)."
+  },
+  {
+    "file": "fig_070.jpg",
+    "width": 355,
+    "height": 348,
+    "chapter": "7",
+    "figureCode": "Hình 72.1",
+    "caption": "Hình 72.1",
+    "source": "Tài liệu dịch tiếng Việt — 100 Ca Lâm sàng Chỉnh hình & Thấp khớp học (Parminder J. Singh)."
+  },
+  {
+    "file": "fig_071.jpg",
+    "width": 355,
+    "height": 348,
+    "chapter": "8",
+    "figureCode": "Hình 73.1",
+    "caption": "Hình 73.1",
+    "source": "Tài liệu dịch tiếng Việt — 100 Ca Lâm sàng Chỉnh hình & Thấp khớp học (Parminder J. Singh)."
+  },
+  {
+    "file": "fig_072.jpg",
+    "width": 260,
+    "height": 361,
+    "chapter": "9",
+    "figureCode": "Hình 83.1",
+    "caption": "Hình 83.1",
+    "source": "Tài liệu dịch tiếng Việt — 100 Ca Lâm sàng Chỉnh hình & Thấp khớp học (Parminder J. Singh)."
+  },
+  {
+    "file": "fig_073.jpg",
+    "width": 378,
+    "height": 355,
+    "chapter": "9",
+    "figureCode": "Hình 84.1.",
+    "caption": "Hình 84.1.",
+    "source": "Tài liệu dịch tiếng Việt — 100 Ca Lâm sàng Chỉnh hình & Thấp khớp học (Parminder J. Singh)."
+  },
+  {
+    "file": "fig_074.jpg",
+    "width": 217,
+    "height": 285,
+    "chapter": "10",
+    "figureCode": "Hình tr.290",
+    "caption": "Hình minh họa trang 290 — 100 Ca Lâm sàng Chỉnh hình & Thấp khớp học (Parminder J. Singh)",
+    "source": "Tài liệu dịch tiếng Việt — 100 Ca Lâm sàng Chỉnh hình & Thấp khớp học (Parminder J. Singh)."
+  },
+  {
+    "file": "fig_075.jpg",
+    "width": 203,
+    "height": 275,
+    "chapter": "10",
+    "figureCode": "Hình tr.290",
+    "caption": "Hình minh họa trang 290 — 100 Ca Lâm sàng Chỉnh hình & Thấp khớp học (Parminder J. Singh)",
+    "source": "Tài liệu dịch tiếng Việt — 100 Ca Lâm sàng Chỉnh hình & Thấp khớp học (Parminder J. Singh)."
+  },
+  {
+    "file": "fig_076.jpg",
+    "width": 154,
+    "height": 153,
+    "chapter": "10",
+    "figureCode": "Hình tr.290",
+    "caption": "Hình minh họa trang 290 — 100 Ca Lâm sàng Chỉnh hình & Thấp khớp học (Parminder J. Singh)",
+    "source": "Tài liệu dịch tiếng Việt — 100 Ca Lâm sàng Chỉnh hình & Thấp khớp học (Parminder J. Singh)."
+  },
+  {
+    "file": "fig_077.jpg",
+    "width": 265,
+    "height": 341,
+    "chapter": "10",
+    "figureCode": "Hình tr.291",
+    "caption": "Hình minh họa trang 291 — 100 Ca Lâm sàng Chỉnh hình & Thấp khớp học (Parminder J. Singh)",
+    "source": "Tài liệu dịch tiếng Việt — 100 Ca Lâm sàng Chỉnh hình & Thấp khớp học (Parminder J. Singh)."
+  },
+  {
+    "file": "fig_078.jpg",
+    "width": 368,
+    "height": 480,
+    "chapter": "10",
+    "figureCode": "Hình tr.291",
+    "caption": "Hình minh họa trang 291 — 100 Ca Lâm sàng Chỉnh hình & Thấp khớp học (Parminder J. Singh)",
+    "source": "Tài liệu dịch tiếng Việt — 100 Ca Lâm sàng Chỉnh hình & Thấp khớp học (Parminder J. Singh)."
+  }
+]
