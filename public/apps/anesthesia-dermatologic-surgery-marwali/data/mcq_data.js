@@ -1,642 +1,1282 @@
 window.MCQ_DATA = [
   {
-    "id": "mcq_1",
     "chapter": "1",
     "difficulty": "Cơ bản",
-    "sectionRef": "1.3",
+    "sectionRef": "1.2",
     "pageRef": "tr.2",
-    "question": "Thuốc gây tê tại chỗ nhóm ester được chuyển hóa chủ yếu bởi cơ quan hoặc enzyme nào sau đây?",
+    "question": "Dạng tồn tại nào của thuốc gây tê tại chỗ có khả năng khuếch tán qua màng tế bào thần kinh và dạng nào gắn trực tiếp vào kênh Na⁺ bên trong?",
     "options": [
-      "Men cytochrome P450 tại gan tạo chất chuyển hóa tan trong nước",
-      "Pseudocholinesterase huyết tương tạo acid para-aminobenzoic (PABA)",
-      "Thận lọc và đào thải hoàn toàn dưới dạng phân tử nguyên vẹn",
-      "Men monoamine oxidase tại đầu tận cùng sợi thần kinh ngoại biên"
+      "Bazơ không tích điện B thấm màng, cation BH⁺ gắn kênh Na⁺",
+      "Cation BH⁺ thấm màng, bazơ B gắn kênh Na⁺",
+      "Cả hai đều thấm màng ở dạng muối HCl nguyên vẹn",
+      "Chỉ dạng liên kết protein huyết tương thấm qua bao myelin"
     ],
-    "correctIndex": 1,
-    "explanation": "Nhóm ester bị thủy phân nhanh bởi pseudocholinesterase huyết tương tạo PABA; nhóm amide chuyển hóa tại gan."
+    "correctIndex": 0,
+    "explanation": "Theo cơ chế kinh điển, dạng bazơ ưa lipid không ion hóa (B) xuyên qua màng sợi trục, sau đó nhận H⁺ tạo cation (BH⁺) gắn vào kênh natri.",
+    "id": "mcq_1"
   },
   {
-    "id": "mcq_2",
     "chapter": "1",
-    "difficulty": "Vận dụng",
+    "difficulty": "Ứng dụng",
     "sectionRef": "1.2",
     "pageRef": "tr.3",
-    "question": "Vì sao tiêm thuốc tê tại chỗ trực tiếp vào vùng áp-xe đang viêm thường kém hiệu quả?",
+    "question": "Vì sao tiêm thuốc gây tê tại chỗ trực tiếp vào vùng da đang viêm cấp hoặc áp-xe thường kém hiệu quả?",
     "options": [
-      "Mô áp-xe kiềm tính làm kết tủa ngay phân tử thuốc tê tại chỗ",
-      "Vi khuẩn tiết men phá hủy tức thì cấu trúc vòng thơm của thuốc",
-      "pH thấp làm tăng dạng ion hóa (BH+) khó xuyên màng tế bào",
-      "Áp lực dịch mủ đẩy toàn bộ thuốc tê thoát ngược ra ngoài lỗ kim"
-    ],
-    "correctIndex": 2,
-    "explanation": "Chỉ dạng base không ion hóa (B) mới xuyên qua màng lipid; pH thấp làm tăng dạng cation (BH+)."
-  },
-  {
-    "id": "mcq_3",
-    "chapter": "1",
-    "difficulty": "Lâm sàng",
-    "sectionRef": "1.3",
-    "pageRef": "tr.12",
-    "question": "Liều tối đa khuyến cáo của lidocaine khi CÓ phối hợp epinephrine ở người lớn là bao nhiêu?",
-    "options": [
-      "7 mg/kg (tổng liều tối đa không quá 500 mg cho người lớn)",
-      "4,5 mg/kg (tổng liều tối đa không quá 300 mg cho người lớn)",
-      "2 mg/kg (tổng liều tối đa không quá 175 mg cho người lớn)",
-      "10 mg/kg (tổng liều tối đa không quá 800 mg cho người lớn)"
-    ],
-    "correctIndex": 0,
-    "explanation": "Co mạch của epinephrine làm chậm hấp thu toàn thân, nâng liều tối đa lidocaine từ 4,5 lên 7 mg/kg (tối đa 500 mg)."
-  },
-  {
-    "id": "mcq_4",
-    "chapter": "1",
-    "difficulty": "Lâm sàng",
-    "sectionRef": "1.3",
-    "pageRef": "tr.18",
-    "question": "Triệu chứng thần kinh trung ương sớm gợi ý ngộ độc thuốc gây tê toàn thân (LAST) là gì?",
-    "options": [
-      "Vàng da niêm mạc tiến triển kèm tiểu sẫm màu kéo dài",
-      "Sốt cao ác tính kèm co cứng toàn bộ cơ vân vùng cổ",
-      "Nổi mày đay rải rác toàn thân kèm khò khè thanh quản",
-      "Tê quanh miệng, vị kim loại, ù tai và nói lắp"
-    ],
-    "correctIndex": 3,
-    "explanation": "Nhận diện sớm tê quanh môi, vị kim loại và ù tai giúp ngừng tiêm kịp thời trước khi xuất hiện co giật và trụy mạch."
-  },
-  {
-    "id": "mcq_5",
-    "chapter": "2",
-    "difficulty": "Cơ bản",
-    "sectionRef": "2.1",
-    "pageRef": "tr.30",
-    "question": "Epinephrine gây co mạch tại chỗ trong dung dịch thuốc tê thông qua kích thích thụ thể nào?",
-    "options": [
-      "Thụ thể muscarinic M3 làm tăng tiết tuyến mồ hôi vùng tiêm",
-      "Thụ thể beta-2 adrenergic gây giãn mạch cơ vân và phế quản",
-      "Thụ thể alpha-1 adrenergic trên cơ trơn tiểu động mạch da",
-      "Thụ thể histamin H1 gây thoát mạch huyết tương tại mô mềm"
-    ],
-    "correctIndex": 2,
-    "explanation": "Kích thích alpha-1 làm co tiểu động mạch và mao mạch da, giúp giảm chảy máu và kéo dài thời gian vô cảm."
-  },
-  {
-    "id": "mcq_6",
-    "chapter": "2",
-    "difficulty": "Lâm sàng",
-    "sectionRef": "2.1",
-    "pageRef": "tr.34",
-    "question": "Sau khi tiêm dung dịch gây tê có chứa epinephrine, nên chờ bao lâu để hiệu ứng co mạch đạt đỉnh tối đa trước khi rạch da?",
-    "options": [
-      "Khoảng 30 giây ngay sau khi rút kim ra khỏi bề mặt da",
-      "Khoảng 7–15 phút để cơ trơn mạch máu co đạt mức tối đa",
-      "Ít nhất 60 phút tương tự thời gian ủ kem tê bôi ngoài da",
-      "Khoảng 45 phút sau khi thuốc tê đã hết hoàn toàn tác dụng"
+      "Do vi khuẩn phá hủy hoàn toàn các nút Ranvier",
+      "Do pH mô toan làm tăng tỷ lệ phân tử ion hóa BH⁺ khó thấm màng",
+      "Do mô viêm làm giảm giá trị pKa của lidocaine xuống dưới 6,0",
+      "Do pH kiềm trong ổ viêm gây kết tủa tức thì nhóm ester"
     ],
     "correctIndex": 1,
-    "explanation": "Cần khoảng 7–15 phút để cơ trơn mạch máu co tối đa giúp phẫu trường sạch máu."
+    "explanation": "Môi trường axit của mô viêm làm tăng tỷ lệ dạng ion hóa (BH⁺) không thấm được màng tế bào thần kinh, gây khởi phát chậm và tê kém.",
+    "id": "mcq_2"
   },
   {
-    "id": "mcq_7",
+    "chapter": "1",
+    "difficulty": "Cơ bản",
+    "sectionRef": "1.3",
+    "pageRef": "tr.3–4",
+    "question": "Thuốc gây tê nào thuộc nhóm amide nhưng có thêm liên kết ester phụ nên bị bất hoạt bởi esterase trong huyết tương?",
+    "options": [
+      "Lidocaine",
+      "Bupivacaine",
+      "Articaine",
+      "Mepivacaine"
+    ],
+    "correctIndex": 2,
+    "explanation": "Articaine là thuốc tê nhóm amide có vòng thiophene và chuỗi liên kết ester phụ bị thủy phân bởi esterase huyết tương.",
+    "id": "mcq_3"
+  },
+  {
+    "chapter": "1",
+    "difficulty": "Cơ bản",
+    "sectionRef": "1.3",
+    "pageRef": "tr.4",
+    "question": "Khẳng định nào ĐÚNG về nguy cơ dị ứng chéo giữa thuốc gây tê nhóm ester và nhóm amide?",
+    "options": [
+      "Dị ứng chéo xảy ra ở trên 50% bệnh nhân",
+      "Bệnh nhân dị ứng procaine bắt buộc phải tránh hoàn toàn lidocaine",
+      "Amide luôn sinh PABA khi chuyển hóa tại gan",
+      "Ester có nguy cơ dị ứng chéo cao với PABA/paraben; chưa mô tả dị ứng chéo ester–amide"
+    ],
+    "correctIndex": 3,
+    "explanation": "Ester thủy phân tạo PABA gây dị ứng chéo cao giữa các ester và chất bảo quản paraben, trong khi dị ứng chéo ester–amide chưa được ghi nhận.",
+    "id": "mcq_4"
+  },
+  {
+    "chapter": "1",
+    "difficulty": "Lâm sàng",
+    "sectionRef": "1.4",
+    "pageRef": "tr.5",
+    "question": "Trong thai kỳ, nhóm thuốc gây tê nào ít đi qua nhau thai hơn nhờ khả năng liên kết protein huyết tương trên 90%?",
+    "options": [
+      "Articaine, bupivacaine và etidocaine",
+      "Prilocaine đơn thuần",
+      "Lidocaine và mepivacaine",
+      "Procaine liều cao"
+    ],
+    "correctIndex": 0,
+    "explanation": "Chỉ dạng tự do mới qua nhau thai; articaine, bupivacaine và etidocaine liên kết protein >90% nên ít qua nhau thai hơn lidocaine/mepivacaine/prilocaine (<70%).",
+    "id": "mcq_5"
+  },
+  {
+    "chapter": "1",
+    "difficulty": "Lâm sàng",
+    "sectionRef": "1.4",
+    "pageRef": "tr.5",
+    "question": "Tác dụng phụ huyết học đặc trưng nhất của prilocaine là gì?",
+    "options": [
+      "Thiếu máu tan máu tự miễn",
+      "Methemoglobinemia",
+      "Giảm tiểu cầu miễn dịch",
+      "Rối loạn đông máu nội mạch rải rác"
+    ],
+    "correctIndex": 1,
+    "explanation": "Prilocaine chuyển hóa tạo chất oxy hóa gây chứng methemoglobinemia, đặc biệt nguy hiểm ở trẻ sơ sinh và người thiếu G6PD.",
+    "id": "mcq_6"
+  },
+  {
+    "chapter": "1",
+    "difficulty": "Ứng dụng",
+    "sectionRef": "1.4",
+    "pageRef": "tr.5",
+    "question": "Tình trạng tê bì kéo dài sau gây tê vòng ngón tay thường do nguyên nhân nào gây ra?",
+    "options": [
+      "Dị ứng chậm type IV với amide",
+      "Quá liều epinephrine kéo dài 48 giờ",
+      "Tổn thương cơ học dây thần kinh do đầu kim tiêm",
+      "Hiện tượng methemoglobinemia khu trú"
+    ],
+    "correctIndex": 2,
+    "explanation": "Cảm giác tê kéo dài sau gây tê ngón thường bắt nguồn từ chấn thương dây thần kinh do đầu kim chứ không phải độc tính trực tiếp của thuốc.",
+    "id": "mcq_7"
+  },
+  {
+    "chapter": "1",
+    "difficulty": "Ứng dụng",
+    "sectionRef": "1.14",
+    "pageRef": "tr.22",
+    "question": "Mục đích chính của việc đệm dung dịch lidocaine chứa epinephrine bằng natri bicarbonat 8,4% tỷ lệ 1:10 là gì?",
+    "options": [
+      "Ngăn ngừa phản ứng dị ứng PABA",
+      "Tăng gấp đôi thời gian bán thải ở gan",
+      "Tăng cường co mạch epinephrine gấp 5 lần",
+      "Trung hòa độ pH axit (3,5–5,0) giúp giảm đau rát khi tiêm"
+    ],
+    "correctIndex": 3,
+    "explanation": "Lidocaine thương mại có epinephrine bị axit hóa (pH 3,5–5,0) để chống oxy hóa; đệm NaHCO₃ đưa pH về gần sinh lý giúp giảm đau đáng kể khi tiêm.",
+    "id": "mcq_8"
+  },
+  {
     "chapter": "2",
-    "difficulty": "Vận dụng",
+    "difficulty": "Cơ bản",
     "sectionRef": "2.2",
-    "pageRef": "tr.44",
-    "question": "Bệnh nhân đang dùng thuốc nào sau đây có nguy cơ tăng huyết áp kịch phát kèm nhịp chậm phản xạ khi tiêm lượng lớn epinephrine?",
+    "pageRef": "tr.31",
+    "question": "Thụ thể adrenergic nào chịu trách nhiệm chính gây co mạch da khi tiêm epinephrine?",
     "options": [
-      "Kháng sinh nhóm beta-lactam (như amoxicillin, cephalexin)",
-      "Thuốc ức chế bơm proton (như omeprazole, esomeprazole)",
-      "Nhóm statin hạ lipid máu (như atorvastatin, rosuvastatin)",
-      "Thuốc chẹn beta không chọn lọc (như propranolol, nadolol)"
+      "Thụ thể α1",
+      "Thụ thể β1",
+      "Thụ thể β2",
+      "Thụ thể β3"
     ],
-    "correctIndex": 3,
-    "explanation": "Chẹn beta không chọn lọc khiến tác dụng co mạch alpha của epinephrine không bị cân bằng bởi giãn mạch beta-2."
+    "correctIndex": 0,
+    "explanation": "Kích hoạt thụ thể α1 (đáp ứng ưu thế epinephrine > norepinephrine) làm co cơ trơn mạch máu ngoại vi và da.",
+    "id": "mcq_9"
   },
   {
-    "id": "mcq_8",
     "chapter": "2",
-    "difficulty": "Lâm sàng",
-    "sectionRef": "2.3",
-    "pageRef": "tr.52",
-    "question": "Thuốc giải cứu đặc hiệu tiêm tại chỗ khi xảy ra thiếu máu đầu ngón nghiêm trọng do epinephrine là gì?",
-    "options": [
-      "Phentolamine tiêm tại chỗ đối kháng thụ thể alpha",
-      "Atropine tiêm tĩnh mạch liều cao để tăng nhịp tim",
-      "Dexamethasone bôi ngoài da kết hợp băng ép lạnh",
-      "Propranolol đường uống để khóa hoàn toàn thụ thể beta"
-    ],
-    "correctIndex": 0,
-    "explanation": "Phentolamine đối kháng alpha giúp giãn mạch khôi phục tưới máu đầu ngón nhanh chóng."
-  },
-  {
-    "id": "mcq_9",
-    "chapter": "3",
     "difficulty": "Cơ bản",
-    "sectionRef": "3.1",
-    "pageRef": "tr.62",
-    "question": "Thành phần hoạt chất chính trong kem gây tê bôi ngoài da EMLA là gì?",
+    "sectionRef": "2.2",
+    "pageRef": "tr.31",
+    "question": "Kích hoạt thụ thể β2 bởi epinephrine gây ra đáp ứng sinh lý nào sau đây?",
     "options": [
-      "Lidocaine 2,5% phối hợp prilocaine 2,5% dạng hỗn hợp eutecti",
-      "Lidocaine 4% kết hợp tetracaine 4% trong nền dầu khoáng đặc",
-      "Benzocaine 20% phối hợp bupivacaine 0,5% không cần băng kín",
-      "Prilocaine 5% đơn thuần pha trong cồn tuyệt đối để tăng thấm"
-    ],
-    "correctIndex": 0,
-    "explanation": "EMLA là hỗn hợp eutecti của lidocaine 2,5% và prilocaine 2,5% thấm tốt qua da nguyên vẹn dưới băng kín."
-  },
-  {
-    "id": "mcq_10",
-    "chapter": "3",
-    "difficulty": "Lâm sàng",
-    "sectionRef": "3.2",
-    "pageRef": "tr.66",
-    "question": "Biến chứng huyết học đặc thù cần cảnh giác khi bôi quá liều prilocaine (EMLA) hoặc benzocaine đặc biệt ở trẻ nhỏ là gì?",
-    "options": [
-      "Hạ đường huyết nặng kèm toan chuyển hóa tăng khoảng trống anion",
-      "Suy tủy giảm ba dòng máu ngoại vi xuất hiện sau 24 giờ",
-      "Methemoglobin máu gây tím tái không đáp ứng thở oxy 100%",
-      "Đông máu nội mạch rải rác kèm xuất huyết tiêu hóa ồ ạt"
-    ],
-    "correctIndex": 2,
-    "explanation": "Chất chuyển hóa oxy hóa Fe2+ thành Fe3+ trong hemoglobin tạo methemoglobin không vận chuyển oxy."
-  },
-  {
-    "id": "mcq_11",
-    "chapter": "3",
-    "difficulty": "Vận dụng",
-    "sectionRef": "3.2",
-    "pageRef": "tr.67",
-    "question": "Thuốc giải độc đặc hiệu điều trị methemoglobin máu nặng do prilocaine là gì?",
-    "options": [
-      "Flumazenil 0,2 mg tiêm tĩnh mạch chậm trong vòng 30 giây",
-      "Epinephrine 1:1.000 tiêm bắp nhắc lại mỗi 5 phút liên tục",
-      "Natri bicarbonat 8,4% truyền nhanh tĩnh mạch để kiềm hóa máu",
-      "Xanh methylen 1–2 mg/kg truyền tĩnh mạch (tránh khi thiếu G6PD)"
-    ],
-    "correctIndex": 3,
-    "explanation": "Xanh methylen giúp khử Fe3+ trở lại Fe2+, chống chỉ định ở người thiếu men G6PD."
-  },
-  {
-    "id": "mcq_12",
-    "chapter": "3",
-    "difficulty": "Cơ bản",
-    "sectionRef": "3.1",
-    "pageRef": "tr.63",
-    "question": "Thời gian ủ tê tối thiểu dưới băng ép kín để kem EMLA đạt độ sâu vô cảm khoảng 3 mm trên da nguyên vẹn là bao lâu?",
-    "options": [
-      "Khoảng 5 phút sau khi thoa một lớp mỏng không cần băng kín",
-      "Khoảng 60 phút dưới băng ép kín trên vùng da nguyên vẹn",
-      "Ít nhất 24 giờ liên tục trước khi tiến hành thủ thuật da",
-      "Khoảng 10 phút tương đương với hệ thống điện di ion LidoSite"
+      "Co thắt phế quản và co mạch da",
+      "Giãn phế quản và giãn mạch cơ xương",
+      "Giảm nhịp tim và giảm co bóp cơ tim",
+      "Ức chế phân giải glycogen ở gan"
     ],
     "correctIndex": 1,
-    "explanation": "Sau 60 phút băng kín đạt ~3 mm, sau 120 phút có thể đạt ~5 mm."
+    "explanation": "Thụ thể β2 ưu tiên epinephrine rất mạnh so với norepinephrine, gây giãn phế quản và giãn cơ trơn mạch máu cơ xương.",
+    "id": "mcq_10"
   },
   {
-    "id": "mcq_13",
-    "chapter": "4",
-    "difficulty": "Cơ bản",
-    "sectionRef": "4.1",
-    "pageRef": "tr.71",
-    "question": "Để đệm pH giảm cảm giác bỏng rát khi tiêm lidocaine 1% có epinephrine, tỷ lệ pha với natri bicarbonat 8,4% thường là bao nhiêu?",
+    "chapter": "2",
+    "difficulty": "Ứng dụng",
+    "sectionRef": "2.3",
+    "pageRef": "tr.32–34",
+    "question": "Vai trò chính của epinephrine khi phối hợp với thuốc gây tê tại chỗ trong phẫu thuật da liễu là gì?",
     "options": [
-      "Tỷ lệ 5 phần NaHCO3 8,4% với 1 phần lidocaine 1% đậm đặc",
-      "Tỷ lệ 1 phần NaHCO3 8,4% với 1 phần lidocaine 1% đồng thể tích",
-      "Tỷ lệ 1 phần NaHCO3 8,4% với 9–10 phần lidocaine 1% có epi",
-      "Tỷ lệ 1 phần NaHCO3 8,4% với 100 phần nước cất vô khuẩn"
+      "Chống nhiễm khuẩn tại vết mổ",
+      "Trung hòa độ pH dung dịch về 7,4",
+      "Giảm chảy máu, kéo dài tác dụng và làm chậm hấp thu toàn thân thuốc tê",
+      "Gây an thần nhẹ qua hàng rào máu não"
     ],
     "correctIndex": 2,
-    "explanation": "Tỷ lệ 1:9–1:10 nâng pH dung dịch lên gần sinh lý (7,2–7,4), giúp giảm buốt và khởi phát nhanh hơn."
+    "explanation": "Co mạch tại chỗ giữ thuốc tê lưu lâu hơn ở mô đích, giảm chảy máu phẫu trường và hạ đỉnh nồng độ thuốc tê trong huyết tương.",
+    "id": "mcq_11"
   },
   {
-    "id": "mcq_14",
-    "chapter": "4",
-    "difficulty": "Vận dụng",
-    "sectionRef": "4.2",
-    "pageRef": "tr.74",
-    "question": "Ưu điểm chính của kỹ thuật gây tê một mũi kim (single-puncture technique) là gì?",
+    "chapter": "2",
+    "difficulty": "Cơ bản",
+    "sectionRef": "2.3",
+    "pageRef": "tr.48",
+    "question": "Thuốc tê tự nhiên duy nhất vừa có tác dụng gây tê vừa có tác dụng co mạch mạnh được đề cập trong sách là gì?",
     "options": [
-      "Đâm kim qua bờ vùng đã tê giúp giảm số lần chọc vào da nhạy cảm",
-      "Bắt buộc dùng một ống tiêm duy nhất cho mọi bệnh nhân trong ngày",
-      "Không cần tính tổng liều lidocaine tối đa theo cân nặng cơ thể",
-      "Loại bỏ hoàn toàn nguy cơ chảy máu và sưng nề sau phẫu thuật"
+      "Lidocaine",
+      "Procaine",
+      "Tetracaine",
+      "Cocaine"
+    ],
+    "correctIndex": 3,
+    "explanation": "Cocaine ức chế tái hấp thu catecholamine nên vừa gây tê tại chỗ vừa gây co mạch mạnh; cần bảo quản tránh sáng ở 15–30°C.",
+    "id": "mcq_12"
+  },
+  {
+    "chapter": "2",
+    "difficulty": "Lâm sàng",
+    "sectionRef": "2.7",
+    "pageRef": "tr.52–53",
+    "question": "Thuốc giải độc đặc hiệu dùng để xử trí khẩn cấp co mạch quá mức hoặc thoát mạch do thuốc co mạch adrenergic là gì?",
+    "options": [
+      "Phentolamine mesylate",
+      "Atropine sulfate",
+      "Flumazenil",
+      "Naloxone"
     ],
     "correctIndex": 0,
-    "explanation": "Mở rộng vòng gây tê từ trong vùng đã mất cảm giác giúp bệnh nhân thoải mái hơn nhiều."
+    "explanation": "Phentolamine là thuốc chẹn α-adrenergic (lọ đông khô 5 mg pha 1 mL nước cất vô trùng) giúp tái tưới máu nhanh khi thiếu máu do adrenergic.",
+    "id": "mcq_13"
   },
   {
-    "id": "mcq_15",
+    "chapter": "2",
+    "difficulty": "Lâm sàng",
+    "sectionRef": "2.4",
+    "pageRef": "tr.40–42",
+    "question": "Khi dùng epinephrine cho bệnh nhân đang điều trị thuốc chẹn β không chọn lọc (vd propranolol), nguy cơ đáng ngại nhất là gì?",
+    "options": [
+      "Hạ đường huyết nặng đột ngột",
+      "Tăng huyết áp kịch phát và nhịp tim chậm phản xạ",
+      "Ngộ độc methemoglobinemia",
+      "Co giật do hạ natri máu"
+    ],
+    "correctIndex": 1,
+    "explanation": "Khi thụ thể β2 giãn mạch bị chặn, tác dụng α1 co mạch không đối kháng của epinephrine gây tăng huyết áp nặng kèm chậm nhịp phản xạ.",
+    "id": "mcq_14"
+  },
+  {
+    "chapter": "2",
+    "difficulty": "Cơ bản",
+    "sectionRef": "2.4",
+    "pageRef": "tr.40",
+    "question": "Nhóm đối tượng nào KHÔNG nên dùng dung dịch phenylephrine bôi ngoài da nồng độ cao?",
+    "options": [
+      "Người trưởng thành khỏe mạnh",
+      "Bệnh nhân cắt nốt ruồi ở lưng",
+      "Trẻ sơ sinh",
+      "Bệnh nhân phẫu thuật móng ở người lớn"
+    ],
+    "correctIndex": 2,
+    "explanation": "Dung dịch phenylephrine nồng độ cao bôi ngoài có nguy cơ hấp thu toàn thân gây tăng huyết áp nặng ở trẻ sơ sinh.",
+    "id": "mcq_15"
+  },
+  {
+    "chapter": "2",
+    "difficulty": "Ứng dụng",
+    "sectionRef": "2.5",
+    "pageRef": "tr.44–45",
+    "question": "Tương tác thuốc nguy hiểm cần tránh khi sử dụng norepinephrine hoặc levonordefrin là dùng chung với nhóm nào?",
+    "options": [
+      "Thuốc kháng histamine H1 thế hệ 2",
+      "Thuốc bôi corticosteroid nhẹ",
+      "Vitamin C đường uống",
+      "Thuốc ức chế MAO (MAOI) hoặc chống trầm cảm ba vòng (TCA)"
+    ],
+    "correctIndex": 3,
+    "explanation": "MAOI và TCA làm tích tụ hoặc ngăn tái hấp thu catecholamine, gây cơn tăng huyết áp nghiêm trọng khi phối hợp thuốc co mạch.",
+    "id": "mcq_16"
+  },
+  {
+    "chapter": "3",
+    "difficulty": "Cơ bản",
+    "sectionRef": "3.2",
+    "pageRef": "tr.63",
+    "question": "Thành phần hoạt chất chính của kem EMLA là gì?",
+    "options": [
+      "Hỗn hợp eutectic lidocaine 2,5% + prilocaine 2,5%",
+      "Lidocaine 4% dạng liposome",
+      "Gel tetracaine 4%",
+      "Lidocaine 2,5% + tetracaine 2,5% kèm nhiệt"
+    ],
+    "correctIndex": 0,
+    "explanation": "EMLA là nhũ tương chứa hỗn hợp eutectic 1:1 gồm lidocaine 2,5% và prilocaine 2,5% có điểm nóng chảy thấp hơn từng chất riêng lẻ.",
+    "id": "mcq_17"
+  },
+  {
+    "chapter": "3",
+    "difficulty": "Ứng dụng",
+    "sectionRef": "3.2",
+    "pageRef": "tr.63",
+    "question": "Độ sâu vô cảm trung bình của kem EMLA khi băng kín trên da lành lần lượt sau 1 giờ và 2 giờ là bao nhiêu?",
+    "options": [
+      "1 mm và 2 mm",
+      "3 mm và 5 mm",
+      "8 mm và 12 mm",
+      "10 mm và 15 mm"
+    ],
+    "correctIndex": 1,
+    "explanation": "Theo chương 3, độ sâu thấm của EMLA đạt khoảng 3 mm sau 1 giờ và 5 mm sau 2 giờ băng kín; hiệu lực kém ở lòng bàn tay/chân.",
+    "id": "mcq_18"
+  },
+  {
+    "chapter": "3",
+    "difficulty": "Lâm sàng",
+    "sectionRef": "3.2",
+    "pageRef": "tr.64",
+    "question": "Chế phẩm bôi ngoài nào dưới đây KHÔNG chứa prilocaine nên giảm thiểu tối đa nguy cơ methemoglobinemia?",
+    "options": [
+      "EMLA",
+      "Hỗn hợp eutectic cổ điển",
+      "ELA-Max (lidocaine 4% liposome)",
+      "Kem prilocaine 5% đơn thuần"
+    ],
+    "correctIndex": 2,
+    "explanation": "ELA-Max chứa 4% lidocaine bao gói trong liposome, không chứa prilocaine nên tránh được methemoglobinemia.",
+    "id": "mcq_19"
+  },
+  {
+    "chapter": "3",
+    "difficulty": "Lâm sàng",
+    "sectionRef": "3.2",
+    "pageRef": "tr.64",
+    "question": "Khuyến cáo an toàn quan trọng đối với việc sử dụng kem ELA-Max là gì?",
+    "options": [
+      "Chỉ bôi trên niêm mạc miệng",
+      "Bôi tối đa 1.000 cm² ở trẻ em",
+      "Bắt buộc băng kín tối thiểu 4 giờ",
+      "Không được bôi lên niêm mạc do hấp thu cao và chưa đủ dữ liệu độc tính"
+    ],
+    "correctIndex": 3,
+    "explanation": "Sách khuyến cáo không bôi ELA-Max lên niêm mạc vì hấp thu cao hơn và chưa có nghiên cứu an toàn trên niêm mạc.",
+    "id": "mcq_20"
+  },
+  {
+    "chapter": "3",
+    "difficulty": "Cơ bản",
+    "sectionRef": "3.2",
+    "pageRef": "tr.65",
+    "question": "Amethocaine (gel tetracaine 4%) thuộc nhóm hóa học nào và tạo chất chuyển hóa dị ứng nào?",
+    "options": [
+      "Nhóm ester — thủy phân thành PABA",
+      "Nhóm amide — không sinh dị ứng",
+      "Nhóm liposome — sinh toluidine",
+      "Nhóm opioid — sinh histamine"
+    ],
+    "correctIndex": 0,
+    "explanation": "Tetracaine là thuốc gây tê nhóm ester, bị thủy phân thành PABA — chất gây mẫn cảm mạnh ở người dị ứng thuốc nhuộm/ester.",
+    "id": "mcq_21"
+  },
+  {
+    "chapter": "3",
+    "difficulty": "Ứng dụng",
+    "sectionRef": "3.2",
+    "pageRef": "tr.65",
+    "question": "Điểm đặc trưng trong cơ chế vận chuyển thuốc của miếng dán S-Caine là gì?",
+    "options": [
+      "Dùng dòng điện một chiều 4 mA",
+      "Dùng phần tử nhiệt kích hoạt bằng oxy (không băng kín)",
+      "Phối hợp băng ép lạnh âm độ",
+      "Tiêm áp lực cao không kim"
+    ],
+    "correctIndex": 1,
+    "explanation": "Miếng dán S-Caine chứa lidocaine 2,5% + tetracaine 2,5% tích hợp phần tử nhiệt kích hoạt bằng oxy, không được băng kín.",
+    "id": "mcq_22"
+  },
+  {
+    "chapter": "3",
+    "difficulty": "Cơ bản",
+    "sectionRef": "3.2",
+    "pageRef": "tr.63",
+    "question": "Thời gian bôi EMLA trên bề mặt niêm mạc để đạt tác dụng giảm đau hiệu quả là khoảng bao lâu?",
+    "options": [
+      "120 phút",
+      "60 phút",
+      "15 phút",
+      "180 phút"
+    ],
+    "correctIndex": 2,
+    "explanation": "Trên bề mặt niêm mạc không có lớp sừng dày, thời gian bôi chỉ cần khoảng 15 phút (so với 60–120 phút trên da lành).",
+    "id": "mcq_23"
+  },
+  {
+    "chapter": "3",
+    "difficulty": "Cơ bản",
+    "sectionRef": "3.2",
+    "pageRef": "tr.64",
+    "question": "Chống chỉ định tuyệt đối của kem EMLA liên quan đến lứa tuổi sơ sinh là nhóm nào?",
+    "options": [
+      "Trẻ từ 10 đến 12 tuổi",
+      "Trẻ từ 1 đến 3 tuổi",
+      "Trẻ trên 6 tuổi",
+      "Trẻ dưới 3 tháng tuổi"
+    ],
+    "correctIndex": 3,
+    "explanation": "Trẻ sơ sinh dưới 3 tháng tuổi có nồng độ men methemoglobin reductase hồng cầu thấp nên chống chỉ định dùng EMLA.",
+    "id": "mcq_24"
+  },
+  {
+    "chapter": "4",
+    "difficulty": "Cơ bản",
+    "sectionRef": "4.2",
+    "pageRef": "tr.71–72",
+    "question": "Ai là người chính thức giới thiệu khái niệm gây tê phẫu thuật bằng phương pháp tiêm thấm (infiltration) năm 1892?",
+    "options": [
+      "Carl Ludwig Schleich",
+      "Alexander Wood",
+      "Carl Koller",
+      "Sigmund Freud"
+    ],
+    "correctIndex": 0,
+    "explanation": "Carl Ludwig Schleich trình bày kỹ thuật tiêm thấm chồng lớp trực tiếp vào vùng mổ tại Đại hội Hiệp hội Phẫu thuật Đức năm 1892.",
+    "id": "mcq_25"
+  },
+  {
+    "chapter": "4",
+    "difficulty": "Ứng dụng",
+    "sectionRef": "4.4",
+    "pageRef": "tr.74",
+    "question": "Nguyên tắc cốt lõi của kỹ thuật gây tê 'một mũi kim' (single-stick technique) là gì?",
+    "options": [
+      "Chỉ tiêm một vị trí cố định rồi chờ 30 phút",
+      "Luôn đưa mũi kim mới xuyên qua rìa vùng da ĐÃ ĐƯỢC GÂY TÊ trước đó",
+      "Dùng kim 18G đâm thật nhanh một nhát",
+      "Luôn tiêm thẳng vào trung bì nông tạo bóng sần"
+    ],
+    "correctIndex": 1,
+    "explanation": "Mở rộng dần vòng gây tê bằng cách luôn châm kim qua vùng đã vô cảm giúp bệnh nhân chỉ thấy đau một lần kim đâm đầu tiên.",
+    "id": "mcq_26"
+  },
+  {
+    "chapter": "4",
+    "difficulty": "Ứng dụng",
+    "sectionRef": "4.4",
+    "pageRef": "tr.75",
+    "question": "Thời hạn bảo quản khuyến cáo của dung dịch lidocaine có epinephrine đã đệm NaHCO₃ 1:10 lần lượt ở nhiệt độ phòng và trong tủ lạnh là bao lâu?",
+    "options": [
+      "2 giờ và 24 giờ",
+      "1 tuần và 1 tháng",
+      "24 giờ và 1 tuần",
+      "3 tháng và 1 năm"
+    ],
+    "correctIndex": 2,
+    "explanation": "Trung hòa pH làm epinephrine kém bền hơn nên cần bỏ sau 24 giờ nếu để nhiệt độ phòng hoặc dùng trong 1 tuần nếu giữ lạnh.",
+    "id": "mcq_27"
+  },
+  {
+    "chapter": "4",
+    "difficulty": "Lâm sàng",
+    "sectionRef": "4.6",
+    "pageRef": "tr.76",
+    "question": "Thành phần tạo tác dụng gây tê nông 2–5 phút trong dung dịch nước muối kháng khuẩn là chất gì?",
+    "options": [
+      "Natri hydroxit 1%",
+      "Epinephrine 1:1.000",
+      "Lidocaine 0,2%",
+      "Benzyl alcohol 0,9%"
+    ],
+    "correctIndex": 3,
+    "explanation": "Dung dịch muối kháng khuẩn gồm NaCl 0,9% và benzyl alcohol 0,9%, cần tiêm thể tích gấp 2–3 lần lidocaine tạo nốt sẩn căng.",
+    "id": "mcq_28"
+  },
+  {
+    "chapter": "4",
+    "difficulty": "Lâm sàng",
+    "sectionRef": "4.6",
+    "pageRef": "tr.76",
+    "question": "Điều cảnh báo quan trọng nhất khi dùng diphenhydramine tiêm dưới da thay thế cho bệnh nhân dị ứng thuốc tê amide là gì?",
+    "options": [
+      "Nồng độ >1% có thể gây hoại tử da",
+      "Không có tác dụng sau 2 giờ",
+      "Bắt buộc pha với NaHCO₃ 10%",
+      "Gây tăng huyết áp ác tính tức thì"
+    ],
+    "correctIndex": 0,
+    "explanation": "Diphenhydramine 1% gây buốt và an thần chậm, còn nồng độ lớn hơn 1% có thể gây hoại tử da tại chỗ tiêm.",
+    "id": "mcq_29"
+  },
+  {
     "chapter": "4",
     "difficulty": "Lâm sàng",
     "sectionRef": "4.3",
-    "pageRef": "tr.81",
-    "question": "Trong tình huống nào gây tê bao vây trường mổ (field block) được ưu tiên hơn tiêm trực tiếp dưới tổn thương?",
+    "pageRef": "tr.72–73",
+    "question": "Tại sao đối với khối nang mềm dưới da hoặc ổ nhiễm trùng, kỹ thuật tiêm bao vây (field block) lại ưu việt hơn tiêm trực tiếp?",
     "options": [
-      "Vết xước nông sạch ở bề mặt thượng bì cần laser nhẹ nhàng",
-      "Nang biểu bì căng, áp-xe hoặc nghi ngờ khối u ác tính",
-      "Sinh thiết cạo một nốt ruồi lành tính kích thước rất nhỏ",
-      "Thủ thuật bôi kem dưỡng phục hồi da sau lột hóa chất nhẹ"
+      "Dùng ít thuốc hơn 10 lần",
+      "Giảm nguy cơ vỡ nang, tránh gieo rắc vi khuẩn và tránh pH mô viêm toan hóa",
+      "Có tác dụng làm xẹp nang tức thì",
+      "Không cần dùng găng tay vô khuẩn"
     ],
     "correctIndex": 1,
-    "explanation": "Field block tạo hàng rào vô cảm quanh tổn thương mà không tác động vào lõi bệnh lý."
+    "explanation": "Tiêm song song ngoài chu vi bảo toàn vỏ nang, hạn chế phát tán mầm bệnh và đạt hiệu quả vô cảm tốt hơn.",
+    "id": "mcq_30"
   },
   {
-    "id": "mcq_16",
     "chapter": "4",
-    "difficulty": "Cơ bản",
-    "sectionRef": "4.1",
-    "pageRef": "tr.72",
-    "question": "So với tiêm dưới da lỏng lẻo, tiêm sẩn trong bì (intradermal wheal) có đặc điểm gì?",
+    "difficulty": "Ứng dụng",
+    "sectionRef": "4.3",
+    "pageRef": "tr.73",
+    "question": "Một phụ nữ 80 tuổi nặng 45 kg cần cắt u mỡ lớn ở lưng không dùng được epinephrine. Giải pháp phù hợp để tăng thể tích tê an toàn là gì?",
     "options": [
-      "Thấm sâu thẳng vào màng xương mà không tác dụng lên trung bì",
-      "Khởi phát rất chậm sau 45 phút và hoàn toàn không gây đau rát",
-      "Không thể tạo nốt sẩn căng trên bề mặt da vùng chi dưới",
-      "Khởi phát tê gần như tức thì nhưng gây đau buốt hơn tiêm dưới da"
-    ],
-    "correctIndex": 3,
-    "explanation": "Do tiếp xúc trực tiếp đầu tận thần kinh nông nhưng làm căng mô đặc trung bì."
-  },
-  {
-    "id": "mcq_17",
-    "chapter": "5",
-    "difficulty": "Cơ bản",
-    "sectionRef": "5.1",
-    "pageRef": "tr.94",
-    "question": "Ba lỗ thoát chính (trên ổ mắt, dưới ổ mắt, cằm) của dây thần kinh sinh ba thường nằm gần trên mốc đường nào?",
-    "options": [
-      "Đường thẳng dọc đi qua đường giữa đồng tử (midpupillary line)",
-      "Đường ngang nối hai dái tai đi qua vùng nhân trung môi trên",
-      "Đường chéo từ góc hàm dưới hướng lên vùng mỏm chũm sau tai",
-      "Đường giữa sống mũi kéo dài thẳng xuống vùng sụn giáp cổ"
-    ],
-    "correctIndex": 0,
-    "explanation": "Cả ba mốc V1, V2, V3 đều thẳng hàng tương đối dọc theo đường giữa đồng tử."
-  },
-  {
-    "id": "mcq_18",
-    "chapter": "5",
-    "difficulty": "Lâm sàng",
-    "sectionRef": "5.1",
-    "pageRef": "tr.95",
-    "question": "Nguyên tắc an toàn bắt buộc khi tiêm phong bế thần kinh trên ổ mắt hoặc dưới ổ mắt là gì?",
-    "options": [
-      "Luôn dùng kim 18G dài 5 cm đẩy thẳng vào nhãn cầu để tê sâu",
-      "Đâm kim sâu hết cỡ vào trong lỗ xương để thuốc lan vào hốc mắt",
-      "Không đâm kim vào lỗ thoát xương, luôn giữ ngón tay bảo vệ bờ ổ mắt",
-      "Không cần hút ngược pít-tông vì vùng quanh mắt không có mạch máu"
+      "Tiêm 50 mL lidocaine 1% nguyên chất",
+      "Tiêm diphenhydramine 5% trực tiếp",
+      "Chuyển sang lidocaine 0,5% (tăng gấp đôi thể tích) hoặc gây tê căng phồng",
+      "Bắt buộc dùng bupivacaine 1% pha adrenaline"
     ],
     "correctIndex": 2,
-    "explanation": "Tránh tổn thương thân dây thần kinh và bảo vệ nhãn cầu trong hốc mắt."
+    "explanation": "Với 45 kg, liều lidocaine nguyên chất 4,5 mg/kg ≈ 20 mL loại 1%; pha loãng 0,5% tăng gấp đôi thể tích mà vẫn trong ngưỡng an toàn.",
+    "id": "mcq_31"
   },
   {
-    "id": "mcq_19",
-    "chapter": "5",
-    "difficulty": "Vận dụng",
-    "sectionRef": "5.3",
-    "pageRef": "tr.102",
-    "question": "Khi phong bế dây thần kinh giữa tại nếp gấp cổ tay, vị trí đâm kim nằm giữa hai gân nào?",
+    "chapter": "4",
+    "difficulty": "Ứng dụng",
+    "sectionRef": "4.4",
+    "pageRef": "tr.75",
+    "question": "Việc làm ấm dung dịch gây tê đến nhiệt độ cơ thể (37°C) đem lại lợi ích gì?",
     "options": [
-      "Giữa gân duỗi ngón cái dài và gân duỗi ngón cái ngắn ở hố lào",
-      "Giữa gân cơ gan tay dài và gân cơ gấp cổ tay quay ở cổ tay",
-      "Ngay phía sau mỏm trên lồi cầu trong xương cánh tay vùng khuỷu",
-      "Giữa kẽ xương bàn tay IV và V ở mặt lưng bàn tay bệnh nhân"
+      "Tạo kết tủa giảm hấp thu",
+      "Phá hủy hoàn toàn phân tử epinephrine",
+      "Chuyển nhóm amide thành nhóm ester",
+      "Giảm đau khi tiêm, tăng tốc độ khởi phát và kéo dài thời gian tê"
+    ],
+    "correctIndex": 3,
+    "explanation": "Kết hợp làm ấm và đệm pH tạo tác dụng hiệp đồng giúp giảm đau rõ rệt hơn từng biện pháp đơn lẻ.",
+    "id": "mcq_32"
+  },
+  {
+    "chapter": "5",
+    "difficulty": "Cơ bản",
+    "sectionRef": "5.3",
+    "pageRef": "tr.94",
+    "question": "Nhánh dây thần kinh tam thoa (V) nào chi phối cảm giác cho vùng sống mũi và trán trung tâm?",
+    "options": [
+      "Nhánh mắt (V1)",
+      "Nhánh hàm trên (V2)",
+      "Nhánh hàm dưới (V3)",
+      "Đám rối cổ C4"
+    ],
+    "correctIndex": 0,
+    "explanation": "V1 (thần kinh trên ổ mắt, trên ròng rọc và mũi ngoài) chi phối vùng trán trung tâm, mí trên và sống mũi.",
+    "id": "mcq_33"
+  },
+  {
+    "chapter": "5",
+    "difficulty": "Cơ bản",
+    "sectionRef": "5.3",
+    "pageRef": "tr.95",
+    "question": "Để phong bế vùng má, mí dưới, môi trên và cánh mũi cùng bên, cần nhắm tới dây thần kinh nào?",
+    "options": [
+      "Thần kinh cằm",
+      "Thần kinh dưới ổ mắt (nhánh V2)",
+      "Thần kinh chẩm lớn",
+      "Thần kinh tai lớn"
     ],
     "correctIndex": 1,
-    "explanation": "Dây thần kinh giữa chạy nông giữa hai gân này tại nếp gấp cổ tay."
+    "explanation": "Phong bế thần kinh dưới ổ mắt (V2) vô cảm hiệu quả nửa môi trên, cánh mũi, má và mí dưới.",
+    "id": "mcq_34"
   },
   {
-    "id": "mcq_20",
     "chapter": "5",
-    "difficulty": "Lâm sàng",
+    "difficulty": "Ứng dụng",
     "sectionRef": "5.3",
-    "pageRef": "tr.105",
-    "question": "Nếu bệnh nhân kêu tê giật như điện giật (paresthesia) lan xuống ngón khi đang đưa kim phong bế thần kinh, bác sĩ phải làm gì ngay?",
+    "pageRef": "tr.97",
+    "question": "Kỹ thuật phong bế vòng (ring block) cho toàn bộ vành tai cần phủ thêm nhánh thần kinh cổ nào ngoài tai–thái dương?",
     "options": [
-      "Xoay tròn mũi kim tại chỗ để phân tán thuốc đều vào bao thần kinh",
-      "Tiếp tục bơm thật nhanh toàn bộ thuốc vào đúng vị trí đang chạm",
-      "Đẩy kim sâu thêm 1 cm xuyên qua thân dây thần kinh để tê nhanh",
-      "Ngừng bơm ngay, rút lùi kim 1–2 mm cho hết tê giật rồi mới tiêm"
-    ],
-    "correctIndex": 3,
-    "explanation": "Paresthesia báo hiệu đầu kim chạm sát bao thần kinh; bơm trực tiếp có thể gây tổn thương nội thần kinh."
-  },
-  {
-    "id": "mcq_21",
-    "chapter": "6",
-    "difficulty": "Cơ bản",
-    "sectionRef": "6.1",
-    "pageRef": "tr.109",
-    "question": "Nồng độ cuối cùng của lidocaine và epinephrine trong công thức dung dịch gây tê căng phồng (Klein) chuẩn là bao nhiêu?",
-    "options": [
-      "Bupivacaine 0,5% và epinephrine 1:100.000 pha trong nước cất",
-      "Lidocaine 2% và epinephrine 1:50.000 pha trong dung dịch glucose 5%",
-      "Lidocaine 0,05%–0,1% và epinephrine 1:1.000.000 trong NaCl 0,9%",
-      "Prilocaine 1% đơn thuần không pha thêm thuốc co mạch hay đệm"
+      "Thần kinh dưới ổ mắt",
+      "Thần kinh cằm",
+      "Thần kinh tai lớn (greater auricular)",
+      "Thần kinh chày sau"
     ],
     "correctIndex": 2,
-    "explanation": "Dung dịch cực loãng giúp dùng thể tích lớn mà vẫn đảm bảo an toàn dược động học."
+    "explanation": "Vành tai dưới và mặt sau chủ yếu do thần kinh tai lớn (C2–C3) chi phối, cần phong bế cùng tai–thái dương (V3).",
+    "id": "mcq_35"
   },
   {
-    "id": "mcq_22",
-    "chapter": "6",
-    "difficulty": "Vận dụng",
-    "sectionRef": "6.1",
-    "pageRef": "tr.114",
-    "question": "Đỉnh nồng độ lidocaine trong huyết tương sau khi thực hiện gây tê căng phồng thường xuất hiện vào thời điểm nào?",
+    "chapter": "5",
+    "difficulty": "Ứng dụng",
+    "sectionRef": "5.3",
+    "pageRef": "tr.93",
+    "question": "Sau khi phong bế các dây thần kinh vùng đầu – mặt – cổ, bác sĩ nên chờ khoảng bao lâu để đạt hiệu quả tối đa?",
     "options": [
-      "Sau 8–12 giờ (có thể đến 14 giờ) kể từ khi kết thúc bơm dịch",
-      "Ngay lập tức trong vòng 5–10 phút đầu tiên sau khi bắt đầu bơm",
-      "Sau khoảng 48–72 giờ khi bệnh nhân đã hoàn toàn ngưng vận động",
-      "Đạt đỉnh tức thì tại phút thứ 15 tương tự tiêm tĩnh mạch trực tiếp"
+      "1 phút",
+      "60 phút",
+      "30–40 phút",
+      "8–10 phút"
+    ],
+    "correctIndex": 3,
+    "explanation": "Chương 5 nêu thời gian chờ tối ưu khoảng 8–10 phút cho phong bế đầu – cổ và 10–15 phút cho phong bế cổ tay.",
+    "id": "mcq_36"
+  },
+  {
+    "chapter": "5",
+    "difficulty": "Cơ bản",
+    "sectionRef": "5.4",
+    "pageRef": "tr.101",
+    "question": "Mốc giải phẫu kinh điển để xác định thần kinh giữa tại mặt trước cổ tay là vị trí nào?",
+    "options": [
+      "Giữa gân cơ gấp cổ tay quay và gân cơ gan tay dài",
+      "Sát phía ngoài mỏm trâm quay",
+      "Ngay phía trong xương đậu",
+      "Phía sau mắt cá trong"
     ],
     "correctIndex": 0,
-    "explanation": "Hấp thu chậm kéo dài khiến bệnh nhân cần được dặn dò kỹ các dấu hiệu cảnh báo trong đêm đầu."
+    "explanation": "Thần kinh giữa chạy ở khoảng giữa gân cơ gấp cổ tay quay (FCR) và gân cơ gan tay dài (PL) ngang nếp gấp cổ tay.",
+    "id": "mcq_37"
   },
   {
-    "id": "mcq_23",
+    "chapter": "5",
+    "difficulty": "Cơ bản",
+    "sectionRef": "5.4",
+    "pageRef": "tr.101",
+    "question": "Phần mặt gan bàn tay của ngón út và nửa trong ngón áp út do dây thần kinh nào chi phối?",
+    "options": [
+      "Thần kinh giữa",
+      "Thần kinh trụ",
+      "Thần kinh quay",
+      "Thần kinh cơ bì"
+    ],
+    "correctIndex": 1,
+    "explanation": "Thần kinh trụ chi phối 1,5 ngón trong mặt gan tay; thần kinh giữa chi phối 3,5 ngón ngoài.",
+    "id": "mcq_38"
+  },
+  {
+    "chapter": "5",
+    "difficulty": "Ứng dụng",
+    "sectionRef": "5.4",
+    "pageRef": "tr.104",
+    "question": "Hai dây thần kinh chính được phong bế tại vùng cổ chân để vô cảm lòng bàn chân là gì?",
+    "options": [
+      "Thần kinh đùi và bịt",
+      "Thần kinh tọa và hiển",
+      "Thần kinh bắp chân (sural) và chày sau (posterior tibial)",
+      "Thần kinh giữa và quay"
+    ],
+    "correctIndex": 2,
+    "explanation": "Phong bế chày sau (sau mắt cá trong) kết hợp bắp chân (sau mắt cá ngoài) giúp vô cảm gần như toàn bộ lòng bàn chân.",
+    "id": "mcq_39"
+  },
+  {
+    "chapter": "5",
+    "difficulty": "Lâm sàng",
+    "sectionRef": "5.4",
+    "pageRef": "tr.103",
+    "question": "Trong lúc tiến kim thực hiện phong bế dây thần kinh vùng, nếu bệnh nhân đột ngột thấy đau chói hoặc điện giật lan xuống ngón (dị cảm mạnh), cần làm gì?",
+    "options": [
+      "Bơm nhanh toàn bộ liều thuốc ngay tại chỗ",
+      "Đổi sang kim 18G",
+      "Cố gắng đẩy kim sâu thêm 1 cm",
+      "Ngừng bơm, rút nhẹ kim lùi ra ngoài bao thần kinh rồi mới tiêm"
+    ],
+    "correctIndex": 3,
+    "explanation": "Cảm giác điện giật báo hiệu đầu kim chạm hoặc xuyên vào thân dây thần kinh; phải rút nhẹ ra để tránh tổn thương thần kinh.",
+    "id": "mcq_40"
+  },
+  {
+    "chapter": "6",
+    "difficulty": "Cơ bản",
+    "sectionRef": "6.3",
+    "pageRef": "tr.111",
+    "question": "Yếu tố nào KHÔNG phải là cơ chế giúp lidocaine hấp thu chậm trong gây tê căng phồng (tumescent anesthesia)?",
+    "options": [
+      "Pha thêm hyaluronidase liều cao",
+      "Bổ sung epinephrine gây co mạch sâu",
+      "Mô mỡ ít mạch máu và hiệu ứng ép thủy tĩnh",
+      "Pha loãng nồng độ lidocaine rất thấp"
+    ],
+    "correctIndex": 0,
+    "explanation": "Hyaluronidase làm tăng khuếch tán nhanh chứ không giúp hấp thu chậm; các cơ chế thật gồm pha loãng, epi, mô mỡ ít mạch, tính ưa lipid và chèn ép thủy tĩnh.",
+    "id": "mcq_41"
+  },
+  {
+    "chapter": "6",
+    "difficulty": "Cơ bản",
+    "sectionRef": "6.4",
+    "pageRef": "tr.117",
+    "question": "Quy đổi nào sau đây ĐÚNG với dung dịch gây tê căng phồng chuẩn lidocaine 0,1% có epinephrine 1:1.000.000?",
+    "options": [
+      "10 mg lidocaine/mL và 1 mg epinephrine/100 mL",
+      "1 mg lidocaine/mL và 1 mg epinephrine/1.000 mL",
+      "0,1 mg lidocaine/mL và 10 mg epinephrine/1.000 mL",
+      "100 mg lidocaine/mL và 0,1 mg epinephrine/1.000 mL"
+    ],
+    "correctIndex": 1,
+    "explanation": "0,1% = 0,1 g/100 mL = 1 mg/mL (1.000 mg/L); tỷ lệ 1:1.000.000 = 1 g/1.000.000 mL = 1 mg/1.000 mL.",
+    "id": "mcq_42"
+  },
+  {
+    "chapter": "6",
+    "difficulty": "Lâm sàng",
+    "sectionRef": "6.4",
+    "pageRef": "tr.118",
+    "question": "Tại sao sách khuyến cáo KHÔNG nên pha thêm bupivacaine vào dung dịch gây tê căng phồng có NaHCO₃?",
+    "options": [
+      "Bupivacaine làm mất tác dụng của epinephrine",
+      "Bupivacaine bị hủy bởi ánh sáng trong 5 phút",
+      "Dễ kết tủa khi thêm NaHCO₃ và tăng nguy cơ loạn nhịp tim tái nhập kháng trị",
+      "Chỉ vì chi phí quá cao"
+    ],
+    "correctIndex": 2,
+    "explanation": "Bupivacaine ít tan trong nước hơn lidocaine nên dễ kết tủa khi kiềm hóa bằng NaHCO₃, đồng thời gắn kênh Na⁺ kéo dài gây độc tim nặng.",
+    "id": "mcq_43"
+  },
+  {
+    "chapter": "6",
+    "difficulty": "Ứng dụng",
+    "sectionRef": "6.4",
+    "pageRef": "tr.118",
+    "question": "Theo Klein, biện pháp đơn giản nhất để ngăn ngừa 'viêm mô mỡ vô trùng sau hút mỡ' mà không cần pha triamcinolone là gì?",
+    "options": [
+      "Cho uống corticosteroid liều cao 2 tuần",
+      "Chườm nóng liên tục 72 giờ",
+      "Tiêm kháng sinh dự phòng trong dung dịch",
+      "Để hở các vết rạch nhỏ cho dịch gây tê tự thoát thay vì khâu kín"
+    ],
+    "correctIndex": 3,
+    "explanation": "Để lành tự nhiên nhiều lỗ rạch nhỏ giúp thoát dịch gây tê tối ưu và hầu như loại bỏ biến chứng viêm mô mỡ sau hút mỡ.",
+    "id": "mcq_44"
+  },
+  {
     "chapter": "6",
     "difficulty": "Lâm sàng",
     "sectionRef": "6.3",
-    "pageRef": "tr.126",
-    "question": "Để phòng ngừa biến chứng phù phổi do quá tải dịch trong các ca hút mỡ lớn dùng gây tê căng phồng, cần lưu ý gì?",
+    "pageRef": "tr.114",
+    "question": "Nhóm thuốc nào ức chế CYP3A4/CYP1A2 có thể làm chậm chuyển hóa lidocaine và tăng nguy cơ ngộ độc muộn sau gây tê căng phồng?",
     "options": [
-      "Bơm dung dịch lạnh 4°C với tốc độ tối đa để co mạch tức thì",
-      "Truyền thêm thật nhanh 3 lít NaCl 0,9% tĩnh mạch trong khi mổ",
-      "Loại bỏ hoàn toàn epinephrine ra khỏi dung dịch gây tê căng phồng",
-      "Tính chặt cân bằng dịch vào/ra và hạn chế truyền tĩnh mạch dư thừa"
+      "Một số thuốc kháng nấm azole, macrolide, chẹn β hoặc SSRI",
+      "Kháng sinh amoxicillin",
+      "Paracetamol liều thường",
+      "Vitamin D3"
     ],
-    "correctIndex": 3,
-    "explanation": "Quá tải dịch toàn thân là nguyên nhân biến chứng nặng hàng đầu nếu không kiểm soát cân bằng dịch."
+    "correctIndex": 0,
+    "explanation": "Bảng 3 chương 6 liệt kê các chất ức chế CYP3A và CYP1A làm giảm thanh thải lidocaine ở gan, đòi hỏi giảm liều tối đa.",
+    "id": "mcq_45"
   },
   {
-    "id": "mcq_24",
     "chapter": "6",
-    "difficulty": "Cơ bản",
-    "sectionRef": "6.2",
-    "pageRef": "tr.122",
-    "question": "Lợi ích của việc làm ấm dung dịch gây tê căng phồng lên khoảng 37–40°C trước khi truyền là gì?",
+    "difficulty": "Ứng dụng",
+    "sectionRef": "6.6",
+    "pageRef": "tr.126–127",
+    "question": "Ưu thế nổi bật của gây tê căng phồng trong phẫu thuật vi mô Mohs đối với ung thư da lớn vùng ngực hoặc mũi là gì?",
     "options": [
-      "Tăng tốc độ thủy phân lidocaine ngay trong chai dịch truyền",
-      "Giảm đau khi bơm dịch và phòng ngừa hạ thân nhiệt, run lạnh",
-      "Làm bất hoạt tác dụng của natri bicarbonat trước khi vào mô mỡ",
-      "Kéo dài thời gian bán thải của epinephrine lên tới 48 giờ"
+      "Xóa bỏ hoàn toàn nhu cầu sinh thiết rìa",
+      "Cầm máu sâu, tách lớp thủy tĩnh dễ dàng và giảm nhu cầu gây mê toàn thân",
+      "Làm lành vết thương trong 24 giờ",
+      "Dùng được ở bệnh nhân suy gan tối cấp liều 80 mg/kg"
     ],
     "correctIndex": 1,
-    "explanation": "Truyền thể tích lớn dịch lạnh dễ gây run lạnh và co mạch hệ thống không mong muốn."
+    "explanation": "Hiệu ứng hydrodissection và co mạch toàn diện giúp phẫu trường sạch máu và rất an toàn ở người cao tuổi.",
+    "id": "mcq_46"
   },
   {
-    "id": "mcq_25",
+    "chapter": "6",
+    "difficulty": "Ứng dụng",
+    "sectionRef": "6.5",
+    "pageRef": "tr.122–123",
+    "question": "Thiết bị nào giúp phân phối đều dung dịch gây tê căng phồng vào lớp mỡ dưới da với tốc độ kiểm soát tốt?",
+    "options": [
+      "Kim bướm 27G",
+      "Ống tiêm thủy tinh 1 mL",
+      "Bơm cơ học tốc độ biến đổi kết nối ống thông thấm đa cổng",
+      "Máy điện di ion LidoSite"
+    ],
+    "correctIndex": 2,
+    "explanation": "Bơm cơ học biến đổi tốc độ kết hợp cannula đa cổng giúp truyền dịch đồng đều và giảm đau căng mô.",
+    "id": "mcq_47"
+  },
+  {
+    "chapter": "6",
+    "difficulty": "Lâm sàng",
+    "sectionRef": "6.4",
+    "pageRef": "tr.119",
+    "question": "Nồng độ lidocaine pha chế thường được dùng cho gây tê căng phồng vùng mặt (thể tích nhỏ) là bao nhiêu?",
+    "options": [
+      "Lidocaine 0,01% không epinephrine",
+      "Lidocaine 2% với epinephrine 1:10.000",
+      "Lidocaine 4% nguyên chất",
+      "Lidocaine 0,2% với epinephrine 1:250.000"
+    ],
+    "correctIndex": 3,
+    "explanation": "Bảng 7 chương 6 mô tả công thức gây tê căng phồng vùng mặt dùng lidocaine 0,2% kèm epinephrine 1:250.000.",
+    "id": "mcq_48"
+  },
+  {
     "chapter": "7",
-    "difficulty": "Vận dụng",
-    "sectionRef": "7.1",
+    "difficulty": "Cơ bản",
+    "sectionRef": "7.2",
     "pageRef": "tr.137",
-    "question": "Vì sao trẻ sơ sinh dưới 6 tháng tuổi dễ bị ngộ độc thuốc gây tê tại chỗ hơn người lớn?",
+    "question": "Vì sao trẻ sơ sinh dưới 6 tháng dễ bị ngộ độc bupivacaine hơn trẻ lớn và người lớn?",
     "options": [
-      "Nồng độ AAG thấp và hệ men gan chưa hoàn thiện làm tăng thuốc tự do",
-      "Trẻ có tỷ lệ gắn kết protein huyết tương cao gấp đôi người lớn",
-      "Thận trẻ nhỏ đào thải amide nguyên dạng nhanh hơn người trưởng thành",
-      "Màng tế bào thần kinh trẻ em dày hơn nên thuốc tê không thấm qua"
+      "Nồng độ α1-acid glycoprotein (AAG) thấp làm tăng phân suất thuốc tự do",
+      "Gan trẻ sơ sinh chuyển hóa bupivacaine quá nhanh",
+      "Lớp sừng da trẻ sơ sinh dày gấp 3 lần người lớn",
+      "Bupivacaine bị đào thải chậm ở phổi"
     ],
     "correctIndex": 0,
-    "explanation": "Giảm AAG kết hợp chức năng gan non nớt làm nồng độ đỉnh dạng tự do tăng cao."
+    "explanation": "Hình 7.1 cho thấy AAG thấp ở trẻ nhỏ khiến tỷ lệ bupivacaine tự do cao, dễ vượt ngưỡng độc thần kinh – tim mạch.",
+    "id": "mcq_49"
   },
   {
-    "id": "mcq_26",
     "chapter": "7",
     "difficulty": "Lâm sàng",
-    "sectionRef": "7.1",
-    "pageRef": "tr.140",
-    "question": "Giới hạn liều tối đa của lidocaine (KHÔNG có epinephrine) ở bệnh nhi thường được khuyến cáo ở mức nào?",
+    "sectionRef": "7.3",
+    "pageRef": "tr.141",
+    "question": "Liều tối đa khuyến nghị của lidocaine tiêm dưới da ở trẻ em lần lượt khi KHÔNG có và CÓ epinephrine là bao nhiêu?",
     "options": [
-      "Tối thiểu 35–55 mg/kg tương tự gây tê căng phồng ở người lớn",
-      "Cố định 15 mg/kg cho mọi trẻ nhỏ bất kể cân nặng hay độ tuổi",
-      "Khoảng 3–4 mg/kg (trẻ lớn tối đa 4,5 mg/kg; giảm liều dưới 6 tháng)",
-      "Luôn dùng liều cố định 500 mg cho mọi bệnh nhi dưới 10 tuổi"
-    ],
-    "correctIndex": 2,
-    "explanation": "Luôn tính toán thận trọng dựa trên cân nặng thực tế của trẻ."
-  },
-  {
-    "id": "mcq_27",
-    "chapter": "7",
-    "difficulty": "Cơ bản",
-    "sectionRef": "7.2",
-    "pageRef": "tr.146",
-    "question": "Chế phẩm bôi ngoài da nào đặc biệt hữu ích để gây tê không kim trước khi khâu vết rách da mặt ở trẻ em?",
-    "options": [
-      "Kem EMLA băng ép kín liên tục trong thời gian tối thiểu 120 phút",
-      "Hỗn hợp LET (lidocaine, epinephrine, tetracaine) dạng gel/dung dịch",
-      "Xịt trực tiếp ethyl chloride làm đông cứng mô tại đáy vết thương",
-      "Miếng dán điện di ion LidoSite đặt trực tiếp lên mô đang chảy máu"
+      "2 và 3 mg/kg",
+      "5 và 7 mg/kg",
+      "10 và 15 mg/kg",
+      "35 và 50 mg/kg"
     ],
     "correctIndex": 1,
-    "explanation": "Gel LET tác dụng nhanh trên vết thương hở và có thêm tác dụng co mạch giảm chảy máu."
+    "explanation": "Theo Bảng 3 chương 7, lidocaine ở trẻ em tối đa 5 mg/kg (không epi) và 7 mg/kg (có epi).",
+    "id": "mcq_50"
   },
   {
-    "id": "mcq_28",
     "chapter": "7",
-    "difficulty": "Cơ bản",
-    "sectionRef": "7.2",
-    "pageRef": "tr.154",
-    "question": "Biện pháp hỗ trợ giảm đau không dùng thuốc hiệu quả cho trẻ nhũ nhi khi làm thủ thuật nhỏ là gì?",
+    "difficulty": "Lâm sàng",
+    "sectionRef": "7.5",
+    "pageRef": "tr.143",
+    "question": "Trên trẻ từ 1–6 tuổi và nặng trên 10 kg, tổng liều và diện tích tối đa khuyến nghị khi bôi EMLA lên da lành là bao nhiêu?",
     "options": [
-      "Dùng kim cỡ lớn 18G tiêm thật nhanh để rút ngắn thời gian mổ",
-      "Cố định chặt trẻ không cần giải thích hay đánh lạc hướng trước mổ",
-      "Bắt buộc gây mê nội khí quản cho mọi sinh thiết da nhỏ ở trẻ",
-      "Ngậm đường sucrose, bế ấp vỗ về và đánh lạc hướng bằng đồ chơi"
-    ],
-    "correctIndex": 3,
-    "explanation": "Các kích thích dịu nhẹ giúp ổn định tâm lý và giảm phản ứng đau ở trẻ nhỏ."
-  },
-  {
-    "id": "mcq_29",
-    "chapter": "8",
-    "difficulty": "Cơ bản",
-    "sectionRef": "8.1",
-    "pageRef": "tr.163",
-    "question": "Trong kỹ thuật điện di ion (iontophoresis) với lidocaine, ion thuốc mang điện tích dương (D+) được đặt dưới điện cực nào?",
-    "options": [
-      "Đặt ngoài vùng tiếp xúc điện cực ở vị trí cách xa miếng dán",
-      "Điện cực âm (cathode) để hút các phân tử thuốc tích điện dương",
-      "Điện cực dương (anode) để lực đẩy tĩnh điện đưa ion vào da",
-      "Không cần điện cực vì thuốc tự khuếch tán nhờ trọng lực"
+      "1 g trên 10 cm²",
+      "2 g trên 20 cm²",
+      "10 g trên 100 cm²",
+      "50 g trên 500 cm²"
     ],
     "correctIndex": 2,
-    "explanation": "Theo nguyên lý cùng dấu đẩy nhau, điện cực dương đẩy các cation lidocaine đi qua da."
+    "explanation": "Theo Bảng 4 chương 7: 1–6 tuổi và >10 kg tối đa 10 g trên 100 cm² trong tối đa 4 giờ.",
+    "id": "mcq_51"
   },
   {
-    "id": "mcq_30",
-    "chapter": "8",
-    "difficulty": "Cơ bản",
-    "sectionRef": "8.2",
-    "pageRef": "tr.165",
-    "question": "Ưu thế thời gian khởi phát của hệ thống điện di ion LidoSite so với kem tê bôi EMLA là gì?",
+    "chapter": "7",
+    "difficulty": "Ứng dụng",
+    "sectionRef": "7.5",
+    "pageRef": "tr.148",
+    "question": "Vì sao nhiều cơ sở ưu tiên gel LAT (lidocaine–adrenaline–tetracaine) thay cho dung dịch TAC khi khâu vết rách mặt ở trẻ em?",
     "options": [
-      "Khởi phát nhanh chỉ trong ~10 phút thay vì phải ủ 60 phút như EMLA",
-      "Cần thời gian ủ thuốc lâu hơn tới 180 phút mới có tác dụng tê",
-      "Chỉ gây tê được bề mặt niêm mạc miệng mà không thấm qua da",
-      "Gây tê sâu tới tận màng xương nên thay thế được gây tê tủy sống"
+      "LAT rẻ hơn nước muối sinh lý",
+      "LAT có thể bôi trên mọi vết thương hoại tử",
+      "LAT gây mê toàn thân sâu ngay sau 1 phút",
+      "LAT không chứa cocaine nên tránh độc tính thần kinh/tim và rắc rối pháp lý"
+    ],
+    "correctIndex": 3,
+    "explanation": "Cocaine trong TAC hấp thu qua niêm mạc từng gây co giật và tử vong; LAT cho hiệu quả tương đương và an toàn hơn.",
+    "id": "mcq_52"
+  },
+  {
+    "chapter": "7",
+    "difficulty": "Lâm sàng",
+    "sectionRef": "7.3",
+    "pageRef": "tr.149",
+    "question": "Nếu dùng phối hợp hai thuốc gây tê nhóm amide ở trẻ em, nguyên tắc tính liều tối đa là gì?",
+    "options": [
+      "Độc tính là cộng gộp nên phải giảm tỷ lệ mỗi thuốc (tổng ≤100% liều tối đa)",
+      "Tính độc lập riêng từng thuốc 100%",
+      "Chỉ tính theo thuốc có khởi phát chậm hơn",
+      "Nhân đôi liều thuốc thứ hai"
     ],
     "correctIndex": 0,
-    "explanation": "Dòng điện chủ động đẩy ion qua hàng rào biểu bì nhanh gấp nhiều lần khuếch tán thụ động."
+    "explanation": "Nếu thuốc đầu dùng 50% liều tối đa thì thuốc thứ hai không được vượt quá 50% liều tối đa của chính nó.",
+    "id": "mcq_53"
   },
   {
-    "id": "mcq_31",
+    "chapter": "7",
+    "difficulty": "Ứng dụng",
+    "sectionRef": "7.6",
+    "pageRef": "tr.150",
+    "question": "Sai lầm giao tiếp nào làm tăng nguy cơ hoảng loạn khi tiêm tê cho trẻ em tỉnh táo?",
+    "options": [
+      "Chuẩn bị kim ngoài tầm nhìn của trẻ",
+      "Hứa chắc với trẻ rằng 'con sẽ không cảm thấy gì cả'",
+      "Khuyến khích trẻ hít thở sâu chậm",
+      "Khen ngợi trẻ khi hoàn thành thủ thuật"
+    ],
+    "correctIndex": 1,
+    "explanation": "Khi trẻ vẫn cảm thấy áp lực/chạm không đau, lời hứa 'không thấy gì' khiến trẻ nghĩ kỹ thuật thất bại và hoảng sợ.",
+    "id": "mcq_54"
+  },
+  {
+    "chapter": "7",
+    "difficulty": "Lâm sàng",
+    "sectionRef": "7.7",
+    "pageRef": "tr.155",
+    "question": "Chống chỉ định tuyệt đối nào dưới đây áp dụng cho khí Nitơ oxit (N₂O) ở trẻ em?",
+    "options": [
+      "Sợ kim tiêm",
+      "Nạo u mềm lây ở cẳng tay",
+      "Tràn khí màng phổi hoặc tăng áp lực nội sọ",
+      "Cần điều trị laser mạch máu lặp lại"
+    ],
+    "correctIndex": 2,
+    "explanation": "N₂O khuếch tán vào khoang kín gây giãn căng nguy hiểm nên chống chỉ định trong tràn khí màng phổi, tắc ruột, tăng áp nội sọ, thiếu B₁₂.",
+    "id": "mcq_55"
+  },
+  {
+    "chapter": "7",
+    "difficulty": "Ứng dụng",
+    "sectionRef": "7.7",
+    "pageRef": "tr.156",
+    "question": "Đường dùng và liều midazolam được khuyến nghị ưu tiên để tiền mê ở trẻ em trong da liễu là gì?",
+    "options": [
+      "Đường uống 5 mg/kg",
+      "Tiêm bắp 1 mg/kg",
+      "Đường mũi 1,5 mg/kg",
+      "Đường uống 0,5–0,75 mg/kg"
+    ],
+    "correctIndex": 3,
+    "explanation": "Midazolam uống 0,5–0,75 mg/kg (khởi phát ~15 phút) dễ chấp nhận nhất; đường tiêm bắp không được khuyến cáo.",
+    "id": "mcq_56"
+  },
+  {
+    "chapter": "8",
+    "difficulty": "Cơ bản",
+    "sectionRef": "8.3",
+    "pageRef": "tr.164",
+    "question": "Điện di ion (iontophoresis) đưa phân tử lidocaine xuyên qua lớp sừng dựa trên nguyên lý nào?",
+    "options": [
+      "Dòng điện một chiều đẩy các ion lidocaine mang điện dương từ cực dương vào da",
+      "Sóng siêu âm nhiệt phá vỡ hoàn toàn lớp bì",
+      "Áp suất khí nén đẩy thuốc sâu 5 cm",
+      "Khuếch tán thụ động hoàn toàn trong 2 giờ"
+    ],
+    "correctIndex": 0,
+    "explanation": "Lidocaine tồn tại dạng cation (+) bị cực dương đẩy xuyên qua lớp sừng dưới dòng điện cường độ thấp.",
+    "id": "mcq_57"
+  },
+  {
+    "chapter": "8",
+    "difficulty": "Cơ bản",
+    "sectionRef": "8.3",
+    "pageRef": "tr.164–165",
+    "question": "Liều điện di ion chuẩn thường được sử dụng trong nghiên cứu lâm sàng (tính bằng tích dòng × thời gian) là bao nhiêu?",
+    "options": [
+      "1–2 mA·phút",
+      "30–40 mA·phút",
+      "200–300 mA·phút",
+      "1.000 mA·phút"
+    ],
+    "correctIndex": 1,
+    "explanation": "Hầu hết nghiên cứu dùng liều 30–40 mA·phút (có thể giảm thấp hơn ở trẻ lo lắng để tăng khả năng dung nạp).",
+    "id": "mcq_58"
+  },
+  {
+    "chapter": "8",
+    "difficulty": "Ứng dụng",
+    "sectionRef": "8.4",
+    "pageRef": "tr.166",
+    "question": "Độ sâu vô cảm tối đa mà điện di ion lidocaine có thể đạt được so với kem EMLA là gì?",
+    "options": [
+      "Chỉ 0,5 mm (nông hơn EMLA)",
+      "Xuyên tới tận màng xương",
+      "Sâu tới 10 mm (sâu hơn EMLA 3–5 mm)",
+      "Hoàn toàn tương đương 2 mm"
+    ],
+    "correctIndex": 2,
+    "explanation": "Điện di ion đạt độ sâu tới 10 mm, hữu ích cho sinh thiết da vì không cần tiêm phồng làm biến dạng mẫu mô.",
+    "id": "mcq_59"
+  },
+  {
     "chapter": "8",
     "difficulty": "Lâm sàng",
-    "sectionRef": "8.3",
+    "sectionRef": "8.5",
     "pageRef": "tr.167",
-    "question": "Bệnh nhân nào sau đây có chống chỉ định sử dụng thiết bị điện di ion gây tê?",
+    "question": "Biến chứng tại chỗ hiếm gặp cần phòng ngừa khi vận hành thiết bị điện di ion bị lỗi là gì?",
     "options": [
-      "Người bệnh có tiền sử dị ứng nhẹ với băng dính y tế thông thường",
-      "Trẻ em trên 5 tuổi chuẩn bị đặt đường truyền tĩnh mạch ngoại vi",
-      "Bệnh nhân da lành vùng cẳng tay chuẩn bị laser xóa bớt nhỏ",
-      "Người mang máy tạo nhịp tim, vùng da trầy xước hoặc đặt trên tim/mắt"
+      "Ngừng tim tức thì",
+      "Hoại tử xương hàm",
+      "Suy thận cấp",
+      "Bỏng da tại vị trí điện cực (tỷ lệ ~1:10.000–1:20.000)"
     ],
     "correctIndex": 3,
-    "explanation": "Dòng điện qua da có thể gây nhiễu hoạt động thiết bị điện tử cấy ghép."
+    "explanation": "Dù an toàn, vẫn ghi nhận tỷ lệ hiếm bỏng da điện cực (1:10.000–1:20.000) khi tiếp xúc điện cực kém hoặc thiết bị lỗi.",
+    "id": "mcq_60"
   },
   {
-    "id": "mcq_32",
     "chapter": "8",
-    "difficulty": "Vận dụng",
-    "sectionRef": "8.3",
-    "pageRef": "tr.168",
-    "question": "Nếu bệnh nhân kêu nóng rát khu trú tăng dần trong quá trình chạy máy điện di ion, xử trí đúng là gì?",
+    "difficulty": "Ứng dụng",
+    "sectionRef": "8.4",
+    "pageRef": "tr.166",
+    "question": "Hạn chế chính của phương pháp điện di ion so với kem bôi hoặc tiêm thấm là gì?",
     "options": [
-      "Tăng cường độ dòng điện lên mức tối đa để vượt qua cảm giác rát",
-      "Ngừng máy ngay, kiểm tra độ bám điện cực và đổi vị trí nếu cần",
-      "Cố giữ nguyên miếng dán đang bong cho đến khi đủ 30 phút",
-      "Đổ thêm nước muối lên bề mặt dây dẫn khi máy vẫn đang chạy"
-    ],
-    "correctIndex": 1,
-    "explanation": "Tiếp xúc kém làm tập trung mật độ dòng điện tại một điểm nhỏ gây bỏng da."
-  },
-  {
-    "id": "mcq_33",
-    "chapter": "9",
-    "difficulty": "Cơ bản",
-    "sectionRef": "9.1",
-    "pageRef": "tr.171",
-    "question": "Ưu điểm dược động học nổi bật giúp khí nitơ oxit (N₂O) phù hợp cho phẫu thuật cấy tóc ngoại trú là gì?",
-    "options": [
-      "Không chuyển hóa qua gan, thải nhanh qua phổi và hồi phục sau 5 phút",
-      "Tích lũy kéo dài trong mô mỡ tới 24 giờ tương tự thuốc mê halogen",
-      "Chuyển hóa chủ yếu qua hệ CYP450 tại gan và thải chậm qua thận",
-      "Gây liệt cơ hô hấp kéo dài bắt buộc phải đặt nội khí quản hỗ trợ"
+      "Khó gây tê diện tích rộng hoặc nhiều vị trí cùng lúc",
+      "Bắt buộc gây mê toàn thân kèm theo",
+      "Không có tác dụng với lidocaine",
+      "Làm chảy máu nhiều gấp đôi"
     ],
     "correctIndex": 0,
-    "explanation": "Hệ số hòa tan máu/khí rất thấp giúp điều chỉnh độ sâu an thần cực nhanh."
+    "explanation": "Diện tích miếng dán điện cực nhỏ nên hạn chế cho các vùng rộng hoặc nhiều tổn thương phân tán.",
+    "id": "mcq_61"
   },
   {
-    "id": "mcq_34",
-    "chapter": "9",
-    "difficulty": "Lâm sàng",
-    "sectionRef": "9.2",
-    "pageRef": "tr.175",
-    "question": "Vì sao bắt buộc cho bệnh nhân thở oxy 100% trong 3–5 phút cuối sau khi ngừng khí N₂O?",
+    "chapter": "8",
+    "difficulty": "Cơ bản",
+    "sectionRef": "8.3",
+    "pageRef": "tr.165",
+    "question": "Hệ thống LidoSite™ sử dụng dòng điện từ đâu để phân phối lidocaine?",
     "options": [
-      "Kéo dài thêm hiệu quả giảm đau của N2O thêm 60 phút sau mổ",
-      "Kích thích gan tăng tốc độ chuyển hóa N2O còn tồn dư trong máu",
-      "Phòng ngừa thiếu oxy khuếch tán khi N2O thoát nhanh vào phế nang",
-      "Gây co mạch ngoại vi mạnh để hạn chế chảy máu tại vùng cấy tóc"
-    ],
-    "correctIndex": 2,
-    "explanation": "N₂O thoát ồ ạt từ máu vào phế nang có thể làm loãng nồng độ oxy phế nang."
-  },
-  {
-    "id": "mcq_35",
-    "chapter": "9",
-    "difficulty": "Lâm sàng",
-    "sectionRef": "9.3",
-    "pageRef": "tr.177",
-    "question": "Tình trạng nào sau đây là chống chỉ định tuyệt đối của khí nitơ oxit do nguy cơ làm giãn nở khoang khí kín?",
-    "options": [
-      "Bệnh nhân lo âu nhẹ trước thủ thuật cắt nốt ruồi hoặc cấy tóc",
-      "Tràn khí màng phổi chưa dẫn lưu, tắc ruột, mổ tai giữa, thai kỳ sớm",
-      "Người trưởng thành khỏe mạnh ASA I chuẩn bị sinh thiết da vùng lưng",
-      "Bệnh nhân sợ kim tiêm cần giảm đau mức độ nhẹ trong thời gian ngắn"
+      "Ổ cắm điện xoay chiều 220V trực tiếp",
+      "Bộ điều khiển vi xử lý dùng pin kết nối miếng dán dùng một lần",
+      "Pin mặt trời ngoài da",
+      "Tia laser hồng ngoại"
     ],
     "correctIndex": 1,
-    "explanation": "N₂O khuếch tán nhanh vào khoang khí kín làm tăng áp lực và nặng thêm tràn khí màng phổi."
+    "explanation": "LidoSite™ tích hợp bộ điều khiển vi xử lý chạy pin gọn nhẹ kèm miếng dán chứa lidocaine dùng một lần.",
+    "id": "mcq_62"
   },
   {
-    "id": "mcq_36",
-    "chapter": "9",
-    "difficulty": "Vận dụng",
-    "sectionRef": "9.3",
-    "pageRef": "tr.178",
-    "question": "Thiếu hụt vitamin nào có thể xảy ra ở nhân viên y tế phơi nhiễm khí N₂O nghề nghiệp kéo dài khi phòng không có hệ thống hút xả khí dư?",
+    "chapter": "8",
+    "difficulty": "Ứng dụng",
+    "sectionRef": "8.4",
+    "pageRef": "tr.166",
+    "question": "Lợi ích đặc biệt của điện di ion trước sinh thiết cạo/bấm da so với gây tê tiêm thấm là gì?",
     "options": [
-      "Vitamin K làm kéo dài thời gian đông máu và tăng nguy cơ tụ máu",
-      "Vitamin C gây xuất huyết dưới da và chậm liền vết thương ngoại khoa",
-      "Vitamin D gây hạ canxi máu cấp và co rút cơ vân toàn thân",
-      "Vitamin B12 dẫn đến rối loạn tạo máu và bệnh lý thần kinh ngoại biên"
+      "Kéo dài thời gian tê suốt 24 giờ",
+      "Diệt sạch vi khuẩn bề mặt như cồn 70°",
+      "Không làm biến dạng giải phẫu mô do phồng dịch tiêm",
+      "Không cần hỏi tiền sử dị ứng lidocaine"
+    ],
+    "correctIndex": 2,
+    "explanation": "Không tạo nốt sẩn hay phù nề mô nên giữ nguyên cấu trúc tổn thương cho phẫu thuật và giải phẫu bệnh.",
+    "id": "mcq_63"
+  },
+  {
+    "chapter": "8",
+    "difficulty": "Lâm sàng",
+    "sectionRef": "8.5",
+    "pageRef": "tr.167",
+    "question": "Cảm giác da bình thường mà bệnh nhân thường mô tả trong khi chạy điện di ion lidocaine là gì?",
+    "options": [
+      "Đau buốt dữ dội như rạch dao",
+      "Khó thở tức ngực",
+      "Cứng hàm và ù tai",
+      "Ngứa râm ran, tê nhẹ hoặc hơi ấm rát thoáng qua"
     ],
     "correctIndex": 3,
-    "explanation": "N₂O bất hoạt enzyme phụ thuộc vitamin B12 gây rối loạn tạo máu và bệnh thần kinh ngoại biên."
+    "explanation": "Đa số trẻ em tuổi đi học dung nạp tốt cảm giác tê râm ran, ngứa hoặc ấm rát nhẹ trong suốt phiên 10–15 phút.",
+    "id": "mcq_64"
   },
   {
-    "id": "mcq_37",
-    "chapter": "10",
+    "chapter": "9",
     "difficulty": "Cơ bản",
-    "sectionRef": "10.1",
-    "pageRef": "tr.185",
-    "question": "Nhóm bệnh nhân nào được khuyến cáo phù hợp để thực hiện an thần mức độ vừa tại phòng khám ngoại trú?",
+    "sectionRef": "9.3",
+    "pageRef": "tr.172–173",
+    "question": "Hệ thống cung cấp khí N₂O lâm sàng chuẩn phải có khóa an toàn ngăn ngừa tai biến nghiêm trọng nào?",
     "options": [
-      "Bệnh nhân mất hoàn toàn phản xạ bảo vệ đường thở và không đáp ứng gọi",
-      "Thực hiện thường quy cho bệnh nhân ASA IV mà không cần theo dõi SpO2",
-      "Ưu tiên bệnh nhân ASA I–II và luôn duy trì đáp ứng có mục đích với lời nói",
-      "Cho phép bệnh nhân tự lái xe về nhà ngay sau khi kết thúc thủ thuật"
-    ],
-    "correctIndex": 2,
-    "explanation": "Bệnh nhân nguy cơ cao (ASA III nặng, IV, V) cần thực hiện tại bệnh viện có đầy đủ hồi sức."
-  },
-  {
-    "id": "mcq_38",
-    "chapter": "10",
-    "difficulty": "Lâm sàng",
-    "sectionRef": "10.2",
-    "pageRef": "tr.190",
-    "question": "Cặp thuốc đối kháng đặc hiệu (antidote) tương ứng với midazolam và fentanyl là gì?",
-    "options": [
-      "Flumazenil đối kháng midazolam; naloxone đối kháng fentanyl",
-      "Atropine đối kháng midazolam; xanh methylen đối kháng fentanyl",
-      "Phentolamine đối kháng midazolam; Intralipid đối kháng fentanyl",
-      "Neostigmine đối kháng midazolam; protamine đối kháng fentanyl"
+      "Cung cấp khí N₂O 100% thiếu oxy gây tử vong",
+      "Chảy máu cam do khô niêm mạc",
+      "Rụng tóc sau thủ thuật",
+      "Tăng đường huyết cấp"
     ],
     "correctIndex": 0,
-    "explanation": "Flumazenil đối kháng benzodiazepine; naloxone đối kháng opioid."
+    "explanation": "Lưu lượng kế có khóa tỷ lệ bảo đảm nồng độ oxy an toàn, tránh lặp lại tử vong do hít bình rỗng/N₂O tinh khiết.",
+    "id": "mcq_65"
   },
   {
-    "id": "mcq_39",
-    "chapter": "10",
-    "difficulty": "Lâm sàng",
-    "sectionRef": "10.2",
-    "pageRef": "tr.192",
-    "question": "Bước xử trí đầu tiên ngay khi bệnh nhân đang an thần bị tụt SpO₂ dưới 92% là gì?",
+    "chapter": "9",
+    "difficulty": "Cơ bản",
+    "sectionRef": "9.2",
+    "pageRef": "tr.171–172",
+    "question": "Khí Nitơ oxit (N₂O) được đào thải khỏi cơ thể chủ yếu qua cơ quan nào?",
     "options": [
-      "Tiếp tục tăng liều midazolam tĩnh mạch để bệnh nhân thở đều lại",
-      "Ngừng thuốc, kích thích, nâng cằm, oxy 100% và cân nhắc thuốc giải",
-      "Chờ đợi thụ động thêm 15 phút trước khi kiểm tra đường thở và SpO2",
-      "Đặt bệnh nhân nằm sấp ngay lập tức mà không cần hỗ trợ oxy 100%"
+      "Thận dưới dạng muối liên hợp",
+      "Phổi gần như nguyên vẹn qua đường thở ra",
+      "Gan qua CYP3A4",
+      "Mồ hôi và tuyến bã"
     ],
     "correctIndex": 1,
-    "explanation": "Bảo đảm thông khí và oxy hóa luôn đi trước mọi can thiệp thuốc đối kháng."
+    "explanation": "N₂O hầu như không bị chuyển hóa và thải nhanh qua phổi giúp bệnh nhân tỉnh táo rất nhanh sau ngưng khí.",
+    "id": "mcq_66"
   },
   {
-    "id": "mcq_40",
+    "chapter": "9",
+    "difficulty": "Ứng dụng",
+    "sectionRef": "9.5",
+    "pageRef": "tr.174",
+    "question": "Thời điểm nào trong phẫu thuật cấy tóc phát huy lợi ích cao nhất của khí Nitơ oxit (N₂O)?",
+    "options": [
+      "Khi khâu da bằng chỉ tiêu sau mổ",
+      "Thay cho thuốc kháng sinh sau mổ",
+      "Giai đoạn khởi mê/giảm lo âu trước khi tiêm hàng loạt mũi tê da đầu",
+      "Để gây mê sâu nội khí quản kéo dài 8 giờ"
+    ],
+    "correctIndex": 2,
+    "explanation": "N₂O là tá dược tuyệt vời giúp bệnh nhân thư giãn và giảm đau rõ rệt khi tiêm tê vùng da đầu ban đầu.",
+    "id": "mcq_67"
+  },
+  {
+    "chapter": "9",
+    "difficulty": "Lâm sàng",
+    "sectionRef": "9.6",
+    "pageRef": "tr.176",
+    "question": "Hai tác dụng phụ nhẹ thường gặp nhất khi sử dụng hỗn hợp khí N₂O/O₂ là gì?",
+    "options": [
+      "Suy thận và vàng da",
+      "Sốc phản vệ và rụng tóc",
+      "Phù phổi cấp và tăng kali máu",
+      "Buồn nôn/nôn và hưng phấn hoặc kích động nhẹ"
+    ],
+    "correctIndex": 3,
+    "explanation": "Trong dữ liệu lớn lâm sàng, khoảng 45% biến chứng nhẹ là buồn nôn/nôn, phần còn lại chủ yếu là hưng phấn/kích động.",
+    "id": "mcq_68"
+  },
+  {
+    "chapter": "9",
+    "difficulty": "Ứng dụng",
+    "sectionRef": "9.3",
+    "pageRef": "tr.173",
+    "question": "Vai trò của bộ phận thu hồi khí thừa (scavenging system) gắn trên mặt nạ mũi N₂O là gì?",
+    "options": [
+      "Hút xả khí N₂O thừa ra ngoài tránh phơi nhiễm nghề nghiệp cho kíp mổ",
+      "Tăng áp suất bơm khí vào phổi",
+      "Làm lạnh khí xuống 0°C",
+      "Pha thêm lidocaine khí dung"
+    ],
+    "correctIndex": 0,
+    "explanation": "Hệ thống scavenging bảo vệ nhân viên y tế khỏi tác hại phơi nhiễm N₂O mạn tính trong phòng thủ thuật kín.",
+    "id": "mcq_69"
+  },
+  {
+    "chapter": "9",
+    "difficulty": "Lâm sàng",
+    "sectionRef": "9.4",
+    "pageRef": "tr.174",
+    "question": "Nguyên tắc an toàn khi sử dụng N₂O đối với bệnh nhân cần giảm đau trong thủ thuật da liễu là gì?",
+    "options": [
+      "N₂O thay thế hoàn toàn thuốc gây tê tại chỗ",
+      "Luôn kết hợp N₂O với gây tê bôi hoặc tiêm tại chỗ",
+      "Cho hít ngay lúc bắt đầu rạch da không cần chờ",
+      "Đóng chặt cửa phòng và tắt hệ thống thông gió"
+    ],
+    "correctIndex": 1,
+    "explanation": "N₂O chỉ giảm lo âu và giảm đau bề mặt nhẹ nên luôn phải phối hợp gây tê tại chỗ/tiêm thấm và cho hít đủ tối thiểu 3 phút trước kích thích đau.",
+    "id": "mcq_70"
+  },
+  {
+    "chapter": "9",
+    "difficulty": "Lâm sàng",
+    "sectionRef": "9.7",
+    "pageRef": "tr.177",
+    "question": "Nguy cơ nào xảy ra nếu kết thúc N₂O đột ngột mà không cho bệnh nhân thở oxy 100% dự phòng?",
+    "options": [
+      "Tăng methemoglobin lên 50%",
+      "Co thắt thanh quản tức thì kéo dài 6 giờ",
+      "Thiếu oxy khuếch tán (diffusion hypoxia)",
+      "Mất phản xạ đồng tử vĩnh viễn"
+    ],
+    "correctIndex": 2,
+    "explanation": "N₂O khuếch tán ngược nhanh vào phế nang pha loãng oxy khí thở vào; thở O₂ 100% vài phút cuối ngăn ngừa thiếu oxy khuếch tán.",
+    "id": "mcq_71"
+  },
+  {
+    "chapter": "9",
+    "difficulty": "Lâm sàng",
+    "sectionRef": "9.6",
+    "pageRef": "tr.176",
+    "question": "Vì sao phải chống chỉ định N₂O cho bệnh nhân đang mắc bệnh lý tích khí khoang kín (viêm xoang tắc nghẽn, tắc ruột, tràn khí màng phổi)?",
+    "options": [
+      "Vì N₂O gây tăng sản tuyến bã",
+      "Vì N₂O đông đặc ở 37°C",
+      "Vì N₂O phản ứng với dịch vị dạ dày",
+      "Vì N₂O khuếch tán vào khoang khí nhanh làm tăng áp lực và thể tích khoang kín"
+    ],
+    "correctIndex": 3,
+    "explanation": "Độ hòa tan máu của N₂O cao hơn nitơ khoảng 30 lần nên nó xâm nhập khoang khí nhanh hơn nitơ thoát ra, gây giãn căng nguy hiểm.",
+    "id": "mcq_72"
+  },
+  {
     "chapter": "10",
     "difficulty": "Cơ bản",
     "sectionRef": "10.3",
-    "pageRef": "tr.195",
-    "question": "Thời gian tối thiểu bệnh nhân không được lái xe hay ký văn bản pháp lý sau khi thực hiện an thần mức độ vừa là bao lâu?",
+    "pageRef": "tr.186",
+    "question": "Theo phân loại tình trạng thể chất ASA, nhóm bệnh nhân nào phù hợp nhất cho an thần mức độ vừa tại cơ sở ngoại trú?",
     "options": [
-      "Khoảng 2 giờ sau khi uống một cốc nước lọc và ăn nhẹ tại chỗ",
-      "Khoảng 30 phút sau khi bệnh nhân tự ngồi dậy được trên ghế",
-      "Chỉ cần nghỉ tại phòng khám 15 phút nếu huyết áp bình thường",
-      "Tối thiểu 24 giờ và bắt buộc có người thân đi kèm đưa về nhà"
+      "ASA I và ASA II",
+      "Chỉ ASA IV và V",
+      "Mọi bệnh nhân ASA III không kiểm soát",
+      "Chỉ bệnh nhân đang thở máy"
+    ],
+    "correctIndex": 0,
+    "explanation": "Theo Bảng 3 chương 10, bệnh nhân ASA I (khỏe mạnh) và ASA II (bệnh toàn thân nhẹ–vừa) là ứng cử viên phù hợp nhất cho an thần vừa ngoại trú.",
+    "id": "mcq_73"
+  },
+  {
+    "chapter": "10",
+    "difficulty": "Cơ bản",
+    "sectionRef": "10.4",
+    "pageRef": "tr.186",
+    "question": "Máy đo độ bão hòa oxy xung qua da (SpO₂) có độ chính xác tin cậy trong khoảng giá trị nào?",
+    "options": [
+      "20–50%",
+      "70–100%",
+      "50–70%",
+      "Chỉ trên 99%"
+    ],
+    "correctIndex": 1,
+    "explanation": "Chương 10 nêu rõ độ chính xác của máy đo oxy xung nằm trong khoảng SaO₂ 70–100%.",
+    "id": "mcq_74"
+  },
+  {
+    "chapter": "10",
+    "difficulty": "Ứng dụng",
+    "sectionRef": "10.4",
+    "pageRef": "tr.186",
+    "question": "Yếu tố NGOẠI TẠI nào sau đây có thể làm sai lệch chỉ số SpO₂ trong quá trình theo dõi thủ thuật?",
+    "options": [
+      "Bệnh nhân thuận tay trái",
+      "Tăng nhẹ acid uric máu",
+      "Sơn móng tay/móng giả, vòng đo huyết áp bơm căng cùng tay và dao đốt điện",
+      "Ăn nhiều rau xanh 1 tuần trước"
+    ],
+    "correctIndex": 2,
+    "explanation": "Sơn móng/móng giả, ánh sáng môi trường mạnh, vòng băng HA bơm căng và nhiễu đốt điện đều ảnh hưởng đọc SpO₂.",
+    "id": "mcq_75"
+  },
+  {
+    "chapter": "10",
+    "difficulty": "Lâm sàng",
+    "sectionRef": "10.3",
+    "pageRef": "tr.184–185",
+    "question": "Theo hướng dẫn tiền mê ngoại trú (Hình 10.1a–b), quy định nhịn ăn đồ đặc trước an thần mức độ vừa là bao lâu?",
+    "options": [
+      "1 giờ",
+      "2 giờ",
+      "Không cần nhịn ăn",
+      "Tối thiểu 8 giờ"
     ],
     "correctIndex": 3,
-    "explanation": "Cần ít nhất 24 giờ và có người thân đi kèm đưa về nhà sau thủ thuật."
+    "explanation": "Bệnh nhân cần nhịn thức ăn đặc và sữa ít nhất 8 giờ trước thủ thuật (chất lỏng trong suốt theo chỉ định cụ thể, thường dừng trước ≥2 giờ).",
+    "id": "mcq_76"
+  },
+  {
+    "chapter": "10",
+    "difficulty": "Lâm sàng",
+    "sectionRef": "10.7",
+    "pageRef": "tr.191",
+    "question": "Nhóm thuốc nào đóng vai trò chất đối kháng đặc hiệu cho opioid khi xảy ra ức chế hô hấp do quá liều an thần giảm đau?",
+    "options": [
+      "Naloxone, naltrexone và nalmefene",
+      "Epinephrine và dopamine",
+      "Diphenhydramine và hydrocortisone",
+      "Atropine và succinylcholine"
+    ],
+    "correctIndex": 0,
+    "explanation": "Naloxone (và naltrexone, nalmefene) là các chất đối kháng cạnh tranh thụ thể opioid giúp đảo ngược suy hô hấp.",
+    "id": "mcq_77"
+  },
+  {
+    "chapter": "10",
+    "difficulty": "Cơ bản",
+    "sectionRef": "10.9",
+    "pageRef": "tr.194",
+    "question": "Sau khi ngừng truyền tĩnh mạch propofol, thông thường bệnh nhân bắt đầu đáp ứng mệnh lệnh trong khoảng bao lâu?",
+    "options": [
+      "30 giây",
+      "3–7 phút",
+      "45–60 phút",
+      "4–6 giờ"
+    ],
+    "correctIndex": 1,
+    "explanation": "Chương 10 ghi rõ bệnh nhân hồi tỉnh nhanh và đáp ứng mệnh lệnh trong vòng 3–7 phút sau ngừng propofol.",
+    "id": "mcq_78"
+  },
+  {
+    "chapter": "10",
+    "difficulty": "Ứng dụng",
+    "sectionRef": "10.9",
+    "pageRef": "tr.194",
+    "question": "Điều kiện nào KHÔNG nằm trong 6 tiêu chí xuất viện an toàn sau an thần mức độ vừa (Hình 10.3)?",
+    "options": [
+      "Tỉnh táo, định hướng đúng, trả lời mạch lạc",
+      "Đã đi tiểu sau thủ thuật và ăn uống đường miệng được",
+      "Tự lái ô tô về nhà một mình sau 30 phút",
+      "Huyết động ổn định khi ngồi/đứng và có người lớn đáng tin cậy đi cùng"
+    ],
+    "correctIndex": 2,
+    "explanation": "Bệnh nhân tuyệt đối cấm lái xe trong 24 giờ đầu và bắt buộc có người lớn có trách nhiệm đón về.",
+    "id": "mcq_79"
+  },
+  {
+    "chapter": "10",
+    "difficulty": "Lâm sàng",
+    "sectionRef": "10.2",
+    "pageRef": "tr.183",
+    "question": "Yêu cầu bắt buộc về nhân sự theo dõi trong an thần mức độ vừa là gì?",
+    "options": [
+      "Phẫu thuật viên tự nhìn monitor lúc khâu vết mổ",
+      "Không cần theo dõi nếu bệnh nhân dưới 40 tuổi",
+      "Chỉ cần người nhà bệnh nhân cầm máy đo SpO₂",
+      "Có một nhân viên được đào tạo riêng chịu trách nhiệm duy nhất theo dõi sinh hiệu và đường thở"
+    ],
+    "correctIndex": 3,
+    "explanation": "Hướng dẫn an toàn yêu cầu một cá nhân chuyên trách ngoài người làm thủ thuật để phát hiện sớm suy hô hấp và hồi sức kịp thời.",
+    "id": "mcq_80"
   }
 ];

@@ -1,218 +1,250 @@
 [
   {
-    "file": "img_001.jpg",
+    "file": "fig_001.jpg",
     "width": 513,
     "height": 783,
-    "figureCode": "Hình 1.1",
-    "caption": "Sơ đồ cấu trúc ba phần của phân tử thuốc gây tê tại chỗ: vòng thơm ưa lipid, chuỗi nối ester hoặc amide và nhóm amin bậc ba ưa nước.",
-    "chapter": "1"
+    "figureCode": "Hình 3.1",
+    "caption": "Cấu trúc hóa học cơ bản của thuốc gây tê tại chỗ gồm vòng thơm ưa lipid, chuỗi nối trung gian (ester hoặc amide) và nhóm amin ưa nước.",
+    "chapter": "3"
   },
   {
-    "file": "img_003.jpg",
-    "width": 684,
-    "height": 220,
-    "figureCode": "Hình 4.1",
-    "caption": "Tạo nốt sẩn căng tại trung bì nông trên tổn thương u xơ da chi dưới (A) trước và (B) sau khi tiêm dung dịch tạo vô cảm tại chỗ.",
-    "chapter": "4"
-  },
-  {
-    "file": "img_002.jpg",
+    "file": "fig_002.jpg",
     "width": 683,
     "height": 458,
-    "figureCode": "Hình 4.2",
-    "caption": "Chuỗi thao tác kỹ thuật một mũi kim: mở rộng vòng gây tê có hệ thống bằng cách đưa kim từ vùng da đã vô cảm tiến dần quanh tổn thương.",
+    "figureCode": "Hình 4.1",
+    "caption": "Kỹ thuật một mũi kim: sau mũi gây tê ban đầu, mở rộng vòng gây tê bằng cách đưa kim lần lượt qua vùng da đã vô cảm, kết hợp véo da phân tán cảm giác đau.",
     "chapter": "4"
   },
   {
-    "file": "img_004.jpg",
+    "file": "fig_003.jpg",
+    "width": 684,
+    "height": 220,
+    "figureCode": "Hình 4.2",
+    "caption": "U xơ da ở chi dưới (A) trước và (B) sau khi tiêm dung dịch muối kháng khuẩn chứa benzyl alcohol tạo nốt sẩn căng trên da.",
+    "chapter": "4"
+  },
+  {
+    "file": "fig_004.jpg",
     "width": 681,
     "height": 220,
     "figureCode": "Hình 4.3",
-    "caption": "Ung thư biểu mô tế bào đáy xâm nhiễm (A) trước tiêm và (B) sau tiêm lidocaine 1% có epinephrine 1:200.000 làm nhợt trắng da che mờ ranh giới u.",
+    "caption": "Ung thư biểu mô tế bào đáy xâm nhiễm vùng má trước tai (A) trước phẫu thuật với rìa ngoại vi mờ (mũi tên đen) và (B) ngay sau khi tiêm lidocaine 1% pha epinephrine 1:200.000 (các rìa phía dưới trở nên khó phân biệt nếu chưa đánh dấu trước).",
     "chapter": "4"
   },
   {
-    "file": "img_005.jpg",
+    "file": "fig_005.jpg",
     "width": 682,
     "height": 457,
     "figureCode": "Hình 4.4",
-    "caption": "Gây tê bao vây trường mổ quanh nang mềm 2 cm ở cổ: (A) tạo sẩn khởi đầu, (B–D) đưa kim bao quanh tổn thương mà không đâm vào lõi nang.",
+    "caption": "Nang mềm 2 cm ở vùng cổ: (A) tạo một nốt sẩn nhỏ cạnh tổn thương; (B–D) đưa kim qua vùng đã gây tê để tiêm bao vây chu vi (field block) mà không đâm thủng vỏ nang.",
     "chapter": "4"
   },
   {
-    "file": "img_007.jpg",
+    "file": "fig_006.jpg",
+    "width": 677,
+    "height": 220,
+    "figureCode": "Hình 4.5",
+    "caption": "Chi phối thần kinh cảm giác vùng trán trung tâm (A) và kỹ thuật tiêm phong bế vùng theo đường vòng để gây tê hiệu quả vùng trán (B).",
+    "chapter": "4"
+  },
+  {
+    "file": "fig_007.jpg",
     "width": 682,
     "height": 501,
-    "figureCode": "Hình 4.5",
-    "caption": "Gây tê vùng mũi chuẩn bị tạo hình vạt hai thùy: (A) thiết kế vạt kèm các điểm tiêm phong bế đánh dấu X và (B) hình ảnh thiết kế vạt trước tiêm.",
+    "figureCode": "Hình 4.6",
+    "caption": "Gây tê vùng mũi (field block) cho phẫu thuật (A) toàn bộ mũi và (B) vùng đỉnh mũi – cánh mũi theo các đường tiêm dưới da.",
     "chapter": "4"
   },
   {
-    "file": "img_008.jpg",
+    "file": "fig_008.jpg",
     "width": 682,
     "height": 396,
     "figureCode": "Hình 5.1",
-    "caption": "Bản đồ phân bố cảm giác vùng mặt theo V1, V2, V3 và 5 mốc giải phẫu: (1) trên ổ mắt, (2) trên ròng rọc, (3) gò má-thái dương, (4) dưới ổ mắt, (5) lỗ cằm.",
+    "caption": "Sơ đồ phân bố thần kinh cảm giác vùng mặt: nhánh V1 (vùng chấm), nhánh V2 (đường chéo), nhánh V3 (vùng kẻ ngang) và các nhánh cổ C2–C3.",
     "chapter": "5"
   },
   {
-    "file": "img_009.jpg",
+    "file": "fig_009.jpg",
     "width": 457,
     "height": 514,
     "figureCode": "Hình 5.2",
-    "caption": "Kỹ thuật phong bế phối hợp các nhánh cảm giác vùng mũi (nhánh sàng trước, dưới ròng rọc và dưới ổ mắt).",
+    "caption": "Kỹ thuật phong bế các nhánh thần kinh cảm giác vùng mũi (dưới ổ mắt, trên ròng rọc, sàng trước/mũi ngoài).",
     "chapter": "5"
   },
   {
-    "file": "img_010.jpg",
+    "file": "fig_010.jpg",
     "width": 558,
     "height": 483,
     "figureCode": "Hình 5.3",
-    "caption": "Phong bế vành tai: tiêm dọc đường bao quanh gốc tai để vô cảm dái tai và vành tai; vùng hõm tai cần tiêm thấm bổ sung riêng.",
+    "caption": "Kỹ thuật gây tê tai: (A) gây tê riêng vùng dái tai theo đường chấm; (B) phong bế vòng toàn bộ vành tai để vô cảm mặt trước và sau.",
     "chapter": "5"
   },
   {
-    "file": "img_011.jpg",
+    "file": "fig_011.jpg",
     "width": 683,
     "height": 387,
     "figureCode": "Hình 5.4",
-    "caption": "Kỹ thuật phong bế vòng da đầu theo từng vùng (trước, đỉnh, sau hoặc toàn bộ da đầu) phục vụ phẫu thuật cắt u lớn hoặc cấy tóc.",
+    "caption": "Phong bế vùng da đầu: (A) vùng da đầu trước (nhìn từ trước) và (B) vùng da đầu sau (nhìn từ sau) theo các mũi tên đường tiêm.",
     "chapter": "5"
   },
   {
-    "file": "img_012.jpg",
+    "file": "fig_012.jpg",
     "width": 382,
     "height": 540,
     "figureCode": "Hình 5.5",
-    "caption": "Sơ đồ vùng chi phối cảm giác của dây thần kinh giữa, trụ và quay ở lòng bàn tay và các ngón tay.",
+    "caption": "Sơ đồ phân bố thần kinh cảm giác ở mặt gan bàn tay và các ngón tay (thần kinh giữa, thần kinh trụ và thần kinh quay).",
     "chapter": "5"
   },
   {
-    "file": "img_013.jpg",
+    "file": "fig_013.jpg",
     "width": 682,
     "height": 370,
     "figureCode": "Hình 5.6",
-    "caption": "Vị trí đâm kim phong bế dây thần kinh giữa và dây thần kinh trụ tại nếp gấp cổ tay.",
+    "caption": "Kỹ thuật phong bế thần kinh giữa và thần kinh trụ tại vùng cổ tay dựa theo các mốc gân cơ gấp cổ tay quay và gân cơ gan tay dài.",
     "chapter": "5"
   },
   {
-    "file": "img_014.jpg",
+    "file": "fig_014.jpg",
     "width": 508,
     "height": 406,
     "figureCode": "Hình 5.7",
-    "caption": "Kỹ thuật phong bế vòng ngón tay: hai điểm tiêm dưới da ở hai bên gốc ngón.",
+    "caption": "Các mũi tên khoanh tròn chỉ vị trí tiêm dưới da để thực hiện phong bế vòng (ring block) cho ngón tay (trên) và ngón chân (dưới), minh họa nhánh thần kinh ngón mu và gan.",
     "chapter": "5"
   },
   {
-    "file": "img_016.jpg",
+    "file": "fig_015.jpg",
+    "width": 208,
+    "height": 508,
+    "figureCode": "Hình 5.8",
+    "caption": "Sơ đồ phân bố thần kinh cảm giác lòng bàn chân: vùng chấm (thần kinh bắp chân — sural) và vùng xám (thần kinh chày sau — posterior tibial).",
+    "chapter": "5"
+  },
+  {
+    "file": "fig_016.jpg",
     "width": 383,
     "height": 446,
-    "figureCode": "Hình 5.8",
-    "caption": "Kỹ thuật phong bế dây thần kinh bắp chân và dây thần kinh chày sau tại vùng cổ chân cho các thủ thuật ở bàn chân.",
+    "figureCode": "Hình 5.9",
+    "caption": "Kỹ thuật phong bế thần kinh bắp chân (sural) và thần kinh chày sau tại vùng cổ chân.",
     "chapter": "5"
   },
   {
-    "file": "img_017.jpg",
+    "file": "fig_017.jpg",
     "width": 492,
     "height": 303,
     "figureCode": "Hình 6.1",
-    "caption": "Các yếu tố dược động học giúp lidocaine hấp thu chậm trong gây tê căng phồng: pha loãng nồng độ thấp, co mạch kéo dài và giữ thuốc trong mô mỡ.",
+    "caption": "Các yếu tố góp phần làm chậm hấp thu toàn thân của lidocaine trong gây tê căng phồng (pha loãng, epinephrine co mạch, mô mỡ ít mạch và chèn ép thủy tĩnh).",
     "chapter": "6"
   },
   {
-    "file": "img_018.jpg",
+    "file": "fig_018.jpg",
     "width": 683,
     "height": 675,
     "figureCode": "Hình 6.2",
-    "caption": "Van đa chức năng gắn ống tiêm giúp phẫu thuật viên nạp lại dung dịch gây tê căng phồng nhanh chóng và vô khuẩn trên khay mổ.",
+    "caption": "(A) Van đa chức năng gắn ống tiêm giúp nạp nhanh dung dịch gây tê căng phồng một tay; (B) đánh dấu rìa tổn thương da đầu; (C) tiêm thấm dung dịch căng phồng quanh vùng phẫu thuật.",
     "chapter": "6"
   },
   {
-    "file": "img_019.jpg",
+    "file": "fig_019.jpg",
     "width": 383,
     "height": 506,
     "figureCode": "Hình 6.3",
-    "caption": "Bơm cơ học tốc độ biến đổi kết nối ống thông thấm đa cổng giúp phân bố đều dung dịch tumescent trên diện tích lớn.",
+    "caption": "Bơm cơ học tốc độ biến đổi kết nối ống thông thấm đa cổng (multi-port infiltration cannula) giúp phân bố đều dung dịch gây tê căng phồng.",
     "chapter": "6"
   },
   {
-    "file": "img_020.jpg",
+    "file": "fig_020.jpg",
     "width": 683,
     "height": 217,
     "figureCode": "Hình 6.4",
-    "caption": "Phẫu thuật Mohs điều trị ung thư biểu mô tế bào đáy lan rộng vùng ngực (A) trước và (B) sau khi gây tê căng phồng bằng 310 mL lidocaine 0,1% pha epinephrine 1:500.000.",
+    "caption": "Phẫu thuật vi mô Mohs điều trị ung thư biểu mô tế bào đáy lan rộng vùng ngực (A) trước và (B) sau phẫu thuật với gây tê căng phồng.",
     "chapter": "6"
   },
   {
-    "file": "img_021.jpg",
+    "file": "fig_021.jpg",
     "width": 686,
     "height": 307,
     "figureCode": "Hình 6.5",
-    "caption": "Phẫu thuật Mohs điều trị ung thư biểu mô tế bào đáy xâm lấn tái phát vùng mũi (A) trước và (B) sau khi phối hợp gây tê căng phồng.",
+    "caption": "Phẫu thuật vi mô Mohs điều trị ung thư biểu mô tế bào đáy xâm lấn tái phát vùng mũi (A) trước và (B) sau phẫu thuật (dùng 130 mL dung dịch căng phồng lidocaine 0,1% + epinephrine 1:500.000 kèm 24 mL lidocaine tiêm tại chỗ).",
     "chapter": "6"
   },
   {
-    "file": "img_022.jpg",
+    "file": "fig_022.jpg",
     "width": 582,
     "height": 338,
     "figureCode": "Hình 7.1",
-    "caption": "Biểu đồ nồng độ bupivacaine tự do và protein huyết thanh AAG ở trẻ dưới 6 tháng tuổi: AAG thấp làm tăng nồng độ thuốc tê tự do trong máu.",
+    "caption": "Biểu đồ thay đổi nồng độ bupivacaine tự do và α1-acid glycoprotein (AAG) huyết thanh ở trẻ sơ sinh và trẻ nhỏ dưới 6 tháng tuổi.",
     "chapter": "7"
   },
   {
-    "file": "img_023.jpg",
+    "file": "fig_023.jpg",
     "width": 683,
     "height": 380,
     "figureCode": "Hình 8.1",
-    "caption": "Sơ đồ mạch điện di ion: điện cực dương đẩy các ion thuốc tê mang điện tích dương (D+) xuyên qua biểu bì tới đầu tận thần kinh.",
+    "caption": "Sơ đồ mạch điện di ion (iontophoresis): điện cực dương đẩy ion lidocaine tích điện dương qua lớp sừng vào trung bì.",
     "chapter": "8"
   },
   {
-    "file": "img_024.jpg",
+    "file": "fig_024.jpg",
     "width": 682,
     "height": 439,
     "figureCode": "Hình 8.2",
-    "caption": "Hệ thống điện di ion LidoSite tích hợp bộ điều khiển vi xử lý và miếng dán chứa lidocaine – epinephrine giúp vô cảm nhanh trong 10 phút.",
+    "caption": "Hệ thống điện di ion lidocaine dùng một lần LidoSite™ gồm bộ điều khiển dòng điện và miếng dán chứa thuốc.",
     "chapter": "8"
   },
   {
-    "file": "img_025.jpg",
+    "file": "fig_025.jpg",
     "width": 685,
     "height": 540,
     "figureCode": "Hình 9.1",
-    "caption": "Sơ đồ hệ thống cung cấp khí nitơ oxit gồm ba cụm: (A) hệ thống chốt an toàn bình khí, (B) lưu lượng kế trộn khí và (C) cụm hút xả khí dư.",
+    "caption": "Sơ đồ cấu tạo hệ thống cung cấp khí nitơ oxit (N₂O) gồm ba cụm: (A) cụm bình khí và van an toàn, (B) lưu lượng kế trộn N₂O/O₂, (C) mặt nạ mũi và hệ thống xả khí thừa.",
     "chapter": "9"
   },
   {
-    "file": "img_026.jpg",
+    "file": "fig_026.jpg",
     "width": 533,
     "height": 753,
     "figureCode": "Hình 9.2",
-    "caption": "Hệ thống bình chứa nitơ oxit và oxy riêng biệt kết nối qua lưu lượng kế có khóa an toàn luôn đảm bảo nồng độ oxy tối thiểu 30%.",
+    "caption": "Hệ thống bình chứa khí nitơ oxit (N₂O) và oxy (O₂) riêng biệt kèm lưu lượng kế khóa tỷ lệ an toàn trên lâm sàng.",
     "chapter": "9"
   },
   {
-    "file": "img_029.jpg",
+    "file": "fig_027.jpg",
+    "width": 704,
+    "height": 433,
+    "figureCode": "Hình 10.1a",
+    "caption": "Phiếu hướng dẫn tiền mê cho bệnh nhân ngoại trú: quy trình an thần tĩnh mạch và danh mục thuốc nền cần tiếp tục uống vào sáng ngày phẫu thuật.",
+    "chapter": "10"
+  },
+  {
+    "file": "fig_028.jpg",
+    "width": 703,
+    "height": 1100,
+    "figureCode": "Hình 10.1b",
+    "caption": "Phiếu hướng dẫn ngưng thuốc/thảo dược làm tăng chảy máu hoặc tương tác thuốc gây mê, kèm quy định nhịn ăn (NPO) trước an thần mức độ vừa.",
+    "chapter": "10"
+  },
+  {
+    "file": "fig_029.jpg",
     "width": 705,
     "height": 967,
-    "figureCode": "Hình 10.1",
-    "caption": "Mẫu phiếu xác nhận tình trạng sức khỏe và phân loại nguy cơ tiền phẫu do bác sĩ điều trị chính điền trước khi thực hiện an thần ngoại trú.",
+    "figureCode": "Hình 10.2",
+    "caption": "Mẫu thư xác nhận đủ điều kiện sức khỏe tiền phẫu cần được bác sĩ điều trị chính hoàn tất và ký xác nhận.",
     "chapter": "10"
   },
   {
-    "file": "img_030.jpg",
+    "file": "fig_030.jpg",
     "width": 473,
     "height": 283,
-    "figureCode": "Hình 10.2",
-    "caption": "Bảng kiểm tiêu chí xuất viện an toàn cho bệnh nhân sau an thần mức độ vừa tại cơ sở phẫu thuật da liễu ngoại trú.",
+    "figureCode": "Hình 10.3",
+    "caption": "Bảng kiểm 6 tiêu chí xuất viện an toàn cho bệnh nhân sau thủ thuật có an thần mức độ vừa.",
     "chapter": "10"
   },
   {
-    "file": "img_031.jpg",
+    "file": "fig_031.jpg",
     "width": 708,
     "height": 888,
-    "figureCode": "Hình 10.3",
-    "caption": "Phiếu hướng dẫn chăm sóc và theo dõi tại nhà dành cho bệnh nhân và người nhà sau gây mê an thần ngoại trú.",
+    "figureCode": "Hình 10.4",
+    "caption": "Phiếu hướng dẫn theo dõi và chăm sóc tại nhà trong 24 giờ đầu cho bệnh nhân ngoại trú sau an thần mức độ vừa.",
     "chapter": "10"
   }
 ]
