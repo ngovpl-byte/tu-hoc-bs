@@ -1,36 +1,40 @@
 window.BOOK_META = {
-  "badge": "Da liễu · Sinh học Lành thương",
-  "appTitle": "Lớp Biểu bì trong Chữa lành Vết thương (Rovee & Maibach) — Hệ Thống Tự Học",
+  "badge": "Da liễu · 19 Chương · Lành thương Biểu bì",
+  "appTitle": "Lớp Biểu Bì Trong Chữa Lành Vết Thương (Rovee & Maibach) — Hệ Thống Tự Học",
   "bookCitation": "Rovee DT, Maibach HI (Eds.). The Epidermis in Wound Healing. Dermatology: Clinical & Basic Science Series, 2004.",
-  "pptxFooter": "Lớp Biểu bì trong Chữa lành Vết thương (Rovee & Maibach)",
-  "storageKey": "thbs_epidermis_wound_healing_rovee_v1",
+  "pptxFooter": "Lớp Biểu Bì Trong Chữa Lành Vết Thương (Rovee & Maibach)",
+  "storageKey": "thbs_epidermis_wound_healing_rovee_v2",
   "exportFilename": "tien_do_epidermis_wound_healing_rovee.json",
-  "unitLabelPlural": "12 Chương",
+  "unitLabelPlural": "19 Chương",
   "disclaimerBanner": "",
   "quickTopics": [
     {
-      "label": "🧬 Mô hình da & Tái biểu bì",
+      "label": "🧬 Mô hình da tương đương (Ch.1)",
       "ch": "1"
     },
     {
-      "label": "💧 Lành thương ẩm & Băng kín",
-      "ch": "3"
+      "label": "🔄 Loét mạn tính & ECM (Ch.2)",
+      "ch": "2"
     },
     {
-      "label": "🔬 Biofilm & Siêu âm 20 MHz",
-      "ch": "5"
+      "label": "💧 Lành thương ẩm & WVTR (Ch.4)",
+      "ch": "4"
     },
     {
-      "label": "🫁 Oxy & Dinh dưỡng (LBM)",
-      "ch": "8"
+      "label": "🦠 Biofilm & Sát trùng (Ch.9)",
+      "ch": "9"
     },
     {
-      "label": "🩹 Chuẩn bị nền & Ghép da",
+      "label": "🫁 Oxy & Dinh dưỡng (Ch.10–11)",
       "ch": "10"
     },
     {
-      "label": "✨ Retinoid & Laser CO2",
-      "ch": "12"
+      "label": "🩹 Chuẩn bị nền & Ghép da (Ch.14–16)",
+      "ch": "16"
+    },
+    {
+      "label": "✨ Retinoid & Laser CO₂ (Ch.17–18)",
+      "ch": "18"
     }
   ]
 };

@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Lớp Biểu bì trong Chữa lành Vết thương (Rovee & Maibach) — Hệ Thống Tự Học</title>
+<title>Lớp Biểu Bì Trong Chữa Lành Vết Thương (Rovee & Maibach) — Hệ Thống Tự Học</title>
 <style>
   :root {
     --bg: #f4f7fb;
@@ -306,10 +306,7 @@
   }
   .book-figure img {
     max-width: 100%;
-    max-height: 380px;
-    width: auto;
-    height: auto;
-    object-fit: contain;
+    max-height: 360px;
     border-radius: 6px;
     cursor: zoom-in;
   }
@@ -368,7 +365,7 @@
   .slide-bullets { flex: 1.3; margin: 0; padding-left: 20px; }
   .slide-bullets li { margin-bottom: 10px; font-size: 16px; }
   .slide-img-box { flex: 1; text-align: center; }
-  .slide-img-box img { max-width: 100%; max-height: 330px; width: auto; height: auto; object-fit: contain; border-radius: 8px; border: 1px solid var(--border); cursor: zoom-in; }
+  .slide-img-box img { max-width: 100%; max-height: 310px; border-radius: 8px; border: 1px solid var(--border); cursor: zoom-in; }
   .slide-pearl {
     background: var(--amber-bg);
     color: var(--amber-text);
@@ -596,11 +593,11 @@
 
 <script src="./data/book_meta.js?v=1"></script>
 <script src="./data/book_content.js?v=1"></script>
-<script src="./data/glossary_data.js?v=1"></script>
 <script src="./data/slides_data.js?v=1"></script>
 <script src="./data/mcq_data.js?v=1"></script>
 <script src="./data/image_quiz_data.js?v=1"></script>
 <script src="./data/essay_data.js?v=1"></script>
+<script src="./data/glossary_data.js?v=1"></script>
 
 <script>
 (function() {
@@ -626,12 +623,12 @@
 
   function chapLabel(id) {
     const key = String(id);
-    if (CHAP_MAP[key]) return CHAP_MAP[key].label;
+    if (CHAP_MAP[key]) return CHAP_MAP[key].label || CHAP_MAP[key].shortLabel || ("Chương " + key);
     return key === "0" ? "Tổng quan" : ("Bài " + key);
   }
   function chapShort(id) {
     const key = String(id);
-    if (CHAP_MAP[key]) return CHAP_MAP[key].shortLabel;
+    if (CHAP_MAP[key]) return CHAP_MAP[key].shortLabel || ("Ch." + key);
     return key === "0" ? "Bìa" : ("B." + key);
   }
 
@@ -738,7 +735,7 @@
   });
 
   function esc(str) {
-    return String(str || "").replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;");
+    return String(str || "").replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;");
   }
 
   // Global Search (Ctrl+K)
@@ -844,7 +841,7 @@
       return `
         <div class="card" style="padding:14px;">
           <div style="display:flex; justify-content:space-between; align-items:center; gap:8px;">
-            <span class="chip">${esc(c.label)}</span>
+            <span class="chip">${esc(c.label || c.shortLabel || ("Chương " + c.id))}</span>
             <span style="font-size:12px; color:${isRead ? "var(--success-text)" : "var(--text-muted)"}; font-weight:600;">
               ${isRead ? "✅ Đã đọc" : "Chưa xong"}
             </span>
@@ -882,14 +879,22 @@
     state.lastChapter = cid;
     saveState();
 
+    let lastPart = "";
     document.getElementById("bookSidebar").innerHTML = CHAPTERS.map(c => {
       const idStr = String(c.id);
       const active = idStr === cid;
       const done = state.readChapters[idStr] ? "✅" : "";
+      const slbl = c.shortLabel || ("Ch." + idStr);
+      let partHdr = "";
+      if (c.part && c.part !== lastPart) {
+        lastPart = c.part;
+        partHdr = `<div style="font-size:11px; font-weight:800; text-transform:uppercase; letter-spacing:0.4px; color:var(--primary); padding:10px 8px 4px; margin-top:4px; border-top:1px solid var(--border);">${esc(c.part)}</div>`;
+      }
       const secs = active ? `<div class="sec-list">${c.sections.map(s => `<a class="sec-link" href="#${esc(s.id)}">${esc([s.code, s.title].filter(Boolean).join(" "))}</a>`).join("")}</div>` : "";
       return `
+        ${partHdr}
         <button class="chap-btn ${active ? "active" : ""}" onclick="window._openChap('${esc(idStr)}')">
-          <span>${esc(c.shortLabel)}. ${esc(c.title.split("(")[0].trim())}</span>
+          <span>${esc(slbl)}. ${esc(c.title.split("(")[0].trim())}</span>
           <span>${done}</span>
         </button>
         ${secs}
@@ -898,6 +903,7 @@
 
     const chapIdx = CHAPTERS.findIndex(c => String(c.id) === cid);
     const chap = CHAPTERS[chapIdx >= 0 ? chapIdx : 0];
+    const chapLbl = chap.label || chap.shortLabel || ("Chương " + chap.id);
     const isRead = !!state.readChapters[String(chap.id)];
     const chMcqCount = MCQS.filter(q => String(q.chapter) === String(chap.id)).length;
     const prevChap = chapIdx > 0 ? CHAPTERS[chapIdx - 1] : null;
@@ -905,7 +911,7 @@
 
     let html = `
       <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:10px; margin-bottom:12px;">
-        <span class="chip">${esc(chap.label.toUpperCase())} (${chapIdx + 1} / ${CHAPTERS.length})</span>
+        <span class="chip">${esc(chapLbl.toUpperCase())} (${chapIdx + 1} / ${CHAPTERS.length})</span>
         <div style="display:flex; gap:8px; flex-wrap:wrap;">
           <button class="btn btn-sm ${isRead ? "btn-primary" : ""}" onclick="window._toggleRead('${esc(String(chap.id))}')">
             ${isRead ? "✅ Đã hoàn thành bài" : "☐ Đánh dấu đã đọc xong"}
@@ -913,7 +919,7 @@
           ${chMcqCount ? `<button class="btn btn-sm" onclick="jumpToMcq('${esc(String(chap.id))}')">📝 Luyện ${chMcqCount} câu MCQ bài này</button>` : ""}
         </div>
       </div>
-      <h2>${esc(chap.label.toUpperCase())}. ${esc(chap.title)}</h2>
+      <h2>${esc(chapLbl.toUpperCase())}. ${esc(chap.title)}</h2>
       ${chap.meta ? `<p style="color:var(--text-muted); font-style:italic;">${esc(chap.meta)}</p>` : ""}
     `;
 
@@ -933,7 +939,7 @@
           const cap = [b.caption, b.source].filter(Boolean).join(" — ");
           html += `
             <figure class="book-figure">
-              <img loading="lazy" decoding="async" src="${imgSrc(b.file)}" alt="${esc(b.figureCode)}" onclick="openLightbox(this.src, '${esc(cap).replace(/'/g,"\\'")}')">
+              <img src="${imgSrc(b.file)}" alt="${esc(b.figureCode)}" onclick="openLightbox(this.src, '${esc(cap).replace(/'/g,"\\'")}')">
               <figcaption>${esc(b.caption)}${b.source ? `<br><small>${esc(b.source)}</small>` : ""}</figcaption>
             </figure>
           `;
@@ -973,8 +979,8 @@
 
     html += `
       <div style="display:flex; justify-content:space-between; margin-top:28px; padding-top:16px; border-top:1px solid var(--border);">
-        ${prevChap ? `<button class="btn" onclick="window._openChap('${esc(String(prevChap.id))}')">← ${esc(prevChap.label)}</button>` : `<span></span>`}
-        ${nextChap ? `<button class="btn btn-primary" onclick="window._openChap('${esc(String(nextChap.id))}')">${esc(nextChap.label)} →</button>` : `<span></span>`}
+        ${prevChap ? `<button class="btn" onclick="window._openChap('${esc(String(prevChap.id))}')">← ${esc(prevChap.label || prevChap.shortLabel || ("Chương " + prevChap.id))}</button>` : `<span></span>`}
+        ${nextChap ? `<button class="btn btn-primary" onclick="window._openChap('${esc(String(nextChap.id))}')">${esc(nextChap.label || nextChap.shortLabel || ("Chương " + nextChap.id))} →</button>` : `<span></span>`}
       </div>
     `;
     document.getElementById("bookMain").innerHTML = html;
@@ -1038,7 +1044,7 @@
     const isDark = s.layout === "title" || s.layout === "chapter_divider";
     const imgHtml = s.imageFile ? `
       <div class="slide-img-box">
-        <img loading="lazy" decoding="async" src="${imgSrc(s.imageFile)}" onclick="openLightbox(this.src, '${esc(s.imageCaption).replace(/'/g,"\\'")}')" />
+        <img src="${imgSrc(s.imageFile)}" onclick="openLightbox(this.src, '${esc(s.imageCaption).replace(/'/g,"\\'")}')" />
         <div style="font-size:12px; color:${isDark ? "#cbd5e1" : "var(--text-muted)"}; margin-top:6px; font-style:italic;">${esc(s.imageCaption)}</div>
       </div>` : "";
     let tblHtml = "";
@@ -1261,7 +1267,7 @@
         <div class="card" style="padding:14px;">
           <span class="chip">${esc(chapLabel(im.chapter))} • ${esc(im.figureCode)}</span>
           <div style="text-align:center; margin:10px 0;">
-            <img loading="lazy" decoding="async" src="${imgSrc(im.file)}" style="max-width:100%; max-height:240px; width:auto; height:auto; object-fit:contain; border-radius:8px; cursor:zoom-in;" onclick="openLightbox(this.src, '${blindGallery ? "Đang bật chế độ che chú thích" : esc(im.caption).replace(/'/g,"\\'")}')">
+            <img src="${imgSrc(im.file)}" style="max-width:100%; max-height:220px; border-radius:8px; cursor:zoom-in;" onclick="openLightbox(this.src, '${blindGallery ? "Đang bật chế độ che chú thích" : esc(im.caption).replace(/'/g,"\\'")}')">
           </div>
           <div style="font-size:13px; color:var(--text-muted);">
             ${blindGallery ? `<button class="btn btn-sm" onclick="this.outerHTML='${esc(im.caption).replace(/'/g,"\\'")}'">Hiện chú thích</button>` : esc(im.caption)}
@@ -1290,7 +1296,7 @@
         </div>
         <div class="grid-2" style="align-items:start;">
           <div style="text-align:center; background:var(--surface-alt); padding:16px; border-radius:12px; border:1px solid var(--border);">
-            <img loading="lazy" decoding="async" src="${imgSrc(q.imageFile)}" style="max-width:100%; max-height:380px; width:auto; height:auto; object-fit:contain; border-radius:8px; cursor:zoom-in;" onclick="openLightbox(this.src, 'Ca #${spotIdx+1} – Bấm vào đáp án để xem giải thích')" />
+            <img src="${imgSrc(q.imageFile)}" style="max-width:100%; max-height:360px; border-radius:8px; cursor:zoom-in;" onclick="openLightbox(this.src, 'Ca #${spotIdx+1} – Bấm vào đáp án để xem giải thích')" />
             <div style="font-size:12.5px; color:var(--text-muted); margin-top:8px;">Bấm vào ảnh để phóng to (Kính lúp)</div>
             <div style="margin-top:10px;">
               <button class="btn btn-sm" onclick="document.getElementById('spotClue').style.display='block'">💡 Xem gợi ý hình thái</button>
@@ -1512,6 +1518,7 @@
 <!-- FOCUS_MUSIC_PLAYER_START -->
 <script src="../../music/playlist.js?v=6" defer></script>
 <script src="../../js/focus-music-player.js?v=6" defer></script>
+<script src="/js/snow-effect.js" defer></script>
 <!-- FOCUS_MUSIC_PLAYER_END -->
 </body>
 </html>
