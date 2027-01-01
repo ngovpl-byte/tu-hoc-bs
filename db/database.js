@@ -643,7 +643,7 @@ async function seedInitialData(db) {
     membership_price_vnd: '49000',
     membership_duration_days: '30',
     membership_monthly_gift_limit: '1',
-    membership_free_for_all: '0',
+    membership_free_for_all: '1',
     payment_bank_code: '',
     payment_account_no: '',
     payment_account_name: '',

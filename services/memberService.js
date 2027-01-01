@@ -77,12 +77,8 @@ function parseSqliteUtcMs(raw) {
   return Number.isFinite(ms) ? ms : 0;
 }
 
-function isMemberSubscriptionActive(memberRow, payCfg) {
-  if (payCfg && payCfg.membershipFreeForAll) return true;
-  if (!memberRow || memberRow.membership_tier !== 'member') return false;
-  if (!memberRow.membership_expires_at) return true;
-  const expMs = parseSqliteUtcMs(memberRow.membership_expires_at);
-  return expMs > Date.now();
+function isMemberSubscriptionActive(memberRow) {
+  return Boolean(memberRow && String(memberRow.email || '').includes('@'));
 }
 
 async function getMemberMembershipStatus(db, memberId, payCfg = {}) {
@@ -183,7 +179,7 @@ async function claimMonthlyGiftBook(db, memberId, appSlug, payCfg = {}) {
   const status = await getMemberMembershipStatus(db, id, payCfg);
   if (!status.isActive) {
     return {
-      error: 'Chỉ Thành viên đang hoạt động mới được nhận 1 sách giá 10.000đ miễn phí hằng tháng (không cộng dồn). Hãy đăng ký Thành viên trước!',
+      error: 'Bạn cần đăng ký tài khoản bằng Email (Gmail) hợp lệ để nhận miễn phí 1 sách giá 10.000đ mỗi tháng (không cộng dồn).',
       status: 403,
       needMembership: true
     };
@@ -379,7 +375,7 @@ async function createBookRequest(db, memberId, payload = {}, payCfg = {}) {
   const memStatus = await getMemberMembershipStatus(db, id, payCfg);
   if (!memStatus.isActive) {
     return {
-      error: 'Chức năng Yêu cầu sách dành cho Thành viên. Hãy đăng ký Thành viên để gửi yêu cầu biên soạn sách & nhận 1 sách 10.000đ mỗi tháng!',
+      error: 'Bạn cần đăng ký tài khoản bằng Email (Gmail) hợp lệ để gửi yêu cầu biên soạn sách & nhận 1 sách 10.000đ mỗi tháng!',
       status: 403,
       needMembership: true
     };

@@ -26,9 +26,7 @@
   <p class="asps-title-sub">
     <strong><%= accountMember.display_name || accountMember.username %></strong> (<%= accountMember.email %>)
     <% if (memSt.isActive) { %>
-      · <span style="background:#fef3c7;color:#92400e;padding:3px 10px;border-radius:999px;font-weight:700;font-size:13px;">★ Thành viên VIP (còn <%= memSt.remainingThisMonth %>/<%= memSt.monthlyLimit %> sách tặng tháng <%= memSt.monthKey %>)</span>
-    <% } else { %>
-      · <a href="/thanh-vien" style="font-weight:700;">👑 Đăng ký Thành viên để nhận <%= memSt.monthlyLimit %> sách tặng/tháng →</a>
+      · <span style="background:#fef3c7;color:#92400e;padding:3px 10px;border-radius:999px;font-weight:700;font-size:13px;">🎁 Quà tặng tháng <%= memSt.monthKey %>: còn <%= memSt.remainingThisMonth %>/<%= memSt.monthlyLimit %> sách 10k</span>
     <% } %>
   </p>
 </section>
@@ -160,29 +158,21 @@
     <!-- KHỐI 2: GRID THÀNH VIÊN, YÊU CẦU SÁCH, TIẾN ĐỘ & ĐỔI MẬT KHẨU -->
     <div class="acc-grid">
       <div class="acc-card" style="border-top:3px solid var(--asps-amber);">
-        <h2>👑 Đặc quyền Thành viên (<%= memSt.monthlyLimit %> sách/tháng)</h2>
+        <h2>🎁 Quà tặng Thành viên (<%= memSt.monthlyLimit %> sách 10k/tháng)</h2>
         <% if (memSt.isActive) { %>
           <div class="acc-msg ok" style="margin-bottom:10px;">
-            <strong>★ Đang là Thành viên VIP</strong><br>
-            <small>Hạn dùng: <%= memSt.expiresAt || 'Đang hoạt động' %></small>
+            <strong>✅ Tài khoản có Gmail đang hoạt động</strong><br>
+            <small>Tháng <%= memSt.monthKey %>: Đã nhận <strong><%= memSt.usedThisMonth %>/<%= memSt.monthlyLimit %></strong> sách giá 10.000đ · Còn <strong><%= memSt.remainingThisMonth %></strong> suất <em>(không cộng dồn)</em>.</small>
           </div>
-          <p style="font-size:14px;margin-bottom:10px;">
-            Tháng <strong><%= memSt.monthKey %></strong>: Đã nhận <strong><%= memSt.usedThisMonth %>/<%= memSt.monthlyLimit %></strong> sách (giá 10.000đ) · Còn <strong><%= memSt.remainingThisMonth %></strong> suất trong tháng <em>(không cộng dồn)</em>.
-          </p>
           <div style="display:flex;gap:8px;flex-wrap:wrap;">
-            <a href="/thanh-vien#monthly-gifts" class="acc-btn-sm">🎁 Chọn sách tặng tháng này</a>
+            <a href="/thanh-vien#monthly-gifts" class="acc-btn-sm">🎁 Chọn sách 10k tháng này</a>
             <a href="/thanh-vien#book-requests" class="acc-btn-sm alt">📮 Yêu cầu sách mới</a>
           </div>
         <% } else { %>
           <p style="font-size:14px;color:#334155;margin-bottom:10px;">
-            Nâng cấp Thành viên (<strong><%= typeof membershipPriceFormatted !== 'undefined' ? membershipPriceFormatted : '49.000đ' %>/<%= typeof membershipDurationDays !== 'undefined' ? membershipDurationDays : 30 %> ngày</strong>) để nhận:
+            Tài khoản có Email (Gmail) được tặng miễn phí <strong><%= memSt.monthlyLimit %> sách giá 10.000đ mỗi tháng</strong> (không cộng dồn) và gửi yêu cầu sách mới.
           </p>
-          <ul style="font-size:13.5px;color:#334155;margin-bottom:12px;">
-            <li>🎁 <strong>Tặng <%= memSt.monthlyLimit %> sách giá 10.000đ/tháng</strong> (mở khóa vĩnh viễn; không nhận sẽ mất, không cộng dồn)</li>
-            <li>📮 <strong>Yêu cầu biên dịch / bổ sung sách mới</strong> theo nhu cầu</li>
-            <% if (discountPercent > 0) { %><li>🎯 Giảm <strong><%= discountPercent %>%</strong> khi mua thêm sách lẻ hoặc Combo</li><% } %>
-          </ul>
-          <a href="/thanh-vien" class="acc-btn" style="display:inline-block;text-decoration:none;margin-top:0;background:var(--asps-amber);">👑 Xem &amp; Đăng ký Thành viên →</a>
+          <a href="/thanh-vien" class="acc-btn" style="display:inline-block;text-decoration:none;margin-top:0;background:var(--asps-amber);">🎁 Xem mục nhận sách tháng →</a>
         <% } %>
       </div>
 

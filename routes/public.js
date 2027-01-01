@@ -476,7 +476,7 @@ function createPublicRouter() {
       }
 
       res.render('public/membership', {
-        title: 'Đăng ký Thành viên & Quản lý Tủ sách',
+        title: 'Thành viên & Tặng 1 sách 10k mỗi tháng',
         apps,
         appsCount: apps.length,
         payCfg,
@@ -488,7 +488,7 @@ function createPublicRouter() {
         membershipDurationDays: payCfg.membershipDurationDays || 30,
         monthlyGiftLimit: Number.isFinite(Number(payCfg.membershipMonthlyGiftLimit)) ? payCfg.membershipMonthlyGiftLimit : 1,
         canonicalPath: '/thanh-vien',
-        metaDescription: 'Đăng ký tài khoản quản lý sách đã mua, nâng cấp Thành viên Tự học BS để được tặng 1 sách giá 10.000đ mỗi tháng (không cộng dồn) và yêu cầu biên dịch sách y khoa mới.',
+        metaDescription: 'Đăng ký tài khoản miễn phí bằng Email (Gmail) để quản lý tủ sách đã mua, tự chọn nhận 1 sách giá 10.000đ miễn phí mỗi tháng (không cộng dồn) và yêu cầu biên dịch sách y khoa mới.',
         jsonLd: {
           '@context': 'https://schema.org',
           '@type': 'BreadcrumbList',

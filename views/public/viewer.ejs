@@ -61,7 +61,7 @@
       <% if (giftEligible && memSt && memSt.isActive && memSt.remainingThisMonth > 0) { %>
         <div style="background:#fef3c7;border:1px solid #f59e0b;border-radius:8px;padding:12px 14px;margin-bottom:16px;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:10px;">
           <div style="color:#92400e;font-size:14px;">
-            <strong>👑 Đặc quyền Thành viên VIP:</strong> Bạn còn <strong><%= memSt.remainingThisMonth %>/<%= memSt.monthlyLimit %></strong> suất nhận sách miễn phí trong tháng <%= memSt.monthKey %>.
+            <strong>🎁 Quà tặng Thành viên (miễn phí):</strong> Bạn còn <strong><%= memSt.remainingThisMonth %>/<%= memSt.monthlyLimit %></strong> suất nhận sách 10k miễn phí trong tháng <%= memSt.monthKey %>.
           </div>
           <button type="button" class="paywall-btn btnClaimVipBook" style="width:auto;background:#d97706;">🎁 Nhận miễn phí sách này (1 suất)</button>
         </div>
@@ -215,7 +215,7 @@
     <% } else if (preview && giftEligible && memSt && memSt.isActive && memSt.remainingThisMonth > 0) { %>
       <div class="preview-notice-bar" style="background:#fffbeb;border:1px solid #f59e0b;color:#92400e;">
         <div class="preview-notice-text">
-          👑 <strong>Đặc quyền Thành viên VIP:</strong> Bạn còn <strong><%= memSt.remainingThisMonth %>/<%= memSt.monthlyLimit %></strong> suất sách tặng miễn phí trong tháng <%= memSt.monthKey %>. Mở khóa vĩnh viễn đầu sách này chỉ với 1 chạm!
+          🎁 <strong>Quà tặng Thành viên (miễn phí):</strong> Bạn còn <strong><%= memSt.remainingThisMonth %>/<%= memSt.monthlyLimit %></strong> suất sách 10k tặng miễn phí trong tháng <%= memSt.monthKey %>. Mở khóa vĩnh viễn đầu sách này chỉ với 1 chạm!
         </div>
         <div class="preview-redeem-group">
           <button type="button" class="preview-redeem-btn btnClaimVipBook" style="background:#d97706;">🎁 Nhận miễn phí sách này (1 suất)</button>

@@ -977,12 +977,37 @@ async function run() {
     assert.strictEqual(delFbRes.status, 302);
     assert.strictEqual(await db.prepare('SELECT id FROM feedbacks WHERE id = ?').get(fbRow.id), undefined);
 
-    console.log('16. Kiểm tra Tài khoản quản lý sách đã mua, Gói Thành viên, Tặng 1 sách 10k/tháng & Yêu cầu sách...');
+    console.log('16. Kiểm tra Tài khoản Gmail (miễn phí), Quản lý Tủ sách, Tặng 1 sách 10k/tháng & Yêu cầu sách...');
     const memPageRes = await req(null, '/thanh-vien');
     assert.strictEqual(memPageRes.status, 200);
     const memPageHtml = await memPageRes.text();
     assert.ok(memPageHtml.includes('Tặng 1 sách 10k/tháng'));
 
+    const paid10kSamples = await db.prepare(
+      "SELECT slug, title FROM apps WHERE is_published = 1 AND is_paid = 1 AND (price_vnd = 10000 OR price_vnd = 0) AND slug != 'goi-sach-zip' ORDER BY id ASC LIMIT 2"
+    ).all();
+    assert.strictEqual(paid10kSamples.length, 2, 'Cần tối thiểu 2 app giá 10.000đ để kiểm thử');
+    const paid30kSample = await db.prepare(
+      'SELECT slug, title FROM apps WHERE is_published = 1 AND is_paid = 1 AND price_vnd >= 20000 ORDER BY id ASC LIMIT 1'
+    ).get();
+    assert.ok(paid30kSample, 'Cần tối thiểu 1 app giá 30.000đ để kiểm thử chặn nhận quà');
+
+    // Khách chưa đăng nhập -> bị chặn 401
+    const guestClaim = await req(null, '/api/member/claim-monthly-book', {
+      method: 'POST',
+      headers: { 'content-type': 'application/json' },
+      body: JSON.stringify({ app_slug: paid10kSamples[0].slug })
+    });
+    assert.strictEqual(guestClaim.status, 401);
+
+    const guestBookReq = await req(null, '/api/member/book-requests', {
+      method: 'POST',
+      headers: { 'content-type': 'application/json' },
+      body: JSON.stringify({ book_title: 'Sabiston Textbook of Surgery' })
+    });
+    assert.strictEqual(guestBookReq.status, 401);
+
+    // Đăng ký tài khoản bằng Email (Gmail) -> KHÔNG cần mua gói, tự động có 1 suất sách 10k/tháng
     const vipJar = new CookieJar();
     const vipRegCsrf = extractCsrf(await (await req(vipJar, '/auth/dang-ky')).text());
     const vipRegRes = await req(vipJar, '/auth/dang-ky', {
@@ -999,32 +1024,6 @@ async function run() {
     });
     assert.strictEqual(vipRegRes.status, 302);
 
-    // Chưa nâng cấp Thành viên VIP -> bị chặn 403 khi nhận sách tặng tháng hoặc gửi yêu cầu sách mới
-    const paid10kSamples = await db.prepare(
-      "SELECT slug, title FROM apps WHERE is_published = 1 AND is_paid = 1 AND (price_vnd = 10000 OR price_vnd = 0) AND slug != 'goi-sach-zip' ORDER BY id ASC LIMIT 2"
-    ).all();
-    assert.strictEqual(paid10kSamples.length, 2, 'Cần tối thiểu 2 app giá 10.000đ để kiểm thử');
-    const paid30kSample = await db.prepare(
-      'SELECT slug, title FROM apps WHERE is_published = 1 AND is_paid = 1 AND price_vnd >= 20000 ORDER BY id ASC LIMIT 1'
-    ).get();
-    assert.ok(paid30kSample, 'Cần tối thiểu 1 app giá 30.000đ để kiểm thử chặn nhận quà');
-
-    const nonVipClaim = await req(vipJar, '/api/member/claim-monthly-book', {
-      method: 'POST',
-      headers: { 'content-type': 'application/json' },
-      body: JSON.stringify({ app_slug: paid10kSamples[0].slug })
-    });
-    assert.strictEqual(nonVipClaim.status, 403);
-    assert.strictEqual((await nonVipClaim.json()).needMembership, true);
-
-    const nonVipBookReq = await req(vipJar, '/api/member/book-requests', {
-      method: 'POST',
-      headers: { 'content-type': 'application/json' },
-      body: JSON.stringify({ book_title: 'Sabiston Textbook of Surgery' })
-    });
-    assert.strictEqual(nonVipBookReq.status, 403);
-    assert.strictEqual((await nonVipBookReq.json()).needMembership, true);
-
     // Gắn mã sách đã mua (goi-sach-zip) vào tài khoản -> xuất hiện trong Tủ sách tại /auth/tai-khoan
     const accCsrf = extractCsrf(await (await req(vipJar, '/auth/tai-khoan')).text());
     const claimOldKeyRes = await req(vipJar, '/auth/gan-ma-sach', {
@@ -1035,24 +1034,6 @@ async function run() {
     assert.strictEqual(claimOldKeyRes.status, 200);
     const accAfterClaimHtml = await claimOldKeyRes.text();
     assert.ok(accAfterClaimHtml.includes('goi-sach-zip') || accAfterClaimHtml.includes('Gói Sách ZIP'), 'Tủ sách phải hiển thị sách đã gắn mã');
-
-    // Mua & kích hoạt gói Thành viên VIP qua VietQR + Webhook SePay
-    const memOrderRes = await req(vipJar, '/api/paywall/orders', {
-      method: 'POST',
-      headers: { 'content-type': 'application/json' },
-      body: JSON.stringify({ app_slug: '@membership', customer_contact: 'vip@example.com' })
-    });
-    assert.strictEqual(memOrderRes.status, 201);
-    const memOrderData = await memOrderRes.json();
-    assert.strictEqual(memOrderData.appSlug, '@membership');
-
-    const memWhRes = await req(null, '/api/payments/webhook', {
-      method: 'POST',
-      headers: { 'content-type': 'application/json', authorization: 'Apikey secret-webhook-123' },
-      body: JSON.stringify({ transferAmount: memOrderData.amountVnd, content: memOrderData.orderCode, referenceCode: 'FT_VIP_1' })
-    });
-    assert.strictEqual(memWhRes.status, 200);
-    assert.strictEqual((await memWhRes.json()).matched, true);
 
     const memStJson = await (await req(vipJar, '/api/member/membership-status')).json();
     assert.strictEqual(memStJson.ok, true);

@@ -144,14 +144,14 @@
     var memberNote = '';
     if (cfg.member && cfg.member.membershipActive && cfg.member.membershipGiftEligible && cfg.member.membershipGiftRemaining > 0) {
       memberNote += '<div style="background:#fffbeb;border:1px solid #f59e0b;color:#92400e;font-size:13px;padding:10px 12px;border-radius:8px;margin-bottom:10px;display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;">' +
-        '<span>👑 <strong>Thành viên VIP:</strong> Còn <strong>' + cfg.member.membershipGiftRemaining + '/' + cfg.member.membershipGiftLimit + '</strong> sách 10k tặng tháng này.</span>' +
+        '<span>🎁 <strong>Quà tặng Thành viên:</strong> Còn <strong>' + cfg.member.membershipGiftRemaining + '/' + cfg.member.membershipGiftLimit + '</strong> sách 10k miễn phí tháng này.</span>' +
         '<button type="button" id="thbsModalVipClaim" style="background:#d97706;color:#fff;border:0;border-radius:6px;padding:6px 11px;font-weight:700;cursor:pointer;">🎁 Nhận miễn phí ngay</button>' +
       '</div>';
     }
     if (discountPct > 0 && cfg.member) {
       memberNote += '<div style="background:#eff6ff;border:1px solid #bfdbfe;color:#1e3a8a;font-size:12.5px;padding:8px 10px;border-radius:6px;margin-bottom:10px;">🎯 Ưu đãi thành viên <strong>' + cfg.member.username + '</strong>: đã giảm <strong>' + discountPct + '%</strong> (giá gốc ' + cfg.listPriceFormatted + ').</div>';
     } else if (discountPct > 0) {
-      memberNote += '<div style="background:#eff6ff;border:1px solid #bfdbfe;color:#1e3a8a;font-size:12.5px;padding:8px 10px;border-radius:6px;margin-bottom:10px;">🎯 Thành viên đã đăng ký được <strong>giảm ' + discountPct + '%</strong> hoặc <a href="/thanh-vien" target="_top"><strong>nhận 1 sách 10k tặng/tháng</strong></a>. <a href="/auth/dang-ky?next=' + nextUrl + '" target="_top">Đăng ký</a> · <a href="/auth/dang-nhap?next=' + nextUrl + '" target="_top">Đăng nhập</a></div>';
+      memberNote += '<div style="background:#eff6ff;border:1px solid #bfdbfe;color:#1e3a8a;font-size:12.5px;padding:8px 10px;border-radius:6px;margin-bottom:10px;">🎁 Đăng ký tài khoản miễn phí bằng <strong>Gmail</strong> để được <strong>tặng 1 sách 10k mỗi tháng</strong> &amp; giảm ' + discountPct + '%. <a href="/auth/dang-ky?next=' + nextUrl + '" target="_top">Đăng ký ngay</a> · <a href="/auth/dang-nhap?next=' + nextUrl + '" target="_top">Đăng nhập</a></div>';
     }
 
     backdrop.innerHTML =
