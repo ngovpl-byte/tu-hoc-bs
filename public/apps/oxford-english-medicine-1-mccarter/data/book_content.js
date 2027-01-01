@@ -143,7 +143,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "4 Introduction Introduction Introduction Medicine is aimed at preparing trained and trainee doctors, and trained nurses, who intend to get a job in medicine. It presents them with English from a wide variety of medical fields and situations, develops their communication skills, and provides them with background in major medical and care concepts. This Teacher's Book assumes that a teacher of English for medicine is unlikely to be a doctor, and information is given throughout to help with medical terminology.",
+            "text": "4 Introduction Medicine is aimed at preparing trained and trainee doctors, and trained nurses, who intend to get a job in medicine. It presents them with English from a wide variety of medical fields and situations, develops their communication skills, and provides them with background in major medical and care concepts. This Teacher's Book assumes that a teacher of English for medicine is unlikely to be a doctor, and information is given throughout to help with medical terminology.",
             "pageRef": "Trang 5"
           },
           {
@@ -175,8 +175,12 @@ window.BOOK_CHAPTERS = [
             "text": "There are also definitions for difficult words or phrases which are important to understand a text which appears on the same page. Vocabulary Students meet a large amount of vocabulary during the course. It is important to encourage good learning skills from the start, for example:"
           },
           {
-            "type": "paragraph",
-            "text": "• organizing vocabulary into word sets and word groups rather than simple alphabetical lists understanding the context of vocabulary and whether it is a key word needed for production or for comprehension • checking and learning the pronunciation of a word or phrase."
+            "type": "bullet",
+            "text": "organizing vocabulary into word sets and word groups rather than simple alphabetical lists understanding the context of vocabulary and whether it is a key word needed for production or for comprehension"
+          },
+          {
+            "type": "bullet",
+            "text": "checking and learning the pronunciation of a word or phrase."
           },
           {
             "type": "paragraph",
@@ -258,7 +262,8 @@ window.BOOK_CHAPTERS = [
           }
         ],
         "summary": [],
-        "quiz": []
+        "quiz": [],
+        "code": "1.1"
       },
       {
         "id": "u1_s1_p2",
@@ -300,7 +305,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "A 'safe' way is to start with the more gentle questions and then mix What ...? and short questions, ending with gentle Can ...? But it all depends on the individual!"
+            "text": "A 'safe' way is to start with the more gentle questions and then mix What...? and short questions, ending with gentle Can...? But it all depends on the individual!"
           },
           {
             "type": "paragraph",
@@ -385,7 +390,8 @@ window.BOOK_CHAPTERS = [
             "correctIndex": 2,
             "explanation": "Mẫu câu 'Can you tell me what seems to be bothering you?' giúp người bệnh cảm thấy được lắng nghe và tôn trọng."
           }
-        ]
+        ],
+        "code": "1.2"
       },
       {
         "id": "u1_s2",
@@ -572,12 +578,12 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Presenting complaints 2 1 The highly trained team 2 Their work (the triage nurses, receptionists, etc.) is vital to the 3 ... next of kin for contact (is taken) in case of emergency.",
+            "text": "Presenting complaints 2 1 The highly trained team 2 Their work (the triage nurses, receptionists, etc.) is vital to the 3... next of kin for contact (is taken) in case of emergency.",
             "pageRef": "Trang 10"
           },
           {
             "type": "paragraph",
-            "text": "5 ... the potential for confusion is great unless the data that are taken are accurate ... 6 ... information is checked to make sure it is correct and that the patients can confirm their identity."
+            "text": "5... the potential for confusion is great unless the data that are taken are accurate... 6... information is checked to make sure it is correct and that the patients can confirm their identity."
           },
           {
             "type": "paragraph",
@@ -650,7 +656,8 @@ window.BOOK_CHAPTERS = [
             "correctIndex": 1,
             "explanation": "Gullet là từ đời thường chỉ thực quản (oesophagus)."
           }
-        ]
+        ],
+        "code": "1.3"
       },
       {
         "id": "u1_s3",
@@ -895,7 +902,8 @@ window.BOOK_CHAPTERS = [
             "correctIndex": 0,
             "explanation": "Radiated (lan) là động từ chuẩn để mô tả hướng lan của cơn đau trong Case Report."
           }
-        ]
+        ],
+        "code": "1.4"
       }
     ]
   },
@@ -1013,7 +1021,23 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Although 80% of patients have seen their GP within the last year, only 13 % are referred for hospital care. In order to • have a working knowledge of the whole breadth of medicine • maintain ongoing relatiönships with their patients — they are the only doctors to remain with their patients through sickness and health focus on patients' response to illness rather than the illness itself, taking account of personality, family patterns, and the effect of these on the presentation of symptoms • be interested in the ecology (i.e. the science of organisms as affected by their environments) of health and illness within communities and the cultural determinants of health beliefs • be able to draw on a far wider range of resources than are taught in medical school, including intuition,"
+            "text": "Although 80% of patients have seen their GP within the last year, only 13 % are referred for hospital care. In order to"
+          },
+          {
+            "type": "bullet",
+            "text": "have a working knowledge of the whole breadth of medicine"
+          },
+          {
+            "type": "bullet",
+            "text": "maintain ongoing relatiönships with their patients — they are the only doctors to remain with their patients through sickness and health focus on patients' response to illness rather than the illness itself, taking account of personality, family patterns, and the effect of these on the presentation of symptoms"
+          },
+          {
+            "type": "bullet",
+            "text": "be interested in the ecology (i.e. the science of organisms as affected by their environments) of health and illness within communities and the cultural determinants of health beliefs"
+          },
+          {
+            "type": "bullet",
+            "text": "be able to draw on a far wider range of resources than are taught in medical school, including intuition,"
           },
           {
             "type": "paragraph",
@@ -1062,7 +1086,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Language spot Present Perfect and Past Simple Students can do 1 on their own and compare their answers with a partner or work in pairs. Ask students to work in pairs for 2 and ask each other questions, using Have and What ... etc, giving as full answers as they can. Then ask them to make a list of questions for 3. You could then create a master list which the whole 4."
+            "text": "Language spot Present Perfect and Past Simple Students can do 1 on their own and compare their answers with a partner or work in pairs. Ask students to work in pairs for 2 and ask each other questions, using Have and What... etc, giving as full answers as they can. Then ask them to make a list of questions for 3. You could then create a master list which the whole 4."
           },
           {
             "type": "paragraph",
@@ -1123,7 +1147,8 @@ window.BOOK_CHAPTERS = [
             "correctIndex": 3,
             "explanation": "Dù 80% dân số đi khám GP trong năm, chỉ khoảng 13% được chuyển tuyến (referred) lên bệnh viện."
           }
-        ]
+        ],
+        "code": "2.1"
       },
       {
         "id": "u2_s2",
@@ -1138,7 +1163,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bilingual",
-            "en": "Language Spot Key (Present Perfect vs Past Simple): 1 started / has woken | 2 did the attacks first come on | 3 Has anything made it worse since it started | 4 has never taken | 5 happened | 6 died | 7 Did you get ... when you lived in Africa | 8 Have you ever had | 9 Has anyone in your family ever had.",
+            "en": "Language Spot Key (Present Perfect vs Past Simple): 1 started / has woken | 2 did the attacks first come on | 3 Has anything made it worse since it started | 4 has never taken | 5 happened | 6 died | 7 Did you get... when you lived in Africa | 8 Have you ever had | 9 Has anyone in your family ever had.",
             "vi": "Đáp án bài tập thì Past Simple và Present Perfect: dùng Past Simple với 'five days ago', 'when...', 'over 20 years ago'; dùng Present Perfect với 'since it started', 'never... in his life', 'ever... before'.",
             "highlights": [
               "since it started",
@@ -1359,7 +1384,8 @@ window.BOOK_CHAPTERS = [
             "correctIndex": 2,
             "explanation": "Sign là dấu hiệu khách quan bác sĩ phát hiện khi thăm khám/đo đạc (như gõ đục, giảm SpO2)."
           }
-        ]
+        ],
+        "code": "2.2"
       },
       {
         "id": "u2_s3",
@@ -1396,7 +1422,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bilingual",
-            "en": "Writing — Referral Letter Key (David Hunt): 1 NHS Number 6784335792 | 2 Hospital Number 10177855 | 3 Re David Hunt 17 May 1975 (M) | 4 18 Greencross Street, London SE17 2PD | 5 ...on and off for more than three months | 6 The rashes have also decreased in frequency | 7 ...to be related to allergy to carpets, nor work or other common factors | 8 The patient spent several years in East Africa working | 9 ...as a teacher in his early 20s.",
+            "en": "Writing — Referral Letter Key (David Hunt): 1 NHS Number 6784335792 | 2 Hospital Number 10177855 | 3 Re David Hunt 17 May 1975 (M) | 4 18 Greencross Street, London SE17 2PD | 5...on and off for more than three months | 6 The rashes have also decreased in frequency | 7...to be related to allergy to carpets, nor work or other common factors | 8 The patient spent several years in East Africa working | 9...as a teacher in his early 20s.",
             "vi": "Đáp án điền thông tin Thư Chuyển tuyến (David Hunt): điền chính xác số NHS, số hồ sơ bệnh viện, tiêu đề Re:, địa chỉ và diễn tiến phát ban ngắt quãng ('on and off') hơn 3 tháng, kèm tiền sử từng làm giáo viên tại Đông Phi.",
             "highlights": [
               "on and off",
@@ -1508,11 +1534,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "2 1 NHS Number 6784335792 2 Hospital Number 1017786S 3 ReDavid Hunt 17 May 1975 (M) 4 18 Greencross Street, London SE17 2PD 5 ...on and off for more than three months."
+            "text": "2 1 NHS Number 6784335792 2 Hospital Number 1017786S 3 ReDavid Hunt 17 May 1975 (M) 4 18 Greencross Street, London SE17 2PD 5...on and off for more than three months."
           },
           {
             "type": "paragraph",
-            "text": "6 The rashes have also decreased in frequency and 7 to be related to allergy to carpets, nor work or other common factors. 8 The patient spent several years in East Africa working 9 ...as a teacher in his early 20s."
+            "text": "6 The rashes have also decreased in frequency and 7 to be related to allergy to carpets, nor work or other common factors. 8 The patient spent several years in East Africa working 9...as a teacher in his early 20s."
           },
           {
             "type": "paragraph",
@@ -1569,7 +1595,8 @@ window.BOOK_CHAPTERS = [
             "correctIndex": 1,
             "explanation": "Nghiên cứu ghi nhận tỷ lệ khám GP tăng 20% và tỷ lệ chuyển tuyến (referral rates) tăng 60%."
           }
-        ]
+        ],
+        "code": "2.3"
       }
     ]
   },
@@ -1592,8 +1619,8 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bilingual",
-            "en": "In a training environment, it is possible to use the imperative form: 'Insert the needle between...'. However, when talking to patients, it is essential to take a gentler, indirect approach. It is not advisable to say 'Undress'; instead say 'Could you take your clothes off, please?' and vary requests with 'Just ... for me, if you can' or 'I'd like you to...'.",
-            "vi": "Trong môi trường đào tạo, có thể dùng câu mệnh lệnh trực tiếp ('Chọc kim vào giữa...'). Tuy nhiên với người bệnh, bắt buộc phải dùng cách tiếp cận nhẹ nhàng, gián tiếp. Không nói 'Cởi đồ ra', mà nói 'Anh/chị có thể cởi áo ra giúp tôi được không?' và biến đổi linh hoạt với 'just ... for me, if you can' hoặc 'I'd like you to...'.",
+            "en": "In a training environment, it is possible to use the imperative form: 'Insert the needle between...'. However, when talking to patients, it is essential to take a gentler, indirect approach. It is not advisable to say 'Undress'; instead say 'Could you take your clothes off, please?' and vary requests with 'Just... for me, if you can' or 'I'd like you to...'.",
+            "vi": "Trong môi trường đào tạo, có thể dùng câu mệnh lệnh trực tiếp ('Chọc kim vào giữa...'). Tuy nhiên với người bệnh, bắt buộc phải dùng cách tiếp cận nhẹ nhàng, gián tiếp. Không nói 'Cởi đồ ra', mà nói 'Anh/chị có thể cởi áo ra giúp tôi được không?' và biến đổi linh hoạt với 'just... for me, if you can' hoặc 'I'd like you to...'.",
             "highlights": [
               "imperative form",
               "polite conventions",
@@ -1647,15 +1674,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "You insert the needle .... The imperative does not sound impolite here, as each command forms a step which is part of an accepted procedure that is learnt like a formula."
+            "text": "You insert the needle.... The imperative does not sound impolite here, as each command forms a step which is part of an accepted procedure that is learnt like a formula."
           },
           {
             "type": "paragraph",
-            "text": "The person receiving the instruction will perhaps pass on the steps to someone else as part of their teaching or as part of revising a procedure. However, when it comes to talking to patients in a patient-centred environment, it is essential to take a more gentle and more indirect approach to fit in with the conventions of politeness in English. This is especially important when people are feeling vulnerable and perhaps ill at ease. Common ways to express polite requests when asking patients to follow instructions are by using Could you / Can you ... ? For example, a doctor may need to ask a patient to get undressed. It is not advisable to say Undress / Take your clothes off as this would sound rude in English. Instead, your students need to learn and observe polite conventions in English, for"
-          },
-          {
-            "type": "paragraph",
-            "text": "example Could you take your clothes off, please? In many cases, as in all languages, politeness depends on the speaker. A native speaker may be able to give an instruction which for someone else may seem rude. If a doctor keeps repeating Can you / Could you without any variation it can end up sounding rather artificial and possibly insincere. It is important to encourage students to learn to start with Could you / Can you and then vary these requests with expressions that soften imperatives like Just [lift up your leg] for me, if you can / please; I'd like you to ; or I need you to ... , if you can."
+            "text": "The person receiving the instruction will perhaps pass on the steps to someone else as part of their teaching or as part of revising a procedure. However, when it comes to talking to patients in a patient-centred environment, it is essential to take a more gentle and more indirect approach to fit in with the conventions of politeness in English. This is especially important when people are feeling vulnerable and perhaps ill at ease. Common ways to express polite requests when asking patients to follow instructions are by using Could you / Can you...? For example, a doctor may need to ask a patient to get undressed. It is not advisable to say Undress / Take your clothes off as this would sound rude in English. Instead, your students need to learn and observe polite conventions in English, for example Could you take your clothes off, please? In many cases, as in all languages, politeness depends on the speaker. A native speaker may be able to give an instruction which for someone else may seem rude. If a doctor keeps repeating Can you / Could you without any variation it can end up sounding rather artificial and possibly insincere. It is important to encourage students to learn to start with Could you / Can you and then vary these requests with expressions that soften imperatives like Just [lift up your leg] for me, if you can / please; I'd like you to; or I need you to..., if you can."
           },
           {
             "type": "paragraph",
@@ -1692,7 +1715,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Invite students to give examples from their own experience. Additional activity To encourage the inclusion of introductions in procedures, whenever you do a role-play, always ask students to introduce themselves and give their title and position in greetings: Good afternoon, Mrs J, my name is ... , and I'm."
+            "text": "Invite students to give examples from their own experience. Additional activity To encourage the inclusion of introductions in procedures, whenever you do a role-play, always ask students to introduce themselves and give their title and position in greetings: Good afternoon, Mrs J, my name is..., and I'm."
           },
           {
             "type": "paragraph",
@@ -1769,7 +1792,8 @@ window.BOOK_CHAPTERS = [
             "correctIndex": 0,
             "explanation": "Phlebotomist là nhân viên chuyên lấy máu tĩnh mạch để làm xét nghiệm."
           }
-        ]
+        ],
+        "code": "3.1"
       },
       {
         "id": "u3_s2",
@@ -1806,7 +1830,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bilingual",
-            "en": "Language Spot (Polite Requests) Key: Note that 'c' and 'g' in the original list are inappropriate because they are too abrupt. Better alternatives: 1 Can you just pop behind the screen... | 2 ...so if you could turn onto your stomach (for me), please | 3 Just cough for me | 4 I'd like you to stand up for me | 5 Could you (just) tilt your head... | 6 Can you make a tight fist... | 7 I'd like you to keep nice and still...",
+            "en": "Language Spot (Polite Requests) Key: Note that 'c' and 'g' in the original list are inappropriate because they are too abrupt. Better alternatives: 1 Can you just pop behind the screen... | 2...so if you could turn onto your stomach (for me), please | 3 Just cough for me | 4 I'd like you to stand up for me | 5 Could you (just) tilt your head... | 6 Can you make a tight fist... | 7 I'd like you to keep nice and still...",
             "vi": "Sửa câu mệnh lệnh cộc lốc thành yêu cầu lịch sự: thêm 'just', 'for me', 'if you could', 'I'd like you to...' để bệnh nhân hợp tác thoải mái hơn trong lúc thăm khám hoặc làm thủ thuật.",
             "highlights": [
               "abrupt",
@@ -1958,7 +1982,8 @@ window.BOOK_CHAPTERS = [
             "correctIndex": 3,
             "explanation": "CSF = cerebrospinal fluid (dịch não tủy)."
           }
-        ]
+        ],
+        "code": "3.2"
       },
       {
         "id": "u3_s3",
@@ -2088,11 +2113,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "2 Possible answers 1 Can you just pop behind the screen ... 2 ... so if you could turn onto your stomach (for me), (please). (Thank you). 3 Just cough for me. 4 1'd like you to stand up for me."
+            "text": "2 Possible answers 1 Can you just pop behind the screen... 2... so if you could turn onto your stomach (for me), (please). (Thank you). 3 Just cough for me. 4 1'd like you to stand up for me."
           },
           {
             "type": "paragraph",
-            "text": "5 Could you (just) tilt your head ... 6 Can you make a tightfist ... 7 1'd like you to keep nice and still ... Listening 3 Instructions Q Ask students to listen and correct their sentences from Language spot 2 It's my job Students read the text in 1 and find the information."
+            "text": "5 Could you (just) tilt your head... 6 Can you make a tightfist... 7 1'd like you to keep nice and still... Listening 3 Instructions Q Ask students to listen and correct their sentences from Language spot 2 It's my job Students read the text in 1 and find the information."
           },
           {
             "type": "paragraph",
@@ -2158,7 +2183,8 @@ window.BOOK_CHAPTERS = [
             "correctIndex": 2,
             "explanation": "Consultant là bác sĩ chuyên khoa cao cấp/cố vấn chịu trách nhiệm cao nhất trong nhóm (firm)."
           }
-        ]
+        ],
+        "code": "3.3"
       }
     ]
   },
@@ -2291,7 +2317,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Another feature of explaining procedures to patients is structures such as What we are going to do next is to / What happens next is we .„ . These encourage students to use simple language and help to avoid using the passive."
+            "text": "Another feature of explaining procedures to patients is structures such as What we are going to do next is to / What happens next is we.„. These encourage students to use simple language and help to avoid using the passive."
           },
           {
             "type": "paragraph",
@@ -2425,7 +2451,8 @@ window.BOOK_CHAPTERS = [
             "correctIndex": 1,
             "explanation": "Listening 1 nhấn mạnh: 'The patient is advised not to drive if sedation is involved.'"
           }
-        ]
+        ],
+        "code": "4.1"
       },
       {
         "id": "u4_s2",
@@ -2515,12 +2542,12 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Explaining and reassuring 25 5 Blow air into the stomach via the side channel in the endoscope .„ 6 Give the patient a plastic mouth guard to bite on. 7 Ask the patient to swallow the first section of the endoscope.",
+            "text": "Explaining and reassuring 25 5 Blow air into the stomach via the side channel in the endoscope.„ 6 Give the patient a plastic mouth guard to bite on. 7 Ask the patient to swallow the first section of the endoscope.",
             "pageRef": "Trang 26"
           },
           {
             "type": "paragraph",
-            "text": "8 Biopsy the stomach mucosa using the thin 'grabbing' instrument ... 6 1, 2/3, 6, 7 / 4, 5, 8 Note: 2 and 3 occurclosely together, as do 7and4. Listening 2 Explaining gastroscopy (endoscopy) Students listen and do 1 and 2. For 2, the lay words may be phrases rather than a single word. You may need to play the recording again. They can then do 3—5 in pairs."
+            "text": "8 Biopsy the stomach mucosa using the thin 'grabbing' instrument... 6 1, 2/3, 6, 7 / 4, 5, 8 Note: 2 and 3 occurclosely together, as do 7and4. Listening 2 Explaining gastroscopy (endoscopy) Students listen and do 1 and 2. For 2, the lay words may be phrases rather than a single word. You may need to play the recording again. They can then do 3—5 in pairs."
           },
           {
             "type": "paragraph",
@@ -2560,7 +2587,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Additional activity In groups, ask students to write another sentence describing a different part of each procedure in 2, beginning What .... This can be set as homework.",
+            "text": "Additional activity In groups, ask students to write another sentence describing a different part of each procedure in 2, beginning What.... This can be set as homework.",
             "pageRef": "Trang 27"
           },
           {
@@ -2593,7 +2620,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "2a7 b5 c2 dl e3 f8 g4 h6 Speaking Put students in pairs to do 1. Encourage them to use What ... / be going to and the Useful expressions. For 2, ask students to expand the notes into full sentences using the expressions listed. They will be practising these sentences with a partner in the next exercise."
+            "text": "2a7 b5 c2 dl e3 f8 g4 h6 Speaking Put students in pairs to do 1. Encourage them to use What... / be going to and the Useful expressions. For 2, ask students to expand the notes into full sentences using the expressions listed. They will be practising these sentences with a partner in the next exercise."
           },
           {
             "type": "paragraph",
@@ -2654,7 +2681,8 @@ window.BOOK_CHAPTERS = [
             "correctIndex": 0,
             "explanation": "Chỉ giữ lại tác nhân 'by...' khi việc nêu rõ ai là người thực hiện mang thông tin trọng tâm của câu."
           }
-        ]
+        ],
+        "code": "4.2"
       },
       {
         "id": "u4_s3",
@@ -2824,7 +2852,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "3 ... but this happens very rarely. Speaking Students can do 1 and 2 on their own or in pairs. Get them to discuss 3 with a partner. Then ask for suggestions from the whole class. They can remain in pairs to do 4."
+            "text": "3... but this happens very rarely. Speaking Students can do 1 and 2 on their own or in pairs. Get them to discuss 3 with a partner. Then ask for suggestions from the whole class. They can remain in pairs to do 4."
           },
           {
             "type": "paragraph",
@@ -2881,7 +2909,8 @@ window.BOOK_CHAPTERS = [
             "correctIndex": 3,
             "explanation": "Theo Reading Key: không vận hành máy móc (operate machinery) hoặc lái xe trong 24 giờ sau dùng thuốc an thần."
           }
-        ]
+        ],
+        "code": "4.3"
       }
     ]
   },
@@ -3025,7 +3054,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "I antibiotic / ,æntibar• Dtlk/ 2 analgesic/ .ænol'd3i:nk/ 3 antiemetic / 4 sedative/'sedotrv/, hypnotic /hrp'notlk/ 5 gastrointestinal / ,gæstroom •testml/ 6 antihistamine 7 cardiovascular 8 respiratory /'respratri, res'prrotri/ Additional activity Divide the class into two groups and turn the discussion on generic forms of drugs into a debate, for and against."
+            "text": "I antibiotic /,æntibar• Dtlk/ 2 analgesic/.ænol'd3i:nk/ 3 antiemetic / 4 sedative/'sedotrv/, hypnotic /hrp'notlk/ 5 gastrointestinal /,gæstroom •testml/ 6 antihistamine 7 cardiovascular 8 respiratory /'respratri, res'prrotri/ Additional activity Divide the class into two groups and turn the discussion on generic forms of drugs into a debate, for and against."
           },
           {
             "type": "paragraph",
@@ -3058,7 +3087,23 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "(Other answers are possible. See OHCM7 p.8.) 2 Other possible guidelines might include: • distinguish between minor and major illnesses • decide whether your prescription may be misused • list the benefits, side-effects, and contraindications of the medication • try to ensure that the patient understands the benefits and side effects so that they will agree to take the medication and then actually take it."
+            "text": "(Other answers are possible. See OHCM7 p.8.) 2 Other possible guidelines might include:"
+          },
+          {
+            "type": "bullet",
+            "text": "distinguish between minor and major illnesses"
+          },
+          {
+            "type": "bullet",
+            "text": "decide whether your prescription may be misused"
+          },
+          {
+            "type": "bullet",
+            "text": "list the benefits, side-effects, and contraindications of the medication"
+          },
+          {
+            "type": "bullet",
+            "text": "try to ensure that the patient understands the benefits and side effects so that they will agree to take the medication and then actually take it."
           },
           {
             "type": "paragraph",
@@ -3115,7 +3160,8 @@ window.BOOK_CHAPTERS = [
             "correctIndex": 2,
             "explanation": "Nếu phản ứng trước đó chỉ là tác dụng phụ nhẹ không phải dị ứng thật, việc cấm dùng có thể khiến bệnh nhân mất đi thuốc điều trị tối ưu."
           }
-        ]
+        ],
+        "code": "5.1"
       },
       {
         "id": "u5_s2",
@@ -3316,7 +3362,8 @@ window.BOOK_CHAPTERS = [
             "correctIndex": 1,
             "explanation": "'Try to get into a routine for taking medication' = cố gắng tạo thói quen uống thuốc đều đặn."
           }
-        ]
+        ],
+        "code": "5.2"
       },
       {
         "id": "u5_s3",
@@ -3451,7 +3498,8 @@ window.BOOK_CHAPTERS = [
             "correctIndex": 0,
             "explanation": "Hồ sơ ghi rõ bệnh nhân bị photosensitive (nhạy cảm ánh sáng) — chống chỉ định với tetracycline."
           }
-        ]
+        ],
+        "code": "5.3"
       }
     ]
   },
@@ -3582,7 +3630,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "5 Possiblequestionsabout home: Wheredoyou live? Doyou live on your own ? What type of accommodation do you have? Are there any stairs? Possible questions about occupation: Are you working? What do you do for a living? What's your occupation/job? Have you ever been unemployed? How long have you been unemployed?"
+            "text": "5 Possiblequestionsabout home: Wheredoyou live? Doyou live on your own? What type of accommodation do you have? Are there any stairs? Possible questions about occupation: Are you working? What do you do for a living? What's your occupation/job? Have you ever been unemployed? How long have you been unemployed?"
           },
           {
             "type": "paragraph",
@@ -3639,7 +3687,8 @@ window.BOOK_CHAPTERS = [
             "correctIndex": 3,
             "explanation": "Sedentary lifestyle = lối sống tĩnh tại, ngồi nhiều (như nhân viên văn phòng), làm tăng nguy cơ đái tháo đường, tăng huyết áp."
           }
-        ]
+        ],
+        "code": "6.1"
       },
       {
         "id": "u6_s2",
@@ -3789,7 +3838,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Possible effects on ... — a doctor's clinical work: taking short-cuts —the general practice: mistakes, arguments, pressure on colleagues — home life: problems in family relationships."
+            "text": "Possible effects on... — a doctor's clinical work: taking short-cuts —the general practice: mistakes, arguments, pressure on colleagues — home life: problems in family relationships."
           },
           {
             "type": "paragraph",
@@ -3854,7 +3903,8 @@ window.BOOK_CHAPTERS = [
             "correctIndex": 2,
             "explanation": "'Kick old habits' là thành ngữ nghĩa là từ bỏ thói quen cũ (như hút thuốc, ăn vặt)."
           }
-        ]
+        ],
+        "code": "6.2"
       },
       {
         "id": "u6_s3",
@@ -3932,7 +3982,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Try to avoid If you can. You could have ... instead It's better to ... rather than ... What about trying to ... You might like to try ... Have you ever thought of ..."
+            "text": "Try to avoid If you can. You could have... instead It's better to... rather than... What about trying to... You might like to try... Have you ever thought of..."
           },
           {
             "type": "paragraph",
@@ -4051,7 +4101,8 @@ window.BOOK_CHAPTERS = [
             "correctIndex": 1,
             "explanation": "Pronunciation Key: 'lifestyle factors nhấn trọng âm chính ở 'lifestyle'."
           }
-        ]
+        ],
+        "code": "6.3"
       }
     ]
   },
@@ -4161,7 +4212,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "This unit also covers some common childhood illnesses and talking to anxious parents. The latter requires careful reassurance: with suspected meningitis, for example, it is difficult for parents, who are not medical experts and may be in a state of anxiety, to distinguish between different illnesses. So teaching students to use the symptoms the child doesn 't have in order to reassure the parent is useful, e.g. If your child had ..., he / she would have x, y, orz symptoms."
+            "text": "This unit also covers some common childhood illnesses and talking to anxious parents. The latter requires careful reassurance: with suspected meningitis, for example, it is difficult for parents, who are not medical experts and may be in a state of anxiety, to distinguish between different illnesses. So teaching students to use the symptoms the child doesn 't have in order to reassure the parent is useful, e.g. If your child had..., he / she would have x, y, orz symptoms."
           },
           {
             "type": "paragraph",
@@ -4259,7 +4310,8 @@ window.BOOK_CHAPTERS = [
             "correctIndex": 0,
             "explanation": "Điểm yếu trước đây của cô là 'over-empathizing with the parents' khi có ca bệnh nặng."
           }
-        ]
+        ],
+        "code": "7.1"
       },
       {
         "id": "u7_s2",
@@ -4503,7 +4555,8 @@ window.BOOK_CHAPTERS = [
             "correctIndex": 3,
             "explanation": "Câu điều kiện loại 2 (giả định trái với thực tế hiện tại) cho thấy trẻ không có dấu hiệu đó nên không phải bệnh nặng."
           }
-        ]
+        ],
+        "code": "7.2"
       },
       {
         "id": "u7_s3",
@@ -4654,7 +4707,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Scenario 3: The parent is worried about the coin getting stuck or poisoning the child. Doctors should think about: Is the parent feeling guilty? Is reassurance needed? Does this sort of situation happen frequently? What normally happens ? Is it better to let nature takes its course ? Is an X-ray necessary? What happens if the parent doesn't see the coin come out?"
+            "text": "Scenario 3: The parent is worried about the coin getting stuck or poisoning the child. Doctors should think about: Is the parent feeling guilty? Is reassurance needed? Does this sort of situation happen frequently? What normally happens? Is it better to let nature takes its course? Is an X-ray necessary? What happens if the parent doesn't see the coin come out?"
           },
           {
             "type": "paragraph",
@@ -4732,7 +4785,8 @@ window.BOOK_CHAPTERS = [
             "correctIndex": 2,
             "explanation": "Reading Key: 'under the age of 18 months where maternal antibodies may reduce the response to vaccination.'"
           }
-        ]
+        ],
+        "code": "7.3"
       }
     ]
   },
@@ -4940,7 +4994,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Pronunciation Stress in the sentence Put students in pairs to do 1 and listen and check for 2. Students listen and do 3 on their own, then compare with a partner for . They should try to respond to the verbal Cue given in the emphasis the patient has used."
+            "text": "Pronunciation Stress in the sentence Put students in pairs to do 1 and listen and check for 2. Students listen and do 3 on their own, then compare with a partner for. They should try to respond to the verbal Cue given in the emphasis the patient has used."
           },
           {
             "type": "paragraph",
@@ -5003,7 +5057,8 @@ window.BOOK_CHAPTERS = [
             "correctIndex": 1,
             "explanation": "Patient Care Key: ngồi quán cà phê có thể uống cà phê đặc chứa caffeine gây tăng nhịp tim."
           }
-        ]
+        ],
+        "code": "8.1"
       },
       {
         "id": "u8_s2_p1",
@@ -5093,7 +5148,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Ask the class to begin with: Are you 0K? (No), Have you got a pain? Is the pain ? When you have finished, do the role-play again but with open questions. You can emphasize the point by giving more information in your answers to these."
+            "text": "Ask the class to begin with: Are you 0K? (No), Have you got a pain? Is the pain? When you have finished, do the role-play again but with open questions. You can emphasize the point by giving more information in your answers to these."
           },
           {
             "type": "paragraph",
@@ -5130,7 +5185,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "4 It could be. For example, the raised heart rate could be from the caffeine in a strong coffee. 5 Yes. The doctor could say something like When these things come on suddenly, they can seemfrightening, but can you tell me ..."
+            "text": "4 It could be. For example, the raised heart rate could be from the caffeine in a strong coffee. 5 Yes. The doctor could say something like When these things come on suddenly, they can seemfrightening, but can you tell me..."
           },
           {
             "type": "paragraph",
@@ -5179,7 +5234,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "3 Tell me about your drinking recently. 4 What about drinking early in the day? When do you have your firstdrink? 5 Are there any advantages of cutting down? Have you ever thought of the advantages of cutting down ?"
+            "text": "3 Tell me about your drinking recently. 4 What about drinking early in the day? When do you have your firstdrink? 5 Are there any advantages of cutting down? Have you ever thought of the advantages of cutting down?"
           },
           {
             "type": "paragraph",
@@ -5240,7 +5295,8 @@ window.BOOK_CHAPTERS = [
             "correctIndex": 0,
             "explanation": "Project Key: 'TWEAK may be more sensitive than CAGE in certain sections of the population, e.g. pregnant women.'"
           }
-        ]
+        ],
+        "code": "8.2"
       },
       {
         "id": "u8_s3",
@@ -5280,7 +5336,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "* Tip Remind students to varythe type of question so it doesn't sound like an interrogation: Canyou/CouIdyou ... ? What about ... ? And the ... ? Additional activity You could give students words like sip / gulp / buying a round / measure ofalcohol and ask them to find the meanings in a dictionary if they don't know them.",
+            "text": "* Tip Remind students to varythe type of question so it doesn't sound like an interrogation: Canyou/CouIdyou...? What about...? And the...? Additional activity You could give students words like sip / gulp / buying a round / measure ofalcohol and ask them to find the meanings in a dictionary if they don't know them.",
             "pageRef": "Trang 55"
           },
           {
@@ -5407,7 +5463,8 @@ window.BOOK_CHAPTERS = [
             "correctIndex": 3,
             "explanation": "Tip Unit 8: 'DTs = Delirium Tremens, a severe form of alcohol withdrawal which causes body tremors and confusion.'"
           }
-        ]
+        ],
+        "code": "8.3"
       }
     ]
   },
@@ -5516,7 +5573,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "This enables the doctor to assess the severity of the situation and decide on an appropriate course of action. Students in any field of medicine may find themselves in a situation where they have to talk to patients who want to leave hospital against the doctor's advice. In some cases, the patient may be able to leave of their own free will; in others they will be legally detained in hospital. In either case, negotiating skills, such as being able to help the patient imagine situations they might find themselves in if they left, demand hypothetical language (Imagineyou .„). Patients might also use hypothetical language in cases of depression, where they might express self-denigration (I wish I was a better person) or anhedonia (I wish I were happy)."
+            "text": "This enables the doctor to assess the severity of the situation and decide on an appropriate course of action. Students in any field of medicine may find themselves in a situation where they have to talk to patients who want to leave hospital against the doctor's advice. In some cases, the patient may be able to leave of their own free will; in others they will be legally detained in hospital. In either case, negotiating skills, such as being able to help the patient imagine situations they might find themselves in if they left, demand hypothetical language (Imagineyou.„). Patients might also use hypothetical language in cases of depression, where they might express self-denigration (I wish I was a better person) or anhedonia (I wish I were happy)."
           },
           {
             "type": "paragraph",
@@ -5610,7 +5667,8 @@ window.BOOK_CHAPTERS = [
             "correctIndex": 2,
             "explanation": "Background Unit 9 khẳng định: 'Talking about self-harm and suicide does not increase the risk of suicide itself.'"
           }
-        ]
+        ],
+        "code": "9.1"
       },
       {
         "id": "u9_s2",
@@ -5700,11 +5758,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Ask students to form new pairs to do 5. 1 Afterl@learnttotakeAdetailed history from the patient, I ... 2 Beforel'@worked in ps@iatry, I ... 3 Lworked L! five years in my own country in the field of psychiatry before I ..."
+            "text": "Ask students to form new pairs to do 5. 1 Afterl@learnttotakeAdetailed history from the patient, I... 2 Beforel'@worked in ps@iatry, I... 3 Lworked L! five years in my own country in the field of psychiatry before I..."
           },
           {
             "type": "paragraph",
-            "text": "4 1 dealt with all the new patients as soon as I'd seen... 5 Once I'd completed underæUuate degree, I ... 6 1 hadn't moved into psy@iatry 7 When left my home country, l..."
+            "text": "4 1 dealt with all the new patients as soon as I'd seen... 5 Once I'd completed underæUuate degree, I... 6 1 hadn't moved into psy@iatry 7 When left my home country, l..."
           },
           {
             "type": "paragraph",
@@ -5773,7 +5831,8 @@ window.BOOK_CHAPTERS = [
             "correctIndex": 1,
             "explanation": "'I wish + Past Perfect' diễn tả sự tiếc nuối về việc đã làm trong quá khứ."
           }
-        ]
+        ],
+        "code": "9.2"
       },
       {
         "id": "u9_s3",
@@ -5950,7 +6009,8 @@ window.BOOK_CHAPTERS = [
             "correctIndex": 0,
             "explanation": "Writing Key: 'We were careful about being alone with the patient without a clear escape route.'"
           }
-        ]
+        ],
+        "code": "9.3"
       }
     ]
   },
@@ -6175,7 +6235,8 @@ window.BOOK_CHAPTERS = [
             "correctIndex": 3,
             "explanation": "Listening 1 Key 4: 'The doctor's voice goes down at the end of each statement. This makes the doctor sound sincere.'"
           }
-        ]
+        ],
+        "code": "10.1"
       },
       {
         "id": "u10_s2",
@@ -6244,7 +6305,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "* Tip As a variation, students can work on their own to write seven negative statements expressing dislikes, e.g. I would prefer not to ... , I don't like .... They then say their statements to a partner, who can question them about what they said.",
+            "text": "* Tip As a variation, students can work on their own to write seven negative statements expressing dislikes, e.g. I would prefer not to..., I don't like.... They then say their statements to a partner, who can question them about what they said.",
             "pageRef": "Trang 65"
           },
           {
@@ -6367,7 +6428,8 @@ window.BOOK_CHAPTERS = [
             "correctIndex": 2,
             "explanation": "Tip Unit 10: 'Mesothelioma = a form of cancer that affects the lining of the lung.'"
           }
-        ]
+        ],
+        "code": "10.2"
       },
       {
         "id": "u10_s3",
@@ -6442,7 +6504,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "2 Your son David was carrying a donor card in his wallet, but we still need your permission if we are to carry out his wishes. 3 This is a very difficult time for you and your family, but ..."
+            "text": "2 Your son David was carrying a donor card in his wallet, but we still need your permission if we are to carry out his wishes. 3 This is a very difficult time for you and your family, but..."
           },
           {
             "type": "paragraph",
@@ -6516,7 +6578,8 @@ window.BOOK_CHAPTERS = [
             "correctIndex": 1,
             "explanation": "Background Unit 10: bệnh nhân chỉ gặp ít lần trong đời, nhưng bác sĩ một số chuyên khoa có thể đối mặt nhiều lần mỗi ngày."
           }
-        ]
+        ],
+        "code": "10.3"
       }
     ]
   },
@@ -6738,7 +6801,8 @@ window.BOOK_CHAPTERS = [
             "correctIndex": 0,
             "explanation": "Reading Key 3: '(A good team worker) understands which piece of information needs to be conveyed to which particular person.'"
           }
-        ]
+        ],
+        "code": "11.1"
       },
       {
         "id": "u11_s2",
@@ -6914,7 +6978,8 @@ window.BOOK_CHAPTERS = [
             "correctIndex": 3,
             "explanation": "Vocabulary Key 4: abrupt, blunt = cộc lốc, nói thẳng thiếu mềm mỏng."
           }
-        ]
+        ],
+        "code": "11.2"
       },
       {
         "id": "u11_s3",
@@ -6969,7 +7034,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "O-r 1 Possible answers 1 Excuse me, I'm sorry to bother you, but ... I'm sorry for interrupting you, but ... 2 ... would you mind helping me with this? ... could you do this for me when you get a minute?"
+            "text": "O-r 1 Possible answers 1 Excuse me, I'm sorry to bother you, but... I'm sorry for interrupting you, but... 2... would you mind helping me with this?... could you do this for me when you get a minute?"
           },
           {
             "type": "paragraph",
@@ -6981,7 +7046,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "OT 1 1 1'm really sorry to disturbyou, but ... 2 That's perfectly 0K. 3 Could you possibly come and see her?"
+            "text": "OT 1 1 1'm really sorry to disturbyou, but... 2 That's perfectly 0K. 3 Could you possibly come and see her?"
           },
           {
             "type": "paragraph",
@@ -7039,7 +7104,8 @@ window.BOOK_CHAPTERS = [
             "correctIndex": 2,
             "explanation": "Hand over = bàn giao ca bệnh / trách nhiệm điều trị giữa các kíp."
           }
-        ]
+        ],
+        "code": "11.3"
       }
     ]
   },
@@ -7182,11 +7248,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "1 This poster was used to encourage respect and raise awareness about diversity issues like age and gender. 2 a a doctor recommendingthat a patient either should stop eating meat or should eat more meat b somebody expecting someone of either sex to be married, perhaps addressing a single mother / female as Mrs c somebody getting someone's name and title wrong d somebody mistaking a consultant fora patient e a doctor recommending a patient to cut down or give up drinking, or asking how much he / she drinks f somebody assumingthat because someone has a disability that they are not a capable person g someone expressing empathy (e.g. I can understand what you're feeling), but not being in a position to do so, for example a male doctor talking to a woman about labour pains"
-          },
-          {
-            "type": "paragraph",
-            "text": "h somebody asking someone to do something on a day of worship 3 le 2a 3c 4h 5b 6f 7g 8d 4 Possible answers 1 Canlaskifyou drink at all? 2 Doyou eat meat products? Or do you have a special diet?"
+            "text": "1 This poster was used to encourage respect and raise awareness about diversity issues like age and gender. 2 a a doctor recommendingthat a patient either should stop eating meat or should eat more meat b somebody expecting someone of either sex to be married, perhaps addressing a single mother / female as Mrs c somebody getting someone's name and title wrong d somebody mistaking a consultant fora patient e a doctor recommending a patient to cut down or give up drinking, or asking how much he / she drinks f somebody assumingthat because someone has a disability that they are not a capable person g someone expressing empathy (e.g. I can understand what you're feeling), but not being in a position to do so, for example a male doctor talking to a woman about labour pains h somebody asking someone to do something on a day of worship 3 le 2a 3c 4h 5b 6f 7g 8d 4 Possible answers 1 Canlaskifyou drink at all? 2 Doyou eat meat products? Or do you have a special diet?"
           },
           {
             "type": "paragraph",
@@ -7251,7 +7313,8 @@ window.BOOK_CHAPTERS = [
             "correctIndex": 1,
             "explanation": "Project Key: 'it can be interpreted as a lack of respect.'"
           }
-        ]
+        ],
+        "code": "12.1"
       },
       {
         "id": "u12_s2",
@@ -7318,7 +7381,7 @@ window.BOOK_CHAPTERS = [
           {
             "type": "bilingual",
             "en": "Language Spot (Reported Speech) Key: 1 Nurse Burnes said Mr Jones had just telephoned to say he couldn't come. 2 The nurse asked Mrs Hall if it was OK to call her by her first name. 3 Dr Ono asked Ahmed to tell him how it was done in his home country. 4 Dr Sind advised the patient to give up eating red meat. 5 The nurse asked what his patient number was. 6 Mrs Taylor said she had left her appointment card at home.",
-            "vi": "Đáp án Câu Tường thuật (Reported Speech): dùng 'asked ... if/whether' cho câu hỏi Yes/No, giữ từ hỏi với câu hỏi Wh- (không đảo ngữ: 'asked what his patient number was'), và dùng 'asked/advised + O + to V' cho lời đề nghị/khuyên bảo.",
+            "vi": "Đáp án Câu Tường thuật (Reported Speech): dùng 'asked... if/whether' cho câu hỏi Yes/No, giữ từ hỏi với câu hỏi Wh- (không đảo ngữ: 'asked what his patient number was'), và dùng 'asked/advised + O + to V' cho lời đề nghị/khuyên bảo.",
             "highlights": [
               "had just telephoned",
               "if it was OK",
@@ -7463,7 +7526,8 @@ window.BOOK_CHAPTERS = [
             "correctIndex": 0,
             "explanation": "Cấu trúc 'advise + somebody + to-infinitive': 'advised the patient to give up'."
           }
-        ]
+        ],
+        "code": "12.2"
       },
       {
         "id": "u12_s3",
@@ -7534,7 +7598,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Diversity at work 79 Patient care • Put students in pairs to do 1. There is more than one possible answer. Avoid giving students the answers in 2 before they have completed this part of the exercise. Students can remain in their pairs for 2—4 2 1 your notes that you describe 2 spiritual or religious beliefs 3 helpful toyou 4 that we can support you 5 we need to know 6 spiritual or religious beliefs 7 you liketosee him / her 8 to arrange a member of your 3 1 Ican see from your notes/ that you describeyour religion as ... , / can you tell me about this?",
+            "text": "Diversity at work 79 Patient care • Put students in pairs to do 1. There is more than one possible answer. Avoid giving students the answers in 2 before they have completed this part of the exercise. Students can remain in their pairs for 2—4 2 1 your notes that you describe 2 spiritual or religious beliefs 3 helpful toyou 4 that we can support you 5 we need to know 6 spiritual or religious beliefs 7 you liketosee him / her 8 to arrange a member of your 3 1 Ican see from your notes/ that you describeyour religion as..., / can you tell me about this?",
             "pageRef": "Trang 80"
           },
           {
@@ -7551,7 +7615,15 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Speaking • Put students in pairs to do 1. They then work with a partner from another pair to do 2, before coming together as a whole class for 3. Checklist, Key words • See suggestions on p.5. Go through the list of words to check students' pronunciation and understanding. Remind students to transfer useful words and phrases to their vocabulary notebooks."
+            "text": "Speaking:"
+          },
+          {
+            "type": "bullet",
+            "text": "Put students in pairs to do 1. They then work with a partner from another pair to do 2, before coming together as a whole class for 3. Checklist, Key words"
+          },
+          {
+            "type": "bullet",
+            "text": "See suggestions on p.5. Go through the list of words to check students' pronunciation and understanding. Remind students to transfer useful words and phrases to their vocabulary notebooks."
           }
         ],
         "summary": [
@@ -7596,7 +7668,8 @@ window.BOOK_CHAPTERS = [
             "correctIndex": 3,
             "explanation": "Speaking Key liệt kê: cultural displays/posters, talks/workshops, celebrating role models, equal opportunity laws/regulations."
           }
-        ]
+        ],
+        "code": "12.3"
       }
     ]
   },
@@ -7685,18 +7758,13 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "When they have finished, students should pair with a student from the other group and role-play the scenarios. Students playing the parents should give some, but not all, of the symptoms typical of the presenting"
+            "text": "When they have finished, students should pair with a student from the other group and role-play the scenarios. Students playing the parents should give some, but not all, of the symptoms typical of the presenting complaint. Students playing the doctors should ask about all the possible symptoms and reassure the parents that, as the child does not have the symptoms, he / she is not seriously ill."
           },
           {
             "type": "image",
             "src": "images/oxf_p_82.jpg",
             "caption": "Đề kiểm tra Ngữ pháp Unit 1 (Grammar Test 1 — Presenting Complaints)",
             "pageRef": "tr.82"
-          },
-          {
-            "type": "paragraph",
-            "text": "complaint. Students playing the doctors should ask about all the possible symptoms and reassure the parents that, as the child does not have the symptoms, he / she is not seriously ill.",
-            "pageRef": "Trang 82"
           },
           {
             "type": "paragraph",
@@ -7728,11 +7796,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "6 The trainee selects two cards and describes the steps they carried out to the trainer. They then swap roles. 7 Encourage the trainees to think about using After/ When / Once I had and I didn 't ... to describe what they did, and I wish I had ... to describe the steps they didn't take and wish that they had. Tell them they Instructions for communication activities 81 may then develop the description of the interview in any way they wish."
+            "text": "6 The trainee selects two cards and describes the steps they carried out to the trainer. They then swap roles. 7 Encourage the trainees to think about using After/ When / Once I had and I didn 't... to describe what they did, and I wish I had... to describe the steps they didn't take and wish that they had. Tell them they Instructions for communication activities 81 may then develop the description of the interview in any way they wish."
           },
           {
             "type": "paragraph",
-            "text": "8 Encourage the trainers to ask questions, such as What did you do after you had ... ? Did you ... after you had ... ? Is there anything you didn't do? Divide the class into small groups."
+            "text": "8 Encourage the trainers to ask questions, such as What did you do after you had...? Did you... after you had...? Is there anything you didn't do? Divide the class into small groups."
           },
           {
             "type": "paragraph",
@@ -7752,7 +7820,8 @@ window.BOOK_CHAPTERS = [
           }
         ],
         "summary": [],
-        "quiz": []
+        "quiz": [],
+        "code": "13.1"
       },
       {
         "id": "p2_u1_2_p2",
@@ -7786,7 +7855,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "He normally Who Dr Singh the test results when they come in? with Nurse Evans on the phone at the moment. Rewrite the questions to make them more gentle. Start with Can you tell me ..."
+            "text": "He normally Who Dr Singh the test results when they come in? with Nurse Evans on the phone at the moment. Rewrite the questions to make them more gentle. Start with Can you tell me..."
           },
           {
             "type": "paragraph",
@@ -7812,7 +7881,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "1 Communication Card A Surname: First name: Sex: F Marital Status: Brompton Mar ; anne DOB: 14/07/77 S innle Broad Street, ox40ra, oxq 5RL Card B Surname: First name:",
+            "text": "1 Communication Card A Surname: First name: Sex: F Marital Status: Brompton Mar; anne DOB: 14/07/77 S innle Broad Street, ox40ra, oxq 5RL Card B Surname: First name:",
             "pageRef": "Trang 84"
           },
           {
@@ -7829,7 +7898,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Lyttleton IDara at q .15 P.m. 2nd July 2009 Ward: Littlest-one IDara at 9.15 p.m. 2nd July 2009 Hospital no: Tel no: Occupation: 152318851 0208 991 08872 Pharmacist Dr Ire-lana COncussion Hospital no:"
+            "text": "Lyttleton IDara at q.15 P.m. 2nd July 2009 Ward: Littlest-one IDara at 9.15 p.m. 2nd July 2009 Hospital no: Tel no: Occupation: 152318851 0208 991 08872 Pharmacist Dr Ire-lana COncussion Hospital no:"
           },
           {
             "type": "paragraph",
@@ -7876,24 +7945,72 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Photocopiable O Oxford Universcy *ess 2 Communication Card A You are a GP. You need to check with the receptionist if the housekeeping issues in your notes have been dealt with.",
+            "text": "2 Communication Card A You are a GP. You need to check with the receptionist if the housekeeping issues in your notes have been dealt with.",
             "pageRef": "Trang 86"
           },
           {
-            "type": "paragraph",
-            "text": "• patients booked to see you next Tuesday (you want to go to a meeting) ? • test results received -for a patient (Hr Hartley) ? • re-4erral letter 'or Mr Hartley sent to the hospital ?"
+            "type": "bullet",
+            "text": "patients booked to see you next Tuesday (you want to go to a meeting)?"
+          },
+          {
+            "type": "bullet",
+            "text": "test results received -for a patient (Hr Hartley)?"
+          },
+          {
+            "type": "bullet",
+            "text": "re-4erral letter 'or Mr Hartley sent to the hospital?"
+          },
+          {
+            "type": "bullet",
+            "text": "tin-e 04 computer training con4irmea?"
+          },
+          {
+            "type": "bullet",
+            "text": "practice nurse arrived yet?"
+          },
+          {
+            "type": "bullet",
+            "text": "letters arrive-cl -for you"
+          },
+          {
+            "type": "bullet",
+            "text": "lunchtirr-z team meeting rearrange-a?"
+          },
+          {
+            "type": "bullet",
+            "text": "case notes 'or Hr Toaa 40tcnc1?"
           },
           {
             "type": "paragraph",
-            "text": "• tin-e 04 computer training con4irmea ? • practice nurse arrived yet ? • letters arrive-cl -for you • lunchtirr-z team meeting rearrange-a ? • case notes 'or Hr Toaa 40tcnc1 ?"
+            "text": "Card B You are a receptionist. The GP needs to check if the housekeeping issues in the notes have been dealt with."
           },
           {
-            "type": "paragraph",
-            "text": "Card B You are a receptionist. The GP needs to check if the housekeeping issues in the notes have been dealt with. • next Tuesday kept free • test results -for Hr- Hartley arrived this morning, btct re-ferral letter not sent out yet • trainer booked 'or computer training tomorrow at 2p.m."
+            "type": "bullet",
+            "text": "next Tuesday kept free"
           },
           {
-            "type": "paragraph",
-            "text": "• practice nurse arr;vea 'ive minutes ago • six letters receive-a • neto time -for lunchtime team meeting still not aec • case notes -for a patient, Hr Ton, put in tray last night"
+            "type": "bullet",
+            "text": "test results -for Hr- Hartley arrived this morning, btct re-ferral letter not sent out yet"
+          },
+          {
+            "type": "bullet",
+            "text": "trainer booked 'or computer training tomorrow at 2p.m."
+          },
+          {
+            "type": "bullet",
+            "text": "practice nurse arr;vea 'ive minutes ago"
+          },
+          {
+            "type": "bullet",
+            "text": "six letters receive-a"
+          },
+          {
+            "type": "bullet",
+            "text": "neto time -for lunchtime team meeting still not aec"
+          },
+          {
+            "type": "bullet",
+            "text": "case notes -for a patient, Hr Ton, put in tray last night"
           }
         ],
         "summary": [
@@ -7938,7 +8055,8 @@ window.BOOK_CHAPTERS = [
             "correctIndex": 2,
             "explanation": "Grammar Test 2 kiểm tra trọng tâm phân biệt Past Simple và Present Perfect."
           }
-        ]
+        ],
+        "code": "13.2"
       },
       {
         "id": "p2_u3_4",
@@ -8084,7 +8202,8 @@ window.BOOK_CHAPTERS = [
             "correctIndex": 1,
             "explanation": "Khi tác nhân là thông tin chính của câu thì giữ lại 'by...'."
           }
-        ]
+        ],
+        "code": "13.3"
       },
       {
         "id": "p2_u5_6",
@@ -8122,7 +8241,27 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "the mistake on the drug chart. when he was a child. Use the notes to inform and reassure a patient about the possible side effects of ACE inhibitors. • dry cough • postural hypotension • renal impairment and hyperkalaemia • taste disturbance • urticaria 3 Complete the sentences with mayor can. Where you think side effects are being pointed out, use can."
+            "text": "the mistake on the drug chart. when he was a child. Use the notes to inform and reassure a patient about the possible side effects of ACE inhibitors."
+          },
+          {
+            "type": "bullet",
+            "text": "dry cough"
+          },
+          {
+            "type": "bullet",
+            "text": "postural hypotension"
+          },
+          {
+            "type": "bullet",
+            "text": "renal impairment and hyperkalaemia"
+          },
+          {
+            "type": "bullet",
+            "text": "taste disturbance"
+          },
+          {
+            "type": "bullet",
+            "text": "urticaria 3 Complete the sentences with mayor can. Where you think side effects are being pointed out, use can."
           },
           {
             "type": "paragraph",
@@ -8258,7 +8397,8 @@ window.BOOK_CHAPTERS = [
             "correctIndex": 0,
             "explanation": "Grammar Test 5 Key: giải thích tác dụng phụ của ACE inhibitors (ho khan, hạ huyết áp, thay đổi vị giác, nổi mề đay, tăng kali máu)."
           }
-        ]
+        ],
+        "code": "13.4"
       }
     ]
   },
@@ -8320,7 +8460,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "In which four statements in 3 is the doctor reassuring the patient that they are not suffering from a serious illness ?"
+            "text": "In which four statements in 3 is the doctor reassuring the patient that they are not suffering from a serious illness?"
           },
           {
             "type": "image",
@@ -8330,7 +8470,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Photocopiable C Oxford Aress 7 Communication CARD 1 Situation A PARENT You are worried that your 2-year-old child has chickenpox. Situation B PARENT You think your 5-year-old boy has appendicitis, or even peritonitis.",
+            "text": "Communication CARD 1 Situation A PARENT You are worried that your 2-year-old child has chickenpox. Situation B PARENT You think your 5-year-old boy has appendicitis, or even peritonitis.",
             "pageRef": "Trang 96"
           },
           {
@@ -8360,7 +8500,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Do you get pain in your muscles? Are your bowels 0K? What about your bowels ? Tell me about your general health. Is your general health 0K? Fill each gap with one word to complete the open questions."
+            "text": "Do you get pain in your muscles? Are your bowels 0K? What about your bowels? Tell me about your general health. Is your general health 0K? Fill each gap with one word to complete the open questions."
           },
           {
             "type": "paragraph",
@@ -8372,15 +8512,15 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Patient Patient Patient Doctor Doctor Doctor Patient Doctor Well, they started about a couple of months ago around the knuckles and went away, but they came on suddenly about 10 days ago and the joints are swollen this time."
+            "text": "Patient Doctor Patient Doctor Well, they started about a couple of months ago around the knuckles and went away, but they came on suddenly about 10 days ago and the joints are swollen this time."
           },
           {
             "type": "paragraph",
-            "text": "I've been getting these pains in my hands, Doctor. No. I haven't taken anything for them because I don't like taking too many tablets. So there was no swelling the first time and that was two or three months ago. Am I right ?"
+            "text": "I've been getting these pains in my hands, Doctor. No. I haven't taken anything for them because I don't like taking too many tablets. So there was no swelling the first time and that was two or three months ago. Am I right?"
           },
           {
             "type": "paragraph",
-            "text": "Can you tell me what brought you here? Can you tell me a bit more about the pains? Yes. that's correct. Have you taken anything for the pain ?"
+            "text": "Can you tell me what brought you here? Can you tell me a bit more about the pains? Yes. that's correct. Have you taken anything for the pain?"
           },
           {
             "type": "image",
@@ -8390,16 +8530,163 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "8 Communication PATIENT A: 'I'm tired all the time.' • tired all the time —tried different things • fatigue not worse in the morning not worried about anything no pain several viral infections — can't shake off fatigue — abrupt onset tired on exertion — sometimes goes with rest • some weight loss breathless / not sleeping well saw locum about six weeks ago — no change feeling low with it like to see someone Possible cause: post-viral fatigue PATIENT C: 'I've been getting the runs and stomach pain.' • diarrhoea with blood mucus • lower abdominal pain — doesn't radiate anywhere • skin changes — slight erythema nodosum • thought just virus • tiredness and malaise • anaemic—run down • weight loss • running a fever • faecal urgency / incontinence",
-            "pageRef": "Trang 98"
+            "text": "8 Communication PATIENT A: 'I'm tired all the time.'"
           },
           {
-            "type": "paragraph",
-            "text": "• tenesmus / straining • no mouth ulcers • no clubbing • no eye problems • arthritis no perianal fistulae / pendulous skin tags Possible cause: inflammatory bowel disease PATIENT B: 'I've got this pain in my stomach, Doctor.' • severe pain for week or so • not dehydrated, not pregnant, not diabetic • no other symptoms • wife / husband / partner says should come to doctor • upper abdominal pain • radiates to back / shoulder tip • lasts more than half an hour • taken OTC medications — nothing works • feeling restless • nausea / vomiting • tenderness touch right upper quadrant Possible cause: biliary colic PATIENT D: 'I've got quite bad heartburn, Doctor.' • heartburn • burning epigastric pain • worsens on bending, stooping, or lying • sometimes after hot drinks"
+            "type": "bullet",
+            "text": "tired all the time —tried different things"
           },
           {
-            "type": "paragraph",
-            "text": "• antacids help • sometimes waterbrash — mouth fills with saliva • reflux of acid into mouth — especially lying flat • nausea and vomiting • sometimes cough at night (due to aspiration of refluxed stomach contents) • affecting sleep • making me miserable / irritable Possible cause: Gastro-oesophageal reflux disease (GORD)"
+            "type": "bullet",
+            "text": "fatigue not worse in the morning not worried about anything no pain several viral infections — can't shake off fatigue — abrupt onset tired on exertion — sometimes goes with rest"
+          },
+          {
+            "type": "bullet",
+            "text": "some weight loss breathless / not sleeping well saw locum about six weeks ago — no change feeling low with it like to see someone Possible cause: post-viral fatigue PATIENT C: 'I've been getting the runs and stomach pain.'"
+          },
+          {
+            "type": "bullet",
+            "text": "diarrhoea with blood mucus"
+          },
+          {
+            "type": "bullet",
+            "text": "lower abdominal pain — doesn't radiate anywhere"
+          },
+          {
+            "type": "bullet",
+            "text": "skin changes — slight erythema nodosum"
+          },
+          {
+            "type": "bullet",
+            "text": "thought just virus"
+          },
+          {
+            "type": "bullet",
+            "text": "tiredness and malaise"
+          },
+          {
+            "type": "bullet",
+            "text": "anaemic—run down"
+          },
+          {
+            "type": "bullet",
+            "text": "weight loss"
+          },
+          {
+            "type": "bullet",
+            "text": "running a fever"
+          },
+          {
+            "type": "bullet",
+            "text": "faecal urgency / incontinence"
+          },
+          {
+            "type": "bullet",
+            "text": "tenesmus / straining"
+          },
+          {
+            "type": "bullet",
+            "text": "no mouth ulcers"
+          },
+          {
+            "type": "bullet",
+            "text": "no clubbing"
+          },
+          {
+            "type": "bullet",
+            "text": "no eye problems"
+          },
+          {
+            "type": "bullet",
+            "text": "arthritis no perianal fistulae / pendulous skin tags Possible cause: inflammatory bowel disease PATIENT B: 'I've got this pain in my stomach, Doctor.'"
+          },
+          {
+            "type": "bullet",
+            "text": "severe pain for week or so"
+          },
+          {
+            "type": "bullet",
+            "text": "not dehydrated, not pregnant, not diabetic"
+          },
+          {
+            "type": "bullet",
+            "text": "no other symptoms"
+          },
+          {
+            "type": "bullet",
+            "text": "wife / husband / partner says should come to doctor"
+          },
+          {
+            "type": "bullet",
+            "text": "upper abdominal pain"
+          },
+          {
+            "type": "bullet",
+            "text": "radiates to back / shoulder tip"
+          },
+          {
+            "type": "bullet",
+            "text": "lasts more than half an hour"
+          },
+          {
+            "type": "bullet",
+            "text": "taken OTC medications — nothing works"
+          },
+          {
+            "type": "bullet",
+            "text": "feeling restless"
+          },
+          {
+            "type": "bullet",
+            "text": "nausea / vomiting"
+          },
+          {
+            "type": "bullet",
+            "text": "tenderness touch right upper quadrant Possible cause: biliary colic PATIENT D: 'I've got quite bad heartburn, Doctor.'"
+          },
+          {
+            "type": "bullet",
+            "text": "heartburn"
+          },
+          {
+            "type": "bullet",
+            "text": "burning epigastric pain"
+          },
+          {
+            "type": "bullet",
+            "text": "worsens on bending, stooping, or lying"
+          },
+          {
+            "type": "bullet",
+            "text": "sometimes after hot drinks"
+          },
+          {
+            "type": "bullet",
+            "text": "antacids help"
+          },
+          {
+            "type": "bullet",
+            "text": "sometimes waterbrash — mouth fills with saliva"
+          },
+          {
+            "type": "bullet",
+            "text": "reflux of acid into mouth — especially lying flat"
+          },
+          {
+            "type": "bullet",
+            "text": "nausea and vomiting"
+          },
+          {
+            "type": "bullet",
+            "text": "sometimes cough at night (due to aspiration of refluxed stomach contents)"
+          },
+          {
+            "type": "bullet",
+            "text": "affecting sleep"
+          },
+          {
+            "type": "bullet",
+            "text": "making me miserable / irritable Possible cause: Gastro-oesophageal reflux disease (GORD)"
           }
         ],
         "summary": [
@@ -8444,7 +8731,8 @@ window.BOOK_CHAPTERS = [
             "correctIndex": 3,
             "explanation": "Thì hiện tại đơn + will + V là câu điều kiện loại 1 cho khả năng có thật."
           }
-        ]
+        ],
+        "code": "14.1"
       },
       {
         "id": "p2_u9_10",
@@ -8512,8 +8800,27 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "9 Communication Card 1: Introductions • think about meeting someone for the first time — adopting social norms • introduce yourself and accompanying nurse—names and status X • ensure that you know names of any people accompanying the patient and their relationship with the patient • ask if the patient wished these people to be present • do not use the patient's first name except at their request Card 2: Seating avoid traditional 'consultation room' — desk with people on either side inappropriate arrange the room — several comfortable chairs of the same height orient the chairs at an angle to each other —less confrontational, allows eye contact where necessary X use a clipboard to take notes as you go along X Card 3: Explanation inform the patient of your status and",
-            "pageRef": "Trang 100"
+            "text": "9 Communication Card 1: Introductions:"
+          },
+          {
+            "type": "bullet",
+            "text": "think about meeting someone for the first time — adopting social norms"
+          },
+          {
+            "type": "bullet",
+            "text": "introduce yourself and accompanying nurse—names and status X"
+          },
+          {
+            "type": "bullet",
+            "text": "ensure that you know names of any people accompanying the patient and their relationship with the patient"
+          },
+          {
+            "type": "bullet",
+            "text": "ask if the patient wished these people to be present"
+          },
+          {
+            "type": "bullet",
+            "text": "do not use the patient's first name except at their request Card 2: Seating avoid traditional 'consultation room' — desk with people on either side inappropriate arrange the room — several comfortable chairs of the same height orient the chairs at an angle to each other —less confrontational, allows eye contact where necessary X use a clipboard to take notes as you go along X Card 3: Explanation inform the patient of your status and"
           },
           {
             "type": "paragraph",
@@ -8530,11 +8837,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "dealing with the challenges of working with terminally ill people ? to call another family member? Put the verbs in brackets into the correct form. Do you prefer Jennifer dislikes I can't stand Would you like He likes I'd rather Dr Medway detests Daniel prefers (have) everything explained to you or not to be told?"
+            "text": "dealing with the challenges of working with terminally ill people? to call another family member? Put the verbs in brackets into the correct form. Do you prefer Jennifer dislikes I can't stand Would you like He likes I'd rather Dr Medway detests Daniel prefers (have) everything explained to you or not to be told?"
           },
           {
             "type": "paragraph",
-            "text": "(work) on her own on the ward at night. (wait) for things to happen. (move) into a home for a few weeks ? (follow) his own routine in the morning. (stay) here as I feel much safer."
+            "text": "(work) on her own on the ward at night. (wait) for things to happen. (move) into a home for a few weeks? (follow) his own routine in the morning. (stay) here as I feel much safer."
           },
           {
             "type": "paragraph",
@@ -8610,7 +8917,8 @@ window.BOOK_CHAPTERS = [
             "correctIndex": 2,
             "explanation": "Instructions Unit 10 liệt kê: social needs, maintaining control, comfort, controlling who is around, respect, safety."
           }
-        ]
+        ],
+        "code": "14.2"
       },
       {
         "id": "p2_u11_12",
@@ -8644,7 +8952,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "could possibly talk to you for a few minutes ? but could you check this for me? are busy, but we need your help. borrowed your stethoscope? use this PC? occupy this desk?"
+            "text": "could possibly talk to you for a few minutes? but could you check this for me? are busy, but we need your help. borrowed your stethoscope? use this PC? occupy this desk?"
           },
           {
             "type": "paragraph",
@@ -8652,7 +8960,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "3 (OK/if) I borrow your car during lunch ? 4 (Excuse / could) you move your chair just a little? 5 (think/ I / possibly) use your room to do some interviews ? 6 (sorry / disturb / but) you come and look at this patient for me?"
+            "text": "3 (OK/if) I borrow your car during lunch? 4 (Excuse / could) you move your chair just a little? 5 (think/ I / possibly) use your room to do some interviews? 6 (sorry / disturb / but) you come and look at this patient for me?"
           },
           {
             "type": "paragraph",
@@ -8660,7 +8968,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Dr Purnell ? 0K. I'll come straightaway. That's not a problem. What time are they? Hi. Dr Bennett. Ah. 0K. Can you give me just two minutes to finish this report and I'll look at them for you."
+            "text": "Dr Purnell? 0K. I'll come straightaway. That's not a problem. What time are they? Hi. Dr Bennett. Ah. 0K. Can you give me just two minutes to finish this report and I'll look at them for you."
           },
           {
             "type": "paragraph",
@@ -8728,7 +9036,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "'When did you first feel the pain in your left arm, Mr Jones ? ' asked Dr Clarke. 'You can book the appointment for tomorrow,' said the consultant to Miss Downs."
+            "text": "'When did you first feel the pain in your left arm, Mr Jones? ' asked Dr Clarke. 'You can book the appointment for tomorrow,' said the consultant to Miss Downs."
           },
           {
             "type": "paragraph",
@@ -8804,7 +9112,8 @@ window.BOOK_CHAPTERS = [
             "correctIndex": 1,
             "explanation": "Grammar Test 11: 'Would you like me to open it for you?' là lời đề nghị giúp đỡ lịch sự."
           }
-        ]
+        ],
+        "code": "14.3"
       }
     ]
   },
@@ -8875,20 +9184,20 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "106 Grammar tests key Grammar tests key has been waiting 've taught is / 's checking is getting 've been getting wait has been teaching 8 talks checks is talking has been booked finished began have (you) had have (just) performed haven't received caught Have (you) met started . how long you have had the pain in your chest?",
+            "text": "106 Grammar tests key Grammar tests key has been waiting 've taught is / 's checking is getting 've been getting wait has been teaching 8 talks checks is talking has been booked finished began have (you) had have (just) performed haven't received caught Have (you) met started. how long you have had the pain in your chest?",
             "pageRef": "Trang 107"
           },
           {
             "type": "paragraph",
-            "text": ". whether you have ever had an operation before ? ... how long your back has been troubling you ? where the pain starts off? what the pain is like? . where you get the pain?"
+            "text": ". whether you have ever had an operation before?... how long your back has been troubling you? where the pain starts off? what the pain is like?. where you get the pain?"
           },
           {
             "type": "paragraph",
-            "text": "What's your date of birth? / Can you tell me what your date of birth is ? What's your family name? / Can you tell me what your family name is ? What's the time of your appointment? / Can you tell me what the time of your appointment is?"
+            "text": "What's your date of birth? / Can you tell me what your date of birth is? What's your family name? / Can you tell me what your family name is? What's the time of your appointment? / Can you tell me what the time of your appointment is?"
           },
           {
             "type": "paragraph",
-            "text": "What's your hospital number? / Can you tell me what your hospital number is ? Do you have any brothers and sisters? / Can you tell me whether you have any brothers and sisters?"
+            "text": "What's your hospital number? / Can you tell me what your hospital number is? Do you have any brothers and sisters? / Can you tell me whether you have any brothers and sisters?"
           },
           {
             "type": "paragraph",
@@ -8908,11 +9217,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Could you tilt your head forward slightly for me? Now, I'd like you to raise your arm a bit more for me if you can. Can you just pop up on the couch for me? Could you roll up your sleeve for me, please ?"
+            "text": "Could you tilt your head forward slightly for me? Now, I'd like you to raise your arm a bit more for me if you can. Can you just pop up on the couch for me? Could you roll up your sleeve for me, please?"
           },
           {
             "type": "paragraph",
-            "text": "Just bring your knees up a bit further for me. Can you tell me what your date of birth is, please ? If you can, just lean forward slightly for me."
+            "text": "Just bring your knees up a bit further for me. Can you tell me what your date of birth is, please? If you can, just lean forward slightly for me."
           },
           {
             "type": "paragraph",
@@ -8945,7 +9254,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "You shouldn't fry food. You should steam or bake it. take ... in wrote out got into cuts ... down get up looked at pointed out was taken out"
+            "text": "You shouldn't fry food. You should steam or bake it. take... in wrote out got into cuts... down get up looked at pointed out was taken out"
           }
         ],
         "summary": [
@@ -8990,7 +9299,8 @@ window.BOOK_CHAPTERS = [
             "correctIndex": 0,
             "explanation": "Point out = chỉ ra, giải thích rõ lợi ích và tác dụng phụ."
           }
-        ]
+        ],
+        "code": "15.1"
       },
       {
         "id": "p2_key_7_12",
@@ -9075,7 +9385,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "When will the clinic start? My child is very sick. How did you get here on your own? What's your hospital number? I have had the illness once before. Have you ever had the illness before ?"
+            "text": "When will the clinic start? My child is very sick. How did you get here on your own? What's your hospital number? I have had the illness once before. Have you ever had the illness before?"
           },
           {
             "type": "paragraph",
@@ -9095,7 +9405,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "The nurse told Mrs Gonzalez to take the tablets until the evening of the next day Dr Clarke asked Mr Jones when he had first felt the pain in his left arm. The consultant said (that) Miss Downs could book the appointment for the next day / the day after. / The consultant told Miss Downs that she could book ..."
+            "text": "The nurse told Mrs Gonzalez to take the tablets until the evening of the next day Dr Clarke asked Mr Jones when he had first felt the pain in his left arm. The consultant said (that) Miss Downs could book the appointment for the next day / the day after. / The consultant told Miss Downs that she could book..."
           },
           {
             "type": "paragraph",
@@ -9144,7 +9454,8 @@ window.BOOK_CHAPTERS = [
             "correctIndex": 3,
             "explanation": "Sectioned = bị giữ/nhập viện bắt buộc theo quy định pháp luật tâm thần để đảm bảo an toàn."
           }
-        ]
+        ],
+        "code": "15.2"
       },
       {
         "id": "p2_abbr",
@@ -9345,33 +9656,8 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Symbols and abbreviations —ve +ve Ab ABC ABG ad lib AIDS Bd BMJ/BMA BNF bpm Ca CCU CNS COPD CPR CSF cvs DoH D&V DVT ECG negative and positive, respectively increased, decreased, and normal, respectively (eg serum level) diagnosis; AA means differential diagnosis (list of possibilities) antibody airway, breathing, and circulation: basic life support arterial blood gas ante cibum (before food) ad libitum; as much/as often as wanted (Latin for at pleasure) acquired immunodeficiency syndrome abdominal x-ray (plain) bis die (twice a day) British Medical Journal/British Medical Association British National Formulary blood pressure beats per minute (eg pulse) cancer coronary care unit coronary heart disease contraindications central nervous system",
+            "text": "Symbols and abbreviations —ve +ve Ab ABC ABG ad lib AIDS Bd BMJ/BMA BNF bpm Ca CCU CNS COPD CPR CSF cvs DoH D&V DVT ECG negative and positive, respectively increased, decreased, and normal, respectively (eg serum level) diagnosis; AA means differential diagnosis (list of possibilities) antibody airway, breathing, and circulation: basic life support arterial blood gas ante cibum (before food) ad libitum; as much/as often as wanted (Latin for at pleasure) acquired immunodeficiency syndrome abdominal x-ray (plain) bis die (twice a day) British Medical Journal/British Medical Association British National Formulary blood pressure beats per minute (eg pulse) cancer coronary care unit coronary heart disease contraindications central nervous system chronic obstructive pulmonary disease cardiopulmonary resuscitation chronic renal failure c-reactive protein cerebrospinal fluid computer tomography cardiovascular system chest x-ray day(s) (also expressed as /7) decilitre Department of Health (UK) diarrhoea and vomiting deep venous thrombosis electrocardiogram Echo ENT ERCP EUA FB FBC FroM GA GCS GP GU(M) HAV HBsAg/HBV HCV (HDV) HRT HSV IBD IBW INR iu IV(I) LP LUQ echocardiogram ear, nose, and throat endoscopic retrograde cholangiopancreatography; see also MRCP examination under anaesthesia foreign body full blood count full range of movements gram general anaesthetic Glasgow coma scale gastrointestinal general practitioner genitourinary (medicine) hour hepatitis A virus haemoglobin hepatitis B surface antigen/hepatitis B virus hepatitis C virus (HDV is hepatitis D virus) human immunodeficiency virus hormone replacement therapy herpes simplex virus inflammatory bowel disease ideal body weight intramuscular international normalized ratio (prothrombin ratio) intensive therapy unit international unit intravenous (infusion) Journal of the American Medical Association kilogram litre lean body weight liver function test liver, kidney (R), kidney (L), spleen lumbar puncture left upper quadrant pg mane MAOI MC&S mg min(s) mmHg MRCP MRSA MS NAD NBM ND ng NG(T) NHS NICE Nocte NR od OD OHCM7 OHCS8 OHFP2 OHGP2 OHP2 OHPC 0m; on OPD ORh- OT microgram morning (from Latin; the 'e' may be written 'é') monoamine oxidase inhibitors microscopy, culture and sensitivity milligram myocardial infarction minute(s) millilitre millimetres of mercury motor neurone disease magnetic imaging cholangiopancreatography (also Member of Royal College of Physicians) magnetic resonance imaging methicillin-resistant Staphylococcus aureus multiple sclerosis nothing abnormal detected nil by mouth notifiable disease nanogram nasogastric (tube) National Health Service (UK) National Institute for Health and Clinical Excellence www.nice.org.uk at night normal range nausea and/or vomiting omni die (once daily) overdose Oxford Handbook of Clinical Medicine, 7e, OUP, Longmore et al Oxford Handbook of Clinical Specialties, 8e, OUP, Collier & Longmore Oxford Handbookfor the Foundation Programme, 2e, OUP, Hurley et al Oxford Handbook ofGeneral Practice, 2e, OUP, Simon et al Oxford Handbook of Psychiatry, 2e, OUP, Semple et al Oxford Handbook of Palliative Care, OUP, Watson et al omni mane (in the morning); omni nocte (at night) out-patients department blood group O, Rh negative occupational therapist PE PEF(R) PERLA PMH PR PRN qds; qqh RA RBC RCT RFT RUQ S or sec SE SOB SR Stat STD/STI Sy(n) TO tds tid TPR US(S) WBC; WCC wk(s) yr(s) pulmonary embolism peak expiratory flow (rate) pupils equal and reactive to light and accommodation past medical history per os (by mouth) per rectum (by the rectum) pro re nata (as required) per vaginam (by the vagina) quater die sumendus (to be taken 4x daily); qqh quarta quaque hora: every 4h right rheumatoid arthritis red blood cell randomized control trial respiratory function tests Rh; not an abbreviation, but derived from the rhesus monkey right upper quadrant second(s) side-effect(s) short of breath (SOB(O)E: short of breath on exercise) slow-release (also called MR, modifiedrelease) statim (immediately; as initial dose) sexually-transmitted disease or sexuallytransmitted infection syndrome temperature tuberculosis ter die sumendus (to be taken 3 times a day) ter in die (3 times a day) temperature, pulse, and respirations count units urea and electrolytes and creatinine ultrasound (scan) white blood cell; white blood cell count week(s) year(s)",
             "pageRef": "Trang 111"
-          },
-          {
-            "type": "paragraph",
-            "text": "chronic obstructive pulmonary disease cardiopulmonary resuscitation chronic renal failure c-reactive protein cerebrospinal fluid computer tomography cardiovascular system chest x-ray day(s) (also expressed as /7) decilitre Department of Health (UK) diarrhoea and vomiting deep venous thrombosis electrocardiogram Echo ENT ERCP EUA FB FBC FroM GA GCS GP GU(M) HAV HBsAg/HBV HCV (HDV) HRT HSV IBD IBW INR iu IV(I) LP LUQ echocardiogram ear, nose, and throat endoscopic retrograde cholangiopancreatography; see also MRCP examination under anaesthesia foreign body full blood count full range of movements gram general anaesthetic Glasgow coma scale gastrointestinal general practitioner genitourinary (medicine) hour hepatitis A virus haemoglobin hepatitis B surface antigen/hepatitis B"
-          },
-          {
-            "type": "paragraph",
-            "text": "virus hepatitis C virus (HDV is hepatitis D virus) human immunodeficiency virus hormone replacement therapy herpes simplex virus inflammatory bowel disease ideal body weight intramuscular international normalized ratio (prothrombin ratio) intensive therapy unit international unit intravenous (infusion) Journal of the American Medical Association kilogram litre lean body weight liver function test liver, kidney (R), kidney (L), spleen lumbar puncture left upper quadrant"
-          },
-          {
-            "type": "paragraph",
-            "text": "pg mane MAOI MC&S mg min(s) mmHg MRCP MRSA MS NAD NBM ND ng NG(T) NHS NICE Nocte NR od OD OHCM7 OHCS8 OHFP2 OHGP2 OHP2 OHPC 0m; on OPD ORh- OT microgram morning (from Latin; the 'e' may be written 'é') monoamine oxidase inhibitors microscopy, culture and sensitivity milligram myocardial infarction minute(s) millilitre millimetres of mercury motor neurone disease magnetic imaging cholangiopancreatography (also Member of Royal College of Physicians) magnetic resonance imaging methicillin-resistant Staphylococcus aureus multiple sclerosis nothing abnormal detected nil by mouth notifiable disease nanogram nasogastric (tube) National Health Service (UK) National Institute for Health and Clinical Excellence www.nice.org.uk at night normal range nausea and/or vomiting",
-            "pageRef": "Trang 112"
-          },
-          {
-            "type": "paragraph",
-            "text": "omni die (once daily) overdose Oxford Handbook of Clinical Medicine, 7e, OUP, Longmore et al Oxford Handbook of Clinical Specialties, 8e, OUP, Collier & Longmore Oxford Handbookfor the Foundation Programme, 2e, OUP, Hurley et al Oxford Handbook ofGeneral Practice, 2e, OUP, Simon et al Oxford Handbook of Psychiatry, 2e, OUP, Semple et al Oxford Handbook of Palliative Care, OUP, Watson et al omni mane (in the morning); omni nocte (at night) out-patients department blood group O, Rh negative occupational therapist PE PEF(R) PERLA PMH PR PRN qds; qqh RA RBC RCT RFT RUQ S or sec SE SOB SR Stat STD/STI Sy(n) TO tds tid TPR US(S) WBC; WCC wk(s) yr(s) pulmonary embolism peak expiratory flow (rate) pupils equal and reactive to light and accommodation"
-          },
-          {
-            "type": "paragraph",
-            "text": "past medical history per os (by mouth) per rectum (by the rectum) pro re nata (as required) per vaginam (by the vagina) quater die sumendus (to be taken 4x daily); qqh quarta quaque hora: every 4h right rheumatoid arthritis red blood cell randomized control trial respiratory function tests Rh; not an abbreviation, but derived from the rhesus monkey right upper quadrant second(s) side-effect(s) short of breath (SOB(O)E: short of breath on exercise) slow-release (also called MR, modifiedrelease) statim (immediately; as initial dose) sexually-transmitted disease or sexuallytransmitted infection syndrome temperature tuberculosis ter die sumendus (to be taken 3 times a day) ter in die (3 times a day) temperature, pulse, and respirations count units"
-          },
-          {
-            "type": "paragraph",
-            "text": "urea and electrolytes and creatinine ultrasound (scan) white blood cell; white blood cell count week(s) year(s)"
           }
         ],
         "summary": [
@@ -9416,7 +9702,8 @@ window.BOOK_CHAPTERS = [
             "correctIndex": 2,
             "explanation": "Δ = diagnosis (chẩn đoán), ΔΔ = differential diagnosis (chẩn đoán phân biệt)."
           }
-        ]
+        ],
+        "code": "15.3"
       }
     ]
   }

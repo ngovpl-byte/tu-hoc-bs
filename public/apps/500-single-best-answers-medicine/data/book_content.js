@@ -7107,7 +7107,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Câu 31 — Đáp án D: Bệnh nhân này đang bị một đợt nhiễm toan ceton do đái tháo đường; sự tích tụ ceton gây ra axit chuyển hóa. Tính toán khoảng trống anion rất hữu ích, giúp thu hẹp số lượng các nguyên nhân gây nhiễm toan chuyển hóa bằng cách cho thấy liệu đó là do sự giữ lại H+ hay không. Cl hoặc do các axit khác có thể giúp củng cố chẩn đoán nghi ngờ. Độ pH trong cơ thể được duy trì bởi các cation như Na+, K+ và các anion như Cl, HCO3 (có các cation và anion khác, nhưng đây là những cation và anion chính được sử dụng trong tính toán khoảng cách anion). Do đó, khoảng cách anion là Phép tính khoảng trống anion trong trường hợp này là ([144]) + ([5]) ([2,9]) ([100]) cho kết quả 46,1 mmol/L (D). Khoảng trống anion bình thường là 10–18 mmol/L. Khoảng trống anion bình thường ở bệnh nhân nhiễm toan cho thấy sự giữ lại H+/Cl hoặc mất Na+/HCO3. Điều này có thể do tiêu chảy, nhiễm toan ống thận hoặc cường tuyến cận giáp, cùng nhiều nguyên nhân khác."
+            "text": "Câu 31 — Đáp án D: Bệnh nhân này đang bị một đợt nhiễm toan ceton do đái tháo đường; sự tích tụ ceton gây ra axit chuyển hóa. Tính toán khoảng trống anion rất hữu ích, giúp thu hẹp số lượng các nguyên nhân gây nhiễm toan chuyển hóa bằng cách cho thấy liệu đó là do sự giữ lại H+ hay không. Cl hoặc do các axit khác có thể giúp củng cố chẩn đoán nghi ngờ. Độ pH trong cơ thể được duy trì bởi các cation như Na+, K+ và các anion như Cl, HCO3 (có các cation và anion khác, nhưng đây là những cation và anion chính được sử dụng trong tính toán khoảng cách anion). Do đó, khoảng trống anion được tính bằng ([Na+] + [K+]) − ([Cl−] + [HCO3−]). Phép tính khoảng trống anion trong trường hợp này là (144 + 5) − (100 + 2,9) cho kết quả 46,1 mmol/L (D). Khoảng trống anion bình thường là 10–18 mmol/L. Khoảng trống anion bình thường ở bệnh nhân nhiễm toan cho thấy sự giữ lại H+/Cl hoặc mất Na+/HCO3. Điều này có thể do tiêu chảy, nhiễm toan ống thận hoặc cường tuyến cận giáp, cùng nhiều nguyên nhân khác."
           },
           {
             "type": "paragraph",
@@ -7119,11 +7119,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Câu 33 — Đáp án C: Bệnh to đầu chi (C) thường do u tuyến yên gây ra, thường được phát hiện trên phim chụp MRI. Bệnh nhân thường biểu hiện các thay đổi về ngoại hình, tiếp theo là các khiếm khuyết về thị giác và đau đầu. Ngưng thở khi ngủ, do tăng cân, thường là một triệu chứng phổ biến ở bệnh nhân. Các biểu hiện khác bao gồm bàn tay và bàn chân to, rậm lông, các đặc điểm khuôn mặt nổi bật và thô ráp, hội chứng ống cổ tay, tăng huyết áp, tiểu đường và suy tim, cùng nhiều triệu chứng khác. Xét nghiệm dung nạp glucose có thể chẩn đoán bệnh to đầu chi nghi ngờ, nồng độ GH có thể được đo trực tiếp, mặc dù kết quả tăng cao không đủ để chẩn đoán. Cường giáp (A) gây ra các triệu chứng thường là thứ phát do tăng tỷ lệ trao đổi chất, chẳng hạn như calculated by ([Na+] + [K+]) − ([HCO3 Các triệu chứng bao gồm tiêu chảy, bướu cổ, đổ mồ hôi và không dung nạp nhiệt độ, trong đó bệnh nhân luôn cảm thấy nóng bất kể nhiệt độ môi trường thực tế là bao nhiêu. Ngưng thở khi ngủ thường không phải là một vấn đề mà bệnh nhân hay phàn nàn vì họ thường giảm cân mặc dù cảm giác thèm ăn tăng lên. Bệnh Cushing (B) là do khối u tuyến yên sản sinh quá nhiều ACTH, nồng độ cortisol dư thừa dẫn đến các triệu chứng như rạn da, bầm tím, da mỏng, tăng cân, đặc biệt là vùng bụng, và thường có một lớp mỡ ở vùng cổ (bướu trâu). Suy giáp (D) có các đặc điểm bao gồm mệt mỏi, trầm cảm, không chịu được lạnh, táo bón và tăng cân. Bệnh nhân thường không đổ mồ hôi nhiều hơn và bệnh này không làm thô ráp các đường nét trên khuôn mặt. Ở bệnh nhân tiểu đường (E), các triệu chứng thường dẫn đến giảm cân, mặc dù ở đái tháo đường loại 2, họ có thể bị ngưng thở khi ngủ do chỉ số BMI cao."
+            "text": "Câu 33 — Đáp án C: Bệnh to đầu chi (C) thường do u tuyến yên gây ra, thường được phát hiện trên phim chụp MRI. Bệnh nhân thường biểu hiện các thay đổi về ngoại hình, tiếp theo là các khiếm khuyết về thị giác và đau đầu. Ngưng thở khi ngủ, do tăng cân, thường là một triệu chứng phổ biến ở bệnh nhân. Các biểu hiện khác bao gồm bàn tay và bàn chân to, rậm lông, các đặc điểm khuôn mặt nổi bật và thô ráp, hội chứng ống cổ tay, tăng huyết áp, tiểu đường và suy tim, cùng nhiều triệu chứng khác. Xét nghiệm dung nạp glucose có thể chẩn đoán bệnh to đầu chi nghi ngờ, nồng độ GH có thể được đo trực tiếp, mặc dù kết quả tăng cao không đủ để chẩn đoán. Cường giáp (A) gây ra các triệu chứng thường là thứ phát do tăng tỷ lệ trao đổi chất,. Các triệu chứng bao gồm tiêu chảy, bướu cổ, đổ mồ hôi và không dung nạp nhiệt độ, trong đó bệnh nhân luôn cảm thấy nóng bất kể nhiệt độ môi trường thực tế là bao nhiêu. Ngưng thở khi ngủ thường không phải là một vấn đề mà bệnh nhân hay phàn nàn vì họ thường giảm cân mặc dù cảm giác thèm ăn tăng lên. Bệnh Cushing (B) là do khối u tuyến yên sản sinh quá nhiều ACTH, nồng độ cortisol dư thừa dẫn đến các triệu chứng như rạn da, bầm tím, da mỏng, tăng cân, đặc biệt là vùng bụng, và thường có một lớp mỡ ở vùng cổ (bướu trâu). Suy giáp (D) có các đặc điểm bao gồm mệt mỏi, trầm cảm, không chịu được lạnh, táo bón và tăng cân. Bệnh nhân thường không đổ mồ hôi nhiều hơn và bệnh này không làm thô ráp các đường nét trên khuôn mặt. Ở bệnh nhân tiểu đường (E), các triệu chứng thường dẫn đến giảm cân, mặc dù ở đái tháo đường loại 2, họ có thể bị ngưng thở khi ngủ do chỉ số BMI cao."
           },
           {
             "type": "paragraph",
-            "text": "Câu 34 — Đáp án E: Bệnh nhân bị nhiễm toan nhẹ với nồng độ natri hơi bất thường và kali ở mức bình thường cận ngưỡng. Tuy nhiên, nồng độ bicarbonate thấp và chloride tăng cao là những giá trị bất thường đáng chú ý nhất. Phép tính khoảng trống anion [(Na+ + K+) (Cl + HCO3 )] cho kết quả 11,8, nằm trong giới hạn bình thường (8–16). Khoảng trống anion tăng cao cho thấy sự dư thừa anion, như trong nhiễm toan lactic."
+            "text": "Câu 34 — Đáp án E: Bệnh nhân bị nhiễm toan nhẹ với nồng độ natri hơi bất thường và kali ở mức bình thường cận ngưỡng. Tuy nhiên, nồng độ bicarbonate thấp và chloride tăng cao là những giá trị bất thường đáng chú ý nhất. Phép tính khoảng trống anion [(Na+ + K+) − (Cl− + HCO3−)] cho kết quả 11,8, nằm trong giới hạn bình thường (8–16). Khoảng trống anion tăng cao cho thấy sự dư thừa anion, như trong nhiễm toan lactic."
           },
           {
             "type": "paragraph",
@@ -9191,10 +9191,6 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "Câu 19 — Đáp án A: Bệnh tăng bạch cầu đơn nhân nhiễm trùng (A), thứ phát do EBV, thường là một bệnh cấp tính khu trú, liên quan đến sốt, sụt cân và mệt mỏi, chỉ gây ra chứng lách to nhẹ. Bệnh bạch cầu tủy mãn tính (CML) gây ra sự tích tụ các tế bào tủy tăng sinh, điều trị bệnh thalassemia (B) bao gồm cắt bỏ lách, do đó làm giảm sự tích tụ các chuỗi globin bị rối loạn chức năng. Bệnh đa hồng cầu nguyên phát (E) có thể gây tích tụ hồng cầu, thường được lọc ở lá lách. Bệnh Kala-azar (D) chủ yếu do Leishmania donovani gây ra, một loại ký sinh trùng bám vào lá lách và các bộ phận khác của hệ lưới nội mô, gây ra chứng lách to nghiêm trọng."
-          },
-          {
-            "type": "paragraph",
-            "text": "thiếu hụt glucose-6-phosphate dehydrogenase."
           },
           {
             "type": "paragraph",
@@ -11923,7 +11919,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Câu 20 — Đáp án E: Việc điều trị hội chứng tiết hormone chống bài niệu không thích hợp (SIADH) luôn phải bao gồm việc xử lý nguyên nhân cơ bản. Tuy nhiên, cần sớm điều chỉnh tình trạng hạ natri máu để giảm triệu chứng và ngăn ngừa các biến chứng nghiêm trọng. Hạn chế dịch (E) là phương pháp điều trị ban đầu được lựa chọn và nếu bệnh nhân dung nạp tốt, có thể đủ để điều chỉnh nồng độ natri. Nếu hạn chế dịch không hiệu quả hoặc bệnh nhân không thể duy trì, có thể dùng demeclocycline. Thuốc này hoạt động bằng cách ức chế tác dụng của vasopressin lên hệ tuần hoà Dung dịch dextrose 5% (A) là dung dịch nhược trương và truyền dịch có thể làm trầm trọng thêm tình trạng hạ natri máu. Có thể truyền dung dịch muối sinh lý (B) hoặc dung dịch muối ưu trương (C) trong trường hợp nặng. Tuy nhiên, việc theo dõi thường xuyên urê và chất điện giải rất quan trọng để đảm bảo rằng nồng độ natri không được điều chỉnh nhanh hơn 1-2 mmol/L mỗi giờ. Nếu điều chỉnh nhanh hơn mức này, có nguy cơ bị thoái hóa myelin cầu não trung tâm. Desmopressin (D) là thuốc điều trị đái tháo nhạt."
+            "text": "Câu 20 — Đáp án E: Việc điều trị hội chứng tiết hormone chống bài niệu không thích hợp (SIADH) luôn phải bao gồm việc xử lý nguyên nhân cơ bản. Tuy nhiên, cần sớm điều chỉnh tình trạng hạ natri máu để giảm triệu chứng và ngăn ngừa các biến chứng nghiêm trọng. Hạn chế dịch (E) là phương pháp điều trị ban đầu được lựa chọn và nếu bệnh nhân dung nạp tốt, có thể đủ để điều chỉnh nồng độ natri. Nếu hạn chế dịch không hiệu quả hoặc bệnh nhân không thể duy trì, có thể dùng demeclocycline. Thuốc này hoạt động bằng cách ức chế tác dụng của vasopressin lên ống thận. Dung dịch dextrose 5% (A) là dung dịch nhược trương và truyền dịch có thể làm trầm trọng thêm tình trạng hạ natri máu. Có thể truyền dung dịch muối sinh lý (B) hoặc dung dịch muối ưu trương (C) trong trường hợp nặng. Tuy nhiên, việc theo dõi thường xuyên urê và chất điện giải rất quan trọng để đảm bảo rằng nồng độ natri không được điều chỉnh nhanh hơn 1-2 mmol/L mỗi giờ. Nếu điều chỉnh nhanh hơn mức này, có nguy cơ bị thoái hóa myelin cầu não trung tâm. Desmopressin (D) là thuốc điều trị đái tháo nhạt."
           },
           {
             "type": "paragraph",
@@ -13524,7 +13520,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "C. "
+            "text": "C."
           },
           {
             "type": "bullet",
@@ -13552,7 +13548,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "C. "
+            "text": "C."
           },
           {
             "type": "bullet",
@@ -13831,7 +13827,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "di chuyển có liên quan đến tình trạng nào sau đây?"
+            "text": "Ban đỏ mạn tính di chuyển có liên quan đến tình trạng nào sau đây?"
           },
           {
             "type": "bullet",
@@ -19100,7 +19096,7 @@ window.BOOK_CHAPTERS = [
       },
       {
         "id": "13.ref",
-        "code": "PL.1",
+        "code": "13.14",
         "title": "Phụ lục: Khoảng tham chiếu Xét nghiệm Thường quy",
         "blocks": [
           {

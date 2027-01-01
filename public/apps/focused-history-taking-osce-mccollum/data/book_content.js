@@ -141,7 +141,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Bạn có mắc phải bất kỳ bệnh lý nào về thể chất hoặc tâm thần không? • Hãy hỏi cụ thể về bệnh tiểu đường và tiền sử mắc bệnh ác tính. DH FH"
+            "text": "Bạn có mắc phải bất kỳ bệnh lý nào về thể chất hoặc tâm thần không? • Hãy hỏi cụ thể về bệnh tiểu đường và tiền sử mắc bệnh ác tính."
           },
           {
             "type": "bullet",
@@ -801,7 +801,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "sợ ánh sáng Phát ban không biến mất khi ấn vào Du lịch nước ngoài DH FH"
+            "text": "sợ ánh sáng Phát ban không biến mất khi ấn vào Du lịch nước ngoài"
           },
           {
             "type": "paragraph",
@@ -820,7 +820,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u1_s2",
         "code": "1.2",
-        "title": "Nội khoa Tổng quát và Lão khoa (Mệt mỏi, Té ngã, Sốt, Phát ban, Bầm tím): Kết Thúc Phiên Họp",
+        "title": "Nội khoa Tổng quát và Lão khoa (Mệt mỏi, Té ngã, Sốt, Phát ban, Bầm tím): Kết Thúc Buổi Khám",
         "blocks": [
           {
             "type": "subheading",
@@ -1164,7 +1164,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Bạn có mắc bất kỳ bệnh lý hoặc rối loạn da nào không? • Hãy hỏi cụ thể về bệnh sốt cỏ khô và hen suyễn. DH FH"
+            "text": "Bạn có mắc bất kỳ bệnh lý hoặc rối loạn da nào không? • Hãy hỏi cụ thể về bệnh sốt cỏ khô và hen suyễn."
           },
           {
             "type": "paragraph",
@@ -1607,7 +1607,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Bạn có mắc bệnh lý nào không? • Hãy hỏi cụ thể về các rối loạn máu và tiền sử mắc bệnh ác tính. DH FH"
+            "text": "Bạn có mắc bệnh lý nào không? • Hãy hỏi cụ thể về các rối loạn máu và tiền sử mắc bệnh ác tính."
           },
           {
             "type": "bullet",
@@ -1943,7 +1943,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "PMH DH FH SH."
+            "text": "PMH."
           },
           {
             "type": "paragraph",
@@ -3721,7 +3721,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Bạn đã bao giờ vô tình hoặc cố ý uống phải các chất ăn mòn như thuốc tẩy chưa? DH FH"
+            "text": "Bạn đã bao giờ vô tình hoặc cố ý uống phải các chất ăn mòn như thuốc tẩy chưa?"
           },
           {
             "type": "bullet",
@@ -3793,11 +3793,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Rối"
-          },
-          {
-            "type": "paragraph",
-            "text": "loạn thần kinh cơ tự miễn dịch đặc trưng bởi tình trạng mỏi cơ"
+            "text": "Rối loạn thần kinh cơ tự miễn dịch đặc trưng bởi tình trạng mỏi cơ"
           },
           {
             "type": "bullet",
@@ -4013,7 +4009,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Bạn có mắc bệnh lý nào không? • Hãy hỏi cụ thể về bệnh gan, loét dạ dày tá tràng, tiền sử mắc bệnh ác tính và phẫu thuật. DH FH SH"
+            "text": "Bạn có mắc bệnh lý nào không? • Hãy hỏi cụ thể về bệnh gan, loét dạ dày tá tràng, tiền sử mắc bệnh ác tính và phẫu thuật."
           },
           {
             "type": "bullet",
@@ -4076,7 +4072,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u3_s2",
         "code": "3.2",
-        "title": "Tiêu hóa (Khó nuốt, Nôn ra máu, Thay đổi Thói quen Đi tiêu, Vàng da): Nguyên Nhân Thường Gặp Gây Ra Nổ Máu",
+        "title": "Tiêu hóa (Khó nuốt, Nôn ra máu, Thay đổi Thói quen Đi tiêu, Vàng da): Nguyên Nhân Thường Gặp Gây Ra Nôn Ra Máu",
         "blocks": [
           {
             "type": "subheading",
@@ -4376,7 +4372,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Bạn có mắc bệnh lý nào không? • Hãy hỏi cụ thể về bệnh thiếu máu, bệnh viêm ruột (IBD) và tiền sử mắc bệnh ác tính. DH FH"
+            "text": "Bạn có mắc bệnh lý nào không? • Hãy hỏi cụ thể về bệnh thiếu máu, bệnh viêm ruột (IBD) và tiền sử mắc bệnh ác tính."
           },
           {
             "type": "bullet",
@@ -4724,7 +4720,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Bạn có mắc bệnh lý nào không? Bạn có vấn đề gì về gan không? • Hỏi về các bệnh lý về gan, tiền sử ung thư, phẫu thuật và các bệnh tự miễn dịch. DH FH"
+            "text": "Bạn có mắc bệnh lý nào không? Bạn có vấn đề gì về gan không? • Hỏi về các bệnh lý về gan, tiền sử ung thư, phẫu thuật và các bệnh tự miễn dịch."
           },
           {
             "type": "bullet",
@@ -4735,7 +4731,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u3_s3",
         "code": "3.3",
-        "title": "Tiêu hóa (Khó nuốt, Nôn ra máu, Thay đổi Thói quen Đi tiêu, Vàng da): Kết Thúc Phiên Họp",
+        "title": "Tiêu hóa (Khó nuốt, Nôn ra máu, Thay đổi Thói quen Đi tiêu, Vàng da): Kết Thúc Buổi Khám",
         "blocks": [
           {
             "type": "subheading",
@@ -5007,7 +5003,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u4_s1",
         "code": "4.1",
-        "title": "Sụp Đổ Và Co Giật",
+        "title": "Ngất Và Co Giật",
         "blocks": [
           {
             "type": "paragraph",
@@ -6696,7 +6692,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "PMH DH FH."
+            "text": "PMH."
           },
           {
             "type": "paragraph",
@@ -7423,7 +7419,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "PMH DH FH SH."
+            "text": "PMH."
           },
           {
             "type": "subheading",
@@ -7616,20 +7612,12 @@ window.BOOK_CHAPTERS = [
             "text": "FLANK"
           },
           {
-            "type": "paragraph",
-            "text": "Renal colic Pyelonephritis A Polycystic kidney disease C"
-          },
-          {
             "type": "subheading",
             "text": "LEFT ILIAC FOSSA"
           },
           {
             "type": "subheading",
             "text": "SUPRAPUBIC"
-          },
-          {
-            "type": "paragraph",
-            "text": "Inguinal hernia Salpingitis C Pelvic inflammatory disease"
           }
         ]
       },
@@ -8088,10 +8076,6 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "đã được xem xét."
-          },
-          {
-            "type": "paragraph",
             "text": "Cảm xúc và ảnh hưởng đến cuộc sống – Khối u của bạn có ảnh hưởng gì đến cuộc sống hàng ngày không?"
           },
           {
@@ -8363,7 +8347,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "PMH DH FH SH."
+            "text": "PMH:"
           },
           {
             "type": "bullet",
@@ -10034,7 +10018,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Bạn có mắc bệnh lý nào không? • Hãy hỏi cụ thể về tiền sử đột quỵ, nhiễm trùng gần đây và chấn thương gần đây. DH FH"
+            "text": "Bạn có mắc bệnh lý nào không? • Hãy hỏi cụ thể về tiền sử đột quỵ, nhiễm trùng gần đây và chấn thương gần đây."
           },
           {
             "type": "bullet",
@@ -11888,7 +11872,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Hỏi về viêm khớp và bệnh viêm ruột (bệnh nhân dương tính với HLA-B27 có (nguy cơ đáng kể mắc viêm màng bồ đào trước và viêm củng mạc) DH FH SH"
+            "text": "Hỏi về viêm khớp và bệnh viêm ruột (bệnh nhân dương tính với HLA-B27 có (nguy cơ đáng kể mắc viêm màng bồ đào trước và viêm củng mạc)"
           },
           {
             "type": "subheading",
@@ -12252,7 +12236,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "PMH DH FH."
+            "text": "PMH:"
           },
           {
             "type": "bullet",
@@ -13203,7 +13187,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "PMH DH FH."
+            "text": "PMH:"
           },
           {
             "type": "bullet",
@@ -13242,7 +13226,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u10_s2",
         "code": "10.2",
-        "title": "Sản Phụ khoa (Bệnh sử Phụ khoa, Chảy máu Âm đạo, Vô sinh, Tiểu không tự chủ): Kết Thúc Phiên Họp",
+        "title": "Sản Phụ khoa (Bệnh sử Phụ khoa, Chảy máu Âm đạo, Vô sinh, Tiểu không tự chủ): Kết Thúc Buổi Khám",
         "blocks": [
           {
             "type": "subheading",
@@ -14129,7 +14113,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u10_s3",
         "code": "10.3",
-        "title": "Kết Thúc Phiên Họp",
+        "title": "Kết Thúc Buổi Khám",
         "blocks": [
           {
             "type": "subheading",
@@ -14785,7 +14769,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "nôn mửa dữ dội Dưới 50% lượng thức ăn lấy Không có tã ướt Các chi tiết màu đỏ trên đèn giao thông Phát ban không biến mất khi ấn vào Triệu chứng nhiễm trùng đường tiết niệu DH FH"
+            "text": "nôn mửa dữ dội Dưới 50% lượng thức ăn lấy Không có tã ướt Các chi tiết màu đỏ trên đèn giao thông Phát ban không biến mất khi ấn vào Triệu chứng nhiễm trùng đường tiết niệu"
           },
           {
             "type": "bullet",
@@ -15528,11 +15512,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Cơn động kinh cục bộ gây ra các triệu chứng tùy thuộc vào phần não bộ bị ảnh hưởng Ví dụ: cảm giác lạ, cảm giác quen thuộc (déjà vu), dị cảm ở một chi; kéo dài đến vài phút Đơn giản – Không"
+            "text": "Cơn động kinh cục bộ gây ra các triệu chứng tùy thuộc vào phần não bộ bị ảnh hưởng Ví dụ: cảm giác lạ, cảm giác quen thuộc (déjà vu), dị cảm ở một chi; kéo dài đến vài phút Đơn giản – Không mất ý thức"
           },
           {
-            "type": "paragraph",
-            "text": "mất ý thức Phức tạp – Mức độ ý thức bị suy giảm"
+            "type": "bullet",
+            "text": "Phức tạp – Mức độ ý thức bị suy giảm"
           },
           {
             "type": "bullet",
@@ -16051,7 +16035,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Bài viết chuyên nghiệp trên Patient.co.uk về chậm biết đi, http://patient.info/doctor/ delay-in-walking Bài viết chuyên nghiệp trên Patient.co.uk về chậm biết nói, http://patient.info/doctor/"
+            "text": "Bài viết chuyên nghiệp trên Patient.co.uk về chậm biết đi, http://patient.info/doctor/delay-in-walking Bài viết chuyên nghiệp trên Patient.co.uk về chậm biết nói, http://patient.info/doctor/"
           },
           {
             "type": "subheading",
@@ -16175,7 +16159,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "PMH DH FH."
+            "text": "PMH:"
           },
           {
             "type": "bullet",
@@ -16539,7 +16523,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "PMH DH FH SH."
+            "text": "PMH."
           },
           {
             "type": "subheading",
@@ -16894,7 +16878,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Suy nghĩ về DSH Tự tử trước đó nỗ lực Không có yếu tố bảo vệ nào Tiền sử gia đình có người tự tử Tác động bất lợi đáng kể đến cuộc sống sự kiện DH FH"
+            "text": "Suy nghĩ về DSH Tự tử trước đó nỗ lực Không có yếu tố bảo vệ nào Tiền sử gia đình có người tự tử Tác động bất lợi đáng kể đến cuộc sống sự kiện"
           },
           {
             "type": "bullet",
@@ -17142,7 +17126,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Một người thân thiết với bạn sẽ miêu tả bạn như thế nào vài năm trước? Nếu có liên quan, bạn có phải là người hay lo lắng từ trước đến nay không? • Bạn có mắc phải bất kỳ bệnh lý nào về thể chất hoặc tâm thần không? DH FH"
+            "text": "Một người thân thiết với bạn sẽ miêu tả bạn như thế nào vài năm trước? Nếu có liên quan, bạn có phải là người hay lo lắng từ trước đến nay không? • Bạn có mắc phải bất kỳ bệnh lý nào về thể chất hoặc tâm thần không?"
           },
           {
             "type": "bullet",
@@ -17505,7 +17489,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Bạn đã từng mắc phải bất kỳ bệnh lý nào về thể chất hoặc tâm thần chưa? DH FH"
+            "text": "Bạn đã từng mắc phải bất kỳ bệnh lý nào về thể chất hoặc tâm thần chưa?"
           },
           {
             "type": "bullet",
@@ -17853,7 +17837,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Bạn có mắc phải bất kỳ bệnh lý nào về thể chất hoặc tâm thần không? • Hãy hỏi cụ thể về các vấn đề thính giác và thị lực. DH FH"
+            "text": "Bạn có mắc phải bất kỳ bệnh lý nào về thể chất hoặc tâm thần không? • Hãy hỏi cụ thể về các vấn đề thính giác và thị lực."
           },
           {
             "type": "bullet",
@@ -18263,7 +18247,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u12_s3",
         "code": "12.4",
-        "title": "Tâm thần học (Trầm cảm, Lo âu, Ảo giác/Hoang tưởng, Quên, Hưng cảm, Nghiện rượu): Kết Thúc Phiên Họp",
+        "title": "Tâm thần học (Trầm cảm, Lo âu, Ảo giác/Hoang tưởng, Quên, Hưng cảm, Nghiện rượu): Kết Thúc Buổi Khám",
         "blocks": [
           {
             "type": "subheading",

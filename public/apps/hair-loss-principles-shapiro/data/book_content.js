@@ -75,7 +75,7 @@ window.BOOK_CHAPTERS = [
             "width": 928,
             "height": 607,
             "figureCode": "Hình tr.15",
-            "caption": "Hình 1.4 Các lớp khác nhau của nang tóc (tiếp theo) (tr. 15)",
+            "caption": "Hình 1.4 Các lớp khác nhau của nang tóc",
             "chapter": "1",
             "source": "Tài liệu dịch tiếng Việt — Rụng tóc: Nguyên tắc Chẩn đoán và Quản lý (Shapiro)."
           },
@@ -103,15 +103,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Trải qua quá trình sừng hóa với sự hình thành các hạt keratohyaline. Lớp thủy tinh hoặc lớp kính, tạo thành một vùng ưa eosin đồng nhất ở ngoại vi lớp vỏ rễ ngoài, dương tính với axit periodic Schiff và kháng diastase. Nó khác với vùng màng đáy thông thường ở chỗ dày hơn. Nó dày nhất ở khoảng một phần ba dưới của nang tóc. Nằm ở ngoại vi lớp kính này là lớp vỏ rễ dạng sợi, được cấu tạo từ các bó collagen dày. Lớp vỏ mô liên kết này có thể chứa tiềm năng sinh sản đáng kể, như đã được Reynolds và cộng sự chứng minh gần đây. Các thể sắc tố (melanosome) ở vỏ tóc lớn hơn so với ở biểu bì. Chúng nằm riêng lẻ hoặc thành nhóm, không nằm trong lysosome. Chúng thường nằm trong chất nền giữa các sợi tóc."
+            "text": "Trải qua quá trình sừng hóa với sự hình thành các hạt keratohyaline. Lớp thủy tinh hoặc lớp kính, tạo thành một vùng ưa eosin đồng nhất ở ngoại vi lớp vỏ rễ ngoài, dương tính với axit periodic Schiff và kháng diastase. Nó khác với vùng màng đáy thông thường ở chỗ dày hơn. Nó dày nhất ở khoảng một phần ba dưới của nang tóc. Nằm ở ngoại vi lớp kính này là lớp vỏ rễ dạng sợi, được cấu tạo từ các bó collagen dày. Lớp vỏ mô liên kết này có thể chứa tiềm năng sinh sản đáng kể, như đã được Reynolds và cộng sự chứng minh gần đây. Các thể sắc tố (melanosome) ở vỏ tóc lớn hơn so với ở biểu bì. Chúng nằm riêng lẻ hoặc thành nhóm, không nằm trong lysosome. Chúng thường nằm trong chất nền giữa các sợi tóc ở không gian giữa các tế bào (Hình 1.7)."
           },
           {
             "type": "paragraph",
-            "text": "ở không gian giữa các tế bào (Hình 1.7)."
-          },
-          {
-            "type": "paragraph",
-            "text": "Có hai loại melanin trong lông của động vật có vú, loại màu đen sắc tố nâu eumelanin và màu vàng đỏ Pheomelanin. Cả hai đều được tổng hợp từ tyrosine, chất này được chuyển hóa thành dopaquinone. sau đó có thể trải qua các phản ứng oxy hóa để tạo thành eumelanin hoặc pheomelanin. Trong nang lông chứa eumelanin, bao gồm tế bào sắc tố hình elip Các thể sắc tố (melanosome) có cấu trúc bên trong dạng phiến (eumelanosome). Quá trình tạo sắc tố pheomelanin là... liên quan đến tế bào chứa sắc tố các hạt sắc tố hình cầu có kích thước nhỏ hơn cấu trúc bên trong được xác định rõ ràng chứa các hạt hoặc túi nhỏ. Trong tóc đỏ rực có nồng độ pheomelanosome cao. Trong các trường hợp khác màu tóc, tế bào sắc tố có lượng cao hơn. của eumelanosome. Tóc đen chứa nhiều hơn. eumelanin và tóc vàng hơn sắc tố pheomelanin. Ở tóc bạc, các tế bào sắc tố ở đáy lớp màng của ma trận tóc thường bị giảm đi. số lượng nhiều hoặc không có. Tế bào sắc tố biểu hiện những thay đổi thoái hóa, đặc biệt là... Các thể sắc tố (melanosomes). Thân tóc chỉ chứa... Các chất cặn bã của melanin hoặc hoàn toàn không có melanin. Không giống như ở động vật, nơi chu kỳ mọc tóc diễn ra đồng bộ, trên da đầu người có một chu kỳ riêng biệt. Sự pha trộn không đồng bộ giữa các sợi tóc đang phát triển tích cực và các sợi tóc đang nghỉ ngơi. Trong chu kỳ của tóc, phần giữa và phần trên của nang tóc Phần trên là đoạn vĩnh viễn của nang tóc, trong khi phần dưới là không vĩnh viễn. (Hình 1.8). Giai đoạn phát triển hay anagen Lông mọc sâu bên trong lớp mỡ dưới da (Hình 1.8) và không thể bị kéo ra. Dễ dàng rụng. Sợi tóc được sản sinh trong quá trình giai đoạn anagen diễn ra với tốc độ khoảng 1 cm/tháng. hoặc 0,35 mm/ngày. Các sợi tóc ở giai đoạn telogen nằm ở vị trí ở vị trí cao hơn trong lớp hạ bì (Hình 1.8 và 1.10) và có thể được kéo ra tương đối dễ dàng. Da đầu bình thường có 100.000 sợi tóc. Người tóc vàng."
+            "text": "Có hai loại melanin trong lông của động vật có vú, loại màu đen sắc tố nâu eumelanin và màu vàng đỏ Pheomelanin. Cả hai đều được tổng hợp từ tyrosine, chất này được chuyển hóa thành dopaquinone. sau đó có thể trải qua các phản ứng oxy hóa để tạo thành eumelanin hoặc pheomelanin. Trong nang lông chứa eumelanin, bao gồm tế bào sắc tố hình elip Các thể sắc tố (melanosome) có cấu trúc bên trong dạng phiến (eumelanosome). Quá trình tạo sắc tố pheomelanin là... liên quan đến tế bào chứa sắc tố các hạt sắc tố hình cầu có kích thước nhỏ hơn cấu trúc bên trong được xác định rõ ràng chứa các hạt hoặc túi nhỏ. Trong tóc đỏ rực có nồng độ pheomelanosome cao. Trong các trường hợp khác màu tóc, tế bào sắc tố có lượng cao hơn. của eumelanosome. Tóc đen chứa nhiều hơn. eumelanin và tóc vàng hơn sắc tố pheomelanin. Ở tóc bạc, các tế bào sắc tố ở đáy lớp màng của ma trận tóc thường bị giảm đi. số lượng nhiều hoặc không có. Tế bào sắc tố biểu hiện những thay đổi thoái hóa, đặc biệt là... Các thể sắc tố (melanosomes). Thân tóc chỉ chứa... Các chất cặn bã của melanin hoặc hoàn toàn không có melanin. Không giống như ở động vật, nơi chu kỳ mọc tóc diễn ra đồng bộ, trên da đầu người có một chu kỳ riêng biệt. Sự pha trộn không đồng bộ giữa các sợi tóc đang phát triển tích cực và các sợi tóc đang nghỉ ngơi. Trong chu kỳ của tóc, phần giữa và phần trên của nang tóc Phần trên là đoạn vĩnh viễn của nang tóc, trong khi phần dưới là không vĩnh viễn. (Hình 1.8). Giai đoạn phát triển hay anagen Lông mọc sâu bên trong lớp mỡ dưới da (Hình 1.8) và không thể bị kéo ra. Dễ dàng rụng. Sợi tóc được sản sinh trong quá trình giai đoạn anagen diễn ra với tốc độ khoảng 1 cm/tháng. hoặc 0,35 mm/ngày. Các sợi tóc ở giai đoạn telogen nằm ở vị trí ở vị trí cao hơn trong lớp hạ bì (Hình 1.8 và 1.10) và có thể được kéo ra tương đối dễ dàng. Da đầu bình thường có 100.000 sợi tóc. Người tóc vàng có xu hướng có nhiều hơn, khoảng 120.000, và người tóc đỏ. ít hơn, ở mức 80.000. Số lượng tóc trung bình Mật độ quang học của da đầu bình thường là 250 trên mỗi cm vuông hoặc 1100 sợi lông trên mỗi inch vuông. Có sự khác biệt về chủng tộc, với số lượng lông trên mỗi cm vuông ít hơn ở người da đen. và người phương Đông. Da đầu bao gồm gần như 90% số sợi tóc đang ở giai đoạn sinh trưởng (anagen), 1% ở giai đoạn thoái hóa (catagen) và 10% ở giai đoạn telogen. Giai đoạn anagen có thể kéo dài đến 2-6 ngày. năm, giai đoạn telogen 3 tháng và giai đoạn catagen 3 tuần. Tỷ lệ này thường được phân bố đồng đều. Trên toàn bộ da đầu. Ở một số người, Số lượng giai đoạn telogen có tính chu kỳ. Lông tơ, với số lượng nhiều nhất vào cuối mùa hè. Tình trạng rụng tóc nhiều hơn thường được ghi nhận ở... mùa thu. Số lượng tóc ở giai đoạn telogen giảm vào tháng 12, tháng 1 hoặc tháng 2. Tóc sinh lý Rụng khoảng 100 sợi lông mỗi ngày là hiện tượng bình thường. trung bình, có sự biến động trong suốt năm. Kích thước của sợi tóc rất quan trọng trong Xác định chẩn đoán. Lông tơ hoặc lông tơ nhỏ giống lông tơ của chứng rụng tóc do di truyền (AGA) có đường kính thân lông nhỏ hơn Đánh giá bệnh nhân bị rụng tóc 7"
           },
           {
             "type": "image",
@@ -124,16 +120,12 @@ window.BOOK_CHAPTERS = [
             "source": "Tài liệu dịch tiếng Việt — Rụng tóc: Nguyên tắc Chẩn đoán và Quản lý (Shapiro)."
           },
           {
-            "type": "paragraph",
-            "text": "có xu hướng có nhiều hơn, khoảng 120.000, và người tóc đỏ. ít hơn, ở mức 80.000. Số lượng tóc trung bình Mật độ quang học của da đầu bình thường là 250 trên mỗi cm vuông hoặc 1100 sợi lông trên mỗi inch vuông. Có sự khác biệt về chủng tộc, với số lượng lông trên mỗi cm vuông ít hơn ở người da đen. và người phương Đông. Da đầu bao gồm gần như 90% số sợi tóc đang ở giai đoạn sinh trưởng (anagen), 1% ở giai đoạn thoái hóa (catagen) và 10% ở giai đoạn telogen. Giai đoạn anagen có thể kéo dài đến 2-6 ngày. năm, giai đoạn telogen 3 tháng và giai đoạn catagen 3 tuần. Tỷ lệ này thường được phân bố đồng đều. Trên toàn bộ da đầu. Ở một số người, Số lượng giai đoạn telogen có tính chu kỳ. Lông tơ, với số lượng nhiều nhất vào cuối mùa hè. Tình trạng rụng tóc nhiều hơn thường được ghi nhận ở... mùa thu. Số lượng tóc ở giai đoạn telogen giảm vào tháng 12, tháng 1 hoặc tháng 2. Tóc sinh lý Rụng khoảng 100 sợi lông mỗi ngày là hiện tượng bình thường. trung bình, có sự biến động trong suốt năm. Kích thước của sợi tóc rất quan trọng trong Xác định chẩn đoán. Lông tơ hoặc lông tơ nhỏ giống lông tơ của chứng rụng tóc do di truyền (AGA) có đường kính thân lông nhỏ hơn Đánh giá bệnh nhân bị rụng tóc 7"
-          },
-          {
             "type": "image",
             "file": "img_008.jpg",
             "width": 928,
             "height": 350,
             "figureCode": "Hình tr.18",
-            "caption": "Hình 1.8 Trong chu kỳ phát triển của tóc, phần giữa và phần trên của nang tóc là các đoạn vĩnh viễn , trong khi phần dưới là không vĩnh viễn. (a) Tóc đang phát triển (anagen) được neo sâu trong lớp mỡ dưới da và không dễ bị nhổ ra. Tóc ở giai đoạn telogen nằm",
+            "caption": "Hình 1.8 Trong chu kỳ phát triển của tóc, phần giữa và phần trên của nang tóc là các đoạn vĩnh viễn, trong khi phần dưới là không vĩnh viễn. (a) Tóc đang phát triển (anagen) được neo sâu trong lớp mỡ dưới da và không dễ bị nhổ ra. Tóc ở giai đoạn telogen nằm",
             "chapter": "1",
             "source": "Tài liệu dịch tiếng Việt — Rụng tóc: Nguyên tắc Chẩn đoán và Quản lý (Shapiro)."
           },
@@ -215,7 +207,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "dùng giấy có độ tương phản cao và đặt các sợi tóc lên đó để kiểm tra kích thước của các sợi tóc (Hình 1.13). Thử nghiệm kéo: Để xác định tình trạng rụng tóc đang diễn ra, cần thực hiện một thử nghiệm bổ trợ hữu ích, đó là \"thử nghiệm kéo\". Dùng ngón tay cái, ngón trỏ và ngón giữa nắm lấy khoảng 60 sợi tóc từ gốc tóc gần da đầu, rồi kéo mạnh nhưng không quá mạnh ra khỏi da đầu (Hình 1.14). Nếu Bảng 1.3 Nguyên nhân gây rụng tóc"
+            "text": "dùng giấy có độ tương phản cao và đặt các sợi tóc lên đó để kiểm tra kích thước của các sợi tóc (Hình 1.13). Thử nghiệm kéo: Để xác định tình trạng rụng tóc đang diễn ra, cần thực hiện một thử nghiệm bổ trợ hữu ích, đó là \"thử nghiệm kéo\". Dùng ngón tay cái, ngón trỏ và ngón giữa nắm lấy khoảng 60 sợi tóc từ gốc tóc gần da đầu, rồi kéo mạnh nhưng không quá mạnh ra khỏi da đầu (Hình 1.14). Nếu Bảng 1.3 Nguyên nhân gây rụng tóc ra khỏi da đầu, đây được coi là kết quả dương tính của xét nghiệm kéo tóc và cho thấy hiện tượng rụng tóc đang diễn ra. Nếu ít hơn 6 sợi tóc có thể dễ dàng bị kéo ra khỏi da đầu, điều này được coi là rụng tóc sinh lý bình thường. Bệnh nhân không được gội đầu ít nhất một ngày trước khi thực hiện xét nghiệm kéo tóc. Xét nghiệm kéo tóc giúp đánh giá mức độ và vị trí rụng tóc. Xét nghiệm trichogram/nhổ tóc: Xét nghiệm trichogram/nhổ tóc là một phương pháp khác để đánh giá tình trạng rụng tóc. Vào ngày thứ năm sau lần gội đầu cuối cùng, tóc được lấy từ các vị trí được chỉ định9. Phần tóc xung quanh được cố định bằng kẹp và 60-80 sợi tóc được kẹp bằng kẹp cầm máu có bọc cao su rồi nhổ, đồng thời xoắn và nâng nhanh thân tóc theo hướng mọc ra từ da đầu (Hình 1.15). Sau đó, thân tóc được cắt cách vỏ chân tóc 1 cm và chân tóc được sắp xếp sang hai bên."
           },
           {
             "type": "image",
@@ -233,7 +225,7 @@ window.BOOK_CHAPTERS = [
             "width": 451,
             "height": 377,
             "figureCode": "Hình tr.22",
-            "caption": "Hình 1.13 Một tờ giấy tương phản được đặt ở vùng da đầu bị ảnh hưởng sẽ giúp xác định chiều dài, kích thước và đường (tiếp theo) (tr. 22)",
+            "caption": "Hình 1.13 Một tờ giấy tương phản được đặt ở vùng da đầu bị ảnh hưởng sẽ giúp xác định chiều dài, kích thước và đường",
             "chapter": "1",
             "source": "Tài liệu dịch tiếng Việt — Rụng tóc: Nguyên tắc Chẩn đoán và Quản lý (Shapiro)."
           },
@@ -243,13 +235,9 @@ window.BOOK_CHAPTERS = [
             "width": 922,
             "height": 688,
             "figureCode": "Hình tr.22",
-            "caption": "Hình 1.13 Một tờ giấy tương phản được đặt ở vùng da đầu bị ảnh hưởng sẽ giúp xác định chiều dài, kích thước và đường (tiếp theo) (tr. 22)",
+            "caption": "Hình 1.13 Một tờ giấy tương phản được đặt ở vùng da đầu bị ảnh hưởng sẽ giúp xác định chiều dài, kích thước và đường",
             "chapter": "1",
             "source": "Tài liệu dịch tiếng Việt — Rụng tóc: Nguyên tắc Chẩn đoán và Quản lý (Shapiro)."
-          },
-          {
-            "type": "paragraph",
-            "text": "ra khỏi da đầu, đây được coi là kết quả dương tính của xét nghiệm kéo tóc và cho thấy hiện tượng rụng tóc đang diễn ra. Nếu ít hơn 6 sợi tóc có thể dễ dàng bị kéo ra khỏi da đầu, điều này được coi là rụng tóc sinh lý bình thường. Bệnh nhân không được gội đầu ít nhất một ngày trước khi thực hiện xét nghiệm kéo tóc. Xét nghiệm kéo tóc giúp đánh giá mức độ và vị trí rụng tóc. Xét nghiệm trichogram/nhổ tóc: Xét nghiệm trichogram/nhổ tóc là một phương pháp khác để đánh giá tình trạng rụng tóc. Vào ngày thứ năm sau lần gội đầu cuối cùng, tóc được lấy từ các vị trí được chỉ định9. Phần tóc xung quanh được cố định bằng kẹp và 60-80 sợi tóc được kẹp bằng kẹp cầm máu có bọc cao su rồi nhổ, đồng thời xoắn và nâng nhanh thân tóc theo hướng mọc ra từ da đầu (Hình 1.15). Sau đó, thân tóc được cắt cách vỏ chân tóc 1 cm và chân tóc được sắp xếp sang hai bên."
           },
           {
             "type": "paragraph",
@@ -283,7 +271,7 @@ window.BOOK_CHAPTERS = [
             "width": 929,
             "height": 690,
             "figureCode": "Hình tr.24",
-            "caption": "Hình minh họa: Nang tóc được chia thành 4 phần (tr. 24)",
+            "caption": "Minh họa lâm sàng — Nang tóc được chia thành 4 phần",
             "chapter": "1",
             "source": "Tài liệu dịch tiếng Việt — Rụng tóc: Nguyên tắc Chẩn đoán và Quản lý (Shapiro)."
           },
@@ -303,7 +291,7 @@ window.BOOK_CHAPTERS = [
             "width": 927,
             "height": 700,
             "figureCode": "Hình tr.26",
-            "caption": "Hình 1.17 Cách thực hiện sinh thiết da đầu: (a) Để thu được thông tin mô bệnh học đầy đủ, sinh thiết da đầu nên được (tiếp theo) (tr. 26)",
+            "caption": "Hình 1.17 Cách thực hiện sinh thiết da đầu: (a) Để thu được thông tin mô bệnh học đầy đủ, sinh thiết da đầu nên được",
             "chapter": "1",
             "source": "Tài liệu dịch tiếng Việt — Rụng tóc: Nguyên tắc Chẩn đoán và Quản lý (Shapiro)."
           },
@@ -328,7 +316,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "ầu được chỉ định trong tất cả các trường hợp rụng tóc gây sẹo và trong tất cả các trường hợp không lành sẹo không rõ nguyên nhân rụng tóc12. Tại Phòng khám Tóc UBC, tất cả các mẫu sinh thiết cho chứng rụng tóc không để lại sẹo đều được thực hiện với mặt cắt ngang/nằm ngang hơn So với phương pháp cắt dọc/thẳng đứng, phương pháp này cho phép kiểm tra được nhiều nang hơn. Sinh thiết phải được thực hiện sâu và bao gồm... Toàn bộ đơn vị nang lông, bao gồm cả một số mô mỡ dưới da (Hình 1.17). Thông thường điều này liên quan đến độ sâu 4 mm. Kỹ thuật cắt dọc được Headington13 phổ biến và sau đó bởi Whiting và Sperling. Tại Phòng khám tóc UBC sử dụng phương pháp sinh thiết bấm lỗ 4 mm. được chia thành ba phần ở hai mức độ và sau đó các mặt cắt ngang được đọc từ đáy của... Từ nang lông đến lớp hạ bì nhú. Thông thường là Sinh thiết da đầu cho thấy có 35-40 sợi tóc ở các lớp trên cùng trong lớp hạ bì nhú. Ở mức độ lưới... lớp hạ bì gần đáy của phễu, con số giảm xuống còn 35; ở các cấp độ sâu hơn Gần lớp mỡ dưới da, các con số thậm chí còn cân bằng hơn. ít hơn, khoảng 30. Các tầng trên chứa tóc ở giai đoạn telogen và anagen, cũng như giai đoạn cuối và lông tơ cùng những sợi lông nhỏ li ti giống như lông tơ. Các giai đoạn trung gian bao gồm anagen và telogen. Chỉ có các sợi lông ở giai đoạn cuối (terminal hairs). Các lớp sâu hơn chứa các sợi lông ở giai đoạn anagen (anagen terminal hairs). Sự khác biệt giữa các lớp trên và lớp giữa. Thông thường, đó là số lượng lông tơ hoặc lông giống như lông tơ. tóc. Sự khác biệt giữa các cấp độ trung bình và các cấp thấp hơn là số lượng thiết bị đầu cuối Tóc ở giai đoạn telogen. Tỷ lệ anagen/telogen cũng như Tỷ lệ giữa lông tơ/lông cứng đầu mút có thể dễ dàng tính toán. dựa trên những điều đã nêu ở trên và hình thái học của các nang lông. Vùng quanh, trong và giữa các nang lông. Nếu có viêm nhiễm, nó sẽ rất rõ rệt ở tất cả các vị trí trong mẫu sinh thiết. Đối với chứng rụng tóc gây sẹo, cần thực hiện hai lần sinh thiết. Đã lấy mẫu. Mẫu sinh thiết bấm lỗ 4 mm đầu tiên được lấy. để cắt ngang. Một đoạn 4 mm nữa..."
+            "text": "Sinh thiết da đầu được chỉ định trong tất cả các trường hợp rụng tóc gây sẹo và trong tất cả các trường hợp không lành sẹo không rõ nguyên nhân rụng tóc12. Tại Phòng khám Tóc UBC, tất cả các mẫu sinh thiết cho chứng rụng tóc không để lại sẹo đều được thực hiện với mặt cắt ngang/nằm ngang hơn So với phương pháp cắt dọc/thẳng đứng, phương pháp này cho phép kiểm tra được nhiều nang hơn. Sinh thiết phải được thực hiện sâu và bao gồm... Toàn bộ đơn vị nang lông, bao gồm cả một số mô mỡ dưới da (Hình 1.17). Thông thường điều này liên quan đến độ sâu 4 mm. Kỹ thuật cắt dọc được Headington13 phổ biến và sau đó bởi Whiting và Sperling. Tại Phòng khám tóc UBC sử dụng phương pháp sinh thiết bấm lỗ 4 mm. được chia thành ba phần ở hai mức độ và sau đó các mặt cắt ngang được đọc từ đáy của... Từ nang lông đến lớp hạ bì nhú. Thông thường là Sinh thiết da đầu cho thấy có 35-40 sợi tóc ở các lớp trên cùng trong lớp hạ bì nhú. Ở mức độ lưới... lớp hạ bì gần đáy của phễu, con số giảm xuống còn 35; ở các cấp độ sâu hơn Gần lớp mỡ dưới da, các con số thậm chí còn cân bằng hơn. ít hơn, khoảng 30. Các tầng trên chứa tóc ở giai đoạn telogen và anagen, cũng như giai đoạn cuối và lông tơ cùng những sợi lông nhỏ li ti giống như lông tơ. Các giai đoạn trung gian bao gồm anagen và telogen. Chỉ có các sợi lông ở giai đoạn cuối (terminal hairs). Các lớp sâu hơn chứa các sợi lông ở giai đoạn anagen (anagen terminal hairs). Sự khác biệt giữa các lớp trên và lớp giữa. Thông thường, đó là số lượng lông tơ hoặc lông giống như lông tơ. tóc. Sự khác biệt giữa các cấp độ trung bình và các cấp thấp hơn là số lượng thiết bị đầu cuối Tóc ở giai đoạn telogen. Tỷ lệ anagen/telogen cũng như Tỷ lệ giữa lông tơ/lông cứng đầu mút có thể dễ dàng tính toán. dựa trên những điều đã nêu ở trên và hình thái học của các nang lông. Vùng quanh, trong và giữa các nang lông. Nếu có viêm nhiễm, nó sẽ rất rõ rệt ở tất cả các vị trí trong mẫu sinh thiết. Đối với chứng rụng tóc gây sẹo, cần thực hiện hai lần sinh thiết. Đã lấy mẫu. Mẫu sinh thiết bấm lỗ 4 mm đầu tiên được lấy. để cắt ngang. Một đoạn 4 mm nữa..."
           },
           {
             "type": "paragraph",
@@ -364,19 +352,15 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u2_s1",
         "code": "2.1",
-        "title": "dễ bị chú ý",
+        "title": "Rụng tóc từng mảng: Cơ chế, lâm sàng, chẩn đoán & quản lý",
         "blocks": [
           {
             "type": "paragraph",
-            "text": "ác bệnh sử kỹ lưỡng, khám thực thể và bất kỳ xét nghiệm cần thiết nào. Một chiến lược chẩn đoán và quản lý có hệ thống sẽ giúp xác định nguyên nhân gây rụng tóc và định hướng điều trị."
+            "text": "Cần khai thác bệnh sử kỹ lưỡng, khám thực thể và bất kỳ xét nghiệm cần thiết nào. Một chiến lược chẩn đoán và quản lý có hệ thống sẽ giúp xác định nguyên nhân gây rụng tóc và định hướng điều trị."
           },
           {
             "type": "paragraph",
-            "text": "2. Rụng tóc từng mảng: Cơ chế bệnh sinh. đặc điểm lâm sàng, chẩn đoán và quản lý thực tiễn Rụng tóc từng mảng (Alopecia areata - AA) là một tình trạng rụng tóc không thể dự đoán trước, thường rụng thành từng mảng và không để lại sẹo. Ảnh hưởng đến bất kỳ bề mặt nào có lông. Bệnh rụng tóc từng mảng (AA) thường được cho là do tế bào lympho T tác động tại nang tóc. Nguyên nhân chính xác là... Chưa rõ nguyên nhân, nhưng có khả năng là sự tương tác giữa các yếu tố di truyền và môi trường. Trong thập kỷ qua, đã có những tiến bộ đáng kể trong hiểu biết của chúng ta về bệnh rụng tóc từng mảng. Nghiên cứu gần đây nhất và tương lai Các nguyên nhân gây rụng tóc từng mảng bắt nguồn từ... ba hội thảo nghiên cứu lớn được đồng tài trợ do Quỹ Quốc gia về Rụng tóc từng mảng (National Alopecia Areata Foundation) tổ chức. (NAAF) và Viện Viêm khớp Quốc gia và các bệnh về cơ xương khớp và da liễu (NIAMS) vào các năm 1990, 1994 và 1998. Tại những thời điểm này các cuộc họp, nhiều chuyên ngành phụ, bao gồm Các nhà miễn dịch học, sinh học phân tử, hóa sinh, da liễu, bệnh lý học và di truyền học đã thảo luận về chứng rụng tóc từng mảng trong một cuộc thảo luận mở. diễn đàn. Biên bản các cuộc họp này đã được ghi lại. đã được xuất bản trên Tạp chí Nghiên cứu. Da liễu. 1–3 Chương này sẽ xem xét lại Thông tin mới nhất về nguyên nhân và đặc điểm lâm sàng. và phương pháp điều trị AA tiên tiến nhất. Nguyên nhân Nguyên nhân gây ra bệnh AA vẫn chưa được biết rõ. Yếu tố di truyền và... Các yếu tố miễn dịch đóng vai trò quan trọng trong..."
-          },
-          {
-            "type": "paragraph",
-            "text": "dễ bị chú ý. Các nguyên nhân khác được đề xuất bao gồm tác nhân gây nhiễm trùng, cytokine, cảm xúc. căng thẳng, tế bào sắc tố bất thường bẩm sinh hoặc Tế bào sừng và các yếu tố thần kinh. Yếu tố di truyền Các yếu tố di truyền đóng vai trò quan trọng trong Nguyên nhân gây ra AA. Tần suất mắc bệnh này rất cao. Tiền sử gia đình mắc bệnh AA ở những người bị ảnh hưởng dao động từ 10% đến 42%. trường hợp. Tỷ lệ mắc bệnh trong gia đình cao hơn đáng kể ở bệnh nhân với sự khởi phát sớm của AA. Tỷ lệ mắc bệnh trong gia đình AA được báo cáo là chiếm 37% ở bệnh nhân. những người đã có miếng dán đầu tiên trước tuổi 30 và 7,1% với miếng dán đầu tiên sau 30 năm. tuổi 6-9. Ngoài ra, cũng có báo cáo về AA ở các cặp song sinh giống hệt nhau, với tỷ lệ tương đồng lên tới 55% ở các cặp song sinh giống hệt nhau. Scerri đã trình bày một trường hợp song sinh giống hệt nhau 11 tuổi các bé trai, đồng thời mắc chứng ophiasis. Một số gen liên kết chặt chẽ, chẳng hạn như kháng nguyên bạch cầu người (HLA), nằm trên nhánh ngắn của nhiễm sắc thể số 6, tạo thành Phức hợp tương thích mô chính (MHC). Phức hợp HLA đã được nghiên cứu trong AA bệnh nhân do có liên quan đến các bệnh khác các bệnh tự miễn dịch với tần suất kháng nguyên HLA tăng cao. Mối liên hệ với"
+            "text": "2. Rụng tóc từng mảng: Cơ chế bệnh sinh. đặc điểm lâm sàng, chẩn đoán và quản lý thực tiễn Rụng tóc từng mảng (Alopecia areata - AA) là một tình trạng rụng tóc không thể dự đoán trước, thường rụng thành từng mảng và không để lại sẹo. Ảnh hưởng đến bất kỳ bề mặt nào có lông. Bệnh rụng tóc từng mảng (AA) thường được cho là do tế bào lympho T tác động tại nang tóc. Nguyên nhân chính xác là... Chưa rõ nguyên nhân, nhưng có khả năng là sự tương tác giữa các yếu tố di truyền và môi trường. Trong thập kỷ qua, đã có những tiến bộ đáng kể trong hiểu biết của chúng ta về bệnh rụng tóc từng mảng. Nghiên cứu gần đây nhất và tương lai Các nguyên nhân gây rụng tóc từng mảng bắt nguồn từ... ba hội thảo nghiên cứu lớn được đồng tài trợ do Quỹ Quốc gia về Rụng tóc từng mảng (National Alopecia Areata Foundation) tổ chức. (NAAF) và Viện Viêm khớp Quốc gia và các bệnh về cơ xương khớp và da liễu (NIAMS) vào các năm 1990, 1994 và 1998. Tại những thời điểm này các cuộc họp, nhiều chuyên ngành phụ, bao gồm Các nhà miễn dịch học, sinh học phân tử, hóa sinh, da liễu, bệnh lý học và di truyền học đã thảo luận về chứng rụng tóc từng mảng trong một cuộc thảo luận mở. diễn đàn. Biên bản các cuộc họp này đã được ghi lại. đã được xuất bản trên Tạp chí Nghiên cứu. Da liễu. 1–3 Chương này sẽ xem xét lại Thông tin mới nhất về nguyên nhân và đặc điểm lâm sàng. và phương pháp điều trị AA tiên tiến nhất. Nguyên nhân Nguyên nhân gây ra bệnh AA vẫn chưa được biết rõ. Yếu tố di truyền và... Các yếu tố miễn dịch đóng vai trò quan trọng trong dễ bị chú ý. Các nguyên nhân khác được đề xuất bao gồm tác nhân gây nhiễm trùng, cytokine, cảm xúc. căng thẳng, tế bào sắc tố bất thường bẩm sinh hoặc Tế bào sừng và các yếu tố thần kinh. Yếu tố di truyền Các yếu tố di truyền đóng vai trò quan trọng trong Nguyên nhân gây ra AA. Tần suất mắc bệnh này rất cao. Tiền sử gia đình mắc bệnh AA ở những người bị ảnh hưởng dao động từ 10% đến 42%. trường hợp. Tỷ lệ mắc bệnh trong gia đình cao hơn đáng kể ở bệnh nhân với sự khởi phát sớm của AA. Tỷ lệ mắc bệnh trong gia đình AA được báo cáo là chiếm 37% ở bệnh nhân. những người đã có miếng dán đầu tiên trước tuổi 30 và 7,1% với miếng dán đầu tiên sau 30 năm. tuổi 6-9. Ngoài ra, cũng có báo cáo về AA ở các cặp song sinh giống hệt nhau, với tỷ lệ tương đồng lên tới 55% ở các cặp song sinh giống hệt nhau. Scerri đã trình bày một trường hợp song sinh giống hệt nhau 11 tuổi các bé trai, đồng thời mắc chứng ophiasis. Một số gen liên kết chặt chẽ, chẳng hạn như kháng nguyên bạch cầu người (HLA), nằm trên nhánh ngắn của nhiễm sắc thể số 6, tạo thành Phức hợp tương thích mô chính (MHC). Phức hợp HLA đã được nghiên cứu trong AA bệnh nhân do có liên quan đến các bệnh khác các bệnh tự miễn dịch với tần suất kháng nguyên HLA tăng cao. Mối liên hệ với cả HLA loại I (HLA-A, -B, -C) và loại II (HLA-DR, -DQ, -DP) đã được nghiên cứu ở AA. Các nghiên cứu trước đó đã xác định mối liên hệ này. của AA với một số kháng nguyên loại I, chẳng hạn như HLA-A9, B7 và B8,16 B12,17 B18,18 B13 và B27.19. Cũng đã có những nghiên cứu cho thấy không có mối tương quan với kháng nguyên HLA loại I.20,21 Gần đây, đã có sự gia tăng đáng kể về mức độ nhất quán..."
           },
           {
             "type": "image",
@@ -390,11 +374,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "cả HLA loại I (HLA-A, -B, -C) và loại II (HLA-DR, -DQ, -DP) đã được nghiên cứu ở AA. Các nghiên cứu trước đó đã xác định mối liên hệ này. của AA với một số kháng nguyên loại I, chẳng hạn như HLA-A9, B7 và B8,16 B12,17 B18,18 B13 và B27.19. Cũng đã có những nghiên cứu cho thấy không có mối tương quan với kháng nguyên HLA loại I.20,21 Gần đây, đã có sự gia tăng đáng kể về mức độ nhất quán..."
-          },
-          {
-            "type": "paragraph",
-            "text": "Các nghiên cứu cho thấy mối liên hệ đáng kể giữa AA và kháng nguyên HLA lớp II. HLA-DR11 và DQ3 ở bệnh nhân mắc AA.,22– 29. Các alen HLA DQB1*03 (DQ3) và HLA-DRB1*1104 (DR11) dường như là dấu hiệu của Khả năng mắc bệnh chung đối với tất cả các dạng AA. Các alen HLA DRB1*0401 (DR4) và DQB1* 0301(DQ7) là dấu hiệu của chứng rụng tóc toàn thân/toàn diện nghiêm trọng hơn, kéo dài. với Nguy cơ tương đối đối với AA là 30,2 đối với DRB1*0401. các nhà điều tra9 đề xuất rằng axit amin trình tự của các rãnh liên kết kháng nguyên của Các kháng nguyên HLA này có thể cho biết cấu trúc và danh tính của các kháng nguyên mục tiêu AA khó xác định. Các nhà nghiên cứu khác26 cũng đề xuất rằng DRB3*52a có thể mang lại khả năng kháng AA. Bằng cách Bằng cách xác định các mối tương quan di truyền HLA này, chúng ta Chúng ta đang tiến gần hơn một bước đến việc hiểu cấu trúc của các epitope được tế bào T nhận biết. những yếu tố then chốt đối với viêm nang lông Phản ứng miễn dịch chịu trách nhiệm cho bệnh AA. Việc xác định các kháng nguyên AA sẽ là một bước tiến quan trọng. trong việc hiểu các cơ chế của AA và trong thiết kế các liệu pháp phòng ngừa và điều trị. Tuy nhiên, cần phải lưu ý đến điều này. sự hiện diện của HLA tiền định chỉ là một thành phần trong chuỗi các yếu tố dẫn đến bệnh tự miễn dịch. Rụng tóc từng mảng là một bệnh. Đặc điểm phức tạp được biểu hiện bởi một số gen. Rõ ràng là có sự tham gia của các yếu tố đa gen. Tần suất có thể tăng lên tới 8,8%. AA ở bệnh nhân mắc hội chứng Down cho thấy sự tham gia của một gen nằm trên nhiễm sắc thể 21 trong việc xác định tính nhạy cảm với bệnh này. AA (Hình 2.1). Ba mươi phần trăm bệnh nhân với hội chứng đa tuyến tự miễn dịch có AA. Gen khiếm khuyết trong hội chứng này được định vị trên nhiễm sắc thể 21, một lần nữa cho thấy sự liên quan của nhiễm sắc thể này. Tarlow và cộng sự đã báo cáo mối liên hệ giữa mức độ nghiêm trọng của AA và Sự di truyền của alen 2 trong một đa hình năm alen ở intron 2 của thụ thể interleukin-1 gen đối kháng. Cụm gen IL-1 trên Nhiễm sắc thể 2 bao gồm các gen cho Các protein IL-1 gây viêm, các thụ thể màng tế bào của chúng và chất đối kháng thụ thể IL-1 chống viêm. Đa hình trong Cụm IL-1 có thể điều chỉnh các phản ứng IL-1. IL-1 có tác động trực tiếp đến sự phát triển của tóc. Trong tóc Rụng tóc từng mảng 21 Nuôi cấy mô nang, IL-1 ức chế sự phát triển của sợi tóc33 và gây ra sự thay đổi hình thái những thay đổi tương tự như những thay đổi được thấy ở AA. Tóm lại, nhiều nghiên cứu chỉ ra rằng AA là một bệnh đa gen liên quan đến một số gen nhất định. có mối tương quan với tính nhạy cảm và những yếu tố khác với mức độ nghiêm trọng. Rất có thể, có sự tương tác. giữa các yếu tố di truyền và môi trường Đó là yếu tố gây ra bệnh. Hiện tại, các gen gây bệnh chính xác vẫn chưa được phát hiện. Với việc phát hiện ra các mô hình động vật cho bệnh AA, và với dữ liệu cuối cùng về bộ gen người Dự án vừa hoàn thành, dự kiến chúng tôi sẽ... Sự hiểu biết về đặc điểm phức tạp này sẽ được làm rõ hơn nữa. Nghiên cứu di truyền cuối cùng có thể Hãy giải thích tại sao, bằng cách nào và ai là người phát triển AA. Các yếu tố miễn dịch Dấu hiệu gián tiếp về bệnh tự miễn dịch Có những dấu hiệu gián tiếp cho thấy bệnh tự miễn dịch có thể được giải thích như sau: bao gồm mối liên hệ của bệnh với Kiểu gen HLA, các bệnh tự miễn dịch khác và khả năng đáp ứng với thuốc ức chế miễn dịch liệu pháp. Các mối liên hệ HLA đã được thảo luận ở trên. Có những mối liên hệ được báo cáo. giữa AA và rối loạn tự miễn dịch kinh điển ders. Mối liên hệ chính là với tuyến giáp các bệnh và bệnh bạch biến. Một số báo cáo tiết lộ Tỷ lệ mắc bệnh tuyến giáp ở bệnh nhân AA là 8,0–11,8%, so với chỉ 2% ở nhóm còn lại. dân số nói chung. Bằng chứng này đã được được xác nhận thêm bằng tài liệu về sự gia tăng tỷ lệ kháng thể kháng tuyến giáp35 và kháng thể vi thể tuyến giáp. Tuy nhiên, Puavilai et al. cho thấy không có sự gia tăng kháng thể vi thể so với bình thường kiểm soát. AA đã được chứng minh là có mối liên hệ đáng kể với bệnh bạch biến, với tỷ lệ mắc bệnh bạch biến cao gấp bốn lần ở AA. Các nghiên cứu khác đã tiết lộ một Tỷ lệ mắc kháng thể tế bào thành dạ dày và kháng thể kháng cơ trơn tăng cao ở huyết thanh của bệnh nhân mắc AA. Cũng có những báo cáo về mối liên hệ giữa AA với bệnh ác tính thiếu máu, đái tháo đường, lupus ban đỏ, bệnh nhược cơ, đau đa cơ thấp khớp, viêm loét đại tràng,46,48–50 địa y planus, và bệnh đa nội tiết tự miễn dịch-nhiễm nấm Candida loạn dưỡng ngoại bì, còn được gọi là hội chứng đa tuyến tự miễn dịch loại 1 (APS-1). Ba mươi phần trăm Bệnh nhân mắc APS-1 có AA."
+            "text": "Các nghiên cứu cho thấy mối liên hệ đáng kể giữa AA và kháng nguyên HLA lớp II. HLA-DR11 và DQ3 ở bệnh nhân mắc AA. Các alen HLA DQB1*03 (DQ3) và HLA-DRB1*1104 (DR11) dường như là dấu hiệu của Khả năng mắc bệnh chung đối với tất cả các dạng AA. Các alen HLA DRB1*0401 (DR4) và DQB1* 0301(DQ7) là dấu hiệu của chứng rụng tóc toàn thân/toàn diện nghiêm trọng hơn, kéo dài. với Nguy cơ tương đối đối với AA là 30,2 đối với DRB1*0401. các nhà điều tra9 đề xuất rằng axit amin trình tự của các rãnh liên kết kháng nguyên của Các kháng nguyên HLA này có thể cho biết cấu trúc và danh tính của các kháng nguyên mục tiêu AA khó xác định. Các nhà nghiên cứu khác26 cũng đề xuất rằng DRB3*52a có thể mang lại khả năng kháng AA. Bằng cách Bằng cách xác định các mối tương quan di truyền HLA này, chúng ta Chúng ta đang tiến gần hơn một bước đến việc hiểu cấu trúc của các epitope được tế bào T nhận biết. những yếu tố then chốt đối với viêm nang lông Phản ứng miễn dịch chịu trách nhiệm cho bệnh AA. Việc xác định các kháng nguyên AA sẽ là một bước tiến quan trọng. trong việc hiểu các cơ chế của AA và trong thiết kế các liệu pháp phòng ngừa và điều trị. Tuy nhiên, cần phải lưu ý đến điều này. sự hiện diện của HLA tiền định chỉ là một thành phần trong chuỗi các yếu tố dẫn đến bệnh tự miễn dịch. Rụng tóc từng mảng là một bệnh. Đặc điểm phức tạp được biểu hiện bởi một số gen. Rõ ràng là có sự tham gia của các yếu tố đa gen. Tần suất có thể tăng lên tới 8,8%. AA ở bệnh nhân mắc hội chứng Down cho thấy sự tham gia của một gen nằm trên nhiễm sắc thể 21 trong việc xác định tính nhạy cảm với bệnh này. AA (Hình 2.1). Ba mươi phần trăm bệnh nhân với hội chứng đa tuyến tự miễn dịch có AA. Gen khiếm khuyết trong hội chứng này được định vị trên nhiễm sắc thể 21, một lần nữa cho thấy sự liên quan của nhiễm sắc thể này. Tarlow và cộng sự đã báo cáo mối liên hệ giữa mức độ nghiêm trọng của AA và Sự di truyền của alen 2 trong một đa hình năm alen ở intron 2 của thụ thể interleukin-1 gen đối kháng. Cụm gen IL-1 trên Nhiễm sắc thể 2 bao gồm các gen cho Các protein IL-1 gây viêm, các thụ thể màng tế bào của chúng và chất đối kháng thụ thể IL-1 chống viêm. Đa hình trong Cụm IL-1 có thể điều chỉnh các phản ứng IL-1. IL-1 có tác động trực tiếp đến sự phát triển của tóc. Trong tóc Rụng tóc từng mảng 21 Nuôi cấy mô nang, IL-1 ức chế sự phát triển của sợi tóc33 và gây ra sự thay đổi hình thái những thay đổi tương tự như những thay đổi được thấy ở AA. Tóm lại, nhiều nghiên cứu chỉ ra rằng AA là một bệnh đa gen liên quan đến một số gen nhất định. có mối tương quan với tính nhạy cảm và những yếu tố khác với mức độ nghiêm trọng. Rất có thể, có sự tương tác. giữa các yếu tố di truyền và môi trường Đó là yếu tố gây ra bệnh. Hiện tại, các gen gây bệnh chính xác vẫn chưa được phát hiện. Với việc phát hiện ra các mô hình động vật cho bệnh AA, và với dữ liệu cuối cùng về bộ gen người Dự án vừa hoàn thành, dự kiến chúng tôi sẽ... Sự hiểu biết về đặc điểm phức tạp này sẽ được làm rõ hơn nữa. Nghiên cứu di truyền cuối cùng có thể Hãy giải thích tại sao, bằng cách nào và ai là người phát triển AA. Các yếu tố miễn dịch Dấu hiệu gián tiếp về bệnh tự miễn dịch Có những dấu hiệu gián tiếp cho thấy bệnh tự miễn dịch có thể được giải thích như sau: bao gồm mối liên hệ của bệnh với Kiểu gen HLA, các bệnh tự miễn dịch khác và khả năng đáp ứng với thuốc ức chế miễn dịch liệu pháp. Các mối liên hệ HLA đã được thảo luận ở trên. Có những mối liên hệ được báo cáo. giữa AA và rối loạn tự miễn dịch kinh điển ders. Mối liên hệ chính là với tuyến giáp các bệnh và bệnh bạch biến. Một số báo cáo tiết lộ Tỷ lệ mắc bệnh tuyến giáp ở bệnh nhân AA là 8,0–11,8%, so với chỉ 2% ở nhóm còn lại. dân số nói chung. Bằng chứng này đã được được xác nhận thêm bằng tài liệu về sự gia tăng tỷ lệ kháng thể kháng tuyến giáp35 và kháng thể vi thể tuyến giáp. Tuy nhiên, Puavilai et al. cho thấy không có sự gia tăng kháng thể vi thể so với bình thường kiểm soát. AA đã được chứng minh là có mối liên hệ đáng kể với bệnh bạch biến, với tỷ lệ mắc bệnh bạch biến cao gấp bốn lần ở AA. Các nghiên cứu khác đã tiết lộ một Tỷ lệ mắc kháng thể tế bào thành dạ dày và kháng thể kháng cơ trơn tăng cao ở huyết thanh của bệnh nhân mắc AA. Cũng có những báo cáo về mối liên hệ giữa AA với bệnh ác tính thiếu máu, đái tháo đường, lupus ban đỏ, bệnh nhược cơ, đau đa cơ thấp khớp, viêm loét đại tràng,46,48–50 địa y planus, và bệnh đa nội tiết tự miễn dịch-nhiễm nấm Candida loạn dưỡng ngoại bì, còn được gọi là hội chứng đa tuyến tự miễn dịch loại 1 (APS-1). Ba mươi phần trăm Bệnh nhân mắc APS-1 có AA."
           },
           {
             "type": "paragraph",
@@ -402,11 +382,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Những manh mối trực tiếp về bệnh tự miễn dịch miễn dịch dịch thể Các nghiên cứu trước đây sử dụng phương pháp miễn dịch huỳnh quang trực tiếp đã không thể phát hiện ra các kháng thể đặc hiệu đối với tế bào biểu bì hoặc nang tóc. AA. Nghiên cứu về sự truyền thụ thụ động huyết thanh từ Việc cấy ghép bệnh nhân AA vào chuột không lông không ức chế được sự mọc lông. sự phát triển trong các mô cấy ghép da đầu người da. Tuy nhiên, Tobin và các đồng nghiệp đã báo cáo Phát hiện kháng thể chống lại nang tóc có sắc tố bằng phương pháp Western blotting trong huyết thanh của 100% trong số các bệnh nhân AA được kiểm tra, so với chỉ 44% số người được kiểm soát bình thường. Trong một trường hợp khác nghiên cứu của Tobin et al, mức độ cao hơn nhiều của kháng thể tự sinh chống lại nhiều cấu trúc của nang tóc giai đoạn anagen ở bệnh nhân AA đã được được báo cáo, so với nhóm đối chứng sử dụng phương pháp miễn dịch huỳnh quang gián tiếp. Phản ứng kháng thể đối với nang tóc ở bệnh nhân mắc AA có Đã phát hiện thấy rằng bệnh này không đồng nhất, vì các bệnh nhân khác nhau phát triển các kiểu bệnh khác nhau."
-          },
-          {
-            "type": "paragraph",
-            "text": "các khớp xương chày với các cấu trúc nang tóc khác nhau. Các cấu trúc mục tiêu phổ biến nhất là lớp vỏ rễ ngoài, tiếp theo là chất nền, lớp vỏ rễ trong và thân tóc. Miễn dịch qua trung gian tế bào Các nghiên cứu về miễn dịch qua trung gian tế bào trong AA đã Kết quả thu được mâu thuẫn nhau. Tổng số tế bào lympho T lưu hành đã được báo cáo là... giảm 40,67 hoặc bình thường. Friedmann 40 đề xuất số lượng tế bào T lưu hành bị giảm trong AA, và mức độ giảm này là có liên quan đến mức độ nghiêm trọng của bệnh. Ngoài ra, ông ấy còn cho rằng sự suy giảm chức năng của tế bào T hỗ trợ có liên quan đến bệnh. chức năng và sự thay đổi trong tế bào T ức chế Các con số cũng có thể phản ánh những thay đổi trong bệnh tật. hoạt động. Tăng nhẹ số lượng tế bào T hỗ trợ. (CD4) và giảm số lượng tế bào ức chế Tế bào T (CD8), dẫn đến sự gia tăng Tỷ lệ giữa tế bào hỗ trợ và tế bào ức chế có thể tương quan với mức độ rụng tóc. Sự thâm nhiễm dày đặc tế bào lympho quanh nhãn cầu ảnh hưởng đến nang tóc ở giai đoạn tăng trưởng là một trong những nguyên nhân chính. Các bất thường miễn dịch nhất quán và có thể tái tạo được ở AA. Sự xâm nhập tế bào đầu tiên Nó trở nên rõ ràng xung quanh các mạch máu ở hành tủy, đặc biệt là ở mạng lưới nhú bì/mao mạch, và chủ yếu bao gồm T. tế bào lympho và, ở mức độ thấp hơn, các đại thực bào và tế bào Langerhans. Sự xâm nhập này rõ rệt nhất trong giai đoạn bệnh hoạt động. Sự xâm nhiễm giảm dần trong giai đoạn bệnh không hoạt động và biến mất trong giai đoạn tái phát triển. Hầu hết các T Các tế bào được kích hoạt, điều này có thể thấy rõ qua sự biểu hiện của kháng nguyên DR và thụ thể IL-2. Tỷ lệ giữa tế bào T hỗ trợ và tế bào T ức chế là 2:1. 4:1. Ý nghĩa của những quan sát này là có thể có phản ứng miễn dịch với kháng nguyên ở nửa dưới của nang tóc hoặc ở... Các mạch máu quanh nhãn cầu trong AA. Sự hiện diện sự xâm nhập của tế bào xung quanh vùng tóc không bị ảnh hưởng 1. Các kháng nguyên đặc trưng trong cơ quan bị ảnh hưởng 2. Phản ứng tự miễn dịch đối với kháng nguyên đó 3. Phản ứng tự miễn dịch đặc hiệu liên quan đến bệnh. Rụng tóc từng mảng 23 4. Phản ứng tự miễn dịch tạo ra, không tiếp theo, điều kiện 5. Bệnh lây truyền thụ động bởi Kháng thể tự thân hoặc tế bào T. Đối với AA, nhiều tiêu chí nêu trên thực sự đúng. Đã gặp. Tần suất xuất hiện kháng thể đặc hiệu với tóc, kháng thể chống lại nang tóc có sắc tố, tăng lên. nồng độ kháng thể tự miễn cao đối với nhiều chất cấu trúc của nang tóc giai đoạn anagen, sự gia tăng về tỷ lệ giữa tế bào hỗ trợ và tế bào ức chế, và gây ra bệnh AA trên chuột SCID bằng cách chuyển gen. Tế bào lympho T được nuôi cấy với nang các mẫu đồng nhất là bằng chứng hỗ trợ cho Quan điểm cho rằng AA là một bệnh tự miễn dịch nhắm vào nang tóc. Hình 2.2 minh họa điều này."
+            "text": "Những manh mối trực tiếp về bệnh tự miễn dịch miễn dịch dịch thể Các nghiên cứu trước đây sử dụng phương pháp miễn dịch huỳnh quang trực tiếp đã không thể phát hiện ra các kháng thể đặc hiệu đối với tế bào biểu bì hoặc nang tóc. AA. Nghiên cứu về sự truyền thụ thụ động huyết thanh từ Việc cấy ghép bệnh nhân AA vào chuột không lông không ức chế được sự mọc lông. sự phát triển trong các mô cấy ghép da đầu người da. Tuy nhiên, Tobin và các đồng nghiệp đã báo cáo Phát hiện kháng thể chống lại nang tóc có sắc tố bằng phương pháp Western blotting trong huyết thanh của 100% trong số các bệnh nhân AA được kiểm tra, so với chỉ 44% số người được kiểm soát bình thường. Trong một trường hợp khác nghiên cứu của Tobin et al, mức độ cao hơn nhiều của kháng thể tự sinh chống lại nhiều cấu trúc của nang tóc giai đoạn anagen ở bệnh nhân AA đã được được báo cáo, so với nhóm đối chứng sử dụng phương pháp miễn dịch huỳnh quang gián tiếp. Phản ứng kháng thể đối với nang tóc ở bệnh nhân mắc AA có Đã phát hiện thấy rằng bệnh này không đồng nhất, vì các bệnh nhân khác nhau phát triển các kiểu bệnh khác nhau các khớp xương chày với các cấu trúc nang tóc khác nhau. Các cấu trúc mục tiêu phổ biến nhất là lớp vỏ rễ ngoài, tiếp theo là chất nền, lớp vỏ rễ trong và thân tóc. Miễn dịch qua trung gian tế bào Các nghiên cứu về miễn dịch qua trung gian tế bào trong AA đã Kết quả thu được mâu thuẫn nhau. Tổng số tế bào lympho T lưu hành đã được báo cáo là... giảm 40,67 hoặc bình thường. Friedmann 40 đề xuất số lượng tế bào T lưu hành bị giảm trong AA, và mức độ giảm này là có liên quan đến mức độ nghiêm trọng của bệnh. Ngoài ra, ông ấy còn cho rằng sự suy giảm chức năng của tế bào T hỗ trợ có liên quan đến bệnh. chức năng và sự thay đổi trong tế bào T ức chế Các con số cũng có thể phản ánh những thay đổi trong bệnh tật. hoạt động. Tăng nhẹ số lượng tế bào T hỗ trợ. (CD4) và giảm số lượng tế bào ức chế Tế bào T (CD8), dẫn đến sự gia tăng Tỷ lệ giữa tế bào hỗ trợ và tế bào ức chế có thể tương quan với mức độ rụng tóc. Sự thâm nhiễm dày đặc tế bào lympho quanh nhãn cầu ảnh hưởng đến nang tóc ở giai đoạn tăng trưởng là một trong những nguyên nhân chính. Các bất thường miễn dịch nhất quán và có thể tái tạo được ở AA. Sự xâm nhập tế bào đầu tiên Nó trở nên rõ ràng xung quanh các mạch máu ở hành tủy, đặc biệt là ở mạng lưới nhú bì/mao mạch, và chủ yếu bao gồm T. tế bào lympho và, ở mức độ thấp hơn, các đại thực bào và tế bào Langerhans. Sự xâm nhập này rõ rệt nhất trong giai đoạn bệnh hoạt động. Sự xâm nhiễm giảm dần trong giai đoạn bệnh không hoạt động và biến mất trong giai đoạn tái phát triển. Hầu hết các T Các tế bào được kích hoạt, điều này có thể thấy rõ qua sự biểu hiện của kháng nguyên DR và thụ thể IL-2. Tỷ lệ giữa tế bào T hỗ trợ và tế bào T ức chế là 2:1. 4:1. Ý nghĩa của những quan sát này là có thể có phản ứng miễn dịch với kháng nguyên ở nửa dưới của nang tóc hoặc ở... Các mạch máu quanh nhãn cầu trong AA. Sự hiện diện sự xâm nhập của tế bào xung quanh vùng tóc không bị ảnh hưởng 1. Các kháng nguyên đặc trưng trong cơ quan bị ảnh hưởng 2. Phản ứng tự miễn dịch đối với kháng nguyên đó 3. Phản ứng tự miễn dịch đặc hiệu liên quan đến bệnh. Rụng tóc từng mảng 23 4. Phản ứng tự miễn dịch tạo ra, không tiếp theo, điều kiện 5. Bệnh lây truyền thụ động bởi Kháng thể tự thân hoặc tế bào T. Đối với AA, nhiều tiêu chí nêu trên thực sự đúng. Đã gặp. Tần suất xuất hiện kháng thể đặc hiệu với tóc, kháng thể chống lại nang tóc có sắc tố, tăng lên. nồng độ kháng thể tự miễn cao đối với nhiều chất cấu trúc của nang tóc giai đoạn anagen, sự gia tăng về tỷ lệ giữa tế bào hỗ trợ và tế bào ức chế, và gây ra bệnh AA trên chuột SCID bằng cách chuyển gen. Tế bào lympho T được nuôi cấy với nang các mẫu đồng nhất là bằng chứng hỗ trợ cho Quan điểm cho rằng AA là một bệnh tự miễn dịch nhắm vào nang tóc. Hình 2.2 minh họa điều này."
           },
           {
             "type": "image",
@@ -424,7 +400,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "g miễn dịch mà xảy ra trong bệnh rụng tóc từng mảng. Cytokine Có vẻ như cytokine có vai trò quan trọng. Vai trò gây bệnh trong AA. Cytokine là các chất điều hòa miễn dịch trung gian gây viêm và điều hòa sự tăng sinh tế bào. Cytokine có nguồn gốc từ tế bào sừng biểu bì, interleukin IL-1α, IL-1β và hoại tử khối u Yếu tố alpha (TNF-α) là chất ức chế mạnh sự phát triển của nang tóc, và trong điều kiện thí nghiệm in vitro, chúng tạo ra những thay đổi trong... Hình thái nang tóc tương tự như ở AA. Tế bào T hỗ trợ sản xuất cytokine được chia thành hai nhóm nhỏ tùy thuộc vào kiểu sản xuất cytokine. Tế bào T hỗ trợ loại 1 (Th1) tế bào sản xuất interferon γ (IFN-γ) và IL- 2. Tế bào hỗ trợ loại 2 (Th2) sản sinh ra IL-4 và IL-5.74 Biểu hiện bất thường của cytokine của Loại Th1 (xem Hình 2.2) và IL-1β đã được được phát hiện ở các vùng da đầu bị ảnh hưởng ở bệnh nhân mắc AA. Khi tóc mọc lại nhờ điều trị tại chỗ liệu pháp miễn dịch, các hồ sơ cytokine này thay đổi. Sự nhiễm trùng Đã có báo cáo về khả năng nhiễm virus cytomegalovirus (CMV). trong các mảng rụng tóc từng mảng trên da đầu. Báo cáo ban đầu này cho thấy mối liên hệ tích cực đầy thuyết phục. với CMV, nhưng điều này chưa được xác nhận. như các nhà điều tra khác đã báo cáo là âm tính phát hiện. Toàn bộ khái niệm về phân tử Sự bắt chước cấu trúc nang tóc của virus thật thú vị, nhưng bằng chứng về nguyên nhân do virus vẫn chưa rõ ràng. Kết luận về AA tại thời điểm này vẫn chưa chắc chắn. Căng thẳng về mặt cảm xúc Một số nghiên cứu cho thấy căng thẳng có thể là một Yếu tố gây ra trong một số trường hợp AA. Cấp tính chấn thương tâm lý trước khi bắt đầu AA, a số lượng sự kiện gây căng thẳng cao hơn trong 6 nhiều tháng trước khi rụng tóc, tỷ lệ mắc các rối loạn tâm thần cao hơn81 và các yếu tố tâm thần ở bệnh nhân mắc AA đã được ghi nhận. báo cáo. Ngược lại, có những báo cáo cho thấy căng thẳng về mặt cảm xúc không đóng vai trò nào. trong cơ chế bệnh sinh của AA. Vốn dĩ bất thường tế bào sắc tố hoặc tế bào sừng Phân tích hình thái học của nang trứng trong giai đoạn hoạt động Các tổn thương AA đã cho thấy những thay đổi thoái triển trong các nang tóc ở giai đoạn anagen. Quá trình hình thành sắc tố và tế bào sắc tố bình thường là những phát hiện chung. Bằng chứng này, cùng nhau với sự hiện diện của kháng thể chống lại sắc tố Các sợi tóc của AA có thể giải thích một số bất thường về sắc tố liên quan được thấy trên lâm sàng. AA cấp tính và tác dụng ưu tiên của AA trên tóc có sắc tố (Hình 2.12). Ngoài ra, sự thoái hóa của các tế bào sừng tiền vỏ cũng đã được ghi nhận. được thể hiện trong các nang của tổn thương AA đang hoạt động. Thể sắc tố Ab-bình thường trong các vùng bình thường về mặt lâm sàng, cùng với những thay đổi thoái hóa, bao gồm cả sự hình thành không bào, ở lớp vỏ rễ ngoài của tất cả các nang tóc từ các tổn thương không gây hói của AA, phù hợp tốt với giả thuyết của Một dạng bệnh tiềm ẩn ở những vùng da đầu không có triệu chứng lâm sàng của bệnh AA. Các yếu tố thần kinh Người ta cho rằng những thay đổi cục bộ trong hệ thần kinh ngoại biên ở cấp độ Vùng nhú bì hoặc vùng phình bì có thể đóng vai trò nhất định. trong quá trình tiến hóa của AA, kể từ ngoại vi hệ thần kinh có thể cung cấp các neuropeptide mà điều chỉnh một loạt các quá trình viêm và tăng sinh. Lý thuyết này đã được Hordinsky và cộng sự ủng hộ, những người đã tiết lộ một giảm peptide liên quan đến gen calcitonin Biểu hiện của CGRP (CGRP) và chất P (SP) trong da đầu của bệnh nhân mắc AA. Neuropeptide CGRP có tác dụng chống viêm mạnh,88,89 và neuropeptide SP có khả năng kích thích mọc tóc ở chuột. Trong Ngoài ra, việc sử dụng capsaicin cũng được đề cập, gây ra viêm thần kinh và giải phóng Việc tiêm SP lên toàn bộ da đầu của hai bệnh nhân AA đã cho thấy sự hiện diện tăng cường của SP trong các dây thần kinh quanh nang lông của bệnh nhân AA và kích thích mọc tóc tơ. tăng trưởng. Rụng tóc từng mảng 25 Mô hình động vật mô hình động vật rụng tóc từng mảng Trước đây, sự hiểu biết của chúng ta về Quá trình phát triển bệnh AA diễn ra chậm do thiếu mô hình động vật cho căn bệnh này. Gần đây, các nghiên cứu về AA đã được tiến hành. được hỗ trợ bằng cách sử dụng mô hình động vật với một trong hai AA tự phát hoặc do tác động bên ngoài. Mô hình động vật với AA tự phát bao gồm C3H/HeJ chuột, con chuột không lông thí nghiệm Dundee (DEBR) (Hình 2.3) và gà Smyth. Mô hình gà Smyth cũng mắc bệnh bạch biến. và có thể gợi ý mối liên hệ giữa bệnh bạch biến, quá trình hình thành sắc tố và sự phát triển của bệnh rụng tóc từng mảng. AA có thể được gây ra ở chuột C3H/HeJ bình thường. sử dụng phương pháp ghép da toàn bộ độ dày từ vùng bị ảnh hưởng Chuột C3H/HeJ. AA phát triển trong 8–10 tuần sau khi ghép. Các nhà nghiên cứu này95 đã lưu ý AA có thể được gây ra trong vòng 8-10 tuần bằng cách lấy tế bào hạch bạch huyết dẫn lưu da từ"
+            "text": "Đáp ứng miễn dịch mà xảy ra trong bệnh rụng tóc từng mảng. Cytokine Có vẻ như cytokine có vai trò quan trọng. Vai trò gây bệnh trong AA. Cytokine là các chất điều hòa miễn dịch trung gian gây viêm và điều hòa sự tăng sinh tế bào. Cytokine có nguồn gốc từ tế bào sừng biểu bì, interleukin IL-1α, IL-1β và hoại tử khối u Yếu tố alpha (TNF-α) là chất ức chế mạnh sự phát triển của nang tóc, và trong điều kiện thí nghiệm in vitro, chúng tạo ra những thay đổi trong... Hình thái nang tóc tương tự như ở AA. Tế bào T hỗ trợ sản xuất cytokine được chia thành hai nhóm nhỏ tùy thuộc vào kiểu sản xuất cytokine. Tế bào T hỗ trợ loại 1 (Th1) tế bào sản xuất interferon γ (IFN-γ) và IL- 2. Tế bào hỗ trợ loại 2 (Th2) sản sinh ra IL-4 và IL-5.74 Biểu hiện bất thường của cytokine của Loại Th1 (xem Hình 2.2) và IL-1β đã được được phát hiện ở các vùng da đầu bị ảnh hưởng ở bệnh nhân mắc AA. Khi tóc mọc lại nhờ điều trị tại chỗ liệu pháp miễn dịch, các hồ sơ cytokine này thay đổi. Sự nhiễm trùng Đã có báo cáo về khả năng nhiễm virus cytomegalovirus (CMV). trong các mảng rụng tóc từng mảng trên da đầu. Báo cáo ban đầu này cho thấy mối liên hệ tích cực đầy thuyết phục. với CMV, nhưng điều này chưa được xác nhận. như các nhà điều tra khác đã báo cáo là âm tính phát hiện. Toàn bộ khái niệm về phân tử Sự bắt chước cấu trúc nang tóc của virus thật thú vị, nhưng bằng chứng về nguyên nhân do virus vẫn chưa rõ ràng. Kết luận về AA tại thời điểm này vẫn chưa chắc chắn. Căng thẳng về mặt cảm xúc Một số nghiên cứu cho thấy căng thẳng có thể là một Yếu tố gây ra trong một số trường hợp AA. Cấp tính chấn thương tâm lý trước khi bắt đầu AA, a số lượng sự kiện gây căng thẳng cao hơn trong 6 nhiều tháng trước khi rụng tóc, tỷ lệ mắc các rối loạn tâm thần cao hơn81 và các yếu tố tâm thần ở bệnh nhân mắc AA đã được ghi nhận. báo cáo. Ngược lại, có những báo cáo cho thấy căng thẳng về mặt cảm xúc không đóng vai trò nào. trong cơ chế bệnh sinh của AA. Vốn dĩ bất thường tế bào sắc tố hoặc tế bào sừng Phân tích hình thái học của nang trứng trong giai đoạn hoạt động Các tổn thương AA đã cho thấy những thay đổi thoái triển trong các nang tóc ở giai đoạn anagen. Quá trình hình thành sắc tố và tế bào sắc tố bình thường là những phát hiện chung. Bằng chứng này, cùng nhau với sự hiện diện của kháng thể chống lại sắc tố Các sợi tóc của AA có thể giải thích một số bất thường về sắc tố liên quan được thấy trên lâm sàng. AA cấp tính và tác dụng ưu tiên của AA trên tóc có sắc tố (Hình 2.12). Ngoài ra, sự thoái hóa của các tế bào sừng tiền vỏ cũng đã được ghi nhận. được thể hiện trong các nang của tổn thương AA đang hoạt động. Thể sắc tố Ab-bình thường trong các vùng bình thường về mặt lâm sàng, cùng với những thay đổi thoái hóa, bao gồm cả sự hình thành không bào, ở lớp vỏ rễ ngoài của tất cả các nang tóc từ các tổn thương không gây hói của AA, phù hợp tốt với giả thuyết của Một dạng bệnh tiềm ẩn ở những vùng da đầu không có triệu chứng lâm sàng của bệnh AA. Các yếu tố thần kinh Người ta cho rằng những thay đổi cục bộ trong hệ thần kinh ngoại biên ở cấp độ Vùng nhú bì hoặc vùng phình bì có thể đóng vai trò nhất định. trong quá trình tiến hóa của AA, kể từ ngoại vi hệ thần kinh có thể cung cấp các neuropeptide mà điều chỉnh một loạt các quá trình viêm và tăng sinh. Lý thuyết này đã được Hordinsky và cộng sự ủng hộ, những người đã tiết lộ một giảm peptide liên quan đến gen calcitonin Biểu hiện của CGRP (CGRP) và chất P (SP) trong da đầu của bệnh nhân mắc AA. Neuropeptide CGRP có tác dụng chống viêm mạnh,88,89 và neuropeptide SP có khả năng kích thích mọc tóc ở chuột. Trong Ngoài ra, việc sử dụng capsaicin cũng được đề cập, gây ra viêm thần kinh và giải phóng Việc tiêm SP lên toàn bộ da đầu của hai bệnh nhân AA đã cho thấy sự hiện diện tăng cường của SP trong các dây thần kinh quanh nang lông của bệnh nhân AA và kích thích mọc tóc tơ. tăng trưởng. Rụng tóc từng mảng 25 Mô hình động vật mô hình động vật rụng tóc từng mảng Trước đây, sự hiểu biết của chúng ta về Quá trình phát triển bệnh AA diễn ra chậm do thiếu mô hình động vật cho căn bệnh này. Gần đây, các nghiên cứu về AA đã được tiến hành. được hỗ trợ bằng cách sử dụng mô hình động vật với một trong hai AA tự phát hoặc do tác động bên ngoài. Mô hình động vật với AA tự phát bao gồm C3H/HeJ chuột, con chuột không lông thí nghiệm Dundee (DEBR) (Hình 2.3) và gà Smyth. Mô hình gà Smyth cũng mắc bệnh bạch biến. và có thể gợi ý mối liên hệ giữa bệnh bạch biến, quá trình hình thành sắc tố và sự phát triển của bệnh rụng tóc từng mảng. AA có thể được gây ra ở chuột C3H/HeJ bình thường. sử dụng phương pháp ghép da toàn bộ độ dày từ vùng bị ảnh hưởng Chuột C3H/HeJ. AA phát triển trong 8–10 tuần sau khi ghép. Các nhà nghiên cứu này95 đã lưu ý AA có thể được gây ra trong vòng 8-10 tuần bằng cách lấy tế bào hạch bạch huyết dẫn lưu da từ chuyển chúng sang chuột nhận có lông bình thường. Khả năng gây ra Mô hình AA cho thấy rằng, mặc dù các cá nhân có thể có khuynh hướng di truyền đối với AA, nhưng các gen nhạy cảm là chưa đủ. để phát triển tình trạng đó."
           },
           {
             "type": "image",
@@ -435,10 +411,6 @@ window.BOOK_CHAPTERS = [
             "caption": "Hình 2.3 Mô hình động vật mắc bệnh rụng tóc từng mảng: C3H/HeJ chuột và chuột cống DEBR.",
             "chapter": "2",
             "source": "Tài liệu dịch tiếng Việt — Rụng tóc: Nguyên tắc Chẩn đoán và Quản lý (Shapiro)."
-          },
-          {
-            "type": "paragraph",
-            "text": "n chúng sang chuột nhận có lông bình thường. Khả năng gây ra Mô hình AA cho thấy rằng, mặc dù các cá nhân có thể có khuynh hướng di truyền đối với AA, nhưng các gen nhạy cảm là chưa đủ. để phát triển tình trạng đó."
           },
           {
             "type": "image",
@@ -468,7 +440,7 @@ window.BOOK_CHAPTERS = [
             "width": 930,
             "height": 690,
             "figureCode": "Hình tr.39",
-            "caption": "Hình minh họa: dễ bị chú ý (tr. 39)",
+            "caption": "Minh họa lâm sàng — dễ bị chú ý",
             "chapter": "2",
             "source": "Tài liệu dịch tiếng Việt — Rụng tóc: Nguyên tắc Chẩn đoán và Quản lý (Shapiro)."
           },
@@ -496,7 +468,7 @@ window.BOOK_CHAPTERS = [
             "width": 927,
             "height": 692,
             "figureCode": "Hình tr.41",
-            "caption": "Hình minh họa: dễ bị chú ý (tr. 41)",
+            "caption": "Minh họa lâm sàng — dễ bị chú ý",
             "chapter": "2",
             "source": "Tài liệu dịch tiếng Việt — Rụng tóc: Nguyên tắc Chẩn đoán và Quản lý (Shapiro)."
           },
@@ -524,7 +496,7 @@ window.BOOK_CHAPTERS = [
             "width": 928,
             "height": 689,
             "figureCode": "Hình tr.43",
-            "caption": "Hình 2.7 Bệnh rụng tóc từng mảng khu trú. Bệnh nhân thường chỉ có một mảng rụng tóc. (a) Một mảng nhỏ hình tròn. (b) (tiếp theo) (tr. 43)",
+            "caption": "Hình 2.7 Bệnh rụng tóc từng mảng khu trú. Bệnh nhân thường chỉ có một mảng rụng tóc. (a) Một mảng nhỏ hình tròn. (b)",
             "chapter": "2",
             "source": "Tài liệu dịch tiếng Việt — Rụng tóc: Nguyên tắc Chẩn đoán và Quản lý (Shapiro)."
           },
@@ -534,7 +506,7 @@ window.BOOK_CHAPTERS = [
             "width": 928,
             "height": 337,
             "figureCode": "Hình tr.43",
-            "caption": "Hình 2.7 Bệnh rụng tóc từng mảng khu trú. Bệnh nhân thường chỉ có một mảng rụng tóc. (a) Một mảng nhỏ hình tròn. (b) (tiếp theo) (tr. 43)",
+            "caption": "Hình 2.7 Bệnh rụng tóc từng mảng khu trú. Bệnh nhân thường chỉ có một mảng rụng tóc. (a) Một mảng nhỏ hình tròn. (b)",
             "chapter": "2",
             "source": "Tài liệu dịch tiếng Việt — Rụng tóc: Nguyên tắc Chẩn đoán và Quản lý (Shapiro)."
           },
@@ -544,7 +516,7 @@ window.BOOK_CHAPTERS = [
             "width": 931,
             "height": 1043,
             "figureCode": "Hình tr.44",
-            "caption": "Hình 2.7 Bệnh rụng tóc từng mảng khu trú. Bệnh nhân thường chỉ có một mảng rụng tóc. (a) Một mảng nhỏ hình tròn. (b) (tiếp theo) (tr. 44)",
+            "caption": "Hình 2.7 Bệnh rụng tóc từng mảng khu trú. Bệnh nhân thường chỉ có một mảng rụng tóc. (a) Một mảng nhỏ hình tròn. (b)",
             "chapter": "2",
             "source": "Tài liệu dịch tiếng Việt — Rụng tóc: Nguyên tắc Chẩn đoán và Quản lý (Shapiro)."
           },
@@ -554,7 +526,7 @@ window.BOOK_CHAPTERS = [
             "width": 930,
             "height": 689,
             "figureCode": "Hình tr.45",
-            "caption": "Hình 2.7 Bệnh rụng tóc từng mảng khu trú. Bệnh nhân thường chỉ có một mảng rụng tóc. (a) Một mảng nhỏ hình tròn. (b) (tiếp theo) (tr. 45)",
+            "caption": "Hình 2.7 Bệnh rụng tóc từng mảng khu trú. Bệnh nhân thường chỉ có một mảng rụng tóc. (a) Một mảng nhỏ hình tròn. (b)",
             "chapter": "2",
             "source": "Tài liệu dịch tiếng Việt — Rụng tóc: Nguyên tắc Chẩn đoán và Quản lý (Shapiro)."
           },
@@ -572,7 +544,7 @@ window.BOOK_CHAPTERS = [
             "width": 928,
             "height": 1041,
             "figureCode": "Hình tr.46",
-            "caption": "Hình minh họa: dễ bị chú ý (tr. 46)",
+            "caption": "Minh họa lâm sàng — dễ bị chú ý",
             "chapter": "2",
             "source": "Tài liệu dịch tiếng Việt — Rụng tóc: Nguyên tắc Chẩn đoán và Quản lý (Shapiro)."
           },
@@ -586,7 +558,7 @@ window.BOOK_CHAPTERS = [
             "width": 928,
             "height": 1096,
             "figureCode": "Hình tr.47",
-            "caption": "Hình minh họa: dễ bị chú ý (tr. 47)",
+            "caption": "Minh họa lâm sàng — dễ bị chú ý",
             "chapter": "2",
             "source": "Tài liệu dịch tiếng Việt — Rụng tóc: Nguyên tắc Chẩn đoán và Quản lý (Shapiro)."
           },
@@ -596,17 +568,13 @@ window.BOOK_CHAPTERS = [
             "width": 927,
             "height": 1008,
             "figureCode": "Hình tr.48",
-            "caption": "Hình 2.7 Bệnh rụng tóc từng mảng khu trú. Bệnh nhân thường chỉ có một mảng rụng tóc. (a) Một mảng nhỏ hình tròn. (b) (tiếp theo) (tr. 48)",
+            "caption": "Hình 2.7 Bệnh rụng tóc từng mảng khu trú. Bệnh nhân thường chỉ có một mảng rụng tóc. (a) Một mảng nhỏ hình tròn. (b)",
             "chapter": "2",
             "source": "Tài liệu dịch tiếng Việt — Rụng tóc: Nguyên tắc Chẩn đoán và Quản lý (Shapiro)."
           },
           {
             "type": "paragraph",
-            "text": "Bệnh cuối cùng có thể dẫn đến dạng mãn tính nghiêm trọng. Các dấu hiệu tiên lượng xấu bao gồm dị ứng, sự hiện diện của các bệnh lý miễn dịch khác. Rụng tóc từng mảng 37 Figure 2.12 White hairs, vitiligo and alopecia areata. (a) Hair regrowth in a young child who had been diagnosed as a case of trichotillomania. The white hair regrowth proves the diagnosis had always been AA. (b) and (c) White regrowth on the side of the scalp. (d) White regrowth in an area of previous ophiasis."
-          },
-          {
-            "type": "paragraph",
-            "text": "các bệnh, tiền sử gia đình mắc AA, tuổi khởi phát sớm, loạn dưỡng móng, rụng tóc nhiều và bệnh ophiasis."
+            "text": "Bệnh cuối cùng có thể dẫn đến dạng mãn tính nghiêm trọng. Các dấu hiệu tiên lượng xấu bao gồm dị ứng, sự hiện diện của các bệnh lý miễn dịch khác. Rụng tóc từng mảng 37 Figure 2.12 White hairs, vitiligo and alopecia areata. (a) Hair regrowth in a young child who had been diagnosed as a case of trichotillomania. The white hair regrowth proves the diagnosis had always been AA. (b) and (c) White regrowth on the side of the scalp. (d) White regrowth in an area of previous ophiasis các bệnh, tiền sử gia đình mắc AA, tuổi khởi phát sớm, loạn dưỡng móng, rụng tóc nhiều và bệnh ophiasis."
           },
           {
             "type": "image",
@@ -614,7 +582,7 @@ window.BOOK_CHAPTERS = [
             "width": 930,
             "height": 691,
             "figureCode": "Hình tr.49",
-            "caption": "Hình minh họa: dễ bị chú ý (tr. 49)",
+            "caption": "Minh họa lâm sàng — dễ bị chú ý",
             "chapter": "2",
             "source": "Tài liệu dịch tiếng Việt — Rụng tóc: Nguyên tắc Chẩn đoán và Quản lý (Shapiro)."
           },
@@ -628,7 +596,7 @@ window.BOOK_CHAPTERS = [
             "width": 926,
             "height": 1043,
             "figureCode": "Hình tr.50",
-            "caption": "Hình minh họa: dễ bị chú ý (tr. 50)",
+            "caption": "Minh họa lâm sàng — dễ bị chú ý",
             "chapter": "2",
             "source": "Tài liệu dịch tiếng Việt — Rụng tóc: Nguyên tắc Chẩn đoán và Quản lý (Shapiro)."
           },
@@ -659,7 +627,7 @@ window.BOOK_CHAPTERS = [
             "width": 928,
             "height": 1042,
             "figureCode": "Hình tr.52",
-            "caption": "Hình minh họa: Rụng tóc từng mảng 41 (tr. 52)",
+            "caption": "Minh họa lâm sàng — Rụng tóc từng mảng 41",
             "chapter": "2",
             "source": "Tài liệu dịch tiếng Việt — Rụng tóc: Nguyên tắc Chẩn đoán và Quản lý (Shapiro)."
           },
@@ -685,7 +653,7 @@ window.BOOK_CHAPTERS = [
             "width": 929,
             "height": 1047,
             "figureCode": "Hình tr.55",
-            "caption": "Hình minh họa: Rụng tóc từng mảng 41 (tr. 55)",
+            "caption": "Minh họa lâm sàng — Rụng tóc từng mảng 41",
             "chapter": "2",
             "source": "Tài liệu dịch tiếng Việt — Rụng tóc: Nguyên tắc Chẩn đoán và Quản lý (Shapiro)."
           },
@@ -695,7 +663,7 @@ window.BOOK_CHAPTERS = [
             "width": 929,
             "height": 690,
             "figureCode": "Hình tr.56",
-            "caption": "Hình minh họa: Rụng tóc từng mảng 41 (tr. 56)",
+            "caption": "Minh họa lâm sàng — Rụng tóc từng mảng 41",
             "chapter": "2",
             "source": "Tài liệu dịch tiếng Việt — Rụng tóc: Nguyên tắc Chẩn đoán và Quản lý (Shapiro)."
           },
@@ -731,7 +699,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Sharma và cộng sự đã sử dụng prednisolone đường uống liều xung 300 mg mỗi tháng một lần trong thời gian tối thiểu 4 tháng cho bệnh nhân mắc bệnh lan rộng. AA và AT/AU không đồng đều. Họ đã cho thấy phản ứng ban đầu sau 2,4 tháng và tỷ lệ thành công là 58%. tỷ lệ mọc lại tóc đạt yêu cầu về mặt thẩm mỹ sau 4 tháng. Họ cảm thấy phương pháp điều trị này an toàn. trên cơ sở điều trị ngoại trú. Nghiên cứu này không có nhóm đối chứng. Tính an toàn lâu dài của phác đồ điều trị này cần được đánh giá. vẫn chưa được xác định. Liệu pháp tiêm corticosteroid vào cơ có tác dụng... Tỷ lệ tái phát rất cao, và kết quả là... rất ít thứ để cung cấp cho bệnh nhân. Điều trị bằng liệu pháp xung với methyl-prednisolone tiêm tĩnh mạch 250 mg hai lần mỗi ngày trong ba ngày liên tiếp đối với bệnh lan rộng tiến triển nhanh. Phương pháp AA đa tiêu điểm được chứng minh là hiệu quả trong Kiểm soát giai đoạn hoạt động của quá trình rụng tóc. Mười hai trong số 20 người mắc bệnh lan rộng từng mảng. Cho thấy tỷ lệ mọc lại đạt 50–100% sau 12 tháng. Liệu pháp này không hiệu quả đối với bệnh AA thể ophiasic. hoặc AT/AU. Nghiên cứu này không có nhóm đối chứng. và cần phải có một nghiên cứu ngẫu nhiên có đối chứng. Được thực hiện để xác nhận hiệu quả. Điều trị AA bằng steroid toàn thân Không nên dùng cho trẻ em. Minoxidil Minoxidil là một chất điều chỉnh phản ứng sinh học. Tăng cường sự phát triển của tóc. Minoxidil kích thích quá trình tổng hợp DNA nang trứng có ảnh hưởng trực tiếp đến sự tăng sinh và biệt hóa của tế bào sừng nang lông trong ống nghiệm và điều hòa Sinh lý tóc độc lập với lưu lượng máu ảnh hưởng. Minoxidil không có tác dụng điều hòa miễn dịch. Bôi ngoài da Dung dịch minoxidil 5% là hiệu quả nhất. nồng độ so với các nồng độ thấp hơn khác-"
+            "text": "Sharma và cộng sự đã sử dụng prednisolone đường uống liều xung 300 mg mỗi tháng một lần trong thời gian tối thiểu 4 tháng cho bệnh nhân mắc bệnh lan rộng. AA và AT/AU không đồng đều. Họ đã cho thấy phản ứng ban đầu sau 2,4 tháng và tỷ lệ thành công là 58%. tỷ lệ mọc lại tóc đạt yêu cầu về mặt thẩm mỹ sau 4 tháng. Họ cảm thấy phương pháp điều trị này an toàn. trên cơ sở điều trị ngoại trú. Nghiên cứu này không có nhóm đối chứng. Tính an toàn lâu dài của phác đồ điều trị này cần được đánh giá. vẫn chưa được xác định. Liệu pháp tiêm corticosteroid vào cơ có tác dụng... Tỷ lệ tái phát rất cao, và kết quả là... rất ít thứ để cung cấp cho bệnh nhân. Điều trị bằng liệu pháp xung với methyl-prednisolone tiêm tĩnh mạch 250 mg hai lần mỗi ngày trong ba ngày liên tiếp đối với bệnh lan rộng tiến triển nhanh. Phương pháp AA đa tiêu điểm được chứng minh là hiệu quả trong Kiểm soát giai đoạn hoạt động của quá trình rụng tóc. Mười hai trong số 20 người mắc bệnh lan rộng từng mảng. Cho thấy tỷ lệ mọc lại đạt 50–100% sau 12 tháng. Liệu pháp này không hiệu quả đối với bệnh AA thể ophiasic. hoặc AT/AU. Nghiên cứu này không có nhóm đối chứng. và cần phải có một nghiên cứu ngẫu nhiên có đối chứng. Được thực hiện để xác nhận hiệu quả. Điều trị AA bằng steroid toàn thân Không nên dùng cho trẻ em. Minoxidil Minoxidil là một chất điều chỉnh phản ứng sinh học. Tăng cường sự phát triển của tóc. Minoxidil kích thích quá trình tổng hợp DNA nang trứng có ảnh hưởng trực tiếp đến sự tăng sinh và biệt hóa của tế bào sừng nang lông trong ống nghiệm và điều hòa Sinh lý tóc độc lập với lưu lượng máu ảnh hưởng. Minoxidil không có tác dụng điều hòa miễn dịch. Bôi ngoài da Dung dịch minoxidil 5% là hiệu quả nhất. nồng độ so với các nồng độ thấp hơn khác- nồng độ. Rõ ràng có hiệu ứng đáp ứng theo liều lượng. Chấp nhận được về mặt thẩm mỹ Việc sử dụng dung dịch minoxidil 5% bôi ngoài da đã được chứng minh là có hiệu quả ở khoảng 40%. ở những bệnh nhân có diện tích da đầu bị ảnh hưởng từ 20–99%. sau một năm. Kết quả thành công hơn là Thường thấy ở những trường hợp bệnh nhẹ hơn. Không nên kỳ vọng phương pháp điều trị này sẽ có hiệu quả ở những bệnh nhân bị rụng tóc toàn thân. universalis. Tại Phòng khám Tóc của Đại học British Columbia, chỉ sử dụng dung dịch minoxidil 5% bôi ngoài da nồng độ cao cho các vùng rụng tóc không đều. AA. Phải bôi hai lần mỗi ngày. Tóc ban đầu Thông thường, tóc sẽ mọc lại sau 12 tuần. Hiệu quả điều trị thường đạt mức tối đa sau 1 năm. Việc điều trị phải được tiếp tục cho đến khi bệnh thuyên giảm. Có thể sử dụng cho da đầu và lông mày. Cũng có thể được sử dụng trên vùng râu của nam giới. Có những nghiên cứu cho thấy kết quả tiêu cực đối với thuốc bôi ngoài da. minoxidil. Tuy nhiên, tất cả các nghiên cứu này đều không Không nên tối ưu hóa giải pháp 5%. Quan trọng hơn quan trọng là, đại đa số bệnh nhân trong Các nghiên cứu này có AT/AU. Người ta không thể kỳ vọng hiệu quả của dung dịch minoxidil 5% bôi ngoài da ở nhóm đối tượng khó điều trị này. Hiệu quả của dung dịch minoxidil có thể là được tăng cường bằng anthralin170 hoặc betamethasone dipropionat. Kết hợp với thuốc bôi ngoài da Minoxidil và anthralin được bôi 2 giờ sau đó. Lần bôi minoxidil thứ hai. Kem Betamethasone dipropionate được bôi lên da. Hai lần mỗi ngày, phút sau mỗi lần sử dụng. minoxidil (Hình 2.17). Mặc dù liệu pháp kết hợp được chứng minh là hiệu quả hơn liệu pháp đơn trị, nhưng liệu pháp này không phải là có hiệu quả ở bệnh nhân bị rụng tóc toàn thân/ phổ quát. Tác dụng phụ của minoxidil rất hiếm gặp. Chúng bao gồm kích ứng tại chỗ, viêm da tiếp xúc dị ứng và mọc lông mặt (Hình 2.18), Triệu chứng này có xu hướng giảm dần khi tiếp tục điều trị. Sự hấp thu toàn thân là tối thiểu. Rụng tóc từng mảng 49"
           },
           {
             "type": "image",
@@ -742,14 +710,6 @@ window.BOOK_CHAPTERS = [
             "caption": "Hình 2.17 Việc sử dụng minoxidil và betamethasone dipropionate bôi tại chỗ. (a) Bệnh nhân 4 tuổi với 2- (a) Lịch sử AA kéo dài một năm. (b) Sau 8 tháng điều trị, kết quả thẩm mỹ chấp nhận được. Sự mọc lại. Khó có thể biết liệu đây thực sự là hiệu quả của liệu",
             "chapter": "2",
             "source": "Tài liệu dịch tiếng Việt — Rụng tóc: Nguyên tắc Chẩn đoán và Quản lý (Shapiro)."
-          },
-          {
-            "type": "paragraph",
-            "text": "nồng độ. Rõ ràng có hiệu ứng đáp ứng theo liều lượng. Chấp nhận được về mặt thẩm mỹ Việc sử dụng dung dịch minoxidil 5% bôi ngoài da đã được chứng minh là có hiệu quả ở khoảng 40%. ở những bệnh nhân có diện tích da đầu bị ảnh hưởng từ 20–99%. sau một năm. Kết quả thành công hơn là Thường thấy ở những trường hợp bệnh nhẹ hơn. Không nên kỳ vọng phương pháp điều trị này sẽ có hiệu quả ở những bệnh nhân bị rụng tóc toàn thân. universalis. Tại Phòng khám Tóc của Đại học British Columbia, chỉ sử dụng dung dịch minoxidil 5% bôi ngoài da nồng độ cao cho các vùng rụng tóc không đều. AA. Phải bôi hai lần mỗi ngày. Tóc ban đầu Thông thường, tóc sẽ mọc lại sau 12 tuần. Hiệu quả điều trị thường đạt mức tối đa sau 1 năm. Việc điều trị phải được tiếp tục cho đến khi bệnh thuyên giảm. Có thể sử dụng cho da đầu và lông mày. Cũng có thể được sử dụng trên vùng râu của nam giới. Có những nghiên cứu cho thấy kết quả tiêu cực đối với thuốc bôi ngoài da. minoxidil. Tuy nhiên, tất cả các nghiên cứu này đều không Không nên tối ưu hóa giải pháp 5%. Quan trọng hơn..."
-          },
-          {
-            "type": "paragraph",
-            "text": "quan trọng là, đại đa số bệnh nhân trong Các nghiên cứu này có AT/AU. Người ta không thể kỳ vọng hiệu quả của dung dịch minoxidil 5% bôi ngoài da ở nhóm đối tượng khó điều trị này. Hiệu quả của dung dịch minoxidil có thể là được tăng cường bằng anthralin170 hoặc betamethasone dipropionat. Kết hợp với thuốc bôi ngoài da Minoxidil và anthralin được bôi 2 giờ sau đó. Lần bôi minoxidil thứ hai. Kem Betamethasone dipropionate được bôi lên da. Hai lần mỗi ngày, phút sau mỗi lần sử dụng. minoxidil (Hình 2.17). Mặc dù liệu pháp kết hợp được chứng minh là hiệu quả hơn liệu pháp đơn trị, nhưng liệu pháp này không phải là có hiệu quả ở bệnh nhân bị rụng tóc toàn thân/ phổ quát. Tác dụng phụ của minoxidil rất hiếm gặp. Chúng bao gồm kích ứng tại chỗ, viêm da tiếp xúc dị ứng và mọc lông mặt (Hình 2.18), Triệu chứng này có xu hướng giảm dần khi tiếp tục điều trị. Sự hấp thu toàn thân là tối thiểu. Rụng tóc từng mảng 49"
           },
           {
             "type": "image",
@@ -803,7 +763,7 @@ window.BOOK_CHAPTERS = [
             "width": 928,
             "height": 995,
             "figureCode": "Hình tr.66",
-            "caption": "Hình minh họa: Rụng tóc từng mảng 41 (tr. 66)",
+            "caption": "Minh họa lâm sàng — Rụng tóc từng mảng 41",
             "chapter": "2",
             "source": "Tài liệu dịch tiếng Việt — Rụng tóc: Nguyên tắc Chẩn đoán và Quản lý (Shapiro)."
           },
@@ -835,7 +795,7 @@ window.BOOK_CHAPTERS = [
             "width": 927,
             "height": 688,
             "figureCode": "Hình tr.69",
-            "caption": "Hình 2.21 Bệnh nhân nữ 40 tuổi, có tiền sử rụng tóc 18 năm, ảnh hưởng đến 99% da đầu. (a) Tình trạng ban đầu. (b) 12 (tiếp theo) (tr. 69)",
+            "caption": "Hình 2.21 Bệnh nhân nữ 40 tuổi, có tiền sử rụng tóc 18 năm, ảnh hưởng đến 99% da đầu. (a) Tình trạng ban đầu. (b) 12",
             "chapter": "2",
             "source": "Tài liệu dịch tiếng Việt — Rụng tóc: Nguyên tắc Chẩn đoán và Quản lý (Shapiro)."
           },
@@ -877,7 +837,7 @@ window.BOOK_CHAPTERS = [
             "width": 927,
             "height": 640,
             "figureCode": "Hình tr.71",
-            "caption": "Hình 2.24 Phản ứng chậm trễ của DPCP. Bệnh nhân đã được điều trị một bên trong 6 tháng mà không có phản ứng. (a) Cô ấy (tiếp theo) (tr. 71)",
+            "caption": "Hình 2.24 Phản ứng chậm trễ của DPCP. Bệnh nhân đã được điều trị một bên trong 6 tháng mà không có phản ứng. (a) Cô ấy",
             "chapter": "2",
             "source": "Tài liệu dịch tiếng Việt — Rụng tóc: Nguyên tắc Chẩn đoán và Quản lý (Shapiro)."
           },
@@ -897,7 +857,7 @@ window.BOOK_CHAPTERS = [
             "width": 930,
             "height": 898,
             "figureCode": "Hình tr.72",
-            "caption": "Hình 2.26 Các vết phát ban chàm do DPCP. (a) Phản ứng chàm một bên một tuần sau khi bôi thuốc. Phản ứng này quá mạnh (tiếp theo) (tr. 72)",
+            "caption": "Hình 2.26 Các vết phát ban chàm do DPCP. (a) Phản ứng chàm một bên một tuần sau khi bôi thuốc. Phản ứng này quá mạnh",
             "chapter": "2",
             "source": "Tài liệu dịch tiếng Việt — Rụng tóc: Nguyên tắc Chẩn đoán và Quản lý (Shapiro)."
           },
@@ -911,7 +871,7 @@ window.BOOK_CHAPTERS = [
             "width": 410,
             "height": 271,
             "figureCode": "Hình tr.73",
-            "caption": "Hình minh họa: Rụng tóc từng mảng 41 (tr. 73)",
+            "caption": "Minh họa lâm sàng — Rụng tóc từng mảng 41",
             "chapter": "2",
             "source": "Tài liệu dịch tiếng Việt — Rụng tóc: Nguyên tắc Chẩn đoán và Quản lý (Shapiro)."
           },
@@ -935,7 +895,7 @@ window.BOOK_CHAPTERS = [
             "width": 929,
             "height": 692,
             "figureCode": "Hình tr.74",
-            "caption": "Hình minh họa: Rụng tóc từng mảng 41 (tr. 74)",
+            "caption": "Minh họa lâm sàng — Rụng tóc từng mảng 41",
             "chapter": "2",
             "source": "Tài liệu dịch tiếng Việt — Rụng tóc: Nguyên tắc Chẩn đoán và Quản lý (Shapiro)."
           }
@@ -952,7 +912,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "ắc tố dạng hoa giấy'225 và bệnh bạch biến đã được báo cáo. Bệnh bạch biến phổ biến hơn thường gặp ở bệnh nhân AA, và vì bệnh bạch biến có Xu hướng áp dụng phương pháp Koebner lên vùng da bị viêm. Cần phải hết sức thận trọng về việc mở rộng nhanh chóng. bệnh bạch biến ở bệnh nhân AA đã mắc bệnh này. bệnh bạch biến là một chống chỉ định tương đối. để điều trị bằng các chất gây miễn dịch tại chỗ. Cực kỳ Cần thận trọng khi điều trị cho bệnh nhân có sắc tố da sẫm màu. Nổi mề đay tiếp xúc,230,231 chứng nổi mề đay do cọ xát da nghiêm trọng, và bệnh hồng ban đa dạng233 cũng đã được báo cáo. Do những tác dụng phụ có thể xảy ra, chúng tôi không Không bao giờ đưa DPCP cho bệnh nhân tự sử dụng. DPCP chống chỉ định trong thai kỳ, mặc dù chưa có bằng chứng về tác dụng gây quái thai. Tất cả bệnh nhân nữ đều được tư vấn về Hãy sử dụng biện pháp tránh thai đáng tin cậy trong thời gian dùng DPCP. Tại phòng khám của chúng tôi, sáu phụ nữ đã mang thai. Trong quá trình điều trị bằng DPCP, bất chấp tất cả những cảnh báo trong mẫu đơn chấp thuận tham gia điều trị. DPCP liệu pháp đã bị tạm dừng ngay lập tức khi chúng tôi Phòng khám đã được thông báo. Cả sáu trường hợp mang thai đều Sinh ra những đứa trẻ bình thường. Liệu pháp quang hóa (PUVA) Cơ chế tác dụng của PUVA đối với AA là được cho là một tác động miễn dịch quang học. Nó có thể ảnh hưởng đến chức năng tế bào T và sự trình diện kháng nguyên, và có thể ức chế sự tấn công miễn dịch cục bộ chống lại nang tóc. làm suy giảm tế bào Langerhans. (xem Hình) 2.29). Psoralen được dùng bôi ngoài da hoặc uống, và được theo dõi sau 1 hoặc 2 giờ. giờ chiếu xạ UVA. Các phương pháp điều trị được bổ sung- được phục vụ hai đến ba lần một tuần, với Tăng dần liều lượng UVA. Bỏng là có nhiều khả năng xảy ra hơn khi điều trị tại chỗ, nhưng Tránh được tình trạng gây độc cho mắt. Rụng tóc từng mảng 65"
+            "text": "Giảm sắc tố dạng hoa giấy và bệnh bạch biến đã được báo cáo. Bệnh bạch biến phổ biến hơn thường gặp ở bệnh nhân AA, và vì bệnh bạch biến có Xu hướng áp dụng phương pháp Koebner lên vùng da bị viêm. Cần phải hết sức thận trọng về việc mở rộng nhanh chóng. bệnh bạch biến ở bệnh nhân AA đã mắc bệnh này. bệnh bạch biến là một chống chỉ định tương đối. để điều trị bằng các chất gây miễn dịch tại chỗ. Cực kỳ Cần thận trọng khi điều trị cho bệnh nhân có sắc tố da sẫm màu. Nổi mề đay tiếp xúc,230,231 chứng nổi mề đay do cọ xát da nghiêm trọng, và bệnh hồng ban đa dạng233 cũng đã được báo cáo. Do những tác dụng phụ có thể xảy ra, chúng tôi không Không bao giờ đưa DPCP cho bệnh nhân tự sử dụng. DPCP chống chỉ định trong thai kỳ, mặc dù chưa có bằng chứng về tác dụng gây quái thai. Tất cả bệnh nhân nữ đều được tư vấn về Hãy sử dụng biện pháp tránh thai đáng tin cậy trong thời gian dùng DPCP. Tại phòng khám của chúng tôi, sáu phụ nữ đã mang thai. Trong quá trình điều trị bằng DPCP, bất chấp tất cả những cảnh báo trong mẫu đơn chấp thuận tham gia điều trị. DPCP liệu pháp đã bị tạm dừng ngay lập tức khi chúng tôi Phòng khám đã được thông báo. Cả sáu trường hợp mang thai đều Sinh ra những đứa trẻ bình thường. Liệu pháp quang hóa (PUVA) Cơ chế tác dụng của PUVA đối với AA là được cho là một tác động miễn dịch quang học. Nó có thể ảnh hưởng đến chức năng tế bào T và sự trình diện kháng nguyên, và có thể ức chế sự tấn công miễn dịch cục bộ chống lại nang tóc. làm suy giảm tế bào Langerhans. (xem Hình) 2.29). Psoralen được dùng bôi ngoài da hoặc uống, và được theo dõi sau 1 hoặc 2 giờ. giờ chiếu xạ UVA. Các phương pháp điều trị được bổ sung- được phục vụ hai đến ba lần một tuần, với Tăng dần liều lượng UVA. Bỏng là có nhiều khả năng xảy ra hơn khi điều trị tại chỗ, nhưng Tránh được tình trạng gây độc cho mắt. Rụng tóc từng mảng 65"
           },
           {
             "type": "image",
@@ -988,7 +948,7 @@ window.BOOK_CHAPTERS = [
             "width": 928,
             "height": 570,
             "figureCode": "Hình tr.78",
-            "caption": "Hình 2.31 Quy trình điều trị của Đại học California tại San Francisco - Đại học British Columbia Đối với chứng rụng tóc từng mảng (được sự cho phép của các bác sĩ Jerry Shapiro, Vera H.Price và Harvey Lui).",
+            "caption": "Hình 2.31 Quy trình điều trị của Đại học California tại San Francisco - Đại học British Columbia Đối với chứng rụng tóc từng mảng",
             "chapter": "2",
             "source": "Tài liệu dịch tiếng Việt — Rụng tóc: Nguyên tắc Chẩn đoán và Quản lý (Shapiro)."
           },
@@ -1002,7 +962,7 @@ window.BOOK_CHAPTERS = [
             "width": 929,
             "height": 689,
             "figureCode": "Hình tr.79",
-            "caption": "Hình minh họa: (e) Bệnh bạch biến trên một nửa da đầu ở bệnh nhân đã tự bôi DPCP (tr. 79)",
+            "caption": "Minh họa lâm sàng — (e) Bệnh bạch biến trên một nửa da đầu ở bệnh nhân đã tự bôi DPCP",
             "chapter": "2",
             "source": "Tài liệu dịch tiếng Việt — Rụng tóc: Nguyên tắc Chẩn đoán và Quản lý (Shapiro)."
           },
@@ -1012,7 +972,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Dung dịch minoxidil 5%, anthralin tác dụng ngắn và steroid bôi ngoài da cực mạnh. Da đầu Bộ phận giả nên được cung cấp cho tất cả bệnh nhân. với hơn 50% diện tích da đầu bị ảnh hưởng, và Có thể mang lại sự hài lòng lớn cho phần lớn bệnh nhân. Da đầu giả có nhiều loại khác nhau. lớp lót lưới nhẹ, thoáng mát và cho phép không khí lưu thông (xem Hình 2.32). Nó nên là nhấn mạnh với bệnh nhân rằng một bộ phận giả Điều này không có nghĩa là rụng tóc vĩnh viễn, nhưng việc có sẵn một chiếc sẽ mang lại cảm giác an tâm trong những lúc cần thiết. Rụng tóc nhiều. Sử dụng bút kẻ mắt hoặc chứng rụng tóc từng mảng. Kem dưỡng da che khuyết điểm (Hình 2.33) có thể cung cấp AA Rụng tóc từng mảng 69"
+            "text": "Dung dịch minoxidil 5%, anthralin tác dụng ngắn và steroid bôi ngoài da cực mạnh. Da đầu Bộ phận giả nên được cung cấp cho tất cả bệnh nhân. với hơn 50% diện tích da đầu bị ảnh hưởng, và Có thể mang lại sự hài lòng lớn cho phần lớn bệnh nhân. Da đầu giả có nhiều loại khác nhau. lớp lót lưới nhẹ, thoáng mát và cho phép không khí lưu thông (xem Hình 2.32). Nó nên là nhấn mạnh với bệnh nhân rằng một bộ phận giả Điều này không có nghĩa là rụng tóc vĩnh viễn, nhưng việc có sẵn một chiếc sẽ mang lại cảm giác an tâm trong những lúc cần thiết. Rụng tóc nhiều. Sử dụng bút kẻ mắt hoặc chứng rụng tóc từng mảng. Kem dưỡng da che khuyết điểm (Hình 2.33) có thể cung cấp AA Rụng tóc từng mảng 69 bệnh nhân có khả năng ngụy trang đáng kể. Kỹ thuật vẽ da vùng lông mày là một kỹ thuật có thể được khuyến nghị cho bệnh nhân AA kéo dài. rụng lông mày243 (Hình 2.34). Trẻ em: Việc lựa chọn phương pháp điều trị phụ thuộc vào độ tuổi của bệnh nhân. Trẻ em trên 10 tuổi Năm được xử lý theo cùng một quy trình như người lớn. Ở những người dưới 10 tuổi. Việc tiêm corticosteroid trực tiếp vào tổn thương được tránh và Liệu pháp miễn dịch tại chỗ không được áp dụng. Mặc dù một số nghiên cứu ở châu Âu đã chứng minh hiệu quả và độ an toàn ở trẻ em, trẻ em từ 5 tuổi trở lên. Đối với những người dưới 10 tuổi ở các độ tuổi khác nhau, các lựa chọn điều trị bao gồm minoxidil. dùng riêng lẻ hoặc kết hợp với chất có hiệu lực trung bình Corticosteroid bôi ngoài da hoặc anthralin. Kế hoạch điều trị tối ưu được xây dựng. thông qua sự tương tác giữa nhóm bệnh nhân, gia đình bệnh nhân và bác sĩ. Đối với một số người Đối với bệnh nhân, các nhóm hỗ trợ đóng một vai trò quan trọng. Trong chiến lược điều trị tổng thể, bác sĩ da liễu cần phải làm quen với các chất hỗ trợ các nhóm cảng và nhà cung cấp tóc giả. Các bác sĩ cần dành thời gian để đáp ứng nhu cầu tâm lý của bệnh nhân, tìm hiểu... tác động của chứng rụng tóc đến tình trạng cảm xúc của bệnh nhân."
           },
           {
             "type": "image",
@@ -1025,10 +985,6 @@ window.BOOK_CHAPTERS = [
             "source": "Tài liệu dịch tiếng Việt — Rụng tóc: Nguyên tắc Chẩn đoán và Quản lý (Shapiro)."
           },
           {
-            "type": "paragraph",
-            "text": "bệnh nhân có khả năng ngụy trang đáng kể. Kỹ thuật vẽ da vùng lông mày là một kỹ thuật có thể được khuyến nghị cho bệnh nhân AA kéo dài. rụng lông mày243 (Hình 2.34). Trẻ em: Việc lựa chọn phương pháp điều trị phụ thuộc vào độ tuổi của bệnh nhân. Trẻ em trên 10 tuổi Năm được xử lý theo cùng một quy trình như người lớn. Ở những người dưới 10 tuổi. Việc tiêm corticosteroid trực tiếp vào tổn thương được tránh và Liệu pháp miễn dịch tại chỗ không được áp dụng. Mặc dù một số nghiên cứu ở châu Âu đã chứng minh hiệu quả và độ an toàn ở trẻ em, trẻ em từ 5 tuổi trở lên. Đối với những người dưới 10 tuổi ở các độ tuổi khác nhau, các lựa chọn điều trị bao gồm minoxidil. dùng riêng lẻ hoặc kết hợp với chất có hiệu lực trung bình Corticosteroid bôi ngoài da hoặc anthralin. Kế hoạch điều trị tối ưu được xây dựng. thông qua sự tương tác giữa nhóm bệnh nhân, gia đình bệnh nhân và bác sĩ. Đối với một số người Đối với bệnh nhân, các nhóm hỗ trợ đóng một vai trò quan trọng. Trong chiến lược điều trị tổng thể, bác sĩ da liễu cần phải làm quen với các chất hỗ trợ."
-          },
-          {
             "type": "image",
             "file": "img_065.jpg",
             "width": 450,
@@ -1037,10 +993,6 @@ window.BOOK_CHAPTERS = [
             "caption": "Hình 2.34 Xăm da (Dermatography): một hình xăm bán vĩnh viễn dành cho Lông mày.",
             "chapter": "2",
             "source": "Tài liệu dịch tiếng Việt — Rụng tóc: Nguyên tắc Chẩn đoán và Quản lý (Shapiro)."
-          },
-          {
-            "type": "paragraph",
-            "text": "các nhóm cảng và nhà cung cấp tóc giả. Các bác sĩ cần dành thời gian để đáp ứng nhu cầu tâm lý của bệnh nhân, tìm hiểu... tác động của chứng rụng tóc đến tình trạng cảm xúc của bệnh nhân."
           },
           {
             "type": "paragraph",
@@ -1184,7 +1136,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "đỉnh đầu hoặc chóp tóc. Có những trường hợp ngoại lệ, với một số cá nhân không bị tụt nướu mà chỉ bị mỏng chóp tóc, như trong Hình 3.10a và b. Hamilton ban đầu phân loại chứng rụng tóc kiểu nam giới (AGA) dựa trên sự thoái hóa vùng trán-đỉnh/ trán-thái dương và sự mỏng đi của đỉnh đầu. Hơn 25 năm sau, Norwood đã cải tiến phân loại hình ảnh này. Mô hình này được gọi là mô hình Norwood- Hamilton và được chia thành các nhóm. Rụng tóc do di truyền 91"
+            "text": "đỉnh đầu hoặc chóp tóc. Có những trường hợp ngoại lệ, với một số cá nhân không bị tụt nướu mà chỉ bị mỏng chóp tóc, như trong Hình 3.10a và b. Hamilton ban đầu phân loại chứng rụng tóc kiểu nam giới (AGA) dựa trên sự thoái hóa vùng trán-đỉnh/ trán-thái dương và sự mỏng đi của đỉnh đầu. Hơn 25 năm sau, Norwood đã cải tiến phân loại hình ảnh này. Mô hình này được gọi là mô hình Norwood- Hamilton và được chia thành các nhóm. Rụng tóc do di truyền 91 chia thành 7 giai đoạn theo mức độ nghiêm trọng (Hình ảnh) 3.11–3.16). Sự thay đổi đầu tiên là hiện tượng thoái lui hai bên thái dương, được thấy ở 96% nam giới da trắng trưởng thành về mặt sinh dục, bao gồm cả những người đàn ông không Tình trạng này có nguy cơ dẫn đến rụng tóc nhiều hơn. Cần tạo hình lại đường chân tóc phía trước. hiện tượng thoái hóa hai bên thái dương, thường thấy sau tuổi dậy thì ở Đối với hầu hết nam giới, tình trạng này không nhất thiết báo hiệu sự xuất hiện của chứng rụng tóc kiểu nam (AGA), và khả năng đảo ngược là không cao. với các phương pháp điều trị hiện tại. Tuy nhiên, tình trạng tụt nướu hai bên thái dương sâu hơn 1 inch từ Đường chân tóc phía trước là một phần của kiểu hình AGA, và nếu được điều trị sớm, có thể đáp ứng với liệu pháp.. Phân loại rụng tóc theo thang điểm Norwood-Hamilton dựa trên mức độ nghiêm trọng."
           },
           {
             "type": "image",
@@ -1205,10 +1157,6 @@ window.BOOK_CHAPTERS = [
             "caption": "Hình 3.10a và b Một trường hợp hiếm gặp ở nam giới 55 tuổi, hoàn toàn không bị tụt nướu và chỉ bị mỏng tóc ở vùng đỉnh đầu.",
             "chapter": "3",
             "source": "Tài liệu dịch tiếng Việt — Rụng tóc: Nguyên tắc Chẩn đoán và Quản lý (Shapiro)."
-          },
-          {
-            "type": "paragraph",
-            "text": "chia thành 7 giai đoạn theo mức độ nghiêm trọng (Hình ảnh) 3.11–3.16). Sự thay đổi đầu tiên là hiện tượng thoái lui hai bên thái dương, được thấy ở 96% nam giới da trắng trưởng thành về mặt sinh dục, bao gồm cả những người đàn ông không Tình trạng này có nguy cơ dẫn đến rụng tóc nhiều hơn. Cần tạo hình lại đường chân tóc phía trước. hiện tượng thoái hóa hai bên thái dương, thường thấy sau tuổi dậy thì ở Đối với hầu hết nam giới, tình trạng này không nhất thiết báo hiệu sự xuất hiện của chứng rụng tóc kiểu nam (AGA), và khả năng đảo ngược là không cao. với các phương pháp điều trị hiện tại. Tuy nhiên, tình trạng tụt nướu hai bên thái dương sâu hơn 1 inch từ Đường chân tóc phía trước là một phần của kiểu hình AGA, và nếu được điều trị sớm, có thể đáp ứng với liệu pháp.. Phân loại rụng tóc theo thang điểm Norwood-Hamilton dựa trên mức độ nghiêm trọng."
           },
           {
             "type": "paragraph",
@@ -1354,7 +1302,7 @@ window.BOOK_CHAPTERS = [
             "width": 926,
             "height": 724,
             "figureCode": "Hình tr.108",
-            "caption": "Hình minh họa: Một số nghiên cứu trước đây về di truyền học của AGA có từ năm 1919 (tr. 108)",
+            "caption": "Minh họa lâm sàng — Một số nghiên cứu trước đây về di truyền học của AGA có từ năm",
             "chapter": "3",
             "source": "Tài liệu dịch tiếng Việt — Rụng tóc: Nguyên tắc Chẩn đoán và Quản lý (Shapiro)."
           },
@@ -1431,7 +1379,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u3_s2",
         "code": "3.2",
-        "title": "có nếp gấp ở đường kính, nhưng cuối cùng là một hỗn hợp Kích thước",
+        "title": "Rụng tóc do di truyền (Androgenetic Alopecia)",
         "blocks": [
           {
             "type": "paragraph",
@@ -1447,11 +1395,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "102 Rụng tóc: Nguyên tắc chẩn đoán và điều trị chứng rụng tóc từng mảng Rụng tóc, phẫu thuật hoặc dùng tóc giả có thể là những lựa chọn duy nhất. Mỗi lựa chọn sẽ được thảo luận chi tiết dựa trên phân loại. Thuốc điều chỉnh hormone ức chế androgen Nghiên cứu này tuyển chọn những người đàn ông bị rụng tóc chủ yếu ở vùng trán. Thuốc viên Finasteride 1 mg hoặc thuốc giả dược được dùng mỗi ngày một lần trong 24 tháng ở các nghiên cứu vùng đỉnh đầu và 12 tháng ở nghiên cứu vùng trán. Cả ba nghiên cứu đều cho thấy sự gia tăng đáng kể số lượng tóc sau 6 và 12 tháng ở những người đàn ông được điều trị bằng finasteride, trong khi số lượng tóc giảm đáng kể ở những người đàn ông được điều trị bằng giả dược. Trong năm thứ hai, số lượng tóc vẫn ổn định ở mức tăng ở những người đàn ông tiếp tục dùng finasteride. Trong các nghiên cứu vùng đỉnh đầu, những người chuyển từ finasteride sang giả dược sau 12 tháng cho thấy sự mất đi lợi ích đạt được trong 12 tháng đầu tiên về số lượng tóc, và những người chuyển từ giả dược sang finasteride cho thấy sự gia tăng đáng kể. Một nghiên cứu mô học của Whiting và cộng sự. cho thấy sự gia tăng đáng kể số lượng tóc anagen cuối cùng so với mức ban đầu trong các mẫu sinh thiết da đầu được lấy từ những người đàn ông ở thời điểm ban đầu và sau 12 tháng dùng finasteride. Điều này cũng khác biệt đáng kể so với nhóm giả dược. Về mặt mô học, số lượng lông tơ giảm đi và tỷ lệ lông tơ/lông cứng tăng lên ở nhóm dùng finasteride so với nhóm dùng giả dược, cho thấy quá trình thu nhỏ kích thước lông đã bị đảo ngược. Hiệu quả điều trị được đánh giá bằng cách chấm điểm mù các bức ảnh tiêu chuẩn hóa, tự đánh giá của bệnh nhân và đánh giá của nhà nghiên cứu. Từ những nghiên cứu này, có thể kết luận rằng finasteride có thể ổn định tình trạng rụng tóc ở 83% trường hợp rụng tóc vùng đỉnh đầu sau 2 năm và ở 70% trường hợp rụng tóc vùng trán sau 1 năm. Tỷ lệ mọc lại tóc từ nhẹ đến trung bình là 61% ở vùng đỉnh đầu sau 2 năm và 37% ở vùng trán sau 1 năm. Cần duy trì sử dụng finasteride đường uống 1 mg mỗi ngày để đạt được hiệu quả lâu dài. Trong hai nghiên cứu trên nam giới bị rụng tóc vùng đỉnh đầu, việc điều trị bằng finasteride 1 mg/ngày hoặc giả dược được tiếp tục trong 5 năm. Dựa trên đánh giá bằng hình ảnh, điều trị bằng finasteride trong 5 năm đã giúp ổn định tình trạng rụng tóc."
-          },
-          {
-            "type": "paragraph",
-            "text": "ở tới 90% nam giới, so với 25% ở các loài khác. giả dược. Dựa trên số lượng tóc, sự mọc lại tóc được quan sát thấy ở 65% nam giới được điều trị bằng finasteride. Trong 5 năm, so sánh với tình trạng rụng tóc dần dần được quan sát thấy ở 100% nam giới được điều trị bằng giả dược. dẫn đến sự cải thiện tổng thể về số lượng tóc. 277 sợi tóc (31%) ở nam giới được điều trị bằng finasteride so với giả dược sau 5 năm. Mặc dù sự cải thiện ở nam giới được điều trị bằng finasteride so với mức ban đầu lớn hơn ở tháng thứ 24, nhưng sự khác biệt giữa nhóm được điều trị bằng Nhóm dùng finasteride và nhóm dùng giả dược tiếp tục tăng lên trong suốt 5 năm nghiên cứu. Trong một nghiên cứu về trọng lượng tóc do Price thực hiện, đã phát hiện sự khác biệt đáng kể giữa finasteride và Hiệu quả của giả dược chỉ được ghi nhận ở một số ít đối tượng. Sáu mươi sáu người đàn ông từ 18 đến 40 tuổi với Bệnh nhân giai đoạn III và IV theo phân loại Norwood-Hamilton đã tham gia vào một nghiên cứu ngẫu nhiên, mù đôi, có đối chứng giả dược. Ba mươi ba người đàn ông đã được 33 người được dùng finasteride 1 mg mỗi ngày và 33 người được dùng giả dược. trong 48 tuần. Nghiên cứu được kéo dài thêm 48 tuần nữa. tuần, tổng cộng là 96 tuần. Trong phần mở rộng Trong nghiên cứu, người đàn ông tiếp tục được điều trị bằng finasteride. 1 mg và 23 người đàn ông tiếp tục dùng giả dược. Vào lúc 6- Cứ sau một tuần, tóc ở vị trí được đánh dấu sẽ được cắt tỉa thủ công bằng đèn phóng đại. Tất cả tóc Các mẫu được cân trong một lần duy nhất bởi một kỹ thuật viên không biết về bệnh nhân, thăm khám số lượng và phương pháp điều trị. Sau 96 tuần, tổng số Trọng lượng tóc cho thấy sự gia tăng đáng kể về mặt thống kê so với trọng lượng ban đầu ở những người được điều trị bằng finasteride. Nghiên cứu về trọng lượng tóc đã chứng minh rằng việc điều trị bằng finasteride 1 mg giúp duy trì và cải thiện sự phát triển của tóc trong hơn 96 tuần. Van Neste et al.,76 sử dụng phương pháp quang trắc-hogram, đã cung cấp bằng chứng trực tiếp rằng Finasteride 1 mg mỗi ngày thúc đẩy quá trình chuyển đổi nghiên cứu này khảo sát sự phát triển của các sợi tóc trong giai đoạn anagen. Nghiên cứu bao gồm 212 nam giới từ 18 đến 40 tuổi mắc chứng rụng tóc kiểu nam giới (AGA). Bệnh nhân được phân ngẫu nhiên để nhận một trong hai phương pháp điều trị. Dùng finasteride 1 mg mỗi ngày hoặc giả dược trong 48 tuần. Rụng tóc do di truyền 103 Ảnh chụp cận cảnh được thực hiện để đo tổng số lượng tóc cũng như số lượng tóc trong giai đoạn sinh trưởng (anagen) trên diện tích 1 cm2. vùng mục tiêu của da đầu. Trong nghiên cứu này, phương pháp điều trị Việc sử dụng finasteride 1 mg mỗi ngày trong 48 tuần đã làm tăng đáng kể cả tổng số lượng tóc và số lượng tóc trong giai đoạn tăng trưởng. số lượng và tỷ lệ giai đoạn anagen/telogen được cải thiện so với giả dược. Điều trị bằng Finasteride đã mang lại sự cải thiện tổng thể về... Tỷ lệ giai đoạn tăng trưởng so với giai đoạn nghỉ ngơi là 47%. Finasteride có thể cho thấy sự cải thiện trong đàn ông lớn tuổi. Một nghiên cứu mù đôi nhỏ kéo dài 24 tháng. Nghiên cứu đối chứng giả dược trên 28 nam giới từ 53 tuổi trở lên. 76 tuổi, dùng finasteride 5 mg mỗi ngày. Bệnh phì đại tuyến tiền liệt lành tính cho thấy sự cải thiện đáng kể về mặt thống kê trong số lượng tóc. trong một vùng hói hình tròn có đường kính 1 inch (khoảng 2,5 cm) ở khu vực mục tiêu. nhóm dùng finasteride so với nhóm dùng giả dược nhóm. Một nghiên cứu kéo dài 2 năm ở những người đàn ông bị hói đầu trong độ tuổi từ 41 đến 60 đang được tiến hành. Một nghiên cứu về finasteride trên 136 phụ nữ mãn kinh mắc chứng rụng tóc kiểu nam giới (AGA) cho thấy không có lợi ích nào so với giả dược. 78,79 Trong nghiên cứu kéo dài 1 năm này, Thử nghiệm đa trung tâm, ngẫu nhiên, mù đôi, có đối chứng giả dược, trên 136 phụ nữ mãn kinh. Phụ nữ (41–60 tuổi) mắc chứng rụng tóc kiểu nam giới (AGA) được điều trị bằng finasteride 1 mg/ngày hoặc giả dược. Hiệu quả được đánh giá bằng cách đếm số lượng tóc trên da đầu. Đánh giá của bệnh nhân và nhà nghiên cứu, được thực hiện một cách khách quan (không biết trước kết quả). Đánh giá các bức ảnh tiêu chuẩn hóa bởi một hội đồng chuyên gia và phân tích mô học các mẫu sinh thiết da đầu. Sau 1 năm điều trị, có Không có sự khác biệt đáng kể về sự thay đổi. Số lượng tóc giữa nhóm dùng finasteride và nhóm dùng giả dược các nhóm. Cả hai nhóm điều trị đều có kết quả đáng kể. số lượng tóc ở vùng trán/đỉnh đầu giảm. (vùng da đầu phía trước/giữa) trong suốt nghiên cứu kéo dài 1 năm. thời kỳ. Tương tự, bệnh nhân, nhà nghiên cứu và Các đánh giá bằng hình ảnh không chứng minh được điều đó. bất kỳ sự cải thiện nào trong việc làm chậm quá trình rụng tóc, Tăng cường sự phát triển của tóc, hoặc cải thiện vẻ ngoài của tóc ở những người được điều trị bằng finasteride so với nhóm dùng giả dược. Nhìn chung, Finasteride được dung nạp tốt. Trong 104 Rụng tóc: Nguyên tắc chẩn đoán và điều trị chứng rụng tóc từng mảng phụ nữ mãn kinh mắc chứng rụng tóc kiểu nam giới (AGA), Dùng finasteride 1 mg/ngày trong 12 tháng có tác dụng gì?"
+            "text": "102 Rụng tóc: Nguyên tắc chẩn đoán và điều trị chứng rụng tóc từng mảng Rụng tóc, phẫu thuật hoặc dùng tóc giả có thể là những lựa chọn duy nhất. Mỗi lựa chọn sẽ được thảo luận chi tiết dựa trên phân loại. Thuốc điều chỉnh hormone ức chế androgen Nghiên cứu này tuyển chọn những người đàn ông bị rụng tóc chủ yếu ở vùng trán. Thuốc viên Finasteride 1 mg hoặc thuốc giả dược được dùng mỗi ngày một lần trong 24 tháng ở các nghiên cứu vùng đỉnh đầu và 12 tháng ở nghiên cứu vùng trán. Cả ba nghiên cứu đều cho thấy sự gia tăng đáng kể số lượng tóc sau 6 và 12 tháng ở những người đàn ông được điều trị bằng finasteride, trong khi số lượng tóc giảm đáng kể ở những người đàn ông được điều trị bằng giả dược. Trong năm thứ hai, số lượng tóc vẫn ổn định ở mức tăng ở những người đàn ông tiếp tục dùng finasteride. Trong các nghiên cứu vùng đỉnh đầu, những người chuyển từ finasteride sang giả dược sau 12 tháng cho thấy sự mất đi lợi ích đạt được trong 12 tháng đầu tiên về số lượng tóc, và những người chuyển từ giả dược sang finasteride cho thấy sự gia tăng đáng kể. Một nghiên cứu mô học của Whiting và cộng sự. cho thấy sự gia tăng đáng kể số lượng tóc anagen cuối cùng so với mức ban đầu trong các mẫu sinh thiết da đầu được lấy từ những người đàn ông ở thời điểm ban đầu và sau 12 tháng dùng finasteride. Điều này cũng khác biệt đáng kể so với nhóm giả dược. Về mặt mô học, số lượng lông tơ giảm đi và tỷ lệ lông tơ/lông cứng tăng lên ở nhóm dùng finasteride so với nhóm dùng giả dược, cho thấy quá trình thu nhỏ kích thước lông đã bị đảo ngược. Hiệu quả điều trị được đánh giá bằng cách chấm điểm mù các bức ảnh tiêu chuẩn hóa, tự đánh giá của bệnh nhân và đánh giá của nhà nghiên cứu. Từ những nghiên cứu này, có thể kết luận rằng finasteride có thể ổn định tình trạng rụng tóc ở 83% trường hợp rụng tóc vùng đỉnh đầu sau 2 năm và ở 70% trường hợp rụng tóc vùng trán sau 1 năm. Tỷ lệ mọc lại tóc từ nhẹ đến trung bình là 61% ở vùng đỉnh đầu sau 2 năm và 37% ở vùng trán sau 1 năm. Cần duy trì sử dụng finasteride đường uống 1 mg mỗi ngày để đạt được hiệu quả lâu dài. Trong hai nghiên cứu trên nam giới bị rụng tóc vùng đỉnh đầu, việc điều trị bằng finasteride 1 mg/ngày hoặc giả dược được tiếp tục trong 5 năm. Dựa trên đánh giá bằng hình ảnh, điều trị bằng finasteride trong 5 năm đã giúp ổn định tình trạng rụng tóc ở tới 90% nam giới, so với 25% ở các loài khác. giả dược. Dựa trên số lượng tóc, sự mọc lại tóc được quan sát thấy ở 65% nam giới được điều trị bằng finasteride. Trong 5 năm, so sánh với tình trạng rụng tóc dần dần được quan sát thấy ở 100% nam giới được điều trị bằng giả dược. dẫn đến sự cải thiện tổng thể về số lượng tóc. 277 sợi tóc (31%) ở nam giới được điều trị bằng finasteride so với giả dược sau 5 năm. Mặc dù sự cải thiện ở nam giới được điều trị bằng finasteride so với mức ban đầu lớn hơn ở tháng thứ 24, nhưng sự khác biệt giữa nhóm được điều trị bằng Nhóm dùng finasteride và nhóm dùng giả dược tiếp tục tăng lên trong suốt 5 năm nghiên cứu. Trong một nghiên cứu về trọng lượng tóc do Price thực hiện, đã phát hiện sự khác biệt đáng kể giữa finasteride và Hiệu quả của giả dược chỉ được ghi nhận ở một số ít đối tượng. Sáu mươi sáu người đàn ông từ 18 đến 40 tuổi với Bệnh nhân giai đoạn III và IV theo phân loại Norwood-Hamilton đã tham gia vào một nghiên cứu ngẫu nhiên, mù đôi, có đối chứng giả dược. Ba mươi ba người đàn ông đã được 33 người được dùng finasteride 1 mg mỗi ngày và 33 người được dùng giả dược. trong 48 tuần. Nghiên cứu được kéo dài thêm 48 tuần nữa. tuần, tổng cộng là 96 tuần. Trong phần mở rộng Trong nghiên cứu, người đàn ông tiếp tục được điều trị bằng finasteride. 1 mg và 23 người đàn ông tiếp tục dùng giả dược. Vào lúc 6- Cứ sau một tuần, tóc ở vị trí được đánh dấu sẽ được cắt tỉa thủ công bằng đèn phóng đại. Tất cả tóc Các mẫu được cân trong một lần duy nhất bởi một kỹ thuật viên không biết về bệnh nhân, thăm khám số lượng và phương pháp điều trị. Sau 96 tuần, tổng số Trọng lượng tóc cho thấy sự gia tăng đáng kể về mặt thống kê so với trọng lượng ban đầu ở những người được điều trị bằng finasteride. Nghiên cứu về trọng lượng tóc đã chứng minh rằng việc điều trị bằng finasteride 1 mg giúp duy trì và cải thiện sự phát triển của tóc trong hơn 96 tuần. Van Neste et al.,76 sử dụng phương pháp quang trắc-hogram, đã cung cấp bằng chứng trực tiếp rằng Finasteride 1 mg mỗi ngày thúc đẩy quá trình chuyển đổi nghiên cứu này khảo sát sự phát triển của các sợi tóc trong giai đoạn anagen. Nghiên cứu bao gồm 212 nam giới từ 18 đến 40 tuổi mắc chứng rụng tóc kiểu nam giới (AGA). Bệnh nhân được phân ngẫu nhiên để nhận một trong hai phương pháp điều trị. Dùng finasteride 1 mg mỗi ngày hoặc giả dược trong 48 tuần. Rụng tóc do di truyền 103 Ảnh chụp cận cảnh được thực hiện để đo tổng số lượng tóc cũng như số lượng tóc trong giai đoạn sinh trưởng (anagen) trên diện tích 1 cm2. vùng mục tiêu của da đầu. Trong nghiên cứu này, phương pháp điều trị Việc sử dụng finasteride 1 mg mỗi ngày trong 48 tuần đã làm tăng đáng kể cả tổng số lượng tóc và số lượng tóc trong giai đoạn tăng trưởng. số lượng và tỷ lệ giai đoạn anagen/telogen được cải thiện so với giả dược. Điều trị bằng Finasteride đã mang lại sự cải thiện tổng thể về... Tỷ lệ giai đoạn tăng trưởng so với giai đoạn nghỉ ngơi là 47%. Finasteride có thể cho thấy sự cải thiện trong đàn ông lớn tuổi. Một nghiên cứu mù đôi nhỏ kéo dài 24 tháng. Nghiên cứu đối chứng giả dược trên 28 nam giới từ 53 tuổi trở lên. 76 tuổi, dùng finasteride 5 mg mỗi ngày. Bệnh phì đại tuyến tiền liệt lành tính cho thấy sự cải thiện đáng kể về mặt thống kê trong số lượng tóc. trong một vùng hói hình tròn có đường kính 1 inch (khoảng 2,5 cm) ở khu vực mục tiêu. nhóm dùng finasteride so với nhóm dùng giả dược nhóm. Một nghiên cứu kéo dài 2 năm ở những người đàn ông bị hói đầu trong độ tuổi từ 41 đến 60 đang được tiến hành. Một nghiên cứu về finasteride trên 136 phụ nữ mãn kinh mắc chứng rụng tóc kiểu nam giới (AGA) cho thấy không có lợi ích nào so với giả dược. 78,79 Trong nghiên cứu kéo dài 1 năm này, Thử nghiệm đa trung tâm, ngẫu nhiên, mù đôi, có đối chứng giả dược, trên 136 phụ nữ mãn kinh. Phụ nữ (41–60 tuổi) mắc chứng rụng tóc kiểu nam giới (AGA) được điều trị bằng finasteride 1 mg/ngày hoặc giả dược. Hiệu quả được đánh giá bằng cách đếm số lượng tóc trên da đầu. Đánh giá của bệnh nhân và nhà nghiên cứu, được thực hiện một cách khách quan (không biết trước kết quả). Đánh giá các bức ảnh tiêu chuẩn hóa bởi một hội đồng chuyên gia và phân tích mô học các mẫu sinh thiết da đầu. Sau 1 năm điều trị, có Không có sự khác biệt đáng kể về sự thay đổi. Số lượng tóc giữa nhóm dùng finasteride và nhóm dùng giả dược các nhóm. Cả hai nhóm điều trị đều có kết quả đáng kể. số lượng tóc ở vùng trán/đỉnh đầu giảm. (vùng da đầu phía trước/giữa) trong suốt nghiên cứu kéo dài 1 năm. thời kỳ. Tương tự, bệnh nhân, nhà nghiên cứu và Các đánh giá bằng hình ảnh không chứng minh được điều đó. bất kỳ sự cải thiện nào trong việc làm chậm quá trình rụng tóc, Tăng cường sự phát triển của tóc, hoặc cải thiện vẻ ngoài của tóc ở những người được điều trị bằng finasteride so với nhóm dùng giả dược. Nhìn chung, Finasteride được dung nạp tốt. Trong 104 Rụng tóc: Nguyên tắc chẩn đoán và điều trị chứng rụng tóc từng mảng phụ nữ mãn kinh mắc chứng rụng tóc kiểu nam giới (AGA), Dùng finasteride 1 mg/ngày trong 12 tháng có tác dụng gì?"
           },
           {
             "type": "paragraph",
@@ -1493,11 +1437,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Tình trạng rậm lông hoàn toàn có thể hồi phục sau khi ngừng thuốc. Những bệnh nhân nào bị ảnh hưởng và tiếp tục điều trị. Thông thường, người ta sẽ nhận thấy sự giảm bớt, thậm chí là sự biến mất của lông mặt trong vòng một năm. Rửa tay kỹ sau mỗi lần sử dụng có thể Giảm thiểu kích ứng và có thể cả chứng rậm lông ở các vùng khác trên cơ thể. Tretinoin Tretinoin (axit all-trans-retinoic) là một loại thuốc sinh học. Chất điều chỉnh phản ứng. Nó là một chất kích thích phân chia tế bào mạnh. thúc đẩy và điều hòa tế bào biểu mô sự phát triển và biệt hóa. Nó thúc đẩy sự hình thành mạch máu115 và tăng cường sự hấp thụ qua da bằng cách ảnh hưởng đến tính lưu động và lipid. thành phần của màng tế bào. Người ta cho rằng tretinoin có thể có tác dụng gì? tác động lên AGA bằng cách kích thích sự phát triển của những sợi tóc không tối ưu và cũng có thể hoạt động phối hợp với minoxidil để tạo ra sự mọc tóc dày hơn so với từng hợp chất riêng lẻ. Một nghiên cứu nhỏ trên nam giới với AGA cho thấy một số tóc mọc lại sau khi điều trị. trong vòng 1 đến 2 năm với giải pháp kết hợp. 0,025% tretinoin và 0,5% minoxidil, được bào chế bằng dạng bột thông thường. Tuy nhiên, Rogaine® và Retin-A®, hai sản phẩm độc quyền, không tương thích và trở nên không hiệu quả. nếu được pha chế trong cùng một dung dịch. Chúng phải được trộn bằng bột thông thường. có thể được dùng dưới dạng các phương pháp điều trị riêng biệt hoặc áp dụng riêng lẻ. Rogaine® phải được thoa mỗi sáng và Dùng Retin-A® vào ban đêm và ban ngày. Thậm chí mặc dù có vẻ như việc sử dụng mang lại một số lợi ích nhất định. Do sự kết hợp này, hầu hết bệnh nhân không tuân thủ việc cần phải bôi thêm thuốc."
-          },
-          {
-            "type": "paragraph",
-            "text": "trong suốt cả ngày, khiến sự kết hợp này trở nên Đây là lựa chọn không thực tế đối với hầu hết bệnh nhân. Ngoài ra, tác dụng phụ gây kích ứng của tretinoin không phải lúc nào cũng xảy ra. Được dung nạp tốt."
+            "text": "Tình trạng rậm lông hoàn toàn có thể hồi phục sau khi ngừng thuốc. Những bệnh nhân nào bị ảnh hưởng và tiếp tục điều trị. Thông thường, người ta sẽ nhận thấy sự giảm bớt, thậm chí là sự biến mất của lông mặt trong vòng một năm. Rửa tay kỹ sau mỗi lần sử dụng có thể Giảm thiểu kích ứng và có thể cả chứng rậm lông ở các vùng khác trên cơ thể. Tretinoin Tretinoin (axit all-trans-retinoic) là một loại thuốc sinh học. Chất điều chỉnh phản ứng. Nó là một chất kích thích phân chia tế bào mạnh. thúc đẩy và điều hòa tế bào biểu mô sự phát triển và biệt hóa. Nó thúc đẩy sự hình thành mạch máu115 và tăng cường sự hấp thụ qua da bằng cách ảnh hưởng đến tính lưu động và lipid. thành phần của màng tế bào. Người ta cho rằng tretinoin có thể có tác dụng gì? tác động lên AGA bằng cách kích thích sự phát triển của những sợi tóc không tối ưu và cũng có thể hoạt động phối hợp với minoxidil để tạo ra sự mọc tóc dày hơn so với từng hợp chất riêng lẻ. Một nghiên cứu nhỏ trên nam giới với AGA cho thấy một số tóc mọc lại sau khi điều trị. trong vòng 1 đến 2 năm với giải pháp kết hợp. 0,025% tretinoin và 0,5% minoxidil, được bào chế bằng dạng bột thông thường. Tuy nhiên, Rogaine® và Retin-A®, hai sản phẩm độc quyền, không tương thích và trở nên không hiệu quả. nếu được pha chế trong cùng một dung dịch. Chúng phải được trộn bằng bột thông thường. có thể được dùng dưới dạng các phương pháp điều trị riêng biệt hoặc áp dụng riêng lẻ. Rogaine® phải được thoa mỗi sáng và Dùng Retin-A® vào ban đêm và ban ngày. Thậm chí mặc dù có vẻ như việc sử dụng mang lại một số lợi ích nhất định. Do sự kết hợp này, hầu hết bệnh nhân không tuân thủ việc cần phải bôi thêm thuốc trong suốt cả ngày, khiến sự kết hợp này trở nên Đây là lựa chọn không thực tế đối với hầu hết bệnh nhân. Ngoài ra, tác dụng phụ gây kích ứng của tretinoin không phải lúc nào cũng xảy ra. Được dung nạp tốt."
           },
           {
             "type": "paragraph",
@@ -1571,7 +1511,7 @@ window.BOOK_CHAPTERS = [
             "width": 927,
             "height": 480,
             "figureCode": "Hình tr.123",
-            "caption": "Hình minh họa: có nếp gấp ở đường kính, nhưng cuối cùng là một hỗn hợp Kích thước (tr. 123)",
+            "caption": "Minh họa lâm sàng — có nếp gấp ở đường kính, nhưng cuối cùng là một hỗn hợp Kích",
             "chapter": "3",
             "source": "Tài liệu dịch tiếng Việt — Rụng tóc: Nguyên tắc Chẩn đoán và Quản lý (Shapiro)."
           },
@@ -1581,7 +1521,7 @@ window.BOOK_CHAPTERS = [
             "width": 924,
             "height": 339,
             "figureCode": "Hình tr.123",
-            "caption": "Hình 3.37 Một trường hợp điển hình cho điều trị y tế chứng rụng tóc từng mảng ở nam giới (lưu ý sự hiện diện của tóc bị (tiếp theo) (tr. 123)",
+            "caption": "Hình 3.37 Một trường hợp điển hình cho điều trị y tế chứng rụng tóc từng mảng ở nam giới (lưu ý sự hiện diện của tóc bị",
             "chapter": "3",
             "source": "Tài liệu dịch tiếng Việt — Rụng tóc: Nguyên tắc Chẩn đoán và Quản lý (Shapiro)."
           },
@@ -1591,7 +1531,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Nhiều khả năng sự kết hợp của cả hai sẽ làm giảm số lượng buổi điều trị. Tác giả khuyến nghị sử dụng finasteride cho tất cả bệnh nhân trải qua cấy tóc nếu họ ở giai đoạn IIIV–V trước khi cấy ghép (Hình 3.39). Theo dõi bệnh nhân Việc đánh giá đáp ứng điều trị được thực hiện như thế nào, và những phương pháp nào có thể được sử dụng để xác định sự thành công hay thất bại của điều trị? Đầu tiên, dựa trên ấn tượng của bệnh nhân."
+            "text": "Nhiều khả năng sự kết hợp của cả hai sẽ làm giảm số lượng buổi điều trị. Tác giả khuyến nghị sử dụng finasteride cho tất cả bệnh nhân trải qua cấy tóc nếu họ ở giai đoạn IIIV–V trước khi cấy ghép (Hình 3.39). Theo dõi bệnh nhân Việc đánh giá đáp ứng điều trị được thực hiện như thế nào, và những phương pháp nào có thể được sử dụng để xác định sự thành công hay thất bại của điều trị? Đầu tiên, dựa trên ấn tượng của bệnh nhân được xác định. Thật không may, nhiều bệnh nhân Các đánh giá chủ quan thường không đáng tin cậy và không hài lòng với kết quả chủ quan. Lý tưởng nhất là mỗi bệnh nhân nên được chụp ảnh kỹ thuật số tại một địa điểm tiêu chuẩn. khoảng cách và vị trí (Hình 3.40). Nếu ai đó làm như vậy Rụng tóc do di truyền 113 Hình 3.40 Chụp ảnh kỹ thuật số với thiết bị định vị không gian ba chiều. thiết bị (Canfield Scientific, New Jersey, Hoa Kỳ) Đây là phương tiện lý tưởng để theo dõi bệnh nhân."
           },
           {
             "type": "image",
@@ -1602,10 +1542,6 @@ window.BOOK_CHAPTERS = [
             "caption": "Hình 3.39 (a) Một người đàn ông 35 tuổi với hai tiền án trước đó nhiều lần cấy tóc, lần cấy tóc cuối cùng được thực hiện bốn năm trước khi chụp ảnh. Anh ấy đã xem xét một phiên khác. (b) Tương tự cá nhân 12 tháng sau khi sử dụng finasteride 1 mg/ngày, cho thấy",
             "chapter": "3",
             "source": "Tài liệu dịch tiếng Việt — Rụng tóc: Nguyên tắc Chẩn đoán và Quản lý (Shapiro)."
-          },
-          {
-            "type": "paragraph",
-            "text": "được xác định. Thật không may, nhiều bệnh nhân Các đánh giá chủ quan thường không đáng tin cậy và không hài lòng với kết quả chủ quan. Lý tưởng nhất là mỗi bệnh nhân nên được chụp ảnh kỹ thuật số tại một địa điểm tiêu chuẩn. khoảng cách và vị trí (Hình 3.40). Nếu ai đó làm như vậy Rụng tóc do di truyền 113 Hình 3.40 Chụp ảnh kỹ thuật số với thiết bị định vị không gian ba chiều. thiết bị (Canfield Scientific, New Jersey, Hoa Kỳ) Đây là phương tiện lý tưởng để theo dõi bệnh nhân."
           },
           {
             "type": "paragraph",
@@ -1687,7 +1623,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Kỹ thuật gây tê sưng phồng (Hình 4.4). Kỹ thuật gây tê sưng phồng bao gồm tiêm một lượng lớn lidocaine và epinephrine rất loãng. Phương pháp gây tê này được phát triển lần đầu tiên cho bệnh nhân trải qua phẫu thuật hút mỡ. Người ta đã chứng minh rằng gây tê sưng phồng làm giảm đáng kể tổng số Điều trị phẫu thuật chứng rụng tóc do di truyền 123"
+            "text": "Kỹ thuật gây tê sưng phồng (Hình 4.4). Kỹ thuật gây tê sưng phồng bao gồm tiêm một lượng lớn lidocaine và epinephrine rất loãng. Phương pháp gây tê này được phát triển lần đầu tiên cho bệnh nhân trải qua phẫu thuật hút mỡ. Người ta đã chứng minh rằng gây tê sưng phồng làm giảm đáng kể tổng số Điều trị phẫu thuật chứng rụng tóc do di truyền 123 số miligam lidocaine cần thiết và tối đa hóa lợi ích co mạch của epinephrine, do đó làm giảm chảy máu. Một dung dịch được pha chế bằng cách thêm 25 ml lidocaine 2% không có epinephrine, 2,5 ml dung dịch natri bicarbonat 8,4% và 0,4 ml epinephrine 1:1000 vào túi truyền tĩnh mạch 250 ml dung dịch muối sinh lý. Thực hiện khoảng 6-7 mũi tiêm bằng ống tiêm bơm tự động và kim cỡ 25 vào vùng chẩm đã được cạo lông. Cần thời gian bắt buộc 20 phút để thuốc gây tê phát huy tác dụng đầy đủ về gây mê và co mạch. Ngay trước khi cắt bỏ, bệnh nhân được tiêm thuốc gây tê nhiều lần vào vùng lấy da. Điều này làm tăng độ đàn hồi của da ở khu vực đó và giúp dễ dàng quan sát và cắt bỏ mô hơn. vùng hiến tóc. Bất kỳ sợi tóc xoăn nào cũng sẽ trở nên \"thẳng\" hơn nhờ độ đàn hồi tăng lên này và do đó ít có khả năng bị cắt ngang sau này. Bất kỳ \"điểm nóng\" nào chưa được gây tê hoàn toàn có thể được gây tê thêm bằng một lượng nhỏ lidocaine 2%. Nang tóc cùng với nhú bì thường kéo dài đến độ sâu 4–6 mm. Mô nằm sâu hơn 1 mm bên dưới nhú bì không cần thiết cho việc cấy ghép. Điều quan trọng là phải ghi nhớ điều này khi lấy các dải mô. Nếu cắt bỏ quá sâu, nó có thể gây tổn hại không cần thiết cho các động mạch và tĩnh mạch bên dưới. Phương pháp thu hoạch bằng dải thay vì bằng đục lỗ cho phép thu hoạch hiệu quả hơn và mang lại kết quả thẩm mỹ tốt hơn. Phương pháp thu hoạch bằng dải đã thực sự thay thế các phương pháp thu hoạch bằng đục lỗ truyền thống. Dao nhiều lưỡi với lưỡi dao Personna số 10 được đặt nghiêng song song với thân tóc (Hình 4.5a và 4.5b). Góc này rất quan trọng và thay đổi từ 100 đến 120 độ. Nếu góc không được thiết lập trước..."
           },
           {
             "type": "image",
@@ -1701,19 +1637,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "số miligam lidocaine cần thiết và tối đa hóa lợi ích co mạch của epinephrine, do đó làm giảm chảy máu. Một dung dịch được pha chế bằng cách thêm 25 ml lidocaine 2% không có epinephrine, 2,5 ml dung dịch natri bicarbonat 8,4% và 0,4 ml epinephrine 1:1000 vào túi truyền tĩnh mạch 250 ml dung dịch muối sinh lý. Thực hiện khoảng 6-7 mũi tiêm bằng ống tiêm bơm tự động và kim cỡ 25 vào vùng chẩm đã được cạo lông. Cần thời gian bắt buộc 20 phút để thuốc gây tê phát huy tác dụng đầy đủ về gây mê và co mạch. Ngay trước khi cắt bỏ, bệnh nhân được tiêm thuốc gây tê nhiều lần vào vùng lấy da. Điều này làm tăng độ đàn hồi của da ở khu vực đó và giúp dễ dàng quan sát và cắt bỏ mô hơn. vùng hiến tóc. Bất kỳ sợi tóc xoăn nào cũng sẽ trở nên \"thẳng\" hơn nhờ độ đàn hồi tăng lên này."
-          },
-          {
-            "type": "paragraph",
-            "text": "và do đó ít có khả năng bị cắt ngang sau này. Bất kỳ \"điểm nóng\" nào chưa được gây tê hoàn toàn có thể được gây tê thêm bằng một lượng nhỏ lidocaine 2%. Nang tóc cùng với nhú bì thường kéo dài đến độ sâu 4–6 mm. Mô nằm sâu hơn 1 mm bên dưới nhú bì không cần thiết cho việc cấy ghép. Điều quan trọng là phải ghi nhớ điều này khi lấy các dải mô. Nếu cắt bỏ quá sâu, nó có thể gây tổn hại không cần thiết cho các động mạch và tĩnh mạch bên dưới. Phương pháp thu hoạch bằng dải thay vì bằng đục lỗ cho phép thu hoạch hiệu quả hơn và mang lại kết quả thẩm mỹ tốt hơn. Phương pháp thu hoạch bằng dải đã thực sự thay thế các phương pháp thu hoạch bằng đục lỗ truyền thống. Dao nhiều lưỡi với lưỡi dao Personna số 10 được đặt nghiêng song song với thân tóc (Hình 4.5a và 4.5b). Góc này rất quan trọng và thay đổi từ 100 đến 120 độ. Nếu góc không được thiết lập trước..."
-          },
-          {
-            "type": "paragraph",
-            "text": "124 Rụng tóc: nguyên tắc chẩn đoán và điều trị chứng rụng tóc từng mảng Hình 4.6. Các dải mô được cắt bỏ từ vùng cho mô ghép. Kích thước các dải mô khác nhau tùy thuộc vào việc đó là ca ghép thông thường hay ca ghép nhiều. Thông thường, ba dải mô 2,25 mm được cắt bỏ trong một ca ghép thông thường hoặc bốn dải mô 2,5 mm cho một ca ghép nhiều. Vết thương phẫu thuật sẽ có chiều rộng từ 6,75 mm đến 1,0 cm. Chiều dài thường là 10–14 cm."
-          },
-          {
-            "type": "paragraph",
-            "text": "vì điều này sẽ dẫn đến sự cắt đứt đáng kể các nang lông và sự hao hụt nang lông sau đó. Sau khi rạch một đường nhỏ, lưỡi dao được giữ ở độ sâu không đổi, tránh mọi chuyển động \"cưa\". Hầu hết các dải da có chiều dài từ 12–16 cm. Chiều rộng của mỗi dải da thay đổi tùy thuộc vào từng người. Trong một buổi điều trị thông thường tại Phòng khám tóc của Đại học British Columbia (UBC), ba dải da rộng 2,25 mm mỗi dải, tổng cộng 6,75 mm được cắt bỏ. Điều này sẽ tạo ra trung bình 600–800 nang tóc. Đối với một ca cấy tóc quy mô lớn thông thường, cần thu hoạch nhiều nang tóc hơn, các dải da thường sẽ dài và rộng hơn, với bốn dải da 2,5 mm được lấy để có tổng chiều rộng là 1 cm. Điều này thường cho ra trung bình 1100–1350 nang tóc. Các dải da được tách ra ở hai đầu theo hình chữ V và khỏi mô bên dưới bằng tua vít số 15."
+            "text": "124 Rụng tóc: nguyên tắc chẩn đoán và điều trị chứng rụng tóc từng mảng Hình 4.6. Các dải mô được cắt bỏ từ vùng cho mô ghép. Kích thước các dải mô khác nhau tùy thuộc vào việc đó là ca ghép thông thường hay ca ghép nhiều. Thông thường, ba dải mô 2,25 mm được cắt bỏ trong một ca ghép thông thường hoặc bốn dải mô 2,5 mm cho một ca ghép nhiều. Vết thương phẫu thuật sẽ có chiều rộng từ 6,75 mm đến 1,0 cm. Chiều dài thường là 10–14 cm vì điều này sẽ dẫn đến sự cắt đứt đáng kể các nang lông và sự hao hụt nang lông sau đó. Sau khi rạch một đường nhỏ, lưỡi dao được giữ ở độ sâu không đổi, tránh mọi chuyển động \"cưa\". Hầu hết các dải da có chiều dài từ 12–16 cm. Chiều rộng của mỗi dải da thay đổi tùy thuộc vào từng người. Trong một buổi điều trị thông thường tại Phòng khám tóc của Đại học British Columbia (UBC), ba dải da rộng 2,25 mm mỗi dải, tổng cộng 6,75 mm được cắt bỏ. Điều này sẽ tạo ra trung bình 600–800 nang tóc. Đối với một ca cấy tóc quy mô lớn thông thường, cần thu hoạch nhiều nang tóc hơn, các dải da thường sẽ dài và rộng hơn, với bốn dải da 2,5 mm được lấy để có tổng chiều rộng là 1 cm. Điều này thường cho ra trung bình 1100–1350 nang tóc. Các dải da được tách ra ở hai đầu theo hình chữ V và khỏi mô bên dưới bằng tua vít số 15."
           },
           {
             "type": "image",
@@ -1759,11 +1683,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "126 Rụng tóc: nguyên tắc chẩn đoán và điều trị chứng rụng tóc từng mảng Hình 4.11 Các dải mô được đặt trên que đè lưỡi và được cắt thành các mảnh ghép nhỏ hơn bằng lưỡi dao số 10."
-          },
-          {
-            "type": "paragraph",
-            "text": "một. Tất cả những điều này được che giấu khéo léo bởi mái tóc của bệnh nhân, vốn phải có độ dài tối thiểu 2 cm. Các biến chứng ở người hiến tạng rất hiếm gặp, bao gồm hình thành sẹo lồi (Hình 4.10b), vết thương hở và dị cảm. Chuẩn bị tóc cấy ghép Các dải mô được đặt trong dung dịch nước muối sinh lý trên túi đá và sau đó được chia nhỏ thành các mảnh ghép chỉ chứa một nang tóc duy nhất (mảnh ghép siêu nhỏ) hoặc một đến hai bó nang tóc/đơn vị nang tóc chứa từ hai đến bốn sợi tóc (mảnh ghép nhỏ). Quá trình này được thực hiện bằng cách phân tích tỉ mỉ các dải mô bằng dao Personna số 10 và kẹp nha khoa nhỏ (Hình 4.11). Cần có độ phóng đại thích hợp để thực hiện thao tác này. Lượng mỡ thừa, tóc không có nang tóc và bất kỳ mô sẹo nào (đặc biệt là từ lần cấy ghép trước) đều được loại bỏ (Hình 4.12)."
+            "text": "126 Rụng tóc: nguyên tắc chẩn đoán và điều trị chứng rụng tóc từng mảng Hình 4.11 Các dải mô được đặt trên que đè lưỡi và được cắt thành các mảnh ghép nhỏ hơn bằng lưỡi dao số 10 một. Tất cả những điều này được che giấu khéo léo bởi mái tóc của bệnh nhân, vốn phải có độ dài tối thiểu 2 cm. Các biến chứng ở người hiến tạng rất hiếm gặp, bao gồm hình thành sẹo lồi (Hình 4.10b), vết thương hở và dị cảm. Chuẩn bị tóc cấy ghép Các dải mô được đặt trong dung dịch nước muối sinh lý trên túi đá và sau đó được chia nhỏ thành các mảnh ghép chỉ chứa một nang tóc duy nhất (mảnh ghép siêu nhỏ) hoặc một đến hai bó nang tóc/đơn vị nang tóc chứa từ hai đến bốn sợi tóc (mảnh ghép nhỏ). Quá trình này được thực hiện bằng cách phân tích tỉ mỉ các dải mô bằng dao Personna số 10 và kẹp nha khoa nhỏ (Hình 4.11). Cần có độ phóng đại thích hợp để thực hiện thao tác này. Lượng mỡ thừa, tóc không có nang tóc và bất kỳ mô sẹo nào (đặc biệt là từ lần cấy ghép trước) đều được loại bỏ (Hình 4.12)."
           },
           {
             "type": "image",
@@ -1837,7 +1757,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "4.17). Các vết rạch được thực hiện song song với hướng của tóc. Thông thường, chúng tôi để khoảng cách 1,5–2,5 mm giữa các vết rạch theo chiều ngang và 1 mm về phía trước hoặc phía sau (Hình 4.18). Phần lớn bệnh nhân đạt được kết quả thẩm mỹ hài lòng với 3 lần cấy ghép rạch da đầu ở vùng da đầu bị hói hoàn toàn. Những người đã có tóc sẵn có có thể chỉ cần 2 Hình 4.19 Các mô ghép được đặt lên các ngón tay của y tá."
+            "text": "4.17). Các vết rạch được thực hiện song song với hướng của tóc. Thông thường, chúng tôi để khoảng cách 1,5–2,5 mm giữa các vết rạch theo chiều ngang và 1 mm về phía trước hoặc phía sau (Hình 4.18). Phần lớn bệnh nhân đạt được kết quả thẩm mỹ hài lòng với 3 lần cấy ghép rạch da đầu ở vùng da đầu bị hói hoàn toàn. Những người đã có tóc sẵn có có thể chỉ cần 2 Hình 4.19 Các mô ghép được đặt lên các ngón tay của y tá các buổi điều trị. Ở vùng trán, một vùng gồm khoảng 300 nang tóc siêu nhỏ được tạo ra. Các nang tóc nhỏ còn lại được đặt phía sau vùng trán này. Đối với một buổi điều trị thông thường, tổng cộng 600–900 nang tóc được cấy ghép, thường bao phủ 30–50% phần trước của da đầu. Một buổi điều trị lớn (megasession) sẽ tăng diện tích bao phủ, với tổng số nang tóc được cấy ghép lên đến..."
           },
           {
             "type": "image",
@@ -1848,10 +1768,6 @@ window.BOOK_CHAPTERS = [
             "caption": "Hình 4.21 (a) và (b). Da đầu sau khi cấy ghép.",
             "chapter": "4",
             "source": "Tài liệu dịch tiếng Việt — Rụng tóc: Nguyên tắc Chẩn đoán và Quản lý (Shapiro)."
-          },
-          {
-            "type": "paragraph",
-            "text": "các buổi điều trị. Ở vùng trán, một vùng gồm khoảng 300 nang tóc siêu nhỏ được tạo ra. Các nang tóc nhỏ còn lại được đặt phía sau vùng trán này. Đối với một buổi điều trị thông thường, tổng cộng 600–900 nang tóc được cấy ghép, thường bao phủ 30–50% phần trước của da đầu. Một buổi điều trị lớn (megasession) sẽ tăng diện tích bao phủ, với tổng số nang tóc được cấy ghép lên đến..."
           },
           {
             "type": "image",
@@ -1950,15 +1866,11 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u5_s1",
         "code": "5.1",
-        "title": "có liên quan",
+        "title": "Rụng tóc do thuốc",
         "blocks": [
           {
             "type": "paragraph",
-            "text": "5. Rụng tóc do thuốc Thuốc có thể ảnh hưởng đến tóc bằng cách gây rụng tóc. Điều này Chương này sẽ xem xét những loại thuốc nào có liên quan đến rụng tóc và khám phá cơ chế hoạt động của các tác nhân dược phẩm trong việc thay đổi tình trạng này. Chu kỳ phát triển và cấu trúc của tóc. Các loại thuốc gây rụng tóc Tỷ lệ mắc chứng rụng tóc do thuốc thực tế là Khó xác định chính xác. Các bác sĩ da liễu hiếm khi chẩn đoán như vậy. nhưng cũng đúng là họ hiếm khi nhìn thấy sự rộng lớn phần lớn những bệnh nhân đó—những người nhận được Hóa trị. Thuốc có khả năng gây ra nhiều dạng rụng tóc khác nhau, từ hói hoàn toàn đến rụng tóc nhẹ, hầu như không đáng kể. sự bong tróc. Những trường hợp nhẹ có thể khó phát hiện, và có thể nhiều bệnh nhân sẽ không nhận ra. Rụng tóc từng ít và không hề nhận ra. Ngay cả khi họ nhận thấy điều đó, việc rụng tóc cũng không phải là vấn đề. được coi là không đáng kể, và do đó có thể không được báo cáo hoặc được báo cáo mà không có thông tin đầy đủ. tài liệu. Quy trình thăm khám cho bất kỳ bệnh nhân nào bị rụng tóc Phải bao gồm thông tin chi tiết về tiền sử sử dụng thuốc. Việc hỏi lại nhiều lần có thể là cần thiết vì Do quên lãng hoặc thiếu hiểu biết. Rụng tóc do thuốc thường chỉ giới hạn ở một số trường hợp nhất định. đến da đầu, mặc dù lông mày, vùng nách và vùng kín cũng như cơ thể cũng có thể bị ảnh hưởng."
-          },
-          {
-            "type": "paragraph",
-            "text": "có liên quan. Mẫu rụng tóc gần như là... Luôn lan tỏa. Rụng tóc do di truyền ở nữ giới. (AGA) gây ra một vấn đề thực sự, bởi vì nó rất phổ biến và có thể cùng tồn tại với chứng rụng tóc lan tỏa. Chứng rụng tóc do thuốc gây ra chắc chắn có thể bộc lộ khuynh hướng rụng tóc do di truyền và đẩy nhanh quá trình thu nhỏ của AGA. Da đầu thường không có gì đặc biệt. ngoại trừ trong những trường hợp hiếm hoi. Một số loại thuốc có thể gây ra phát ban dạng lichen do thuốc gây ra nghiêm trọng da đầu. Một số xét nghiệm trong phòng thí nghiệm như sinh thiết da đầu và xét nghiệm máu có thể hữu ích trong việc loại trừ Các nguyên nhân khác gây rụng tóc. Sinh thiết da đầu với Việc cắt ngang bắt buộc sẽ mang lại cho bạn tỷ lệ anagen-telogen và tỷ lệ tóc rụng cuối kỳ-lông tơ sẽ phát hiện bất kỳ dấu hiệu viêm nhiễm nào. quá trình này. Điều này sẽ giúp loại trừ AGA và rụng tóc từng mảng, cũng như giúp xác nhận một Rụng tóc giai đoạn anagen hoặc telogen. Người ta phải hiểu các cơ chế cơ bản. về sự phát triển và chu kỳ của tóc để hiểu rõ hơn về hiện tượng rụng tóc do thuốc gây ra. Tất cả những điều này được xem xét chi tiết trong Chương 1. Mỗi con người Nang tóc trên da đầu sản sinh tóc theo chu kỳ và hoạt động độc lập với các nang tóc lân cận. Nang tóc trên da đầu trải qua quá trình phát triển, giai đoạn hoạt động trao đổi chất được gọi là anagen, giai đoạn này kéo dài từ 4 đến 8 năm. Sau giai đoạn anagen, giai đoạn chuyển tiếp catagen ngắn kéo dài hai tuần dẫn đến trạng thái nghỉ ngơi không hoạt động về mặt chuyển hóa. giai đoạn telogen. Giai đoạn telogen kéo dài trong ba tháng."
+            "text": "5. Rụng tóc do thuốc Thuốc có thể ảnh hưởng đến tóc bằng cách gây rụng tóc. Điều này Chương này sẽ xem xét những loại thuốc nào có liên quan đến rụng tóc và khám phá cơ chế hoạt động của các tác nhân dược phẩm trong việc thay đổi tình trạng này. Chu kỳ phát triển và cấu trúc của tóc. Các loại thuốc gây rụng tóc Tỷ lệ mắc chứng rụng tóc do thuốc thực tế là Khó xác định chính xác. Các bác sĩ da liễu hiếm khi chẩn đoán như vậy. nhưng cũng đúng là họ hiếm khi nhìn thấy sự rộng lớn phần lớn những bệnh nhân đó—những người nhận được Hóa trị. Thuốc có khả năng gây ra nhiều dạng rụng tóc khác nhau, từ hói hoàn toàn đến rụng tóc nhẹ, hầu như không đáng kể. sự bong tróc. Những trường hợp nhẹ có thể khó phát hiện, và có thể nhiều bệnh nhân sẽ không nhận ra. Rụng tóc từng ít và không hề nhận ra. Ngay cả khi họ nhận thấy điều đó, việc rụng tóc cũng không phải là vấn đề. được coi là không đáng kể, và do đó có thể không được báo cáo hoặc được báo cáo mà không có thông tin đầy đủ. tài liệu. Quy trình thăm khám cho bất kỳ bệnh nhân nào bị rụng tóc Phải bao gồm thông tin chi tiết về tiền sử sử dụng thuốc. Việc hỏi lại nhiều lần có thể là cần thiết vì Do quên lãng hoặc thiếu hiểu biết. Rụng tóc do thuốc thường chỉ giới hạn ở một số trường hợp nhất định. đến da đầu, mặc dù lông mày, vùng nách và vùng kín cũng như cơ thể cũng có thể bị ảnh hưởng có liên quan. Mẫu rụng tóc gần như là... Luôn lan tỏa. Rụng tóc do di truyền ở nữ giới. (AGA) gây ra một vấn đề thực sự, bởi vì nó rất phổ biến và có thể cùng tồn tại với chứng rụng tóc lan tỏa. Chứng rụng tóc do thuốc gây ra chắc chắn có thể bộc lộ khuynh hướng rụng tóc do di truyền và đẩy nhanh quá trình thu nhỏ của AGA. Da đầu thường không có gì đặc biệt. ngoại trừ trong những trường hợp hiếm hoi. Một số loại thuốc có thể gây ra phát ban dạng lichen do thuốc gây ra nghiêm trọng da đầu. Một số xét nghiệm trong phòng thí nghiệm như sinh thiết da đầu và xét nghiệm máu có thể hữu ích trong việc loại trừ Các nguyên nhân khác gây rụng tóc. Sinh thiết da đầu với Việc cắt ngang bắt buộc sẽ mang lại cho bạn tỷ lệ anagen-telogen và tỷ lệ tóc rụng cuối kỳ-lông tơ sẽ phát hiện bất kỳ dấu hiệu viêm nhiễm nào. quá trình này. Điều này sẽ giúp loại trừ AGA và rụng tóc từng mảng, cũng như giúp xác nhận một Rụng tóc giai đoạn anagen hoặc telogen. Người ta phải hiểu các cơ chế cơ bản. về sự phát triển và chu kỳ của tóc để hiểu rõ hơn về hiện tượng rụng tóc do thuốc gây ra. Tất cả những điều này được xem xét chi tiết trong Chương 1. Mỗi con người Nang tóc trên da đầu sản sinh tóc theo chu kỳ và hoạt động độc lập với các nang tóc lân cận. Nang tóc trên da đầu trải qua quá trình phát triển, giai đoạn hoạt động trao đổi chất được gọi là anagen, giai đoạn này kéo dài từ 4 đến 8 năm. Sau giai đoạn anagen, giai đoạn chuyển tiếp catagen ngắn kéo dài hai tuần dẫn đến trạng thái nghỉ ngơi không hoạt động về mặt chuyển hóa. giai đoạn telogen. Giai đoạn telogen kéo dài trong ba tháng."
           },
           {
             "type": "paragraph",
@@ -1974,7 +1886,7 @@ window.BOOK_CHAPTERS = [
             "width": 923,
             "height": 363,
             "figureCode": "Hình tr.148",
-            "caption": "Hình minh họa: có liên quan (tr. 148)",
+            "caption": "Minh họa lâm sàng — có liên quan",
             "chapter": "5",
             "source": "Tài liệu dịch tiếng Việt — Rụng tóc: Nguyên tắc Chẩn đoán và Quản lý (Shapiro)."
           },
@@ -2002,7 +1914,7 @@ window.BOOK_CHAPTERS = [
             "width": 923,
             "height": 640,
             "figureCode": "Hình tr.150",
-            "caption": "Hình minh họa: có liên quan (tr. 150)",
+            "caption": "Minh họa lâm sàng — có liên quan",
             "chapter": "5",
             "source": "Tài liệu dịch tiếng Việt — Rụng tóc: Nguyên tắc Chẩn đoán và Quản lý (Shapiro)."
           },
@@ -2052,7 +1964,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Rụng tóc do thuốc 141 142 Rụng tóc: nguyên tắc chẩn đoán và điều trị chứng rụng tóc từng mảng"
+            "text": "Rụng tóc do thuốc 141 142 Rụng tóc: nguyên tắc chẩn đoán và điều trị chứng rụng tóc từng mảng thay đổi. Có một báo cáo trường hợp rụng tóc từng mảng xảy ra trong quá trình điều trị bằng lithium. Điều này có lẽ chỉ là trùng hợp ngẫu nhiên. Valproate Axit valproic (VPA), sau khi được hấp thụ, sẽ phân ly trong đường tiêu hóa thành dạng muối hoặc ion, valproat. VPA và divalproex (một hợp chất ổn định của natri valproat và axit valproic) có thể gây ra những thay đổi về tóc. Một nghiên cứu tổng quan tài liệu đề cập đến 643 trường hợp rụng tóc do valproat gây ra, với tần suất được báo cáo là 0,5%–12,0%. Bệnh nhân dùng VPA bị rụng tóc thường có nồng độ valproat trong máu cao. Chưa được xác định rõ ràng..."
           },
           {
             "type": "image",
@@ -2063,10 +1975,6 @@ window.BOOK_CHAPTERS = [
             "caption": "Bảng 5.5 Rụng tóc giai đoạn telogen do thuốc gây ra (tỷ lệ mắc chính xác không được báo cáo)",
             "chapter": "5",
             "source": "Tài liệu dịch tiếng Việt — Rụng tóc: Nguyên tắc Chẩn đoán và Quản lý (Shapiro)."
-          },
-          {
-            "type": "paragraph",
-            "text": "thay đổi. Có một báo cáo trường hợp rụng tóc từng mảng xảy ra trong quá trình điều trị bằng lithium. Điều này có lẽ chỉ là trùng hợp ngẫu nhiên. Valproate Axit valproic (VPA), sau khi được hấp thụ, sẽ phân ly trong đường tiêu hóa thành dạng muối hoặc ion, valproat. VPA và divalproex (một hợp chất ổn định của natri valproat và axit valproic) có thể gây ra những thay đổi về tóc. Một nghiên cứu tổng quan tài liệu đề cập đến 643 trường hợp rụng tóc do valproat gây ra, với tần suất được báo cáo là 0,5%–12,0%. Bệnh nhân dùng VPA bị rụng tóc thường có nồng độ valproat trong máu cao. Chưa được xác định rõ ràng..."
           },
           {
             "type": "paragraph",
@@ -2084,7 +1992,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u6_s1",
         "code": "6.1",
-        "title": "146 Rụng tóc: nguyên tắc chẩn đoán và điều trị chứng rụng tóc từng",
+        "title": "Rụng tóc giai đoạn Telogen: Cấp tính và Mạn tính",
         "blocks": [
           {
             "type": "paragraph",
@@ -2106,11 +2014,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Ảnh hưởng của tuyến giáp Không có mối tương quan nhất quán giữa Mức độ và thời gian mắc bệnh suy giáp cũng như mức độ nghiêm trọng của rụng tóc. Rụng tóc lan tỏa đôi khi có thể là dấu hiệu ngoài da đầu tiên hoặc duy nhất của suy giáp. Tình trạng rụng tóc là lan tỏa. Việc hỏi kỹ tiền sử bệnh về tăng cân, khả năng chịu lạnh và mức năng lượng là rất quan trọng. Bệnh nhân thường đáp ứng tốt với liệu pháp thay thế thyroxine11 trừ khi vấn đề đã kéo dài rất lâu và một số nang tóc đã bị teo lại. Nhiễm độc giáp nặng cũng có thể gây rụng tóc lan tỏa ở da đầu. Thiếu sắt Tình trạng thiếu sắt, có hoặc không kèm theo thiếu máu, được báo cáo là xuất hiện ở tới 72%."
-          },
-          {
-            "type": "paragraph",
-            "text": "của phụ nữ bị rụng tóc lan tỏa13. Tình trạng thiếu sắt ngay cả khi không có thiếu máu (nồng độ hemoglobin thấp) cũng đã được Hard báo cáo. Vì rụng tóc do nội tiết tố nam và thiếu sắt đều là những tình trạng phổ biến ở phụ nữ, nên hai tình trạng này thường xảy ra cùng nhau. Có thể rụng tóc giai đoạn telogen do thiếu sắt có thể làm bộc lộ chứng rụng tóc do nội tiết tố nam tiềm ẩn. Các ca can thiệp lớn và gây mê kéo dài Mất máu và phẫu thuật với gây mê kéo dài có thể gây rụng tóc giai đoạn telogen (xem Hình 6.2). Desai và Roaf17 báo cáo về tình trạng rụng tóc giai đoạn telogen ở một bệnh nhân sau phẫu thuật kéo dài, với sự mọc lại tóc sau 4 tháng. Điều này rõ ràng khác với tình trạng rụng tóc từng mảng xảy ra sau khi chịu áp lực cục bộ từ phẫu thuật."
+            "text": "Ảnh hưởng của tuyến giáp Không có mối tương quan nhất quán giữa Mức độ và thời gian mắc bệnh suy giáp cũng như mức độ nghiêm trọng của rụng tóc. Rụng tóc lan tỏa đôi khi có thể là dấu hiệu ngoài da đầu tiên hoặc duy nhất của suy giáp. Tình trạng rụng tóc là lan tỏa. Việc hỏi kỹ tiền sử bệnh về tăng cân, khả năng chịu lạnh và mức năng lượng là rất quan trọng. Bệnh nhân thường đáp ứng tốt với liệu pháp thay thế thyroxine11 trừ khi vấn đề đã kéo dài rất lâu và một số nang tóc đã bị teo lại. Nhiễm độc giáp nặng cũng có thể gây rụng tóc lan tỏa ở da đầu. Thiếu sắt Tình trạng thiếu sắt, có hoặc không kèm theo thiếu máu, được báo cáo là xuất hiện ở tới 72% của phụ nữ bị rụng tóc lan tỏa13. Tình trạng thiếu sắt ngay cả khi không có thiếu máu (nồng độ hemoglobin thấp) cũng đã được Hard báo cáo. Vì rụng tóc do nội tiết tố nam và thiếu sắt đều là những tình trạng phổ biến ở phụ nữ, nên hai tình trạng này thường xảy ra cùng nhau. Có thể rụng tóc giai đoạn telogen do thiếu sắt có thể làm bộc lộ chứng rụng tóc do nội tiết tố nam tiềm ẩn. Các ca can thiệp lớn và gây mê kéo dài Mất máu và phẫu thuật với gây mê kéo dài có thể gây rụng tóc giai đoạn telogen (xem Hình 6.2). Desai và Roaf17 báo cáo về tình trạng rụng tóc giai đoạn telogen ở một bệnh nhân sau phẫu thuật kéo dài, với sự mọc lại tóc sau 4 tháng. Điều này rõ ràng khác với tình trạng rụng tóc từng mảng xảy ra sau khi chịu áp lực cục bộ từ phẫu thuật."
           },
           {
             "type": "image",
@@ -2118,7 +2022,7 @@ window.BOOK_CHAPTERS = [
             "width": 929,
             "height": 689,
             "figureCode": "Hình tr.160",
-            "caption": "Hình minh họa: 146 Rụng tóc: nguyên tắc chẩn đoán và điều trị chứng rụng tóc từng (tr. 160)",
+            "caption": "Minh họa lâm sàng — Rụng tóc: nguyên tắc chẩn đoán và điều trị chứng rụng tóc từng",
             "chapter": "6",
             "source": "Tài liệu dịch tiếng Việt — Rụng tóc: Nguyên tắc Chẩn đoán và Quản lý (Shapiro)."
           },
@@ -2180,7 +2084,7 @@ window.BOOK_CHAPTERS = [
         "blocks": [
           {
             "type": "paragraph",
-            "text": "7. Rụng tóc do sẹo (rụng tóc có sẹo) Giới thiệu Rụng tóc do sẹo (sẹo) là một nhóm bệnh đa dạng đặc trưng bởi sự thiếu hụt lỗ chân lông (Hình 7.1) và rụng tóc không thể hồi phục. Các thuật ngữ \"sẹo\" và \"tóc do sẹo\" được sử dụng thay thế cho nhau. Hiểu biết cơ bản về giải phẫu nang tóc rất quan trọng trong việc hiểu rõ các dạng rụng tóc do sẹo, bởi vì vị trí của thâm nhiễm viêm đóng vai trò then chốt trong việc xác định tính không thể hồi phục của chứng rụng tóc. Tế bào gốc nang lông nằm ở vùng phình ra, nơi cơ dựng lông bám vào nang lông. Những tế bào này di chuyển xuống phía dưới..."
+            "text": "7. Rụng tóc do sẹo (rụng tóc có sẹo) Giới thiệu Rụng tóc do sẹo (sẹo) là một nhóm bệnh đa dạng đặc trưng bởi sự thiếu hụt lỗ chân lông (Hình 7.1) và rụng tóc không thể hồi phục. Các thuật ngữ \"sẹo\" và \"tóc do sẹo\" được sử dụng thay thế cho nhau. Hiểu biết cơ bản về giải phẫu nang tóc rất quan trọng trong việc hiểu rõ các dạng rụng tóc do sẹo, bởi vì vị trí của thâm nhiễm viêm đóng vai trò then chốt trong việc xác định tính không thể hồi phục của chứng rụng tóc. Tế bào gốc nang lông nằm ở vùng phình ra, nơi cơ dựng lông bám vào nang lông. Những tế bào này di chuyển xuống phía dưới nang tóc được hình thành và sau đó phân hóa thành các lớp khác nhau của nang tóc. Khi tóc trải qua các giai đoạn anagen, catagen và telogen, sẽ có một phần trên của nang tóc vĩnh viễn và một phần dưới không vĩnh viễn (xem Chương 1, Hình 1.8). Khi viêm nhiễm nằm sâu bên trong, gần phần không vĩnh viễn, thì khả năng rụng tóc do sẹo sẽ thấp. Nếu viêm nhiễm nằm trong phần vĩnh viễn, đặc biệt là xung quanh các tế bào gốc của vùng phình và phễu nang tóc, thì khả năng rụng tóc do sẹo sẽ cao hơn. Các nang tóc có thể được cứu khỏi tổn thương không thể phục hồi nếu tình trạng thâm nhiễm quanh vùng phình này được kiểm soát. Rụng tóc do sẹo là một trường hợp cấp cứu về tóc thực sự. Phân loại Các sơ đồ phân loại chứng rụng tóc gây sẹo dựa trên các tiêu chí lâm sàng, mô học hoặc các tiêu chí bệnh sinh được đề xuất. Về mặt lâm sàng, chứng rụng tóc gây sẹo được phân loại là viêm hoặc không viêm. Các bệnh rụng tóc gây sẹo viêm không do nhiễm trùng bao gồm lupus ban đỏ da mạn tính (CCLE), lichen planopilaris (LPP) và viêm nang lông rụng tóc (FD). CCLE và LPP được đặc trưng bởi các sẩn nang lông sừng hóa, trong khi FD biểu hiện bằng mủ."
           },
           {
             "type": "image",
@@ -2191,10 +2095,6 @@ window.BOOK_CHAPTERS = [
             "caption": "Hình 7.1. Thiếu lỗ chân lông là dấu hiệu đặc trưng của rụng tóc do sẹo.",
             "chapter": "7",
             "source": "Tài liệu dịch tiếng Việt — Rụng tóc: Nguyên tắc Chẩn đoán và Quản lý (Shapiro)."
-          },
-          {
-            "type": "paragraph",
-            "text": "nang tóc được hình thành và sau đó phân hóa thành các lớp khác nhau của nang tóc. Khi tóc trải qua các giai đoạn anagen, catagen và telogen, sẽ có một phần trên của nang tóc vĩnh viễn và một phần dưới không vĩnh viễn (xem Chương 1, Hình 1.8). Khi viêm nhiễm nằm sâu bên trong, gần phần không vĩnh viễn, thì khả năng rụng tóc do sẹo sẽ thấp. Nếu viêm nhiễm nằm trong phần vĩnh viễn, đặc biệt là xung quanh các tế bào gốc của vùng phình và phễu nang tóc, thì khả năng rụng tóc do sẹo sẽ cao hơn. Các nang tóc có thể được cứu khỏi tổn thương không thể phục hồi nếu tình trạng thâm nhiễm quanh vùng phình này được kiểm soát. Rụng tóc do sẹo là một trường hợp cấp cứu về tóc thực sự. Phân loại Các sơ đồ phân loại chứng rụng tóc gây sẹo dựa trên các tiêu chí lâm sàng, mô học hoặc các tiêu chí bệnh sinh được đề xuất. Về mặt lâm sàng, chứng rụng tóc gây sẹo được phân loại là viêm hoặc không viêm. Các bệnh rụng tóc gây sẹo viêm không do nhiễm trùng bao gồm lupus ban đỏ da mạn tính (CCLE), lichen planopilaris (LPP) và viêm nang lông rụng tóc (FD). CCLE và LPP được đặc trưng bởi các sẩn nang lông sừng hóa, trong khi FD biểu hiện bằng mủ."
           },
           {
             "type": "paragraph",
@@ -2224,7 +2124,7 @@ window.BOOK_CHAPTERS = [
             "width": 929,
             "height": 1180,
             "figureCode": "Hình tr.170",
-            "caption": "Hình minh họa: nang tóc được hình thành và sau đó phân hóa thành các lớp khác nhau (tr. 170)",
+            "caption": "Minh họa lâm sàng — nang tóc được hình thành và sau đó phân hóa thành các lớp khác",
             "chapter": "7",
             "source": "Tài liệu dịch tiếng Việt — Rụng tóc: Nguyên tắc Chẩn đoán và Quản lý (Shapiro)."
           },
@@ -2234,7 +2134,7 @@ window.BOOK_CHAPTERS = [
             "width": 929,
             "height": 1033,
             "figureCode": "Hình tr.171",
-            "caption": "Hình 7.2 Bệnh lupus ban đỏ mạn tính ở da đầu. (a) và (b). Một phụ nữ 23 tuổi với các mảng teo da đỏ gây đau. (c). Một (tiếp theo) (tr. 171)",
+            "caption": "Hình 7.2 Bệnh lupus ban đỏ mạn tính ở da đầu. (a) và (b). Một phụ nữ 23 tuổi với các mảng teo da đỏ gây đau. (c). Một",
             "chapter": "7",
             "source": "Tài liệu dịch tiếng Việt — Rụng tóc: Nguyên tắc Chẩn đoán và Quản lý (Shapiro)."
           },
@@ -2248,7 +2148,7 @@ window.BOOK_CHAPTERS = [
             "width": 930,
             "height": 1029,
             "figureCode": "Hình tr.172",
-            "caption": "Hình minh họa: nang tóc được hình thành và sau đó phân hóa thành các lớp khác nhau (tr. 172)",
+            "caption": "Minh họa lâm sàng — nang tóc được hình thành và sau đó phân hóa thành các lớp khác",
             "chapter": "7",
             "source": "Tài liệu dịch tiếng Việt — Rụng tóc: Nguyên tắc Chẩn đoán và Quản lý (Shapiro)."
           },
@@ -2262,7 +2162,7 @@ window.BOOK_CHAPTERS = [
             "width": 929,
             "height": 1040,
             "figureCode": "Hình tr.173",
-            "caption": "Hình minh họa: nang tóc được hình thành và sau đó phân hóa thành các lớp khác nhau (tr. 173)",
+            "caption": "Minh họa lâm sàng — nang tóc được hình thành và sau đó phân hóa thành các lớp khác",
             "chapter": "7",
             "source": "Tài liệu dịch tiếng Việt — Rụng tóc: Nguyên tắc Chẩn đoán và Quản lý (Shapiro)."
           },
@@ -2290,7 +2190,7 @@ window.BOOK_CHAPTERS = [
             "width": 627,
             "height": 326,
             "figureCode": "Hình tr.176",
-            "caption": "Hình 7.5 Chứng rụng tóc do sẹo ly tâm trung tâm (hội chứng thoái hóa nang tóc) ở người Mỹ gốc Phi. (a) Nữ da đen bị (tiếp theo) (tr. 176)",
+            "caption": "Hình 7.5 Chứng rụng tóc do sẹo ly tâm trung tâm (hội chứng thoái hóa nang tóc) ở người Mỹ gốc Phi. (a) Nữ da đen bị",
             "chapter": "7",
             "source": "Tài liệu dịch tiếng Việt — Rụng tóc: Nguyên tắc Chẩn đoán và Quản lý (Shapiro)."
           },
@@ -2336,7 +2236,7 @@ window.BOOK_CHAPTERS = [
             "width": 627,
             "height": 420,
             "figureCode": "Hình 7.8",
-            "caption": "Hình minh họa: Rụng tóc gây sẹo (Cicatricial Alopecia)",
+            "caption": "Minh họa lâm sàng — nang tóc được hình thành và sau đó phân hóa thành các lớp khác",
             "chapter": "7",
             "source": "Tài liệu dịch tiếng Việt — Rụng tóc: Nguyên tắc Chẩn đoán và Quản lý (Shapiro)."
           },
@@ -2356,7 +2256,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "7.10 Phân chia các thực thể thành trung gian do tế bào lympho và trung gian do bạch cầu trung tính. Viêm nang lông rụng tóc là do bạch cầu trung tính (Hình 7.11), và sẽ được mô tả bên dưới. Chẩn đoán phân biệt Bệnh vảy nến da đầu có đặc điểm là lỗ chân lông vẫn còn nhưng không có hiện tượng tắc nghẽn và teo nang lông. Tuy nhiên, đã có trường hợp báo cáo về rụng tóc để lại sẹo ở những trường hợp vảy nến da đầu nặng. Những thay đổi viêm nhiễm ở vùng phễu của nang lông trong bệnh vảy nến có thể làm gián đoạn các tế bào gốc nang lông và dẫn đến rụng tóc để lại sẹo. Nấm da đầu cũng có thể gây sẹo, nhưng một lần nữa, không có hiện tượng tắc nghẽn hoặc teo nang lông. Xét nghiệm dung dịch kali hydroxit và/hoặc nuôi cấy sẽ giúp xác nhận chẩn đoán. U sừng gai và ung thư biểu mô tế bào vảy có thể bắt chước bệnh lupus ban đỏ phì đại. tosus. Các dạng rụng tóc do sẹo lympho bào thực sự rất khó phân biệt với nhau. CCLE và LLP giai đoạn đầu có thể trông khá giống nhau. Ngoài ra, sự cùng tồn tại của LPP và CCLE cũng cần được lưu ý."
+            "text": "7.10 Phân chia các thực thể thành trung gian do tế bào lympho và trung gian do bạch cầu trung tính. Viêm nang lông rụng tóc là do bạch cầu trung tính (Hình 7.11), và sẽ được mô tả bên dưới. Chẩn đoán phân biệt Bệnh vảy nến da đầu có đặc điểm là lỗ chân lông vẫn còn nhưng không có hiện tượng tắc nghẽn và teo nang lông. Tuy nhiên, đã có trường hợp báo cáo về rụng tóc để lại sẹo ở những trường hợp vảy nến da đầu nặng. Những thay đổi viêm nhiễm ở vùng phễu của nang lông trong bệnh vảy nến có thể làm gián đoạn các tế bào gốc nang lông và dẫn đến rụng tóc để lại sẹo. Nấm da đầu cũng có thể gây sẹo, nhưng một lần nữa, không có hiện tượng tắc nghẽn hoặc teo nang lông. Xét nghiệm dung dịch kali hydroxit và/hoặc nuôi cấy sẽ giúp xác nhận chẩn đoán. U sừng gai và ung thư biểu mô tế bào vảy có thể bắt chước bệnh lupus ban đỏ phì đại. tosus. Các dạng rụng tóc do sẹo lympho bào thực sự rất khó phân biệt với nhau. CCLE và LLP giai đoạn đầu có thể trông khá giống nhau. Ngoài ra, sự cùng tồn tại của LPP và CCLE cũng cần được lưu ý đã được báo cáo. Các đặc điểm lâm sàng và mô bệnh học khác biệt của chứng rụng tóc sẹo lympho bào được thảo luận ở trên và được tóm tắt trong Hình 7.6 và 7.10. Sự đối đãi Việc điều trị chứng rụng tóc do sẹo phụ thuộc vào ba yếu tố: chẩn đoán, tuổi của bệnh nhân và mức độ nghiêm trọng của bệnh. Mức độ nghiêm trọng được xác định bởi tốc độ tiến triển của bệnh, mức độ viêm nhiễm, mức độ nghiêm trọng của các triệu chứng và phạm vi ảnh hưởng đến da đầu. Mục tiêu điều trị là ngăn chặn quá trình hình thành sẹo, giảm viêm nang lông và ngăn ngừa xơ hóa thêm. Tại Phòng khám Tóc của Đại học British Columbia, chiến lược điều trị cho bệnh nhân mắc chứng rụng tóc do sẹo trung gian bởi tế bào lympho dựa trên mức độ rụng tóc: nhóm có diện tích da đầu bị ảnh hưởng dưới 10% và nhóm có diện tích da đầu bị ảnh hưởng trên 10% được điều trị khác nhau. Điều này được tóm tắt dưới dạng thuật toán trong Hình 7.12."
           },
           {
             "type": "image",
@@ -2367,10 +2267,6 @@ window.BOOK_CHAPTERS = [
             "caption": "Hình 7.12 Phương pháp tiếp cận theo thuật toán để điều trị chứng rụng tóc do sẹo trung gian bởi tế bào lympho",
             "chapter": "7",
             "source": "Tài liệu dịch tiếng Việt — Rụng tóc: Nguyên tắc Chẩn đoán và Quản lý (Shapiro)."
-          },
-          {
-            "type": "paragraph",
-            "text": "đã được báo cáo. Các đặc điểm lâm sàng và mô bệnh học khác biệt của chứng rụng tóc sẹo lympho bào được thảo luận ở trên và được tóm tắt trong Hình 7.6 và 7.10. Sự đối đãi Việc điều trị chứng rụng tóc do sẹo phụ thuộc vào ba yếu tố: chẩn đoán, tuổi của bệnh nhân và mức độ nghiêm trọng của bệnh. Mức độ nghiêm trọng được xác định bởi tốc độ tiến triển của bệnh, mức độ viêm nhiễm, mức độ nghiêm trọng của các triệu chứng và phạm vi ảnh hưởng đến da đầu. Mục tiêu điều trị là ngăn chặn quá trình hình thành sẹo, giảm viêm nang lông và ngăn ngừa xơ hóa thêm. Tại Phòng khám Tóc của Đại học British Columbia, chiến lược điều trị cho bệnh nhân mắc chứng rụng tóc do sẹo trung gian bởi tế bào lympho dựa trên mức độ rụng tóc: nhóm có diện tích da đầu bị ảnh hưởng dưới 10% và nhóm có diện tích da đầu bị ảnh hưởng trên 10% được điều trị khác nhau. Điều này được tóm tắt dưới dạng thuật toán trong Hình 7.12."
           },
           {
             "type": "image",
@@ -2434,7 +2330,7 @@ window.BOOK_CHAPTERS = [
             "width": 929,
             "height": 588,
             "figureCode": "Hình tr.182",
-            "caption": "Hình minh họa: nang tóc được hình thành và sau đó phân hóa thành các lớp khác nhau (tr. 182)",
+            "caption": "Minh họa lâm sàng — nang tóc được hình thành và sau đó phân hóa thành các lớp khác",
             "chapter": "7",
             "source": "Tài liệu dịch tiếng Việt — Rụng tóc: Nguyên tắc Chẩn đoán và Quản lý (Shapiro)."
           },
@@ -2453,17 +2349,6 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "Lưu ý: Các tham chiếu đến hình ảnh được ký hiệu bằng 'f' và các tham chiếu đến bảng được ký hiệu bằng 't'."
-          }
-        ]
-      },
-      {
-        "id": "u7_s2",
-        "code": "7.2",
-        "title": "AA xem rụng tóc từng mảng mụn trứng cá 16, 47, 156 bệnh loạn dưỡng",
-        "blocks": [
-          {
-            "type": "paragraph",
-            "text": "AA xem rụng tóc từng mảng mụn trứng cá 16, 47, 156 bệnh loạn dưỡng tuyến thượng thận, rụng tóc từng mảng ở nam giới sớm và 85 adriamycin (doxorubicin), rụng tóc và 137 AGA ( rụng tóc do di truyền) các tác nhân alkyl hóa 138 đánh giá rụng tóc ở bệnh nhân với 1–18 nguyên nhân của 10t Điều trị DPCP đối với 57f do thuốc gây ra 134–46 không thể hồi phục 155 có thể hồi phục 139, 143 xem thêm rụng tóc từng mảng (AA) 9, 10, 16, 19–81, 163 AGA và 96–7 rối loạn tự miễn dịch và 21 râu 34, 36f đặc điểm lâm sàng của 28–36 cyclosporin trong 66f cytokine và 24 chẩn đoán phân biệt của 38–42, 40–1f Hội chứng Down và 20f, căng thẳng cảm xúc và 24 nguyên nhân của 19 mức độ rụng tóc 30, 34f ngoài sọ 35f yếu tố di truyền và 19–21 mô bệnh học của 29f yếu tố miễn dịch và 21–4 tiêm corticosteroid nội tổn thương cho 44f thay đổi móng và 39f loạn dưỡng móng và 34, 39f yếu tố thần kinh và 25 cơ chế bệnh sinh 23f bệnh lý của 27–8 kiểu rụng tóc 30 tiên lượng của 36–7 steroid toàn thân và 46–7 rụng tóc telogen và 95–6 liệu pháp miễn dịch tại chỗ cho 54–5f điều trị trẻ em bằng steroid toàn thân 47 điều trị 42–66 kế hoạch điều trị 66–70 tóc trắng, bạch biến và 37f rụng tóc từng vùng bao quy đầu 31–2f Đánh giá điều tra bệnh rụng tóc từng mảng Hướng dẫn 43 kem che khuyết điểm rụng tóc 68 rụng tóc toàn thân (AT) 30, 34f, rụng tóc toàn diện (AU) 30, 34f, amitriptyline 143 amoxapine 143 ANA ( xem xét nghiệm kháng thể kháng nhân) rụng tóc giai đoạn anagen 134, 136–8, 137f do thuốc gây ra 137t tóc anagen (đang phát triển) 6, 155 giai đoạn anagen, hoạt động phosphatase kiềm và tỷ lệ tóc anagen-telogen 3 12, 27, 134 phong tỏa androgen 102–4, 114 thuốc ức chế thụ thể androgen (chất ức chế ARP) 104– 5 protein thụ thể androgen (ARP) 85 rụng tóc do androgen (AGA) 10t, 16, 83–119, 151, 158 Chẩn đoán phân biệt 38 tiền sử 9 thiếu sắt và 148 teo nhỏ tóc 27 điều trị phẫu thuật 121–33 điều trị ở nam giới 109–12 điều trị ở nữ giới 108–9 tóc tơ ở 6– 8 ở nữ giới 16, 88, 89f, 91f, thiếu máu, thiếu sắt 16 gây mê, rụng tóc telogen và kéo dài 148 tân sinh mạch máu, tretinoin và 108 mô hình động vật, AA và không AA 25–7 anthralin 43, 48, 49–51, 68, 69 thuốc chống đông máu, rụng tóc và 139 thuốc chống loạn thần/thuốc an thần 143 thuốc kháng tuyến giáp, rụng tóc telogen và 139 thuốc chống trầm cảm, thuốc chống trầm cảm ba vòng/bốn vòng 143 thuốc hạ huyết áp 143 xét nghiệm kháng thể kháng nhân (ANA) 16, 157 thuốc chống ung thư thuốc kháng sinh 138 lo âu, rụng tóc giai đoạn telogen và cấp tính 150 cơ dựng lông 5, 98, 155 xơ vữa động mạch 88 tự chàm 64 bệnh tự miễn 21, 23 hội chứng đa tuyến tự miễn 21, 22 tự miễn dịch, manh mối cho 21–4 hói đầu bệnh tim mạch vành và 87 loại thuốc và 134 kiểu mẫu trong dân số 85 ung thư tuyến tiền liệt và 88 râu, rụng tóc từng mảng của 34, 36f Beau's lines 34 betablockers 143 betamethasone dipropionate 43, 48 chất điều chỉnh phản ứng sinh học 101, 105–8, 114 tụt thái dương hai bên 91, 151 bleomycin 137 cơ thể, rụng tóc từng mảng 34 tóc cơ thể, tóc mỏng 149 vùng phồng, tế bào gốc 5, 155 buspirone 143 busulfan 138 Chuột C3H/HeJ 25, 26 peptide liên quan đến gen calcitonin 25 captopril 143 carbamazepine, rụng tóc và 142–3 carbimazole 139 bệnh tim mạch 87 carmustine 138 hiện tượng co cứng tóc, DPCP và 52 giai đoạn catagen 134, 136, 155 tóc catagen 6, 27, 98 tỷ lệ tóc catagentelogen 101 miễn dịch qua trung gian tế bào 22–4 viêm mô tế bào 156 rụng tóc sẹo ly tâm trung tâm (CCSA) 156, 164f cephalosporin 171 hóa trị 134 trẻ em anthralin và 49 rụng tóc ở 9 điều trị steroid toàn thân ở 47 lựa chọn phương thức điều trị cho 69 liệu pháp tại chỗ cho 67 chlorambucil 137 chlormethamine 137 thuốc hạ cholesterol 144 chondroitin sulfate 3 nhiễm sắc thể 8p 12 26 lupus ban đỏ da mạn tính (CCLE) 155, 156, 157 mô bệnh học của 165 so với LPP 158, 167 rụng tóc telogen mạn tính (CTE) 150, 151 rụng tóc sẹo 10t, 16, 17, 155–72 thuật toán chẩn đoán cho 165f viêm 155 lympho bào 167 thuật toán bệnh lý 167f cimetidine, rụng tóc do 136 rụng tóc khu trú 32f rụng tóc từng vùng khu trú 38 clindamycin 171 clobetasol propionate 68 clofibrate 144 clonazepam 143 cloxacillin 171 colchicine 138 corticosteroid 43–7, 69 cortisone, tiêm nội tổn thương 168f coumarin 139 Mô hình rủi ro tỷ lệ Cox 87 Bệnh Crohn 149 cyclophosphamide 137, 138 cyclosporin 65–6 cyproterone acetate (CPA) 101, 104–5, 108 u nang, phù nề 171f cytarabine 137 cytochrome P450 aromatase enzyme 86 cytokine, rụng tóc từng mảng và 24 nhiễm trùng cytomegalovirus (CMV) 24 cytosine arabinoside 138 thuốc kìm hãm tế bào 136–8 dacarbazine 138 dactinomycin 137 dapsone 169 daunorubicin 137 xét nghiệm dehydroepiandrosterone sulfate (DHEAS) 16, 98, 108 giải phóng anagen chậm (DAR) 138 giải phóng telogen chậm (DTR) 138 trầm cảm 9, 150 mucopolysaccharide axit da 167 chứng nổi mề đay nặng 64 despiramine 143 dexamethasone 43 bệnh tiểu đường 22 dibromoketone 53 rụng tóc lan tỏa 16, 143, 148 rụng tóc từng mảng lan tỏa 30, 33f rụng tóc theo chu kỳ lan tỏa ở phụ nữ 150 dihydrotestosterone 85 dinitrochlorobenzene (DNCB) 51–2 diphenylcyclopropenone (DPCP) 26, 51, 52– 64, đáp ứng chậm 59f phát ban chàm từ 60–1 f thay đổi sắc tố với 62f điều trị lông mày với 60f điều trị một bên với 59f lupus ban đỏ dạng đĩa (DLE) 10t, 16, 17 divalproex 142 dopaquinone 6 Hội chứng Down, rụng tóc từng mảng và 20f, doxepin 143 doxorubicin (adriamycin), rụng tóc và 137 rụng tóc do thuốc 134–46 rụng tóc giai đoạn tăng trưởng 137f, phát ban dạng lichen ở da đầu 134 rụng tóc giai đoạn nghỉ ngơi 139t, 140t, 141t Chuột hói thí nghiệm Dundee (DEBR) 25 rối loạn lipid máu 88 chứng sợ biến dạng 9 sợi tóc anagen loạn dưỡng, xét nghiệm kéo dương tính 96 sợi tóc loạn dưỡng, số lượng 12 sợi loạn dưỡng, kiểm tra sự hiện diện của 15 bệnh chàm, DPCP và nhuộm elastin 64 156, 166 bạch cầu ái toan 27 yếu tố tăng trưởng biểu bì (EGF) 105 ban đỏ 163, 170f ban đỏ đa dạng 64 estrogen, AGA và 105 eumelanin 6 lông mày hình dấu chấm than 32f chụp da liễu 69 tiêm triamcinolone 45f rụng tóc 163 điều trị bằng DPCP 64 phù mặt 130 rậm lông mặt 107 ferritin, nồng độ 98, 151 sốt, rụng tóc và 147 finasteride 101, 102–4, 109, 133 cấy ghép tóc và 130 liệu pháp kết hợp minoxidil 110 fluocinolone 43 fluorouracil 137 fluoxetine 143 bó nang lông, với tóc nhỏ 99f hội chứng thoái hóa nang lông (FDS) 156, 163, 164f tăng sừng nang lông 58, 158, 165 lỗ nang lông 10, 88, 155 tổn thương nang lông trên da đầu 158 liệu pháp gen tế bào gốc nang lông 114 tế bào gốc nang lông 155 viêm nang lông dạng chùm 166, 170f, viêm nang lông rụng tóc (FD) 155, 156, 167, 170f, vùng trán-đỉnh/trán-thái dương suy thoái 90 axit fusidic 171 kháng thể tế bào thành dạ dày 22 liệu pháp thay thế gen 70 vàng, rụng tóc và 158 chuẩn bị tóc cấy ghép 126 Bệnh Graham-Little 160f Mật độ và phân bố tóc 10 độ khô 139 độ mỏng 86 giải phẫu tóc 1– 8 màu tóc, rụng tóc 144 vỏ tóc 4, 5, 136 số lượng tóc 13, 103 chu kỳ tóc trên da đầu người 6 nang tóc 1–2 thành phần tế bào 24 chất ức chế tăng trưởng 24 lớp 3f phân đoạn không vĩnh viễn và vĩnh viễn 7 mảnh ghép tóc, cấy ghép 129 rụng tóc 9, 158 kiểu rụng tóc trong gia đình 95f phòng ngừa 101, 113 mức độ nghiêm trọng 148 xem thêm chứng rụng tóc ma trận tóc phân bào 136 triệt lông bằng laser 171 thân tóc 2, 6 bất thường 15 chất lượng 10, 11f rụng tóc 9, 12 rụng tóc lan tỏa đột ngột 148f, 149f rụng tóc sinh lý 6 tóc mỏng 9, 89, 151 cấy tóc 101, 108, 110, 121–2f, biến chứng vùng cho tóc 126 finasteride và 130 nam 113f, 132f minoxidil và 130 dao nhiều lưỡi để định vị đường chân tóc 123f, vùng nhận 126–8, loại bỏ dải tóc hiến tặng 126–30, trọng lượng tóc 124f, nghiên cứu về chất kích thích mọc tóc 103, kháng thể đặc hiệu với tóc 101, 23 tóc giả 69, 101 sợi tóc kiểm tra bằng kính hiển vi quang học của 13–16 sự thu nhỏ của 27, 83 halcinonide 43 haloperidol 143 Thử nghiệm trứng gà Henle lớp 2, 4, 5 53 heparin 139 bệnh gan 149 chứng rậm lông 16, 87, 108 Bệnh Hodgkin 149 chất điều chỉnh hormone 101, 102–5 Gen Hox 26–7 kháng nguyên bạch cầu người (HLA) 19–21 Lớp 2, 4, 5 của Huxley: axit hyaluronic 3, hydroxycarbamide 137, hydroxychloroquine 169, hydroxyurea 138, tăng androgen 16, 87, 98, 108, tăng insulin máu 88, tăng sắc tố da 64, tăng huyết áp 47, 88, cường giáp 9, rậm lông 108, lupus ban đỏ phì đại 167, giảm protein máu 147, giảm sắc tố da 64, 158, suy tuyến yên 85, suy giáp 9, 136, 140, 148 suy giáp do điều trị 139 ICAM-1 27 bệnh vảy cá 144 ifosfamide 138 imipramine 143 giải phóng anagen tức thì 138, 147 giải phóng telogen tức thì 138 liệu pháp ức chế miễn dịch, đáp ứng với 21 bệnh viêm ruột 149 phễu nang tóc 1, 5, 155, 163 vỏ rễ trong (IRS) 2, 4, 5 rối loạn liên quan đến kháng insulin 88 interferon 143 chuyển hóa androgen nội bào, AGA và 85 corticosteroid tiêm nội tổn thương 67, 69, 169 liệu pháp corticosteroid tiêm bắp 47 iốt, rụng tóc telogen và 139 thiếu sắt 16, 148 isotretinoin 169, 171 eo nang tóc 1, 5 Phân tích sống sót Kaplan-Meier: 53 sẹo lồi, sừng, sừng hóa bị rối loạn, tế bào sừng bất thường, tế bào sừng bất thường, u gai sừng, sẩn nang lông sừng hóa, leflunomide 26 lichen planopilaris (LPP) 155, 156, 158–63, 159– 60f, 169f rụng tóc sẹo 10t bệnh lý của 166f phân bố ngoại vi 165 lichen planus 17, 22, 158 phát ban dạng lichen 136 lithium 140–2 Mẫu Ludwig, các giai đoạn 89 Mẫu Ludwig Giai đoạn I, ở thanh thiếu niên 95f Sân khấu Ludwig III, phụ nữ với 108 Ludwig Giai đoạn I–III 90f bệnh lupus ban đỏ 22, 158, 169f bệnh viêm da mạn tính ở da đầu 157f hormone giải phóng hormone luteinizing (LH-RH) 105 bệnh hạch bạch huyết 62f, chứng rụng tóc do sẹo (sẹo) qua trung gian tế bào lympho 156–70 thuật toán điều trị 168f 156–70 treatment algorithm 168f Thuốc pha M 138 McKusick Di truyền Mendel ở người (MIM) 83 Phức hợp tương thích mô chính (MHC) 19 bệnh ác tính 149 maprotiline 143 mechlormethamine 137 tủy 2, 4 melanin 3, 6 tế bào hắc tố 6, 24–5 melphalan 18, 138 đàn ông Các lựa chọn điều trị AGA 101 rụng tóc vùng trán 89 hói đỉnh đầu 87 mepacrine (atabrine), rụng tóc và 158 6-mercaptopurine 138 nhú bì có nguồn gốc trung mô 86 methotrexate 137, 138 methylprednisolone 47 methylthiouracil 139 chuột, không lông 26 cấy ghép vi mô 132 Microsporum canis 42 cấy ghép mini 132 tóc thu nhỏ 88, 93 minoxidil (Rogaine) 43, 47–8, 101, 105–8, 109 và cấy ghép tóc 130 chứng rậm lông mặt và 107f bôi tại chỗ 133, 170 sử dụng betamethasone dipropionate và 48f chất ức chế monoamine oxide 143 bệnh xơ cứng da khu trú 156 thử nghiệm gây quái thai ở chuột 53 bệnh nhược cơ 22 loạn dưỡng móng, rụng tóc từng mảng và 34, 37 Tổ chức Rụng tóc từng vùng Quốc gia (NAAF) 19, 70 Viện Quốc gia về Viêm khớp và Cơ xương khớp và Bệnh Da liễu (NIAMS) 19 chứng rụng tóc sẹo do bạch cầu trung tính 171 nitrosoureas 138 chứng rụng tóc không sẹo 10f, 16, 17f chứng rụng tóc sẹo không viêm 155 nortriptyline 143 Phân loại Norwood-Hamilton 92, 109 Mẫu Norwood-Hamilton 90, 94f Norwood-Hamilton Giai đoạn III 92f Norwood-Hamilton Giai đoạn III và IV 103 Norwood-Hamilton Giai đoạn VII 94f Norwood-Hamilton Stages IV–VI 93f béo phì 47, 88 olanzapine 143 móng tay dễ gãy 34 chứng chân rắn 33f, 37, 58f chứng chân rắn ngược (sisapho) 30, 33f thuốc tránh thai đường uống 143 cyclosporine đường uống 22 bao rễ ngoài (ORS) 2, 5 atrichia sẩn 85 paroxetine 143 Nhuộm PAS 156 rụng tóc từng mảng 30, 33f, bệnh nhân, tiền sử 9 bệnh nhân kỳ vọng, điều trị và 113–14 thâm nhiễm tế bào lympho quanh phễu 166 viêm da giao diện quanh nang lông 165 thiếu máu ác tính 22 pheomelanin 6 liệu pháp quang hóa (PUVA) 64–5, 70 este dibutyl axit squaric và 52 phương pháp chụp ảnh tóc 103 mất kiểm soát sắc tố 165 cis-platin 138 viêm đa cơ dạng thấp 22 chứng rụng tóc nhiều 163 viêm nang lông rụng nhiều 166f rụng tóc xơ hóa vùng trán sau mãn kinh 163 rụng tóc sau sinh 138, 147 prednisolone, uống liều xung 47 rụng tóc do áp lực (PIA) 38, 42 procarbazine 138 Propecia 102, 104 propylthiouracil 139 ung thư tuyến tiền liệt, AGA và các trường hợp 88 protriptyline 143 ngứa 158, 163 rụng tóc giả (PP) 38, 156, 161f, 163, 166 chấn thương tâm lý-thể chất 147 rụng tóc giả do tâm lý 151 thuốc tâm thần 140–3 xét nghiệm kéo 10, 11f, 93, 156, 169 liệu pháp xung, methylprednisolone tiêm tĩnh mạch 47 mụn mủ 156 Liệu pháp PUVA xem liệu pháp quang hóa chất gây sốt, nội sinh 147 chim cút con mẫu 86 5α-reductase 85 suy thận 149 respiridone 143 rụng tóc từng mảng dạng lưới 30, 33f Retin-A 108 rifampin 171 Rogaine ( xem thêm Minoxidil) Thuốc đặc hiệu pha S 138 Hội chứng SAHA (tăng tiết bã nhờn, rụng tóc, rậm lông, mụn trứng cá) 87 Salmonella typhimurium 51 bệnh sarcoidosis 156 viêm mô tế bào da đầu 171f sinh lý học của 1–8 sinh thiết da đầu 14–15f, 16, 134, 151, 156 kích ứng da đầu, minoxidil và 10 tổn thương da đầu 158 bộ phận giả da đầu 68f bệnh vảy nến da đầu 167 giảm da đầu 169 rụng tóc do sẹo xem rụng tóc do sẹo biểu mô tuyến bã nhờn, mất 165 viêm da tiết bã 100 thuốc ức chế tái hấp thu serotonin 143 sertraline 143 ferritin huyết thanh, đánh giá 16 globulin gắn kết hormone sinh dục (SHBG) 105 liệu pháp tiếp xúc ngắn 49 giai đoạn anagen rút ngắn (SA) 138 sisapho 30, 33f bệnh ngoài da, rụng tóc và nặng 136 Gà Smyth model 25 soriatane 144 spironolactone 101, 105, 108 ung thư biểu mô tế bào vảy 167 este dibutyl axit squaric (SADBE) 26, 51, 52 enzyme chuyển hóa steroid 85 steroid toàn thân 22, 46–7 tại chỗ, trong tổn thương và toàn thân 43 căng thẳng rụng tóc từng mảng và cảm xúc 24 rụng tóc giai đoạn telogen và tâm lý 150 rạn da, steroid toàn thân và 47 biểu hiện chất P (SP) 24, 25 nhóm hỗ trợ 69 vùng trên nhãn cầu 1, 4f rụng tóc do giang mai 27, 28 bệnh toàn thân 136 erythromycin toàn thân 171 liệu pháp gen nang lông có mục tiêu 114 giãn mao mạch 158 rụng tóc giai đoạn telogen 9, 10t, 16, 96f, 142f rụng tóc từng mảng cấp tính và mãn tính 147–53 và 27, 28, 95 chẩn đoán phân biệt 38, 134 do thuốc gây ra 139–44 bệnh lý của 28 loại 138–9 ở phụ nữ 86 tóc giai đoạn telogen 6, 27, 98, 155 mặt cắt ngang của 8f thử nghiệm kéo dương tính 96 rụng tóc tam giác thái dương (TTA) 42 tỷ lệ tóc tơ- tóc trưởng thành 27, 134 testosterone 85 thalidomide 169 thallium, rụng tóc và 144 thiotepa 137, 138 rối loạn chức năng tuyến giáp 16 đánh giá chức năng tuyến giáp 140 ảnh hưởng của tuyến giáp 21, 148 sàng lọc tuyến giáp 9 xét nghiệm hormone kích thích tuyến giáp (TSH) 98 nhiễm độc tuyến giáp 139, 140 nấm da đầu 9, 10t, 38, 167 liệu pháp miễn dịch tại chỗ 43, 51– 64, 69 thuốc chẹn beta tại chỗ dùng cho mắt 143 chứng móng tay sần sùi 34 rụng tóc do kéo căng 10t, trazodone 143 tretinoin (axit all-transretinoic ) 108 triamcinolone acetonide 45 triamcinolone hexacetonide 45 rụng tóc hình tam giác ở thái dương 38 đau tóc 151 xét nghiệm trichogram/nhổ tóc 12 giải phẫu học về tóc 1–8 chứng nhuyễn tóc 28 chứng nhổ tóc 9, 27, 28, 38 triparanol 144 mọc thành búi, rụng tóc sẹo và 163 tyrosine 6 viêm loét đại tràng 22 axit valproic (VPA) 142 vasopressin 138 Lông tơ 6, 98, 99f Lông tơ giống lông tơ 7f Hói đầu kiểu đỉnh đầu 87 Tóc thưa đỉnh đầu 90 Vinblastine 137, 138 Vincristine 137, 138 Bạch biến 63f, phụ nữ AGA ở 88, 89f, 91f finasteride và 104 rụng tóc ở 86 cấy ghép tóc ở 131–2 điều trị AGA ở 101, 108–9 Kiểm tra ánh sáng Woods 42 zolpidem 143"
           }
         ]
       }

@@ -406,7 +406,7 @@ window.BOOK_CHAPTERS = [
     "sections": [
       {
         "id": "c1",
-        "code": "Ca 1",
+        "code": "2.1",
         "title": "Run vô căn (Essential Tremor)",
         "blocks": [
           {
@@ -622,7 +622,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "C. Tuyến yên D.Thalamus"
+            "text": "C. Tuyến yên D. Thalamus"
           },
           {
             "type": "paragraph",
@@ -708,7 +708,7 @@ window.BOOK_CHAPTERS = [
       },
       {
         "id": "c2",
-        "code": "Ca 2",
+        "code": "2.2",
         "title": "Bệnh Huntington (Huntington Disease)",
         "blocks": [
           {
@@ -887,7 +887,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "A. Chụp cắt lớp phát xạ positron (PET) não B. Xét nghiệm di truyền Chụp cộng hưởng từ (MRI) D.Sinh thiết trực tràng"
+            "text": "A. Chụp cắt lớp phát xạ positron (PET) não B. Xét nghiệm di truyền Chụp cộng hưởng từ (MRI) D. Sinh thiết trực tràng"
           },
           {
             "type": "paragraph",
@@ -899,7 +899,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "C. Kích thích não sâu vùng dưới đồi D.Fluoxetine 10 mg mỗi ngày"
+            "text": "C. Kích thích não sâu vùng dưới đồi D. Fluoxetine 10 mg mỗi ngày"
           },
           {
             "type": "paragraph",
@@ -915,7 +915,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "C. Độ cứng D.Dystonia"
+            "text": "C. Độ cứng D. Dystonia"
           },
           {
             "type": "bullet",
@@ -969,7 +969,7 @@ window.BOOK_CHAPTERS = [
       },
       {
         "id": "c3",
-        "code": "Ca 3",
+        "code": "2.3",
         "title": "Loạn trương lực cơ (Dystonia)",
         "blocks": [
           {
@@ -1132,11 +1132,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "subheading",
-            "text": "Bảng 3–2 tóm tắt các nguyên nhân phổ biến gây loạn trương lực cơ thứ"
+            "text": "Bảng 3–2 tóm tắt các nguyên nhân phổ biến gây loạn trương lực cơ thứ phát."
           },
           {
             "type": "paragraph",
-            "text": "phát. Mô hình chức năng hiện tại của hạch nền cho thấy loạn trương lực cơ là kết quả của hoạt động bất thường thấp hoặc hoạt động bất thường nói chung của các cấu trúc đầu ra của hạch nền: phân đoạn trong của cầu nhạt (GPi) và phần lưới của chất đen."
+            "text": "Mô hình chức năng hiện tại của hạch nền cho thấy loạn trương lực cơ là kết quả của hoạt động bất thường thấp hoặc hoạt động bất thường nói chung của các cấu trúc đầu ra của hạch nền: phân đoạn trong của cầu nhạt (GPi) và phần lưới của chất đen."
           },
           {
             "type": "subheading",
@@ -1164,11 +1164,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "A. Haloperidol B.Trihexyphenidyl (Artane) C.Phenytoin D.Chlorpromazine"
+            "text": "A. Haloperidol B. Trihexyphenidyl (Artane) C. Phenytoin D. Chlorpromazine"
           },
           {
             "type": "paragraph",
-            "text": "[3.2] Một cậu bé 12 tuổi bị khởi phát cấp tính các cơn co thắt kéo dài ở chân trái và tay phải cũng như mất cảm giác ở vùng trên cổ. Mức độ nghiêm trọng của các triệu chứng rất khác nhau. Chẩn đoán có khả năng nhất là: Loạn trương lực cơ A.DYT-1"
+            "text": "[3.2] Một cậu bé 12 tuổi bị khởi phát cấp tính các cơn co thắt kéo dài ở chân trái và tay phải cũng như mất cảm giác ở vùng trên cổ. Mức độ nghiêm trọng của các triệu chứng rất khác nhau. Chẩn đoán có khả năng nhất là: Loạn trương lực cơ A. DYT-1"
           },
           {
             "type": "bullet",
@@ -1184,7 +1184,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "A. Haloperidol B.Trihexyphenidyl (Artane) C.Phenytoin D.Levodopa"
+            "text": "A. Haloperidol B. Trihexyphenidyl (Artane) C. Phenytoin D. Levodopa"
           },
           {
             "type": "subheading",
@@ -1200,7 +1200,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "[3.3] A.Haloperidol là chất ức chế mạnh thụ thể dopamine D2 và là tác nhân phổ biến gây ra các phản ứng loạn trương lực ở những người khỏe mạnh bình thường cá nhân."
+            "text": "[3.3] A. Haloperidol là chất ức chế mạnh thụ thể dopamine D2 và là tác nhân phổ biến gây ra các phản ứng loạn trương lực ở những người khỏe mạnh bình thường cá nhân."
           },
           {
             "type": "subheading",
@@ -1222,7 +1222,7 @@ window.BOOK_CHAPTERS = [
       },
       {
         "id": "c4",
-        "code": "Ca 4",
+        "code": "2.4",
         "title": "Bệnh Parkinson (Parkinson Disease)",
         "blocks": [
           {
@@ -1485,11 +1485,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "[4.2] Trong số các loại thuốc sau đây, loại thuốc nào có khả năng giúp giảm bớt các triệu chứng chính của bệnh Parkinson cũng như giảm thiểu bệnh Parkinson nhất? Rối loạn vận động do thuốc gây ra? A.Levodopa"
+            "text": "[4.2] Trong số các loại thuốc sau đây, loại thuốc nào có khả năng giúp giảm bớt các triệu chứng chính của bệnh Parkinson cũng như giảm thiểu bệnh Parkinson nhất? Rối loạn vận động do thuốc gây ra? A. Levodopa"
           },
           {
             "type": "bullet",
-            "text": "B. Chất chủ vận dopamine C.Amantadine D.Thuốc kháng cholinergic E.Haloperidol"
+            "text": "B. Chất chủ vận dopamine C. Amantadine D. Thuốc kháng cholinergic E. Haloperidol"
           },
           {
             "type": "paragraph",
@@ -1497,7 +1497,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "A. Trihexyphenidyl B.Metoclopramide C.Diazepam D.Carbidopa E.Levodopa"
+            "text": "A. Trihexyphenidyl B. Metoclopramide C. Diazepam D. Carbidopa E. Levodopa"
           },
           {
             "type": "subheading",
@@ -1509,7 +1509,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "[4.2] C.Amantadine có thể làm giảm tỷ lệ mắc chứng rối loạn vận động do levodopa gây ra."
+            "text": "[4.2] C. Amantadine có thể làm giảm tỷ lệ mắc chứng rối loạn vận động do levodopa gây ra."
           },
           {
             "type": "paragraph",
@@ -1547,7 +1547,7 @@ window.BOOK_CHAPTERS = [
       },
       {
         "id": "c5",
-        "code": "Ca 5",
+        "code": "2.5",
         "title": "Mất điều hòa tiểu não (Cerebellar Ataxia)",
         "blocks": [
           {
@@ -1734,7 +1734,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "B. Haloperidol C.Diazepam D.Phenytoin"
+            "text": "B. Haloperidol C. Diazepam D. Phenytoin"
           },
           {
             "type": "paragraph",
@@ -1762,7 +1762,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "B.Bác sĩ (người bị ảnh hưởng), cha, 1/2 anh trai cùng cha khác mẹ, 0/2 chị gái cùng cha khác mẹ, ông nội và chú. C.Hồ sơ nam, không cha cũng mẹ, 1/2 anh em cùng cha khác mẹ, 1/2 chị em cùng cha khác mẹ, ông cố nội. [khả năng thâm nhập kém] D.Hồ sơ nam, không có cha mẹ, 0/2 anh trai, 0/2 chị gái, ông nội và chú. [khả năng thâm nhập kém]"
+            "text": "B. Bác sĩ (người bị ảnh hưởng), cha, 1/2 anh trai cùng cha khác mẹ, 0/2 chị gái cùng cha khác mẹ, ông nội và chú. C. Hồ sơ nam, không cha cũng mẹ, 1/2 anh em cùng cha khác mẹ, 1/2 chị em cùng cha khác mẹ, ông cố nội. [khả năng thâm nhập kém] D. Hồ sơ nam, không có cha mẹ, 0/2 anh trai, 0/2 chị gái, ông nội và chú. [khả năng thâm nhập kém]"
           },
           {
             "type": "subheading",
@@ -1800,7 +1800,7 @@ window.BOOK_CHAPTERS = [
       },
       {
         "id": "c6",
-        "code": "Ca 6",
+        "code": "2.6",
         "title": "Loạn động muộn (Tardive Dyskinesia)",
         "blocks": [
           {
@@ -1913,7 +1913,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "A. Haloperidol B.Trihexyphenidyl C.Levodopa D.Diazepam"
+            "text": "A. Haloperidol B. Trihexyphenidyl C. Levodopa D. Diazepam"
           },
           {
             "type": "paragraph",
@@ -1921,7 +1921,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "A. Fluphenazine B.Trihexyphenidyl C.Levodopa D.Dexedrine"
+            "text": "A. Fluphenazine B. Trihexyphenidyl C. Levodopa D. Dexedrine"
           },
           {
             "type": "paragraph",
@@ -1933,7 +1933,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "C. Phản ứng loạn trương lực cơ cấp tính do ức chế thụ thể dopamine thuốc chứng loạn trương lực cơ D.DYT1"
+            "text": "C. Phản ứng loạn trương lực cơ cấp tính do ức chế thụ thể dopamine thuốc chứng loạn trương lực cơ D. DYT1"
           },
           {
             "type": "subheading",
@@ -1996,7 +1996,7 @@ window.BOOK_CHAPTERS = [
     "sections": [
       {
         "id": "c7",
-        "code": "Ca 7",
+        "code": "3.1",
         "title": "Chấn thương tủy sống cấp (Spinal Cord Injury)",
         "blocks": [
           {
@@ -2209,7 +2209,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "[7.2] D.Bệnh nhân này có các biểu hiện điển hình của hội chứng cắt một nửa tủy sống bên trái (Brown-Sequard) với yếu liệt cùng bên, mất chức năng cùng bên mất cảm giác xúc giác tinh tế, và mất cảm giác đau và nhiệt độ ở phía đối diện."
+            "text": "[7.2] D. Bệnh nhân này có các biểu hiện điển hình của hội chứng cắt một nửa tủy sống bên trái (Brown-Sequard) với yếu liệt cùng bên, mất chức năng cùng bên mất cảm giác xúc giác tinh tế, và mất cảm giác đau và nhiệt độ ở phía đối diện."
           },
           {
             "type": "paragraph",
@@ -2243,7 +2243,7 @@ window.BOOK_CHAPTERS = [
       },
       {
         "id": "c8",
-        "code": "Ca 8",
+        "code": "3.2",
         "title": "Tụ máu ngoài màng cứng & dưới màng cứng",
         "blocks": [
           {
@@ -2574,7 +2574,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "C. Viêm màng não do vi khuẩn D.Chấn thương sọ não"
+            "text": "C. Viêm màng não do vi khuẩn D. Chấn thương sọ não"
           },
           {
             "type": "paragraph",
@@ -2632,7 +2632,7 @@ window.BOOK_CHAPTERS = [
       },
       {
         "id": "c9",
-        "code": "Ca 9",
+        "code": "3.3",
         "title": "Mê sảng do chấn thương đầu (Delirium / Head Trauma)",
         "blocks": [
           {
@@ -2825,7 +2825,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "B. U não C.Tai biến mạch máu não"
+            "text": "B. U não C. Tai biến mạch máu não"
           },
           {
             "type": "bullet",
@@ -2895,7 +2895,7 @@ window.BOOK_CHAPTERS = [
       },
       {
         "id": "c10",
-        "code": "Ca 10",
+        "code": "3.4",
         "title": "Chấn thương sọ não nhẹ – Chấn động não (Traumatic Brain Injury)",
         "blocks": [
           {
@@ -3175,7 +3175,7 @@ window.BOOK_CHAPTERS = [
     "sections": [
       {
         "id": "c11",
-        "code": "Ca 11",
+        "code": "4.1",
         "title": "Nhồi máu não cấp tính (Acute Cerebral Infarction)",
         "blocks": [
           {
@@ -3452,7 +3452,7 @@ window.BOOK_CHAPTERS = [
       },
       {
         "id": "c12",
-        "code": "Ca 12",
+        "code": "4.2",
         "title": "Xuất huyết dưới nhện (Subarachnoid Hemorrhage)",
         "blocks": [
           {
@@ -3625,7 +3625,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "B. Phình động mạch thông sau C.Co thắt mạch máu"
+            "text": "B. Phình động mạch thông sau C. Co thắt mạch máu"
           },
           {
             "type": "paragraph",
@@ -3715,7 +3715,7 @@ window.BOOK_CHAPTERS = [
       },
       {
         "id": "c13",
-        "code": "Ca 13",
+        "code": "4.3",
         "title": "Đột quỵ ở người trẻ tuổi – Bóc tách động mạch cảnh",
         "blocks": [
           {
@@ -3870,7 +3870,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "C. Phẫu thuật bóc tách động mạch cảnh Bệnh D.Moyamoya"
+            "text": "C. Phẫu thuật bóc tách động mạch cảnh Bệnh D. Moyamoya"
           },
           {
             "type": "paragraph",
@@ -3882,7 +3882,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "B. Kháng thể kháng phospholipid Bệnh C.Moyamoya"
+            "text": "B. Kháng thể kháng phospholipid Bệnh C. Moyamoya"
           },
           {
             "type": "bullet",
@@ -3957,7 +3957,7 @@ window.BOOK_CHAPTERS = [
     "sections": [
       {
         "id": "c14",
-        "code": "Ca 14",
+        "code": "5.1",
         "title": "Cơn co giật khởi phát mới ở người lớn",
         "blocks": [
           {
@@ -4170,7 +4170,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "[14.3]A.Động kinh giật cơ ở trẻ vị thành niên là một trong những hội chứng động kinh phổ biến nhất. Nó chiếm 7% tổng số trường hợp động kinh và có liên quan đến Với các cơn động kinh giật cơ (những cơn co giật nhanh, nhỏ ở tay, vai, hoặc đôi khi là chân), thường xảy ra vào sáng sớm, ngay sau khi thức dậy. Các cơn co giật giật cơ đôi khi được theo sau bởi cơn động kinh toàn thân trong bối cảnh thiếu ngủ hoặc uống rượu."
+            "text": "[14.3]A. Động kinh giật cơ ở trẻ vị thành niên là một trong những hội chứng động kinh phổ biến nhất. Nó chiếm 7% tổng số trường hợp động kinh và có liên quan đến Với các cơn động kinh giật cơ (những cơn co giật nhanh, nhỏ ở tay, vai, hoặc đôi khi là chân), thường xảy ra vào sáng sớm, ngay sau khi thức dậy. Các cơn co giật giật cơ đôi khi được theo sau bởi cơn động kinh toàn thân trong bối cảnh thiếu ngủ hoặc uống rượu."
           },
           {
             "type": "subheading",
@@ -4212,7 +4212,7 @@ window.BOOK_CHAPTERS = [
       },
       {
         "id": "c15",
-        "code": "Ca 15",
+        "code": "5.2",
         "title": "Động kinh vắng ý thức so với động kinh cục bộ phức tạp",
         "blocks": [
           {
@@ -4233,11 +4233,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "subheading",
-            "text": "ĐÁP ÁN CHO CA BỆNH 15: Cơn động kinh vắng ý thức so với"
+            "text": "ĐÁP ÁN CHO CA BỆNH 15: Cơn động kinh vắng ý thức so với cơn động kinh cục bộ phức tạp"
           },
           {
             "type": "paragraph",
-            "text": "cơn động kinh cục bộ phức tạp Tóm tắt: Một người đàn ông 23 tuổi đột nhiên có biểu hiện lú lẫn và có những hành vi vận động lặp đi lặp lại (bao gồm cả lời nói). Sau đó, anh ta đột nhiên trở nên không còn triệu chứng gì."
+            "text": "Tóm tắt: Một người đàn ông 23 tuổi đột nhiên có biểu hiện lú lẫn và có những hành vi vận động lặp đi lặp lại (bao gồm cả lời nói). Sau đó, anh ta đột nhiên trở nên không còn triệu chứng gì."
           },
           {
             "type": "bullet",
@@ -4535,7 +4535,7 @@ window.BOOK_CHAPTERS = [
       },
       {
         "id": "c16",
-        "code": "Ca 16",
+        "code": "5.3",
         "title": "Ngất do tim liên quan nhịp chậm (Cardiac Syncope)",
         "blocks": [
           {
@@ -4572,11 +4572,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "subheading",
-            "text": "ĐÁP ÁN CHO CA BỆNH 16: Ngất do nguyên nhân tim mạch"
+            "text": "ĐÁP ÁN CHO CA BỆNH 16: Ngất do nguyên nhân tim mạch liên quan đến nhịp tim chậm"
           },
           {
             "type": "paragraph",
-            "text": "liên quan đến nhịp tim chậm Tóm tắt: Bệnh nhân nam 64 tuổi này nhập viện với tình trạng mất ý thức cấp tính và tạm thời, có tiền sử hai lần tương tự trước đó. Các lần này không có dấu hiệu hoặc triệu chứng báo trước, cũng không kèm theo tình trạng lú lẫn kéo dài, yếu sức hoặc các phát hiện bất thường khi khám."
+            "text": "Tóm tắt: Bệnh nhân nam 64 tuổi này nhập viện với tình trạng mất ý thức cấp tính và tạm thời, có tiền sử hai lần tương tự trước đó. Các lần này không có dấu hiệu hoặc triệu chứng báo trước, cũng không kèm theo tình trạng lú lẫn kéo dài, yếu sức hoặc các phát hiện bất thường khi khám."
           },
           {
             "type": "bullet",
@@ -4712,15 +4712,15 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "A. Sự co giật B.Ngất do phản xạ phế vị"
+            "text": "A. Sự co giật B. Ngất do phản xạ phế vị"
           },
           {
             "type": "bullet",
-            "text": "C. Hạ huyết áp tư thế đứng D.Ngất do tim"
+            "text": "C. Hạ huyết áp tư thế đứng D. Ngất do tim"
           },
           {
             "type": "paragraph",
-            "text": "[16.2]Một cầu thủ bóng đá trung học 17 tuổi ngất xỉu trên sân khi đang chạy nước rút trong buổi tập. A.Ngất do phản xạ phế vị"
+            "text": "[16.2]Một cầu thủ bóng đá trung học 17 tuổi ngất xỉu trên sân khi đang chạy nước rút trong buổi tập. A. Ngất do phản xạ phế vị"
           },
           {
             "type": "bullet",
@@ -4736,7 +4736,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "[16.3] Một phụ nữ 43 tuổi có tiền sử chấn thương sọ não được một người hàng xóm đến thăm phát hiện bất tỉnh tại nhà. Cô ấy đã tiểu tiện lên Cô ấy tự chảy máu và có một ít máu cùng nước bọt chảy ra từ khóe miệng. A.Ngất do tim B.Ngất do phản xạ phế vị"
+            "text": "[16.3] Một phụ nữ 43 tuổi có tiền sử chấn thương sọ não được một người hàng xóm đến thăm phát hiện bất tỉnh tại nhà. Cô ấy đã tiểu tiện lên Cô ấy tự chảy máu và có một ít máu cùng nước bọt chảy ra từ khóe miệng. A. Ngất do tim B. Ngất do phản xạ phế vị"
           },
           {
             "type": "bullet",
@@ -4756,11 +4756,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "[16.2]B.Ngất do gắng sức là do lượng máu tim bơm ra không đủ để đáp ứng nhu cầu gắng sức. Điều này thường do lượng máu tim bơm ra- Sự tắc nghẽn dòng chảy thường liên quan đến hẹp động mạch chủ hoặc hẹp dưới động mạch chủ và Cần phải siêu âm tim."
+            "text": "[16.2]B. Ngất do gắng sức là do lượng máu tim bơm ra không đủ để đáp ứng nhu cầu gắng sức. Điều này thường do lượng máu tim bơm ra- Sự tắc nghẽn dòng chảy thường liên quan đến hẹp động mạch chủ hoặc hẹp dưới động mạch chủ và Cần phải siêu âm tim."
           },
           {
             "type": "paragraph",
-            "text": "[16.3]C.C.Cơn động kinh là chẩn đoán có khả năng nhất khi có tiền sử chấn thương não, có thể tạo điều kiện thuận lợi cho ổ động kinh. Mặc dù lâm sàng Các triệu chứng như tiểu không tự chủ và rách lưỡi không phải là dấu hiệu đặc hiệu của co giật; trong trường hợp nghi ngờ có ổ động kinh ở não, co giật là triệu chứng phổ biến nhất."
+            "text": "[16.3]C. C. Cơn động kinh là chẩn đoán có khả năng nhất khi có tiền sử chấn thương não, có thể tạo điều kiện thuận lợi cho ổ động kinh. Mặc dù lâm sàng Các triệu chứng như tiểu không tự chủ và rách lưỡi không phải là dấu hiệu đặc hiệu của co giật; trong trường hợp nghi ngờ có ổ động kinh ở não, co giật là triệu chứng phổ biến nhất."
           },
           {
             "type": "paragraph",
@@ -4790,7 +4790,7 @@ window.BOOK_CHAPTERS = [
       },
       {
         "id": "c17",
-        "code": "Ca 17",
+        "code": "5.4",
         "title": "Giả cơn co giật (Pseudoseizure / PNES)",
         "blocks": [
           {
@@ -4943,7 +4943,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "B. Cơ chế phòng vệ tâm lý đối với một sự kiện chấn thương nghiêm trọng C. Bệnh não do tăng huyết áp D.Cơn động kinh cục bộ phức tạp"
+            "text": "B. Cơ chế phòng vệ tâm lý đối với một sự kiện chấn thương nghiêm trọng C. Bệnh não do tăng huyết áp D. Cơn động kinh cục bộ phức tạp"
           },
           {
             "type": "paragraph",
@@ -4951,7 +4951,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "A. Phát hiện cocaine trong xét nghiệm nước tiểu. B.Mức độ bão hòa oxy 80% C.Cảnh báo với cơn co giật toàn thân (hai bên)"
+            "text": "A. Phát hiện cocaine trong xét nghiệm nước tiểu. B. Mức độ bão hòa oxy 80% C. Cảnh báo với cơn co giật toàn thân (hai bên)"
           },
           {
             "type": "bullet",
@@ -4963,7 +4963,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "[17.1]D.Có tới 1–3% bệnh nhân bị co giật giả có bệnh động kinh thực sự, hữu cơ. Đây là lý do tại sao bệnh nhân thường cần các phương pháp xâm lấn và/hoặc không xâm lấn Theo dõi điện não đồ bằng video để xác định xem có các cơn động kinh thực sự hay không. Đối với phần lớn bệnh nhân bị co giật giả, nên ngừng điều trị bằng thuốc chống động kinh."
+            "text": "[17.1]D. Có tới 1–3% bệnh nhân bị co giật giả có bệnh động kinh thực sự, hữu cơ. Đây là lý do tại sao bệnh nhân thường cần các phương pháp xâm lấn và/hoặc không xâm lấn Theo dõi điện não đồ bằng video để xác định xem có các cơn động kinh thực sự hay không. Đối với phần lớn bệnh nhân bị co giật giả, nên ngừng điều trị bằng thuốc chống động kinh."
           },
           {
             "type": "paragraph",
@@ -5010,7 +5010,7 @@ window.BOOK_CHAPTERS = [
     "sections": [
       {
         "id": "c18",
-        "code": "Ca 18",
+        "code": "6.1",
         "title": "Đau nửa đầu (Migraine)",
         "blocks": [
           {
@@ -5339,7 +5339,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "[18.2]B.Viêm xoang có thể do nghẹt mũi gây ra và có thể gây ra Đau đầu vùng trán hoặc vùng hàm trên."
+            "text": "[18.2]B. Viêm xoang có thể do nghẹt mũi gây ra và có thể gây ra Đau đầu vùng trán hoặc vùng hàm trên."
           },
           {
             "type": "paragraph",
@@ -5347,7 +5347,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "[18.4]C.Đau đầu sau chọc dò tủy sống có thể do mối quan hệ gần với chọc dò tủy sống."
+            "text": "[18.4]C. Đau đầu sau chọc dò tủy sống có thể do mối quan hệ gần với chọc dò tủy sống."
           },
           {
             "type": "subheading",
@@ -5377,7 +5377,7 @@ window.BOOK_CHAPTERS = [
       },
       {
         "id": "c19",
-        "code": "Ca 19",
+        "code": "6.2",
         "title": "Đau đầu mạn tính hàng ngày (Chronic Daily Headache)",
         "blocks": [
           {
@@ -5558,11 +5558,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "A. Đau nửa đầu do mạch máu B.Đau đầu do mạch máu"
+            "text": "A. Đau nửa đầu do mạch máu B. Đau đầu do mạch máu"
           },
           {
             "type": "bullet",
-            "text": "C. Co thắt cơ cổ D.Đau đầu do căng thẳng"
+            "text": "C. Co thắt cơ cổ D. Đau đầu do căng thẳng"
           },
           {
             "type": "paragraph",
@@ -5632,7 +5632,7 @@ window.BOOK_CHAPTERS = [
       },
       {
         "id": "c20",
-        "code": "Ca 20",
+        "code": "6.3",
         "title": "Bệnh Alzheimer & sa sút trí tuệ",
         "blocks": [
           {
@@ -5889,11 +5889,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "A. Dopamine B.Norepinephrine"
+            "text": "A. Dopamine B. Norepinephrine"
           },
           {
             "type": "bullet",
-            "text": "C. Glutamate D.Acetylcholine"
+            "text": "C. Glutamate D. Acetylcholine"
           },
           {
             "type": "paragraph",
@@ -5901,7 +5901,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "A. Acetylcholinesterase B.Alpha-synuclein C.Huntingtin"
+            "text": "A. Acetylcholinesterase B. Alpha-synuclein C. Huntingtin"
           },
           {
             "type": "bullet",
@@ -5987,7 +5987,7 @@ window.BOOK_CHAPTERS = [
       },
       {
         "id": "c21",
-        "code": "Ca 21",
+        "code": "6.4",
         "title": "Sa sút trí tuệ thể Lewy (Dementia with Lewy Bodies)",
         "blocks": [
           {
@@ -6288,7 +6288,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "[21.1]Một phụ nữ 68 tuổi được chẩn đoán mắc chứng mất trí nhớ thể Lewy. Thuốc của cô ấy bị lẫn với thuốc của chồng cô ấy. Trong số các loại thuốc sau đây, loại nào có khả năng nhất là thuốc của chồng cô ấy? A.Rivastigmine B.Donepezil C.Haloperidol D.Galanthamine"
+            "text": "[21.1]Một phụ nữ 68 tuổi được chẩn đoán mắc chứng mất trí nhớ thể Lewy. Thuốc của cô ấy bị lẫn với thuốc của chồng cô ấy. Trong số các loại thuốc sau đây, loại nào có khả năng nhất là thuốc của chồng cô ấy? A. Rivastigmine B. Donepezil C. Haloperidol D. Galanthamine"
           },
           {
             "type": "paragraph",
@@ -6336,7 +6336,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "[21.1]C.Haloperidol là một chất ức chế thụ thể dopamine có thể gây ra hậu quả nghiêm trọng trong rối loạn này. Ba chất còn lại là chất chống- cholinesterase và có bằng chứng về việc sử dụng được trình bày trong tài liệu."
+            "text": "[21.1]C. Haloperidol là một chất ức chế thụ thể dopamine có thể gây ra hậu quả nghiêm trọng trong rối loạn này. Ba chất còn lại là chất chống- cholinesterase và có bằng chứng về việc sử dụng được trình bày trong tài liệu."
           },
           {
             "type": "paragraph",
@@ -6344,7 +6344,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "[21.3]D.Giảm chuyển hóa thùy chẩm là đặc trưng nhất của DLB. Teo thùy thái dương giữa và giảm chuyển hóa thùy thái dương đỉnh là đặc trưng- Đặc điểm của bệnh Alzheimer. Teo não giữa là đặc trưng của bệnh liệt vận động trên nhân tiến triển."
+            "text": "[21.3]D. Giảm chuyển hóa thùy chẩm là đặc trưng nhất của DLB. Teo thùy thái dương giữa và giảm chuyển hóa thùy thái dương đỉnh là đặc trưng- Đặc điểm của bệnh Alzheimer. Teo não giữa là đặc trưng của bệnh liệt vận động trên nhân tiến triển."
           },
           {
             "type": "subheading",
@@ -6374,7 +6374,7 @@ window.BOOK_CHAPTERS = [
       },
       {
         "id": "c22",
-        "code": "Ca 22",
+        "code": "6.5",
         "title": "Thoái hóa kết hợp bán cấp tủy sống (Thiếu vitamin B12)",
         "blocks": [
           {
@@ -6407,11 +6407,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "subheading",
-            "text": "CÂU TRẢ LỜI CHO CA BỆNH 22: Thoái hóa tủy sống kết hợp"
+            "text": "CÂU TRẢ LỜI CHO CA BỆNH 22: Thoái hóa tủy sống kết hợp bán cấp"
           },
           {
             "type": "paragraph",
-            "text": "bán cấp Tóm tắt: Đây là bệnh nhân 48 tuổi mắc chứng rối loạn dáng đi tiến triển, đặc trưng bởi chứng mất điều hòa cảm giác do suy giảm cảm giác định vị và co cứng cơ. Khám lâm sàng cho thấy có sự ảnh hưởng đến cả hệ thần kinh trung ương và ngoại biên, chủ yếu tác động đến các sợi chất trắng của cột sống sau và bó tháp, cũng như các dây thần kinh ngoại biên có myelin lớn ảnh hưởng đến khả năng phối hợp và trương lực cơ."
+            "text": "Tóm tắt: Đây là bệnh nhân 48 tuổi mắc chứng rối loạn dáng đi tiến triển, đặc trưng bởi chứng mất điều hòa cảm giác do suy giảm cảm giác định vị và co cứng cơ. Khám lâm sàng cho thấy có sự ảnh hưởng đến cả hệ thần kinh trung ương và ngoại biên, chủ yếu tác động đến các sợi chất trắng của cột sống sau và bó tháp, cũng như các dây thần kinh ngoại biên có myelin lớn ảnh hưởng đến khả năng phối hợp và trương lực cơ."
           },
           {
             "type": "bullet",
@@ -6708,7 +6708,7 @@ window.BOOK_CHAPTERS = [
     "sections": [
       {
         "id": "c23",
-        "code": "Ca 23",
+        "code": "7.1",
         "title": "Viêm dây thần kinh thị giác (Optic Neuritis)",
         "blocks": [
           {
@@ -6985,7 +6985,7 @@ window.BOOK_CHAPTERS = [
       },
       {
         "id": "c24",
-        "code": "Ca 24",
+        "code": "7.2",
         "title": "Bệnh đa xơ cứng (Multiple Sclerosis)",
         "blocks": [
           {
@@ -7314,7 +7314,7 @@ window.BOOK_CHAPTERS = [
       },
       {
         "id": "c25",
-        "code": "Ca 25",
+        "code": "7.3",
         "title": "Viêm não tủy lan tỏa cấp tính (ADEM)",
         "blocks": [
           {
@@ -7463,7 +7463,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "B. Liệu pháp corticosteroid C.Amantadine"
+            "text": "B. Liệu pháp corticosteroid C. Amantadine"
           },
           {
             "type": "bullet",
@@ -7499,7 +7499,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "[25.2]B.Tiêu chuẩn chăm sóc cho bệnh nhân mắc MS là liệu pháp interferon beta 1b. Corticosteroid có thể giúp giảm thời gian và mức độ nghiêm trọng của các triệu chứng ở bệnh nhân mắc ADEM. Liệu pháp globulin miễn dịch tiêm tĩnh mạch vẫn còn gây tranh cãi."
+            "text": "[25.2]B. Tiêu chuẩn chăm sóc cho bệnh nhân mắc MS là liệu pháp interferon beta 1b. Corticosteroid có thể giúp giảm thời gian và mức độ nghiêm trọng của các triệu chứng ở bệnh nhân mắc ADEM. Liệu pháp globulin miễn dịch tiêm tĩnh mạch vẫn còn gây tranh cãi."
           },
           {
             "type": "paragraph",
@@ -7529,7 +7529,7 @@ window.BOOK_CHAPTERS = [
       },
       {
         "id": "c26",
-        "code": "Ca 26",
+        "code": "7.4",
         "title": "Viêm màng não do virus (Viral Meningitis)",
         "blocks": [
           {
@@ -7768,7 +7768,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "B. Độ cứng vùng gáy C.Chọc dò tủy sống Chụp CT"
+            "text": "B. Độ cứng vùng gáy C. Chọc dò tủy sống Chụp CT"
           },
           {
             "type": "subheading",
@@ -7784,7 +7784,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "[26.3]C.C.Chọc dò tủy sống với kết quả xét nghiệm dịch não tủy là phương pháp tốt nhất để phân biệt viêm màng não do vi khuẩn với viêm màng não do virus."
+            "text": "[26.3]C. C. Chọc dò tủy sống với kết quả xét nghiệm dịch não tủy là phương pháp tốt nhất để phân biệt viêm màng não do vi khuẩn với viêm màng não do virus."
           },
           {
             "type": "subheading",
@@ -7814,7 +7814,7 @@ window.BOOK_CHAPTERS = [
       },
       {
         "id": "c27",
-        "code": "Ca 27",
+        "code": "7.5",
         "title": "Ngộ độc botulinum ở trẻ nhũ nhi (Infant Botulism)",
         "blocks": [
           {
@@ -7967,7 +7967,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "B. Bệnh nhược cơ sơ sinh Hội chứng C.Guillain-Barré D.Viêm màng não"
+            "text": "B. Bệnh nhược cơ sơ sinh Hội chứng C. Guillain-Barré D. Viêm màng não"
           },
           {
             "type": "paragraph",
@@ -7975,7 +7975,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "A. Xét nghiệm huyết thanh tìm độc tố botulinum Các nghiên cứu B.CSF về độc tố botulinum"
+            "text": "A. Xét nghiệm huyết thanh tìm độc tố botulinum Các nghiên cứu B. CSF về độc tố botulinum"
           },
           {
             "type": "bullet",
@@ -8007,7 +8007,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "[27.1]B.Sự hiện diện của đồng tử phản ứng và phản xạ gân sâu bình thường cho thấy không mắc bệnh ngộ độc botulinum ở trẻ sơ sinh. Tương tự như vậy, sự hiện diện của phản xạ gân sâu bình thường Phản xạ gân sâu khó có thể xuất hiện trong hội chứng Guillain-Barré. Việc không sốt khiến khả năng đây là viêm màng não trở nên không cao."
+            "text": "[27.1]B. Sự hiện diện của đồng tử phản ứng và phản xạ gân sâu bình thường cho thấy không mắc bệnh ngộ độc botulinum ở trẻ sơ sinh. Tương tự như vậy, sự hiện diện của phản xạ gân sâu bình thường Phản xạ gân sâu khó có thể xuất hiện trong hội chứng Guillain-Barré. Việc không sốt khiến khả năng đây là viêm màng não trở nên không cao."
           },
           {
             "type": "paragraph",
@@ -8049,7 +8049,7 @@ window.BOOK_CHAPTERS = [
       },
       {
         "id": "c28",
-        "code": "Ca 28",
+        "code": "7.6",
         "title": "Sa sút trí tuệ liên quan HIV/AIDS",
         "blocks": [
           {
@@ -8212,7 +8212,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "B. Viêm màng não do nấm Cryptococcus C.Toxoplasmosis U lympho D.CNS"
+            "text": "B. Viêm màng não do nấm Cryptococcus C. Toxoplasmosis U lympho D. CNS"
           },
           {
             "type": "subheading",
@@ -8258,7 +8258,7 @@ window.BOOK_CHAPTERS = [
       },
       {
         "id": "c29",
-        "code": "Ca 29",
+        "code": "7.7",
         "title": "Bệnh Creutzfeldt-Jakob lẻ tẻ (sCJD)",
         "blocks": [
           {
@@ -8291,11 +8291,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "subheading",
-            "text": "CÂU TRẢ LỜI CHO CA BỆNH 29: Bệnh Creutzfeldt-Jakob thể"
+            "text": "CÂU TRẢ LỜI CHO CA BỆNH 29: Bệnh Creutzfeldt-Jakob thể tản phát"
           },
           {
             "type": "paragraph",
-            "text": "tản phát Tóm tắt: Một phụ nữ 53 tuổi đến khám với tiền sử 4 tháng bị mất trí nhớ tiến triển nhanh, mất điều hòa vận động, thay đổi tâm trạng, hành vi không phù hợp và nói khó. Khám lâm sàng cho thấy kết quả MMSE bất thường rõ rệt với các bất thường toàn diện, nói khó mức độ trung bình và mất khả năng gọi tên đồ vật. Ngoài ra, bà còn có rung giật nhãn cầu, rối loạn phối hợp vận động, mất điều hòa vận động, giật cơ và tăng phản xạ."
+            "text": "Tóm tắt: Một phụ nữ 53 tuổi đến khám với tiền sử 4 tháng bị mất trí nhớ tiến triển nhanh, mất điều hòa vận động, thay đổi tâm trạng, hành vi không phù hợp và nói khó. Khám lâm sàng cho thấy kết quả MMSE bất thường rõ rệt với các bất thường toàn diện, nói khó mức độ trung bình và mất khả năng gọi tên đồ vật. Ngoài ra, bà còn có rung giật nhãn cầu, rối loạn phối hợp vận động, mất điều hòa vận động, giật cơ và tăng phản xạ."
           },
           {
             "type": "bullet",
@@ -8525,7 +8525,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "C. Nuôi cấy virus huyết thanh D.Sinh thiết não"
+            "text": "C. Nuôi cấy virus huyết thanh D. Sinh thiết não"
           },
           {
             "type": "subheading",
@@ -8567,7 +8567,7 @@ window.BOOK_CHAPTERS = [
       },
       {
         "id": "c30",
-        "code": "Ca 30",
+        "code": "7.8",
         "title": "Tabes dorsalis (Giang mai thần kinh tủy sống)",
         "blocks": [
           {
@@ -8772,7 +8772,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "A. Bệnh Toxoplasmosis Bệnh Lyme C.Bệnh Sarcoidosis"
+            "text": "A. Bệnh Toxoplasmosis Bệnh Lyme C. Bệnh Sarcoidosis"
           },
           {
             "type": "bullet",
@@ -8812,11 +8812,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "[30.2]D.Các triệu chứng giống đột quỵ xảy ra 5–7 năm sau lần nhiễm trùng ban đầu ở những người âm tính với HIV."
+            "text": "[30.2]D. Các triệu chứng giống đột quỵ xảy ra 5–7 năm sau lần nhiễm trùng ban đầu ở những người âm tính với HIV."
           },
           {
             "type": "paragraph",
-            "text": "[30.3]A.Bệnh Toxoplasmosis thường biểu hiện với các triệu chứng gợi ý tổn thương khối u trong sọ."
+            "text": "[30.3]A. Bệnh Toxoplasmosis thường biểu hiện với các triệu chứng gợi ý tổn thương khối u trong sọ."
           },
           {
             "type": "paragraph",
@@ -8858,7 +8858,7 @@ window.BOOK_CHAPTERS = [
       },
       {
         "id": "c31",
-        "code": "Ca 31",
+        "code": "7.9",
         "title": "Tổn thương nội sọ do Toxoplasmosis ở bệnh nhân HIV",
         "blocks": [
           {
@@ -9057,7 +9057,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "A. Ăn rau sống B.Bẩm sinh"
+            "text": "A. Ăn rau sống B. Bẩm sinh"
           },
           {
             "type": "bullet",
@@ -9117,7 +9117,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "[31.3]D.Sinh thiết não được hoãn lại trừ khi bệnh nhân không đáp ứng với liệu pháp theo kinh nghiệm hoặc nếu các xét nghiệm huyết thanh âm tính và có một kết quả chắc chắn- Tổn thương dạng nốt ruồi trên các nghiên cứu hình ảnh."
+            "text": "[31.3]D. Sinh thiết não được hoãn lại trừ khi bệnh nhân không đáp ứng với liệu pháp theo kinh nghiệm hoặc nếu các xét nghiệm huyết thanh âm tính và có một kết quả chắc chắn- Tổn thương dạng nốt ruồi trên các nghiên cứu hình ảnh."
           },
           {
             "type": "subheading",
@@ -9156,7 +9156,7 @@ window.BOOK_CHAPTERS = [
     "sections": [
       {
         "id": "c32",
-        "code": "Ca 32",
+        "code": "8.1",
         "title": "Đồng tử không phản ứng & Hội chứng Horner",
         "blocks": [
           {
@@ -9419,7 +9419,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "[32.1]A.Phản ứng ánh sáng bất thường ở cả bệnh liệt dây thần kinh số ba và đồng tử Holmes-Adie; tuy nhiên, sự co đồng tử khi điều tiết- Sự trao đổi chỉ được thấy với trường hợp sau."
+            "text": "[32.1]A. Phản ứng ánh sáng bất thường ở cả bệnh liệt dây thần kinh số ba và đồng tử Holmes-Adie; tuy nhiên, sự co đồng tử khi điều tiết- Sự trao đổi chỉ được thấy với trường hợp sau."
           },
           {
             "type": "paragraph",
@@ -9453,7 +9453,7 @@ window.BOOK_CHAPTERS = [
       },
       {
         "id": "c33",
-        "code": "Ca 33",
+        "code": "8.2",
         "title": "Phù gai thị (Papilledema) & tăng áp lực nội sọ",
         "blocks": [
           {
@@ -9676,7 +9676,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "A. Acetazolamide B.Cắt bỏ dây thần kinh thị giác Truyền dịch muối C.CSF"
+            "text": "A. Acetazolamide B. Cắt bỏ dây thần kinh thị giác Truyền dịch muối C. CSF"
           },
           {
             "type": "bullet",
@@ -9726,7 +9726,7 @@ window.BOOK_CHAPTERS = [
       },
       {
         "id": "c34",
-        "code": "Ca 34",
+        "code": "8.3",
         "title": "Liệt dây thần kinh số VI do thiếu máu cục bộ",
         "blocks": [
           {
@@ -9927,7 +9927,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "C. Đau đầu sau cơn động kinh D.Liệt dây thần kinh số sáu sau cơn động kinh"
+            "text": "C. Đau đầu sau cơn động kinh D. Liệt dây thần kinh số sáu sau cơn động kinh"
           },
           {
             "type": "paragraph",
@@ -9939,7 +9939,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "B. Miếng che mắt C.Lăng kính D.Prednisone với liều 10 mg mỗi ngày Độc tố E.Botulinum"
+            "text": "B. Miếng che mắt C. Lăng kính D. Prednisone với liều 10 mg mỗi ngày Độc tố E. Botulinum"
           },
           {
             "type": "subheading",
@@ -9951,11 +9951,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "[34.2]D.Các cơn co giật chưa được báo cáo là gây ra rối loạn chức năng dây thần kinh số sáu và do đó, sự hiện diện của nó cho thấy một tình huống phức tạp hơn."
+            "text": "[34.2]D. Các cơn co giật chưa được báo cáo là gây ra rối loạn chức năng dây thần kinh số sáu và do đó, sự hiện diện của nó cho thấy một tình huống phức tạp hơn."
           },
           {
             "type": "paragraph",
-            "text": "[34.3]A.Phẫu thuật là lựa chọn tốt nhất cho các triệu chứng dai dẳng không thuyên giảm. Prednisone chưa được sử dụng cho chứng liệt dây thần kinh số sáu từ Thiếu máu cục bộ. Nó có thể được sử dụng cho các nguyên nhân viêm gây ra bất thường ở dây thần kinh số sáu."
+            "text": "[34.3]A. Phẫu thuật là lựa chọn tốt nhất cho các triệu chứng dai dẳng không thuyên giảm. Prednisone chưa được sử dụng cho chứng liệt dây thần kinh số sáu từ Thiếu máu cục bộ. Nó có thể được sử dụng cho các nguyên nhân viêm gây ra bất thường ở dây thần kinh số sáu."
           },
           {
             "type": "subheading",
@@ -9989,7 +9989,7 @@ window.BOOK_CHAPTERS = [
       },
       {
         "id": "c35",
-        "code": "Ca 35",
+        "code": "8.4",
         "title": "Liệt mặt ngoại biên (Liệt Bell)",
         "blocks": [
           {
@@ -10210,7 +10210,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "[35.3]Một người đàn ông 69 tuổi phàn nàn về tình trạng yếu liệt mặt bên phải. Khám kỹ các cử động trên khuôn mặt của ông cho thấy mất nếp gấp mũi má và Anh ấy không thể nâng môi trên ở bên đó. Khả năng chớp mắt, cử động trán và môi dưới vẫn bình thường. Nguyên nhân nào có khả năng nhất gây ra chứng liệt mặt của anh ấy? A.Bệnh liệt dây thần kinh mặt"
+            "text": "[35.3]Một người đàn ông 69 tuổi phàn nàn về tình trạng yếu liệt mặt bên phải. Khám kỹ các cử động trên khuôn mặt của ông cho thấy mất nếp gấp mũi má và Anh ấy không thể nâng môi trên ở bên đó. Khả năng chớp mắt, cử động trán và môi dưới vẫn bình thường. Nguyên nhân nào có khả năng nhất gây ra chứng liệt mặt của anh ấy? A. Bệnh liệt dây thần kinh mặt"
           },
           {
             "type": "bullet",
@@ -10222,7 +10222,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "D. U thần kinh thính giác Bệnh E.Lyme"
+            "text": "D. U thần kinh thính giác Bệnh E. Lyme"
           },
           {
             "type": "subheading",
@@ -10280,7 +10280,7 @@ window.BOOK_CHAPTERS = [
       },
       {
         "id": "c36",
-        "code": "Ca 36",
+        "code": "8.5",
         "title": "Sụp mí mắt – Bệnh nhược cơ (Myasthenia Gravis)",
         "blocks": [
           {
@@ -10527,7 +10527,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "C. Thoát vị trung tâm D.Dị tật động tĩnh mạch (AV)"
+            "text": "C. Thoát vị trung tâm D. Dị tật động tĩnh mạch (AV)"
           },
           {
             "type": "paragraph",
@@ -10559,7 +10559,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "C. Các xét nghiệm huyết thanh học đối với CPK Kháng thể thụ thể D.ACh E.Nghiên cứu chức năng tuyến giáp"
+            "text": "C. Các xét nghiệm huyết thanh học đối với CPK Kháng thể thụ thể D. ACh E. Nghiên cứu chức năng tuyến giáp"
           },
           {
             "type": "subheading",
@@ -10575,7 +10575,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "[36.3]A.Sự hiện diện của nhiều bất thường ở sọ não bao gồm sụp mí mắt cho thấy một quá trình trong hệ thần kinh trung ương, đặc biệt là Thân não hoặc xoang hang."
+            "text": "[36.3]A. Sự hiện diện của nhiều bất thường ở sọ não bao gồm sụp mí mắt cho thấy một quá trình trong hệ thần kinh trung ương, đặc biệt là Thân não hoặc xoang hang."
           },
           {
             "type": "subheading",
@@ -10609,7 +10609,7 @@ window.BOOK_CHAPTERS = [
       },
       {
         "id": "c37",
-        "code": "Ca 37",
+        "code": "8.6",
         "title": "Chóng mặt tư thế kịch phát lành tính (BPPV)",
         "blocks": [
           {
@@ -10630,11 +10630,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "subheading",
-            "text": "ĐÁP ÁN CHO CA BỆNH 37: Chóng mặt tư thế kịch phát lành"
+            "text": "ĐÁP ÁN CHO CA BỆNH 37: Chóng mặt tư thế kịch phát lành tính"
           },
           {
             "type": "paragraph",
-            "text": "tính Tóm tắt: Một người đàn ông 63 tuổi bị chóng mặt từng cơn ngắn, xuất hiện khi thay đổi tư thế, không kèm theo giảm thính lực, ù tai, áp lực tai hoặc đau đầu."
+            "text": "Tóm tắt: Một người đàn ông 63 tuổi bị chóng mặt từng cơn ngắn, xuất hiện khi thay đổi tư thế, không kèm theo giảm thính lực, ù tai, áp lực tai hoặc đau đầu."
           },
           {
             "type": "bullet",
@@ -10642,11 +10642,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "subheading",
-            "text": "Dix-Hallpike ◆ Bước điều trị tiếp theo: Nghiệm pháp tái định vị sỏi"
+            "text": "Dix-Hallpike ◆ Bước điều trị tiếp theo: Nghiệm pháp tái định vị sỏi tai,"
           },
           {
             "type": "paragraph",
-            "text": "tai, thích nghi dần các bài tập và/hoặc liệu pháp dược lý điều trị triệu chứng"
+            "text": "thích nghi dần các bài tập và/hoặc liệu pháp dược lý điều trị triệu chứng"
           },
           {
             "type": "subheading",
@@ -10830,11 +10830,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "[37.1] Xét nghiệm nào sau đây được sử dụng để chẩn đoán chóng mặt tư thế kịch phát lành tính? Bài kiểm tra A.Weber"
+            "text": "[37.1] Xét nghiệm nào sau đây được sử dụng để chẩn đoán chóng mặt tư thế kịch phát lành tính? Bài kiểm tra A. Weber"
           },
           {
             "type": "bullet",
-            "text": "B. Xét nghiệm Rinne Thủ thuật C.Dix-Hallpike Thủ thuật D.Brandt-Daroff Thủ thuật E.Epley"
+            "text": "B. Xét nghiệm Rinne Thủ thuật C. Dix-Hallpike Thủ thuật D. Brandt-Daroff Thủ thuật E. Epley"
           },
           {
             "type": "paragraph",
@@ -10850,7 +10850,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "C. Viêm mê nhĩ thanh dịch cấp tính Bệnh Ménière E.Suy cơ xương sống"
+            "text": "C. Viêm mê nhĩ thanh dịch cấp tính Bệnh Ménière E. Suy cơ xương sống"
           },
           {
             "type": "paragraph",
@@ -10862,7 +10862,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "B. Chóng mặt tư thế kịch phát lành tính C.Đau nửa đầu tiền đình Bệnh Ménière Viêm dây thần kinh tiền đình do vi rút E."
+            "text": "B. Chóng mặt tư thế kịch phát lành tính C. Đau nửa đầu tiền đình Bệnh Ménière Viêm dây thần kinh tiền đình do vi rút E."
           },
           {
             "type": "subheading",
@@ -10917,7 +10917,7 @@ window.BOOK_CHAPTERS = [
     "sections": [
       {
         "id": "c38",
-        "code": "Ca 38",
+        "code": "9.1",
         "title": "Viêm đa dây thần kinh mất myelin mạn tính (CIDP)",
         "blocks": [
           {
@@ -10950,11 +10950,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "subheading",
-            "text": "CÂU TRẢ LỜI CHO CA BỆNH 38: Bệnh viêm đa dây thần kinh"
+            "text": "CÂU TRẢ LỜI CHO CA BỆNH 38: Bệnh viêm đa dây thần kinh mất myelin mạn tính"
           },
           {
             "type": "paragraph",
-            "text": "mất myelin mạn tính Tóm tắt: Bệnh nhân nam 64 tuổi này bị tăng huyết áp và mắc một bệnh tiến triển chậm gây yếu cơ xương và mất cảm giác ở các chi. Khám lâm sàng cho thấy phản xạ bị mất, yếu cơ vùng gần (hông) và vùng xa (ngón tay, mắt cá chân/bàn chân), và mất cảm giác theo kiểu \"tất và găng tay\" ở cả tay và chân. Các xét nghiệm xác nhận rằng các triệu chứng của ông là do bệnh lý thần kinh ảnh hưởng đến cả hai tay và chân. Như vậy, bệnh nhân này mắc bệnh lý đa dây thần kinh cảm giác và vận động đối xứng hai bên."
+            "text": "Tóm tắt: Bệnh nhân nam 64 tuổi này bị tăng huyết áp và mắc một bệnh tiến triển chậm gây yếu cơ xương và mất cảm giác ở các chi. Khám lâm sàng cho thấy phản xạ bị mất, yếu cơ vùng gần (hông) và vùng xa (ngón tay, mắt cá chân/bàn chân), và mất cảm giác theo kiểu \"tất và găng tay\" ở cả tay và chân. Các xét nghiệm xác nhận rằng các triệu chứng của ông là do bệnh lý thần kinh ảnh hưởng đến cả hai tay và chân. Như vậy, bệnh nhân này mắc bệnh lý đa dây thần kinh cảm giác và vận động đối xứng hai bên."
           },
           {
             "type": "bullet",
@@ -11122,7 +11122,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "B. Có bệnh tiểu đường Bệnh nhân nhiễm HIV D.Bệnh nhân trẻ tuổi"
+            "text": "B. Có bệnh tiểu đường Bệnh nhân nhiễm HIV D. Bệnh nhân trẻ tuổi"
           },
           {
             "type": "paragraph",
@@ -11146,7 +11146,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "[38.3]B.Corticosteroid, vật lý trị liệu và globulin miễn dịch là liệu pháp hiệu quả trong CIDP."
+            "text": "[38.3]B. Corticosteroid, vật lý trị liệu và globulin miễn dịch là liệu pháp hiệu quả trong CIDP."
           },
           {
             "type": "subheading",
@@ -11172,7 +11172,7 @@ window.BOOK_CHAPTERS = [
       },
       {
         "id": "c39",
-        "code": "Ca 39",
+        "code": "9.2",
         "title": "Hội chứng Guillain-Barré (GBS)",
         "blocks": [
           {
@@ -11349,7 +11349,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "C. Bệnh nhược cơ D.Bệnh viêm cơ"
+            "text": "C. Bệnh nhược cơ D. Bệnh viêm cơ"
           },
           {
             "type": "bullet",
@@ -11377,7 +11377,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "[39.1]A.AIDP là biểu hiện phổ biến nhất của hội chứng Guillain-Barré, với tới 40% bệnh nhân có huyết thanh dương tính với C. jejuni, Thường thấy trong các loại thịt nấu chưa chín kỹ."
+            "text": "[39.1]A. AIDP là biểu hiện phổ biến nhất của hội chứng Guillain-Barré, với tới 40% bệnh nhân có huyết thanh dương tính với C. jejuni, Thường thấy trong các loại thịt nấu chưa chín kỹ."
           },
           {
             "type": "paragraph",
@@ -11385,11 +11385,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "[39.3]B.Yếu một bên mặt, tay, chân và chứng khó nói ở bệnh nhân có các yếu tố nguy cơ mắc bệnh mạch máu phù hợp với bệnh lý mạch máu não cấp tính- sự kiện thị giác."
+            "text": "[39.3]B. Yếu một bên mặt, tay, chân và chứng khó nói ở bệnh nhân có các yếu tố nguy cơ mắc bệnh mạch máu phù hợp với bệnh lý mạch máu não cấp tính- sự kiện thị giác."
           },
           {
             "type": "paragraph",
-            "text": "[39.4]C.Bệnh nhược cơ là một rối loạn khớp thần kinh cơ mắc phải do suy giảm chức năng cơ xương qua trung gian kháng thể gây ra. thụ thể acetylcholine."
+            "text": "[39.4]C. Bệnh nhược cơ là một rối loạn khớp thần kinh cơ mắc phải do suy giảm chức năng cơ xương qua trung gian kháng thể gây ra. thụ thể acetylcholine."
           },
           {
             "type": "subheading",
@@ -11427,7 +11427,7 @@ window.BOOK_CHAPTERS = [
       },
       {
         "id": "c40",
-        "code": "Ca 40",
+        "code": "9.3",
         "title": "Viêm da cơ (Dermatomyositis)",
         "blocks": [
           {
@@ -11598,7 +11598,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Các xét nghiệm trong phòng thí nghiệm bao gồm đo nồng độ creatine kinase trong huyết thanh. Dấu hiệu đặc trưng trong xét nghiệm của viêm đa cơ và viêm da cơ, mặc dù không đặc hiệu cho một trong hai bệnh này, là sự tăng cao đột ngột của creatine kinase trong huyết thanh, thường nằm trong khoảng 1.000 đến 10.000 mg/dL. Mặc dù ở giai đoạn đầu của bệnh, sự tăng nhẹ hơn cũng có thể được ghi nhận. Trong viêm cơ thể vùi, sự tăng creatine kinase có xu hướng ít rõ rệt hơn, thường chỉ tăng lên trong khoảng 600 đến 800 mg/dL; 20% đến 30% bệnh nhân mắc viêm cơ thể vùi có thể có nồng độ creatine kinase bình thường khi mới được chẩn đoán. Khi bắt đầu điều trị hiệu quả, nồng độ creatine kinase giảm nhanh chóng, và các phép đo định kỳ được sử dụng để theo dõi hoạt động của bệnh trong thời gian dài. Cần thận trọng khi giải thích sự tăng creatine kinase, vì nồng độ có thể vẫn tăng nhẹ ngay cả khi bệnh ở giai đoạn ổn định về mặt lâm sàng. Do đó, mức độ tăng không nhất thiết tương quan với mức độ yếu cơ, mặc dù bệnh thường trở nặng hơn khi nồng độ tăng cao. Nồng độ huyết thanh tăng cao của"
+            "text": "Các xét nghiệm trong phòng thí nghiệm bao gồm đo nồng độ creatine kinase trong huyết thanh. Dấu hiệu đặc trưng trong xét nghiệm của viêm đa cơ và viêm da cơ, mặc dù không đặc hiệu cho một trong hai bệnh này, là sự tăng cao đột ngột của creatine kinase trong huyết thanh, thường nằm trong khoảng 1.000 đến 10.000 mg/dL. Mặc dù ở giai đoạn đầu của bệnh, sự tăng nhẹ hơn cũng có thể được ghi nhận. Trong viêm cơ thể vùi, sự tăng creatine kinase có xu hướng ít rõ rệt hơn, thường chỉ tăng lên trong khoảng 600 đến 800 mg/dL; 20% đến 30% bệnh nhân mắc viêm cơ thể vùi có thể có nồng độ creatine kinase bình thường khi mới được chẩn đoán. Khi bắt đầu điều trị hiệu quả, nồng độ creatine kinase giảm nhanh chóng, và các phép đo định kỳ được sử dụng để theo dõi hoạt động của bệnh trong thời gian dài. Cần thận trọng khi giải thích sự tăng creatine kinase, vì nồng độ có thể vẫn tăng nhẹ ngay cả khi bệnh ở giai đoạn ổn định về mặt lâm sàng. Do đó, mức độ tăng không nhất thiết tương quan với mức độ yếu cơ, mặc dù bệnh thường trở nặng hơn khi nồng độ tăng cao. Nồng độ huyết thanh tăng cao của aminotransferase (ALT) ít nhạy cảm và đặc hiệu hơn đối với hoạt động của enzyme. viêm cơ. Kháng thể tự sinh có thể xuất hiện trong viêm đa cơ và viêm da cơ, nhưng thường không có trong viêm cơ thể vùi. Các kháng thể tự sinh có trong viêm đa cơ và viêm da cơ bao gồm kháng thể đặc hiệu cho viêm cơ như anti-Jo-1, được tìm thấy ở 20% bệnh nhân, và các kháng thể ít gặp hơn như anti-PL-7, anti-PL-12, anti-OJ và anti-EJ."
           },
           {
             "type": "image",
@@ -11609,10 +11609,6 @@ window.BOOK_CHAPTERS = [
             "caption": "Hình 40–2. Các sẩn Gottron (Gottron papules) tăng sừng hồng tím trên mặt duỗi khớp bàn – ngón và liên đốt gần ở bệnh nhân viêm da cơ.",
             "chapter": "9",
             "source": "Tài liệu dịch tiếng Việt — Case Files: Neurology — 53 Ca Lâm sàng Thần kinh học (tr. PDF 360)."
-          },
-          {
-            "type": "paragraph",
-            "text": "aminotransferase (ALT) ít nhạy cảm và đặc hiệu hơn đối với hoạt động của enzyme. viêm cơ. Kháng thể tự sinh có thể xuất hiện trong viêm đa cơ và viêm da cơ, nhưng thường không có trong viêm cơ thể vùi. Các kháng thể tự sinh có trong viêm đa cơ và viêm da cơ bao gồm kháng thể đặc hiệu cho viêm cơ như anti-Jo-1, được tìm thấy ở 20% bệnh nhân, và các kháng thể ít gặp hơn như anti-PL-7, anti-PL-12, anti-OJ và anti-EJ."
           },
           {
             "type": "paragraph",
@@ -11712,7 +11708,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "B. Phát ban vùng má Sẩn C.Gottron"
+            "text": "B. Phát ban vùng má Sẩn C. Gottron"
           },
           {
             "type": "bullet",
@@ -11720,7 +11716,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "[40.2] Phát biểu nào sau đây đúng về IBM? A.IBM chỉ khác với viêm đa cơ ở khả năng đáp ứng với liệu pháp miễn dịch."
+            "text": "[40.2] Phát biểu nào sau đây đúng về IBM? A. IBM chỉ khác với viêm đa cơ ở khả năng đáp ứng với liệu pháp miễn dịch."
           },
           {
             "type": "bullet",
@@ -11782,7 +11778,7 @@ window.BOOK_CHAPTERS = [
       },
       {
         "id": "c41",
-        "code": "Ca 41",
+        "code": "9.4",
         "title": "Xơ cứng teo cơ một bên (ALS)",
         "blocks": [
           {
@@ -12089,7 +12085,7 @@ window.BOOK_CHAPTERS = [
       },
       {
         "id": "c42",
-        "code": "Ca 42",
+        "code": "9.5",
         "title": "Bệnh lý đơn dây thần kinh giữa – Hội chứng ống cổ tay",
         "blocks": [
           {
@@ -12316,7 +12312,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "[42.2]B.Bệnh thần kinh đơn độc giữa. Đau, tê và yếu hai bên trong sự phân bố của dây thần kinh giữa."
+            "text": "[42.2]B. Bệnh thần kinh đơn độc giữa. Đau, tê và yếu hai bên trong sự phân bố của dây thần kinh giữa."
           },
           {
             "type": "paragraph",
@@ -12366,7 +12362,7 @@ window.BOOK_CHAPTERS = [
       },
       {
         "id": "c43",
-        "code": "Ca 43",
+        "code": "9.6",
         "title": "Bàn chân rủ – Liệt dây thần kinh mác chung (Foot Drop)",
         "blocks": [
           {
@@ -12559,7 +12555,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "[43.2] Những rễ thần kinh nào có khả năng liên quan đến tình trạng được đề cập [43.1]? A.L2–3 B.L3–4 C.L4–5 D.L5–S1"
+            "text": "[43.2] Những rễ thần kinh nào có khả năng liên quan đến tình trạng được đề cập [43.1]? A. L2–3 B. L3–4 C. L4–5 D. L5–S1"
           },
           {
             "type": "paragraph",
@@ -12583,7 +12579,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "[43.1]B.Bệnh nhân bị yếu riêng biệt ở động tác gập mu bàn chân và lật ngoài cả hai bàn chân và có tiền sử sử dụng dụng cụ thể thao liên quan đến Chèn ép dây thần kinh mác khi nó quấn quanh đầu xương mác ở cẳng chân."
+            "text": "[43.1]B. Bệnh nhân bị yếu riêng biệt ở động tác gập mu bàn chân và lật ngoài cả hai bàn chân và có tiền sử sử dụng dụng cụ thể thao liên quan đến Chèn ép dây thần kinh mác khi nó quấn quanh đầu xương mác ở cẳng chân."
           },
           {
             "type": "paragraph",
@@ -12591,7 +12587,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "[43.3]D.EMG là phương pháp tốt nhất để đánh giá tổn thương và phục hồi của dây thần kinh ngoại biên."
+            "text": "[43.3]D. EMG là phương pháp tốt nhất để đánh giá tổn thương và phục hồi của dây thần kinh ngoại biên."
           },
           {
             "type": "subheading",
@@ -12626,7 +12622,7 @@ window.BOOK_CHAPTERS = [
     "sections": [
       {
         "id": "c44",
-        "code": "Ca 44",
+        "code": "10.1",
         "title": "Cơn co giật khởi phát mới ở trẻ em",
         "blocks": [
           {
@@ -12835,7 +12831,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "[44.3]C.Cơn động kinh vắng mặt là một dạng động kinh toàn thể nguyên phát và đáp ứng tốt với ethosuximide."
+            "text": "[44.3]C. Cơn động kinh vắng mặt là một dạng động kinh toàn thể nguyên phát và đáp ứng tốt với ethosuximide."
           },
           {
             "type": "paragraph",
@@ -12877,7 +12873,7 @@ window.BOOK_CHAPTERS = [
       },
       {
         "id": "c45",
-        "code": "Ca 45",
+        "code": "10.2",
         "title": "Co giật do sốt (Febrile Seizures)",
         "blocks": [
           {
@@ -13018,7 +13014,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "B. Thời lượng 14 phút C.Khởi phát khu trú"
+            "text": "B. Thời lượng 14 phút C. Khởi phát khu trú"
           },
           {
             "type": "bullet",
@@ -13086,7 +13082,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "[45.2]D.Mặc dù điều trị hàng ngày bằng phenobarbital hoặc axit valproic làm giảm tái phát nhưng nó có liên quan đến các tác dụng phụ đáng kể. Điều trị bằng diazepam đường uống hoặc đường trực tràng trong trường hợp sốt vừa hiệu quả vừa dễ dung nạp hơn."
+            "text": "[45.2]D. Mặc dù điều trị hàng ngày bằng phenobarbital hoặc axit valproic làm giảm tái phát nhưng nó có liên quan đến các tác dụng phụ đáng kể. Điều trị bằng diazepam đường uống hoặc đường trực tràng trong trường hợp sốt vừa hiệu quả vừa dễ dung nạp hơn."
           },
           {
             "type": "paragraph",
@@ -13124,7 +13120,7 @@ window.BOOK_CHAPTERS = [
       },
       {
         "id": "c46",
-        "code": "Ca 46",
+        "code": "10.3",
         "title": "Đau đầu ở trẻ em (Pediatric Headache)",
         "blocks": [
           {
@@ -13225,7 +13221,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "A. Cơn đau đầu kéo dài từ 1 đến 72 giờ B.Đau đầu có ít nhất hai trong bốn đặc điểm sau: (1)Vị trí hai bên hoặc một bên (trán/thái dương) (2) Chất lượng rung động (3) Cường độ từ trung bình đến nặng (4) Tình trạng trở nên trầm trọng hơn do các hoạt động thể chất thường xuyên C.Ít nhất một trong những triệu chứng sau đây đi kèm với đau đầu: (1) Buồn nôn và/hoặc nôn mửa (2)Chứng sợ ánh sáng và sợ tiếng ồn (có thể suy ra từ hành vi của họ)"
+            "text": "A. Cơn đau đầu kéo dài từ 1 đến 72 giờ B. Đau đầu có ít nhất hai trong bốn đặc điểm sau: (1)Vị trí hai bên hoặc một bên (trán/thái dương) (2) Chất lượng rung động (3) Cường độ từ trung bình đến nặng (4) Tình trạng trở nên trầm trọng hơn do các hoạt động thể chất thường xuyên C. Ít nhất một trong những triệu chứng sau đây đi kèm với đau đầu: (1) Buồn nôn và/hoặc nôn mửa (2)Chứng sợ ánh sáng và sợ tiếng ồn (có thể suy ra từ hành vi của họ)"
           },
           {
             "type": "bullet",
@@ -13277,7 +13273,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "A. Chứng đau nửa đầu kèm theo triệu chứng tiền triệu B.Đau đầu chùm"
+            "text": "A. Chứng đau nửa đầu kèm theo triệu chứng tiền triệu B. Đau đầu chùm"
           },
           {
             "type": "bullet",
@@ -13285,7 +13281,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "D. Chứng đau nửa đầu không có tiền triệu E.Đau đầu do căng thẳng"
+            "text": "D. Chứng đau nửa đầu không có tiền triệu E. Đau đầu do căng thẳng"
           },
           {
             "type": "paragraph",
@@ -13321,7 +13317,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "[46.4]Lựa chọn ban đầu tốt nhất cho liệu pháp cắt cơn đau nửa đầu ở trẻ em là gì? A.Topiramate B.Naproxen C.Rizatriptan D.Ibuprofen E.Amitriptyline"
+            "text": "[46.4]Lựa chọn ban đầu tốt nhất cho liệu pháp cắt cơn đau nửa đầu ở trẻ em là gì? A. Topiramate B. Naproxen C. Rizatriptan D. Ibuprofen E. Amitriptyline"
           },
           {
             "type": "subheading",
@@ -13379,7 +13375,7 @@ window.BOOK_CHAPTERS = [
       },
       {
         "id": "c47",
-        "code": "Ca 47",
+        "code": "10.4",
         "title": "Loạn dưỡng cơ Duchenne (Duchenne Muscular Dystrophy)",
         "blocks": [
           {
@@ -13566,7 +13562,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "C. Các bà mẹ của bệnh nhân BMD và DMD thường có triệu chứng ở giai đoạn cuối tuổi trưởng thành. D.BMD là một dạng DMD tiến triển nhanh hơn."
+            "text": "C. Các bà mẹ của bệnh nhân BMD và DMD thường có triệu chứng ở giai đoạn cuối tuổi trưởng thành. D. BMD là một dạng DMD tiến triển nhanh hơn."
           },
           {
             "type": "paragraph",
@@ -13582,7 +13578,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "[47.3] Xét nghiệm chẩn đoán nào sau đây hỗ trợ chẩn đoán DMD/BMD? A.Creatinin kinase huyết thanh"
+            "text": "[47.3] Xét nghiệm chẩn đoán nào sau đây hỗ trợ chẩn đoán DMD/BMD? A. Creatinin kinase huyết thanh"
           },
           {
             "type": "bullet",
@@ -13636,7 +13632,7 @@ window.BOOK_CHAPTERS = [
       },
       {
         "id": "c48",
-        "code": "Ca 48",
+        "code": "10.5",
         "title": "Hội chứng Tourette (Tourette Syndrome)",
         "blocks": [
           {
@@ -13825,7 +13821,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "C. Chứng nhổ tóc D.Tự kỷ"
+            "text": "C. Chứng nhổ tóc D. Tự kỷ"
           },
           {
             "type": "paragraph",
@@ -13911,7 +13907,7 @@ window.BOOK_CHAPTERS = [
       },
       {
         "id": "c49",
-        "code": "Ca 49",
+        "code": "10.6",
         "title": "Động kinh Rolandic lành tính (BECTS)",
         "blocks": [
           {
@@ -14124,7 +14120,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "[49.4]C.Trong bối cảnh BRE điển hình với các cơn động kinh không thường xuyên, “theo dõi chờ đợi” là cách tiếp cận thận trọng nhất. Chụp MRI là không cần thiết trong trường hợp này. bệnh nhân vào thời điểm này."
+            "text": "[49.4]C. Trong bối cảnh BRE điển hình với các cơn động kinh không thường xuyên, “theo dõi chờ đợi” là cách tiếp cận thận trọng nhất. Chụp MRI là không cần thiết trong trường hợp này. bệnh nhân vào thời điểm này."
           },
           {
             "type": "subheading",
@@ -14154,7 +14150,7 @@ window.BOOK_CHAPTERS = [
       },
       {
         "id": "c50",
-        "code": "Ca 50",
+        "code": "10.7",
         "title": "Bệnh não phẳng (Lissencephaly)",
         "blocks": [
           {
@@ -14351,7 +14347,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "C. Bệnh não phẳng, khởi phát sớm Hội chứng D.Noonan"
+            "text": "C. Bệnh não phẳng, khởi phát sớm Hội chứng D. Noonan"
           },
           {
             "type": "subheading",
@@ -14397,7 +14393,7 @@ window.BOOK_CHAPTERS = [
       },
       {
         "id": "c51",
-        "code": "Ca 51",
+        "code": "10.8",
         "title": "Rối loạn phổ tự kỷ (Autism)",
         "blocks": [
           {
@@ -14650,7 +14646,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "[51.4]C.Trẻ em mắc chứng tự kỷ được hưởng lợi từ một môi trường giáo dục có cấu trúc rất chặt chẽ được thiết kế để dạy các kỹ năng một cách cụ thể. Mặc dù y tế- Việc điều trị có thể hữu ích đối với một số bệnh nhân, nhưng hiện chưa có thử nghiệm quy mô lớn nào. hiện tại để hỗ trợ việc sử dụng của họ."
+            "text": "[51.4]C. Trẻ em mắc chứng tự kỷ được hưởng lợi từ một môi trường giáo dục có cấu trúc rất chặt chẽ được thiết kế để dạy các kỹ năng một cách cụ thể. Mặc dù y tế- Việc điều trị có thể hữu ích đối với một số bệnh nhân, nhưng hiện chưa có thử nghiệm quy mô lớn nào. hiện tại để hỗ trợ việc sử dụng của họ."
           },
           {
             "type": "subheading",
@@ -14688,7 +14684,7 @@ window.BOOK_CHAPTERS = [
       },
       {
         "id": "c52",
-        "code": "Ca 52",
+        "code": "10.9",
         "title": "U góc cầu tiểu não: U dây thần kinh thính giác / U màng não",
         "blocks": [
           {
@@ -14923,7 +14919,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "A. Khối u biểu bì B.U tuyến cận giáp"
+            "text": "A. Khối u biểu bì B. U tuyến cận giáp"
           },
           {
             "type": "bullet",
@@ -14931,7 +14927,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "D. U thần kinh thính giác E.Lipoma"
+            "text": "D. U thần kinh thính giác E. Lipoma"
           },
           {
             "type": "paragraph",
@@ -14963,11 +14959,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "A. Vô căn Viêm tai giữa (B.Otitis media) C.Ung thư tuyến mang tai"
+            "text": "A. Vô căn Viêm tai giữa (B. Otitis media) C. Ung thư tuyến mang tai"
           },
           {
             "type": "bullet",
-            "text": "D. U thần kinh thính giác Bệnh E.Lyme"
+            "text": "D. U thần kinh thính giác Bệnh E. Lyme"
           },
           {
             "type": "subheading",
@@ -15013,7 +15009,7 @@ window.BOOK_CHAPTERS = [
       },
       {
         "id": "c53",
-        "code": "Ca 53",
+        "code": "10.10",
         "title": "U não di căn (Metastatic Brain Tumor)",
         "blocks": [
           {
@@ -15178,7 +15174,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "[53.1]Một người đàn ông 56 tuổi phàn nàn về tình trạng lú lẫn và suy giảm vận động được phát hiện có nhiều tổn thương ở não. Nghi ngờ có khối u di căn- Đúng vậy. Loại khối u nào sau đây là loại phổ biến nhất gây di căn não? Ngang nhau B.U hắc tố"
+            "text": "[53.1]Một người đàn ông 56 tuổi phàn nàn về tình trạng lú lẫn và suy giảm vận động được phát hiện có nhiều tổn thương ở não. Nghi ngờ có khối u di căn- Đúng vậy. Loại khối u nào sau đây là loại phổ biến nhất gây di căn não? Ngang nhau B. U hắc tố"
           },
           {
             "type": "bullet",
@@ -15210,7 +15206,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "D. Thay đổi tính cách E.Ataxia"
+            "text": "D. Thay đổi tính cách E. Ataxia"
           },
           {
             "type": "paragraph",
@@ -15238,15 +15234,15 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "[53.1]D.Ung thư phổi là loại khối u phổ biến nhất di căn lên não, chiếm khoảng 50% tổng số trường hợp."
+            "text": "[53.1]D. Ung thư phổi là loại khối u phổ biến nhất di căn lên não, chiếm khoảng 50% tổng số trường hợp."
           },
           {
             "type": "paragraph",
-            "text": "[53.2]B.Đau đầu là triệu chứng thường gặp nhất liên quan đến u não và xuất hiện ở khoảng một nửa số trường hợp."
+            "text": "[53.2]B. Đau đầu là triệu chứng thường gặp nhất liên quan đến u não và xuất hiện ở khoảng một nửa số trường hợp."
           },
           {
             "type": "paragraph",
-            "text": "[53.3]B.Bệnh nhân bị di căn não có biểu hiện co giật nên được bắt đầu điều trị bằng thuốc chống co giật ngoài dexamethasone. Trong trường hợp này Trong trường hợp cụ thể này, có sự lệch đường giữa cần được xử lý y tế ngay lập tức."
+            "text": "[53.3]B. Bệnh nhân bị di căn não có biểu hiện co giật nên được bắt đầu điều trị bằng thuốc chống co giật ngoài dexamethasone. Trong trường hợp này Trong trường hợp cụ thể này, có sự lệch đường giữa cần được xử lý y tế ngay lập tức."
           },
           {
             "type": "subheading",

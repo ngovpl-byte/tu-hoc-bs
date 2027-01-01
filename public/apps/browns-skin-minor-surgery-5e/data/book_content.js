@@ -146,11 +146,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Giường mổ trung bình có kích thước 1.85 × 0.63 m. Xung quanh cần có khoảng trống tối thiểu để phẫu thuật viên di chuyển, khoảng 0.8 m. Điều này đồng nghĩa với không gian phẫu thuật là 3.45 × 2.23 m. • Mặt bàn thao tác có ngăn chứa bên dưới hoặc khoảng"
-          },
-          {
-            "type": "paragraph",
-            "text": "trống làm việc sẽ sâu trung bình 0.6 m ở một bên phòng, trong khi bên kia phòng sẽ bố trí phương tiện rửa và thùng rác, cũng sâu 0.6 m."
+            "text": "Giường mổ trung bình có kích thước 1.85 × 0.63 m. Xung quanh cần có khoảng trống tối thiểu để phẫu thuật viên di chuyển, khoảng 0.8 m. Điều này đồng nghĩa với không gian phẫu thuật là 3.45 × 2.23 m. • Mặt bàn thao tác có ngăn chứa bên dưới hoặc khoảng trống làm việc sẽ sâu trung bình 0.6 m ở một bên phòng, trong khi bên kia phòng sẽ bố trí phương tiện rửa và thùng rác, cũng sâu 0.6 m."
           },
           {
             "type": "bullet",
@@ -474,7 +470,7 @@ window.BOOK_CHAPTERS = [
             "page": 15,
             "chapter": "1",
             "figureCode": "Hình 1.13",
-            "caption": "Hình 1.13 Thiết bị đốt điện dùng pin. (Bản quyền hình ảnh RB Medical, đăng lại với sự cho phép.)",
+            "caption": "Hình 1.13 Thiết bị đốt điện dùng pin.",
             "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
           },
           {
@@ -585,7 +581,7 @@ window.BOOK_CHAPTERS = [
             "page": 16,
             "chapter": "1",
             "figureCode": "Hình 1.16",
-            "caption": "Hình 1.16 Máy hút khói di động gắn dưới máy dao điện. (© Schuco International [London] Ltd. Sử dụng với sự cho phép.)",
+            "caption": "Hình 1.16 Máy hút khói di động gắn dưới máy dao điện.",
             "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
           },
           {
@@ -627,7 +623,7 @@ window.BOOK_CHAPTERS = [
             "page": 16,
             "chapter": "1",
             "figureCode": "Hình 1.18a",
-            "caption": "Hình 1.18 (Ảnh 1/2): Băng Esmarch®/ garô. (Bản quyền hình ảnh VBM Medizintechnik GmbH, đăng lại với sự cho phép.)",
+            "caption": "Hình 1.18 (Ảnh 1/2): Băng Esmarch®/ garô.",
             "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
           },
           {
@@ -638,7 +634,7 @@ window.BOOK_CHAPTERS = [
             "page": 16,
             "chapter": "1",
             "figureCode": "Hình 1.18b",
-            "caption": "Hình 1.18 (Ảnh 2/2): Băng Esmarch®/ garô. (Bản quyền hình ảnh VBM Medizintechnik GmbH, đăng lại với sự cho phép.)",
+            "caption": "Hình 1.18 (Ảnh 2/2): Băng Esmarch®/ garô.",
             "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
           },
           {
@@ -661,7 +657,7 @@ window.BOOK_CHAPTERS = [
             "page": 17,
             "chapter": "1",
             "figureCode": "Hình 1.19",
-            "caption": "Hình 1.19 Súng áp lạnh nitơ lỏng, CryAc™Tracker™ Cam. (Brymill Cryogenic Systems, www.brymill.com. Sử dụng với sự cho phép.)",
+            "caption": "Hình 1.19 Súng áp lạnh nitơ lỏng, CryAc™Tracker™ Cam.",
             "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
           },
           {
@@ -1745,7 +1741,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Chi phí bơm tiêm nha khoa"
+            "text": "Chi phí bơm tiêm nha khoa và các phong bế thần kinh khác), cần dự trữ đa dạng kích cỡ bơm tiêm cùng các loại kim phù hợp. Bất cứ khi nào có thể, nên sử dụng kim nòng nhỏ (kim 27 G luôn sẵn có)"
           },
           {
             "type": "image",
@@ -1757,10 +1753,6 @@ window.BOOK_CHAPTERS = [
             "figureCode": "Hình 1.49",
             "caption": "Hình 1.49 Gạc vô khuẩn.",
             "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
-          },
-          {
-            "type": "paragraph",
-            "text": "và các phong bế thần kinh khác), cần dự trữ đa dạng kích cỡ bơm tiêm cùng các loại kim phù hợp. Bất cứ khi nào có thể, nên sử dụng kim nòng nhỏ (kim 27 G luôn sẵn có)"
           }
         ]
       },
@@ -4487,10 +4479,6 @@ window.BOOK_CHAPTERS = [
             "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
           },
           {
-            "type": "paragraph",
-            "text": "so với tự tiệt khuẩn tại cơ sở Ưu điểm."
-          },
-          {
             "type": "bullet",
             "text": "Không phải bảo trì thiết bị đắt tiền"
           },
@@ -6364,7 +6352,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Các nhánh má Nhánh bờ hàm dưới. Tuyến tai Nhánh tai sau"
+            "text": "Các nhánh má Nhánh bờ hàm dưới. Tuyến tai Nhánh tai sau cân sọ Cân sọ Nhánh đỉnh Nhánh trán."
           },
           {
             "type": "image",
@@ -6376,10 +6364,6 @@ window.BOOK_CHAPTERS = [
             "figureCode": "Hình 6.2",
             "caption": "Hình 6.2 Động mạch thái dương.",
             "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
-          },
-          {
-            "type": "paragraph",
-            "text": "cân sọ Cân sọ Nhánh đỉnh Nhánh trán."
           },
           {
             "type": "paragraph",
@@ -6605,11 +6589,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Thần kinh gian sườncánh tay (intercostobrachial nerve), xuyên qua phần trên và trước của thành nách, và đi ngang qua hố nách đến mặt trong cánh tay. Thần kinh này chạy nông dưới lớp da có lông của nách. Mặc dù nó chạy sâu dưới lớp mỡ, nhưng tại vị trí này có rất ít mỡ. Tổn thương dẫn đến"
-          },
-          {
-            "type": "paragraph",
-            "text": "xương bả vai có cánh."
+            "text": "Thần kinh gian sườncánh tay (intercostobrachial nerve), xuyên qua phần trên và trước của thành nách, và đi ngang qua hố nách đến mặt trong cánh tay. Thần kinh này chạy nông dưới lớp da có lông của nách. Mặc dù nó chạy sâu dưới lớp mỡ, nhưng tại vị trí này có rất ít mỡ. Tổn thương dẫn đến xương bả vai có cánh."
           },
           {
             "type": "subheading",
@@ -7080,11 +7060,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Quanh ranh giới giữa phần môi đỏ và da, một đường mảnh da nhạt màu làm nổi bật sự khác biệt màu sắc giữa viền môi đỏ và"
-          },
-          {
-            "type": "paragraph",
-            "text": "da bình thường."
+            "text": "Quanh ranh giới giữa phần môi đỏ và da, một đường mảnh da nhạt màu làm nổi bật sự khác biệt màu sắc giữa viền môi đỏ và da bình thường."
           },
           {
             "type": "bullet",
@@ -7202,7 +7178,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Trong Hình 6.23b, vú phải được đánh dấu theo hướng cắt bỏ mà người ta có thể cho là tinh tế về mặt thẩm mỹ—và khi giơ tay cùng bên lên (Hình 6.23c), đường rạch trông rất đẹp. Tuy nhiên, lực căng da sẽ tạo ra một vết sẹo rất xấu. Trong Hình 6.23b, vú"
+            "text": "Trong Hình 6.23b, vú phải được đánh dấu theo hướng cắt bỏ mà người ta có thể cho là tinh tế về mặt thẩm mỹ—và khi giơ tay cùng bên lên (Hình 6.23c), đường rạch trông rất đẹp. Tuy nhiên, lực căng da sẽ tạo ra một vết sẹo rất xấu. Trong Hình 6.23b, vú trái được đánh dấu khi bệnh nhân đứng thẳng, vú không có nâng đỡ. Cách này sẽ cho kết quả lành thương tốt nhất, nhưng hướng này sẽ không được chọn khi bệnh nhân nằm ngửa và dạng tay (Hình 6.23d)."
           },
           {
             "type": "image",
@@ -7214,10 +7190,6 @@ window.BOOK_CHAPTERS = [
             "figureCode": "Hình 6.23b",
             "caption": "Hình 6.23 (b): là đúng, nhưng sẽ không được chọn khi bệnh nhân nằm với tư thế dạng tay như ở hình",
             "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
-          },
-          {
-            "type": "paragraph",
-            "text": "trái được đánh dấu khi bệnh nhân đứng thẳng, vú không có nâng đỡ. Cách này sẽ cho kết quả lành thương tốt nhất, nhưng hướng này sẽ không được chọn khi bệnh nhân nằm ngửa và dạng tay (Hình 6.23d)."
           },
           {
             "type": "image",
@@ -8169,7 +8141,7 @@ window.BOOK_CHAPTERS = [
             "page": 111,
             "chapter": "8",
             "figureCode": "Hình 8.8",
-            "caption": "Hình 8.8 Sẹo phì đại. (© DermNetNZ.org. Được phép sử dụng.)",
+            "caption": "Hình 8.8 Sẹo phì đại.",
             "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
           },
           {
@@ -8250,12 +8222,8 @@ window.BOOK_CHAPTERS = [
             "page": 112,
             "chapter": "8",
             "figureCode": "Hình 8.11",
-            "caption": "Hình 8.11, phỏng theo Wolfram et al . (2009), tóm tắt",
+            "caption": "Hình 8.11, phỏng theo Wolfram et al. (2009), tóm tắt",
             "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
-          },
-          {
-            "type": "paragraph",
-            "text": "sẹo phì đại và sẹo lồi Sẹo phì đại Sẹo lồi."
           },
           {
             "type": "paragraph",
@@ -8323,11 +8291,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Phẫu thuật cắt bỏ kết hợp xạ trị liều thấp vào vết thương ở một số vùng hiếm khi được sử dụng tại các trung tâm chuyên khoa."
-          },
-          {
-            "type": "paragraph",
-            "text": "các lựa chọn điều trị (treatment options) khác nhau hiện có. Chẩn đoán tiêu chuẩn"
+            "text": "Phẫu thuật cắt bỏ kết hợp xạ trị liều thấp vào vết thương ở một số vùng hiếm khi được sử dụng tại các trung tâm chuyên khoa các lựa chọn điều trị (treatment options) khác nhau hiện có. Chẩn đoán tiêu chuẩn"
           },
           {
             "type": "paragraph",
@@ -8600,11 +8564,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Từ lớp đáy (basal layer): ví dụ như ung thư da tế bào đáy. Những tế bào chưa trưởng thành này phình lên trên"
-          },
-          {
-            "type": "paragraph",
-            "text": "bề mặt (tạo bờ cuộn), dễ loét (loét gặm mòn [rodent ulcer]), và có thể mang sắc tố từ lớp đáy (ung thư biểu mô tế bào đáy có sắc tố [pigmented basal cell carcinoma, BCC]), lan dọc theo lớp đáy (thể nông hoặc đa nốt), hoặc xâm lấn xuống mô sâu hơn (thể xâm lấn hoặc thể xơ cứng)."
+            "text": "Từ lớp đáy (basal layer): ví dụ như ung thư da tế bào đáy. Những tế bào chưa trưởng thành này phình lên trên bề mặt (tạo bờ cuộn), dễ loét (loét gặm mòn [rodent ulcer]), và có thể mang sắc tố từ lớp đáy (ung thư biểu mô tế bào đáy có sắc tố [pigmented basal cell carcinoma, BCC]), lan dọc theo lớp đáy (thể nông hoặc đa nốt), hoặc xâm lấn xuống mô sâu hơn (thể xâm lấn hoặc thể xơ cứng)."
           },
           {
             "type": "bullet",
@@ -9394,10 +9354,6 @@ window.BOOK_CHAPTERS = [
             "figureCode": "Hình 9.38",
             "caption": "Hình 9.38 Máu U hạt sinh mủ: sơ đồ",
             "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
-          },
-          {
-            "type": "paragraph",
-            "text": "xuyên minh họa. Biểu bì U hạt sinh mủ. cổ áo."
           },
           {
             "type": "image",
@@ -11953,11 +11909,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Trung bình —dị cảm liên tục: – Ảnh hưởng đến hoạt động sinh hoạt hàng ngày (activities of daily living). – Thường xuyên thức giấc vào ban đêm. – Tê và/hoặc đau có thể hồi phục (có lẽ bằng cách"
-          },
-          {
-            "type": "paragraph",
-            "text": "nắm chặt rồi mở bàn tay hoặc lắc tay)."
+            "text": "Trung bình —dị cảm liên tục: – Ảnh hưởng đến hoạt động sinh hoạt hàng ngày (activities of daily living). – Thường xuyên thức giấc vào ban đêm. – Tê và/hoặc đau có thể hồi phục (có lẽ bằng cách nắm chặt rồi mở bàn tay hoặc lắc tay)."
           },
           {
             "type": "bullet",
@@ -11977,7 +11929,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Ngang Gân gấp ngón tay Ống cổ tay TK giữa Cơ Mạch máu Xương cổ tay Gân"
+            "text": "Ngang Gân gấp ngón tay Ống cổ tay TK giữa Cơ Mạch máu Xương cổ tay Gân điều kiện lưu ý rằng những người bị đái tháo đường hoặc có triệu chứng kéo dài hơn 1 năm nhiều khả năng cần phẫu thuật. Đối với người có triệu chứng nặng, người bị đái tháo đường, hoặc khi triệu chứng kéo dài hơn 1 năm, nên khuyến cáo điều trị ngoại khoa (surgical treatment) (xem Chương 22)."
           },
           {
             "type": "image",
@@ -12000,10 +11952,6 @@ window.BOOK_CHAPTERS = [
             "figureCode": "Hình 11.6",
             "caption": "Hình 11.6 Nẹp cổ tay ngăn gập cổ tay.",
             "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
-          },
-          {
-            "type": "paragraph",
-            "text": "điều kiện lưu ý rằng những người bị đái tháo đường hoặc có triệu chứng kéo dài hơn 1 năm nhiều khả năng cần phẫu thuật. Đối với người có triệu chứng nặng, người bị đái tháo đường, hoặc khi triệu chứng kéo dài hơn 1 năm, nên khuyến cáo điều trị ngoại khoa (surgical treatment) (xem Chương 22)."
           }
         ]
       },
@@ -12244,7 +12192,7 @@ window.BOOK_CHAPTERS = [
             "page": 163,
             "chapter": "11",
             "figureCode": "Hình 11.10f",
-            "caption": "Hình 11.10 (f): Tiêm collagenase điều trị co rút Dupuytren: Kết quả giúp chỉnh sửa hoàn toàn. (Được sự cho phép của David Warwick, www.handsurgery.co.uk.)",
+            "caption": "Hình 11.10 (f): Tiêm collagenase điều trị co rút Dupuytren: Kết quả giúp chỉnh sửa hoàn toàn.",
             "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
           },
           {
@@ -12305,7 +12253,7 @@ window.BOOK_CHAPTERS = [
         "blocks": [
           {
             "type": "paragraph",
-            "text": "Mặc dù các điều trị gồm nghỉ ngơi và nẹp ngón tay đã được thử nghiệm, kế hoạch xử trí được đồng thuận rộng rãi nhất là thử hai hoặc thậm chí ba mũi tiêm corticosteroid, tiếp theo là phẫu thuật nếu tình trạng không đáp ứng. Tiêm corticosteroid thường có thể"
+            "text": "Mặc dù các điều trị gồm nghỉ ngơi và nẹp ngón tay đã được thử nghiệm, kế hoạch xử trí được đồng thuận rộng rãi nhất là thử hai hoặc thậm chí ba mũi tiêm corticosteroid, tiếp theo là phẫu thuật nếu tình trạng không đáp ứng. Tiêm corticosteroid thường có thể làm giảm triệu chứng và trì hoãn nhu cầu phẫu thuật, với tỷ lệ thành công được ghi nhận từ 50% đến 92%. Tuy nhiên, những bệnh nhân không cải thiện sau hai mũi tiêm corticosteroid, những người có triệu chứng nặng, hoặc những người bị khóa ngón ở tư thế gập cố định thường sẽ cần phẫu thuật giải phóng."
           },
           {
             "type": "image",
@@ -12328,10 +12276,6 @@ window.BOOK_CHAPTERS = [
             "figureCode": "Hình 11.12",
             "caption": "Hình 11.12 Nốt gân trong ngón tay lò xo.",
             "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
-          },
-          {
-            "type": "paragraph",
-            "text": "làm giảm triệu chứng và trì hoãn nhu cầu phẫu thuật, với tỷ lệ thành công được ghi nhận từ 50% đến 92%. Tuy nhiên, những bệnh nhân không cải thiện sau hai mũi tiêm corticosteroid, những người có triệu chứng nặng, hoặc những người bị khóa ngón ở tư thế gập cố định thường sẽ cần phẫu thuật giải phóng."
           }
         ]
       },
@@ -13155,11 +13099,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Giai đoạn 1: Đỏ và sưng nề do viêm. Tình trạng này thường đáp ứng với các biện pháp điều trị không phẫu thuật như sau: – Chèn bông gòn vào bờ móng. – Giảm độ dày vùng trung tâm của bản móng nhằm"
-          },
-          {
-            "type": "paragraph",
-            "text": "tạo hình lại đường viền móng. – Dán băng kéo mô xung quanh ra sau. – Sử dụng miếng đệm kẽ ngón để giảm áp lực từ các ngón chân chèn ép khít nhau."
+            "text": "Giai đoạn 1: Đỏ và sưng nề do viêm. Tình trạng này thường đáp ứng với các biện pháp điều trị không phẫu thuật như sau: – Chèn bông gòn vào bờ móng. – Giảm độ dày vùng trung tâm của bản móng nhằm tạo hình lại đường viền móng. – Dán băng kéo mô xung quanh ra sau. – Sử dụng miếng đệm kẽ ngón để giảm áp lực từ các ngón chân chèn ép khít nhau."
           },
           {
             "type": "bullet",
@@ -13476,7 +13416,7 @@ window.BOOK_CHAPTERS = [
         "blocks": [
           {
             "type": "paragraph",
-            "text": "Đây thường là một tổn thương đau, lớn nhanh, xuất hiện ở vùng xa của giường móng, nơi sự phát triển của nó làm tách bản móng khỏi giường móng. Tình trạng ly móng (onycholysis) này xảy ra trước khi xuất hiện một nốt đóng vảy tiết, và đầu xa của ngón có thể sưng đỏ. Dấu hiệu đặc trưng của u gai sừng (keratoacanthoma) là sự phát triển nhanh chóng chỉ trong khoảng thời gian"
+            "text": "Đây thường là một tổn thương đau, lớn nhanh, xuất hiện ở vùng xa của giường móng, nơi sự phát triển của nó làm tách bản móng khỏi giường móng. Tình trạng ly móng (onycholysis) này xảy ra trước khi xuất hiện một nốt đóng vảy tiết, và đầu xa của ngón có thể sưng đỏ. Dấu hiệu đặc trưng của u gai sừng (keratoacanthoma) là sự phát triển nhanh chóng chỉ trong khoảng thời gian chỉ vài tuần và hình ảnh tế bào sừng dạng thủy tinh trên mô bệnh học, giúp phân biệt với ung thư biểu mô tế bào vảy. Hình ảnh Xquang của u gai sừng dưới móng (subungual keratoacanthoma) gồm một vùng tiêu xương dạng đục lỗ ở đốt ngón xa với bờ giới hạn rõ. Mặc dù có một số điểm tương đồng với các u gai sừng (keratoacanthomas) gặp ở những vị trí khác trên cơ thể, không có dấu hiệu cho thấy u gai sừng ở móng tự thoái triển, và chúng dường như không liên quan đến tình trạng tiếp xúc ánh nắng (sun exposure) tích lũy. Điều trị bằng phẫu thuật, có thể là nạo tổn thương hoặc phẫu thuật vi phẫu Mohs (Mohs’ micrographic surgery) tùy thuộc vào kích thước và triệu chứng của tổn thương."
           },
           {
             "type": "image",
@@ -13510,10 +13450,6 @@ window.BOOK_CHAPTERS = [
             "figureCode": "Hình 13.11b",
             "caption": "Hình 13.11 (b): Chồi xương dưới móng: Khi phẫu thuật, có thể thấy khối tròn của chỏm sụn. Khối u lan xuống dưới mầm móng và đòi hỏi phẫu thuật cẩn trọng để tránh gây tổn thương khi lấy bỏ",
             "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
-          },
-          {
-            "type": "paragraph",
-            "text": "chỉ vài tuần và hình ảnh tế bào sừng dạng thủy tinh trên mô bệnh học, giúp phân biệt với ung thư biểu mô tế bào vảy. Hình ảnh Xquang của u gai sừng dưới móng (subungual keratoacanthoma) gồm một vùng tiêu xương dạng đục lỗ ở đốt ngón xa với bờ giới hạn rõ. Mặc dù có một số điểm tương đồng với các u gai sừng (keratoacanthomas) gặp ở những vị trí khác trên cơ thể, không có dấu hiệu cho thấy u gai sừng ở móng tự thoái triển, và chúng dường như không liên quan đến tình trạng tiếp xúc ánh nắng (sun exposure) tích lũy. Điều trị bằng phẫu thuật, có thể là nạo tổn thương hoặc phẫu thuật vi phẫu Mohs (Mohs’ micrographic surgery) tùy thuộc vào kích thước và triệu chứng của tổn thương."
           },
           {
             "type": "subheading",
@@ -14204,11 +14140,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Chiều dài kim cần dùng được xác định dựa trên khoảng cách ước tính từ vị trí tiêm đến rễ thần kinh (nerve root) đích cần phong bế. • Không bao giờ tiêm trực tiếp vào dây thần kinh;"
-          },
-          {
-            "type": "paragraph",
-            "text": "nếu bệnh nhân thấy đau thần kinh, phải rút kim và đổi vị trí tiêm."
+            "text": "Chiều dài kim cần dùng được xác định dựa trên khoảng cách ước tính từ vị trí tiêm đến rễ thần kinh (nerve root) đích cần phong bế. • Không bao giờ tiêm trực tiếp vào dây thần kinh; nếu bệnh nhân thấy đau thần kinh, phải rút kim và đổi vị trí tiêm."
           },
           {
             "type": "subheading",
@@ -14224,7 +14156,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Tê gan bàn chân xuất hiện dần trong 10 phút tiếp theo và kéo dài tối đa 2 giờ. Vì lớp da phía trên ở cổ chân"
+            "text": "Tê gan bàn chân xuất hiện dần trong 10 phút tiếp theo và kéo dài tối đa 2 giờ. Vì lớp da phía trên ở cổ chân mềm hơn nhiều so với lớp sừng ở gan bàn chân nên có thể tiêm không đau tại vị trí này. Phương pháp này đặc biệt hữu ích để khâu vết rách ở gan bàn chân hoặc điều trị các tổn thương trong bì."
           },
           {
             "type": "image",
@@ -14236,10 +14168,6 @@ window.BOOK_CHAPTERS = [
             "figureCode": "Hình 15.6",
             "caption": "Hình 15.6 Phong bế thần kinh chày sau.",
             "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
-          },
-          {
-            "type": "paragraph",
-            "text": "mềm hơn nhiều so với lớp sừng ở gan bàn chân nên có thể tiêm không đau tại vị trí này. Phương pháp này đặc biệt hữu ích để khâu vết rách ở gan bàn chân hoặc điều trị các tổn thương trong bì."
           },
           {
             "type": "callout",
@@ -14360,7 +14288,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Các bình xịt làm lạnh, như ethyl chloride và dichlorotetrafluoroethane (ví dụ Histofreezer®), vẫn hữu ích để gây tê các ổ ápxe nông trước khi rạch và dẫn lưu. Khi có nhiễm trùng, chẳng hạn như ápxe, pH mô có tính axit làm các thuốc tê tại chỗ thông thường như lidocaine trở nên kém hiệu quả. Sau khi tạo lớp sương trắng trên da, sẽ có khoảng thời gian gây tê kéo dài 10–12 giây trước khi nhiệt độ da"
+            "text": "Các bình xịt làm lạnh, như ethyl chloride và dichlorotetrafluoroethane (ví dụ Histofreezer®), vẫn hữu ích để gây tê các ổ ápxe nông trước khi rạch và dẫn lưu. Khi có nhiễm trùng, chẳng hạn như ápxe, pH mô có tính axit làm các thuốc tê tại chỗ thông thường như lidocaine trở nên kém hiệu quả. Sau khi tạo lớp sương trắng trên da, sẽ có khoảng thời gian gây tê kéo dài 10–12 giây trước khi nhiệt độ da và cảm giác trở lại bình thường (Hình 15.10). Do đó, cần phối hợp thủ thuật cẩn thận để hoàn thành đường rạch trước khi tác dụng của gây tê lạnh hết."
           },
           {
             "type": "image",
@@ -14372,10 +14300,6 @@ window.BOOK_CHAPTERS = [
             "figureCode": "Hình 15.10b",
             "caption": "Hình 15.10 (Ảnh 2/2): Gây tê lạnh.",
             "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
-          },
-          {
-            "type": "paragraph",
-            "text": "và cảm giác trở lại bình thường (Hình 15.10). Do đó, cần phối hợp thủ thuật cẩn thận để hoàn thành đường rạch trước khi tác dụng của gây tê lạnh hết."
           },
           {
             "type": "paragraph",
@@ -14486,7 +14410,7 @@ window.BOOK_CHAPTERS = [
             "page": 199,
             "chapter": "16",
             "figureCode": "Hình 16.1",
-            "caption": "Hình 16.1 Hướng dẫn hồi sức cơ bản ở người lớn năm 2010 của Hội đồng Hồi sức (UK). (Sử dụng với sự cho phép của Hội đồng Hồi sức, Vương quốc Anh.)",
+            "caption": "Hình 16.1 Hướng dẫn hồi sức cơ bản ở người lớn năm 2010 của Hội đồng Hồi sức (UK).",
             "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
           },
           {
@@ -14536,7 +14460,7 @@ window.BOOK_CHAPTERS = [
             "page": 199,
             "chapter": "16",
             "figureCode": "Hình 16.2",
-            "caption": "Hình 16.2 Hướng dẫn hồi sức nội viện năm 2010 của Hội đồng Hồi sức (Vương quốc Anh). (Sử dụng với sự cho phép của Hội đồng Hồi sức, Vương quốc Anh.)",
+            "caption": "Hình 16.2 Hướng dẫn hồi sức nội viện năm 2010 của Hội đồng Hồi sức (Vương quốc Anh).",
             "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
           },
           {
@@ -15391,7 +15315,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Đi theo đường đánh dấu trên da bằng một thao tác trơn tru từ một đỉnh của hình elip, dùng tay kia giữ căng da nhưng tránh cắt hướng về phía ngón tay của bạn hoặc của người phụ mổ. Dừng lại cách đỉnh thứ hai một hoặc hai milimét (Hình 17.10 và Video Clip 17.3a,b,c). Sau đó thực hiện tương tự ở phía bên kia của hình elip, cũng dừng lại ngay trước đầu mút. Tiếp theo, xoay lưỡi dao 180° trong tay bạn, và"
+            "text": "Đi theo đường đánh dấu trên da bằng một thao tác trơn tru từ một đỉnh của hình elip, dùng tay kia giữ căng da nhưng tránh cắt hướng về phía ngón tay của bạn hoặc của người phụ mổ. Dừng lại cách đỉnh thứ hai một hoặc hai milimét (Hình 17.10 và Video Clip 17.3a,b,c). Sau đó thực hiện tương tự ở phía bên kia của hình elip, cũng dừng lại ngay trước đầu mút. Tiếp theo, xoay lưỡi dao 180° trong tay bạn, và với cạnh sắc hướng về phía đường cắt, bắt đầu từ đỉnh thứ hai, hoàn tất đường cắt hình elip ở cả hai bên. Bằng cách này, bạn giảm nguy cơ tạo ra đường rạch hình ‘đuôi cá’ (fishtail) (Hình 17.11a và Video Clip 17.4). Bạn cũng có thể tránh hiệu ứng đuôi cá bằng cách thực hiện đường cắt đầu tiên từ mỗi đỉnh hướng về phía trung tâm rồi nối các mép lại ở giữa; kỹ thuật này cũng có thể chấp nhận được."
           },
           {
             "type": "image",
@@ -15425,10 +15349,6 @@ window.BOOK_CHAPTERS = [
             "figureCode": "Hình 17.10e",
             "caption": "Hình 17.10 (Ảnh 5/6): Cắt bỏ hình elip: (a–c) từ một đỉnh, và (d–f) từ đỉnh còn lại. Xem Video Clip 17.3a—http://goo.gl/7B55P;",
             "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
-          },
-          {
-            "type": "paragraph",
-            "text": "với cạnh sắc hướng về phía đường cắt, bắt đầu từ đỉnh thứ hai, hoàn tất đường cắt hình elip ở cả hai bên. Bằng cách này, bạn giảm nguy cơ tạo ra đường rạch hình ‘đuôi cá’ (fishtail) (Hình 17.11a và Video Clip 17.4). Bạn cũng có thể tránh hiệu ứng đuôi cá bằng cách thực hiện đường cắt đầu tiên từ mỗi đỉnh hướng về phía trung tâm rồi nối các mép lại ở giữa; kỹ thuật này cũng có thể chấp nhận được."
           },
           {
             "type": "image",
@@ -15540,7 +15460,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Một dụng cụ (lý tưởng nhất là kéo cắt mống mắt cong đầu tù) được đưa vào dưới mép vết mổ, giữa trung bì và mỡ dưới da. Dụng cụ được đưa vào ở tư thế đóng và song song với mặt da (mục đích không phải là"
+            "text": "Một dụng cụ (lý tưởng nhất là kéo cắt mống mắt cong đầu tù) được đưa vào dưới mép vết mổ, giữa trung bì và mỡ dưới da. Dụng cụ được đưa vào ở tư thế đóng và song song với mặt da (mục đích không phải là đi sâu hơn, mà là đi theo độ sâu cắt bỏ hiện có) rồi mở ra để bóc tách tù giải phóng các mép khỏi lớp mỡ. Quá trình này cần được thực hiện bài bản và tuần tự quanh mép vết mổ. Bằng cách này, sẽ tránh được các cấu trúc quan trọng và ít có khả năng phát sinh vấn đề về cầm máu. Quá trình này được hỗ trợ bằng cách dùng móc da để nâng và cố định vùng da đang được bóc tách dưới da. Vì bóc tách dưới da dễ chạm tới ranh giới vùng gây tê, nên dặn bệnh nhân báo ngay nếu thấy đau hoặc khó chịu trong lúc thực hiện. Bóc tách dưới da nên thực hiện quanh chu vi vết mổ. Những chỗ có lực cản đôi khi sẽ cần phải cắt bằng kéo. Tuy nhiên, hãy bảo đảm bạn biết chính xác mình đang cắt gì và tuyệt đối không cắt mù."
           },
           {
             "type": "image",
@@ -15552,10 +15472,6 @@ window.BOOK_CHAPTERS = [
             "figureCode": "Hình 17.14a",
             "caption": "Hình 17.14 (a): Sơ đồ minh họa kỹ thuật bóc tách dưới da. Bóc tách bằng kéo — [(a) Sơ đồ minh họa kỹ thuật bóc tách dưới da. Bóc tách bằng kéo (b) đóng và (c) mở.]",
             "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
-          },
-          {
-            "type": "paragraph",
-            "text": "đi sâu hơn, mà là đi theo độ sâu cắt bỏ hiện có) rồi mở ra để bóc tách tù giải phóng các mép khỏi lớp mỡ. Quá trình này cần được thực hiện bài bản và tuần tự quanh mép vết mổ. Bằng cách này, sẽ tránh được các cấu trúc quan trọng và ít có khả năng phát sinh vấn đề về cầm máu. Quá trình này được hỗ trợ bằng cách dùng móc da để nâng và cố định vùng da đang được bóc tách dưới da. Vì bóc tách dưới da dễ chạm tới ranh giới vùng gây tê, nên dặn bệnh nhân báo ngay nếu thấy đau hoặc khó chịu trong lúc thực hiện. Bóc tách dưới da nên thực hiện quanh chu vi vết mổ. Những chỗ có lực cản đôi khi sẽ cần phải cắt bằng kéo. Tuy nhiên, hãy bảo đảm bạn biết chính xác mình đang cắt gì và tuyệt đối không cắt mù."
           },
           {
             "type": "paragraph",
@@ -15643,7 +15559,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Cần thực hiện thêm ít nhất một vòng thắt nữa, theo cùng chiều xoay với vòng đầu tiên. Vòng thắt cuối cùng này cho phép siết chặt nút mà không sợ làm siết thêm vòng chỉ và nghiến nát da. Sau đó cắt hai đầu chỉ sao cho chừa đủ độ dài"
+            "text": "Cần thực hiện thêm ít nhất một vòng thắt nữa, theo cùng chiều xoay với vòng đầu tiên. Vòng thắt cuối cùng này cho phép siết chặt nút mà không sợ làm siết thêm vòng chỉ và nghiến nát da. Sau đó cắt hai đầu chỉ sao cho chừa đủ độ dài đề phòng nút thắt bị lỏng nhẹ. Các mũi khâu vùi sâu sẽ được cắt rất sát nút thắt, nhưng cần chừa đầu chỉ dài hơn đối với các mũi khâu da rời để thuận tiện cho cả việc tìm chỉ và cắt chỉ ở vùng da có lông tóc."
           },
           {
             "type": "image",
@@ -15666,10 +15582,6 @@ window.BOOK_CHAPTERS = [
             "figureCode": "Hình 17.16",
             "caption": "Hình 17.16 Khóa vòng thắt.",
             "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
-          },
-          {
-            "type": "paragraph",
-            "text": "đề phòng nút thắt bị lỏng nhẹ. Các mũi khâu vùi sâu sẽ được cắt rất sát nút thắt, nhưng cần chừa đầu chỉ dài hơn đối với các mũi khâu da rời để thuận tiện cho cả việc tìm chỉ và cắt chỉ ở vùng da có lông tóc."
           }
         ]
       },
@@ -15839,7 +15751,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Một số phẫu thuật viên chủ trương cắt bỏ tổn thương bằng đường cắt hình tròn (circular excision), sau đó đánh giá hướng có lực căng da ít nhất (bằng cách quan sát hình dạng vết thương) rồi khâu đóng phần giữa vết thương theo hướng đó, tiếp theo cắt bỏ hai tai chó được tạo ra. Do đó, tai chó có thể xuất hiện một cách có chủ ý, do sự khác biệt lực căng giữa hai bên vết thương hoặc do cách đặt mũi khâu. Xử trí tai chó hình thành ở đầu một"
+            "text": "Một số phẫu thuật viên chủ trương cắt bỏ tổn thương bằng đường cắt hình tròn (circular excision), sau đó đánh giá hướng có lực căng da ít nhất (bằng cách quan sát hình dạng vết thương) rồi khâu đóng phần giữa vết thương theo hướng đó, tiếp theo cắt bỏ hai tai chó được tạo ra. Do đó, tai chó có thể xuất hiện một cách có chủ ý, do sự khác biệt lực căng giữa hai bên vết thương hoặc do cách đặt mũi khâu. Xử trí tai chó hình thành ở đầu một vết thương dễ hơn so với tai chó hình thành ở giữa (một lý do chính đáng để đóng vết thương bằng cách khâu từ đỉnh này sang đỉnh kia, chứ không khâu từ cả hai đỉnh vào giữa)."
           },
           {
             "type": "image",
@@ -15851,10 +15763,6 @@ window.BOOK_CHAPTERS = [
             "figureCode": "Hình 17.25",
             "caption": "Hình 17.25 Sơ đồ minh họa xử trí tai chó.",
             "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
-          },
-          {
-            "type": "paragraph",
-            "text": "vết thương dễ hơn so với tai chó hình thành ở giữa (một lý do chính đáng để đóng vết thương bằng cách khâu từ đỉnh này sang đỉnh kia, chứ không khâu từ cả hai đỉnh vào giữa)."
           },
           {
             "type": "paragraph",
@@ -16250,7 +16158,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Nên dùng mũi khâu dưới da (khâu vùi) để giảm lực căng lên mép da trước khi bôi cyanoacrylate. Đặt mũi khâu dưới da giúp lộn mép da và giảm thiểu nguy cơ cyanoacrylate lọt vào mô dưới da. Một số keo cyanoacrylate có thể gây phản ứng viêm (inflammatory reaction) đáng kể nếu bôi vào mô dưới da. Nếu dùng nông trên bề mặt thượng bì, ít xảy ra vấn đề viêm. Thực tế, cyanoacrylate từng được dùng như một hàng rào"
+            "text": "Nên dùng mũi khâu dưới da (khâu vùi) để giảm lực căng lên mép da trước khi bôi cyanoacrylate. Đặt mũi khâu dưới da giúp lộn mép da và giảm thiểu nguy cơ cyanoacrylate lọt vào mô dưới da. Một số keo cyanoacrylate có thể gây phản ứng viêm (inflammatory reaction) đáng kể nếu bôi vào mô dưới da. Nếu dùng nông trên bề mặt thượng bì, ít xảy ra vấn đề viêm. Thực tế, cyanoacrylate từng được dùng như một hàng rào chống lại các vi khuẩn thường gặp, gồm một số tụ cầu, trực khuẩn mủ xanh và Escherichia coli. Keo dán mô nền fibrin (fibrinbased tissue adhesives) có thể được tạo từ nguồn tự thân hoặc máu gộp. Chúng thường được dùng để cầm máu và có thể gắn kín mô. Dù không có đủ độ bền kéo (tensile strength) để đóng da, keo dán mô fibrin có thể dùng để cố định mảnh ghép da hoặc bít rò dịch não tủy (cerebrospinal fluid)."
           },
           {
             "type": "image",
@@ -16286,10 +16194,6 @@ window.BOOK_CHAPTERS = [
             "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
           },
           {
-            "type": "paragraph",
-            "text": "chống lại các vi khuẩn thường gặp, gồm một số tụ cầu, trực khuẩn mủ xanh và Escherichia coli. Keo dán mô nền fibrin (fibrinbased tissue adhesives) có thể được tạo từ nguồn tự thân hoặc máu gộp. Chúng thường được"
-          },
-          {
             "type": "image",
             "file": "img_295.jpg",
             "width": 472,
@@ -16321,10 +16225,6 @@ window.BOOK_CHAPTERS = [
             "figureCode": "Hình 17.34",
             "caption": "Hình 17.34 Xịt OpSite® trước khi dán băng keo hỗ trợ.",
             "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
-          },
-          {
-            "type": "paragraph",
-            "text": "dùng để cầm máu và có thể gắn kín mô. Dù không có đủ độ bền kéo (tensile strength) để đóng da, keo dán mô fibrin có thể dùng để cố định mảnh ghép da hoặc bít rò dịch não tủy (cerebrospinal fluid)."
           },
           {
             "type": "subheading",
@@ -16734,7 +16634,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Thìa nạo vòng càng vuông góc với da thì càng dễ cắt vào da thay vì cạo bay tổn thương. Góc khoảng không quá 30–45° so với mặt da là hiệu quả để cạo—lớn hơn góc này, kỹ thuật trở thành khoét. Nói đơn giản,"
+            "text": "Thìa nạo vòng càng vuông góc với da thì càng dễ cắt vào da thay vì cạo bay tổn thương. Góc khoảng không quá 30–45° so với mặt da là hiệu quả để cạo—lớn hơn góc này, kỹ thuật trở thành khoét. Nói đơn giản, khi cạo bỏ tổn thương, thìa nạo (curette) được giữ khá phẳng so với bề mặt da. Khi khoét lấy tổn thương, thìa nạo được giữ thẳng đứng hơn nhiều và đào sâu hơn để khoét tổn thương ra ngoài. Thông thường tốt nhất nên thao tác từ rìa tổn thương hướng vào trung tâm để tránh nguy cơ thìa nạo trượt vào vùng da bình thường (normal skin) xung quanh. Kỹ thuật cạo được sử dụng phổ biến hơn kỹ thuật khoét."
           },
           {
             "type": "image",
@@ -16757,10 +16657,6 @@ window.BOOK_CHAPTERS = [
             "figureCode": "Hình 19.3d",
             "caption": "Hình 19.3 (d): Dùng thìa nạo cạo bỏ dày sừng tiết bã — [(a–d) Dùng thìa nạo cạo bỏ dày sừng tiết bã. (e,f) Dùng dao điện đơn cực để cầm máu.]",
             "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
-          },
-          {
-            "type": "paragraph",
-            "text": "khi cạo bỏ tổn thương, thìa nạo (curette) được giữ khá phẳng so với bề mặt da. Khi khoét lấy tổn thương, thìa nạo được giữ thẳng đứng hơn nhiều và đào sâu hơn để khoét tổn thương ra ngoài. Thông thường tốt nhất nên thao tác từ rìa tổn thương hướng vào trung tâm để tránh nguy cơ thìa nạo trượt vào vùng da bình thường (normal skin) xung quanh. Kỹ thuật cạo được sử dụng phổ biến hơn kỹ thuật khoét."
           },
           {
             "type": "paragraph",
@@ -16835,7 +16731,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Bạn nên dặn trước bệnh nhân rằng sau thủ thuật, họ sẽ có một vết thương phẳng hoặc lõm có kích thước bằng tổn thương ban đầu. Tuy nhiên, bạn có thể trấn an họ rằng vết thương này sẽ lành nhanh chóng, chỗ lõm sẽ giảm bớt hoặc hết hoàn toàn, và kết quả cuối cùng thường rất tốt. Cần nhớ rằng tình trạng tái nhiễm sắc tố (repigmentation) có thể xảy ra,"
+            "text": "Bạn nên dặn trước bệnh nhân rằng sau thủ thuật, họ sẽ có một vết thương phẳng hoặc lõm có kích thước bằng tổn thương ban đầu. Tuy nhiên, bạn có thể trấn an họ rằng vết thương này sẽ lành nhanh chóng, chỗ lõm sẽ giảm bớt hoặc hết hoàn toàn, và kết quả cuối cùng thường rất tốt. Cần nhớ rằng tình trạng tái nhiễm sắc tố (repigmentation) có thể xảy ra, tổn thương có thể tái phát, và bất kỳ sợi lông nào từng có trên tổn thương đều có thể mọc lại. Đặc biệt, sự tái nhiễm sắc tố tại vị trí sẹo (scar) có thể không đều và gây lo ngại; hiện tượng này được gọi là hình ảnh ‘giả u hắc tố’ (‘pseudomelanoma’)."
           },
           {
             "type": "image",
@@ -16847,10 +16743,6 @@ window.BOOK_CHAPTERS = [
             "figureCode": "Hình 19.5",
             "caption": "Hình 19.5 (a) Cắt vát qua đáy tổn thương bằng lưỡi dao số 15. (b) Vết thương sau cắt vát và đốt điện. (c) Loại bỏ tổn thương bằng Dermablade. Xem Video Clip",
             "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
-          },
-          {
-            "type": "paragraph",
-            "text": "tổn thương có thể tái phát, và bất kỳ sợi lông nào từng có trên tổn thương đều có thể mọc lại. Đặc biệt, sự tái nhiễm sắc tố tại vị trí sẹo (scar) có thể không đều và gây lo ngại; hiện tượng này được gọi là hình ảnh ‘giả u hắc tố’ (‘pseudomelanoma’)."
           },
           {
             "type": "subheading",
@@ -17579,11 +17471,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Kích thước: – Nang lớn có thể gây tác động"
-          },
-          {
-            "type": "paragraph",
-            "text": "chèn ép trực tiếp và gián tiếp, gây khó chịu. – Có thể gây mất thẩm mỹ."
+            "text": "Kích thước: – Nang lớn có thể gây tác động chèn ép trực tiếp và gián tiếp, gây khó chịu. – Có thể gây mất thẩm mỹ."
           },
           {
             "type": "bullet",
@@ -17591,11 +17479,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Nhiễm trùng: – Nang có thể bị nhiễm trùng và gây"
-          },
-          {
-            "type": "paragraph",
-            "text": "hình thành ápxe cần rạch dẫn lưu. Nang có sẹo hình thành sau đó thường dính sâu vào các mô xung quanh."
+            "text": "Nhiễm trùng: – Nang có thể bị nhiễm trùng và gây hình thành ápxe cần rạch dẫn lưu. Nang có sẹo hình thành sau đó thường dính sâu vào các mô xung quanh."
           },
           {
             "type": "bullet",
@@ -17785,7 +17669,7 @@ window.BOOK_CHAPTERS = [
             "page": 247,
             "chapter": "20",
             "figureCode": "Hình 20.6a",
-            "caption": "Hình 20.6 (Ảnh 1/4): , 20.7 và 20.8 (cùng Video Clip 20.3) minh",
+            "caption": "Hình 20.6 (Ảnh 1/4):, 20.7 và 20.8 (cùng Video Clip 20.3) minh",
             "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
           },
           {
@@ -17796,7 +17680,7 @@ window.BOOK_CHAPTERS = [
             "page": 247,
             "chapter": "20",
             "figureCode": "Hình 20.6c",
-            "caption": "Hình 20.6 (Ảnh 3/4): , 20.7 và 20.8 (cùng Video Clip 20.3) minh",
+            "caption": "Hình 20.6 (Ảnh 3/4):, 20.7 và 20.8 (cùng Video Clip 20.3) minh",
             "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
           },
           {
@@ -17815,7 +17699,7 @@ window.BOOK_CHAPTERS = [
             "page": 247,
             "chapter": "20",
             "figureCode": "Hình 20.6b",
-            "caption": "Hình 20.6 (Ảnh 2/4): , 20.7 và 20.8 (cùng Video Clip 20.3) minh",
+            "caption": "Hình 20.6 (Ảnh 2/4):, 20.7 và 20.8 (cùng Video Clip 20.3) minh",
             "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
           },
           {
@@ -17826,7 +17710,7 @@ window.BOOK_CHAPTERS = [
             "page": 247,
             "chapter": "20",
             "figureCode": "Hình 20.6d",
-            "caption": "Hình 20.6 (Ảnh 4/4): , 20.7 và 20.8 (cùng Video Clip 20.3) minh",
+            "caption": "Hình 20.6 (Ảnh 4/4):, 20.7 và 20.8 (cùng Video Clip 20.3) minh",
             "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
           },
           {
@@ -18294,7 +18178,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Đặt kẹp chắp (chalazion clamp) (Hình 20.16a) lên trên nang với mặt hở nằm trên sụnkết mạc. Sau đó lật mí mắt và rạch nang theo chiều dọc qua sụnkết mạc vuông góc với bờ mi,"
+            "text": "Đặt kẹp chắp (chalazion clamp) (Hình 20.16a) lên trên nang với mặt hở nằm trên sụnkết mạc. Sau đó lật mí mắt và rạch nang theo chiều dọc qua sụnkết mạc vuông góc với bờ mi, cẩn thận không làm tổn thương bờ mi trong đường rạch (Hình 20.16b). Khi nang đã được mở, lấy hết chất chứa bên trong và nạo thành nang bằng thìa nạo chắp sắc (Hình 20.16c). Bất kỳ mô bất thường nào cũng phải được gửi xét nghiệm mô học (histology) để loại trừ ác tính."
           },
           {
             "type": "image",
@@ -18339,10 +18223,6 @@ window.BOOK_CHAPTERS = [
             "figureCode": "Hình 20.16c",
             "caption": "Hình 20.16 (c): Nang được rạch bằng lưỡi dao số 11",
             "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
-          },
-          {
-            "type": "paragraph",
-            "text": "cẩn thận không làm tổn thương bờ mi trong đường rạch (Hình 20.16b). Khi nang đã được mở, lấy hết chất chứa bên trong và nạo thành nang bằng thìa nạo chắp sắc (Hình 20.16c). Bất kỳ mô bất thường nào cũng phải được gửi xét nghiệm mô học (histology) để loại trừ ác tính."
           },
           {
             "type": "image",
@@ -20201,7 +20081,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Đóng da bằng các mũi chỉ rời đơn sợi không tiêu (Hình 22.18). Nhiều phẫu thuật viên để hở phần vết mổ ngang ở gan bàn tay (kỹ thuật ‘gan bàn tay hở’ [openpalm] hay kỹ thuật McCash) nhằm"
+            "text": "Đóng da bằng các mũi chỉ rời đơn sợi không tiêu (Hình 22.18). Nhiều phẫu thuật viên để hở phần vết mổ ngang ở gan bàn tay (kỹ thuật ‘gan bàn tay hở’ [openpalm] hay kỹ thuật McCash) nhằm hỗ trợ vận động sau mổ và tạo đường thoát cho khối máu tụ (haematoma). Băng vết mổ bằng vật liệu không dính, chẳng hạn Jelonet®, gạc, Velband hoặc băng thun crêpe."
           },
           {
             "type": "image",
@@ -20224,10 +20104,6 @@ window.BOOK_CHAPTERS = [
             "figureCode": "Hình 22.17",
             "caption": "Hình 22.17 Vết mổ trước khi đóng cho thấy ngón tay duỗi hoàn toàn.",
             "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
-          },
-          {
-            "type": "paragraph",
-            "text": "hỗ trợ vận động sau mổ và tạo đường thoát cho khối máu tụ (haematoma). Băng vết mổ bằng vật liệu không dính, chẳng hạn Jelonet®, gạc, Velband hoặc băng thun crêpe."
           },
           {
             "type": "paragraph",
@@ -20552,7 +20428,7 @@ window.BOOK_CHAPTERS = [
             "page": 281,
             "chapter": "22",
             "figureCode": "Hình 11.14a",
-            "caption": "Hình 11.14 (Ảnh 1/2): , nhưng nhiều tháng sau lần chọc hút đầu tiên (nang nhỏ hơn và dịch gel trong nay hơi lẫn máu rất ít so với lần chọc hút đầu). (b) Kim 19 G chuẩn bị đâm xuyên vào nang qua nốt phồng đã gây tê. (c) Chất dịch dạng gel hơi lẫn máu. (d) Hình ảnh sau chọc hút.",
+            "caption": "Hình 11.14 (Ảnh 1/2):, nhưng nhiều tháng sau lần chọc hút đầu tiên (nang nhỏ hơn và dịch gel trong nay hơi lẫn máu rất ít so với lần chọc hút đầu). (b) Kim 19 G chuẩn bị đâm xuyên vào nang qua nốt phồng đã gây tê. (c) Chất dịch dạng gel hơi lẫn máu. (d) Hình ảnh sau chọc hút.",
             "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
           },
           {
@@ -20723,7 +20599,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Đóng da bằng một mũi khâu dưới da (subcuticular) với chỉ Prolene™ hoặc polyamide đơn sợi, gia cố thêm bằng băng dán đóng vết thương (Hình 22.28). Đắp một miếng gạc khô vô khuẩn,"
+            "text": "Đóng da bằng một mũi khâu dưới da (subcuticular) với chỉ Prolene™ hoặc polyamide đơn sợi, gia cố thêm bằng băng dán đóng vết thương (Hình 22.28). Đắp một miếng gạc khô vô khuẩn, phủ bông lót và băng thun elastocrêpe. Lúc này người phụ ấn ép trực tiếp lên vị trí đường rạch, và bác sĩ xả cả hai garô."
           },
           {
             "type": "image",
@@ -20757,10 +20633,6 @@ window.BOOK_CHAPTERS = [
             "figureCode": "Hình 22.27b",
             "caption": "Hình 22.27 (Ảnh 2/2): Nang hoạt dịch đã được tách bỏ.",
             "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
-          },
-          {
-            "type": "paragraph",
-            "text": "phủ bông lót và băng thun elastocrêpe. Lúc này người phụ ấn ép trực tiếp lên vị trí đường rạch, và bác sĩ xả cả hai garô."
           },
           {
             "type": "paragraph",
@@ -20975,7 +20847,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Không phải mọi máy phẫu thuật điện (electrosurgery) đều có thể phát cả sóng hình sin liên tục cần cho cắt và sóng hình sin ngắt quãng cho đông. Máy không tạo được sóng cắt hoặc sóng hỗn hợp đông/ cắt sẽ gây cháy sém mô quá mức và bám dính mô vào điện cực cắt, dẫn đến lực cản khi đưa điện cực đi qua mô. Với"
+            "text": "Không phải mọi máy phẫu thuật điện (electrosurgery) đều có thể phát cả sóng hình sin liên tục cần cho cắt và sóng hình sin ngắt quãng cho đông. Máy không tạo được sóng cắt hoặc sóng hỗn hợp đông/ cắt sẽ gây cháy sém mô quá mức và bám dính mô vào điện cực cắt, dẫn đến lực cản khi đưa điện cực đi qua mô. Với dạng sóng cắt, một lượng nhỏ hơi nước được tạo ra giúp tách điện cực khỏi mô. Đốt điện đơn cực được các phẫu thuật viên thắt ống dẫn tinh ưa chuộng và được thiết kế để làm khô, phá hủy bề mặt và làm đông chứ không dùng để cắt (xem ấn đầu điện cực vào thành ống dẫn tinh để đi vào lòng ống (lumen). Về mặt lý thuyết, máy có thể phát sóng cắt sẽ ít gây cháy sém mô hơn và do đó ít gây khó chịu sau mổ hơn, nhưng vẫn chưa có nghiên cứu nào khảo sát liệu kết quả có tương xứng với chi phí cao hơn của loại máy đắt tiền hơn này hay không."
           },
           {
             "type": "image",
@@ -21009,10 +20881,6 @@ window.BOOK_CHAPTERS = [
             "figureCode": "Hình 23.3e",
             "caption": "Hình 23.3 (Ảnh 5/5): Máy đốt điện đơn cực, với bộ hút khói ở bên dưới.",
             "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
-          },
-          {
-            "type": "paragraph",
-            "text": "dạng sóng cắt, một lượng nhỏ hơi nước được tạo ra giúp tách điện cực khỏi mô. Đốt điện đơn cực được các phẫu thuật viên thắt ống dẫn tinh ưa chuộng và được thiết kế để làm khô, phá hủy bề mặt và làm đông chứ không dùng để cắt (xem ấn đầu điện cực vào thành ống dẫn tinh để đi vào lòng ống (lumen). Về mặt lý thuyết, máy có thể phát sóng cắt sẽ ít gây cháy sém mô hơn và do đó ít gây khó chịu sau mổ hơn, nhưng vẫn chưa có nghiên cứu nào khảo sát liệu kết quả có tương xứng với chi phí cao hơn của loại máy đắt tiền hơn này hay không."
           }
         ]
       },
@@ -21126,7 +20994,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Phương pháp mở da Hướng dẫn NSV mô tả việc chọc thủng da bằng một nhánh của kẹp cầm máu (artery forceps) cong đầu nhọn (xem Hình 23.1) và đưa nhánh này qua đường giữa của mỗi ống dẫn tinh vào trong lòng ống. Độ sâu của mũi chọc này rất quan trọng nhằm tránh các lỗi thường gặp được mô tả"
+            "text": "Phương pháp mở da Hướng dẫn NSV mô tả việc chọc thủng da bằng một nhánh của kẹp cầm máu (artery forceps) cong đầu nhọn (xem Hình 23.1) và đưa nhánh này qua đường giữa của mỗi ống dẫn tinh vào trong lòng ống. Độ sâu của mũi chọc này rất quan trọng nhằm tránh các lỗi thường gặp được mô tả chi tiết trong Hướng dẫn NSV. Sau đó đưa cả hai đầu kẹp vào lỗ chọc tới độ sâu của lòng ống dẫn tinh và tách nhẹ các mô cho đến khi lỗ mở trên da và bao ống dẫn tinh rộng gấp đôi đường kính ống dẫn tinh."
           },
           {
             "type": "image",
@@ -21138,10 +21006,6 @@ window.BOOK_CHAPTERS = [
             "figureCode": "Hình 23.6a",
             "caption": "Hình 23.6 (a): Đặt kẹp vòng tại đường giữa — [(a,b) Đặt kẹp vòng tại đường giữa. (c) Tiêm thêm thuốc tê.]",
             "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
-          },
-          {
-            "type": "paragraph",
-            "text": "chi tiết trong Hướng dẫn NSV. Sau đó đưa cả hai đầu kẹp vào lỗ chọc tới độ sâu của lòng ống dẫn tinh và tách nhẹ các mô cho đến khi lỗ mở trên da và bao ống dẫn tinh rộng gấp đôi đường kính ống dẫn tinh."
           },
           {
             "type": "paragraph",
@@ -21699,7 +21563,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Phenol 80–100% được bôi vào rãnh móng và giường móng (nail bed) đã bộc lộ bằng tăm bông (cotton bud) vô khuẩn hoặc que gỗ cam trên trường mổ khô được duy trì bởi garô (Hình 24.8 và Video Clip 24.6). Cần bôi phenol lên mọi vùng cắt bỏ mô hạt quá sản để giảm chảy máu sau mổ. Cân nhắc bảo vệ"
+            "text": "Phenol 80–100% được bôi vào rãnh móng và giường móng (nail bed) đã bộc lộ bằng tăm bông (cotton bud) vô khuẩn hoặc que gỗ cam trên trường mổ khô được duy trì bởi garô (Hình 24.8 và Video Clip 24.6). Cần bôi phenol lên mọi vùng cắt bỏ mô hạt quá sản để giảm chảy máu sau mổ. Cân nhắc bảo vệ nếp gấp móng gần bằng vaseline. Khuyến cáo áp ba lần, mỗi lần 1 phút, là đủ để làm trắng bệch vùng mô."
           },
           {
             "type": "image",
@@ -21722,10 +21586,6 @@ window.BOOK_CHAPTERS = [
             "figureCode": "Hình 24.8",
             "caption": "Hình 24.8 (a) Bôi phenol bằng tăm bông. (b) Đưa tăm bông vào. Xem Video Clip 24.6—http://goo.gl/BIq9c.",
             "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
-          },
-          {
-            "type": "paragraph",
-            "text": "nếp gấp móng gần bằng vaseline. Khuyến cáo áp ba lần, mỗi lần 1 phút, là đủ để làm trắng bệch vùng mô."
           },
           {
             "type": "paragraph",
@@ -22037,7 +21897,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Về lý thuyết, mỗi mũi khâu được đặt để đóng hình lưỡi liềm đều có thể tạo ra khuyết điểm gọi là ‘tai chó’ (dog ear), do đó điều"
+            "text": "Về lý thuyết, mỗi mũi khâu được đặt để đóng hình lưỡi liềm đều có thể tạo ra khuyết điểm gọi là ‘tai chó’ (dog ear), do đó điều thiết yếu là bác sĩ phẫu thuật phải đánh giá mức độ chênh lệch chiều dài bờ vết thương có thể dung nạp mà không tạo thành tai chó. Khi thực hành nhiều hơn, có thể thay đổi khoảng cách giữa các mũi khâu nhằm điều chỉnh bán kính đường cong giữa hai đầu vết sẹo. Vết thương hình lưỡi liềm có thể được đóng bằng các mũi khâu vùi (buried sutures), nhưng điều này đòi hỏi sự tỉ mỉ khi đặt mũi khâu, cẩn thận bảo đảm các mũi khâu nằm trên cùng một mặt phẳng ở cả hai bên đường rạch và lấy ‘ngàm’ trung bì (dermis) có kích thước bằng nhau. Kỹ thuật khâu đóng trung bì hình lưỡi liềm thực hiện cẩn thận đặc biệt phù hợp cho các vết cắt bỏ ở vú, nơi một hàng dấu chân chỉ có thể gây mất thẩm mỹ."
           },
           {
             "type": "image",
@@ -22085,10 +21945,6 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "thiết yếu là bác sĩ phẫu thuật phải đánh giá mức độ chênh lệch chiều dài bờ vết thương có thể dung nạp mà không tạo thành tai chó. Khi thực hành nhiều hơn, có thể thay đổi khoảng cách giữa các mũi khâu nhằm điều chỉnh bán kính đường cong giữa hai đầu vết sẹo. Vết thương hình lưỡi liềm có thể được đóng bằng các mũi khâu vùi (buried sutures), nhưng điều này đòi hỏi sự tỉ mỉ khi đặt mũi khâu, cẩn thận bảo đảm các mũi khâu nằm trên cùng một mặt phẳng ở cả hai bên đường rạch và lấy ‘ngàm’ trung bì (dermis) có kích thước bằng nhau. Kỹ thuật khâu đóng trung bì hình lưỡi liềm thực hiện cẩn thận đặc biệt phù hợp cho các vết cắt bỏ ở vú, nơi một hàng dấu chân chỉ có thể gây mất thẩm mỹ."
-          },
-          {
-            "type": "paragraph",
             "text": "Trên vùng mặt, nơi chỉ được cắt sớm hơn, việc khâu đóng trung bì ít quan trọng hơn vì khâu mũi rời (interrupted sutures) ít có khả năng gây sẹo không thỏa đáng. Tuy nhiên, một vài mũi khâu vùi bằng chỉ tự tiêu (absorbable sutures) đơn sợi sẽ nâng đỡ vết thương trong khi vết thương tăng dần độ bền sau khi cắt chỉ da sau 5 ngày (Hình 25.2). Ngoài ra, vết thương có thể được nâng đỡ bằng băng dán sau khi cắt chỉ."
           },
           {
@@ -22133,7 +21989,7 @@ window.BOOK_CHAPTERS = [
         "blocks": [
           {
             "type": "paragraph",
-            "text": "Để hoàn thành thành công một phẫu thuật cắt hình elip (ellipse excision), cần có đủ không gian cho cả hai đỉnh của hình elip, nhưng ở một số vị trí giải phẫu điều này có thể rất khó khăn. Các vùng kinh điển thường gặp vấn đề bao gồm rãnh mũi má, khóe miệng và gần bờ ngoài mắt. Nếu cố gắng cắt hình elip ở những vùng này, một đỉnh của hình elip sẽ lần lượt phạm vào mũi, miệng hoặc mắt. Cắt ngắn hình elip (tức là bỏ qua quy tắc chiều dài gấp ba lần chiều rộng) để xử lý"
+            "text": "Để hoàn thành thành công một phẫu thuật cắt hình elip (ellipse excision), cần có đủ không gian cho cả hai đỉnh của hình elip, nhưng ở một số vị trí giải phẫu điều này có thể rất khó khăn. Các vùng kinh điển thường gặp vấn đề bao gồm rãnh mũi má, khóe miệng và gần bờ ngoài mắt. Nếu cố gắng cắt hình elip ở những vùng này, một đỉnh của hình elip sẽ lần lượt phạm vào mũi, miệng hoặc mắt. Cắt ngắn hình elip (tức là bỏ qua quy tắc chiều dài gấp ba lần chiều rộng) để xử lý vấn đề này có khả năng dẫn đến sẹo xấu dưới lực căng quá lớn. Chính trong những tình huống này, tạo hình chữ M (Mplasty) tỏ ra hữu ích. Nguyên lý của tạo hình chữ M là đảo ngược đỉnh thứ hai bằng cách gập đỉnh đó quay ngược vào trong hình elip. Sự đảo ngược này tạo ra hình chữ M, do đó có tên là tạo hình chữ M. Khi đánh dấu trên da, khoảng một phần ba chiều dài hình elip trở thành phần tạo hình chữ M, bảo đảm chóp đỉnh đảo ngược (Hình 25.3) cách tổn thương một khoảng phù hợp."
           },
           {
             "type": "image",
@@ -22200,10 +22056,6 @@ window.BOOK_CHAPTERS = [
             "figureCode": "Hình 25.2d",
             "caption": "Hình 25.2 (Ảnh 4/4): Cắt bỏ hình lưỡi liềm trên má, đóng bằng chỉ MonocrylTM khâu sâu.",
             "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
-          },
-          {
-            "type": "paragraph",
-            "text": "vấn đề này có khả năng dẫn đến sẹo xấu dưới lực căng quá lớn. Chính trong những tình huống này, tạo hình chữ M (Mplasty) tỏ ra hữu ích. Nguyên lý của tạo hình chữ M là đảo ngược đỉnh thứ hai bằng cách gập đỉnh đó quay ngược vào trong hình elip. Sự đảo ngược này tạo ra hình chữ M, do đó có tên là tạo hình chữ M. Khi đánh dấu trên da, khoảng một phần ba chiều dài hình elip trở thành phần tạo hình chữ M, bảo đảm chóp đỉnh đảo ngược (Hình 25.3) cách tổn thương một khoảng phù hợp."
           },
           {
             "type": "image",
@@ -22431,7 +22283,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Như đã đề cập trước đó, việc tạo vạt chuyển vị (transposition flap) đòi hỏi sự lập kế hoạch và tính toán trước. Đánh dấu da chính xác là điều thiết yếu, và dù ban đầu việc này sẽ tốn thời gian, nhưng sẽ"
+            "text": "Như đã đề cập trước đó, việc tạo vạt chuyển vị (transposition flap) đòi hỏi sự lập kế hoạch và tính toán trước. Đánh dấu da chính xác là điều thiết yếu, và dù ban đầu việc này sẽ tốn thời gian, nhưng sẽ dễ hình dung hướng của các đường rạch hơn khi đã thành thạo kỹ thuật này. Các nguyên tắc phẫu thuật về rạch đúng xuống tới lớp mỡ dưới da và bóc tách bờ hàm ếch đầy đủ hoàn toàn giống như đối với phẫu thuật cắt hình elip. Bờ hàm ếch thường cần rộng hơn, điều này đồng nghĩa với việc vùng gây tê cần phải đủ rộng."
           },
           {
             "type": "image",
@@ -22465,10 +22317,6 @@ window.BOOK_CHAPTERS = [
             "figureCode": "Hình 25.8",
             "caption": "Hình 25.8 Vạt hình thoi kinh điển.",
             "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
-          },
-          {
-            "type": "paragraph",
-            "text": "dễ hình dung hướng của các đường rạch hơn khi đã thành thạo kỹ thuật này. Các nguyên tắc phẫu thuật về rạch đúng xuống tới lớp mỡ dưới da và bóc tách bờ hàm ếch đầy đủ hoàn toàn giống như đối với phẫu thuật cắt hình elip. Bờ hàm ếch thường cần rộng hơn, điều này đồng nghĩa với việc vùng gây tê cần phải đủ rộng."
           },
           {
             "type": "paragraph",
@@ -22593,7 +22441,7 @@ window.BOOK_CHAPTERS = [
         "blocks": [
           {
             "type": "paragraph",
-            "text": "Nguyên lý của vạt đẩy (advancement flap) là sau khi lấy bỏ bệnh phẩm, khuyết hổng được đóng lại bằng cách tạo một vạt da từ một phía (vạt đơn) hoặc cả hai phía (vạt đôi hay tạo hình chữ H). Ở vạt đẩy đơn, sự di chuyển của da hoàn toàn theo một hướng. Vạt được đẩy tới để che phủ khuyết hổng, với tỷ lệ chiều rộng trên chiều dài (của khuyết hổng) thường không vượt quá 3:1 trên mặt hoặc 2:1 trên thân mình (một số ý kiến cho rằng có thể lên tới 1:1, nhưng chỉ ở nơi có độ nhão mô đáng kể). Trán và má đều là những vùng có thể"
+            "text": "Nguyên lý của vạt đẩy (advancement flap) là sau khi lấy bỏ bệnh phẩm, khuyết hổng được đóng lại bằng cách tạo một vạt da từ một phía (vạt đơn) hoặc cả hai phía (vạt đôi hay tạo hình chữ H). Ở vạt đẩy đơn, sự di chuyển của da hoàn toàn theo một hướng. Vạt được đẩy tới để che phủ khuyết hổng, với tỷ lệ chiều rộng trên chiều dài (của khuyết hổng) thường không vượt quá 3:1 trên mặt hoặc 2:1 trên thân mình (một số ý kiến cho rằng có thể lên tới 1:1, nhưng chỉ ở nơi có độ nhão mô đáng kể). Trán và má đều là những vùng có thể sử dụng vạt đẩy (Hình 25.12 và 25.13). Có thể có xu hướng hình thành tai chó từ phần đáy nơi vạt được đẩy tới, nhưng nguy cơ này có thể được giảm thiểu bằng cách cắt bỏ các tam giác da nhỏ (tam giác Burow [Burow’s triangles]) ở đáy vạt (25.12d–g). Với vạt đẩy đôi, có thể tránh được việc phải tạo tam giác Burow (Hình 25.12a–c), vì khoảng cách đẩy của mỗi vạt được giảm đi một nửa. Việc đóng khuyết thực chất bao gồm khâu nối đầuđầu các bờ dẫn của hai vạt, tiếp theo là bốn đường khâu đóng hình liềm (crescentic closure), mỗi bên của từng vạt một đường. Để thực hiện thành công vạt đẩy (advancement flap), cần bóc tách bờ hàm ếch hợp lý phần da quanh các cạnh của vết thương. Có thể tạo bờ hàm ếch cho vạt miễn là phẫu thuật viên cẩn thận tránh làm tổn thương nguồn cấp máu, dù do bóc tách bờ hàm ếch bất cẩn hay do kéo căng vạt quá mức."
           },
           {
             "type": "image",
@@ -22649,10 +22497,6 @@ window.BOOK_CHAPTERS = [
             "figureCode": "Hình 25.12a",
             "caption": "Hình 25.12 (a): Đánh dấu phác thảo",
             "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
-          },
-          {
-            "type": "paragraph",
-            "text": "sử dụng vạt đẩy (Hình 25.12 và 25.13). Có thể có xu hướng hình thành tai chó từ phần đáy nơi vạt được đẩy tới, nhưng nguy cơ này có thể được giảm thiểu bằng cách cắt bỏ các tam giác da nhỏ (tam giác Burow [Burow’s triangles]) ở đáy vạt (25.12d–g). Với vạt đẩy đôi, có thể tránh được việc phải tạo tam giác Burow (Hình 25.12a–c), vì khoảng cách đẩy của mỗi vạt được giảm đi một nửa. Việc đóng khuyết thực chất bao gồm khâu nối đầuđầu các bờ dẫn của hai vạt, tiếp theo là bốn"
           },
           {
             "type": "image",
@@ -22719,10 +22563,6 @@ window.BOOK_CHAPTERS = [
             "figureCode": "Hình 25.13e",
             "caption": "Hình 25.13 (Ảnh 5/7): Cắt bỏ sử dụng tạo hình chữ H trên má. (a) Đánh dấu phác thảo. (b) Đóng khuyết ban đầu bằng các mũi khâu giữ và mũi khâu bốn điểm đầu tiên. (c) Hai mũi khâu bốn điểm đã cố định, để lại bốn vết đóng ‘hình liềm’. (d–g) Mỗi vết hình liềm này sau đó được khâu lại. (h) Vết thương sau 1 tháng, không có biến dạng các cấu trúc xung quanh.",
             "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
-          },
-          {
-            "type": "paragraph",
-            "text": "đường khâu đóng hình liềm (crescentic closure), mỗi bên của từng vạt một đường. Để thực hiện thành công vạt đẩy (advancement flap), cần bóc tách bờ hàm ếch hợp lý phần da quanh các cạnh của vết thương. Có thể tạo bờ hàm ếch cho vạt miễn là phẫu thuật viên cẩn thận tránh làm tổn thương nguồn cấp máu, dù do bóc tách bờ hàm ếch bất cẩn hay do kéo căng vạt quá mức."
           },
           {
             "type": "paragraph",
@@ -23014,7 +22854,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Vạt xoay đơn Ở một số vị trí, có thể đóng khuyết hổng bằng cách tạo một vạt cong đơn có diện tích đủ lớn; vùng bên mũi rất phù hợp với thủ thuật này. Đây là vạt xoay đơn (single rotation flap) (Hình 25.18). Một mũi khâu giữ tạm thời (temporary stay suture) gần đỉnh của mỗi vạt giúp định vị vạt. Quá trình này để lại ba vết thương cần đóng: hai vết hình liềm và một vết hình elip. Với"
+            "text": "Vạt xoay đơn Ở một số vị trí, có thể đóng khuyết hổng bằng cách tạo một vạt cong đơn có diện tích đủ lớn; vùng bên mũi rất phù hợp với thủ thuật này. Đây là vạt xoay đơn (single rotation flap) (Hình 25.18). Một mũi khâu giữ tạm thời (temporary stay suture) gần đỉnh của mỗi vạt giúp định vị vạt. Quá trình này để lại ba vết thương cần đóng: hai vết hình liềm và một vết hình elip. Với hai đường khâu hình liềm, có thể đặt từng mũi khâu (bắt đầu từ đầu xa đỉnh vạt nhất) theo một góc để giúp kéo vạt tiến về phía trước, qua đó giảm sức căng cho các mũi khâu cuối cùng. Lúc này, hai mũi khâu ba điểm không căng có thể thay thế cho các mũi khâu giữ tạm thời."
           },
           {
             "type": "image",
@@ -23081,10 +22921,6 @@ window.BOOK_CHAPTERS = [
             "figureCode": "Hình 25.18j",
             "caption": "Hình 25.18 (j): sau khi cắt chỉ",
             "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
-          },
-          {
-            "type": "paragraph",
-            "text": "hai đường khâu hình liềm, có thể đặt từng mũi khâu (bắt đầu từ đầu xa đỉnh vạt nhất) theo một góc để giúp kéo vạt tiến về phía trước, qua đó giảm sức căng cho các mũi khâu cuối cùng. Lúc này, hai mũi khâu ba điểm không căng có thể thay thế cho các mũi khâu giữ tạm thời."
           },
           {
             "type": "subheading",

@@ -275,7 +275,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "for hours. to vascular diseases. conditions in the town. She is very Are his qualifications , so don't make comments about her appearance. in Great Britain? He drank six glasses of whisky and became completely He became after shouting too much."
+            "text": "for hours. to vascular diseases. conditions in the town. She is very Are his qualifications, so don't make comments about her appearance. in Great Britain? He drank six glasses of whisky and became completely He became after shouting too much."
           },
           {
             "type": "paragraph",
@@ -354,7 +354,8 @@ window.BOOK_CHAPTERS = [
             "correctIndex": 1,
             "explanation": "Câu 9: 'People in sedentary occupations are liable to have digestive problems.'"
           }
-        ]
+        ],
+        "code": "1.1"
       }
     ]
   },
@@ -815,7 +816,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "l. 2. 3. 4. 5. 6. 7. 8. 9. 10. 11. 12. 13. 14. 15. 16. 17. 18. 19. 20. He suffered from a She went into a coma after an He had to undergo major of coughing in the night."
+            "text": "1. 2. 3. 4. 5. 6. 7. 8. 9. 10. 11. 12. 13. 14. 15. 16. 17. 18. 19. 20. He suffered from a She went into a coma after an He had to undergo major of coughing in the night."
           },
           {
             "type": "paragraph",
@@ -888,7 +889,8 @@ window.BOOK_CHAPTERS = [
             "correctIndex": 1,
             "explanation": "Diagnosis câu 8: 'A membrane-like structure forms in the throat and can close the air passages, asphyxiating the patient... or because the heart becomes fatally weakened.'"
           }
-        ]
+        ],
+        "code": "2.1"
       }
     ]
   },
@@ -1426,15 +1428,15 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "I. 2. 3. 4. 5. 6. 7. 8. 9. 10. II. 12. 13. 14. 15. 16. 17. 18. 19. 20. The autonomic nervous system functions ... Aspirin inhibits . Bacteria can mutate suddenly The bones are joined The blood vessel is a narrow channel..."
+            "text": "I. 2. 3. 4. 5. 6. 7. 8. 9. 10. II. 12. 13. 14. 15. 16. 17. 18. 19. 20. The autonomic nervous system functions... Aspirin inhibits. Bacteria can mutate suddenly The bones are joined The blood vessel is a narrow channel..."
           },
           {
             "type": "paragraph",
-            "text": "The pituitary gland stimulates The tip of the femur fits . The arteries provide . Bile circulates from the liver ... The colon is divided The chest expands . In holocrine glands The prostate tends to enlarge ..."
+            "text": "The pituitary gland stimulates The tip of the femur fits. The arteries provide. Bile circulates from the liver... The colon is divided The chest expands. In holocrine glands The prostate tends to enlarge..."
           },
           {
             "type": "paragraph",
-            "text": "Impulses are transmitted Ultrasound scanning provides ... Oxygen is vital The common carotid divides . The body has a natural instinct . Blood groups are classified Nasal congestion can be relieved by a cartilage."
+            "text": "Impulses are transmitted Ultrasound scanning provides... Oxygen is vital The common carotid divides. The body has a natural instinct. Blood groups are classified Nasal congestion can be relieved by a cartilage."
           },
           {
             "type": "paragraph",
@@ -1535,7 +1537,8 @@ window.BOOK_CHAPTERS = [
             "correctIndex": 2,
             "explanation": "11 Across tr. 9: 'The upper chambers of 18 across (heart)' -> ATRIA."
           }
-        ]
+        ],
+        "code": "3.1"
       }
     ]
   },
@@ -1992,7 +1995,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "l. 2. 3. 4. 5. 6. 7. 8. 9. 10. II. 12. Taking in and expelling air Sensitivity to certain substances, eg: pollen Girl child Cut Surgical intervention Study of the process of ageing Becoming worse after becoming better Equipment Give instructions for a patient to receive a dosage of a drug Place where sick people are cared for Physical or mental activity Ability of a person not to get a disease RAEIINOPRST AEGLLRY ADEGHRTU CIIINNOS AEINOOPRT EGGLNOOORTY AEELPRS AAAPPRSTU BCEEIPRRS AHLIOPST CEEEIRSX . ACEEINRSST O Peter Collin Publishing."
+            "text": "1. 2. 3. 4. 5. 6. 7. 8. 9. 10. II. 12. Taking in and expelling air Sensitivity to certain substances, eg: pollen Girl child Cut Surgical intervention Study of the process of ageing Becoming worse after becoming better Equipment Give instructions for a patient to receive a dosage of a drug Place where sick people are cared for Physical or mental activity Ability of a person not to get a disease RAEIINOPRST AEGLLRY ADEGHRTU CIIINNOS AEINOOPRT EGGLNOOORTY AEELPRS AAAPPRSTU BCEEIPRRS AHLIOPST CEEEIRSX. ACEEINRSST O Peter Collin Publishing."
           },
           {
             "type": "paragraph",
@@ -2056,7 +2059,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "List of instruments & equipment bandage; catheter; curette; drain; forceps; gag; hook; pipette; probe; scalpel; sling; splint; stethoscope; stretcher; syringe; thermometer; toumiquet; wheel-ekeiF 13. ."
+            "text": "List of instruments & equipment bandage; catheter; curette; drain; forceps; gag; hook; pipette; probe; scalpel; sling; splint; stethoscope; stretcher; syringe; thermometer; toumiquet; wheel-ekeiF 13.."
           },
           {
             "type": "paragraph",
@@ -2162,7 +2165,8 @@ window.BOOK_CHAPTERS = [
             "correctIndex": 2,
             "explanation": "Câu 15 tr. 15: exacerbated (làm trầm trọng thêm tình trạng bệnh phổi/ngực)."
           }
-        ]
+        ],
+        "code": "4.1"
       }
     ]
   },
@@ -2774,19 +2778,19 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "l. 2. 3. 4. 5. 6. 7. 8. 9. 10. II. 12. 13. 14. 15. 16. 17. 18. 19. 2(). The body needs to conserve .. Blood clots occur in . Fluid collects in the tissue . Adrenaline extracted from the animal's adrenal glands ..."
+            "text": "1. 2. 3. 4. 5. 6. 7. 8. 9. 10. II. 12. 13. 14. 15. 16. 17. 18. 19. 2(). The body needs to conserve.. Blood clots occur in. Fluid collects in the tissue. Adrenaline extracted from the animal's adrenal glands..."
           },
           {
             "type": "paragraph",
-            "text": "The material used in sutures slowly The heart has to beat more strongly ... Shingles is caused by After the age of 50 . Embolization is ... Bone is ... Casein is precipitated when ."
+            "text": "The material used in sutures slowly The heart has to beat more strongly... Shingles is caused by After the age of 50. Embolization is... Bone is... Casein is precipitated when."
           },
           {
             "type": "paragraph",
-            "text": "The lungs are connected One of the side-effects of chemotherapy Pain radiates Blind people develop The shoulder joint .. The supply of blood to the sublingual region is ..."
+            "text": "The lungs are connected One of the side-effects of chemotherapy Pain radiates Blind people develop The shoulder joint.. The supply of blood to the sublingual region is..."
           },
           {
             "type": "paragraph",
-            "text": "The symptoms of hay fever ... Expiration takes place when . The normal adult pulse . from the site of the infection. is that the patient's hair falls out. to the mouth by the trachea."
+            "text": "The symptoms of hay fever... Expiration takes place when. The normal adult pulse. from the site of the infection. is that the patient's hair falls out. to the mouth by the trachea."
           },
           {
             "type": "paragraph",
@@ -2855,7 +2859,8 @@ window.BOOK_CHAPTERS = [
             "correctIndex": 0,
             "explanation": "Câu 9 tr. 19: 'Embolization is an effective treatment for severe haemoptysis.'"
           }
-        ]
+        ],
+        "code": "5.1"
       }
     ]
   },
@@ -3255,27 +3260,27 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Do not change the meanings of the sentences. The first one has been done for you as an example. 1. 2. 3. 4. I diagnosed that the patient had a heart condition. My.... ..... .. ."
+            "text": "Do not change the meanings of the sentences. The first one has been done for you as an example. 1. 2. 3. 4. I diagnosed that the patient had a heart condition. My............"
           },
           {
             "type": "paragraph",
-            "text": "I examined the patient fully. I made . I prescribed a course of antibiotics. I wrote . . ... He suffered very little. He experienced . 5. 7. 8. 9. 10. 11. 12. 13."
+            "text": "I examined the patient fully. I made. I prescribed a course of antibiotics. I wrote..... He suffered very little. He experienced. 5. 7. 8. 9. 10. 11. 12. 13."
           },
           {
             "type": "paragraph",
-            "text": "14. 15. We operated immediately. The . This disease cannot be cured. There is .... ..... He has recovered fully. He has made . The lab analysed the blood sample."
+            "text": "14. 15. We operated immediately. The. This disease cannot be cured. There is......... He has recovered fully. He has made. The lab analysed the blood sample."
           },
           {
             "type": "paragraph",
-            "text": "The lab made . We found that the tissue was infected. We found . He has experienced six years of tropical work. He has . We replaced the patient's hip. The patient ."
+            "text": "The lab made. We found that the tissue was infected. We found. He has experienced six years of tropical work. He has. We replaced the patient's hip. The patient."
           },
           {
             "type": "paragraph",
-            "text": "His condition has degenerated. There has been . The patient was referred to a specialist. The patient was given . . . . . . . . The amount of sugar in the blood sample exceeded the norm."
+            "text": "His condition has degenerated. There has been. The patient was referred to a specialist. The patient was given........ The amount of sugar in the blood sample exceeded the norm."
           },
           {
             "type": "paragraph",
-            "text": "There was ... This is the time to withdraw the drugs treatment. This is the time . O Peter Collin Publishing. Based on the Dictionary of Medicine, 2nd Ed. 1994. ISBN 0-948549-36-X."
+            "text": "There was... This is the time to withdraw the drugs treatment. This is the time. O Peter Collin Publishing. Based on the Dictionary of Medicine, 2nd Ed. 1994. ISBN 0-948549-36-X."
           },
           {
             "type": "image",
@@ -3302,12 +3307,12 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Opposites Exercise 1. Match the words in italics with their opposites in the box on the right. 1. 2. 3. 4. 6. 7. 8. 9. 10. The opposite of back is The opposite of cure is .",
+            "text": "Opposites Exercise 1. Match the words in italics with their opposites in the box on the right. 1. 2. 3. 4. 6. 7. 8. 9. 10. The opposite of back is The opposite of cure is.",
             "pageRef": "Trang 24"
           },
           {
             "type": "paragraph",
-            "text": "The opposite of dead is The opposite of improve is The opposite of healthy is The opposite of open is . The opposite of prevent is The opposite of reduce is The opposite of smooth is The opposite of remove is alive allow closed deteriorate ill front increase kill replace rough Exercise 2. Complete these sentences using the words from exercise 1. Use one word from each pair of opposites."
+            "text": "The opposite of dead is The opposite of improve is The opposite of healthy is The opposite of open is. The opposite of prevent is The opposite of reduce is The opposite of smooth is The opposite of remove is alive allow closed deteriorate ill front increase kill replace rough Exercise 2. Complete these sentences using the words from exercise 1. Use one word from each pair of opposites."
           },
           {
             "type": "paragraph",
@@ -3420,7 +3425,8 @@ window.BOOK_CHAPTERS = [
             "correctIndex": 0,
             "explanation": "Opposites Ex 1 #4 (tr. 22 & 44): The opposite of improve is deteriorate (xấu đi, suy giảm)."
           }
-        ]
+        ],
+        "code": "6.1"
       }
     ]
   },
@@ -3816,7 +3822,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "failure disease donor pressure throbbing labour sex replacement spongy metacarpal involuntary relaxant .1 O Peter Collin Publishing. Based on the Dictionary of Medicine, 2nd Ed. 1994. ISBN 0-948549-36-X."
+            "text": "failure disease donor pressure throbbing labour sex replacement spongy metacarpal involuntary relaxant.1 O Peter Collin Publishing. Based on the Dictionary of Medicine, 2nd Ed. 1994. ISBN 0-948549-36-X."
           },
           {
             "type": "image",
@@ -3832,7 +3838,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "1. 2. 3. 4. 5. 6. 7. 8. 9. 10. 11. 12. Main part of the brain . Found by adding quantities and dividing their total by their number . Response . Way of acting To notice, to see, to watch, to look Spasm causing sudden inhalation followed by closure of the glottis Reflex action when tired or sleepy To become worse Reducing strain or stress ."
+            "text": "1. 2. 3. 4. 5. 6. 7. 8. 9. 10. 11. 12. Main part of the brain. Found by adding quantities and dividing their total by their number. Response. Way of acting To notice, to see, to watch, to look Spasm causing sudden inhalation followed by closure of the glottis Reflex action when tired or sleepy To become worse Reducing strain or stress."
           },
           {
             "type": "paragraph",
@@ -3965,7 +3971,8 @@ window.BOOK_CHAPTERS = [
             "correctIndex": 0,
             "explanation": "12 chữ cái đầu: Cerebrum, Average, Reaction, Behaviour, Observe, Hiccup, Yawn, Deteriorate, Relaxation, Awake, Theatre, Efficient -> CARBOHYDRATE."
           }
-        ]
+        ],
+        "code": "7.1"
       }
     ]
   },
@@ -4509,15 +4516,15 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "aching hand ankle ear nurse bandage hair accident expiration .. cataracts cure . improve iris oval window copper break innominate bone liver gums bite bleeding ."
+            "text": "aching hand ankle ear nurse bandage hair accident expiration.. cataracts cure. improve iris oval window copper break innominate bone liver gums bite bleeding."
           },
           {
             "type": "paragraph",
-            "text": "kidney elbow eye orderly forceps lip damage inspiration eyelids . get better lens semicircular canals iron . crack nasal bone heart tongue chew nagging leg knee face surgeon probe nail harm respiration nearsightedness ."
+            "text": "kidney elbow eye orderly forceps lip damage inspiration eyelids. get better lens semicircular canals iron. crack nasal bone heart tongue chew nagging leg knee face surgeon probe nail harm respiration nearsightedness."
           },
           {
             "type": "paragraph",
-            "text": "mend recover palm tympanic membrane nickel fracture occipital bone pancreas . palate swallow coccyx throbbing liver forearm nose patient scalpel mth injure supination strabismus treat relapse pupil vertebral column zinc wound zygomatic bone spleen lips taste O Peter Collin Publishing."
+            "text": "mend recover palm tympanic membrane nickel fracture occipital bone pancreas. palate swallow coccyx throbbing liver forearm nose patient scalpel mth injure supination strabismus treat relapse pupil vertebral column zinc wound zygomatic bone spleen lips taste O Peter Collin Publishing."
           },
           {
             "type": "paragraph",
@@ -4594,7 +4601,8 @@ window.BOOK_CHAPTERS = [
             "correctIndex": 2,
             "explanation": "Đáp án tr. 46: nail (móng) được xếp vào cả 'hand/foot'."
           }
-        ]
+        ],
+        "code": "8.1"
       }
     ]
   },
@@ -4938,15 +4946,15 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "1. 2. 3. 4. 5. 6. 7. 8. 9. 10. II. 12. 13. 14. 15. 16. 17. 18. 19. 20. If you do a lot of exercise . A balanced diet should Medicines should . A patient in shæk should Not taking any exercise is Reading in bad light can ."
+            "text": "1. 2. 3. 4. 5. 6. 7. 8. 9. 10. II. 12. 13. 14. 15. 16. 17. 18. 19. 20. If you do a lot of exercise. A balanced diet should Medicines should. A patient in shæk should Not taking any exercise is Reading in bad light can."
           },
           {
             "type": "paragraph",
-            "text": "The administration of drugs must . The patient should fast . A hard bed is good You should have your main meal . AIDS can be transmitted Bad posture can . People with fair complexions ..."
+            "text": "The administration of drugs must. The patient should fast. A hard bed is good You should have your main meal. AIDS can be transmitted Bad posture can. People with fair complexions..."
           },
           {
             "type": "paragraph",
-            "text": "Surgical instruments must For patients who have problems with sugar, You should get into the habit of ... Babies should . Vitamins help . You can obtain most acids ..."
+            "text": "Surgical instruments must For patients who have problems with sugar, You should get into the habit of... Babies should. Vitamins help. You can obtain most acids..."
           },
           {
             "type": "paragraph",
@@ -5031,7 +5039,8 @@ window.BOOK_CHAPTERS = [
             "correctIndex": 1,
             "explanation": "Mục k tr. 33 & 46: faint = lose consciousness for a short time (ngất xỉu)."
           }
-        ]
+        ],
+        "code": "9.1"
       }
     ]
   },
@@ -5217,7 +5226,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Speak only in English 2 Don't say the word in the crossword. 3 Don 't show your partner the crossword What's one acröss ? down 14 S 22 c 10 N O Peter Collin Publishing."
+            "text": "Speak only in English 2 Don't say the word in the crossword. 3 Don 't show your partner the crossword What's one acröss? down 14 S 22 c 10 N O Peter Collin Publishing."
           },
           {
             "type": "paragraph",
@@ -5283,7 +5292,8 @@ window.BOOK_CHAPTERS = [
             "correctIndex": 1,
             "explanation": "In- (không) + curable (chữa khỏi) = không thể chữa khỏi."
           }
-        ]
+        ],
+        "code": "10.1"
       }
     ]
   },
@@ -5476,7 +5486,8 @@ window.BOOK_CHAPTERS = [
           }
         ],
         "summary": [],
-        "quiz": []
+        "quiz": [],
+        "code": "11.1"
       },
       {
         "id": "u11_s1_p2",
@@ -5647,7 +5658,8 @@ window.BOOK_CHAPTERS = [
             "correctIndex": 3,
             "explanation": "Trang scan 48 (sách tr. 46) chứa đáp án Odd one out, Body parts - categories, Pronunciation - past tense, More useful verbs và Good advice."
           }
-        ]
+        ],
+        "code": "11.2"
       }
     ]
   }

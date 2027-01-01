@@ -8,7 +8,7 @@ window.BOOK_CHAPTERS = [
     "sections": [
       {
         "id": "c1",
-        "code": "Ca 1",
+        "code": "1.1",
         "title": "Trẻ nhũ nhi thở khò khè (khó thở có tiếng rít)",
         "blocks": [
           {
@@ -119,7 +119,7 @@ window.BOOK_CHAPTERS = [
       },
       {
         "id": "c2",
-        "code": "Ca 2",
+        "code": "1.2",
         "title": "Trẻ nhỏ xuất hiện tiếng thở rít cấp tính",
         "blocks": [
           {
@@ -164,7 +164,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Không nên khám đường hô hấp trên của trẻ bị thở rít và không nên làm trẻ khó chịu khi thực hiện các thủ thuật gây đau như xét nghiệm máu. Điều này là vì có một nguy cơ nhỏ là việc này có thể dẫn đến tình trạng xấu đi, khiến tắc nghẽn một phần tiến triển thành tắc nghẽn hoàn toàn và ngừng hô hấp. ! Chẩn đoán phân biệt chứng thở rít cấp tính"
+            "text": "Không nên khám đường hô hấp trên của trẻ bị thở rít và không nên làm trẻ khó chịu khi thực hiện các thủ thuật gây đau như xét nghiệm máu. Điều này là vì có một nguy cơ nhỏ là việc này có thể dẫn đến tình trạng xấu đi, khiến tắc nghẽn một phần tiến triển thành tắc nghẽn hoàn toàn và ngừng hô hấp.! Chẩn đoán phân biệt chứng thở rít cấp tính"
           },
           {
             "type": "bullet",
@@ -258,7 +258,7 @@ window.BOOK_CHAPTERS = [
       },
       {
         "id": "c3",
-        "code": "Ca 3",
+        "code": "1.3",
         "title": "Trẻ nhũ nhi ho nhiều, khò khè kéo dài",
         "blocks": [
           {
@@ -315,7 +315,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Khoảng 2-3% trẻ sơ sinh nhập viện mỗi năm do viêm phế quản do virus RSV, nhưng nhiều trường hợp khác được điều trị tại nhà. Có thể phòng ngừa bằng globulin miễn dịch đơn dòng chống RSV (Palivizumab) nhưng phương pháp này chỉ dành cho trẻ sơ sinh có nguy cơ cao, ví dụ như trẻ sinh non cần thở oxy, vì thuốc này rất đắt. Hiện chưa có vắc-xin phòng ngừa. ! Chỉ định chuyển viện"
+            "text": "Khoảng 2-3% trẻ sơ sinh nhập viện mỗi năm do viêm phế quản do virus RSV, nhưng nhiều trường hợp khác được điều trị tại nhà. Có thể phòng ngừa bằng globulin miễn dịch đơn dòng chống RSV (Palivizumab) nhưng phương pháp này chỉ dành cho trẻ sơ sinh có nguy cơ cao, ví dụ như trẻ sinh non cần thở oxy, vì thuốc này rất đắt. Hiện chưa có vắc-xin phòng ngừa.! Chỉ định chuyển viện"
           },
           {
             "type": "bullet",
@@ -355,11 +355,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Trẻ sơ sinh được xuất viện khi đủ khỏe để tiếp tục hồi phục tại nhà, nhưng nhiều trẻ vẫn tiếp tục ho và thở khò khè trong nhiều tuần và gặp các triệu chứng tương tự khi bị nhiễm trùng đường hô hấp trên sau đó. Phản ứng với phương pháp điều trị hen suyễn thông thường là..."
-          },
-          {
-            "type": "paragraph",
-            "text": "có thể thay đổi. Thuốc đối kháng leukotriene có thể đóng vai trò nhất định. Việc tiếp xúc với khói thuốc lá phải được xem xét."
+            "text": "Trẻ sơ sinh được xuất viện khi đủ khỏe để tiếp tục hồi phục tại nhà, nhưng nhiều trẻ vẫn tiếp tục ho và thở khò khè trong nhiều tuần và gặp các triệu chứng tương tự khi bị nhiễm trùng đường hô hấp trên sau đó. Phản ứng với phương pháp điều trị hen suyễn thông thường là có thể thay đổi. Thuốc đối kháng leukotriene có thể đóng vai trò nhất định. Việc tiếp xúc với khói thuốc lá phải được xem xét."
           },
           {
             "type": "paragraph",
@@ -385,7 +381,7 @@ window.BOOK_CHAPTERS = [
       },
       {
         "id": "c4",
-        "code": "Ca 4",
+        "code": "1.4",
         "title": "Trẻ ho mạn tính kéo dài",
         "blocks": [
           {
@@ -532,7 +528,7 @@ window.BOOK_CHAPTERS = [
       },
       {
         "id": "c5",
-        "code": "Ca 5",
+        "code": "1.5",
         "title": "Trẻ nhiễm trùng hô hấp dưới tái phát",
         "blocks": [
           {
@@ -541,11 +537,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Conor là một bé trai 4 tuổi, được chuyển từ khoa cấp cứu vào khoa nhi vì viêm phổi. Đây là lần nhập viện thứ tư của cậu bé. Trong năm đầu đời, cậu bé đã hai lần nhập viện vì viêm phế quản, cần thở oxy vài ngày, và khoảng 6 tháng trước, cậu bé lại nhập viện vì viêm phổi, cũng cần thở oxy và truyền kháng sinh tĩnh mạch. Cậu bé đã được bác sĩ gia đình kê nhiều đợt kháng sinh đường uống trong vài năm qua để điều trị nhiễm trùng đường hô hấp. Cậu bé cũng bị đau bụng tái phát và bố mẹ cho biết phân của cậu bé to và có mùi khó chịu. Cả bố và mẹ cậu bé đều hút 20-30 điếu thuốc mỗi ngày. Cậu bé chưa được tiêm chủng."
-          },
-          {
-            "type": "paragraph",
-            "text": "vì bố mẹ cậu ấy lo lắng về những tác dụng phụ có thể xảy ra."
+            "text": "Conor là một bé trai 4 tuổi, được chuyển từ khoa cấp cứu vào khoa nhi vì viêm phổi. Đây là lần nhập viện thứ tư của cậu bé. Trong năm đầu đời, cậu bé đã hai lần nhập viện vì viêm phế quản, cần thở oxy vài ngày, và khoảng 6 tháng trước, cậu bé lại nhập viện vì viêm phổi, cũng cần thở oxy và truyền kháng sinh tĩnh mạch. Cậu bé đã được bác sĩ gia đình kê nhiều đợt kháng sinh đường uống trong vài năm qua để điều trị nhiễm trùng đường hô hấp. Cậu bé cũng bị đau bụng tái phát và bố mẹ cho biết phân của cậu bé to và có mùi khó chịu. Cả bố và mẹ cậu bé đều hút 20-30 điếu thuốc mỗi ngày. Cậu bé chưa được tiêm chủng vì bố mẹ cậu ấy lo lắng về những tác dụng phụ có thể xảy ra."
           },
           {
             "type": "subheading",
@@ -553,11 +545,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Cậu bé nhỏ con (chiều cao ở bách phân vị thứ 9, cân nặng ở bách phân vị thứ 2), xanh xao, trông khổ sở và rất bám mẹ. Cậu bé bị ngón tay dùi trống. Nhiệt độ cơ thể là 38,7°C, nhịp thở 40 nhịp/phút, nhịp tim 140 nhịp/phút và độ bão hòa oxy 89% trong không khí (95% khi thở oxy qua mặt nạ). Có hiện tượng giảm lượng khí vào phổi ở đáy phổi bên trái, nghe thấy tiếng thở phế quản ở vùng giữa bên trái, và nghe thấy tiếng ran thô ở cả hai bên ngực. Khám tim mạch không có gì bất thường. Bụng cậu bé hơi chướng."
-          },
-          {
-            "type": "paragraph",
-            "text": "nhưng không phải đấu thầu."
+            "text": "Cậu bé nhỏ con (chiều cao ở bách phân vị thứ 9, cân nặng ở bách phân vị thứ 2), xanh xao, trông khổ sở và rất bám mẹ. Cậu bé bị ngón tay dùi trống. Nhiệt độ cơ thể là 38,7°C, nhịp thở 40 nhịp/phút, nhịp tim 140 nhịp/phút và độ bão hòa oxy 89% trong không khí (95% khi thở oxy qua mặt nạ). Có hiện tượng giảm lượng khí vào phổi ở đáy phổi bên trái, nghe thấy tiếng thở phế quản ở vùng giữa bên trái, và nghe thấy tiếng ran thô ở cả hai bên ngực. Khám tim mạch không có gì bất thường. Bụng cậu bé hơi chướng nhưng không đau khi ấn."
           },
           {
             "type": "subheading",
@@ -615,7 +603,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Xơ nang là một bệnh di truyền lặn trên nhiễm sắc thể thường, ảnh hưởng đến 1 trong 2500 trẻ em sinh ra ở Anh. Đây là rối loạn di truyền lặn trên nhiễm sắc thể thường phổ biến nhất trong dân số da trắng. Xơ nang do khiếm khuyết trong gen mã hóa chất điều hòa dẫn truyền qua màng tế bào CF (CFTR) gây ra. Gen này mã hóa một protein hoạt động như một kênh clorua và được điều hòa bởi AMP vòng. Xơ nang gây rối loạn chức năng của nhiều cơ quan – nổi bật nhất là phổi, ruột, tuyến tụy và gan. Các biểu hiện lâm sàng của CF có thể rất khác nhau, ảnh hưởng đến độ tuổi khởi phát, triệu chứng và mức độ nghiêm trọng của sự tổn thương ở các cơ quan khác nhau. Do đó, cần xem xét khả năng mắc CF trong bất kỳ trường hợp nào được liệt kê dưới đây. ! Các biểu hiện của bệnh xơ nang Sơ sinh"
+            "text": "Xơ nang là một bệnh di truyền lặn trên nhiễm sắc thể thường, ảnh hưởng đến 1 trong 2500 trẻ em sinh ra ở Anh. Đây là rối loạn di truyền lặn trên nhiễm sắc thể thường phổ biến nhất trong dân số da trắng. Xơ nang do khiếm khuyết trong gen mã hóa chất điều hòa dẫn truyền qua màng tế bào CF (CFTR) gây ra. Gen này mã hóa một protein hoạt động như một kênh clorua và được điều hòa bởi AMP vòng. Xơ nang gây rối loạn chức năng của nhiều cơ quan – nổi bật nhất là phổi, ruột, tuyến tụy và gan. Các biểu hiện lâm sàng của CF có thể rất khác nhau, ảnh hưởng đến độ tuổi khởi phát, triệu chứng và mức độ nghiêm trọng của sự tổn thương ở các cơ quan khác nhau. Do đó, cần xem xét khả năng mắc CF trong bất kỳ trường hợp nào được liệt kê dưới đây.! Các biểu hiện của bệnh xơ nang Sơ sinh"
           },
           {
             "type": "bullet",
@@ -693,7 +681,7 @@ window.BOOK_CHAPTERS = [
       },
       {
         "id": "c6",
-        "code": "Ca 6",
+        "code": "1.6",
         "title": "Thiếu niên khò khè khi gắng sức",
         "blocks": [
           {
@@ -738,7 +726,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Cậu bé này lại bị một đợt hen suyễn cấp tính khác. Nguyên nhân tiềm ẩn rất có thể là do không tuân thủ đúng phác đồ điều trị tại nhà. Điều này phổ biến ở mọi lứa tuổi nhưng đặc biệt là ở thanh thiếu niên với sự độc lập ngày càng tăng và hành vi thích mạo hiểm. ! Dấu hiệu của suy hô hấp sắp xảy ra"
+            "text": "Cậu bé này lại bị một đợt hen suyễn cấp tính khác. Nguyên nhân tiềm ẩn rất có thể là do không tuân thủ đúng phác đồ điều trị tại nhà. Điều này phổ biến ở mọi lứa tuổi nhưng đặc biệt là ở thanh thiếu niên với sự độc lập ngày càng tăng và hành vi thích mạo hiểm.! Dấu hiệu của suy hô hấp sắp xảy ra"
           },
           {
             "type": "bullet",
@@ -837,10 +825,6 @@ window.BOOK_CHAPTERS = [
             "text": "Nguyên nhân phổ biến nhất gây ra tình trạng hen suyễn mãn tính trở nặng cấp tính là do không tuân thủ điều trị đúng cách."
           },
           {
-            "type": "paragraph",
-            "text": "để điều trị."
-          },
-          {
             "type": "bullet",
             "text": "Việc quản lý tại nhà cần được xem xét lại trong bất kỳ đợt nhập viện cấp tính nào."
           }
@@ -848,7 +832,7 @@ window.BOOK_CHAPTERS = [
       },
       {
         "id": "c7",
-        "code": "Ca 7",
+        "code": "1.7",
         "title": "Trẻ sốt và khó thở cấp",
         "blocks": [
           {
@@ -1009,7 +993,7 @@ window.BOOK_CHAPTERS = [
       },
       {
         "id": "c8",
-        "code": "Ca 8",
+        "code": "1.8",
         "title": "Thiếu niên đau ngực cấp",
         "blocks": [
           {
@@ -1070,7 +1054,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Tình trạng hồi hộp được mô tả có thể là do nhịp tim nhanh trong khi tập thể dục. ! Chẩn đoán phân biệt cơn đau ngực"
+            "text": "Tình trạng hồi hộp được mô tả có thể là do nhịp tim nhanh trong khi tập thể dục.! Chẩn đoán phân biệt cơn đau ngực"
           },
           {
             "type": "bullet",
@@ -1157,7 +1141,7 @@ window.BOOK_CHAPTERS = [
     "sections": [
       {
         "id": "c9",
-        "code": "Ca 9",
+        "code": "2.1",
         "title": "Trẻ sơ sinh tím tái",
         "blocks": [
           {
@@ -1248,7 +1232,7 @@ window.BOOK_CHAPTERS = [
       },
       {
         "id": "c10",
-        "code": "Ca 10",
+        "code": "2.2",
         "title": "Trẻ sơ sinh bị sốc",
         "blocks": [
           {
@@ -1329,7 +1313,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Hẹp van động mạch chủ nghiêm trọng ! Chẩn đoán phân biệt trường hợp trẻ sơ sinh bị suy sụp"
+            "text": "Hẹp van động mạch chủ nghiêm trọng! Chẩn đoán phân biệt trường hợp trẻ sơ sinh bị suy sụp"
           },
           {
             "type": "bullet",
@@ -1383,7 +1367,7 @@ window.BOOK_CHAPTERS = [
       },
       {
         "id": "c11",
-        "code": "Ca 11",
+        "code": "2.3",
         "title": "Trẻ nhũ nhi da tái nhợt và khó thở",
         "blocks": [
           {
@@ -1550,7 +1534,7 @@ window.BOOK_CHAPTERS = [
       },
       {
         "id": "c12",
-        "code": "Ca 12",
+        "code": "2.4",
         "title": "Phát hiện tình cờ tiếng thổi tim",
         "blocks": [
           {
@@ -1739,7 +1723,7 @@ window.BOOK_CHAPTERS = [
       },
       {
         "id": "c13",
-        "code": "Ca 13",
+        "code": "2.5",
         "title": "Cơn ngất / bất thường thoáng qua ở trẻ",
         "blocks": [
           {
@@ -1748,11 +1732,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Cô bé vẫn cảm thấy yếu trong vài giờ sau đó. Sian bị co giật do sốt cao lúc 18 tháng tuổi và đã ngất xỉu khoảng năm lần, chủ yếu là trong những tình huống xúc động hoặc khi trời nóng. Cô bé tự nhận mình là một người hay lo lắng và thỉnh thoảng cảm thấy tim đập nhanh. Cô bé chưa bao giờ phải nhập viện, nhưng đã đến gặp bác sĩ gia đình vì kinh nguyệt ra nhiều. Trong gia đình không có tiền sử động kinh, nhưng dì của cô bé đã đột quỵ và qua đời ở tuổi 28 tại Canada. Cô bé đang học giỏi nhất lớp."
-          },
-          {
-            "type": "paragraph",
-            "text": "và mong muốn trở thành bác sĩ hoặc luật sư."
+            "text": "Cô bé vẫn cảm thấy yếu trong vài giờ sau đó. Sian bị co giật do sốt cao lúc 18 tháng tuổi và đã ngất xỉu khoảng năm lần, chủ yếu là trong những tình huống xúc động hoặc khi trời nóng. Cô bé tự nhận mình là một người hay lo lắng và thỉnh thoảng cảm thấy tim đập nhanh. Cô bé chưa bao giờ phải nhập viện, nhưng đã đến gặp bác sĩ gia đình vì kinh nguyệt ra nhiều. Trong gia đình không có tiền sử động kinh, nhưng dì của cô bé đã đột quỵ và qua đời ở tuổi 28 tại Canada. Cô bé đang học giỏi nhất lớp và mong muốn trở thành bác sĩ hoặc luật sư."
           },
           {
             "type": "subheading",
@@ -1837,10 +1817,6 @@ window.BOOK_CHAPTERS = [
             "text": "Nguyên nhân phổ biến nhất gây ngất xỉu ở thanh thiếu niên là do cơ chế thần kinh (phản xạ phế vị)."
           },
           {
-            "type": "paragraph",
-            "text": "ngất xỉu."
-          },
-          {
             "type": "bullet",
             "text": "Các nguyên nhân tim mạch luôn cần được xem xét trong chẩn đoán phân biệt bệnh động kinh và các cơn ngất / bất thường thoáng qua."
           },
@@ -1861,7 +1837,7 @@ window.BOOK_CHAPTERS = [
     "sections": [
       {
         "id": "c14",
-        "code": "Ca 14",
+        "code": "3.1",
         "title": "Bé trai uống nhiều, khát nhiều",
         "blocks": [
           {
@@ -2032,7 +2008,7 @@ window.BOOK_CHAPTERS = [
       },
       {
         "id": "c15",
-        "code": "Ca 15",
+        "code": "3.2",
         "title": "Bé trai cao bất thường",
         "blocks": [
           {
@@ -2045,11 +2021,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Cậu không được siêu âm tim. Cậu học tập tốt ở trường. Em gái 7 tuổi của cậu dường như nằm trong nhóm 75% chiều cao trung bình. Mẹ cậu được đo chiều cao tại phòng khám và cao 1,66 m. Điều này xếp bà vào nhóm 50% chiều cao trung bình."
-          },
-          {
-            "type": "paragraph",
-            "text": "và phân vị thứ 75 đối với nữ giới."
+            "text": "Cậu không được siêu âm tim. Cậu học tập tốt ở trường. Em gái 7 tuổi của cậu dường như nằm trong nhóm 75% chiều cao trung bình. Mẹ cậu được đo chiều cao tại phòng khám và cao 1,66 m. Điều này xếp bà vào nhóm 50% chiều cao trung bình và phân vị thứ 75 đối với nữ giới."
           },
           {
             "type": "subheading",
@@ -2057,11 +2029,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Zak cao và mảnh khảnh. Chiều cao của anh ấy là 1,58 m (bách phân vị thứ 99,6) và cân nặng 35 kg (bách phân vị thứ 75). Sải tay của anh ấy là 168 cm. Anh ấy có các ngón tay dài, thon và ngón cái, khi khép hoàn toàn vào lòng bàn tay, nhô ra ngoài bờ xương trụ. Anh ấy bị lõm ngực (lồng hình phễu) nhưng khám hô hấp bình thường. Anh ấy có tiếng click giữa tâm thu và tiếng thổi cuối tâm thu nghe được ở mỏm tim. Khám bụng bình thường."
-          },
-          {
-            "type": "paragraph",
-            "text": "và cậu bé chưa đến tuổi dậy thì."
+            "text": "Zak cao và mảnh khảnh. Chiều cao của anh ấy là 1,58 m (bách phân vị thứ 99,6) và cân nặng 35 kg (bách phân vị thứ 75). Sải tay của anh ấy là 168 cm. Anh ấy có các ngón tay dài, thon và ngón cái, khi khép hoàn toàn vào lòng bàn tay, nhô ra ngoài bờ xương trụ. Anh ấy bị lõm ngực (lồng hình phễu) nhưng khám hô hấp bình thường. Anh ấy có tiếng click giữa tâm thu và tiếng thổi cuối tâm thu nghe được ở mỏm tim. Khám bụng bình thường và cậu bé chưa đến tuổi dậy thì."
           },
           {
             "type": "subheading",
@@ -2115,7 +2083,7 @@ window.BOOK_CHAPTERS = [
       },
       {
         "id": "c16",
-        "code": "Ca 16",
+        "code": "3.3",
         "title": "Bé gái thấp lùn",
         "blocks": [
           {
@@ -2228,7 +2196,7 @@ window.BOOK_CHAPTERS = [
       },
       {
         "id": "c17",
-        "code": "Ca 17",
+        "code": "3.4",
         "title": "Bé trai thừa cân – béo phì",
         "blocks": [
           {
@@ -2355,7 +2323,7 @@ window.BOOK_CHAPTERS = [
       },
       {
         "id": "c18",
-        "code": "Ca 18",
+        "code": "3.5",
         "title": "Bé gái dậy thì sớm",
         "blocks": [
           {
@@ -2468,7 +2436,7 @@ window.BOOK_CHAPTERS = [
       },
       {
         "id": "c19",
-        "code": "Ca 19",
+        "code": "3.6",
         "title": "Bé trai chậm dậy thì",
         "blocks": [
           {
@@ -2557,7 +2525,7 @@ window.BOOK_CHAPTERS = [
       },
       {
         "id": "c20",
-        "code": "Ca 20",
+        "code": "3.7",
         "title": "Cơ quan sinh dục ngoài mơ hồ ở trẻ sơ sinh",
         "blocks": [
           {
@@ -2678,7 +2646,7 @@ window.BOOK_CHAPTERS = [
       },
       {
         "id": "c21",
-        "code": "Ca 21",
+        "code": "3.8",
         "title": "Bé trai có ngực to (nữ hóa tuyến vú)",
         "blocks": [
           {
@@ -2773,7 +2741,7 @@ window.BOOK_CHAPTERS = [
       },
       {
         "id": "c22",
-        "code": "Ca 22",
+        "code": "3.9",
         "title": "Bé trai chân vòng kiềng",
         "blocks": [
           {
@@ -2923,7 +2891,7 @@ window.BOOK_CHAPTERS = [
     "sections": [
       {
         "id": "c23",
-        "code": "Ca 23",
+        "code": "4.1",
         "title": "Trẻ nhũ nhi nôn trớ kéo dài",
         "blocks": [
           {
@@ -2984,7 +2952,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Tình trạng nhiễm kiềm giảm clo máu là đặc trưng và là do nôn ra HCl. Nồng độ kali thấp là do thận giữ lại các ion hydro để ưu tiên các ion kali. Nồng độ urê và creatinin tăng cao cho thấy trẻ cũng bị mất nước nhẹ. Tỷ lệ nam/nữ là 4:1 và đôi khi có tiền sử gia đình (di truyền đa yếu tố). ! Chẩn đoán phân biệt"
+            "text": "Tình trạng nhiễm kiềm giảm clo máu là đặc trưng và là do nôn ra HCl. Nồng độ kali thấp là do thận giữ lại các ion hydro để ưu tiên các ion kali. Nồng độ urê và creatinin tăng cao cho thấy trẻ cũng bị mất nước nhẹ. Tỷ lệ nam/nữ là 4:1 và đôi khi có tiền sử gia đình (di truyền đa yếu tố).! Chẩn đoán phân biệt"
           },
           {
             "type": "bullet",
@@ -3034,7 +3002,7 @@ window.BOOK_CHAPTERS = [
       },
       {
         "id": "c24",
-        "code": "Ca 24",
+        "code": "4.2",
         "title": "Trẻ tiêu chảy ra máu",
         "blocks": [
           {
@@ -3095,7 +3063,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Bệnh lồng ruột thường gặp ở trẻ từ 3 tháng đến 3 tuổi. Nguyên nhân là do một phần ruột bị lồng vào phần ruột liền kề phía xa. Hầu hết các trường hợp lồng ruột là lồng ruột hồi tràng - đại tràng. Chúng gây ra hiện tượng giãn các mạch máu mạc treo, có thể dẫn đến thiếu máu cục bộ hoặc nhồi máu ruột. Vì lý do này, cần phải tiến hành chẩn đoán và điều trị khẩn cấp. Thông thường, trẻ sẽ có những cơn đau dữ dội, trong đó trẻ trở nên rất xanh xao; phân có lẫn máu và chất nhầy (do đó có tên gọi là phân thạch lý chua đỏ); và một khối u hình xúc xích (chính là phần ruột bị lồng) ở vùng bụng trên bên phải. Khi bệnh tiến triển, có thể dẫn đến tắc ruột, viêm phúc mạc và nhiễm trùng huyết. Phương pháp chẩn đoán chính là siêu âm. ! Nguyên nhân gây chảy máu trực tràng"
+            "text": "Bệnh lồng ruột thường gặp ở trẻ từ 3 tháng đến 3 tuổi. Nguyên nhân là do một phần ruột bị lồng vào phần ruột liền kề phía xa. Hầu hết các trường hợp lồng ruột là lồng ruột hồi tràng - đại tràng. Chúng gây ra hiện tượng giãn các mạch máu mạc treo, có thể dẫn đến thiếu máu cục bộ hoặc nhồi máu ruột. Vì lý do này, cần phải tiến hành chẩn đoán và điều trị khẩn cấp. Thông thường, trẻ sẽ có những cơn đau dữ dội, trong đó trẻ trở nên rất xanh xao; phân có lẫn máu và chất nhầy (do đó có tên gọi là phân thạch lý chua đỏ); và một khối u hình xúc xích (chính là phần ruột bị lồng) ở vùng bụng trên bên phải. Khi bệnh tiến triển, có thể dẫn đến tắc ruột, viêm phúc mạc và nhiễm trùng huyết. Phương pháp chẩn đoán chính là siêu âm.! Nguyên nhân gây chảy máu trực tràng"
           },
           {
             "type": "bullet",
@@ -3157,7 +3125,7 @@ window.BOOK_CHAPTERS = [
       },
       {
         "id": "c25",
-        "code": "Ca 25",
+        "code": "4.3",
         "title": "Thiếu niên tiêu chảy mạn tính",
         "blocks": [
           {
@@ -3320,7 +3288,7 @@ window.BOOK_CHAPTERS = [
       },
       {
         "id": "c26",
-        "code": "Ca 26",
+        "code": "4.4",
         "title": "Tiêu chảy cấp và nôn ở trẻ nhỏ",
         "blocks": [
           {
@@ -3349,11 +3317,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "(Biểu đồ tăng trưởng của người mắc hội chứng Down). Bệnh nhân được tiến hành xét nghiệm truyền dịch tại khoa cấp cứu. Anh ta uống 60 ml dung dịch điện giải trong vòng 2 giờ và nôn một lần xuống sàn. Anh ta không đi tiểu được."
-          },
-          {
-            "type": "paragraph",
-            "text": "vào túi đựng nước tiểu trong suốt thời gian này."
+            "text": "(Biểu đồ tăng trưởng của người mắc hội chứng Down). Bệnh nhân được tiến hành xét nghiệm truyền dịch tại khoa cấp cứu. Anh ta uống 60 ml dung dịch điện giải trong vòng 2 giờ và nôn một lần xuống sàn. Anh ta không đi tiểu được vào túi đựng nước tiểu trong suốt thời gian này."
           },
           {
             "type": "subheading",
@@ -3433,17 +3397,13 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Việc bù dịch phải đáp ứng được lượng dịch thiếu hụt cộng với nhu cầu duy trì."
-          },
-          {
-            "type": "paragraph",
-            "text": "cộng thêm các khoản lỗ đang diễn ra."
+            "text": "Việc bù dịch phải đáp ứng được lượng dịch thiếu hụt cộng với nhu cầu duy trì cộng thêm các khoản lỗ đang diễn ra."
           }
         ]
       },
       {
         "id": "c27",
-        "code": "Ca 27",
+        "code": "4.5",
         "title": "Đau bụng cấp tính ở trẻ",
         "blocks": [
           {
@@ -3512,7 +3472,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Nếu có sự không chắc chắn về chẩn đoán, thường sẽ tiến hành khám lâm sàng và siêu âm lặp lại. Khi chẩn đoán rõ ràng trên lâm sàng, việc trì hoãn phẫu thuật để thực hiện chẩn đoán hình ảnh có thể dẫn đến thủng ruột thừa. ! Nguyên nhân gây đau vùng hạ sườn phải"
+            "text": "Nếu có sự không chắc chắn về chẩn đoán, thường sẽ tiến hành khám lâm sàng và siêu âm lặp lại. Khi chẩn đoán rõ ràng trên lâm sàng, việc trì hoãn phẫu thuật để thực hiện chẩn đoán hình ảnh có thể dẫn đến thủng ruột thừa.! Nguyên nhân gây đau vùng hạ sườn phải"
           },
           {
             "type": "bullet",
@@ -3574,7 +3534,7 @@ window.BOOK_CHAPTERS = [
       },
       {
         "id": "c28",
-        "code": "Ca 28",
+        "code": "4.6",
         "title": "Đau bụng tái phát ở trẻ",
         "blocks": [
           {
@@ -3647,7 +3607,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Các bà mẹ thường lo lắng rằng RAP báo hiệu sự xuất hiện của kinh nguyệt lần đầu, nhưng điều này thường xảy ra vào cuối giai đoạn dậy thì. Lạm dụng tình dục cần được xem xét trong chẩn đoán phân biệt. ! Chẩn đoán phân biệt đau bụng mãn tính"
+            "text": "Các bà mẹ thường lo lắng rằng RAP báo hiệu sự xuất hiện của kinh nguyệt lần đầu, nhưng điều này thường xảy ra vào cuối giai đoạn dậy thì. Lạm dụng tình dục cần được xem xét trong chẩn đoán phân biệt.! Chẩn đoán phân biệt đau bụng mãn tính"
           },
           {
             "type": "bullet",
@@ -3717,7 +3677,7 @@ window.BOOK_CHAPTERS = [
       },
       {
         "id": "c29",
-        "code": "Ca 29",
+        "code": "4.7",
         "title": "Trẻ nhỏ táo bón kéo dài",
         "blocks": [
           {
@@ -3730,11 +3690,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Gần đây, bác sĩ gia đình chẩn đoán cô ấy bị nhiễm trùng đường tiết niệu. Bệnh nhẹ và đáp ứng tốt với thuốc kháng sinh. Cô ấy sinh con bằng phương pháp mổ lấy thai khẩn cấp."
-          },
-          {
-            "type": "paragraph",
-            "text": "do thai nhi bị suy hô hấp và có lẫn phân su."
+            "text": "Gần đây, bác sĩ gia đình chẩn đoán cô ấy bị nhiễm trùng đường tiết niệu. Bệnh nhẹ và đáp ứng tốt với thuốc kháng sinh. Cô ấy sinh con bằng phương pháp mổ lấy thai khẩn cấp do thai nhi bị suy hô hấp và có lẫn phân su."
           },
           {
             "type": "subheading",
@@ -3766,7 +3722,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Chẩn đoán có khả năng nhất là táo bón chức năng. Tình trạng này liên quan đến khối phân ở vùng bụng dưới. Táo bón nặng có thể dẫn đến nứt hậu môn (và ngược lại). Đây có thể là nguyên nhân gây chảy máu. Vết chảy máu có thể ở sâu bên trong hậu môn và do đó không thể nhìn thấy khi khám. Tình trạng són phân là không tự chủ và do phân lỏng rò rỉ từ phía trên khối phân cứng trong trực tràng. Nên nghi ngờ mắc bệnh Hirschsprung nếu trẻ không thải phân su trong 24 giờ đầu đời. Tuy nhiên, trong trường hợp này, việc thải phân su trong tử cung, không có triệu chứng trong 2 năm đầu đời và cân nặng bình thường khiến chẩn đoán đó khó xảy ra. Hơn nữa, trong bệnh Hirschsprung, trực tràng thường trống rỗng. ! Nguyên nhân gây táo bón"
+            "text": "Chẩn đoán có khả năng nhất là táo bón chức năng. Tình trạng này liên quan đến khối phân ở vùng bụng dưới. Táo bón nặng có thể dẫn đến nứt hậu môn (và ngược lại). Đây có thể là nguyên nhân gây chảy máu. Vết chảy máu có thể ở sâu bên trong hậu môn và do đó không thể nhìn thấy khi khám. Tình trạng són phân là không tự chủ và do phân lỏng rò rỉ từ phía trên khối phân cứng trong trực tràng. Nên nghi ngờ mắc bệnh Hirschsprung nếu trẻ không thải phân su trong 24 giờ đầu đời. Tuy nhiên, trong trường hợp này, việc thải phân su trong tử cung, không có triệu chứng trong 2 năm đầu đời và cân nặng bình thường khiến chẩn đoán đó khó xảy ra. Hơn nữa, trong bệnh Hirschsprung, trực tràng thường trống rỗng.! Nguyên nhân gây táo bón"
           },
           {
             "type": "bullet",
@@ -3852,7 +3808,7 @@ window.BOOK_CHAPTERS = [
       },
       {
         "id": "c30",
-        "code": "Ca 30",
+        "code": "4.8",
         "title": "Trẻ nhũ nhi tăng cân kém (chậm tăng trưởng)",
         "blocks": [
           {
@@ -4005,7 +3961,7 @@ window.BOOK_CHAPTERS = [
       },
       {
         "id": "c31",
-        "code": "Ca 31",
+        "code": "4.9",
         "title": "Trẻ nhũ nhi vàng da kéo dài",
         "blocks": [
           {
@@ -4038,11 +3994,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Số lượng bạch cầu 8 × 10⁹/L 6–21 × 10⁹/L Tiểu cầu 205 × 10⁹/L 17–500 × 10⁹/L Hồng cầu lưới 30 × 10⁹/L 10–80 × 10⁹/L Nhóm máu Nhóm máu O Rh"
-          },
-          {
-            "type": "paragraph",
-            "text": "dương tính 0,3–5,0 mU/L Hormone kích thích tuyến giáp 4,6 mU/L 9–23 pmol/L Thyroxine tự do 13 pmol/L 1,7–26 mmol/L (sau 1 tháng) Tổng bilirubin 140 µmol/L 15 phần trăm tổng số Bilirubin liên hợp 110 µmol/L"
+            "text": "Số lượng bạch cầu 8 × 10⁹/L 6–21 × 10⁹/L Tiểu cầu 205 × 10⁹/L 17–500 × 10⁹/L Hồng cầu lưới 30 × 10⁹/L 10–80 × 10⁹/L Nhóm máu Nhóm máu O Rh dương tính 0,3–5,0 mU/L Hormone kích thích tuyến giáp 4,6 mU/L 9–23 pmol/L Thyroxine tự do 13 pmol/L 1,7–26 mmol/L (sau 1 tháng) Tổng bilirubin 140 µmol/L 15 phần trăm tổng số Bilirubin liên hợp 110 µmol/L"
           },
           {
             "type": "subheading",
@@ -4066,7 +4018,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Cần khai thác bệnh sử để xác định thời điểm vàng da xuất hiện lần đầu, vì nguyên nhân gây vàng da sớm khác với nguyên nhân gây vàng da kéo dài. Cần hỏi kỹ cha mẹ về tình trạng phân nhạt màu và nước tiểu sẫm màu. Phân nhạt màu cho thấy sắc tố mật không được bài tiết vào ruột, còn nước tiểu sẫm màu là do sự tích tụ bilirubin liên hợp hòa tan trong nước. Điều này cho thấy có sự tắc nghẽn dòng chảy mật ra khỏi gan. Xét nghiệm nước tiểu bằng que thử cho thấy có bilirubin nhưng không có urobilinogen, vì vậy trẻ này thường có phân nhạt màu và nước tiểu sẫm màu. ! Vàng da sơ sinh cần được điều tra"
+            "text": "Cần khai thác bệnh sử để xác định thời điểm vàng da xuất hiện lần đầu, vì nguyên nhân gây vàng da sớm khác với nguyên nhân gây vàng da kéo dài. Cần hỏi kỹ cha mẹ về tình trạng phân nhạt màu và nước tiểu sẫm màu. Phân nhạt màu cho thấy sắc tố mật không được bài tiết vào ruột, còn nước tiểu sẫm màu là do sự tích tụ bilirubin liên hợp hòa tan trong nước. Điều này cho thấy có sự tắc nghẽn dòng chảy mật ra khỏi gan. Xét nghiệm nước tiểu bằng que thử cho thấy có bilirubin nhưng không có urobilinogen, vì vậy trẻ này thường có phân nhạt màu và nước tiểu sẫm màu.! Vàng da sơ sinh cần được điều tra"
           },
           {
             "type": "bullet",
@@ -4104,7 +4056,7 @@ window.BOOK_CHAPTERS = [
       },
       {
         "id": "c32",
-        "code": "Ca 32",
+        "code": "4.10",
         "title": "Đau bụng và vàng da ở trẻ",
         "blocks": [
           {
@@ -4239,7 +4191,7 @@ window.BOOK_CHAPTERS = [
       },
       {
         "id": "c33",
-        "code": "Ca 33",
+        "code": "4.11",
         "title": "Khối phồng vùng bẹn – bìu",
         "blocks": [
           {
@@ -4249,10 +4201,6 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "William là một bé trai 10 tháng tuổi, đến khám bác sĩ gia đình vì sưng ở bên trái bìu. Cha mẹ cậu bé nhận thấy điều này lần đầu tiên khoảng 2 tuần trước đó khi cậu đang tắm. Đến sáng hôm sau, dường như nó đã biến mất nhưng kể từ đó họ lại thấy nó xuất hiện không thường xuyên. Có vẻ như nó không gây khó chịu gì cho cậu bé. William được sinh mổ cấp cứu ở tuần thứ 34 của thai kỳ sau khi các lần siêu âm liên tiếp cho thấy sự phát triển trong tử cung kém. Cân nặng lúc sinh của cậu là 1,6 kg (bách phân vị thứ 2). Nhau thai ở trong tình trạng kém. Quá trình sơ sinh của cậu diễn ra suôn sẻ và cậu đang phát triển tốt."
-          },
-          {
-            "type": "paragraph",
-            "text": "tiến bộ."
           },
           {
             "type": "subheading",
@@ -4369,7 +4317,7 @@ window.BOOK_CHAPTERS = [
     "sections": [
       {
         "id": "c34",
-        "code": "Ca 34",
+        "code": "5.1",
         "title": "Đau bụng và tiểu buốt",
         "blocks": [
           {
@@ -4464,7 +4412,7 @@ window.BOOK_CHAPTERS = [
       },
       {
         "id": "c35",
-        "code": "Ca 35",
+        "code": "5.2",
         "title": "Nước tiểu đỏ (tiểu máu)",
         "blocks": [
           {
@@ -4635,7 +4583,7 @@ window.BOOK_CHAPTERS = [
       },
       {
         "id": "c36",
-        "code": "Ca 36",
+        "code": "5.3",
         "title": "Trẻ bị phù mặt",
         "blocks": [
           {
@@ -4758,7 +4706,7 @@ window.BOOK_CHAPTERS = [
       },
       {
         "id": "c37",
-        "code": "Ca 37",
+        "code": "5.4",
         "title": "Trẻ đái dầm",
         "blocks": [
           {
@@ -4873,7 +4821,7 @@ window.BOOK_CHAPTERS = [
       },
       {
         "id": "c38",
-        "code": "Ca 38",
+        "code": "5.5",
         "title": "Tăng huyết áp ở trẻ em",
         "blocks": [
           {
@@ -5013,7 +4961,7 @@ window.BOOK_CHAPTERS = [
     "sections": [
       {
         "id": "c39",
-        "code": "Ca 39",
+        "code": "6.1",
         "title": "Trẻ sốt kèm phát ban",
         "blocks": [
           {
@@ -5148,7 +5096,7 @@ window.BOOK_CHAPTERS = [
       },
       {
         "id": "c40",
-        "code": "Ca 40",
+        "code": "6.2",
         "title": "Sốt ở trẻ mới trở về từ vùng nhiệt đới",
         "blocks": [
           {
@@ -5295,7 +5243,7 @@ window.BOOK_CHAPTERS = [
       },
       {
         "id": "c41",
-        "code": "Ca 41",
+        "code": "6.3",
         "title": "Trẻ bị ghèn dính mắt (viêm kết mạc)",
         "blocks": [
           {
@@ -5386,7 +5334,7 @@ window.BOOK_CHAPTERS = [
       },
       {
         "id": "c42",
-        "code": "Ca 42",
+        "code": "6.4",
         "title": "Trẻ sốt kéo dài không rõ nguyên nhân",
         "blocks": [
           {
@@ -5395,11 +5343,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Ben là một bé trai 2 tuổi, được đưa đến phòng khám nhi khoa cấp cứu với các triệu chứng sốt, mắt đỏ, đau họng và phát ban kéo dài 10 ngày. Bé cũng thỉnh thoảng bị ho. Mẹ bé mô tả bé rất khó chịu và biếng ăn. Không có tiền sử đi du lịch hoặc tiếp xúc với các bệnh truyền nhiễm. Ben đã được bác sĩ gia đình kê đơn thuốc Amoxyl trong 6 ngày nhưng không có tác dụng. Bé đã được phẫu thuật thoát vị bẹn khi mới 2 tuần tuổi."
-          },
-          {
-            "type": "paragraph",
-            "text": "ở độ tuổi nhất định. Không có tiền sử bệnh lý đáng chú ý nào khác."
+            "text": "Ben là một bé trai 2 tuổi, được đưa đến phòng khám nhi khoa cấp cứu với các triệu chứng sốt, mắt đỏ, đau họng và phát ban kéo dài 10 ngày. Bé cũng thỉnh thoảng bị ho. Mẹ bé mô tả bé rất khó chịu và biếng ăn. Không có tiền sử đi du lịch hoặc tiếp xúc với các bệnh truyền nhiễm. Ben đã được bác sĩ gia đình kê đơn thuốc Amoxyl trong 6 ngày nhưng không có tác dụng. Bé đã được phẫu thuật thoát vị bẹn khi mới 2 tuần tuổi ở độ tuổi nhất định. Không có tiền sử bệnh lý đáng chú ý nào khác."
           },
           {
             "type": "subheading",
@@ -5463,7 +5407,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Khi đánh giá tình trạng sốt kéo dài (7 ngày) ở trẻ, cần xem xét các điều kiện sau. ! Nguyên nhân gây sốt kéo dài"
+            "text": "Khi đánh giá tình trạng sốt kéo dài (7 ngày) ở trẻ, cần xem xét các điều kiện sau.! Nguyên nhân gây sốt kéo dài"
           },
           {
             "type": "bullet",
@@ -5505,7 +5449,7 @@ window.BOOK_CHAPTERS = [
       },
       {
         "id": "c43",
-        "code": "Ca 43",
+        "code": "6.5",
         "title": "Trẻ nhiễm trùng tái phát nhiều lần",
         "blocks": [
           {
@@ -5578,7 +5522,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Những hệ lụy của việc nhiễm HIV. ! Ví dụ về các yếu tố làm tăng nguy cơ nhiễm trùng tái phát Sơ đẳng Sơ trung Thiếu hụt kháng thể HIV Thiếu hụt bổ thể Thuốc ức chế miễn dịch giảm bạch cầu trung tính Suy dinh dưỡng Bệnh u hạt mãn tính Hạ lách Suy giảm miễn dịch tế bào Bệnh xơ nang Mất điều hòa vận động do giãn mạch Các dị tật giải phẫu, ví dụ như khuyết tật nền sọ."
+            "text": "Những hệ lụy của việc nhiễm HIV.! Ví dụ về các yếu tố làm tăng nguy cơ nhiễm trùng tái phát Sơ đẳng Sơ trung Thiếu hụt kháng thể HIV Thiếu hụt bổ thể Thuốc ức chế miễn dịch giảm bạch cầu trung tính Suy dinh dưỡng Bệnh u hạt mãn tính Hạ lách Suy giảm miễn dịch tế bào Bệnh xơ nang Mất điều hòa vận động do giãn mạch Các dị tật giải phẫu, ví dụ như khuyết tật nền sọ."
           },
           {
             "type": "subheading",
@@ -5600,7 +5544,7 @@ window.BOOK_CHAPTERS = [
       },
       {
         "id": "c44",
-        "code": "Ca 44",
+        "code": "6.6",
         "title": "Sụt cân không rõ nguyên nhân kèm ho",
         "blocks": [
           {
@@ -5739,11 +5683,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Điều trị chuẩn cho bệnh lao phổi nên bắt đầu bằng bốn loại thuốc: isoniazid, rifampicin, ethambutol và pyrazinamide. Pyridoxine thường được dùng cho thanh thiếu niên để giảm nguy cơ isoniazid gây ra bệnh thần kinh ngoại biên. Các thành viên còn lại trong gia đình cần được sàng lọc để tìm dấu hiệu của bệnh lao hoạt động hoặc tiềm ẩn. Lao tiềm ẩn xảy ra khi một người bị nhiễm vi khuẩn lao, nhưng thay vì gây bệnh, vi khuẩn lao trở nên ngủ đông. Những người mắc lao tiềm ẩn thường không lây nhiễm cho người khác nhưng có nguy cơ phát triển bệnh lao hoạt động trong tương lai. Điều trị dự phòng bằng thuốc (một hoặc hai loại thuốc chống lao) được khuyến cáo cho lao tiềm ẩn."
-          },
-          {
-            "type": "paragraph",
-            "text": "sự nhiễm trùng. Bệnh lao là một bệnh phải khai báo và tỷ lệ mắc bệnh đang gia tăng ở Anh."
+            "text": "Điều trị chuẩn cho bệnh lao phổi nên bắt đầu bằng bốn loại thuốc: isoniazid, rifampicin, ethambutol và pyrazinamide. Pyridoxine thường được dùng cho thanh thiếu niên để giảm nguy cơ isoniazid gây ra bệnh thần kinh ngoại biên. Các thành viên còn lại trong gia đình cần được sàng lọc để tìm dấu hiệu của bệnh lao hoạt động hoặc tiềm ẩn. Lao tiềm ẩn xảy ra khi một người bị nhiễm vi khuẩn lao, nhưng thay vì gây bệnh, vi khuẩn lao trở nên ngủ đông. Những người mắc lao tiềm ẩn thường không lây nhiễm cho người khác nhưng có nguy cơ phát triển bệnh lao hoạt động trong tương lai. Điều trị dự phòng bằng thuốc (một hoặc hai loại thuốc chống lao) được khuyến cáo cho lao tiềm ẩn sự nhiễm trùng. Bệnh lao là một bệnh phải khai báo và tỷ lệ mắc bệnh đang gia tăng ở Anh."
           },
           {
             "type": "paragraph",
@@ -5755,11 +5695,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Cần cảnh giác cao độ với bệnh lao ở trẻ em đến từ các quốc gia có tỷ lệ mắc bệnh cao."
-          },
-          {
-            "type": "paragraph",
-            "text": "với tiền sử bệnh lý phù hợp."
+            "text": "Cần cảnh giác cao độ với bệnh lao ở trẻ em đến từ các quốc gia có tỷ lệ mắc bệnh cao với tiền sử bệnh lý phù hợp."
           },
           {
             "type": "bullet",
@@ -5786,7 +5722,7 @@ window.BOOK_CHAPTERS = [
     "sections": [
       {
         "id": "c45",
-        "code": "Ca 45",
+        "code": "7.1",
         "title": "Phát ban ngứa ở trẻ",
         "blocks": [
           {
@@ -5897,7 +5833,7 @@ window.BOOK_CHAPTERS = [
       },
       {
         "id": "c46",
-        "code": "Ca 46",
+        "code": "7.2",
         "title": "Viêm da cơ địa (chàm) trở nặng cấp tính",
         "blocks": [
           {
@@ -5922,7 +5858,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Bản thân mắt trông bình thường nhưng khó đánh giá đầy đủ. Có các tổn thương ở cổ, nách và Hạch bạch huyết vùng bẹn sưng to. Phổi không có bất thường."
+            "text": "Bản thân mắt trông bình thường nhưng khó đánh giá đầy đủ. Có các tổn thương ở cổ, nách và Hạch bạch huyết vùng bẹn sưng to. Phổi không có bất thường trên khuôn mặt của George. KSM và cộng sự, Tập bản đồ màu và tóm tắt về da liễu nhi khoa, McGraw Hill, 2002.)"
           },
           {
             "type": "image",
@@ -5933,10 +5869,6 @@ window.BOOK_CHAPTERS = [
             "figureCode": "Hình 46.1",
             "caption": "Hình ảnh tổn thương da vùng mặt ở bệnh nhi viêm da cơ địa trở nặng.",
             "source": "100 Cases in Paediatrics — Raine, Cunnington & Walker (2009)."
-          },
-          {
-            "type": "paragraph",
-            "text": "trên khuôn mặt của George. KSM và cộng sự, Tập bản đồ màu và tóm tắt về da liễu nhi khoa, McGraw Hill, 2002.)"
           },
           {
             "type": "subheading",
@@ -6010,7 +5942,7 @@ window.BOOK_CHAPTERS = [
       },
       {
         "id": "c47",
-        "code": "Ca 47",
+        "code": "7.3",
         "title": "Trẻ nhũ nhi nổi bóng nước trên da",
         "blocks": [
           {
@@ -6132,7 +6064,7 @@ window.BOOK_CHAPTERS = [
     "sections": [
       {
         "id": "c48",
-        "code": "Ca 48",
+        "code": "8.1",
         "title": "Trẻ xanh xao (thiếu máu)",
         "blocks": [
           {
@@ -6225,7 +6157,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Tình trạng thâm nhiễm tủy xương gây ra sự giãn nở tủy và đau đớn trừ khi nó tiến triển chậm như trong bệnh xơ tủy. Cũng có thể có các triệu chứng và dấu hiệu khác, ví dụ như hạch bạch huyết to hoặc gan lách to trong bệnh bạch cầu. Các hạch bạch huyết to bất thường thường có đường kính 1 cm. Mặc dù da nhợt nhạt, đứa trẻ này vẫn chơi đùa vui vẻ, điều này làm tăng khả năng suy tủy xương. Khoảng 20% bệnh nhân mắc chứng giảm toàn bộ tế bào máu di truyền không có bất kỳ đặc điểm liên quan nào, vì vậy không thể loại trừ nguyên nhân di truyền trên lâm sàng, nhưng những trường hợp này rất hiếm. Cô bé này có thể mắc chứng giảm toàn bộ tế bào máu mắc phải – có thể là thiếu máu bất sản vô căn (AA). Hầu hết các trường hợp dường như do các tế bào lympho T hoạt hóa, sản sinh ra các cytokine ức chế quá trình tạo máu. Nhịp tim nhanh nhẹ và tiếng thổi tim của cô bé rất có thể là do tuần hoàn tăng động thứ phát do thiếu máu. Có thể cần siêu âm tim nếu các triệu chứng này không biến mất hoặc giảm bớt sau khi truyền máu. ! Điều tra bệnh giảm toàn bộ tế bào máu"
+            "text": "Tình trạng thâm nhiễm tủy xương gây ra sự giãn nở tủy và đau đớn trừ khi nó tiến triển chậm như trong bệnh xơ tủy. Cũng có thể có các triệu chứng và dấu hiệu khác, ví dụ như hạch bạch huyết to hoặc gan lách to trong bệnh bạch cầu. Các hạch bạch huyết to bất thường thường có đường kính 1 cm. Mặc dù da nhợt nhạt, đứa trẻ này vẫn chơi đùa vui vẻ, điều này làm tăng khả năng suy tủy xương. Khoảng 20% bệnh nhân mắc chứng giảm toàn bộ tế bào máu di truyền không có bất kỳ đặc điểm liên quan nào, vì vậy không thể loại trừ nguyên nhân di truyền trên lâm sàng, nhưng những trường hợp này rất hiếm. Cô bé này có thể mắc chứng giảm toàn bộ tế bào máu mắc phải – có thể là thiếu máu bất sản vô căn (AA). Hầu hết các trường hợp dường như do các tế bào lympho T hoạt hóa, sản sinh ra các cytokine ức chế quá trình tạo máu. Nhịp tim nhanh nhẹ và tiếng thổi tim của cô bé rất có thể là do tuần hoàn tăng động thứ phát do thiếu máu. Có thể cần siêu âm tim nếu các triệu chứng này không biến mất hoặc giảm bớt sau khi truyền máu.! Điều tra bệnh giảm toàn bộ tế bào máu"
           },
           {
             "type": "bullet",
@@ -6279,7 +6211,7 @@ window.BOOK_CHAPTERS = [
       },
       {
         "id": "c49",
-        "code": "Ca 49",
+        "code": "8.2",
         "title": "Trẻ dễ bầm tím da",
         "blocks": [
           {
@@ -6453,16 +6385,12 @@ window.BOOK_CHAPTERS = [
           {
             "type": "bullet",
             "text": "Nhiễm trùng huyết do não mô cầu là một nguyên nhân quan trọng gây ra ban xuất huyết, cần được điều trị khẩn cấp."
-          },
-          {
-            "type": "paragraph",
-            "text": "sự đối đãi."
           }
         ]
       },
       {
         "id": "c50",
-        "code": "Ca 50",
+        "code": "8.3",
         "title": "Trẻ đau ngực cấp (trên nền bệnh huyết học)",
         "blocks": [
           {
@@ -6555,7 +6483,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "sau 2 ngày. Hiện tượng hồng cầu biến dạng và tích tụ trong mạch máu trở nên trầm trọng hơn do mất nước, thiếu oxy và nhiễm toan, vì vậy cần phải điều chỉnh các yếu tố này bằng cách bù nước và cung cấp oxy bổ sung. Giảm đau đầy đủ (thường là morphine tiêm tĩnh mạch) và vật lý trị liệu giúp bệnh nhân thở sâu đủ để thông khí cho các vùng phổi bị ảnh hưởng. Nên bắt đầu điều trị kháng sinh theo kinh nghiệm, ví dụ như co-amoxiclav và clarithromycin. Trẻ em mắc hội chứng phổi do hồng cầu hình liềm cấp tính cần được thảo luận với bác sĩ nhi khoa giàu kinh nghiệm và bác sĩ huyết học. Nếu tình trạng xấu đi, trẻ có thể cần hỗ trợ hô hấp (áp lực đường thở dương liên tục (CPAP) hoặc đặt nội khí quản và thở máy). Truyền máu bổ sung hoặc truyền máu thay thế cũng có thể cần thiết để giảm tỷ lệ hồng cầu biến dạng."
+            "text": "Hiện tượng hồng cầu biến dạng và tích tụ trong mạch máu trở nên trầm trọng hơn do mất nước, thiếu oxy và nhiễm toan, vì vậy cần phải điều chỉnh các yếu tố này bằng cách bù nước và cung cấp oxy bổ sung. Giảm đau đầy đủ (thường là morphine tiêm tĩnh mạch) và vật lý trị liệu giúp bệnh nhân thở sâu đủ để thông khí cho các vùng phổi bị ảnh hưởng. Nên bắt đầu điều trị kháng sinh theo kinh nghiệm, ví dụ như co-amoxiclav và clarithromycin. Trẻ em mắc hội chứng phổi do hồng cầu hình liềm cấp tính cần được thảo luận với bác sĩ nhi khoa giàu kinh nghiệm và bác sĩ huyết học. Nếu tình trạng xấu đi, trẻ có thể cần hỗ trợ hô hấp (áp lực đường thở dương liên tục (CPAP) hoặc đặt nội khí quản và thở máy). Truyền máu bổ sung hoặc truyền máu thay thế cũng có thể cần thiết để giảm tỷ lệ hồng cầu biến dạng."
           },
           {
             "type": "paragraph",
@@ -6614,10 +6542,6 @@ window.BOOK_CHAPTERS = [
             "text": "Trẻ em mắc bệnh thiếu máu hồng cầu hình liềm dễ bị nhiễm trùng do vi khuẩn có vỏ bọc."
           },
           {
-            "type": "paragraph",
-            "text": "vi khuẩn."
-          },
-          {
             "type": "bullet",
             "text": "Biến chứng của bệnh thiếu máu hồng cầu hình liềm có thể ảnh hưởng đến bất kỳ cơ quan nào."
           }
@@ -6634,7 +6558,7 @@ window.BOOK_CHAPTERS = [
     "sections": [
       {
         "id": "c51",
-        "code": "Ca 51",
+        "code": "9.1",
         "title": "Phát hiện khối u ổ bụng ở trẻ",
         "blocks": [
           {
@@ -6757,7 +6681,7 @@ window.BOOK_CHAPTERS = [
       },
       {
         "id": "c52",
-        "code": "Ca 52",
+        "code": "9.2",
         "title": "Trẻ đi đứng loạng choạng (thất điều)",
         "blocks": [
           {
@@ -6830,11 +6754,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Toby có các triệu chứng và dấu hiệu của chứng mất điều hòa vận động – không có khả năng thực hiện các chuyển động mượt mà, chính xác và phối hợp. Quan sát trong khi chơi là chìa khóa cho phần lớn việc khám thần kinh ở trẻ em. Điều quan trọng là phải tính đến giai đoạn phát triển của trẻ – dáng đi rộng, không vững là bình thường đối với một đứa trẻ mới bắt đầu biết đi nhưng không bình thường đối với một đứa trẻ 4 tuổi đã tự tin trước đó. Các xét nghiệm khác về chứng mất điều hòa vận động bao gồm xét nghiệm gót chân-ống chân và chứng rối loạn vận động phối hợp, nhưng có lẽ cậu bé còn quá nhỏ để có thể đánh giá được kết quả. Hãy làm cho các phần chính thức này trở nên thú vị và hầu hết trẻ em sẽ rất vui vẻ cố gắng hết sức. Hãy nhớ rằng, theo định nghĩa, tất cả các xét nghiệm về rối loạn vận động đều yêu cầu khả năng vận động; do đó, trương lực cơ và sức mạnh phải được đánh giá. Tương tự, cậu bé phải có khả năng nhìn để thực hiện các xét nghiệm."
-          },
-          {
-            "type": "paragraph",
-            "text": "các bài kiểm tra phối hợp. Mất điều hòa vận động thường do rối loạn tiểu não và/hoặc đường dẫn truyền cảm giác ở cột sống sau. Đau cổ, dụi đầu tỏ vẻ khó chịu và nôn mửa là những dấu hiệu rất gợi ý tăng áp lực nội sọ (ICP)."
+            "text": "Toby có các triệu chứng và dấu hiệu của chứng mất điều hòa vận động – không có khả năng thực hiện các chuyển động mượt mà, chính xác và phối hợp. Quan sát trong khi chơi là chìa khóa cho phần lớn việc khám thần kinh ở trẻ em. Điều quan trọng là phải tính đến giai đoạn phát triển của trẻ – dáng đi rộng, không vững là bình thường đối với một đứa trẻ mới bắt đầu biết đi nhưng không bình thường đối với một đứa trẻ 4 tuổi đã tự tin trước đó. Các xét nghiệm khác về chứng mất điều hòa vận động bao gồm xét nghiệm gót chân-ống chân và chứng rối loạn vận động phối hợp, nhưng có lẽ cậu bé còn quá nhỏ để có thể đánh giá được kết quả. Hãy làm cho các phần chính thức này trở nên thú vị và hầu hết trẻ em sẽ rất vui vẻ cố gắng hết sức. Hãy nhớ rằng, theo định nghĩa, tất cả các xét nghiệm về rối loạn vận động đều yêu cầu khả năng vận động; do đó, trương lực cơ và sức mạnh phải được đánh giá. Tương tự, cậu bé phải có khả năng nhìn để thực hiện các xét nghiệm các bài kiểm tra phối hợp. Mất điều hòa vận động thường do rối loạn tiểu não và/hoặc đường dẫn truyền cảm giác ở cột sống sau. Đau cổ, dụi đầu tỏ vẻ khó chịu và nôn mửa là những dấu hiệu rất gợi ý tăng áp lực nội sọ (ICP)."
           },
           {
             "type": "paragraph",
@@ -6842,11 +6762,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Thường gặp ở trẻ em. Do đó, tiểu não là vị trí có khả năng nhất xảy ra bệnh lý, với tình trạng tăng áp lực nội sọ là do não úng thủy thứ phát do tắc nghẽn não thất thứ tư. Nguyên nhân cũng có thể là do dị tật bẩm sinh của tiểu não, chẳng hạn như hội chứng Dandy-Walker hoặc dị tật Chiari, nhưng các triệu chứng của bệnh nhân tương đối mới. Nôn mửa là triệu chứng chính của chứng mất điều hòa tiểu não cấp tính sau một bệnh do virus như thủy đậu, nhưng khởi phát đột ngột và thường nghiêm trọng với rung giật nhãn cầu và rối loạn phát âm, trong khi các triệu chứng và dấu hiệu khác của tăng áp lực nội sọ thường không xuất hiện. Một tổn thương chiếm chỗ có khả năng nhất là ở..."
-          },
-          {
-            "type": "paragraph",
-            "text": "trường hợp của chúng ta. Ở trẻ em, hai phần ba số u não nằm ở hố sọ sau, so với một phần ba ở người lớn. Toby cần chụp MRI (hoặc CT) khẩn cấp."
+            "text": "Thường gặp ở trẻ em. Do đó, tiểu não là vị trí có khả năng nhất xảy ra bệnh lý, với tình trạng tăng áp lực nội sọ là do não úng thủy thứ phát do tắc nghẽn não thất thứ tư. Nguyên nhân cũng có thể là do dị tật bẩm sinh của tiểu não, chẳng hạn như hội chứng Dandy-Walker hoặc dị tật Chiari, nhưng các triệu chứng của bệnh nhân tương đối mới. Nôn mửa là triệu chứng chính của chứng mất điều hòa tiểu não cấp tính sau một bệnh do virus như thủy đậu, nhưng khởi phát đột ngột và thường nghiêm trọng với rung giật nhãn cầu và rối loạn phát âm, trong khi các triệu chứng và dấu hiệu khác của tăng áp lực nội sọ thường không xuất hiện. Một tổn thương chiếm chỗ có khả năng nhất là ở trường hợp của chúng ta. Ở trẻ em, hai phần ba số u não nằm ở hố sọ sau, so với một phần ba ở người lớn. Toby cần chụp MRI (hoặc CT) khẩn cấp."
           },
           {
             "type": "image",
@@ -6860,7 +6776,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "dọc não của Toby. Hình ảnh chụp cộng hưởng từ (MRI) (Hình 52.1) cho thấy khối u ở đường giữa thùy nhung não vùng hố sau kèm theo tràn dịch não. Trong quá trình phẫu thuật mở sọ phía sau, phần lớn khối u đã được cắt bỏ và tình trạng tràn dịch não đã được giải quyết mà không cần đặt ống dẫn lưu não thất-màng bụng. Kết quả mô học xác nhận đó là u nguyên bào tủy, một loại u thần kinh ngoại bì nguyên thủy (PNET), là loại u ác tính ở não phổ biến nhất ở trẻ em. U nguyên bào tủy thường lan rộng qua màng não mềm và bệnh nhân cần phân tích dịch não tủy. Phương pháp điều trị nhận biết được nguy cơ này và thường bao gồm xạ trị sọ-tủy sống. Trong những năm gần đây, tiên lượng đã được cải thiện lên 70-80% nhờ việc áp dụng thêm các phương pháp điều trị khác."
+            "text": "Hình ảnh chụp cộng hưởng từ (MRI) (Hình 52.1) cho thấy khối u ở đường giữa thùy nhung não vùng hố sau kèm theo tràn dịch não. Trong quá trình phẫu thuật mở sọ phía sau, phần lớn khối u đã được cắt bỏ và tình trạng tràn dịch não đã được giải quyết mà không cần đặt ống dẫn lưu não thất-màng bụng. Kết quả mô học xác nhận đó là u nguyên bào tủy, một loại u thần kinh ngoại bì nguyên thủy (PNET), là loại u ác tính ở não phổ biến nhất ở trẻ em. U nguyên bào tủy thường lan rộng qua màng não mềm và bệnh nhân cần phân tích dịch não tủy. Phương pháp điều trị nhận biết được nguy cơ này và thường bao gồm xạ trị sọ-tủy sống. Trong những năm gần đây, tiên lượng đã được cải thiện lên 70-80% nhờ việc áp dụng thêm các phương pháp điều trị khác."
           },
           {
             "type": "paragraph",
@@ -6886,7 +6802,7 @@ window.BOOK_CHAPTERS = [
       },
       {
         "id": "c53",
-        "code": "Ca 53",
+        "code": "9.3",
         "title": "Trẻ nổi hạch bạch huyết to",
         "blocks": [
           {
@@ -7017,7 +6933,7 @@ window.BOOK_CHAPTERS = [
       },
       {
         "id": "c54",
-        "code": "Ca 54",
+        "code": "9.4",
         "title": "Sưng đau vùng vai ở trẻ",
         "blocks": [
           {
@@ -7138,7 +7054,7 @@ window.BOOK_CHAPTERS = [
       },
       {
         "id": "c55",
-        "code": "Ca 55",
+        "code": "9.5",
         "title": "Sốt ở bệnh nhi đang hóa trị",
         "blocks": [
           {
@@ -7172,10 +7088,6 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "Hemoglobin 7,4 g/dL 11,5–15,5 g/dL Số lượng bạch cầu 0.6 × 10⁹/L 6.0–17.5 × 10⁹/L Bạch cầu trung tính 0.1 × 10⁹/L 3.0–5.8 × 10⁹/L"
-          },
-          {
-            "type": "paragraph",
-            "text": "Tiểu cầu 24 × 10⁹/L 150–400 × 10⁹/L Natri 134 mmol/L 138–146 mmol/L Kali 3,8 mmol/L 3,5–5,0 mmol/L Urê 6,2 mmol/L 1,8–6,4 mmol/L Creatinine"
           },
           {
             "type": "paragraph",
@@ -7277,7 +7189,7 @@ window.BOOK_CHAPTERS = [
       },
       {
         "id": "c56",
-        "code": "Ca 56",
+        "code": "9.6",
         "title": "Trẻ đau nhức xương khớp kéo dài",
         "blocks": [
           {
@@ -7445,7 +7357,7 @@ window.BOOK_CHAPTERS = [
     "sections": [
       {
         "id": "c57",
-        "code": "Ca 57",
+        "code": "10.1",
         "title": "Bé gái đi khập khiễng",
         "blocks": [
           {
@@ -7500,7 +7412,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "lâm sàng chỉnh hình, 2003, Churchill Livingstone.)"
+            "text": ")."
           },
           {
             "type": "subheading",
@@ -7646,7 +7558,7 @@ window.BOOK_CHAPTERS = [
       },
       {
         "id": "c58",
-        "code": "Ca 58",
+        "code": "10.2",
         "title": "Đau khớp và sốt ở trẻ",
         "blocks": [
           {
@@ -7655,11 +7567,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Kyle là một bé trai 16 tháng tuổi, được đưa đến khoa nhi điều trị ban ngày với tiền sử 2 ngày khóc không dỗ dành được và sốt lên đến 40 độ C. Bé không muốn ăn và đã nôn hai lần. Không có hiện tượng tiêu chảy. Cha mẹ bé cho biết bé có vẻ đau khi thay tã. Bé bị một vết cắt ở chân phải cách đây 2 tuần, vết thương đã lành và không có tiền sử chấn thương rõ ràng. Kyle sinh đủ tháng và không có tiền sử bệnh lý đáng kể nào khác. Cả cha và mẹ đều thất nghiệp và bé có hai người chị cùng mẹ khác cha, 5 và 3 tuổi. Bé không dùng thuốc thường xuyên."
-          },
-          {
-            "type": "paragraph",
-            "text": "và không có tiền sử dị ứng."
+            "text": "Kyle là một bé trai 16 tháng tuổi, được đưa đến khoa nhi điều trị ban ngày với tiền sử 2 ngày khóc không dỗ dành được và sốt lên đến 40 độ C. Bé không muốn ăn và đã nôn hai lần. Không có hiện tượng tiêu chảy. Cha mẹ bé cho biết bé có vẻ đau khi thay tã. Bé bị một vết cắt ở chân phải cách đây 2 tuần, vết thương đã lành và không có tiền sử chấn thương rõ ràng. Kyle sinh đủ tháng và không có tiền sử bệnh lý đáng kể nào khác. Cả cha và mẹ đều thất nghiệp và bé có hai người chị cùng mẹ khác cha, 5 và 3 tuổi. Bé không dùng thuốc thường xuyên và không có tiền sử dị ứng."
           },
           {
             "type": "subheading",
@@ -7731,7 +7639,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Trẻ em mắc bệnh thiếu máu hồng cầu hình liềm có tỷ lệ nhiễm trùng xương cao hơn. Chẩn đoán phân biệt phụ thuộc vào vị trí nhiễm trùng nhưng bao gồm nhiễm trùng mô mềm và áp xe cơ thắt lưng. Ở trẻ em bị nhiễm trùng huyết không rõ ràng, cần nhớ đến chấn thương, cả do tai nạn và cố ý, và sự xâm nhiễm xương do ung thư như bệnh bạch cầu. ! Các phương thức chụp ảnh khả thi"
+            "text": "Trẻ em mắc bệnh thiếu máu hồng cầu hình liềm có tỷ lệ nhiễm trùng xương cao hơn. Chẩn đoán phân biệt phụ thuộc vào vị trí nhiễm trùng nhưng bao gồm nhiễm trùng mô mềm và áp xe cơ thắt lưng. Ở trẻ em bị nhiễm trùng huyết không rõ ràng, cần nhớ đến chấn thương, cả do tai nạn và cố ý, và sự xâm nhiễm xương do ung thư như bệnh bạch cầu.! Các phương thức chụp ảnh khả thi"
           },
           {
             "type": "bullet",
@@ -7769,7 +7677,7 @@ window.BOOK_CHAPTERS = [
       },
       {
         "id": "c59",
-        "code": "Ca 59",
+        "code": "10.3",
         "title": "Trẻ bị sưng nhiều khớp",
         "blocks": [
           {
@@ -7830,7 +7738,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Zoe bị viêm đa khớp – đau, sưng, nóng và hạn chế vận động ở nhiều khớp. Chứng đau khớp phổ biến hơn nhiều là đau khớp mà không có các triệu chứng khác. ! Chẩn đoán phân biệt viêm đa khớp mãn tính"
+            "text": "Zoe bị viêm đa khớp – đau, sưng, nóng và hạn chế vận động ở nhiều khớp. Chứng đau khớp phổ biến hơn nhiều là đau khớp mà không có các triệu chứng khác.! Chẩn đoán phân biệt viêm đa khớp mãn tính"
           },
           {
             "type": "bullet",
@@ -7912,7 +7820,7 @@ window.BOOK_CHAPTERS = [
       },
       {
         "id": "c60",
-        "code": "Ca 60",
+        "code": "10.4",
         "title": "Biến dạng cột sống ở thiếu niên",
         "blocks": [
           {
@@ -8020,7 +7928,7 @@ window.BOOK_CHAPTERS = [
     "sections": [
       {
         "id": "c61",
-        "code": "Ca 61",
+        "code": "11.1",
         "title": "Trẻ bị co giật",
         "blocks": [
           {
@@ -8175,7 +8083,7 @@ window.BOOK_CHAPTERS = [
       },
       {
         "id": "c62",
-        "code": "Ca 62",
+        "code": "11.2",
         "title": "Trẻ sốt và lơ mơ, ngủ gà",
         "blocks": [
           {
@@ -8296,17 +8204,13 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Không giống như hầu hết các nguyên nhân do virus, viêm màng não do virus herpes simplex loại 1 có liên quan đến..."
-          },
-          {
-            "type": "paragraph",
-            "text": "với tỷ lệ mắc bệnh và tử vong cao."
+            "text": "Không giống như hầu hết các nguyên nhân do virus, viêm màng não do virus herpes simplex loại 1 có liên quan đến với tỷ lệ mắc bệnh và tử vong cao."
           }
         ]
       },
       {
         "id": "c63",
-        "code": "Ca 63",
+        "code": "11.3",
         "title": "Trẻ có vòng đầu to",
         "blocks": [
           {
@@ -8373,7 +8277,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Chu vi. ! Nguyên nhân gây ra chứng đầu to Kết quả kiểm tra có thể xảy ra Tràn dịch não Thóp căng, tĩnh mạch da đầu giãn rộng Dị dạng mạch máu Tiếng thổi trong sọ Khối u Thần kinh bất thường Tụ máu dưới màng cứng Vết bầm tím, các chấn thương khác Hội chứng Fragile X Chậm phát triển, tai to Bệnh u sợi thần kinh Vết café-au-lait, tàn nhang ở nách Hội chứng tăng trưởng quá mức, ví dụ như hội Chậm phát triển, bàn tay/bàn chân to chứng Soto."
+            "text": "Chu vi.! Nguyên nhân gây ra chứng đầu to Kết quả kiểm tra có thể xảy ra Tràn dịch não Thóp căng, tĩnh mạch da đầu giãn rộng Dị dạng mạch máu Tiếng thổi trong sọ Khối u Thần kinh bất thường Tụ máu dưới màng cứng Vết bầm tím, các chấn thương khác Hội chứng Fragile X Chậm phát triển, tai to Bệnh u sợi thần kinh Vết café-au-lait, tàn nhang ở nách Hội chứng tăng trưởng quá mức, ví dụ như hội Chậm phát triển, bàn tay/bàn chân to chứng Soto."
           },
           {
             "type": "paragraph",
@@ -8395,7 +8299,7 @@ window.BOOK_CHAPTERS = [
       },
       {
         "id": "c64",
-        "code": "Ca 64",
+        "code": "11.4",
         "title": "Trẻ hôn mê",
         "blocks": [
           {
@@ -8552,7 +8456,7 @@ window.BOOK_CHAPTERS = [
       },
       {
         "id": "c65",
-        "code": "Ca 65",
+        "code": "11.5",
         "title": "Trẻ chậm biết đi",
         "blocks": [
           {
@@ -8635,7 +8539,7 @@ window.BOOK_CHAPTERS = [
       },
       {
         "id": "c66",
-        "code": "Ca 66",
+        "code": "11.6",
         "title": "Trẻ gặp khó khăn trong học tập",
         "blocks": [
           {
@@ -8680,11 +8584,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Nếu trường học của một đứa trẻ không thể đáp ứng tất cả các nhu cầu của trẻ, chính quyền địa phương có thể tiến hành đánh giá để tìm hiểu nhu cầu giáo dục đặc biệt (SEN) của trẻ là gì và làm thế nào để hỗ trợ trẻ. Kết quả đánh giá được ghi lại trong một bản báo cáo về SEN (thường chỉ được gọi là 'bản báo cáo'). Bản báo cáo này mô tả nhu cầu giáo dục đặc biệt của trẻ và sự hỗ trợ mà trẻ cần. Quá trình này yêu cầu sự đánh giá từ trường học của trẻ, một nhà tâm lý học giáo dục và một..."
-          },
-          {
-            "type": "paragraph",
-            "text": "bác sĩ và các chuyên gia liên quan khác. Việc khám sức khỏe cần xác định bất kỳ dấu hiệu nào có thể chỉ ra các chẩn đoán tiềm ẩn cụ thể, tìm kiếm bất kỳ yếu tố góp phần nào có thể điều trị được và mô tả mức độ chức năng hiện tại cũng như nhu cầu y tế của trẻ. Kiểm tra thính lực và thị lực là điều thiết yếu."
+            "text": "Nếu trường học của một đứa trẻ không thể đáp ứng tất cả các nhu cầu của trẻ, chính quyền địa phương có thể tiến hành đánh giá để tìm hiểu nhu cầu giáo dục đặc biệt (SEN) của trẻ là gì và làm thế nào để hỗ trợ trẻ. Kết quả đánh giá được ghi lại trong một bản báo cáo về SEN (thường chỉ được gọi là 'bản báo cáo'). Bản báo cáo này mô tả nhu cầu giáo dục đặc biệt của trẻ và sự hỗ trợ mà trẻ cần. Quá trình này yêu cầu sự đánh giá từ trường học của trẻ, một nhà tâm lý học giáo dục và một bác sĩ và các chuyên gia liên quan khác. Việc khám sức khỏe cần xác định bất kỳ dấu hiệu nào có thể chỉ ra các chẩn đoán tiềm ẩn cụ thể, tìm kiếm bất kỳ yếu tố góp phần nào có thể điều trị được và mô tả mức độ chức năng hiện tại cũng như nhu cầu y tế của trẻ. Kiểm tra thính lực và thị lực là điều thiết yếu."
           },
           {
             "type": "paragraph",
@@ -8692,7 +8592,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Cần tiến hành thêm các đánh giá. ! Ví dụ về các nguyên nhân gây khó khăn trong học tập Nguyên nhân bẩm sinh"
+            "text": "Cần tiến hành thêm các đánh giá.! Ví dụ về các nguyên nhân gây khó khăn trong học tập Nguyên nhân bẩm sinh"
           },
           {
             "type": "bullet",
@@ -8724,7 +8624,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Thiếu thốn về mặt tâm lý xã hội ! Ví dụ về các yếu tố góp phần gây ra khó khăn trong học tập"
+            "text": "Thiếu thốn về mặt tâm lý xã hội! Ví dụ về các yếu tố góp phần gây ra khó khăn trong học tập"
           },
           {
             "type": "paragraph",
@@ -8750,7 +8650,7 @@ window.BOOK_CHAPTERS = [
       },
       {
         "id": "c67",
-        "code": "Ca 67",
+        "code": "11.7",
         "title": "Yếu liệt chi đột ngột",
         "blocks": [
           {
@@ -8859,11 +8759,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Quản lý lâu dài bệnh đột quỵ là một ví dụ điển hình về lợi ích của phương pháp tiếp cận đa ngành, có hệ thống để đánh giá và theo dõi các nhu cầu y tế, xã hội, cảm xúc và giáo dục của trẻ. Tất cả trẻ em nên được đánh giá trong vòng 72 giờ sau khi nhập viện và các chuyên gia liên quan nên liên hệ sớm với các đồng nghiệp trong cộng đồng để đảm bảo quá trình chuyển giao chăm sóc diễn ra suôn sẻ. Một nhân viên chủ chốt từ một trong các nhóm nên điều phối gói chăm sóc và đóng vai trò là đầu mối liên lạc trung tâm."
-          },
-          {
-            "type": "paragraph",
-            "text": "vì gia đình."
+            "text": "Quản lý lâu dài bệnh đột quỵ là một ví dụ điển hình về lợi ích của phương pháp tiếp cận đa ngành, có hệ thống để đánh giá và theo dõi các nhu cầu y tế, xã hội, cảm xúc và giáo dục của trẻ. Tất cả trẻ em nên được đánh giá trong vòng 72 giờ sau khi nhập viện và các chuyên gia liên quan nên liên hệ sớm với các đồng nghiệp trong cộng đồng để đảm bảo quá trình chuyển giao chăm sóc diễn ra suôn sẻ. Một nhân viên chủ chốt từ một trong các nhóm nên điều phối gói chăm sóc và đóng vai trò là đầu mối liên lạc trung tâm vì gia đình."
           },
           {
             "type": "subheading",
@@ -8893,7 +8789,7 @@ window.BOOK_CHAPTERS = [
       },
       {
         "id": "c68",
-        "code": "Ca 68",
+        "code": "11.8",
         "title": "Đau đầu mạn tính ở trẻ",
         "blocks": [
           {
@@ -8902,11 +8798,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Tom là một cậu bé 10 tuổi được bác sĩ gia đình giới thiệu đến phòng khám ngoại trú với tiền sử đau đầu tái phát kéo dài 2 năm. Cậu mô tả cơn đau là khởi phát từ từ, ở vùng trán, bên phải và nhức nhối. Cậu không nhận thấy bất kỳ triệu chứng thị giác nào. Cậu uống paracetamol nhưng thuốc không hiệu quả lắm. Cơn đau đầu thường đi kèm hoặc trước đó là buồn nôn và nôn. Mẹ cậu nhận thấy cậu trở nên rất xanh xao và im lặng. Cậu tự đi vào giường và ngủ vài giờ, sau đó thì lại khỏe mạnh bình thường. Các cơn đau có thể kéo dài đến 12 giờ. Giữa các cơn đau, Tom khỏe mạnh và vui vẻ. Cậu vui vẻ ở trường và học tốt nhưng đã nghỉ học 10 ngày học kỳ trước do đau đầu. Cậu tham gia nhiều hoạt động ngoại khóa và yêu thích nghệ thuật biểu diễn, đặc biệt là khiêu vũ. Cậu từng phải nhập viện vì chấn thương đầu nhẹ năm 7 tuổi do ngã xe đạp. Không có tiền sử bệnh lý đáng kể nào khác và cậu không dùng thuốc thường xuyên. Mẹ cậu từng bị chứng đau nửa đầu."
-          },
-          {
-            "type": "paragraph",
-            "text": "khi còn là thiếu niên."
+            "text": "Tom là một cậu bé 10 tuổi được bác sĩ gia đình giới thiệu đến phòng khám ngoại trú với tiền sử đau đầu tái phát kéo dài 2 năm. Cậu mô tả cơn đau là khởi phát từ từ, ở vùng trán, bên phải và nhức nhối. Cậu không nhận thấy bất kỳ triệu chứng thị giác nào. Cậu uống paracetamol nhưng thuốc không hiệu quả lắm. Cơn đau đầu thường đi kèm hoặc trước đó là buồn nôn và nôn. Mẹ cậu nhận thấy cậu trở nên rất xanh xao và im lặng. Cậu tự đi vào giường và ngủ vài giờ, sau đó thì lại khỏe mạnh bình thường. Các cơn đau có thể kéo dài đến 12 giờ. Giữa các cơn đau, Tom khỏe mạnh và vui vẻ. Cậu vui vẻ ở trường và học tốt nhưng đã nghỉ học 10 ngày học kỳ trước do đau đầu. Cậu tham gia nhiều hoạt động ngoại khóa và yêu thích nghệ thuật biểu diễn, đặc biệt là khiêu vũ. Cậu từng phải nhập viện vì chấn thương đầu nhẹ năm 7 tuổi do ngã xe đạp. Không có tiền sử bệnh lý đáng kể nào khác và cậu không dùng thuốc thường xuyên. Mẹ cậu từng bị chứng đau nửa đầu khi còn là thiếu niên."
           },
           {
             "type": "subheading",
@@ -9012,7 +8904,7 @@ window.BOOK_CHAPTERS = [
       },
       {
         "id": "c69",
-        "code": "Ca 69",
+        "code": "11.9",
         "title": "Trẻ méo miệng khi cười (liệt mặt)",
         "blocks": [
           {
@@ -9095,7 +8987,7 @@ window.BOOK_CHAPTERS = [
       },
       {
         "id": "c70",
-        "code": "Ca 70",
+        "code": "11.10",
         "title": "Trẻ yếu hai chân tiến triển",
         "blocks": [
           {
@@ -9112,11 +9004,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Archie nhìn chung là một cậu bé khỏe mạnh nhưng đang cảm thấy khó chịu. Quan sát cậu bé trong phòng chơi, cậu cần được đỡ để ngồi và luôn giữ lưng rất thẳng khi cố gắng di chuyển hoặc với lấy đồ vật. Cả hai chân đều rất ít cử động tự phát, chân trái nặng hơn chân phải, và cậu không thể tự đứng, bò hoặc tự kéo mình đứng dậy. Cậu không muốn được khám nhưng các dây thần kinh sọ não và cánh tay của cậu có vẻ bình thường. Cử động thụ động của chân bình thường, với đầy đủ biên độ chuyển động ở các khớp. Tuy nhiên, trương lực và sức mạnh giảm ở cả hai chân và phản xạ mất ở chân trái và giảm ở chân phải. Không có đau lưng. Khám hệ tim mạch và hô hấp của cậu bình thường. Trong bụng, có một khối u nhẵn, không đau ở vùng trên xương mu, dường như xuất phát từ khung chậu. Khối u này gõ đục..."
-          },
-          {
-            "type": "paragraph",
-            "text": "bộ gõ."
+            "text": "Archie nhìn chung là một cậu bé khỏe mạnh nhưng đang cảm thấy khó chịu. Quan sát cậu bé trong phòng chơi, cậu cần được đỡ để ngồi và luôn giữ lưng rất thẳng khi cố gắng di chuyển hoặc với lấy đồ vật. Cả hai chân đều rất ít cử động tự phát, chân trái nặng hơn chân phải, và cậu không thể tự đứng, bò hoặc tự kéo mình đứng dậy. Cậu không muốn được khám nhưng các dây thần kinh sọ não và cánh tay của cậu có vẻ bình thường. Cử động thụ động của chân bình thường, với đầy đủ biên độ chuyển động ở các khớp. Tuy nhiên, trương lực và sức mạnh giảm ở cả hai chân và phản xạ mất ở chân trái và giảm ở chân phải. Không có đau lưng. Khám hệ tim mạch và hô hấp của cậu bình thường. Trong bụng, có một khối u nhẵn, không đau ở vùng trên xương mu, dường như xuất phát từ khung chậu. Khối u này gõ đục bộ gõ."
           },
           {
             "type": "subheading",
@@ -9148,7 +9036,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Khác với người lớn, những người thường bị đau lưng do nguyên nhân cơ học hoặc tâm lý, đau lưng ở trẻ em, đặc biệt là trẻ trước tuổi dậy thì, hầu như luôn có nguyên nhân bệnh lý. Trẻ em khó xác định được vị trí đau và việc quan sát cẩn thận là rất quan trọng – trẻ bị đau lưng thường giữ thẳng lưng và cứng, đồng thời không chịu cúi người xuống nhặt đồ vật dưới sàn. ! Chẩn đoán phân biệt đau lưng ở trẻ em"
+            "text": "Khác với người lớn, những người thường bị đau lưng do nguyên nhân cơ học hoặc tâm lý, đau lưng ở trẻ em, đặc biệt là trẻ trước tuổi dậy thì, hầu như luôn có nguyên nhân bệnh lý. Trẻ em khó xác định được vị trí đau và việc quan sát cẩn thận là rất quan trọng – trẻ bị đau lưng thường giữ thẳng lưng và cứng, đồng thời không chịu cúi người xuống nhặt đồ vật dưới sàn.! Chẩn đoán phân biệt đau lưng ở trẻ em"
           },
           {
             "type": "bullet",
@@ -9240,7 +9128,7 @@ window.BOOK_CHAPTERS = [
       },
       {
         "id": "c71",
-        "code": "Ca 71",
+        "code": "11.11",
         "title": "Thoái lui phát triển tâm thần vận động",
         "blocks": [
           {
@@ -9293,7 +9181,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "triển vọng phát triển thần kinh. ! Nguyên nhân gây thoái lui phát triển Ví dụ Chấn thương não mắc phải Thiếu oxy, viêm màng não Rối loạn co giật Hội chứng West, hội chứng Landau–Kleffner Rối loạn chuyển hóa thần kinh/thoái hóa thần Rối loạn ty thể, bệnh Tay-Sachs kinh Chất độc hại Ngộ độc kim loại nặng, ví dụ như chì."
+            "text": "triển vọng phát triển thần kinh.! Nguyên nhân gây thoái lui phát triển Ví dụ Chấn thương não mắc phải Thiếu oxy, viêm màng não Rối loạn co giật Hội chứng West, hội chứng Landau–Kleffner Rối loạn chuyển hóa thần kinh/thoái hóa thần Rối loạn ty thể, bệnh Tay-Sachs kinh Chất độc hại Ngộ độc kim loại nặng, ví dụ như chì."
           },
           {
             "type": "paragraph",
@@ -9331,7 +9219,7 @@ window.BOOK_CHAPTERS = [
       },
       {
         "id": "c72",
-        "code": "Ca 72",
+        "code": "11.12",
         "title": "Bé trai nghe kém (khiếm thính)",
         "blocks": [
           {
@@ -9430,7 +9318,7 @@ window.BOOK_CHAPTERS = [
       },
       {
         "id": "c73",
-        "code": "Ca 73",
+        "code": "11.13",
         "title": "Trẻ bị lác mắt (lé mắt)",
         "blocks": [
           {
@@ -9458,10 +9346,6 @@ window.BOOK_CHAPTERS = [
             "figureCode": "Hình 73.1",
             "caption": "Hình ảnh vận nhãn đôi mắt theo các hướng nhìn (thẳng, trái, lên, xuống, phải).",
             "source": "100 Cases in Paediatrics — Raine, Cunnington & Walker (2009)."
-          },
-          {
-            "type": "paragraph",
-            "text": "xung quanh."
           },
           {
             "type": "subheading",
@@ -9554,7 +9438,7 @@ window.BOOK_CHAPTERS = [
     "sections": [
       {
         "id": "c74",
-        "code": "Ca 74",
+        "code": "12.1",
         "title": "Bé trai khó kết bạn (rối loạn giao tiếp xã hội)",
         "blocks": [
           {
@@ -9649,7 +9533,7 @@ window.BOOK_CHAPTERS = [
       },
       {
         "id": "c75",
-        "code": "Ca 75",
+        "code": "12.2",
         "title": "Trẻ tăng động, giảm chú ý",
         "blocks": [
           {
@@ -9736,7 +9620,7 @@ window.BOOK_CHAPTERS = [
       },
       {
         "id": "c76",
-        "code": "Ca 76",
+        "code": "12.3",
         "title": "Thiếu niên từ chối ăn uống",
         "blocks": [
           {
@@ -9864,7 +9748,7 @@ window.BOOK_CHAPTERS = [
     "sections": [
       {
         "id": "c77",
-        "code": "Ca 77",
+        "code": "13.1",
         "title": "Trẻ sinh quá non (đẻ non)",
         "blocks": [
           {
@@ -9981,7 +9865,7 @@ window.BOOK_CHAPTERS = [
       },
       {
         "id": "c78",
-        "code": "Ca 78",
+        "code": "13.2",
         "title": "Trẻ sơ sinh thở nhanh, khó thở",
         "blocks": [
           {
@@ -10122,7 +10006,7 @@ window.BOOK_CHAPTERS = [
       },
       {
         "id": "c79",
-        "code": "Ca 79",
+        "code": "13.3",
         "title": "Trẻ sơ sinh ngừng thở tái phát",
         "blocks": [
           {
@@ -10265,7 +10149,7 @@ window.BOOK_CHAPTERS = [
       },
       {
         "id": "c80",
-        "code": "Ca 80",
+        "code": "13.4",
         "title": "Trẻ đẻ non thở máy suy sụp đột ngột",
         "blocks": [
           {
@@ -10386,7 +10270,7 @@ window.BOOK_CHAPTERS = [
       },
       {
         "id": "c81",
-        "code": "Ca 81",
+        "code": "13.5",
         "title": "Nôn dịch mật ở trẻ sơ sinh",
         "blocks": [
           {
@@ -10434,10 +10318,6 @@ window.BOOK_CHAPTERS = [
             "figureCode": "Hình 81.1",
             "caption": "X-quang bụng không chuẩn bị ở trẻ sơ sinh nôn dịch mật.",
             "source": "100 Cases in Paediatrics — Raine, Cunnington & Walker (2009)."
-          },
-          {
-            "type": "paragraph",
-            "text": "nôn ra dịch mật."
           },
           {
             "type": "subheading",
@@ -10495,7 +10375,7 @@ window.BOOK_CHAPTERS = [
       },
       {
         "id": "c82",
-        "code": "Ca 82",
+        "code": "13.6",
         "title": "Trẻ sơ sinh bị vàng da",
         "blocks": [
           {
@@ -10666,7 +10546,7 @@ window.BOOK_CHAPTERS = [
       },
       {
         "id": "c83",
-        "code": "Ca 83",
+        "code": "13.7",
         "title": "Trẻ nhũ nhi mềm nhẽo (giảm trương lực cơ)",
         "blocks": [
           {
@@ -10723,11 +10603,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Em bé này có kết quả khám thần kinh rất bất thường. Các phát hiện chính là giảm trương lực cơ và yếu cơ nghiêm trọng nhưng vẫn giữ được cử động khuôn mặt và mắt, phản xạ gân sâu mất, phản xạ bú kém và co giật lưỡi. Những đặc điểm này cho thấy một quá trình ảnh hưởng đến các nơ-ron vận động dưới của toàn bộ tủy sống và ảnh hưởng chọn lọc."
-          },
-          {
-            "type": "paragraph",
-            "text": "các nhân vận động thần kinh sọ não (IX và XII). Trong trường hợp này, rất có thể tình trạng của em bé có nguyên nhân di truyền, vì vậy cần đặt thêm câu hỏi để xác định rõ hơn. Cần hỏi về hôn nhân cận huyết của cha mẹ, tiền sử mang thai trước đó bị sảy thai hoặc thai chết lưu, các thành viên khác trong gia đình có vấn đề sức khỏe và tiền sử mang thai của các thành viên khác trong gia đình. Trong lần mang thai hiện tại, có thể thai nhi ít cử động hơn. Cần hỏi kỹ cha mẹ về bất kỳ vấn đề sức khỏe nào họ có, và hỏi trực tiếp về các triệu chứng của bệnh thần kinh cơ, bao gồm yếu cơ, mệt mỏi và chuột rút cơ. Khi đánh giá bất kỳ trẻ sơ sinh nào bị mềm nhũn, điều quan trọng là phải xác định xem có nguyên nhân mắc phải hay không, vì vậy cần đánh giá tiền sử dùng thuốc của mẹ và bất kỳ loại thuốc nào được dùng trong quá trình chuyển dạ, liệu có bị tổn thương não hoặc tủy sống trong khi sinh hay không, và bất kỳ yếu tố nguy cơ nào gây nhiễm trùng huyết hoặc các đặc điểm của bệnh chuyển hóa."
+            "text": "Em bé này có kết quả khám thần kinh rất bất thường. Các phát hiện chính là giảm trương lực cơ và yếu cơ nghiêm trọng nhưng vẫn giữ được cử động khuôn mặt và mắt, phản xạ gân sâu mất, phản xạ bú kém và co giật lưỡi. Những đặc điểm này cho thấy một quá trình ảnh hưởng đến các nơ-ron vận động dưới của toàn bộ tủy sống và ảnh hưởng chọn lọc các nhân vận động thần kinh sọ não (IX và XII). Trong trường hợp này, rất có thể tình trạng của em bé có nguyên nhân di truyền, vì vậy cần đặt thêm câu hỏi để xác định rõ hơn. Cần hỏi về hôn nhân cận huyết của cha mẹ, tiền sử mang thai trước đó bị sảy thai hoặc thai chết lưu, các thành viên khác trong gia đình có vấn đề sức khỏe và tiền sử mang thai của các thành viên khác trong gia đình. Trong lần mang thai hiện tại, có thể thai nhi ít cử động hơn. Cần hỏi kỹ cha mẹ về bất kỳ vấn đề sức khỏe nào họ có, và hỏi trực tiếp về các triệu chứng của bệnh thần kinh cơ, bao gồm yếu cơ, mệt mỏi và chuột rút cơ. Khi đánh giá bất kỳ trẻ sơ sinh nào bị mềm nhũn, điều quan trọng là phải xác định xem có nguyên nhân mắc phải hay không, vì vậy cần đánh giá tiền sử dùng thuốc của mẹ và bất kỳ loại thuốc nào được dùng trong quá trình chuyển dạ, liệu có bị tổn thương não hoặc tủy sống trong khi sinh hay không, và bất kỳ yếu tố nguy cơ nào gây nhiễm trùng huyết hoặc các đặc điểm của bệnh chuyển hóa."
           },
           {
             "type": "paragraph",
@@ -10777,7 +10653,7 @@ window.BOOK_CHAPTERS = [
       },
       {
         "id": "c84",
-        "code": "Ca 84",
+        "code": "13.8",
         "title": "Trẻ sinh khó (sang chấn sản khoa)",
         "blocks": [
           {
@@ -10834,11 +10710,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "(HIE) và tử vong. Ngoài ra, khó sinh vai có liên quan đến tổn thương đám rối thần kinh cánh tay."
-          },
-          {
-            "type": "paragraph",
-            "text": "và gãy xương đòn và xương cánh tay. Biến chứng ngạt thở khi sinh Những ngày đầu sau hồi sức Về lâu dài (chủ yếu sau HIE nặng) Bệnh não, co giật, phù não Bệnh bại não Giảm thông khí Cơn co giật Rối loạn chức năng cơ tim Mất thính lực thần kinh giác quan Tuần hoàn bào thai dai dẳng Suy giảm thị lực Rối loạn chức năng thận Khó khăn trong học tập Hạ đường huyết, hạ natri máu"
+            "text": "(HIE) và tử vong. Ngoài ra, khó sinh vai có liên quan đến tổn thương đám rối thần kinh cánh tay và gãy xương đòn và xương cánh tay. Biến chứng ngạt thở khi sinh Những ngày đầu sau hồi sức Về lâu dài (chủ yếu sau HIE nặng) Bệnh não, co giật, phù não Bệnh bại não Giảm thông khí Cơn co giật Rối loạn chức năng cơ tim Mất thính lực thần kinh giác quan Tuần hoàn bào thai dai dẳng Suy giảm thị lực Rối loạn chức năng thận Khó khăn trong học tập Hạ đường huyết, hạ natri máu"
           },
           {
             "type": "subheading",
@@ -10864,7 +10736,7 @@ window.BOOK_CHAPTERS = [
       },
       {
         "id": "c85",
-        "code": "Ca 85",
+        "code": "13.9",
         "title": "Trẻ sơ sinh mang nhiều dị tật bẩm sinh",
         "blocks": [
           {
@@ -10893,11 +10765,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Khám bụng cho thấy dương vật rất nhỏ và tinh hoàn chưa xuống. Khám thần kinh bình thường, vòm miệng bình thường."
-          },
-          {
-            "type": "paragraph",
-            "text": "và hông bình thường."
+            "text": "Khám bụng cho thấy dương vật rất nhỏ và tinh hoàn chưa xuống. Khám thần kinh bình thường, vòm miệng bình thường và hông bình thường."
           },
           {
             "type": "subheading",
@@ -10975,7 +10843,7 @@ window.BOOK_CHAPTERS = [
       },
       {
         "id": "c86",
-        "code": "Ca 86",
+        "code": "13.10",
         "title": "Trẻ sơ sinh đủ tháng suy sụp đột ngột",
         "blocks": [
           {
@@ -11070,7 +10938,7 @@ window.BOOK_CHAPTERS = [
       },
       {
         "id": "c87",
-        "code": "Ca 87",
+        "code": "13.11",
         "title": "Nghi ngờ hội chứng Down (trisomy 21)",
         "blocks": [
           {
@@ -11193,7 +11061,7 @@ window.BOOK_CHAPTERS = [
       },
       {
         "id": "c88",
-        "code": "Ca 88",
+        "code": "13.12",
         "title": "Cử động bất thường ở trẻ sơ sinh 8 ngày tuổi",
         "blocks": [
           {
@@ -11326,11 +11194,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Tất cả trẻ em bị co giật sơ sinh do bất kỳ nguyên nhân nào đều có nguy cơ gặp các vấn đề về phát triển."
-          },
-          {
-            "type": "paragraph",
-            "text": "và cần được giám sát."
+            "text": "Tất cả trẻ em bị co giật sơ sinh do bất kỳ nguyên nhân nào đều có nguy cơ gặp các vấn đề về phát triển và cần được giám sát."
           },
           {
             "type": "subheading",
@@ -11342,11 +11206,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Trẻ em bị co giật sơ sinh do bất kỳ nguyên nhân nào đều có nguy cơ gặp các vấn đề về phát triển."
-          },
-          {
-            "type": "paragraph",
-            "text": "và cần được giám sát."
+            "text": "Trẻ em bị co giật sơ sinh do bất kỳ nguyên nhân nào đều có nguy cơ gặp các vấn đề về phát triển và cần được giám sát."
           }
         ]
       }
@@ -11361,7 +11221,7 @@ window.BOOK_CHAPTERS = [
     "sections": [
       {
         "id": "c89",
-        "code": "Ca 89",
+        "code": "14.1",
         "title": "Gãy xương ở trẻ nhũ nhi",
         "blocks": [
           {
@@ -11510,7 +11370,7 @@ window.BOOK_CHAPTERS = [
       },
       {
         "id": "c90",
-        "code": "Ca 90",
+        "code": "14.2",
         "title": "Tiết dịch âm đạo ở bé gái trước dậy thì",
         "blocks": [
           {
@@ -11597,7 +11457,7 @@ window.BOOK_CHAPTERS = [
       },
       {
         "id": "c91",
-        "code": "Ca 91",
+        "code": "14.3",
         "title": "Đầu trẻ méo bất thường",
         "blocks": [
           {
@@ -11622,7 +11482,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Khi nhìn từ trên xuống, đầu cậu có hình bình hành, vùng chẩm bên phải có vẻ phẳng (xem"
+            "text": "Khi nhìn từ trên xuống, đầu cậu có hình bình hành, vùng chẩm bên phải có vẻ phẳng (xem và không có đặc điểm dị dạng. Cậu không bị lác mắt và chức năng thần kinh sọ não có vẻ bình thường. Thóp trước của cậu bình thường."
           },
           {
             "type": "image",
@@ -11633,10 +11493,6 @@ window.BOOK_CHAPTERS = [
             "figureCode": "Hình 91.1",
             "caption": "Hình ảnh lâm sàng hình dáng hộp sọ nhìn từ trên xuống.",
             "source": "100 Cases in Paediatrics — Raine, Cunnington & Walker (2009)."
-          },
-          {
-            "type": "paragraph",
-            "text": "và không có đặc điểm dị dạng. Cậu không bị lác mắt và chức năng thần kinh sọ não có vẻ bình thường. Thóp trước của cậu bình thường."
           },
           {
             "type": "subheading",
@@ -11702,7 +11558,7 @@ window.BOOK_CHAPTERS = [
       },
       {
         "id": "c92",
-        "code": "Ca 92",
+        "code": "14.4",
         "title": "Trẻ nhỏ lơ mơ, ngủ gà (ngộ độc)",
         "blocks": [
           {
@@ -11775,7 +11631,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "này điển hình cho ngộ độc sắt. Sắt có tính ăn mòn niêm mạc đường tiêu hóa, gây đau bụng, buồn nôn, nôn mửa và tiêu chảy trong vòng vài giờ sau khi ăn phải, kèm theo nôn ra máu và tiêu chảy ra máu trong trường hợp ngộ độc nặng hơn. Sau đó, có một giai đoạn hồi phục rõ rệt kéo dài khoảng 8-16 giờ. Cậu bé này đã bước vào giai đoạn thứ ba (16-24 giờ) với sự ảnh hưởng toàn thân ngày càng tăng do tác dụng giãn mạch của sắt và ngộ độc ty thể. Độc tính liên quan đến lượng sắt hóa trị hai được hấp thụ, lượng này thay đổi tùy thuộc vào loại muối sắt cụ thể. Tất cả các chế phẩm đều ghi rõ thông tin này, ví dụ: một viên sắt fumarat 210 mg chứa 65 mg sắt hóa trị hai. Ngộ độc ít xảy ra nếu hấp thụ 20 mg/kg nhưng nguy cơ tăng dần sau đó. Không cần nhiều viên thuốc để gây ra ngộ độc đáng kể. ! Điều trị ngộ độc sắt"
+            "text": "này điển hình cho ngộ độc sắt. Sắt có tính ăn mòn niêm mạc đường tiêu hóa, gây đau bụng, buồn nôn, nôn mửa và tiêu chảy trong vòng vài giờ sau khi ăn phải, kèm theo nôn ra máu và tiêu chảy ra máu trong trường hợp ngộ độc nặng hơn. Sau đó, có một giai đoạn hồi phục rõ rệt kéo dài khoảng 8-16 giờ. Cậu bé này đã bước vào giai đoạn thứ ba (16-24 giờ) với sự ảnh hưởng toàn thân ngày càng tăng do tác dụng giãn mạch của sắt và ngộ độc ty thể. Độc tính liên quan đến lượng sắt hóa trị hai được hấp thụ, lượng này thay đổi tùy thuộc vào loại muối sắt cụ thể. Tất cả các chế phẩm đều ghi rõ thông tin này, ví dụ: một viên sắt fumarat 210 mg chứa 65 mg sắt hóa trị hai. Ngộ độc ít xảy ra nếu hấp thụ 20 mg/kg nhưng nguy cơ tăng dần sau đó. Không cần nhiều viên thuốc để gây ra ngộ độc đáng kể.! Điều trị ngộ độc sắt"
           },
           {
             "type": "bullet",
@@ -11837,7 +11693,7 @@ window.BOOK_CHAPTERS = [
       },
       {
         "id": "c93",
-        "code": "Ca 93",
+        "code": "14.5",
         "title": "Thiếu niên lú lẫn cấp tính",
         "blocks": [
           {
@@ -11920,7 +11776,7 @@ window.BOOK_CHAPTERS = [
       },
       {
         "id": "c94",
-        "code": "Ca 94",
+        "code": "14.6",
         "title": "Vị thành niên say rượu / rối loạn ý thức",
         "blocks": [
           {
@@ -11949,11 +11805,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Urê và chất điện giải Bình thường Bilan calci – phospho – xương (kèm giá trị tham chiếu) Xét nghiệm chức năng gan Bình thường"
-          },
-          {
-            "type": "paragraph",
-            "text": "lượng đường trong máu 5,6 mmol/L nồng độ cồn trong máu 210 mg/100 mL."
+            "text": "Urê và chất điện giải Bình thường Bilan calci – phospho – xương (kèm giá trị tham chiếu) Xét nghiệm chức năng gan Bình thường lượng đường trong máu 5,6 mmol/L nồng độ cồn trong máu 210 mg/100 mL."
           },
           {
             "type": "subheading",
@@ -12023,7 +11875,7 @@ window.BOOK_CHAPTERS = [
       },
       {
         "id": "c95",
-        "code": "Ca 95",
+        "code": "14.7",
         "title": "Thèm ăn chất bất thường (hội chứng Pica)",
         "blocks": [
           {
@@ -12158,7 +12010,7 @@ window.BOOK_CHAPTERS = [
       },
       {
         "id": "c96",
-        "code": "Ca 96",
+        "code": "14.8",
         "title": "Ngã quỵ đột ngột ở trẻ",
         "blocks": [
           {
@@ -12227,11 +12079,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Hydrocortisone tiêm tĩnh mạch cũng giúp giảm tiếng thở rít và thở khò khè nhưng có thể mất vài giờ mới có tác dụng. Cần tiếp tục dùng salbutamol dạng khí dung khi cần thiết để điều trị co thắt phế quản cấp tính. Bệnh nhân bị đỏ mặt và nổi mề đay, do đó bị giãn mạch ngoại biên. Thời gian hồi phục mao mạch kéo dài. Cần đo huyết áp. Cần truyền tĩnh mạch liều bolus 20 mL/kg dung dịch muối sinh lý 0,9% cộng với một liều thuốc kháng histamine."
-          },
-          {
-            "type": "paragraph",
-            "text": "của tôi, ví dụ như chlorpheniramine. Sau khi tình trạng của bệnh nhân ổn định, cần thu thập thêm thông tin để xác định loại thực phẩm gây ra phản ứng. Nên yêu cầu xét nghiệm chích da và/hoặc xét nghiệm IgE toàn phần và RAST (xét nghiệm hấp thụ chất gây dị ứng bằng phóng xạ) đối với các loại thực phẩm cụ thể (nhưng cần thực hiện ít nhất một tuần sau lần dùng thuốc kháng histamine hoặc steroid cuối cùng). Đậu phộng và các loại hạt thường ẩn trong nhiều loại thực phẩm và sẽ nằm trong danh sách những thực phẩm gây dị ứng hàng đầu. Cần loại trừ chúng suốt đời nhưng nguy cơ vô tình ăn phải vẫn tồn tại. Bệnh nhân cần luôn có sẵn một bộ dụng cụ để tự tiêm (hoặc người chăm sóc tiêm) adrenaline tiêm bắp từ ống tiêm và kim tiêm đã được lắp ráp sẵn, ví dụ như Epipen. Quan trọng nhất là gia đình cần được hướng dẫn trước về cách sử dụng. Họ cũng nên có sẵn thuốc kháng histamine dạng uống."
+            "text": "Hydrocortisone tiêm tĩnh mạch cũng giúp giảm tiếng thở rít và thở khò khè nhưng có thể mất vài giờ mới có tác dụng. Cần tiếp tục dùng salbutamol dạng khí dung khi cần thiết để điều trị co thắt phế quản cấp tính. Bệnh nhân bị đỏ mặt và nổi mề đay, do đó bị giãn mạch ngoại biên. Thời gian hồi phục mao mạch kéo dài. Cần đo huyết áp. Cần truyền tĩnh mạch liều bolus 20 mL/kg dung dịch muối sinh lý 0,9% cộng với một liều thuốc kháng histamine của tôi, ví dụ như chlorpheniramine. Sau khi tình trạng của bệnh nhân ổn định, cần thu thập thêm thông tin để xác định loại thực phẩm gây ra phản ứng. Nên yêu cầu xét nghiệm chích da và/hoặc xét nghiệm IgE toàn phần và RAST (xét nghiệm hấp thụ chất gây dị ứng bằng phóng xạ) đối với các loại thực phẩm cụ thể (nhưng cần thực hiện ít nhất một tuần sau lần dùng thuốc kháng histamine hoặc steroid cuối cùng). Đậu phộng và các loại hạt thường ẩn trong nhiều loại thực phẩm và sẽ nằm trong danh sách những thực phẩm gây dị ứng hàng đầu. Cần loại trừ chúng suốt đời nhưng nguy cơ vô tình ăn phải vẫn tồn tại. Bệnh nhân cần luôn có sẵn một bộ dụng cụ để tự tiêm (hoặc người chăm sóc tiêm) adrenaline tiêm bắp từ ống tiêm và kim tiêm đã được lắp ráp sẵn, ví dụ như Epipen. Quan trọng nhất là gia đình cần được hướng dẫn trước về cách sử dụng. Họ cũng nên có sẵn thuốc kháng histamine dạng uống."
           },
           {
             "type": "paragraph",
@@ -12253,7 +12101,7 @@ window.BOOK_CHAPTERS = [
       },
       {
         "id": "c97",
-        "code": "Ca 97",
+        "code": "14.9",
         "title": "Thiếu nữ 14 tuổi mang thai",
         "blocks": [
           {
@@ -12388,7 +12236,7 @@ window.BOOK_CHAPTERS = [
       },
       {
         "id": "c98",
-        "code": "Ca 98",
+        "code": "14.10",
         "title": "Tử vong đột ngột không rõ nguyên nhân ở trẻ",
         "blocks": [
           {
@@ -12409,11 +12257,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Không có nhịp thở và không có hơi thở vào. Độ bão hòa oxy không đo được. Không có nhịp tim và điện tâm đồ phẳng. Bé mềm nhũn và không phản ứng, nhiệt độ..."
-          },
-          {
-            "type": "paragraph",
-            "text": "nhiệt độ 35,8°C."
+            "text": "Không có nhịp thở và không có hơi thở vào. Độ bão hòa oxy không đo được. Không có nhịp tim và điện tâm đồ phẳng. Bé mềm nhũn và không phản ứng, nhiệt độ nhiệt độ 35,8°C."
           },
           {
             "type": "subheading",
@@ -12513,7 +12357,7 @@ window.BOOK_CHAPTERS = [
       },
       {
         "id": "c99",
-        "code": "Ca 99",
+        "code": "14.11",
         "title": "Thiếu niên mệt mỏi kéo dài",
         "blocks": [
           {
@@ -12534,11 +12378,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Mặc dù ngủ rất nhiều, cô vẫn không cảm thấy tỉnh táo sau khi ngủ dậy. Mẹ cô phải giúp cô tắm rửa và mặc quần áo vì cô quá yếu. Cô đau nhức khắp người và rất khó tập trung vào bất cứ việc gì. Chu kỳ kinh nguyệt của cô cũng bị gián đoạn."
-          },
-          {
-            "type": "paragraph",
-            "text": "đã trở nên bất thường. Trước khi mọi chuyện xảy ra, Charlotte luôn đạt điểm cao ở trường và muốn trở thành bác sĩ. Cô bé thích đi học và phủ nhận việc bị bắt nạt. Cô sống với mẹ và cha dượng. Cô luôn rất dựa dẫm vào mẹ."
+            "text": "Mặc dù ngủ rất nhiều, cô vẫn không cảm thấy tỉnh táo sau khi ngủ dậy. Mẹ cô phải giúp cô tắm rửa và mặc quần áo vì cô quá yếu. Cô đau nhức khắp người và rất khó tập trung vào bất cứ việc gì. Chu kỳ kinh nguyệt của cô cũng bị gián đoạn đã trở nên bất thường. Trước khi mọi chuyện xảy ra, Charlotte luôn đạt điểm cao ở trường và muốn trở thành bác sĩ. Cô bé thích đi học và phủ nhận việc bị bắt nạt. Cô sống với mẹ và cha dượng. Cô luôn rất dựa dẫm vào mẹ."
           },
           {
             "type": "paragraph",
@@ -12648,7 +12488,7 @@ window.BOOK_CHAPTERS = [
       },
       {
         "id": "c100",
-        "code": "Ca 100",
+        "code": "14.12",
         "title": "Trẻ nhỏ chậm tăng cân",
         "blocks": [
           {
@@ -12760,7 +12600,7 @@ window.BOOK_CHAPTERS = [
     "sections": [
       {
         "id": "nv1",
-        "code": "PL.1",
+        "code": "15.1",
         "title": "Giá trị Sinh hiệu Bình thường theo Độ tuổi",
         "blocks": [
           {
@@ -12821,7 +12661,7 @@ window.BOOK_CHAPTERS = [
       },
       {
         "id": "nv2",
-        "code": "PL.2",
+        "code": "15.2",
         "title": "Danh mục Viết tắt Nhi khoa Thường gặp",
         "blocks": [
           {

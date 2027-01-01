@@ -301,12 +301,12 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "The Head the skull [skAI]: vertex scalp others : back of the head base of the skull (burr hole) the nose: root of the nose back of the nose tip of the nose nostrils others :",
+            "text": "The Head the skull [skAI]: vertex scalp others: back of the head base of the skull (burr hole) the nose: root of the nose back of the nose tip of the nose nostrils others:",
             "pageRef": "Trang 7"
           },
           {
             "type": "paragraph",
-            "text": "nasal septum the brain : meninges [me'nind3i:zJ - frontal lobe of the brain gyri ['d3airai] of the brain sulci of the brain pituitary stalk pituitary gland [pi'tjuitori] [glændl basal ganglia ['gæoglio]/ brainstem others:"
+            "text": "nasal septum the brain: meninges [me'nind3i:zJ - frontal lobe of the brain gyri ['d3airai] of the brain sulci of the brain pituitary stalk pituitary gland [pi'tjuitori] [glændl basal ganglia ['gæoglio]/ brainstem others:"
           },
           {
             "type": "paragraph",
@@ -399,7 +399,8 @@ window.BOOK_CHAPTERS = [
             "correctIndex": 3,
             "explanation": "Deciduous dentition (20 milk teeth) là bộ răng sữa, đối lập với permanent dentition (32 răng vĩnh viễn)."
           }
-        ]
+        ],
+        "code": "1.1"
       },
       {
         "id": "u1_s1_2",
@@ -678,7 +679,8 @@ window.BOOK_CHAPTERS = [
             "correctIndex": 2,
             "explanation": "Calf là bắp chân (số nhiều: calves) và flank là vùng mạn sườn/hông lưng."
           }
-        ]
+        ],
+        "code": "1.2"
       }
     ]
   },
@@ -912,7 +914,8 @@ window.BOOK_CHAPTERS = [
             "correctIndex": 3,
             "explanation": "IV piggy-back (iv PB) là chai dịch truyền phụ mắc nối tiếp/song song vào đường truyền tĩnh mạch sẵn có."
           }
-        ]
+        ],
+        "code": "2.1"
       },
       {
         "id": "u2_s2_2",
@@ -1045,11 +1048,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "2.2 Laboratory Tests The lab slip (pace card, print machine), the hemogram (CBC = complete blood count, WBC = white blood count, differential WBC, platelets, polymorphonuclear leukocytes, hematocrit, erythrocyte sedimentation rate = ESR), the urinalysis (specific gravity, osmolality, glucose, erythrocytes, albumin, protein, acetone, sediment, casts), LFTs: Liver function tests (ALT, AST, AP, protein, albumin, bilirubin total + direct) BUN (blood urea nitrogen), creatinine [kri'ætoni:nl, electrolytes (sodium, potassium, chloride), uric acid ['juorik] ['æsid], Chem-7 (sodium, potassium, chloride, HC03, BUN, creatinine, glucose) TFTs: thyroid function tests (TSH, fT4), arterial blood gases (ABG) (PH, pC02, HC03, p02), lipids (cholesterol, triglycerides [trai'glisaraidzl, HDL-cholesterol, LDL-"
-          },
-          {
-            "type": "paragraph",
-            "text": "cholesterol), blood glucose (fasting, random, postprandial [poust'prændial]), iron (serum iron, total serum iron binding capacity, iron ['aionl saturation), blood cultures (aerobic [eo'roubikl/anaerobic organisms), Gram stain (e.g. of a sputum specimen), acid-fast stain, gastrointestinal tests (e.g. gastroscopy), pituitary [pi'tjuitoril function tests (e.g. the TRF-TSH test), PFTs: pulmonary function tests (e.g. forced expiratory volume in 1 s, forced vital capacity, maximal midexpiratory flow, functional residual capacity, dead space volume), renal function tests (e.g. creatinine clearance, concentration and dilution tests), Coags: coagulation [kouægu'leiJon] tests (e.g. the bleeding time, prothrombin time = PT = Quick test, partial thromboplastin time = PIT, INR = International normalized ratio),"
+            "text": "2.2 Laboratory Tests The lab slip (pace card, print machine), the hemogram (CBC = complete blood count, WBC = white blood count, differential WBC, platelets, polymorphonuclear leukocytes, hematocrit, erythrocyte sedimentation rate = ESR), the urinalysis (specific gravity, osmolality, glucose, erythrocytes, albumin, protein, acetone, sediment, casts), LFTs: Liver function tests (ALT, AST, AP, protein, albumin, bilirubin total + direct) BUN (blood urea nitrogen), creatinine [kri'ætoni:nl, electrolytes (sodium, potassium, chloride), uric acid ['juorik] ['æsid], Chem-7 (sodium, potassium, chloride, HC03, BUN, creatinine, glucose) TFTs: thyroid function tests (TSH, fT4), arterial blood gases (ABG) (PH, pC02, HC03, p02), lipids (cholesterol, triglycerides [trai'glisaraidzl, HDL-cholesterol, LDL-cholesterol), blood glucose (fasting, random, postprandial [poust'prændial]), iron (serum iron, total serum iron binding capacity, iron ['aionl saturation), blood cultures (aerobic [eo'roubikl/anaerobic organisms), Gram stain (e.g. of a sputum specimen), acid-fast stain, gastrointestinal tests (e.g. gastroscopy), pituitary [pi'tjuitoril function tests (e.g. the TRF-TSH test), PFTs: pulmonary function tests (e.g. forced expiratory volume in 1 s, forced vital capacity, maximal midexpiratory flow, functional residual capacity, dead space volume), renal function tests (e.g. creatinine clearance, concentration and dilution tests), Coags: coagulation [kouægu'leiJon] tests (e.g. the bleeding time, prothrombin time = PT = Quick test, partial thromboplastin time = PIT, INR = International normalized ratio), stool measurements (e.g. Sudan stain for fat, fecal leukocytes, C. difficile toxin, bulk, wet weight, dry weight, stool fat, occult blood, stool for O & P), urinary measurements (e.g. titratable acidity, ketones ['ki:tounzl), CSF: cerebrospinal fluid (e.g. Gram stain, bacterial antigens [bæk'tiorioll ['æntid30n], oligoclonal bands [oligou'klounl] [bændz], cells, culture and sensitivity of bacteria, initial pressure, glucose and protein concentrations, PH), electrocardiogram, EKG (e.g. sinus rhythm, arrhythmia, P wave, QRS complex, PR interval, T wave, ST interval, elevation or depression of any segment), the lab report, the lab print-out, the central lab computer."
           },
           {
             "type": "image",
@@ -1057,11 +1056,6 @@ window.BOOK_CHAPTERS = [
             "src": "images/fig_p_17.jpg",
             "caption": "Hình 2.4 — Xét nghiệm Labo & Thăm dò hình ảnh, thủ thuật (Lab Tests & Special Studies)",
             "pageRef": "PDF tr. 17 (Sách tr. 24)"
-          },
-          {
-            "type": "paragraph",
-            "text": "stool measurements (e.g. Sudan stain for fat, fecal leukocytes, C. difficile toxin, bulk, wet weight, dry weight, stool fat, occult blood, stool for O & P), urinary measurements (e.g. titratable acidity, ketones ['ki:tounzl), CSF: cerebrospinal fluid (e.g. Gram stain, bacterial antigens [bæk'tiorioll ['æntid30n], oligoclonal bands [oligou'klounl] [bændz], cells, culture and sensitivity of bacteria, initial pressure, glucose and protein concentrations, PH), electrocardiogram, EKG (e.g. sinus rhythm, arrhythmia, P wave, QRS complex, PR interval, T wave, ST interval, elevation or depression of any segment), the lab report, the lab print-out, the central lab computer.",
-            "pageRef": "Trang 17"
           },
           {
             "type": "paragraph",
@@ -1122,7 +1116,8 @@ window.BOOK_CHAPTERS = [
             "correctIndex": 3,
             "explanation": "PRBCs = Packed Red Blood Cells (khối hồng cầu lắng), phân biệt với whole blood (máu toàn phần) và FFP (huyết tương tươi đông lạnh)."
           }
-        ]
+        ],
+        "code": "2.2"
       }
     ]
   },
@@ -1324,20 +1319,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "The Medical History (For an example: see page 36) First give the patient's ID (patient identification including medical record num ber). The history of the present illness (HPI) begins with a statement of the patient's age, race. sex, occupation, and chief complaint [tJi:fl [kam'pleintl. For the latter use the patient's own words. (Races: White/Caucasian [ko:'keifonl, Black, American Indian, Indian, Hispanic [his'pænikl, Asian ['eifon].) Next, describe when (prior to admission) the patient was last in his usual state of health. Then describe what complaints he developed thereafter. In your description, include the location, the intensity, the quality, the duration, any radiation, and any frequency of these complaints. Determine what seemed to"
+            "text": "The Medical History (For an example: see page 36) First give the patient's ID (patient identification including medical record num ber). The history of the present illness (HPI) begins with a statement of the patient's age, race. sex, occupation, and chief complaint [tJi:fl [kam'pleintl. For the latter use the patient's own words. (Races: White/Caucasian [ko:'keifonl, Black, American Indian, Indian, Hispanic [his'pænikl, Asian ['eifon].) Next, describe when (prior to admission) the patient was last in his usual state of health. Then describe what complaints he developed thereafter. In your description, include the location, the intensity, the quality, the duration, any radiation, and any frequency of these complaints. Determine what seemed to precede the complaints, what exacerbated them, and what alleviated them. Ask about any associated symptoms. Also check for and document relevant negative symptoms."
           },
           {
             "type": "paragraph",
-            "text": "precede the complaints, what exacerbated them, and what alleviated them. Ask about any associated symptoms. Also check for and document relevant negative symptoms."
-          },
-          {
-            "type": "paragraph",
-            "text": "State whether the patient ever had similar symptoms before and what diagnosis was made at that time. Inquire any contributory factors to the present"
-          },
-          {
-            "type": "paragraph",
-            "text": "problems. Ask about the family history as well as about environmental [invairon 'mentll and social habits that might be of relevance to the chief complaint. Finally, document why the patient came to see you today.",
-            "pageRef": "Trang 19"
+            "text": "State whether the patient ever had similar symptoms before and what diagnosis was made at that time. Inquire any contributory factors to the present problems. Ask about the family history as well as about environmental [invairon 'mentll and social habits that might be of relevance to the chief complaint. Finally, document why the patient came to see you today."
           },
           {
             "type": "paragraph",
@@ -1427,7 +1413,8 @@ window.BOOK_CHAPTERS = [
           }
         ],
         "summary": [],
-        "quiz": []
+        "quiz": [],
+        "code": "3.1"
       },
       {
         "id": "u3_s3_1_p2",
@@ -1550,7 +1537,8 @@ window.BOOK_CHAPTERS = [
             "correctIndex": 3,
             "explanation": "MMSE yêu cầu bệnh nhân trừ lùi từ 100 mỗi lần 7 đơn vị (count backward from 100 by seven) và đánh vần ngược từ 'world' (dlrow)."
           }
-        ]
+        ],
+        "code": "3.2"
       },
       {
         "id": "u3_s3_2",
@@ -1709,7 +1697,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "ABD: soft RUQ + epigastrium tender to deep palpation BS T ; Ø masses Ø CVAT liver (?) , 3 fgr. below RCM, (?) tender RECTAL: WNL prostate small + soft stool heme GENITAL: Ø herniae: testes atrophic EXT: WNL NEURO: A&Ox3 NL mental status CN's WNL sens & mot. WNL Laboratory:"
+            "text": "ABD: soft RUQ + epigastrium tender to deep palpation BS T; Ø masses Ø CVAT liver (?), 3 fgr. below RCM, (?) tender RECTAL: WNL prostate small + soft stool heme GENITAL: Ø herniae: testes atrophic EXT: WNL NEURO: A&Ox3 NL mental status CN's WNL sens & mot. WNL Laboratory:"
           },
           {
             "type": "paragraph",
@@ -1722,7 +1710,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "plan: Dx: plasma lipids: Doppler study; Rx: consider diet, wt , stop smoking; angioplasty [ænd3iou'pIæsti] Allergy PEN Others: 4,A: Heavy smoker, should D/c smoking 4,B: FHx DM (BS WNL, observe) 4,C: FHx HTN (observe) 3.3 The Problem List Next, the examiner will establish a so-called problem list, which becomes the first page in the patient's chart. The problem list serves as an easy way of orientation during rounds. It helps the physician to keep all the patient's problems in mind."
+            "text": "plan: Dx: plasma lipids: Doppler study; Rx: consider diet, wt, stop smoking; angioplasty [ænd3iou'pIæsti] Allergy PEN Others: 4,A: Heavy smoker, should D/c smoking 4,B: FHx DM (BS WNL, observe) 4,C: FHx HTN (observe) 3.3 The Problem List Next, the examiner will establish a so-called problem list, which becomes the first page in the patient's chart. The problem list serves as an easy way of orientation during rounds. It helps the physician to keep all the patient's problems in mind."
           },
           {
             "type": "paragraph",
@@ -1788,7 +1776,8 @@ window.BOOK_CHAPTERS = [
             "correctIndex": 3,
             "explanation": "Mục 3.4 nêu rõ: The R.N.s will only give to a patient those treatments that have been specified and signed by the physician in the order book."
           }
-        ]
+        ],
+        "code": "3.3"
       },
       {
         "id": "u3_s3_3",
@@ -2024,7 +2013,8 @@ window.BOOK_CHAPTERS = [
             "correctIndex": 2,
             "explanation": "Flow sheet là bảng tổng hợp các thông số xét nghiệm quan trọng theo chuỗi thời gian liên tiếp."
           }
-        ]
+        ],
+        "code": "3.4"
       }
     ]
   },
@@ -2277,16 +2267,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "She was 4 days beyond her estimated date of confinement when she entered active labor. At that time the uterine fundal height was consistent with the period of gestation, the lie was longitudinal, the presentation was cephalic, and the fetal heart sounds were heard. Her blood pressure was found to be 220/120 mmHg and she had to be given antihypertensive medication. Thereafter, dilatation of her cervix progressed from 5 cm to complete over 2 h, when she suddenly became remarkably weak, descent stopped and uterine contractions diminished. She was given an extra dose of neostigmine and thereafter had a rapid delivery of a 3500 g infant under epidural anesthesia. A midline episiotomy had been made and was sutured. The placenta was delivered spontaneously, there was an estimated total"
-          },
-          {
-            "type": "paragraph",
-            "text": "blood loss of 300 cc and no obvious lacerations were noticed. The infant's Apgar scores were 9 and 9 at 1 and 5 min. Approximately 14 h after delivery the patient developed rectal pressure and was found to have bright red vaginal bleeding. Examination under anesthesia revealed a vaginal side-wall laceration overlying a 10 cm hematoma of the peri-"
-          },
-          {
-            "type": "paragraph",
-            "text": "vaginal tissues. There was no bleeding from the uterus und there were no cervical lacerations. The perivaginal hematoma was evacuated, the laceration was sutured, the vagina was packed with gauze, and the patient received 8 units of blood to replace an estimated blood loss of 2200 cc.",
-            "pageRef": "Trang 30"
+            "text": "She was 4 days beyond her estimated date of confinement when she entered active labor. At that time the uterine fundal height was consistent with the period of gestation, the lie was longitudinal, the presentation was cephalic, and the fetal heart sounds were heard. Her blood pressure was found to be 220/120 mmHg and she had to be given antihypertensive medication. Thereafter, dilatation of her cervix progressed from 5 cm to complete over 2 h, when she suddenly became remarkably weak, descent stopped and uterine contractions diminished. She was given an extra dose of neostigmine and thereafter had a rapid delivery of a 3500 g infant under epidural anesthesia. A midline episiotomy had been made and was sutured. The placenta was delivered spontaneously, there was an estimated total blood loss of 300 cc and no obvious lacerations were noticed. The infant's Apgar scores were 9 and 9 at 1 and 5 min. Approximately 14 h after delivery the patient developed rectal pressure and was found to have bright red vaginal bleeding. Examination under anesthesia revealed a vaginal side-wall laceration overlying a 10 cm hematoma of the perivaginal tissues. There was no bleeding from the uterus und there were no cervical lacerations. The perivaginal hematoma was evacuated, the laceration was sutured, the vagina was packed with gauze, and the patient received 8 units of blood to replace an estimated blood loss of 2200 cc."
           },
           {
             "type": "paragraph",
@@ -2323,12 +2304,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Language Used by Patients that Have a Surgical Condition a shot to numb an area a boil a bruise to crack a bone to throw up my pain first started 3 days ago I passed blood with the bowel movements"
-          },
-          {
-            "type": "paragraph",
-            "text": "to live on tea and toast milk takes away my burning feeling to be fixed up by the surgeon I go to the bathroom five times my urine is dribbling out I have to strain to pass my water I bumped into something I felt a lump in my breast I could not stand the pain a bout of pain Specific Medical Terms in Obstetric and Gynecological Illnesses the fetal attitude [fi:tll ['ætitju:dl (flexion, extension of the legs) the fetal lie (longitudinal or transverse) the fetal presentation (cephalic or podalic) the presenting part (vertex, face, brow, breech, shoulder) the fetal position:",
-            "pageRef": "Trang 32"
+            "text": "Language Used by Patients that Have a Surgical Condition a shot to numb an area a boil a bruise to crack a bone to throw up my pain first started 3 days ago I passed blood with the bowel movements to live on tea and toast milk takes away my burning feeling to be fixed up by the surgeon I go to the bathroom five times my urine is dribbling out I have to strain to pass my water I bumped into something I felt a lump in my breast I could not stand the pain a bout of pain Specific Medical Terms in Obstetric and Gynecological Illnesses the fetal attitude [fi:tll ['ætitju:dl (flexion, extension of the legs) the fetal lie (longitudinal or transverse) the fetal presentation (cephalic or podalic) the presenting part (vertex, face, brow, breech, shoulder) the fetal position:"
           },
           {
             "type": "paragraph",
@@ -2340,12 +2316,8 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "hyperemesis gravidarum [haipo'emosisl [grævi'dæroml the confinement labor and delivery the premenstrual syndrome dilatation and curettage [kjuo'retid3] cervical and vaginal [va'd3ainoI] smears the uterine sound the teenage pregnancy Specific Medical Terms of Surgical Conditions suture, stitch, removal of stitches, stitch removal set needle, needle holder, silk scissors, forceps, scalpel an injection into a joint a local anesthetic, a general anesthetic sterile field plaster cast tape surgical drainage I & D (incision and drainage) of an abscess antiseptic laceration, cut, injury blunt trauma fracture, basal skull fracture subcutaneous hemorrhage muscle tear, muscle rupture a sinus track a suppurating wound, an infected wound polypectomy referred tenderness",
+            "text": "hyperemesis gravidarum [haipo'emosisl [grævi'dæroml the confinement labor and delivery the premenstrual syndrome dilatation and curettage [kjuo'retid3] cervical and vaginal [va'd3ainoI] smears the uterine sound the teenage pregnancy Specific Medical Terms of Surgical Conditions suture, stitch, removal of stitches, stitch removal set needle, needle holder, silk scissors, forceps, scalpel an injection into a joint a local anesthetic, a general anesthetic sterile field plaster cast tape surgical drainage I & D (incision and drainage) of an abscess antiseptic laceration, cut, injury blunt trauma fracture, basal skull fracture subcutaneous hemorrhage muscle tear, muscle rupture a sinus track a suppurating wound, an infected wound polypectomy referred tenderness a boardlike abdominal wall voluntary guarding, involuntary guarding gastric suction by NG tube (nasogastric tube) herniorhaphy adhesions to consent to surgery, to give consent to rule out a diagnosis to use traction on a fracture PMNs (polymorphonuclear leukocytes)",
             "pageRef": "Trang 33"
-          },
-          {
-            "type": "paragraph",
-            "text": "a boardlike abdominal wall voluntary guarding, involuntary guarding gastric suction by NG tube (nasogastric tube) herniorhaphy adhesions to consent to surgery, to give consent to rule out a diagnosis to use traction on a fracture PMNs (polymorphonuclear leukocytes)"
           }
         ],
         "summary": [
@@ -2398,7 +2370,8 @@ window.BOOK_CHAPTERS = [
             "correctIndex": 3,
             "explanation": "Đáp án câu 5 trong sách: Thymectomy is often beneficial to patients with myasthenia gravis."
           }
-        ]
+        ],
+        "code": "4.1"
       },
       {
         "id": "u4_s4_2",
@@ -2568,11 +2541,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "He had to repeat the 8th grade, even though he was receiving instruction from a tutor at that time. He often appeared to have no interest or motivation to do anything. He became progressively withdrawn. He broke off relationships with all his friends. He spent most of the time sitting at home and watching TV. He did not seem to care what he saw. He became occasionally incontinent of feces. His affect became flat and inappropriate; he would occasionally break out in sudden unfounded bursts of shouting. He also had episodes when he suddenly turned his head to the side, protruding his jaw. He did not have paranoid or suicidal tendencies. His appetite increased and he became overweight. He occasionally stored food in his cheeks and then did not swallow it for several hours. At other times he"
-          },
-          {
-            "type": "paragraph",
-            "text": "had trouble swallowing: he apparently got food in his windpipe, then coughed for a while and sometimes even threw up. - There was no history of violent behavior, insomnia, drowsiness, visual impairment, or muscle weakness in the patient; there was no family history of brain or psychiatric disorders."
+            "text": "He had to repeat the 8th grade, even though he was receiving instruction from a tutor at that time. He often appeared to have no interest or motivation to do anything. He became progressively withdrawn. He broke off relationships with all his friends. He spent most of the time sitting at home and watching TV. He did not seem to care what he saw. He became occasionally incontinent of feces. His affect became flat and inappropriate; he would occasionally break out in sudden unfounded bursts of shouting. He also had episodes when he suddenly turned his head to the side, protruding his jaw. He did not have paranoid or suicidal tendencies. His appetite increased and he became overweight. He occasionally stored food in his cheeks and then did not swallow it for several hours. At other times he had trouble swallowing: he apparently got food in his windpipe, then coughed for a while and sometimes even threw up. - There was no history of violent behavior, insomnia, drowsiness, visual impairment, or muscle weakness in the patient; there was no family history of brain or psychiatric disorders."
           },
           {
             "type": "paragraph",
@@ -2597,11 +2566,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "The neurological examination showed the following: the cranial nerves were normal; the speech varied: he appeared to stutter at times, then he would speak rather clearly although in a scanning rhythm. At other times some words would be completely unintelligible. The gait was stiff; it looked as if he was trying to walk on his toes. The reflex activity was generally increased but symmetric. The muscle mass was normal, the muscle tone was increased. Sensation appeared intact. The Babinski reflexes were pathologic. The Rorschach test and the MMPI (Minnesota multiphasic personality inventory test) were unremarkable. He repeated 5 digits forward and 3 digits backward. He was oriented to time, place, and his own person. He could not describe however how he got from his home to"
-          },
-          {
-            "type": "paragraph",
-            "text": "the next supermarket. He recalled 2 digits out of 2 at 5 and 15 min. Stereognosis [stioria'gnousis] was normal."
+            "text": "The neurological examination showed the following: the cranial nerves were normal; the speech varied: he appeared to stutter at times, then he would speak rather clearly although in a scanning rhythm. At other times some words would be completely unintelligible. The gait was stiff; it looked as if he was trying to walk on his toes. The reflex activity was generally increased but symmetric. The muscle mass was normal, the muscle tone was increased. Sensation appeared intact. The Babinski reflexes were pathologic. The Rorschach test and the MMPI (Minnesota multiphasic personality inventory test) were unremarkable. He repeated 5 digits forward and 3 digits backward. He was oriented to time, place, and his own person. He could not describe however how he got from his home to the next supermarket. He recalled 2 digits out of 2 at 5 and 15 min. Stereognosis [stioria'gnousis] was normal."
           },
           {
             "type": "paragraph",
@@ -2614,20 +2579,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Answers A Kayser-Fleischer ring was searched for and found. There were also abnormal liver function tests. an elevated bilirubin, very low plasma ceruloplasmin levels, and elevated concentrations of copper in urine, plasma, and skin. Therefore, the child was diagnosed as suffering Wilsons's disease, presenting primarily (with) frontal dementia ['fr,xntoll Expressions Used by Patients and Relatives in Pediatrics a chubby child; a thin, skinny child a shy child; a friendly child: an extrovert child a sibling, a twin (e.g. a twin brother) an independent, submissive [sab'misiv], or difficult child a child that is clinging to his mother temper tantrums ['tæntromzl nail biting, thumb sucking bed wetting, snoring, nightmares a food dislike a mother's lap"
-          },
-          {
-            "type": "paragraph",
-            "text": "to nurse a child (breast feeding, breast pump) to bottlefeed formula weaning the playground, the toys"
-          },
-          {
-            "type": "paragraph",
-            "text": "the lollipop, the pacifier ['pæsifaiö] a sugar nipple the teddy, the doll, the pet the special blanket the pyjamas the diaper (during the physical examination:) to squint fear of the instruments to become chilled to frown, to smile to gag to have wax in the ears \"Pant like a puppy!\" (during pulmonary evaluation) bowlegs, knock-knees flat feet a tuft of hair, a spot, a birthmark a child's feelings of modesty a disagreeable examination Specific Medical Terms in Pediatrics an apprehensive child to restrain a child to place a child prone [proun] to examine a child erect the head circumference nature of cry stance the degree of prostration head molding the Mongolian slant [sla:nt] strabismus a grunting voice low set ears the child's inability to support its own head",
-            "pageRef": "Trang 37"
-          },
-          {
-            "type": "paragraph",
-            "text": "webbing of the child's neck dimpling of the dorsum of the hand the Simian crease ['simian] [kri:sl congenital malformations failure to grow/unusual growth the Mongolian spot"
+            "text": "Answers A Kayser-Fleischer ring was searched for and found. There were also abnormal liver function tests. an elevated bilirubin, very low plasma ceruloplasmin levels, and elevated concentrations of copper in urine, plasma, and skin. Therefore, the child was diagnosed as suffering Wilsons's disease, presenting primarily (with) frontal dementia ['fr,xntoll Expressions Used by Patients and Relatives in Pediatrics a chubby child; a thin, skinny child a shy child; a friendly child: an extrovert child a sibling, a twin (e.g. a twin brother) an independent, submissive [sab'misiv], or difficult child a child that is clinging to his mother temper tantrums ['tæntromzl nail biting, thumb sucking bed wetting, snoring, nightmares a food dislike a mother's lap to nurse a child (breast feeding, breast pump) to bottlefeed formula weaning the playground, the toys the lollipop, the pacifier ['pæsifaiö] a sugar nipple the teddy, the doll, the pet the special blanket the pyjamas the diaper (during the physical examination:) to squint fear of the instruments to become chilled to frown, to smile to gag to have wax in the ears \"Pant like a puppy!\" (during pulmonary evaluation) bowlegs, knock-knees flat feet a tuft of hair, a spot, a birthmark a child's feelings of modesty a disagreeable examination Specific Medical Terms in Pediatrics an apprehensive child to restrain a child to place a child prone [proun] to examine a child erect the head circumference nature of cry stance the degree of prostration head molding the Mongolian slant [sla:nt] strabismus a grunting voice low set ears the child's inability to support its own head webbing of the child's neck dimpling of the dorsum of the hand the Simian crease ['simian] [kri:sl congenital malformations failure to grow/unusual growth the Mongolian spot"
           }
         ],
         "summary": [
@@ -2680,7 +2632,8 @@ window.BOOK_CHAPTERS = [
             "correctIndex": 2,
             "explanation": "Whooping cough là ho gà (pertussis), thrush là tưa miệng do nấm Candida."
           }
-        ]
+        ],
+        "code": "4.2"
       },
       {
         "id": "u4_s4_3",
@@ -2805,12 +2758,8 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "the nevus ['ni:vosl the bulging fontanelle/depressed fontanelle the harelip; the cleft palate ['pælit] the clubfoot palsy ['po:lzi] the neonate (the newborn), the premature baby genetic counseling Down's syndrome hereditary [hi'reditaril conditions teratogenic [terotou'd3enik] agents the sequelae [si'kweli:l of an illness thrush scarlet fever typhoid ['taifoid] fever bacillary dysentery [bosiloril ['disantri] whooping cough ['hu:pio] [kof] measles rubella chicken-pox worms 4.3 A breathtaking problem A 65-year old white man was referred to pulmonary outpatients because of unexplained dyspnea [dis'niol on exertion [ig'za:fanl (DOE) getting worse. The dyspnea troubled him most when walking up. Recently he was surprised that the shortness of breath caused him to stop after one flight of stairs. There were no",
+            "text": "the nevus ['ni:vosl the bulging fontanelle/depressed fontanelle the harelip; the cleft palate ['pælit] the clubfoot palsy ['po:lzi] the neonate (the newborn), the premature baby genetic counseling Down's syndrome hereditary [hi'reditaril conditions teratogenic [terotou'd3enik] agents the sequelae [si'kweli:l of an illness thrush scarlet fever typhoid ['taifoid] fever bacillary dysentery [bosiloril ['disantri] whooping cough ['hu:pio] [kof] measles rubella chicken-pox worms 4.3 A breathtaking problem A 65-year old white man was referred to pulmonary outpatients because of unexplained dyspnea [dis'niol on exertion [ig'za:fanl (DOE) getting worse. The dyspnea troubled him most when walking up. Recently he was surprised that the shortness of breath caused him to stop after one flight of stairs. There were no problems with his sleep at night. He did not report any nocturia [nok'tuorial. He did not have a fever. He did complain of a dry cough [kofl which had worsened steadily over the last six months.",
             "pageRef": "Trang 38"
-          },
-          {
-            "type": "paragraph",
-            "text": "problems with his sleep at night. He did not report any nocturia [nok'tuorial. He did not have a fever. He did complain of a dry cough [kofl which had worsened steadily over the last six months."
           },
           {
             "type": "paragraph",
@@ -2843,16 +2792,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "In addition I would focus on any possible indications of lung disease, such as cyanosis of the lips and fingers and an abnormal respiratory rate; I would listen to the patient coughing (dry or moist), I would ask him to do a maximal"
+            "text": "In addition I would focus on any possible indications of lung disease, such as cyanosis of the lips and fingers and an abnormal respiratory rate; I would listen to the patient coughing (dry or moist), I would ask him to do a maximal inhalation and then blow out the air as fast as possible against my hand (held in front of his mouth) and of course I would concentrate on percussion and auscultation [o:skol'teifonl (Rhonchi [roo'kail? Wheezes ['wi:zoz]? Rales?"
           },
           {
             "type": "paragraph",
-            "text": "inhalation and then blow out the air as fast as possible against my hand (held in front of his mouth) and of course I would concentrate on percussion and auscultation [o:skol'teifonl (Rhonchi [roo'kail? Wheezes ['wi:zoz]? Rales?",
-            "pageRef": "Trang 40"
-          },
-          {
-            "type": "paragraph",
-            "text": "Crackles? Diminished breath sounds? Increased or decreased percussion note?) Furthermore I would check the patient's neck (any masses?), I would exclude the presence of a high grade stridor, as well as that of major hoarseness ['ho:snisl ; I would wonder about any signs of major anemia [o'ni:miol (pallor of the skin, mucous ['mju:kos] membranes and the palm); and I would test the legs, especially the lower legs for any palpable cords."
+            "text": "Crackles? Diminished breath sounds? Increased or decreased percussion note?) Furthermore I would check the patient's neck (any masses?), I would exclude the presence of a high grade stridor, as well as that of major hoarseness ['ho:snisl; I would wonder about any signs of major anemia [o'ni:miol (pallor of the skin, mucous ['mju:kos] membranes and the palm); and I would test the legs, especially the lower legs for any palpable cords."
           },
           {
             "type": "paragraph",
@@ -2983,7 +2927,8 @@ window.BOOK_CHAPTERS = [
             "correctIndex": 3,
             "explanation": "Phải kê nhiều gối khi ngủ để thở được là cách mô tả bình dân của triệu chứng orthopnea."
           }
-        ]
+        ],
+        "code": "4.3"
       },
       {
         "id": "u4_s4_4",
@@ -3117,20 +3062,12 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "When the patient's husband noticed her to be confused about common events he took her to the hospital. The past medical history revealed a skin change at age 17. At the time she was being treated for urinary tract infection and received penicillin. About 5 days into her course of penicillin she broke out in a rash. The lesions were confined to the back of the hands, the forearms, and the mouth. They consisted of a sudden eruption of raised, erythematous plaques of varying sizes: the smallest were pinhead spots while the largest were about 2 cm in diameter. They remained for several days. Their color was pink and they had a velvety, urticarial appearance. In some of the bigger ones the center would form a blister which would then dry up and leave a flat yellow crust. There had been no constitutional symptoms; however,"
+            "text": "When the patient's husband noticed her to be confused about common events he took her to the hospital. The past medical history revealed a skin change at age 17. At the time she was being treated for urinary tract infection and received penicillin. About 5 days into her course of penicillin she broke out in a rash. The lesions were confined to the back of the hands, the forearms, and the mouth. They consisted of a sudden eruption of raised, erythematous plaques of varying sizes: the smallest were pinhead spots while the largest were about 2 cm in diameter. They remained for several days. Their color was pink and they had a velvety, urticarial appearance. In some of the bigger ones the center would form a blister which would then dry up and leave a flat yellow crust. There had been no constitutional symptoms; however, the patient had been troubled by the itching of the lesions. In her mouth the patient had developed sodden white patches that tended to bleed. When the penicillin was stopped new crops of similar lesions continued to break out for another 10 days. Thereafter, the rash subsided without any scars. Since then the patient had experienced 2 recurrences of this disturbance. They occurred in the"
           },
           {
             "type": "paragraph",
-            "text": "the patient had been troubled by the itching of the lesions. In her mouth the patient had developed sodden white patches that tended to bleed. When the penicillin was stopped new crops of similar lesions continued to break out for another 10 days. Thereafter, the rash subsided without any scars. Since then the patient had experienced 2 recurrences of this disturbance. They occurred in the"
-          },
-          {
-            "type": "paragraph",
-            "text": "4.4 A Female with Multiple Skin Problems fall of the next 2 years. Since the initial attack she had never taken penicillin again. About 2 years before this admission the patient developed skin changes again. They involved her lips, nose, scalp, and fingers. The changes had remained stationary for many months. On the lips she broke out in patches of erythema and telangiectasia, covered by adherent scales. These assumed a milky purple tinge. The lips would become swollen and were quite uncomfortable. On her scalp the changes consisted of areas of stippled telangiectasias and there was abundant follicular plugging. This was later followed by round patches of permanent baldness. On her nose the skin change had a clear margin separating it from normal skin. The affected patches of skin would be raised above the level of",
+            "text": "4.4 A Female with Multiple Skin Problems fall of the next 2 years. Since the initial attack she had never taken penicillin again. About 2 years before this admission the patient developed skin changes again. They involved her lips, nose, scalp, and fingers. The changes had remained stationary for many months. On the lips she broke out in patches of erythema and telangiectasia, covered by adherent scales. These assumed a milky purple tinge. The lips would become swollen and were quite uncomfortable. On her scalp the changes consisted of areas of stippled telangiectasias and there was abundant follicular plugging. This was later followed by round patches of permanent baldness. On her nose the skin change had a clear margin separating it from normal skin. The affected patches of skin would be raised above the level of the surrounding skin. The lesions looked erythematous and had a number of plaster-like scales firmly attached to them. There were telangiectasias within these lesions. The patient used to experience a burning or itching sensation in these lesions. At one spot near the tip of the nose the erythema had disappeared over a few months and left a depressed scar that was pigmented at its periphery.",
             "pageRef": "Trang 44"
-          },
-          {
-            "type": "paragraph",
-            "text": "the surrounding skin. The lesions looked erythematous and had a number of plaster-like scales firmly attached to them. There were telangiectasias within these lesions. The patient used to experience a burning or itching sensation in these lesions. At one spot near the tip of the nose the erythema had disappeared over a few months and left a depressed scar that was pigmented at its periphery."
           },
           {
             "type": "paragraph",
@@ -3200,13 +3137,8 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Language Used by Patients with Skin Diseases wheal boil blister rash itch to scratch lump bump bruise sore pimple spot blotch oily skin hardening of the skin weeping of the skin dandruff hair loss freckles wart corn bunion ['bAnjonl mole chilblains sunburn bad veins sting lice thrush Specific Medical Terms in Dermatologic Illnesses ulcer, erosion petechiae eruption palpable purpura denudation of the skin bulla ['bulo] primary lesion",
+            "text": "Language Used by Patients with Skin Diseases wheal boil blister rash itch to scratch lump bump bruise sore pimple spot blotch oily skin hardening of the skin weeping of the skin dandruff hair loss freckles wart corn bunion ['bAnjonl mole chilblains sunburn bad veins sting lice thrush Specific Medical Terms in Dermatologic Illnesses ulcer, erosion petechiae eruption palpable purpura denudation of the skin bulla ['bulo] primary lesion papular/vesicular/macular lesions puckering of the skin, peau d'orange tightness of the skin induration of the skin sloughing ['slAfio] of a skin lesion masculine escutcheon [is'kAtJon] hirsute frontal balding, male-pattern baldness, temporal recession solar sensitivity self-mutilation impetigo alopecia [ælo'pi:Jö] seborrhea [seba'rio] hyperhidrosis [haipahai'drousis] onychia verruca [vo'ru:ka] pruritus clavus skin tests (for allergens) scratch test topical treatments powders, lotions, ointments, creams, paste sun-barrier cream atopic [ei'topik] disease urticaria [a:ti'keario] stasis eczema ['steisis] ['ekzamo] Besnier's prurigo lichen simplex erysipelas scabies ['skeibi:z] anthrax pediculosis capitis tinea leprosy vitiligo [vito'laigou] basal cell carcinoma",
             "pageRef": "Trang 47"
-          },
-          {
-            "type": "paragraph",
-            "text": "papular/vesicular/macular lesions puckering of the skin, peau d'orange tightness of the skin induration of the skin sloughing ['slAfio] of a skin lesion masculine escutcheon [is'kAtJon] hirsute frontal balding, male-pattern baldness, temporal recession solar sensitivity self-mutilation impetigo alopecia [ælo'pi:Jö] seborrhea [seba'rio] hyperhidrosis [haipahai'drousis] onychia verruca [vo'ru:ka] pruritus clavus skin tests (for allergens) scratch test topical treatments powders, lotions, ointments, creams, paste sun-barrier cream atopic [ei'topik] disease urticaria [a:ti'keario] stasis eczema ['steisis] ['ekzamo] Besnier's prurigo lichen simplex erysipelas scabies ['skeibi:z] anthrax pediculosis capitis tinea leprosy vitiligo [vito'laigou] basal cell carcinoma",
-            "pageRef": "Trang 48"
           }
         ],
         "summary": [
@@ -3259,7 +3191,8 @@ window.BOOK_CHAPTERS = [
             "correctIndex": 3,
             "explanation": "Direct Coombs test dương tính chứng minh hồng cầu bị phá hủy qua cơ chế tự miễn (hemolytic Coombs-positive anemia)."
           }
-        ]
+        ],
+        "code": "4.4"
       },
       {
         "id": "u4_s4_5",
@@ -3359,11 +3292,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "England, although the stamp showed it to come from the United States. The word \"lyon's\" suggested England to him because of a chain of restaurants in London called \"Lyon's Restaurants\". In addition, he always associated the manufacture of textiles such as velvet with England. - The patient frequently used the bus to get to his work. Often, when he saw people talking on the bus he believed they were talking about him. On several occasions he felt that they planned his abduction. w The patient also complained that he had lost all his emotions. He would be unable to feel any joy when people congratulated him on his birthday or when they sang \"Happy Birthday\" to him. Similarly he was unable to feel any sadness when his father died. - He often could not force himself to do anything. On account of"
-          },
-          {
-            "type": "paragraph",
-            "text": "this apathy he could not concentrate on his studies. He finally had to give up the idea of getting a degree in mathematics. Adam fell in love with girls periodically. These loves were never manifest. The girls were usually unattainable, e.g., they lived in cities far away. The imagined love was so intense as to cause important changesin the patient's life. E.g., in college he took courses unnecessary to his own curriculum, wasting time and energy, only because a girl he imagined he loved was taking them."
+            "text": "England, although the stamp showed it to come from the United States. The word \"lyon's\" suggested England to him because of a chain of restaurants in London called \"Lyon's Restaurants\". In addition, he always associated the manufacture of textiles such as velvet with England. - The patient frequently used the bus to get to his work. Often, when he saw people talking on the bus he believed they were talking about him. On several occasions he felt that they planned his abduction. w The patient also complained that he had lost all his emotions. He would be unable to feel any joy when people congratulated him on his birthday or when they sang \"Happy Birthday\" to him. Similarly he was unable to feel any sadness when his father died. - He often could not force himself to do anything. On account of this apathy he could not concentrate on his studies. He finally had to give up the idea of getting a degree in mathematics. Adam fell in love with girls periodically. These loves were never manifest. The girls were usually unattainable, e.g., they lived in cities far away. The imagined love was so intense as to cause important changesin the patient's life. E.g., in college he took courses unnecessary to his own curriculum, wasting time and energy, only because a girl he imagined he loved was taking them."
           },
           {
             "type": "paragraph",
@@ -3409,16 +3338,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Language Used by Patients that have Psychiatric Illnesses to slow down a patient (to calm down a patient) to be edgy, nervous, irritable ['iritabll to feel jittery, nervous I was scared to death he is a high-strung ['hai-str,xo] person I feel quivery I feel groggy, exhausted [ig'zo:stid] to feel low to be grumpy he is a placid soul he is an odd character to feel queer to feel limp to be fed up with something to break down to take things to heart to be on the same wavelength with someone to be on the ball to feel dreadful I am unable to keep on like this"
-          },
-          {
-            "type": "paragraph",
-            "text": "to have a hangover to be mad, crazy, goofy, nuts, to go haywire funny farm, looney bin fits the shakes, the D. T.S I did not know whether I was standing on my head or my heels this problem was completely over my head the problem came to a head to keep one's head to lose one's head to be out of one's mind to get on one's nerves Specific Medical Terms in Psychiatric Illnesses volition ideas of reference delusions abnormal cognition denial [di'naiol] a character trait coping mechanism deviant ['diviant] sexual activity neatness, cleanliness, orderliness hostility, aggression fear of reprisal [ri'praizl] penis envy ['pi:nis] ['envil feelings of inferiority exploration of past history suicide to ramble to be taciturn ['tæsita:n] patient's judgement",
-            "pageRef": "Trang 52"
-          },
-          {
-            "type": "paragraph",
-            "text": "speech disturbance self-esteem indecision threat, fear sexual desires sexual curiosity rewards [ri'wo:dz], gratification"
+            "text": "Language Used by Patients that have Psychiatric Illnesses to slow down a patient (to calm down a patient) to be edgy, nervous, irritable ['iritabll to feel jittery, nervous I was scared to death he is a high-strung ['hai-str,xo] person I feel quivery I feel groggy, exhausted [ig'zo:stid] to feel low to be grumpy he is a placid soul he is an odd character to feel queer to feel limp to be fed up with something to break down to take things to heart to be on the same wavelength with someone to be on the ball to feel dreadful I am unable to keep on like this to have a hangover to be mad, crazy, goofy, nuts, to go haywire funny farm, looney bin fits the shakes, the D. T.S I did not know whether I was standing on my head or my heels this problem was completely over my head the problem came to a head to keep one's head to lose one's head to be out of one's mind to get on one's nerves Specific Medical Terms in Psychiatric Illnesses volition ideas of reference delusions abnormal cognition denial [di'naiol] a character trait coping mechanism deviant ['diviant] sexual activity neatness, cleanliness, orderliness hostility, aggression fear of reprisal [ri'praizl] penis envy ['pi:nis] ['envil feelings of inferiority exploration of past history suicide to ramble to be taciturn ['tæsita:n] patient's judgement speech disturbance self-esteem indecision threat, fear sexual desires sexual curiosity rewards [ri'wo:dz], gratification"
           }
         ],
         "summary": [
@@ -3471,7 +3391,8 @@ window.BOOK_CHAPTERS = [
             "correctIndex": 3,
             "explanation": "High-strung là người nhạy cảm, dễ căng thẳng quá mức; break down là suy sụp tâm lý."
           }
-        ]
+        ],
+        "code": "4.5"
       },
       {
         "id": "u4_s4_6",
@@ -3655,12 +3576,8 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Specific Medical Terms in Endocrinology the pituitary [pi'tjuitoril the \"panhypopit\" ('pænhaipou'pit] emaciation fatiguability [foti:go'bilitil inanition the severing of the pituitary stalk in a skull fracture the flabby musculature of panhypopituitarism [pænhaipoupi'tju:otorizml the failure of lactation in post-partum panhypopituitarism pallor of the skin the gigantism of acromegaly [ækrou•megoli] the tufting of the terminal phalanges [fa'lænd3i:z] in acromegaly the aberrant localization of a thyroid gland thyroid ['Oairoid] nodules pretibial myxedema the muscle wasting of hyperthyroidism the facial flushing and warm, velvety skin of Graves' disease an exophthalmos should be tested for resiliency the brittle hair, slow cerebration, and deep coarse voice of myxedema",
+            "text": "Specific Medical Terms in Endocrinology the pituitary [pi'tjuitoril the \"panhypopit\" ('pænhaipou'pit] emaciation fatiguability [foti:go'bilitil inanition the severing of the pituitary stalk in a skull fracture the flabby musculature of panhypopituitarism [pænhaipoupi'tju:otorizml the failure of lactation in post-partum panhypopituitarism pallor of the skin the gigantism of acromegaly [ækrou•megoli] the tufting of the terminal phalanges [fa'lænd3i:z] in acromegaly the aberrant localization of a thyroid gland thyroid ['Oairoid] nodules pretibial myxedema the muscle wasting of hyperthyroidism the facial flushing and warm, velvety skin of Graves' disease an exophthalmos should be tested for resiliency the brittle hair, slow cerebration, and deep coarse voice of myxedema the moon face, buffalo hump, and pendulous abdomen of Cushing's syndrome the recession of the hairline caused by 17-ketosteroids baldness the intracellular shift of periodic paralysis epinephrine/adrenaline (Brit.) the wrist drop and foot drop of long-standing diabetes the hyperalgesia or hyperesthesia of long-standing diabetes the mental retardation of long-standing hypoparathyroidism the glove-and-stocking skin lesions of pellagra the pigeon breast of vitamin D deficiency dwarfism goiter Graves' disease scurvy gout",
             "pageRef": "Trang 57"
-          },
-          {
-            "type": "paragraph",
-            "text": "the moon face, buffalo hump, and pendulous abdomen of Cushing's syndrome the recession of the hairline caused by 17-ketosteroids baldness the intracellular shift of periodic paralysis epinephrine/adrenaline (Brit.) the wrist drop and foot drop of long-standing diabetes the hyperalgesia or hyperesthesia of long-standing diabetes the mental retardation of long-standing hypoparathyroidism the glove-and-stocking skin lesions of pellagra the pigeon breast of vitamin D deficiency dwarfism goiter Graves' disease scurvy gout"
           }
         ],
         "summary": [
@@ -3713,7 +3630,8 @@ window.BOOK_CHAPTERS = [
             "correctIndex": 3,
             "explanation": "Bàn tay rủ (wrist drop) và bàn chân rủ (foot drop) là tổn thương dây thần kinh ngoại biên vận động ở bệnh nhân ĐTĐ lâu năm."
           }
-        ]
+        ],
+        "code": "4.6"
       },
       {
         "id": "u4_s4_7",
@@ -3884,7 +3802,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Specific Terminology a Cardiac Patient May Use I became sick to my stomach felt like suffocating ['sAfokeiti0] I felt this terrible ache like someone standing on my chest ... like someone gripping my chest"
+            "text": "Specific Terminology a Cardiac Patient May Use I became sick to my stomach felt like suffocating ['sAfokeiti0] I felt this terrible ache like someone standing on my chest... like someone gripping my chest"
           },
           {
             "type": "paragraph",
@@ -3893,16 +3811,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "my pain disappeared when I rested swollen ankles, down in the morning, worse in the evening dry, hacking cough. especially at night I sleep on several pillows I have lost my appetite for all kinds of food and my weight has gone down by 15 pounds in 3 weeks my belly swelled up a lot recently I have low blood; I have high blood; I have bad blood I have had a coronary before I had cold sweats all over I take water pills (diuretics) I felt weak and dizzy all over Specific Medical Terms in Cardiac Illnesses pericardial effusion, empyema lempaf l:mo], tamponade cardiac valves, leaflets of the valves valvular stenosis, valvular insufficiency the cardiac conduction system, intraventricular bundles, bundle branches sinus node ['sainosl [noudl, AV node"
-          },
-          {
-            "type": "paragraph",
-            "text": "cardiac shadow (with specific curvatures) on chest X-ray cardiac catheter, coronary catheter pulmonary artery wedge pressure, Swan-Ganz catheter EKG: limb leads, precordial leads, main QRS axis, leftlright anterior hemiblock, bundle branch block lbAndll [bra:ntfl [blok] atrial premature beat atrial fibrillation ['eitriol] [faibri'leifon] pacemaker for complete heart block cardiac auscultation; blowing murmur: high frequency (e.g. A1 aortic insuffi, ciency) rumbling murmur: low frequency (e.g. mitral stenosis) harsh murmur: crescendolike (e.g. aortic stenosis) sounds, extra sounds, murmurs, clicks, pericardial friction rub"
-          },
-          {
-            "type": "paragraph",
-            "text": "congestive cardiac failure; engorgement of jugular veins pleural effusion (free or loculated ['lokjoleitid]) pulmonary congestion (Kerley B lines), pulmonary edema orthopnea, paroxysmal nocturnal dyspnea mitral opening snap apex beat: e.g. dyskinetic, displaced laterally and thrusting bicuspid aortic valve mycotic aneurysm (e.g. of the aortic sinus into the @ atrium) after/during bacterial endocarditis clubbing ['klAbio] of the fingers petechiae of skin, splinter hemorrhages of nail beds in subacute bacterial endocarditis pre-excitation syndrome (WPW) myocardial infarction [maiou'ka:diol] [in'fa:kJonl HOCM patent ductus arteriosus coarctation of the aorta (rib notching) cystic medial necrosis of the aorta pericarditis (amebic, ecchinococcal, viral, etc.)",
-            "pageRef": "Trang 61"
+            "text": "my pain disappeared when I rested swollen ankles, down in the morning, worse in the evening dry, hacking cough. especially at night I sleep on several pillows I have lost my appetite for all kinds of food and my weight has gone down by 15 pounds in 3 weeks my belly swelled up a lot recently I have low blood; I have high blood; I have bad blood I have had a coronary before I had cold sweats all over I take water pills (diuretics) I felt weak and dizzy all over Specific Medical Terms in Cardiac Illnesses pericardial effusion, empyema lempaf l:mo], tamponade cardiac valves, leaflets of the valves valvular stenosis, valvular insufficiency the cardiac conduction system, intraventricular bundles, bundle branches sinus node ['sainosl [noudl, AV node cardiac shadow (with specific curvatures) on chest X-ray cardiac catheter, coronary catheter pulmonary artery wedge pressure, Swan-Ganz catheter EKG: limb leads, precordial leads, main QRS axis, leftlright anterior hemiblock, bundle branch block lbAndll [bra:ntfl [blok] atrial premature beat atrial fibrillation ['eitriol] [faibri'leifon] pacemaker for complete heart block cardiac auscultation; blowing murmur: high frequency (e.g. A1 aortic insuffi, ciency) rumbling murmur: low frequency (e.g. mitral stenosis) harsh murmur: crescendolike (e.g. aortic stenosis) sounds, extra sounds, murmurs, clicks, pericardial friction rub congestive cardiac failure; engorgement of jugular veins pleural effusion (free or loculated ['lokjoleitid]) pulmonary congestion (Kerley B lines), pulmonary edema orthopnea, paroxysmal nocturnal dyspnea mitral opening snap apex beat: e.g. dyskinetic, displaced laterally and thrusting bicuspid aortic valve mycotic aneurysm (e.g. of the aortic sinus into the @ atrium) after/during bacterial endocarditis clubbing ['klAbio] of the fingers petechiae of skin, splinter hemorrhages of nail beds in subacute bacterial endocarditis pre-excitation syndrome (WPW) myocardial infarction [maiou'ka:diol] [in'fa:kJonl HOCM patent ductus arteriosus coarctation of the aorta (rib notching) cystic medial necrosis of the aorta pericarditis (amebic, ecchinococcal, viral, etc.)"
           },
           {
             "type": "paragraph",
@@ -3922,7 +3831,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Give 100% oxygen at all times. Try to obtain an EKG. Give epinephrine in: asystole, electromechanical dissociation (give iv 1 mg = 10 cc ofa 1 : 10000 solution). Epinephrine may also be given in ventricular fi."
+            "text": "Give 100% oxygen at all times. Try to obtain an EKG. Give epinephrine in: asystole, electromechanical dissociation (give iv 1 mg = 10 cc ofa 1: 10000 solution). Epinephrine may also be given in ventricular fi."
           },
           {
             "type": "paragraph",
@@ -3979,7 +3888,8 @@ window.BOOK_CHAPTERS = [
             "correctIndex": 3,
             "explanation": "Postmortem phát hiện dissecting aneurysm of the aortic arch lan tới van ĐMC và chảy máu vào túi màng ngoài tim."
           }
-        ]
+        ],
+        "code": "4.7"
       },
       {
         "id": "u4_s4_8",
@@ -4097,12 +4007,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "The patient resided in a trailer with her family. In the area, mosquitoes and ticks were abundant and the drinking water often had an unpleasant odour and taste. Two months before the patient had had a miscarriage at home. Four weeks before she was bitten on the hand by a rabbit at a farm fair. Two weeks before entry she ate eggs in a restaurant where 11 persons contracted salmonella infection on the same day from consuming eggs. The patient's husband had used illicit drugs intravenously in the past. Two adult cats, one of which had just delivered a litter, shared the patient's home. There was no history of recent travel, recent exposure to infected persons, use of medications other than penicillin, receipt of"
-          },
-          {
-            "type": "paragraph",
-            "text": "blood transfusions, personal abuse of illicit drugs, or recent cat scratches or bites by ticks, rats or bats. The patient denied having sexual partners other than her husband. He and their two children were currently well.",
-            "pageRef": "Trang 63"
+            "text": "The patient resided in a trailer with her family. In the area, mosquitoes and ticks were abundant and the drinking water often had an unpleasant odour and taste. Two months before the patient had had a miscarriage at home. Four weeks before she was bitten on the hand by a rabbit at a farm fair. Two weeks before entry she ate eggs in a restaurant where 11 persons contracted salmonella infection on the same day from consuming eggs. The patient's husband had used illicit drugs intravenously in the past. Two adult cats, one of which had just delivered a litter, shared the patient's home. There was no history of recent travel, recent exposure to infected persons, use of medications other than penicillin, receipt of blood transfusions, personal abuse of illicit drugs, or recent cat scratches or bites by ticks, rats or bats. The patient denied having sexual partners other than her husband. He and their two children were currently well."
           },
           {
             "type": "paragraph",
@@ -4131,19 +4036,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "97% of the white cells were lymphocytes. A culture of the cerebrospinal fluid failed to grow out organisms. — Specimens of blood, urine and stool were 01), tained for culture. Fluid and electrolytes were administered by vein and the patient was observed without antibiotic treatment. During the next 2 days the temperature rose as high as 41.6 oc and antibiotic treatment was begun. During the hospital stay the patient received at various times cefazolin, metronidazole, chloramphenicol, ciprofloxacin, tobramycin, vancomycin, and erythromycin, but she remained febrile. The diarrhea subsided after several days. The patient did not cough or produce sputum. Repeated cultures of blood and urine yielded no microorganisms. The stool culture gave no growth of pathogenic bacteria, and"
+            "text": "97% of the white cells were lymphocytes. A culture of the cerebrospinal fluid failed to grow out organisms. — Specimens of blood, urine and stool were 01), tained for culture. Fluid and electrolytes were administered by vein and the patient was observed without antibiotic treatment. During the next 2 days the temperature rose as high as 41.6 oc and antibiotic treatment was begun. During the hospital stay the patient received at various times cefazolin, metronidazole, chloramphenicol, ciprofloxacin, tobramycin, vancomycin, and erythromycin, but she remained febrile. The diarrhea subsided after several days. The patient did not cough or produce sputum. Repeated cultures of blood and urine yielded no microorganisms. The stool culture gave no growth of pathogenic bacteria, and microscopical examination of the stool for ova and parasites was negative. On the 5th hospital day the hematocrit was 30%. The white cell count was 2100, with 52% neutrophiles, 14% band forms, 25% lymphocytes and 9% monocytes. The platelet count was 67000 and the erythrocyte sedimentation rate was 50 mm/h."
           },
           {
             "type": "paragraph",
-            "text": "microscopical examination of the stool for ova and parasites was negative. On the 5th hospital day the hematocrit was 30%. The white cell count was 2100, with 52% neutrophiles, 14% band forms, 25% lymphocytes and 9% monocytes. The platelet count was 67000 and the erythrocyte sedimentation rate was 50 mm/h."
-          },
-          {
-            "type": "paragraph",
-            "text": "A tuberculin skin test was negative. Another X-ray film of the chest showed clearing of the infiltrates and was interpreted as within normal limits. Tests for he, patitis B surface antigen, hepatitis B core antibodies, hepatitis A antibodies, cold agglutinins, antinuclear antibodies, and antimitochondrial antibodies were negative. A computed tomographic scan (CT) of the abdomen and pelvis, pev formed with intravenous contrast material, disclosed that the spleen was at the upper limit of normal in size, as was the liver. The retroperitoneum, urinary tract, and pelvic organs were normal. An ultrasonographic study of the gall bladder was technically suboptimal because of apparent contraction of the gall bladder, but there was a suggestion of several gall stones giving ultrasonic shadows. On"
-          },
-          {
-            "type": "paragraph",
-            "text": "the 12th hospital day a total body gallium scan showed no localization of the radionuclide in a potentially septic source. Question What further steps would you take now?"
+            "text": "A tuberculin skin test was negative. Another X-ray film of the chest showed clearing of the infiltrates and was interpreted as within normal limits. Tests for he, patitis B surface antigen, hepatitis B core antibodies, hepatitis A antibodies, cold agglutinins, antinuclear antibodies, and antimitochondrial antibodies were negative. A computed tomographic scan (CT) of the abdomen and pelvis, pev formed with intravenous contrast material, disclosed that the spleen was at the upper limit of normal in size, as was the liver. The retroperitoneum, urinary tract, and pelvic organs were normal. An ultrasonographic study of the gall bladder was technically suboptimal because of apparent contraction of the gall bladder, but there was a suggestion of several gall stones giving ultrasonic shadows. On the 12th hospital day a total body gallium scan showed no localization of the radionuclide in a potentially septic source. Question What further steps would you take now?"
           },
           {
             "type": "paragraph",
@@ -4204,7 +4101,8 @@ window.BOOK_CHAPTERS = [
             "correctIndex": 2,
             "explanation": "Sách nhấn mạnh: Most symptomatic patients present with a mononucleosis-like illness (sốt, mệt, viêm họng, đau cơ, nổi hạch)."
           }
-        ]
+        ],
+        "code": "4.8"
       },
       {
         "id": "u4_s4_9",
@@ -4301,12 +4199,8 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "be negative. — An oral cholecystographic examination revealed faint opacification of the gall bladder, with multiple gall stones. - Assays for the presence of the human immunodeficiency virus type 1 (HIV-I) in samples of the patient's blood and cerebrospinal fluid were obtained. HIV-I antigen was detected at a level of 9.2 pg/ml in the cerebrospinal fluid but was absent in the serum. Viral cultures of blood and cerebrospinal fluid were positive after 5 days of cocultivation with stimulated normal human peripheral blood leucocytes. An ELISA for HIV-I was weakly positive on repeated tests and was confirmed by Western-blot analysis. - After the results of those diagnostic studies were discussed with the patient, addi - tional history was obtained of a heterosexual contact with an intravenous drug",
+            "text": "be negative. — An oral cholecystographic examination revealed faint opacification of the gall bladder, with multiple gall stones. - Assays for the presence of the human immunodeficiency virus type 1 (HIV-I) in samples of the patient's blood and cerebrospinal fluid were obtained. HIV-I antigen was detected at a level of 9.2 pg/ml in the cerebrospinal fluid but was absent in the serum. Viral cultures of blood and cerebrospinal fluid were positive after 5 days of cocultivation with stimulated normal human peripheral blood leucocytes. An ELISA for HIV-I was weakly positive on repeated tests and was confirmed by Western-blot analysis. - After the results of those diagnostic studies were discussed with the patient, addi - tional history was obtained of a heterosexual contact with an intravenous drug abuser approximately 4 weeks before the onset of her symptoms. Comment: The patient's findings are compatible with the diagnosis of acute HIV I infection with associated meningoencephalitis. Most symptomatic patients pre.",
             "pageRef": "Trang 65"
-          },
-          {
-            "type": "paragraph",
-            "text": "abuser approximately 4 weeks before the onset of her symptoms. Comment: The patient's findings are compatible with the diagnosis of acute HIV I infection with associated meningoencephalitis. Most symptomatic patients pre."
           },
           {
             "type": "paragraph",
@@ -4326,20 +4220,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "The patient looked emaciated; his estimated weight was less than 110 pounds. (His height was average). There were a number of old scars on the"
+            "text": "The patient looked emaciated; his estimated weight was less than 110 pounds. (His height was average). There were a number of old scars on the patient's forehead, nose, and forearms. He had tattoos on both arms and all of them read \"Jane\". — Specific details of the physical examination: the neck was supple and there was no blood behind the tympanic membranes. The right pupil was smaller than the left: it was deformed and looked white. The patient's teeth were stained brown and exhibited an extremely poor condition of dental health."
           },
           {
             "type": "paragraph",
-            "text": "patient's forehead, nose, and forearms. He had tattoos on both arms and all of them read \"Jane\". — Specific details of the physical examination: the neck was supple and there was no blood behind the tympanic membranes. The right pupil was smaller than the left: it was deformed and looked white. The patient's teeth were stained brown and exhibited an extremely poor condition of dental health.",
-            "pageRef": "Trang 66"
-          },
-          {
-            "type": "paragraph",
-            "text": "There was blood in the patient's mouth, but its origin was undetectable because of incooperativity. The patient's conjunctivae showed yellow jaundice. There were no indications of injection sites or needle tracks in the inner elbows or on the forearms. He had several bruises on the skin of both forearms. There were telangiectasias on the patient's forehead, cheeks, shoulders, and chest. There was an old scar below the right nipple over an old osseous deformity. There were neither wheezes nor any rales. A rub was audible in the area of the thoracic scar. The cardiac examinæ tion was unremarkable. The abdominal examination showed a firm liver edge reaching 10 cm below the right costal margin. There was a suggestion of ascites, but because of the patient's condition the presence of shifting dullness could not"
-          },
-          {
-            "type": "paragraph",
-            "text": "be tested. The bowel sounds were decreased and there was an indication of mild tenderness to deep palpation, particularly around the umbilicus (belly button). The genitourinary examination was unremarkable. Stool obtained at the rectal examination was heme negative."
+            "text": "There was blood in the patient's mouth, but its origin was undetectable because of incooperativity. The patient's conjunctivae showed yellow jaundice. There were no indications of injection sites or needle tracks in the inner elbows or on the forearms. He had several bruises on the skin of both forearms. There were telangiectasias on the patient's forehead, cheeks, shoulders, and chest. There was an old scar below the right nipple over an old osseous deformity. There were neither wheezes nor any rales. A rub was audible in the area of the thoracic scar. The cardiac examinæ tion was unremarkable. The abdominal examination showed a firm liver edge reaching 10 cm below the right costal margin. There was a suggestion of ascites, but because of the patient's condition the presence of shifting dullness could not be tested. The bowel sounds were decreased and there was an indication of mild tenderness to deep palpation, particularly around the umbilicus (belly button). The genitourinary examination was unremarkable. Stool obtained at the rectal examination was heme negative."
           },
           {
             "type": "paragraph",
@@ -4479,7 +4364,8 @@ window.BOOK_CHAPTERS = [
             "correctIndex": 2,
             "explanation": "'Piles' là từ bình dân chỉ bệnh trĩ (hemorrhoids) và 'back passage' chỉ hậu môn/trực tràng."
           }
-        ]
+        ],
+        "code": "4.9"
       }
     ]
   },
@@ -4604,11 +4490,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "The US health care system is supposed to provide care to the sick and profits to the organizations which assume the financial risk of insuring them. The country's health care bill is shared equally by private sources and the government. Employers pay up to 80% of the health care premiums of their employees, but this is not mandatory. In addition to the work related health insurance there are several federally supported insurance programs: medicaid, medicare, defense and veterans affairs system. Medicaid is fully financed by the federal government. It covers acute and long-term care of aged, blind or disabled people with low incomes as well as poor mothers and children. Medicare is funded by mandatory contributions from employers and employees, general tax revenues,"
-          },
-          {
-            "type": "paragraph",
-            "text": "beneficiaries' premiums, and deductibles and copayments by patients. It covers people over 65 years of age, the disabled, and those with end-stage renal disease."
+            "text": "The US health care system is supposed to provide care to the sick and profits to the organizations which assume the financial risk of insuring them. The country's health care bill is shared equally by private sources and the government. Employers pay up to 80% of the health care premiums of their employees, but this is not mandatory. In addition to the work related health insurance there are several federally supported insurance programs: medicaid, medicare, defense and veterans affairs system. Medicaid is fully financed by the federal government. It covers acute and long-term care of aged, blind or disabled people with low incomes as well as poor mothers and children. Medicare is funded by mandatory contributions from employers and employees, general tax revenues, beneficiaries' premiums, and deductibles and copayments by patients. It covers people over 65 years of age, the disabled, and those with end-stage renal disease."
           },
           {
             "type": "paragraph",
@@ -4616,12 +4498,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "There is a trend towards outpatient medicine with short in-hospital stays. Utilization review boards were introduced in medical centers to review costly"
-          },
-          {
-            "type": "paragraph",
-            "text": "cases. More and more less expensive ancillary staff is employed, like nurse practitioners, physician assistants, nurse anesthesiologists, clinical technologists, respiratory technologists, case managers, social workers and fewer physicians.",
-            "pageRef": "Trang 71"
+            "text": "There is a trend towards outpatient medicine with short in-hospital stays. Utilization review boards were introduced in medical centers to review costly cases. More and more less expensive ancillary staff is employed, like nurse practitioners, physician assistants, nurse anesthesiologists, clinical technologists, respiratory technologists, case managers, social workers and fewer physicians."
           },
           {
             "type": "paragraph",
@@ -4715,7 +4592,8 @@ window.BOOK_CHAPTERS = [
             "correctIndex": 3,
             "explanation": "Fellow (US) / Trainee (UK) là bác sĩ đã hoàn thành nội trú cơ bản và đang đào tạo chuyên khoa sâu (subspecialty training)."
           }
-        ]
+        ],
+        "code": "5.1"
       },
       {
         "id": "u5_s5_2",
@@ -4818,12 +4696,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Sometimes the noon conference will be a clinical-pathological conference (CPC) or medical grand rounds conference. The CPC is an exercise in making the"
-          },
-          {
-            "type": "paragraph",
-            "text": "differential diagnosis. Usually an experienced physician has been given a case history plus some laboratory results of an actual (rather difficult) case but not the final diagnosis. He will then have to analyze these data, discuss the differential diagnosis, and propose a diagnosis. Everybody will be excited to learn whether the discussant is right or wrong. At this moment the pathologist will stand up to report and explain the definitive diagnosis. - Medical grand rounds are often given by invited authorities from other medical centers; they will be dedicated to issues of major relevance.",
-            "pageRef": "Trang 74"
+            "text": "Sometimes the noon conference will be a clinical-pathological conference (CPC) or medical grand rounds conference. The CPC is an exercise in making the differential diagnosis. Usually an experienced physician has been given a case history plus some laboratory results of an actual (rather difficult) case but not the final diagnosis. He will then have to analyze these data, discuss the differential diagnosis, and propose a diagnosis. Everybody will be excited to learn whether the discussant is right or wrong. At this moment the pathologist will stand up to report and explain the definitive diagnosis. - Medical grand rounds are often given by invited authorities from other medical centers; they will be dedicated to issues of major relevance."
           },
           {
             "type": "paragraph",
@@ -4839,16 +4712,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Information about drugs in the US may be obtained from either the PDR' (Physicians Desk Reference), published by Medical Economics, or the LISP DIU (United States Pharmacopoeia Drug Information), published by Micromedex. The PDR@ is sponsored by the pharmaceutical industry and is available free of charge to practicing physicians. It resembles the German Rote Liste@, has limited coverage of generics and only lists FDA (Food and Drug Administration) approved indications and dosages. The USP DP is based on national consensus annually reached at the pharmacopoeial convention by independent expert panels. It resembles the German Pharmacopoeia (DAB) and includes all drugs, orphan drugs and biologicals available in North America with FDA and non-FDA"
-          },
-          {
-            "type": "paragraph",
-            "text": "approved indications and dosages. It comes in three volumes. Volume I for healthcare professionals is the most important one for the clinician. Volume II"
-          },
-          {
-            "type": "paragraph",
-            "text": "contains patient information and volume Ill contains information on drug dispensing and is designed for pharmacists. Both are available online. Please see our internet chapter.",
-            "pageRef": "Trang 75"
+            "text": "Information about drugs in the US may be obtained from either the PDR' (Physicians Desk Reference), published by Medical Economics, or the LISP DIU (United States Pharmacopoeia Drug Information), published by Micromedex. The PDR@ is sponsored by the pharmaceutical industry and is available free of charge to practicing physicians. It resembles the German Rote Liste@, has limited coverage of generics and only lists FDA (Food and Drug Administration) approved indications and dosages. The USP DP is based on national consensus annually reached at the pharmacopoeial convention by independent expert panels. It resembles the German Pharmacopoeia (DAB) and includes all drugs, orphan drugs and biologicals available in North America with FDA and non-FDA approved indications and dosages. It comes in three volumes. Volume I for healthcare professionals is the most important one for the clinician. Volume II contains patient information and volume Ill contains information on drug dispensing and is designed for pharmacists. Both are available online. Please see our internet chapter."
           },
           {
             "type": "paragraph",
@@ -4885,42 +4749,16 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Verzeichnis der Internet-Adressen Medical Associations and Organizations http://www.dh.gov.uk/Homelfs/en UK Department of Health http://www.ahd.com American Hospital Directory http:l/www.who.int World Health Organization http:l/www.acponline.org American College of Physicians http://www.ama-assn.org Official American Medical Association (AMA) http://www.ama-assn.org/ama/pub/category/7634.html National Specialty Societies and Health Related Organizations http://www.rcplondon.ac.uk Royal College of Physicians of London http://www.amc.org.au Australian Medical Council http://www.bma.org.uk British Medical Association (BMA) Medical Education, Examination and Certification http://www.lcme.org LCGME — Liaison Committee on Medical Education http://www.aamc.org/ AAMC — American Association of Medical Colleges",
+            "text": "Verzeichnis der Internet-Adressen Medical Associations and Organizations http://www.dh.gov.uk/Homelfs/en UK Department of Health http://www.ahd.com American Hospital Directory http:l/www.who.int World Health Organization http:l/www.acponline.org American College of Physicians http://www.ama-assn.org Official American Medical Association (AMA) http://www.ama-assn.org/ama/pub/category/7634.html National Specialty Societies and Health Related Organizations http://www.rcplondon.ac.uk Royal College of Physicians of London http://www.amc.org.au Australian Medical Council http://www.bma.org.uk British Medical Association (BMA) Medical Education, Examination and Certification http://www.lcme.org LCGME — Liaison Committee on Medical Education http://www.aamc.org/ AAMC — American Association of Medical Colleges http://www.fsmb.org FSMB — Federation of State Medical Boards http:/lwww.ecfmg.org ECFMG - Educational Commission for Foreign Medical Gradua tes http://www.nbme.org NBME — National Board of Medical Examiners@ http:/lwww.npdb-hipdb.com/ NPDB - National Practitioner Data Bank http:/lwww.nrmp.org NRMP — National Resident Matching Program http:/lwww.abms.org ABMS Certified Doctor Home Page http:/lwww.ama-assn.org/amalpublcategory/2997.html FREIDA — Fellowship and Residency Electronic Interactive Database http:l/www.aacom.org/ AACOM — American Association of Colleges of Osteopathic Medicine http://www.afmc.ca/ ACMC - Association of Canadian Medical Colleges http://www.who.int/hrh/wdms/en/ WHO - World Directory of Medical Schools http:/lwww.services.aamc.org/memberlistings/index.cfm?fuseaction-home.search&",
             "pageRef": "Trang 77"
           },
           {
             "type": "paragraph",
-            "text": "http://www.fsmb.org FSMB — Federation of State Medical Boards http:/lwww.ecfmg.org ECFMG - Educational Commission for Foreign Medical Gradua tes http://www.nbme.org NBME — National Board of Medical Examiners@ http:/lwww.npdb-hipdb.com/ NPDB - National Practitioner Data Bank http:/lwww.nrmp.org NRMP — National Resident Matching Program http:/lwww.abms.org ABMS Certified Doctor Home Page http:/lwww.ama-assn.org/amalpublcategory/2997.html FREIDA — Fellowship and Residency Electronic Interactive Database http:l/www.aacom.org/ AACOM — American Association of Colleges of Osteopathic Medicine http://www.afmc.ca/ ACMC - Association of Canadian Medical Colleges http://www.who.int/hrh/wdms/en/ WHO - World Directory of Medical Schools http:/lwww.services.aamc.org/memberlistings/index.cfm?fuseaction-home.search&"
+            "text": "US Medical Schools http:llwww.services.aamc.org/memberlistings/index.cfm?fuseaction=home.search& Canadian Medical Schools Dictionaries http://www.scit.wlv.ac.uk/wwlib/american.html American English http://dict.leo.org/?lang=en English Dictionary Encyclopedias and Textbooks http://biotech.icmb.utexas.edu/search/dict-search.html BioTech's Life Science Dictionary http:/lphysician.pdr.net/physician/static.htm?path=controlled/searchstedmans.htm Stedman's Medical Dictionary Search http:/lwww.emedicine.com/asp/dictionary.asp eMedicine Online Text — Emergency Medicine http://www.vnh.org/Providers.htmI Virtual Naval Hospital: Providers HomePage http://www.spellex.com/speller.htm Spellex Online Medical Dictionary http:/lwww.merck.com/pubslmmanual The Merck Manual http:l/www.vh.org/ProviderslClinRef/FPHandbook/FPContents.html (JIA Family Practice Handbook, 3rd Edition Medical Libraries http://www.ncbi.nlm.nih.gov/entrez/query.fcgi Advanced PubMed Search http:llwww.update-software.com/cochrane The Cochrane Library http://www.mdanderson.org/departmentslcimerl Center for Alternative Medicine Research in Cancer Clinical Practice Guidelines http://www.ncbi.nlm.nih.govlbookslbv.fcgi?rid=hstat http:l/text.nlm.nih.gov/ftjava/gov/nih/nlm/text/ftweb/clientapp/home.html HSTAT -"
           },
           {
             "type": "paragraph",
-            "text": "US Medical Schools http:llwww.services.aamc.org/memberlistings/index.cfm?fuseaction=home.search& Canadian Medical Schools Dictionaries http://www.scit.wlv.ac.uk/wwlib/american.html American English http://dict.leo.org/?lang=en English Dictionary Encyclopedias and Textbooks http://biotech.icmb.utexas.edu/search/dict-search.html BioTech's Life Science Dictionary http:/lphysician.pdr.net/physician/static.htm?path=controlled/searchstedmans.htm Stedman's Medical Dictionary Search"
-          },
-          {
-            "type": "paragraph",
-            "text": "http:/lwww.emedicine.com/asp/dictionary.asp eMedicine Online Text — Emergency Medicine http://www.vnh.org/Providers.htmI Virtual Naval Hospital: Providers HomePage http://www.spellex.com/speller.htm Spellex Online Medical Dictionary http:/lwww.merck.com/pubslmmanual The Merck Manual http:l/www.vh.org/ProviderslClinRef/FPHandbook/FPContents.html (JIA Family Practice Handbook, 3rd Edition Medical Libraries http://www.ncbi.nlm.nih.gov/entrez/query.fcgi Advanced PubMed Search http:llwww.update-software.com/cochrane The Cochrane Library http://www.mdanderson.org/departmentslcimerl Center for Alternative Medicine Research in Cancer Clinical Practice Guidelines http://www.ncbi.nlm.nih.govlbookslbv.fcgi?rid=hstat http:l/text.nlm.nih.gov/ftjava/gov/nih/nlm/text/ftweb/clientapp/home.html HSTAT -",
-            "pageRef": "Trang 78"
-          },
-          {
-            "type": "paragraph",
-            "text": "Health Services Technology Assessment Text http://medicine.ucsf.edu/resources/guidelines Primary Care Clinical Practice Guidelines — Index http:l/www.guideline.govl National Guideline Clearinghouse http:l/odp.od.nih.gov/consensus NIH Consensus Statements Database http:l/cebm.net Centre for Evidence-Based Medicine Medical Coding (ICD etc.) http:/ldoctorspage.net/coding.asp The Doctors' Page — Coding Resources Alternative Medicine http:/lnccam.nih.gov/ NIH - Office of Alternative Medicine http:/lwww.rosenthal.hs.columbia.edu/ Rosenthal Center for Complementary and AIternative Medicine at Columbia University Anatomy, Pathology and Histology http:llwww.neuroguide.com Neurosciences on the Internet http:/lwww.ornl.gov/sci/techresources/Human_Genome/links.shtml Links to the Ge-"
-          },
-          {
-            "type": "paragraph",
-            "text": "netic World http://www.nlm.nih.govlresearchlvisible/visible_human.html The Visible Human Project http://www.med.harvard.edu/AANLIBlhome.html The Whole Brain Atlas http://www-medIib.med.utah.edu/WebPath/webpath.htmI The Internet Pathology Laboratory Pharmacology http://www.mca.gov.uk UK Medicines Control Agency http://www.ars-grin.gov/duke Phytochemical and Ethnobotanical Databases"
-          },
-          {
-            "type": "paragraph",
-            "text": "http://www.rxlist.com RxList — The Internet Drug Index http://www.pharmweb.netl Pharmaceutical Information Network Home Page http://www.usp.org/ USP DI (US Pharmacopeia Drug Information) Volume I (Health Care Professionals) http://www.intelihealth.com/IH/ihtlH?t=4631&p=-br,lHW:-st,408:-r.WSIHW0()O:-b, USP Dl (US Pharmacopeia Drug Information) Volume II (Patients) http://physician.pdr.net/pdrnetllibrarian PDR — Physicians Desk Reference http://www.rxmed.com/ RXmed: Prescribing Information http://www.physician.pdr.net/physician/static/ htm?path=controlled/searchred=book.htm Drug Pricing Information http:llwww.emea.eu.int/ The European Agency for the Evaluation of Medicinal Pro ducts Radiology http:/lwww.radcentral.com Radiology Central Toxicology",
-            "pageRef": "Trang 79"
-          },
-          {
-            "type": "paragraph",
-            "text": "http:/lvm.cfsan.fda.gov/-mow/intro.html FDA/CFSAN Introduction to Foodborne Pa thogenic Microorganisms and Natural Toxins http://www.ific.org/ International Food Information Council Foundation (IFIC) http://www.oshweb.com/s/178-01 Environmental Chemicals Data and Information Network (ECDIN) http:l/www.cbiac.apgea.army.mil/ CBIAC - The Chemical Warfare/Chemical and Biological Defense Information Analysis Center http:l/vm.cfsan.fda.gov/-dms/chemist.html Center for Food Safety and Applied Nutrition (CFSAN) Chemistry Information http:llvm.cfsan.fda.gov/-frf/biologic.html Center for Food Safety and Applied Nutrition (CFSAN) Biological Collection Emergency Medicine http://www.emedicine.com/emerg/index.shtml eMedicine Online Text - Emergency Medicine"
-          },
-          {
-            "type": "paragraph",
-            "text": "http://www.ncemi.org/cgi-ncemi/edhome.pl Emergency Medicine Informatics http://www.ncemi.org Emergency Medicine Medical Journals http:/lwww.jama.ama-assn.org/ JAMA — The Journal of the American Medical Association http:/lwww.cdc.gov/mmwr/ MMWR — Morbidity & Mortility Weekly Report http:/lwww.bmj.bmjjournals.com/ BMJ — British Medical Journal http:/lwww.nature.com/index.html Nature Medicine http:/lwww.nejm.org New England Journal of Medicine http://www.thelancet.com The Lancet http://mulford.mco.edu/instr/ Instructions to Authors in the Health Sciences"
+            "text": "Health Services Technology Assessment Text http://medicine.ucsf.edu/resources/guidelines Primary Care Clinical Practice Guidelines — Index http:l/www.guideline.govl National Guideline Clearinghouse http:l/odp.od.nih.gov/consensus NIH Consensus Statements Database http:l/cebm.net Centre for Evidence-Based Medicine Medical Coding (ICD etc.) http:/ldoctorspage.net/coding.asp The Doctors' Page — Coding Resources Alternative Medicine http:/lnccam.nih.gov/ NIH - Office of Alternative Medicine http:/lwww.rosenthal.hs.columbia.edu/ Rosenthal Center for Complementary and AIternative Medicine at Columbia University Anatomy, Pathology and Histology http:llwww.neuroguide.com Neurosciences on the Internet http:/lwww.ornl.gov/sci/techresources/Human_Genome/links.shtml Links to the Ge-netic World http://www.nlm.nih.govlresearchlvisible/visible_human.html The Visible Human Project http://www.med.harvard.edu/AANLIBlhome.html The Whole Brain Atlas http://www-medIib.med.utah.edu/WebPath/webpath.htmI The Internet Pathology Laboratory Pharmacology http://www.mca.gov.uk UK Medicines Control Agency http://www.ars-grin.gov/duke Phytochemical and Ethnobotanical Databases http://www.rxlist.com RxList — The Internet Drug Index http://www.pharmweb.netl Pharmaceutical Information Network Home Page http://www.usp.org/ USP DI (US Pharmacopeia Drug Information) Volume I (Health Care Professionals) http://www.intelihealth.com/IH/ihtlH?t=4631&p=-br,lHW:-st,408:-r.WSIHW0()O:-b, USP Dl (US Pharmacopeia Drug Information) Volume II (Patients) http://physician.pdr.net/pdrnetllibrarian PDR — Physicians Desk Reference http://www.rxmed.com/ RXmed: Prescribing Information http://www.physician.pdr.net/physician/static/ htm?path=controlled/searchred=book.htm Drug Pricing Information http:llwww.emea.eu.int/ The European Agency for the Evaluation of Medicinal Pro ducts Radiology http:/lwww.radcentral.com Radiology Central Toxicology http:/lvm.cfsan.fda.gov/-mow/intro.html FDA/CFSAN Introduction to Foodborne Pa thogenic Microorganisms and Natural Toxins http://www.ific.org/ International Food Information Council Foundation (IFIC) http://www.oshweb.com/s/178-01 Environmental Chemicals Data and Information Network (ECDIN) http:l/www.cbiac.apgea.army.mil/ CBIAC - The Chemical Warfare/Chemical and Biological Defense Information Analysis Center http:l/vm.cfsan.fda.gov/-dms/chemist.html Center for Food Safety and Applied Nutrition (CFSAN) Chemistry Information http:llvm.cfsan.fda.gov/-frf/biologic.html Center for Food Safety and Applied Nutrition (CFSAN) Biological Collection Emergency Medicine http://www.emedicine.com/emerg/index.shtml eMedicine Online Text - Emergency Medicine http://www.ncemi.org/cgi-ncemi/edhome.pl Emergency Medicine Informatics http://www.ncemi.org Emergency Medicine Medical Journals http:/lwww.jama.ama-assn.org/ JAMA — The Journal of the American Medical Association http:/lwww.cdc.gov/mmwr/ MMWR — Morbidity & Mortility Weekly Report http:/lwww.bmj.bmjjournals.com/ BMJ — British Medical Journal http:/lwww.nature.com/index.html Nature Medicine http:/lwww.nejm.org New England Journal of Medicine http://www.thelancet.com The Lancet http://mulford.mco.edu/instr/ Instructions to Authors in the Health Sciences"
           },
           {
             "type": "paragraph",
@@ -4978,7 +4816,8 @@ window.BOOK_CHAPTERS = [
             "correctIndex": 3,
             "explanation": "Sách nêu rõ: Medline or Cochrane are two frequently used Internet addresses for strictly medical knowledge."
           }
-        ]
+        ],
+        "code": "5.2"
       }
     ]
   },
@@ -5123,7 +4962,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "How long has this been going on?\" (To a sick patient): \"Well, Mr. Zimmerman, you seem to be quite ill. Let's go over your problems one at a time. Which of your troubles is the most bothersome to you ?"
+            "text": "How long has this been going on?\" (To a sick patient): \"Well, Mr. Zimmerman, you seem to be quite ill. Let's go over your problems one at a time. Which of your troubles is the most bothersome to you?"
           },
           {
             "type": "paragraph",
@@ -5139,12 +4978,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Miller. How are you today? Did you have any more night sweats? Are you still"
-          },
-          {
-            "type": "paragraph",
-            "text": "running a fever? How about your flank pain? How often did you get up to pass water during the night? Did you pass a lot of water each time? Did you hillt when you passed the water? Are you still sick to your stomach? Are you still feeling weak and dizzy?\" (Ward rounds meeting a patient with deep vein thrombosis and pulmonary embolus, receiving heparin): \"Hallo, Mrs. Fisher. Is there any improvement in your condition? What about your swollen leg? Is your throbbing pain letting up?",
-            "pageRef": "Trang 83"
+            "text": "Miller. How are you today? Did you have any more night sweats? Are you still running a fever? How about your flank pain? How often did you get up to pass water during the night? Did you pass a lot of water each time? Did you hillt when you passed the water? Are you still sick to your stomach? Are you still feeling weak and dizzy?\" (Ward rounds meeting a patient with deep vein thrombosis and pulmonary embolus, receiving heparin): \"Hallo, Mrs. Fisher. Is there any improvement in your condition? What about your swollen leg? Is your throbbing pain letting up?"
           },
           {
             "type": "paragraph",
@@ -5152,11 +4986,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Morris. How about your splitting frontal headaches? Did the painkiller give you relief? Are your nasal secretions clearing up? What was their colour? Did you feel any secretions running down your throat at night? Do you still feel that fullness in your sinus cavity? Is there any tooth-ache? Are you still running a temperature?\" (Rounds meeting a patient who has had pancreatitis): \"Hi, Mr. Newman. The attack of pancreatitis appears to be all over. Your blood work shows normal results. Have you had any more cramps or pain to your belly? Does your diet agree with you; or have you felt nauseated again? Have your stools become normal? Can you flush down the stool easily - or is it very foamy? Dr. Sidney told us that your abdominal ultrasound study now shows a normal bile duct"
-          },
-          {
-            "type": "paragraph",
-            "text": "and pancreas. Maybe we should discharge you soon. How do you feel about going home tomorrow?\" (Physician examining a patient after a fall on the ward who is in bed now):"
+            "text": "Morris. How about your splitting frontal headaches? Did the painkiller give you relief? Are your nasal secretions clearing up? What was their colour? Did you feel any secretions running down your throat at night? Do you still feel that fullness in your sinus cavity? Is there any tooth-ache? Are you still running a temperature?\" (Rounds meeting a patient who has had pancreatitis): \"Hi, Mr. Newman. The attack of pancreatitis appears to be all over. Your blood work shows normal results. Have you had any more cramps or pain to your belly? Does your diet agree with you; or have you felt nauseated again? Have your stools become normal? Can you flush down the stool easily - or is it very foamy? Dr. Sidney told us that your abdominal ultrasound study now shows a normal bile duct and pancreas. Maybe we should discharge you soon. How do you feel about going home tomorrow?\" (Physician examining a patient after a fall on the ward who is in bed now):"
           },
           {
             "type": "paragraph",
@@ -5173,19 +5003,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "My bedside evaluation is normal. I expect that you will be all right. However. I think that a CT-scan should be done. This will give you reassurance. The CTscan is a high-tech kind of an X-ray. It shows important details of your brain. It does not hurt and it is not dangerous. During the study you will be lying on your back on a stretcher. The technician will advance your head into a narrow tunnel for about 8 minutes. There is nothing to be worried about. There will be enough breathing space around your head. You will be able to speak to the technician by a microphone in the CT-tunnel. The tunnel serves to bring electronic imaging machinery close to your head. Have you ever been afraid of tunnels in your life before?\" (Explaining the need for a central venous catheter): \"We have a little problem"
+            "text": "My bedside evaluation is normal. I expect that you will be all right. However. I think that a CT-scan should be done. This will give you reassurance. The CTscan is a high-tech kind of an X-ray. It shows important details of your brain. It does not hurt and it is not dangerous. During the study you will be lying on your back on a stretcher. The technician will advance your head into a narrow tunnel for about 8 minutes. There is nothing to be worried about. There will be enough breathing space around your head. You will be able to speak to the technician by a microphone in the CT-tunnel. The tunnel serves to bring electronic imaging machinery close to your head. Have you ever been afraid of tunnels in your life before?\" (Explaining the need for a central venous catheter): \"We have a little problem with your veins, Mr. Olsson. During your chemotherapy we had to use your veins quite heavily. Most of them are now irritated and not accessible. In the next few days we will have to give you several i.v. drips and a transfusion of blood. We will therefore have to use a vein in your neck. It is not going to hurt."
           },
           {
             "type": "paragraph",
-            "text": "with your veins, Mr. Olsson. During your chemotherapy we had to use your veins quite heavily. Most of them are now irritated and not accessible. In the next few days we will have to give you several i.v. drips and a transfusion of blood. We will therefore have to use a vein in your neck. It is not going to hurt."
-          },
-          {
-            "type": "paragraph",
-            "text": "First of all I will numb the skin with an injection. I will then put in a small piece of sterile tubing which can be used for infusions. This is not dangerous. You can take my word for it. We have quite a bit of experience with this approach since we have to use it a lot.\" (Explaining medication for high blood pressure): \"Mrs. Brown, you have had the high blood pressure and the headaches for 3 years. This condition will not go away by itself. All the necessary tests have been done. They did not show a curable cause of your hypertension. But we can treat you with medication. The medicine will bring your blood pressure down to the normal range. It is necessary that you take the medication all the time because its effects expire after about 12 hours. I also recommend a blood pressure cuff of your own. This will"
-          },
-          {
-            "type": "paragraph",
-            "text": "allow you to know your blood pressure.\" (Explaining the need for surgery): \"Well, Mrs. Anderson, it is now time for a decision. You have had colics from your gallstones four times in one year. The ERCP and the incision we made in the duct has not helped to prevent the col• ics. You had jaundice and fever once. The studies have shown many more stones in your gall bladder. Unless we do something these events will just keep repeating themselves. I think the surgeon should remove your gall blaW"
+            "text": "First of all I will numb the skin with an injection. I will then put in a small piece of sterile tubing which can be used for infusions. This is not dangerous. You can take my word for it. We have quite a bit of experience with this approach since we have to use it a lot.\" (Explaining medication for high blood pressure): \"Mrs. Brown, you have had the high blood pressure and the headaches for 3 years. This condition will not go away by itself. All the necessary tests have been done. They did not show a curable cause of your hypertension. But we can treat you with medication. The medicine will bring your blood pressure down to the normal range. It is necessary that you take the medication all the time because its effects expire after about 12 hours. I also recommend a blood pressure cuff of your own. This will allow you to know your blood pressure.\" (Explaining the need for surgery): \"Well, Mrs. Anderson, it is now time for a decision. You have had colics from your gallstones four times in one year. The ERCP and the incision we made in the duct has not helped to prevent the col• ics. You had jaundice and fever once. The studies have shown many more stones in your gall bladder. Unless we do something these events will just keep repeating themselves. I think the surgeon should remove your gall blaW"
           }
         ],
         "summary": [
@@ -5238,7 +5060,8 @@ window.BOOK_CHAPTERS = [
             "correctIndex": 1,
             "explanation": "'Let up' là cụm động từ thông dụng có nghĩa là thuyên giảm, dịu bớt."
           }
-        ]
+        ],
+        "code": "6.1"
       },
       {
         "id": "u6_s6_2",
@@ -5347,12 +5170,8 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Patient: \"It's o.k.\" Physician: \"So, maybe you cannot take the medication as your doctor prescribed it for you?\" Patient: \"That's possible.\" Physician: \"How about your weight? Any changes?\" Patient: \"My weight has gone up.\" Physician: \"Where do you eat?\" Patient: \"Mostly at fast food restaurants.\" Phsysician: \"Do you smoke?\" Patient: \"Well, yes. 5 to 10 (cigarettes) a day.\" Physician: \"Do you drink?\" Patient: \"l have a beer or two in the evening.\" Physician: \"Have you had a check for diabetes lately?\" Patient: \"No.\" Physician: \"What kind of work do you do?\" Patient: \"l am a salesman.\" Physician: \"Do you enjoy your work?\" Patient: \"It gives me a lot of trouble.\" Physician: \"O.k., let us now do the physical examination.\" After the physical examination (Physician): \"l am quite satisfied with you, except",
+            "text": "Patient: \"It's o.k.\" Physician: \"So, maybe you cannot take the medication as your doctor prescribed it for you?\" Patient: \"That's possible.\" Physician: \"How about your weight? Any changes?\" Patient: \"My weight has gone up.\" Physician: \"Where do you eat?\" Patient: \"Mostly at fast food restaurants.\" Phsysician: \"Do you smoke?\" Patient: \"Well, yes. 5 to 10 (cigarettes) a day.\" Physician: \"Do you drink?\" Patient: \"l have a beer or two in the evening.\" Physician: \"Have you had a check for diabetes lately?\" Patient: \"No.\" Physician: \"What kind of work do you do?\" Patient: \"l am a salesman.\" Physician: \"Do you enjoy your work?\" Patient: \"It gives me a lot of trouble.\" Physician: \"O.k., let us now do the physical examination.\" After the physical examination (Physician): \"l am quite satisfied with you, except the blood pressure is very high indeed. You also have changes in your eye grounds from the high blood pressure. We will have to do an EKG, some blood work, and a urine test. I can tell you this: We must bring your blood pressure down. I advise you to add a diuretic. We should switch your calcium channelblocker to a long acting preparation. I will give you prescriptions for both drugs„ You must take them religiously. Can you change your diet and lose weight? Can you stop smoking? I want to see you again in two weeks and we will go from there.\" Office visit; 22 y o waitress:",
             "pageRef": "Trang 86"
-          },
-          {
-            "type": "paragraph",
-            "text": "the blood pressure is very high indeed. You also have changes in your eye grounds from the high blood pressure. We will have to do an EKG, some blood work, and a urine test. I can tell you this: We must bring your blood pressure down. I advise you to add a diuretic. We should switch your calcium channelblocker to a long acting preparation. I will give you prescriptions for both drugs„ You must take them religiously. Can you change your diet and lose weight? Can you stop smoking? I want to see you again in two weeks and we will go from there.\" Office visit; 22 y o waitress:"
           },
           {
             "type": "paragraph",
@@ -5365,11 +5184,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Physician gives the patient a physical exam. Thereafter (Physician): \"You have a temperature and there is obviously a urinary tract infection. I do not think that the bacteria are in your kidneys. But I will do a blood test to rule it out. We will also need a fresh midstream urine for a culture. I will prescribe an antibiotic. I advise you to drink a lot of fluid, maybe tea. I want you to stay in bed for one day. When you are well again I may send you to the urologist for a check up. You're having too many of those infections. Maybe we should then provide prophylactic medication later on.\" Some Phrases to Guide and Direct the Patient During the Physicial Examination \"I am going to give you a physical examination. Would you mind taking off your"
-          },
-          {
-            "type": "paragraph",
-            "text": "clothes except your pants and bra. Then put on this hospital gown, the nurse will help you. When you are done, make yourself comfortable on the examination table and call me.\" (To a known patient with long-standing diabetes): \"Please take off your shoes and socks. Show me your feet. I'm going to examine your toes and your pulses.\" (To a known patient with lung disease): \"Take off your sweater and your shirt and let me listen to your lungs.\" (Taking the blood pressure): \"Roll up your sleeve and let me take your blood pressure.\""
+            "text": "Physician gives the patient a physical exam. Thereafter (Physician): \"You have a temperature and there is obviously a urinary tract infection. I do not think that the bacteria are in your kidneys. But I will do a blood test to rule it out. We will also need a fresh midstream urine for a culture. I will prescribe an antibiotic. I advise you to drink a lot of fluid, maybe tea. I want you to stay in bed for one day. When you are well again I may send you to the urologist for a check up. You're having too many of those infections. Maybe we should then provide prophylactic medication later on.\" Some Phrases to Guide and Direct the Patient During the Physicial Examination \"I am going to give you a physical examination. Would you mind taking off your clothes except your pants and bra. Then put on this hospital gown, the nurse will help you. When you are done, make yourself comfortable on the examination table and call me.\" (To a known patient with long-standing diabetes): \"Please take off your shoes and socks. Show me your feet. I'm going to examine your toes and your pulses.\" (To a known patient with lung disease): \"Take off your sweater and your shirt and let me listen to your lungs.\" (Taking the blood pressure): \"Roll up your sleeve and let me take your blood pressure.\""
           },
           {
             "type": "paragraph",
@@ -5443,7 +5258,8 @@ window.BOOK_CHAPTERS = [
             "correctIndex": 2,
             "explanation": "Bác sĩ nói: 'We will also need a fresh midstream urine for a culture.'"
           }
-        ]
+        ],
+        "code": "6.2"
       }
     ]
   },
@@ -5607,12 +5423,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "In the placebo group usual routine care was given before and after the cardiac catheterization. If possible, diuretics were avoided in all patients. In addition,"
-          },
-          {
-            "type": "paragraph",
-            "text": "patients with recent loss of volume and pathologic orthostatic changes (e.g. following diarrhea or vomiting) were excluded from the study. Patients randomized to the hydration protocol received the same care as described for the placebo group. In addition, they were given 0.51 of 0.45% saline i.v. during the 8 hrs preceding the cardiac catheterization. In patients with mild to moderate left-sided heart failure only 0.31 of 0.45% saline were given. (Next slide).",
-            "pageRef": "Trang 91"
+            "text": "In the placebo group usual routine care was given before and after the cardiac catheterization. If possible, diuretics were avoided in all patients. In addition, patients with recent loss of volume and pathologic orthostatic changes (e.g. following diarrhea or vomiting) were excluded from the study. Patients randomized to the hydration protocol received the same care as described for the placebo group. In addition, they were given 0.51 of 0.45% saline i.v. during the 8 hrs preceding the cardiac catheterization. In patients with mild to moderate left-sided heart failure only 0.31 of 0.45% saline were given. (Next slide)."
           },
           {
             "type": "paragraph",
@@ -5702,7 +5513,8 @@ window.BOOK_CHAPTERS = [
             "correctIndex": 1,
             "explanation": "Kết luận của bài mẫu: Moderate hydration is not detrimental, nhưng chưa chứng minh được hiệu quả dự phòng (4 vs 1 ca, chưa có ý nghĩa thống kê)."
           }
-        ]
+        ],
+        "code": "7.1"
       }
     ]
   },
@@ -5809,20 +5621,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Believe it or not, the introduction, the abstract (and perhaps the results) are the most important parts of your manuscript, because this is where you convince most of the readers of your data. So think hard about the best possible introduction, don't be superficial. (A widely known scientist once said to me that it was okay to spend 30% of the total time of a study on the manuscript alone!) Step 3: A few journals now report the results right after the introduction - but most do not (yet). Read the \"instructions for authors\" and do exactly what they want. Let us assume for the present discussion that in your intended journal the 'introduction' is followed by the 'methods' section (sometimes also called 'materials and methods'). En this section you have to describe your protocol in enough"
+            "text": "Believe it or not, the introduction, the abstract (and perhaps the results) are the most important parts of your manuscript, because this is where you convince most of the readers of your data. So think hard about the best possible introduction, don't be superficial. (A widely known scientist once said to me that it was okay to spend 30% of the total time of a study on the manuscript alone!) Step 3: A few journals now report the results right after the introduction - but most do not (yet). Read the \"instructions for authors\" and do exactly what they want. Let us assume for the present discussion that in your intended journal the 'introduction' is followed by the 'methods' section (sometimes also called 'materials and methods'). En this section you have to describe your protocol in enough detail so that someone else could repeat your work. Again: be as brief as possible, without giving an incomplete description. When possible, use quotations from other publications to abbreviate the description of your techniques. Make sure that your 'methods-section' and your subsequent 'results-section' match exactly (i. e.: do not report parts of study in 'methods' that you later do not wish to present in 'results')."
           },
           {
             "type": "paragraph",
-            "text": "detail so that someone else could repeat your work. Again: be as brief as possible, without giving an incomplete description. When possible, use quotations from other publications to abbreviate the description of your techniques. Make sure that your 'methods-section' and your subsequent 'results-section' match exactly (i. e.: do not report parts of study in 'methods' that you later do not wish to present in 'results').",
-            "pageRef": "Trang 94"
-          },
-          {
-            "type": "paragraph",
-            "text": "Step 4: Following 'methods' present your 'results'. There are two schools of thought on what belongs here. One group of scientists feels that the author should present the study (including the results of course) exactly in the way the original protocol was written, e. g. as it was presented to the ethics-committee and as it was registered with a major journal. This means that negative results would be reported as well and even parts of a study that later turned out to have been planned in error would be included in the manuscript. This approach is probably a very transparent and truly scientific one. The other school of thought holds that negative or erroneous parts of a study may be deleted from the reported data. (We are not talking about highly relevant negatives there, e.g. if"
-          },
-          {
-            "type": "paragraph",
-            "text": "someone proved that H.I.V. was not contagious, but about \"normal\" negatives i. e. if in a study of a statin the agent did not cause diarrhea. We are also not talking about negatives that have specific relevance to your study, perhaps because they illustrate that some results of your work are more problematic than other results are, etc.) In this way the scientist actually does some editing of his data after it has been obtained."
+            "text": "Step 4: Following 'methods' present your 'results'. There are two schools of thought on what belongs here. One group of scientists feels that the author should present the study (including the results of course) exactly in the way the original protocol was written, e. g. as it was presented to the ethics-committee and as it was registered with a major journal. This means that negative results would be reported as well and even parts of a study that later turned out to have been planned in error would be included in the manuscript. This approach is probably a very transparent and truly scientific one. The other school of thought holds that negative or erroneous parts of a study may be deleted from the reported data. (We are not talking about highly relevant negatives there, e.g. if someone proved that H.I.V. was not contagious, but about \"normal\" negatives i. e. if in a study of a statin the agent did not cause diarrhea. We are also not talking about negatives that have specific relevance to your study, perhaps because they illustrate that some results of your work are more problematic than other results are, etc.) In this way the scientist actually does some editing of his data after it has been obtained."
           },
           {
             "type": "paragraph",
@@ -5843,7 +5646,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "In the results section you should try to present your most important data in the form of clear diagrams. (\"One picture may be more telling than a thousand words\"). Don't overload your diagrams with too much information, make them (look) simple. Even presenting your protocol of investigation in diagrammatic form is often more instructive than lots of descriptive text. If it saves space use ta• bles as well. The remainder may be presented as text. Journals like to see 'hard data', e. g. exact numbers. Do not say: \"There was a big increase of factor-x\". It is better to remark: \"Factor-x increased during the study (baseline: 42±15 mmoI/L; end of protocol: 87±22; p < .05)."
+            "text": "In the results section you should try to present your most important data in the form of clear diagrams. (\"One picture may be more telling than a thousand words\"). Don't overload your diagrams with too much information, make them (look) simple. Even presenting your protocol of investigation in diagrammatic form is often more instructive than lots of descriptive text. If it saves space use ta• bles as well. The remainder may be presented as text. Journals like to see 'hard data', e. g. exact numbers. Do not say: \"There was a big increase of factor-x\". It is better to remark: \"Factor-x increased during the study (baseline: 42±15 mmoI/L; end of protocol: 87±22; p <.05)."
           },
           {
             "type": "paragraph",
@@ -5851,7 +5654,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "senting your rationale. Use the term of \"a change\" that occurred (increase or decrease) only if it was statistically significant. (If you wish to comment on data which do not meet this criterion you may say there was a tendency (of these data) to increase numerically though this tendency did not reach statistical sig nificance.\" You probably should not use this kind of a soft statement much more often than once or twice in any given manuscript.) Do not offer interpretation of your data in the section on 'results'; also abstain from any editorial statements here (e. g. \". therefore these data shall be highly interesting and relevant for the pathogenesis of diabetic retinopathy .\")."
+            "text": "senting your rationale. Use the term of \"a change\" that occurred (increase or decrease) only if it was statistically significant. (If you wish to comment on data which do not meet this criterion you may say there was a tendency (of these data) to increase numerically though this tendency did not reach statistical sig nificance.\" You probably should not use this kind of a soft statement much more often than once or twice in any given manuscript.) Do not offer interpretation of your data in the section on 'results'; also abstain from any editorial statements here (e. g. \". therefore these data shall be highly interesting and relevant for the pathogenesis of diabetic retinopathy.\")."
           },
           {
             "type": "paragraph",
@@ -5966,7 +5769,8 @@ window.BOOK_CHAPTERS = [
             "correctIndex": 3,
             "explanation": "Step 4: Do not offer interpretation of your data in the section on 'results'; also abstain from any editorial statements here."
           }
-        ]
+        ],
+        "code": "8.1"
       }
     ]
   },
@@ -6054,20 +5858,12 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "186 9 How to get by in everyday life the communist party, if you ever were in jail, if criminal charges had been brought against you, or if you ever were denied a visa/entry into the country of destination. These questions are no jokes! You must answer them properly and fully. When you are asked what you plan to do during your stay (travel, study, work) and how long you plan to stay: give fully correct answers. Do not trans• gress the permitted duration of stay which shall be documented by the immigration officer in your passport upon entry. When leaving make sure your leave is documented as well. (In the U.S, this is usually accomplished by your airline officer at the check-in counter. He or she ought to remove the permit-document from your passport for return to the immigration service.) All these items look",
+            "text": "186 9 How to get by in everyday life the communist party, if you ever were in jail, if criminal charges had been brought against you, or if you ever were denied a visa/entry into the country of destination. These questions are no jokes! You must answer them properly and fully. When you are asked what you plan to do during your stay (travel, study, work) and how long you plan to stay: give fully correct answers. Do not trans• gress the permitted duration of stay which shall be documented by the immigration officer in your passport upon entry. When leaving make sure your leave is documented as well. (In the U.S, this is usually accomplished by your airline officer at the check-in counter. He or she ought to remove the permit-document from your passport for return to the immigration service.) All these items look or sound trivial - but they aren't by any means. You could learn this very painfully should something have been wrong. Money It may not be a good idea to bring all your money in cash and in Euros. One reason is that it may get stolen or you could lose it. The more important reason however is that many foreign banks have difficulty changing your money (Euros supposedly) into the local currency and some may not do it at all. Therefore, international credit cards, checks to be drawn on a bank in your country of destination, travellers' cheques or money orders (if for some reason a larger amount of money was involved) are supposedly a better idea than a lot of cash in Euros.",
             "pageRef": "Trang 99"
           },
           {
             "type": "paragraph",
-            "text": "or sound trivial - but they aren't by any means. You could learn this very painfully should something have been wrong. Money It may not be a good idea to bring all your money in cash and in Euros. One reason is that it may get stolen or you could lose it. The more important reason however is that many foreign banks have difficulty changing your money (Euros supposedly) into the local currency and some may not do it at all. Therefore, international credit cards, checks to be drawn on a bank in your country of destination, travellers' cheques or money orders (if for some reason a larger amount of money was involved) are supposedly a better idea than a lot of cash in Euros."
-          },
-          {
-            "type": "paragraph",
-            "text": "Place to staylappartment You should not expect a university guest house that would accomodate you for a few weeks or months; many universities just don't have one and even when they do it is not meant for students. It is sometimes possible to find a room in a student dormitory (this is particularly true for the U.K.). Another possibility is to try and find a family that is interested in a foreign guest-student for some weeks or even months. To accomplish this you ought to write a letter of inquiry into this possibility to the \"office of students' affairs\" of the medical center where you plan to work or study. You ought to send such a letter about 4-6 months before the begin of your intended stay. In some cases you may be interested in having more"
-          },
-          {
-            "type": "paragraph",
-            "text": "space, in being able to cook for yourself or in being able to have guests staying with you for a while. In short, you may want to rent an appartment. This is usually neither difficult nor very expensive. Go by the signs \"Appartment for Rent\" or \"Now Renting\" and approach the person in charge of the appartment(s) about the conditions of the rent. They will want to know from you about the length of your"
+            "text": "Place to staylappartment You should not expect a university guest house that would accomodate you for a few weeks or months; many universities just don't have one and even when they do it is not meant for students. It is sometimes possible to find a room in a student dormitory (this is particularly true for the U.K.). Another possibility is to try and find a family that is interested in a foreign guest-student for some weeks or even months. To accomplish this you ought to write a letter of inquiry into this possibility to the \"office of students' affairs\" of the medical center where you plan to work or study. You ought to send such a letter about 4-6 months before the begin of your intended stay. In some cases you may be interested in having more space, in being able to cook for yourself or in being able to have guests staying with you for a while. In short, you may want to rent an appartment. This is usually neither difficult nor very expensive. Go by the signs \"Appartment for Rent\" or \"Now Renting\" and approach the person in charge of the appartment(s) about the conditions of the rent. They will want to know from you about the length of your"
           },
           {
             "type": "paragraph",
@@ -6092,12 +5888,8 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "190 9 How to get by in everyday life Drivingldriver's license If you plan to rent a car your home driver's license may not get accepted. Make sure you obtain an international driver's license before leaving. That will very often avoid the problem. If you were going to stay longer (e.g. longer than six months) even the international driver's license may not do in the eyes of local police. In that circumstance it is advisable to obtain a driver's license in the area of your residence. This is often easier than it sounds — because they usually ace cept that you have sufficient driving experience already. There is no comparison with the expense and the time-commitment that is involved in obtaining a Gere man driver's license for instance. So just talk to the Licensing Bureau for driver's",
+            "text": "190 9 How to get by in everyday life Drivingldriver's license If you plan to rent a car your home driver's license may not get accepted. Make sure you obtain an international driver's license before leaving. That will very often avoid the problem. If you were going to stay longer (e.g. longer than six months) even the international driver's license may not do in the eyes of local police. In that circumstance it is advisable to obtain a driver's license in the area of your residence. This is often easier than it sounds — because they usually ace cept that you have sufficient driving experience already. There is no comparison with the expense and the time-commitment that is involved in obtaining a Gere man driver's license for instance. So just talk to the Licensing Bureau for driver's licenses, learn the new rules (they give you a book about it), take the written (multiple choice) and practice test (10 min of driving in your car in the presence of an officer) and that's all. By the way: having a local driver's license is often considered a higher ranking form of ID than your passport for instance. (Yes, no kid, ding!) Police/ The Law This is serious matter. As a rule \"negotiations\" with police officers are not possible. If they stop your car with the police officer stepping up to your door and ordering you to get out for a search for potentially suspicious matter (nowadays this implies bombs and similar material) just get out and do exactly as requested. It may take 20 min, but you do not have to be afraid of inappropriate treatment. Answer all questions correctly. Show them all forms of I.D.",
             "pageRef": "Trang 101"
-          },
-          {
-            "type": "paragraph",
-            "text": "licenses, learn the new rules (they give you a book about it), take the written (multiple choice) and practice test (10 min of driving in your car in the presence of an officer) and that's all. By the way: having a local driver's license is often considered a higher ranking form of ID than your passport for instance. (Yes, no kid, ding!) Police/ The Law This is serious matter. As a rule \"negotiations\" with police officers are not possible. If they stop your car with the police officer stepping up to your door and ordering you to get out for a search for potentially suspicious matter (nowadays this implies bombs and similar material) just get out and do exactly as requested. It may take 20 min, but you do not have to be afraid of inappropriate treatment. Answer all questions correctly. Show them all forms of I.D."
           },
           {
             "type": "paragraph",
@@ -6109,12 +5901,8 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "192 9 How to get by in everyday life sign \"NO TRESSPASSING\" - that's it: no tresspassing! (Even if the \"NO TRESSPASSING\" sign makes no sense to you.) Why? Perhaps the law in that county or state may permit the owner of the land to shoot you if you do tresspass. And so on. — The sheriff once caught me driving 80 miles/hr on a completely empty 2-lane highway in the wilderness, where the speed limit was 55 miles/hr. Although I did everything he wanted: can you imagine my fine? I had to return at 9 a.m. on a given day to a village near the location of my speeding. It was 200 miles away from the place of my work. On that day the sheriff was holding court in the village, starting at 9 a.m.. In the courtroom I discovered that I was to be the East case of 51, mostly burglaries etc. When I",
+            "text": "192 9 How to get by in everyday life sign \"NO TRESSPASSING\" - that's it: no tresspassing! (Even if the \"NO TRESSPASSING\" sign makes no sense to you.) Why? Perhaps the law in that county or state may permit the owner of the land to shoot you if you do tresspass. And so on. — The sheriff once caught me driving 80 miles/hr on a completely empty 2-lane highway in the wilderness, where the speed limit was 55 miles/hr. Although I did everything he wanted: can you imagine my fine? I had to return at 9 a.m. on a given day to a village near the location of my speeding. It was 200 miles away from the place of my work. On that day the sheriff was holding court in the village, starting at 9 a.m.. In the courtroom I discovered that I was to be the East case of 51, mostly burglaries etc. When I was up after about 5 hrs of court hearings the sheriff simply examined my I.D. and recommended that I should never do it again. That was all the pain for the day.",
             "pageRef": "Trang 102"
-          },
-          {
-            "type": "paragraph",
-            "text": "was up after about 5 hrs of court hearings the sheriff simply examined my I.D. and recommended that I should never do it again. That was all the pain for the day."
           }
         ],
         "summary": [
@@ -6156,7 +5944,8 @@ window.BOOK_CHAPTERS = [
             "correctIndex": 1,
             "explanation": "'NO TRESPASSING' nghĩa là cấm xâm phạm tài sản/đất tư nhân; sách nhấn mạnh luật một số bang rất nghiêm khắc với hành vi xâm nhập trái phép."
           }
-        ]
+        ],
+        "code": "9.1"
       }
     ]
   },
@@ -6273,11 +6062,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Egon Bückling Chirurgenplatz I 1/15/1999 D-1000 Sauerbruchstadt Germany University of Nowhere Medical Center Department of Pediatrics Education Office 1234 Desert Boulevard Anytown Anystate, 012345 Anycountry Re: Clinical Elective in Pediatric Cardiology Dear Sir or Madam, I am a German medical student starting my final year of medical school in September 2000. While doing the pediatrics rotation last year at German Nobelprize University Medical Center I became particularly interested in pediatric cardiology. I intend to become a pediatrician and consider pediatric cardiology as a future career. I would be excited to do a pediatric cardiology elective at Nowhere Medical Center to gain further insight into this specialty. Letters of recommenda-"
-          },
-          {
-            "type": "paragraph",
-            "text": "tion will be forwarded by Dr. Hans Schlaumeier and Dr. Leni Herzlich of German Nobe[prize University Medical Center under separate cover. Should you require any additional information, please do not hesitate to contact me at the numbers below."
+            "text": "Egon Bückling Chirurgenplatz I 1/15/1999 D-1000 Sauerbruchstadt Germany University of Nowhere Medical Center Department of Pediatrics Education Office 1234 Desert Boulevard Anytown Anystate, 012345 Anycountry Re: Clinical Elective in Pediatric Cardiology Dear Sir or Madam, I am a German medical student starting my final year of medical school in September 2000. While doing the pediatrics rotation last year at German Nobelprize University Medical Center I became particularly interested in pediatric cardiology. I intend to become a pediatrician and consider pediatric cardiology as a future career. I would be excited to do a pediatric cardiology elective at Nowhere Medical Center to gain further insight into this specialty. Letters of recommenda-tion will be forwarded by Dr. Hans Schlaumeier and Dr. Leni Herzlich of German Nobe[prize University Medical Center under separate cover. Should you require any additional information, please do not hesitate to contact me at the numbers below."
           },
           {
             "type": "paragraph",
@@ -6361,7 +6146,8 @@ window.BOOK_CHAPTERS = [
             "correctIndex": 0,
             "explanation": "Sách nêu: the more invasive the medical specialty or the more it involves direct patient care, the more difficult it will be to get accepted as a foreigner."
           }
-        ]
+        ],
+        "code": "10.1"
       },
       {
         "id": "u10_s10_2_p1",
@@ -6499,12 +6285,8 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "10.4 Addresses tor Information and Application 207 Wayne State University School of Medicine, 54() East Canfield, Detroit, MI 48201, USA Michigan State University. College of Human Medicine, A-110 East Fee Hall, East Lansing, MI 48824, USA Minnesota University of Minnesota Medical School, 420 Delaware Street S.E., Mayo Mail Code 293, Minneapolis, MN 55455, USA Mayo Medical School, Mayo Clinic College of Medicine, 200 First Street S.W., Rochester, MN 55905, USA Mississippi University of Mississippi School of Medicine, University Medical Center, 2500 North State Street, Jackson, MS 39216, USA Missouri University of Missouri-Columbia School of Medicine, MA 204 Medical Sciences Building, One Hospital Drive, Columbia, MO 65212, USA University of Missouri, Kansas City School of Medicine, 2411 Holmes Street, Kan",
+            "text": "10.4 Addresses tor Information and Application 207 Wayne State University School of Medicine, 54() East Canfield, Detroit, MI 48201, USA Michigan State University. College of Human Medicine, A-110 East Fee Hall, East Lansing, MI 48824, USA Minnesota University of Minnesota Medical School, 420 Delaware Street S.E., Mayo Mail Code 293, Minneapolis, MN 55455, USA Mayo Medical School, Mayo Clinic College of Medicine, 200 First Street S.W., Rochester, MN 55905, USA Mississippi University of Mississippi School of Medicine, University Medical Center, 2500 North State Street, Jackson, MS 39216, USA Missouri University of Missouri-Columbia School of Medicine, MA 204 Medical Sciences Building, One Hospital Drive, Columbia, MO 65212, USA University of Missouri, Kansas City School of Medicine, 2411 Holmes Street, Kan sas City, MO 64108-2792, USA St. Louis University School of Medicine, 1402 South Grand Boulevard, St. Louis, MO 63104, USA Washington University in St. Louis School of Medicine, 660 South Euclid Avenue, Box 8106 St. Louis, MO 63110, USA Nebraska Creighton University School of Medicine, 2500 California Plaza, Omaha. NE 68178, USA University of Nebraska College of Medicine, 986545 Nebraska Medical Center, Omaha, NE 68198-6545, USA Nevada University of Nevada, School of Medicine, Pennington Medical Education Building/332, Reno, NV 89557-0071, USA New Hampshire Dartmouth Medical School, 1 Rope Ferry Road, Hanover, NH 03755-1404, USA",
             "pageRef": "Trang 112"
-          },
-          {
-            "type": "paragraph",
-            "text": "sas City, MO 64108-2792, USA St. Louis University School of Medicine, 1402 South Grand Boulevard, St. Louis, MO 63104, USA Washington University in St. Louis School of Medicine, 660 South Euclid Avenue, Box 8106 St. Louis, MO 63110, USA Nebraska Creighton University School of Medicine, 2500 California Plaza, Omaha. NE 68178, USA University of Nebraska College of Medicine, 986545 Nebraska Medical Center, Omaha, NE 68198-6545, USA Nevada University of Nevada, School of Medicine, Pennington Medical Education Building/332, Reno, NV 89557-0071, USA New Hampshire Dartmouth Medical School, 1 Rope Ferry Road, Hanover, NH 03755-1404, USA"
           },
           {
             "type": "paragraph",
@@ -6562,7 +6344,8 @@ window.BOOK_CHAPTERS = [
           }
         ],
         "summary": [],
-        "quiz": []
+        "quiz": [],
+        "code": "10.2"
       },
       {
         "id": "u10_s10_2_p2",
@@ -6647,7 +6430,8 @@ window.BOOK_CHAPTERS = [
             "correctIndex": 0,
             "explanation": "New Zealand có hai trường y chính là University of Auckland và University of Otago."
           }
-        ]
+        ],
+        "code": "10.3"
       }
     ]
   }
