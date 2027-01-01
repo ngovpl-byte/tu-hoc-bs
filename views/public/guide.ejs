@@ -3,6 +3,8 @@
   const assetBase = typeof staticPrefix === 'string' ? staticPrefix : '/';
   const isStaticMode = typeof isStatic !== 'undefined' && isStatic;
   const homeHref = isStaticMode ? `${assetBase}index.html` : '/';
+  const membershipHref = isStaticMode ? `${assetBase}thanh-vien/index.html` : '/thanh-vien';
+  const registerHref = isStaticMode ? membershipHref : '/auth/dang-ky';
 %>
 
 <section class="asps-title-panel">
@@ -12,8 +14,8 @@
     <span>Hướng dẫn sử dụng</span>
   </nav>
   <img src="<%= assetBase %>images/asps-ring-teal.svg" alt="" class="asps-title-ring" width="60" height="60">
-  <h1>Hướng dẫn sử dụng &amp; Đóng gói App tự học</h1>
-  <p class="asps-title-sub">Cách học hiệu quả trên mọi thiết bị và quy trình quản trị viên tải lên ứng dụng mới (HTML đơn lẻ hoặc gói ZIP).</p>
+  <h1>Hướng dẫn sử dụng Tự học BS</h1>
+  <p class="asps-title-sub">Lộ trình học sách y khoa tương tác 6 phân hệ, cách dùng giọng đọc sách AI, nhạc nền tập trung và phương pháp học Pomodoro 25 phút – nghỉ 5 phút.</p>
 </section>
 
 <section class="asps-nearby-panel">
@@ -21,42 +23,138 @@
     <div class="asps-guide-layout">
       <aside class="asps-guide-toc" aria-label="Mục lục hướng dẫn">
         <h4>Nội dung hướng dẫn</h4>
-        <a href="#sec-learner">1. Dành cho Người học</a>
-        <a href="#sec-admin">2. Quản trị viên — Up App</a>
-        <a href="#sec-deploy">3. Vận hành Web 0đ/tháng</a>
+        <a href="#sec-start">1. Bắt đầu &amp; Tài khoản</a>
+        <a href="#sec-books">2. Hướng dẫn học sách (6 phân hệ)</a>
+        <a href="#sec-tts">3. Sử dụng Giọng đọc sách AI</a>
+        <a href="#sec-music">4. Sử dụng Nhạc nền tập trung</a>
+        <a href="#sec-pomodoro">5. Phương pháp học 25' – Nghỉ 5'</a>
+        <a href="#sec-faq">6. Mẹo &amp; Câu hỏi thường gặp</a>
       </aside>
 
       <article class="asps-guide-article">
-        <h2 id="sec-learner">1. Dành cho Người học</h2>
+        <h2 id="sec-start">1. Bắt đầu &amp; Tài khoản</h2>
         <ul>
-          <li><strong>Tìm nhanh:</strong> Dùng thanh tìm kiếm ở Trang chủ để gõ từ khóa có dấu hoặc không dấu (ví dụ: <code>phan ve</code>, <code>da lieu</code>, <code>co ban</code>), hoặc bấm phím <code>/</code> để nhảy nhanh vào ô tìm kiếm.</li>
-          <li><strong>Chuyển chế độ hiển thị:</strong> Có thể chuyển giữa <em>Dạng thẻ</em> và <em>Danh sách</em> ở thanh lọc để quét nhanh toàn bộ đầu sách.</li>
-          <li><strong>Học tập trung:</strong> Khi mở một ứng dụng, bấm nút <em>Chế độ tập trung</em> để ẩn thanh đầu trang, hoặc bấm <em>Mở toàn màn hình ↗</em> trên điện thoại/máy tính bảng.</li>
-          <li><strong>Lưu tiến độ:</strong> Kết quả trắc nghiệm, thẻ ghi nhớ và ghi chú của các app tương tác được lưu trực tiếp trên trình duyệt của bạn.</li>
-          <li><strong>Truy cập học liệu:</strong> Mở trực tiếp bất kỳ ứng dụng nào để bắt đầu học ngay trên trình duyệt. Khi cần mở khóa toàn bộ nội dung, hệ thống sẽ hiện phương án <em>mua mã mở khóa</em> hoặc <em>xin mở khóa</em>.</li>
-          <li><strong>Xin mở khóa:</strong> Cần <a href="/auth/dang-ky">đăng ký tài khoản</a> trước. Gửi yêu cầu (có thể nhắn thêm qua Telegram); quản trị viên duyệt xong, tài khoản của bạn sẽ được mở khóa học liệu đó trên mọi thiết bị khi đăng nhập.</li>
-        </ul>
-
-        <h2 id="sec-admin">2. Dành cho Quản trị viên — Up App lên Website</h2>
-        <ol>
-          <li>Đăng nhập trang <strong>Quản trị</strong> → chọn <strong>Upload App mới</strong>.</li>
-          <li>Chọn 1 trong 3 hình thức:
+          <li><strong>Tìm sách nhanh:</strong> Dùng thanh tìm kiếm ở Trang chủ để gõ từ khóa có dấu hoặc không dấu (ví dụ: <code>phan ve</code>, <code>da lieu</code>, <code>cap cuu</code>), hoặc bấm phím <span class="guide-kbd">/</span> để nhảy nhanh vào ô tìm kiếm.</li>
+          <li><strong>Lọc &amp; chuyển chế độ xem:</strong> Mở menu <strong>CHUYÊN KHOA</strong> trên thanh điều hướng để duyệt theo khối và chuyên khoa. Ở danh sách học liệu, bạn có thể chuyển giữa <em>Dạng thẻ</em> và <em>Danh sách</em> để quét nhanh đầu sách.</li>
+          <li><strong>Mở khóa toàn bộ nội dung:</strong> Bạn có thể học thử trực tiếp trên trình duyệt. Khi cần mở khóa trọn bộ một học liệu trả phí, hệ thống hỗ trợ 3 cách:
             <ul>
-              <li><strong>File <code>.html</code> đơn lẻ:</strong> Phù hợp với các app tự học 1 file độc lập (tự động lưu thành <code>index.html</code>).</li>
-              <li><strong>Gói <code>.zip</code> nhiều file:</strong> Chứa <code>index.html</code> cùng thư mục <code>data/</code>, <code>images/</code>, <code>assets/</code>... Hệ thống tự động bóc 1 lớp thư mục bọc ngoài nếu có.</li>
-              <li><strong>Link ngoài:</strong> Dán liên kết tới app đang lưu trên GitHub Pages hoặc máy chủ khác.</li>
+              <li><em>Thanh toán qua VietQR:</em> Quét mã QR và nhập Email để tự động nhận mã mở khóa kèm liên kết tải sách dịch trên Google Drive.</li>
+              <li><em>Xin mở khóa miễn phí:</em> Cần <a href="<%= registerHref %>">đăng ký tài khoản</a> trước rồi gửi yêu cầu trực tiếp ngay trên trang học liệu.</li>
+              <li><em>Nhập mã mở khóa:</em> Nhập mã đã nhận (qua Email hoặc Bot Telegram) để kích hoạt ngay.</li>
             </ul>
           </li>
-          <li>Mỗi app đều có thể gán vào chuyên khoa, chọn mức độ và bật/tắt công khai bất kỳ lúc nào.</li>
-        </ol>
-
-        <h2 id="sec-deploy">3. Đưa Web lên mạng miễn phí (0đ)</h2>
-        <ul>
-          <li><strong>Cách 1 — Mở link ngay từ máy tính này:</strong> Chạy file <code>start-online-tunnel.bat</code> để tạo đường dẫn công khai qua Cloudflare Tunnel.</li>
-          <li><strong>Cách 2 — Web tĩnh 24/7 (GitHub Pages / Cloudflare Pages):</strong> Trong Admin bấm <em>Xuất bản Web Tĩnh</em> (hoặc chạy <code>xuat-ban-web-tinh.bat</code>) để tạo thư mục <code>dist-static/</code> rồi tải lên Cloudflare Pages hoặc GitHub Pages.</li>
+          <li><strong>Đặc quyền Thành viên &amp; Đồng bộ:</strong> Đăng ký <a href="<%= membershipHref %>">Thành viên</a> để nhận suất sách 10k miễn phí mỗi tháng và tự động đồng bộ tiến độ học tập giữa máy tính và điện thoại khi đăng nhập cùng một tài khoản.</li>
         </ul>
 
-        <p style="margin-top:22px;"><a href="<%= homeHref %>" class="btn-asps-primary" style="display:inline-block;width:auto;">← Quay về Trang chủ</a></p>
+        <h2 id="sec-books">2. Hướng dẫn học sách (6 phân hệ)</h2>
+        <p>Mỗi ứng dụng sách trên Tự học BS được thiết kế theo cấu trúc 6 phân hệ tương tác giúp bạn đi từ hiểu bản chất đến làm chủ lâm sàng:</p>
+        <div class="guide-grid">
+          <div class="guide-card">
+            <h3>📊 1. Tổng quan</h3>
+            <p>Xem nhanh cấu trúc chương mục, số lượng bài học, câu hỏi và theo dõi tỷ lệ hoàn thành của từng đầu sách.</p>
+          </div>
+          <div class="guide-card">
+            <h3>📖 2. Nội dung Sách</h3>
+            <p>Đọc toàn văn bản dịch chuẩn y khoa kèm bảng biểu, hình minh họa và các hộp lưu ý lâm sàng quan trọng.</p>
+          </div>
+          <div class="guide-card">
+            <h3>🎞 3. Slide Bài Giảng</h3>
+            <p>Tóm tắt các ý cốt lõi trực quan để định khung kiến thức trước khi đọc sâu hoặc ôn nhanh trước kỳ thi. Bấm vào ảnh để phóng to.</p>
+          </div>
+          <div class="guide-card">
+            <h3>📝 4. Trắc Nghiệm (MCQ)</h3>
+            <p>Luyện nhớ chủ động (Active Recall) theo từng chương; hiển thị đáp án đúng và giải thích chi tiết ngay sau khi chọn.</p>
+          </div>
+          <div class="guide-card">
+            <h3>🖼 5. Spot Test &amp; Atlas</h3>
+            <p>Nhận diện hình ảnh lâm sàng / OSCE đã ẩn chú thích gốc, giúp bạn tự chẩn đoán trước khi mở đáp án đối chiếu.</p>
+          </div>
+          <div class="guide-card">
+            <h3>✍️ 6. Tự Luận &amp; Flashcards</h3>
+            <p>Lật thẻ ghi nhớ thuật ngữ – phác đồ và thực hành phân tích ca lâm sàng tự luận kèm thang điểm (Rubric).</p>
+          </div>
+        </div>
+        <p><strong>Tối ưu không gian đọc:</strong> Trên thanh công cụ phía trên khung sách, hãy bấm <span class="guide-kbd">Chế độ tập trung</span> để ẩn thanh đầu trang, hoặc bấm <span class="guide-kbd">Mở toàn màn hình ↗</span> khi học trên điện thoại/iPad. Bạn cũng có thể chuyển nhanh sang đầu sách khác cùng chuyên khoa ở ô chọn góc phải.</p>
+
+        <h2 id="sec-tts">3. Sử dụng Giọng đọc sách AI</h2>
+        <p>Thanh điều khiển <span class="guide-kbd">🔊 Đọc sách AI</span> nằm ngay phía trên khung đọc sách (hoặc hiển thị dạng nút tròn nổi ở góc dưới khi bạn mở toàn màn hình).</p>
+        <h3>3 cách kích hoạt đọc</h3>
+        <ul>
+          <li><strong>Đọc cả bài:</strong> Bấm <span class="guide-kbd">▶ Đọc bài</span>. Hệ thống tự động tô sáng câu đang đọc và cuộn trang theo tiến độ; dùng <span class="guide-kbd">⏮</span>, <span class="guide-kbd">⏭</span>, <span class="guide-kbd">⏸ Tạm dừng</span>, <span class="guide-kbd">⏹</span> để điều khiển.</li>
+          <li><strong>Đọc đoạn bôi đen:</strong> Quét chọn bất kỳ đoạn văn nào trong sách rồi bấm nút <span class="guide-kbd">🔊 Đọc đoạn này</span> hiện lên ngay cạnh, hoặc bấm nút <span class="guide-kbd">✂ Bôi đen</span> trên thanh điều khiển.</li>
+          <li><strong>Đọc từ một đoạn bất kỳ:</strong> Giữ phím <span class="guide-kbd">Alt</span> + bấm chuột vào đoạn văn muốn nghe, hoặc bật tùy chọn <em>"Bấm vào đoạn văn để đọc từ đó"</em> trong mục <span class="guide-kbd">⚙</span>.</li>
+        </ul>
+        <h3>Chọn giọng đọc, tốc độ &amp; tùy chỉnh</h3>
+        <ul>
+          <li><strong>Kho giọng đọc:</strong> Hỗ trợ 11 giọng <strong>VieNeu Nano</strong> tự nhiên (nam/nữ, giọng Bắc/Nam như Minh Quân, Adam, Ái Hân, Mỹ Duyên...), 2 giọng <strong>Microsoft Neural</strong> (Hoài My, Nam Minh) và giọng dự phòng của trình duyệt. Bấm <span class="guide-kbd">Thử</span> để nghe mẫu trước.</li>
+          <li><strong>Tốc độ đọc (0,7x – 3,0x):</strong> Kéo thanh trượt hoặc bấm <span class="guide-kbd">⚙</span> để chọn nhanh các mức <code>1,0x</code>, <code>1,25x</code>, <code>1,5x</code>, <code>2,0x</code>, <code>2,5x</code>, <code>3,0x</code>. Tốc độ thay đổi ngay lập tức mà vẫn giữ cao độ giọng tự nhiên.</li>
+          <li><strong>Cài đặt nâng cao trong <span class="guide-kbd">⚙</span>:</strong>
+            <ul>
+              <li><em>Thuật ngữ Tiếng Anh:</em> Chọn <strong>Đọc thuật ngữ Anh bằng giọng Anh</strong> (khuyên dùng cho sách nhiều từ chuyên ngành), <strong>Đọc tất cả bằng giọng Việt</strong>, hoặc <strong>Chỉ đọc tiếng Việt</strong> (tự bỏ qua câu tiếng Anh).</li>
+              <li><em>Chất lượng VieNeu Nano:</em> Chọn <strong>Nhanh (8 bước · khuyên dùng)</strong> để phản hồi tức thì hoặc <strong>Kỹ (16 bước)</strong> khi cần độ mượt cao hơn.</li>
+              <li><em>Tự cuộn theo câu đang đọc:</em> Bật/tắt tùy theo nhu cầu vừa nghe vừa xem bảng biểu hoặc hình ảnh.</li>
+            </ul>
+          </li>
+        </ul>
+        <div class="guide-callout">
+          <strong>Mẹo đọc sách nhanh sau ca trực:</strong> Nghe giọng đọc AI ở tốc độ <code>1,25x – 1,5x</code> kết hợp mắt dò theo dòng chữ được tô sáng giúp giảm mỏi mắt và duy trì tốc độ tiếp thu ổn định.
+        </div>
+
+        <h2 id="sec-music">4. Sử dụng Nhạc nền tập trung</h2>
+        <p>Trình phát <span class="guide-kbd">Âm thanh Tập trung MP3 &amp; Pomodoro</span> nằm ngay phía dưới khung học sách (hoặc thu gọn thành nút nổi <span class="guide-kbd">🎵 Nhạc nền Ghibli</span> ở cuối màn hình khi mở toàn màn hình).</p>
+        <ul>
+          <li><strong>Kho nhạc mặc định:</strong> Gồm 3 phần <em>Buổi hòa âm Ghibli</em> không lời êm dịu, giúp giữ nhịp tập trung sâu mà không gây nhiễu trí nhớ ngôn ngữ khi đọc tài liệu.</li>
+          <li><strong>Điều khiển cơ bản:</strong> Dùng các nút <span class="guide-kbd">Phát nhạc</span> / <span class="guide-kbd">Tạm dừng</span>, <span class="guide-kbd">Trước</span> / <span class="guide-kbd">Tiếp</span>, chọn bản nhạc trong danh sách, kéo thanh tua thời gian, chỉnh <span class="guide-kbd">Âm lượng</span> và chuyển chế độ <span class="guide-kbd">Lặp: Tất cả</span> / <span class="guide-kbd">Lặp: 1 bài</span>.</li>
+          <li><strong>Thêm nhạc cá nhân (<span class="guide-kbd">+MP3</span>):</strong> Bấm <span class="guide-kbd">+MP3</span> để chọn thêm file <code>.mp3</code> hoặc <code>.m4a</code> từ thiết bị của bạn (Lo-fi, tiếng mưa, tiếng ồn trắng, piano...). File được phát trực tiếp trên trình duyệt và không tải lên máy chủ.</li>
+          <li><strong>Hẹn giờ tắt nhạc Pomodoro:</strong> Bấm nút <span class="guide-kbd">Hẹn giờ Pomodoro</span> (hoặc biểu tượng <span class="guide-kbd">⏱</span> ở chế độ toàn màn hình) để luân phiên chọn các mốc <strong>25 phút → 50 phút → 90 phút → Tắt hẹn giờ</strong>. Khi hết giờ, nhạc tự động dừng để báo hiệu kết thúc phiên học.</li>
+        </ul>
+        <div class="guide-callout">
+          <strong>Mẹo kết hợp Nhạc nền &amp; Giọng đọc AI:</strong> Nếu bật song song cả hai, hãy giảm thanh <em>Âm lượng</em> nhạc nền xuống khoảng <code>20% – 35%</code> để giọng đọc AI luôn rõ nét.
+        </div>
+
+        <h2 id="sec-pomodoro">5. Phương pháp học 25' – Nghỉ 5' (Pomodoro)</h2>
+        <p>Giáo trình y khoa thường dài và nhiều chi tiết dễ gây quá tải. Chia thời gian theo chu kỳ <strong>25 phút tập trung – 5 phút nghỉ</strong> (kỹ thuật Pomodoro) giúp giảm sức ỳ khi bắt đầu, duy trì sự tỉnh táo và tạo khoảng trống để vùng hải mã củng cố trí nhớ.</p>
+
+        <h3>Quy trình 4 bước thực hành ngay trên Tự học BS</h3>
+        <ol class="guide-steps">
+          <li><strong>Chuẩn bị (1 phút):</strong> Chọn duy nhất 1 mục tiêu nhỏ (ví dụ: 1 chương sách hoặc 20 câu trắc nghiệm). Bật <span class="guide-kbd">Chế độ tập trung</span>, mở nhạc nền Ghibli nhẹ và bấm <span class="guide-kbd">Hẹn giờ Pomodoro</span> chọn mốc <strong>25 phút</strong>.</li>
+          <li><strong>25 phút tập trung sâu:</strong> Học liền mạch cho đến khi nhạc tắt, không kiểm tra tin nhắn. Ưu tiên học chủ động: đọc hiểu hoặc nghe giọng đọc AI kết hợp tự kiểm tra bằng Trắc nghiệm / Spot Test / Flashcards.</li>
+          <li><strong>5 phút nghỉ đúng cách:</strong> Khi bộ đếm kết thúc và nhạc dừng, hãy rời mắt khỏi màn hình, đứng dậy vươn vai, uống nước, nhìn ra xa để thư giãn mắt. Tránh lướt mạng xã hội trong 5 phút này vì sẽ làm não bị quá tải thông tin mới.</li>
+          <li><strong>Nghỉ dài sau 4 phiên:</strong> Sau 4 chu kỳ 25'/5' (khoảng 2 giờ), hãy nghỉ dài <strong>15–30 phút</strong>. Bạn có thể nhắm mắt thư giãn sâu (NSDR 10–15 phút) trước khi bước vào phiên tiếp theo.</li>
+        </ol>
+
+        <h3>Chọn mốc hẹn giờ phù hợp trên thanh Pomodoro</h3>
+        <div class="guide-grid">
+          <div class="guide-card">
+            <h3>⏱ Mốc 25 phút (Khuyên dùng)</h3>
+            <p>Phù hợp để học kiến thức mới, đọc chương sách vừa, làm bộ 15–25 câu MCQ/Spot Test hoặc ôn bài sau ca trực.</p>
+          </div>
+          <div class="guide-card">
+            <h3>⏱ Mốc 50 phút</h3>
+            <p>Dành cho phân tích ca lâm sàng dài, làm trọn bộ đề thi thử hoặc đọc liền mạch một chuyên đề sâu (sau đó nghỉ 10 phút).</p>
+          </div>
+          <div class="guide-card">
+            <h3>⏱ Mốc 90 phút</h3>
+            <p>Phiên học sâu (Deep Work) theo chu kỳ tỉnh táo sinh học, phù hợp khi nghiên cứu đại giáo trình; sau đó nên nghỉ tối thiểu 20 phút.</p>
+          </div>
+          <div class="guide-card">
+            <h3>🔁 Chu trình học trọn 1 cuốn sách</h3>
+            <p>1. Định khung bằng <strong>Slide</strong> (5') → 2. Đọc sâu + <strong>Giọng đọc AI</strong> (1–2 Pomodoro) → 3. Tự kiểm tra bằng <strong>MCQ / Spot Test</strong> (1 Pomodoro) → 4. Ôn lại sau 1 – 3 – 7 – 30 ngày.</p>
+          </div>
+        </div>
+
+        <h2 id="sec-faq">6. Mẹo &amp; Câu hỏi thường gặp</h2>
+        <ul>
+          <li><strong>Trên điện thoại (iPhone/iPad) bấm đọc hoặc phát nhạc nhưng không có tiếng?</strong> Trình duyệt di động yêu cầu thao tác chạm trực tiếp của người dùng; hãy bấm lại nút <span class="guide-kbd">▶ Đọc bài</span> hoặc <span class="guide-kbd">Phát nhạc</span>, đồng thời kiểm tra nút gạt im lặng và âm lượng đa phương tiện.</li>
+          <li><strong>Giọng đọc VieNeu Nano báo đang tắt hoặc bận thì xử lý thế nào?</strong> Hệ thống sẽ tự động chuyển sang giọng Tiếng Việt dự phòng để bạn tiếp tục học không gián đoạn, hoặc bạn có thể chọn giọng <em>Microsoft Neural (Hoài My / Nam Minh)</em> trong danh sách giọng đọc.</li>
+          <li><strong>Làm sao giữ tiến độ học khi đổi từ máy tính sang điện thoại?</strong> Kết quả trắc nghiệm, thẻ ghi nhớ và ghi chú được lưu trên trình duyệt; khi bạn đăng nhập cùng một tài khoản thành viên, hệ thống sẽ đồng bộ tiến độ giữa các thiết bị.</li>
+          <li><strong>Gặp lỗi hiển thị hoặc muốn góp ý nội dung sách?</strong> Mở menu <strong>CHUYÊN KHOA</strong> trên thanh đầu trang và chọn <em>Góp ý / Báo lỗi cho Admin</em> để gửi phản hồi trực tiếp.</li>
+        </ul>
+
+        <div class="guide-actions">
+          <a href="<%= homeHref %>" class="btn-asps-primary" style="display:inline-block;width:auto;">← Quay về Trang chủ</a>
+          <a href="<%= membershipHref %>" class="viewer-btn">Xem quyền lợi Thành viên</a>
+        </div>
       </article>
     </div>
   </div>

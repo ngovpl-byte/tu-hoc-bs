@@ -538,7 +538,7 @@ function createPublicRouter() {
     res.render('public/guide', {
       title: 'Hướng dẫn sử dụng',
       canonicalPath: '/huong-dan',
-      metaDescription: 'Hướng dẫn sử dụng cổng tự học y khoa Tự học BS: học trực tiếp trên trình duyệt, mua hoặc xin mở khóa bằng tài khoản đăng ký và lưu tiến độ.',
+      metaDescription: 'Hướng dẫn sử dụng Tự học BS: học sách y khoa tương tác 6 phân hệ, sử dụng giọng đọc sách AI, nhạc nền tập trung và phương pháp học Pomodoro 25 phút nghỉ 5 phút.',
       jsonLd: {
         '@context': 'https://schema.org',
         '@type': 'BreadcrumbList',
