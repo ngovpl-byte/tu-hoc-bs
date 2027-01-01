@@ -2759,14 +2759,14 @@ window.BOOK_CHAPTERS = [
           {
             "type": "image",
             "file": "fig_001.jpg",
-            "caption": "Hình 6–2A. Kết quả chụp CT cho thấy tình trạng thiếu máu cục bộ ruột. A và B: Ruột non dày lên. C: Khí trong ruột non. D: Khí tĩnh mạch cửa. (Được phép của Koenraad Mortele, MD.)",
+            "caption": "Hình 6–2A. Kết quả chụp CT cho thấy tình trạng thiếu máu cục bộ ruột. A và B: Ruột non dày lên. C: Khí trong ruột non. D: Khí tĩnh mạch cửa.",
             "figureCode": "Hình 6–2A",
             "page": 82
           },
           {
             "type": "image",
             "file": "fig_002.jpg",
-            "caption": "Hình 6–2C. Kết quả chụp CT cho thấy tình trạng thiếu máu cục bộ ruột. A và B: Ruột non dày lên. C: Khí trong ruột non. D: Khí tĩnh mạch cửa. (Được phép của Koenraad Mortele, MD.)",
+            "caption": "Hình 6–2C. Kết quả chụp CT cho thấy tình trạng thiếu máu cục bộ ruột. A và B: Ruột non dày lên. C: Khí trong ruột non. D: Khí tĩnh mạch cửa.",
             "figureCode": "Hình 6–2C",
             "page": 82
           },
@@ -6025,7 +6025,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Được chuyển thể, với sự cho phép, từ Yamada T (biên tập viên). Sách giáo khoa về Tiêu hóa, Tập 1, ấn bản thứ 4. Lippincott Williams & Wilkins, 2003:1021. Suy giảm chức năng miễn dịch ở bệnh nhân suy giảm miễn dịch dẫn đến cả những biểu hiện bất thường của các bệnh nhiễm trùng thông thường và sự phát triển của các bệnh nhiễm trùng cơ hội hiếm gặp. Ví dụ, ở những người suy giảm miễn dịch, virus cytomegalovirus có thể gây bệnh."
+            "text": "Sách giáo khoa về Tiêu hóa, Tập 1, ấn bản thứ 4. Lippincott Williams & Wilkins, 2003:1021. Suy giảm chức năng miễn dịch ở bệnh nhân suy giảm miễn dịch dẫn đến cả những biểu hiện bất thường của các bệnh nhiễm trùng thông thường và sự phát triển của các bệnh nhiễm trùng cơ hội hiếm gặp. Ví dụ, ở những người suy giảm miễn dịch, virus cytomegalovirus có thể gây bệnh."
           },
           {
             "type": "paragraph",
@@ -14202,7 +14202,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Massachusetts cung cấp.) Trong bệnh viêm tĩnh mạch tắc nghẽn (xem Bảng 27–1), các tế bào viêm tập trung ở thành các tĩnh mạch nhỏ và dây thần kinh. Có thể có các mức độ teo nhu mô tụy khác nhau, và các tiểu đảo Langerhans có thể bị bao bọc bởi xơ hóa trong thùy. Điều quan trọng là, các ống tụy không bị vôi hóa hoặc tắc nghẽn mà có hình dạng khe hoặc hình sao."
+            "text": "Trong bệnh viêm tĩnh mạch tắc nghẽn (xem Bảng 27–1), các tế bào viêm tập trung ở thành các tĩnh mạch nhỏ và dây thần kinh. Có thể có các mức độ teo nhu mô tụy khác nhau, và các tiểu đảo Langerhans có thể bị bao bọc bởi xơ hóa trong thùy. Điều quan trọng là, các ống tụy không bị vôi hóa hoặc tắc nghẽn mà có hình dạng khe hoặc hình sao."
           },
           {
             "type": "paragraph",
@@ -18788,7 +18788,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "(Được điều chỉnh, với sự cho phép, từ Greenberger NJ. Hỏi bệnh sử và khám thực thể cho bệnh nhân mắc bệnh gan. Trong: Schiff ER, Sorrell MF, Maddrey WC (biên tập). Bệnh gan của Schiff, ấn bản thứ 10, tập 1. Lippincott Williams & Wilkins, 2007:4.)"
+            "text": "Bệnh gan của Schiff, ấn bản thứ 10, tập 1. Lippincott Williams & Wilkins, 2007:4.)"
           },
           {
             "type": "subheading",
@@ -18808,7 +18808,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Thay đổi hành vi (lú lẫn, mất phương hướng, không hoàn thành được các nhiệm vụ trí tuệ đơn giản) (Được điều chỉnh, với sự cho phép, từ Greenberger NJ. Hỏi bệnh sử và khám thực thể cho bệnh nhân mắc bệnh gan. Trong: Schiff ER, Sorrell MF, Maddrey WC (biên tập). Bệnh gan của Schiff, ấn bản thứ 10, tập 1. Lippincott Williams & Wilkins, 2007:6.) Các dấu hiệu ngoại vi của bệnh gan, bao gồm u mạch mạng nhện, thường xuất hiện phía trên xương đòn trong vùng phân bố của tĩnh mạch chủ trên, được chú ý. Hơn 15 u mạch mạng nhện cho thấy sự hiện diện của bệnh gan đáng kể và có khả năng tăng áp lực tĩnh mạch cửa. Bộ ba gồm chứng vú to ở nam giới, co cứng Dupuytren và phì đại tuyến mang tai là dấu hiệu rõ ràng cho thấy rượu là nguyên nhân gây bệnh gan của bệnh nhân. Lách to, cổ trướng và các tĩnh mạch bàng hệ ở bụng nổi rõ cho thấy sự hiện diện của tăng áp lực tĩnh mạch cửa và rất có thể là sự hiện diện của giãn tĩnh mạch thực quản hoặc dạ dày, hoặc cả hai. Bệnh não gan được gợi ý bởi sự hiện diện của chứng run tay và thay đổi hành vi."
+            "text": "Thay đổi hành vi (lú lẫn, mất phương hướng, không hoàn thành được các nhiệm vụ trí tuệ đơn giản) Bệnh gan của Schiff, ấn bản thứ 10, tập 1. Lippincott Williams & Wilkins, 2007:6.) Các dấu hiệu ngoại vi của bệnh gan, bao gồm u mạch mạng nhện, thường xuất hiện phía trên xương đòn trong vùng phân bố của tĩnh mạch chủ trên, được chú ý. Hơn 15 u mạch mạng nhện cho thấy sự hiện diện của bệnh gan đáng kể và có khả năng tăng áp lực tĩnh mạch cửa. Bộ ba gồm chứng vú to ở nam giới, co cứng Dupuytren và phì đại tuyến mang tai là dấu hiệu rõ ràng cho thấy rượu là nguyên nhân gây bệnh gan của bệnh nhân. Lách to, cổ trướng và các tĩnh mạch bàng hệ ở bụng nổi rõ cho thấy sự hiện diện của tăng áp lực tĩnh mạch cửa và rất có thể là sự hiện diện của giãn tĩnh mạch thực quản hoặc dạ dày, hoặc cả hai. Bệnh não gan được gợi ý bởi sự hiện diện của chứng run tay và thay đổi hành vi."
           },
           {
             "type": "paragraph",
@@ -19294,7 +19294,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "(Được điều chỉnh, với sự cho phép, từ Polson J, Lee WM; Hiệp hội Nghiên cứu Bệnh Gan Hoa Kỳ. Tài liệu quan điểm của áp lực (CPP; được định nghĩa là áp lực động mạch trung bình trừ đi áp lực nội sọ). Bằng chứng về tăng áp lực nội sọ bao gồm kích thước đồng tử không đều và thiếu phản xạ đồng tử với ánh sáng. Bệnh nhân bị phù não có thể bị tăng huyết áp toàn thân và nhịp tim chậm (phản xạ Cushing), tăng trương lực cơ dẫn đến cứng đờ và tư thế bất thường, phản xạ đồng tử bất thường (thường là giãn), và cuối cùng là kiểu hô hấp thân não và ngưng thở."
+            "text": "Bằng chứng về tăng áp lực nội sọ bao gồm kích thước đồng tử không đều và thiếu phản xạ đồng tử với ánh sáng. Bệnh nhân bị phù não có thể bị tăng huyết áp toàn thân và nhịp tim chậm (phản xạ Cushing), tăng trương lực cơ dẫn đến cứng đờ và tư thế bất thường, phản xạ đồng tử bất thường (thường là giãn), và cuối cùng là kiểu hô hấp thân não và ngưng thở."
           },
           {
             "type": "paragraph",
@@ -24090,7 +24090,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "A B máu đồng nhất ngoại trừ một vết sẹo tối ở trung tâm (C). Tổn thương trở nên có cường độ tín hiệu tương đương trong pha tĩnh mạch cửa (D), với sự tăng cường tín hiệu chậm ở vết sẹo trung tâm (E). Các mũi tên chỉ vị trí của tổn thương. (Ảnh do Tiến sĩ Cheryl Sadow, Khoa Chẩn đoán hình ảnh, Bệnh viện Brigham and Women's cung cấp.) Bệnh u tuyến gan (adenomatosis) là một thực thể riêng biệt so với u tuyến gan đơn thuần. Mặc dù hội chứng trước đây được đặc trưng bởi sự hiện diện của nhiều u tuyến gan, nhưng không có mối liên hệ nào với việc sử dụng thuốc tránh thai đường uống và xảy ra ở cả nam và nữ với tỷ lệ như nhau. Ngoài ra, kết quả xét nghiệm thường cho thấy mức phosphatase kiềm tăng cao. Biểu hiện lâm sàng Trong khoảng 20% trường hợp, u tuyến gan được phát hiện trong quá trình chụp chiếu hình ảnh X-quang vì các vấn đề không liên quan ở những bệnh nhân không có triệu chứng. Tuy nhiên, nhiều bệnh nhân có biểu hiện đau bụng do khối u xâm lấn các mô lân cận hoặc xuất huyết rõ rệt. Kết quả xét nghiệm thường bình thường ở những bệnh nhân không bị xuất huyết."
+            "text": "A B máu đồng nhất ngoại trừ một vết sẹo tối ở trung tâm (C). Tổn thương trở nên có cường độ tín hiệu tương đương trong pha tĩnh mạch cửa (D), với sự tăng cường tín hiệu chậm ở vết sẹo trung tâm (E). Các mũi tên chỉ vị trí của tổn thương. Bệnh u tuyến gan (adenomatosis) là một thực thể riêng biệt so với u tuyến gan đơn thuần. Mặc dù hội chứng trước đây được đặc trưng bởi sự hiện diện của nhiều u tuyến gan, nhưng không có mối liên hệ nào với việc sử dụng thuốc tránh thai đường uống và xảy ra ở cả nam và nữ với tỷ lệ như nhau. Ngoài ra, kết quả xét nghiệm thường cho thấy mức phosphatase kiềm tăng cao. Biểu hiện lâm sàng Trong khoảng 20% trường hợp, u tuyến gan được phát hiện trong quá trình chụp chiếu hình ảnh X-quang vì các vấn đề không liên quan ở những bệnh nhân không có triệu chứng. Tuy nhiên, nhiều bệnh nhân có biểu hiện đau bụng do khối u xâm lấn các mô lân cận hoặc xuất huyết rõ rệt. Kết quả xét nghiệm thường bình thường ở những bệnh nhân không bị xuất huyết."
           },
           {
             "type": "paragraph",
@@ -24456,7 +24456,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "ch50_s1",
         "code": "50.1",
-        "title": "Ghép gan: Tổng quan",
+        "title": "Chỉ định ghép gan & Tổng quan",
         "blocks": [
           {
             "type": "paragraph",
@@ -24493,14 +24493,11 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "Phân bổ (Hình 50–1). CHỈ ĐỊNH GHÉP TẠNG Có rất nhiều chỉ định cho việc ghép gan; các chỉ định phổ biến và không phổ biến được liệt kê trong Bảng 50–1."
-          }
-        ]
-      },
-      {
-        "id": "ch50_s2",
-        "code": "50.2",
-        "title": "1. Viêm gan C",
-        "blocks": [
+          },
+          {
+            "type": "subheading",
+            "text": "1. Viêm gan C"
+          },
           {
             "type": "paragraph",
             "text": "Virus viêm gan C (HCV) lây nhiễm cho 150 triệu người trên toàn thế giới và lên đến 3 triệu người (1–1,5%) ở Hoa Kỳ. Dựa trên các nghiên cứu mô bệnh học, người ta tin rằng 5–20% bệnh nhân viêm gan C sẽ phát triển xơ gan sau 20 năm nhiễm bệnh. Sau khi xơ gan xảy ra, tình trạng mất bù (ví dụ: xuất huyết giãn tĩnh mạch thực quản, cổ trướng, và...) sẽ diễn ra."
@@ -24512,14 +24509,11 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "Viêm gan C là một trong những nguyên nhân hàng đầu dẫn đến ghép gan ở hầu hết các quốc gia, bao gồm cả Hoa Kỳ, chiếm tới 40% các ca ghép gan được thực hiện mỗi năm. Dự kiến tỷ lệ ghép gan do HCV sẽ tăng trong 10-15 năm tới do sự gia tăng tỷ lệ mắc bệnh xơ gan và tình trạng suy giảm chức năng gan hoặc xuất hiện ung thư biểu mô tế bào gan (HCC)."
-          }
-        ]
-      },
-      {
-        "id": "ch50_s3",
-        "code": "50.3",
-        "title": "2. Viêm gan B",
-        "blocks": [
+          },
+          {
+            "type": "subheading",
+            "text": "2. Viêm gan B"
+          },
           {
             "type": "paragraph",
             "text": "Cho đến khoảng 10 năm trước, việc ghép tạng cho bệnh nhân nhiễm virus viêm gan B (HBV) vẫn còn gây tranh cãi. Tỷ lệ tái phát gần như phổ biến của viêm gan B thường dẫn đến mất chức năng ghép sớm. Một bước tiến lớn trong lĩnh vực ghép tạng là sự ra đời của globulin miễn dịch viêm gan B và liệu pháp kháng virus bằng các chất tương tự nucleoside và nucleotide. Điều này đã dẫn đến sự cải thiện đáng kể trong ghép tạng."
@@ -24539,58 +24533,43 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "HBV gây ra không nhiều, nhưng nó vẫn là một chỉ định trong một tỷ lệ lớn các ca ghép gan được thực hiện ở nhiều quốc gia châu Á và châu Âu."
-          }
-        ]
-      },
-      {
-        "id": "ch50_s4",
-        "code": "50.4",
-        "title": "3. Bệnh gan do rượu",
-        "blocks": [
+          },
+          {
+            "type": "subheading",
+            "text": "3. Bệnh gan do rượu"
+          },
           {
             "type": "paragraph",
             "text": "Bệnh gan do rượu là nguyên nhân phổ biến nhất gây xơ gan ở Hoa Kỳ và ước tính gây ra 12.000 ca tử vong mỗi năm. Mặc dù có lo ngại rằng bệnh nhân mắc bệnh gan do rượu là những đối tượng có nguy cơ cao gặp phải kết quả xấu sau khi ghép gan, nhưng việc mất chức năng gan ghép do lạm dụng rượu là không phổ biến. Trên thực tế, tỷ lệ sống sót của gan ghép sau 7 năm rất tốt, và tốt hơn tỷ lệ được báo cáo cho nhiều chỉ định ghép gan khác. Hiện nay, khoảng 85% trung tâm ghép gan khuyến cáo bệnh nhân kiêng rượu trong 6 tháng trước khi xem xét ghép gan. Thời gian kiêng rượu quy định này vẫn chưa được chứng minh vì không có dữ liệu kết luận nào cho thấy bất kỳ khoảng thời gian kiêng rượu nào có liên quan đến việc giảm nguy cơ tái phát sau khi ghép gan. Hiệp hội Nghiên cứu Bệnh Gan Hoa Kỳ (AASLD) khuyến cáo cần đánh giá cẩn thận những bệnh nhân này bởi một chuyên gia chăm sóc sức khỏe có kinh nghiệm trong việc quản lý bệnh nhân có hành vi nghiện ngập."
-          }
-        ]
-      },
-      {
-        "id": "ch50_s5",
-        "code": "50.5",
-        "title": "4. Bệnh gan chuyển hóa",
-        "blocks": [
+          },
+          {
+            "type": "subheading",
+            "text": "4. Bệnh gan chuyển hóa"
+          },
           {
             "type": "paragraph",
             "text": "Ghép gan đã được sử dụng hiệu quả để điều trị một số bệnh di truyền và rối loạn chuyển hóa liên quan đến gan (xem Bảng 50–1)."
-          }
-        ]
-      },
-      {
-        "id": "ch50_s6",
-        "code": "50.6",
-        "title": "5. Bệnh nhiễm sắc tố sắt",
-        "blocks": [
+          },
+          {
+            "type": "subheading",
+            "text": "5. Bệnh nhiễm sắc tố sắt"
+          },
           {
             "type": "paragraph",
             "text": "Bệnh nhiễm sắc tố sắt chủ yếu là bệnh của người da trắng, với tỷ lệ mắc là 1 trên 200–300 người. Trong số những bệnh nhân nhiễm sắc tố sắt không được điều trị, một tỷ lệ đáng kể có thể phát triển xơ gan mất bù hoặc ung thư biểu mô tế bào gan (HCC). Đối với những bệnh nhân này, ghép gan là một lựa chọn điều trị. Tỷ lệ sống sót của bệnh nhân được ghép gan do nhiễm sắc tố sắt không thể so sánh với tỷ lệ sống sót của bệnh nhân mắc các bệnh gan di truyền hoặc chuyển hóa khác được điều trị bằng ghép gan. Điều này có thể là do sự hiện diện của bệnh cơ tim ở bệnh nhân nhiễm sắc tố sắt. Trong số các bệnh di truyền và chuyển hóa, nhiễm sắc tố sắt là nguyên nhân phổ biến nhất dẫn đến ghép gan."
-          }
-        ]
-      },
-      {
-        "id": "ch50_s7",
-        "code": "50.7",
-        "title": "6. Thiếu hụt α1-antitrypsin",
-        "blocks": [
+          },
+          {
+            "type": "subheading",
+            "text": "6. Thiếu hụt α1-antitrypsin"
+          },
           {
             "type": "paragraph",
             "text": "Bệnh di truyền lặn trên nhiễm sắc thể thường này là một chỉ định phổ biến cho việc ghép gan ở trẻ em. Những bệnh nhân không mắc bệnh gan khi còn nhỏ có thể phát triển xơ gan, thường xảy ra ở độ tuổi 60 và 70. Kết quả ghép gan trong trường hợp này rất tốt."
-          }
-        ]
-      },
-      {
-        "id": "ch50_s8",
-        "code": "50.8",
-        "title": "7. Bệnh Wilson",
-        "blocks": [
+          },
+          {
+            "type": "subheading",
+            "text": "7. Bệnh Wilson"
+          },
           {
             "type": "paragraph",
             "text": "Bệnh Wilson là một bệnh di truyền lặn trên nhiễm sắc thể thường, có thể gây ra bệnh gan cấp tính hoặc mãn tính. Ở những bệnh nhân bị suy gan cấp tính hoặc xơ gan mất bù, ghép gan là một phương pháp điều trị hiệu quả với tiên lượng tốt."
@@ -24610,25 +24589,19 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "Tương tự, xơ gan mật nguyên phát và viêm đường mật xơ cứng nguyên phát là những chỉ định tuyệt vời cho việc ghép gan, và có liên quan đến tỷ lệ sống sót của gan ghép cao."
-          }
-        ]
-      },
-      {
-        "id": "ch50_s9",
-        "code": "50.9",
-        "title": "9. Ung thư biểu mô tế bào gan",
-        "blocks": [
+          },
+          {
+            "type": "subheading",
+            "text": "9. Ung thư biểu mô tế bào gan"
+          },
           {
             "type": "paragraph",
             "text": "Do nguy cơ mắc ung thư biểu mô tế bào gan (HCC) tăng cao ở bệnh xơ gan, hầu hết bệnh nhân đều trải qua một số hình thức sàng lọc, bao gồm chụp ảnh X-quang hoặc xét nghiệm alpha-fetoprotein, hoặc cả hai (xem Chương 49). Việc sử dụng sàng lọc đã giúp phát hiện khối u sớm hơn. Điều này đã cải thiện tỷ lệ sống sót ở bệnh nhân HCC, đặc biệt là ở những bệnh nhân có khối u nhỏ. AASLD và UNOS ủng hộ ghép gan là phương pháp điều trị hiệu quả cho bệnh nhân mắc “HCC giai đoạn sớm”, được định nghĩa là khối u đơn độc nhỏ hơn 5 cm hoặc ba khối u nhỏ hơn 3 cm. Tỷ lệ sống sót 5 năm ở nhóm bệnh nhân này được báo cáo là 70%. Năm 2005, UNOS cũng cho phép những bệnh nhân"
-          }
-        ]
-      },
-      {
-        "id": "ch50_s10",
-        "code": "50.10",
-        "title": "10. Suy gan cấp tính",
-        "blocks": [
+          },
+          {
+            "type": "subheading",
+            "text": "10. Suy gan cấp tính"
+          },
           {
             "type": "paragraph",
             "text": "Suy gan cấp tính là một biến cố hiếm gặp nhưng đe dọa tính mạng, trong nhiều trường hợp có thể dẫn đến tử vong nếu không được ghép gan. Chương 38 cung cấp một đánh giá chi tiết về ghép gan trong trường hợp suy gan cấp tính."
@@ -24636,14 +24609,11 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "Điểm MELD LƯU Ý: Điểm MELD = 9,57 × ln(creatinine mg/dL) + 3,78 × ln(bilirubin mg/dL) + 11,20 × ln(INR) + 6,43 (hằng số cho nguyên nhân bệnh gan: 0 = ứ mật hoặc do rượu; 1 = tất cả các nguyên nhân khác)."
-          }
-        ]
-      },
-      {
-        "id": "ch50_s11",
-        "code": "50.11",
-        "title": "11. Các sự kiện mất bù",
-        "blocks": [
+          },
+          {
+            "type": "subheading",
+            "text": "11. Các sự kiện mất bù"
+          },
           {
             "type": "paragraph",
             "text": "Từ năm 2002, UNOS đã sử dụng điểm MELD để xác định nhu cầu ghép gan ở bệnh nhân xơ gan. Như thể hiện trong Hình 50–2, tỷ lệ sống sót sau 3 tháng của bệnh nhân giảm khi điểm MELD càng cao. Nhiều trung tâm ghép gan sử dụng điểm MELD là 15 làm ngưỡng tối thiểu để đưa vào danh sách chờ ghép. Tuy nhiên, điểm Child-Pugh vẫn đóng vai trò quan trọng (Bảng 50–2). Bệnh nhân xơ gan Child loại B hoặc C có tỷ lệ sống sót kém hơn so với bệnh nhân mắc bệnh Child loại A còn bù. Ngoài ra, bệnh nhân có tiền sử xuất huyết giãn tĩnh mạch và viêm phúc mạc do vi khuẩn tự phát có tỷ lệ sống sót sau 1 năm giảm và sẽ được hưởng lợi từ việc ghép gan."
@@ -24655,14 +24625,11 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "> 3.0 < 2.0 2.0–3.0 Bilirubin > 3.5 < 2.8 3.5–2.8 Albumin Thời gian prothrombin < 4 giây 4–6 giây > 6 giây cổ trướng Nhẹ – vừa Vừa – nặngVắng mặt Nhẹ (cấp độ I–II) NặngVắng mặtBệnh não (cấp độ III–IV) Điểm số: 5–6 = Trẻ em loại A; 7–9 = Trẻ em loại B; > 10 = Trẻ em loại C."
-          }
-        ]
-      },
-      {
-        "id": "ch50_s12",
-        "code": "50.12",
-        "title": "12. Chất lượng cuộc sống bị suy giảm",
-        "blocks": [
+          },
+          {
+            "type": "subheading",
+            "text": "12. Chất lượng cuộc sống bị suy giảm"
+          },
           {
             "type": "paragraph",
             "text": "Một trong những mục tiêu chính của ghép gan là cải thiện chất lượng cuộc sống của bệnh nhân. Các nghiên cứu đã chỉ ra rằng trước khi ghép gan, nhiều bệnh nhân gặp phải những suy giảm đáng kể do căng thẳng về thể chất và tinh thần. Một phân tích tổng hợp về chất lượng cuộc sống cho thấy bệnh nhân đã cải thiện sau khi ghép gan."
@@ -24670,10 +24637,14 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "ch50_s13",
-        "code": "50.13",
-        "title": "Đánh giá trước khi ghép tạng",
+        "id": "ch50_s2",
+        "code": "50.2",
+        "title": "Đánh giá trước khi ghép gan",
         "blocks": [
+          {
+            "type": "subheading",
+            "text": "Đánh giá trước khi ghép tạng"
+          },
           {
             "type": "paragraph",
             "text": "Việc đánh giá các bệnh nhân đủ điều kiện ghép gan được thực hiện trong môi trường đa ngành và có sự tham gia của các bác sĩ chuyên khoa gan, bác sĩ phẫu thuật ghép tạng, bác sĩ gây mê, bác sĩ tâm thần, nhân viên xã hội và các chuyên gia phụ khác khi cần thiết."
@@ -24681,14 +24652,11 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "Một số xét nghiệm và quy trình chẩn đoán được sử dụng để đánh giá bệnh nhân; chúng được liệt kê trong Bảng 50–3 và được mô tả bên dưới."
-          }
-        ]
-      },
-      {
-        "id": "ch50_s14",
-        "code": "50.14",
-        "title": "1. Đánh giá trong phòng thí nghiệm",
-        "blocks": [
+          },
+          {
+            "type": "subheading",
+            "text": "1. Đánh giá trong phòng thí nghiệm"
+          },
           {
             "type": "paragraph",
             "text": "Việc đánh giá trong phòng thí nghiệm cung cấp thông tin về bệnh gan tiềm ẩn và đánh giá chức năng gan và thận (xem Bảng 50–3). Điều quan trọng là cần đánh giá nguy cơ phát triển các biến chứng liên quan đến suy giảm miễn dịch. Các xét nghiệm thường quy bao gồm xét nghiệm huyết thanh đối với virus cytomegalovirus (CMV), virus herpes simplex (HSV) và virus Epstein-Barr (EBV). Nên xem xét xét nghiệm bệnh histoplasmosis, bệnh sán máng và bệnh giun lươn ở những bệnh nhân đến từ vùng dịch tễ. Tất cả bệnh nhân nên được xét nghiệm da đối với bệnh lao bằng dẫn xuất protein tinh khiết (PPD) và, nếu dương tính, cần được điều trị bằng máy"
@@ -24712,14 +24680,11 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "Chụp cắt lớp vi tính (CT) ngực. Có thể cần thực hiện thêm các xét nghiệm và chuyển đến bác sĩ chuyên khoa phổi nếu vẫn còn nghi ngờ mắc bệnh lao."
-          }
-        ]
-      },
-      {
-        "id": "ch50_s15",
-        "code": "50.15",
-        "title": "2. Đánh giá tim phổi",
-        "blocks": [
+          },
+          {
+            "type": "subheading",
+            "text": "2. Đánh giá tim phổi"
+          },
           {
             "type": "paragraph",
             "text": "Biến chứng tim mạch và hô hấp sau ghép gan là nguyên nhân hàng đầu gây tử vong. Việc đánh giá tim phổi kỹ lưỡng là cần thiết đối với mọi bệnh nhân được xem xét ghép gan. Dữ liệu gần đây cho thấy siêu âm tim gắng sức dobutamine có thể xác định chính xác những bệnh nhân có nguy cơ tử vong do tim mạch cao hơn. Một lợi ích bổ sung của xét nghiệm này là nó có thể xác định những bệnh nhân mắc các dị tật bẩm sinh của tim như lỗ bầu dục còn mở. Nếu phát hiện ra các bất thường, chúng có thể được điều chỉnh và bệnh nhân có thể được xem xét lại việc ghép gan."
@@ -24727,14 +24692,11 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "Muñoz SJ, ElGenaidi H. Các yếu tố nguy cơ tim mạch sau ghép"
-          }
-        ]
-      },
-      {
-        "id": "ch50_s16",
-        "code": "50.16",
-        "title": "3. Đánh giá tâm lý xã hội",
-        "blocks": [
+          },
+          {
+            "type": "subheading",
+            "text": "3. Đánh giá tâm lý xã hội"
+          },
           {
             "type": "paragraph",
             "text": "Cần tiến hành đánh giá tâm lý xã hội toàn diện đối với ứng viên trước khi đưa vào danh sách chờ ghép gan. Lạm dụng rượu là vấn đề phổ biến ở những người chuẩn bị ghép gan. Các nghiên cứu đã đưa ra bằng chứng gây tranh cãi rằng thời gian lạm dụng rượu dưới 6 tháng có liên quan đến nguy cơ tái phát cao hơn sau phẫu thuật. Tái phát lạm dụng rượu không phải là tình huống lý tưởng vì nó làm tăng nguy cơ không tuân thủ thuốc ức chế miễn dịch và viêm gan do rượu sau ghép gan."
@@ -24742,14 +24704,11 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "Sau khi ghép gan, cần có sự hỗ trợ xã hội mạnh mẽ để đảm bảo bệnh nhân tuân thủ phác đồ điều trị và lịch hẹn. Việc đánh giá toàn diện bởi các dịch vụ hỗ trợ xã hội cần được xem xét đối với mọi bệnh nhân trải qua quá trình đánh giá trước khi ghép gan."
-          }
-        ]
-      },
-      {
-        "id": "ch50_s17",
-        "code": "50.17",
-        "title": "4. Đánh giá nguy cơ lây nhiễm",
-        "blocks": [
+          },
+          {
+            "type": "subheading",
+            "text": "4. Đánh giá nguy cơ lây nhiễm"
+          },
           {
             "type": "paragraph",
             "text": "Do nguy cơ biến chứng nhiễm trùng ở bệnh nhân dùng thuốc ức chế miễn dịch, cần thực hiện đánh giá toàn diện nguy cơ nhiễm trùng. Việc đánh giá này nên bao gồm xét nghiệm huyết thanh đối với CMV, HSV, thủy đậu-zoster và EBV. Bệnh nhân nên được đánh giá nhiễm trùng Mycobacterium tuberculosis bằng xét nghiệm da PPD và chụp X-quang ngực. Bệnh nhân đến từ các vùng có bệnh giun lươn, bệnh sán máng và bệnh nấm histoplasmosis lưu hành nên được đánh giá huyết thanh và điều trị dự phòng phù hợp."
@@ -24757,21 +24716,22 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "ch50_s18",
-        "code": "50.18",
-        "title": "Chống chỉ định ghép gan",
+        "id": "ch50_s3",
+        "code": "50.3",
+        "title": "Chống chỉ định & Quy trình ghép tạng",
         "blocks": [
+          {
+            "type": "subheading",
+            "text": "Chống chỉ định ghép gan"
+          },
           {
             "type": "paragraph",
             "text": "Các chống chỉ định đối với ghép gan khác nhau giữa các trung tâm ghép gan. Mặc dù có một số chống chỉ định tuyệt đối (Bảng 50–4), nhưng một số tình trạng được coi là chống chỉ định tại cơ sở này lại không được coi là chống chỉ định tại các cơ sở khác. Những chống chỉ định tương đối này cũng được liệt kê trong Bảng 50–4. Nhiều chống chỉ định tương đối này có thể được điều trị bằng phương pháp ghép đa tạng tại các trung tâm chuyên khoa."
-          }
-        ]
-      },
-      {
-        "id": "ch50_s19",
-        "code": "50.19",
-        "title": "Quy trình ghép tạng",
-        "blocks": [
+          },
+          {
+            "type": "subheading",
+            "text": "Quy trình ghép tạng"
+          },
           {
             "type": "paragraph",
             "text": "Các phương pháp phẫu thuật ghép tạng đã trải qua những thay đổi to lớn kể từ ca phẫu thuật đầu tiên. Hiện nay, các lựa chọn bao gồm ghép tạng từ người hiến đã chết não và người hiến còn sống. Ghép tạng từ người hiến đã chết não được phân loại tiếp thành ghép gan toàn phần hoặc ghép gan chia đôi."
@@ -24811,14 +24771,11 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "Nhiễm trùng do vi khuẩn, virus hoặc nấm đang hoạt động Thiếu máu cục bộ do ngừng tim hoặc hạ huyết áp Lạm dụng rượu hoặc chất gây nghiện đang diễn ra Béo phì bệnh lý Chức năng ghép gan ban đầu kém, mất chức năng ghép và tỷ lệ tử vong cao hơn trong 3 tháng. Tình trạng nhiễm mỡ vi nang dường như không ảnh hưởng đến chức năng ghép gan. Xét nghiệm HCV, HBV và HIV là tiêu chuẩn. Nếu phát hiện men gan bất thường, nên xem xét sinh thiết gan của người hiến để đảm bảo không có những thay đổi mô bệnh học tiến triển. Tuy nhiên, nhìn chung, sự hiện diện của men gan bất thường ở người hiến không loại trừ khả năng ghép gan. Bảng 50-5 tóm tắt các thành"
-          }
-        ]
-      },
-      {
-        "id": "ch50_s20",
-        "code": "50.20",
-        "title": "2. Ghép tạng từ người hiến tặng đã chết",
-        "blocks": [
+          },
+          {
+            "type": "subheading",
+            "text": "2. Ghép tạng từ người hiến tặng đã chết"
+          },
           {
             "type": "paragraph",
             "text": "Ghép gan từ người hiến tặng đã chết hoặc ghép gan toàn phần là kỹ thuật được sử dụng phổ biến nhất. Sau khi xác định được gan ghép phù hợp, bệnh nhân tiềm năng sẽ được chuẩn bị cho phẫu thuật. Kỹ thuật này bao gồm việc loại bỏ gan xơ bằng phương pháp mổ tách cẩn thận. Trước khi phẫu thuật, một số bác sĩ phẫu thuật xem xét việc thực hiện phẫu thuật bắc cầu tĩnh mạch-tĩnh mạch. Gan ghép sau đó được đặt vào vị trí với sự nối thông của tĩnh mạch cửa, động mạch gan và ống mật chủ. Sự chảy của mật trong quá trình phẫu thuật là một chỉ báo cho thấy gan ghép hoạt động tốt."
@@ -24826,14 +24783,11 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "Ghép gan chia đôi liên quan đến việc sử dụng gan ghép cho hai người nhận riêng biệt. Thông thường, thùy gan phải được sử dụng cho người lớn và thùy gan trái được sử dụng cho trẻ em. Mặc dù các nguyên tắc phẫu thuật vẫn giống nhau, nhưng kỹ thuật lại khác và nằm ngoài phạm vi của chương này."
-          }
-        ]
-      },
-      {
-        "id": "ch50_s21",
-        "code": "50.21",
-        "title": "3. Ghép tạng từ người hiến sống",
-        "blocks": [
+          },
+          {
+            "type": "subheading",
+            "text": "3. Ghép tạng từ người hiến sống"
+          },
           {
             "type": "paragraph",
             "text": "Nhìn chung, kỹ thuật ghép tạng từ người hiến sống tương tự như kỹ thuật ghép tạng từ người hiến đã chết; tuy nhiên, không giống như..."
@@ -24849,21 +24803,22 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "ch50_s22",
-        "code": "50.22",
-        "title": "Biến chứng sau ghép gan",
+        "id": "ch50_s4",
+        "code": "50.4",
+        "title": "Biến chứng sau ghép gan (Phẫu thuật, Đường mật & Y khoa)",
         "blocks": [
+          {
+            "type": "subheading",
+            "text": "Biến chứng sau ghép gan"
+          },
           {
             "type": "paragraph",
             "text": "Các biến chứng sau ghép gan có thể xảy ra sớm hoặc muộn và có thể liên quan đến các vấn đề kỹ thuật trong quá trình phẫu thuật, các di chứng y khoa hoặc chính việc ghép gan. Hầu hết các biến chứng xảy ra ngay sau khi ghép gan đều là biến chứng kỹ thuật và liên quan đến phẫu thuật."
-          }
-        ]
-      },
-      {
-        "id": "ch50_s23",
-        "code": "50.23",
-        "title": "1. Biến chứng phẫu thuật",
-        "blocks": [
+          },
+          {
+            "type": "subheading",
+            "text": "1. Biến chứng phẫu thuật"
+          },
           {
             "type": "subheading",
             "text": "A. Suy chức năng ghép tạng ban đầu"
@@ -24883,14 +24838,11 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "Huyết khối có thể được điều trị bằng các kỹ thuật can thiệp, bao gồm tiêu huyết khối, nong mạch hoặc đặt stent. Tuy nhiên, hầu hết bệnh nhân cần phẫu thuật lại và nối lại mạch máu. Nếu các biện pháp này không thành công, bệnh nhân có thể cần được đưa vào danh sách chờ ghép gan lần thứ hai."
-          }
-        ]
-      },
-      {
-        "id": "ch50_s24",
-        "code": "50.24",
-        "title": "2. Biến chứng đường mật",
-        "blocks": [
+          },
+          {
+            "type": "subheading",
+            "text": "2. Biến chứng đường mật"
+          },
           {
             "type": "paragraph",
             "text": "Biến chứng đường mật sau ghép gan xảy ra ở tối đa 15% bệnh nhân. Hẹp đường mật và rò rỉ mật là những biến chứng đường mật phổ biến nhất. Trong vài ngày đến vài tuần đầu sau ghép tạng, hẹp miệng nối là hiện tượng thường gặp; sự xuất hiện của nó được gợi ý bởi men gan bất thường. Cần chụp ảnh vùng bụng bằng siêu âm hoặc chụp CT để phát hiện giãn đường mật. Cần thận trọng khi diễn giải hình ảnh vùng bụng vì giãn đường mật có thể không rõ ràng sau ghép tạng. Nói chung, những bệnh nhân này cần chụp mật tụy ngược dòng nội soi (ERCP) hoặc chụp đường mật qua da xuyên gan (PTCH). Nếu phát hiện hẹp hoặc rò rỉ, có thể xem xét đặt stent. Phẫu thuật nối lại hoặc chuyển sang phương pháp"
@@ -24898,14 +24850,11 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "Roux-en-Y là cần thiết đối với các trường hợp không thể điều trị bằng phương pháp nội soi hoặc X quang. Một dạng hẹp đường mật sau ghép gan thứ hai được cho là do tổn thương thiếu máu cục bộ và miễn dịch. Nhiều chỗ hẹp được tìm thấy trong hệ thống đường mật trong gan và ngoài gan. Trừ khi tìm thấy một chỗ hẹp chủ yếu, các lựa chọn nội soi, qua da hoặc phẫu thuật đều bị hạn chế. Các yếu tố nguy cơ được xác định trong một nghiên cứu gần đây bao gồm viêm đường mật xơ hóa nguyên phát ở gan tự nhiên, phẫu thuật nối gan-ruột non kiểu Rouxen-Y, sử dụng dung dịch bảo quản có độ nhớt cao và nhiễm trùng CMV sau phẫu thuật. Sự xuất hiện của viêm đường mật xơ hóa và xơ gan đã được báo cáo, đôi khi dẫn đến việc phải ghép gan lại. Tỷ lệ mất mảnh ghép lên đến 46% sau 2 năm ghép gan đã được báo cáo. Abdalian R, Heathcote EJ. Viêm đường mật xơ hóa: tập trung vào các"
-          }
-        ]
-      },
-      {
-        "id": "ch50_s25",
-        "code": "50.25",
-        "title": "3. Biến chứng y khoa",
-        "blocks": [
+          },
+          {
+            "type": "subheading",
+            "text": "3. Biến chứng y khoa"
+          },
           {
             "type": "subheading",
             "text": "A. Sự đào thải mảnh ghép"
@@ -24993,10 +24942,14 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "ch50_s26",
-        "code": "50.26",
-        "title": "Nhiễm Trùng & Ghép Gan",
+        "id": "ch50_s5",
+        "code": "50.5",
+        "title": "Nhiễm trùng sau ghép gan (PCP, CMV, EBV & PTLD)",
         "blocks": [
+          {
+            "type": "subheading",
+            "text": "Nhiễm Trùng & Ghép Gan"
+          },
           {
             "type": "paragraph",
             "text": "Nguy cơ nhiễm trùng ở bệnh nhân ghép tạng có liên quan đến việc tiếp xúc với tác nhân gây bệnh và tình trạng ức chế miễn dịch tổng thể. Bên cạnh ức chế miễn dịch, các yếu tố khác như sự phá vỡ tính toàn vẹn của hàng rào niêm mạc và biểu mô, thủ thuật cấy ghép, chứng tăng urê huyết, tiểu đường và nhiễm trùng có tác dụng điều hòa miễn dịch cũng là những nguyên nhân gây bệnh."
@@ -25012,25 +24965,19 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "Virus là một trong những yếu tố ảnh hưởng đến nguy cơ lây nhiễm. Mô hình lây nhiễm điển hình được thể hiện trong Hình 50–4. Các phương pháp thường được sử dụng để điều trị nhiễm trùng Pneumocystis carinii, CMV và EBV được thảo luận dưới đây."
-          }
-        ]
-      },
-      {
-        "id": "ch50_s27",
-        "code": "50.27",
-        "title": "1. Pneumocystis carinii",
-        "blocks": [
+          },
+          {
+            "type": "subheading",
+            "text": "1. Pneumocystis carinii"
+          },
           {
             "type": "paragraph",
             "text": "Nhiễm trùng phổi do Pneumocystis carinii (PCP) hiếm gặp ở bệnh nhân ghép tạng. Điều này là do tất cả các trung tâm ghép tạng đều thực hiện dự phòng PCP. Trong trường hợp không có dự phòng, tỷ lệ mắc PCP là 10–12%. Phác đồ chuẩn là sử dụng trimethoprim–sulfamethoxazole (TMP-SMZ) liều đơn hàng ngày trong 4–12 tháng. Có thể xem xét sử dụng atovaquone ở những bệnh nhân không nhạy cảm với TMP-SMZ. Một lợi ích khác của TMP-SMZ là giảm nguy cơ nhiễm toxoplasmosis, Listeria monocytogenes và Nocardia asteroides."
-          }
-        ]
-      },
-      {
-        "id": "ch50_s28",
-        "code": "50.28",
-        "title": "2. Virus Cytomegalovirus",
-        "blocks": [
+          },
+          {
+            "type": "subheading",
+            "text": "2. Virus Cytomegalovirus"
+          },
           {
             "type": "paragraph",
             "text": "CMV là tác nhân gây bệnh quan trọng nhất ảnh hưởng đến bệnh nhân sau ghép gan. Virus này có thể lây nhiễm từ người hiến tặng sau khi ghép hoặc tái hoạt động ở người nhận do ức chế miễn dịch (Bảng 50–8). Mức độ nghiêm trọng của nhiễm trùng bị ảnh hưởng bởi nhiều yếu tố, bao gồm việc sử dụng thuốc gây độc tế bào và thuốc chống tế bào lympho, nhiễm trùng toàn thân và viêm. Các trường hợp nhiễm trùng mới và bội nhiễm thường liên quan đến bệnh lý lâm sàng. Có đến 50% người nhận âm tính với kháng thể CMV và nhận gan ghép từ người hiến tặng dương tính với kháng thể CMV sẽ bị nhiễm trùng. Nguy cơ đối với người nhận dương tính với kháng thể CMV thấp hơn nhiều, và nhiều trung tâm ghép tạng không thực hiện dự phòng thường quy. Chẩn đoán được thực hiện bằng cách chứng minh sự hiện diện của virus trong máu (ví dụ: xét nghiệm kháng nguyên CMV, khuếch đại phản ứng chuỗi polymerase hoặc sinh thiết mô). Nhiễm trùng CMV trên lâm sàng có thể biểu hiện theo nhiều cách khác nhau. Biểu hiện có thể là giảm bạch cầu, giảm tiểu cầu, viêm phổi, viêm dạ dày ruột, viêm tụy, viêm đại tràng, viêm da, viêm dây thần kinh hoặc viêm mắt."
@@ -25062,14 +25009,11 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "Viêm võng mạc hoặc viêm đại tràng do CMVKhởi phát bệnh CMV Virus Papilloma, PTLD Nấm đặc hữu, phân bố hạn chế về mặt địa lý"
-          }
-        ]
-      },
-      {
-        "id": "ch50_s29",
-        "code": "50.29",
-        "title": "3. Nhiễm virus Epstein–Barr & PTLD",
-        "blocks": [
+          },
+          {
+            "type": "subheading",
+            "text": "3. Nhiễm virus Epstein–Barr & PTLD"
+          },
           {
             "type": "paragraph",
             "text": "PTLD là một nhóm bệnh lý huyết học không đồng nhất, ảnh hưởng đến các cơ quan bạch huyết và không phải bạch huyết đa dòng hoặc đơn dòng, đặc biệt là các hạch bạch huyết và các vị trí ngoài hạch. Đây là một biến chứng nghiêm trọng sau ghép tạng và xảy ra ở..."
@@ -25089,21 +25033,18 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "ch50_s30",
-        "code": "50.30",
+        "id": "ch50_s6",
+        "code": "50.6",
         "title": "Chăm sóc y khoa dài hạn sau ghép gan",
         "blocks": [
           {
             "type": "paragraph",
             "text": "Bệnh nhân trải qua ghép gan vẫn có nguy cơ mắc phải các vấn đề sức khỏe thường gặp ở dân số nói chung."
-          }
-        ]
-      },
-      {
-        "id": "ch50_s31",
-        "code": "50.31",
-        "title": "1. Bệnh tiểu đường",
-        "blocks": [
+          },
+          {
+            "type": "subheading",
+            "text": "1. Bệnh tiểu đường"
+          },
           {
             "type": "paragraph",
             "text": "Tỷ lệ mắc bệnh đái tháo đường sau ghép tạng nằm trong khoảng từ 4% đến 20%. Nguy cơ này có thể liên quan đến việc sử dụng tacrolimus và cyclosporine. Các nghiên cứu tiền cứu đã chỉ ra tỷ lệ mắc chứng tăng đường huyết tăng đáng kể sau khi sử dụng các thuốc này. Phương pháp điều trị bao gồm chế độ ăn uống, giảm cân, thuốc hạ đường huyết đường uống và insulin."
@@ -25111,25 +25052,19 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "Reuben A. Quản lý lâu dài bệnh nhân ghép gan: tiểu đường, tăng lipid"
-          }
-        ]
-      },
-      {
-        "id": "ch50_s32",
-        "code": "50.32",
-        "title": "2. Tăng huyết áp",
-        "blocks": [
+          },
+          {
+            "type": "subheading",
+            "text": "2. Tăng huyết áp"
+          },
           {
             "type": "paragraph",
             "text": "Tăng huyết áp là hiện tượng thường gặp sau ghép tạng, có thể do tuổi tác và việc sử dụng thuốc ức chế calcineurin. Các phác đồ điều trị tăng huyết áp tiêu chuẩn có hiệu quả ở bệnh nhân sau ghép tạng. Nifedipine là thuốc được lựa chọn hàng đầu, và thuốc chẹn beta là thuốc điều trị bậc hai."
-          }
-        ]
-      },
-      {
-        "id": "ch50_s33",
-        "code": "50.33",
-        "title": "3. Tăng lipid máu",
-        "blocks": [
+          },
+          {
+            "type": "subheading",
+            "text": "3. Tăng lipid máu"
+          },
           {
             "type": "paragraph",
             "text": "Tăng lipid máu là hiện tượng thường gặp sau ghép gan, với tỷ lệ mắc lên đến 50%. Giảm cân và thay đổi chế độ ăn uống được khuyến cáo; nếu các biện pháp này không hiệu quả, điều trị bằng thuốc ức chế HMG CoA được khuyến nghị."
@@ -25137,14 +25072,11 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "Reuben A. Quản lý lâu dài bệnh nhân ghép gan: tiểu đường, tăng lipid"
-          }
-        ]
-      },
-      {
-        "id": "ch50_s34",
-        "code": "50.34",
-        "title": "4. Suy thận",
-        "blocks": [
+          },
+          {
+            "type": "subheading",
+            "text": "4. Suy thận"
+          },
           {
             "type": "paragraph",
             "text": "Trong một bài báo mang tính bước ngoặt của Ojo và các cộng sự, người ta đã chỉ ra rằng tỷ lệ mắc suy thận mãn tính sau ghép tạng là 7–21% ở những người không được ghép thận. Nguy cơ suy thận tăng cao có liên quan đến giới tính nữ, tuổi cao, viêm gan C, tăng huyết áp, đái tháo đường và suy thận cấp sau ghép tạng. Nghiên cứu cũng cho thấy những bệnh nhân bị suy thận mãn tính có nguy cơ tử vong cao gấp bốn lần."
@@ -25152,36 +25084,27 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "Các chiến lược ngăn ngừa suy thận bị hạn chế bởi sự cần thiết phải sử dụng thuốc ức chế calcineurin để ngăn ngừa thải ghép. Sirolimus, một loại thuốc ít gây độc cho thận hơn, đã không còn được ưa chuộng như một loại thuốc ức chế miễn dịch hàng đầu do lo ngại về huyết khối động mạch gan và làm chậm quá trình lành vết thương. Tuy nhiên, ở những bệnh nhân suy thận nhẹ, việc chuyển từ thuốc ức chế calcineurin sang sirolimus có thể được xem xét khi nguy cơ huyết khối động mạch gan giảm, thường là nhiều tháng đến nhiều năm sau khi ghép tạng."
-          }
-        ]
-      },
-      {
-        "id": "ch50_s35",
-        "code": "50.35",
-        "title": "5. Loãng xương",
-        "blocks": [
+          },
+          {
+            "type": "subheading",
+            "text": "5. Loãng xương"
+          },
           {
             "type": "paragraph",
             "text": "Bệnh loãng xương trước ghép tạng thường gặp do hấp thu vitamin D kém trong bệnh gan ứ mật, thiếu canxi và ít vận động, hoặc do sử dụng thuốc lợi tiểu và prednisone trong viêm gan tự miễn. Tình trạng ít vận động sau ghép tạng và sử dụng liều cao steroid càng làm tăng tốc độ mất xương. Do đó, loãng xương sau ghép tạng là nguyên nhân chính gây bệnh tật ở bệnh nhân ghép tạng. Tất cả bệnh nhân nên được bổ sung canxi và vitamin D sau ghép tạng."
-          }
-        ]
-      },
-      {
-        "id": "ch50_s36",
-        "code": "50.36",
-        "title": "6. Mang thai",
-        "blocks": [
+          },
+          {
+            "type": "subheading",
+            "text": "6. Mang thai"
+          },
           {
             "type": "paragraph",
             "text": "Việc mang thai có thể xảy ra chỉ vài tuần sau khi ghép gan. Vì ghép gan có liên quan đến tỷ lệ sinh non và trẻ sơ sinh nhẹ cân cao hơn, nên bệnh nhân mang thai cần được chăm sóc bởi bác sĩ sản khoa chuyên về thai kỳ nguy cơ cao. Để giảm thiểu nguy cơ thải ghép và suy ghép, liệu pháp ức chế miễn dịch được tiếp tục. Bảng 50-59 liệt kê các tác dụng gây quái thai và ảnh hưởng đến sự phát triển của thai nhi trong thai kỳ của các thuốc ức chế miễn dịch khác nhau."
-          }
-        ]
-      },
-      {
-        "id": "ch50_s37",
-        "code": "50.37",
-        "title": "7. Các bệnh lý thần kinh",
-        "blocks": [
+          },
+          {
+            "type": "subheading",
+            "text": "7. Các bệnh lý thần kinh"
+          },
           {
             "type": "paragraph",
             "text": "Đau đầu mãn tính thường gặp khi sử dụng thuốc ức chế calcineurin và có thể cần điều chỉnh liều lượng. Run rẩy thường thấy trong trường hợp nhiễm độc calcineurin. Rối loạn co giật sau khi ghép tạng cũng đã được báo cáo."
@@ -25197,25 +25120,19 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "C Muromonab-CD3 (OKT-3) Orthoclone OKT3 C Globulin kháng tế bào tuyến ức Atgam, ATG C Globulin kháng tế bào tuyến ức Thymoglobulin Được sao chép lại, với sự cho phép, từ Mastrobattista JM, Katz AR. Mang thai sau ghép tạng. Obstet Gynecol Clin North Am."
-          }
-        ]
-      },
-      {
-        "id": "ch50_s38",
-        "code": "50.38",
-        "title": "8. Các bệnh lý tâm thần",
-        "blocks": [
+          },
+          {
+            "type": "subheading",
+            "text": "8. Các bệnh lý tâm thần"
+          },
           {
             "type": "paragraph",
             "text": "Trầm cảm và lo âu là những vấn đề thường gặp sau khi ghép tạng. Việc phát hiện và điều trị sớm có thể ngăn ngừa tái phát lạm dụng chất gây nghiện sau ghép tạng. Nhiều loại thuốc chống trầm cảm đã được chứng minh là có hiệu quả ở bệnh nhân sau ghép tạng."
-          }
-        ]
-      },
-      {
-        "id": "ch50_s39",
-        "code": "50.39",
-        "title": "9. Bệnh ác tính",
-        "blocks": [
+          },
+          {
+            "type": "subheading",
+            "text": "9. Bệnh ác tính"
+          },
           {
             "type": "paragraph",
             "text": "Ung thư là nguyên nhân gây tử vong muộn phổ biến thứ hai ở bệnh nhân sau ghép tạng và có liên quan chặt chẽ với việc sử dụng thuốc ức chế miễn dịch lâu dài. Tỷ lệ mắc ung thư ở bệnh nhân ghép tạng nằm trong khoảng từ 4% đến 16%. Tỷ lệ mắc PTLD, sarcomas, loạn sản cổ tử cung và ung thư da rõ ràng cao hơn so với dân số nói chung. Tuy nhiên, dữ liệu chắc chắn về các dạng ung thư khác vẫn còn thiếu. Các yếu tố nguy cơ phát triển ung thư sau ghép tạng bao gồm hút thuốc, uống rượu và bệnh viêm ruột."
@@ -25251,21 +25168,22 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "ch50_s40",
-        "code": "50.40",
-        "title": "Tiên lượng ghép gan",
+        "id": "ch50_s7",
+        "code": "50.7",
+        "title": "Tiên lượng & Tái phát viêm gan virus sau ghép",
         "blocks": [
+          {
+            "type": "subheading",
+            "text": "Tiên lượng ghép gan"
+          },
           {
             "type": "paragraph",
             "text": "Trong thập kỷ qua, tiên lượng cho bệnh nhân trải qua ghép gan đã được cải thiện đáng kể. Đối với một số bệnh lý, chẳng hạn như bệnh amyloidosis, ghép gan là phương pháp chữa khỏi; đối với những bệnh khác, khả năng tái phát là có thể xảy ra. Tái phát viêm gan C hoặc ung thư biểu mô tế bào gan có liên quan đến tiên lượng dè dặt; các bệnh lý khác, chẳng hạn như viêm gan tự miễn, xơ gan mật nguyên phát và viêm đường mật xơ cứng nguyên phát, có tỷ lệ sống sót 5 năm tốt (Bảng 50–11). Hầu hết bệnh nhân trải qua ghép gan không gặp phải các biến chứng liên quan đến gan mà chỉ gặp các biến chứng do ức chế miễn dịch kéo dài."
-          }
-        ]
-      },
-      {
-        "id": "ch50_s41",
-        "code": "50.41",
-        "title": "1. Viêm gan C tái phát",
-        "blocks": [
+          },
+          {
+            "type": "subheading",
+            "text": "1. Viêm gan C tái phát"
+          },
           {
             "type": "paragraph",
             "text": "Viêm gan C tái phát gần như xảy ra ở tất cả các trường hợp sau ghép tạng. Tuổi cao của người hiến tạng, việc sử dụng steroid và phản ứng thải ghép là những yếu tố góp phần gây ra tình trạng này."
@@ -25281,14 +25199,11 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "Dienstag JL, McHutchinson JG. Bản đánh giá kỹ thuật của Hiệp hội Tiêu hóa Hoa Kỳ về quản lý bệnh viêm gan C."
-          }
-        ]
-      },
-      {
-        "id": "ch50_s42",
-        "code": "50.42",
-        "title": "2. Viêm gan B tái phát",
-        "blocks": [
+          },
+          {
+            "type": "subheading",
+            "text": "2. Viêm gan B tái phát"
+          },
           {
             "type": "paragraph",
             "text": "Viêm gan B tái phát không phổ biến sau khi ghép tạng. Nguy cơ tái phát cao nhất ở những bệnh nhân dương tính với kháng nguyên e viêm gan B hoặc có tải lượng virus cao tại thời điểm ghép tạng. Liệu pháp dự phòng đã trở thành quy trình thường quy tại hầu hết các trung tâm ghép tạng sau khi ghép tạng. Thông thường, bệnh nhân được truyền globulin miễn dịch viêm gan B (HBIG) trong tối đa 6 tháng hoặc vô thời hạn sau khi ghép tạng. Nhìn chung, nồng độ kháng thể bề mặt viêm gan B được theo dõi và HBIG được truyền cho bệnh nhân khi nồng độ giảm xuống dưới 500 IU/mL. Việc sử dụng các chất tương tự nucleotide và nucleoside khác nhau giữa các trung tâm. Tuy nhiên, nhiều chương trình hiện nay sử dụng kết hợp HBIG và các chất tương tự nucleotide hoặc nucleoside như entecavir, lamivudine và ade- Adefovir được sử dụng ít phổ biến hơn do nguy cơ gây độc thận thấp. Lamivudine thường nên tránh sử dụng do tỷ lệ kháng thuốc cao."
@@ -26459,7 +26374,7 @@ window.BOOK_CHAPTERS = [
           {
             "type": "image",
             "file": "fig_181.jpg",
-            "caption": "Hình 44. Phẫu thuật cắt bỏ niêm mạc dưới nội soi: polyp cuống lớn. (Ảnh do Giáo sư Yutaka Saito, Viện Quốc gia cung cấp) Bệnh viện Trung tâm Ung thư, Tokyo, Nhật Bản.)",
+            "caption": "Hình 44. Phẫu thuật cắt bỏ niêm mạc dưới nội soi: polyp cuống lớn. Bệnh viện Trung tâm Ung thư, Tokyo, Nhật Bản.)",
             "figureCode": "Hình 44",
             "page": 427
           },
