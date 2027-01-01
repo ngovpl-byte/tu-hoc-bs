@@ -1,0 +1,74 @@
+[
+  {
+    "file": "fig_001.jpg",
+    "chapter": "5",
+    "figureCode": "Sơ đồ 5.1",
+    "caption": "Sơ đồ 5.1. Bốn quy luật di truyền đơn gen kinh điển (AD, AR, Liên kết X lặn, Ty thể) và phương trình Hardy–Weinberg ứng dụng cho USMLE Step 1.",
+    "page": "Ch.5",
+    "width": 1400,
+    "height": 880
+  },
+  {
+    "file": "fig_002.jpg",
+    "chapter": "8",
+    "figureCode": "Sơ đồ 8.1",
+    "caption": "Sơ đồ 8.1. Lưu đồ phân tích rối loạn toan–kiềm qua khí máu động mạch (ABG), công thức bù trừ Winter và nhóm nguyên nhân tăng khoảng trống anion (MUDPILES).",
+    "page": "Ch.8",
+    "width": 1400,
+    "height": 880
+  },
+  {
+    "file": "fig_003.jpg",
+    "chapter": "9",
+    "figureCode": "Sơ đồ 9.1",
+    "caption": "Sơ đồ 9.1. Chiến lược lựa chọn phương tiện chẩn đoán hình ảnh đầu tay (X-quang, siêu âm, CT, MRI, PET-CT) và lưu ý an toàn cho phụ nữ mang thai.",
+    "page": "Ch.9",
+    "width": 1400,
+    "height": 880
+  },
+  {
+    "file": "fig_004.jpg",
+    "chapter": "10",
+    "figureCode": "Sơ đồ 10.1",
+    "caption": "Sơ đồ 10.1. Mô hình Phô mai Thụy Sĩ trong phân tích an toàn hệ thống và bốn nguyên tắc đạo đức y khoa nền tảng (Tự chủ, Làm điều thiện, Không gây hại, Công bằng).",
+    "page": "Ch.10",
+    "width": 1400,
+    "height": 880
+  },
+  {
+    "file": "fig_005.jpg",
+    "chapter": "11",
+    "figureCode": "Sơ đồ 11.1",
+    "caption": "Sơ đồ 11.1. Bảng 2×2 tính độ nhạy, độ đặc hiệu, PPV, NPV, RR, OR, NNT và tháp phân cấp bằng chứng nghiên cứu y học.",
+    "page": "Ch.11",
+    "width": 1400,
+    "height": 880
+  },
+  {
+    "file": "fig_006.jpg",
+    "chapter": "12",
+    "figureCode": "Sơ đồ 12.1",
+    "caption": "Sơ đồ 12.1. Quy trình đánh giá cấp cứu ABCDE và bảng phân biệt huyết động bốn loại sốc chính (Giảm thể tích, Tim, Tắc nghẽn, Phân bố).",
+    "page": "Ch.12",
+    "width": 1400,
+    "height": 880
+  },
+  {
+    "file": "fig_007.jpg",
+    "chapter": "13",
+    "figureCode": "Sơ đồ 13.1",
+    "caption": "Sơ đồ 13.1. Mô hình dự phòng bệnh tật 3 cấp (Nguyên phát, Thứ phát, Tam phát) và hai sai lệch kinh điển khi đánh giá tầm soát sức khỏe.",
+    "page": "Ch.13",
+    "width": 1400,
+    "height": 880
+  },
+  {
+    "file": "fig_008.jpg",
+    "chapter": "14",
+    "figureCode": "Sơ đồ 14.1",
+    "caption": "Sơ đồ 14.1. Đường cong dược động học tích lũy đạt trạng thái ổn định (Css), công thức liều nạp/liều duy trì, động học bậc 1–bậc 0 và nhóm thuốc cảm ứng/ức chế CYP450.",
+    "page": "Ch.14",
+    "width": 1400,
+    "height": 880
+  }
+]
