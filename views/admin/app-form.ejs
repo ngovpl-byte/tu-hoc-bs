@@ -35,9 +35,23 @@
         <label for="category_id">Chuyên mục</label>
         <select id="category_id" name="category_id">
           <option value="">-- Chọn chuyên mục --</option>
-          <% categories.forEach(c => { %>
-            <option value="<%= c.id %>" <%= (app && String(app.category_id) === String(c.id)) ? 'selected' : '' %>><%= c.name %></option>
-          <% }) %>
+          <% const groups = (typeof specialtyGroups !== 'undefined' && Array.isArray(specialtyGroups)) ? specialtyGroups : []; %>
+          <% if (groups.length) { %>
+            <% groups.forEach(grp => {
+              const grpCats = categories.filter(c => (c.group_slug || 'chuyen-khoa-le') === grp.slug);
+              if (!grpCats.length) return;
+            %>
+              <optgroup label="<%= grp.name %>">
+                <% grpCats.forEach(c => { %>
+                  <option value="<%= c.id %>" <%= (app && String(app.category_id) === String(c.id)) ? 'selected' : '' %>><%= c.name %></option>
+                <% }) %>
+              </optgroup>
+            <% }) %>
+          <% } else { %>
+            <% categories.forEach(c => { %>
+              <option value="<%= c.id %>" <%= (app && String(app.category_id) === String(c.id)) ? 'selected' : '' %>><%= c.name %></option>
+            <% }) %>
+          <% } %>
         </select>
       </div>
 

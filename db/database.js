@@ -101,7 +101,7 @@ function attachMetaCache(db) {
       appBySlugCache.delete(key);
     }
     const row = await db.prepare(`
-      SELECT a.*, c.name AS category_name, c.slug AS category_slug, c.accent AS category_accent
+      SELECT a.*, c.name AS category_name, c.slug AS category_slug, c.accent AS category_accent, c.group_slug AS category_group_slug
       FROM apps a
       LEFT JOIN categories c ON a.category_id = c.id
       WHERE a.slug = ?
@@ -131,7 +131,7 @@ function attachMetaCache(db) {
       return publishedAppsCache.data;
     }
     const rows = await db.prepare(`
-      SELECT a.*, c.name AS category_name, c.slug AS category_slug, c.accent AS category_accent
+      SELECT a.*, c.name AS category_name, c.slug AS category_slug, c.accent AS category_accent, c.group_slug AS category_group_slug
       FROM apps a
       LEFT JOIN categories c ON a.category_id = c.id
       WHERE a.is_published = 1
@@ -448,6 +448,7 @@ CREATE TABLE IF NOT EXISTS categories (
   id INTEGER PRIMARY KEY AUTOINCREMENT,
   name TEXT NOT NULL,
   slug TEXT NOT NULL UNIQUE,
+  group_slug TEXT DEFAULT 'chuyen-khoa-le',
   description TEXT DEFAULT '',
   accent TEXT DEFAULT '#0d7377',
   hero_subtitle TEXT DEFAULT '',
@@ -500,6 +501,36 @@ CREATE TABLE IF NOT EXISTS app_orders (
   email_sent_at DATETIME,
   paid_at DATETIME,
   created_at DATETIME DEFAULT CURRENT_TIMESTAMP
+);
+
+CREATE TABLE IF NOT EXISTS members (
+  id INTEGER PRIMARY KEY AUTOINCREMENT,
+  username TEXT NOT NULL UNIQUE,
+  email TEXT NOT NULL DEFAULT '',
+  password_hash TEXT NOT NULL,
+  display_name TEXT NOT NULL DEFAULT '',
+  created_at DATETIME DEFAULT CURRENT_TIMESTAMP
+);
+
+CREATE TABLE IF NOT EXISTS unlock_requests (
+  id INTEGER PRIMARY KEY AUTOINCREMENT,
+  request_code TEXT NOT NULL UNIQUE,
+  member_id INTEGER NOT NULL,
+  app_slug TEXT NOT NULL,
+  app_title TEXT NOT NULL DEFAULT '',
+  note TEXT DEFAULT '',
+  telegram_chat_id TEXT DEFAULT '',
+  status TEXT NOT NULL DEFAULT 'pending',
+  created_at DATETIME DEFAULT CURRENT_TIMESTAMP,
+  decided_at DATETIME
+);
+
+CREATE TABLE IF NOT EXISTS member_unlocks (
+  member_id INTEGER NOT NULL,
+  app_slug TEXT NOT NULL,
+  source TEXT DEFAULT 'request',
+  granted_at DATETIME DEFAULT CURRENT_TIMESTAMP,
+  PRIMARY KEY (member_id, app_slug)
 );
 
 CREATE TABLE IF NOT EXISTS settings (
@@ -568,8 +599,8 @@ async function seedInitialData(db) {
   if (!catCountRow || Number(catCountRow.cnt) === 0) {
     for (const c of SPECIALTIES) {
       await db.prepare(
-        'INSERT INTO categories (name, slug, description, accent, hero_subtitle, sort_order) VALUES (?, ?, ?, ?, ?, ?)'
-      ).run(c.name, c.slug, c.description, c.accent, c.hero_subtitle, c.sort_order);
+        'INSERT INTO categories (name, slug, group_slug, description, accent, hero_subtitle, sort_order) VALUES (?, ?, ?, ?, ?, ?, ?)'
+      ).run(c.name, c.slug, c.group_slug || 'chuyen-khoa-le', c.description, c.accent, c.hero_subtitle, c.sort_order);
     }
   }
 
@@ -583,18 +614,23 @@ async function seedInitialData(db) {
           slug, title, short_title, subtitle, category_id, badge, accent, level,
           stats, description, highlights_json, keywords, entry_file, app_type,
           external_url, file_size, file_count, is_featured, is_published, is_paid, price_vnd, sort_order
-        ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, 'index.html', ?, '', 0, 1, ?, 1, 1, ?, ?)
+        ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, 'index.html', ?, '', 0, 1, ?, 1, ?, ?, ?)
       `).run(
         a.slug, a.title, a.short_title, a.subtitle, catMap[a.category_slug] || null,
         a.badge, a.accent, a.level, a.stats, a.description,
         JSON.stringify(a.highlights || []), a.keywords, a.app_type || 'zip',
-        a.is_featured ? 1 : 0, a.price_vnd || 10000, a.sort_order
+        a.is_featured ? 1 : 0, a.is_paid === 0 ? 0 : 1, a.price_vnd || 10000, a.sort_order
       );
     }
   }
 }
 
 async function ensureMigrations(db) {
+  try {
+    await db.prepare("ALTER TABLE categories ADD COLUMN group_slug TEXT DEFAULT ''").run();
+  } catch (e) {
+    // Cột đã tồn tại
+  }
   const cols = [
     ['is_paid', 'INTEGER DEFAULT 0'],
     ['price_vnd', 'INTEGER DEFAULT 0'],
@@ -608,7 +644,7 @@ async function ensureMigrations(db) {
       // Cột đã tồn tại
     }
   }
-  for (const [col, def] of [['telegram_chat_id', "TEXT DEFAULT ''"], ['email_sent_at', 'DATETIME']]) {
+  for (const [col, def] of [['telegram_chat_id', "TEXT DEFAULT ''"], ['email_sent_at', 'DATETIME'], ['member_id', 'INTEGER DEFAULT 0'], ['discount_percent', 'INTEGER DEFAULT 0']]) {
     try {
       await db.prepare(`ALTER TABLE app_orders ADD COLUMN ${col} ${def}`).run();
     } catch (e) {

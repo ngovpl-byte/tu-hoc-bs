@@ -8,6 +8,96 @@
   <div class="alert alert-<%= flash.type === 'error' ? 'error' : 'success' %>"><%= flash.message %></div>
 <% } %>
 
+<%
+  const pendingReqCount = (unlockRequests || []).filter(r => r.status === 'pending').length;
+%>
+<div class="card">
+  <h2>🙋 Yêu cầu xin mở khóa miễn phí (<%= pendingReqCount %> chờ duyệt · <%= membersCount %> thành viên)</h2>
+  <p style="font-size:0.85rem;color:#64748b;margin:0 0 10px;">Chỉ thành viên đã đăng ký tài khoản mới gửi được yêu cầu. Bạn duyệt tại đây hoặc bấm nút ngay trong tin nhắn Telegram. Quyền mở khóa gắn với tài khoản.</p>
+  <% if (!unlockRequests || !unlockRequests.length) { %>
+    <p style="color:#64748b;">Chưa có yêu cầu nào.</p>
+  <% } else { %>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr><th>Mã</th><th>Tài khoản</th><th>Học liệu</th><th>Ghi chú</th><th>Trạng thái</th><th>Thao tác</th></tr>
+        </thead>
+        <tbody>
+          <% unlockRequests.forEach(r => { %>
+            <tr>
+              <td><code><%= r.request_code %></code><br><small style="color:#64748b;"><%= r.created_at %></small></td>
+              <td><strong><%= r.member_username || ('#' + r.member_id) %></strong><br><small style="color:#64748b;"><%= r.member_email || '' %></small></td>
+              <td><%= r.app_title %><br><small style="color:#64748b;">/<%= r.app_slug %></small></td>
+              <td><%= r.note || '—' %></td>
+              <td>
+                <% if (r.status === 'approved') { %>
+                  <span class="badge badge-green">Đã duyệt</span>
+                <% } else if (r.status === 'rejected') { %>
+                  <span class="badge badge-gray">Từ chối</span>
+                <% } else { %>
+                  <span class="badge badge-amber">Chờ duyệt</span>
+                <% } %>
+              </td>
+              <td>
+                <div style="display:flex;gap:6px;flex-wrap:wrap;">
+                  <% if (r.status !== 'approved') { %>
+                    <form method="POST" action="/admin/requests/<%= r.request_code %>/approve" style="margin:0;">
+                      <input type="hidden" name="_csrf" value="<%= csrfToken %>">
+                      <button type="submit" class="btn btn-primary btn-sm">Duyệt</button>
+                    </form>
+                  <% } %>
+                  <% if (r.status === 'pending') { %>
+                    <form method="POST" action="/admin/requests/<%= r.request_code %>/reject" style="margin:0;">
+                      <input type="hidden" name="_csrf" value="<%= csrfToken %>">
+                      <button type="submit" class="btn btn-danger btn-sm">Từ chối</button>
+                    </form>
+                  <% } %>
+                  <% if (r.status === 'approved') { %>
+                    <form method="POST" action="/admin/requests/<%= r.request_code %>/revoke" style="margin:0;" onsubmit="return confirm('Thu hồi quyền mở khóa của tài khoản này?');">
+                      <input type="hidden" name="_csrf" value="<%= csrfToken %>">
+                      <button type="submit" class="btn btn-danger btn-sm">Thu hồi</button>
+                    </form>
+                  <% } %>
+                </div>
+              </td>
+            </tr>
+          <% }) %>
+        </tbody>
+      </table>
+    </div>
+  <% } %>
+</div>
+
+<div class="card">
+  <h2>👤 Thành viên đã đăng ký (<%= membersCount %>)</h2>
+  <% if (!members || !members.length) { %>
+    <p style="color:#64748b;">Chưa có thành viên nào.</p>
+  <% } else { %>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Tài khoản</th><th>Email</th><th>Ngày đăng ký</th><th>Được duyệt</th><th>Đã mua</th><th>Thao tác</th></tr></thead>
+        <tbody>
+          <% members.forEach(m => { %>
+            <tr>
+              <td><strong><%= m.username %></strong></td>
+              <td><%= m.email %></td>
+              <td><small><%= m.created_at %></small></td>
+              <td><%= m.unlock_count %></td>
+              <td><%= m.paid_count %></td>
+              <td>
+                <form method="POST" action="/admin/members/<%= m.id %>/reset-password" style="margin:0;" onsubmit="return confirm('Đặt lại mật khẩu cho <%= m.username %>?');">
+                  <input type="hidden" name="_csrf" value="<%= csrfToken %>">
+                  <button type="submit" class="btn btn-secondary btn-sm">Đặt lại mật khẩu</button>
+                </form>
+              </td>
+            </tr>
+          <% }) %>
+        </tbody>
+      </table>
+    </div>
+  <% } %>
+</div>
+
 <div class="card">
   <h2>🏦 Cấu hình VietQR &amp; Webhook tự động</h2>
   <p style="font-size:0.86rem;color:#64748b;margin-bottom:12px;">
@@ -40,6 +130,10 @@
       <div class="form-group">
         <label>Giá gói Combo Toàn bộ 71 App (VNĐ)</label>
         <input type="number" name="combo_price_vnd" min="1000" step="1000" value="<%= payCfg.comboPriceVnd %>">
+      </div>
+      <div class="form-group">
+        <label>Giảm giá cho thành viên đã đăng ký (%, 0 = tắt)</label>
+        <input type="number" name="member_discount_percent" min="0" max="90" step="1" value="<%= payCfg.memberDiscountPercent %>">
       </div>
       <div class="form-group full">
         <label>Webhook Token (SePay / ngân hàng)</label>
@@ -112,6 +206,10 @@
     <form method="POST" action="/admin/orders/telegram/setup-webhook" style="margin:0;">
       <input type="hidden" name="_csrf" value="<%= csrfToken %>">
       <button type="submit" class="btn btn-secondary">🤖 Kích hoạt Webhook Bot Telegram</button>
+    </form>
+    <form method="POST" action="/admin/orders/telegram/test" style="margin:0;">
+      <input type="hidden" name="_csrf" value="<%= csrfToken %>">
+      <button type="submit" class="btn btn-secondary">📨 Gửi tin Telegram thử cho tôi</button>
     </form>
   </div>
   <form method="POST" action="/admin/orders/email/test" style="margin-top:12px;display:flex;gap:8px;flex-wrap:wrap;align-items:center;">

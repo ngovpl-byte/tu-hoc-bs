@@ -20,8 +20,15 @@ const {
   createOrderRecord,
   notifyTelegramOrderPaid,
   notifyAdminPendingOrder,
+  notifyAdminUnlockRequest,
   handleTelegramUpdate
 } = require('../services/telegramBot');
+const {
+  createUnlockRequest,
+  getLatestRequest,
+  getMemberById,
+  loadMemberUnlocks
+} = require('../services/memberService');
 const {
   resolveBonusDriveUrl,
   sendOrderThankYouEmail
@@ -45,6 +52,12 @@ function createPaymentsRouter() {
     windowMs: 15 * 60 * 1000,
     max: 20,
     message: 'Bạn đã thử quá nhiều lần. Vui lòng thử lại sau 15 phút.'
+  });
+
+  const requestLimiter = createRateLimiter({
+    windowMs: 60 * 60 * 1000,
+    max: 15,
+    message: 'Bạn đã gửi quá nhiều yêu cầu. Vui lòng thử lại sau.'
   });
 
   const adminNotifyHits = new Map();
@@ -73,15 +86,98 @@ function createPaymentsRouter() {
   router.get('/paywall/status', (req, res) => {
     const isAdmin = Boolean(req.session && req.session.user);
     const unlockedSlugs = [...getUnlockedSlugsFromReq(req)];
+    const member = req.session && req.session.member
+      ? { username: req.session.member.username, display_name: req.session.member.display_name }
+      : null;
     res.setHeader('Cache-Control', 'no-store');
-    res.json({ isAdmin, unlockedSlugs });
+    res.json({ isAdmin, member, unlockedSlugs });
+  });
+
+  // === XIN MỞ KHÓA MIỄN PHÍ: cần tài khoản đã đăng ký + Admin duyệt ===
+  async function requireMemberJson(req, res) {
+    const sessionMember = req.session && req.session.member;
+    if (!sessionMember) {
+      res.status(401).json({
+        error: 'Bạn cần đăng ký / đăng nhập tài khoản để xin mở khóa.',
+        needLogin: true
+      });
+      return null;
+    }
+    const member = await getMemberById(db, sessionMember.id);
+    if (!member) {
+      res.status(401).json({ error: 'Tài khoản không còn tồn tại. Vui lòng đăng nhập lại.', needLogin: true });
+      return null;
+    }
+    return member;
+  }
+
+  router.post('/paywall/requests', requestLimiter, async (req, res, next) => {
+    try {
+      const member = await requireMemberJson(req, res);
+      if (!member) return;
+      const slug = String((req.body && req.body.app_slug) || '').trim();
+      const note = String((req.body && req.body.note) || '').trim().slice(0, 300);
+      const created = await createUnlockRequest(db, member, slug, note);
+      if (created.error) {
+        return res.status(created.status || 400).json({
+          error: created.error,
+          alreadyUnlocked: Boolean(created.alreadyUnlocked)
+        });
+      }
+      const cfg = await getPaymentConfig(db);
+      if (!created.existing) {
+        notifyAdminUnlockRequest(db, cfg, created.request, member).catch(() => {});
+      }
+      const settings = typeof db.getCachedSettings === 'function' ? (await db.getCachedSettings()) || {} : {};
+      res.status(created.existing ? 200 : 201).json({
+        requestCode: created.request.request_code,
+        status: created.request.status,
+        existing: created.existing,
+        appTitle: created.request.app_title,
+        botUrl: cfg.telegramBotUsername
+          ? `https://t.me/${encodeURIComponent(cfg.telegramBotUsername)}?start=xin_${encodeURIComponent(created.request.request_code)}`
+          : '',
+        telegramUrl: String(settings.telegram_url || '').trim()
+      });
+    } catch (err) {
+      next(err);
+    }
+  });
+
+  router.get('/paywall/requests', pollOrderLimiter, async (req, res, next) => {
+    try {
+      res.setHeader('Cache-Control', 'no-store');
+      const sessionMember = req.session && req.session.member;
+      if (!sessionMember) return res.json({ loggedIn: false, status: 'none', unlocked: false });
+      const slug = String((req.query && req.query.app_slug) || '').trim();
+      if (!slug) return res.status(400).json({ error: 'Thiếu app_slug.' });
+      const unlocks = await loadMemberUnlocks(db, sessionMember.id);
+      const unlocked = unlocks.has(slug) || unlocks.has('*');
+      const latest = await getLatestRequest(db, sessionMember.id, slug);
+      const cfg = await getPaymentConfig(db);
+      res.json({
+        loggedIn: true,
+        unlocked,
+        status: unlocked ? 'approved' : (latest ? latest.status : 'none'),
+        requestCode: latest ? latest.request_code : '',
+        botUrl: latest && latest.status === 'pending' && cfg.telegramBotUsername
+          ? `https://t.me/${encodeURIComponent(cfg.telegramBotUsername)}?start=xin_${encodeURIComponent(latest.request_code)}`
+          : ''
+      });
+    } catch (err) {
+      next(err);
+    }
   });
 
   router.post('/paywall/orders', createOrderLimiter, async (req, res, next) => {
     try {
       const rawSlug = String((req.body && req.body.app_slug) || '').trim();
       const customerContact = String((req.body && req.body.customer_contact) || '').trim().slice(0, 150);
-      const created = await createOrderRecord(db, { appSlug: rawSlug, customerContact });
+      const created = await createOrderRecord(db, {
+        appSlug: rawSlug,
+        customerContact,
+        member: (req.session && req.session.member) || null
+      });
       if (created.error) {
         return res.status(created.status || 400).json({ error: created.error });
       }
@@ -96,6 +192,9 @@ function createPaymentsRouter() {
         appTitle: created.appTitle,
         amountVnd: created.amountVnd,
         amountFormatted: created.amountFormatted,
+        originalAmountFormatted: created.originalAmountFormatted,
+        discountPercent: created.discountPercent,
+        botPayUrl: created.botPayUrl,
         qrUrl: created.qrUrl,
         bankInfo: created.bankInfo
       });

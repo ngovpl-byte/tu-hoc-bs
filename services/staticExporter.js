@@ -5,6 +5,7 @@ const path = require('path');
 const ejs = require('ejs');
 const { getAppsRoot } = require('./appStorage');
 const { gateStudySuiteJs } = require('./previewGate');
+const { SPECIALTY_GROUPS } = require('../db/seedCatalog');
 
 const GATED_DATA_FILES = [
   'book_content.js',
@@ -72,7 +73,7 @@ async function exportStaticSite(opts = {}) {
   ).all();
 
   const rawApps = await db.prepare(`
-    SELECT a.*, c.name AS category_name, c.slug AS category_slug, c.accent AS category_accent
+    SELECT a.*, c.name AS category_name, c.slug AS category_slug, c.accent AS category_accent, c.group_slug AS category_group_slug
     FROM apps a
     LEFT JOIN categories c ON a.category_id = c.id
     WHERE a.is_published = 1
@@ -135,6 +136,7 @@ async function exportStaticSite(opts = {}) {
     title,
     settings,
     categories,
+    specialtyGroups: SPECIALTY_GROUPS,
     user: null,
     csrfToken: '',
     currentPath,
@@ -200,12 +202,42 @@ async function exportStaticSite(opts = {}) {
     const catApps = apps
       .filter((a) => a.category_id === cat.id)
       .map((a) => ({ ...a, launchUrl: buildAppUrl(a, prefix) }));
+    const parentGroup = SPECIALTY_GROUPS.find((g) => g.slug === cat.group_slug) || null;
+    const siblingCategories = categories.filter((c) => c.group_slug === cat.group_slug);
     const html = await ejs.renderFile(path.join(viewsDir, 'category.ejs'), {
       ...baseLocals(prefix, `/chuyen-muc/${cat.slug}`, cat.name),
       category: cat,
+      isGroupPage: false,
+      parentGroup,
+      siblingCategories,
+      childCategories: [],
       apps: catApps
     });
     const dir = path.join(targetOut, 'chuyen-muc', cat.slug);
+    fs.mkdirSync(dir, { recursive: true });
+    fs.writeFileSync(path.join(dir, 'index.html'), html, 'utf8');
+    pagesCount += 1;
+    totalFiles += 1;
+  }
+
+  // 3b. Trang khối chuyên khoa lớn: chuyen-muc/<group_slug>/index.html
+  for (const grp of SPECIALTY_GROUPS) {
+    const prefix = '../../';
+    const childCategories = categories.filter((c) => c.group_slug === grp.slug);
+    const childIdSet = new Set(childCategories.map((c) => Number(c.id)));
+    const grpApps = apps
+      .filter((a) => childIdSet.has(Number(a.category_id)))
+      .map((a) => ({ ...a, launchUrl: buildAppUrl(a, prefix) }));
+    const html = await ejs.renderFile(path.join(viewsDir, 'category.ejs'), {
+      ...baseLocals(prefix, `/chuyen-muc/${grp.slug}`, grp.name),
+      category: grp,
+      isGroupPage: true,
+      parentGroup: grp,
+      childCategories,
+      siblingCategories: [],
+      apps: grpApps
+    });
+    const dir = path.join(targetOut, 'chuyen-muc', grp.slug);
     fs.mkdirSync(dir, { recursive: true });
     fs.writeFileSync(path.join(dir, 'index.html'), html, 'utf8');
     pagesCount += 1;

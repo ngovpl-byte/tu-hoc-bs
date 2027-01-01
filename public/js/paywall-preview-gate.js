@@ -5,6 +5,9 @@
   var ratio = typeof cfg.ratio === 'number' ? cfg.ratio : 0.3;
   var percent = cfg.percent || 30;
   var pollTimer = null;
+  var requestMounted = false;
+  var modalEverOpened = false;
+  var lastInteraction = 0;
 
   // 1. Intercept fetch 402 responses (for chapter/case JSON apps)
   if (typeof window.fetch === 'function') {
@@ -19,7 +22,7 @@
       return origFetch.call(null, target, init).then(function (res) {
         if (res && res.status === 402) {
           setTimeout(function () {
-            openUnlockModal('Bạn đã học hết ' + percent + '% đầu miễn phí. Vui lòng mua mã mở khóa để xem tiếp.');
+            openUnlockModal('Bạn đã học hết ' + percent + '% phần miễn phí. Hãy mua hoặc xin mở khóa để xem tiếp.');
           }, 10);
         }
         return res;
@@ -47,7 +50,7 @@
                 type: 'callout',
                 style: 'warning',
                 title: '🔒 Đã hết ' + percent + '% học thử miễn phí',
-                text: 'Vui lòng mở khóa để học tiếp 100% nội dung.'
+                text: 'Hãy mua hoặc xin mở khóa để học tiếp 100% nội dung.'
               }]
             }
           ]
@@ -74,18 +77,12 @@
     } catch (e) {}
   });
 
-  // 3. Styles + Top Preview Bar + Unlock Modal
+  // 3. Styles + Unlock Modal (chỉ hiện khi người học chạm tới phần bị khóa sau 30%)
   function injectUi() {
     if (document.getElementById('thbs-preview-style')) return;
     var style = document.createElement('style');
     style.id = 'thbs-preview-style';
     style.textContent = [
-      '#thbs-preview-bar{position:sticky;top:0;z-index:99990;background:linear-gradient(90deg,#0f2942,#0d7377);color:#fff;padding:8px 14px;display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;font-family:system-ui,-apple-system,sans-serif;font-size:13px;box-shadow:0 2px 10px rgba(0,0,0,0.18);}',
-      '#thbs-preview-bar .thbs-pb-actions{display:flex;gap:8px;align-items:center;flex-wrap:wrap;}',
-      '#thbs-preview-bar button,#thbs-preview-bar a{border:none;border-radius:6px;padding:6px 11px;font-size:12px;font-weight:700;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;gap:4px;}',
-      '#thbs-preview-bar .thbs-btn-qr{background:#fbbf24;color:#0f172a;}',
-      '#thbs-preview-bar .thbs-btn-tg{background:#0088cc;color:#fff;}',
-      '#thbs-preview-bar .thbs-btn-key{background:rgba(255,255,255,0.18);color:#fff;border:1px solid rgba(255,255,255,0.35);}',
       '[data-thbs-locked="1"]{opacity:0.62 !important;position:relative !important;}',
       '#thbs-unlock-backdrop{position:fixed;inset:0;z-index:99999;background:rgba(15,23,42,0.72);display:none;align-items:center;justify-content:center;padding:16px;font-family:system-ui,-apple-system,sans-serif;}',
       '#thbs-unlock-modal{background:#fff;color:#0f2942;border-radius:12px;max-width:560px;width:100%;max-height:92vh;overflow-y:auto;padding:22px;box-shadow:0 20px 50px rgba(0,0,0,0.35);position:relative;}',
@@ -102,22 +99,6 @@
     ].join('\n');
     (document.head || document.documentElement).appendChild(style);
 
-    var bar = document.createElement('div');
-    bar.id = 'thbs-preview-bar';
-    var tgBtn = cfg.telegramBotUsername
-      ? '<a class="thbs-btn-tg" href="https://t.me/' + encodeURIComponent(cfg.telegramBotUsername) + '?start=buy_' + encodeURIComponent(cfg.slug) + '" target="_blank" rel="noopener">🤖 Bot Telegram</a>'
-      : '';
-    bar.innerHTML =
-      '<div><strong>🔓 Học thử ' + percent + '% đầu miễn phí</strong> · Mở khóa 100% chỉ <strong>' + cfg.priceFormatted + '</strong></div>' +
-      '<div class="thbs-pb-actions">' +
-      '  <button type="button" class="thbs-btn-qr" id="thbsBarQr">💳 Mua mã VietQR</button>' +
-      tgBtn +
-      '  <button type="button" class="thbs-btn-key" id="thbsBarKey">🔑 Nhập mã</button>' +
-      '</div>';
-    if (document.body) {
-      document.body.insertBefore(bar, document.body.firstChild);
-    }
-
     var backdrop = document.createElement('div');
     backdrop.id = 'thbs-unlock-backdrop';
     var botDeepApp = cfg.telegramBotUsername
@@ -127,37 +108,50 @@
       ? 'https://t.me/' + encodeURIComponent(cfg.telegramBotUsername) + '?start=buy_all'
       : '';
     var appCountLabel = cfg.totalAppsCount ? (cfg.totalAppsCount + ' App') : 'tất cả App';
-    var tgPaneHtml = cfg.telegramBotUsername
-      ? '<p style="font-size:13px;color:#334155;margin:0 0 12px;">Mua mã trực tiếp qua Bot Telegram tự động — nhận mã mở khóa ngay sau khi thanh toán:</p>' +
-        '<a href="' + botDeepApp + '" target="_blank" rel="noopener" class="thbs-primary-btn" style="display:block;text-align:center;text-decoration:none;background:#0088cc;margin-bottom:8px;">🤖 Mua App này qua Bot (' + cfg.priceFormatted + ') ↗</a>' +
-        '<a href="' + botDeepAll + '" target="_blank" rel="noopener" class="thbs-primary-btn" style="display:block;text-align:center;text-decoration:none;background:#0f4c81;">💎 Mua Combo ' + appCountLabel + ' qua Bot (' + cfg.comboPriceFormatted + ') ↗</a>'
-      : '<p style="font-size:13px;color:#475569;">Bot Telegram chưa được kích hoạt bởi quản trị viên. Vui lòng dùng tab <b>VietQR</b> hoặc vào trang <a href="/mua-sach-dich" target="_blank">Mua sách dịch</a>.</p>';
+    var botHtml = (cfg.telegramBotUsername && !cfg.member)
+      ? '<div style="margin-top:14px;padding-top:12px;border-top:1px dashed #cbd5e1;">' +
+        '<p style="font-size:13px;color:#334155;margin:0 0 8px;">Hoặc mua mã qua Bot Telegram — nhận mã ngay sau khi thanh toán:</p>' +
+        '<a href="' + botDeepApp + '" target="_blank" rel="noopener" class="thbs-primary-btn" style="display:block;text-align:center;text-decoration:none;background:#0088cc;margin-bottom:8px;box-sizing:border-box;">🤖 Mua App này qua Bot (' + cfg.priceFormatted + ') ↗</a>' +
+        '<a href="' + botDeepAll + '" target="_blank" rel="noopener" class="thbs-primary-btn" style="display:block;text-align:center;text-decoration:none;background:#0f4c81;box-sizing:border-box;">💎 Mua Combo ' + appCountLabel + ' qua Bot (' + cfg.comboPriceFormatted + ') ↗</a>' +
+        '</div>'
+      : '';
+
+    var discountPct = cfg.memberDiscountPercent || 0;
+    var nextUrl = encodeURIComponent(cfg.unlockPageUrl || ('/hoc/' + encodeURIComponent(cfg.slug)));
+    var memberNote = '';
+    if (discountPct > 0 && cfg.member) {
+      memberNote = '<div style="background:#eff6ff;border:1px solid #bfdbfe;color:#1e3a8a;font-size:12.5px;padding:8px 10px;border-radius:6px;margin-bottom:10px;">🎯 Ưu đãi thành viên <strong>' + cfg.member.username + '</strong>: đã giảm <strong>' + discountPct + '%</strong> (giá gốc ' + cfg.listPriceFormatted + ').</div>';
+    } else if (discountPct > 0) {
+      memberNote = '<div style="background:#eff6ff;border:1px solid #bfdbfe;color:#1e3a8a;font-size:12.5px;padding:8px 10px;border-radius:6px;margin-bottom:10px;">🎯 Thành viên đã đăng ký được <strong>giảm ' + discountPct + '%</strong>. <a href="/auth/dang-ky?next=' + nextUrl + '" target="_top">Đăng ký</a> · <a href="/auth/dang-nhap?next=' + nextUrl + '" target="_top">Đăng nhập</a></div>';
+    }
 
     backdrop.innerHTML =
       '<div id="thbs-unlock-modal">' +
       '  <button type="button" id="thbs-unlock-close" aria-label="Đóng">×</button>' +
-      '  <h3>🔒 Mở khóa 100% nội dung</h3>' +
-      '  <div id="thbs-unlock-reason" style="font-size:13px;color:#475569;">Bạn đang ở chế độ học thử ' + percent + '% đầu miễn phí. Mua mã để học toàn bộ chương, MCQ, Spot Test, Slide và Tự luận.</div>' +
+      '  <h3>🔒 Bạn đã học hết ' + percent + '% phần miễn phí</h3>' +
+      '  <div id="thbs-unlock-reason" style="font-size:13px;color:#475569;">Để học tiếp toàn bộ chương, MCQ, Spot Test, Slide và Tự luận, bạn có thể mua mã mở khóa hoặc xin quản trị viên duyệt mở khóa.</div>' +
       '  <div class="thbs-tabs">' +
-      '    <button type="button" class="thbs-tab active" data-tab="qr">💳 Thanh toán VietQR</button>' +
-      '    <button type="button" class="thbs-tab" data-tab="tg">🤖 Bot Telegram</button>' +
-      '    <button type="button" class="thbs-tab" data-tab="key">🔑 Nhập mã mở khóa</button>' +
+      '    <button type="button" class="thbs-tab active" data-tab="buy">💳 Mua mã mở khóa</button>' +
+      '    <button type="button" class="thbs-tab" data-tab="req">🙋 Xin mở khóa</button>' +
+      '    <button type="button" class="thbs-tab" data-tab="key">🔑 Nhập mã</button>' +
       '  </div>' +
-      '  <div id="thbs-pane-qr">' +
+      '  <div id="thbs-pane-buy">' +
+      memberNote +
       '    <div class="thbs-plan-row">' +
       '      <button type="button" class="thbs-plan-btn active" data-plan="single"><strong>App này</strong><br><span style="color:#0d7377;font-weight:700;">' + cfg.priceFormatted + '</span></button>' +
       '      <button type="button" class="thbs-plan-btn" data-plan="combo"><strong>💎 Combo Toàn bộ ' + appCountLabel + '</strong><br><span style="color:#6d28d9;font-weight:700;">' + cfg.comboPriceFormatted + '</span></button>' +
       '    </div>' +
       '    <div style="background:#ecfdf5;border:1px solid #86efac;color:#166534;font-size:12px;padding:8px 10px;border-radius:6px;margin-bottom:10px;">🎁 <strong>Mua App Tặng Sách Dịch:</strong> Nhập Email để nhận thư cảm ơn, mã mở khóa &amp; link tải Sách dịch Google Drive ngay sau khi chuyển khoản!</div>' +
-      '    <input type="email" id="thbsModalContact" class="thbs-input" placeholder="Email nhận mã & link tải sách dịch Google Drive">' +
+      '    <input type="email" id="thbsModalContact" class="thbs-input" placeholder="Email nhận mã &amp; link tải sách dịch Google Drive">' +
       '    <button type="button" id="thbsModalCreateQr" class="thbs-primary-btn">Tạo mã QR thanh toán</button>' +
       '    <div id="thbsModalQrResult" style="display:none;margin-top:12px;text-align:center;">' +
       '      <img id="thbsModalQrImg" src="" alt="VietQR" style="max-width:210px;border-radius:8px;border:1px solid #cbd5e1;margin:0 auto 8px;display:block;">' +
       '      <div id="thbsModalQrInfo" style="font-size:13px;text-align:left;background:#f8fafc;padding:10px;border-radius:6px;border:1px solid #e2e8f0;"></div>' +
       '      <div id="thbsModalQrStatus" style="margin-top:8px;font-size:13px;font-weight:700;color:#0f4c81;">⏳ Đang chờ xác nhận chuyển khoản...</div>' +
       '    </div>' +
+      botHtml +
       '  </div>' +
-      '  <div id="thbs-pane-tg" style="display:none;">' + tgPaneHtml + '</div>' +
+      '  <div id="thbs-pane-req" style="display:none;"></div>' +
       '  <div id="thbs-pane-key" style="display:none;">' +
       '    <input type="text" id="thbsModalKeyInput" class="thbs-input" placeholder="Nhập mã mở khóa (VD: THAB12CD)" style="text-transform:uppercase;">' +
       '    <button type="button" id="thbsModalRedeemBtn" class="thbs-primary-btn" style="background:#0f4c81;">Mở khóa ngay</button>' +
@@ -181,29 +175,34 @@
       backdrop.querySelectorAll('.thbs-tab').forEach(function (t) {
         t.classList.toggle('active', t.getAttribute('data-tab') === tabName);
       });
-      ['qr', 'tg', 'key'].forEach(function (p) {
+      ['buy', 'req', 'key'].forEach(function (p) {
         var el = document.getElementById('thbs-pane-' + p);
         if (el) el.style.display = (p === tabName) ? 'block' : 'none';
       });
+      if (tabName === 'req' && !requestMounted && window.THBSUnlockRequest) {
+        requestMounted = true;
+        window.THBSUnlockRequest.mount(document.getElementById('thbs-pane-req'), {
+          slug: cfg.slug,
+          title: cfg.title,
+          member: cfg.member || null,
+          telegramUrl: cfg.telegramUrl || '',
+          nextUrl: cfg.unlockPageUrl || ('/hoc/' + encodeURIComponent(cfg.slug))
+        });
+      }
     }
 
     backdrop.querySelectorAll('.thbs-tab').forEach(function (t) {
       t.addEventListener('click', function () { switchTab(t.getAttribute('data-tab')); });
     });
 
-    document.getElementById('thbs-unlock-close').addEventListener('click', function () {
+    function closeModal() {
       backdrop.style.display = 'none';
       if (pollTimer) { clearInterval(pollTimer); pollTimer = null; }
-    });
+    }
+    document.getElementById('thbs-unlock-close').addEventListener('click', closeModal);
     backdrop.addEventListener('click', function (e) {
-      if (e.target === backdrop) {
-        backdrop.style.display = 'none';
-        if (pollTimer) { clearInterval(pollTimer); pollTimer = null; }
-      }
+      if (e.target === backdrop) closeModal();
     });
-
-    document.getElementById('thbsBarQr').addEventListener('click', function () { openUnlockModal(null, 'qr'); });
-    document.getElementById('thbsBarKey').addEventListener('click', function () { openUnlockModal(null, 'key'); });
 
     document.getElementById('thbsModalCreateQr').addEventListener('click', async function () {
       var btn = this;
@@ -234,11 +233,12 @@
         }
         qrInfo.innerHTML =
           '<div><strong>Gói:</strong> ' + data.appTitle + '</div>' +
-          '<div><strong>Số tiền:</strong> ' + data.amountFormatted + '</div>' +
+          '<div><strong>Số tiền:</strong> ' + data.amountFormatted + (data.discountPercent ? ' <span style="color:#166534;">(giảm ' + data.discountPercent + '% thành viên, gốc ' + data.originalAmountFormatted + ')</span>' : '') + '</div>' +
           '<div><strong>Nội dung CK / Mã đơn:</strong> <code>' + data.orderCode + '</code></div>' +
           (data.bankInfo && data.bankInfo.accountNo
             ? '<div><strong>Tài khoản:</strong> ' + data.bankInfo.bankCode + ' - ' + data.bankInfo.accountNo + ' (' + (data.bankInfo.accountName || '') + ')</div>'
-            : '<div style="color:#b45309;">Quản trị viên chưa cấu hình tài khoản ngân hàng; hãy dùng mã đơn trên để duyệt.</div>');
+            : '<div style="color:#b45309;">Quản trị viên chưa cấu hình tài khoản ngân hàng; hãy dùng mã đơn trên để duyệt.</div>') +
+          (data.botPayUrl ? '<div style="margin-top:6px;"><a href="' + data.botPayUrl + '" target="_blank" rel="noopener">🤖 Thanh toán &amp; nhận mã qua Bot Telegram ↗</a></div>' : '');
 
         if (pollTimer) clearInterval(pollTimer);
         pollTimer = setInterval(async function () {
@@ -290,12 +290,13 @@
   }
 
   function openUnlockModal(reason, tab) {
+    modalEverOpened = true;
     injectUi();
     var backdrop = document.getElementById('thbs-unlock-backdrop');
     var reasonEl = document.getElementById('thbs-unlock-reason');
     if (reason && reasonEl) reasonEl.textContent = reason;
-    if (tab && typeof window.__thbsSwitchUnlockTab === 'function') {
-      window.__thbsSwitchUnlockTab(tab);
+    if (typeof window.__thbsSwitchUnlockTab === 'function') {
+      window.__thbsSwitchUnlockTab(tab || 'buy');
     }
     if (backdrop) backdrop.style.display = 'flex';
   }
@@ -348,27 +349,56 @@
     }
   }
 
+  // Khi người học TỰ chuyển tới nội dung đã bị khóa (slide/chương/ca cuối...), tự hiện phương án mua / xin.
+  var LOCK_MARKERS = ['% học thử miễn phí', 'Nội dung trả phí', 'thuộc phần trả phí', 'Cần mở khóa'];
+  var scanTimer = null;
+  function scanForLockedView() {
+    if (modalEverOpened || !document.body) return;
+    if (Date.now() - lastInteraction > 2500) return;
+    var txt = document.body.textContent || '';
+    for (var i = 0; i < LOCK_MARKERS.length; i++) {
+      if (txt.indexOf(LOCK_MARKERS[i]) !== -1) {
+        openUnlockModal('Bạn đã đọc tới phần nội dung khóa sau ' + percent + '% miễn phí.');
+        return;
+      }
+    }
+  }
+  function scheduleScan() {
+    if (modalEverOpened || scanTimer) return;
+    scanTimer = setTimeout(function () {
+      scanTimer = null;
+      scanForLockedView();
+    }, 350);
+  }
+
+  ['click', 'keydown', 'touchstart'].forEach(function (evt) {
+    document.addEventListener(evt, function () {
+      lastInteraction = Date.now();
+      scheduleScan();
+    }, true);
+  });
+
   document.addEventListener('click', function (e) {
     var lockedEl = e.target && e.target.closest ? e.target.closest('[data-thbs-locked="1"], .thbs-open-unlock-btn') : null;
     if (lockedEl) {
       e.preventDefault();
       e.stopImmediatePropagation();
-      openUnlockModal('Mục này thuộc phần trả phí sau ' + percent + '% học thử miễn phí.');
+      openUnlockModal('Mục này thuộc phần khóa sau ' + percent + '% miễn phí.');
       return;
     }
     var itemEl = e.target && e.target.closest ? e.target.closest('button, li, a, .ch-item, .chapter-item, .nav-item') : null;
-    if (itemEl && !itemEl.closest('#thbs-preview-bar, #thbs-unlock-backdrop') && (itemEl.textContent || '').indexOf('🔒') !== -1) {
+    if (itemEl && !itemEl.closest('#thbs-unlock-backdrop') && (itemEl.textContent || '').indexOf('🔒') !== -1) {
       setTimeout(function () {
-        openUnlockModal('Chương này thuộc phần trả phí sau ' + percent + '% học thử miễn phí. Mua mã để mở khóa toàn bộ 100%.');
+        openUnlockModal('Chương này thuộc phần khóa sau ' + percent + '% miễn phí. Hãy mua hoặc xin mở khóa để học toàn bộ 100%.');
       }, 60);
     }
   }, true);
 
   document.addEventListener('DOMContentLoaded', function () {
-    injectUi();
     enforceDomLocks();
     var obsTimer = null;
     var observer = new MutationObserver(function () {
+      scheduleScan();
       if (obsTimer) return;
       obsTimer = setTimeout(function () {
         obsTimer = null;

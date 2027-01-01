@@ -27,7 +27,13 @@
     const buyBooksHref = isStaticMode ? `${assetBase}mua-sach-dich/index.html` : '/mua-sach-dich';
     const catHref = (slug) => isStaticMode ? `${assetBase}chuyen-muc/${slug}/index.html` : `/chuyen-muc/${slug}`;
     const catList = (typeof categories !== 'undefined' && Array.isArray(categories)) ? categories : [];
-    const featuredCats = catList.slice(0, 4);
+    const groupsList = (typeof specialtyGroups !== 'undefined' && Array.isArray(specialtyGroups)) ? specialtyGroups : [];
+    const quickNavLinks = [
+      { name: 'Nội khoa', slug: 'noi-khoa' },
+      { name: 'Ngoại khoa', slug: 'ngoai-khoa' },
+      { name: 'Da liễu', slug: 'da-lieu' },
+      { name: 'Tiếng Anh Y khoa', slug: 'tieng-anh-y-khoa' }
+    ];
   %>
   <title><%= pageTitle %></title>
   <meta name="description" content="<%= seoDesc %>">
@@ -70,6 +76,13 @@
     <div class="asps-topbar">
       <div class="asps-topbar-title">TỰ HỌC BS · HỌC LIỆU Y KHOA LÂM SÀNG</div>
       <div class="asps-topbar-right">
+        <% if (!isStaticMode && typeof member !== 'undefined' && member) { %>
+          <form method="POST" action="/auth/dang-xuat" style="display:inline;margin:0;">
+            <input type="hidden" name="_csrf" value="<%= typeof csrfToken !== 'undefined' ? csrfToken : '' %>">
+            <input type="hidden" name="next" value="<%= curPath || '/' %>">
+            <button type="submit" class="asps-logout-tab" title="Đăng xuất tài khoản thành viên">Thoát (<%= member.username %>)</button>
+          </form>
+        <% } %>
         <% if (!isStaticMode && typeof user !== 'undefined' && user) { %>
           <a href="/admin" class="asps-login-tab">Quản trị</a>
           <form method="POST" action="/auth/logout" style="display:inline;margin:0;">
@@ -92,9 +105,9 @@
           <li class="<%= curPath === '/' ? 'active' : '' %>">
             <a href="<%= homeHref %>">Trang chủ</a>
           </li>
-          <% featuredCats.forEach(cat => { %>
-            <li class="<%= curPath === '/chuyen-muc/' + cat.slug ? 'active' : '' %>">
-              <a href="<%= catHref(cat.slug) %>"><%= cat.name %></a>
+          <% quickNavLinks.forEach(item => { %>
+            <li class="<%= curPath === '/chuyen-muc/' + item.slug ? 'active' : '' %>">
+              <a href="<%= catHref(item.slug) %>"><%= item.name %></a>
             </li>
           <% }) %>
           <li class="<%= curPath === '/huong-dan' ? 'active' : '' %>">
@@ -123,7 +136,6 @@
                   <ul class="asps-popover-primary">
                     <li><a href="<%= homeHref %>">Trang chủ</a></li>
                     <li><a href="<%= homeHref %>#catalog-directory">Toàn bộ học liệu</a></li>
-                    <li><a href="<%= buyBooksHref %>">Mua sách dịch (Telegram)</a></li>
                     <li><a href="<%= guideHref %>">Hướng dẫn sử dụng</a></li>
                     <% if (!isStaticMode) { %>
                       <li><a href="/admin">Cổng Quản trị</a></li>
@@ -134,12 +146,23 @@
                   <form action="<%= homeHref %>" method="GET" class="asps-popover-search" role="search">
                     <input type="search" name="q" data-catalog-search placeholder="Tìm kiếm Tự học BS..." aria-label="Tìm kiếm học liệu">
                   </form>
-                  <div class="asps-popover-section-title">CHUYÊN KHOA Y KHOA (<%= catList.length %>)</div>
-                  <ul class="asps-popover-sublist">
-                    <% catList.forEach(cat => { %>
-                      <li><a href="<%= catHref(cat.slug) %>" class="<%= curPath === '/chuyen-muc/' + cat.slug ? 'active' : '' %>"><%= cat.name %></a></li>
+                  <div class="asps-popover-section-title">CHUYÊN KHOA Y KHOA (<%= groupsList.length %> KHỐI · <%= catList.length %> CHUYÊN KHOA)</div>
+                  <div class="asps-mega-groups">
+                    <% groupsList.forEach(grp => {
+                      const subCats = catList.filter(c => c.group_slug === grp.slug);
+                    %>
+                      <div class="asps-mega-group-card">
+                        <a href="<%= catHref(grp.slug) %>" class="asps-mega-group-title <%= curPath === '/chuyen-muc/' + grp.slug ? 'active' : '' %>"><%= grp.name %></a>
+                        <% if (subCats.length) { %>
+                          <ul class="asps-mega-sublist">
+                            <% subCats.forEach(cat => { %>
+                              <li><a href="<%= catHref(cat.slug) %>" class="<%= curPath === '/chuyen-muc/' + cat.slug ? 'active' : '' %>"><%= cat.name %></a></li>
+                            <% }) %>
+                          </ul>
+                        <% } %>
+                      </div>
                     <% }) %>
-                  </ul>
+                  </div>
                 </div>
               </div>
             </div>
@@ -147,7 +170,13 @@
         </ul>
       </nav>
 
-      <a href="<%= buyBooksHref %>" class="asps-fmp-tab <%= curPath === '/mua-sach-dich' ? 'active' : '' %>">Mua sách dịch</a>
+      <% if (!isStaticMode && typeof member !== 'undefined' && member) { %>
+        <a href="/auth/tai-khoan" class="asps-fmp-tab <%= curPath === '/auth/tai-khoan' ? 'active' : '' %>" title="Tài khoản thành viên">👤 <%= member.display_name || member.username %></a>
+      <% } else if (!isStaticMode) { %>
+        <a href="/auth/dang-nhap?next=<%= encodeURIComponent(curPath && !curPath.startsWith('/auth') ? curPath : '/') %>" class="asps-fmp-tab <%= curPath.startsWith('/auth/dang') ? 'active' : '' %>">Đăng nhập / Đăng ký</a>
+      <% } else { %>
+        <a href="<%= guideHref %>" class="asps-fmp-tab">Hướng dẫn</a>
+      <% } %>
 
       <button type="button" class="mobile-toggle" aria-label="Mở menu điều hướng" aria-controls="mainNavLinks" aria-expanded="false" id="mobileNavBtn">
         <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
@@ -162,7 +191,6 @@
         <div class="asps-connect-links">
           <a href="<%= homeHref %>#catalog-directory">kho ứng dụng tương tác</a>
           <a href="<%= homeHref %>#procedure-bands">chọn theo chuyên khoa</a>
-          <a href="<%= buyBooksHref %>">ấn phẩm sách dịch</a>
           <a href="<%= guideHref %>">hướng dẫn học</a>
         </div>
       </div>

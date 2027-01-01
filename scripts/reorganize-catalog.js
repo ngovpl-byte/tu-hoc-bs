@@ -15,18 +15,22 @@ async function main() {
   const SQL = await initSqlJs();
   const db = new SQL.Database(fs.readFileSync(dbPath));
 
-  // 1. Upsert the 8 clean specialties
+  try {
+    db.run("ALTER TABLE categories ADD COLUMN group_slug TEXT DEFAULT ''");
+  } catch (e) { /* cột đã tồn tại */ }
+
+  // 1. Upsert all 42 subspecialties with group_slug
   for (const s of SPECIALTIES) {
     const existing = db.exec('SELECT id FROM categories WHERE slug = ?', [s.slug]);
     if (existing.length && existing[0].values.length) {
       db.run(
-        'UPDATE categories SET name = ?, description = ?, accent = ?, hero_subtitle = ?, sort_order = ? WHERE slug = ?',
-        [s.name, s.description || '', s.accent || '#0d7377', s.hero_subtitle || '', s.sort_order || 0, s.slug]
+        'UPDATE categories SET name = ?, group_slug = ?, description = ?, accent = ?, hero_subtitle = ?, sort_order = ? WHERE slug = ?',
+        [s.name, s.group_slug || 'chuyen-khoa-le', s.description || '', s.accent || '#0d7377', s.hero_subtitle || '', s.sort_order || 0, s.slug]
       );
     } else {
       db.run(
-        'INSERT INTO categories (name, slug, description, accent, hero_subtitle, sort_order) VALUES (?, ?, ?, ?, ?, ?)',
-        [s.name, s.slug, s.description || '', s.accent || '#0d7377', s.hero_subtitle || '', s.sort_order || 0]
+        'INSERT INTO categories (name, slug, group_slug, description, accent, hero_subtitle, sort_order) VALUES (?, ?, ?, ?, ?, ?, ?)',
+        [s.name, s.slug, s.group_slug || 'chuyen-khoa-le', s.description || '', s.accent || '#0d7377', s.hero_subtitle || '', s.sort_order || 0]
       );
     }
   }

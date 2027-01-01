@@ -1,67 +1,431 @@
+const SPECIALTY_GROUPS = [
+  {
+    "name": "Nội khoa",
+    "slug": "noi-khoa",
+    "accent": "#0f4c81",
+    "hero_subtitle": "Nội khoa Tổng quát, Tim mạch, Hô hấp, Tiêu hóa – Gan mật, Nội tiết, Thần kinh, Cơ xương khớp, Thận – Tiết niệu, Huyết học – Truyền nhiễm và Y học Gia đình.",
+    "description": "Hệ thống học liệu Nội khoa toàn diện từ đại giáo trình Harrison đến các phân khoa sâu và Y học Gia đình.",
+    "sort_order": 1
+  },
+  {
+    "name": "Ngoại khoa",
+    "slug": "ngoai-khoa",
+    "accent": "#be123c",
+    "hero_subtitle": "Ngoại Tổng quát & Tiểu phẫu, Phẫu thuật Tạo hình & Thẩm mỹ, Ngoại Thần kinh, Chấn thương Chỉnh hình, Ngoại Tiết niệu và Ngoại Lồng ngực – Mạch máu.",
+    "description": "Nguyên lý ngoại khoa, phẫu thuật tạo hình Neligan, phẫu thuật mở sọ và kỹ thuật ngoại khoa thực hành.",
+    "sort_order": 2
+  },
+  {
+    "name": "Sản – Phụ khoa",
+    "slug": "san-phu-khoa",
+    "accent": "#db2777",
+    "hero_subtitle": "Sản khoa, Phụ khoa và Vô sinh – Hỗ trợ sinh sản.",
+    "description": "Chăm sóc thai kỳ, bệnh lý phụ khoa và hỗ trợ sinh sản dựa trên chứng cứ.",
+    "sort_order": 3
+  },
+  {
+    "name": "Nhi khoa",
+    "slug": "nhi-khoa",
+    "accent": "#0284c7",
+    "hero_subtitle": "Nhi khoa Tổng quát, Sơ sinh, Nhi Chuyên sâu và Da liễu Nhi khoa.",
+    "description": "Bệnh học và thực hành lâm sàng Nhi khoa từ sơ sinh đến thiếu niên.",
+    "sort_order": 4
+  },
+  {
+    "name": "Cấp cứu & Hồi sức",
+    "slug": "cap-cuu-hoi-suc",
+    "accent": "#b91c1c",
+    "hero_subtitle": "Cấp cứu, Hồi sức Tích cực (ICU) và Gây mê Hồi sức.",
+    "description": "Xử trí cấp cứu ban đầu, hồi sinh tim phổi nâng cao ACLS và hồi sức tích cực.",
+    "sort_order": 5
+  },
+  {
+    "name": "Chuyên khoa lẻ",
+    "slug": "chuyen-khoa-le",
+    "accent": "#0d7377",
+    "hero_subtitle": "Da liễu Bệnh học (kèm Soi da & Tóc – Móng), Da liễu Thẩm mỹ & Laser, Phục hồi Chức năng, Dinh dưỡng, Tâm thần, Tai Mũi Họng, Nhãn khoa, Răng Hàm Mặt, Ung bướu và Chẩn đoán Hình ảnh.",
+    "description": "Các chuyên khoa lâm sàng và cận lâm sàng chuyên sâu.",
+    "sort_order": 6
+  },
+  {
+    "name": "Y học Cơ sở & Kỹ năng",
+    "slug": "co-so-ky-nang",
+    "accent": "#4f46e5",
+    "hero_subtitle": "Giải phẫu học, Dược lý & Miễn dịch học, Kỹ năng Lâm sàng & OSCE, Tiếng Anh Y khoa và Nghiên cứu Khoa học (NCKH).",
+    "description": "Nền tảng khoa học cơ bản, kỹ năng khám lâm sàng OSCE, ngoại ngữ chuyên ngành và phương pháp nghiên cứu.",
+    "sort_order": 7
+  }
+];
+
 const SPECIALTIES = [
   {
-    name: 'Da liễu Bệnh học',
-    slug: 'da-lieu',
-    accent: '#0d7377',
-    hero_subtitle: 'Các đại giáo trình Bolognia, Rook 2024, Fitzpatrick, ca lâm sàng, soi da dermoscopy, Da liễu Nhi khoa, Móng – Tóc, Nhiễm trùng/STI và Sắc tố da.',
-    description: 'Hệ thống toàn diện từ đại giáo trình kinh điển đến ca lâm sàng, soi da và chuyên đề sâu Da liễu Bệnh học.',
-    sort_order: 1
+    "group_slug": "noi-khoa",
+    "name": "Nội khoa Tổng quát",
+    "slug": "noi-tong-quat",
+    "accent": "#0f4c81",
+    "hero_subtitle": "Đại giáo trình Harrison 2025 (474 chương), Case Files, Kumar & Clark và NEJM.",
+    "description": "Chẩn đoán và điều trị bệnh lý Nội khoa tổng quát.",
+    "sort_order": 1
   },
   {
-    name: 'Da liễu Thẩm mỹ & Laser',
-    slug: 'tham-my-noi-khoa',
-    accent: '#6d28d9',
-    hero_subtitle: 'Botulinum Toxin, Chất làm đầy HA, Biến chứng Filler, Laser & Thiết bị năng lượng (EBD), Peel hóa học, Mesotherapy và Tế bào gốc.',
-    description: 'Ứng dụng tự học & giả lập tiêm thẩm mỹ an toàn, laser và chăm sóc da thẩm mỹ dựa trên chứng cứ y khoa.',
-    sort_order: 2
+    "group_slug": "noi-khoa",
+    "name": "Tim mạch",
+    "slug": "tim-mach",
+    "accent": "#b91c1c",
+    "hero_subtitle": "Baltazar & Hampton ECG (150 ca lâm sàng), điện tâm đồ và bệnh lý tim mạch.",
+    "description": "Đọc điện tâm đồ ECG và xử trí bệnh lý tim mạch.",
+    "sort_order": 2
   },
   {
-    name: 'Nội khoa, Tim mạch & Gia đình',
-    slug: 'noi-khoa',
-    accent: '#0f4c81',
-    hero_subtitle: "Đại giáo trình Nội khoa Harrison 2025 (474 chương), Baltazar & Hampton ECG (150 ca), Case Files Nội khoa & Y học Gia đình.",
-    description: 'Chẩn đoán và điều trị bệnh lý Nội khoa, Tim mạch ECG và Y học Gia đình toàn diện.',
-    sort_order: 3
+    "group_slug": "noi-khoa",
+    "name": "Hô hấp",
+    "slug": "ho-hap",
+    "accent": "#0369a1",
+    "hero_subtitle": "Bệnh học Phổi & Hô hấp Fishman 5e và chẩn đoán hô hấp lâm sàng.",
+    "description": "Bệnh lý phổi, đường thở và thông khí lâm sàng.",
+    "sort_order": 3
   },
   {
-    name: 'Tiếng Anh Bác sĩ & Điều dưỡng',
-    slug: 'tieng-anh-y-khoa',
-    accent: '#4f46e5',
-    hero_subtitle: '2 Bộ ứng dụng tổng hợp thực chiến (Bác sĩ 10 giáo trình · Điều dưỡng 7 giáo trình), Oxford Medicine/Nursing, UMP HCMC và Từ vựng Y khoa.',
-    description: 'Rèn luyện Tiếng Anh Y khoa thực chiến cho Bác sĩ và Điều dưỡng: từ vựng, hội thoại buồng bệnh, bàn giao ISBAR và OET.',
-    sort_order: 4
+    "group_slug": "noi-khoa",
+    "name": "Tiêu hóa – Gan mật",
+    "slug": "tieu-hoa",
+    "accent": "#0d9488",
+    "hero_subtitle": "Bệnh lý ống tiêu hóa, gan mật, tụy và nội soi tiêu hóa.",
+    "description": "Chẩn đoán và điều trị bệnh lý tiêu hóa – gan mật.",
+    "sort_order": 4
   },
   {
-    name: 'Cấp cứu & Hồi sức',
-    slug: 'cap-cuu-hoi-suc',
-    accent: '#b91c1c',
-    hero_subtitle: 'First Aid Cấp cứu 3e, Giả lập Cấp cứu 115 (111 ca), Sổ tay thuốc Hồi sức và ACLS 2025–2026.',
-    description: 'Huấn luyện xử trí cấp cứu, hồi sinh tim phổi nâng cao và ra quyết định lâm sàng khẩn cấp.',
-    sort_order: 5
+    "group_slug": "noi-khoa",
+    "name": "Nội tiết – Chuyển hóa",
+    "slug": "noi-tiet",
+    "accent": "#7c3aed",
+    "hero_subtitle": "PassMedicine MRCP Part II Nội tiết học, đái tháo đường và bệnh lý tuyến nội tiết.",
+    "description": "Rối loạn nội tiết và chuyển hóa lâm sàng.",
+    "sort_order": 5
   },
   {
-    name: 'Ngoại khoa & Phẫu thuật Tạo hình',
-    slug: 'phau-thuat-tao-hinh',
-    accent: '#be123c',
-    hero_subtitle: 'Trọn bộ 6 tập Phẫu thuật Tạo hình Neligan và Atlas Phẫu thuật Mở sọ (Thieme — Andreas Raabe).',
-    description: 'Nguyên lý phẫu thuật tạo hình, thẩm mỹ, sọ mặt, vú, bàn tay và ngoại thần kinh.',
-    sort_order: 6
+    "group_slug": "noi-khoa",
+    "name": "Thần kinh",
+    "slug": "than-kinh",
+    "accent": "#4338ca",
+    "hero_subtitle": "Đột quỵ, động kinh, bệnh lý thần kinh trung ương và ngoại biên.",
+    "description": "Thần kinh học lâm sàng và định khu tổn thương.",
+    "sort_order": 6
   },
   {
-    name: 'Giải phẫu học',
-    slug: 'giai-phau-hoc',
-    accent: '#0f766e',
-    hero_subtitle: 'Atlas Netter, Sobotta 16e, McMinn Đầu & Cổ, Fehrenbach và Giải phẫu Biểu cảm Khuôn mặt.',
-    description: 'Atlas giải phẫu người, đầu cổ, thần kinh và giải phẫu bề mặt ứng dụng lâm sàng.',
-    sort_order: 7
+    "group_slug": "noi-khoa",
+    "name": "Cơ xương khớp",
+    "slug": "co-xuong-khop",
+    "accent": "#b45309",
+    "hero_subtitle": "Kỹ thuật tiêm khớp Saunders 3e, Atlas đau lưng & cột sống Haldeman.",
+    "description": "Bệnh lý cơ xương khớp, cột sống và thủ thuật tiêm khớp.",
+    "sort_order": 7
   },
   {
-    name: 'Nghiên cứu Khoa học (NCKH)',
-    slug: 'nghien-cuu-khoa-hoc',
-    accent: '#2563eb',
-    hero_subtitle: 'NCKH Academy: Lộ trình 10 tuần làm trọn 1 đề tài nghiên cứu khoa học Y – Dược – Sinh học.',
-    description: 'Thiết kế nghiên cứu, cỡ mẫu, thống kê Jamovi, viết IMRaD và liêm chính học thuật.',
-    sort_order: 8
+    "group_slug": "noi-khoa",
+    "name": "Thận – Tiết niệu",
+    "slug": "than-tiet-nieu",
+    "accent": "#0e7490",
+    "hero_subtitle": "Bệnh cầu thận, suy thận cấp/mạn và rối loạn điện giải – toan kiềm.",
+    "description": "Nội khoa Thận học và cân bằng nội môi.",
+    "sort_order": 8
+  },
+  {
+    "group_slug": "noi-khoa",
+    "name": "Huyết học – Truyền nhiễm",
+    "slug": "huyet-hoc-truyen-nhiem",
+    "accent": "#be123c",
+    "hero_subtitle": "Thiếu máu, rối loạn đông máu, bệnh lý huyết học và truyền nhiễm.",
+    "description": "Huyết học lâm sàng và bệnh truyền nhiễm.",
+    "sort_order": 9
+  },
+  {
+    "group_slug": "noi-khoa",
+    "name": "Y học Gia đình",
+    "slug": "y-hoc-gia-dinh",
+    "accent": "#059669",
+    "hero_subtitle": "Case Files Y học Gia đình, Chăm sóc Ngoại trú LANGE 5e và Step-Up Family Medicine.",
+    "description": "Chăm sóc ban đầu, ngoại trú và y học dự phòng.",
+    "sort_order": 10
+  },
+  {
+    "group_slug": "ngoai-khoa",
+    "name": "Ngoại Tổng quát & Tiểu phẫu",
+    "slug": "ngoai-tong-quat",
+    "accent": "#be123c",
+    "hero_subtitle": "Phẫu thuật cắt bỏ & tạo hình da Lee, Tiểu phẫu Ngoại Da liễu Brown 5e.",
+    "description": "Kỹ thuật tiểu phẫu, khâu vết thương và ngoại khoa tổng quát.",
+    "sort_order": 11
+  },
+  {
+    "group_slug": "ngoai-khoa",
+    "name": "Phẫu thuật Tạo hình & Thẩm mỹ",
+    "slug": "phau-thuat-tao-hinh",
+    "accent": "#9f1239",
+    "hero_subtitle": "Trọn bộ 6 tập Phẫu thuật Tạo hình Neligan (Nguyên lý, Thẩm mỹ, Sọ mặt, Bỏng, Vú, Bàn tay).",
+    "description": "Phẫu thuật tạo hình, tái tạo và phẫu thuật thẩm mỹ.",
+    "sort_order": 12
+  },
+  {
+    "group_slug": "ngoai-khoa",
+    "name": "Ngoại Thần kinh",
+    "slug": "ngoai-than-kinh",
+    "accent": "#7e22ce",
+    "hero_subtitle": "Atlas Phẫu thuật Mở sọ Thieme (Andreas Raabe) và vi phẫu thần kinh.",
+    "description": "Phẫu thuật sọ não, cột sống và ngoại thần kinh.",
+    "sort_order": 13
+  },
+  {
+    "group_slug": "ngoai-khoa",
+    "name": "Chấn thương Chỉnh hình",
+    "slug": "chan-thuong-chinh-hinh",
+    "accent": "#c2410c",
+    "hero_subtitle": "Gãy xương, trật khớp, chấn thương thể thao và chỉnh hình chi.",
+    "description": "Cấp cứu chấn thương và phẫu thuật chỉnh hình.",
+    "sort_order": 14
+  },
+  {
+    "group_slug": "ngoai-khoa",
+    "name": "Ngoại Tiết niệu",
+    "slug": "ngoai-tiet-nieu",
+    "accent": "#0f766e",
+    "hero_subtitle": "Sỏi tiết niệu, phì đại tuyến tiền liệt và phẫu thuật tiết niệu.",
+    "description": "Bệnh lý ngoại khoa hệ tiết niệu – sinh dục.",
+    "sort_order": 15
+  },
+  {
+    "group_slug": "ngoai-khoa",
+    "name": "Ngoại Lồng ngực – Mạch máu",
+    "slug": "ngoai-long-nguc-mach-mau",
+    "accent": "#991b1b",
+    "hero_subtitle": "Chấn thương ngực, bệnh lý mạch máu ngoại biên và lồng ngực.",
+    "description": "Phẫu thuật lồng ngực, tim và mạch máu.",
+    "sort_order": 16
+  },
+  {
+    "group_slug": "san-phu-khoa",
+    "name": "Sản khoa",
+    "slug": "san-khoa",
+    "accent": "#db2777",
+    "hero_subtitle": "Quản lý thai kỳ, chuyển dạ, sản bệnh và cấp cứu sản khoa.",
+    "description": "Chăm sóc trước sinh, trong sinh và hậu sản.",
+    "sort_order": 17
+  },
+  {
+    "group_slug": "san-phu-khoa",
+    "name": "Phụ khoa",
+    "slug": "phu-khoa",
+    "accent": "#be185d",
+    "hero_subtitle": "Viêm nhiễm phụ khoa, u xơ, lạc nội mạc tử cung và phụ khoa ngoại trú.",
+    "description": "Chẩn đoán và điều trị bệnh lý phụ khoa.",
+    "sort_order": 18
+  },
+  {
+    "group_slug": "san-phu-khoa",
+    "name": "Vô sinh – Hỗ trợ sinh sản",
+    "slug": "ho-tro-sinh-san",
+    "accent": "#9d174d",
+    "hero_subtitle": "Nội tiết sinh sản, hiếm muộn và kỹ thuật hỗ trợ sinh sản (ART).",
+    "description": "Đánh giá hiếm muộn và các phương pháp hỗ trợ sinh sản.",
+    "sort_order": 19
+  },
+  {
+    "group_slug": "nhi-khoa",
+    "name": "Nhi khoa Tổng quát",
+    "slug": "nhi-tong-quat",
+    "accent": "#0284c7",
+    "hero_subtitle": "Tăng trưởng, tiêm chủng, dinh dưỡng và bệnh lý nhi khoa thường gặp.",
+    "description": "Tiếp cận và xử trí bệnh lý nhi khoa tổng quát.",
+    "sort_order": 20
+  },
+  {
+    "group_slug": "nhi-khoa",
+    "name": "Sơ sinh",
+    "slug": "nhi-so-sinh",
+    "accent": "#0369a1",
+    "hero_subtitle": "Hồi sức sơ sinh, vàng da, suy hô hấp và chăm sóc trẻ non tháng.",
+    "description": "Bệnh lý và hồi sức sơ sinh.",
+    "sort_order": 21
+  },
+  {
+    "group_slug": "nhi-khoa",
+    "name": "Nhi Chuyên sâu",
+    "slug": "nhi-chuyen-sau",
+    "accent": "#1d4ed8",
+    "hero_subtitle": "Hô hấp nhi, tiêu hóa nhi, tim mạch nhi và cấp cứu nhi khoa.",
+    "description": "Các phân khoa chuyên sâu trong Nhi khoa.",
+    "sort_order": 22
+  },
+  {
+    "group_slug": "nhi-khoa",
+    "name": "Da liễu Nhi khoa",
+    "slug": "da-lieu-nhi-khoa",
+    "accent": "#0e7490",
+    "hero_subtitle": "Đại giáo trình Da liễu Nhi khoa Harper's 4e và Bệnh lý Móng Nhi khoa Baran.",
+    "description": "Bệnh lý da, móng và u máu trẻ em từ sơ sinh đến thiếu niên.",
+    "sort_order": 23
+  },
+  {
+    "group_slug": "cap-cuu-hoi-suc",
+    "name": "Cấp cứu",
+    "slug": "cap-cuu",
+    "accent": "#b91c1c",
+    "hero_subtitle": "First Aid Cấp cứu 3e, Giả lập Cấp cứu 115 (111 ca), Ca lâm sàng Cấp cứu và ACLS 2025–2026.",
+    "description": "Xử trí cấp cứu ban đầu và hồi sinh tim phổi nâng cao.",
+    "sort_order": 24
+  },
+  {
+    "group_slug": "cap-cuu-hoi-suc",
+    "name": "Hồi sức Tích cực — ICU",
+    "slug": "hoi-suc-tich-cuc",
+    "accent": "#991b1b",
+    "hero_subtitle": "Textbook of Critical Care 8e (Vincent) và Sổ tay Thuốc Hồi sức A–Z (Paw 7e).",
+    "description": "Hồi sức đa cơ quan, thở máy, sốc và dược lý hồi sức.",
+    "sort_order": 25
+  },
+  {
+    "group_slug": "cap-cuu-hoi-suc",
+    "name": "Gây mê Hồi sức",
+    "slug": "gay-me-hoi-suc",
+    "accent": "#7f1d1d",
+    "hero_subtitle": "Quản lý đường thở, gây mê toàn thân, gây tê vùng và theo dõi chu phẫu.",
+    "description": "Thực hành gây mê, giảm đau và hồi sức sau mổ.",
+    "sort_order": 26
+  },
+  {
+    "group_slug": "chuyen-khoa-le",
+    "name": "Da liễu Bệnh học",
+    "slug": "da-lieu",
+    "accent": "#0d7377",
+    "hero_subtitle": "Bolognia 3e, Rook 2024, Fitzpatrick 9e, Ca lâm sàng, Soi da dermoscopy, Bệnh lý Móng – Tóc, Nhiễm trùng/STI và Sắc tố da.",
+    "description": "Hệ thống đại giáo trình và ca lâm sàng Da liễu Bệnh học toàn diện.",
+    "sort_order": 27
+  },
+  {
+    "group_slug": "chuyen-khoa-le",
+    "name": "Da liễu Thẩm mỹ & Laser",
+    "slug": "tham-my-noi-khoa",
+    "accent": "#6d28d9",
+    "hero_subtitle": "Botulinum Toxin, Filler & Biến chứng, Laser & EBD, Peel hóa học, Mesotherapy, Cấy tóc và Tế bào gốc.",
+    "description": "Thẩm mỹ nội khoa, tiêm an toàn và thiết bị năng lượng dựa trên chứng cứ.",
+    "sort_order": 28
+  },
+  {
+    "group_slug": "chuyen-khoa-le",
+    "name": "Phục hồi Chức năng",
+    "slug": "phuc-hoi-chuc-nang",
+    "accent": "#059669",
+    "hero_subtitle": "Vật lý trị liệu, phục hồi vận động sau đột quỵ, chấn thương và cơ xương khớp.",
+    "description": "Đánh giá chức năng và lập chương trình phục hồi chức năng.",
+    "sort_order": 29
+  },
+  {
+    "group_slug": "chuyen-khoa-le",
+    "name": "Dinh dưỡng Lâm sàng",
+    "slug": "dinh-duong",
+    "accent": "#16a34a",
+    "hero_subtitle": "Đánh giá tình trạng dinh dưỡng, dinh dưỡng qua ống thông, tĩnh mạch và bệnh mạn tính.",
+    "description": "Dinh dưỡng điều trị cho bệnh nhân nội trú và ngoại trú.",
+    "sort_order": 30
+  },
+  {
+    "group_slug": "chuyen-khoa-le",
+    "name": "Tâm thần học",
+    "slug": "tam-than",
+    "accent": "#6366f1",
+    "hero_subtitle": "Rối loạn trầm cảm, lo âu, loạn thần, nghiện chất và liệu pháp tâm lý – dược lý.",
+    "description": "Chẩn đoán và điều trị rối loạn tâm thần theo DSM/ICD.",
+    "sort_order": 31
+  },
+  {
+    "group_slug": "chuyen-khoa-le",
+    "name": "Tai Mũi Họng",
+    "slug": "tai-mui-hong",
+    "accent": "#0284c7",
+    "hero_subtitle": "Bệnh lý tai, mũi xoang, họng – thanh quản và cấp cứu Tai Mũi Họng.",
+    "description": "Khám và điều trị bệnh lý Tai Mũi Họng.",
+    "sort_order": 32
+  },
+  {
+    "group_slug": "chuyen-khoa-le",
+    "name": "Nhãn khoa — Mắt",
+    "slug": "nhan-khoa",
+    "accent": "#2563eb",
+    "hero_subtitle": "Tật khúc xạ, đục thủy tinh thể, glôcôm, bệnh võng mạc và cấp cứu mắt.",
+    "description": "Nhãn khoa lâm sàng và xử trí cấp cứu mắt.",
+    "sort_order": 33
+  },
+  {
+    "group_slug": "chuyen-khoa-le",
+    "name": "Răng Hàm Mặt",
+    "slug": "rang-ham-mat",
+    "accent": "#0891b2",
+    "hero_subtitle": "Bệnh lý răng miệng, nha chu, phẫu thuật hàm mặt và nhiễm trùng vùng mặt.",
+    "description": "Răng Hàm Mặt tổng quát và bệnh lý hàm mặt.",
+    "sort_order": 34
+  },
+  {
+    "group_slug": "chuyen-khoa-le",
+    "name": "Ung bướu",
+    "slug": "ung-buou",
+    "accent": "#9333ea",
+    "hero_subtitle": "Chẩn đoán giai đoạn, hóa trị, xạ trị, điều trị đích và chăm sóc giảm nhẹ.",
+    "description": "Nguyên lý ung thư học lâm sàng và chăm sóc giảm nhẹ.",
+    "sort_order": 35
+  },
+  {
+    "group_slug": "chuyen-khoa-le",
+    "name": "Chẩn đoán Hình ảnh",
+    "slug": "chan-doan-hinh-anh",
+    "accent": "#475569",
+    "hero_subtitle": "X-quang, Siêu âm, CT-Scan và MRI trong thực hành lâm sàng.",
+    "description": "Đọc và phân tích hình ảnh y khoa thường quy.",
+    "sort_order": 36
+  },
+  {
+    "group_slug": "co-so-ky-nang",
+    "name": "Giải phẫu học",
+    "slug": "giai-phau-hoc",
+    "accent": "#0f766e",
+    "hero_subtitle": "Atlas Netter, Sobotta 16e, McMinn Đầu & Cổ, Fehrenbach và Giải phẫu Biểu cảm Khuôn mặt.",
+    "description": "Atlas giải phẫu người, đầu cổ, thần kinh và giải phẫu ứng dụng.",
+    "sort_order": 37
+  },
+  {
+    "group_slug": "co-so-ky-nang",
+    "name": "Dược lý & Miễn dịch học",
+    "slug": "duoc-ly-mien-dich",
+    "accent": "#7c3aed",
+    "hero_subtitle": "Miễn dịch học Tế bào & Phân tử Abbas 11e, Phân loại Thuốc Udaykumar và Nguyên lý Dược lý Moini 2026.",
+    "description": "Cơ chế miễn dịch học và dược lý lâm sàng.",
+    "sort_order": 38
+  },
+  {
+    "group_slug": "co-so-ky-nang",
+    "name": "Kỹ năng Lâm sàng & OSCE",
+    "slug": "ky-nang-lam-sang",
+    "accent": "#0369a1",
+    "hero_subtitle": "Khám Lâm sàng & Hỏi Bệnh sử Bates 14e, OSCE McCollum 2e và Kỹ năng Giao tiếp Lâm sàng.",
+    "description": "Kỹ năng hỏi bệnh, khám thực thể và thi chạy trạm OSCE.",
+    "sort_order": 39
+  },
+  {
+    "group_slug": "co-so-ky-nang",
+    "name": "Tiếng Anh Bác sĩ & Điều dưỡng",
+    "slug": "tieng-anh-y-khoa",
+    "accent": "#4f46e5",
+    "hero_subtitle": "2 Bộ tổng hợp thực chiến (Bác sĩ 10 giáo trình · Điều dưỡng 7 giáo trình), Oxford, UMP HCMC và Từ vựng.",
+    "description": "Tiếng Anh Y khoa thực chiến cho Bác sĩ và Điều dưỡng.",
+    "sort_order": 40
+  },
+  {
+    "group_slug": "co-so-ky-nang",
+    "name": "Nghiên cứu Khoa học — NCKH",
+    "slug": "nghien-cuu-khoa-hoc",
+    "accent": "#2563eb",
+    "hero_subtitle": "NCKH Academy: Lộ trình 10 tuần làm trọn 1 đề tài nghiên cứu khoa học Y – Dược – Sinh học.",
+    "description": "Thiết kế nghiên cứu, cỡ mẫu, thống kê Jamovi và viết bài báo khoa học.",
+    "sort_order": 41
   }
 ];
 
@@ -132,7 +496,7 @@ const STUDY_APPS = [
   },
   {
     slug: 'harrison',
-    category_slug: 'noi-khoa',
+    category_slug: 'noi-tong-quat',
     title: "Tự học Harrison's Principles of Internal Medicine (2025)",
     short_title: 'Học Harrison 2025',
     subtitle: "Harrison's Principles of Internal Medicine — 20 phần · 474 chương",
@@ -153,7 +517,7 @@ const STUDY_APPS = [
   },
   {
     slug: 'harper-da-lieu-nhi',
-    category_slug: 'da-lieu',
+    category_slug: 'da-lieu-nhi-khoa',
     title: "Tự học Da Liễu Nhi Khoa (Harper's 4e)",
     short_title: "Harper's Da liễu Nhi 4e",
     subtitle: "Harper's Textbook of Pediatric Dermatology, 4th ed. — 40 phần · 177 chương",
@@ -305,7 +669,7 @@ const STUDY_APPS = [
   },
   {
     slug: 'benh-ly-mong-nhi-khoa-baran',
-    category_slug: 'da-lieu',
+    category_slug: 'da-lieu-nhi-khoa',
     title: 'Tự học Bệnh Lý Móng Nhi Khoa (Baran)',
     short_title: 'Móng Nhi Khoa (Baran)',
     subtitle: 'Pediatric Nail Disorders — Robert Baran, Smail Hadj-Rabia & Robert Silverman (21 Chương)',
@@ -458,7 +822,7 @@ const STUDY_APPS = [
   // 6. Cấp cứu · Hồi sức & Tim mạch (ECG) (3)
   {
     slug: 'cap-cuu-115',
-    category_slug: 'cap-cuu-hoi-suc',
+    category_slug: 'cap-cuu',
     title: 'Cấp cứu 115 — Giả lập lâm sàng cấp cứu',
     short_title: 'Cấp cứu 115 (111 Ca)',
     subtitle: '111 ca cấp cứu · cây quyết định nhiều nhánh · nhiều kết cục',
@@ -479,7 +843,7 @@ const STUDY_APPS = [
   },
   {
     slug: 'acls',
-    category_slug: 'cap-cuu-hoi-suc',
+    category_slug: 'cap-cuu',
     title: 'Thực hành Hồi sinh tim phổi nâng cao (ACLS 2025–2026)',
     short_title: 'Thực hành ACLS 2025–2026',
     subtitle: 'ILCOR CoSTR 2025 · AHA 2025 · ERC 2025',
@@ -495,12 +859,13 @@ const STUDY_APPS = [
     ],
     keywords: 'acls 2025 2026 hoi sinh tim phoi cap cuu aha erc ilcor 5h 5t',
     app_type: 'html',
+    is_paid: 0,
     price_vnd: 10000,
     sort_order: 20
   },
   {
     slug: 'baltazar-hampton-ecg',
-    category_slug: 'noi-khoa',
+    category_slug: 'tim-mach',
     title: 'Baltazar & Hampton ECG — Giáo trình Đầy đủ, 150 Ca ECG & Công cụ tính',
     short_title: 'Tự học ECG (Baltazar & Hampton)',
     subtitle: '26 chương + Phụ lục sách gốc Baltazar · 150 ca ECG Hampton · 22 ca lâm sàng',
@@ -516,6 +881,7 @@ const STUDY_APPS = [
     ],
     keywords: 'baltazar hampton ecg dien tam do tim mach 150 ca stemi loan nhip block qtc truc dien tim lvh',
     app_type: 'zip',
+    is_paid: 0,
     price_vnd: 10000,
     sort_order: 21
   },
@@ -674,7 +1040,7 @@ const STUDY_APPS = [
   },
   {
     slug: 'first-aid-emergency-medicine-3e',
-    category_slug: 'cap-cuu-hoi-suc',
+    category_slug: 'cap-cuu',
     title: 'First Aid Ôn thi Cấp cứu — Ấn bản 3 (Barbara K. Blok)',
     short_title: 'First Aid Cấp cứu 3e (Blok)',
     subtitle: 'First Aid for the Emergency Medicine Board, 3rd Edition',
@@ -695,7 +1061,7 @@ const STUDY_APPS = [
   },
   {
     slug: 'case-files-internal-medicine',
-    category_slug: 'noi-khoa',
+    category_slug: 'noi-tong-quat',
     title: 'Case Files: Nội khoa (Eugene C. Toy & John T. Patlan)',
     short_title: 'Case Files Nội khoa (Toy)',
     subtitle: '60 tình huống lâm sàng Nội khoa kinh điển theo phương pháp Case Files',
@@ -716,7 +1082,7 @@ const STUDY_APPS = [
   },
   {
     slug: 'case-files-family-medicine',
-    category_slug: 'noi-khoa',
+    category_slug: 'y-hoc-gia-dinh',
     title: 'Case Files: Y học Gia đình (Eugene C. Toy & Donald Briscoe)',
     short_title: 'Case Files Y học Gia đình (Toy)',
     subtitle: 'Case Files Family Medicine 5e — Chăm sóc ban đầu, dự phòng & đa chuyên khoa',
@@ -865,7 +1231,7 @@ const STUDY_APPS = [
   // === 12 APP MỚI TỪ BỘ SÁCH DỊCH RA LÒ ===
   {
     slug: 'craniotomy-atlas-raabe',
-    category_slug: 'phau-thuat-tao-hinh',
+    category_slug: 'ngoai-than-kinh',
     title: 'Atlas Phẫu thuật Mở sọ (Thieme — Andreas Raabe)',
     short_title: 'Atlas Mở sọ (Thieme)',
     subtitle: 'The Craniotomy Atlas — Tư thế, đường rạch da, bộc lộ xương & bảo tồn mạch thần kinh',
@@ -886,7 +1252,7 @@ const STUDY_APPS = [
   },
   {
     slug: 'handbook-drugs-intensive-care-paw',
-    category_slug: 'cap-cuu-hoi-suc',
+    category_slug: 'hoi-suc-tich-cuc',
     title: 'Sổ tay Thuốc Hồi sức Tích cực A–Z (Paw 7e — 2025)',
     short_title: 'Thuốc Hồi sức A–Z (Paw 7e)',
     subtitle: 'Handbook of Drugs in Intensive Care: An A–Z Guide, 7th ed. (2025)',
@@ -907,7 +1273,7 @@ const STUDY_APPS = [
   },
   {
     slug: 'case-studies-emergency-medicine',
-    category_slug: 'cap-cuu-hoi-suc',
+    category_slug: 'cap-cuu',
     title: 'Ca lâm sàng Cấp cứu (Rebecca Jeanmonod & Michelle Tomassi)',
     short_title: 'Ca lâm sàng Cấp cứu (Jeanmonod)',
     subtitle: 'Case Studies in Emergency Medicine — Chẩn đoán & xử trí tình huống cấp cứu thực chiến',
@@ -928,7 +1294,7 @@ const STUDY_APPS = [
   },
   {
     slug: 'cutaneous-excisions-repairs-lee',
-    category_slug: 'da-lieu',
+    category_slug: 'ngoai-tong-quat',
     title: 'Atlas Màu Phẫu thuật Cắt bỏ & Tạo hình Da (Ken K. Lee & Neil Swanson)',
     short_title: 'Phẫu thuật & Tạo hình Da (Lee)',
     subtitle: 'Color Atlas of Cutaneous Excisions and Repairs — Đường rạch, vạt da & ghép da',
@@ -1497,7 +1863,7 @@ const STUDY_APPS = [
   },
   {
     slug: 'orthopaedic-injection-saunders',
-    category_slug: 'noi-khoa',
+    category_slug: 'co-xuong-khop',
     title: 'Kỹ thuật Tiêm Khớp & Y học Thể thao (Saunders 3e)',
     short_title: 'Tiêm Khớp & Thể thao (Saunders)',
     subtitle: 'Injection Techniques in Orthopaedics and Sports Medicine — Mốc giải phẫu, đường tiêm & vô khuẩn',
@@ -1518,7 +1884,7 @@ const STUDY_APPS = [
   },
   {
     slug: 'medical-student-survival-skills',
-    category_slug: 'noi-khoa',
+    category_slug: 'ky-nang-lam-sang',
     title: 'Kỹ năng Khai thác Bệnh sử & Giao tiếp Lâm sàng',
     short_title: 'Khai thác Bệnh sử & Giao tiếp',
     subtitle: 'Medical Student Survival Skills: History Taking and Communication Skills — Khám bệnh & OSCE',
@@ -1581,7 +1947,7 @@ const STUDY_APPS = [
   },
   {
     slug: 'atlas-back-pain-haldeman',
-    category_slug: 'noi-khoa',
+    category_slug: 'co-xuong-khop',
     title: 'Atlas Bệnh lý Đau lưng & Cột sống (Scott D. Haldeman)',
     short_title: 'Atlas Đau lưng (Haldeman)',
     subtitle: 'An Atlas of Back Pain — Giải phẫu cột sống, thoát vị đĩa đệm, hẹp ống sống & chẩn đoán MRI/CT',
@@ -1744,6 +2110,7 @@ const STUDY_APPS = [
     ],
     keywords: 'plastic surgery volume 1 principles neligan gurtner phau thuat tao hinh nguyen ly vat da vi phau lanh thuong',
     app_type: 'zip',
+    is_paid: 0,
     price_vnd: 30000,
     sort_order: 79
   },
@@ -1870,6 +2237,7 @@ const STUDY_APPS = [
     ],
     keywords: 'english in medicine for medical specialists ump hcmc dai hoc y duoc tphcm tieng anh y khoa giai phau sinh ly thuat ngu',
     app_type: 'zip',
+    is_paid: 0,
     price_vnd: 10000,
     sort_order: 85
   },
@@ -1917,7 +2285,7 @@ const STUDY_APPS = [
   },
   {
     slug: 'foot-problems-older-people-menz',
-    category_slug: 'noi-khoa',
+    category_slug: 'noi-tong-quat',
     title: 'Các Vấn đề Bàn chân ở Người cao tuổi: Đánh giá & Xử trí (Hylton B. Menz)',
     short_title: 'Foot Problems in Older People',
     subtitle: 'Foot Problems in Older People: Assessment and Management — Dịch tễ, lão hóa, đánh giá lâm sàng & chỉnh hình',
@@ -2106,7 +2474,7 @@ const STUDY_APPS = [
   },
   {
     slug: 'clinical-cases-internal-medicine-azer',
-    category_slug: 'noi-khoa',
+    category_slug: 'noi-tong-quat',
     title: 'Các Trường hợp Lâm sàng trong Nội khoa (Samy Azer)',
     short_title: 'Ca Lâm sàng Nội khoa (Azer)',
     subtitle: 'Clinical Cases in Internal Medicine — 7 Phần · 83 mục ca bệnh',
@@ -2127,7 +2495,7 @@ const STUDY_APPS = [
   },
   {
     slug: 'passmedicine-mrcp2-endocrine-2025',
-    category_slug: 'noi-khoa',
+    category_slug: 'noi-tiet',
     title: 'PassMedicine MRCP Part II 2025 — Nội tiết học (Endocrinology)',
     short_title: 'MRCP Part II Nội tiết 2025',
     subtitle: 'PassMedicine MRCP Part II 2025 Endocrinology (Dr. Jamil Alrajhi) — 12 phần',
@@ -2148,7 +2516,7 @@ const STUDY_APPS = [
   },
   {
     slug: 'fishman-pulmonary-diseases-5e',
-    category_slug: 'noi-khoa',
+    category_slug: 'ho-hap',
     title: 'Bệnh học Phổi & Hô hấp Fishman (Ấn bản 5)',
     short_title: 'Fishman Hô hấp 5e',
     subtitle: "Fishman's Pulmonary Diseases and Disorders, 5th Ed. — 20 phần · 153 chương",
@@ -2208,12 +2576,13 @@ const STUDY_APPS = [
     keywords: 'minimally invasive aesthetic procedures adilson da costa filler botox peel cang chi laser mesotherapy tham my',
     app_type: 'zip',
     is_featured: true,
+    is_paid: 0,
     price_vnd: 25000,
     sort_order: 99
   },
   {
     slug: 'browns-skin-minor-surgery-5e',
-    category_slug: 'da-lieu',
+    category_slug: 'ngoai-tong-quat',
     title: "Phẫu thuật Da & Tiểu phẫu Ngoại Da liễu Brown (Ấn bản 5)",
     short_title: "Brown's Tiểu phẫu Da 5e",
     subtitle: "Brown's Skin & Minor Surgery: A Text and Colour Atlas, 5th Ed. — 4 Phần · 26 chương",
@@ -2297,7 +2666,7 @@ const STUDY_APPS = [
   },
   {
     slug: 'textbook-critical-care-8e-vincent',
-    category_slug: 'cap-cuu-hoi-suc',
+    category_slug: 'hoi-suc-tich-cuc',
     title: 'Bệnh học Hồi sức Tích cực (Textbook of Critical Care 8e)',
     short_title: 'Critical Care 8e (Vincent)',
     subtitle: 'Textbook of Critical Care, 8th Ed. (2024) — 15 phần · 360 mục',
@@ -2314,6 +2683,7 @@ const STUDY_APPS = [
     keywords: 'textbook critical care 8e vincent moore bellomo marini hoi suc tich cuc icu ecmo soc nhiem khuan tho may',
     app_type: 'zip',
     is_featured: true,
+    is_paid: 0,
     price_vnd: 30000,
     sort_order: 104
   },
@@ -2340,7 +2710,7 @@ const STUDY_APPS = [
   },
   {
     slug: 'bates-physical-examination-14e',
-    category_slug: 'noi-khoa',
+    category_slug: 'ky-nang-lam-sang',
     title: 'Cẩm nang Khám Lâm sàng & Hỏi Bệnh sử Bates (Ấn bản 14)',
     short_title: 'Bates Khám Lâm sàng 14e',
     subtitle: "Bates' Guide to Physical Examination and History Taking, 14th Ed. (2026) — 30 chương",
@@ -2357,12 +2727,13 @@ const STUDY_APPS = [
     keywords: 'bates guide physical examination history taking 14e soriano kham lam sang hoi benh su pocus osce',
     app_type: 'zip',
     is_featured: true,
+    is_paid: 0,
     price_vnd: 30000,
     sort_order: 106
   },
   {
     slug: 'bedside-clinics-medicine-part2-kundu',
-    category_slug: 'noi-khoa',
+    category_slug: 'noi-tong-quat',
     title: 'Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)',
     short_title: 'Bedside Clinics Part II (Kundu)',
     subtitle: 'Bedside Clinics in Medicine Part II, 9th Ed. (2024) — 7 chương · 345 ảnh',
@@ -2383,7 +2754,7 @@ const STUDY_APPS = [
   },
   {
     slug: 'cases-clinical-medicine-nejm-taichman',
-    category_slug: 'noi-khoa',
+    category_slug: 'noi-tong-quat',
     title: 'Ca Lâm sàng Y học Nội khoa NEJM (Darren Taichman)',
     short_title: 'NEJM Cases (Taichman 2024)',
     subtitle: 'Cases in Clinical Medicine (NEJM Group, 2024) — 11 chuyên đề & ca bệnh',
@@ -2404,7 +2775,7 @@ const STUDY_APPS = [
   },
   {
     slug: 'cellular-molecular-immunology-abbas',
-    category_slug: 'noi-khoa',
+    category_slug: 'duoc-ly-mien-dich',
     title: 'Miễn dịch học Tế bào và Phân tử (Abbas 11e)',
     short_title: 'Miễn dịch học Abbas 11e',
     subtitle: 'Cellular and Molecular Immunology, 11th Ed. (2026) — 22 chương · 342 ảnh',
@@ -2426,7 +2797,7 @@ const STUDY_APPS = [
   },
   {
     slug: 'classification-drugs-pharmacology-udaykumar',
-    category_slug: 'noi-khoa',
+    category_slug: 'duoc-ly-mien-dich',
     title: 'Phân loại Thuốc trong Dược lý học (Padmaja Udaykumar)',
     short_title: 'Phân loại Thuốc (Udaykumar)',
     subtitle: 'Classification of Drugs in Pharmacology (2026) — 11 chương · 200 ảnh',
@@ -2447,7 +2818,7 @@ const STUDY_APPS = [
   },
   {
     slug: 'family-medicine-ambulatory-mengel',
-    category_slug: 'noi-khoa',
+    category_slug: 'y-hoc-gia-dinh',
     title: 'Y học Gia đình: Chăm sóc Ngoại trú & Dự phòng (LANGE 5e)',
     short_title: 'Y học Gia đình (Mengel LANGE)',
     subtitle: 'Family Medicine: Ambulatory Care and Prevention, 5th Ed. — 10 phần · 394 mục',
@@ -2468,7 +2839,7 @@ const STUDY_APPS = [
   },
   {
     slug: 'kumar-clark-cases-clinical-medicine',
-    category_slug: 'noi-khoa',
+    category_slug: 'noi-tong-quat',
     title: 'Ca Lâm sàng Nội khoa Kumar & Clark (Ấn bản 5)',
     short_title: 'Kumar & Clark Cases 5e',
     subtitle: "Kumar & Clark's Cases in Clinical Medicine, 5th Ed. (2026) — 15 chương · 120 ảnh",
@@ -2489,7 +2860,7 @@ const STUDY_APPS = [
   },
   {
     slug: 'principles-pharmacology-moini',
-    category_slug: 'noi-khoa',
+    category_slug: 'duoc-ly-mien-dich',
     title: 'Nguyên lý Dược lý học Lâm sàng (Jahangir Moini 2026)',
     short_title: 'Nguyên lý Dược lý (Moini 2026)',
     subtitle: 'Principles of Pharmacology (Jahangir Moini, 2026) — 37 chương · 73 ảnh',
@@ -2510,7 +2881,7 @@ const STUDY_APPS = [
   },
   {
     slug: 'step-up-family-medicine-ellis',
-    category_slug: 'noi-khoa',
+    category_slug: 'y-hoc-gia-dinh',
     title: 'Step-Up to Family Medicine (Robert V. Ellis)',
     short_title: 'Step-Up Family Medicine',
     subtitle: 'Step-Up to Family Medicine (Wolters Kluwer) — 18 chương · 101 ảnh',
@@ -2531,7 +2902,7 @@ const STUDY_APPS = [
   },
   {
     slug: 'step-up-medicine-6e-agabegi',
-    category_slug: 'noi-khoa',
+    category_slug: 'noi-tong-quat',
     title: 'Step-Up to Medicine — Nội khoa Tổng hợp (Ấn bản 6)',
     short_title: 'Step-Up to Medicine 6e',
     subtitle: 'Step-Up to Medicine, 6th Ed. (Agabegi, 2024) — 13 chương · 163 ảnh',
@@ -2548,12 +2919,13 @@ const STUDY_APPS = [
     keywords: 'step up to medicine 6e agabegi 2024 noi khoa tong hop on thi',
     app_type: 'zip',
     is_featured: true,
+    is_paid: 0,
     price_vnd: 30000,
     sort_order: 115
   },
   {
     slug: 'focused-history-taking-osce-mccollum',
-    category_slug: 'noi-khoa',
+    category_slug: 'ky-nang-lam-sang',
     title: 'Hướng dẫn Khai thác Bệnh sử Tập trung cho Kỳ thi OSCE (McCollum 2e)',
     short_title: 'Bệnh sử Tập trung OSCE (McCollum)',
     subtitle: 'The Easy Guide to Focused History Taking for OSCEs, 2nd Ed. — 12 chương',
@@ -2574,4 +2946,4 @@ const STUDY_APPS = [
   }
 ];
 
-module.exports = { SPECIALTIES, STUDY_APPS };
+module.exports = { SPECIALTY_GROUPS, SPECIALTIES, STUDY_APPS };

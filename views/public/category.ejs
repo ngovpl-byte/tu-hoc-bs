@@ -8,18 +8,32 @@
   const catHref = (slug) => isStaticMode ? `${assetBase}chuyen-muc/${slug}/index.html` : `/chuyen-muc/${slug}`;
   const buyBooksHref = isStaticMode ? `${assetBase}mua-sach-dich/index.html` : '/mua-sach-dich';
   const tgUrl = (settings && settings.telegram_url) ? settings.telegram_url.trim() : '';
+  const isGroup = typeof isGroupPage !== 'undefined' && isGroupPage;
+  const pGroup = typeof parentGroup !== 'undefined' ? parentGroup : null;
+  const childrenCats = (typeof childCategories !== 'undefined' && Array.isArray(childCategories)) ? childCategories : [];
+  const siblingsCats = (typeof siblingCategories !== 'undefined' && Array.isArray(siblingCategories)) ? siblingCategories : [];
+  const groupsList = (typeof specialtyGroups !== 'undefined' && Array.isArray(specialtyGroups)) ? specialtyGroups : [];
+  const appCountByCatId = {};
+  apps.forEach(a => {
+    if (a.category_id) appCountByCatId[a.category_id] = (appCountByCatId[a.category_id] || 0) + 1;
+  });
 %>
 
 <section class="asps-title-panel">
   <nav class="breadcrumb" aria-label="Đường dẫn">
     <a href="<%= homeHref %>">Trang chủ</a>
     <span>/</span>
-    <span>Chuyên khoa</span>
-    <span>/</span>
+    <% if (!isGroup && pGroup) { %>
+      <a href="<%= catHref(pGroup.slug) %>"><%= pGroup.name %></a>
+      <span>/</span>
+    <% } else { %>
+      <span>Khối chuyên khoa</span>
+      <span>/</span>
+    <% } %>
     <span><%= category.name %></span>
   </nav>
   <img src="<%= assetBase %>images/asps-ring-teal.svg" alt="" class="asps-title-ring" width="60" height="60">
-  <h1>Chuyên mục: <%= category.name %></h1>
+  <h1><%= isGroup ? 'Khối chuyên khoa: ' : 'Chuyên khoa: ' %><%= category.name %></h1>
   <p class="asps-title-sub"><%= category.hero_subtitle || category.description || 'Tổng hợp các ứng dụng tự học tương tác thuộc chuyên khoa này.' %></p>
 </section>
 
@@ -43,17 +57,49 @@
         <button type="button" class="catalog-chip" data-filter-level="chuyen-sau" aria-pressed="false">Chuyên sâu</button>
       </div>
 
-      <div class="asps-filter-row" aria-label="Chuyên khoa khác" style="margin-top:12px;">
-        <span class="asps-filter-label">Chuyên khoa khác:</span>
-        <% categories.filter(c => c.slug !== category.slug).forEach(c => { %>
-          <a href="<%= catHref(c.slug) %>" class="catalog-chip" style="text-decoration:none;"><%= c.name %></a>
-        <% }) %>
-      </div>
+      <% if (isGroup) { %>
+        <% const activeChildren = childrenCats.filter(c => (appCountByCatId[c.id] || 0) > 0); %>
+        <% if (activeChildren.length) { %>
+          <div class="asps-filter-row" role="group" aria-label="Lọc theo chuyên khoa nhỏ" style="margin-top:12px;">
+            <span class="asps-filter-label">Chuyên khoa nhỏ:</span>
+            <button type="button" class="catalog-chip active" data-filter-topic="all" aria-pressed="true">Tất cả</button>
+            <% activeChildren.forEach(c => { %>
+              <button type="button" class="catalog-chip" data-filter-topic="<%= c.slug %>" aria-pressed="false"><%= c.name %> (<%= appCountByCatId[c.id] %>)</button>
+            <% }) %>
+          </div>
+        <% } %>
+        <% if (childrenCats.length) { %>
+          <div class="asps-filter-row" aria-label="Danh mục chuyên khoa thuộc khối" style="margin-top:12px;">
+            <span class="asps-filter-label">Danh mục chuyên khoa thuộc <%= category.name %>:</span>
+            <% childrenCats.forEach(c => { const cnt = appCountByCatId[c.id] || 0; %>
+              <a href="<%= catHref(c.slug) %>" class="catalog-chip <%= cnt === 0 ? 'is-empty' : '' %>" style="text-decoration:none;"><%= c.name %><%= cnt > 0 ? ` (${cnt})` : '' %></a>
+            <% }) %>
+          </div>
+        <% } %>
+      <% } else { %>
+        <% const otherSiblings = siblingsCats.filter(c => c.slug !== category.slug); %>
+        <% if (otherSiblings.length) { %>
+          <div class="asps-filter-row" aria-label="Chuyên khoa cùng khối" style="margin-top:12px;">
+            <span class="asps-filter-label">Chuyên khoa cùng khối<%= pGroup ? ` ${pGroup.name}` : '' %>:</span>
+            <% otherSiblings.forEach(c => { %>
+              <a href="<%= catHref(c.slug) %>" class="catalog-chip" style="text-decoration:none;"><%= c.name %></a>
+            <% }) %>
+          </div>
+        <% } %>
+        <% if (groupsList.length) { %>
+          <div class="asps-filter-row" aria-label="Các khối chuyên khoa lớn" style="margin-top:10px;">
+            <span class="asps-filter-label">Các khối chuyên khoa lớn:</span>
+            <% groupsList.forEach(g => { %>
+              <a href="<%= catHref(g.slug) %>" class="catalog-chip" style="text-decoration:none;"><%= g.name %></a>
+            <% }) %>
+          </div>
+        <% } %>
+      <% } %>
     </div>
 
     <% if (apps.length === 0) { %>
       <div class="catalog-empty-state">
-        <p>Chuyên mục này hiện chưa có ứng dụng nào.</p>
+        <p>Học liệu cho chuyên khoa này đang được biên soạn và sẽ sớm cập nhật. Bạn có thể khám phá các chuyên khoa khác cùng khối bên trên.</p>
       </div>
     <% } else { %>
       <div class="asps-card-grid" data-catalog-section>
@@ -61,8 +107,9 @@
           const levelKey = app.level || 'sau-dai-hoc';
           const levelText = LEVEL_LABELS[levelKey] || 'Sau đại học';
           const isPaidApp = typeof payCfg !== 'undefined' && payCfg && payCfg.paywallEnabled && Number(app.is_paid) === 1;
+          const cardTopic = isGroup ? (app.category_slug || '') : category.slug;
         %>
-          <article class="tuhoc-card" data-catalog-item data-topics="<%= category.slug %>" data-level="<%= levelKey %>" data-search="<%= (app.keywords || '') + ' ' + app.title + ' ' + (app.subtitle || '') %>">
+          <article class="tuhoc-card" data-catalog-item data-topics="<%= cardTopic %>" data-level="<%= levelKey %>" data-search="<%= (app.keywords || '') + ' ' + app.title + ' ' + (app.subtitle || '') + ' ' + (app.category_name || '') %>">
             <div class="asps-card-kicker"><%= levelText %></div>
             <h2><a href="<%= viewerHref(app.slug) %>"><%= app.short_title || app.title %></a></h2>
             <% if (app.subtitle) { %><div class="tuhoc-subtitle"><%= app.subtitle %></div><% } %>
@@ -74,7 +121,7 @@
             <% } %>
             <% if (isPaidApp) { %>
               <div class="asps-card-access">
-                <%= payCfg.freePreviewPercent > 0 ? `Học thử ${payCfg.freePreviewPercent}% · ${app.effectivePriceFormatted || ''}` : `Mở khóa ${app.effectivePriceFormatted || ''}` %>
+                <%= payCfg.freePreviewPercent > 0 ? `Học thử ${payCfg.freePreviewPercent}% đầu miễn phí` : 'Cần mở khóa' %>
               </div>
             <% } else { %>
               <div class="asps-card-access free">Miễn phí</div>
@@ -92,13 +139,6 @@
         <button type="button" class="btn-asps-primary" style="display:inline-block;width:auto;" data-catalog-reset>Đặt lại bộ lọc</button>
       </div>
     <% } %>
-
-    <div class="asps-view-all-wrap" style="display:flex;justify-content:center;gap:12px;flex-wrap:wrap;">
-      <% if (tgUrl) { %>
-        <a href="<%= tgUrl %>" target="_blank" rel="noopener" class="btn-asps-lg" style="padding:10px 28px;">Liên hệ Telegram mua sách dịch ↗</a>
-      <% } %>
-      <a href="<%= buyBooksHref %>" class="btn-asps-warning" style="padding:10px 28px;border-radius:5px;font-size:18px;">Xem danh mục sách dịch</a>
-    </div>
   </div>
 </section>
 

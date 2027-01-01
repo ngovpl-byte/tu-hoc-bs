@@ -18,6 +18,16 @@
   const halfCat = Math.ceil(categories.length / 2);
   const groupOneCats = categories.slice(0, halfCat);
   const groupTwoCats = categories.slice(halfCat);
+  const groups = (typeof specialtyGroups !== 'undefined' && Array.isArray(specialtyGroups)) ? specialtyGroups : [];
+  const promoLeftSlugs = new Set(['noi-khoa', 'ngoai-khoa', 'san-phu-khoa', 'nhi-khoa']);
+  const promoRightSlugs = new Set(['cap-cuu-hoi-suc', 'chuyen-khoa-le', 'co-so-ky-nang']);
+  const appCountByCat = {};
+  const appCountByGroup = {};
+  apps.forEach(a => {
+    if (a.category_id) appCountByCat[a.category_id] = (appCountByCat[a.category_id] || 0) + 1;
+    const gs = a.category_group_slug || '';
+    if (gs) appCountByGroup[gs] = (appCountByGroup[gs] || 0) + 1;
+  });
 %>
 
 <div data-catalog-root>
@@ -26,10 +36,9 @@
     <div class="asps-hero-slide active" style="background-image: url('<%= assetBase %>images/asps-hero-1.jpg');">
       <div class="asps-hero-caption">
         <h1><%= heroTitle %></h1>
-        <p><%= apps.length %> Ứng dụng tự học · <%= categories.length %> Chuyên ngành. <%= heroDesc %></p>
+        <p><%= apps.length %> Ứng dụng tự học · <%= groups.length %> Khối chuyên ngành · <%= categories.length %> Chuyên khoa. <%= heroDesc %></p>
         <div class="asps-hero-btns">
           <a href="#catalog-directory" class="btn-asps-primary">Khám phá kho học liệu</a>
-          <a href="<%= buyBooksHref %>" class="btn-asps-warning">Mua App Học &amp; Mua sách dịch</a>
         </div>
       </div>
     </div>
@@ -40,7 +49,6 @@
         <p><%= featuredApp ? (featuredApp.subtitle || featuredApp.stats) : 'Ôn luyện trắc nghiệm MCQ, Spot Test hình ảnh và Case lâm sàng chuẩn hóa.' %></p>
         <div class="asps-hero-btns">
           <a href="<%= featuredApp ? viewerHref(featuredApp.slug) : '#catalog-directory' %>" class="btn-asps-primary">Vào học tiêu điểm ngay</a>
-          <a href="<%= buyBooksHref %>" class="btn-asps-warning">Sách dịch Tiếng Việt (Drive)</a>
         </div>
       </div>
     </div>
@@ -67,14 +75,17 @@
       <div class="asps-promo-tab-badge">
         <img src="<%= assetBase %>images/asps-ring-white.svg" alt="" width="64" height="64" loading="lazy" decoding="async">
       </div>
-      <h3>Da liễu &amp;<br>Nội khoa · Tiếng Anh</h3>
-      <p>Da liễu Bệnh học, Da liễu Thẩm mỹ &amp; Laser, Nội khoa – Tim mạch – Gia đình và Tiếng Anh Bác sĩ &amp; Điều dưỡng.</p>
+      <h3>Nội · Ngoại<br>Sản · Nhi</h3>
+      <p>Nội khoa (10 phân khoa), Ngoại khoa (6 phân khoa), Sản – Phụ khoa và Nhi khoa.</p>
       <button type="button" class="asps-promo-trigger" onclick="document.getElementById('promoGroup1').classList.toggle('open');">
         Chọn chuyên khoa ▾
       </button>
       <ul class="asps-promo-list">
-        <% groupOneCats.forEach(cat => { %>
-          <li><a href="<%= catHref(cat.slug) %>"><%= cat.name %></a></li>
+        <% groups.filter(g => promoLeftSlugs.has(g.slug)).forEach(grp => { %>
+          <li><a href="<%= catHref(grp.slug) %>"><strong><%= grp.name %></strong></a></li>
+          <% categories.filter(c => c.group_slug === grp.slug).forEach(cat => { %>
+            <li style="padding-left:14px;"><a href="<%= catHref(cat.slug) %>">↳ <%= cat.name %></a></li>
+          <% }) %>
         <% }) %>
       </ul>
     </div>
@@ -83,14 +94,17 @@
       <div class="asps-promo-tab-badge">
         <img src="<%= assetBase %>images/asps-ring-white.svg" alt="" width="64" height="64" loading="lazy" decoding="async">
       </div>
-      <h3>Cấp cứu, Ngoại &amp;<br>Giải phẫu · NCKH</h3>
-      <p>Cấp cứu &amp; Hồi sức, Ngoại khoa &amp; Phẫu thuật Tạo hình, Giải phẫu học và Nghiên cứu Khoa học.</p>
+      <h3>Cấp cứu · Chuyên khoa lẻ<br>Cơ sở &amp; Kỹ năng</h3>
+      <p>Cấp cứu &amp; Hồi sức, Da liễu, Tâm thần, Phục hồi chức năng, Giải phẫu, Tiếng Anh Y khoa và NCKH.</p>
       <button type="button" class="asps-promo-trigger" onclick="document.getElementById('promoGroup2').classList.toggle('open');">
         Chọn chuyên khoa ▾
       </button>
       <ul class="asps-promo-list">
-        <% groupTwoCats.forEach(cat => { %>
-          <li><a href="<%= catHref(cat.slug) %>"><%= cat.name %></a></li>
+        <% groups.filter(g => promoRightSlugs.has(g.slug)).forEach(grp => { %>
+          <li><a href="<%= catHref(grp.slug) %>"><strong><%= grp.name %></strong></a></li>
+          <% categories.filter(c => c.group_slug === grp.slug).forEach(cat => { %>
+            <li style="padding-left:14px;"><a href="<%= catHref(cat.slug) %>">↳ <%= cat.name %></a></li>
+          <% }) %>
         <% }) %>
       </ul>
     </div>
@@ -117,11 +131,18 @@
             <button type="button" class="view-btn" data-catalog-view="list" aria-pressed="false">Danh sách</button>
           </div>
         </div>
-        <div class="asps-filter-row" role="group" aria-label="Lọc theo chuyên ngành">
-          <span class="asps-filter-label">Chuyên ngành:</span>
+        <div class="asps-filter-row" role="group" aria-label="Lọc theo khối chuyên khoa">
+          <span class="asps-filter-label">Khối chuyên khoa:</span>
+          <button type="button" class="catalog-chip active" data-filter-group="all" aria-pressed="true">Tất cả</button>
+          <% groups.filter(grp => (appCountByGroup[grp.slug] || 0) > 0).forEach(grp => { %>
+            <button type="button" class="catalog-chip" data-filter-group="<%= grp.slug %>" aria-pressed="false"><%= grp.name %></button>
+          <% }) %>
+        </div>
+        <div class="asps-filter-row" role="group" aria-label="Lọc theo chuyên khoa nhỏ">
+          <span class="asps-filter-label">Chuyên khoa nhỏ:</span>
           <button type="button" class="catalog-chip active" data-filter-topic="all" aria-pressed="true">Tất cả</button>
-          <% categories.forEach(cat => { %>
-            <button type="button" class="catalog-chip" data-filter-topic="<%= cat.slug %>" aria-pressed="false"><%= cat.name %></button>
+          <% categories.filter(cat => (appCountByCat[cat.id] || 0) > 0).forEach(cat => { %>
+            <button type="button" class="catalog-chip" data-filter-topic="<%= cat.slug %>" data-topic-group="<%= cat.group_slug || 'chuyen-khoa-le' %>" aria-pressed="false"><%= cat.name %></button>
           <% }) %>
         </div>
         <div class="asps-filter-row" role="group" aria-label="Lọc theo mức độ">
@@ -155,7 +176,7 @@
               const levelText = LEVEL_LABELS[levelKey] || 'Sau đại học';
               const isPaidApp = typeof payCfg !== 'undefined' && payCfg && payCfg.paywallEnabled && Number(app.is_paid) === 1;
             %>
-              <article class="tuhoc-card" data-catalog-item data-topics="<%= cat.slug %>" data-level="<%= levelKey %>" data-search="<%= (app.keywords || '') + ' ' + app.title + ' ' + (app.subtitle || '') + ' ' + cat.name %>">
+              <article class="tuhoc-card" data-catalog-item data-group="<%= cat.group_slug || 'chuyen-khoa-le' %>" data-topics="<%= cat.slug %>" data-level="<%= levelKey %>" data-search="<%= (app.keywords || '') + ' ' + app.title + ' ' + (app.subtitle || '') + ' ' + cat.name %>">
                 <div class="asps-card-kicker"><%= levelText %></div>
                 <h3><a href="<%= viewerHref(app.slug) %>"><%= app.short_title || app.title %></a></h3>
                 <% if (app.subtitle) { %><div class="tuhoc-subtitle"><%= app.subtitle %></div><% } %>
@@ -169,7 +190,7 @@
                 <% } %>
                 <% if (isPaidApp) { %>
                   <div class="asps-card-access">
-                    <%= payCfg.freePreviewPercent > 0 ? `Học thử ${payCfg.freePreviewPercent}% · ${app.effectivePriceFormatted || ''}` : `Mở khóa ${app.effectivePriceFormatted || ''}` %>
+                    <%= payCfg.freePreviewPercent > 0 ? `Học thử ${payCfg.freePreviewPercent}% đầu miễn phí` : 'Cần mở khóa' %>
                   </div>
                 <% } else { %>
                   <div class="asps-card-access free">Miễn phí</div>
@@ -198,7 +219,7 @@
               const levelKey = app.level || 'sau-dai-hoc';
               const levelText = LEVEL_LABELS[levelKey] || 'Sau đại học';
             %>
-              <article class="tuhoc-card" data-catalog-item data-topics="other" data-level="<%= levelKey %>" data-search="<%= (app.keywords || '') + ' ' + app.title + ' ' + (app.subtitle || '') %>">
+              <article class="tuhoc-card" data-catalog-item data-group="other" data-topics="other" data-level="<%= levelKey %>" data-search="<%= (app.keywords || '') + ' ' + app.title + ' ' + (app.subtitle || '') %>">
                 <div class="asps-card-kicker"><%= levelText %></div>
                 <h3><a href="<%= viewerHref(app.slug) %>"><%= app.short_title || app.title %></a></h3>
                 <% if (app.subtitle) { %><div class="tuhoc-subtitle"><%= app.subtitle %></div><% } %>
@@ -219,25 +240,6 @@
         <button type="button" class="btn-asps-primary" style="display:inline-block;width:auto;" data-catalog-reset>Đặt lại bộ lọc</button>
       </div>
 
-      <div class="asps-view-all-wrap">
-        <a href="<%= buyBooksHref %>" class="btn-asps-lg">Xem toàn bộ danh mục Sách dịch Tiếng Việt</a>
-      </div>
-    </div>
-  </section>
-
-  <!-- Band 6: Full-width Promo Banner ("Why Choose...") -->
-  <section class="asps-hero-promo" style="background-image: url('<%= assetBase %>images/asps-promo-bg.jpg');">
-    <div class="asps-hero-promo-inner">
-      <div class="asps-hero-promo-content">
-        <h2><%= purchaseTitle %></h2>
-        <p><%= purchaseNotice %></p>
-        <div style="display:flex;flex-wrap:wrap;gap:10px;">
-          <a href="<%= buyBooksHref %>" class="btn-asps-lg" style="padding:10px 24px;font-size:16px;">Mua sách dịch &amp; Ưu đãi</a>
-          <% if (effectiveTgUrl) { %>
-            <a href="<%= effectiveTgUrl %>" target="_blank" rel="noopener" class="btn-asps-warning" style="padding:10px 20px;font-size:16px;">Telegram <%= effectiveTgHandle ? `(${effectiveTgHandle})` : '' %> ↗</a>
-          <% } %>
-        </div>
-      </div>
     </div>
   </section>
 

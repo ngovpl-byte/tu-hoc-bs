@@ -1,0 +1,45 @@
+<%- include('../partials/header') %>
+<%
+  const nextVal = (typeof next === 'string' && next) ? next : '/';
+  const f = (typeof form !== 'undefined' && form) ? form : {};
+%>
+
+<section class="asps-title-panel">
+  <nav class="breadcrumb" aria-label="Đường dẫn">
+    <a href="/">Trang chủ</a>
+    <span>/</span>
+    <span>Đăng nhập</span>
+  </nav>
+  <h1>Đăng nhập tài khoản</h1>
+  <p class="asps-title-sub">Đăng nhập để gửi yêu cầu xin mở khóa học liệu sau phần học thử miễn phí.</p>
+</section>
+
+<section class="asps-nearby-panel">
+  <div class="asps-container">
+    <div class="member-card">
+      <% if (error) { %><div class="member-alert"><%= error %></div><% } %>
+      <form method="POST" action="/auth/dang-nhap" autocomplete="on">
+        <input type="hidden" name="_csrf" value="<%= csrfToken %>">
+        <input type="hidden" name="next" value="<%= nextVal %>">
+        <label for="username">Tên đăng nhập hoặc email</label>
+        <input type="text" id="username" name="username" value="<%= f.username || '' %>" required autofocus>
+        <label for="password">Mật khẩu</label>
+        <input type="password" id="password" name="password" required>
+        <button type="submit" class="member-btn">Đăng nhập</button>
+      </form>
+      <p class="member-foot">Chưa có tài khoản? <a href="/auth/dang-ky?next=<%= encodeURIComponent(nextVal) %>">Đăng ký miễn phí</a></p>
+    </div>
+  </div>
+</section>
+
+<style>
+  .member-card{max-width:440px;margin:28px auto;background:#fff;border:1px solid #dbe4ee;border-radius:10px;padding:26px 26px 20px;box-shadow:0 6px 22px rgba(15,41,66,.07);}
+  .member-card label{display:block;font-weight:700;font-size:14px;margin:12px 0 5px;color:#0f2942;}
+  .member-card input[type=text],.member-card input[type=password],.member-card input[type=email]{width:100%;box-sizing:border-box;padding:10px 12px;border:1px solid #c5d0dc;border-radius:6px;font-size:15px;}
+  .member-btn{width:100%;margin-top:18px;padding:11px 14px;background:#0d7377;color:#fff;border:0;border-radius:6px;font-weight:700;font-size:15px;cursor:pointer;}
+  .member-btn:hover{background:#0f2942;}
+  .member-alert{background:#fef2f2;border:1px solid #fecaca;color:#b91c1c;padding:9px 12px;border-radius:6px;font-size:14px;margin-bottom:6px;}
+  .member-foot{text-align:center;margin:16px 0 0;font-size:14px;color:#475569;}
+</style>
+
+<%- include('../partials/footer') %>

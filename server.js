@@ -8,10 +8,12 @@ const path = require('path');
 const fs = require('fs');
 
 const { initDb } = require('./db/database');
+const { SPECIALTY_GROUPS } = require('./db/seedCatalog');
 const SqliteSessionStore = require('./db/sessionStore');
 const { securityHeaders, ensureCsrfToken, getAppSecret, getSafeBaseUrl } = require('./middleware/security');
 const { getAppsRoot } = require('./services/appStorage');
 const { createPreviewGateMiddleware } = require('./services/previewGate');
+const { createMemberAccessMiddleware } = require('./services/memberService');
 const { assetProxy } = require('./services/assetProxy');
 const { createPublicRouter } = require('./routes/public');
 const { createAuthRouter } = require('./routes/auth');
@@ -72,6 +74,9 @@ async function createApp() {
     next();
   });
 
+  // Nạp quyền mở khóa đã được Admin duyệt cho tài khoản thành viên đang đăng nhập
+  app.use(createMemberAccessMiddleware(db));
+
   // Đảm bảo URL /apps/<slug> luôn có dấu / cuối để đường dẫn tương đối ./data/*.js hoạt động đúng
   app.use('/apps/:slug', (req, res, next) => {
     if (req.path === '/' && !req.originalUrl.split('?')[0].endsWith('/')) {
@@ -117,6 +122,7 @@ async function createApp() {
   app.use(async (req, res, next) => {
     try {
       res.locals.user = (req.session && req.session.user) || null;
+      res.locals.member = (req.session && req.session.member) || null;
       res.locals.currentPath = req.path;
       res.locals.maintenanceBanner = false;
       res.locals.isStatic = false;
@@ -133,6 +139,7 @@ async function createApp() {
 
       const categories = await db.getCachedCategories();
       res.locals.categories = categories;
+      res.locals.specialtyGroups = SPECIALTY_GROUPS;
 
       const isMaintenance = settings.site_maintenance_mode === '1';
       const isBypass = req.path === '/health' || req.path.startsWith('/auth') || req.path.startsWith('/admin') || req.path.startsWith('/api');

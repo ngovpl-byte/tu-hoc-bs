@@ -27,6 +27,7 @@
     var searchInputs = Array.prototype.slice.call(document.querySelectorAll('[data-catalog-search]'));
     var clearBtn = root.querySelector('[data-catalog-clear]');
     var quickTermBtns = Array.prototype.slice.call(root.querySelectorAll('[data-quick-query]'));
+    var groupBtns = Array.prototype.slice.call(root.querySelectorAll('[data-filter-group]'));
     var topicBtns = Array.prototype.slice.call(root.querySelectorAll('[data-filter-topic]'));
     var levelBtns = Array.prototype.slice.call(root.querySelectorAll('[data-filter-level]'));
     var viewBtns = Array.prototype.slice.call(root.querySelectorAll('[data-catalog-view]'));
@@ -39,18 +40,20 @@
 
     if (!items.length) return;
 
+    var activeGroup = 'all';
     var activeTopic = 'all';
     var activeLevel = 'all';
     var currentQuery = '';
 
     var cache = items.map(function (el) {
+      var group = String(el.getAttribute('data-group') || '').trim().toLowerCase();
       var topics = String(el.getAttribute('data-topics') || '')
         .split(/[\s,]+/)
         .map(function (t) { return t.trim().toLowerCase(); })
         .filter(Boolean);
       var level = String(el.getAttribute('data-level') || '').trim().toLowerCase();
       var hay = norm((el.getAttribute('data-search') || '') + ' ' + (el.textContent || ''));
-      return { el: el, topics: topics, level: level, hay: hay };
+      return { el: el, group: group, topics: topics, level: level, hay: hay };
     });
 
     function syncSearchInputs(val, sourceEl) {
@@ -82,16 +85,29 @@
       } catch (e) {}
     }
 
+    function updateTopicVisibility() {
+      topicBtns.forEach(function (btn) {
+        var topicSlug = btn.getAttribute('data-filter-topic') || '';
+        if (topicSlug === 'all' || activeGroup === 'all') {
+          btn.hidden = false;
+        } else {
+          var btnGroup = (btn.getAttribute('data-topic-group') || '').trim().toLowerCase();
+          btn.hidden = btnGroup !== activeGroup;
+        }
+      });
+    }
+
     function applyFilter() {
       var q = norm(currentQuery);
       var terms = q ? q.split(' ').filter(Boolean) : [];
       var visibleCount = 0;
 
       cache.forEach(function (item) {
+        var matchGroup = activeGroup === 'all' || item.group === activeGroup;
         var matchTopic = activeTopic === 'all' || item.topics.indexOf(activeTopic) !== -1;
         var matchLevel = activeLevel === 'all' || item.level === activeLevel;
         var matchText = terms.every(function (t) { return item.hay.indexOf(t) !== -1; });
-        var show = matchTopic && matchLevel && matchText;
+        var show = matchGroup && matchTopic && matchLevel && matchText;
         item.el.hidden = !show;
         if (show) visibleCount += 1;
       });
@@ -154,6 +170,17 @@
       });
     });
 
+    groupBtns.forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        activeGroup = btn.getAttribute('data-filter-group') || 'all';
+        activeTopic = 'all';
+        setActive(groupBtns, 'data-filter-group', activeGroup);
+        setActive(topicBtns, 'data-filter-topic', 'all');
+        updateTopicVisibility();
+        applyFilter();
+      });
+    });
+
     topicBtns.forEach(function (btn) {
       btn.addEventListener('click', function () {
         activeTopic = btn.getAttribute('data-filter-topic') || 'all';
@@ -178,9 +205,12 @@
 
     if (resetBtn) {
       resetBtn.addEventListener('click', function () {
+        activeGroup = 'all';
         activeTopic = 'all';
         activeLevel = 'all';
         syncSearchInputs('', null);
+        setActive(groupBtns, 'data-filter-group', 'all');
+        updateTopicVisibility();
         setActive(topicBtns, 'data-filter-topic', 'all');
         setActive(levelBtns, 'data-filter-level', 'all');
         applyFilter();

@@ -1,0 +1,51 @@
+<%- include('../partials/header') %>
+<%
+  const nextVal = (typeof next === 'string' && next) ? next : '/';
+  const f = (typeof form !== 'undefined' && form) ? form : {};
+%>
+
+<section class="asps-title-panel">
+  <nav class="breadcrumb" aria-label="Đường dẫn">
+    <a href="/">Trang chủ</a>
+    <span>/</span>
+    <span>Đăng ký</span>
+  </nav>
+  <h1>Đăng ký tài khoản</h1>
+  <p class="asps-title-sub">Tài khoản giúp bạn gửi yêu cầu xin mở khóa học liệu — quản trị viên sẽ xem và duyệt.</p>
+</section>
+
+<section class="asps-nearby-panel">
+  <div class="asps-container">
+    <div class="member-card">
+      <% if (error) { %><div class="member-alert"><%= error %></div><% } %>
+      <form method="POST" action="/auth/dang-ky" autocomplete="on">
+        <input type="hidden" name="_csrf" value="<%= csrfToken %>">
+        <input type="hidden" name="next" value="<%= nextVal %>">
+        <label for="username">Tên đăng nhập</label>
+        <input type="text" id="username" name="username" value="<%= f.username || '' %>" placeholder="vd: bs.nguyenvana" pattern="[A-Za-z0-9_.]{3,30}" required autofocus>
+        <label for="display_name">Tên hiển thị (tùy chọn)</label>
+        <input type="text" id="display_name" name="display_name" value="<%= f.display_name || '' %>" maxlength="60">
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" value="<%= f.email || '' %>" required>
+        <label for="password">Mật khẩu (tối thiểu 6 ký tự)</label>
+        <input type="password" id="password" name="password" minlength="6" required>
+        <label for="password2">Nhập lại mật khẩu</label>
+        <input type="password" id="password2" name="password2" minlength="6" required>
+        <button type="submit" class="member-btn">Tạo tài khoản</button>
+      </form>
+      <p class="member-foot">Đã có tài khoản? <a href="/auth/dang-nhap?next=<%= encodeURIComponent(nextVal) %>">Đăng nhập</a></p>
+    </div>
+  </div>
+</section>
+
+<style>
+  .member-card{max-width:440px;margin:28px auto;background:#fff;border:1px solid #dbe4ee;border-radius:10px;padding:26px 26px 20px;box-shadow:0 6px 22px rgba(15,41,66,.07);}
+  .member-card label{display:block;font-weight:700;font-size:14px;margin:12px 0 5px;color:#0f2942;}
+  .member-card input[type=text],.member-card input[type=password],.member-card input[type=email]{width:100%;box-sizing:border-box;padding:10px 12px;border:1px solid #c5d0dc;border-radius:6px;font-size:15px;}
+  .member-btn{width:100%;margin-top:18px;padding:11px 14px;background:#0d7377;color:#fff;border:0;border-radius:6px;font-weight:700;font-size:15px;cursor:pointer;}
+  .member-btn:hover{background:#0f2942;}
+  .member-alert{background:#fef2f2;border:1px solid #fecaca;color:#b91c1c;padding:9px 12px;border-radius:6px;font-size:14px;margin-bottom:6px;}
+  .member-foot{text-align:center;margin:16px 0 0;font-size:14px;color:#475569;}
+</style>
+
+<%- include('../partials/footer') %>

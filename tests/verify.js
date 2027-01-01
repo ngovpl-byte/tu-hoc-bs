@@ -107,8 +107,8 @@ async function run() {
     assert.strictEqual(healthJson.ok, true);
     assert.strictEqual(healthJson.appsCount, 118);
 
-    console.log('2. Kiểm tra các trang công khai (8 chuyên ngành, 118 app, Tiếng Anh BS & ĐD, Telegram)...');
-    for (const p of ['/', '/chuyen-muc/da-lieu', '/chuyen-muc/tham-my-noi-khoa', '/chuyen-muc/noi-khoa', '/chuyen-muc/tieng-anh-y-khoa', '/chuyen-muc/cap-cuu-hoi-suc', '/chuyen-muc/phau-thuat-tao-hinh', '/chuyen-muc/giai-phau-hoc', '/chuyen-muc/nghien-cuu-khoa-hoc', '/hoc/gia-lap-lam-sang', '/hoc/tieng-anh-y-khoa-bac-si', '/hoc/tieng-anh-y-khoa-dieu-duong', '/apps/tieng-anh-y-khoa-bac-si/index.html', '/apps/tieng-anh-y-khoa-dieu-duong/index.html', '/apps/textbook-critical-care-8e-vincent/index.html', '/apps/medical-english-clear-simple-hull/index.html', '/apps/bates-physical-examination-14e/index.html', '/apps/bedside-clinics-medicine-part2-kundu/index.html', '/apps/cases-clinical-medicine-nejm-taichman/index.html', '/apps/cellular-molecular-immunology-abbas/index.html', '/apps/classification-drugs-pharmacology-udaykumar/index.html', '/apps/family-medicine-ambulatory-mengel/index.html', '/apps/kumar-clark-cases-clinical-medicine/index.html', '/apps/principles-pharmacology-moini/index.html', '/apps/step-up-family-medicine-ellis/index.html', '/apps/step-up-medicine-6e-agabegi/index.html', '/apps/focused-history-taking-osce-mccollum/index.html', '/apps/fishman-pulmonary-diseases-5e/index.html', '/apps/passmedicine-mrcp2-endocrine-2025/index.html', '/apps/dermoscopy-hair-nails-2e-tosti/index.html', '/apps/minimally-invasive-aesthetic-da-costa/index.html', '/apps/browns-skin-minor-surgery-5e/index.html', '/apps/systemic-drug-treatment-dermatology-2e/index.html', '/apps/acls/index.html', '/apps/filler-complications-van-loghem/index.html', '/apps/craniotomy-atlas-raabe/index.html', '/apps/mcminn-head-neck-anatomy/index.html', '/apps/netter-atlas-human-anatomy/index.html', '/apps/test-your-vocabulary-medicine-collin/index.html', '/apps/illustrated-anatomy-head-neck-fehrenbach/index.html', '/apps/sobotta-head-neck-neuroanatomy-16e/index.html', '/apps/dermatoscopy-non-pigmented-pink-think-blink/index.html', '/apps/dermoscopy-criteria-review-johr-stolz/index.html', '/apps/foot-problems-older-people-menz/index.html', '/apps/anatomy-facial-expression-zarins/index.html', '/apps/oxford-english-nursing-1-grice/index.html', '/mua-sach-dich', '/huong-dan']) {
+    console.log('2. Kiểm tra các trang công khai (7 khối chuyên khoa, 41 chuyên khoa nhỏ, 118 app, Tiếng Anh BS & ĐD, Telegram)...');
+    for (const p of ['/', '/chuyen-muc/noi-khoa', '/chuyen-muc/ngoai-khoa', '/chuyen-muc/san-phu-khoa', '/chuyen-muc/nhi-khoa', '/chuyen-muc/cap-cuu-hoi-suc', '/chuyen-muc/chuyen-khoa-le', '/chuyen-muc/co-so-ky-nang', '/chuyen-muc/tim-mach', '/chuyen-muc/ho-hap', '/chuyen-muc/co-xuong-khop', '/chuyen-muc/da-lieu-nhi-khoa', '/chuyen-muc/san-khoa', '/chuyen-muc/tam-than', '/chuyen-muc/da-lieu', '/chuyen-muc/tham-my-noi-khoa', '/chuyen-muc/tieng-anh-y-khoa', '/chuyen-muc/phau-thuat-tao-hinh', '/chuyen-muc/giai-phau-hoc', '/chuyen-muc/nghien-cuu-khoa-hoc', '/hoc/gia-lap-lam-sang', '/hoc/tieng-anh-y-khoa-bac-si', '/hoc/tieng-anh-y-khoa-dieu-duong', '/apps/tieng-anh-y-khoa-bac-si/index.html', '/apps/tieng-anh-y-khoa-dieu-duong/index.html', '/apps/textbook-critical-care-8e-vincent/index.html', '/apps/medical-english-clear-simple-hull/index.html', '/apps/bates-physical-examination-14e/index.html', '/apps/bedside-clinics-medicine-part2-kundu/index.html', '/apps/cases-clinical-medicine-nejm-taichman/index.html', '/apps/cellular-molecular-immunology-abbas/index.html', '/apps/classification-drugs-pharmacology-udaykumar/index.html', '/apps/family-medicine-ambulatory-mengel/index.html', '/apps/kumar-clark-cases-clinical-medicine/index.html', '/apps/principles-pharmacology-moini/index.html', '/apps/step-up-family-medicine-ellis/index.html', '/apps/step-up-medicine-6e-agabegi/index.html', '/apps/focused-history-taking-osce-mccollum/index.html', '/apps/fishman-pulmonary-diseases-5e/index.html', '/apps/passmedicine-mrcp2-endocrine-2025/index.html', '/apps/dermoscopy-hair-nails-2e-tosti/index.html', '/apps/minimally-invasive-aesthetic-da-costa/index.html', '/apps/browns-skin-minor-surgery-5e/index.html', '/apps/systemic-drug-treatment-dermatology-2e/index.html', '/apps/acls/index.html', '/apps/filler-complications-van-loghem/index.html', '/apps/craniotomy-atlas-raabe/index.html', '/apps/mcminn-head-neck-anatomy/index.html', '/apps/netter-atlas-human-anatomy/index.html', '/apps/test-your-vocabulary-medicine-collin/index.html', '/apps/illustrated-anatomy-head-neck-fehrenbach/index.html', '/apps/sobotta-head-neck-neuroanatomy-16e/index.html', '/apps/dermatoscopy-non-pigmented-pink-think-blink/index.html', '/apps/dermoscopy-criteria-review-johr-stolz/index.html', '/apps/foot-problems-older-people-menz/index.html', '/apps/anatomy-facial-expression-zarins/index.html', '/apps/oxford-english-nursing-1-grice/index.html', '/mua-sach-dich', '/huong-dan']) {
       const r = await req(null, p);
       assert.strictEqual(r.status, 200, `Trang ${p} phải trả 200`);
       const text = await r.text();
@@ -122,10 +122,10 @@ async function run() {
 
     const homeHtml = await (await req(null, '/')).text();
     assert.ok(homeHtml.includes('118 Ứng dụng tự học'));
-    assert.ok(homeHtml.includes('8 Chuyên ngành'));
+    assert.ok(homeHtml.includes('7 Khối chuyên ngành · 41 Chuyên khoa'));
     assert.ok(homeHtml.includes('Tiếng Anh Bác sĩ &amp; Điều dưỡng'));
-    assert.ok(homeHtml.includes('Mua App Học'));
-    assert.ok(homeHtml.includes('Mua sách dịch'));
+    assert.ok(!homeHtml.includes('Mua App Học'), 'Trang chủ không còn nút mua nổi bật');
+    assert.ok(!/\d{1,3}(\.\d{3})+đ/.test(homeHtml), 'Trang chủ không hiển thị giá tiền');
     assert.ok(homeHtml.includes('<meta name="description"'));
     assert.ok(homeHtml.includes('<link rel="canonical"'));
     assert.ok(homeHtml.includes('application/ld+json'));
@@ -577,6 +577,106 @@ async function run() {
     const tgOrderPaid = await db.prepare('SELECT * FROM app_orders WHERE id = ?').get(tgOrder.id);
     assert.strictEqual(tgOrderPaid.status, 'paid');
 
+    // Xin mở khóa miễn phí: phải có tài khoản đăng ký + Admin duyệt
+    const FILLER = 'filler-complications-van-loghem';
+    const guestReq = await req(null, '/api/paywall/requests', {
+      method: 'POST',
+      headers: { 'content-type': 'application/json' },
+      body: JSON.stringify({ app_slug: FILLER })
+    });
+    assert.strictEqual(guestReq.status, 401, 'Khách chưa đăng ký không được xin mở khóa');
+    assert.strictEqual((await guestReq.json()).needLogin, true);
+
+    const memberJar = new CookieJar();
+    const regPage = await (await req(memberJar, '/auth/dang-ky')).text();
+    const regCsrf = extractCsrf(regPage);
+    assert.ok(regCsrf);
+    const regRes = await req(memberJar, '/auth/dang-ky', {
+      method: 'POST',
+      headers: { 'content-type': 'application/x-www-form-urlencoded' },
+      body: new URLSearchParams({
+        _csrf: regCsrf, username: 'hocvien.a', email: 'a@example.com',
+        password: 'matkhau123', password2: 'matkhau123', next: '/hoc/' + FILLER
+      }).toString()
+    });
+    assert.strictEqual(regRes.status, 302);
+    assert.strictEqual(regRes.headers.get('location'), '/hoc/' + FILLER);
+
+    const badNext = await req(null, '/auth/dang-nhap?next=//evil.com');
+    assert.strictEqual(badNext.status, 200);
+
+    const mReq = await req(memberJar, '/api/paywall/requests', {
+      method: 'POST',
+      headers: { 'content-type': 'application/json' },
+      body: JSON.stringify({ app_slug: FILLER, note: 'xin học' })
+    });
+    assert.strictEqual(mReq.status, 201);
+    const mReqJson = await mReq.json();
+    assert.strictEqual(mReqJson.status, 'pending');
+    const mReq2 = await req(memberJar, '/api/paywall/requests', {
+      method: 'POST',
+      headers: { 'content-type': 'application/json' },
+      body: JSON.stringify({ app_slug: FILLER })
+    });
+    assert.strictEqual(mReq2.status, 200, 'Yêu cầu đang chờ không tạo trùng');
+
+    const pendingHtml = await (await req(memberJar, `/apps/${FILLER}/index.html`)).text();
+    assert.ok(pendingHtml.includes('paywall-preview-gate.js'), 'Chưa duyệt thì vẫn bị giới hạn 30%');
+    assert.ok(/"member":\{"username":"hocvien.a"/.test(pendingHtml));
+
+    const strangerApprove = await req(null, '/api/telegram/webhook', {
+      method: 'POST',
+      headers: { 'content-type': 'application/json', 'x-telegram-bot-api-secret-token': 'tg-sec-999' },
+      body: JSON.stringify({
+        update_id: 3,
+        callback_query: { id: 'cq2', from: { id: 1 }, message: { chat: { id: 12345 } }, data: `req_approve:${mReqJson.requestCode}` }
+      })
+    });
+    assert.strictEqual(strangerApprove.status, 200);
+    const stillPending = await db.prepare('SELECT status FROM unlock_requests WHERE request_code = ?').get(mReqJson.requestCode);
+    assert.strictEqual(stillPending.status, 'pending', 'Chỉ Admin mới duyệt được');
+
+    const adminApproveReq = await req(null, '/api/telegram/webhook', {
+      method: 'POST',
+      headers: { 'content-type': 'application/json', 'x-telegram-bot-api-secret-token': 'tg-sec-999' },
+      body: JSON.stringify({
+        update_id: 4,
+        callback_query: { id: 'cq3', from: { id: 99999 }, message: { chat: { id: 99999 } }, data: `req_approve:${mReqJson.requestCode}` }
+      })
+    });
+    assert.strictEqual(adminApproveReq.status, 200);
+    const approvedRow = await db.prepare('SELECT status FROM unlock_requests WHERE request_code = ?').get(mReqJson.requestCode);
+    assert.strictEqual(approvedRow.status, 'approved');
+
+    const fullMemberHtml = await (await req(memberJar, `/apps/${FILLER}/index.html`)).text();
+    assert.strictEqual(fullMemberHtml.includes('paywall-preview-gate.js'), false, 'Đã duyệt thì mở 100% cho tài khoản');
+    const otherGuestHtml = await (await req(null, `/apps/${FILLER}/index.html`)).text();
+    assert.ok(otherGuestHtml.includes('paywall-preview-gate.js'), 'Khách khác vẫn bị giới hạn');
+
+    // Giảm giá thành viên 30%
+    const { applyMemberDiscount } = require('../services/paymentService');
+    const guestOrderRes = await req(null, '/api/paywall/orders', {
+      method: 'POST',
+      headers: { 'content-type': 'application/json' },
+      body: JSON.stringify({ app_slug: FILLER })
+    });
+    const guestOrder = await guestOrderRes.json();
+    const memberOrderRes = await req(memberJar, '/api/paywall/orders', {
+      method: 'POST',
+      headers: { 'content-type': 'application/json' },
+      body: JSON.stringify({ app_slug: FILLER })
+    });
+    const memberOrder = await memberOrderRes.json();
+    assert.strictEqual(guestOrder.discountPercent, 0);
+    assert.strictEqual(memberOrder.discountPercent, 30);
+    assert.strictEqual(memberOrder.amountVnd, applyMemberDiscount(guestOrder.amountVnd, 30));
+    assert.ok(memberOrder.amountVnd < guestOrder.amountVnd, 'Thành viên phải được giảm giá');
+    const memberAccountHtml = await (await req(memberJar, '/auth/tai-khoan')).text();
+    assert.ok(memberAccountHtml.includes('giảm 30%'));
+    assert.ok(memberAccountHtml.includes('hocvien.a'));
+    const accountGuest = await req(null, '/auth/tai-khoan');
+    assert.strictEqual(accountGuest.status, 302);
+
     console.log('12. Kiểm tra dữ liệu BOOK_CHAPTERS & render thực tế của các app Tiếng Anh Y khoa...');
     const enExpect = [
       ['medical-english-gross-baumgart', 10],
@@ -662,6 +762,7 @@ async function run() {
     assert.strictEqual(unauthTtsDl.status, 403, 'Khách ngoài không được phép kích hoạt tải model TTS');
 
     // Kiểm tra Server-side Paywall cho app inline (acls) ở chế độ preview 30%
+    await db.prepare("UPDATE apps SET is_paid = 1 WHERE slug = 'acls'").run();
     const aclsPreviewHtml = await (await req(null, '/apps/acls/index.html')).text();
     assert.ok(/["']?__locked["']?\s*:\s*true/.test(aclsPreviewHtml), 'acls preview phải khóa các ca sau 30% từ server');
     const aclsFullHtml = await (await req(comboJar, '/apps/acls/index.html')).text();

@@ -30,13 +30,18 @@ const {
   getBaseUrl,
   createOrderRecord,
   notifyTelegramOrderPaid,
-  setupTelegramWebhook
+  setupTelegramWebhook,
+  callTelegramApi
 } = require('../services/telegramBot');
 const {
   extractEmail,
   sendOrderThankYouEmail,
   sendTestEmail
 } = require('../services/emailService');
+const {
+  revokeUnlockRequest
+} = require('../services/memberService');
+const { decideUnlockRequest } = require('../services/telegramBot');
 
 function createAdminRouter() {
   const router = express.Router();
@@ -481,12 +486,13 @@ function createAdminRouter() {
         return res.redirect('/admin/categories');
       }
       const accent = /^#[0-9a-fA-F]{6}$/.test(String(req.body.accent || '')) ? req.body.accent : '#0d7377';
+      const groupSlug = String(req.body.group_slug || '').trim() || 'chuyen-khoa-le';
       const heroSubtitle = String(req.body.hero_subtitle || '').trim();
       const sortOrder = parseInt(req.body.sort_order, 10) || 10;
 
       await db.prepare(
-        'INSERT INTO categories (name, slug, accent, hero_subtitle, sort_order) VALUES (?, ?, ?, ?, ?)'
-      ).run(name, slug, accent, heroSubtitle, sortOrder);
+        'INSERT INTO categories (name, slug, group_slug, accent, hero_subtitle, sort_order) VALUES (?, ?, ?, ?, ?, ?)'
+      ).run(name, slug, groupSlug, accent, heroSubtitle, sortOrder);
       await db.flush();
       setFlash(req, 'success', `Đã thêm chuyên mục "${name}".`);
       res.redirect('/admin/categories');
@@ -503,12 +509,13 @@ function createAdminRouter() {
         return res.redirect('/admin/categories');
       }
       const accent = /^#[0-9a-fA-F]{6}$/.test(String(req.body.accent || '')) ? req.body.accent : '#0d7377';
+      const groupSlug = String(req.body.group_slug || '').trim() || 'chuyen-khoa-le';
       const heroSubtitle = String(req.body.hero_subtitle || '').trim();
       const sortOrder = parseInt(req.body.sort_order, 10) || 0;
 
       await db.prepare(
-        'UPDATE categories SET name = ?, accent = ?, hero_subtitle = ?, sort_order = ? WHERE id = ?'
-      ).run(name, accent, heroSubtitle, sortOrder, req.params.id);
+        'UPDATE categories SET name = ?, group_slug = ?, accent = ?, hero_subtitle = ?, sort_order = ? WHERE id = ?'
+      ).run(name, groupSlug, accent, heroSubtitle, sortOrder, req.params.id);
       await db.flush();
       setFlash(req, 'success', `Đã cập nhật chuyên mục "${name}".`);
       res.redirect('/admin/categories');
@@ -645,6 +652,20 @@ function createAdminRouter() {
       const payCfg = await getPaymentConfig(db);
       const apps = await db.prepare('SELECT id, slug, title, is_paid, price_vnd FROM apps ORDER BY sort_order ASC, id ASC').all();
       const orders = await db.prepare('SELECT * FROM app_orders ORDER BY id DESC LIMIT 100').all();
+      const unlockRequests = await db.prepare(`
+        SELECT r.*, m.username AS member_username, m.email AS member_email
+        FROM unlock_requests r
+        LEFT JOIN members m ON m.id = r.member_id
+        ORDER BY CASE r.status WHEN 'pending' THEN 0 ELSE 1 END, r.id DESC
+        LIMIT 100
+      `).all();
+      const membersRow = await db.prepare('SELECT COUNT(*) AS cnt FROM members').get();
+      const members = await db.prepare(`
+        SELECT m.id, m.username, m.email, m.created_at,
+          (SELECT COUNT(*) FROM member_unlocks u WHERE u.member_id = m.id) AS unlock_count,
+          (SELECT COUNT(*) FROM app_orders o WHERE o.member_id = m.id AND o.status = 'paid') AS paid_count
+        FROM members m ORDER BY m.id DESC LIMIT 50
+      `).all();
       const base = getBaseUrl(req);
       const webhookUrl = `${base}/api/payments/webhook`;
       const telegramWebhookUrl = `${base}/api/telegram/webhook`;
@@ -654,6 +675,9 @@ function createAdminRouter() {
         payCfg,
         apps,
         orders,
+        unlockRequests,
+        members,
+        membersCount: Number((membersRow && membersRow.cnt) || 0),
         webhookUrl,
         telegramWebhookUrl,
         formatVnd,
@@ -677,6 +701,8 @@ function createAdminRouter() {
         ? Math.max(0, Math.min(100, parsedPreviewRaw))
         : 30;
       const comboPriceVnd = Math.max(1000, parseInt(req.body.combo_price_vnd, 10) || 199000);
+      const parsedDiscountRaw = parseInt(req.body.member_discount_percent, 10);
+      const memberDiscountPercent = Number.isFinite(parsedDiscountRaw) ? Math.max(0, Math.min(90, parsedDiscountRaw)) : 30;
       const tgBotToken = String(req.body.telegram_bot_token || '').trim().slice(0, 180);
       const tgBotUsername = String(req.body.telegram_bot_username || '').replace(/^@+/, '').trim().slice(0, 80);
       const tgAdminChatId = String(req.body.telegram_admin_chat_id || '').trim().slice(0, 60);
@@ -699,6 +725,7 @@ function createAdminRouter() {
         ['app_price_default', String(parsedDefault)],
         ['free_preview_percent', String(freePreviewPercent)],
         ['combo_price_vnd', String(comboPriceVnd)],
+        ['member_discount_percent', String(memberDiscountPercent)],
         ['telegram_bot_token', tgBotToken],
         ['telegram_bot_username', tgBotUsername],
         ['telegram_admin_chat_id', tgAdminChatId],
@@ -832,6 +859,76 @@ function createAdminRouter() {
       await db.prepare("UPDATE app_orders SET status = 'cancelled' WHERE id = ?").run(req.params.id);
       await db.flush();
       setFlash(req, 'success', 'Đã hủy đơn hàng.');
+      res.redirect('/admin/orders');
+    } catch (err) {
+      next(err);
+    }
+  });
+
+  // === YÊU CẦU XIN MỞ KHÓA MIỄN PHÍ CỦA THÀNH VIÊN (Admin duyệt) ===
+  router.post('/requests/:code/approve', verifyCsrf, async (req, res, next) => {
+    try {
+      const cfg = await getPaymentConfig(db);
+      const result = await decideUnlockRequest(db, cfg, req.params.code, true, getBaseUrl(req));
+      setFlash(req, result.ok ? 'success' : 'error', result.ok ? 'Đã duyệt: tài khoản này được mở khóa học liệu.' : result.error);
+      res.redirect('/admin/orders');
+    } catch (err) {
+      next(err);
+    }
+  });
+
+  router.post('/requests/:code/reject', verifyCsrf, async (req, res, next) => {
+    try {
+      const cfg = await getPaymentConfig(db);
+      const result = await decideUnlockRequest(db, cfg, req.params.code, false, getBaseUrl(req));
+      setFlash(req, result.ok ? 'success' : 'error', result.ok ? 'Đã từ chối yêu cầu.' : result.error);
+      res.redirect('/admin/orders');
+    } catch (err) {
+      next(err);
+    }
+  });
+
+  router.post('/requests/:code/revoke', verifyCsrf, async (req, res, next) => {
+    try {
+      const result = await revokeUnlockRequest(db, req.params.code);
+      setFlash(req, result.ok ? 'success' : 'error', result.ok ? 'Đã thu hồi quyền mở khóa của tài khoản.' : result.error);
+      res.redirect('/admin/orders');
+    } catch (err) {
+      next(err);
+    }
+  });
+
+  router.post('/members/:id/reset-password', verifyCsrf, async (req, res, next) => {
+    try {
+      const member = await db.prepare('SELECT id, username FROM members WHERE id = ?').get(req.params.id);
+      if (!member) {
+        setFlash(req, 'error', 'Không tìm thấy thành viên.');
+        return res.redirect('/admin/orders');
+      }
+      const temp = crypto.randomBytes(5).toString('hex');
+      await db.prepare('UPDATE members SET password_hash = ? WHERE id = ?').run(await bcrypt.hash(temp, 10), member.id);
+      await db.flush();
+      setFlash(req, 'success', `Đã đặt lại mật khẩu cho "${member.username}": ${temp} (gửi cho thành viên, họ có thể tự đổi trong trang Tài khoản).`);
+      res.redirect('/admin/orders');
+    } catch (err) {
+      next(err);
+    }
+  });
+
+  router.post('/orders/telegram/test', verifyCsrf, async (req, res, next) => {
+    try {
+      const cfg = await getPaymentConfig(db);
+      if (!cfg.telegramBotToken || !cfg.telegramAdminChatId) {
+        setFlash(req, 'error', 'Chưa điền Bot Token hoặc Admin Chat ID. Lưu cấu hình trước.');
+        return res.redirect('/admin/orders');
+      }
+      const r = await callTelegramApi(cfg.telegramBotToken, 'sendMessage', {
+        chat_id: cfg.telegramAdminChatId,
+        text: '✅ Bot Tự học BS đã kết nối. Tin nhắn xin mở khóa từ thành viên sẽ hiện ở đây kèm nút Duyệt / Từ chối.'
+      });
+      setFlash(req, r && r.ok ? 'success' : 'error', r && r.ok
+        ? 'Đã gửi tin thử tới Telegram của bạn — kết nối hoạt động.'
+        : `Telegram báo lỗi: ${(r && r.description) || 'không rõ'}. Kiểm tra Token và Chat ID (nhắn /myid cho Bot; bạn phải bấm Start Bot trước).`);
       res.redirect('/admin/orders');
     } catch (err) {
       next(err);

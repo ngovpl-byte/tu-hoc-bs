@@ -10,6 +10,7 @@
   const buyBooksHref = isStaticMode ? `${assetBase}mua-sach-dich/index.html` : '/mua-sach-dich';
   const catHref = (slug) => isStaticMode ? `${assetBase}chuyen-muc/${slug}/index.html` : `/chuyen-muc/${slug}`;
   const catList = (typeof categories !== 'undefined' && Array.isArray(categories)) ? categories : [];
+  const groupsList = (typeof specialtyGroups !== 'undefined' && Array.isArray(specialtyGroups)) ? specialtyGroups : [];
 %>
   <footer class="asps-footer" id="footer">
     <div class="asps-container">
@@ -24,9 +25,6 @@
           <div class="asps-social-grid" aria-label="Liên kết nhanh">
             <a href="<%= homeHref %>" class="asps-orange-circle" title="Trang chủ" aria-label="Trang chủ">
               <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 10.5L12 3l9 7.5V21a1 1 0 0 1-1 1h-5v-7H9v7H4a1 1 0 0 1-1-1v-10.5z"/></svg>
-            </a>
-            <a href="<%= buyBooksHref %>" class="asps-orange-circle" title="Mua sách dịch" aria-label="Mua sách dịch">
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
             </a>
             <a href="<%= guideHref %>" class="asps-orange-circle" title="Hướng dẫn" aria-label="Hướng dẫn">
               <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M9.5 9a2.5 2.5 0 1 1 4 2c-.9.6-1.5 1.2-1.5 2v1"/><circle cx="12" cy="17" r=".8" fill="currentColor"/></svg>
@@ -44,24 +42,23 @@
             <li><a href="<%= homeHref %>">Trang chủ</a></li>
             <li><a href="<%= homeHref %>#procedure-bands">Nhóm Chuyên khoa</a></li>
             <li><a href="<%= homeHref %>#catalog-directory">Kho Học liệu</a></li>
-            <li><a href="<%= buyBooksHref %>">Mua sách dịch (Telegram)</a></li>
             <li><a href="<%= guideHref %>">Hướng dẫn</a></li>
             <% if (!isStaticMode) { %><li><a href="/admin">Quản trị</a></li><% } %>
           </ul>
 
           <div class="asps-footer-group">
-            <strong>CHUYÊN KHOA LÂM SÀNG</strong>
+            <strong>KHỐI CHUYÊN KHOA LỚN (<%= groupsList.length %>)</strong>
             <div class="asps-footer-inline-links">
-              <% catList.slice(0, 6).forEach(cat => { %>
-                <a href="<%= catHref(cat.slug) %>"><%= cat.name %></a>
+              <% groupsList.forEach(grp => { %>
+                <a href="<%= catHref(grp.slug) %>"><%= grp.name %></a>
               <% }) %>
             </div>
           </div>
 
           <div class="asps-footer-group">
-            <strong>CHUYÊN ĐỀ CHUYÊN SÂU</strong>
+            <strong>CHUYÊN KHOA TIÊU BIỂU</strong>
             <div class="asps-footer-inline-links">
-              <% catList.slice(6).forEach(cat => { %>
+              <% catList.filter(c => ['noi-tong-quat','tim-mach','ho-hap','noi-tiet','co-xuong-khop','y-hoc-gia-dinh','phau-thuat-tao-hinh','ngoai-than-kinh','da-lieu-nhi-khoa','cap-cuu','hoi-suc-tich-cuc','da-lieu','tham-my-noi-khoa','giai-phau-hoc','tieng-anh-y-khoa'].includes(c.slug)).forEach(cat => { %>
                 <a href="<%= catHref(cat.slug) %>"><%= cat.name %></a>
               <% }) %>
             </div>

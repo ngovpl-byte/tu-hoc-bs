@@ -2,12 +2,14 @@
 
 const express = require('express');
 const { getDb } = require('../db/database');
+const { SPECIALTY_GROUPS } = require('../db/seedCatalog');
 const { getSafeBaseUrl, createRateLimiter } = require('../middleware/security');
 const { buildAppUrl, parseHighlights } = require('../services/staticExporter');
 const {
   getPaymentConfig,
   getEffectiveAppPrice,
   getAppAccessMode,
+  applyMemberDiscount,
   appendUnlockCookie,
   formatVnd
 } = require('../services/paymentService');
@@ -102,6 +104,9 @@ function createPublicRouter() {
         { loc: `${base}/mua-sach-dich`, priority: '0.8', changefreq: 'weekly' },
         { loc: `${base}/huong-dan`, priority: '0.7', changefreq: 'monthly' }
       ];
+      for (const g of SPECIALTY_GROUPS) {
+        urls.push({ loc: `${base}/chuyen-muc/${encodeURIComponent(g.slug)}`, priority: '0.85', changefreq: 'weekly' });
+      }
       for (const c of cats) {
         urls.push({ loc: `${base}/chuyen-muc/${encodeURIComponent(c.slug)}`, priority: '0.8', changefreq: 'weekly' });
       }
@@ -174,14 +179,11 @@ function createPublicRouter() {
   });
 
   const LEGACY_CATEGORY_REDIRECTS = {
-    'da-lieu-nhi-khoa': 'da-lieu',
     'mong-va-toc': 'da-lieu',
+    'soi-da-toc-mong': 'da-lieu',
     'nhiem-trung-sti': 'da-lieu',
     'sac-to-da': 'da-lieu',
-    'laser-thiet-bi-nang-luong': 'tham-my-noi-khoa',
-    'y-hoc-gia-dinh': 'noi-khoa',
-    'tim-mach': 'noi-khoa',
-    'ngoai-than-kinh': 'phau-thuat-tao-hinh'
+    'laser-thiet-bi-nang-luong': 'tham-my-noi-khoa'
   };
 
   router.get('/chuyen-muc/:slug', async (req, res, next) => {
@@ -192,40 +194,84 @@ function createPublicRouter() {
       const categoriesList = typeof db.getCachedCategories === 'function'
         ? await db.getCachedCategories()
         : await db.prepare('SELECT * FROM categories ORDER BY sort_order ASC, id ASC').all();
+
       const category = categoriesList.find((c) => c.slug === req.params.slug);
-      if (!category) {
+      const group = !category ? SPECIALTY_GROUPS.find((g) => g.slug === req.params.slug) : null;
+
+      if (!category && !group) {
         return res.status(404).render('error', {
           title: 'Không tìm thấy chuyên mục',
           message: 'Chuyên mục bạn tìm kiếm không tồn tại.'
         });
       }
-      const { apps, payCfg } = await loadPublishedApps(category.id);
+
+      const isGroupPage = Boolean(group);
+      const target = isGroupPage ? group : category;
+      const parentGroup = isGroupPage
+        ? group
+        : (SPECIALTY_GROUPS.find((g) => g.slug === category.group_slug) || null);
+      const childCategories = isGroupPage
+        ? categoriesList.filter((c) => c.group_slug === group.slug)
+        : [];
+      const siblingCategories = !isGroupPage
+        ? categoriesList.filter((c) => c.group_slug === category.group_slug)
+        : [];
+
+      let apps;
+      let payCfg;
+      if (isGroupPage) {
+        const loaded = await loadPublishedApps();
+        payCfg = loaded.payCfg;
+        const childIdSet = new Set(childCategories.map((c) => Number(c.id)));
+        apps = loaded.apps.filter((a) => childIdSet.has(Number(a.category_id)));
+      } else {
+        const loaded = await loadPublishedApps(category.id);
+        payCfg = loaded.payCfg;
+        apps = loaded.apps;
+      }
+
       const base = getSeoBaseUrl(req);
-      const catUrl = `${base}/chuyen-muc/${encodeURIComponent(category.slug)}`;
+      const catUrl = `${base}/chuyen-muc/${encodeURIComponent(target.slug)}`;
+      const breadcrumbItems = [
+        { '@type': 'ListItem', position: 1, name: 'Trang chủ', item: `${base}/` }
+      ];
+      if (!isGroupPage && parentGroup) {
+        breadcrumbItems.push({
+          '@type': 'ListItem',
+          position: 2,
+          name: parentGroup.name,
+          item: `${base}/chuyen-muc/${encodeURIComponent(parentGroup.slug)}`
+        });
+        breadcrumbItems.push({ '@type': 'ListItem', position: 3, name: target.name, item: catUrl });
+      } else {
+        breadcrumbItems.push({ '@type': 'ListItem', position: 2, name: target.name, item: catUrl });
+      }
+
       res.render('public/category', {
-        title: category.name,
-        category,
+        title: target.name,
+        category: target,
+        isGroupPage,
+        parentGroup,
+        childCategories,
+        siblingCategories,
         apps,
         payCfg,
-        canonicalPath: `/chuyen-muc/${category.slug}`,
-        metaDescription: `${category.name}: ${apps.length} ứng dụng tự học sách chuyên ngành, MCQ, Spot Test và case lâm sàng tại Tự học BS.`,
-        metaKeywords: `${category.name}, tự học ${category.name}, mcq ${category.name}, sách dịch y khoa`,
+        canonicalPath: `/chuyen-muc/${target.slug}`,
+        metaDescription: `${target.name}: ${apps.length} ứng dụng tự học sách chuyên ngành, MCQ, Spot Test và case lâm sàng tại Tự học BS.`,
+        metaKeywords: `${target.name}, tự học ${target.name}, mcq ${target.name}, sách dịch y khoa`,
         jsonLd: {
           '@context': 'https://schema.org',
           '@graph': [
             {
               '@type': 'BreadcrumbList',
-              itemListElement: [
-                { '@type': 'ListItem', position: 1, name: 'Trang chủ', item: `${base}/` },
-                { '@type': 'ListItem', position: 2, name: category.name, item: catUrl }
-              ]
+              itemListElement: breadcrumbItems
             },
             {
               '@type': 'CollectionPage',
-              name: category.name,
+              name: target.name,
               url: catUrl,
               inLanguage: 'vi',
-              description: category.hero_subtitle || category.description || `${category.name} — Thư viện học liệu Tự học BS`,
+              description: target.hero_subtitle || target.description || `${target.name} — Thư viện học liệu Tự học BS`,
               mainEntity: {
                 '@type': 'ItemList',
                 numberOfItems: apps.length,
@@ -294,7 +340,9 @@ function createPublicRouter() {
       const isLocked = accessMode === 'locked';
       const isPreview = accessMode === 'preview';
       const isAdminBypass = Boolean(isAdmin && !forcePreview && payCfg.paywallEnabled && Number(app.is_paid) === 1 && accessMode === 'full');
-      const effPrice = getEffectiveAppPrice(app, payCfg);
+      const effPrice = (req.session && req.session.member)
+        ? applyMemberDiscount(getEffectiveAppPrice(app, payCfg), payCfg.memberDiscountPercent)
+        : getEffectiveAppPrice(app, payCfg);
 
       const { apps: siblingApps } = app.category_id
         ? await loadPublishedApps(app.category_id)
@@ -419,7 +467,7 @@ function createPublicRouter() {
     res.render('public/guide', {
       title: 'Hướng dẫn sử dụng',
       canonicalPath: '/huong-dan',
-      metaDescription: 'Hướng dẫn sử dụng cổng tự học y khoa Tự học BS: học thử 30%, thanh toán VietQR, mở khóa qua Bot Telegram và lưu tiến độ.',
+      metaDescription: 'Hướng dẫn sử dụng cổng tự học y khoa Tự học BS: học thử 30% đầu miễn phí, mua hoặc xin mở khóa bằng tài khoản đăng ký và lưu tiến độ.',
       jsonLd: {
         '@context': 'https://schema.org',
         '@type': 'BreadcrumbList',

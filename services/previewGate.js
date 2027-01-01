@@ -8,6 +8,7 @@ const {
   getPaymentConfig,
   getEffectiveAppPrice,
   getAppAccessMode,
+  applyMemberDiscount,
   formatVnd
 } = require('./paymentService');
 
@@ -164,12 +165,12 @@ function gateDataArray(key, arr, ratio, percent, counts) {
                 type: 'callout',
                 style: 'warning',
                 title: `🔒 Đã hết ${percent}% học thử miễn phí`,
-                text: `Bạn đã xem hết ${limit}/${total} chương đầu miễn phí. Vui lòng mua mã mở khóa qua VietQR hoặc Bot Telegram để học tiếp toàn bộ 100% chương, MCQ, Spot Test, Slide và Tự luận.`
+                text: `Bạn đã xem hết ${limit}/${total} chương đầu miễn phí. Vui lòng mua hoặc xin mở khóa (cần tài khoản đăng ký, quản trị viên duyệt) để học tiếp toàn bộ 100% chương, MCQ, Spot Test, Slide và Tự luận.`
               }
             ],
             heading: `🔒 Nội dung trả phí (sau ${percent}% học thử)`,
             paragraphs: [
-              `Bạn đã học hết ${percent}% đầu miễn phí (${limit}/${total} phần). Hãy mua mã mở khóa để truy cập 100% nội dung.`
+              `Bạn đã học hết ${percent}% đầu miễn phí (${limit}/${total} phần). Hãy mua hoặc xin mở khóa để truy cập 100% nội dung.`
             ],
             bullets: [],
             tables: [],
@@ -187,9 +188,9 @@ function gateDataArray(key, arr, ratio, percent, counts) {
         chapter: 0,
         layout: 'title',
         title: `🔒 Đã hết ${percent}% học thử miễn phí (${limit}/${total} slide)`,
-        subtitle: `Mở khóa toàn bộ ${total} slide qua VietQR hoặc Bot Telegram`,
+        subtitle: `Mua hoặc xin mở khóa để xem toàn bộ ${total} slide`,
         bullets: [
-          'Bấm nút Mở khóa ở thanh trên cùng để quét mã VietQR hoặc mở Bot Telegram nhận mã tự động.'
+          'Bấm vào slide bị khóa để chọn phương án mua hoặc xin mở khóa.'
         ],
         speakerNotes: ''
       });
@@ -421,9 +422,9 @@ function gateInlineAppHtml(slug, html, ratio, percent) {
             prompt: `Ca lâm sàng này thuộc phần trả phí sau ${percent}% học thử miễn phí.`,
             options: [
               {
-                text: 'Mua mã mở khóa để học toàn bộ 12 ca ACLS',
+                text: 'Mua hoặc xin mở khóa để học toàn bộ 12 ca ACLS',
                 correct: true,
-                explain: 'Bấm nút Mở khóa ở thanh trên cùng.'
+                explain: 'Bấm vào đây để chọn phương án mua hoặc xin mở khóa.'
               }
             ]
           }
@@ -579,7 +580,7 @@ function gateInlineAppHtml(slug, html, ratio, percent) {
               ...item,
               __locked: true,
               title: titleStr.startsWith('🔒') ? titleStr : `🔒 ${titleStr}`,
-              content: `# 🔒 Nội dung trả phí\n\nBạn đã xem hết ${percent}% đầu miễn phí. Vui lòng bấm nút **Mua mã VietQR** hoặc **Bot Telegram** ở thanh trên cùng để mở khóa toàn bộ 100% học liệu NCKH.`
+              content: `# 🔒 Nội dung trả phí\n\nBạn đã xem hết ${percent}% đầu miễn phí. Vui lòng mua hoặc xin mở khóa để học toàn bộ 100% học liệu NCKH.`
             };
           }
         });
@@ -620,7 +621,7 @@ function gateInlineAppHtml(slug, html, ratio, percent) {
 
 function injectPreviewGateScript(html, config) {
   const safeJson = JSON.stringify(config).replace(/</g, '\\u003c');
-  const snippet = `<script>window.__THBS_PREVIEW__=${safeJson};</script><script src="/js/paywall-preview-gate.js?v=2"></script>`;
+  const snippet = `<script>window.__THBS_PREVIEW__=${safeJson};</script><script src="/js/unlock-request.js?v=1"></script><script src="/js/paywall-preview-gate.js?v=4"></script>`;
   // Force fresh fetch of data/*.js in preview mode so 7-day cached unlocked copies are bypassed
   const previewQs = config.forcePreview ? '&preview=1' : '';
   const bustedHtml = html.replace(
@@ -659,7 +660,7 @@ function createPreviewGateMiddleware(db, appsRoot) {
         if ((req.headers.accept || '').includes('application/json') || req.path.endsWith('.json')) {
           return res.status(402).json({ error: 'Ứng dụng này yêu cầu mở khóa.', appSlug: slug });
         }
-        return res.status(402).send(`<!DOCTYPE html><html lang="vi"><head><meta charset="utf-8"><title>Cần mở khóa</title></head><body style="font-family:sans-serif;text-align:center;padding:48px 16px;background:#f8fafc;color:#0f2942;"><h2>Ứng dụng này cần mở khóa để truy cập</h2><p style="margin:12px 0 20px;color:#475569;">Vui lòng mở trang học chính thức để thanh toán qua VietQR hoặc nhập mã mở khóa.</p><a href="/hoc/${encodeURIComponent(slug)}" style="display:inline-block;padding:10px 18px;background:#0d7377;color:#fff;text-decoration:none;border-radius:6px;font-weight:700;">Đi tới trang mở khóa →</a></body></html>`);
+        return res.status(402).send(`<!DOCTYPE html><html lang="vi"><head><meta charset="utf-8"><title>Cần mở khóa</title></head><body style="font-family:sans-serif;text-align:center;padding:48px 16px;background:#f8fafc;color:#0f2942;"><h2>Ứng dụng này cần mở khóa để truy cập</h2><p style="margin:12px 0 20px;color:#475569;">Vui lòng mở trang học chính thức để mua hoặc xin mở khóa.</p><a href="/hoc/${encodeURIComponent(slug)}" style="display:inline-block;padding:10px 18px;background:#0d7377;color:#fff;text-decoration:none;border-radius:6px;font-weight:700;">Đi tới trang mở khóa →</a></body></html>`);
       }
 
       const relPath = req.path === '/' ? '/index.html' : req.path;
@@ -670,9 +671,20 @@ function createPreviewGateMiddleware(db, appsRoot) {
         const html = await loadAppResource(appsRoot, slug, relPath);
         if (html === null) return next();
 
-        const priceVnd = getEffectiveAppPrice(appRow, payCfg);
-        const comboPriceVnd = payCfg.comboPriceVnd || 199000;
+        const isMember = Boolean(req.session && req.session.member);
+        const discountPercent = payCfg.memberDiscountPercent || 0;
+        const listPriceVnd = getEffectiveAppPrice(appRow, payCfg);
+        const listComboVnd = payCfg.comboPriceVnd || 199000;
+        const priceVnd = isMember ? applyMemberDiscount(listPriceVnd, discountPercent) : listPriceVnd;
+        const comboPriceVnd = isMember ? applyMemberDiscount(listComboVnd, discountPercent) : listComboVnd;
         let totalAppsCount = 0;
+        let telegramUrl = '';
+        try {
+          if (db.getCachedSettings) {
+            const st = (await db.getCachedSettings()) || {};
+            telegramUrl = String(st.telegram_url || '').trim();
+          }
+        } catch (e) { /* ignore */ }
         try {
           if (db.getCachedPublishedCount) {
             totalAppsCount = Number(await db.getCachedPublishedCount()) || 0;
@@ -689,10 +701,17 @@ function createPreviewGateMiddleware(db, appsRoot) {
           forcePreview: Boolean(req.query && req.query.preview === '1'),
           priceVnd,
           priceFormatted: formatVnd(priceVnd),
+          listPriceFormatted: formatVnd(listPriceVnd),
+          listComboPriceFormatted: formatVnd(listComboVnd),
+          memberDiscountPercent: discountPercent,
           comboPriceVnd,
           comboPriceFormatted: formatVnd(comboPriceVnd),
           totalAppsCount,
           telegramBotUsername: payCfg.telegramBotUsername || '',
+          telegramUrl,
+          member: (req.session && req.session.member)
+            ? { username: req.session.member.username, display_name: req.session.member.display_name }
+            : null,
           unlockPageUrl: `/hoc/${encodeURIComponent(slug)}`
         };
 

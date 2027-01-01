@@ -15,11 +15,19 @@
     <div class="form-grid">
       <div class="form-group">
         <label for="cat_name">Tên chuyên mục *</label>
-        <input type="text" id="cat_name" name="name" required placeholder="VD: Nhi khoa">
+        <input type="text" id="cat_name" name="name" required placeholder="VD: Tim mạch">
       </div>
       <div class="form-group">
         <label for="cat_slug">Slug (tùy chọn)</label>
-        <input type="text" id="cat_slug" name="slug" placeholder="nhi-khoa">
+        <input type="text" id="cat_slug" name="slug" placeholder="tim-mach">
+      </div>
+      <div class="form-group">
+        <label for="cat_group">Khối chuyên khoa</label>
+        <select id="cat_group" name="group_slug">
+          <% (typeof specialtyGroups !== 'undefined' ? specialtyGroups : []).forEach(g => { %>
+            <option value="<%= g.slug %>" <%= g.slug === 'chuyen-khoa-le' ? 'selected' : '' %>><%= g.name %></option>
+          <% }) %>
+        </select>
       </div>
       <div class="form-group">
         <label for="cat_accent">Màu chủ đạo</label>
@@ -43,7 +51,7 @@
   <div class="table-wrap">
     <table>
       <thead>
-        <tr><th>Tên &amp; Màu</th><th>Slug</th><th>Số App</th><th>Thứ tự</th><th>Cập nhật</th><th>Xóa</th></tr>
+        <tr><th>Tên &amp; Màu</th><th>Khối chuyên khoa</th><th>Slug</th><th>Số App</th><th>Thứ tự</th><th>Cập nhật</th><th>Xóa</th></tr>
       </thead>
       <tbody>
         <% categories.forEach(c => { %>
@@ -56,6 +64,13 @@
                   <input type="text" name="name" value="<%= c.name %>" required style="padding:4px 8px;">
                 </div>
                 <input type="text" name="hero_subtitle" value="<%= c.hero_subtitle || '' %>" placeholder="Mô tả ngắn..." style="margin-top:4px;padding:4px 8px;width:100%;font-size:0.8rem;">
+              </td>
+              <td>
+                <select name="group_slug" style="padding:4px 6px;font-size:0.85rem;">
+                  <% (typeof specialtyGroups !== 'undefined' ? specialtyGroups : []).forEach(g => { %>
+                    <option value="<%= g.slug %>" <%= (c.group_slug || 'chuyen-khoa-le') === g.slug ? 'selected' : '' %>><%= g.name %></option>
+                  <% }) %>
+                </select>
               </td>
               <td><code><%= c.slug %></code></td>
               <td><strong><%= c.app_count || 0 %></strong></td>

@@ -4,8 +4,10 @@ const express = require('express');
 const crypto = require('crypto');
 const bcrypt = require('bcryptjs');
 const { getDb } = require('../db/database');
+const { getPaymentConfig } = require('../services/paymentService');
 const {
   verifyCsrf,
+  createRateLimiter,
   isLoginBlocked,
   recordFailedLogin,
   clearFailedLogin
@@ -65,6 +67,204 @@ function createAuthRouter() {
     req.session.destroy(() => {
       res.redirect('/');
     });
+  });
+
+  // ===== TÀI KHOẢN THÀNH VIÊN (đăng ký để được xin mở khóa học liệu) =====
+  const registerLimiter = createRateLimiter({
+    windowMs: 60 * 60 * 1000,
+    max: 10,
+    message: 'Bạn đã đăng ký quá nhiều lần. Vui lòng thử lại sau.'
+  });
+
+  function safeNext(raw) {
+    const s = String(raw || '').trim();
+    if (!s.startsWith('/') || s.startsWith('//') || s.startsWith('/\\') || s.length > 300) return '/';
+    if (s.startsWith('/auth') || s.startsWith('/admin')) return '/';
+    return s;
+  }
+
+  function renderMemberPage(res, view, status, extra = {}) {
+    res.status(status).render(view, {
+      title: view === 'auth/member-register' ? 'Đăng ký tài khoản' : 'Đăng nhập',
+      error: null,
+      form: {},
+      next: '/',
+      canonicalPath: view === 'auth/member-register' ? '/auth/dang-ky' : '/auth/dang-nhap',
+      isStatic: false,
+      staticPrefix: '/',
+      ...extra
+    });
+  }
+
+  function loginMember(req, res, next, member, target) {
+    req.session.regenerate((regenErr) => {
+      if (regenErr) return next(regenErr);
+      req.session.member = {
+        id: member.id,
+        username: member.username,
+        display_name: member.display_name || member.username
+      };
+      req.session.csrfToken = crypto.randomBytes(24).toString('hex');
+      req.session.save((err) => {
+        if (err) return next(err);
+        res.redirect(target);
+      });
+    });
+  }
+
+  router.get('/dang-ky', (req, res) => {
+    const target = safeNext(req.query.next);
+    if (req.session && req.session.member) return res.redirect(target);
+    renderMemberPage(res, 'auth/member-register', 200, { next: target });
+  });
+
+  router.post('/dang-ky', registerLimiter, verifyCsrf, async (req, res, next) => {
+    try {
+      const target = safeNext(req.body.next);
+      const username = String(req.body.username || '').trim().toLowerCase();
+      const email = String(req.body.email || '').trim().toLowerCase();
+      const displayName = String(req.body.display_name || '').trim().slice(0, 60);
+      const password = String(req.body.password || '');
+      const password2 = String(req.body.password2 || '');
+      const form = { username, email, display_name: displayName };
+      const fail = (msg) => renderMemberPage(res, 'auth/member-register', 400, { error: msg, form, next: target });
+
+      if (!/^[a-z0-9_.]{3,30}$/.test(username)) {
+        return fail('Tên đăng nhập gồm 3–30 ký tự: chữ thường không dấu, số, dấu chấm hoặc gạch dưới.');
+      }
+      if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email) || email.length > 120) {
+        return fail('Vui lòng nhập email hợp lệ.');
+      }
+      if (password.length < 6 || password.length > 100) {
+        return fail('Mật khẩu cần từ 6 đến 100 ký tự.');
+      }
+      if (password !== password2) {
+        return fail('Hai lần nhập mật khẩu không khớp.');
+      }
+
+      const dupUser = await db.prepare('SELECT id FROM members WHERE username = ?').get(username);
+      if (dupUser) return fail('Tên đăng nhập này đã có người dùng.');
+      const dupEmail = await db.prepare('SELECT id FROM members WHERE email = ?').get(email);
+      if (dupEmail) return fail('Email này đã được đăng ký. Hãy đăng nhập.');
+
+      const hash = await bcrypt.hash(password, 10);
+      await db.prepare(
+        'INSERT INTO members (username, email, password_hash, display_name) VALUES (?, ?, ?, ?)'
+      ).run(username, email, hash, displayName || username);
+      await db.flush();
+      const member = await db.prepare('SELECT * FROM members WHERE username = ?').get(username);
+      loginMember(req, res, next, member, target);
+    } catch (err) {
+      next(err);
+    }
+  });
+
+  router.get('/dang-nhap', (req, res) => {
+    const target = safeNext(req.query.next);
+    if (req.session && req.session.member) return res.redirect(target);
+    renderMemberPage(res, 'auth/member-login', 200, { next: target });
+  });
+
+  router.post('/dang-nhap', verifyCsrf, async (req, res, next) => {
+    try {
+      const target = safeNext(req.body.next);
+      if (isLoginBlocked(req)) {
+        return renderMemberPage(res, 'auth/member-login', 429, {
+          error: 'Bạn đã nhập sai quá 5 lần. Vui lòng thử lại sau 15 phút.',
+          next: target
+        });
+      }
+      const login = String(req.body.username || '').trim().toLowerCase();
+      const password = String(req.body.password || '');
+      const member = await db.prepare('SELECT * FROM members WHERE username = ? OR email = ?').get(login, login);
+      if (!member || !(await bcrypt.compare(password, member.password_hash))) {
+        recordFailedLogin(req);
+        return renderMemberPage(res, 'auth/member-login', 401, {
+          error: 'Tên đăng nhập/email hoặc mật khẩu không đúng.',
+          form: { username: login },
+          next: target
+        });
+      }
+      clearFailedLogin(req);
+      loginMember(req, res, next, member, target);
+    } catch (err) {
+      next(err);
+    }
+  });
+
+  // Trang tài khoản: ưu đãi, học liệu đã mở khóa, yêu cầu đang chờ, đổi mật khẩu
+  async function renderAccount(req, res, extra = {}) {
+    const memberId = req.session.member.id;
+    const member = await db.prepare('SELECT id, username, email, display_name, created_at FROM members WHERE id = ?').get(memberId);
+    if (!member) {
+      delete req.session.member;
+      return res.redirect('/auth/dang-nhap');
+    }
+    const cfg = await getPaymentConfig(db);
+    const unlocked = await db.prepare(`
+      SELECT a.slug, a.title FROM apps a
+      WHERE a.slug IN (
+        SELECT app_slug FROM member_unlocks WHERE member_id = ?
+        UNION SELECT app_slug FROM app_orders WHERE member_id = ? AND status = 'paid'
+      ) ORDER BY a.title ASC
+    `).all(memberId, memberId);
+    const hasCombo = Boolean(await db.prepare(
+      "SELECT id FROM app_orders WHERE member_id = ? AND status = 'paid' AND app_slug = '*' LIMIT 1"
+    ).get(memberId));
+    const requests = await db.prepare(
+      'SELECT request_code, app_slug, app_title, status, created_at FROM unlock_requests WHERE member_id = ? ORDER BY id DESC LIMIT 30'
+    ).all(memberId);
+    res.render('auth/member-account', {
+      title: 'Tài khoản của tôi',
+      accountMember: member,
+      discountPercent: cfg.memberDiscountPercent,
+      unlocked,
+      hasCombo,
+      requests,
+      msg: null,
+      err: null,
+      canonicalPath: '/auth/tai-khoan',
+      isStatic: false,
+      staticPrefix: '/',
+      ...extra
+    });
+  }
+
+  router.get('/tai-khoan', async (req, res, next) => {
+    try {
+      if (!req.session || !req.session.member) return res.redirect('/auth/dang-nhap?next=' + encodeURIComponent('/auth/tai-khoan'));
+      await renderAccount(req, res);
+    } catch (err) {
+      next(err);
+    }
+  });
+
+  router.post('/doi-mat-khau', verifyCsrf, async (req, res, next) => {
+    try {
+      if (!req.session || !req.session.member) return res.redirect('/auth/dang-nhap');
+      const current = String(req.body.current_password || '');
+      const pw = String(req.body.password || '');
+      const pw2 = String(req.body.password2 || '');
+      const row = await db.prepare('SELECT * FROM members WHERE id = ?').get(req.session.member.id);
+      if (!row || !(await bcrypt.compare(current, row.password_hash))) {
+        return renderAccount(req, res, { err: 'Mật khẩu hiện tại không đúng.' });
+      }
+      if (pw.length < 6 || pw.length > 100) return renderAccount(req, res, { err: 'Mật khẩu mới cần từ 6 đến 100 ký tự.' });
+      if (pw !== pw2) return renderAccount(req, res, { err: 'Hai lần nhập mật khẩu mới không khớp.' });
+      await db.prepare('UPDATE members SET password_hash = ? WHERE id = ?').run(await bcrypt.hash(pw, 10), row.id);
+      await db.flush();
+      await renderAccount(req, res, { msg: 'Đã đổi mật khẩu.' });
+    } catch (err) {
+      next(err);
+    }
+  });
+
+  router.post('/dang-xuat', verifyCsrf, (req, res) => {
+    if (req.session) {
+      delete req.session.member;
+      return req.session.save(() => res.redirect(safeNext(req.body.next)));
+    }
+    res.redirect('/');
   });
 
   return router;

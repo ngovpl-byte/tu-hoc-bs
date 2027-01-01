@@ -54,7 +54,7 @@ async function getPaymentConfig(db) {
         map = (await db.getCachedSettings()) || {};
       } else {
         const rows = await db.prepare(
-          "SELECT key, value FROM settings WHERE key IN ('payment_bank_code','payment_account_no','payment_account_name','payment_webhook_token','paywall_enabled','app_price_default','free_preview_percent','combo_price_vnd','telegram_bot_token','telegram_bot_username','telegram_bot_secret','telegram_admin_chat_id','bonus_drive_url','smtp_host','smtp_port','smtp_user','smtp_pass','smtp_from','email_thank_you_subject','email_thank_you_note')"
+          "SELECT key, value FROM settings WHERE key IN ('payment_bank_code','payment_account_no','payment_account_name','payment_webhook_token','paywall_enabled','app_price_default','free_preview_percent','combo_price_vnd','member_discount_percent','telegram_bot_token','telegram_bot_username','telegram_bot_secret','telegram_admin_chat_id','bonus_drive_url','smtp_host','smtp_port','smtp_user','smtp_pass','smtp_from','email_thank_you_subject','email_thank_you_note')"
         ).all();
         for (const r of rows || []) map[r.key] = r.value;
       }
@@ -66,6 +66,8 @@ async function getPaymentConfig(db) {
   const freePreviewPercent = Number.isFinite(parsedPreview)
     ? Math.max(0, Math.min(100, parsedPreview))
     : 30;
+  const parsedDiscount = parseInt(map.member_discount_percent, 10);
+  const memberDiscountPercent = Number.isFinite(parsedDiscount) ? Math.max(0, Math.min(90, parsedDiscount)) : 30;
   const parsedCombo = parseInt(map.combo_price_vnd, 10);
   const comboPriceVnd = Number.isFinite(parsedCombo) && parsedCombo >= 1000 ? parsedCombo : 199000;
   const parsedSmtpPort = parseInt(map.smtp_port || process.env.SMTP_PORT, 10);
@@ -79,6 +81,7 @@ async function getPaymentConfig(db) {
     appPriceDefault: Number.isFinite(parsedDefault) && parsedDefault >= 1000 ? parsedDefault : 10000,
     freePreviewPercent,
     comboPriceVnd,
+    memberDiscountPercent,
     telegramBotToken: String(map.telegram_bot_token || process.env.TELEGRAM_BOT_TOKEN || '').trim(),
     telegramBotUsername: String(map.telegram_bot_username || process.env.TELEGRAM_BOT_USERNAME || '').replace(/^@+/, '').trim(),
     telegramBotSecret: String(map.telegram_bot_secret || process.env.TELEGRAM_BOT_SECRET || '').trim(),
@@ -94,6 +97,14 @@ async function getPaymentConfig(db) {
     emailThankYouNote: String(map.email_thank_you_note || '').trim()
       || 'Chân thành cảm ơn bạn đã tin tưởng và ủng hộ Tự học BS! Chúc bạn học tập thật hiệu quả và ứng dụng tốt trong thực hành lâm sàng.'
   };
+}
+
+// Giảm giá cho thành viên đã đăng ký (làm tròn 1.000đ, tối thiểu 1.000đ)
+function applyMemberDiscount(amount, percent) {
+  const base = Math.max(0, Math.round(Number(amount) || 0));
+  const pct = Math.max(0, Math.min(90, Number(percent) || 0));
+  if (!pct || !base) return base;
+  return Math.max(1000, Math.round((base * (100 - pct)) / 100 / 1000) * 1000);
 }
 
 function buildVietQrUrl({ bankCode, accountNo, accountName, amountVnd, transferCode }) {
@@ -149,11 +160,16 @@ function verifyListCookie(rawCookie, secret = getCookieSecret()) {
 
 function getUnlockedSlugsFromReq(req) {
   const cookies = parseCookies(req);
-  return new Set(verifyListCookie(cookies[UNLOCK_COOKIE_NAME]));
+  const set = new Set(verifyListCookie(cookies[UNLOCK_COOKIE_NAME]));
+  // Quyền mở khóa gắn với tài khoản (được Admin duyệt khi khách xin miễn phí)
+  if (req && req.memberUnlocks) {
+    for (const s of req.memberUnlocks) set.add(s);
+  }
+  return set;
 }
 
 function appendUnlockCookie(req, res, slug) {
-  const set = getUnlockedSlugsFromReq(req);
+  const set = new Set(verifyListCookie(parseCookies(req)[UNLOCK_COOKIE_NAME]));
   if (slug) set.add(String(slug).trim());
   const val = signListCookie([...set], MAX_UNLOCK_SLUGS);
   res.cookie(UNLOCK_COOKIE_NAME, val, {
@@ -246,6 +262,7 @@ module.exports = {
   generateUnlockKey,
   formatVnd,
   getPaymentConfig,
+  applyMemberDiscount,
   buildVietQrUrl,
   getUnlockedSlugsFromReq,
   appendUnlockCookie,

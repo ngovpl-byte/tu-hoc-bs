@@ -8,12 +8,18 @@ const {
   formatVnd,
   getPaymentConfig,
   buildVietQrUrl,
-  getEffectiveAppPrice
+  getEffectiveAppPrice,
+  applyMemberDiscount
 } = require('./paymentService');
 const {
   resolveBonusDriveUrl,
   sendOrderThankYouEmail
 } = require('./emailService');
+const {
+  getMemberById,
+  approveUnlockRequest,
+  rejectUnlockRequest
+} = require('./memberService');
 
 function getBaseUrl(req) {
   return getSafeBaseUrl(req);
@@ -81,7 +87,7 @@ async function getPublishedAppCount(db) {
   }
 }
 
-async function createOrderRecord(db, { appSlug, customerContact = '', telegramChatId = '', paidImmediately = false, paymentRef = '' }) {
+async function createOrderRecord(db, { appSlug, customerContact = '', telegramChatId = '', paidImmediately = false, paymentRef = '', member = null }) {
   const cfg = await getPaymentConfig(db);
   const slug = String(appSlug || '').trim();
   let appTitle = '';
@@ -102,6 +108,15 @@ async function createOrderRecord(db, { appSlug, customerContact = '', telegramCh
   }
 
   const normalizedSlug = slug === 'all' ? '*' : slug;
+
+  // Thành viên đã đăng ký được giảm giá (mặc định 30%) — không áp dụng cho mã Admin tạo thủ công
+  const memberId = member && member.id ? Number(member.id) : 0;
+  const originalAmountVnd = amountVnd;
+  let discountPercent = 0;
+  if (memberId && !paidImmediately) {
+    discountPercent = cfg.memberDiscountPercent || 0;
+    amountVnd = applyMemberDiscount(amountVnd, discountPercent);
+  }
   let orderCode = generateOrderCode('TH');
   for (let i = 0; i < 6; i++) {
     const exists = await db.prepare('SELECT id FROM app_orders WHERE order_code = ? OR unlock_key = ?').get(orderCode, orderCode);
@@ -119,14 +134,14 @@ async function createOrderRecord(db, { appSlug, customerContact = '', telegramCh
   const status = paidImmediately ? 'paid' : 'pending_payment';
   if (paidImmediately) {
     await db.prepare(`
-      INSERT INTO app_orders (order_code, unlock_key, app_slug, app_title, amount_vnd, customer_contact, telegram_chat_id, status, payment_ref, paid_at)
-      VALUES (?, ?, ?, ?, ?, ?, ?, 'paid', ?, CURRENT_TIMESTAMP)
-    `).run(orderCode, unlockKey, normalizedSlug, appTitle, amountVnd, String(customerContact || '').slice(0, 150), String(telegramChatId || ''), String(paymentRef || 'admin'));
+      INSERT INTO app_orders (order_code, unlock_key, app_slug, app_title, amount_vnd, customer_contact, telegram_chat_id, status, payment_ref, paid_at, member_id, discount_percent)
+      VALUES (?, ?, ?, ?, ?, ?, ?, 'paid', ?, CURRENT_TIMESTAMP, ?, 0)
+    `).run(orderCode, unlockKey, normalizedSlug, appTitle, amountVnd, String(customerContact || '').slice(0, 150), String(telegramChatId || ''), String(paymentRef || 'admin'), memberId);
   } else {
     await db.prepare(`
-      INSERT INTO app_orders (order_code, unlock_key, app_slug, app_title, amount_vnd, customer_contact, telegram_chat_id, status)
-      VALUES (?, ?, ?, ?, ?, ?, ?, 'pending_payment')
-    `).run(orderCode, unlockKey, normalizedSlug, appTitle, amountVnd, String(customerContact || '').slice(0, 150), String(telegramChatId || ''));
+      INSERT INTO app_orders (order_code, unlock_key, app_slug, app_title, amount_vnd, customer_contact, telegram_chat_id, status, member_id, discount_percent)
+      VALUES (?, ?, ?, ?, ?, ?, ?, 'pending_payment', ?, ?)
+    `).run(orderCode, unlockKey, normalizedSlug, appTitle, amountVnd, String(customerContact || '').slice(0, 150), String(telegramChatId || ''), memberId, discountPercent);
   }
   await db.flush();
 
@@ -155,7 +170,13 @@ async function createOrderRecord(db, { appSlug, customerContact = '', telegramCh
     appSlug: normalizedSlug,
     appTitle,
     amountVnd,
+    originalAmountVnd,
+    discountPercent,
     amountFormatted: formatVnd(amountVnd),
+    originalAmountFormatted: formatVnd(originalAmountVnd),
+    botPayUrl: cfg.telegramBotUsername
+      ? `https://t.me/${encodeURIComponent(cfg.telegramBotUsername)}?start=pay_${encodeURIComponent(orderCode)}`
+      : '',
     qrUrl,
     bankInfo: {
       bankCode: cfg.bankCode,
@@ -217,6 +238,52 @@ async function notifyAdminPendingOrder(db, cfg, orderInfo, chatId, username, sou
       ]
     }
   });
+}
+
+// Báo Admin qua Telegram khi thành viên (đã đăng ký tài khoản) xin mở khóa miễn phí
+async function notifyAdminUnlockRequest(db, cfg, request, member) {
+  if (!cfg.telegramBotToken || !cfg.telegramAdminChatId) return { sent: false };
+  const who = member
+    ? `${escHtml(member.username)}${member.email ? ` (${escHtml(member.email)})` : ''}`
+    : `ID ${escHtml(request.member_id)}`;
+  const text =
+    `🙋 <b>Yêu cầu xin mở khóa miễn phí</b>\n` +
+    `• Mã yêu cầu: <code>${escHtml(request.request_code)}</code>\n` +
+    `• Học liệu: ${escHtml(request.app_title || request.app_slug)}\n` +
+    `• Tài khoản: ${who}` +
+    (request.note ? `\n• Ghi chú: ${escHtml(request.note)}` : '');
+  return sendMessage(cfg.telegramBotToken, cfg.telegramAdminChatId, text, {
+    reply_markup: {
+      inline_keyboard: [
+        [
+          { text: '✅ Duyệt cho xem', callback_data: `req_approve:${request.request_code}` },
+          { text: '❌ Từ chối', callback_data: `req_reject:${request.request_code}` }
+        ]
+      ]
+    }
+  });
+}
+
+// Báo kết quả duyệt cho khách nếu họ đã nhắn Bot (deep-link ?start=xin_<mã>)
+async function notifyRequesterDecision(db, cfg, request, approved, baseUrl) {
+  if (!cfg.telegramBotToken || !request || !request.telegram_chat_id) return { sent: false };
+  const cleanBase = (baseUrl || getBaseUrl(null)).replace(/\/+$/, '');
+  const url = `${cleanBase}/hoc/${encodeURIComponent(request.app_slug)}`;
+  const text = approved
+    ? `🎉 <b>Yêu cầu của bạn đã được duyệt!</b>\n📘 ${escHtml(request.app_title || request.app_slug)}\n\nĐăng nhập tài khoản trên web và tải lại trang để học toàn bộ nội dung.`
+    : `Rất tiếc, yêu cầu xin mở khóa <b>${escHtml(request.app_title || request.app_slug)}</b> chưa được duyệt lần này.`;
+  const extra = approved
+    ? { reply_markup: { inline_keyboard: [[{ text: '📖 Mở học liệu', url }]] } }
+    : {};
+  return sendMessage(cfg.telegramBotToken, request.telegram_chat_id, text, extra);
+}
+
+async function decideUnlockRequest(db, cfg, code, approve, baseUrl) {
+  const result = approve ? await approveUnlockRequest(db, code) : await rejectUnlockRequest(db, code);
+  if (result.ok && !result.already) {
+    notifyRequesterDecision(db, cfg, result.request, approve, baseUrl).catch(() => {});
+  }
+  return result;
 }
 
 async function sendMainMenu(token, chatId, cfg, baseUrl, appCount = 0) {
@@ -282,6 +349,55 @@ async function sendOrderPaymentPrompt(db, token, chatId, username, appSlug, base
   }
 
   await notifyAdminPendingOrder(db, cfg, created, chatId, username);
+}
+
+// Thành viên tạo đơn trên web (đã giảm giá) rồi bấm sang Bot thanh toán: /start pay_<mã đơn>
+async function sendExistingOrderPrompt(db, token, chatId, username, orderCode, baseUrl, cfg) {
+  const order = await db.prepare('SELECT * FROM app_orders WHERE order_code = ?').get(String(orderCode || '').trim().toUpperCase());
+  if (!order || (order.telegram_chat_id && String(order.telegram_chat_id) !== String(chatId))) {
+    return sendMessage(token, chatId, '⚠️ Không tìm thấy đơn này. Vui lòng tạo đơn lại từ website.');
+  }
+  if (order.status === 'paid') {
+    return notifyTelegramOrderPaid(db, { ...order, telegram_chat_id: chatId }, baseUrl);
+  }
+  if (order.status !== 'pending_payment') {
+    return sendMessage(token, chatId, '⚠️ Đơn này đã bị hủy. Vui lòng tạo đơn mới từ website.');
+  }
+  if (!order.telegram_chat_id) {
+    await db.prepare('UPDATE app_orders SET telegram_chat_id = ? WHERE id = ?').run(String(chatId), order.id);
+    await db.flush();
+  }
+  const qrUrl = buildVietQrUrl({
+    bankCode: cfg.bankCode,
+    accountNo: cfg.accountNo,
+    accountName: cfg.accountName,
+    amountVnd: order.amount_vnd,
+    transferCode: order.order_code
+  });
+  const discountLine = Number(order.discount_percent) > 0
+    ? `🎯 <b>Ưu đãi thành viên:</b> giảm ${Number(order.discount_percent)}%\n`
+    : '';
+  const bankLine = cfg.accountNo
+    ? `🏦 <b>Ngân hàng:</b> ${escHtml(cfg.bankCode)} · <code>${escHtml(cfg.accountNo)}</code> (${escHtml(cfg.accountName)})\n`
+    : `ℹ️ <i>Quản trị viên sẽ xác nhận chuyển khoản thủ công qua mã đơn.</i>\n`;
+  const caption =
+    `🧾 <b>Đơn mở khóa:</b> ${escHtml(order.app_title)}\n` +
+    discountLine +
+    `💰 <b>Số tiền:</b> ${escHtml(formatVnd(order.amount_vnd))}\n` +
+    `📝 <b>Nội dung CK:</b> <code>${escHtml(order.order_code)}</code>\n` +
+    bankLine +
+    `\nSau khi chuyển khoản, bấm <b>Tôi đã chuyển khoản</b> để kiểm tra và nhận mã ngay!`;
+  const keyboard = {
+    inline_keyboard: [
+      [{ text: '✅ Tôi đã chuyển khoản', callback_data: `check:${order.order_code}` }],
+      [{ text: '⬅️ Menu chính', callback_data: 'menu:home' }]
+    ]
+  };
+  if (qrUrl) {
+    const r = await sendPhoto(token, chatId, qrUrl, caption, { reply_markup: keyboard });
+    if (r && r.ok) return r;
+  }
+  return sendMessage(token, chatId, caption, { reply_markup: keyboard });
 }
 
 async function handleTelegramUpdate(db, update, baseUrl) {
@@ -410,6 +526,24 @@ async function handleTelegramUpdate(db, update, baseUrl) {
       return { handled: true };
     }
 
+    if (data.startsWith('req_approve:') || data.startsWith('req_reject:')) {
+      if (!cfg.telegramAdminChatId || chatId !== cfg.telegramAdminChatId) {
+        await sendMessage(token, chatId, '⛔ Chỉ quản trị viên mới có quyền duyệt yêu cầu.');
+        return { handled: true };
+      }
+      const approve = data.startsWith('req_approve:');
+      const code = data.split(':')[1].trim().toUpperCase();
+      const result = await decideUnlockRequest(db, cfg, code, approve, cleanBase);
+      if (!result.ok) {
+        await sendMessage(token, chatId, `⚠️ ${escHtml(result.error)}`);
+      } else {
+        await sendMessage(token, chatId, approve
+          ? `✅ Đã duyệt yêu cầu <code>${escHtml(code)}</code> — tài khoản đã được mở khóa.`
+          : `❌ Đã từ chối yêu cầu <code>${escHtml(code)}</code>.`);
+      }
+      return { handled: true };
+    }
+
     if (data.startsWith('admin_approve:') || data.startsWith('admin_cancel:')) {
       if (!cfg.telegramAdminChatId || chatId !== cfg.telegramAdminChatId) {
         await sendMessage(token, chatId, '⛔ Chỉ quản trị viên mới có quyền duyệt đơn.');
@@ -455,6 +589,33 @@ async function handleTelegramUpdate(db, update, baseUrl) {
 
     if (text.startsWith('/start')) {
       const arg = text.slice(6).trim();
+      if (arg.startsWith('xin_')) {
+        const code = arg.slice(4).trim().toUpperCase();
+        const reqRow = await db.prepare('SELECT * FROM unlock_requests WHERE request_code = ?').get(code);
+        if (!reqRow) {
+          await sendMessage(token, chatId, 'Không tìm thấy yêu cầu này. Vui lòng gửi lại yêu cầu từ website.');
+          return { handled: true };
+        }
+        if (!reqRow.telegram_chat_id) {
+          await db.prepare('UPDATE unlock_requests SET telegram_chat_id = ? WHERE id = ?').run(chatId, reqRow.id);
+          await db.flush();
+        }
+        const member = await getMemberById(db, reqRow.member_id);
+        if (reqRow.status === 'approved') {
+          await notifyRequesterDecision(db, cfg, { ...reqRow, telegram_chat_id: chatId }, true, cleanBase);
+        } else if (reqRow.status === 'rejected') {
+          await sendMessage(token, chatId, `Yêu cầu <code>${escHtml(code)}</code> chưa được duyệt. Bạn có thể gửi yêu cầu mới từ website.`);
+        } else {
+          await sendMessage(token, chatId,
+            `📨 Đã ghi nhận yêu cầu xin mở khóa <b>${escHtml(reqRow.app_title || reqRow.app_slug)}</b> (mã <code>${escHtml(code)}</code>).\nQuản trị viên sẽ xem và duyệt; kết quả sẽ được báo lại tại đây và trên website.`);
+          await notifyAdminUnlockRequest(db, cfg, { ...reqRow, note: (reqRow.note || '') + (username ? ` [Telegram @${username}]` : '') }, member);
+        }
+        return { handled: true };
+      }
+      if (arg.startsWith('pay_')) {
+        await sendExistingOrderPrompt(db, token, chatId, username, arg.slice(4), cleanBase, cfg);
+        return { handled: true };
+      }
       if (arg.startsWith('buy_')) {
         const target = arg.slice(4).trim();
         await sendOrderPaymentPrompt(db, token, chatId, username, target === 'all' ? '*' : target, cleanBase, cfg);
@@ -506,6 +667,20 @@ async function handleTelegramUpdate(db, update, baseUrl) {
             `🎟 <b>Đã tạo mã mở khóa:</b>\n• App: ${escHtml(created.appTitle)}\n• Mã: <code>${escHtml(created.unlockKey)}</code>\n• Link mở nhanh: ${escHtml(magicUrl)}`
           );
         }
+        return { handled: true };
+      }
+
+      if (text.startsWith('/duyetxin') || text.startsWith('/tuchoi')) {
+        const approve = text.startsWith('/duyetxin');
+        const code = text.split(/\s+/)[1] ? text.split(/\s+/)[1].trim().toUpperCase() : '';
+        if (!code) {
+          await sendMessage(token, chatId, 'Cú pháp: <code>/duyetxin XMXXXXXX</code> hoặc <code>/tuchoi XMXXXXXX</code>');
+          return { handled: true };
+        }
+        const result = await decideUnlockRequest(db, cfg, code, approve, cleanBase);
+        await sendMessage(token, chatId, result.ok
+          ? (approve ? `✅ Đã duyệt yêu cầu <code>${escHtml(code)}</code>.` : `❌ Đã từ chối yêu cầu <code>${escHtml(code)}</code>.`)
+          : `⚠️ ${escHtml(result.error)}`);
         return { handled: true };
       }
 
@@ -615,6 +790,8 @@ module.exports = {
   createOrderRecord,
   notifyTelegramOrderPaid,
   notifyAdminPendingOrder,
+  notifyAdminUnlockRequest,
+  decideUnlockRequest,
   handleTelegramUpdate,
   setupTelegramWebhook
 };

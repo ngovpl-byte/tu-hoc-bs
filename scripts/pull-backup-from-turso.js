@@ -21,6 +21,9 @@ async function main() {
   const apps = await cloudDb.prepare('SELECT * FROM apps').all();
   const orders = await cloudDb.prepare('SELECT * FROM app_orders').all().catch(() => []);
   const settings = await cloudDb.prepare('SELECT * FROM settings').all();
+  const members = await cloudDb.prepare('SELECT * FROM members').all().catch(() => []);
+  const unlockRequests = await cloudDb.prepare('SELECT * FROM unlock_requests').all().catch(() => []);
+  const memberUnlocks = await cloudDb.prepare('SELECT * FROM member_unlocks').all().catch(() => []);
 
   const snapshotDir = path.join(__dirname, '..', 'backups', 'snapshots');
   fs.mkdirSync(snapshotDir, { recursive: true });
@@ -32,6 +35,9 @@ async function main() {
     categories,
     apps,
     orders,
+    members,
+    unlockRequests,
+    memberUnlocks,
     settings
   }, null, 2), 'utf8');
 
@@ -48,6 +54,9 @@ async function main() {
     CREATE TABLE IF NOT EXISTS apps (id INTEGER PRIMARY KEY AUTOINCREMENT, slug TEXT NOT NULL UNIQUE, title TEXT NOT NULL, short_title TEXT NOT NULL, subtitle TEXT DEFAULT '', category_id INTEGER, badge TEXT DEFAULT '', accent TEXT DEFAULT '#0d7377', level TEXT DEFAULT 'sau-dai-hoc', stats TEXT DEFAULT '', description TEXT DEFAULT '', highlights_json TEXT DEFAULT '[]', keywords TEXT DEFAULT '', entry_file TEXT DEFAULT 'index.html', app_type TEXT DEFAULT 'html', external_url TEXT DEFAULT '', file_size INTEGER DEFAULT 0, file_count INTEGER DEFAULT 1, is_featured INTEGER DEFAULT 0, is_published INTEGER DEFAULT 1, is_paid INTEGER DEFAULT 0, price_vnd INTEGER DEFAULT 0, free_preview_note TEXT DEFAULT '', sort_order INTEGER DEFAULT 0, view_count INTEGER DEFAULT 0, created_at DATETIME DEFAULT CURRENT_TIMESTAMP, updated_at DATETIME DEFAULT CURRENT_TIMESTAMP);
     CREATE TABLE IF NOT EXISTS app_orders (id INTEGER PRIMARY KEY AUTOINCREMENT, order_code TEXT NOT NULL UNIQUE, unlock_key TEXT NOT NULL UNIQUE, app_slug TEXT NOT NULL, app_title TEXT NOT NULL, amount_vnd INTEGER NOT NULL, customer_contact TEXT DEFAULT '', status TEXT NOT NULL DEFAULT 'pending_payment', payment_ref TEXT DEFAULT '', paid_at DATETIME, created_at DATETIME DEFAULT CURRENT_TIMESTAMP);
     CREATE TABLE IF NOT EXISTS settings (key TEXT PRIMARY KEY, value TEXT DEFAULT '');
+    CREATE TABLE IF NOT EXISTS members (id INTEGER PRIMARY KEY AUTOINCREMENT, username TEXT NOT NULL UNIQUE, email TEXT NOT NULL DEFAULT '', password_hash TEXT NOT NULL, display_name TEXT NOT NULL DEFAULT '', created_at DATETIME DEFAULT CURRENT_TIMESTAMP);
+    CREATE TABLE IF NOT EXISTS unlock_requests (id INTEGER PRIMARY KEY AUTOINCREMENT, request_code TEXT NOT NULL UNIQUE, member_id INTEGER NOT NULL, app_slug TEXT NOT NULL, app_title TEXT NOT NULL DEFAULT '', note TEXT DEFAULT '', telegram_chat_id TEXT DEFAULT '', status TEXT NOT NULL DEFAULT 'pending', created_at DATETIME DEFAULT CURRENT_TIMESTAMP, decided_at DATETIME);
+    CREATE TABLE IF NOT EXISTS member_unlocks (member_id INTEGER NOT NULL, app_slug TEXT NOT NULL, source TEXT DEFAULT 'request', granted_at DATETIME DEFAULT CURRENT_TIMESTAMP, PRIMARY KEY (member_id, app_slug));
     CREATE TABLE IF NOT EXISTS sessions (sid TEXT PRIMARY KEY, sess TEXT NOT NULL, expires INTEGER NOT NULL);
   `);
 
@@ -68,6 +77,15 @@ async function main() {
   }
   for (const s of settings) {
     localDb.run('INSERT OR REPLACE INTO settings (key, value) VALUES (?, ?)', [s.key, s.value]);
+  }
+  for (const m of members) {
+    localDb.run('INSERT OR REPLACE INTO members (id, username, email, password_hash, display_name, created_at) VALUES (?, ?, ?, ?, ?, ?)', [m.id, m.username, m.email || '', m.password_hash, m.display_name || '', m.created_at]);
+  }
+  for (const r of unlockRequests) {
+    localDb.run('INSERT OR REPLACE INTO unlock_requests (id, request_code, member_id, app_slug, app_title, note, telegram_chat_id, status, created_at, decided_at) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)', [r.id, r.request_code, r.member_id, r.app_slug, r.app_title || '', r.note || '', r.telegram_chat_id || '', r.status, r.created_at, r.decided_at || null]);
+  }
+  for (const u of memberUnlocks) {
+    localDb.run('INSERT OR REPLACE INTO member_unlocks (member_id, app_slug, source, granted_at) VALUES (?, ?, ?, ?)', [u.member_id, u.app_slug, u.source || 'request', u.granted_at]);
   }
 
   fs.mkdirSync(path.dirname(localPath), { recursive: true });

@@ -40,12 +40,16 @@ async function main() {
     `).run(u.id, u.username, u.password_hash, u.display_name || 'Quản trị viên', u.created_at);
   }
 
+  try {
+    await cloudDb.prepare("ALTER TABLE categories ADD COLUMN group_slug TEXT DEFAULT ''").run();
+  } catch (e) { /* cột đã tồn tại */ }
+
   const localCategories = readAll('SELECT * FROM categories');
   for (const c of localCategories) {
     await cloudDb.prepare(`
-      INSERT OR REPLACE INTO categories (id, name, slug, description, accent, hero_subtitle, sort_order, created_at)
-      VALUES (?, ?, ?, ?, ?, ?, ?, ?)
-    `).run(c.id, c.name, c.slug, c.description || '', c.accent || '#0d7377', c.hero_subtitle || '', c.sort_order || 0, c.created_at);
+      INSERT OR REPLACE INTO categories (id, name, slug, group_slug, description, accent, hero_subtitle, sort_order, created_at)
+      VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)
+    `).run(c.id, c.name, c.slug, c.group_slug || 'chuyen-khoa-le', c.description || '', c.accent || '#0d7377', c.hero_subtitle || '', c.sort_order || 0, c.created_at);
   }
 
   try {

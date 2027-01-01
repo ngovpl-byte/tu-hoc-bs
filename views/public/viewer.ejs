@@ -38,7 +38,6 @@
           <% }) %>
         </select>
       <% } %>
-      <a href="<%= tgUrl || buyBooksHref %>" target="<%= tgUrl ? '_blank' : '_self' %>" rel="noopener" class="viewer-btn">Mua sách dịch</a>
       <% if (!locked) { %>
         <button type="button" id="btnFocusMode" class="viewer-btn">Chế độ tập trung</button>
         <a href="<%= app.launchUrl %>" target="_blank" rel="noopener nofollow" class="viewer-btn viewer-btn-primary">Mở toàn màn hình ↗</a>
@@ -73,7 +72,12 @@
         </div>
 
         <div class="paywall-panel">
-          <h3>2. Đã có mã mở khóa</h3>
+          <h3>2. Xin mở khóa miễn phí</h3>
+          <div id="pwRequestMount"></div>
+        </div>
+
+        <div class="paywall-panel">
+          <h3>3. Đã có mã mở khóa</h3>
           <p style="font-size:13.5px;margin-bottom:10px;">Nhập mã mở khóa đã nhận để truy cập trọn bộ học liệu ngay trên thiết bị này.</p>
           <input type="text" id="pwKeyInput" class="paywall-input" style="text-transform:uppercase;" placeholder="VD: THAB12CD">
           <button type="button" id="btnRedeemKey" class="paywall-btn">Mở khóa ngay</button>
@@ -87,8 +91,19 @@
       </div>
     </div>
 
+    <script src="<%= assetBase %>js/unlock-request.js?v=1"></script>
     <script>
       (function () {
+        var mount = document.getElementById('pwRequestMount');
+        if (mount && window.THBSUnlockRequest) {
+          window.THBSUnlockRequest.mount(mount, {
+            slug: '<%= app.slug %>',
+            title: <%- JSON.stringify(app.title).replace(/</g, '\\u003c') %>,
+            member: <%- JSON.stringify((typeof member !== 'undefined' && member) ? { username: member.username, display_name: member.display_name } : null) %>,
+            telegramUrl: <%- JSON.stringify(tgUrl || '').replace(/</g, '\\u003c') %>,
+            nextUrl: '/hoc/<%= encodeURIComponent(app.slug) %>'
+          });
+        }
         var btnQr = document.getElementById('btnCreateQr');
         var qrResult = document.getElementById('qrResult');
         var qrImg = document.getElementById('qrImg');
@@ -170,31 +185,20 @@
       })();
     </script>
   <% } else { %>
-    <% if (preview) { %>
-      <div class="preview-notice-bar">
-        <div class="preview-notice-text">
-          <strong>Chế độ học thử <%= previewPct %>% đầu miễn phí</strong>
-          · Mở khóa 100% app này: <strong><%= app.effectivePriceFormatted %></strong>
-          · Combo toàn bộ app: <strong><%= comboFmt %></strong> (tặng Sách dịch Google Drive qua Email)
-        </div>
-        <div class="preview-redeem-group">
-          <% if (forcedPreview && typeof user !== 'undefined' && user) { %>
-            <a href="/hoc/<%= encodeURIComponent(app.slug) %>" class="preview-tg-btn" style="background:#334155;">Thoát xem thử (100%)</a>
-          <% } %>
-          <% if (botUser) { %>
-            <a href="https://t.me/<%= encodeURIComponent(botUser) %>?start=buy_<%= encodeURIComponent(app.slug) %>" target="_blank" rel="noopener" class="preview-tg-btn">Mua qua Bot Telegram ↗</a>
-          <% } %>
-          <input type="text" id="previewKeyInput" class="preview-key-input" placeholder="Nhập mã (VD: TH...)">
-          <button type="button" id="previewRedeemBtn" class="preview-redeem-btn">Mở khóa</button>
-        </div>
-      </div>
-    <% } else if (adminBypass) { %>
+    <% if (adminBypass) { %>
       <div class="preview-notice-bar" style="background:#eff6ff;border-color:#bfdbfe;color:#1e3a8a;">
         <div class="preview-notice-text">
           <strong>Đang đăng nhập Quản trị</strong> (mở 100% nội dung · khách truy cập đang bị khóa sau <%= previewPct %>% đầu).
         </div>
         <div class="preview-redeem-group">
           <a href="/hoc/<%= encodeURIComponent(app.slug) %>?preview=1" class="preview-tg-btn">Xem thử chế độ khách (khóa <%= previewPct %>%)</a>
+        </div>
+      </div>
+    <% } else if (preview && forcedPreview && typeof user !== 'undefined' && user) { %>
+      <div class="preview-notice-bar" style="background:#eff6ff;border-color:#bfdbfe;color:#1e3a8a;">
+        <div class="preview-notice-text">Đang xem thử ở chế độ khách (khóa sau <%= previewPct %>%).</div>
+        <div class="preview-redeem-group">
+          <a href="/hoc/<%= encodeURIComponent(app.slug) %>" class="preview-tg-btn" style="background:#334155;">Thoát xem thử (100%)</a>
         </div>
       </div>
     <% } %>
