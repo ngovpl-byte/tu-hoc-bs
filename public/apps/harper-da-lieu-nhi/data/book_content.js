@@ -14,10 +14,6 @@ window.BOOK_CHAPTERS = [
         "blocks": [
           {
             "type": "subheading",
-            "text": "Đặc"
-          },
-          {
-            "type": "subheading",
             "text": "Tóm tắt"
           },
           {
@@ -130,7 +126,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "xác nhận chẩn đoán hoặc phân loại dưới nhóm bệnh, thì việc xác định các đột biến gen gây bệnh trong cả các bệnh lý da liễu nhi di truyền và đơn phát đã bắt đầu có ý nghĩa lâm sàng trong xử trí lâm sàng. Chẩn đoán di truyền tiền làm tổ (preimplantation genetic diagnosis PGD) thuộc quy trình thụ tinh trong ống nghiệm (IVF) có thể được đề xuất cho các lần mang thai trong tương lai khi có tiền sử gia đình và đã biết khiếm khuyết di truyền, ví dụ như trong bệnh ly thượng bì bọng nước (epidermolysis bullosa) và các bệnh vảy cá lặn trên nhiễm sắc thể thường (autosomal recessive). Trong những trường hợp khác, khiếm khuyết di truyền sẽ giúp phân tầng bệnh nhân hướng tới các liệu pháp nội khoa nhắm trúng đích, chẳng hạn như trong các rối loạn tăng sinh mạch máu. Ngoài ra, Da liễu Nhi hiện đang bước vào kỷ nguyên của liệu pháp gen cá thể hóa, và đây chắc chắn sẽ là lĩnh vực tăng trưởng vượt bậc trong thập kỷ tới. Các kỹ thuật của liệu pháp gen sẽ được bàn luận trong Chương 170."
+            "text": "Xác nhận chẩn đoán hoặc phân loại dưới nhóm bệnh, thì việc xác định các đột biến gen gây bệnh trong cả các bệnh lý da liễu nhi di truyền và đơn phát đã bắt đầu có ý nghĩa lâm sàng trong xử trí lâm sàng. Chẩn đoán di truyền tiền làm tổ (preimplantation genetic diagnosis PGD) thuộc quy trình thụ tinh trong ống nghiệm (IVF) có thể được đề xuất cho các lần mang thai trong tương lai khi có tiền sử gia đình và đã biết khiếm khuyết di truyền, ví dụ như trong bệnh ly thượng bì bọng nước (epidermolysis bullosa) và các bệnh vảy cá lặn trên nhiễm sắc thể thường (autosomal recessive). Trong những trường hợp khác, khiếm khuyết di truyền sẽ giúp phân tầng bệnh nhân hướng tới các liệu pháp nội khoa nhắm trúng đích, chẳng hạn như trong các rối loạn tăng sinh mạch máu. Ngoài ra, Da liễu Nhi hiện đang bước vào kỷ nguyên của liệu pháp gen cá thể hóa, và đây chắc chắn sẽ là lĩnh vực tăng trưởng vượt bậc trong thập kỷ tới. Các kỹ thuật của liệu pháp gen sẽ được bàn luận trong Chương 170."
           },
           {
             "type": "image",
@@ -265,20 +261,16 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "ở trẻ sinh non dẫn đến mất nước có thể đe dọa tính mạng và làm tăng nguy cơ nhiễm trùng. Phải mất hơn 12 tháng để nồng độ các yếu tố giữ ẩm tự nhiên (NMF) trong thượng bì, và do đó là sự mất nước qua thượng bì (TEWL), trở về mức bình thường. Ngưỡng tiết mồ hôi ngoại tiết vẫn duy trì ở mức cao trong nhiều tháng. Ngược lại, do sự kích thích của androgen có nguồn gốc từ mẹ, sự sản xuất bã nhờn lại tăng lên."
+            "text": "Ở trẻ sinh non dẫn đến mất nước có thể đe dọa tính mạng và làm tăng nguy cơ nhiễm trùng. Phải mất hơn 12 tháng để nồng độ các yếu tố giữ ẩm tự nhiên (NMF) trong thượng bì, và do đó là sự mất nước qua thượng bì (TEWL), trở về mức bình thường. Ngưỡng tiết mồ hôi ngoại tiết vẫn duy trì ở mức cao trong nhiều tháng. Ngược lại, do sự kích thích của androgen có nguồn gốc từ mẹ, sự sản xuất bã nhờn lại tăng lên."
           },
           {
             "type": "paragraph",
-            "text": "trưởng thành về mặt tăng cường độ ẩm và nồng độ các yếu tố giữ ẩm tự nhiên (NMF) gắn kết nước."
+            "text": "Trưởng thành về mặt tăng cường độ ẩm và nồng độ các yếu tố giữ ẩm tự nhiên (NMF) gắn kết nước."
           },
           {
             "type": "bullet",
             "level": 1,
             "text": "Ở trẻ sinh non, mất nước qua thượng bì (TEWL) tỷ lệ nghịch với tuổi thai. Ở trẻ nhẹ cân rất nặng (VLBW), TEWL có thể lên tới 100 g/m2/giờ; nếu không được bù trừ ngay lập tức (bằng lồng ấp tạo ẩm, màng bọc nhựa, chất làm mềm da tại chỗ), tình trạng này sẽ không thể duy trì sự sống. Tính toàn vẹn kém của lớp sừng khiến trẻ sinh non có nguy cơ chấn thương cơ học và nhiễm trùng qua da."
-          },
-          {
-            "type": "subheading",
-            "text": "Chất gây"
           }
         ]
       }
@@ -382,7 +374,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "phát ban, tổn thương miệng, tổn thương sắc tố và các tổn thương khác."
+            "text": "Phát ban, tổn thương miệng, tổn thương sắc tố và các tổn thương khác."
           },
           {
             "type": "bullet",
@@ -392,10 +384,6 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "Phần lớn tổn thương da (cutaneous lesions) ở trẻ sơ sinh (neonates) là các rối loạn da thoáng qua đặc trưng bởi tình trạng lành tính và tự giới hạn (Khung 6.1)."
-          },
-          {
-            "type": "subheading",
-            "text": "Các biểu hiện da sinh lý"
           },
           {
             "type": "image",
@@ -464,7 +452,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "chậm tăng trưởng, giảm trương lực cơ, gan lách to (hepatosplenomegaly), hạch to, da nhợt nhạt hoặc các dấu hiệu thần kinh. Da có thể bị tổn thương, nhưng chẩn đoán nhiễm trùng bẩm sinh không nên chỉ dựa vào các dấu hiệu tại da."
+            "text": "Chậm tăng trưởng, giảm trương lực cơ, gan lách to (hepatosplenomegaly), hạch to, da nhợt nhạt hoặc các dấu hiệu thần kinh. Da có thể bị tổn thương, nhưng chẩn đoán nhiễm trùng bẩm sinh không nên chỉ dựa vào các dấu hiệu tại da."
           },
           {
             "type": "paragraph",
@@ -525,7 +513,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "kháng thể mẹ (SSA/Ro, SSB/La hoặc U1RNP). Bệnh có thể ảnh hưởng đến da, tim, gan, máu, não và thậm chí xương của trẻ sơ sinh. Biểu hiện tim mạch có thể nặng và đe dọa tính mạng, và là biểu hiện duy nhất có thể tồn tại suốt đời."
+            "text": "Kháng thể mẹ (SSA/Ro, SSB/La hoặc U1RNP). Bệnh có thể ảnh hưởng đến da, tim, gan, máu, não và thậm chí xương của trẻ sơ sinh. Biểu hiện tim mạch có thể nặng và đe dọa tính mạng, và là biểu hiện duy nhất có thể tồn tại suốt đời."
           },
           {
             "type": "bullet",
@@ -556,7 +544,7 @@ window.BOOK_CHAPTERS = [
         "blocks": [
           {
             "type": "paragraph",
-            "text": "hamartoma, 110 Khoa Da liễu, Hoa liễu và Dị ứng học, Bệnh viện Đại học Würzburg, Würzburg, Đức Các bất thường khác ở vú và — Giới thiệu, 101 Da đầu xếp nếp hình não, 101"
+            "text": "Các bất thường khác ở vú và — Giới thiệu, 101 Da đầu xếp nếp hình não, 101"
           },
           {
             "type": "subheading",
@@ -720,7 +708,7 @@ window.BOOK_CHAPTERS = [
         "blocks": [
           {
             "type": "paragraph",
-            "text": "liễu Nhi, Bệnh viện Nhi Great Ormond St NHS Trust, London, Vương quốc Anh Nguyên nhân tự miễn của tổn thương mụn nước — Giới thiệu, 134 Tổn thương da mụn nước mụn mủ và bọng nước lành tính và/hoặc sinh lý ở trẻ sơ sinh, 134 và bọng nước ở trẻ sơ sinh, 146"
+            "text": "Nguyên nhân tự miễn của tổn thương mụn nước — Giới thiệu, 134 Tổn thương da mụn nước mụn mủ và bọng nước lành tính và/hoặc sinh lý ở trẻ sơ sinh, 134 và bọng nước ở trẻ sơ sinh, 146"
           },
           {
             "type": "subheading",
@@ -836,7 +824,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "hồ sơ cytokine kháng viêm, khuôn ngoại bào đặc trưng giàu collagen và hyaluronan chuyên biệt, và giảm căng thẳng sinh hóa."
+            "text": "Hồ sơ cytokine kháng viêm, khuôn ngoại bào đặc trưng giàu collagen và hyaluronan chuyên biệt, và giảm căng thẳng sinh hóa."
           },
           {
             "type": "bullet",
@@ -845,7 +833,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "trong vài ngày tiếp theo. Bạch cầu đơn nhân biệt hóa thành đại thực bào mô sau khi xâm nhập vào vị trí vết thương và sau đó trở thành những yếu tố điều hòa quan trọng của quá trình sửa chữa. Giai đoạn viêm chịu trách nhiệm tiết ra nhiều yếu tố tăng trưởng (growth factor) và cytokine. Cytokine đóng vai trò rất quan trọng trong quá trình lành thương. Interleukin (IL)1β và yếu tố hoại tử khối u (TNF)α đã được chứng minh là điều hòa sự huy động và chức năng của bạch cầu trung tính."
+            "text": "Trong vài ngày tiếp theo. Bạch cầu đơn nhân biệt hóa thành đại thực bào mô sau khi xâm nhập vào vị trí vết thương và sau đó trở thành những yếu tố điều hòa quan trọng của quá trình sửa chữa. Giai đoạn viêm chịu trách nhiệm tiết ra nhiều yếu tố tăng trưởng (growth factor) và cytokine. Cytokine đóng vai trò rất quan trọng trong quá trình lành thương. Interleukin (IL)1β và yếu tố hoại tử khối u (TNF)α đã được chứng minh là điều hòa sự huy động và chức năng của bạch cầu trung tính."
           }
         ]
       }
@@ -1021,11 +1009,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "đã đề xuất rằng chàm là một phần của hội chứng ‘các bệnh cơ địa’, trong đó bệnh nhân có thể phát triển dị ứng thức ăn, chàm, hen phế quản và viêm mũi theo bất kỳ trình tự và tổ hợp nào theo thời gian. Bản thân cơ địa dị ứng (atopy) được định nghĩa là ‘khuynh hướng cá nhân hoặc gia đình trở nên mẫn cảm và sản sinh kháng thể IgE để đáp ứng với liều thấp các dị nguyên, thường là protein’ và ‘phát triển các triệu chứng điển hình như hen phế quản, viêm kết mạc mũi dị ứng hoặc chàm/viêm da’. Dựa trên thực tế là các triệu chứng chàm thường xuất hiện trước các triệu chứng hen phế quản và vì chàm là một yếu tố nguy cơ đã được xác lập rõ ràng đối với hen phế quản, người ta còn giả thuyết rằng một trẻ nhạy cảm thường trải qua một chuỗi các kiểu hình nối tiếp/chồng lấn từ chàm và dị ứng thức ăn sang hen phế quản và sau đó là viêm mũi dị ứng (‘tiến trình dị ứng”). Trong khi sự mẫn cảm dị ứng đại diện cho một mắt xích cơ chế khả dĩ và hợp lý"
-          },
-          {
-            "type": "paragraph",
-            "text": "VD CĐ giữa hen phế quản và chàm, đáng chú ý là một tỷ lệ đáng kể bệnh nhân mắc chàm không có ‘cơ địa dị ứng’, tức là họ có nồng độ IgE huyết thanh toàn phần bình thường và không có đáp ứng IgE đặc hiệu. Hơn nữa, nghiên cứu dịch tễ học chỉ ra rằng sự mẫn cảm (sensitization) có thể chỉ đơn giản là một hiện tượng đi kèm chung và gợi ý rằng mối liên hệ giữa hen phế quản và chàm có thể xảy ra sớm hơn nhiều, tức là sự đồng xuất hiện sớm của chàm và khò khè tiến triển thành hen phế quản. Do đó, vai trò và ý nghĩa theo thời gian của tình trạng tăng IgE trong bệnh chàm hiện vẫn chưa rõ ràng, và khái niệm ‘tiến triển dị ứng’ (allergic march) có thể là sự đơn giản hóa quá mức các mối liên kết bệnh lý phức tạp. Các cơ chế khác được phát hiện như tình trạng viêm phổi qua trung gian lymphopoietin mô đệm tuyến ức (thymic stromal lymphopoietin TSLP) được sản xuất tại thượng bì có thể cung cấp những lời giải thích thay thế cho mối liên kết sớm giữa chàm và hen phế quản."
+            "text": "Đã đề xuất rằng chàm là một phần của hội chứng ‘các bệnh cơ địa’, trong đó bệnh nhân có thể phát triển dị ứng thức ăn, chàm, hen phế quản và viêm mũi theo bất kỳ trình tự và tổ hợp nào theo thời gian. Bản thân cơ địa dị ứng (atopy) được định nghĩa là ‘khuynh hướng cá nhân hoặc gia đình trở nên mẫn cảm và sản sinh kháng thể IgE để đáp ứng với liều thấp các dị nguyên, thường là protein’ và ‘phát triển các triệu chứng điển hình như hen phế quản, viêm kết mạc mũi dị ứng hoặc chàm/viêm da’. Dựa trên thực tế là các triệu chứng chàm thường xuất hiện trước các triệu chứng hen phế quản và vì chàm là một yếu tố nguy cơ đã được xác lập rõ ràng đối với hen phế quản, người ta còn giả thuyết rằng một trẻ nhạy cảm thường trải qua một chuỗi các kiểu hình nối tiếp/chồng lấn từ chàm và dị ứng thức ăn sang hen phế quản và sau đó là viêm mũi dị ứng (‘tiến trình dị ứng”). Trong khi sự mẫn cảm dị ứng đại diện cho một mắt xích cơ chế khả dĩ và hợp lý giữa hen phế quản và chàm, đáng chú ý là một tỷ lệ đáng kể bệnh nhân mắc chàm không có ‘cơ địa dị ứng’, tức là họ có nồng độ IgE huyết thanh toàn phần bình thường và không có đáp ứng IgE đặc hiệu. Hơn nữa, nghiên cứu dịch tễ học chỉ ra rằng sự mẫn cảm (sensitization) có thể chỉ đơn giản là một hiện tượng đi kèm chung và gợi ý rằng mối liên hệ giữa hen phế quản và chàm có thể xảy ra sớm hơn nhiều, tức là sự đồng xuất hiện sớm của chàm và khò khè tiến triển thành hen phế quản. Do đó, vai trò và ý nghĩa theo thời gian của tình trạng tăng IgE trong bệnh chàm hiện vẫn chưa rõ ràng, và khái niệm ‘tiến triển dị ứng’ (allergic march) có thể là sự đơn giản hóa quá mức các mối liên kết bệnh lý phức tạp. Các cơ chế khác được phát hiện như tình trạng viêm phổi qua trung gian lymphopoietin mô đệm tuyến ức (thymic stromal lymphopoietin TSLP) được sản xuất tại thượng bì có thể cung cấp những lời giải thích thay thế cho mối liên kết sớm giữa chàm và hen phế quản."
           },
           {
             "type": "image",
@@ -1047,7 +1031,7 @@ window.BOOK_CHAPTERS = [
         "blocks": [
           {
             "type": "paragraph",
-            "text": "bệnh viêm da cơ địa 1 Khoa Dịch tễ học và Sức khỏe Quần thể, Trường Vệ sinh và Y học Nhiệt đới London, London, Vương quốc Anh 2 Trung tâm Da liễu Dựa trên Bằng chứng, Đại học"
+            "text": "Bệnh viêm da cơ địa 1 Khoa Dịch tễ học và Sức khỏe Quần thể, Trường Vệ sinh và Y học Nhiệt đới London, London, Vương quốc Anh 2 Trung tâm Da liễu Dựa trên Bằng chứng, Đại học"
           },
           {
             "type": "subheading",
@@ -1126,7 +1110,7 @@ window.BOOK_CHAPTERS = [
         "blocks": [
           {
             "type": "paragraph",
-            "text": "trong Viêm da cơ địa Christian Apfelbacher1, Cecilia A.C. (Sanna) Prinsen2, Daniel Heinl1 & Hywel C. Williams3 1 Xã hội học Y khoa, Viện Dịch tễ học và Y học Dự phòng, Đại học Regensburg, Regensburg, Đức 2 Trung tâm Y tế Đại học VU, Khoa Dịch tễ học và Thống kê sinh học, Viện Nghiên cứu Sức khỏe Cộng đồng Amsterdam, Amsterdam, Hà Lan 3 Trung tâm Da liễu Dựa trên Bằng chứng, Đại học Nottingham, Nottingham, Vương quốc Anh Công cụ đo lường toàn diện mức độ — Giới thiệu, 212 Mức độ nặng bệnh và chất lượng cuộc sống được đo lường như thế nào trong các thử nghiệm lâm sàng về viêm da cơ địa?, 213 nặng viêm da cơ địa, 218"
+            "text": "Trong Viêm da cơ địa Christian Apfelbacher1, Cecilia A.C. (Sanna) Prinsen2, Daniel Heinl1 & Hywel C. Williams3 1 Xã hội học Y khoa, Viện Dịch tễ học và Y học Dự phòng, Đại học Regensburg, Regensburg, Đức 2 Trung tâm Y tế Đại học VU, Khoa Dịch tễ học và Thống kê sinh học, Viện Nghiên cứu Sức khỏe Cộng đồng Amsterdam, Amsterdam, Hà Lan 3 Trung tâm Da liễu Dựa trên Bằng chứng, Đại học Nottingham, Nottingham, Vương quốc Anh Công cụ đo lường toàn diện mức độ — Giới thiệu, 212 Mức độ nặng bệnh và chất lượng cuộc sống được đo lường như thế nào trong các thử nghiệm lâm sàng về viêm da cơ địa?, 213 nặng viêm da cơ địa, 218"
           },
           {
             "type": "subheading",
@@ -1261,7 +1245,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "có thể kéo theo bong vảy và liken hóa da. Chàm thể đồng tiền đặc trưng bởi sự hình thành các mảng hình đĩa gây ngứa, thường ảnh hưởng đến mặt duỗi của các chi. Một dạng viêm da khác là viêm da tiết bã, biểu hiện ở những vùng da giàu tuyến bã. Tổn thương là các mảng hồng ban, có vảy hoặc có dạng cứt trâu."
+            "text": "Có thể kéo theo bong vảy và liken hóa da. Chàm thể đồng tiền đặc trưng bởi sự hình thành các mảng hình đĩa gây ngứa, thường ảnh hưởng đến mặt duỗi của các chi. Một dạng viêm da khác là viêm da tiết bã, biểu hiện ở những vùng da giàu tuyến bã. Tổn thương là các mảng hồng ban, có vảy hoặc có dạng cứt trâu."
           },
           {
             "type": "image",
@@ -1741,7 +1725,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "học sinh Na Uy từ 7–12 tuổi được sàng lọc với 20 dị nguyên tiếp xúc (contact allergens) cho thấy 23% có ít nhất một PPTR, thường gặp nhất là với niken, và trong một phần ba số trường hợp, tình trạng mẫn cảm với niken có liên quan đến viêm da tiếp xúc (contact dermatitis)."
+            "text": "Học sinh Na Uy từ 7–12 tuổi được sàng lọc với 20 dị nguyên tiếp xúc (contact allergens) cho thấy 23% có ít nhất một PPTR, thường gặp nhất là với niken, và trong một phần ba số trường hợp, tình trạng mẫn cảm với niken có liên quan đến viêm da tiếp xúc (contact dermatitis)."
           }
         ]
       },
@@ -1934,7 +1918,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "đã được mô tả là viêm da quanh các lỗ tự nhiên dạng u hạt ở trẻ em."
+            "text": "Đã được mô tả là viêm da quanh các lỗ tự nhiên dạng u hạt ở trẻ em."
           },
           {
             "type": "paragraph",
@@ -2046,7 +2030,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "dẫn đến một số sự không chắc chắn về tuổi khởi phát (age of onset) của vảy nến trẻ em. Ước tính vảy nến bắt đầu ở thời thơ ấu trong gần một phần ba số ca. Dù nhiều người chấp nhận có hai đỉnh tần suất mắc bệnh, một ở đầu tuổi vị thành niên và một ở tuổi trưởng thành, vẫn có rất ít dữ liệu về đỉnh sớm. Ba mươi phần trăm tổng số bệnh nhân vảy nến xuất hiện triệu chứng đầu tiên trước 15 tuổi, nhấn mạnh tầm vóc dịch tễ học ở nhóm tuổi nhi khoa. Hơn nữa, có một số bằng chứng cho thấy khởi phát sớm thường liên quan đến tiền sử gia đình (family history) dương tính và báo hiệu tiên lượng (prognosis) nặng hơn. Sự xuất hiện trong gia đình phổ biến hơn ở vảy nến khởi phát ở trẻ em so với người lớn. Ước tính tỷ lệ trẻ mắc vảy nến có tiền sử gia đình dương tính ở bất kỳ thành viên nào dao động từ 4,5% đến 88%. Trong tổng quan tài liệu của BurdenTeh và cộng sự, tỷ lệ trẻ có…"
+            "text": "Dẫn đến một số sự không chắc chắn về tuổi khởi phát (age of onset) của vảy nến trẻ em. Ước tính vảy nến bắt đầu ở thời thơ ấu trong gần một phần ba số ca. Dù nhiều người chấp nhận có hai đỉnh tần suất mắc bệnh, một ở đầu tuổi vị thành niên và một ở tuổi trưởng thành, vẫn có rất ít dữ liệu về đỉnh sớm. Ba mươi phần trăm tổng số bệnh nhân vảy nến xuất hiện triệu chứng đầu tiên trước 15 tuổi, nhấn mạnh tầm vóc dịch tễ học ở nhóm tuổi nhi khoa. Hơn nữa, có một số bằng chứng cho thấy khởi phát sớm thường liên quan đến tiền sử gia đình (family history) dương tính và báo hiệu tiên lượng (prognosis) nặng hơn. Sự xuất hiện trong gia đình phổ biến hơn ở vảy nến khởi phát ở trẻ em so với người lớn. Ước tính tỷ lệ trẻ mắc vảy nến có tiền sử gia đình dương tính ở bất kỳ thành viên nào dao động từ 4,5% đến 88%. Trong tổng quan tài liệu của BurdenTeh và cộng sự, tỷ lệ trẻ có…"
           }
         ]
       },
@@ -2286,11 +2270,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "có thể sử dụng công cụ tính điểm lâm sàng như Chỉ số diện tích và mức độ nặng vảy nến (PASI) và Đánh giá toàn diện của bác sĩ (PGA) để đo lường mức độ nặng bệnh. PGA đã được thẩm định ở trẻ em và dễ sử dụng nhất. Chẩn đoán chủ yếu dựa trên lâm sàng, nhưng sinh thiết da, xét nghiệm và chụp Xquang có thể được chỉ định tùy theo bệnh cảnh lâm sàng."
+            "text": "Có thể sử dụng công cụ tính điểm lâm sàng như Chỉ số diện tích và mức độ nặng vảy nến (PASI) và Đánh giá toàn diện của bác sĩ (PGA) để đo lường mức độ nặng bệnh. PGA đã được thẩm định ở trẻ em và dễ sử dụng nhất. Chẩn đoán chủ yếu dựa trên lâm sàng, nhưng sinh thiết da, xét nghiệm và chụp Xquang có thể được chỉ định tùy theo bệnh cảnh lâm sàng."
           },
           {
             "type": "paragraph",
-            "text": "thường dùng nhất cho vảy nến trẻ em, với PGA đã được thẩm định ở trẻ em."
+            "text": "Thường dùng nhất cho vảy nến trẻ em, với PGA đã được thẩm định ở trẻ em."
           },
           {
             "type": "bullet",
@@ -2409,7 +2393,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "bao quanh các đảo da lành, kèm dày sừng lòng bàn tay bàn chân màu cam. Trên mô bệnh học, hình ảnh á sừng và trực sừng xen kẽ theo kiểu bàn cờ, tăng lớp hạt, dày rộng các mào biểu bì, bản trên nhú dày và tăng sừng nang lông là những đặc điểm điển hình, dù đôi khi cần sinh thiết lặp lại để thấy rõ. Đa số trường hợp tự giới hạn nhưng hiếm khi có thể diễn tiến mạn tính với tái phát thường xuyên và bệnh dai dẳng kháng trị. Các ca nhẹ điều trị tốt nhất bằng các phương pháp điều trị tại chỗ, trong khi các liệu pháp toàn thân dành cho bệnh nặng và lan rộng hơn."
+            "text": "Bao quanh các đảo da lành, kèm dày sừng lòng bàn tay bàn chân màu cam. Trên mô bệnh học, hình ảnh á sừng và trực sừng xen kẽ theo kiểu bàn cờ, tăng lớp hạt, dày rộng các mào biểu bì, bản trên nhú dày và tăng sừng nang lông là những đặc điểm điển hình, dù đôi khi cần sinh thiết lặp lại để thấy rõ. Đa số trường hợp tự giới hạn nhưng hiếm khi có thể diễn tiến mạn tính với tái phát thường xuyên và bệnh dai dẳng kháng trị. Các ca nhẹ điều trị tốt nhất bằng các phương pháp điều trị tại chỗ, trong khi các liệu pháp toàn thân dành cho bệnh nặng và lan rộng hơn."
           },
           {
             "type": "paragraph",
@@ -2569,7 +2553,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "hiếm khi được báo cáo. Hầu hết các ca đều đơn độc, nhưng nhiều bệnh lý khác nhau, di truyền hoặc mắc phải, đã được báo cáo liên quan đến LN. Cơ chế bệnh sinh của LN vẫn chưa rõ."
+            "text": "Hiếm khi được báo cáo. Hầu hết các ca đều đơn độc, nhưng nhiều bệnh lý khác nhau, di truyền hoặc mắc phải, đã được báo cáo liên quan đến LN. Cơ chế bệnh sinh của LN vẫn chưa rõ."
           },
           {
             "type": "paragraph",
@@ -3076,7 +3060,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "vốn được phân lập ban đầu từ ve Ixodes scapularis (ve hươu) và sau đó từ mẫu sinh thiết da, máu và dịch não tủy (CSF) của bệnh nhân mắc bệnh."
+            "text": "Vốn được phân lập ban đầu từ ve Ixodes scapularis (ve hươu) và sau đó từ mẫu sinh thiết da, máu và dịch não tủy (CSF) của bệnh nhân mắc bệnh."
           },
           {
             "type": "paragraph",
@@ -3217,7 +3201,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "biến thể bất thường thường gặp ở trẻ em. Lao da hạch tiến triển thành gôm lao, thể lan tỏa khu trú và sự đồng thời tồn tại của nhiều thể lao thường thấy ở trẻ em. Kháng thuốc cũng là một vấn đề mới nổi."
+            "text": "Biến thể bất thường thường gặp ở trẻ em. Lao da hạch tiến triển thành gôm lao, thể lan tỏa khu trú và sự đồng thời tồn tại của nhiều thể lao thường thấy ở trẻ em. Kháng thuốc cũng là một vấn đề mới nổi."
           },
           {
             "type": "bullet",
@@ -3330,7 +3314,7 @@ window.BOOK_CHAPTERS = [
         "blocks": [
           {
             "type": "paragraph",
-            "text": "và Bệnh giang mai nội dịch"
+            "text": "Và Bệnh giang mai nội dịch"
           },
           {
             "type": "subheading",
@@ -3545,7 +3529,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "da và các mô sừng hóa như tóc và móng. Mức độ nặng của nhiễm trùng phụ thuộc vào loài vi nấm ngoài da liên quan và đáp ứng miễn dịch của vật chủ. Hình thái lâm sàng của các tổn thương thay đổi tùy theo vị trí nhiễm trùng và tác nhân gây bệnh."
+            "text": "Da và các mô sừng hóa như tóc và móng. Mức độ nặng của nhiễm trùng phụ thuộc vào loài vi nấm ngoài da liên quan và đáp ứng miễn dịch của vật chủ. Hình thái lâm sàng của các tổn thương thay đổi tùy theo vị trí nhiễm trùng và tác nhân gây bệnh."
           },
           {
             "type": "paragraph",
@@ -3627,7 +3611,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "xảy ra chủ yếu ở Mỹ Latinh; điều trị hoàn toàn khác biệt."
+            "text": "Xảy ra chủ yếu ở Mỹ Latinh; điều trị hoàn toàn khác biệt."
           },
           {
             "type": "bullet",
@@ -3636,7 +3620,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "từ đó nấm có thể phát tán theo đường máu và cuối cùng lan qua hệ bạch huyết, đến da và các cơ quan khác. Bệnh nấm cơ hội (opportunistic mycoses) gặp ở mọi vùng khí hậu, vì yếu tố quyết định chính là khiếm khuyết nền trong đáp ứng miễn dịch (immune response) gây dễ mắc nhiễm trùng. Tác nhân gây bệnh được xem là có độc lực thấp, nhưng có thể gây nhiễm trùng lan tỏa và tử vong nếu không điều trị sớm. Các nấm gây bệnh tồn tại dạng hoại sinh (saprophyte) trong môi trường dưới dạng bào tử tự do và sợi nấm, có thể xâm nhập qua phơi nhiễm nghề nghiệp hoặc trong các hoạt động giải trí, khiến đường lây truyền từ người sang người rất hiếm gặp. Mức độ nặng của nhiễm trùng được quyết định bởi mức độ phơi nhiễm với vi sinh vật và tình trạng miễn dịch của bệnh nhân."
+            "text": "Từ đó nấm có thể phát tán theo đường máu và cuối cùng lan qua hệ bạch huyết, đến da và các cơ quan khác. Bệnh nấm cơ hội (opportunistic mycoses) gặp ở mọi vùng khí hậu, vì yếu tố quyết định chính là khiếm khuyết nền trong đáp ứng miễn dịch (immune response) gây dễ mắc nhiễm trùng. Tác nhân gây bệnh được xem là có độc lực thấp, nhưng có thể gây nhiễm trùng lan tỏa và tử vong nếu không điều trị sớm. Các nấm gây bệnh tồn tại dạng hoại sinh (saprophyte) trong môi trường dưới dạng bào tử tự do và sợi nấm, có thể xâm nhập qua phơi nhiễm nghề nghiệp hoặc trong các hoạt động giải trí, khiến đường lây truyền từ người sang người rất hiếm gặp. Mức độ nặng của nhiễm trùng được quyết định bởi mức độ phơi nhiễm với vi sinh vật và tình trạng miễn dịch của bệnh nhân."
           },
           {
             "type": "paragraph",
@@ -3732,11 +3716,7 @@ window.BOOK_CHAPTERS = [
         "blocks": [
           {
             "type": "paragraph",
-            "text": "khỏe Đại học Texas tại Houston, Houston, TX, Hoa Kỳ 3 Khoa Da liễu Nhi, Bệnh viện Nhi Heim Pál, Budapest,"
-          },
-          {
-            "type": "subheading",
-            "text": "Hungary"
+            "text": "Khỏe Đại học Texas tại Houston, Houston, TX, Hoa Kỳ 3 Khoa Da liễu Nhi, Bệnh viện Nhi Heim Pál, Budapest,"
           },
           {
             "type": "subheading",
@@ -4044,7 +4024,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "sarcoma kaposi), các bệnh da viêm và phát ban do thuốc nặng."
+            "text": "Sarcoma kaposi), các bệnh da viêm và phát ban do thuốc nặng."
           },
           {
             "type": "bullet",
@@ -4058,7 +4038,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "vài năm, nhiều trường hợp AIDS ở trẻ em đã được quan sát và báo cáo."
+            "text": "Vài năm, nhiều trường hợp AIDS ở trẻ em đã được quan sát và báo cáo."
           },
           {
             "type": "paragraph",
@@ -4453,7 +4433,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "tình cờ xuyên qua vùng da lành rồi di chuyển trong thượng bì; các nguyên nhân thường gặp nhất của bệnh này là giun tròn Ancylostoma braziliense và Ancylostoma caninum. Về lâm sàng, có thể ghi nhận cảm giác châm chích hoặc kiến bò, sau đó là các tổn thương gồ lên hồng ban, tiêm theo đường hoặc ngoằn ngoèo. Vị trí tổn thương thường gặp nhất là bàn chân, mông và bàn tay. Cuối cùng, bệnh giun chỉ là một nhóm bệnh ở người do các loài giun tròn ký sinh gây ra như Wuchereria bancrofti, Brugia malayi, Brugia timori, Onchocerca volvulus và Loa loa."
+            "text": "Tình cờ xuyên qua vùng da lành rồi di chuyển trong thượng bì; các nguyên nhân thường gặp nhất của bệnh này là giun tròn Ancylostoma braziliense và Ancylostoma caninum. Về lâm sàng, có thể ghi nhận cảm giác châm chích hoặc kiến bò, sau đó là các tổn thương gồ lên hồng ban, tiêm theo đường hoặc ngoằn ngoèo. Vị trí tổn thương thường gặp nhất là bàn chân, mông và bàn tay. Cuối cùng, bệnh giun chỉ là một nhóm bệnh ở người do các loài giun tròn ký sinh gây ra như Wuchereria bancrofti, Brugia malayi, Brugia timori, Onchocerca volvulus và Loa loa."
           },
           {
             "type": "image",
@@ -4484,10 +4464,6 @@ window.BOOK_CHAPTERS = [
         "code": "Ch.59",
         "title": "Ghẻ và giả ghẻ",
         "blocks": [
-          {
-            "type": "subheading",
-            "text": "Qatar"
-          },
           {
             "type": "subheading",
             "text": "Tóm tắt"
@@ -4613,7 +4589,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "khác nhau, nhưng tỷ lệ lưu hành thực sự chưa rõ. Cần tầm soát và điều trị mọi người tiếp xúc gần để điều trị bệnh chấy rận thành công."
+            "text": "Khác nhau, nhưng tỷ lệ lưu hành thực sự chưa rõ. Cần tầm soát và điều trị mọi người tiếp xúc gần để điều trị bệnh chấy rận thành công."
           },
           {
             "type": "paragraph",
@@ -4690,7 +4666,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "côn trùng như ong mật, ong bắp cày hoặc kiến lửa là phổ biến nhất. Xử trí chung tương tự nhau đối với nhiều loài sinh vật liên quan. Xử trí gồm điều trị tại chỗ và chăm sóc hỗ trợ. Hiện có huyết thanh kháng nọc đặc hiệu cho một số trường hợp rắn độc cắn và vết đốt của động vật chân khớp. Chẩn đoán đặc hiệu đôi khi khó khăn hoặc thậm chí bất khả thi. Bác sĩ cần nắm rõ mức độ lưu hành tại địa phương của các sinh vật gây hại và có nọc độc. Trung tâm độc chất hoặc chống độc địa phương là nguồn tham khảo rất hữu ích để hội chẩn cấp cứu."
+            "text": "Côn trùng như ong mật, ong bắp cày hoặc kiến lửa là phổ biến nhất. Xử trí chung tương tự nhau đối với nhiều loài sinh vật liên quan. Xử trí gồm điều trị tại chỗ và chăm sóc hỗ trợ. Hiện có huyết thanh kháng nọc đặc hiệu cho một số trường hợp rắn độc cắn và vết đốt của động vật chân khớp. Chẩn đoán đặc hiệu đôi khi khó khăn hoặc thậm chí bất khả thi. Bác sĩ cần nắm rõ mức độ lưu hành tại địa phương của các sinh vật gây hại và có nọc độc. Trung tâm độc chất hoặc chống độc địa phương là nguồn tham khảo rất hữu ích để hội chẩn cấp cứu."
           },
           {
             "type": "bullet",
@@ -5053,7 +5029,7 @@ window.BOOK_CHAPTERS = [
         "blocks": [
           {
             "type": "paragraph",
-            "text": "và Hoại tử thượng bì nhiễm độc Khoa Da liễu, Bệnh viện St George và Đại học New South Wales, Sydney, Australia"
+            "text": "Và Hoại tử thượng bì nhiễm độc Khoa Da liễu, Bệnh viện St George và Đại học New South Wales, Sydney, Australia"
           },
           {
             "type": "subheading",
@@ -5255,7 +5231,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "gây mụn trứng cá. Nguyên nhân, cơ chế bệnh sinh, đặc điểm lâm sàng và điều trị trứng cá thông thường đều sẽ được trình bày."
+            "text": "Gây mụn trứng cá. Nguyên nhân, cơ chế bệnh sinh, đặc điểm lâm sàng và điều trị trứng cá thông thường đều sẽ được trình bày."
           },
           {
             "type": "paragraph",
@@ -5366,7 +5342,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "và BTNL2 trong tổn thương trứng cá đỏ thể sẩn mụn mủ (papulopustular rosacea) ở sáu cá thể, bao gồm một người mang biến thể rs763035, cho thấy bắt màu cả hai protein trong đám thâm nhiễm viêm quanh nang lông. Ngoài ra, ba alen…"
+            "text": "Và BTNL2 trong tổn thương trứng cá đỏ thể sẩn mụn mủ (papulopustular rosacea) ở sáu cá thể, bao gồm một người mang biến thể rs763035, cho thấy bắt màu cả hai protein trong đám thâm nhiễm viêm quanh nang lông. Ngoài ra, ba alen…"
           },
           {
             "type": "image",
@@ -5449,7 +5425,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "quần thể nhi khoa. Ở người lớn, ba các yếu tố nguy cơ (risk factors) chính là béo phì, giới nữ và hút thuốc lá; cả ba yếu tố này được cho là cũng đúng với quần thể nhi khoa."
+            "text": "Quần thể nhi khoa. Ở người lớn, ba các yếu tố nguy cơ (risk factors) chính là béo phì, giới nữ và hút thuốc lá; cả ba yếu tố này được cho là cũng đúng với quần thể nhi khoa."
           }
         ]
       }
@@ -5509,10 +5485,6 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "Suy dinh dưỡng proteinnăng lượng (proteinenergy malnutrition), nay gọi là suy dinh dưỡng cấp tính nặng (severe acute malnutrition), là bệnh dinh dưỡng phổ biến nhất trên toàn thế giới. Trước đây, suy dinh dưỡng được xem là nguyên nhân chính gây rối loạn chuyển hóa, trong khi hiện nay, nhiễm trùng (infections), bao gồm HIV, và bối cảnh thiếu thốn được xác định là có liên quan."
-          },
-          {
-            "type": "subheading",
-            "text": "Tài liệu"
           },
           {
             "type": "paragraph",
@@ -5870,7 +5842,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "pemphigus và pemphigoid, tạo thành nhóm các bệnh lý bọng nước. Năm 1947, Costello báo cáo đáp ứng điều trị của DH với sulfapyridine toàn thân và trong nhiều năm, đáp ứng điều trị của DH với sulfone và sulfonamide được dùng làm nghiệm pháp chẩn đoán bệnh."
+            "text": "Pemphigus và pemphigoid, tạo thành nhóm các bệnh lý bọng nước. Năm 1947, Costello báo cáo đáp ứng điều trị của DH với sulfapyridine toàn thân và trong nhiều năm, đáp ứng điều trị của DH với sulfone và sulfonamide được dùng làm nghiệm pháp chẩn đoán bệnh."
           },
           {
             "type": "paragraph",
@@ -6325,7 +6297,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "biểu hiện tam chứng gồm viêm da u hạt, viêm khớp và viêm màng bồ đào. Thể này trước đây gọi là bệnh sarcoid khởi phát sớm và nay được biết là đồng nhất về mặt di truyền với hội chứng Blau, một rối loạn tự viêm đơn gen do đột biến tăng chức năng dị hợp tử ở gen NOD2 dẫn đến hoạt hóa NF-κB. Không phải tất cả bệnh nhân đều biểu hiện đầy đủ các dấu hiệu, do đó cần cảnh giác cao ở nhóm tuổi này."
+            "text": "Biểu hiện tam chứng gồm viêm da u hạt, viêm khớp và viêm màng bồ đào. Thể này trước đây gọi là bệnh sarcoid khởi phát sớm và nay được biết là đồng nhất về mặt di truyền với hội chứng Blau, một rối loạn tự viêm đơn gen do đột biến tăng chức năng dị hợp tử ở gen NOD2 dẫn đến hoạt hóa NF-κB. Không phải tất cả bệnh nhân đều biểu hiện đầy đủ các dấu hiệu, do đó cần cảnh giác cao ở nhóm tuổi này."
           },
           {
             "type": "bullet",
@@ -6501,7 +6473,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "triệu chứng tiêu hóa và calprotectin phân bất thường, cần nghi ngờ bệnh Crohn tiềm ẩn và đề nghị khám chuyên khoa tiêu hóa. Vai trò tiềm tàng của phản ứng quá mẫn với phụ gia thực phẩm, kem đánh răng và vật liệu nha khoa vẫn chưa rõ ràng. Các lựa chọn điều trị được khuyến cáo cho OFG bao gồm tacrolimus và corticosteroid tại chỗ, corticosteroid tiêm trong tổn thương và toàn thân, thuốc kháng sinh và gần đây hơn là các thuốc ức chế"
+            "text": "Triệu chứng tiêu hóa và calprotectin phân bất thường, cần nghi ngờ bệnh Crohn tiềm ẩn và đề nghị khám chuyên khoa tiêu hóa. Vai trò tiềm tàng của phản ứng quá mẫn với phụ gia thực phẩm, kem đánh răng và vật liệu nha khoa vẫn chưa rõ ràng. Các lựa chọn điều trị được khuyến cáo cho OFG bao gồm tacrolimus và corticosteroid tại chỗ, corticosteroid tiêm trong tổn thương và toàn thân, thuốc kháng sinh và gần đây hơn là các thuốc ức chế"
           },
           {
             "type": "paragraph",
@@ -6678,7 +6650,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "trẻ nhỏ thường có xu hướng phát triển ở vùng đầu, cổ hoặc vùng sinh dục, trái ngược với chi dưới ở trẻ lớn và người lớn. Tổn thương có xu hướng biểu hiện hiện tượng pathergy, trong đó các kích thích khởi phát nhỏ, như chấn thương, gây ra đáp ứng bất thường. Trong điều trị PG, cần chú ý xác định bất kỳ bệnh nền nào. Nhiều thuốc bôi tại chỗ và thuốc toàn thân đã được thử nghiệm nhằm điều trị PG."
+            "text": "Trẻ nhỏ thường có xu hướng phát triển ở vùng đầu, cổ hoặc vùng sinh dục, trái ngược với chi dưới ở trẻ lớn và người lớn. Tổn thương có xu hướng biểu hiện hiện tượng pathergy, trong đó các kích thích khởi phát nhỏ, như chấn thương, gây ra đáp ứng bất thường. Trong điều trị PG, cần chú ý xác định bất kỳ bệnh nền nào. Nhiều thuốc bôi tại chỗ và thuốc toàn thân đã được thử nghiệm nhằm điều trị PG."
           },
           {
             "type": "bullet",
@@ -6785,7 +6757,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "y văn. PL thường khởi phát ở trẻ em từ 2 đến 13 tuổi, với đỉnh mắc ở nhóm trẻ mới biết đi và trẻ tuổi đi học."
+            "text": "Y văn. PL thường khởi phát ở trẻ em từ 2 đến 13 tuổi, với đỉnh mắc ở nhóm trẻ mới biết đi và trẻ tuổi đi học."
           },
           {
             "type": "paragraph",
@@ -7037,7 +7009,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "viêm da mủ hoại thư, hồng ban đa dạng, viêm mạch và nhiễm trùng cơ hội"
+            "text": "Viêm da mủ hoại thư, hồng ban đa dạng, viêm mạch và nhiễm trùng cơ hội"
           },
           {
             "type": "bullet",
@@ -7145,7 +7117,7 @@ window.BOOK_CHAPTERS = [
         "blocks": [
           {
             "type": "paragraph",
-            "text": "bệnh mô bào không phải tế bào Langerhans khác"
+            "text": "Bệnh mô bào không phải tế bào Langerhans khác"
           },
           {
             "type": "paragraph",
@@ -7695,7 +7667,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "hyalin (gen CMG2); (ii) bệnh lắng đọng proteinlipid (gen ECM1); (iii) hội chứng da cứng (gen fibrillin-1) và (iv) bệnh da co rút (bệnh lý lamin nguyên phát – gen LMNA hoặc bệnh lý lamin thứ phát – gen ZMPSTE24). Hiện chưa có điều trị đặc hiệu cho các bệnh lý này. Thể nhũ nhi của hội chứng u xơ hyalin và bệnh da co rút thường gây tử vong ở tuổi nhũ nhi. Cần tư vấn di truyền và xét nghiệm di truyền cho gia đình. Chẩn đoán tiền làm tổ có thể được cân nhắc đối với các biến thể gây tử vong"
+            "text": "Hyalin (gen CMG2); (ii) bệnh lắng đọng proteinlipid (gen ECM1); (iii) hội chứng da cứng (gen fibrillin-1) và (iv) bệnh da co rút (bệnh lý lamin nguyên phát – gen LMNA hoặc bệnh lý lamin thứ phát – gen ZMPSTE24). Hiện chưa có điều trị đặc hiệu cho các bệnh lý này. Thể nhũ nhi của hội chứng u xơ hyalin và bệnh da co rút thường gây tử vong ở tuổi nhũ nhi. Cần tư vấn di truyền và xét nghiệm di truyền cho gia đình. Chẩn đoán tiền làm tổ có thể được cân nhắc đối với các biến thể gây tử vong"
           },
           {
             "type": "bullet",
@@ -7935,7 +7907,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "trẻ em và điều này đã được chứng minh trong các đoàn hệ đa trung tâm gần đây được mô tả nhằm mang lại hiểu biết sâu sắc về"
+            "text": "Trẻ em và điều này đã được chứng minh trong các đoàn hệ đa trung tâm gần đây được mô tả nhằm mang lại hiểu biết sâu sắc về"
           },
           {
             "type": "paragraph",
@@ -8195,7 +8167,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "các vị trí giải phẫu khác nhau, và tham gia vào đối thoại chuyển hóa phức tạp với các tạng liên quan đến điều hòa chuyển hóa như cơ, gan và tim. Loạn dưỡng mỡ (lipodystrophy) nhìn chung có thể được định nghĩa là tình trạng thiếu hụt mô mỡ bệnh lý, quan sát được ở toàn bộ hoặc một phần cơ thể. Tương ứng với sự phức tạp của bản thân mô mỡ, các bệnh loạn dưỡng mỡ cũng rất đa dạng, với nhiều thể di truyền và mắc phải đã được biết (Bảng 103.1). Một số thể mắc phải mang tính khu trú và không đối xứng, liên quan đến các tác nhân gây hại như xạ trị, tiêm thuốc dưới da hoặc chấn thương, hoặc liên quan đến các quá trình viêm khu trú, thường là tự miễn. Các thể mắc phải khác có tính đối xứng và gây ra bởi các tác nhân toàn thân, gồm nhiễm virus suy giảm miễn dịch ở người (HIV) và các liệu pháp kháng retrovirus, chiếu xạ toàn thân hoặc tự miễn toàn thân, thường kèm bằng chứng rối loạn miễn dịch dịch thể và hoạt hóa bổ thể. Các thể viêm của loạn dưỡng mỡ khu trú…"
+            "text": "Các vị trí giải phẫu khác nhau, và tham gia vào đối thoại chuyển hóa phức tạp với các tạng liên quan đến điều hòa chuyển hóa như cơ, gan và tim. Loạn dưỡng mỡ (lipodystrophy) nhìn chung có thể được định nghĩa là tình trạng thiếu hụt mô mỡ bệnh lý, quan sát được ở toàn bộ hoặc một phần cơ thể. Tương ứng với sự phức tạp của bản thân mô mỡ, các bệnh loạn dưỡng mỡ cũng rất đa dạng, với nhiều thể di truyền và mắc phải đã được biết (Bảng 103.1). Một số thể mắc phải mang tính khu trú và không đối xứng, liên quan đến các tác nhân gây hại như xạ trị, tiêm thuốc dưới da hoặc chấn thương, hoặc liên quan đến các quá trình viêm khu trú, thường là tự miễn. Các thể mắc phải khác có tính đối xứng và gây ra bởi các tác nhân toàn thân, gồm nhiễm virus suy giảm miễn dịch ở người (HIV) và các liệu pháp kháng retrovirus, chiếu xạ toàn thân hoặc tự miễn toàn thân, thường kèm bằng chứng rối loạn miễn dịch dịch thể và hoạt hóa bổ thể. Các thể viêm của loạn dưỡng mỡ khu trú…"
           },
           {
             "type": "image",
@@ -8321,11 +8293,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "khác biệt. Ngoài ra, nhận thức về mối liên quan giữa một số loại bớt tế bào hắc tố với các bất thường ngoài da, cũng như ‘ai, làm thế nào và khi nào’ cần thăm dò thêm, là vai trò then chốt của bác sĩ da liễu nhi khoa. Những tiến bộ lớn trong hiểu biết về cơ chế bệnh sinh của bớt trong thập kỷ qua đang góp phần vào việc xử trí, đặc biệt trong những trường hợp nghi ngờ tiến triển thành ác tính."
+            "text": "Khác biệt. Ngoài ra, nhận thức về mối liên quan giữa một số loại bớt tế bào hắc tố với các bất thường ngoài da, cũng như ‘ai, làm thế nào và khi nào’ cần thăm dò thêm, là vai trò then chốt của bác sĩ da liễu nhi khoa. Những tiến bộ lớn trong hiểu biết về cơ chế bệnh sinh của bớt trong thập kỷ qua đang góp phần vào việc xử trí, đặc biệt trong những trường hợp nghi ngờ tiến triển thành ác tính."
           },
           {
             "type": "paragraph",
-            "text": "cộng hưởng từ hệ thần kinh trung ương trong năm đầu đời, thay vì chỉ khám da đơn thuần."
+            "text": "Cộng hưởng từ hệ thần kinh trung ương trong năm đầu đời, thay vì chỉ khám da đơn thuần."
           },
           {
             "type": "bullet",
@@ -8413,7 +8385,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "được phân biệt với EN dạng cơ quan có (thêm) các cấu trúc phần phụ bất thường. Những tiến bộ trong sinh học phân tử đã nhanh chóng mở rộng hiểu biết về cơ sở di truyền học của nhiều loại nơvi thượng bì và các hội chứng tương ứng trong những năm gần đây. Chương này trình bày chi tiết cơ chế bệnh sinh, đặc điểm lâm sàng và mô bệnh học cũng như các lựa chọn điều trị của tất cả nơvi thượng bì không dạng cơ quan và dạng cơ quan đã được mô tả trước đây."
+            "text": "Được phân biệt với EN dạng cơ quan có (thêm) các cấu trúc phần phụ bất thường. Những tiến bộ trong sinh học phân tử đã nhanh chóng mở rộng hiểu biết về cơ sở di truyền học của nhiều loại nơvi thượng bì và các hội chứng tương ứng trong những năm gần đây. Chương này trình bày chi tiết cơ chế bệnh sinh, đặc điểm lâm sàng và mô bệnh học cũng như các lựa chọn điều trị của tất cả nơvi thượng bì không dạng cơ quan và dạng cơ quan đã được mô tả trước đây."
           },
           {
             "type": "paragraph",
@@ -8509,7 +8481,7 @@ window.BOOK_CHAPTERS = [
         "blocks": [
           {
             "type": "paragraph",
-            "text": "tăng sinh khu trú khác Khoa Da liễu Nhi, Bệnh viện Nhi Great Ormond Street NHS Foundation Trust, London, Vương quốc Anh, và Bộ môn Di truyền và Y học Hệ gen, Viện Sức khỏe Trẻ em UCL"
+            "text": "Tăng sinh khu trú khác Khoa Da liễu Nhi, Bệnh viện Nhi Great Ormond Street NHS Foundation Trust, London, Vương quốc Anh, và Bộ môn Di truyền và Y học Hệ gen, Viện Sức khỏe Trẻ em UCL"
           },
           {
             "type": "subheading",
@@ -8557,7 +8529,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "một biểu hiện bẩm sinh kèm tăng sinh cân xứng, nhìn chung hữu ích trong việc phân biệt tương ứng giữa hội chứng"
+            "text": "Một biểu hiện bẩm sinh kèm tăng sinh cân xứng, nhìn chung hữu ích trong việc phân biệt tương ứng giữa hội chứng"
           },
           {
             "type": "paragraph",
@@ -8643,7 +8615,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "ngoại lệ có thể là các gen cốt lõi của con đường tổng hợp melanin. Hiện tượng này có thể được giải thích bởi tính phức tạp của các quá trình ảnh hưởng trực tiếp hoặc gián tiếp đến sắc tố, và củng cố những gì chúng ta đã biết về mức độ biến thiên cao của kiểu hình sắc tố bình thường giữa các anh chị em ruột. Ngoài ra, điều này giúp lý giải vì sao đây là một lĩnh vực phức tạp về mặt lâm sàng. Trong phạm vi chương này, chúng tôi tập trung vào các rối loạn mà đặc điểm bắt buộc để chẩn đoán lâm sàng là tình trạng bất thường sắc tố, và tình trạng khảm di truyền (genetic mosaicism) ở mức độ DNA đã được chứng minh trong y văn hoặc rất có khả năng xảy ra dựa trên tính chất xuất hiện tản phát và kiểu hình lâm sàng của bệnh."
+            "text": "Ngoại lệ có thể là các gen cốt lõi của con đường tổng hợp melanin. Hiện tượng này có thể được giải thích bởi tính phức tạp của các quá trình ảnh hưởng trực tiếp hoặc gián tiếp đến sắc tố, và củng cố những gì chúng ta đã biết về mức độ biến thiên cao của kiểu hình sắc tố bình thường giữa các anh chị em ruột. Ngoài ra, điều này giúp lý giải vì sao đây là một lĩnh vực phức tạp về mặt lâm sàng. Trong phạm vi chương này, chúng tôi tập trung vào các rối loạn mà đặc điểm bắt buộc để chẩn đoán lâm sàng là tình trạng bất thường sắc tố, và tình trạng khảm di truyền (genetic mosaicism) ở mức độ DNA đã được chứng minh trong y văn hoặc rất có khả năng xảy ra dựa trên tính chất xuất hiện tản phát và kiểu hình lâm sàng của bệnh."
           }
         ]
       }
@@ -8664,7 +8636,7 @@ window.BOOK_CHAPTERS = [
         "blocks": [
           {
             "type": "paragraph",
-            "text": "giáo Wilhelmstift, Hamburg, Đức"
+            "text": "Giáo Wilhelmstift, Hamburg, Đức"
           },
           {
             "type": "subheading",
@@ -8813,7 +8785,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "được gọi là viêm tuyến mồ hôi lòng bàn tay chân tái phát vô căn, viêm tuyến mồ hôi ngoại tiết lòng bàn tay chân, viêm tuyến mồ hôi lòng bàn tay chân vô căn, viêm tuyến mồ hôi lòng bàn chân vô căn, viêm tuyến mồ hôi lòng bàn tay chân tái phát và hồng ban nút lòng bàn chân (plantar erythema nodosum)."
+            "text": "Được gọi là viêm tuyến mồ hôi lòng bàn tay chân tái phát vô căn, viêm tuyến mồ hôi ngoại tiết lòng bàn tay chân, viêm tuyến mồ hôi lòng bàn tay chân vô căn, viêm tuyến mồ hôi lòng bàn chân vô căn, viêm tuyến mồ hôi lòng bàn tay chân tái phát và hồng ban nút lòng bàn chân (plantar erythema nodosum)."
           },
           {
             "type": "paragraph",
@@ -8875,7 +8847,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "lắng đọng trong chất nền giàu protein này như quá trình tạo xương bình thường."
+            "text": "Lắng đọng trong chất nền giàu protein này như quá trình tạo xương bình thường."
           },
           {
             "type": "bullet",
@@ -8966,7 +8938,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "đặc trưng bởi sự tăng sinh nổi bật các tế bào nội mô dạng mô bào phì đại kèm phản ứng viêm ái toan và lympho, đôi khi hình thành nang lympho. Dù cơ chế bệnh sinh chưa rõ, đã có nhiều giả thuyết bao gồm cơ chế phản ứng, tân sinh và nhiễm trùng."
+            "text": "Đặc trưng bởi sự tăng sinh nổi bật các tế bào nội mô dạng mô bào phì đại kèm phản ứng viêm ái toan và lympho, đôi khi hình thành nang lympho. Dù cơ chế bệnh sinh chưa rõ, đã có nhiều giả thuyết bao gồm cơ chế phản ứng, tân sinh và nhiễm trùng."
           },
           {
             "type": "paragraph",
@@ -8986,7 +8958,7 @@ window.BOOK_CHAPTERS = [
         "blocks": [
           {
             "type": "paragraph",
-            "text": "PA, Hoa Kỳ 3 Bộ môn Nhi khoa, Bệnh viện Nhi Texas, Trường Y Baylor, Houston, TX và Bộ môn Nhi khoa, Trường Y Dell/Đại học Texas và Da liễu Nhi, Trung tâm Y tế Nhi Dell, Austin, TX, Hoa Kỳ Giới thiệu, 1356 Tổn thương thường có diễn tiến lành tính,"
+            "text": "Giới thiệu, 1356 Tổn thương thường có diễn tiến lành tính,"
           },
           {
             "type": "subheading",
@@ -9190,7 +9162,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "u hắc tố mất sắc tố cao hơn và các tiêu chuẩn phát hiện được đề xuất khác với u hắc tố ở người lớn."
+            "text": "U hắc tố mất sắc tố cao hơn và các tiêu chuẩn phát hiện được đề xuất khác với u hắc tố ở người lớn."
           },
           {
             "type": "bullet",
@@ -9199,7 +9171,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "vào năm 2015 Campbell và cộng sự đã báo cáo sự sụt giảm tỷ lệ mắc u hắc tố ác tính ở trẻ em tại Hoa Kỳ, phù hợp với xu hướng tại Úc và Thụy Điển nơi tỷ lệ mắc u hắc tố ác tính ở trẻ em gần đây cũng được báo cáo là giảm. Dữ liệu từ cơ quan đăng ký"
+            "text": "Vào năm 2015 Campbell và cộng sự đã báo cáo sự sụt giảm tỷ lệ mắc u hắc tố ác tính ở trẻ em tại Hoa Kỳ, phù hợp với xu hướng tại Úc và Thụy Điển nơi tỷ lệ mắc u hắc tố ác tính ở trẻ em gần đây cũng được báo cáo là giảm. Dữ liệu từ cơ quan đăng ký"
           },
           {
             "type": "subheading",
@@ -9379,7 +9351,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "dị dạng mạch máu ở bệnh nhi. Chẩn đoán hình ảnh hiếm khi cần để chẩn đoán; mà cần để xác định ranh giới dị dạng, phát hiện bất thường đi kèm và quyết định điều trị. Phối hợp liên chuyên khoa cần thiết không chỉ cho chẩn đoán mà cả điều trị. Các đột biến đã được tìm thấy ở nhiều thể có tính gia đình và gần đây hơn ở các thể dị dạng mạch máu đơn lẻ. Điều này mở ra hy vọng cho các phương pháp điều trị mới."
+            "text": "Dị dạng mạch máu ở bệnh nhi. Chẩn đoán hình ảnh hiếm khi cần để chẩn đoán; mà cần để xác định ranh giới dị dạng, phát hiện bất thường đi kèm và quyết định điều trị. Phối hợp liên chuyên khoa cần thiết không chỉ cho chẩn đoán mà cả điều trị. Các đột biến đã được tìm thấy ở nhiều thể có tính gia đình và gần đây hơn ở các thể dị dạng mạch máu đơn lẻ. Điều này mở ra hy vọng cho các phương pháp điều trị mới."
           },
           {
             "type": "paragraph",
@@ -9428,10 +9400,6 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "Francisco, Đại học California, San Francisco, CA, Hoa Kỳ 3 Khoa Da liễu, Bộ môn Nhi, CHU SainteJustine, Đại học Montreal, QC,"
-          },
-          {
-            "type": "subheading",
-            "text": "Canada"
           },
           {
             "type": "subheading",
@@ -9636,7 +9604,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "hệ bạch huyết kèm mất kết nối với các kênh bạch huyết trung tâm; hoặc (iv) mô bạch huyết phát triển ở các vị trí bất thường."
+            "text": "Hệ bạch huyết kèm mất kết nối với các kênh bạch huyết trung tâm; hoặc (iv) mô bạch huyết phát triển ở các vị trí bất thường."
           },
           {
             "type": "paragraph",
@@ -9721,7 +9689,7 @@ window.BOOK_CHAPTERS = [
         "blocks": [
           {
             "type": "paragraph",
-            "text": "chiếu Bệnh da Hiếm gặp, Bệnh viện Larrey, Toulouse, Pháp"
+            "text": "Chiếu Bệnh da Hiếm gặp, Bệnh viện Larrey, Toulouse, Pháp"
           },
           {
             "type": "subheading",
@@ -9764,7 +9732,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "di truyền, chủ yếu liên quan đến các thành phần của hệ miễn dịch và các yếu tố khởi phát từ môi trường, dẫn đến mất tế bào hắc tố."
+            "text": "Di truyền, chủ yếu liên quan đến các thành phần của hệ miễn dịch và các yếu tố khởi phát từ môi trường, dẫn đến mất tế bào hắc tố."
           },
           {
             "type": "paragraph",
@@ -9985,7 +9953,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "không có giảm sắc tố, là bệnh đồng alen với tăng và giảm sắc tố tiến triển có tính gia đình."
+            "text": "Không có giảm sắc tố, là bệnh đồng alen với tăng và giảm sắc tố tiến triển có tính gia đình."
           },
           {
             "type": "image",
@@ -10172,7 +10140,7 @@ window.BOOK_CHAPTERS = [
         "blocks": [
           {
             "type": "paragraph",
-            "text": "học Y Innsbruck, Innsbruck, Áo 3 Khoa Da liễu, Bệnh viện Đại học Münster, Münster, Đức"
+            "text": "Học Y Innsbruck, Innsbruck, Áo 3 Khoa Da liễu, Bệnh viện Đại học Münster, Münster, Đức"
           },
           {
             "type": "subheading",
@@ -10303,7 +10271,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "loại 2 (SERCA2). DD thường khởi phát ở thời thơ ấu, kéo dài qua tuổi thiếu niên và gây các sẩn nhỏ. Tổn thương da chủ yếu ở vùng tiết bã như mặt, ngực và lưng. Tổn thương đầu chi thường gặp, và trẻ có thể có tổn thương bàn tay trước các dấu hiệu khác của bệnh. Các đường dọc màu đỏ và trắng ở móng là dấu hiệu sớm của DD. Hiện chưa có điều trị tiệt căn được công nhận cho dày sừng nang lông và DD, đa số trường hợp được điều trị triệu chứng hoặc không điều trị."
+            "text": "Loại 2 (SERCA2). DD thường khởi phát ở thời thơ ấu, kéo dài qua tuổi thiếu niên và gây các sẩn nhỏ. Tổn thương da chủ yếu ở vùng tiết bã như mặt, ngực và lưng. Tổn thương đầu chi thường gặp, và trẻ có thể có tổn thương bàn tay trước các dấu hiệu khác của bệnh. Các đường dọc màu đỏ và trắng ở móng là dấu hiệu sớm của DD. Hiện chưa có điều trị tiệt căn được công nhận cho dày sừng nang lông và DD, đa số trường hợp được điều trị triệu chứng hoặc không điều trị."
           },
           {
             "type": "bullet",
@@ -10398,7 +10366,7 @@ window.BOOK_CHAPTERS = [
         "blocks": [
           {
             "type": "paragraph",
-            "text": "infancy. 1 Chương trình Nhiễm trùng, Miễn dịch và Viêm, Bộ môn Miễn dịch học, Viện Sức khỏe Trẻ em, Đại học College London, London, Vương quốc Anh 2 Da liễu Nhi, Bệnh viện Trẻ em Great Ormond Street NHS Trust, London, Vương quốc Anh"
+            "text": "Infancy. 1 Chương trình Nhiễm trùng, Miễn dịch và Viêm, Bộ môn Miễn dịch học, Viện Sức khỏe Trẻ em, Đại học College London, London, Vương quốc Anh 2 Da liễu Nhi, Bệnh viện Trẻ em Great Ormond Street NHS Trust, London, Vương quốc Anh"
           },
           {
             "type": "subheading",
@@ -10459,7 +10427,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "biến dạng ghi nhận trên tóc. Do ngày càng có nhiều ca NS được báo cáo trong y văn, Altman và Stroud đã nhận ra mối liên quan giữa NS với các biến đổi ở da (skin changes) đặc hiệu gọi là ILC và đề xuất rằng hai thể này là cùng một thực thể bệnh. Năm 1974, Mevorah và cộng sự thiết lập mối liên quan lâm sàng–thống kê giữa NS và ILC. Tất cả các ca ILC có thăm khám tóc kỹ lưỡng đều cho thấy nứt tóc lồng que. Các biểu hiện cơ địa dị ứng xuất hiện ở mọi bệnh nhân."
+            "text": "Biến dạng ghi nhận trên tóc. Do ngày càng có nhiều ca NS được báo cáo trong y văn, Altman và Stroud đã nhận ra mối liên quan giữa NS với các biến đổi ở da (skin changes) đặc hiệu gọi là ILC và đề xuất rằng hai thể này là cùng một thực thể bệnh. Năm 1974, Mevorah và cộng sự thiết lập mối liên quan lâm sàng–thống kê giữa NS và ILC. Tất cả các ca ILC có thăm khám tóc kỹ lưỡng đều cho thấy nứt tóc lồng que. Các biểu hiện cơ địa dị ứng xuất hiện ở mọi bệnh nhân."
           },
           {
             "type": "paragraph",
@@ -10517,7 +10485,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "da dao động từ 7.5 đến 11.6%. Sự mất ổn định ở nhiễm sắc thể số 3 có liên quan đến sự phát triển ác tính trong nguyên bào sợi nuôi cấy lấy từ các tổn thương dày sừng xích."
+            "text": "Da dao động từ 7.5 đến 11.6%. Sự mất ổn định ở nhiễm sắc thể số 3 có liên quan đến sự phát triển ác tính trong nguyên bào sợi nuôi cấy lấy từ các tổn thương dày sừng xích."
           },
           {
             "type": "subheading",
@@ -10692,7 +10660,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "chưa từng được ghi nhận truyền FDH cho con trai, nhưng có thể sinh con gái mắc bệnh nặng."
+            "text": "Chưa từng được ghi nhận truyền FDH cho con trai, nhưng có thể sinh con gái mắc bệnh nặng."
           },
           {
             "type": "subheading",
@@ -10805,7 +10773,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "dạng khảm di truyền (genetic mosaicism). Gen gây bệnh IP được lập bản đồ năm 1989 tại vùng Xq28 và xác định là gen NEMO (nay là gen IKBKG) vào năm 2000. Dịch tễ học và sinh bệnh học. Năm 1976, Carney đã tổng quan y văn và từ các báo cáo đã công bố cùng loạt ca cá nhân để đưa ra các số liệu nguy cơ cho biểu hiện ở da và ngoài da."
+            "text": "Dạng khảm di truyền (genetic mosaicism). Gen gây bệnh IP được lập bản đồ năm 1989 tại vùng Xq28 và xác định là gen NEMO (nay là gen IKBKG) vào năm 2000. Dịch tễ học và sinh bệnh học. Năm 1976, Carney đã tổng quan y văn và từ các báo cáo đã công bố cùng loạt ca cá nhân để đưa ra các số liệu nguy cơ cho biểu hiện ở da và ngoài da."
           },
           {
             "type": "paragraph",
@@ -10878,7 +10846,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "đi kèm. Cơ chế bệnh nền có thể là quá trình lão hóa nhanh, loạn dưỡng mỡ hoặc độ nhão mô da."
+            "text": "Đi kèm. Cơ chế bệnh nền có thể là quá trình lão hóa nhanh, loạn dưỡng mỡ hoặc độ nhão mô da."
           },
           {
             "type": "bullet",
@@ -10892,7 +10860,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "thu hút nhiều sự quan tâm và nghiên cứu về khả năng kiểm soát và thay đổi quá trình lão hóa."
+            "text": "Thu hút nhiều sự quan tâm và nghiên cứu về khả năng kiểm soát và thay đổi quá trình lão hóa."
           },
           {
             "type": "paragraph",
@@ -10917,7 +10885,7 @@ window.BOOK_CHAPTERS = [
         "blocks": [
           {
             "type": "paragraph",
-            "text": "tâm Y tế Đại học Rostock, Rostock, Đức Tính nhạy cảm bệnh ở người mang gen dị hợp tửHệ thống sửa chữa DNA tế bào, 1743 Sửa chữa cắt bỏ nucleotide, 1744 Khiếm khuyết sửa chữa cắt bỏ nucleotide gen sửa chữa DNA bị khiếm khuyết, 1765"
+            "text": "Tâm Y tế Đại học Rostock, Rostock, Đức Tính nhạy cảm bệnh ở người mang gen dị hợp tửHệ thống sửa chữa DNA tế bào, 1743 Sửa chữa cắt bỏ nucleotide, 1744 Khiếm khuyết sửa chữa cắt bỏ nucleotide gen sửa chữa DNA bị khiếm khuyết, 1765"
           },
           {
             "type": "subheading",
@@ -11137,7 +11105,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "hội chứng bệnh nhân với gây bệnh biến thể ở gen RECQL4 làm tăng nguy cơ phát triển u xương ác tính."
+            "text": "Hội chứng bệnh nhân với gây bệnh biến thể ở gen RECQL4 làm tăng nguy cơ phát triển u xương ác tính."
           },
           {
             "type": "bullet",
@@ -11165,7 +11133,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "có nguy cơ cao bị suy tủy xương cũng như các bệnh ung thư như ung thư biểu mô tế bào vảy vùng đầu và cổ."
+            "text": "Có nguy cơ cao bị suy tủy xương cũng như các bệnh ung thư như ung thư biểu mô tế bào vảy vùng đầu và cổ."
           },
           {
             "type": "bullet",
@@ -11181,7 +11149,7 @@ window.BOOK_CHAPTERS = [
         "blocks": [
           {
             "type": "paragraph",
-            "text": "bệnh ác tính Khoa Da liễu Nhi và Vị thành niên, Trung tâm Y khoa Đại học Hackensack, Hackensack, NJ, Hoa Kỳ"
+            "text": "Bệnh ác tính Khoa Da liễu Nhi và Vị thành niên, Trung tâm Y khoa Đại học Hackensack, Hackensack, NJ, Hoa Kỳ"
           },
           {
             "type": "paragraph",
@@ -11419,7 +11387,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "tín hiệu phosphatidylinositol 3kinase và đích phân tử của rapamycin (mTOR), vốn điều hòa tín hiệu tế bào."
+            "text": "Tín hiệu phosphatidylinositol 3kinase và đích phân tử của rapamycin (mTOR), vốn điều hòa tín hiệu tế bào."
           },
           {
             "type": "paragraph",
@@ -11618,7 +11586,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "diễn tiến tự giới hạn, tái phát và thuyên giảm, hoặc mạn tính. Cơ chế bệnh sinh (pathogenesis) cũng khác nhau giữa các loại viêm mạch, và do đó việc điều trị thay đổi rất nhiều tùy theo nguyên nhân."
+            "text": "Diễn tiến tự giới hạn, tái phát và thuyên giảm, hoặc mạn tính. Cơ chế bệnh sinh (pathogenesis) cũng khác nhau giữa các loại viêm mạch, và do đó việc điều trị thay đổi rất nhiều tùy theo nguyên nhân."
           }
         ]
       },
@@ -11677,7 +11645,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "đặc điểm trung tâm của rối loạn, tức huyết khối lan rộng trong các mạch máu bì. Chúng bao gồm tổn thương nội mô, kích hoạt sơ cấp (primary activation) con đường đông máu, suy giảm cơ chế chống đông hoặc hoạt hóa tiểu cầu. Không có gì ngạc nhiên khi xét đến sự nhầm lẫn xung quanh căn nguyên và cơ chế bệnh sinh, y văn cũng có nhiều khuyến cáo trái ngược về điều trị. Trước một bệnh lý tiến triển và đe dọa tính mạng chưa rõ căn nguyên, các bác sĩ lâm sàng đã sử dụng nhiều phương pháp điều trị thử nghiệm hoặc chưa được chứng minh cho rối loạn này. Chúng bao gồm bù yếu tố đông máu, chống đông, thuốc kháng tiểu cầu, glucocorticosteroid và ức chế miễn dịch, tách huyết tương hoặc thay máu toàn phần, oxy cao áp (hyperbaric oxygen) và thuốc tiêu sợi huyết."
+            "text": "Đặc điểm trung tâm của rối loạn, tức huyết khối lan rộng trong các mạch máu bì. Chúng bao gồm tổn thương nội mô, kích hoạt sơ cấp (primary activation) con đường đông máu, suy giảm cơ chế chống đông hoặc hoạt hóa tiểu cầu. Không có gì ngạc nhiên khi xét đến sự nhầm lẫn xung quanh căn nguyên và cơ chế bệnh sinh, y văn cũng có nhiều khuyến cáo trái ngược về điều trị. Trước một bệnh lý tiến triển và đe dọa tính mạng chưa rõ căn nguyên, các bác sĩ lâm sàng đã sử dụng nhiều phương pháp điều trị thử nghiệm hoặc chưa được chứng minh cho rối loạn này. Chúng bao gồm bù yếu tố đông máu, chống đông, thuốc kháng tiểu cầu, glucocorticosteroid và ức chế miễn dịch, tách huyết tương hoặc thay máu toàn phần, oxy cao áp (hyperbaric oxygen) và thuốc tiêu sợi huyết."
           },
           {
             "type": "paragraph",
@@ -11735,7 +11703,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "bạch huyết). Thể không hoàn toàn không hiếm gặp và việc nhận diện, điều trị kịp thời là rất quan trọng."
+            "text": "Bạch huyết). Thể không hoàn toàn không hiếm gặp và việc nhận diện, điều trị kịp thời là rất quan trọng."
           },
           {
             "type": "bullet",
@@ -11790,7 +11758,7 @@ window.BOOK_CHAPTERS = [
         "blocks": [
           {
             "type": "paragraph",
-            "text": "kèm viêm đa mạch và Viêm đa vi mạch University College London, Viện Sức khỏe Trẻ em, BV Great Ormond Street NHS Foundation Trust, London, Anh"
+            "text": "Kèm viêm đa mạch và Viêm đa vi mạch University College London, Viện Sức khỏe Trẻ em, BV Great Ormond Street NHS Foundation Trust, London, Anh"
           },
           {
             "type": "subheading",
@@ -11884,7 +11852,7 @@ window.BOOK_CHAPTERS = [
         "blocks": [
           {
             "type": "paragraph",
-            "text": "hệ thống và Viêm da cơ thiếu niên 1 Khoa Nhiễm trùng, Viêm và Thấp khớp học, Viện Sức khỏe Trẻ em UCL, London, Vương quốc Anh 2 Khoa Thấp khớp Nhi, Bệnh viện Great Ormond Street NHS Foundation Trust, London, Vương quốc Anh 3 Trung tâm Nghiên cứu Viêm khớp Vương quốc Anh về Thấp khớp Thanh thiếu niên, Đại học College London, Vương quốc Anh"
+            "text": "Hệ thống và Viêm da cơ thiếu niên 1 Khoa Nhiễm trùng, Viêm và Thấp khớp học, Viện Sức khỏe Trẻ em UCL, London, Vương quốc Anh 2 Khoa Thấp khớp Nhi, Bệnh viện Great Ormond Street NHS Foundation Trust, London, Vương quốc Anh 3 Trung tâm Nghiên cứu Viêm khớp Vương quốc Anh về Thấp khớp Thanh thiếu niên, Đại học College London, Vương quốc Anh"
           },
           {
             "type": "subheading",
@@ -12245,7 +12213,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "phát triển thể chất, phù và các mảng hồng ban có vảy giới hạn rõ phủ gần khắp cơ thể. Biểu hiện này liên quan đến kwashiorkor thứ phát do kém hấp thu và đáp ứng với liệu pháp thay thế men tụy. Ở trẻ lớn hơn, hiện tượng nhăn da lòng bàn tay khi tiếp xúc nước có thể gặp ở một số trẻ mắc bệnh xơ nang cũng như ở trẻ bình thường. Với các phác đồ xử trí hiện nay đối với bệnh xơ nang, tuổi thọ hiện được kỳ vọng vượt quá 50 năm."
+            "text": "Phát triển thể chất, phù và các mảng hồng ban có vảy giới hạn rõ phủ gần khắp cơ thể. Biểu hiện này liên quan đến kwashiorkor thứ phát do kém hấp thu và đáp ứng với liệu pháp thay thế men tụy. Ở trẻ lớn hơn, hiện tượng nhăn da lòng bàn tay khi tiếp xúc nước có thể gặp ở một số trẻ mắc bệnh xơ nang cũng như ở trẻ bình thường. Với các phác đồ xử trí hiện nay đối với bệnh xơ nang, tuổi thọ hiện được kỳ vọng vượt quá 50 năm."
           },
           {
             "type": "bullet",
@@ -12310,10 +12278,6 @@ window.BOOK_CHAPTERS = [
             "text": "Biến đổi nồng độ hormone tuyến giáp"
           },
           {
-            "type": "subheading",
-            "text": "Suy giáp"
-          },
-          {
             "type": "paragraph",
             "text": "Cơ chế bệnh sinh (Pathogenesis). Suy giáp bẩm sinh (congenital hypothyroidism) thường gặp nhất do bất sản, loạn sản hoặc lạc chỗ tuyến giáp. Bệnh cũng có thể do khiếm khuyết thụ thể tuyến giáp hoặc các bước enzyme trong tổng hợp, chuyển hóa và tác dụng của hormone tuyến giáp (thyroid hormone synthesis)."
           },
@@ -12353,7 +12317,7 @@ window.BOOK_CHAPTERS = [
         "blocks": [
           {
             "type": "paragraph",
-            "text": "liễu, Đại học Maryland, MD, Hoa Kỳ"
+            "text": "Liễu, Đại học Maryland, MD, Hoa Kỳ"
           },
           {
             "type": "subheading",
@@ -12623,7 +12587,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "phân biệt bệnh này với các tình trạng toàn thân và các thiếu hụt có thể làm nặng thêm hoặc gây loét miệng. Chương cũng mô tả một số biến thể bình thường có thể khiến cha mẹ trẻ nhỏ lo lắng như lưỡi lông, ban đỏ di chuyển và hạt Fordyce, vốn có thể ít quen thuộc với các bác sĩ lâm sàng."
+            "text": "Phân biệt bệnh này với các tình trạng toàn thân và các thiếu hụt có thể làm nặng thêm hoặc gây loét miệng. Chương cũng mô tả một số biến thể bình thường có thể khiến cha mẹ trẻ nhỏ lo lắng như lưỡi lông, ban đỏ di chuyển và hạt Fordyce, vốn có thể ít quen thuộc với các bác sĩ lâm sàng."
           },
           {
             "type": "image",
@@ -12677,7 +12641,7 @@ window.BOOK_CHAPTERS = [
         "blocks": [
           {
             "type": "paragraph",
-            "text": "nhân, Bellinzona và Lugano, Thụy Sĩ Bất thường thân tóc liên quan đến — Giới thiệu, 2103 Rụng/mọc tóc bình thường ở trẻ em, 2104 Rụng tóc, 2106 Bất thường thân tóc biểu hiện tóc khó vào nếp, 2120 Các bất thường thân tóc khác,"
+            "text": "Nhân, Bellinzona và Lugano, Thụy Sĩ Bất thường thân tóc liên quan đến — Giới thiệu, 2103 Rụng/mọc tóc bình thường ở trẻ em, 2104 Rụng tóc, 2106 Bất thường thân tóc biểu hiện tóc khó vào nếp, 2120 Các bất thường thân tóc khác,"
           },
           {
             "type": "subheading",
@@ -12836,7 +12800,7 @@ window.BOOK_CHAPTERS = [
         "blocks": [
           {
             "type": "paragraph",
-            "text": "đoán và Chuyên khoa, Đại học Bologna, Bologna, Ý"
+            "text": "Đoán và Chuyên khoa, Đại học Bologna, Bologna, Ý"
           },
           {
             "type": "subheading",
@@ -13054,7 +13018,7 @@ window.BOOK_CHAPTERS = [
         "blocks": [
           {
             "type": "paragraph",
-            "text": "và thanh thiếu niên 1 Kinderhuid.nl, Rotterdam, Hair Clinic, Breda và Dermicis Skin Clinic, Alkmaar, Hà Lan 2 Khoa Pháp y, Bộ phận Nhi khoa Pháp y, Viện Pháp y Hà Lan, La Hay, Hà Lan 3 Khoa Nhi, Franciscus Gasthuis & Vlietland, Rotterdam, Hà Lan"
+            "text": "Và thanh thiếu niên 1 Kinderhuid.nl, Rotterdam, Hair Clinic, Breda và Dermicis Skin Clinic, Alkmaar, Hà Lan 2 Khoa Pháp y, Bộ phận Nhi khoa Pháp y, Viện Pháp y Hà Lan, La Hay, Hà Lan 3 Khoa Nhi, Franciscus Gasthuis & Vlietland, Rotterdam, Hà Lan"
           },
           {
             "type": "subheading",
@@ -13203,7 +13167,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "khỏi tổn hại hoặc nguy cơ tổn hại. Tổ chức Y tế Thế giới (WHO) định nghĩa ngược đãi trẻ em và hành hạ trẻ em là ‘mọi hình thức đối xử tệ bạc về thể chất và/hoặc cảm xúc, lạm dụng tình dục, bỏ bê hoặc đối xử tắc trách, hay bóc lột thương mại hoặc hình thức khác, dẫn đến tổn hại thực tế hoặc tiềm tàng đối với sức khỏe, sự sống còn, sự phát triển hoặc nhân phẩm của trẻ trong bối cảnh mối quan hệ trách nhiệm, tin cậy hoặc quyền lực’. Luật liên bang Hoa Kỳ định nghĩa CAN trong"
+            "text": "Khỏi tổn hại hoặc nguy cơ tổn hại. Tổ chức Y tế Thế giới (WHO) định nghĩa ngược đãi trẻ em và hành hạ trẻ em là ‘mọi hình thức đối xử tệ bạc về thể chất và/hoặc cảm xúc, lạm dụng tình dục, bỏ bê hoặc đối xử tắc trách, hay bóc lột thương mại hoặc hình thức khác, dẫn đến tổn hại thực tế hoặc tiềm tàng đối với sức khỏe, sự sống còn, sự phát triển hoặc nhân phẩm của trẻ trong bối cảnh mối quan hệ trách nhiệm, tin cậy hoặc quyền lực’. Luật liên bang Hoa Kỳ định nghĩa CAN trong"
           },
           {
             "type": "image",
@@ -13415,7 +13379,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "định tính, tập trung vào viêm da cơ địa, mụn trứng cá và u máu trẻ nhũ nhi. Đáng chú ý, gánh nặng thay đổi tùy theo tuổi của trẻ mắc bệnh và loại bệnh da. Các nguồn lực hữu ích để đối phó với gánh nặng bệnh gồm các nhóm vận động bệnh nhân và dịch vụ tâm lý."
+            "text": "Định tính, tập trung vào viêm da cơ địa, mụn trứng cá và u máu trẻ nhũ nhi. Đáng chú ý, gánh nặng thay đổi tùy theo tuổi của trẻ mắc bệnh và loại bệnh da. Các nguồn lực hữu ích để đối phó với gánh nặng bệnh gồm các nhóm vận động bệnh nhân và dịch vụ tâm lý."
           },
           {
             "type": "bullet",
@@ -13441,7 +13405,7 @@ window.BOOK_CHAPTERS = [
         "blocks": [
           {
             "type": "paragraph",
-            "text": "và Rối loạn giả tạo 1 Kinderhuid.nl, Rotterdam, Hair Clinic, Breda và Dermicis Skin Clinic, Alkmaar, Hà Lan 2 GGZ Momentum, Breda, Hà Lan 3 Khoa Pháp y,"
+            "text": "Và Rối loạn giả tạo 1 Kinderhuid.nl, Rotterdam, Hair Clinic, Breda và Dermicis Skin Clinic, Alkmaar, Hà Lan 2 GGZ Momentum, Breda, Hà Lan 3 Khoa Pháp y,"
           },
           {
             "type": "subheading",
@@ -13479,7 +13443,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Ở nhiều ngón tay, tật nhổ móng, cắn móng, tự làm tổn thương da (viêm da nhân tạo), tật nhổ tóc, rửa tay ám ảnh quá mức và mụn trứng cá cào xước (mụn trứng cá cào xước ở thiếu nữ). Hành vi tự gây thương tích phải được phân biệt với rối loạn giả tạo. Hành vi tự gây thương tích là sự biến đổi hoặc phá hủy có chủ ý mô cơ thể của chính mình nhằm thỏa mãn một nhu cầu nội tâm mà không có ý định giả bệnh. Hành vi trong rối loạn giả tạo mang tính lừa dối và có ý định giả bệnh. ‘Thủ phạm’ trong rối loạn giả tạo có thể là chính đứa trẻ (rối loạn giả tạo) hoặc một trong hai cha mẹ/ người chăm sóc (rối loạn giả tạo ủy nhiệm) và mụn trứng cá cào xước (mụn trứng cá cào xước ở thiếu nữ) nằm trong số các thói quen phổ biến hơn."
+            "text": "Ngón tay, tật nhổ móng, cắn móng, tự làm tổn thương da (viêm da nhân tạo), tật nhổ tóc, rửa tay ám ảnh quá mức và mụn trứng cá cào xước (mụn trứng cá cào xước ở thiếu nữ). Hành vi tự gây thương tích phải được phân biệt với rối loạn giả tạo. Hành vi tự gây thương tích là sự biến đổi hoặc phá hủy có chủ ý mô cơ thể của chính mình nhằm thỏa mãn một nhu cầu nội tâm mà không có ý định giả bệnh. Hành vi trong rối loạn giả tạo mang tính lừa dối và có ý định giả bệnh. ‘Thủ phạm’ trong rối loạn giả tạo có thể là chính đứa trẻ (rối loạn giả tạo) hoặc một trong hai cha mẹ/ người chăm sóc (rối loạn giả tạo ủy nhiệm) và mụn trứng cá cào xước (mụn trứng cá cào xước ở thiếu nữ) nằm trong số các thói quen phổ biến hơn."
           },
           {
             "type": "bullet",
@@ -13650,7 +13614,7 @@ window.BOOK_CHAPTERS = [
         "blocks": [
           {
             "type": "paragraph",
-            "text": "về da Y học Thực nghiệm và Cá thể hóa, Viện Sức khỏe Trẻ em UCL GOS, London, Vương quốc Anh"
+            "text": "Về da Y học Thực nghiệm và Cá thể hóa, Viện Sức khỏe Trẻ em UCL GOS, London, Vương quốc Anh"
           },
           {
             "type": "subheading",
@@ -13697,7 +13661,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "các phương pháp truyền qua da sử dụng siêu âm và điện xung nhằm thúc đẩy truyền gen."
+            "text": "Các phương pháp truyền qua da sử dụng siêu âm và điện xung nhằm thúc đẩy truyền gen."
           },
           {
             "type": "bullet",
@@ -13766,10 +13730,6 @@ window.BOOK_CHAPTERS = [
             "text": "Hiểu biết thấu đáo về sự phát triển của trẻ giúp bác sĩ phối hợp hiệu quả giữa đánh lạc hướng, sự hài hước và gây tê/gây mê nhằm mang lại trải nghiệm tích cực cho mỗi bệnh nhi."
           },
           {
-            "type": "subheading",
-            "text": "Liên lạc"
-          },
-          {
             "type": "paragraph",
             "text": "Khi trao đổi về thủ thuật da liễu với bệnh nhi và gia đình, cần lưu ý đến độ tuổi và giai đoạn phát triển của trẻ. Cần mô tả đầy đủ thủ thuật trước cho cả Thủ thuật, 2314 Biến chứng phẫu thuật, 2317 Kết luận, 2318 khi độ tuổi của trẻ, vị trí giải phẫu hoặc mức độ phẫu thuật khiến gây tê tại chỗ không phù hợp. Các chỉ định thủ thuật thường gặp gồm mụn cóc thông thường, bớt tế bào hắc tố bẩm sinh và mắc phải, bớt tuyến bã, u tế bào mầm lông, u hạt sinh mủ, u máu trẻ nhũ nhi và bớt biểu bì. Kiến thức giải phẫu chi tiết cùng kỹ thuật phẫu thuật đúng chuẩn giúp đạt kết quả tối ưu và đóng vai trò thiết yếu để giảm thiểu nguy cơ biến chứng sau mổ."
           },
@@ -13780,7 +13740,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "trẻ và cha mẹ. Trẻ mới biết đi có thể được giải thích bằng thông điệp đơn giản, trấn an như ‘Bác sĩ sẽ làm vết đau của con biến mất. Bố mẹ sẽ ở ngay bên cạnh con, và con sẽ ngủ suốt lúc đó. Khi tỉnh dậy con sẽ được ăn kem que và về nhà’."
+            "text": "Trẻ và cha mẹ. Trẻ mới biết đi có thể được giải thích bằng thông điệp đơn giản, trấn an như ‘Bác sĩ sẽ làm vết đau của con biến mất. Bố mẹ sẽ ở ngay bên cạnh con, và con sẽ ngủ suốt lúc đó. Khi tỉnh dậy con sẽ được ăn kem que và về nhà’."
           },
           {
             "type": "paragraph",
@@ -14102,7 +14062,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "số khác có thể là tổn thương tiền ung thư tiềm tàng của u hắc tố ác tính, trong khi một số ít không may sẽ ác tính. Thách thức đối với bác sĩ lâm sàng là phân biệt giữa các tổn thương tế bào hắc tố (melanocytic lesions) này để định hướng đúng giáo dục phòng ngừa và tầm soát có trọng tâm cho những nhóm dân số hưởng lợi nhiều nhất, đồng thời phân biệt chính xác bớt lành tính với u hắc tố ác tính. Thách thức này càng lớn hơn do nhiều hắc tố (melanocytic naevi) ở thời thơ ấu và tuổi vị thành niên là tổn thương mới xuất hiện, đang tiến triển và chưa bước vào giai đoạn lão hóa."
+            "text": "Số khác có thể là tổn thương tiền ung thư tiềm tàng của u hắc tố ác tính, trong khi một số ít không may sẽ ác tính. Thách thức đối với bác sĩ lâm sàng là phân biệt giữa các tổn thương tế bào hắc tố (melanocytic lesions) này để định hướng đúng giáo dục phòng ngừa và tầm soát có trọng tâm cho những nhóm dân số hưởng lợi nhiều nhất, đồng thời phân biệt chính xác bớt lành tính với u hắc tố ác tính. Thách thức này càng lớn hơn do nhiều hắc tố (melanocytic naevi) ở thời thơ ấu và tuổi vị thành niên là tổn thương mới xuất hiện, đang tiến triển và chưa bước vào giai đoạn lão hóa."
           },
           {
             "type": "paragraph",
@@ -14220,7 +14180,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "cuối cùng là bệnh nhân cùng gia đình, những thông tin hữu ích và có giá trị chẩn đoán nhất."
+            "text": "Cuối cùng là bệnh nhân cùng gia đình, những thông tin hữu ích và có giá trị chẩn đoán nhất."
           },
           {
             "type": "bullet",

@@ -162,7 +162,12 @@ window.BOOK_CHAPTERS = [
           {
             "type": "bullet",
             "level": 1,
-            "text": "Lớp sừng ( 20–25 lớp tế bào ): Tàn dư của các tế bào sừng, gồm keratin và thành tế bào không có nhân. Hình ảnh ‘đan rổ’ điển hình của lớp sừng trên lát cắt mô học thường quy là do tạo tác kỹ thuật. Thực tế, các tế bào ở sâu trong lớp sừng dính chặt vào nhau và chỉ những tế bào ở bề mặt mới bong ra, quá trình này gọi là sự bong vảy (desquamation). Quá trình này một phần do hoạt động của men cholesterol sulfatase, vốn bị thiếu hụt trong bệnh vảy cá di truyền lặn liên kết nhiễm sắc thể X (X-linked recessive ichthyosis). • Lớp đáy và lớp gai gọi chung là lớp Malpighi (stratum malpighii), cùng với lớp hạt tạo thành các lớp sống của da, trong khi lớp sừng là lớp tế bào chết. Hành trình biệt hóa tận hướng tới lớp sừng chết mất khoảng 30 ngày và lớp đáy cuối cùng trở thành lớp sừng, khá giống cơ thể con người nhưng tất nhiên nhanh hơn nhiều! Quá trình này gọi là sự sừng hóa (keratinization), trong đó các sợi keratin trong tế bào lớp sừng sắp xếp thẳng hàng và kết tụ dưới tác động của filaggrin. Cysteine có trong keratin của lớp sừng cho phép tạo liên kết chéo giữa các sợi, mang lại cho thượng bì độ bền để chịu được chấn thương."
+            "text": "Lớp sừng ( 20–25 lớp tế bào ): Tàn dư của các tế bào sừng, gồm keratin và thành tế bào không có nhân. Hình ảnh ‘đan rổ’ điển hình của lớp sừng trên lát cắt mô học thường quy là do tạo tác kỹ thuật. Thực tế, các tế bào ở sâu trong lớp sừng dính chặt vào nhau và chỉ những tế bào ở bề mặt mới bong ra, quá trình này gọi là sự bong vảy (desquamation). Quá trình này một phần do hoạt động của men cholesterol sulfatase, vốn bị thiếu hụt trong bệnh vảy cá di truyền lặn liên kết nhiễm sắc thể X (X-linked recessive ichthyosis)."
+          },
+          {
+            "type": "bullet",
+            "level": 1,
+            "text": "Lớp đáy và lớp gai gọi chung là lớp Malpighi (stratum malpighii), cùng với lớp hạt tạo thành các lớp sống của da, trong khi lớp sừng là lớp tế bào chết. Hành trình biệt hóa tận hướng tới lớp sừng chết mất khoảng 30 ngày và lớp đáy cuối cùng trở thành lớp sừng, khá giống cơ thể con người nhưng tất nhiên nhanh hơn nhiều! Quá trình này gọi là sự sừng hóa (keratinization), trong đó các sợi keratin trong tế bào lớp sừng sắp xếp thẳng hàng và kết tụ dưới tác động của filaggrin. Cysteine có trong keratin của lớp sừng cho phép tạo liên kết chéo giữa các sợi, mang lại cho thượng bì độ bền để chịu được chấn thương."
           },
           {
             "type": "subheading",
@@ -467,7 +472,12 @@ window.BOOK_CHAPTERS = [
           {
             "type": "bullet",
             "level": 1,
-            "text": "Bạch biến (vitiligo)—một bệnh tự miễn (autoimmune disease) với sự phá hủy khu trú các tế bào hắc tố. Màu da và loại da Những khác biệt rất nhỏ trong quá trình sinh melanin tạo ra sự khác biệt lớn về màu da. Màu da được quyết định bởi loại melanin và bản chất của các melanosome, KHÔNG PHẢI bởi số lượng tế bào hắc tố. Ở người da đen, các melanosome có kích thước lớn hơn, chứa nhiều sắc tố sẫm màu hơn và thoái giáng chậm hơn; chúng chủ yếu chứa eumelanin (Hình 1.17). Tóc nâu và đen có eumelanin, trong khi tóc vàng và đỏ chứa nhiều pheomelanin hơn. Tóc đỏ cũng chứa trichrome melanin. Melanin đóng vai trò thiết yếu vì nó bảo vệ chống lại bức xạ cực tím (UV). Nó hoạt động như một chất dọn gốc tự do và có thể được gọi là ‘chiếc ô’ của làn da. Fitzpatrick đã xác định sáu típ da khác nhau, dựa trên xu hướng bị bỏng nắng hoặc rám nắng. Những người có típ I luôn bị bỏng nắng, không bao giờ rám nắng và có nguy cơ cao mắc cả u hắc tố ác tính (melanoma) lẫn các ung thư da khác. Người Ấn Độ có típ IV, Chẩn đoán các rối loạn sắc tố có thể dựa trên hai nhận xét:. Tổn thương tăng sắc tố—tăng melanin hay tăng tế bào hắc tố? Sắc tố ở thượng bì hay trung bì?. Tổn thương giảm sắc tố—thiếu vắng tế bào hắc tố hay khiếm khuyết sản xuất và vận chuyển melanin? nhưng chúng ta lại cố sử dụng các sản phẩm để làm da trắng hơn, một sai lầm vì đó là lớp bảo vệ của chúng ta chống lại tổn thương do tia UV. MIỄN DỊCH HỌC CỦA DA • Mục đích của hệ miễn dịch (immune system) là bảo vệ cơ thể khỏi các tác nhân có khả năng gây hại như vi sinh vật hoặc độc tố. Bước đầu tiên là hàng rào cơ học và các hàng rào sinh học, giúp ngăn chặn sự xâm nhập của các tác nhân độc hại vào cơ thể. Khi các tác nhân này xuyên qua hàng rào bảo vệ của da, hệ miễn dịch sẽ được hoạt hóa (Hình 1.18). Có hai loại đáp ứng miễn dịch (immune responses), gồm miễn dịch tự có (inborn) hay còn gọi là miễn dịch bẩm sinh (innate immunity), và khi cơ chế này không thể khống chế được tác nhân bên ngoài, miễn dịch thu được (acquired immunity) sẽ được hoạt hóa."
+            "text": "Bạch biến (vitiligo)—một bệnh tự miễn (autoimmune disease) với sự phá hủy khu trú các tế bào hắc tố. Màu da và loại da Những khác biệt rất nhỏ trong quá trình sinh melanin tạo ra sự khác biệt lớn về màu da. Màu da được quyết định bởi loại melanin và bản chất của các melanosome, KHÔNG PHẢI bởi số lượng tế bào hắc tố. Ở người da đen, các melanosome có kích thước lớn hơn, chứa nhiều sắc tố sẫm màu hơn và thoái giáng chậm hơn; chúng chủ yếu chứa eumelanin (Hình 1.17). Tóc nâu và đen có eumelanin, trong khi tóc vàng và đỏ chứa nhiều pheomelanin hơn. Tóc đỏ cũng chứa trichrome melanin. Melanin đóng vai trò thiết yếu vì nó bảo vệ chống lại bức xạ cực tím (UV). Nó hoạt động như một chất dọn gốc tự do và có thể được gọi là ‘chiếc ô’ của làn da. Fitzpatrick đã xác định sáu típ da khác nhau, dựa trên xu hướng bị bỏng nắng hoặc rám nắng. Những người có típ I luôn bị bỏng nắng, không bao giờ rám nắng và có nguy cơ cao mắc cả u hắc tố ác tính (melanoma) lẫn các ung thư da khác. Người Ấn Độ có típ IV, Chẩn đoán các rối loạn sắc tố có thể dựa trên hai nhận xét:. Tổn thương tăng sắc tố—tăng melanin hay tăng tế bào hắc tố? Sắc tố ở thượng bì hay trung bì?. Tổn thương giảm sắc tố—thiếu vắng tế bào hắc tố hay khiếm khuyết sản xuất và vận chuyển melanin? nhưng chúng ta lại cố sử dụng các sản phẩm để làm da trắng hơn, một sai lầm vì đó là lớp bảo vệ của chúng ta chống lại tổn thương do tia UV. MIỄN DỊCH HỌC CỦA DA"
+          },
+          {
+            "type": "bullet",
+            "level": 1,
+            "text": "Mục đích của hệ miễn dịch (immune system) là bảo vệ cơ thể khỏi các tác nhân có khả năng gây hại như vi sinh vật hoặc độc tố. Bước đầu tiên là hàng rào cơ học và các hàng rào sinh học, giúp ngăn chặn sự xâm nhập của các tác nhân độc hại vào cơ thể. Khi các tác nhân này xuyên qua hàng rào bảo vệ của da, hệ miễn dịch sẽ được hoạt hóa (Hình 1.18). Có hai loại đáp ứng miễn dịch (immune responses), gồm miễn dịch tự có (inborn) hay còn gọi là miễn dịch bẩm sinh (innate immunity), và khi cơ chế này không thể khống chế được tác nhân bên ngoài, miễn dịch thu được (acquired immunity) sẽ được hoạt hóa."
           },
           {
             "type": "subheading",
@@ -501,7 +511,12 @@ window.BOOK_CHAPTERS = [
           {
             "type": "bullet",
             "level": 1,
-            "text": "Các tế bào T gây độc (cytotoxic T cells) CD8+ (Tc) tương tác với các phân tử MHC lớp I (HLA-A và HLA-B); chủ yếu là các kháng nguyên nội sinh như peptide của virus và khối u. Sự chọn lọc các tế bào T được phép lưu hành trong cơ thể, cũng như sự kết hợp của TCR với phân tử CD4 hoặc CD8, diễn ra tại tuyến ức. Một người trưởng thành trung bình có khoảng 1012 tế bào T sẵn có, với khoảng 109 TCR khác nhau, lưu hành dưới dạng tế bào T ngây thơ (naive T cells) cho đến khi chúng gặp kháng nguyên đặc hiệu gắn với một APC rồi được hoạt hóa. Do đó kho tàng tế bào T có khả năng nhận diện 109 peptide khác nhau. APC: Việc khởi phát một đáp ứng miễn dịch (immune response) đặc hiệu đòi hỏi sự kích thích các tế bào T ngây thơ bởi các APC đã hoạt hóa trong hạch bạch huyết (lymph nodes). Sau đó, các tế bào Th có nhiệm vụ khởi phát việc sản xuất immunoglobulin bởi tế bào B (B cells) tại hạch bạch huyết, và tiếp tục hoạt hóa các tế bào hiệu ứng (effector cells) không đặc hiệu, như đại thực bào và bạch cầu đơn nhân, tại mô. Để thực hiện điều này, ngoài các phân tử TCR và MHC, các phân tử kết dính là thiết yếu cho ái lực tế bào—chúng bao gồm phân tử kết dính nội bào (ICAM)-1 và kháng nguyên chức năng tế bào lympho (LFA)-1. Sau đó, các phân tử đồng kích thích là cần thiết cho sự hoạt hóa tế bào T. Các đại diện quan trọng là CD28 và CTLA-4 trên tế bào T (T cells), cùng các đối tác của chúng là CD80 và CD86 trên APC (Hình 1.22). Cytokine: Để hoạt hóa đầy đủ và tăng sinh dòng (clonal expansion) các tế bào T, cần có cả IL-2 và IL-15. Ngoài ra, cytokine còn định hướng sự biệt hóa của tế bào T (Hình 1.23A). Hình 1.23A và B: (A) Minh họa các cytokine chính quyết định đáp Th1, Th2, và Th17 • a. IL-12 thúc đẩy sự phát triển của các tế bào Tc ngây thơ thành các tế bào Tc 1 gây độc, và các tế bào Th ngây thơ (naive Th cells) thành tế bào Th1 tiền viêm. b. IL-1, IL-6 và IL-23 cảm ứng các tế bào Th17 tiết IL-17 c. IL-4 cảm ứng các tế bào Th thành tế bào Th2 giúp đối cân bằng với các tế bào Tc, Th1 và Th17. ứng miễn dịch; (B) Sự tương tác qua lại giữa các cytokine và tế bào d. Các tế bào Th2 cảm ứng tế bào B sản xuất IgE, và hoạt hóa cũng như thu hút bạch cầu ái toan, đóng vai trò thiết yếu trong mọi dạng dị ứng tức thì. Tế bào Th17: Tầm quan trọng của tế bào Th17 được nhận ra qua quan sát thấy cả IL-17 và IL-23 đều đóng vai trò trung tâm trong sự phát triển của các bệnh lý viêm (inflammatory diseases) tự miễn. Những tế bào này sản xuất interleukin IL-17A và huy động bạch cầu trung tính. Tế bào này quan trọng trong cả nguyên nhân gây bệnh lẫn điều trị bệnh vảy nến (psoriasis) và xơ cứng rải rác (multiple sclerosis). Dữ liệu gần đây gợi ý rằng tế bào Th17 phối hợp với tế bào Th1 đóng vai trò trong các phản ứng quá mẫn typ muộn (delayed-type hypersensitivity reactions), chẳng hạn như viêm da tiếp xúc dị ứng (allergic contact dermatitis) và nhiều bệnh lý viêm khác. Trong quá trình viêm, các tế bào Th17 được tạo ra cùng với tế bào Th1 nhưng được hoạt hóa bởi các cytokine khác nhau. IL-12 rất quan trọng đối với sự biệt hóa của tế bào T CD4+ ngây thơ (naive CD4+ T cells) thành kiểu hình Th1. Ngược lại, IL-1, IL-6 và IL-23 cần thiết cho sự cảm ứng tế bào Th17, trong khi IL-23 (một phân nhóm của IL-12) cần cho sự tăng sinh của chúng. IFN-γ và IL-4 ức chế sự biệt hóa của tế bào Th17 (Hình 1.23B). IFN-γ ức chế sự tạo mạch máu mới, trong khi IL-17 kích thích quá trình này. Tế bào T điều hòa (T regulatory cells): Thành phần đối trọng quan trọng nhất với các tế bào Th1, Th2 và Th17 là tế bào T điều hòa (T reg). Đây là các tế bào T CD4+ đã hoạt hóa biểu hiện thụ thể IL-2 CD25 trên bề mặt, ngoài yếu tố phiên mã FOXp3 (forkhead box p3). Chúng giữ cân bằng cho các tế bào khác chủ yếu qua tiếp xúc trực tiếp tế bào–tế bào. Sự ức chế diễn ra thông qua các chất trung gian hòa tan như IL-10 và TGF-β. Ứng dụng của chúng bắt nguồn từ việc chúng điều hòa đáp ứng dị ứng tăng nặng trong các bệnh lý như hen phế quản (asthma) — một dị ứng typ I kinh điển, viêm phế nang dị ứng và các thể nặng của viêm mũi–kết mạc dị ứng, đồng thời có thể chặn đứng tiến triển thành hen phế quản, tức “diễn tiến dị ứng” (atopic march). Có bằng chứng rõ ràng cho thấy liệu pháp giảm mẫn cảm hoặc liệu pháp miễn dịch đặc hiệu dị nguyên đối với dị ứng typ I có liên quan đến việc cảm ứng các tế bào T reg đặc hiệu."
+            "text": "Các tế bào T gây độc (cytotoxic T cells) CD8+ (Tc) tương tác với các phân tử MHC lớp I (HLA-A và HLA-B); chủ yếu là các kháng nguyên nội sinh như peptide của virus và khối u. Sự chọn lọc các tế bào T được phép lưu hành trong cơ thể, cũng như sự kết hợp của TCR với phân tử CD4 hoặc CD8, diễn ra tại tuyến ức. Một người trưởng thành trung bình có khoảng 1012 tế bào T sẵn có, với khoảng 109 TCR khác nhau, lưu hành dưới dạng tế bào T ngây thơ (naive T cells) cho đến khi chúng gặp kháng nguyên đặc hiệu gắn với một APC rồi được hoạt hóa. Do đó kho tàng tế bào T có khả năng nhận diện 109 peptide khác nhau. APC: Việc khởi phát một đáp ứng miễn dịch (immune response) đặc hiệu đòi hỏi sự kích thích các tế bào T ngây thơ bởi các APC đã hoạt hóa trong hạch bạch huyết (lymph nodes). Sau đó, các tế bào Th có nhiệm vụ khởi phát việc sản xuất immunoglobulin bởi tế bào B (B cells) tại hạch bạch huyết, và tiếp tục hoạt hóa các tế bào hiệu ứng (effector cells) không đặc hiệu, như đại thực bào và bạch cầu đơn nhân, tại mô. Để thực hiện điều này, ngoài các phân tử TCR và MHC, các phân tử kết dính là thiết yếu cho ái lực tế bào—chúng bao gồm phân tử kết dính nội bào (ICAM)-1 và kháng nguyên chức năng tế bào lympho (LFA)-1. Sau đó, các phân tử đồng kích thích là cần thiết cho sự hoạt hóa tế bào T. Các đại diện quan trọng là CD28 và CTLA-4 trên tế bào T (T cells), cùng các đối tác của chúng là CD80 và CD86 trên APC (Hình 1.22). Cytokine: Để hoạt hóa đầy đủ và tăng sinh dòng (clonal expansion) các tế bào T, cần có cả IL-2 và IL-15. Ngoài ra, cytokine còn định hướng sự biệt hóa của tế bào T (Hình 1.23A). Hình 1.23A và B: (A) Minh họa các cytokine chính quyết định đáp Th1, Th2, và Th17"
+          },
+          {
+            "type": "bullet",
+            "level": 1,
+            "text": "a. IL-12 thúc đẩy sự phát triển của các tế bào Tc ngây thơ thành các tế bào Tc 1 gây độc, và các tế bào Th ngây thơ (naive Th cells) thành tế bào Th1 tiền viêm. b. IL-1, IL-6 và IL-23 cảm ứng các tế bào Th17 tiết IL-17 c. IL-4 cảm ứng các tế bào Th thành tế bào Th2 giúp đối cân bằng với các tế bào Tc, Th1 và Th17. ứng miễn dịch; (B) Sự tương tác qua lại giữa các cytokine và tế bào d. Các tế bào Th2 cảm ứng tế bào B sản xuất IgE, và hoạt hóa cũng như thu hút bạch cầu ái toan, đóng vai trò thiết yếu trong mọi dạng dị ứng tức thì. Tế bào Th17: Tầm quan trọng của tế bào Th17 được nhận ra qua quan sát thấy cả IL-17 và IL-23 đều đóng vai trò trung tâm trong sự phát triển của các bệnh lý viêm (inflammatory diseases) tự miễn. Những tế bào này sản xuất interleukin IL-17A và huy động bạch cầu trung tính. Tế bào này quan trọng trong cả nguyên nhân gây bệnh lẫn điều trị bệnh vảy nến (psoriasis) và xơ cứng rải rác (multiple sclerosis). Dữ liệu gần đây gợi ý rằng tế bào Th17 phối hợp với tế bào Th1 đóng vai trò trong các phản ứng quá mẫn typ muộn (delayed-type hypersensitivity reactions), chẳng hạn như viêm da tiếp xúc dị ứng (allergic contact dermatitis) và nhiều bệnh lý viêm khác. Trong quá trình viêm, các tế bào Th17 được tạo ra cùng với tế bào Th1 nhưng được hoạt hóa bởi các cytokine khác nhau. IL-12 rất quan trọng đối với sự biệt hóa của tế bào T CD4+ ngây thơ (naive CD4+ T cells) thành kiểu hình Th1. Ngược lại, IL-1, IL-6 và IL-23 cần thiết cho sự cảm ứng tế bào Th17, trong khi IL-23 (một phân nhóm của IL-12) cần cho sự tăng sinh của chúng. IFN-γ và IL-4 ức chế sự biệt hóa của tế bào Th17 (Hình 1.23B). IFN-γ ức chế sự tạo mạch máu mới, trong khi IL-17 kích thích quá trình này. Tế bào T điều hòa (T regulatory cells): Thành phần đối trọng quan trọng nhất với các tế bào Th1, Th2 và Th17 là tế bào T điều hòa (T reg). Đây là các tế bào T CD4+ đã hoạt hóa biểu hiện thụ thể IL-2 CD25 trên bề mặt, ngoài yếu tố phiên mã FOXp3 (forkhead box p3). Chúng giữ cân bằng cho các tế bào khác chủ yếu qua tiếp xúc trực tiếp tế bào–tế bào. Sự ức chế diễn ra thông qua các chất trung gian hòa tan như IL-10 và TGF-β. Ứng dụng của chúng bắt nguồn từ việc chúng điều hòa đáp ứng dị ứng tăng nặng trong các bệnh lý như hen phế quản (asthma) — một dị ứng typ I kinh điển, viêm phế nang dị ứng và các thể nặng của viêm mũi–kết mạc dị ứng, đồng thời có thể chặn đứng tiến triển thành hen phế quản, tức “diễn tiến dị ứng” (atopic march). Có bằng chứng rõ ràng cho thấy liệu pháp giảm mẫn cảm hoặc liệu pháp miễn dịch đặc hiệu dị nguyên đối với dị ứng typ I có liên quan đến việc cảm ứng các tế bào T reg đặc hiệu."
           },
           {
             "type": "subheading",
@@ -676,7 +691,7 @@ window.BOOK_CHAPTERS = [
         "blocks": [
           {
             "type": "paragraph",
-            "text": "Trong y khoa, cách tiếp cận truyền thống là khai thác bệnh sử trước khi khám thực thể. Một số bác sĩ da liễu thích đảo ngược trình tự này. Một phương pháp hữu ích là hỏi bệnh sử song song với thăm khám. Trong một ca mày đay (urticaria) ở trẻ em, có thể hỏi tiền sử uống thuốc, thức ăn và nhiễm trùng (infection) ngay trong lúc khám vì chẩn đoán đã rõ ràng. Nhưng trong một ca bệnh lây truyền qua đường tình dục (STD), có thể cần khai thác kỹ bệnh sử để làm rõ diễn tiến của nhiễm trùng (Hình 2.1A và B). Dành cho học nâng cao"
+            "text": "Trong y khoa, cách tiếp cận truyền thống là khai thác bệnh sử trước khi khám thực thể. Một số bác sĩ da liễu thích đảo ngược trình tự này. Một phương pháp hữu ích là hỏi bệnh sử song song với thăm khám. Trong một ca mày đay (urticaria) ở trẻ em, có thể hỏi tiền sử uống thuốc, thức ăn và nhiễm trùng (infection) ngay trong lúc khám vì chẩn đoán đã rõ ràng. Nhưng trong một ca bệnh lây truyền qua đường tình dục (STD), có thể cần khai thác kỹ bệnh sử để làm rõ diễn tiến của nhiễm trùng (Hình 2.1A và B)."
           },
           {
             "type": "bullet",
@@ -1917,7 +1932,12 @@ window.BOOK_CHAPTERS = [
           {
             "type": "bullet",
             "level": 1,
-            "text": "Phát ban do thuốc • TEN"
+            "text": "Phát ban do thuốc"
+          },
+          {
+            "type": "bullet",
+            "level": 1,
+            "text": "TEN"
           },
           {
             "type": "subheading",
@@ -2113,7 +2133,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "HBV Hội chứng Gianotti-Crosti Parvovirus Parvovirus B19 Ban đỏ nhiễm khuẩn Dành cho học nâng cao Nhiễm Picornavirus Ngoại ban do virus"
+            "text": "HBV Hội chứng Gianotti-Crosti Parvovirus Parvovirus B19 Ban đỏ nhiễm khuẩn Nhiễm Picornavirus Ngoại ban do virus"
           },
           {
             "type": "image",
@@ -2595,7 +2615,12 @@ window.BOOK_CHAPTERS = [
           {
             "type": "bullet",
             "level": 1,
-            "text": "Acid salicylic kèm băng kín bằng băng dính; • Imiquimod Mụn cóc lòng"
+            "text": "Acid salicylic kèm băng kín bằng băng dính;"
+          },
+          {
+            "type": "bullet",
+            "level": 1,
+            "text": "Imiquimod Mụn cóc lòng"
           },
           {
             "type": "bullet",
@@ -3486,7 +3511,32 @@ window.BOOK_CHAPTERS = [
           {
             "type": "bullet",
             "level": 1,
-            "text": "Khảo sát vi thể: Nhuộm Ziehl-Neelsen hoặc nhuộm huỳnh quang auramine có thể được Dành cho học nâng cao da • Lao da sùi • Lao hạch dò mủ • Lupus thông thường • Lao dạng củ • Lao không điển hình 6.1 Phân loại lao da (miễn dịch) Chính Săng lao (miễn dịch –) Phụ Lao nội sinh Miễn dịch cao Lao da sùi (lây truyền trực tiếp) (miễn dịch +) Lupus thông thường (đường máu) (miễn dịch +) Miễn dịch thấp Lao hạch dò mủ (lan kế cận) (miễn dịch–) Lao da lỗ tự nhiên (tự lây truyền) (miễn dịch–) *Gôm lao (đường máu) (miễn dịch –) **Lao kê (phổi) (miễn dịch –) Lao dạng"
+            "text": "Khảo sát vi thể: Nhuộm Ziehl-Neelsen hoặc nhuộm huỳnh quang auramine có thể được da"
+          },
+          {
+            "type": "bullet",
+            "level": 1,
+            "text": "Lao da sùi"
+          },
+          {
+            "type": "bullet",
+            "level": 1,
+            "text": "Lao hạch dò mủ"
+          },
+          {
+            "type": "bullet",
+            "level": 1,
+            "text": "Lupus thông thường"
+          },
+          {
+            "type": "bullet",
+            "level": 1,
+            "text": "Lao dạng củ"
+          },
+          {
+            "type": "bullet",
+            "level": 1,
+            "text": "Lao không điển hình 6.1 Phân loại lao da (miễn dịch) Chính Săng lao (miễn dịch –) Phụ Lao nội sinh Miễn dịch cao Lao da sùi (lây truyền trực tiếp) (miễn dịch +) Lupus thông thường (đường máu) (miễn dịch +) Miễn dịch thấp Lao hạch dò mủ (lan kế cận) (miễn dịch–) Lao da lỗ tự nhiên (tự lây truyền) (miễn dịch–) *Gôm lao (đường máu) (miễn dịch –) **Lao kê (phổi) (miễn dịch –) Lao dạng"
           },
           {
             "type": "bullet",
@@ -3734,7 +3784,12 @@ window.BOOK_CHAPTERS = [
           {
             "type": "bullet",
             "level": 1,
-            "text": "Hồng ban chai: Thể ban lao này là một dạng viêm mô mỡ dưới da (panniculitis). Đặc điểm kinh điển là các hạt dưới da có thể loét và vị trí thường gặp nhất là mặt sau bắp chân (Hình 6.7). Lao không điển hình • Khác với M. tuberculosis, vi khuẩn lao không điển hình (atypical mycobacteria) lây nhiễm từ các nguồn môi trường (nước, đất). Các đặc điểm lâm sàng của nhóm này gồm:"
+            "text": "Hồng ban chai: Thể ban lao này là một dạng viêm mô mỡ dưới da (panniculitis). Đặc điểm kinh điển là các hạt dưới da có thể loét và vị trí thường gặp nhất là mặt sau bắp chân (Hình 6.7). Lao không điển hình"
+          },
+          {
+            "type": "bullet",
+            "level": 1,
+            "text": "Khác với M. tuberculosis, vi khuẩn lao không điển hình (atypical mycobacteria) lây nhiễm từ các nguồn môi trường (nước, đất). Các đặc điểm lâm sàng của nhóm này gồm:"
           },
           {
             "type": "bullet",
@@ -3919,7 +3974,37 @@ window.BOOK_CHAPTERS = [
           {
             "type": "bullet",
             "level": 1,
-            "text": "Yếu tố độc lực đặc trưng của M. leprae là phenolic glycolipid 1, một lipid bề mặt nổi bật • cho kiến thức nâng cao/*cho kiến thức cơ bản – Phong thể trung gian – Phong thể u – Các thể đặc biệt • Tổn thương thần kinh • Biến dạng và tàn tật • Phản ứng phong • Chẩn đoán • Điều trị đặc hiệu của trực khuẩn này và cũng được sử dụng để chẩn đoán huyết thanh học bệnh phong."
+            "text": "Yếu tố độc lực đặc trưng của M. leprae là phenolic glycolipid 1, một lipid bề mặt nổi bật"
+          },
+          {
+            "type": "bullet",
+            "level": 1,
+            "text": "/*cho kiến thức cơ bản – Phong thể trung gian – Phong thể u – Các thể đặc biệt"
+          },
+          {
+            "type": "bullet",
+            "level": 1,
+            "text": "Tổn thương thần kinh"
+          },
+          {
+            "type": "bullet",
+            "level": 1,
+            "text": "Biến dạng và tàn tật"
+          },
+          {
+            "type": "bullet",
+            "level": 1,
+            "text": "Phản ứng phong"
+          },
+          {
+            "type": "bullet",
+            "level": 1,
+            "text": "Chẩn đoán"
+          },
+          {
+            "type": "bullet",
+            "level": 1,
+            "text": "Điều trị đặc hiệu của trực khuẩn này và cũng được sử dụng để chẩn đoán huyết thanh học bệnh phong."
           },
           {
             "type": "bullet",
@@ -4034,7 +4119,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "phong trung gian thể u (BL). Các thể này không ổn định về mặt lâm sàng (sẽ thảo luận bên dưới)."
+            "text": "Phong trung gian thể u (BL). Các thể này không ổn định về mặt lâm sàng (sẽ thảo luận bên dưới)."
           }
         ]
       },
@@ -4097,7 +4182,12 @@ window.BOOK_CHAPTERS = [
           {
             "type": "bullet",
             "level": 1,
-            "text": "Gặp phì đại nhiều dây thần kinh đối xứng. Hệ quả là AFB rất nhiều và nghiệm pháp lepromin âm tính. 3. Miễn dịch trung bình (BB): Có đặc điểm của cả hai phổ và vì không ổn định về miễn dịch, bệnh nhân dễ bị các phản ứng. Sự không ổn định này khiến đây là thể hiếm gặp nhất. • Trong khi chúng ta thảo luận các thể khác nhau để tra cứu nhanh, Bảng 7.4 cung cấp tóm tắt về các thể bệnh. 7.4 Tổng quan đặc điểm nổi bật các thể bệnh phongDR9.2 Bệnh phong thể củ Trung gian"
+            "text": "Gặp phì đại nhiều dây thần kinh đối xứng. Hệ quả là AFB rất nhiều và nghiệm pháp lepromin âm tính. 3. Miễn dịch trung bình (BB): Có đặc điểm của cả hai phổ và vì không ổn định về miễn dịch, bệnh nhân dễ bị các phản ứng. Sự không ổn định này khiến đây là thể hiếm gặp nhất."
+          },
+          {
+            "type": "bullet",
+            "level": 1,
+            "text": "Trong khi chúng ta thảo luận các thể khác nhau để tra cứu nhanh, Bảng 7.4 cung cấp tóm tắt về các thể bệnh. 7.4 Tổng quan đặc điểm nổi bật các thể bệnh phongDR9.2 Bệnh phong thể củ Trung gian"
           },
           {
             "type": "paragraph",
@@ -4620,7 +4710,7 @@ window.BOOK_CHAPTERS = [
         "blocks": [
           {
             "type": "paragraph",
-            "text": "Bệnh leishmania (Leishmaniasis) do ký sinh trùng đơn bào với hơn 20 phân loài leishmania gây ra và lây truyền sang người qua vết đốt của muỗi cát cái thuộc họ Phlebotominae bị nhiễm bệnh. Hơn 90 loài muỗi cát được biết có khả năng truyền ký sinh trùng leishmania (Phlebotomus ở Cựu Thế giới, Lutzomyia ở Tân Thế giới). Các loài được xác định dựa trên phân bố địa lý và các thể bệnh. Sơ đồ đơn giản hóa được trình bày trong Bảng 8.1. Có ba thể bệnh chính: 1. Bệnh do leishmania thể nội tạng ( VL ), còn gọi là kalaazar, gây tử vong ở hơn 95% trường hợp nếu không điều trị. Bệnh đặc trưng bởi các đợt sốt không đều, giảm cân, gan lách to và thiếu máu. Bệnh lưu hành rất cao ở tiểu lục địa Ấn Độ và Đông Phi. 2. Bệnh leishmania thể da ( CL ) là thể phổ biến nhất của bệnh leishmania, gây ra các tổn thương da, chủ yếu là vết loét, ở các vùng cơ thể tiếp xúc bên ngoài, để lại sẹo suốt đời và tàn tật nghiêm trọng. 8.1 Các loài gây bệnh leishmania Loài Bệnh Leishmania tropica Cựu Thế giới—bệnh leishmania thể da Leishmania mexicona Tân Thế giới—bệnh leishmania thể da Tân Thế giới—bệnh leishmania thể da và Leishmania viannia niêm mạc-da Bệnh do leishmania thể nội ( brasiliensis ) tạng Leishmania donovani Dành cho học nâng cao"
+            "text": "Bệnh leishmania (Leishmaniasis) do ký sinh trùng đơn bào với hơn 20 phân loài leishmania gây ra và lây truyền sang người qua vết đốt của muỗi cát cái thuộc họ Phlebotominae bị nhiễm bệnh. Hơn 90 loài muỗi cát được biết có khả năng truyền ký sinh trùng leishmania (Phlebotomus ở Cựu Thế giới, Lutzomyia ở Tân Thế giới). Các loài được xác định dựa trên phân bố địa lý và các thể bệnh. Sơ đồ đơn giản hóa được trình bày trong Bảng 8.1. Có ba thể bệnh chính: 1. Bệnh do leishmania thể nội tạng ( VL ), còn gọi là kalaazar, gây tử vong ở hơn 95% trường hợp nếu không điều trị. Bệnh đặc trưng bởi các đợt sốt không đều, giảm cân, gan lách to và thiếu máu. Bệnh lưu hành rất cao ở tiểu lục địa Ấn Độ và Đông Phi. 2. Bệnh leishmania thể da ( CL ) là thể phổ biến nhất của bệnh leishmania, gây ra các tổn thương da, chủ yếu là vết loét, ở các vùng cơ thể tiếp xúc bên ngoài, để lại sẹo suốt đời và tàn tật nghiêm trọng. 8.1 Các loài gây bệnh leishmania Loài Bệnh Leishmania tropica Cựu Thế giới—bệnh leishmania thể da Leishmania mexicona Tân Thế giới—bệnh leishmania thể da Tân Thế giới—bệnh leishmania thể da và Leishmania viannia niêm mạc-da Bệnh do leishmania thể nội ( brasiliensis ) tạng Leishmania donovani"
           },
           {
             "type": "bullet",
@@ -4744,7 +4834,12 @@ window.BOOK_CHAPTERS = [
           {
             "type": "bullet",
             "level": 1,
-            "text": "Các biểu hiện hiếm gặp (ví dụ: đỏ da toàn thân). Chẩn đoán • Cần nghi ngờ bệnh leishmania da sau kala-azar (PKDL) ở bệnh nhân tại vùng dịch tễ có phát ban da kèm tiền sử hoặc đang mắc bệnh do leishmania thể nội tạng (visceral leishmaniasis). Chẩn đoán có thể dựa vào tiêu chuẩn lâm sàng, xác định ký sinh trùng hoặc cả hai. Chẩn đoán lâm sàng được thực hiện bằng cách đánh giá sự hiện diện của phát ban điển hình, phân bố tổn thương, tiền sử bệnh do leishmania thể nội tạng, và do PKDL có thể xảy ra mà không có bệnh do leishmania thể nội tạng trước đó, cần hỏi xem bệnh nhân có sống tại vùng dịch tễ hoặc mới đi đến đó gần đây hay không. Ở nơi hạn chế về phương pháp chẩn đoán, việc chẩn đoán thường dựa vào các tiêu chuẩn lâm sàng và bệnh sử này (Hình 8.4)."
+            "text": "Các biểu hiện hiếm gặp (ví dụ: đỏ da toàn thân). Chẩn đoán"
+          },
+          {
+            "type": "bullet",
+            "level": 1,
+            "text": "Cần nghi ngờ bệnh leishmania da sau kala-azar (PKDL) ở bệnh nhân tại vùng dịch tễ có phát ban da kèm tiền sử hoặc đang mắc bệnh do leishmania thể nội tạng (visceral leishmaniasis). Chẩn đoán có thể dựa vào tiêu chuẩn lâm sàng, xác định ký sinh trùng hoặc cả hai. Chẩn đoán lâm sàng được thực hiện bằng cách đánh giá sự hiện diện của phát ban điển hình, phân bố tổn thương, tiền sử bệnh do leishmania thể nội tạng, và do PKDL có thể xảy ra mà không có bệnh do leishmania thể nội tạng trước đó, cần hỏi xem bệnh nhân có sống tại vùng dịch tễ hoặc mới đi đến đó gần đây hay không. Ở nơi hạn chế về phương pháp chẩn đoán, việc chẩn đoán thường dựa vào các tiêu chuẩn lâm sàng và bệnh sử này (Hình 8.4)."
           },
           {
             "type": "bullet",
@@ -4839,7 +4934,12 @@ window.BOOK_CHAPTERS = [
           {
             "type": "bullet",
             "level": 1,
-            "text": "Albendazole 400 mg/ngày trong 3 ngày Tiêu chuẩn điều trị thành công là giảm triệu chứng và ngừng lan rộng đường hầm, thường đạt được trong vòng 1 tuần. Các rối loạn khác • Bệnh giòi (Myiasis) Nhiều loài ấu trùng ruồi (giòi) có thể xâm nhập mô thịt người và thường ảnh hưởng đến vết loét hoặc vết thương mạn tính. Hầu hết giòi chỉ ăn mô hoại tử, mặc dù một số loài tấn công mô lành mạnh. Chúng có thể di chuyển dưới bề mặt da (myiasis migrans). Bệnh giun kim (Enterobiasis) Nhiễm trùng phổ biến toàn cầu do Enterobius vermicularis (giun kim) gây ra. Thường gặp nhất ở trẻ nhỏ; hay lây nhiễm từ nhà trẻ hoặc mẫu giáo. Triệu chứng là ngứa hậu môn, nặng hơn về đêm và biến chứng gồm mày đay mạn tính, viêm âm hộ - âm đạo (lây lan trực tiếp). Điều trị bằng mebendazole 100 mg hoặc albendazole 400 mg liều duy nhất; có thể lặp lại sau 2 tuần. Bệnh giun chỉ Onchocerca (Onchocerciasis) Bệnh gặp ở vùng châu Phi xích đạo cũng như Trung và Nam Mỹ. Đây là một trong những nguyên nhân hàng đầu gây mù lòa có thể phòng ngừa được trên thế giới (mù sông). Onchocerca volvulusQ lây truyền từ người sang người qua ruồi đen ( Simulium spp.). Ấu trùng đi đến mô dưới da, phát triển trong bao xơ. Sau đó chúng phóng thích ấu trùng giun chỉ (microfilariae); các ấu trùng này có thể truyền qua vết đốt của ruồi đen khác, nhưng di chuyển qua hệ bạch huyết gây đáp ứng miễn dịch mạnh mẽ, đặc biệt khi chúng chết và giải phóng kháng nguyên từ vi khuẩn cộng sinh Wolbachia. Đặc điểm lâm sàng: Chúng gây mày đay, sẩn ngứa dữ dội, da ). Chúng cũng gây bệnh lý viêm mắt nặng kèm tạo sẹo. Điều trị: Lựa chọn hàng đầu là ivermectin 150 µg/ kg liều duy nhất. Thuốc không diệt giun trưởng thành nhưng ngăn chúng sinh sản. Doxycycline diệt vi khuẩn cộng sinh Wolbachia, giúp giảm phản ứng viêm. Bệnh sán máng (Schistosomiasis) Bệnh phổ biến này xảy ra sau khi tiếp xúc nguồn nước nhiễm bẩn, khi ấu trùng đuôi (cercaria) thuộc chi Schistosomia xuyên qua da, đi theo tĩnh mạch và bạch mạch đến các tĩnh mạch tiết niệu - sinh dục để phát triển thành sán trưởng thành. Đặc điểm lâm sàng: Giai đoạn nhiễm ban đầu đặc trưng bởi sốt, mày đay và tăng bạch cầu ái toan (sốt Katayama). Về sau, xuất hiện các sẩn sùi, nốt và đường rò mạn tính vùng hậu môn - sinh dục kèm các vết loét chậm lành có thể tiến triển thành ung thư biểu mô tế bào vảy. Điều trị: Praziquantel là lựa chọn hàng đầu; dùng 40 mg/kg liều duy nhất hoặc 20 mg/kg mỗi 8 giờ × 3 ngày. Viêm da do ấu trùng sán máng ( Ngứa người bơi ) Nhiều loài sán không ký sinh ở người gây nhiễm cho chim nước. Khi người bơi ở vùng nước nông có mầm bệnh, ấu trùng đuôi có thể xuyên qua da, gây các sẩn đỏ và nốt ngứa. Ký sinh trùng động vật không thể hoàn thành chu trình sống ở người nên không có nguy cơ tổn thương nội tạng."
+            "text": "Albendazole 400 mg/ngày trong 3 ngày Tiêu chuẩn điều trị thành công là giảm triệu chứng và ngừng lan rộng đường hầm, thường đạt được trong vòng 1 tuần. Các rối loạn khác"
+          },
+          {
+            "type": "bullet",
+            "level": 1,
+            "text": "Bệnh giòi (Myiasis) Nhiều loài ấu trùng ruồi (giòi) có thể xâm nhập mô thịt người và thường ảnh hưởng đến vết loét hoặc vết thương mạn tính. Hầu hết giòi chỉ ăn mô hoại tử, mặc dù một số loài tấn công mô lành mạnh. Chúng có thể di chuyển dưới bề mặt da (myiasis migrans). Bệnh giun kim (Enterobiasis) Nhiễm trùng phổ biến toàn cầu do Enterobius vermicularis (giun kim) gây ra. Thường gặp nhất ở trẻ nhỏ; hay lây nhiễm từ nhà trẻ hoặc mẫu giáo. Triệu chứng là ngứa hậu môn, nặng hơn về đêm và biến chứng gồm mày đay mạn tính, viêm âm hộ - âm đạo (lây lan trực tiếp). Điều trị bằng mebendazole 100 mg hoặc albendazole 400 mg liều duy nhất; có thể lặp lại sau 2 tuần. Bệnh giun chỉ Onchocerca (Onchocerciasis) Bệnh gặp ở vùng châu Phi xích đạo cũng như Trung và Nam Mỹ. Đây là một trong những nguyên nhân hàng đầu gây mù lòa có thể phòng ngừa được trên thế giới (mù sông). Onchocerca volvulusQ lây truyền từ người sang người qua ruồi đen ( Simulium spp.). Ấu trùng đi đến mô dưới da, phát triển trong bao xơ. Sau đó chúng phóng thích ấu trùng giun chỉ (microfilariae); các ấu trùng này có thể truyền qua vết đốt của ruồi đen khác, nhưng di chuyển qua hệ bạch huyết gây đáp ứng miễn dịch mạnh mẽ, đặc biệt khi chúng chết và giải phóng kháng nguyên từ vi khuẩn cộng sinh Wolbachia. Đặc điểm lâm sàng: Chúng gây mày đay, sẩn ngứa dữ dội, da ). Chúng cũng gây bệnh lý viêm mắt nặng kèm tạo sẹo. Điều trị: Lựa chọn hàng đầu là ivermectin 150 µg/ kg liều duy nhất. Thuốc không diệt giun trưởng thành nhưng ngăn chúng sinh sản. Doxycycline diệt vi khuẩn cộng sinh Wolbachia, giúp giảm phản ứng viêm. Bệnh sán máng (Schistosomiasis) Bệnh phổ biến này xảy ra sau khi tiếp xúc nguồn nước nhiễm bẩn, khi ấu trùng đuôi (cercaria) thuộc chi Schistosomia xuyên qua da, đi theo tĩnh mạch và bạch mạch đến các tĩnh mạch tiết niệu - sinh dục để phát triển thành sán trưởng thành. Đặc điểm lâm sàng: Giai đoạn nhiễm ban đầu đặc trưng bởi sốt, mày đay và tăng bạch cầu ái toan (sốt Katayama). Về sau, xuất hiện các sẩn sùi, nốt và đường rò mạn tính vùng hậu môn - sinh dục kèm các vết loét chậm lành có thể tiến triển thành ung thư biểu mô tế bào vảy. Điều trị: Praziquantel là lựa chọn hàng đầu; dùng 40 mg/kg liều duy nhất hoặc 20 mg/kg mỗi 8 giờ × 3 ngày. Viêm da do ấu trùng sán máng ( Ngứa người bơi ) Nhiều loài sán không ký sinh ở người gây nhiễm cho chim nước. Khi người bơi ở vùng nước nông có mầm bệnh, ấu trùng đuôi có thể xuyên qua da, gây các sẩn đỏ và nốt ngứa. Ký sinh trùng động vật không thể hoàn thành chu trình sống ở người nên không có nguy cơ tổn thương nội tạng."
           },
           {
             "type": "image",
@@ -5230,7 +5330,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Aphaniptera Bọ chét người và động vật Bỏng nước Viêm da do kiến ba khoang Ve, mạt Sarcoptes scabei Ghẻ người và động vật Demodex folliculorum Ký sinh bình thường ở nang lông mặt Mạt bụi nhà Chàm cơ địa Cheyletiella Mày đay dạng sẩn Ve Vết ve đốt. Trung gian truyền nhiễm trùng Rickettsia và ban đỏ di chuyển Dành cho học nâng cao"
+            "text": "Aphaniptera Bọ chét người và động vật Bỏng nước Viêm da do kiến ba khoang Ve, mạt Sarcoptes scabei Ghẻ người và động vật Demodex folliculorum Ký sinh bình thường ở nang lông mặt Mạt bụi nhà Chàm cơ địa Cheyletiella Mày đay dạng sẩn Ve Vết ve đốt. Trung gian truyền nhiễm trùng Rickettsia và ban đỏ di chuyển"
           },
           {
             "type": "bullet",
@@ -5493,7 +5593,12 @@ window.BOOK_CHAPTERS = [
           {
             "type": "bullet",
             "level": 1,
-            "text": "Tất cả người tiếp xúc cần được xử trí giống hệt bệnh nhân, tuy nhiên, với đa số chỉ 9.2 Các tác nhân điều trị ghẻ • Kem permethrin 5% Bôi từ cổ trở xuống; rửa sạch Không dùng sau 8–14 giờ thể lặp lại đầu ở trẻ Mỡ lưu huỳnh 6% Bôi từ cổ trở xuống trong 3 đêm Liệu pháp liên tiếp; rửa sạch sau lần bôi petrolatum; cuối 24 giờ có thai Kem crotamiton Bôi từ cổ trở xuống trong 2 đêm Tỷ lệ thất liên tiếp; rửa sạch sau lần bôi cuối 48 giờ Benzyl benzoate Bôi mỗi đêm hoặc cách đêm, tổng cộng 3 lần Ivermectin 200 µg/kg mỗi liều, uống 2 liều Cân nhắc cách nhau 2 tuần suy giảm cho trẻ dưới Lindane— Cơ chế tác dụng: Ức chế kênh chloride phụ thuộc GABA dẫn lần điều trị. Chỉ những người tiếp xúc có triệu chứng mới cần điều trị hai lần. Biện pháp đặc hiệu DR5.3 Tổng quan về các lựa chọn điều trị được trình bày trong Bảng 9.2 và thảo luận trong phần sau. 1. Kem permethrin 5% có hồ sơ an toàn tốt nhất và ít báo cáo kháng thuốc nhất. Thuốc nên được xem là lựa chọn đầu tay."
+            "text": "Tất cả người tiếp xúc cần được xử trí giống hệt bệnh nhân, tuy nhiên, với đa số chỉ 9.2 Các tác nhân điều trị ghẻ"
+          },
+          {
+            "type": "bullet",
+            "level": 1,
+            "text": "Kem permethrin 5% Bôi từ cổ trở xuống; rửa sạch Không dùng sau 8–14 giờ thể lặp lại đầu ở trẻ Mỡ lưu huỳnh 6% Bôi từ cổ trở xuống trong 3 đêm Liệu pháp liên tiếp; rửa sạch sau lần bôi petrolatum; cuối 24 giờ có thai Kem crotamiton Bôi từ cổ trở xuống trong 2 đêm Tỷ lệ thất liên tiếp; rửa sạch sau lần bôi cuối 48 giờ Benzyl benzoate Bôi mỗi đêm hoặc cách đêm, tổng cộng 3 lần Ivermectin 200 µg/kg mỗi liều, uống 2 liều Cân nhắc cách nhau 2 tuần suy giảm cho trẻ dưới Lindane— Cơ chế tác dụng: Ức chế kênh chloride phụ thuộc GABA dẫn lần điều trị. Chỉ những người tiếp xúc có triệu chứng mới cần điều trị hai lần. Biện pháp đặc hiệu DR5.3 Tổng quan về các lựa chọn điều trị được trình bày trong Bảng 9.2 và thảo luận trong phần sau. 1. Kem permethrin 5% có hồ sơ an toàn tốt nhất và ít báo cáo kháng thuốc nhất. Thuốc nên được xem là lựa chọn đầu tay."
           },
           {
             "type": "bullet",
@@ -5631,7 +5736,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "*Ngứa (vảy nến bắt nguồn từ tiếng Hy Lạp nghĩa là ‘ngứa’) Dành cho học nâng cao"
+            "text": "*Ngứa (vảy nến bắt nguồn từ tiếng Hy Lạp nghĩa là ‘ngứa’)"
           },
           {
             "type": "bullet",
@@ -5951,7 +6056,12 @@ window.BOOK_CHAPTERS = [
           {
             "type": "bullet",
             "level": 1,
-            "text": "Mỡ tacalcitol: 1 lần/ngày lúc ngủ, tối đa là 10 g/ngày. • Calcipotriene + betamethasone Dùng cho người lớn >18 tuổi Corticosteroid bôi tại chỗ <50 g/tuần corticosteroid bôi hiệu Tazarotene Tác dụng chậm, ít khi sạch hoàn toàn vảy và đỏ của mảng Dithranol (anthralin)"
+            "text": "Mỡ tacalcitol: 1 lần/ngày lúc ngủ, tối đa là 10 g/ngày."
+          },
+          {
+            "type": "bullet",
+            "level": 1,
+            "text": "Calcipotriene + betamethasone Dùng cho người lớn >18 tuổi Corticosteroid bôi tại chỗ <50 g/tuần corticosteroid bôi hiệu Tazarotene Tác dụng chậm, ít khi sạch hoàn toàn vảy và đỏ của mảng Dithranol (anthralin)"
           },
           {
             "type": "bullet",
@@ -6011,7 +6121,12 @@ window.BOOK_CHAPTERS = [
           {
             "type": "bullet",
             "level": 1,
-            "text": "Ciclosporin, methotrexate và acitretin – Methotrexate: Lựa chọn đầu tay cho vảy nến mảng mạn và vảy nến đỏ da toàn thân. – Acitretin: Lựa chọn đầu tay cho vảy nến mụn mủ. – Alitretinoin: Retinoid toàn thân, có thể hữu ích cho thể lòng bàn tay-chân. – Ciclosporin: Kiểm soát nhanh tốt. Cần nắm rõ các tác dụng phụ nổi bật trước khi dùng thuốc. 10.3 Thuốc sinh học trong vảy nến Etanercept 50 mg, 2 lần/tuần TNF-α Adalimumab Tiêm dưới da 80 mg, sau đó 40 mg TNF-α mỗi 2 tuần Infliximab TM 5 mg/kg tuần 0, 2, 6 rồi 2 tháng/ lần TNF-α Secukinumab Tiêm dưới da tuần 0, 1, 2, 3, 4 (300 IL-17A mg), rồi mỗi tháng Ustekinumab 45 mg/90 mg tiêm dưới da tuần 0, IL-12/23 tuần 4 và mỗi 3 tháng SC: Tiêm dưới da; Efalizumab là kháng thể đơn dòng kháng CD11a đã bị rút khỏi thị trường do các báo cáo bệnh não chất trắng đa ổ tiến triển vào năm 2009 • Điều trị sinh học bao gồm:"
+            "text": "Ciclosporin, methotrexate và acitretin – Methotrexate: Lựa chọn đầu tay cho vảy nến mảng mạn và vảy nến đỏ da toàn thân. – Acitretin: Lựa chọn đầu tay cho vảy nến mụn mủ. – Alitretinoin: Retinoid toàn thân, có thể hữu ích cho thể lòng bàn tay-chân. – Ciclosporin: Kiểm soát nhanh tốt. Cần nắm rõ các tác dụng phụ nổi bật trước khi dùng thuốc. 10.3 Thuốc sinh học trong vảy nến Etanercept 50 mg, 2 lần/tuần TNF-α Adalimumab Tiêm dưới da 80 mg, sau đó 40 mg TNF-α mỗi 2 tuần Infliximab TM 5 mg/kg tuần 0, 2, 6 rồi 2 tháng/ lần TNF-α Secukinumab Tiêm dưới da tuần 0, 1, 2, 3, 4 (300 IL-17A mg), rồi mỗi tháng Ustekinumab 45 mg/90 mg tiêm dưới da tuần 0, IL-12/23 tuần 4 và mỗi 3 tháng SC: Tiêm dưới da; Efalizumab là kháng thể đơn dòng kháng CD11a đã bị rút khỏi thị trường do các báo cáo bệnh não chất trắng đa ổ tiến triển vào năm 2009"
+          },
+          {
+            "type": "bullet",
+            "level": 1,
+            "text": "Điều trị sinh học bao gồm:"
           },
           {
             "type": "bullet",
@@ -6050,7 +6165,27 @@ window.BOOK_CHAPTERS = [
           {
             "type": "bullet",
             "level": 1,
-            "text": "UVB dải hẹp (>30% diện tích cơ thể) • PUVA kháng trị liệu tại chỗ • PUVA + acitretin • Methotrexate • Ciclosporin"
+            "text": "UVB dải hẹp (>30% diện tích cơ thể)"
+          },
+          {
+            "type": "bullet",
+            "level": 1,
+            "text": "PUVA kháng trị liệu tại chỗ"
+          },
+          {
+            "type": "bullet",
+            "level": 1,
+            "text": "PUVA + acitretin"
+          },
+          {
+            "type": "bullet",
+            "level": 1,
+            "text": "Methotrexate"
+          },
+          {
+            "type": "bullet",
+            "level": 1,
+            "text": "Ciclosporin"
           },
           {
             "type": "bullet",
@@ -6075,12 +6210,27 @@ window.BOOK_CHAPTERS = [
           {
             "type": "bullet",
             "level": 1,
-            "text": "Corticosteroid bôi tại chỗ hiệu lực nhẹ đến trung bình • Tacrolimus • Calcitriol Đỏ da toàn thân cấp, thể"
+            "text": "Corticosteroid bôi tại chỗ hiệu lực nhẹ đến trung bình"
           },
           {
             "type": "bullet",
             "level": 1,
-            "text": "Acitretin/quang trị liệu (UVB) không ổn định hoặc mụn • Methotrexate, ciclosporin mủ toàn thân"
+            "text": "Tacrolimus"
+          },
+          {
+            "type": "bullet",
+            "level": 1,
+            "text": "Calcitriol Đỏ da toàn thân cấp, thể"
+          },
+          {
+            "type": "bullet",
+            "level": 1,
+            "text": "Acitretin/quang trị liệu (UVB) không ổn định hoặc mụn"
+          },
+          {
+            "type": "bullet",
+            "level": 1,
+            "text": "Methotrexate, ciclosporin mủ toàn thân"
           },
           {
             "type": "bullet",
@@ -6095,7 +6245,12 @@ window.BOOK_CHAPTERS = [
           {
             "type": "bullet",
             "level": 1,
-            "text": "Retinoid • Methotrexate Viêm khớp vảy nến Etanercept/methotrexate Chốc dạng herpes Steroid/ciclosporin HIV Retinoid, UVB dải hẹp"
+            "text": "Retinoid"
+          },
+          {
+            "type": "bullet",
+            "level": 1,
+            "text": "Methotrexate Viêm khớp vảy nến Etanercept/methotrexate Chốc dạng herpes Steroid/ciclosporin HIV Retinoid, UVB dải hẹp"
           },
           {
             "type": "bullet",
@@ -6157,7 +6312,17 @@ window.BOOK_CHAPTERS = [
           {
             "type": "bullet",
             "level": 1,
-            "text": "Phát ban do thuốc (drug eruptions) giống liken phẳng thường do thuốc gây ra (Khung 11.1). Dành cho học nâng cao – Mô bệnh học – Điều trị • Lichen bóng • Đỏ da sạm đồi dai dẳng"
+            "text": "Phát ban do thuốc (drug eruptions) giống liken phẳng thường do thuốc gây ra (Khung 11.1). Mô bệnh học – Điều trị"
+          },
+          {
+            "type": "bullet",
+            "level": 1,
+            "text": "Lichen bóng"
+          },
+          {
+            "type": "bullet",
+            "level": 1,
+            "text": "Đỏ da sạm đồi dai dẳng"
           },
           {
             "type": "subheading",
@@ -6180,12 +6345,47 @@ window.BOOK_CHAPTERS = [
           {
             "type": "bullet",
             "level": 1,
-            "text": "Vàng • Labetalol • Quinine • Enalapril"
+            "text": "Vàng"
           },
           {
             "type": "bullet",
             "level": 1,
-            "text": "Lợi tiểu thiazide • Captopril • Isoniazid • Naproxen • Methyldopa"
+            "text": "Labetalol"
+          },
+          {
+            "type": "bullet",
+            "level": 1,
+            "text": "Quinine"
+          },
+          {
+            "type": "bullet",
+            "level": 1,
+            "text": "Enalapril"
+          },
+          {
+            "type": "bullet",
+            "level": 1,
+            "text": "Lợi tiểu thiazide"
+          },
+          {
+            "type": "bullet",
+            "level": 1,
+            "text": "Captopril"
+          },
+          {
+            "type": "bullet",
+            "level": 1,
+            "text": "Isoniazid"
+          },
+          {
+            "type": "bullet",
+            "level": 1,
+            "text": "Naproxen"
+          },
+          {
+            "type": "bullet",
+            "level": 1,
+            "text": "Methyldopa"
           },
           {
             "type": "subheading",
@@ -6252,7 +6452,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "phẳng 8. Hình răng cưa của mào biểu bì. 9. Ứ đọng sắc tố trong trung bì. 10. Miễn dịch huỳnh quang trực tiếp cho thấy:"
+            "text": "Phẳng 8. Hình răng cưa của mào biểu bì. 9. Ứ đọng sắc tố trong trung bì. 10. Miễn dịch huỳnh quang trực tiếp cho thấy:"
           },
           {
             "type": "bullet",
@@ -6332,7 +6532,12 @@ window.BOOK_CHAPTERS = [
           {
             "type": "bullet",
             "level": 1,
-            "text": "Retinoid (acitretin) • Cyclosporine"
+            "text": "Retinoid (acitretin)"
+          },
+          {
+            "type": "bullet",
+            "level": 1,
+            "text": "Cyclosporine"
           },
           {
             "type": "bullet",
@@ -6487,7 +6692,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Tổn thương khởi đầu thường là một dát mảng hình vòng lớn có viền vảy cổ áo (dát báo trước [herald patch]/mảng mẹ [mother’s patch], Hình 12.1); thường thấy ở thân mình. Sau 1–2 tuần, phát ban điển hình xuất hiện với các dát mảng kích thước 1–3 cm có vảy mịn, thường xếp dọc theo các nếp da theo hình cây thông Noel ở lưng (Hình 12.2 và 12.3). Ngoài ra, ở trẻ em có thể gặp các biến thể dạng sẩn hoặc mụn nước của bệnh. Thông thường không thấy ở mặt hoặc đầu chi. Ở người da trắng, mặt và các chi thường được bảo tồn, nhưng ở người da đen, tổn thương ở mặt và đầu chi khá phổ biến; được gọi là vảy phấn hồng thể đảo ngược (inverse pityriasis rosea). (Mạn tính hơn, thường ngứa, lành để lại giảm sắc tố [hypopigmentation].) Bệnh hầu như không bao giờ ngứaQ trừ khi điều trị bằng các chất làm khô da. Thường tự khỏi sau 6–12 tuần. Tìm nguyên nhân khác nếu tình trạng kéo dài hơn 2–3 tháng. Dành cho học nâng cao"
+            "text": "Tổn thương khởi đầu thường là một dát mảng hình vòng lớn có viền vảy cổ áo (dát báo trước [herald patch]/mảng mẹ [mother’s patch], Hình 12.1); thường thấy ở thân mình. Sau 1–2 tuần, phát ban điển hình xuất hiện với các dát mảng kích thước 1–3 cm có vảy mịn, thường xếp dọc theo các nếp da theo hình cây thông Noel ở lưng (Hình 12.2 và 12.3). Ngoài ra, ở trẻ em có thể gặp các biến thể dạng sẩn hoặc mụn nước của bệnh. Thông thường không thấy ở mặt hoặc đầu chi. Ở người da trắng, mặt và các chi thường được bảo tồn, nhưng ở người da đen, tổn thương ở mặt và đầu chi khá phổ biến; được gọi là vảy phấn hồng thể đảo ngược (inverse pityriasis rosea). (Mạn tính hơn, thường ngứa, lành để lại giảm sắc tố [hypopigmentation].) Bệnh hầu như không bao giờ ngứaQ trừ khi điều trị bằng các chất làm khô da. Thường tự khỏi sau 6–12 tuần. Tìm nguyên nhân khác nếu tình trạng kéo dài hơn 2–3 tháng."
           },
           {
             "type": "bullet",
@@ -6702,7 +6907,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "tróc vảy (scale) ở mặt và da đầu, sau đó lan đến thân mình. Diễn tiến của bệnh được gọi là lan theo hướng đầu-đuôi và bệnh lan ra thân mình cùng các chi, các mảng màu đỏ hoặc cam phát triển nhanh và hợp nhất lại, do đó bệnh nhân mắc vảy phấn đỏ nang lông (pityriasis rubra pilaris) dễ tiến triển thành đỏ da toàn thân (erythroderma) (Hình 12.10). Các sẩn quanh nang lông và nút sừng nang lông xuất hiện ở giai đoạn này (Hình 12.11). Những đảo da nhỏ có thể được ‘chừa lại’ khỏi vùng hồng ban lan tỏa này, nhưng ngay cả tại đây các nang lông vẫn có thể đỏ và bị bít tắc bởi chất sừng. Hiện tượng này được gọi là ‘các đảo da lành’ (Hình 12.10, 12.11 và 12.13). Lòng bàn tay và lòng bàn chân trở nên dày, trơn láng và có màu vàng. Các vết nứt thường gặp và tình trạng này được gọi là ‘dép PRP’ (Hình 12.12 và 12.13). Điểm nổi bật không kém là sự chừa lại tương đối ở vùng da quanh quầng vú và nách. Các sẩn sừng nang lông trên các khớp đốt ngón tay tạo nên hình ảnh giống bàn mài hạt nhục đậu khấu. Biến đổi ở móng gồm đổi màu vàng nâu ở đầu xa, tăng sừng dưới móng và dày bản móng (nail plate). Không thấy rỗ móng (nail pitting). Ở trẻ em, bệnh có xu hướng khởi phát ở phần dưới cơ thể. Tuổi khởi phát thường từ 5 đến 10 tuổi và tiến triển chậm ở thể gia đình, nhanh hơn ở thể mắc phải. Thể thiếu niên khu trú ảnh hưởng đến lòng bàn tay và lòng bàn chân, mặt trước đầu gối và mặt sau khuỷu tay ở trẻ nhỏ hơn. Hình 12.13A và B: Mô tả tình trạng đỏ da toàn thân gặp trong PRP và tổn thương lòng bàn tay (và lòng bàn chân) gọi là dép PRP"
+            "text": "Tróc vảy (scale) ở mặt và da đầu, sau đó lan đến thân mình. Diễn tiến của bệnh được gọi là lan theo hướng đầu-đuôi và bệnh lan ra thân mình cùng các chi, các mảng màu đỏ hoặc cam phát triển nhanh và hợp nhất lại, do đó bệnh nhân mắc vảy phấn đỏ nang lông (pityriasis rubra pilaris) dễ tiến triển thành đỏ da toàn thân (erythroderma) (Hình 12.10). Các sẩn quanh nang lông và nút sừng nang lông xuất hiện ở giai đoạn này (Hình 12.11). Những đảo da nhỏ có thể được ‘chừa lại’ khỏi vùng hồng ban lan tỏa này, nhưng ngay cả tại đây các nang lông vẫn có thể đỏ và bị bít tắc bởi chất sừng. Hiện tượng này được gọi là ‘các đảo da lành’ (Hình 12.10, 12.11 và 12.13). Lòng bàn tay và lòng bàn chân trở nên dày, trơn láng và có màu vàng. Các vết nứt thường gặp và tình trạng này được gọi là ‘dép PRP’ (Hình 12.12 và 12.13). Điểm nổi bật không kém là sự chừa lại tương đối ở vùng da quanh quầng vú và nách. Các sẩn sừng nang lông trên các khớp đốt ngón tay tạo nên hình ảnh giống bàn mài hạt nhục đậu khấu. Biến đổi ở móng gồm đổi màu vàng nâu ở đầu xa, tăng sừng dưới móng và dày bản móng (nail plate). Không thấy rỗ móng (nail pitting). Ở trẻ em, bệnh có xu hướng khởi phát ở phần dưới cơ thể. Tuổi khởi phát thường từ 5 đến 10 tuổi và tiến triển chậm ở thể gia đình, nhanh hơn ở thể mắc phải. Thể thiếu niên khu trú ảnh hưởng đến lòng bàn tay và lòng bàn chân, mặt trước đầu gối và mặt sau khuỷu tay ở trẻ nhỏ hơn. Hình 12.13A và B: Mô tả tình trạng đỏ da toàn thân gặp trong PRP và tổn thương lòng bàn tay (và lòng bàn chân) gọi là dép PRP"
           },
           {
             "type": "subheading",
@@ -6724,7 +6929,17 @@ window.BOOK_CHAPTERS = [
           {
             "type": "bullet",
             "level": 1,
-            "text": "Ở tổn thương kinh điển, có sự xen kẽ giữa chính sừng và á sừng tạo thành kiểu mẫu hơi giống ‘bàn cờ’. Điều trị • Nền tảng của điều trị là sử dụng các chất làm mềm da và thuốc tiêu sừng. Khoảng 50% bệnh nhân đáp ứng chậm với retinoid toàn thân (systemic retinoids) như acitretin (ở người lớn, 25–50 mg/ngày trong 6–8 tháng). Một đợt ngắn corticosteroid toàn thân (systemic corticosteroids) có thể đẩy nhanh sự cải thiện. Cyclosporine dùng trong 3–4 tháng hoặc thậm chí lâu hơn có thể tạo ra sự lui bệnh kéo dài. Methotrexate đường uống liều thấp, dùng mỗi tuần một lần, cũng có thể có ích. Các thuốc sinh học, cụ thể là các chất ức chế TNF-α gồm infliximab, etanercept và adalimumab, hữu ích trong các trường hợp kháng trị. Á VẢY NẾN • Từ đồng nghĩa: Viêm da hình ngón tay mạn tính, á vảy nến mảng nhỏ. Đây là một bệnh da có vảy nông mạn tính với kiểu hình lâm sàng đặc trưng và mối liên quan còn gây tranh cãi với u sùi dạng nấm (mycosis fungoides). Có hai biến thể được đề xuất: Á vảy nến (parapsoriasis) mảng nhỏ và á vảy nến mảng lớn. Dịch tễ học (epidemiology): Thường gặp nhất ở người lớn >50 tuổi nhưng có thể gặp ở mọi lứa tuổi; tỷ lệ nam:nữ— 5:1."
+            "text": "Ở tổn thương kinh điển, có sự xen kẽ giữa chính sừng và á sừng tạo thành kiểu mẫu hơi giống ‘bàn cờ’. Điều trị"
+          },
+          {
+            "type": "bullet",
+            "level": 1,
+            "text": "Nền tảng của điều trị là sử dụng các chất làm mềm da và thuốc tiêu sừng. Khoảng 50% bệnh nhân đáp ứng chậm với retinoid toàn thân (systemic retinoids) như acitretin (ở người lớn, 25–50 mg/ngày trong 6–8 tháng). Một đợt ngắn corticosteroid toàn thân (systemic corticosteroids) có thể đẩy nhanh sự cải thiện. Cyclosporine dùng trong 3–4 tháng hoặc thậm chí lâu hơn có thể tạo ra sự lui bệnh kéo dài. Methotrexate đường uống liều thấp, dùng mỗi tuần một lần, cũng có thể có ích. Các thuốc sinh học, cụ thể là các chất ức chế TNF-α gồm infliximab, etanercept và adalimumab, hữu ích trong các trường hợp kháng trị. Á VẢY NẾN"
+          },
+          {
+            "type": "bullet",
+            "level": 1,
+            "text": "Từ đồng nghĩa: Viêm da hình ngón tay mạn tính, á vảy nến mảng nhỏ. Đây là một bệnh da có vảy nông mạn tính với kiểu hình lâm sàng đặc trưng và mối liên quan còn gây tranh cãi với u sùi dạng nấm (mycosis fungoides). Có hai biến thể được đề xuất: Á vảy nến (parapsoriasis) mảng nhỏ và á vảy nến mảng lớn. Dịch tễ học (epidemiology): Thường gặp nhất ở người lớn >50 tuổi nhưng có thể gặp ở mọi lứa tuổi; tỷ lệ nam:nữ— 5:1."
           },
           {
             "type": "subheading",
@@ -6815,7 +7030,12 @@ window.BOOK_CHAPTERS = [
           {
             "type": "bullet",
             "level": 1,
-            "text": "Hạch to cũng thường gặp, phản ánh nhiễm trùng thứ phát ở da, phản ứng miễn dịch và trong các trường hợp hiếm gặp là u lympho ở da. Có thể rất khó phân biệt bệnh hạch bạch huyết do bệnh da (dermatopathic lymphadenopathy) với một u lympho. Thăm dò • Chẩn đoán Một tiếp cận chẩn đoán (diagnostic approach) được mô tả trong Hình 12.17 và 12.18."
+            "text": "Hạch to cũng thường gặp, phản ánh nhiễm trùng thứ phát ở da, phản ứng miễn dịch và trong các trường hợp hiếm gặp là u lympho ở da. Có thể rất khó phân biệt bệnh hạch bạch huyết do bệnh da (dermatopathic lymphadenopathy) với một u lympho. Thăm dò"
+          },
+          {
+            "type": "bullet",
+            "level": 1,
+            "text": "Chẩn đoán Một tiếp cận chẩn đoán (diagnostic approach) được mô tả trong Hình 12.17 và 12.18."
           },
           {
             "type": "bullet",
@@ -6966,7 +7186,7 @@ window.BOOK_CHAPTERS = [
         "blocks": [
           {
             "type": "paragraph",
-            "text": "Chàm có lẽ là bệnh lý da phổ biến nhất được các bác sĩ da liễu thăm khám, chỉ sau mụn trứng cá. Chàm bàn tay là bệnh da thường gặp nhất ở bàn tay. Từ chàm (eczema) bắt nguồn từ tiếng Hy Lạp có nghĩa là ‘đang sôi’ —ám chỉ các mụn nước nhỏ (bọng khí) thường thấy ở giai đoạn cấp tính sớm của bệnh, nhưng ít gặp hơn ở giai đoạn mạn tính. Hình 13.1A và B: (A) Mô tả mô học da bình thường; (B) Mô tả mô thượng bì dày lên (tăng gai) và có các tế bào viêm ở trung bì Dành cho học nâng cao cơ"
+            "text": "Chàm có lẽ là bệnh lý da phổ biến nhất được các bác sĩ da liễu thăm khám, chỉ sau mụn trứng cá. Chàm bàn tay là bệnh da thường gặp nhất ở bàn tay. Từ chàm (eczema) bắt nguồn từ tiếng Hy Lạp có nghĩa là ‘đang sôi’ —ám chỉ các mụn nước nhỏ (bọng khí) thường thấy ở giai đoạn cấp tính sớm của bệnh, nhưng ít gặp hơn ở giai đoạn mạn tính. Hình 13.1A và B: (A) Mô tả mô học da bình thường; (B) Mô tả mô thượng bì dày lên (tăng gai) và có các tế bào viêm ở trung bì cơ"
           },
           {
             "type": "bullet",
@@ -7762,7 +7982,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "trường hợp, việc chà xát và cào gãi mạn tính trở thành thói quen vô thức hoặc cưỡng bức."
+            "text": "Trường hợp, việc chà xát và cào gãi mạn tính trở thành thói quen vô thức hoặc cưỡng bức."
           },
           {
             "type": "bullet",
@@ -8009,7 +8229,7 @@ window.BOOK_CHAPTERS = [
         "blocks": [
           {
             "type": "paragraph",
-            "text": "Giới thiệu DR14.1 Mày đay (urticaria) đặc trưng bởi sự khởi phát nhanh các tổn thương gọi là sẩn phù (wheals), gồm tình trạng sưng nề trung bì giữa ở trung tâm kèm hoặc không kèm hồng ban xung quanh, kèm ngứa, kéo dài từ 1 đến 24 giờ (Hình 14.1A). Thuật ngữ mày đay được đặt theo tên cây tầm ma ( Urtica dioica ), loài cây chứa acid histaminic (Hình 14.1B). Đôi khi có thể thấy phù mạch (angioedema) đi kèm, đặc trưng bởi sưng nề lớp bì sâu và mô dưới da kéo dài đến 72 giờ (Hình 14.2). Phân loại DR14.1 Mày đay có thể được chia thành thể cấp tính và mạn tính (Bảng 14.1). Hình 14.1A và B: (A) Nhiều sẩn phù hồng ban phù nề trên thân mình gọi của bệnh mày đay Dành cho học nâng cao đa"
+            "text": "Giới thiệu DR14.1 Mày đay (urticaria) đặc trưng bởi sự khởi phát nhanh các tổn thương gọi là sẩn phù (wheals), gồm tình trạng sưng nề trung bì giữa ở trung tâm kèm hoặc không kèm hồng ban xung quanh, kèm ngứa, kéo dài từ 1 đến 24 giờ (Hình 14.1A). Thuật ngữ mày đay được đặt theo tên cây tầm ma ( Urtica dioica ), loài cây chứa acid histaminic (Hình 14.1B). Đôi khi có thể thấy phù mạch (angioedema) đi kèm, đặc trưng bởi sưng nề lớp bì sâu và mô dưới da kéo dài đến 72 giờ (Hình 14.2). Phân loại DR14.1 Mày đay có thể được chia thành thể cấp tính và mạn tính (Bảng 14.1). Hình 14.1A và B: (A) Nhiều sẩn phù hồng ban phù nề trên thân mình gọi của bệnh mày đay đa"
           },
           {
             "type": "bullet",
@@ -8523,7 +8743,7 @@ window.BOOK_CHAPTERS = [
             "height": 1128,
             "chapter": "15",
             "figureCode": "Hình 15.1",
-            "caption": "Hình 15.1: Mô tả mô bệnh học hai loại viêm mô mỡ dưới da tùy theo vị trí của thâm nhiễm Dành cho học nâng cao",
+            "caption": "Hình 15.1: Mô tả mô bệnh học hai loại viêm mô mỡ dưới da tùy theo vị trí của thâm nhiễm",
             "source": "tr.222"
           }
         ]
@@ -9075,7 +9295,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "quang, thuốc tê tại chỗ) cũng thường gặp. Typ I: Mày đay (urticaria), phù mạch (angioedema), phản vệ (anaphylaxis). Typ II: Ban xuất huyết (purpura) giảm tiểu cầu. Typ III: Viêm mạch hủy bạch cầu (leukocytoclastic vasculitis), bệnh huyết thanh (serum sickness). Typ IV: Viêm da tiếp xúc dị ứng (allergic contact dermatitis), một số ngoại ban (exanthems), phản ứng dị ứng ánh sáng (photoallergic reactions). Đa số các phản ứng dị ứng thuốc là do phản ứng cơ chế miễn dịch tế bào typ IV (type IV cell-mediated immune reactions), có thể biểu hiện dưới nhiều dạng, phổ biến nhất là phát ban dạng dát sẩn (maculopapular eruption) hoặc hồng ban (erythema) dạng sởi (morbilliform). Các tế bào T (T cells) hỗ trợ CD4+ xuất hiện nhiều hơn trong phát ban dạng sởi phổ biến hơn, trong khi tế bào T gây độc CD8+ chiếm ưu thế trong phát ban dạng bọng nước (TEN, hội chứng Stevens-Johnson (Stevens-Johnson syndrome)) và hồng ban nhiễm sắc cố định do thuốc (fixed drug eruptions). CD4—Dạng sởi; CD8—Bọng nước, FDE."
+            "text": "Quang, thuốc tê tại chỗ) cũng thường gặp. Typ I: Mày đay (urticaria), phù mạch (angioedema), phản vệ (anaphylaxis). Typ II: Ban xuất huyết (purpura) giảm tiểu cầu. Typ III: Viêm mạch hủy bạch cầu (leukocytoclastic vasculitis), bệnh huyết thanh (serum sickness). Typ IV: Viêm da tiếp xúc dị ứng (allergic contact dermatitis), một số ngoại ban (exanthems), phản ứng dị ứng ánh sáng (photoallergic reactions). Đa số các phản ứng dị ứng thuốc là do phản ứng cơ chế miễn dịch tế bào typ IV (type IV cell-mediated immune reactions), có thể biểu hiện dưới nhiều dạng, phổ biến nhất là phát ban dạng dát sẩn (maculopapular eruption) hoặc hồng ban (erythema) dạng sởi (morbilliform). Các tế bào T (T cells) hỗ trợ CD4+ xuất hiện nhiều hơn trong phát ban dạng sởi phổ biến hơn, trong khi tế bào T gây độc CD8+ chiếm ưu thế trong phát ban dạng bọng nước (TEN, hội chứng Stevens-Johnson (Stevens-Johnson syndrome)) và hồng ban nhiễm sắc cố định do thuốc (fixed drug eruptions). CD4—Dạng sởi; CD8—Bọng nước, FDE."
           },
           {
             "type": "image",
@@ -9335,7 +9555,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "chống co giật (Phenobarbital, Carbamazepine, Lamotrigine) PCL (nguyên nhân phổ biến nhất ở châu Âu và Israel) kháng viêm không steroid (NSAIDs, đặc biệt nhóm oxicam nevirapine, abacavir, chlormezanone ở trẻ em Mycoplasma pneumoniae (phổ biến nhất); ít phổ biến hơn: bệnh lao, giang mai, chlamydia, liên cầu khuẩn, Salmonella, phế cầu khuẩn nấm Coccidioides, bệnh nấm Histoplasma Enterovirus, adenovirus, sởi, quai bị, cúm Đậu mùa, sởi, bạch hầu-ho gà-uốn ván (DPT), Calmette-Guérin (BCG), sởi-quai bị-rubella (MMR) cấp, bệnh ghép chống chủ, phơi nhiễm hóa chất hoặc chất xông khói nhiễm chlorotetraethylene), xạ trị, bệnh viêm ruột mạn tính Hoại tử thượng bì nhiễm độc giật, kháng sinh, nevirapine. Ít gặp: M. pneumoniae, virus, tiêm chủng phát ban"
+            "text": "Chống co giật (Phenobarbital, Carbamazepine, Lamotrigine) PCL (nguyên nhân phổ biến nhất ở châu Âu và Israel) kháng viêm không steroid (NSAIDs, đặc biệt nhóm oxicam nevirapine, abacavir, chlormezanone ở trẻ em Mycoplasma pneumoniae (phổ biến nhất); ít phổ biến hơn: bệnh lao, giang mai, chlamydia, liên cầu khuẩn, Salmonella, phế cầu khuẩn nấm Coccidioides, bệnh nấm Histoplasma Enterovirus, adenovirus, sởi, quai bị, cúm Đậu mùa, sởi, bạch hầu-ho gà-uốn ván (DPT), Calmette-Guérin (BCG), sởi-quai bị-rubella (MMR) cấp, bệnh ghép chống chủ, phơi nhiễm hóa chất hoặc chất xông khói nhiễm chlorotetraethylene), xạ trị, bệnh viêm ruột mạn tính Hoại tử thượng bì nhiễm độc giật, kháng sinh, nevirapine. Ít gặp: M. pneumoniae, virus, tiêm chủng phát ban"
           },
           {
             "type": "bullet",
@@ -9559,7 +9779,7 @@ window.BOOK_CHAPTERS = [
         "blocks": [
           {
             "type": "paragraph",
-            "text": "phơi 2–6 tuần sau phơi nhiễm thuốc Tổn thương niêm mạc nhẹ, chỉ đóng mài môi Tăng bạch cầu ái toan và lympho không điển hình nhân 50% bệnh nhân bị viêm gan Viêm thận ống kẽ Thâm nhiễm mô kẽ và phế nang Hình 16.6: Hồng ban cố định nhiễm sắc do thuốc, lưu ý tình trạng tăng sắc tố sau viêm rõ rệt Hình 16.7A và B: Hồng ban cố định nhiễm sắc do thuốc thể bọng nước; (A) lan tỏa ở thân; và (B) khu trú ở lòng bàn tay"
+            "text": "Phơi 2–6 tuần sau phơi nhiễm thuốc Tổn thương niêm mạc nhẹ, chỉ đóng mài môi Tăng bạch cầu ái toan và lympho không điển hình nhân 50% bệnh nhân bị viêm gan Viêm thận ống kẽ Thâm nhiễm mô kẽ và phế nang Hình 16.6: Hồng ban cố định nhiễm sắc do thuốc, lưu ý tình trạng tăng sắc tố sau viêm rõ rệt Hình 16.7A và B: Hồng ban cố định nhiễm sắc do thuốc thể bọng nước; (A) lan tỏa ở thân; và (B) khu trú ở lòng bàn tay"
           },
           {
             "type": "subheading",
@@ -9748,7 +9968,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Mụn nước (vesicles) và các bọng nước (bullae) là sự tích tụ dịch bên trong hoặc bên dưới thượng bì. Chúng có thể do nhiều nguyên nhân khác nhau, nhưng trong đa số trường hợp, chẩn đoán lâm sàng (clinical diagnosis) dựa vào một số đặc điểm lâm sàng (clinical features) nổi bật và phải được xác nhận bằng thăm dò cận lâm sàng (investigations). Phần dưới đây trình bày ngắn gọn hướng tiếp cận chẩn đoán, tiếp theo là phần thảo luận về các bệnh lý thường gặp thuộc nhóm rối loạn này. Dành cho học nâng cao – Pemphigoid bọng nước (BP) – Pemphigoid thai kỳ – lá – Pemphigoid niêm mạc (Pemphigoid tạo sẹo) – Ly thượng bì bọng nước mắc phải (EBA) – Bệnh IgA dạng đường thẳng ở người lớn (LAD) – Viêm da dạng herpes – Ly thượng bì bọng nước bẩm sinh (Rối loạn bọng nước cơ học)"
+            "text": "Mụn nước (vesicles) và các bọng nước (bullae) là sự tích tụ dịch bên trong hoặc bên dưới thượng bì. Chúng có thể do nhiều nguyên nhân khác nhau, nhưng trong đa số trường hợp, chẩn đoán lâm sàng (clinical diagnosis) dựa vào một số đặc điểm lâm sàng (clinical features) nổi bật và phải được xác nhận bằng thăm dò cận lâm sàng (investigations). Phần dưới đây trình bày ngắn gọn hướng tiếp cận chẩn đoán, tiếp theo là phần thảo luận về các bệnh lý thường gặp thuộc nhóm rối loạn này. Pemphigoid bọng nước (BP) – Pemphigoid thai kỳ – lá – Pemphigoid niêm mạc (Pemphigoid tạo sẹo) – Ly thượng bì bọng nước mắc phải (EBA) – Bệnh IgA dạng đường thẳng ở người lớn (LAD) – Viêm da dạng herpes – Ly thượng bì bọng nước bẩm sinh (Rối loạn bọng nước cơ học)"
           },
           {
             "type": "subheading",
@@ -9899,7 +10119,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "trong thượng bì khác"
+            "text": "Trong thượng bì khác"
           },
           {
             "type": "bullet",
@@ -9990,7 +10210,12 @@ window.BOOK_CHAPTERS = [
           {
             "type": "bullet",
             "level": 1,
-            "text": "ELISA xác định kháng thể kháng cả BP 230 và BP 180 ở 60–80% bệnh nhân. Các kháng thể hướng đặc hiệu vào epitope NC16 của BP 180 tương quan tốt nhất với diễn tiến bệnh (disease course). • đường tình dục Hình 17.17A và B: Minh họa các giai đoạn của pemphigoid bọng nước (trên—da sậm màu, dưới—các týp da người da trắng) Chẩn đoán phân biệt Ly thượng bì bọng nước mắc phải, bệnh IgA đường, hồng ban cố định dạng bọng nước lan tỏa, phản ứng thuốc dạng bọng nước khác, hồng ban đa dạng, lupus ban đỏ hệ thống dạng bọng nước. DIF là phương pháp tin cậy nhất để phân biệt BP với các bệnh dưới thượng bì khác. Điều trị"
+            "text": "ELISA xác định kháng thể kháng cả BP 230 và BP 180 ở 60–80% bệnh nhân. Các kháng thể hướng đặc hiệu vào epitope NC16 của BP 180 tương quan tốt nhất với diễn tiến bệnh (disease course)."
+          },
+          {
+            "type": "bullet",
+            "level": 1,
+            "text": "đường tình dục Hình 17.17A và B: Minh họa các giai đoạn của pemphigoid bọng nước (trên—da sậm màu, dưới—các týp da người da trắng) Chẩn đoán phân biệt Ly thượng bì bọng nước mắc phải, bệnh IgA đường, hồng ban cố định dạng bọng nước lan tỏa, phản ứng thuốc dạng bọng nước khác, hồng ban đa dạng, lupus ban đỏ hệ thống dạng bọng nước. DIF là phương pháp tin cậy nhất để phân biệt BP với các bệnh dưới thượng bì khác. Điều trị"
           },
           {
             "type": "bullet",
@@ -10020,7 +10245,12 @@ window.BOOK_CHAPTERS = [
           {
             "type": "bullet",
             "level": 1,
-            "text": "Miễn dịch huỳnh quang gián tiếp (Indirect immunofluorescence): Kháng thể IgG không phải lúc nào cũng chứng minh được trực tiếp, nhưng đặc tính cố định bổ thể mạnh của chúng cho phép xác định (yếu tố herpes thai kỳ). Trên da tách bằng NaCl, IgG gắn vào vòm bọng nước. Điều trị Corticosteroid thoa tại chỗ trước; sau đó dùng prednisolone toàn thân 20–40 mg mỗi ngày, nên tiếp tục duy trì cho đến khi sinh. Pemphigoid niêm mạc (Mucous Membrane Pemphigoid) • (Pemphigoid tạo sẹo) Pemphigoid niêm mạc là một bệnh da tự miễn có lắng đọng IgG và C3 tại vùng màng đáy (basement membrane zone). Bệnh lý bọng nước dưới thượng bì mạn tính ưa thích niêm mạc (mucous membranes), đặc biệt là miệng và mắt. Cơ chế bệnh sinh Chưa được hiểu rõ; có nhiều kháng nguyên đích khác nhau— BP 180, BP 230, laminin 5, α6β4-integrin, laminin 332 và collagen týp VII (trong các sợi neo (anchoring filaments)). Phát hiện kháng thể kháng laminin 332 gợi ý khả năng có bệnh lý ác tính tiềm ẩn. Đặc điểm lâm sàng Tình trạng này khác với pemphigoid bọng nước ở chỗ:"
+            "text": "Miễn dịch huỳnh quang gián tiếp (Indirect immunofluorescence): Kháng thể IgG không phải lúc nào cũng chứng minh được trực tiếp, nhưng đặc tính cố định bổ thể mạnh của chúng cho phép xác định (yếu tố herpes thai kỳ). Trên da tách bằng NaCl, IgG gắn vào vòm bọng nước. Điều trị Corticosteroid thoa tại chỗ trước; sau đó dùng prednisolone toàn thân 20–40 mg mỗi ngày, nên tiếp tục duy trì cho đến khi sinh. Pemphigoid niêm mạc (Mucous Membrane Pemphigoid)"
+          },
+          {
+            "type": "bullet",
+            "level": 1,
+            "text": "(Pemphigoid tạo sẹo) Pemphigoid niêm mạc là một bệnh da tự miễn có lắng đọng IgG và C3 tại vùng màng đáy (basement membrane zone). Bệnh lý bọng nước dưới thượng bì mạn tính ưa thích niêm mạc (mucous membranes), đặc biệt là miệng và mắt. Cơ chế bệnh sinh Chưa được hiểu rõ; có nhiều kháng nguyên đích khác nhau— BP 180, BP 230, laminin 5, α6β4-integrin, laminin 332 và collagen týp VII (trong các sợi neo (anchoring filaments)). Phát hiện kháng thể kháng laminin 332 gợi ý khả năng có bệnh lý ác tính tiềm ẩn. Đặc điểm lâm sàng Tình trạng này khác với pemphigoid bọng nước ở chỗ:"
           },
           {
             "type": "bullet",
@@ -10035,7 +10265,12 @@ window.BOOK_CHAPTERS = [
           {
             "type": "bullet",
             "level": 1,
-            "text": "Thể khu trú được gọi là bệnh Brunsting-Perry với các mảng dai dẳng mà trên đó bọng nước tái phát hình thành. Những bệnh nhân này có sang thương ở đầu và cổ không kèm bệnh niêm mạc, do kháng thể chống lại laminin 332 gây ra. Điều trị Bệnh có xu hướng dai dẳng và điều trị tương đối kém hiệu quả, mặc dù steroid tại chỗ rất mạnh, dapsone, steroid toàn thân và các thuốc ức chế miễn dịch thường được thử dùng. Vệ sinh mắt tốt và loại bỏ lông mi mọc ngược rất quan trọng. Ly thượng bì bọng nước mắc phải (Epidermolysis Bullosa Acquisita, EBA) • Đây là một bệnh lý bọng nước dưới thượng bì hiếm gặp với vị trí ưa thích ở những vùng chịu lực cơ học. Bệnh gặp ở người lớn trong thập kỷ thứ 4–5 của cuộc đời; không nên nhầm lẫn với ly thượng bì bọng nước (epidermolysis bullosa). Cơ chế bệnh sinh (Pathogenesis) Tự kháng thể hướng chống lại collagen týp VII, một thành phần của lá đặc (lamina densa). Đặc điểm lâm sàng (Clinical Features) Thể bọng nước cơ học ở đầu chi rất giống porphyria da muộn (porphyria cutanea tarda); da mỏng manh và bọng nước ở mu bàn tay lành để lại hạt kê (milia) và sẹo; loạn dưỡng móng (nail dystrophy). Có thể phân biệt với BP nhờ hai đặc điểm quan trọng— bọng nước xuất hiện đáp ứng với chấn thương trên nền da bình thường (normal skin) và hạt kê, vốn được thấy sau khi sang thương lành. Thể viêm rất giống BP với các bọng nước bền vững; ít giống pemphigoid tạo sẹo (cicatricial pemphigoid) hoặc viêm da dạng herpes (dermatitis herpetiformis) hơn; lành để lại sẹo; đôi khi rụng tóc có sẹo (scarring alopecia). Khoảng 50% bệnh nhân có tổn thương niêm mạc. Xét nghiệm"
+            "text": "Thể khu trú được gọi là bệnh Brunsting-Perry với các mảng dai dẳng mà trên đó bọng nước tái phát hình thành. Những bệnh nhân này có sang thương ở đầu và cổ không kèm bệnh niêm mạc, do kháng thể chống lại laminin 332 gây ra. Điều trị Bệnh có xu hướng dai dẳng và điều trị tương đối kém hiệu quả, mặc dù steroid tại chỗ rất mạnh, dapsone, steroid toàn thân và các thuốc ức chế miễn dịch thường được thử dùng. Vệ sinh mắt tốt và loại bỏ lông mi mọc ngược rất quan trọng. Ly thượng bì bọng nước mắc phải (Epidermolysis Bullosa Acquisita, EBA)"
+          },
+          {
+            "type": "bullet",
+            "level": 1,
+            "text": "Đây là một bệnh lý bọng nước dưới thượng bì hiếm gặp với vị trí ưa thích ở những vùng chịu lực cơ học. Bệnh gặp ở người lớn trong thập kỷ thứ 4–5 của cuộc đời; không nên nhầm lẫn với ly thượng bì bọng nước (epidermolysis bullosa). Cơ chế bệnh sinh (Pathogenesis) Tự kháng thể hướng chống lại collagen týp VII, một thành phần của lá đặc (lamina densa). Đặc điểm lâm sàng (Clinical Features) Thể bọng nước cơ học ở đầu chi rất giống porphyria da muộn (porphyria cutanea tarda); da mỏng manh và bọng nước ở mu bàn tay lành để lại hạt kê (milia) và sẹo; loạn dưỡng móng (nail dystrophy). Có thể phân biệt với BP nhờ hai đặc điểm quan trọng— bọng nước xuất hiện đáp ứng với chấn thương trên nền da bình thường (normal skin) và hạt kê, vốn được thấy sau khi sang thương lành. Thể viêm rất giống BP với các bọng nước bền vững; ít giống pemphigoid tạo sẹo (cicatricial pemphigoid) hoặc viêm da dạng herpes (dermatitis herpetiformis) hơn; lành để lại sẹo; đôi khi rụng tóc có sẹo (scarring alopecia). Khoảng 50% bệnh nhân có tổn thương niêm mạc. Xét nghiệm"
           },
           {
             "type": "bullet",
@@ -10050,7 +10285,12 @@ window.BOOK_CHAPTERS = [
           {
             "type": "bullet",
             "level": 1,
-            "text": "ELISA xác định kháng thể kháng collagen týp VII. Chẩn đoán phân biệt (Differential Diagnosis) Trước khi có khả năng xác định kháng thể kháng collagen týp VII, EBA từng được chẩn đoán là BP có miễn dịch huỳnh quang âm tính hoặc là porphyria da muộn có xét nghiệm nước tiểu âm tính. Lupus ban đỏ bọng nước (Bullous lupus erythematosus) cũng có kháng thể kháng collagen týp VII nhưng biểu hiện lâm sàng khá khác biệt. Điều trị Liệu pháp đầu tay cho EBA là phối hợp corticosteroid liều thấp, colchicine hoặc dapsone. Colchicine thường được dùng làm thuốc đầu tay với liều 0,5–1 mg/ngày. Dapsone được kê toa ở liều 25 mg/ngày rồi tăng dần lên 100 mg/ngày. Corticosteroid chỉ hiệu quả đối với thể viêm, nhưng không hiệu quả bằng trong pemphigoid. Prednisolone 60– 80 mg mỗi ngày, phối hợp với azathioprine 1–2 mg/kg mỗi ngày, cyclosporine 3–5 mg/kg mỗi ngày hoặc cyclophosphamide 50 mg mỗi ngày; giảm liều phần steroid ngay khi thấy cải thiện. Bệnh IgA đường người lớn (LAD) Trẻ em: Bệnh bọng nước mạn tính trẻ em. Đây là một bệnh lý bọng nước dưới thượng bì do lắng đọng IgA dọc theo BMZ. Bệnh gặp phổ biến hơn ở nữ (tỷ lệ nữ:nam 2:1). Cơ chế bệnh sinh Nhiều kháng nguyên đích đã được xác định và có hai loại kháng nguyên—những kháng nguyên bắt màu ở lá sáng (lamina lucida) và những kháng nguyên gắn vào collagen týp VII ở týp dưới lá đặc (sublamina densa). Các kháng nguyên đích chính là kháng nguyên LAD-1 120 kDa và kháng nguyên LAD 1 97 kDa. • Một số thuốc gây ra LAD; phổ biến nhất là vancomycin nhưng cũng có penicillin, sulfamethoxazole/ trimethoprim, vigabatrin. Đặc điểm lâm sàng LAD có thể giống hệt viêm da dạng herpes nhưng không có tổn thương đường tiêu hóa (gastrointestinal involvement), hoặc giống BP hoặc thậm chí pemphigoid tạo sẹo có tổn thương mắt. Hơn 50% có tổn thương niêm mạc; đôi khi chỉ giới hạn ở các mô này. Cách sắp xếp sang thương kinh điển được gọi là hình ảnh ‘chuỗi ngọc trai hoặc vương miện châu báu’ (Hình 17.20). Trẻ em: Rối loạn bọng nước dưới thượng bì phổ biến nhất ở trẻ nhỏ. Bệnh xuất hiện trước 5 tuổi và tự thoái lui. Các sang thương phân bố quanh các lỗ tự nhiên (bụng, bẹn, nách và mặt) theo hình hoa hồng. Bệnh lý niêm mạc rất phổ biến (cao tới 90%). Xét nghiệm 1. Kháng thể IgA theo dạng đường thẳng thấy rõ nhất bằng miễn dịch huỳnh quang trực tiếp. 2. Các xét nghiệm bổ sung nên bao gồm khám mắt và sinh thiết hỗng tràng để loại trừ bệnh celiac (celiac disease). Điều trị Dapsone (0,5–2,0 mg/kg) thường hiệu quả, nhưng hiệu quả hơn đối với týp dưới lá đặc. Corticosteroid tác dụng tốt nhất đối với týp lá sáng. Viêm da dạng herpes (Dermatitis Herpetiformis, DH) Bệnh mụn nước ngứa do tự kháng thể IgA hướng chống lại transglutaminase thượng bì và biểu hiện với dạng hạt ở lớp bì nhú. Đặc điểm lâm sàng Biểu hiện lâm sàng (clinical presentation) kinh điển của DH là một phát ban da đa dạng rất ngứa gồm hồng ban (erythema), các mảng mề đay, sẩn, mụn nước, vết cào xước và ban xuất huyết đôi khi xếp thành dạng herpes. Các tổn thương phân bố điển hình ở các mặt duỗi (extensor) của cơ thể, như đầu gối, khuỷu tay (Hình 17.21) và vai, theo kiểu phân bố gọi là phân bố dọc. Hiếm khi thấy bọng nước lớn. Dấu hiệu đặc trưng là các mụn nước (vesicle) nhỏ rất ngứa hoặc bỏng rát, thường đã bị gãi trầy xước mất vào thời điểm bệnh nhân đến khám. Bệnh có diễn tiến dao động, phần lớn nhưng không phải luôn luôn do ăn gluten và cải thiện dưới ánh sáng cực tím (bùng phát theo mùa). Bệnh nhân thường không dung nạp được iod và bùng phát khi tiếp xúc, chẳng hạn khi ăn hải sản. Bệnh ruột nhạy cảm với gluten (gluten-sensitive enteropathy) (sprue, bệnh celiac ở người lớn), có thể chứng minh bằng sinh thiết ruột non, luôn hiện diện, nhưng hầu hết bệnh nhân không bị tiêu chảy, táo bón hay suy dinh dưỡng vì bệnh lý ruột này nhẹ, từng mảng và chỉ liên quan đến đoạn gần ruột non. Ban xuất huyết lòng bàn tay bàn chân và khiếm khuyết men răng vĩnh viễn ít gặp hơn. Đôi khi kết hợp với các bệnh tự miễn (autoimmune diseases) khác như đái tháo đường (diabetes mellitus), thiếu máu ác tính (pernicious anemia), bệnh tuyến giáp và bạch biến (vitiligo). Cơ chế bệnh sinh Có yếu tố di truyền thuận lợi (genetic predisposition) rõ rệt đối với viêm da dạng herpes (DH). Ở bệnh nhân có kiểu hình HLA-DQ2, HLA-B8, HLA-DQ8, phản ứng tự miễn phát triển sau khi ăn gluten (Hình 17.22)."
+            "text": "ELISA xác định kháng thể kháng collagen týp VII. Chẩn đoán phân biệt (Differential Diagnosis) Trước khi có khả năng xác định kháng thể kháng collagen týp VII, EBA từng được chẩn đoán là BP có miễn dịch huỳnh quang âm tính hoặc là porphyria da muộn có xét nghiệm nước tiểu âm tính. Lupus ban đỏ bọng nước (Bullous lupus erythematosus) cũng có kháng thể kháng collagen týp VII nhưng biểu hiện lâm sàng khá khác biệt. Điều trị Liệu pháp đầu tay cho EBA là phối hợp corticosteroid liều thấp, colchicine hoặc dapsone. Colchicine thường được dùng làm thuốc đầu tay với liều 0,5–1 mg/ngày. Dapsone được kê toa ở liều 25 mg/ngày rồi tăng dần lên 100 mg/ngày. Corticosteroid chỉ hiệu quả đối với thể viêm, nhưng không hiệu quả bằng trong pemphigoid. Prednisolone 60– 80 mg mỗi ngày, phối hợp với azathioprine 1–2 mg/kg mỗi ngày, cyclosporine 3–5 mg/kg mỗi ngày hoặc cyclophosphamide 50 mg mỗi ngày; giảm liều phần steroid ngay khi thấy cải thiện. Bệnh IgA đường người lớn (LAD) Trẻ em: Bệnh bọng nước mạn tính trẻ em. Đây là một bệnh lý bọng nước dưới thượng bì do lắng đọng IgA dọc theo BMZ. Bệnh gặp phổ biến hơn ở nữ (tỷ lệ nữ:nam 2:1). Cơ chế bệnh sinh Nhiều kháng nguyên đích đã được xác định và có hai loại kháng nguyên—những kháng nguyên bắt màu ở lá sáng (lamina lucida) và những kháng nguyên gắn vào collagen týp VII ở týp dưới lá đặc (sublamina densa). Các kháng nguyên đích chính là kháng nguyên LAD-1 120 kDa và kháng nguyên LAD 1 97 kDa."
+          },
+          {
+            "type": "bullet",
+            "level": 1,
+            "text": "Một số thuốc gây ra LAD; phổ biến nhất là vancomycin nhưng cũng có penicillin, sulfamethoxazole/ trimethoprim, vigabatrin. Đặc điểm lâm sàng LAD có thể giống hệt viêm da dạng herpes nhưng không có tổn thương đường tiêu hóa (gastrointestinal involvement), hoặc giống BP hoặc thậm chí pemphigoid tạo sẹo có tổn thương mắt. Hơn 50% có tổn thương niêm mạc; đôi khi chỉ giới hạn ở các mô này. Cách sắp xếp sang thương kinh điển được gọi là hình ảnh ‘chuỗi ngọc trai hoặc vương miện châu báu’ (Hình 17.20). Trẻ em: Rối loạn bọng nước dưới thượng bì phổ biến nhất ở trẻ nhỏ. Bệnh xuất hiện trước 5 tuổi và tự thoái lui. Các sang thương phân bố quanh các lỗ tự nhiên (bụng, bẹn, nách và mặt) theo hình hoa hồng. Bệnh lý niêm mạc rất phổ biến (cao tới 90%). Xét nghiệm 1. Kháng thể IgA theo dạng đường thẳng thấy rõ nhất bằng miễn dịch huỳnh quang trực tiếp. 2. Các xét nghiệm bổ sung nên bao gồm khám mắt và sinh thiết hỗng tràng để loại trừ bệnh celiac (celiac disease). Điều trị Dapsone (0,5–2,0 mg/kg) thường hiệu quả, nhưng hiệu quả hơn đối với týp dưới lá đặc. Corticosteroid tác dụng tốt nhất đối với týp lá sáng. Viêm da dạng herpes (Dermatitis Herpetiformis, DH) Bệnh mụn nước ngứa do tự kháng thể IgA hướng chống lại transglutaminase thượng bì và biểu hiện với dạng hạt ở lớp bì nhú. Đặc điểm lâm sàng Biểu hiện lâm sàng (clinical presentation) kinh điển của DH là một phát ban da đa dạng rất ngứa gồm hồng ban (erythema), các mảng mề đay, sẩn, mụn nước, vết cào xước và ban xuất huyết đôi khi xếp thành dạng herpes. Các tổn thương phân bố điển hình ở các mặt duỗi (extensor) của cơ thể, như đầu gối, khuỷu tay (Hình 17.21) và vai, theo kiểu phân bố gọi là phân bố dọc. Hiếm khi thấy bọng nước lớn. Dấu hiệu đặc trưng là các mụn nước (vesicle) nhỏ rất ngứa hoặc bỏng rát, thường đã bị gãi trầy xước mất vào thời điểm bệnh nhân đến khám. Bệnh có diễn tiến dao động, phần lớn nhưng không phải luôn luôn do ăn gluten và cải thiện dưới ánh sáng cực tím (bùng phát theo mùa). Bệnh nhân thường không dung nạp được iod và bùng phát khi tiếp xúc, chẳng hạn khi ăn hải sản. Bệnh ruột nhạy cảm với gluten (gluten-sensitive enteropathy) (sprue, bệnh celiac ở người lớn), có thể chứng minh bằng sinh thiết ruột non, luôn hiện diện, nhưng hầu hết bệnh nhân không bị tiêu chảy, táo bón hay suy dinh dưỡng vì bệnh lý ruột này nhẹ, từng mảng và chỉ liên quan đến đoạn gần ruột non. Ban xuất huyết lòng bàn tay bàn chân và khiếm khuyết men răng vĩnh viễn ít gặp hơn. Đôi khi kết hợp với các bệnh tự miễn (autoimmune diseases) khác như đái tháo đường (diabetes mellitus), thiếu máu ác tính (pernicious anemia), bệnh tuyến giáp và bạch biến (vitiligo). Cơ chế bệnh sinh Có yếu tố di truyền thuận lợi (genetic predisposition) rõ rệt đối với viêm da dạng herpes (DH). Ở bệnh nhân có kiểu hình HLA-DQ2, HLA-B8, HLA-DQ8, phản ứng tự miễn phát triển sau khi ăn gluten (Hình 17.22)."
           },
           {
             "type": "bullet",
@@ -10193,7 +10433,12 @@ window.BOOK_CHAPTERS = [
           {
             "type": "bullet",
             "level": 1,
-            "text": "Hormone kích thích tế bào hắc tố alpha ( • -MSH), sản phẩm phân cắt của pro-opiomelanocortin, gắn vào thụ thể melanocortin 1 trên tế bào hắc tố và truyền tín hiệu tăng biểu hiện yếu tố phiên mã vi nhãn (MITF)."
+            "text": "Hormone kích thích tế bào hắc tố alpha ("
+          },
+          {
+            "type": "bullet",
+            "level": 1,
+            "text": "-MSH), sản phẩm phân cắt của pro-opiomelanocortin, gắn vào thụ thể melanocortin 1 trên tế bào hắc tố và truyền tín hiệu tăng biểu hiện yếu tố phiên mã vi nhãn (MITF)."
           },
           {
             "type": "bullet",
@@ -10291,7 +10536,12 @@ window.BOOK_CHAPTERS = [
           {
             "type": "bullet",
             "level": 1,
-            "text": "Hội chứng Chédiak-Higashi và Griscelli: Pha loãng sắc tố ánh xám, khiếm khuyết đại thực bào kèm nhiễm trùng nặng. Điều trị (Treatment) Tránh tiếp xúc ánh nắng, bảo vệ bằng quần áo che kín, mũ rộng vành và kem chống nắng là thiết yếu và giúp người bệnh bạch tạng ở vùng khí hậu ôn đới sống tương đối bình thường. Chẩn đoán và điều trị sớm các khối u da là tối quan trọng. Bạch tạng từng phần (Piebaldism) • Bệnh da di truyền hiếm gặp với giảm sắc tố khu trú; di truyền trội trên nhiễm sắc thể thường. Đột biến gen KIT trên nhiễm sắc thể 4q12 gây biến đổi sự di cư của tế bào hắc tố từ mào thần kinh (neural crest) đến da trong thời kỳ phôi thai. Đặc điểm lâm sàng Những bệnh nhân này thường có chùm tóc trắng (white forelock) và các dát mảng mất sắc tố (depigmentation) đối xứng trên chi, thân mình và phần trung tâm mặt, đặc biệt là cằm (Hình 18.5). Điển hình, bệnh nhân có các đảo sắc tố nằm trong các dát mảng trắng. Các hội chứng liên quan: Hội chứng Waardenburg (Waardenburg syndrome): Bạch tạng từng phần (có chùm tóc trắng ở 20% trường hợp), dị tật khóe mắt xa (dystopia canthorum - góc mắt trong lệch ra ngoài), phần ba trong lông mày nổi rõ, mống mắt hai màu và điếc."
+            "text": "Hội chứng Chédiak-Higashi và Griscelli: Pha loãng sắc tố ánh xám, khiếm khuyết đại thực bào kèm nhiễm trùng nặng. Điều trị (Treatment) Tránh tiếp xúc ánh nắng, bảo vệ bằng quần áo che kín, mũ rộng vành và kem chống nắng là thiết yếu và giúp người bệnh bạch tạng ở vùng khí hậu ôn đới sống tương đối bình thường. Chẩn đoán và điều trị sớm các khối u da là tối quan trọng. Bạch tạng từng phần (Piebaldism)"
+          },
+          {
+            "type": "bullet",
+            "level": 1,
+            "text": "Bệnh da di truyền hiếm gặp với giảm sắc tố khu trú; di truyền trội trên nhiễm sắc thể thường. Đột biến gen KIT trên nhiễm sắc thể 4q12 gây biến đổi sự di cư của tế bào hắc tố từ mào thần kinh (neural crest) đến da trong thời kỳ phôi thai. Đặc điểm lâm sàng Những bệnh nhân này thường có chùm tóc trắng (white forelock) và các dát mảng mất sắc tố (depigmentation) đối xứng trên chi, thân mình và phần trung tâm mặt, đặc biệt là cằm (Hình 18.5). Điển hình, bệnh nhân có các đảo sắc tố nằm trong các dát mảng trắng. Các hội chứng liên quan: Hội chứng Waardenburg (Waardenburg syndrome): Bạch tạng từng phần (có chùm tóc trắng ở 20% trường hợp), dị tật khóe mắt xa (dystopia canthorum - góc mắt trong lệch ra ngoài), phần ba trong lông mày nổi rõ, mống mắt hai màu và điếc."
           },
           {
             "type": "subheading",
@@ -10366,7 +10616,12 @@ window.BOOK_CHAPTERS = [
           {
             "type": "bullet",
             "level": 1,
-            "text": "Toàn thân: Mất sắc tố (depigmentation) hoàn toàn hoặc gần như hoàn toàn. Tiên lượng (Prognosis) Diễn tiến rất thay đổi và khó dự đoán. Tái sắc tố tự phát đạt tính thẩm mỹ cho bệnh nhân rất hiếm xảy ra. Tái sắc tố dạng đốm trong một dát mảng cho thấy các tế bào hắc tố (melanocyte) từ bao rễ ngoài (outer root sheath) của nang lông (hair follicle) đang sản xuất melanin. Quan trọng là phải xác định xem bạch biến đang ổn định hay tiến triển, vì điều này ảnh hưởng đến lựa chọn điều trị. Đánh giá cận lâm sàng (Laboratory evaluation): Xét nghiệm chức năng tuyến giáp (thyroid function tests) bao gồm tự kháng thể, kháng thể kháng tế bào thành dạ dày, IgE toàn phần, ANA và đường huyết. Điều trị DR2.2 Biến dạng thẩm mỹ do bạch biến có thể gây ảnh hưởng nặng nề cho người bệnh, đặc biệt tại Ấn Độ. Điều trị thường không đạt kỳ vọng ở những trường hợp bệnh lan rộng và kéo dài. Trong các dát mảng trắng, tế bào sắc tố chỉ còn sâu trong nang lông và các phương pháp điều trị chủ yếu nhằm kích thích tế bào hắc tố phân chia và di cư vào vùng da bệnh. Các liệu pháp điều trị bạch biến hiện có cho hiệu quả thay đổi, tổng quan (overview) được trình bày trong Bảng 18.2. Mục tiêu của điều trị bạch biến là tái sắc tố và ổn định quá trình mất sắc tố. Việc lựa chọn liệu pháp phụ thuộc vào mức độ, vị trí và hoạt tính bệnh cũng như tuổi, phân loại loại da (skin type) và động lực điều trị của bệnh nhân. Nhìn chung, cần ít nhất 2–3 tháng để xác định một phương pháp điều trị có hiệu quả hay không. Các vùng cơ thể thường đáp ứng tốt nhất với điều trị nội khoa (medical therapy) là mặt, cổ, phần giữa chi và thân mình, trong khi đầu 18.2 Điều trị bạch biến Tuổi Loại Lựa chọn 1 <5 năm Khu trú (<5%) Steroid bôi tại chỗ Phân đoạn Steroid bôi + UVA Lan rộng (>5%) Steroid bôi + NbUVB >5 năm Khu trú (<5%) Corticosteroid bôi (+UVA) Phân đoạn Ghép da điểm Lan rộng (>5%) UVB (311 nm) Người lớn Mi mắt, môi, núm vú, dương vật Ghép da điểm Kháng trị, diện tích >80% Mất sắc tố toàn bộ chi xa và môi là những vùng kháng trị nhất. Điều trị nội khoa • 1. Corticosteroid: Được chỉ định trong bạch biến khi bệnh ảnh hưởng <20% diện tích bề mặt cơ thể (body surface area) và có thể đạt >75% tái sắc tố với corticosteroid bôi tại chỗ (topical corticosteroids) nhóm 1 (siêu mạnh) hoặc nhóm 2–3 (mạnh). Steroid đường uống được dùng dạng xung (pulse), nhưng chỉ nên dùng cho các ca đã xác nhận mất ổn định bệnh. Dù thực hành phổ biến là dùng betamethasone (1 mg) hai lần mỗi tuần, lựa chọn an toàn hơn là dùng steroid tác dụng ngắn để tránh tác dụng phụ (side effects). Một phác đồ chúng tôi áp dụng là dùng deflazacort [?] (0.25–1 mg/kg) liều cách ngày. 2. Thuốc bôi tại chỗ như tacrolimus 0.1%, calcipotriol bôi hữu ích khi dùng thay thế steroid bôi để tránh tác dụng phụ. Kết quả tốt đạt được khi dùng các thuốc này cho tổn thương vùng mặt và/hoặc kết hợp tiếp xúc ánh nắng (sun exposure). 3. PUVA tại chỗ là một lựa chọn nhưng nếu không giám sát dễ gây tác dụng phụ. Có thể bôi 8-methoxypsoralen nhưng cần phơi nắng thận trọng sau 20 phút, bắt đầu từ 1 phút cách ngày, tăng dần lên 5 phút qua nhiều tháng. 4. PUVA đường uống: Liệu pháp này được sử dụng lần đầu bởi người Ai Cập và Ấn Độ cổ đại. Tại Ấn Độ, PUVA-Sol vẫn là lựa chọn tiết kiệm chi phí nhất để điều trị bạch biến, sử dụng ánh sáng mặt trời làm nguồn tia UV. Quang hóa trị liệu psoralen (psoralen photochemotherapy) kết hợp psoralen với UVA. Psoralen thường dùng nhất là 8- methoxypsoralen (8-MOP, methoxsalen), tuy nhiên nếu dùng ánh sáng mặt trời (PUVAsol) nên dùng 4,5’,8- trimethylpsoralen (TMP, trioxsalen). Điều trị PUVA đường uống bằng 8-MOP (0.4–0.6 mg/kg) thường được dùng hai lần mỗi tuần. Đối với bệnh nhân bạch biến, liều UVA khởi đầu thường là Lựa chọn 2 UVB (311 nm), PUVA tại chỗ UVB (311 nm), tại chỗ PUVA, PUVA uống (>12t), ghép da điểm (nếu ổn định) PUVA uống (>12 tuổi), corticosteroid bôi (+UVA) 0.5–1.0 J/cm2, tăng dần đến khi xuất hiện hồng ban (erythema) nhẹ không triệu chứng tại vùng da bệnh. Một phác đồ rẻ hơn nếu dùng ánh sáng mặt trời là uống TMP (Neosoralen Forte) 0.6 mg/kg/ngày và sau 2 giờ phơi nắng (11 giờ sáng–3 giờ chiều) trong 5–10 phút cách ngày. Tỷ lệ đáp ứng của PUVA rất thay đổi; mặc dù đa số bệnh nhân đạt cải thiện thẩm mỹ chấp nhận được, tái sắc tố hoàn toàn chỉ đạt được ở một số ít bệnh nhân. Tổng số buổi PUVA cần thiết thường từ 50 đến 300 buổi. Quang trị liệu (Phototherapy): NB-UVB (311 nm) đã trở thành tiêu chuẩn vàng trong điều trị bạch biến. Tỷ lệ tái sắc tố trung bình đạt 41–68% sau 3 đến 6 tháng điều trị. Phương pháp này đã được chứng minh hiệu quả ổn định, dù không chữa khỏi hoàn toàn. Các phương pháp phẫu thuật: Ở những nơi không còn sắc tố trong nang lông hoặc vùng da không có nang lông, có thể thực hiện ghép da tự thân. Hai thủ thuật phổ biến nhất là ghép các mảnh ghép trụ 1 mm hoặc ghép lớp thượng bì từ bọng nước tạo bằng lực hút ở vùng da lành. Ghép tế bào hắc tố (melanocyte) và tế bào gốc (stem cell), trong đó huyền dịch đơn bào từ vùng da lành được áp lên vùng da bạch biến đã mài mòn, cũng hữu ích nhưng vẫn đang được nghiên cứu."
+            "text": "Toàn thân: Mất sắc tố (depigmentation) hoàn toàn hoặc gần như hoàn toàn. Tiên lượng (Prognosis) Diễn tiến rất thay đổi và khó dự đoán. Tái sắc tố tự phát đạt tính thẩm mỹ cho bệnh nhân rất hiếm xảy ra. Tái sắc tố dạng đốm trong một dát mảng cho thấy các tế bào hắc tố (melanocyte) từ bao rễ ngoài (outer root sheath) của nang lông (hair follicle) đang sản xuất melanin. Quan trọng là phải xác định xem bạch biến đang ổn định hay tiến triển, vì điều này ảnh hưởng đến lựa chọn điều trị. Đánh giá cận lâm sàng (Laboratory evaluation): Xét nghiệm chức năng tuyến giáp (thyroid function tests) bao gồm tự kháng thể, kháng thể kháng tế bào thành dạ dày, IgE toàn phần, ANA và đường huyết. Điều trị DR2.2 Biến dạng thẩm mỹ do bạch biến có thể gây ảnh hưởng nặng nề cho người bệnh, đặc biệt tại Ấn Độ. Điều trị thường không đạt kỳ vọng ở những trường hợp bệnh lan rộng và kéo dài. Trong các dát mảng trắng, tế bào sắc tố chỉ còn sâu trong nang lông và các phương pháp điều trị chủ yếu nhằm kích thích tế bào hắc tố phân chia và di cư vào vùng da bệnh. Các liệu pháp điều trị bạch biến hiện có cho hiệu quả thay đổi, tổng quan (overview) được trình bày trong Bảng 18.2. Mục tiêu của điều trị bạch biến là tái sắc tố và ổn định quá trình mất sắc tố. Việc lựa chọn liệu pháp phụ thuộc vào mức độ, vị trí và hoạt tính bệnh cũng như tuổi, phân loại loại da (skin type) và động lực điều trị của bệnh nhân. Nhìn chung, cần ít nhất 2–3 tháng để xác định một phương pháp điều trị có hiệu quả hay không. Các vùng cơ thể thường đáp ứng tốt nhất với điều trị nội khoa (medical therapy) là mặt, cổ, phần giữa chi và thân mình, trong khi đầu 18.2 Điều trị bạch biến Tuổi Loại Lựa chọn 1 <5 năm Khu trú (<5%) Steroid bôi tại chỗ Phân đoạn Steroid bôi + UVA Lan rộng (>5%) Steroid bôi + NbUVB >5 năm Khu trú (<5%) Corticosteroid bôi (+UVA) Phân đoạn Ghép da điểm Lan rộng (>5%) UVB (311 nm) Người lớn Mi mắt, môi, núm vú, dương vật Ghép da điểm Kháng trị, diện tích >80% Mất sắc tố toàn bộ chi xa và môi là những vùng kháng trị nhất. Điều trị nội khoa"
+          },
+          {
+            "type": "bullet",
+            "level": 1,
+            "text": "1. Corticosteroid: Được chỉ định trong bạch biến khi bệnh ảnh hưởng <20% diện tích bề mặt cơ thể (body surface area) và có thể đạt >75% tái sắc tố với corticosteroid bôi tại chỗ (topical corticosteroids) nhóm 1 (siêu mạnh) hoặc nhóm 2–3 (mạnh). Steroid đường uống được dùng dạng xung (pulse), nhưng chỉ nên dùng cho các ca đã xác nhận mất ổn định bệnh. Dù thực hành phổ biến là dùng betamethasone (1 mg) hai lần mỗi tuần, lựa chọn an toàn hơn là dùng steroid tác dụng ngắn để tránh tác dụng phụ (side effects). Một phác đồ chúng tôi áp dụng là dùng deflazacort [?] (0.25–1 mg/kg) liều cách ngày. 2. Thuốc bôi tại chỗ như tacrolimus 0.1%, calcipotriol bôi hữu ích khi dùng thay thế steroid bôi để tránh tác dụng phụ. Kết quả tốt đạt được khi dùng các thuốc này cho tổn thương vùng mặt và/hoặc kết hợp tiếp xúc ánh nắng (sun exposure). 3. PUVA tại chỗ là một lựa chọn nhưng nếu không giám sát dễ gây tác dụng phụ. Có thể bôi 8-methoxypsoralen nhưng cần phơi nắng thận trọng sau 20 phút, bắt đầu từ 1 phút cách ngày, tăng dần lên 5 phút qua nhiều tháng. 4. PUVA đường uống: Liệu pháp này được sử dụng lần đầu bởi người Ai Cập và Ấn Độ cổ đại. Tại Ấn Độ, PUVA-Sol vẫn là lựa chọn tiết kiệm chi phí nhất để điều trị bạch biến, sử dụng ánh sáng mặt trời làm nguồn tia UV. Quang hóa trị liệu psoralen (psoralen photochemotherapy) kết hợp psoralen với UVA. Psoralen thường dùng nhất là 8- methoxypsoralen (8-MOP, methoxsalen), tuy nhiên nếu dùng ánh sáng mặt trời (PUVAsol) nên dùng 4,5’,8- trimethylpsoralen (TMP, trioxsalen). Điều trị PUVA đường uống bằng 8-MOP (0.4–0.6 mg/kg) thường được dùng hai lần mỗi tuần. Đối với bệnh nhân bạch biến, liều UVA khởi đầu thường là Lựa chọn 2 UVB (311 nm), PUVA tại chỗ UVB (311 nm), tại chỗ PUVA, PUVA uống (>12t), ghép da điểm (nếu ổn định) PUVA uống (>12 tuổi), corticosteroid bôi (+UVA) 0.5–1.0 J/cm2, tăng dần đến khi xuất hiện hồng ban (erythema) nhẹ không triệu chứng tại vùng da bệnh. Một phác đồ rẻ hơn nếu dùng ánh sáng mặt trời là uống TMP (Neosoralen Forte) 0.6 mg/kg/ngày và sau 2 giờ phơi nắng (11 giờ sáng–3 giờ chiều) trong 5–10 phút cách ngày. Tỷ lệ đáp ứng của PUVA rất thay đổi; mặc dù đa số bệnh nhân đạt cải thiện thẩm mỹ chấp nhận được, tái sắc tố hoàn toàn chỉ đạt được ở một số ít bệnh nhân. Tổng số buổi PUVA cần thiết thường từ 50 đến 300 buổi. Quang trị liệu (Phototherapy): NB-UVB (311 nm) đã trở thành tiêu chuẩn vàng trong điều trị bạch biến. Tỷ lệ tái sắc tố trung bình đạt 41–68% sau 3 đến 6 tháng điều trị. Phương pháp này đã được chứng minh hiệu quả ổn định, dù không chữa khỏi hoàn toàn. Các phương pháp phẫu thuật: Ở những nơi không còn sắc tố trong nang lông hoặc vùng da không có nang lông, có thể thực hiện ghép da tự thân. Hai thủ thuật phổ biến nhất là ghép các mảnh ghép trụ 1 mm hoặc ghép lớp thượng bì từ bọng nước tạo bằng lực hút ở vùng da lành. Ghép tế bào hắc tố (melanocyte) và tế bào gốc (stem cell), trong đó huyền dịch đơn bào từ vùng da lành được áp lên vùng da bạch biến đã mài mòn, cũng hữu ích nhưng vẫn đang được nghiên cứu."
           },
           {
             "type": "subheading",
@@ -11005,7 +11260,22 @@ window.BOOK_CHAPTERS = [
           {
             "type": "bullet",
             "level": 1,
-            "text": "Di căn • để học nâng cao • U trung bì – Dị dạng và u mạch máu – Các u trung bì lành tính khác – Các khối u ác tính • Di căn da Thuật ngữ bớt (nevus) chỉ một tổn thương da có sự dư thừa khu trú của một hoặc nhiều loại tế bào tại một vị trí tế bào bình thường (normal cell). Bớt có thể được cấu tạo từ tế bào sừng (ví dụ trong bớt thượng bì - epidermal nevi), tế bào hắc tố (ví dụ trong bớt tế bào hắc tố bẩm sinh - congenital melanocytic nevi), các thành phần mô liên kết (ví dụ trong bớt mô liên kết - connective tissue nevi) hoặc hỗn hợp các thành phần biểu mô và mô liên kết (ví dụ trong bớt tuyến bã - sebaceous nevi). Trong bối cảnh này, những bớt như vậy được gọi là hamartoma hoặc dị dạng."
+            "text": "Di căn"
+          },
+          {
+            "type": "bullet",
+            "level": 1,
+            "text": "để học nâng cao"
+          },
+          {
+            "type": "bullet",
+            "level": 1,
+            "text": "U trung bì – Dị dạng và u mạch máu – Các u trung bì lành tính khác – Các khối u ác tính"
+          },
+          {
+            "type": "bullet",
+            "level": 1,
+            "text": "Di căn da Thuật ngữ bớt (nevus) chỉ một tổn thương da có sự dư thừa khu trú của một hoặc nhiều loại tế bào tại một vị trí tế bào bình thường (normal cell). Bớt có thể được cấu tạo từ tế bào sừng (ví dụ trong bớt thượng bì - epidermal nevi), tế bào hắc tố (ví dụ trong bớt tế bào hắc tố bẩm sinh - congenital melanocytic nevi), các thành phần mô liên kết (ví dụ trong bớt mô liên kết - connective tissue nevi) hoặc hỗn hợp các thành phần biểu mô và mô liên kết (ví dụ trong bớt tuyến bã - sebaceous nevi). Trong bối cảnh này, những bớt như vậy được gọi là hamartoma hoặc dị dạng."
           },
           {
             "type": "image",
@@ -11931,7 +12201,12 @@ window.BOOK_CHAPTERS = [
           {
             "type": "bullet",
             "level": 1,
-            "text": "Iloprost trometamol. 6. Thuốc mỡ nitroglycerine bôi tại chỗ: Có thể giúp phòng tránh hoại tử đầu ngón tay. 7. Biện pháp hỗ trợ: Vật lý trị liệu, chiếu đèn hồng ngoại, động tác quay tay kiểu cối xay gió (vung tay như cánh quạt cối xay gió để dồn máu ra ngoại biên). Loét do tì đè • Tình trạng này xảy ra do áp lực kéo dài hoặc lặp đi lặp lại lên vùng da phủ trên các ụ xương, dẫn đến thiếu máu cục bộ và gây loét tì đè. Bệnh thường gặp ở bệnh nhân trên 70 tuổi phải nằm liệt giường, đặc biệt ở người bị gãy cổ xương đùi. Tỷ lệ mắc bệnh và tử vong ở những bệnh nhân có vết loét sâu rất cao. Nguyên nhân Da và các mô dưới da cần được nuôi dưỡng liên tục bằng oxy và chất dinh dưỡng. Áp lực làm tắc nghẽn dòng máu và nếu kéo dài có thể dẫn đến hoại tử mô. Các yếu tố chính gây loét tì đè gồm: 1. Bất động và nằm lâu (ví dụ do liệt hai chi dưới, viêm khớp hoặc lão suy). 2. Bệnh lý mạch máu (ví dụ xơ vữa động mạch). 3. Bệnh lý thần kinh gây giảm cảm giác (ví dụ trong liệt hai chi dưới). 4. Suy dinh dưỡng, bệnh toàn thân nặng và tình trạng suy kiệt toàn thân. Đặc điểm lâm sàng Vết loét khởi đầu là một vùng hồng ban (erythema) tiến triển thành bọng nước (blister) hoặc vết trợt (erosion) nông. Nếu áp lực tiếp tục duy trì, tổn thương sâu hơn sẽ xảy ra kèm hình thành vảy mục màu đen (black eschar); khi vảy này bong ra hoặc được lấy bỏ sẽ để lộ vết loét sâu, thường bị vi khuẩn Pseudomonas aeruginosa cư trú. Vùng da phủ trên các ụ xương như xương cùng, mấu chuyển lớn, ụ ngồi, gót chân và mắt cá ngoài đặc biệt dễ bị tổn thương (Hình 20.9). Phân độ/giai đoạn I: Hồng ban không mất màu khi ấn: Da còn nguyên vẹn với vùng đỏ khu trú không nhạt màu khi ấn, thường nằm trên một ụ xương (Hình 20.10A). Trên da sẫm màu có thể không thấy rõ hiện tượng nhạt màu khi ấn; màu sắc vùng này có thể khác với vùng da xung quanh (Hình 20.10B). Vùng tổn thương có thể đau, chắc, mềm, ấm hơn hoặc lạnh hơn so với mô lân cận. Phân độ/giai đoạn I có thể khó phát hiện ở người có tông da sẫm. Phân độ/giai đoạn II: Mất da bán phần: Mất một phần lớp bì biểu hiện bằng vết loét hở nông với nền vết thương màu đỏ hồng, không có giả mạc hoại tử hay bầm tím (Hình 20.10C). Cũng có thể biểu hiện dưới dạng bọng nước chứa huyết thanh còn nguyên vẹn hoặc đã vỡ/hở. Biểu hiện như một vết loét nông bóng hoặc khô không có giả mạc hoại tử hay bầm tím. Dấu hiệu bầm tím gợi ý nghi ngờ tổn thương mô sâu. Phân độ/giai đoạn III: Mất da toàn phần: Mất mô toàn bộ bề dày. Mỡ dưới da có thể nhìn thấy được nhưng xương, gân và cơ chưa bị lộ (Hình 20.10D). Có thể có giả mạc hoại tử nhưng không che khuất độ sâu của phần mô bị mất. Có thể kèm theo tổn thương luồn dưới mép da (undermining) và tạo đường hầm. Độ sâu của loét do tì đè phân độ/giai đoạn III thay đổi tùy theo vị trí giải phẫu. Sống mũi, tai, vùng chẩm và mắt cá không có mô dưới da nên vết loét phân độ/giai đoạn III tại đây có thể nông. Phân độ/giai đoạn IV: Mất mô toàn phần: Mất mô toàn bộ bề dày kèm lộ xương, gân hoặc cơ (Hình 20.10E). Có thể có giả mạc hoại tử hoặc vảy mục ở một số phần nền vết thương. Không thể phân giai đoạn: Không rõ độ sâu: Mất mô toàn bộ bề dày trong đó đáy vết loét bị che phủ bởi giả mạc hoại tử (màu vàng, nâu rám, xám, xanh lục hoặc nâu) và/hoặc vảy mục (màu nâu rám, nâu hoặc đen) trên nền vết thương (Hình 20.10F). Vảy mục ổn định (khô, bám chặt, nguyên vẹn không có hồng ban hay phập phều) ở vùng gót chân đóng vai trò như “lớp che phủ tự nhiên (sinh học) của cơ thể” và không nên cắt bỏ. Nghi ngờ tổn thương mô sâu: Không rõ độ sâu: Vùng da còn nguyên vẹn đổi màu tím hoặc đỏ sẫm khu trú hoặc bọng nước chứa máu do tổn thương mô mềm bên dưới bởi áp lực và/ hoặc lực cắt (Hình 20.10G). Vùng này có thể có tiền triệu là mô đau, chắc, bở, lùng nhùng, ấm hơn hoặc lạnh hơn so với mô lân cận. Tổn thương mô sâu có thể khó phát hiện ở người có tông da sẫm. Diễn tiến có thể xuất hiện bọng nước mỏng trên nền vết thương sẫm màu. Vết thương có thể tiến triển thêm và bị che phủ bởi lớp vảy mục mỏng. Quá trình tiến triển có thể diễn ra nhanh chóng, làm lộ thêm các lớp mô sâu hơn ngay cả khi điều trị tối ưu. Xử trí"
+            "text": "Iloprost trometamol. 6. Thuốc mỡ nitroglycerine bôi tại chỗ: Có thể giúp phòng tránh hoại tử đầu ngón tay. 7. Biện pháp hỗ trợ: Vật lý trị liệu, chiếu đèn hồng ngoại, động tác quay tay kiểu cối xay gió (vung tay như cánh quạt cối xay gió để dồn máu ra ngoại biên). Loét do tì đè"
+          },
+          {
+            "type": "bullet",
+            "level": 1,
+            "text": "Tình trạng này xảy ra do áp lực kéo dài hoặc lặp đi lặp lại lên vùng da phủ trên các ụ xương, dẫn đến thiếu máu cục bộ và gây loét tì đè. Bệnh thường gặp ở bệnh nhân trên 70 tuổi phải nằm liệt giường, đặc biệt ở người bị gãy cổ xương đùi. Tỷ lệ mắc bệnh và tử vong ở những bệnh nhân có vết loét sâu rất cao. Nguyên nhân Da và các mô dưới da cần được nuôi dưỡng liên tục bằng oxy và chất dinh dưỡng. Áp lực làm tắc nghẽn dòng máu và nếu kéo dài có thể dẫn đến hoại tử mô. Các yếu tố chính gây loét tì đè gồm: 1. Bất động và nằm lâu (ví dụ do liệt hai chi dưới, viêm khớp hoặc lão suy). 2. Bệnh lý mạch máu (ví dụ xơ vữa động mạch). 3. Bệnh lý thần kinh gây giảm cảm giác (ví dụ trong liệt hai chi dưới). 4. Suy dinh dưỡng, bệnh toàn thân nặng và tình trạng suy kiệt toàn thân. Đặc điểm lâm sàng Vết loét khởi đầu là một vùng hồng ban (erythema) tiến triển thành bọng nước (blister) hoặc vết trợt (erosion) nông. Nếu áp lực tiếp tục duy trì, tổn thương sâu hơn sẽ xảy ra kèm hình thành vảy mục màu đen (black eschar); khi vảy này bong ra hoặc được lấy bỏ sẽ để lộ vết loét sâu, thường bị vi khuẩn Pseudomonas aeruginosa cư trú. Vùng da phủ trên các ụ xương như xương cùng, mấu chuyển lớn, ụ ngồi, gót chân và mắt cá ngoài đặc biệt dễ bị tổn thương (Hình 20.9). Phân độ/giai đoạn I: Hồng ban không mất màu khi ấn: Da còn nguyên vẹn với vùng đỏ khu trú không nhạt màu khi ấn, thường nằm trên một ụ xương (Hình 20.10A). Trên da sẫm màu có thể không thấy rõ hiện tượng nhạt màu khi ấn; màu sắc vùng này có thể khác với vùng da xung quanh (Hình 20.10B). Vùng tổn thương có thể đau, chắc, mềm, ấm hơn hoặc lạnh hơn so với mô lân cận. Phân độ/giai đoạn I có thể khó phát hiện ở người có tông da sẫm. Phân độ/giai đoạn II: Mất da bán phần: Mất một phần lớp bì biểu hiện bằng vết loét hở nông với nền vết thương màu đỏ hồng, không có giả mạc hoại tử hay bầm tím (Hình 20.10C). Cũng có thể biểu hiện dưới dạng bọng nước chứa huyết thanh còn nguyên vẹn hoặc đã vỡ/hở. Biểu hiện như một vết loét nông bóng hoặc khô không có giả mạc hoại tử hay bầm tím. Dấu hiệu bầm tím gợi ý nghi ngờ tổn thương mô sâu. Phân độ/giai đoạn III: Mất da toàn phần: Mất mô toàn bộ bề dày. Mỡ dưới da có thể nhìn thấy được nhưng xương, gân và cơ chưa bị lộ (Hình 20.10D). Có thể có giả mạc hoại tử nhưng không che khuất độ sâu của phần mô bị mất. Có thể kèm theo tổn thương luồn dưới mép da (undermining) và tạo đường hầm. Độ sâu của loét do tì đè phân độ/giai đoạn III thay đổi tùy theo vị trí giải phẫu. Sống mũi, tai, vùng chẩm và mắt cá không có mô dưới da nên vết loét phân độ/giai đoạn III tại đây có thể nông. Phân độ/giai đoạn IV: Mất mô toàn phần: Mất mô toàn bộ bề dày kèm lộ xương, gân hoặc cơ (Hình 20.10E). Có thể có giả mạc hoại tử hoặc vảy mục ở một số phần nền vết thương. Không thể phân giai đoạn: Không rõ độ sâu: Mất mô toàn bộ bề dày trong đó đáy vết loét bị che phủ bởi giả mạc hoại tử (màu vàng, nâu rám, xám, xanh lục hoặc nâu) và/hoặc vảy mục (màu nâu rám, nâu hoặc đen) trên nền vết thương (Hình 20.10F). Vảy mục ổn định (khô, bám chặt, nguyên vẹn không có hồng ban hay phập phều) ở vùng gót chân đóng vai trò như “lớp che phủ tự nhiên (sinh học) của cơ thể” và không nên cắt bỏ. Nghi ngờ tổn thương mô sâu: Không rõ độ sâu: Vùng da còn nguyên vẹn đổi màu tím hoặc đỏ sẫm khu trú hoặc bọng nước chứa máu do tổn thương mô mềm bên dưới bởi áp lực và/ hoặc lực cắt (Hình 20.10G). Vùng này có thể có tiền triệu là mô đau, chắc, bở, lùng nhùng, ấm hơn hoặc lạnh hơn so với mô lân cận. Tổn thương mô sâu có thể khó phát hiện ở người có tông da sẫm. Diễn tiến có thể xuất hiện bọng nước mỏng trên nền vết thương sẫm màu. Vết thương có thể tiến triển thêm và bị che phủ bởi lớp vảy mục mỏng. Quá trình tiến triển có thể diễn ra nhanh chóng, làm lộ thêm các lớp mô sâu hơn ngay cả khi điều trị tối ưu. Xử trí"
           },
           {
             "type": "subheading",
@@ -12371,7 +12646,12 @@ window.BOOK_CHAPTERS = [
           {
             "type": "bullet",
             "level": 1,
-            "text": "Đái huyết sắc tố kịch phát về đêm (PNH) • TTP"
+            "text": "Đái huyết sắc tố kịch phát về đêm (PNH)"
+          },
+          {
+            "type": "bullet",
+            "level": 1,
+            "text": "TTP"
           },
           {
             "type": "bullet",
@@ -12401,12 +12681,22 @@ window.BOOK_CHAPTERS = [
           {
             "type": "bullet",
             "level": 1,
-            "text": "Kháng thể antiphospholipid hoặc chất chống đông lupus • Cholesterol"
+            "text": "Kháng thể antiphospholipid hoặc chất chống đông lupus"
           },
           {
             "type": "bullet",
             "level": 1,
-            "text": "Viêm nội tâm mạc • Oxalate"
+            "text": "Cholesterol"
+          },
+          {
+            "type": "bullet",
+            "level": 1,
+            "text": "Viêm nội tâm mạc"
+          },
+          {
+            "type": "bullet",
+            "level": 1,
+            "text": "Oxalate"
           },
           {
             "type": "bullet",
@@ -12454,7 +12744,12 @@ window.BOOK_CHAPTERS = [
           {
             "type": "bullet",
             "level": 1,
-            "text": "Nếu chưa kết luận được, • ANA, anti-Ro, anti-La Mảng bầm máu PT/INR, ±PTT Ban xuất huyết sờ thấy được và ban xuất"
+            "text": "Nếu chưa kết luận được,"
+          },
+          {
+            "type": "bullet",
+            "level": 1,
+            "text": "ANA, anti-Ro, anti-La Mảng bầm máu PT/INR, ±PTT Ban xuất huyết sờ thấy được và ban xuất"
           },
           {
             "type": "bullet",
@@ -12469,7 +12764,12 @@ window.BOOK_CHAPTERS = [
           {
             "type": "bullet",
             "level": 1,
-            "text": "ANA và bổ thể (SLE) • RF, anti-CCP (RA)"
+            "text": "ANA và bổ thể (SLE)"
+          },
+          {
+            "type": "bullet",
+            "level": 1,
+            "text": "RF, anti-CCP (RA)"
           },
           {
             "type": "bullet",
@@ -12733,7 +13033,12 @@ window.BOOK_CHAPTERS = [
           {
             "type": "bullet",
             "level": 1,
-            "text": "Một trong hai loại ANCA có thể gặp ở cả ba bệnh lý này, và âm tính ở 5–30% Quốc tế Chapel Hill 2012 về Danh pháp Viêm mạch • Phụ"
+            "text": "Một trong hai loại ANCA có thể gặp ở cả ba bệnh lý này, và âm tính ở 5–30% Quốc tế Chapel Hill 2012 về Danh pháp Viêm mạch"
+          },
+          {
+            "type": "bullet",
+            "level": 1,
+            "text": "Phụ"
           },
           {
             "type": "bullet",
@@ -12857,7 +13162,22 @@ window.BOOK_CHAPTERS = [
           {
             "type": "bullet",
             "level": 1,
-            "text": "Nếu tái phát, dùng dapsone 0.5–2.0 mg/kg/ngày hoặc colchicine 0.5–1.0 mg/ngày. Hồng ban nổi kéo dài (Erythema elevatum et diutinum) • Viêm mạch ở da mạn tính kèm hình thành các mảng xơ hóa. Đặc điểm lâm sàng (Clinical features): Các sẩn và nốt màu nâu đỏ đối xứng, tiến triển chậm, thường gặp ở mu bàn tay, trên các khớp ngón tay, đầu gối và khuỷu tay. Điều trị: Bệnh khu trú; corticosteroid tiêm trong tổn thương (intralesional corticosteroids) hoặc corticosteroid bôi tại chỗ hoạt lực mạnh. Bệnh lan rộng hơn hoặc kháng trị: Dapsone 0.5–2.0 mg/kg mỗi ngày. U hạt ở mặt (Granuloma faciale) • Thể mạn tính của viêm mạch hủy bạch cầu (leukocytoclastic vasculitis) gây ra các mảng màu nâu đỏ ở mặt. Đặc điểm lâm sàng (Clinical features): Thường là một hoặc số lượng ít các mảng màu nâu đỏ khu trú ở mặt, điển hình ở má, cằm, trán hoặc tai. Tổn thương mềm, giới hạn không rõ và không có triệu chứng, nhưng gây ảnh hưởng thẩm mỹ. Mô bệnh học: Tên gọi không chính xác vì tổn thương không phải là u hạt. Thâm nhiễm quanh mạch gồm bạch cầu trung tính và bạch cầu ái toan; ban đầu là viêm mạch hủy bạch cầu. Có vùng grenz (Grenz zone) nằm giữa thượng bì bình thường và vùng thâm nhiễm. Điều trị: Corticosteroid tiêm trong tổn thương (intralesional corticosteroids), phá hủy bằng laser, liệu pháp áp lạnh (cryotherapy). Dapsone 0.5–2.0 mg/kg mỗi ngày đôi khi giúp lui bệnh nhanh chóng. Viêm đa động mạch nút ở da (Cutaneous polyarteritis nodosa) • Viêm đa động mạch nút ở da là tình trạng viêm động mạch mạn tính tái phát của các mạch máu nhỏ và vừa ở lớp bì sâu và mô dưới da. Theo định nghĩa, các cơ quan nội tạng không bị ảnh hưởng. Tiến triển thành bệnh hệ thống rất hiếm. Đặc điểm lâm sàng: Các tổn thương da (cutaneous lesions) là những nốt đau, có thể loét và thường xuất hiện nhất ở cẳng chân. Có thể có mạng lưới xanh tím (livedo reticularis) rõ rệt. Không có dấu ấn chẩn đoán đặc hiệu và việc chẩn đoán dựa vào các tổn thương điển hình và mô bệnh học. Điều trị: Thường cần dùng glucocorticoid liều trung bình. Các thuốc khác (other agents) đã được sử dụng bao gồm sulphapyridine, dapsone và stanazolol."
+            "text": "Nếu tái phát, dùng dapsone 0.5–2.0 mg/kg/ngày hoặc colchicine 0.5–1.0 mg/ngày. Hồng ban nổi kéo dài (Erythema elevatum et diutinum)"
+          },
+          {
+            "type": "bullet",
+            "level": 1,
+            "text": "Viêm mạch ở da mạn tính kèm hình thành các mảng xơ hóa. Đặc điểm lâm sàng (Clinical features): Các sẩn và nốt màu nâu đỏ đối xứng, tiến triển chậm, thường gặp ở mu bàn tay, trên các khớp ngón tay, đầu gối và khuỷu tay. Điều trị: Bệnh khu trú; corticosteroid tiêm trong tổn thương (intralesional corticosteroids) hoặc corticosteroid bôi tại chỗ hoạt lực mạnh. Bệnh lan rộng hơn hoặc kháng trị: Dapsone 0.5–2.0 mg/kg mỗi ngày. U hạt ở mặt (Granuloma faciale)"
+          },
+          {
+            "type": "bullet",
+            "level": 1,
+            "text": "Thể mạn tính của viêm mạch hủy bạch cầu (leukocytoclastic vasculitis) gây ra các mảng màu nâu đỏ ở mặt. Đặc điểm lâm sàng (Clinical features): Thường là một hoặc số lượng ít các mảng màu nâu đỏ khu trú ở mặt, điển hình ở má, cằm, trán hoặc tai. Tổn thương mềm, giới hạn không rõ và không có triệu chứng, nhưng gây ảnh hưởng thẩm mỹ. Mô bệnh học: Tên gọi không chính xác vì tổn thương không phải là u hạt. Thâm nhiễm quanh mạch gồm bạch cầu trung tính và bạch cầu ái toan; ban đầu là viêm mạch hủy bạch cầu. Có vùng grenz (Grenz zone) nằm giữa thượng bì bình thường và vùng thâm nhiễm. Điều trị: Corticosteroid tiêm trong tổn thương (intralesional corticosteroids), phá hủy bằng laser, liệu pháp áp lạnh (cryotherapy). Dapsone 0.5–2.0 mg/kg mỗi ngày đôi khi giúp lui bệnh nhanh chóng. Viêm đa động mạch nút ở da (Cutaneous polyarteritis nodosa)"
+          },
+          {
+            "type": "bullet",
+            "level": 1,
+            "text": "Viêm đa động mạch nút ở da là tình trạng viêm động mạch mạn tính tái phát của các mạch máu nhỏ và vừa ở lớp bì sâu và mô dưới da. Theo định nghĩa, các cơ quan nội tạng không bị ảnh hưởng. Tiến triển thành bệnh hệ thống rất hiếm. Đặc điểm lâm sàng: Các tổn thương da (cutaneous lesions) là những nốt đau, có thể loét và thường xuất hiện nhất ở cẳng chân. Có thể có mạng lưới xanh tím (livedo reticularis) rõ rệt. Không có dấu ấn chẩn đoán đặc hiệu và việc chẩn đoán dựa vào các tổn thương điển hình và mô bệnh học. Điều trị: Thường cần dùng glucocorticoid liều trung bình. Các thuốc khác (other agents) đã được sử dụng bao gồm sulphapyridine, dapsone và stanazolol."
           },
           {
             "type": "image",
@@ -13650,7 +13970,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "các mụn mủ sâu dẫn đến sẹo không thể tránh khỏi. Các tổn thương này rất đau khi ấn, mạn tính và kháng trị (Hình 22.13). 3. Sẹo thường gặp ở các thể nặng hơn của mụn trứng cá và gồm 3 loại—sẹo đáy nhọn (ice pick), sẹo đáy vuông (boxcar) và sẹo đáy tròn (rolling). Cũng có thể gặp các sẹo gồ bao gồm sẹo phì đại và sẹo lồi (hypertrophic scars and keloids) (Hình 22.14A đến E). 4. Ở người có làn da châu Á và Ấn Độ, tổn thương thường để lại tình trạng tăng sắc tố gọi là tăng sắc tố sau viêm (postinflammatory hyperpigmentation) (Hình 22.15)."
+            "text": "Các mụn mủ sâu dẫn đến sẹo không thể tránh khỏi. Các tổn thương này rất đau khi ấn, mạn tính và kháng trị (Hình 22.13). 3. Sẹo thường gặp ở các thể nặng hơn của mụn trứng cá và gồm 3 loại—sẹo đáy nhọn (ice pick), sẹo đáy vuông (boxcar) và sẹo đáy tròn (rolling). Cũng có thể gặp các sẹo gồ bao gồm sẹo phì đại và sẹo lồi (hypertrophic scars and keloids) (Hình 22.14A đến E). 4. Ở người có làn da châu Á và Ấn Độ, tổn thương thường để lại tình trạng tăng sắc tố gọi là tăng sắc tố sau viêm (postinflammatory hyperpigmentation) (Hình 22.15)."
           },
           {
             "type": "subheading",
@@ -13701,7 +14021,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "diễn tiến của mụn trứng cá Câu hỏi Chi tiết Thời gian/tần suất Tăng giảm thất thường? Theo chu kỳ kinh? Mạn tính? Điều trị hiện tại"
+            "text": "Diễn tiến của mụn trứng cá Câu hỏi Chi tiết Thời gian/tần suất Tăng giảm thất thường? Theo chu kỳ kinh? Mạn tính? Điều trị hiện tại"
           },
           {
             "type": "bullet",
@@ -13939,7 +14259,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "lan rộng hơn: Phối hợp kháng sinh toàn thân với một thuốc bôi tại chỗ phù hợp, ưu tiên BPO, để giảm đề kháng vi khuẩn. Nếu bệnh nhân không dung nạp BPO, dùng retinoid thoa tại chỗ. Điều trị bước một: Nhóm thuốc tetracycline Các lựa chọn gồm lymecycline 408 mg 1 lần/ngày, doxycycline 100 mg 1 lần/ngày và minocycline. Tránh dùng tetracycline ở trẻ <8 tuổi và phụ nữ mang thai. Điều trị bước hai: Nhìn chung nên tránh dùng macrolide do tỷ lệ đề kháng của P. acnes cao. Đây là các thuốc điều trị bước một trong thai kỳ và ở trẻ dưới 12 tuổi. (Ở cả hai nhóm này, tetracycline đều chống chỉ định.) Kháng sinh toàn thân có thể dùng trong 3 tháng và nếu đáp ứng thuận lợi, có thể ngừng kháng sinh và tiếp tục dùng thuốc bôi tại chỗ. Điều trị bước ba: Isotretinoin (1 mg/kg/ngày—3 tháng)."
+            "text": "Lan rộng hơn: Phối hợp kháng sinh toàn thân với một thuốc bôi tại chỗ phù hợp, ưu tiên BPO, để giảm đề kháng vi khuẩn. Nếu bệnh nhân không dung nạp BPO, dùng retinoid thoa tại chỗ. Điều trị bước một: Nhóm thuốc tetracycline Các lựa chọn gồm lymecycline 408 mg 1 lần/ngày, doxycycline 100 mg 1 lần/ngày và minocycline. Tránh dùng tetracycline ở trẻ <8 tuổi và phụ nữ mang thai. Điều trị bước hai: Nhìn chung nên tránh dùng macrolide do tỷ lệ đề kháng của P. acnes cao. Đây là các thuốc điều trị bước một trong thai kỳ và ở trẻ dưới 12 tuổi. (Ở cả hai nhóm này, tetracycline đều chống chỉ định.) Kháng sinh toàn thân có thể dùng trong 3 tháng và nếu đáp ứng thuận lợi, có thể ngừng kháng sinh và tiếp tục dùng thuốc bôi tại chỗ. Điều trị bước ba: Isotretinoin (1 mg/kg/ngày—3 tháng)."
           },
           {
             "type": "subheading",
@@ -14017,7 +14337,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "steroid nội tổn thương"
+            "text": "Steroid nội tổn thương"
           },
           {
             "type": "bullet",
@@ -14421,7 +14741,7 @@ window.BOOK_CHAPTERS = [
         "blocks": [
           {
             "type": "paragraph",
-            "text": "ống này khi đi qua lớp gai trong khi (III) Rôm sâu ảnh hưởng lớp bì Thuật ngữ hạt kê (milia) nghe gần giống rôm sẩy (miliaria), nhưng bệnh lý mà nó biểu thị lại khác nhau. Hạt kê là các nang sừng thượng bì nông, nhỏ, không viêm."
+            "text": "Ống này khi đi qua lớp gai trong khi (III) Rôm sâu ảnh hưởng lớp bì Thuật ngữ hạt kê (milia) nghe gần giống rôm sẩy (miliaria), nhưng bệnh lý mà nó biểu thị lại khác nhau. Hạt kê là các nang sừng thượng bì nông, nhỏ, không viêm."
           },
           {
             "type": "subheading",
@@ -14504,17 +14824,32 @@ window.BOOK_CHAPTERS = [
           {
             "type": "bullet",
             "level": 1,
-            "text": "Áp xe tái phát • Acitretin"
+            "text": "Áp xe tái phát"
           },
           {
             "type": "bullet",
             "level": 1,
-            "text": "Hình thành đường rò • Infliximab"
+            "text": "Acitretin"
           },
           {
             "type": "bullet",
             "level": 1,
-            "text": "Sẹo giai đoạn sớm • Cyclosporine Điều trị ngoại khoa"
+            "text": "Hình thành đường rò"
+          },
+          {
+            "type": "bullet",
+            "level": 1,
+            "text": "Infliximab"
+          },
+          {
+            "type": "bullet",
+            "level": 1,
+            "text": "Sẹo giai đoạn sớm"
+          },
+          {
+            "type": "bullet",
+            "level": 1,
+            "text": "Cyclosporine Điều trị ngoại khoa"
           },
           {
             "type": "bullet",
@@ -14710,7 +15045,12 @@ window.BOOK_CHAPTERS = [
           {
             "type": "bullet",
             "level": 1,
-            "text": "Bất thường thân tóc • SLE Sẹo"
+            "text": "Bất thường thân tóc"
+          },
+          {
+            "type": "bullet",
+            "level": 1,
+            "text": "SLE Sẹo"
           },
           {
             "type": "bullet",
@@ -14888,7 +15228,12 @@ window.BOOK_CHAPTERS = [
           {
             "type": "bullet",
             "level": 1,
-            "text": "Vùng tổn thương nhẵn và bóng, đôi khi ngứa. Lupus ban đỏ dạng đĩa Hồng ban, nút sừng nang lông và sắc tố, teo da và rụng tóc có sẹo Tăng sắc tố vùng rìa Lichen phẳng nang lông Dày sừng nang lông hoặc quanh nhiều tổn thương, tiến triển thành giãn rộng, đôi khi có viền hồng vĩnh viễn (Hình 24.7C và D). Viêm nang lông gây trụi tóc Mụn mủ, hồng ban, sẹo và đôi khi nhờn rõ rệt (Hình 24.7E) (khu trú) • Điều trị"
+            "text": "Vùng tổn thương nhẵn và bóng, đôi khi ngứa. Lupus ban đỏ dạng đĩa Hồng ban, nút sừng nang lông và sắc tố, teo da và rụng tóc có sẹo Tăng sắc tố vùng rìa Lichen phẳng nang lông Dày sừng nang lông hoặc quanh nhiều tổn thương, tiến triển thành giãn rộng, đôi khi có viền hồng vĩnh viễn (Hình 24.7C và D). Viêm nang lông gây trụi tóc Mụn mủ, hồng ban, sẹo và đôi khi nhờn rõ rệt (Hình 24.7E) (khu trú)"
+          },
+          {
+            "type": "bullet",
+            "level": 1,
+            "text": "Điều trị"
           },
           {
             "type": "bullet",
@@ -14927,7 +15272,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "nhạy cảm với androgen lưu hành, vì nồng độ androgen thường nằm trong giới hạn bình thường. Đặc điểm lâm sàng Tóc thưa mỏng không kèm bệnh lý da đầu nhìn thấy được; hai kiểu (Hình 24.8B):"
+            "text": "Nhạy cảm với androgen lưu hành, vì nồng độ androgen thường nằm trong giới hạn bình thường. Đặc điểm lâm sàng Tóc thưa mỏng không kèm bệnh lý da đầu nhìn thấy được; hai kiểu (Hình 24.8B):"
           },
           {
             "type": "bullet",
@@ -15085,7 +15430,12 @@ window.BOOK_CHAPTERS = [
           {
             "type": "bullet",
             "level": 1,
-            "text": "Thuốc chống trầm cảm • Lithium"
+            "text": "Thuốc chống trầm cảm"
+          },
+          {
+            "type": "bullet",
+            "level": 1,
+            "text": "Lithium"
           },
           {
             "type": "bullet",
@@ -15491,7 +15841,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "vết rỗ lớn sâu; (F) Vảy nến kèm ly móng, tăng sừng dưới móng,"
+            "text": "Vết rỗ lớn sâu; (F) Vảy nến kèm ly móng, tăng sừng dưới móng,"
           },
           {
             "type": "image",
@@ -15900,7 +16250,12 @@ window.BOOK_CHAPTERS = [
           {
             "type": "bullet",
             "level": 1,
-            "text": "SSA (Ro) có thể qua nhau thai và trẻ sinh ra từ bà mẹ đang mắc hoặc từng mắc bệnh này dễ bị LE sơ sinh với tổn thương da dạng vòng thoáng qua (Hình 26.7) và blốc nhĩ thất vĩnh viễn. Xét nghiệm chẩn đoán 1. Sinh thiết da. Hình 26.7: Tổn thương dạng vòng của LE sơ sinh ( Ảnh: BS. Chanchal Singh, MD, MRCOG) 2. Miễn dịch huỳnh quang trực tiếp (DIF): Lắng đọng IgG và C3 dọc theo màng đáy ở vùng da tổn thương trong 50– 60% trường hợp; ở da bình thường trong 10–20%. 3. Xét nghiệm cận lâm sàng: 20–30% có hiệu giá thấp kháng thể kháng dsDNA. Thường dương tính với anti-SS-A và anti-SS-B (LE âm tính với ANA). Đôi khi có khiếm khuyết bổ thể. Điều trị Tương tự lupus ban đỏ dạng đĩa; nhấn mạnh việc tránh nắng và dùng kem chống nắng. Thuốc sốt rét thường cần thiết và giúp cải thiện cả tổn thương da lẫn viêm khớp. Lupus ban đỏ sơ sinh (NLE) • Bệnh xảy ra ở trẻ sơ sinh có mẹ mang tự kháng thể kháng Ro/SSA truyền thụ động sang thai nhi. Huyết thanh học: Kháng thể kháng Ro/SSA (>98%), nhưng cũng có thể có kháng thể kháng La/SSB hoặc kháng U1-RNP. Khoảng 1–5% bà mẹ có kháng thể kháng Ro/SSA sẽ sinh con mắc NLE, nguy cơ tăng lên 10–25% ở các lần mang thai tiếp theo. Đặc điểm lâm sàng: Tổn thương da tương tự SCLE ở người lớn nhưng ưu thế ở vùng mặt và quanh hốc mắt (dấu hiệu gấu mèo/mắt cú) và có thể teo da (Hình 26.7). Tổn thương mới thường ngừng xuất hiện khi trẻ được 6–9 tháng tuổi, tức là khi các kháng thể đã được đào thải"
+            "text": "SSA (Ro) có thể qua nhau thai và trẻ sinh ra từ bà mẹ đang mắc hoặc từng mắc bệnh này dễ bị LE sơ sinh với tổn thương da dạng vòng thoáng qua (Hình 26.7) và blốc nhĩ thất vĩnh viễn. Xét nghiệm chẩn đoán 1. Sinh thiết da. Hình 26.7: Tổn thương dạng vòng của LE sơ sinh ( Ảnh: BS. Chanchal Singh, MD, MRCOG) 2. Miễn dịch huỳnh quang trực tiếp (DIF): Lắng đọng IgG và C3 dọc theo màng đáy ở vùng da tổn thương trong 50– 60% trường hợp; ở da bình thường trong 10–20%. 3. Xét nghiệm cận lâm sàng: 20–30% có hiệu giá thấp kháng thể kháng dsDNA. Thường dương tính với anti-SS-A và anti-SS-B (LE âm tính với ANA). Đôi khi có khiếm khuyết bổ thể. Điều trị Tương tự lupus ban đỏ dạng đĩa; nhấn mạnh việc tránh nắng và dùng kem chống nắng. Thuốc sốt rét thường cần thiết và giúp cải thiện cả tổn thương da lẫn viêm khớp. Lupus ban đỏ sơ sinh (NLE)"
+          },
+          {
+            "type": "bullet",
+            "level": 1,
+            "text": "Bệnh xảy ra ở trẻ sơ sinh có mẹ mang tự kháng thể kháng Ro/SSA truyền thụ động sang thai nhi. Huyết thanh học: Kháng thể kháng Ro/SSA (>98%), nhưng cũng có thể có kháng thể kháng La/SSB hoặc kháng U1-RNP. Khoảng 1–5% bà mẹ có kháng thể kháng Ro/SSA sẽ sinh con mắc NLE, nguy cơ tăng lên 10–25% ở các lần mang thai tiếp theo. Đặc điểm lâm sàng: Tổn thương da tương tự SCLE ở người lớn nhưng ưu thế ở vùng mặt và quanh hốc mắt (dấu hiệu gấu mèo/mắt cú) và có thể teo da (Hình 26.7). Tổn thương mới thường ngừng xuất hiện khi trẻ được 6–9 tháng tuổi, tức là khi các kháng thể đã được đào thải"
           },
           {
             "type": "subheading",
@@ -16013,7 +16368,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "của thuốc kháng sốt rét, methotrexate và thalidomide. Tổng quan cơ bản về điều trị được trình bày ở đây và phác đồ điều trị theo mức độ nặng được liệt kê trong Bảng 26.5."
+            "text": "Của thuốc kháng sốt rét, methotrexate và thalidomide. Tổng quan cơ bản về điều trị được trình bày ở đây và phác đồ điều trị theo mức độ nặng được liệt kê trong Bảng 26.5."
           },
           {
             "type": "bullet",
@@ -16268,7 +16623,12 @@ window.BOOK_CHAPTERS = [
           {
             "type": "bullet",
             "level": 1,
-            "text": "Ức chế PDE-5 (sildenafil, tadalafil) • Riociguat Tổn thương tim Điều trị suy tim, thuốc lợi tiểu, CCB Khớp/cơ Prednisone, methotrexate, chất ức Cập nhật khuyến cáo của EULAR về điều trị xơ cứng bì hệ thống. Kowal-Bielecka"
+            "text": "Ức chế PDE-5 (sildenafil, tadalafil)"
+          },
+          {
+            "type": "bullet",
+            "level": 1,
+            "text": "Riociguat Tổn thương tim Điều trị suy tim, thuốc lợi tiểu, CCB Khớp/cơ Prednisone, methotrexate, chất ức Cập nhật khuyến cáo của EULAR về điều trị xơ cứng bì hệ thống. Kowal-Bielecka"
           },
           {
             "type": "bullet",
@@ -16305,7 +16665,12 @@ window.BOOK_CHAPTERS = [
           {
             "type": "bullet",
             "level": 1,
-            "text": "Epoprostenol tĩnh mạch • Iloprost, treprostinil Ức chế miễn dịch (viêm cơ tim) chế TNF IVIg O, et al. Ann Rheum Dis 2017;76:1327–1339. Điều trị: Thể mảng: Corticosteroid bôi tại chỗ (topical corticosteroids) hoạt lực mạnh, cũng có thể băng bịt hoặc tiêm nội tổn thương. Xơ cứng bì khu trú toàn thể (generalized morphea)/xơ cứng toàn lớp và xơ cứng bì khu trú dạng đường: Ngoài điều trị như thể mảng, các lựa chọn sau đã được thử nghiệm:"
+            "text": "Epoprostenol tĩnh mạch"
+          },
+          {
+            "type": "bullet",
+            "level": 1,
+            "text": "Iloprost, treprostinil Ức chế miễn dịch (viêm cơ tim) chế TNF IVIg O, et al. Ann Rheum Dis 2017;76:1327–1339. Điều trị: Thể mảng: Corticosteroid bôi tại chỗ (topical corticosteroids) hoạt lực mạnh, cũng có thể băng bịt hoặc tiêm nội tổn thương. Xơ cứng bì khu trú toàn thể (generalized morphea)/xơ cứng toàn lớp và xơ cứng bì khu trú dạng đường: Ngoài điều trị như thể mảng, các lựa chọn sau đã được thử nghiệm:"
           },
           {
             "type": "bullet",
@@ -16433,7 +16798,7 @@ window.BOOK_CHAPTERS = [
         "blocks": [
           {
             "type": "paragraph",
-            "text": "aldolase và LDH. 3. Bất thường điện cơ đồ, như đơn vị vận động ngắn, nhỏ, đa pha; rung thớ cơ; sóng nhọn dương; kích thích khi đâm kim; và các phóng điện lặp lại tần số cao bất thường. 4. Bất thường sinh thiết cơ như đơn nhân thâm nhiễm, tái tạo, thoái hóa và hoại tử. 5. Phát ban da, như ban heliotrope, dấu hiệu Gottron và sẩn Gottron."
+            "text": "Aldolase và LDH. 3. Bất thường điện cơ đồ, như đơn vị vận động ngắn, nhỏ, đa pha; rung thớ cơ; sóng nhọn dương; kích thích khi đâm kim; và các phóng điện lặp lại tần số cao bất thường. 4. Bất thường sinh thiết cơ như đơn nhân thâm nhiễm, tái tạo, thoái hóa và hoại tử. 5. Phát ban da, như ban heliotrope, dấu hiệu Gottron và sẩn Gottron."
           },
           {
             "type": "bullet",
@@ -16521,7 +16886,12 @@ window.BOOK_CHAPTERS = [
           {
             "type": "bullet",
             "level": 1,
-            "text": "Nồng độ creatine (không phải lỗi creatinine) nước tiểu 24 giờ >200 mg có giá trị chẩn đoán. Huyết thanh học • Một số kháng thể đặc hiệu cơ (MSAs), như anti-Jo-1, thường liên quan đến PM hơn; các kháng thể khác như Mi-2 thường gặp hơn ở DM."
+            "text": "Nồng độ creatine (không phải lỗi creatinine) nước tiểu 24 giờ >200 mg có giá trị chẩn đoán. Huyết thanh học"
+          },
+          {
+            "type": "bullet",
+            "level": 1,
+            "text": "Một số kháng thể đặc hiệu cơ (MSAs), như anti-Jo-1, thường liên quan đến PM hơn; các kháng thể khác như Mi-2 thường gặp hơn ở DM."
           },
           {
             "type": "bullet",
@@ -16546,7 +16916,12 @@ window.BOOK_CHAPTERS = [
           {
             "type": "bullet",
             "level": 1,
-            "text": "Anti-PM-SCL (antiPM1): Dấu ấn cho hội chứng chồng lấp viêm đa cơ/xơ có cứng bì hệ thống (systemic sclerosis). Điều trị • 1. Corticosteroid: Bắt đầu với 20 mg prednisolone 2 lần/ngày; nếu cần, tăng lên 40 mg 3 lần/ngày hoặc dùng liệu pháp xung tĩnh mạch (pulse therapy). Ở trẻ em bị viêm mạch do viêm da cơ, khuyến cáo phác đồ 3 lần/ngày để ức chế bệnh nhanh chóng. Ngay khi CK bắt đầu giảm, chuyển sang liều đơn vào buổi sáng và bắt đầu giảm liều dần theo khoảng cách 2 tuần, kiểm tra tình trạng lâm sàng và CK trước mỗi lần giảm liều. Sau vài tháng, chuyển sang liệu pháp cách ngày để bảo tồn tuyến thượng thận. Thường cần corticosteroid liều thấp kéo dài, nhưng nên thử ngưng thuốc. 2. Thuốc hàng hai/hỗ trợ:"
+            "text": "Anti-PM-SCL (antiPM1): Dấu ấn cho hội chứng chồng lấp viêm đa cơ/xơ có cứng bì hệ thống (systemic sclerosis). Điều trị"
+          },
+          {
+            "type": "bullet",
+            "level": 1,
+            "text": "1. Corticosteroid: Bắt đầu với 20 mg prednisolone 2 lần/ngày; nếu cần, tăng lên 40 mg 3 lần/ngày hoặc dùng liệu pháp xung tĩnh mạch (pulse therapy). Ở trẻ em bị viêm mạch do viêm da cơ, khuyến cáo phác đồ 3 lần/ngày để ức chế bệnh nhanh chóng. Ngay khi CK bắt đầu giảm, chuyển sang liều đơn vào buổi sáng và bắt đầu giảm liều dần theo khoảng cách 2 tuần, kiểm tra tình trạng lâm sàng và CK trước mỗi lần giảm liều. Sau vài tháng, chuyển sang liệu pháp cách ngày để bảo tồn tuyến thượng thận. Thường cần corticosteroid liều thấp kéo dài, nhưng nên thử ngưng thuốc. 2. Thuốc hàng hai/hỗ trợ:"
           },
           {
             "type": "bullet",
@@ -17322,7 +17697,27 @@ window.BOOK_CHAPTERS = [
           {
             "type": "bullet",
             "level": 1,
-            "text": "Người thân bậc một (cha mẹ, anh chị em, con) mắc NF1 theo các tiêu chuẩn trên. • kiến thức nâng cao • Rối loạn loạn sừng - ly gai • Bất thường thể khảm ở da • Bệnh da di truyền nhạy cảm ánh sáng sắc Các dấu hiệu tại da 1. Dát cà phê sữa (CALMs)"
+            "text": "Người thân bậc một (cha mẹ, anh chị em, con) mắc NF1 theo các tiêu chuẩn trên."
+          },
+          {
+            "type": "bullet",
+            "level": 1,
+            "text": "kiến thức nâng cao"
+          },
+          {
+            "type": "bullet",
+            "level": 1,
+            "text": "Rối loạn loạn sừng - ly gai"
+          },
+          {
+            "type": "bullet",
+            "level": 1,
+            "text": "Bất thường thể khảm ở da"
+          },
+          {
+            "type": "bullet",
+            "level": 1,
+            "text": "Bệnh da di truyền nhạy cảm ánh sáng sắc Các dấu hiệu tại da 1. Dát cà phê sữa (CALMs)"
           },
           {
             "type": "bullet",
@@ -17411,7 +17806,12 @@ window.BOOK_CHAPTERS = [
           {
             "type": "bullet",
             "level": 1,
-            "text": "Mắt: Hamartoma võng mạc hoặc dát mảng mất sắc tố. Tiêu chuẩn chẩn đoán được liệt kê trong Bảng 28.2. Biến chứng: Các vấn đề toàn thân rất đa dạng nhưng mối lo ngại chính là tổn thương thần kinh trung ương với co giật và chậm phát triển tâm thần. Các biến chứng khác gồm u cơ mỡ mạch thận, u cơ vân tim kèm rối loạn dẫn truyền và u bạch mạch phổi. Điều trị: Tư vấn di truyền. Thuốc chống co giật khi cần; tổn thương ở mặt có thể đốt bằng laser; chẩn đoán hình ảnh định kỳ để theo dõi các khối u toàn thân. Dùng toàn thân các thuốc ức chế mTOR (rapamycin hoặc sirolimus, everolimus) cho u sao bào, u cơ mỡ mạch thận và u cơ trơn bạch mạch phổi; rapamycin bôi tại chỗ, laser (laser nhuộm xung hoặc laser bóc tách) và phẫu thuật điện để điều trị u xơ mạch. BỆNH VẢY CÁ • Bệnh vảy cá (ichthys = cá) là nhóm rối loạn đặc trưng bởi vảy da nổi bật. Có nhiều thể khác nhau với cơ chế bệnh sinh và đặc điểm lâm sàng đa dạng; các thể chính được trình bày tại đây."
+            "text": "Mắt: Hamartoma võng mạc hoặc dát mảng mất sắc tố. Tiêu chuẩn chẩn đoán được liệt kê trong Bảng 28.2. Biến chứng: Các vấn đề toàn thân rất đa dạng nhưng mối lo ngại chính là tổn thương thần kinh trung ương với co giật và chậm phát triển tâm thần. Các biến chứng khác gồm u cơ mỡ mạch thận, u cơ vân tim kèm rối loạn dẫn truyền và u bạch mạch phổi. Điều trị: Tư vấn di truyền. Thuốc chống co giật khi cần; tổn thương ở mặt có thể đốt bằng laser; chẩn đoán hình ảnh định kỳ để theo dõi các khối u toàn thân. Dùng toàn thân các thuốc ức chế mTOR (rapamycin hoặc sirolimus, everolimus) cho u sao bào, u cơ mỡ mạch thận và u cơ trơn bạch mạch phổi; rapamycin bôi tại chỗ, laser (laser nhuộm xung hoặc laser bóc tách) và phẫu thuật điện để điều trị u xơ mạch. BỆNH VẢY CÁ"
+          },
+          {
+            "type": "bullet",
+            "level": 1,
+            "text": "Bệnh vảy cá (ichthys = cá) là nhóm rối loạn đặc trưng bởi vảy da nổi bật. Có nhiều thể khác nhau với cơ chế bệnh sinh và đặc điểm lâm sàng đa dạng; các thể chính được trình bày tại đây."
           },
           {
             "type": "subheading",
@@ -18214,7 +18614,12 @@ window.BOOK_CHAPTERS = [
           {
             "type": "bullet",
             "level": 1,
-            "text": "Bệnh Darier ở da • Herpes simplex"
+            "text": "Bệnh Darier ở da"
+          },
+          {
+            "type": "bullet",
+            "level": 1,
+            "text": "Herpes simplex"
           },
           {
             "type": "bullet",
@@ -19121,7 +19526,12 @@ window.BOOK_CHAPTERS = [
           {
             "type": "bullet",
             "level": 1,
-            "text": "Nhiễm trùng lan rộng hoặc tổn thương khổng lồ, thường ở mặt, chỉ điểm số lượng CD4+ <200/mm3. Các tổn thương có thể nhiều và lan rộng, kích thước lớn hơn (đường kính trên 1 cm), hợp nhất thành đám, gây biến dạng, dạng sùi, xuất hiện ở vị trí không điển hình (đầu và cổ) và kháng với nhiều phương pháp điều trị khác nhau (Hình 30.7F và G). Chẩn đoán phân biệt (differential diagnosis) của các sẩn lõm trung tâm (umbilicated papules) • kinh điển bao gồm các bệnh nhiễm nấm (fungal infections) như nhiễm nấm cryptococcus, histoplasma, blastomyces, coccidioides, paracoccidioides, penicillium, Sporothrix, vi khuẩn lao không điển hình (atypical mycobacteria), B. hensenlae và sarcoma Kaposi."
+            "text": "Nhiễm trùng lan rộng hoặc tổn thương khổng lồ, thường ở mặt, chỉ điểm số lượng CD4+ <200/mm3. Các tổn thương có thể nhiều và lan rộng, kích thước lớn hơn (đường kính trên 1 cm), hợp nhất thành đám, gây biến dạng, dạng sùi, xuất hiện ở vị trí không điển hình (đầu và cổ) và kháng với nhiều phương pháp điều trị khác nhau (Hình 30.7F và G). Chẩn đoán phân biệt (differential diagnosis) của các sẩn lõm trung tâm (umbilicated papules)"
+          },
+          {
+            "type": "bullet",
+            "level": 1,
+            "text": "kinh điển bao gồm các bệnh nhiễm nấm (fungal infections) như nhiễm nấm cryptococcus, histoplasma, blastomyces, coccidioides, paracoccidioides, penicillium, Sporothrix, vi khuẩn lao không điển hình (atypical mycobacteria), B. hensenlae và sarcoma Kaposi."
           },
           {
             "type": "subheading",
@@ -19328,7 +19738,37 @@ window.BOOK_CHAPTERS = [
           {
             "type": "bullet",
             "level": 1,
-            "text": "Darunavir tăng cường (DRV/r) • Ritonavir (RTV) CCR5 Thuốc ức chế integrase (MVC) • Raltegravir (RAL) • Elvitegravir (ELV ) • Dolutegravir (DTG) • Bictegravir (BIC) • Cabotegravir (CAB) 30.6 Phác đồ ART bước đầu ưu tiên và thay thế Quần thể Phác đồ bước một ưu tiên Phác đồ Người lớn và TDF + 3TC (hoặc FTC) + TDF + thanh thiếu DTGa niên Trẻ em ABC + 3TC + DTG d ABC + RALe"
+            "text": "Darunavir tăng cường (DRV/r)"
+          },
+          {
+            "type": "bullet",
+            "level": 1,
+            "text": "Ritonavir (RTV) CCR5 Thuốc ức chế integrase (MVC)"
+          },
+          {
+            "type": "bullet",
+            "level": 1,
+            "text": "Raltegravir (RAL)"
+          },
+          {
+            "type": "bullet",
+            "level": 1,
+            "text": "Elvitegravir (ELV )"
+          },
+          {
+            "type": "bullet",
+            "level": 1,
+            "text": "Dolutegravir (DTG)"
+          },
+          {
+            "type": "bullet",
+            "level": 1,
+            "text": "Bictegravir (BIC)"
+          },
+          {
+            "type": "bullet",
+            "level": 1,
+            "text": "Cabotegravir (CAB) 30.6 Phác đồ ART bước đầu ưu tiên và thay thế Quần thể Phác đồ bước một ưu tiên Phác đồ Người lớn và TDF + 3TC (hoặc FTC) + TDF + thanh thiếu DTGa niên Trẻ em ABC + 3TC + DTG d ABC + RALe"
           },
           {
             "type": "paragraph",
@@ -19857,7 +20297,12 @@ window.BOOK_CHAPTERS = [
           {
             "type": "bullet",
             "level": 1,
-            "text": "Xét nghiệm miễn dịch enzyme T. pallidum (TP-EIA) TPHA: Là xét nghiệm có độ đặc hiệu cao, dương tính vào khoảng tuần thứ 4 và vẫn dương tính ngay cả sau điều trị. Do chi phí cao, xét nghiệm này được dùng để khẳng định kết quả VDRL dương tính. Xét nghiệm FTA-ABSQ: Đây cũng là xét nghiệm khẳng định, dương tính vào khoảng tuần thứ 4–6 và tồn tại suốt đời. Xét nghiệm này vừa nhạy vừa đặc hiệu và duy trì dương tính suốt đời sau điều trị do nhận diện kháng thể IgG. Xét nghiệm IgM-FTA-ABS (dương tính ở tuần thứ 3) là một biến thể nhằm xác định IgM của thai nhi và giúp chẩn đoán giang mai bẩm sinh hoặc tái nhiễm. Kháng thể IgM biểu thị nhiễm trùng mới và có độ đặc hiệu gần 100%. Cần lưu ý rằng hiệu giá các xét nghiệm không đặc hiệu xoắn khuẩn giảm dần khi điều trị và có thể âm tính, còn xét nghiệm đặc hiệu một khi đã dương tính sẽ không âm tính lại suốt đời. Quy trình xét nghiệm a. Phương pháp truyền thống— VDRL/RPR và nếu dương tính ở hiệu giá có ý nghĩa ≥1:16, thì thực hiện TPHA/TPPA để khẳng định. b. Quy trình xét nghiệm đảo ngược • —làm EIA trước. EIA dương tính biểu thị tình trạng nhiễm trùng, có thể trong quá khứ hoặc hiện tại. Sau đó làm VDRL/RPR, nếu dương tính ở hiệu giá có ý nghĩa (hiệu giá >1:64), được xem là nhiễm trùng đang hoạt động. Nếu VDRL/ RPR âm tính, mẫu được coi là bất tương hợp và làm xét nghiệm thứ ba để phân định (TPHA/TPPA). Khi xét nghiệm này dương tính, tiến hành điều trị giang mai tiềm ẩn muộn. Điều trị DR10.3 Các nguyên tắc cơ bản gồm: 1. Giang mai sớm (2 năm đầu nhiễm trùng)—benzathine penicillin G 2,4 triệu đơn vị tiêm bắp (IM) liều duy nhất. 2. Giang mai muộn (sau 2 năm nhiễm trùng)—benzathine penicillin G 2,4 triệu đơn vị tiêm bắp, 3 liều cách nhau mỗi tuần. 3. Ở bệnh nhân không mang thai dị ứng penicillin— doxycycline 100 mg uống 2 lần/ngày trong 14 ngày. 4. Ở thai phụ dị ứng penicillin—dùng penicillin sau khi giải mẫn cảm (desensitization). Erythromycin không phải thuốc hiệu quả dù có thể an toàn hơn. 5. Với giang mai thần kinh—penicillin tinh thể pha nước là thuốc lựa chọn hàng đầu do benzathine penicillin không qua được hàng rào máu–não (blood–brain barrier). 6. Ở bệnh nhân HIV dương tính, phác đồ điều trị vẫn giữ nguyên. Do bệnh nhân HIV mắc giang mai thời kỳ II tăng nguy cơ giang mai thần kinh, cần điều chỉnh nhẹ phác đồ. Chỉ dùng benzathine penicillin G khi huyết thanh DNT âm tính, tiêm mỗi tuần 1 lần trong 3 tuần. Nếu không thể chẩn đoán qua DNT, điều trị như giang mai thần kinh. 31.1 Điều trị giang mai Giang mai Benzathine penicillin 2,4 Thay thế: Doxycycline sớm triệu IU tiêm bắp sâu (1,2 100 mg uống 2 lần/ngày triệu IU mỗi bên mông) × 14 ngày; Ceftriaxone —liều duy nhất 1 g IM hoặc IV mỗi ngày × 10–14 ngày Giang mai Benzathine penicillin 2,4 Doxycycline 100 mg muộn triệu IU tiêm bắp sâu (1,2 uống 2 lần/ngày × 28 triệu IU mỗi bên mông) ngày; Ceftriaxone 2 g —3 liều cách nhau mỗi IM hoặc IV mỗi ngày × tuần 10–14 ngày TKTW Penicillin tinh thể 3–4 Phác đồ thay thế không (CNS-CP) triệu đơn vị IV mỗi 4 giờ dùng penicillin: hoặc truyền tĩnh mạch Ceftriaxone 2 g IM liên tục × 10–14 ngày hoặc IV mỗi ngày × 10–14 ngày; Doxycycline uống 100 mg 2 lần mỗi ngày × 28 ngày Giang mai Penicillin tinh thể 50, bẩm sinh 000 IU/kg TM mỗi 12 giờ—ngày 1–7; 50, 000"
+            "text": "Xét nghiệm miễn dịch enzyme T. pallidum (TP-EIA) TPHA: Là xét nghiệm có độ đặc hiệu cao, dương tính vào khoảng tuần thứ 4 và vẫn dương tính ngay cả sau điều trị. Do chi phí cao, xét nghiệm này được dùng để khẳng định kết quả VDRL dương tính. Xét nghiệm FTA-ABSQ: Đây cũng là xét nghiệm khẳng định, dương tính vào khoảng tuần thứ 4–6 và tồn tại suốt đời. Xét nghiệm này vừa nhạy vừa đặc hiệu và duy trì dương tính suốt đời sau điều trị do nhận diện kháng thể IgG. Xét nghiệm IgM-FTA-ABS (dương tính ở tuần thứ 3) là một biến thể nhằm xác định IgM của thai nhi và giúp chẩn đoán giang mai bẩm sinh hoặc tái nhiễm. Kháng thể IgM biểu thị nhiễm trùng mới và có độ đặc hiệu gần 100%. Cần lưu ý rằng hiệu giá các xét nghiệm không đặc hiệu xoắn khuẩn giảm dần khi điều trị và có thể âm tính, còn xét nghiệm đặc hiệu một khi đã dương tính sẽ không âm tính lại suốt đời. Quy trình xét nghiệm a. Phương pháp truyền thống— VDRL/RPR và nếu dương tính ở hiệu giá có ý nghĩa ≥1:16, thì thực hiện TPHA/TPPA để khẳng định. b. Quy trình xét nghiệm đảo ngược"
+          },
+          {
+            "type": "bullet",
+            "level": 1,
+            "text": "—làm EIA trước. EIA dương tính biểu thị tình trạng nhiễm trùng, có thể trong quá khứ hoặc hiện tại. Sau đó làm VDRL/RPR, nếu dương tính ở hiệu giá có ý nghĩa (hiệu giá >1:64), được xem là nhiễm trùng đang hoạt động. Nếu VDRL/ RPR âm tính, mẫu được coi là bất tương hợp và làm xét nghiệm thứ ba để phân định (TPHA/TPPA). Khi xét nghiệm này dương tính, tiến hành điều trị giang mai tiềm ẩn muộn. Điều trị DR10.3 Các nguyên tắc cơ bản gồm: 1. Giang mai sớm (2 năm đầu nhiễm trùng)—benzathine penicillin G 2,4 triệu đơn vị tiêm bắp (IM) liều duy nhất. 2. Giang mai muộn (sau 2 năm nhiễm trùng)—benzathine penicillin G 2,4 triệu đơn vị tiêm bắp, 3 liều cách nhau mỗi tuần. 3. Ở bệnh nhân không mang thai dị ứng penicillin— doxycycline 100 mg uống 2 lần/ngày trong 14 ngày. 4. Ở thai phụ dị ứng penicillin—dùng penicillin sau khi giải mẫn cảm (desensitization). Erythromycin không phải thuốc hiệu quả dù có thể an toàn hơn. 5. Với giang mai thần kinh—penicillin tinh thể pha nước là thuốc lựa chọn hàng đầu do benzathine penicillin không qua được hàng rào máu–não (blood–brain barrier). 6. Ở bệnh nhân HIV dương tính, phác đồ điều trị vẫn giữ nguyên. Do bệnh nhân HIV mắc giang mai thời kỳ II tăng nguy cơ giang mai thần kinh, cần điều chỉnh nhẹ phác đồ. Chỉ dùng benzathine penicillin G khi huyết thanh DNT âm tính, tiêm mỗi tuần 1 lần trong 3 tuần. Nếu không thể chẩn đoán qua DNT, điều trị như giang mai thần kinh. 31.1 Điều trị giang mai Giang mai Benzathine penicillin 2,4 Thay thế: Doxycycline sớm triệu IU tiêm bắp sâu (1,2 100 mg uống 2 lần/ngày triệu IU mỗi bên mông) × 14 ngày; Ceftriaxone —liều duy nhất 1 g IM hoặc IV mỗi ngày × 10–14 ngày Giang mai Benzathine penicillin 2,4 Doxycycline 100 mg muộn triệu IU tiêm bắp sâu (1,2 uống 2 lần/ngày × 28 triệu IU mỗi bên mông) ngày; Ceftriaxone 2 g —3 liều cách nhau mỗi IM hoặc IV mỗi ngày × tuần 10–14 ngày TKTW Penicillin tinh thể 3–4 Phác đồ thay thế không (CNS-CP) triệu đơn vị IV mỗi 4 giờ dùng penicillin: hoặc truyền tĩnh mạch Ceftriaxone 2 g IM liên tục × 10–14 ngày hoặc IV mỗi ngày × 10–14 ngày; Doxycycline uống 100 mg 2 lần mỗi ngày × 28 ngày Giang mai Penicillin tinh thể 50, bẩm sinh 000 IU/kg TM mỗi 12 giờ—ngày 1–7; 50, 000"
           },
           {
             "type": "image",
@@ -20363,7 +20808,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "trực tràng) phù voi dương vật saxophone) (Hình"
+            "text": "Trực tràng) phù voi dương vật saxophone) (Hình"
           },
           {
             "type": "bullet",
@@ -20976,7 +21421,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "môn - sinh dục"
+            "text": "Môn - sinh dục"
           },
           {
             "type": "bullet",
@@ -21030,12 +21475,27 @@ window.BOOK_CHAPTERS = [
           {
             "type": "bullet",
             "level": 1,
-            "text": "Liệu pháp áp lạnh Hạt cơm lỗ niệu • Podophyllotoxin, imiquimod đạo • Podophyllin 10–25%"
+            "text": "Liệu pháp áp lạnh Hạt cơm lỗ niệu"
           },
           {
             "type": "bullet",
             "level": 1,
-            "text": "Liệu pháp áp lạnh Hạt cơm hậu • TCA 90% môn"
+            "text": "Podophyllotoxin, imiquimod đạo"
+          },
+          {
+            "type": "bullet",
+            "level": 1,
+            "text": "Podophyllin 10–25%"
+          },
+          {
+            "type": "bullet",
+            "level": 1,
+            "text": "Liệu pháp áp lạnh Hạt cơm hậu"
+          },
+          {
+            "type": "bullet",
+            "level": 1,
+            "text": "TCA 90% môn"
           },
           {
             "type": "bullet",
@@ -21502,7 +21962,7 @@ window.BOOK_CHAPTERS = [
         "blocks": [
           {
             "type": "paragraph",
-            "text": "gan"
+            "text": "Gan"
           },
           {
             "type": "bullet",
@@ -21687,7 +22147,12 @@ window.BOOK_CHAPTERS = [
           {
             "type": "bullet",
             "level": 1,
-            "text": "Viêm da tiếp xúc xẹp, lan rộng (CD) xương • Stevens-Johnson"
+            "text": "Viêm da tiếp xúc xẹp, lan rộng (CD) xương"
+          },
+          {
+            "type": "bullet",
+            "level": 1,
+            "text": "Stevens-Johnson"
           },
           {
             "type": "bullet",
@@ -21907,7 +22372,12 @@ window.BOOK_CHAPTERS = [
           {
             "type": "bullet",
             "level": 1,
-            "text": "Hằng ngày/cách ngày • Herpes simplex và các nhiễm trùng cơ"
+            "text": "Hằng ngày/cách ngày"
+          },
+          {
+            "type": "bullet",
+            "level": 1,
+            "text": "Herpes simplex và các nhiễm trùng cơ"
           },
           {
             "type": "bullet",
@@ -22012,7 +22482,12 @@ window.BOOK_CHAPTERS = [
           {
             "type": "bullet",
             "level": 1,
-            "text": "Bệnh • AICTD tác"
+            "text": "Bệnh"
+          },
+          {
+            "type": "bullet",
+            "level": 1,
+            "text": "AICTD tác"
           },
           {
             "type": "bullet",
@@ -22369,7 +22844,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "tại chỗ. Các tác dụng có hại như giãn mao mạch, teo da có thể được phòng ngừa bằng cách sử dụng thể tích nhỏ hơn, giảm thiểu số mũi tiêm trên mỗi vị trí và tránh tiêm quá nông (trong thượng"
+            "text": "Tại chỗ. Các tác dụng có hại như giãn mao mạch, teo da có thể được phòng ngừa bằng cách sử dụng thể tích nhỏ hơn, giảm thiểu số mũi tiêm trên mỗi vị trí và tránh tiêm quá nông (trong thượng"
           }
         ]
       },
@@ -22549,7 +23024,12 @@ window.BOOK_CHAPTERS = [
           {
             "type": "bullet",
             "level": 1,
-            "text": "Acid retinoic • TCA (10–25%)"
+            "text": "Acid retinoic"
+          },
+          {
+            "type": "bullet",
+            "level": 1,
+            "text": "TCA (10–25%)"
           },
           {
             "type": "subheading",
@@ -22585,7 +23065,12 @@ window.BOOK_CHAPTERS = [
           {
             "type": "bullet",
             "level": 1,
-            "text": "Phenol 88% • >50% TCA"
+            "text": "Phenol 88%"
+          },
+          {
+            "type": "bullet",
+            "level": 1,
+            "text": ">50% TCA"
           }
         ]
       },

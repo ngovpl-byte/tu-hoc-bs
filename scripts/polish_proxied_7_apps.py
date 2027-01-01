@@ -137,7 +137,15 @@ def polish_harper(data: list) -> list:
                     or (t == "subheading" and txt not in HARPER_REAL_HEADS and len(txt) < 65 and re.search(r"[A-Z]\.\s*[A-Z]|&", txt))
                 ):
                     continue
+                if t == "subheading" and txt not in HARPER_REAL_HEADS and len(txt) <= 8:
+                    continue
 
+                if idx <= 4:
+                    txt = re.sub(
+                        r"^.{0,120}?(?:Khoa\s+Da\s+liễu|Khoa\s+Dịch\s+tễ|Bệnh\s+viện\s+Nhi|Bệnh\s+viện\s+Đại\s+học|Trường\s+Vệ\s+sinh)[^.]{0,220}?(?:Đức|Vương\s+quốc\s+Anh|Anh|Hoa\s+Kỳ|Mỹ|Pháp|Ý|Thụy\s+Sĩ|Úc|Canada|Nhật\s+Bản|London|New\s+York|Boston)\s+(?:2\s+Trung\s+tâm[^—]+?Anh\s+)?(?=[A-ZĐÀ-Ỹ])",
+                        "",
+                        txt,
+                    )
                 # Strip inline leading mini-TOC fragment like "sơ sinh, 133 phụ thuộc..."
                 txt = re.sub(r"^.{3,55},\s*\d{1,4}\s+(?=[a-zà-ỹ])", "", txt)
                 nb["text"] = txt
@@ -170,6 +178,8 @@ def polish_harper(data: list) -> list:
             for b in merged:
                 bt = b.get("type", "")
                 btxt = b.get("text", "").strip()
+                if bt == "subheading" and btxt not in HARPER_REAL_HEADS and len(btxt) <= 8:
+                    continue
                 if bt == "paragraph" and btxt and RE_LOWER.match(btxt):
                     if final_blks and final_blks[-1].get("type") == "bullet" and not re.search(r"[.!?]$", final_blks[-1]["text"]):
                         final_blks[-1]["text"] = f"{final_blks[-1]['text']} {btxt}".strip()
@@ -191,6 +201,11 @@ def polish_harper(data: list) -> list:
                     final_blks.pop(last_txt_idx)
                 elif lb.get("type") == "paragraph" and not re.search(r"[.!?…:]$", lb.get("text", "")):
                     lb["text"] = lb["text"].rstrip(" ,;:-") + "…"
+
+            for b in final_blks:
+                if b.get("type") == "paragraph" and b.get("text") and RE_LOWER.match(b["text"]):
+                    if not re.match(r"^(?:pH|mL|mg|kg|p53|mRNA|tRNA)\b", b["text"]):
+                        b["text"] = b["text"][0].upper() + b["text"][1:]
 
             sec["blocks"] = final_blks
     return data
@@ -229,6 +244,7 @@ def clean_sardana_text(t: str) -> str:
     t = re.sub(r"(?:(?<=[\s.,;:)\]\"'’”])|^)Q(?=\s|[.,;:!?]|$)", "", t)
     t = re.sub(r"\s*và Lisa Dunkley\.\s*©\s*2018 John Wiley & Sons Ltd\.\s*Xuất bản 2018\.?", "", t)
     t = re.sub(r"\b([A-Za-z]{3,})-\s+([a-z]{2,})\b", r"\1\2", t)
+    t = re.sub(r"(?:\s*/?\*?)?(?:Dành\s+cho\s+học\s+nâng\s+cao|cho\s+kiến\s+thức\s+nâng\s+cao)(?:\s*[-–—]\s*)?", " ", t, flags=re.I)
     t = re.sub(r"(Hình\s+\d+\.\d+[A-Z]?)\s+and\s+([A-Z]\b)", r"\1 và \2", t)
     t = re.sub(r"\s+([.,;:])", r"\1", t)
     return re.sub(r"\s{2,}", " ", t).strip()
@@ -283,11 +299,11 @@ def polish_sardana(data: list) -> list:
                     out[-1]["text"] = f"{out[-1]['text']} {txt}".strip()
                     continue
 
-                # Split multi-bullet paragraphs
-                if bt == "paragraph" and ("•" in txt or "▪" in txt):
+                # Split multi-bullet paragraphs AND bullets
+                if bt in ("paragraph", "bullet") and ("•" in txt or "▪" in txt):
                     parts = [p.strip() for p in re.split(r"\s*[•▪]\s+", txt) if p.strip()]
                     if len(parts) >= 2:
-                        if not re.match(r"^\s*[•▪]", txt):
+                        if bt == "paragraph" and not re.match(r"^\s*[•▪]", txt):
                             out.append({"type": "paragraph", "text": parts[0]})
                             parts = parts[1:]
                         for p in parts:
@@ -307,6 +323,11 @@ def polish_sardana(data: list) -> list:
 
                 nb["text"] = txt
                 out.append(nb)
+
+            for b in out:
+                if b.get("type") == "paragraph" and b.get("text") and RE_LOWER.match(b["text"]):
+                    if not re.match(r"^(?:pH|mL|mg|kg|p53|mRNA|tRNA)\b", b["text"]):
+                        b["text"] = b["text"][0].upper() + b["text"][1:]
 
         ch["sections"] = [s for s in new_secs if s.get("blocks")]
     return data
@@ -374,6 +395,10 @@ def polish_other_5(slug: str, data: list) -> list:
                             out.append(nb)
                     else:
                         out.append(nb)
+                for b in out:
+                    if b.get("type") == "paragraph" and b.get("text") and RE_LOWER.match(b["text"]):
+                        if not re.match(r"^(?:pH|mL|mg|kg|p53|mRNA|tRNA)\b", b["text"]):
+                            b["text"] = b["text"][0].upper() + b["text"][1:]
                 sec["blocks"] = out
 
     elif slug == "dermatology-diaries":
@@ -393,6 +418,10 @@ def polish_other_5(slug: str, data: list) -> list:
                             out[idx]["text"] = out[idx]["text"].rstrip() + " " + t
                             continue
                     out.append(nb)
+                for b in out:
+                    if b.get("type") == "paragraph" and b.get("text") and RE_LOWER.match(b["text"]):
+                        if not re.match(r"^(?:pH|mL|mg|kg|p53|mRNA|tRNA)\b", b["text"]):
+                            b["text"] = b["text"][0].upper() + b["text"][1:]
                 sec["blocks"] = out
 
     elif slug == "nail-disorders-singal":
@@ -435,6 +464,7 @@ def polish_other_5(slug: str, data: list) -> list:
                         t = t.replace(" -> ", " → ").replace("<=", "≤")
                         t = re.sub(r"\s*\[tr\.[\d–\-,\s]+\]\s*$", "", t)
                         b["text"] = re.sub(r"\s{2,}", " ", t).strip()
+            ch["sections"] = [s for s in ch.get("sections", []) if s.get("blocks")]
     return data
 
 

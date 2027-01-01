@@ -7332,12 +7332,6 @@ window.BOOK_CHAPTERS = [
             "text": "Nhiễm nấm sâu vẫn là nguyên nhân quan trọng gây bệnh và tử vong, nhất là người ghép tạng và suy giảm miễn dịch; tính chất âm thầm và không điển hình làm chậm chẩn đoán/điều trị. Ở bệnh nhân suy giảm miễn dịch, sốt kéo dài không đáp ứng kháng sinh phải nghĩ đến nhiễm nấm."
           }
         ]
-      },
-      {
-        "id": "u8_s20",
-        "code": "8.20",
-        "title": "Thuật ngữ",
-        "blocks": []
       }
     ]
   },
@@ -12250,12 +12244,6 @@ window.BOOK_CHAPTERS = [
             "text": "Cần nhớ: cấy và kháng sinh đồ mọi tổn thương viêm/dạng u; sinh thiết đủ sâu (mô viêm lành tính nông quanh u thường gặp), nghi cao thì lặp lại."
           }
         ]
-      },
-      {
-        "id": "u15_s4",
-        "code": "",
-        "title": "Thuật ngữ",
-        "blocks": []
       }
     ]
   },
@@ -14084,12 +14072,6 @@ window.BOOK_CHAPTERS = [
             "text": "Hiểu rõ thời điểm, biểu hiện và diễn tiến điển hình giúp xét nghiệm, chẩn đoán và điều trị nhanh hơn."
           }
         ]
-      },
-      {
-        "id": "u16_s11",
-        "code": "",
-        "title": "Thuật ngữ",
-        "blocks": []
       }
     ]
   },
@@ -19329,12 +19311,6 @@ window.BOOK_CHAPTERS = [
             "text": "Nhiễm trùng thấp ở đa số ca. Yếu tố quyết định: loại thủ thuật, vị trí, chảy máu, yếu tố bệnh nhân. Cắt kèm tạo hình hoặc ở mũi có thể cần kiểm soát nhiễm khuẩn nghiêm hơn; cần thêm nghiên cứu để có hướng dẫn tối ưu."
           }
         ]
-      },
-      {
-        "id": "u23_s10",
-        "code": "23.10",
-        "title": "Thuật ngữ",
-        "blocks": []
       }
     ]
   },
@@ -20034,12 +20010,6 @@ window.BOOK_CHAPTERS = [
             "text": "Lậu: biến chứng DGI có thể tử vong nhưng ít người biết; bệnh nhân DGI thường không có triệu chứng nhiễm nguyên phát, nên với mụn mủ/hoại tử lan rộng hoặc viêm khớp nhiễm khuẩn phải hỏi bệnh sử và khám đầy đủ."
           }
         ]
-      },
-      {
-        "id": "u24_s13",
-        "code": "24.13",
-        "title": "Thuật ngữ",
-        "blocks": []
       }
     ]
   },
@@ -20381,12 +20351,6 @@ window.BOOK_CHAPTERS = [
             "text": "STSS: nhầm gút hoặc bệnh cơ xương; quy đau dữ dội là tìm thuốc/giả bệnh; khó phân biệt viêm mô tế bào với viêm cân hoại tử; trì hoãn phẫu thuật, chỉ điều trị nội khoa."
           }
         ]
-      },
-      {
-        "id": "u25_s6",
-        "code": "25.6",
-        "title": "Thuật ngữ",
-        "blocks": []
       }
     ]
   }

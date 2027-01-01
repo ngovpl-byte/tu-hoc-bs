@@ -54,7 +54,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "bên trong nang lông giãn rộng, một số lượng lớn các sợi lông tơ được bó lại và bao bọc trong chất sừng, đồng thời lớp biểu bì quanh nang lông biểu hiện dày sừng và quá sản gai. Để chẩn đoán, nếu vùng tổn thương được phóng đại và quan sát bằng kính lúp, máy soi da (dermatoscope) hoặc kính soi kỹ thuật số, có thể quan sát thấy nhiều sợi lông tơ cùng xuất hiện ngay tại miệng một nang lông. Ngoài ra, nếu dùng nhíp hoặc que nặn mụn ép lấy nút sừng ra rồi soi dưới kính hiển vi, sẽ thấy nhiều sợi lông tơ bị bao quanh bởi chất sừng hóa."
+            "text": "Bên trong nang lông giãn rộng, một số lượng lớn các sợi lông tơ được bó lại và bao bọc trong chất sừng, đồng thời lớp biểu bì quanh nang lông biểu hiện dày sừng và quá sản gai. Để chẩn đoán, nếu vùng tổn thương được phóng đại và quan sát bằng kính lúp, máy soi da (dermatoscope) hoặc kính soi kỹ thuật số, có thể quan sát thấy nhiều sợi lông tơ cùng xuất hiện ngay tại miệng một nang lông. Ngoài ra, nếu dùng nhíp hoặc que nặn mụn ép lấy nút sừng ra rồi soi dưới kính hiển vi, sẽ thấy nhiều sợi lông tơ bị bao quanh bởi chất sừng hóa."
           },
           {
             "type": "paragraph",
