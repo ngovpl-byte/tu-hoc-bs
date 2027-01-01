@@ -1,0 +1,776 @@
+[
+  {
+    "file": "fig_001.jpg",
+    "width": 918,
+    "height": 941,
+    "chapter": "1",
+    "figureCode": "Hình I-1-1.",
+    "caption": "Hình I-1-1. Sự phân bố thuốc trong cơ thể",
+    "source": "Tài liệu dịch tiếng Việt — Kaplan USMLE Step 1: Dược lý học (Lecture Notes 2018)."
+  },
+  {
+    "file": "fig_002.jpg",
+    "width": 588,
+    "height": 450,
+    "chapter": "1",
+    "figureCode": "Hình I-1-2.",
+    "caption": "Hình I-1-2. Mức độ ion hóa và độ thanh thải so với độ lệch pH",
+    "source": "Tài liệu dịch tiếng Việt — Kaplan USMLE Step 1: Dược lý học (Lecture Notes 2018)."
+  },
+  {
+    "file": "fig_003.jpg",
+    "width": 870,
+    "height": 698,
+    "chapter": "1",
+    "figureCode": "Hình I-1-3.",
+    "caption": "Hình I-1-3. Độ thanh thải thuốc qua thận.",
+    "source": "Tài liệu dịch tiếng Việt — Kaplan USMLE Step 1: Dược lý học (Lecture Notes 2018)."
+  },
+  {
+    "file": "fig_004.jpg",
+    "width": 666,
+    "height": 617,
+    "chapter": "1",
+    "figureCode": "Hình I-1-4.",
+    "caption": "Hình I-1-4. Đồ thị biểu diễn nồng độ huyết tương theo thời gian.",
+    "source": "Tài liệu dịch tiếng Việt — Kaplan USMLE Step 1: Dược lý học (Lecture Notes 2018)."
+  },
+  {
+    "file": "fig_005.jpg",
+    "width": 546,
+    "height": 459,
+    "chapter": "1",
+    "figureCode": "Hình I-1-5.",
+    "caption": "Hình I-1-5. Diện tích dưới đường cong cho liều tiêm tĩnh mạch nhanh",
+    "source": "Tài liệu dịch tiếng Việt — Kaplan USMLE Step 1: Dược lý học (Lecture Notes 2018)."
+  },
+  {
+    "file": "fig_006.jpg",
+    "width": 864,
+    "height": 395,
+    "chapter": "1",
+    "figureCode": "Hình I-1-6.",
+    "caption": "Hình I-1-6. Sinh khả dụng và chuyển hóa qua gan lần đầu.",
+    "source": "Tài liệu dịch tiếng Việt — Kaplan USMLE Step 1: Dược lý học (Lecture Notes 2018)."
+  },
+  {
+    "file": "fig_007.jpg",
+    "width": 888,
+    "height": 533,
+    "chapter": "1",
+    "figureCode": "Hình tr.30",
+    "caption": "Hình I-1-7. Phân phối lại",
+    "source": "Tài liệu dịch tiếng Việt — Kaplan USMLE Step 1: Dược lý học (Lecture Notes 2018)."
+  },
+  {
+    "file": "fig_008.jpg",
+    "width": 774,
+    "height": 470,
+    "chapter": "1",
+    "figureCode": "Hình I-1-10.",
+    "caption": "Hình I-1-10. Đường cong suy giảm plasma — Loại bỏ bậc nhất",
+    "source": "Tài liệu dịch tiếng Việt — Kaplan USMLE Step 1: Dược lý học (Lecture Notes 2018)."
+  },
+  {
+    "file": "fig_009.jpg",
+    "width": 825,
+    "height": 468,
+    "chapter": "1",
+    "figureCode": "Hình I-1-11.",
+    "caption": "Hình I-1-11. Dao động nồng độ huyết tương sau khi tiêm tĩnh mạch liều bolus.",
+    "source": "Tài liệu dịch tiếng Việt — Kaplan USMLE Step 1: Dược lý học (Lecture Notes 2018)."
+  },
+  {
+    "file": "fig_010.jpg",
+    "width": 516,
+    "height": 641,
+    "chapter": "1",
+    "figureCode": "Hình I-1-12.",
+    "caption": "Hình I-1-12. Ảnh hưởng của tốc độ truyền dịch đến huyết",
+    "source": "Tài liệu dịch tiếng Việt — Kaplan USMLE Step 1: Dược lý học (Lecture Notes 2018)."
+  },
+  {
+    "file": "fig_011.jpg",
+    "width": 720,
+    "height": 455,
+    "chapter": "1",
+    "figureCode": "Hình I-1-13.",
+    "caption": "Hình I-1-13. Ảnh hưởng của liều tải lên thời gian cần thiết để",
+    "source": "Tài liệu dịch tiếng Việt — Kaplan USMLE Step 1: Dược lý học (Lecture Notes 2018)."
+  },
+  {
+    "file": "fig_012.jpg",
+    "width": 846,
+    "height": 336,
+    "chapter": "1",
+    "figureCode": "Hình I-2-1.",
+    "caption": "Hình I-2-1. Đường cong DR cho 2 loại thuốc tác động lên cùng một",
+    "source": "Tài liệu dịch tiếng Việt — Kaplan USMLE Step 1: Dược lý học (Lecture Notes 2018)."
+  },
+  {
+    "file": "fig_013.jpg",
+    "width": 450,
+    "height": 303,
+    "chapter": "1",
+    "figureCode": "Hình I-2-2.",
+    "caption": "Hình I-2-2. Hiệu quả và khả năng tác dụng của chất chủ vận toàn",
+    "source": "Tài liệu dịch tiếng Việt — Kaplan USMLE Step 1: Dược lý học (Lecture Notes 2018)."
+  },
+  {
+    "file": "fig_014.jpg",
+    "width": 564,
+    "height": 321,
+    "chapter": "1",
+    "figureCode": "Hình I-2-3.",
+    "caption": "Hình I-2-3. Tính lưỡng cực của chất chủ vận một phần",
+    "source": "Tài liệu dịch tiếng Việt — Kaplan USMLE Step 1: Dược lý học (Lecture Notes 2018)."
+  },
+  {
+    "file": "fig_015.jpg",
+    "width": 750,
+    "height": 305,
+    "chapter": "1",
+    "figureCode": "Hình I-2-4.",
+    "caption": "Hình I-2-4. Đường cong DR của chất đối kháng và chất tăng cường",
+    "source": "Tài liệu dịch tiếng Việt — Kaplan USMLE Step 1: Dược lý học (Lecture Notes 2018)."
+  },
+  {
+    "file": "fig_016.jpg",
+    "width": 918,
+    "height": 647,
+    "chapter": "1",
+    "figureCode": "Hình I-2-6.",
+    "caption": "Hình I-2-6. Các thụ thể sử dụng AMP vòng và IP3, DAG, Ca2+ làm chất xúc tác.",
+    "source": "Tài liệu dịch tiếng Việt — Kaplan USMLE Step 1: Dược lý học (Lecture Notes 2018)."
+  },
+  {
+    "file": "fig_017.jpg",
+    "width": 915,
+    "height": 807,
+    "chapter": "2",
+    "figureCode": "Hình II-1-1.",
+    "caption": "Hình II-1-1. Giải phẫu hệ thần kinh tự chủ",
+    "source": "Tài liệu dịch tiếng Việt — Kaplan USMLE Step 1: Dược lý học (Lecture Notes 2018)."
+  },
+  {
+    "file": "fig_018.jpg",
+    "width": 915,
+    "height": 713,
+    "chapter": "2",
+    "figureCode": "Hình II-1-2.",
+    "caption": "Hình II-1-2. Vòng phản hồi tự động",
+    "source": "Tài liệu dịch tiếng Việt — Kaplan USMLE Step 1: Dược lý học (Lecture Notes 2018)."
+  },
+  {
+    "file": "fig_019.jpg",
+    "width": 912,
+    "height": 242,
+    "chapter": "2",
+    "figureCode": "Hình II-1-3.",
+    "caption": "Hình II-1-3. Vòng phản hồi hormone",
+    "source": "Tài liệu dịch tiếng Việt — Kaplan USMLE Step 1: Dược lý học (Lecture Notes 2018)."
+  },
+  {
+    "file": "fig_020.jpg",
+    "width": 836,
+    "height": 1200,
+    "chapter": "2",
+    "figureCode": "Hình tr.102",
+    "caption": "Hình II-1-4. Đường biểu diễn huyết áp/nhịp tim",
+    "source": "Tài liệu dịch tiếng Việt — Kaplan USMLE Step 1: Dược lý học (Lecture Notes 2018)."
+  },
+  {
+    "file": "fig_021.jpg",
+    "width": 824,
+    "height": 1200,
+    "chapter": "2",
+    "figureCode": "Hình tr.105",
+    "caption": "Hình II-1-5. Tác dụng của thuốc ANS lên mắt",
+    "source": "Tài liệu dịch tiếng Việt — Kaplan USMLE Step 1: Dược lý học (Lecture Notes 2018)."
+  },
+  {
+    "file": "fig_022.jpg",
+    "width": 693,
+    "height": 989,
+    "chapter": "2",
+    "figureCode": "Hình tr.108",
+    "caption": "Hình II-2-1. Khớp thần kinh-tác động cholinergic",
+    "source": "Tài liệu dịch tiếng Việt — Kaplan USMLE Step 1: Dược lý học (Lecture Notes 2018)."
+  },
+  {
+    "file": "fig_023.jpg",
+    "width": 900,
+    "height": 362,
+    "chapter": "2",
+    "figureCode": "Hình II-2-2.",
+    "caption": "Hình II-2-2. Tác dụng của hợp chất organophosphate lên AChE",
+    "source": "Tài liệu dịch tiếng Việt — Kaplan USMLE Step 1: Dược lý học (Lecture Notes 2018)."
+  },
+  {
+    "file": "fig_024.jpg",
+    "width": 900,
+    "height": 536,
+    "chapter": "2",
+    "figureCode": "Hình II-2-3.",
+    "caption": "Hình II-2-3. Thuật toán: Điều khiển phản xạ nhịp tim",
+    "source": "Tài liệu dịch tiếng Việt — Kaplan USMLE Step 1: Dược lý học (Lecture Notes 2018)."
+  },
+  {
+    "file": "fig_025.jpg",
+    "width": 819,
+    "height": 1103,
+    "chapter": "2",
+    "figureCode": "Hình tr.125",
+    "caption": "Hình II-3-1. Khớp thần kinh-tác động adrenergic",
+    "source": "Tài liệu dịch tiếng Việt — Kaplan USMLE Step 1: Dược lý học (Lecture Notes 2018)."
+  },
+  {
+    "file": "fig_026.jpg",
+    "width": 398,
+    "height": 173,
+    "chapter": "2",
+    "figureCode": "Hình tr.130",
+    "caption": "Hình minh họa trang 130 — Kaplan USMLE Step 1: Dược lý học (Lecture Notes 2018)",
+    "source": "Tài liệu dịch tiếng Việt — Kaplan USMLE Step 1: Dược lý học (Lecture Notes 2018)."
+  },
+  {
+    "file": "fig_027.jpg",
+    "width": 909,
+    "height": 303,
+    "chapter": "2",
+    "figureCode": "Hình II-3-2.",
+    "caption": "Hình II-3-2. Ảnh hưởng của chất kích hoạt Alpha lên nhịp tim và huyết áp",
+    "source": "Tài liệu dịch tiếng Việt — Kaplan USMLE Step 1: Dược lý học (Lecture Notes 2018)."
+  },
+  {
+    "file": "fig_028.jpg",
+    "width": 903,
+    "height": 227,
+    "chapter": "2",
+    "figureCode": "Hình II-3-4.",
+    "caption": "Hình II-3-5c. Tác dụng của epinephrine liều cao tương tự như",
+    "source": "Tài liệu dịch tiếng Việt — Kaplan USMLE Step 1: Dược lý học (Lecture Notes 2018)."
+  },
+  {
+    "file": "fig_029.jpg",
+    "width": 813,
+    "height": 251,
+    "chapter": "2",
+    "figureCode": "Hình II-3-5",
+    "caption": "Hình II-3-5b. Tác dụng của epinephrine liều trung bình lên nhịp tim và",
+    "source": "Tài liệu dịch tiếng Việt — Kaplan USMLE Step 1: Dược lý học (Lecture Notes 2018)."
+  },
+  {
+    "file": "fig_030.jpg",
+    "width": 912,
+    "height": 287,
+    "chapter": "2",
+    "figureCode": "Hình II-3-5",
+    "caption": "Hình II-3-5c. Tác dụng của epinephrine liều cao tương tự như",
+    "source": "Tài liệu dịch tiếng Việt — Kaplan USMLE Step 1: Dược lý học (Lecture Notes 2018)."
+  },
+  {
+    "file": "fig_031.jpg",
+    "width": 876,
+    "height": 648,
+    "chapter": "2",
+    "figureCode": "Hình II-4-1.",
+    "caption": "Hình II-4-1. Giải phẫu mắt, thể hiện góc mống mắt-giác mạc, nơi...",
+    "source": "Tài liệu dịch tiếng Việt — Kaplan USMLE Step 1: Dược lý học (Lecture Notes 2018)."
+  },
+  {
+    "file": "fig_032.jpg",
+    "width": 843,
+    "height": 258,
+    "chapter": "2",
+    "figureCode": "Hình tr.148",
+    "caption": "Hình minh họa trang 148 — Kaplan USMLE Step 1: Dược lý học (Lecture Notes 2018)",
+    "source": "Tài liệu dịch tiếng Việt — Kaplan USMLE Step 1: Dược lý học (Lecture Notes 2018)."
+  },
+  {
+    "file": "fig_033.jpg",
+    "width": 843,
+    "height": 258,
+    "chapter": "2",
+    "figureCode": "Hình tr.149",
+    "caption": "Hình minh họa trang 149 — Kaplan USMLE Step 1: Dược lý học (Lecture Notes 2018)",
+    "source": "Tài liệu dịch tiếng Việt — Kaplan USMLE Step 1: Dược lý học (Lecture Notes 2018)."
+  },
+  {
+    "file": "fig_034.jpg",
+    "width": 843,
+    "height": 263,
+    "chapter": "2",
+    "figureCode": "Hình tr.149",
+    "caption": "Hình minh họa trang 149 — Kaplan USMLE Step 1: Dược lý học (Lecture Notes 2018)",
+    "source": "Tài liệu dịch tiếng Việt — Kaplan USMLE Step 1: Dược lý học (Lecture Notes 2018)."
+  },
+  {
+    "file": "fig_035.jpg",
+    "width": 843,
+    "height": 237,
+    "chapter": "2",
+    "figureCode": "Hình tr.150",
+    "caption": "Hình minh họa trang 150 — Kaplan USMLE Step 1: Dược lý học (Lecture Notes 2018)",
+    "source": "Tài liệu dịch tiếng Việt — Kaplan USMLE Step 1: Dược lý học (Lecture Notes 2018)."
+  },
+  {
+    "file": "fig_036.jpg",
+    "width": 843,
+    "height": 249,
+    "chapter": "2",
+    "figureCode": "Hình tr.151",
+    "caption": "Hình minh họa trang 151 — Kaplan USMLE Step 1: Dược lý học (Lecture Notes 2018)",
+    "source": "Tài liệu dịch tiếng Việt — Kaplan USMLE Step 1: Dược lý học (Lecture Notes 2018)."
+  },
+  {
+    "file": "fig_037.jpg",
+    "width": 624,
+    "height": 455,
+    "chapter": "2",
+    "figureCode": "Hình tr.152",
+    "caption": "Hình minh họa trang 152 — Kaplan USMLE Step 1: Dược lý học (Lecture Notes 2018)",
+    "source": "Tài liệu dịch tiếng Việt — Kaplan USMLE Step 1: Dược lý học (Lecture Notes 2018)."
+  },
+  {
+    "file": "fig_038.jpg",
+    "width": 1005,
+    "height": 356,
+    "chapter": "2",
+    "figureCode": "Hình tr.155",
+    "caption": "Hình minh họa trang 155 — Kaplan USMLE Step 1: Dược lý học (Lecture Notes 2018)",
+    "source": "Tài liệu dịch tiếng Việt — Kaplan USMLE Step 1: Dược lý học (Lecture Notes 2018)."
+  },
+  {
+    "file": "fig_039.jpg",
+    "width": 843,
+    "height": 489,
+    "chapter": "2",
+    "figureCode": "Hình tr.156",
+    "caption": "Hình minh họa trang 156 — Kaplan USMLE Step 1: Dược lý học (Lecture Notes 2018)",
+    "source": "Tài liệu dịch tiếng Việt — Kaplan USMLE Step 1: Dược lý học (Lecture Notes 2018)."
+  },
+  {
+    "file": "fig_040.jpg",
+    "width": 903,
+    "height": 810,
+    "chapter": "3",
+    "figureCode": "Hình III-1-1.",
+    "caption": "Hình III-1-1. Tác dụng của thuốc lợi tiểu tại các ống thận khác nhau.",
+    "source": "Tài liệu dịch tiếng Việt — Kaplan USMLE Step 1: Dược lý học (Lecture Notes 2018)."
+  },
+  {
+    "file": "fig_041.jpg",
+    "width": 699,
+    "height": 485,
+    "chapter": "3",
+    "figureCode": "Hình III-1-2.",
+    "caption": "Hình III-1-2. Tác dụng của chất ức chế carbonic anhydrase",
+    "source": "Tài liệu dịch tiếng Việt — Kaplan USMLE Step 1: Dược lý học (Lecture Notes 2018)."
+  },
+  {
+    "file": "fig_042.jpg",
+    "width": 522,
+    "height": 572,
+    "chapter": "3",
+    "figureCode": "Hình III-1-3.",
+    "caption": "Hình III-1-3. Tác dụng của thuốc lợi tiểu quai lên đoạn quai lên dày",
+    "source": "Tài liệu dịch tiếng Việt — Kaplan USMLE Step 1: Dược lý học (Lecture Notes 2018)."
+  },
+  {
+    "file": "fig_043.jpg",
+    "width": 498,
+    "height": 491,
+    "chapter": "3",
+    "figureCode": "Hình III-1-4.",
+    "caption": "Hình III-1-4. Tác dụng của thuốc lợi tiểu thiazide lên ống lượn xa.",
+    "source": "Tài liệu dịch tiếng Việt — Kaplan USMLE Step 1: Dược lý học (Lecture Notes 2018)."
+  },
+  {
+    "file": "fig_044.jpg",
+    "width": 579,
+    "height": 639,
+    "chapter": "3",
+    "figureCode": "Hình III-1-5.",
+    "caption": "Hình III-1-5. Tác dụng của các chất giữ kali trên",
+    "source": "Tài liệu dịch tiếng Việt — Kaplan USMLE Step 1: Dược lý học (Lecture Notes 2018)."
+  },
+  {
+    "file": "fig_045.jpg",
+    "width": 930,
+    "height": 491,
+    "chapter": "3",
+    "figureCode": "Hình III-2-1.",
+    "caption": "Hình III-2-1. Hệ thống Angiotensin",
+    "source": "Tài liệu dịch tiếng Việt — Kaplan USMLE Step 1: Dược lý học (Lecture Notes 2018)."
+  },
+  {
+    "file": "fig_046.jpg",
+    "width": 842,
+    "height": 1200,
+    "chapter": "3",
+    "figureCode": "Hình tr.222",
+    "caption": "Hình III-3-1. Tim suy yếu",
+    "source": "Tài liệu dịch tiếng Việt — Kaplan USMLE Step 1: Dược lý học (Lecture Notes 2018)."
+  },
+  {
+    "file": "fig_047.jpg",
+    "width": 906,
+    "height": 635,
+    "chapter": "4",
+    "figureCode": "Hình III-3-2.",
+    "caption": "Hình III-3-2. Cơ chế tác dụng của thuốc tăng co bóp tim",
+    "source": "Tài liệu dịch tiếng Việt — Kaplan USMLE Step 1: Dược lý học (Lecture Notes 2018)."
+  },
+  {
+    "file": "fig_048.jpg",
+    "width": 444,
+    "height": 276,
+    "chapter": "4",
+    "figureCode": "Hình tr.228",
+    "caption": "Hình minh họa trang 228 — Kaplan USMLE Step 1: Dược lý học (Lecture Notes 2018)",
+    "source": "Tài liệu dịch tiếng Việt — Kaplan USMLE Step 1: Dược lý học (Lecture Notes 2018)."
+  },
+  {
+    "file": "fig_049.jpg",
+    "width": 762,
+    "height": 483,
+    "chapter": "4",
+    "figureCode": "Hình III-4-1.",
+    "caption": "Hình III-4-1. Điện thế hoạt động tim trong các sợi đáp ứng nhanh",
+    "source": "Tài liệu dịch tiếng Việt — Kaplan USMLE Step 1: Dược lý học (Lecture Notes 2018)."
+  },
+  {
+    "file": "fig_050.jpg",
+    "width": 606,
+    "height": 390,
+    "chapter": "4",
+    "figureCode": "Hình III-4-3.",
+    "caption": "Hình III-4-3. Mối quan hệ giữa ERP và APD",
+    "source": "Tài liệu dịch tiếng Việt — Kaplan USMLE Step 1: Dược lý học (Lecture Notes 2018)."
+  },
+  {
+    "file": "fig_051.jpg",
+    "width": 810,
+    "height": 593,
+    "chapter": "4",
+    "figureCode": "Hình III-4-4.",
+    "caption": "Hình III-4-4. Cơ chế hoạt động của kênh Na+ phụ thuộc điện thế",
+    "source": "Tài liệu dịch tiếng Việt — Kaplan USMLE Step 1: Dược lý học (Lecture Notes 2018)."
+  },
+  {
+    "file": "fig_052.jpg",
+    "width": 747,
+    "height": 668,
+    "chapter": "4",
+    "figureCode": "Hình III-5-1.",
+    "caption": "Hình III-5-1. Nitrat và con đường oxit nitric",
+    "source": "Tài liệu dịch tiếng Việt — Kaplan USMLE Step 1: Dược lý học (Lecture Notes 2018)."
+  },
+  {
+    "file": "fig_053.jpg",
+    "width": 903,
+    "height": 974,
+    "chapter": "4",
+    "figureCode": "Hình tr.259",
+    "caption": "Hình III-5-2. Cơ chế co cơ trơn và",
+    "source": "Tài liệu dịch tiếng Việt — Kaplan USMLE Step 1: Dược lý học (Lecture Notes 2018)."
+  },
+  {
+    "file": "fig_054.jpg",
+    "width": 786,
+    "height": 648,
+    "chapter": "4",
+    "figureCode": "Hình III-6-1.",
+    "caption": "Hình III-6-1. Vị trí tác dụng của Statin, Niacin và Gemfibrozil trên",
+    "source": "Tài liệu dịch tiếng Việt — Kaplan USMLE Step 1: Dược lý học (Lecture Notes 2018)."
+  },
+  {
+    "file": "fig_055.jpg",
+    "width": 648,
+    "height": 639,
+    "chapter": "5",
+    "figureCode": "Hình IV-1-1.",
+    "caption": "Hình IV-1-2. Vị trí tác động của thuốc lên phức hợp GABAA",
+    "source": "Tài liệu dịch tiếng Việt — Kaplan USMLE Step 1: Dược lý học (Lecture Notes 2018)."
+  },
+  {
+    "file": "fig_056.jpg",
+    "width": 378,
+    "height": 240,
+    "chapter": "5",
+    "figureCode": "Hình IV-1-2.",
+    "caption": "Hình IV-1-2. Vị trí tác động của thuốc lên phức hợp GABAA",
+    "source": "Tài liệu dịch tiếng Việt — Kaplan USMLE Step 1: Dược lý học (Lecture Notes 2018)."
+  },
+  {
+    "file": "fig_057.jpg",
+    "width": 862,
+    "height": 1200,
+    "chapter": "5",
+    "figureCode": "Hình tr.296",
+    "caption": "Hình IV-2-1. Chuyển hóa và tác dụng dược lý của rượu",
+    "source": "Tài liệu dịch tiếng Việt — Kaplan USMLE Step 1: Dược lý học (Lecture Notes 2018)."
+  },
+  {
+    "file": "fig_058.jpg",
+    "width": 897,
+    "height": 750,
+    "chapter": "5",
+    "figureCode": "Hình IV-4-1.",
+    "caption": "Hình IV-4-1. Các mục tiêu trong hệ thần kinh trung ương cho",
+    "source": "Tài liệu dịch tiếng Việt — Kaplan USMLE Step 1: Dược lý học (Lecture Notes 2018)."
+  },
+  {
+    "file": "fig_059.jpg",
+    "width": 869,
+    "height": 414,
+    "chapter": "5",
+    "figureCode": "Hình IV-4-2.",
+    "caption": "Hình IV-4-2. Các chất ức chế chuyển hóa Levodopa",
+    "source": "Tài liệu dịch tiếng Việt — Kaplan USMLE Step 1: Dược lý học (Lecture Notes 2018)."
+  },
+  {
+    "file": "fig_060.jpg",
+    "width": 477,
+    "height": 204,
+    "chapter": "5",
+    "figureCode": "Hình IV-6-1.",
+    "caption": "Hình IV-6-1. Sự phân vùng thuốc gây mê trong cơ thể",
+    "source": "Tài liệu dịch tiếng Việt — Kaplan USMLE Step 1: Dược lý học (Lecture Notes 2018)."
+  },
+  {
+    "file": "fig_061.jpg",
+    "width": 657,
+    "height": 335,
+    "chapter": "5",
+    "figureCode": "Hình IV-6-2.",
+    "caption": "Hình IV-6-2. Cơ chế tác dụng của thuốc gây tê tại chỗ",
+    "source": "Tài liệu dịch tiếng Việt — Kaplan USMLE Step 1: Dược lý học (Lecture Notes 2018)."
+  },
+  {
+    "file": "fig_062.jpg",
+    "width": 198,
+    "height": 191,
+    "chapter": "5",
+    "figureCode": "Hình IV-6-3.",
+    "caption": "Hình IV-6-3. Thụ thể ACh nicotinic của khớp thần kinh cơ",
+    "source": "Tài liệu dịch tiếng Việt — Kaplan USMLE Step 1: Dược lý học (Lecture Notes 2018)."
+  },
+  {
+    "file": "fig_063.jpg",
+    "width": 912,
+    "height": 315,
+    "chapter": "6",
+    "figureCode": "Hình V-1-1.",
+    "caption": "Hình V-1-1. Thuốc kháng sinh Beta-Lactam",
+    "source": "Tài liệu dịch tiếng Việt — Kaplan USMLE Step 1: Dược lý học (Lecture Notes 2018)."
+  },
+  {
+    "file": "fig_064.jpg",
+    "width": 888,
+    "height": 599,
+    "chapter": "6",
+    "figureCode": "Hình tr.390",
+    "caption": "Hình V-1-2. Tổng hợp protein vi khuẩn",
+    "source": "Tài liệu dịch tiếng Việt — Kaplan USMLE Step 1: Dược lý học (Lecture Notes 2018)."
+  },
+  {
+    "file": "fig_065.jpg",
+    "width": 738,
+    "height": 636,
+    "chapter": "6",
+    "figureCode": "Hình V-1-3.",
+    "caption": "Hình V-1-4. Chuyển hóa và công dụng của Sulfasalazine",
+    "source": "Tài liệu dịch tiếng Việt — Kaplan USMLE Step 1: Dược lý học (Lecture Notes 2018)."
+  },
+  {
+    "file": "fig_066.jpg",
+    "width": 593,
+    "height": 282,
+    "chapter": "7",
+    "figureCode": "Hình V-1-4.",
+    "caption": "Hình V-1-4. Chuyển hóa và công dụng của Sulfasalazine",
+    "source": "Tài liệu dịch tiếng Việt — Kaplan USMLE Step 1: Dược lý học (Lecture Notes 2018)."
+  },
+  {
+    "file": "fig_067.jpg",
+    "width": 927,
+    "height": 446,
+    "chapter": "7",
+    "figureCode": "Hình V-2-1.",
+    "caption": "Hình V-2-1. Cơ chế tác dụng của thuốc kháng nấm",
+    "source": "Tài liệu dịch tiếng Việt — Kaplan USMLE Step 1: Dược lý học (Lecture Notes 2018)."
+  },
+  {
+    "file": "fig_068.jpg",
+    "width": 810,
+    "height": 573,
+    "chapter": "7",
+    "figureCode": "Hình V-3-1.",
+    "caption": "Hình V-3-1. Các vị trí tác động của thuốc kháng virus",
+    "source": "Tài liệu dịch tiếng Việt — Kaplan USMLE Step 1: Dược lý học (Lecture Notes 2018)."
+  },
+  {
+    "file": "fig_069.jpg",
+    "width": 735,
+    "height": 386,
+    "chapter": "7",
+    "figureCode": "Hình V-3-2.",
+    "caption": "Hình V-3-2. Cơ chế chung của “ovir” và NRTIs",
+    "source": "Tài liệu dịch tiếng Việt — Kaplan USMLE Step 1: Dược lý học (Lecture Notes 2018)."
+  },
+  {
+    "file": "fig_070.jpg",
+    "width": 873,
+    "height": 743,
+    "chapter": "8",
+    "figureCode": "Hình VI-2-1.",
+    "caption": "Hình VI-2-1. Tác dụng của thuốc trong bệnh loét dạ dày",
+    "source": "Tài liệu dịch tiếng Việt — Kaplan USMLE Step 1: Dược lý học (Lecture Notes 2018)."
+  },
+  {
+    "file": "fig_071.jpg",
+    "width": 858,
+    "height": 468,
+    "chapter": "8",
+    "figureCode": "Hình tr.466",
+    "caption": "Hình VI-2-2. Các con đường gây nôn và tác dụng của thuốc",
+    "source": "Tài liệu dịch tiếng Việt — Kaplan USMLE Step 1: Dược lý học (Lecture Notes 2018)."
+  },
+  {
+    "file": "fig_072.jpg",
+    "width": 921,
+    "height": 803,
+    "chapter": "8",
+    "figureCode": "Hình VI-4-1.",
+    "caption": "Hình VI-4-1. Thuốc tác động lên eicosanoid",
+    "source": "Tài liệu dịch tiếng Việt — Kaplan USMLE Step 1: Dược lý học (Lecture Notes 2018)."
+  },
+  {
+    "file": "fig_073.jpg",
+    "width": 906,
+    "height": 449,
+    "chapter": "8",
+    "figureCode": "Hình VI-6-1.",
+    "caption": "Hình VI-6-1. Cơ chế tác dụng của Allopurinol",
+    "source": "Tài liệu dịch tiếng Việt — Kaplan USMLE Step 1: Dược lý học (Lecture Notes 2018)."
+  },
+  {
+    "file": "fig_074.jpg",
+    "width": 840,
+    "height": 216,
+    "chapter": "8",
+    "figureCode": "Hình VI-6-2.",
+    "caption": "Hình VI-6-2. Tương tác thuốc giữa Allopurinol và 6-",
+    "source": "Tài liệu dịch tiếng Việt — Kaplan USMLE Step 1: Dược lý học (Lecture Notes 2018)."
+  },
+  {
+    "file": "fig_075.jpg",
+    "width": 813,
+    "height": 677,
+    "chapter": "8",
+    "figureCode": "Hình VI-8-1.",
+    "caption": "Hình VI-8-1. Tác dụng của thuốc lên cơ trơn phế quản.",
+    "source": "Tài liệu dịch tiếng Việt — Kaplan USMLE Step 1: Dược lý học (Lecture Notes 2018)."
+  },
+  {
+    "file": "fig_076.jpg",
+    "width": 927,
+    "height": 797,
+    "chapter": "9",
+    "figureCode": "Hình tr.533",
+    "caption": "Hình VII-1-1. Tác dụng của thuốc trong máu",
+    "source": "Tài liệu dịch tiếng Việt — Kaplan USMLE Step 1: Dược lý học (Lecture Notes 2018)."
+  },
+  {
+    "file": "fig_077.jpg",
+    "width": 726,
+    "height": 491,
+    "chapter": "9",
+    "figureCode": "Hình VII-1-2.",
+    "caption": "Hình VII-1-2. Sự hoạt hóa và vai trò của Protein C",
+    "source": "Tài liệu dịch tiếng Việt — Kaplan USMLE Step 1: Dược lý học (Lecture Notes 2018)."
+  },
+  {
+    "file": "fig_078.jpg",
+    "width": 902,
+    "height": 387,
+    "chapter": "9",
+    "figureCode": "Hình VII-2-1.",
+    "caption": "Hình VII-2-1. Tác dụng của Streptokinase và Alteplase",
+    "source": "Tài liệu dịch tiếng Việt — Kaplan USMLE Step 1: Dược lý học (Lecture Notes 2018)."
+  },
+  {
+    "file": "fig_079.jpg",
+    "width": 876,
+    "height": 621,
+    "chapter": "9",
+    "figureCode": "Hình VII-3-1.",
+    "caption": "Hình VII-3-1. Sự hoạt hóa tiểu cầu",
+    "source": "Tài liệu dịch tiếng Việt — Kaplan USMLE Step 1: Dược lý học (Lecture Notes 2018)."
+  },
+  {
+    "file": "fig_080.jpg",
+    "width": 765,
+    "height": 569,
+    "chapter": "9",
+    "figureCode": "Hình VIII-1-1.",
+    "caption": "Hình VIII-1-1. Cơ chế tác dụng của Sulfonylureas",
+    "source": "Tài liệu dịch tiếng Việt — Kaplan USMLE Step 1: Dược lý học (Lecture Notes 2018)."
+  },
+  {
+    "file": "fig_081.jpg",
+    "width": 900,
+    "height": 449,
+    "chapter": "9",
+    "figureCode": "Hình VIII-1-2.",
+    "caption": "Hình VIII-1-2. Cơ chế tác dụng của các loại thuốc dùng để điều trị",
+    "source": "Tài liệu dịch tiếng Việt — Kaplan USMLE Step 1: Dược lý học (Lecture Notes 2018)."
+  },
+  {
+    "file": "fig_082.jpg",
+    "width": 927,
+    "height": 371,
+    "chapter": "9",
+    "figureCode": "Hình VIII-1-3.",
+    "caption": "Hình VIII-1-3. Tác dụng của thuốc ảnh hưởng đến GLP-1",
+    "source": "Tài liệu dịch tiếng Việt — Kaplan USMLE Step 1: Dược lý học (Lecture Notes 2018)."
+  },
+  {
+    "file": "fig_083.jpg",
+    "width": 894,
+    "height": 236,
+    "chapter": "9",
+    "figureCode": "Hình VIII-2-1.",
+    "caption": "Hình VIII-2-1. Cơ chế tác dụng của Anastrozole",
+    "source": "Tài liệu dịch tiếng Việt — Kaplan USMLE Step 1: Dược lý học (Lecture Notes 2018)."
+  },
+  {
+    "file": "fig_084.jpg",
+    "width": 780,
+    "height": 266,
+    "chapter": "9",
+    "figureCode": "Hình VIII-2-2.",
+    "caption": "Hình VIII-2-2. Cơ chế tác dụng của Finasteride",
+    "source": "Tài liệu dịch tiếng Việt — Kaplan USMLE Step 1: Dược lý học (Lecture Notes 2018)."
+  },
+  {
+    "file": "fig_085.jpg",
+    "width": 885,
+    "height": 564,
+    "chapter": "10",
+    "figureCode": "Hình tr.580",
+    "caption": "Hình VIII-3-1. Tổng hợp hormone tuyến giáp",
+    "source": "Tài liệu dịch tiếng Việt — Kaplan USMLE Step 1: Dược lý học (Lecture Notes 2018)."
+  },
+  {
+    "file": "fig_086.jpg",
+    "width": 903,
+    "height": 389,
+    "chapter": "10",
+    "figureCode": "Hình tr.600",
+    "caption": "Hình IX-1-1 Tính đặc hiệu của chu kỳ tế bào đối với thuốc chống ung thư",
+    "source": "Tài liệu dịch tiếng Việt — Kaplan USMLE Step 1: Dược lý học (Lecture Notes 2018)."
+  }
+]
