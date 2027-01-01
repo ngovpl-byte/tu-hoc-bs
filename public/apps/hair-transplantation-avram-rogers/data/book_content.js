@@ -31,7 +31,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "bởi Marc R. Avram, MD và Nicole E. Rogers, MD"
+            "text": "Bởi Marc R. Avram, MD và Nicole E. Rogers, MD"
           },
           {
             "type": "subheading",
@@ -47,7 +47,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "từ ca cấy tóc. Để xác định điều này, bệnh sử rụng tóc phải được bác sĩ khai thác trong suốt buổi tư vấn. Điều này bao gồm thời gian rụng tóc đã kéo dài bao lâu, tốc độ rụng tóc, các điều trị đến nay, và các đặc điểm thực thể của tóc, bao gồm đường kính sợi, độ gợn sóng và mật độ vùng cho (Bảng 1.1). Mật độ thực từ một quy trình thủ thuật bằng tổng số lượng nang tóc được cấy trừ đi lượng tóc hiện có tiếp tục bị rụng. Sẽ khó tạo ra cảm nhận về sự gia tăng thực tế cho bệnh nhân rụng tóc đang tiến triển nhanh hơn so với bệnh nhân có tình trạng rụng tóc đã chậm lại, tự nhiên hoặc nhờ các thuốc."
+            "text": "Từ ca cấy tóc. Để xác định điều này, bệnh sử rụng tóc phải được bác sĩ khai thác trong suốt buổi tư vấn. Điều này bao gồm thời gian rụng tóc đã kéo dài bao lâu, tốc độ rụng tóc, các điều trị đến nay, và các đặc điểm thực thể của tóc, bao gồm đường kính sợi, độ gợn sóng và mật độ vùng cho (Bảng 1.1). Mật độ thực từ một quy trình thủ thuật bằng tổng số lượng nang tóc được cấy trừ đi lượng tóc hiện có tiếp tục bị rụng. Sẽ khó tạo ra cảm nhận về sự gia tăng thực tế cho bệnh nhân rụng tóc đang tiến triển nhanh hơn so với bệnh nhân có tình trạng rụng tóc đã chậm lại, tự nhiên hoặc nhờ các thuốc."
           },
           {
             "type": "paragraph",
@@ -59,7 +59,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "cần thiết theo thời gian để đạt mục tiêu của bệnh nhân."
+            "text": "Cần thiết theo thời gian để đạt mục tiêu của bệnh nhân."
           },
           {
             "type": "paragraph",
@@ -155,7 +155,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "epinephrine 1:200,000 1:100,000 1@3cc 1:200,000 3@3cc"
+            "text": "Epinephrine 1:200,000 1:100,000 1@3cc 1:200,000 3@3cc"
           }
         ]
       },
@@ -178,7 +178,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "kẹp phẫu tích nhiều răng, kéo, kẹp cầm máu, dụng cụ tháo ghim, móc da (từ gói dụng cụ), và máy khâu ghim vô khuẩn dùng một lần (Hình 1.3). Sau đó thêm bất kỳ loại kim nào sẽ dùng để tạo lỗ nhận nang."
+            "text": "Kẹp phẫu tích nhiều răng, kéo, kẹp cầm máu, dụng cụ tháo ghim, móc da (từ gói dụng cụ), và máy khâu ghim vô khuẩn dùng một lần (Hình 1.3). Sau đó thêm bất kỳ loại kim nào sẽ dùng để tạo lỗ nhận nang."
           },
           {
             "type": "paragraph",
@@ -258,7 +258,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "bởi Dow Stough, MD và Brent Moody, MD."
+            "text": "Bởi Dow Stough, MD và Brent Moody, MD."
           },
           {
             "type": "subheading",
@@ -328,7 +328,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "finasteride ở ba dạng và dutasteride."
+            "text": "Finasteride ở ba dạng và dutasteride."
           },
           {
             "type": "paragraph",
@@ -344,7 +344,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "chức năng."
+            "text": "Chức năng."
           },
           {
             "type": "paragraph",
@@ -427,7 +427,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "chỉ riêng 5α-reductase. Một thử nghiệm có đối chứng so sánh và finasteride đã chứng minh tác dụng khởi phát nhanh hơn của việc ức chế kép 5α-reductase so với chỉ ức chế đồng phân tuýp II trong điều trị rụng tóc kiểu nam."
+            "text": "Chỉ riêng 5α-reductase. Một thử nghiệm có đối chứng so sánh và finasteride đã chứng minh tác dụng khởi phát nhanh hơn của việc ức chế kép 5α-reductase so với chỉ ức chế đồng phân tuýp II trong điều trị rụng tóc kiểu nam."
           },
           {
             "type": "paragraph",
@@ -592,7 +592,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "bởi Phòng khám Tư nhân Las Palmas de Gran Canaria, Quần đảo Canary, Tây Ban Nha"
+            "text": "Bởi Phòng khám Tư nhân Las Palmas de Gran Canaria, Quần đảo Canary, Tây Ban Nha"
           },
           {
             "type": "subheading",
@@ -612,7 +612,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "hình thành sẹo rộng hơn. Giới hạn lấy mảnh phía ngoài lý tưởng nhất không nên vượt ra trước quá một đường thẳng đứng kéo lên trên ngay tại vùng trước tai. Cần lưu ý rằng rụng tóc nội tiết tố nam là một quá trình tiến triển và khi quá trình lão hóa diễn ra, các nang tóc có thể bị mất đi ở phần trên và phần dưới của vùng chẩm. Do đó, lấy mảnh quá cao phía trên hoặc quá thấp phía dưới vùng an toàn có thể để lại sẹo vùng cho lộ rõ trong tương lai. Một khuyến nghị an toàn là lấy mảnh thấp hơn giới hạn trên 2–2, cm để sẹo tạo thành được tóc che phủ."
+            "text": "Hình thành sẹo rộng hơn. Giới hạn lấy mảnh phía ngoài lý tưởng nhất không nên vượt ra trước quá một đường thẳng đứng kéo lên trên ngay tại vùng trước tai. Cần lưu ý rằng rụng tóc nội tiết tố nam là một quá trình tiến triển và khi quá trình lão hóa diễn ra, các nang tóc có thể bị mất đi ở phần trên và phần dưới của vùng chẩm. Do đó, lấy mảnh quá cao phía trên hoặc quá thấp phía dưới vùng an toàn có thể để lại sẹo vùng cho lộ rõ trong tương lai. Một khuyến nghị an toàn là lấy mảnh thấp hơn giới hạn trên 2–2, cm để sẹo tạo thành được tóc che phủ."
           },
           {
             "type": "subheading",
@@ -634,11 +634,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "50 mm /C0 D 50 mm 500 6 700 8 900 10. 1,000 12 1,200 14 1,400 16. 1,600 19 1,800 21 2,000 23. 10 1 15 1. 20 2 25 2."
-          },
-          {
-            "type": "paragraph",
-            "text": "bao gồm một thấu kính phóng đại và một lỗ mở có kích thước xác định trước. Gần đây hơn, kính hiển vi video đã được phát triển, có thể chiếu hình ảnh độ phân giải cao của da đầu lên màn hình máy tính và cung cấp bản lưu kỹ thuật số lâu dài. Để đo mật độ tóc, tóc được cắt ngắn (1 mm) và dụng cụ được đặt trực tiếp lên da đầu. Hình ảnh có thể được chồng lưới 1 mm bằng phần mềm hình ảnh (Photoshop), giúp thuận tiện định lượng các đơn vị nang và sợi tóc trên mỗi đơn vị diện tích."
+            "text": "50 mm /C0 D 50 mm 500 6 700 8 900 10. 1,000 12 1,200 14 1,400 16. 1,600 19 1,800 21 2,000 23. 10 1 15 1. 20 2 25 2 bao gồm một thấu kính phóng đại và một lỗ mở có kích thước xác định trước. Gần đây hơn, kính hiển vi video đã được phát triển, có thể chiếu hình ảnh độ phân giải cao của da đầu lên màn hình máy tính và cung cấp bản lưu kỹ thuật số lâu dài. Để đo mật độ tóc, tóc được cắt ngắn (1 mm) và dụng cụ được đặt trực tiếp lên da đầu. Hình ảnh có thể được chồng lưới 1 mm bằng phần mềm hình ảnh (Photoshop), giúp thuận tiện định lượng các đơn vị nang và sợi tóc trên mỗi đơn vị diện tích."
           },
           {
             "type": "subheading",
@@ -698,11 +694,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Bupivacaine (0,25% với epinephrine 1:200.000) cũng có thể dùng phối hợp với lidocaine để tạo tác dụng gây tê kéo dài hơn. Cảm giác đau khi tiêm ngấm là do sự kết hợp của nhiều yếu tố, bao gồm mũi kim đâm, sự căng giãn cơ học của mô do dịch và độ pH thấp của dung dịch thuốc tê tại chỗ. Ta có thể giảm thiểu đáng kể cơn đau khi tiêm ngấm bằng những thao tác đơn giản như tiêm thuốc tê thật chậm, sử dụng bơm tiêm Luer lock 1 cc với kim cỡ 30 cỡ 30G và đồng thời áp dụng gây tê rung. Phương pháp gây tê này sử dụng các máy mát-xa thương mại giá rẻ để giảm khó chịu (Hình 3.2). Cơ chế tác dụng dựa trên thuyết ‘‘kiểm soát cổng’’ về đau. Các xung động đau hướng lên có thể được điều biến HÌNH 3.2. Máy mát-xa cá nhân dùng tại phòng khám để gây tê rung. Máy mát-xa được áp sát ống tiêm nhằm giảm đau liên quan đến tiêm ngấm thuốc tê."
-          },
-          {
-            "type": "paragraph",
-            "text": "hoặc bị “đóng cổng” ở tủy sống bởi các sợi “nhanh” được kích hoạt bởi rung động phát ra từ cùng một khoanh da. Việc sử dụng các máy mát-xa này để giảm đau đòi hỏi một trợ lý ấn chặt máy mát-xa trong phạm vi vài xentimét quanh vùng đang được tiêm ngấm."
+            "text": "Bupivacaine (0,25% với epinephrine 1:200.000) cũng có thể dùng phối hợp với lidocaine để tạo tác dụng gây tê kéo dài hơn. Cảm giác đau khi tiêm ngấm là do sự kết hợp của nhiều yếu tố, bao gồm mũi kim đâm, sự căng giãn cơ học của mô do dịch và độ pH thấp của dung dịch thuốc tê tại chỗ. Ta có thể giảm thiểu đáng kể cơn đau khi tiêm ngấm bằng những thao tác đơn giản như tiêm thuốc tê thật chậm, sử dụng bơm tiêm Luer lock 1 cc với kim cỡ 30 cỡ 30G và đồng thời áp dụng gây tê rung. Phương pháp gây tê này sử dụng các máy mát-xa thương mại giá rẻ để giảm khó chịu (Hình 3.2). Cơ chế tác dụng dựa trên thuyết ‘‘kiểm soát cổng’’ về đau. Các xung động đau hướng lên có thể được điều biến HÌNH 3.2. Máy mát-xa cá nhân dùng tại phòng khám để gây tê rung. Máy mát-xa được áp sát ống tiêm nhằm giảm đau liên quan đến tiêm ngấm thuốc tê hoặc bị “đóng cổng” ở tủy sống bởi các sợi “nhanh” được kích hoạt bởi rung động phát ra từ cùng một khoanh da. Việc sử dụng các máy mát-xa này để giảm đau đòi hỏi một trợ lý ấn chặt máy mát-xa trong phạm vi vài xentimét quanh vùng đang được tiêm ngấm."
           }
         ]
       },
@@ -729,7 +721,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Khoảng cách từ tai này sang tai kia thường 25–30 cm, tùy thuộc vào kích thước hộp sọ. Tác giả thường muốn lấy được vùng cho rộng nhất có thể ở một bên da đầu, tính từ vành tai đến"
+            "text": "Khoảng cách từ tai này sang tai kia thường 25–30 cm, tùy thuộc vào kích thước hộp sọ. Tác giả thường muốn lấy được vùng cho rộng nhất có thể ở một bên da đầu, tính từ vành tai đến vùng chẩm giữa. Điều này tạo ra một sẹo phẫu thuật ở một bên đầu. Cách này có ưu điểm là để lại bên kia nguyên vẹn cho lần phẫu thuật thứ hai. Thủ thuật phẫu thuật tiếp theo thực hiện ở bên đầu kia và vẫn chỉ tạo ra một sẹo từ tai này sang tai kia. Ở các lần cắt lặp lại, dải da mới có thể lấy từ một vùng chưa mổ mới hoặc từ cùng vùng đó, sao cho sẹo cũ nằm ở trung tâm hoặc ở bờ trên hay bờ dưới của dải da."
           },
           {
             "type": "image",
@@ -740,10 +732,6 @@ window.BOOK_CHAPTERS = [
             "caption": "Hình minh họa trang 26 — Phẫu thuật Cấy tóc (Marc R. Avram & Nicole E. Rogers)",
             "chapter": "3",
             "source": "Tài liệu dịch tiếng Việt — Phẫu thuật Cấy tóc (Marc R. Avram & Nicole E. Rogers)."
-          },
-          {
-            "type": "paragraph",
-            "text": "vùng chẩm giữa. Điều này tạo ra một sẹo phẫu thuật ở một bên đầu. Cách này có ưu điểm là để lại bên kia nguyên vẹn cho lần phẫu thuật thứ hai. Thủ thuật phẫu thuật tiếp theo thực hiện ở bên đầu kia và vẫn chỉ tạo ra một sẹo từ tai này sang tai kia. Ở các lần cắt lặp lại, dải da mới có thể lấy từ một vùng chưa mổ mới hoặc từ cùng vùng đó, sao cho sẹo cũ nằm ở trung tâm hoặc ở bờ trên hay bờ dưới của dải da."
           },
           {
             "type": "paragraph",
@@ -950,7 +938,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "bởi."
+            "text": "Bởi."
           },
           {
             "type": "subheading",
@@ -990,11 +978,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Thường thì hướng của nang tóc dưới da khác với hướng trên bề mặt. Về mô học, ta Hình 4.2. Đứt ngang đơn vị nang có thể xảy ra khi nang tóc bên dưới không thẳng hàng với thân tóc."
-          },
-          {
-            "type": "paragraph",
-            "text": "có thể quan sát thấy độ cong, sự tỏa nhánh hoặc đổi hướng đột ngột của nang tóc. Những thay đổi này khiến việc bóc tách trở nên khó khăn và phải được tính đến trong mọi kỹ thuật FUE thành công. Bất kỳ kỹ thuật nào không tính đến các yếu tố này đều không phải FUE khả thi đối non trẻ. Hình 4.2 mô tả một thân tóc không thẳng hàng với đường đi dưới da của nang tóc. Nếu đưa dụng cụ sắc vào đến một độ sâu nhất định, sẽ có nguy cơ đứt ngang nang tóc."
+            "text": "Thường thì hướng của nang tóc dưới da khác với hướng trên bề mặt. Về mô học, ta Hình 4.2. Đứt ngang đơn vị nang có thể xảy ra khi nang tóc bên dưới không thẳng hàng với thân tóc có thể quan sát thấy độ cong, sự tỏa nhánh hoặc đổi hướng đột ngột của nang tóc. Những thay đổi này khiến việc bóc tách trở nên khó khăn và phải được tính đến trong mọi kỹ thuật FUE thành công. Bất kỳ kỹ thuật nào không tính đến các yếu tố này đều không phải FUE khả thi đối non trẻ. Hình 4.2 mô tả một thân tóc không thẳng hàng với đường đi dưới da của nang tóc. Nếu đưa dụng cụ sắc vào đến một độ sâu nhất định, sẽ có nguy cơ đứt ngang nang tóc."
           },
           {
             "type": "image",
@@ -1077,7 +1061,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "vùng cho này tốn nhiều thời gian hơn và tập trung việc lấy ghép vào các vùng tương đối nhỏ. Các lần phẫu thuật chuẩn bị vi dải tiếp theo phải dùng các vùng chưa từng được lấy trước đó để toàn bộ lượng nang lấy được phân bố ngẫu nhiên trên toàn bộ vùng cho."
+            "text": "Vùng cho này tốn nhiều thời gian hơn và tập trung việc lấy ghép vào các vùng tương đối nhỏ. Các lần phẫu thuật chuẩn bị vi dải tiếp theo phải dùng các vùng chưa từng được lấy trước đó để toàn bộ lượng nang lấy được phân bố ngẫu nhiên trên toàn bộ vùng cho."
           },
           {
             "type": "paragraph",
@@ -1155,7 +1139,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "tương ứng cần sẵn sàng cho một ca chiết tách 1,000 mảnh ghép. Tôi cũng đề xuất chuẩn bị sẵn đầu răng cưa 0..75-và 1-mm vì phương pháp này có thể giảm đáng kể thời gian thủ thuật. Một vấn đề tiềm ẩn khi sử dụng đầu bóc tách cùn là khả năng bờ trước Hình 4.8. Đầu bóc tách cùn rạch nhẹ da nhưng giảm thiểu cắt đứt ngang nang tóc."
+            "text": "Tương ứng cần sẵn sàng cho một ca chiết tách 1,000 mảnh ghép. Tôi cũng đề xuất chuẩn bị sẵn đầu răng cưa 0..75-và 1-mm vì phương pháp này có thể giảm đáng kể thời gian thủ thuật. Một vấn đề tiềm ẩn khi sử dụng đầu bóc tách cùn là khả năng bờ trước Hình 4.8. Đầu bóc tách cùn rạch nhẹ da nhưng giảm thiểu cắt đứt ngang nang tóc."
           },
           {
             "type": "image",
@@ -1192,7 +1176,7 @@ window.BOOK_CHAPTERS = [
         "blocks": [
           {
             "type": "paragraph",
-            "text": "quá sâu. Việc điều chỉnh độ sâu đưa vào để đảm bảo đường rạch không sâu quá 0.. mm (vị trí tiếp giáp giữa mặt vát và thân mũi đục sắc) cần được thực hiện. Khả năng thứ hai là mũi đục bóc tách tù được đưa vào sao cho có sự lệch lớn giữa hướng nang tóc và hướng đưa vào. Đánh giá cụm nang tóc bị cắt ngang sẽ cho thấy sự thay đổi cần thiết về định hướng."
+            "text": "Quá sâu. Việc điều chỉnh độ sâu đưa vào để đảm bảo đường rạch không sâu quá 0.. mm (vị trí tiếp giáp giữa mặt vát và thân mũi đục sắc) cần được thực hiện. Khả năng thứ hai là mũi đục bóc tách tù được đưa vào sao cho có sự lệch lớn giữa hướng nang tóc và hướng đưa vào. Đánh giá cụm nang tóc bị cắt ngang sẽ cho thấy sự thay đổi cần thiết về định hướng."
           },
           {
             "type": "subheading",
@@ -1254,7 +1238,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "sẹo dạng đường, các vị trí vùng cho có thể nhìn thấy ở bệnh nhân cạo trọc đầu. Cần lưu ý rằng các kiểu lấy nang kín đáo hoặc thay đổi sắc tố da vẫn có thể nhìn thấy được. Những bệnh nhân lầm tưởng rằng FUE cho phép che giấu hoàn toàn quá trình lấy nang cần được cảnh báo phù hợp. Mặc dù còn gây tranh cãi, FUE da đầu sau khi lấy dải có thể cho phép lấy được số lượng mảnh ghép lớn hơn so với chỉ lấy dải thông thường đơn thuần. Không hiếm trường hợp bệnh nhân đã từng cắt dải nhiều lần với độ nhão mô rất ít hoặc không còn. Tuy nhiên, họ vẫn có thể còn các vùng cho với mật độ đủ để cho phép lấy thêm mảnh ghép. FUE có thể giúp phẫu thuật viên lấy thêm thêm 2,000–4,000 mảnh ghép. Một ứng dụng khác của FUE là khả năng tối đa hóa số lượng mảnh ghép được chuyển trong một lần thực hiện bằng cách kết hợp cắt dải với"
+            "text": "Sẹo dạng đường, các vị trí vùng cho có thể nhìn thấy ở bệnh nhân cạo trọc đầu. Cần lưu ý rằng các kiểu lấy nang kín đáo hoặc thay đổi sắc tố da vẫn có thể nhìn thấy được. Những bệnh nhân lầm tưởng rằng FUE cho phép che giấu hoàn toàn quá trình lấy nang cần được cảnh báo phù hợp. Mặc dù còn gây tranh cãi, FUE da đầu sau khi lấy dải có thể cho phép lấy được số lượng mảnh ghép lớn hơn so với chỉ lấy dải thông thường đơn thuần. Không hiếm trường hợp bệnh nhân đã từng cắt dải nhiều lần với độ nhão mô rất ít hoặc không còn. Tuy nhiên, họ vẫn có thể còn các vùng cho với mật độ đủ để cho phép lấy thêm mảnh ghép. FUE có thể giúp phẫu thuật viên lấy thêm thêm 2,000–4,000 mảnh ghép. Một ứng dụng khác của FUE là khả năng tối đa hóa số lượng mảnh ghép được chuyển trong một lần thực hiện bằng cách kết hợp cắt dải với"
           },
           {
             "type": "subheading",
@@ -1284,7 +1268,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "vùng này cung cấp nguồn thực tế và đáng tin cậy về nang tóc hiến."
+            "text": "Vùng này cung cấp nguồn thực tế và đáng tin cậy về nang tóc hiến."
           },
           {
             "type": "paragraph",
@@ -1353,7 +1337,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "tác giả."
+            "text": "Tác giả."
           },
           {
             "type": "subheading",
@@ -1389,7 +1373,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "nguyên thủy, đã cấy hoặc bị tụt. Điểm này còn gọi là khớp trán–thái dương (FTJ). Thuật ngữ ‘‘đỉnh nguyên thủy’’ chỉ đỉnh của bệnh nhân trước khi bị hói."
+            "text": "Nguyên thủy, đã cấy hoặc bị tụt. Điểm này còn gọi là khớp trán–thái dương (FTJ). Thuật ngữ ‘‘đỉnh nguyên thủy’’ chỉ đỉnh của bệnh nhân trước khi bị hói."
           },
           {
             "type": "paragraph",
@@ -1431,11 +1415,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "HÌNH 5.3. Quy tắc một phần ba. Được phát triển cách đây 500 năm bởi Leonardo da Vinci, khuôn mặt lý tưởng được chia thành ba phần: (1) MFP đến vùng gian mày, (2) vùng gian mày đến gốc mũi, và (3) gốc mũi đến đỉnh cằm. Dù vẫn là mục tiêu đáng hướng tới, hoàn cảnh từng cá nhân thường khiến các tỷ lệ này khó đạt được."
-          },
-          {
-            "type": "paragraph",
-            "text": "hoặc da đầu hói. Viền này bắt đầu tại các điểm thái dương và kết thúc nơi bờ đỉnh hòa vào vùng da đầu chẩm. Thuật ngữ này được dùng vì bờ thái dương và bờ đỉnh là một thể liên tục (Beehner gợi ý đường phân chia là đường kẻ thẳng đứng từ lỗ tai ngoài). Vùng chuyển tiếp (TZ) – rìa ngoại vi của đường chân tóc trán, nơi có sự chuyển tiếp mềm mại giữa da nhẵn không có lông vùng trán và mật độ đầy đủ của vùng da đầu trán. Vùng này cấu tạo chủ yếu từ các FU một sợi tóc với các khoảng trống không tóc, cụm tóc và các sợi tóc phân bố rải rác ngẫu nhiên."
+            "text": "HÌNH 5.3. Quy tắc một phần ba. Được phát triển cách đây 500 năm bởi Leonardo da Vinci, khuôn mặt lý tưởng được chia thành ba phần: (1) MFP đến vùng gian mày, (2) vùng gian mày đến gốc mũi, và (3) gốc mũi đến đỉnh cằm. Dù vẫn là mục tiêu đáng hướng tới, hoàn cảnh từng cá nhân thường khiến các tỷ lệ này khó đạt được hoặc da đầu hói. Viền này bắt đầu tại các điểm thái dương và kết thúc nơi bờ đỉnh hòa vào vùng da đầu chẩm. Thuật ngữ này được dùng vì bờ thái dương và bờ đỉnh là một thể liên tục (Beehner gợi ý đường phân chia là đường kẻ thẳng đứng từ lỗ tai ngoài). Vùng chuyển tiếp (TZ) – rìa ngoại vi của đường chân tóc trán, nơi có sự chuyển tiếp mềm mại giữa da nhẵn không có lông vùng trán và mật độ đầy đủ của vùng da đầu trán. Vùng này cấu tạo chủ yếu từ các FU một sợi tóc với các khoảng trống không tóc, cụm tóc và các sợi tóc phân bố rải rác ngẫu nhiên."
           },
           {
             "type": "paragraph",
@@ -1502,7 +1482,7 @@ window.BOOK_CHAPTERS = [
         "blocks": [
           {
             "type": "paragraph",
-            "text": "đường chân tóc trán trung tâm có đường cong lõm kép, tạo hình dáng giống ‘‘cánh chim hải âu’’. Vùng chuyển tiếp – Tại ranh giới giữa trán và đường chân tóc trán có vùng chuyển tiếp gồm các sợi tóc mảnh hơn với các đơn vị nang chủ yếu chứa sợi đơn và chỉ vài đơn vị hai sợi. Một kiểu phổ biến là các cụm tóc thường có hình tam giác, xen kẽ các khoảng trống không tóc. Các hàng tóc đơn có thể kéo dài sang bên hoặc tạo góc 45 độ với đường chân tóc, và vùng ngoại vi xa thường có nhiều sợi tóc rải rác ngẫu nhiên. Vùng này làm mềm đường chân tóc mà không làm thay đổi đường viền tự nhiên (Hình 5.6)."
+            "text": "Đường chân tóc trán trung tâm có đường cong lõm kép, tạo hình dáng giống ‘‘cánh chim hải âu’’. Vùng chuyển tiếp – Tại ranh giới giữa trán và đường chân tóc trán có vùng chuyển tiếp gồm các sợi tóc mảnh hơn với các đơn vị nang chủ yếu chứa sợi đơn và chỉ vài đơn vị hai sợi. Một kiểu phổ biến là các cụm tóc thường có hình tam giác, xen kẽ các khoảng trống không tóc. Các hàng tóc đơn có thể kéo dài sang bên hoặc tạo góc 45 độ với đường chân tóc, và vùng ngoại vi xa thường có nhiều sợi tóc rải rác ngẫu nhiên. Vùng này làm mềm đường chân tóc mà không làm thay đổi đường viền tự nhiên (Hình 5.6)."
           },
           {
             "type": "subheading",
@@ -1542,11 +1522,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Norwood–Hamilton Phẫu thuật cấy tóc Phân loại hói đầu kiểu nam (MPB). Phân loại Norwood–Hamilton là hệ thống phân loại chính được sử dụng từ năm 1975. Các kiểu chuẩn liên quan đến kiểu lùi chữ M và các kiểu NW A là kiểu lùi vùng trước. Phần trên là một điều chỉnh nhỏ do Beehner đề xuất để minh họa rằng cả kiểu chuẩn và kiểu A đều có thể tiến triển thành NW VI và VII. Một số kiểu như kiểu lan tỏa, kiểu thái dương, kiểu chỏm tóc trán và kiểu ‘‘chỉ vùng đỉnh đầu’’ cần được bổ sung."
-          },
-          {
-            "type": "paragraph",
-            "text": "một số kiểu hói tự nhiên chưa được đề cập trong phân loại NW; trong đó có các kiểu chỉ vùng đỉnh đầu, chỏm tóc trán đơn độc và các kiểu lan tỏa (Hình 5.8). Cần có một phân loại mở rộng."
+            "text": "Norwood–Hamilton Phẫu thuật cấy tóc Phân loại hói đầu kiểu nam (MPB). Phân loại Norwood–Hamilton là hệ thống phân loại chính được sử dụng từ năm 1975. Các kiểu chuẩn liên quan đến kiểu lùi chữ M và các kiểu NW A là kiểu lùi vùng trước. Phần trên là một điều chỉnh nhỏ do Beehner đề xuất để minh họa rằng cả kiểu chuẩn và kiểu A đều có thể tiến triển thành NW VI và VII. Một số kiểu như kiểu lan tỏa, kiểu thái dương, kiểu chỏm tóc trán và kiểu ‘‘chỉ vùng đỉnh đầu’’ cần được bổ sung một số kiểu hói tự nhiên chưa được đề cập trong phân loại NW; trong đó có các kiểu chỉ vùng đỉnh đầu, chỏm tóc trán đơn độc và các kiểu lan tỏa (Hình 5.8). Cần có một phân loại mở rộng."
           },
           {
             "type": "subheading",
@@ -1566,7 +1542,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Đường thiết kế nên được vẽ thành dạng lồi nhẹ cong. Đường chân tóc hình tam giác cũng phổ biến. Chúng cho phép đặt MFP thấp tương đương kiểu hình bầu dục nhưng dùng ít mảnh ghép hơn để che phủ. Điểm đánh đổi là một số người thấy đường chân tóc bên hạ thấp"
+            "text": "Đường thiết kế nên được vẽ thành dạng lồi nhẹ cong. Đường chân tóc hình tam giác cũng phổ biến. Chúng cho phép đặt MFP thấp tương đương kiểu hình bầu dục nhưng dùng ít mảnh ghép hơn để che phủ. Điểm đánh đổi là một số người thấy đường chân tóc bên hạ thấp trông hơi kém tự nhiên hơn và có thể khiến việc chải tóc ngược ra sau kém đẹp. Tuy vậy, thiết kế tam giác vẫn rất đẹp dưới bàn tay của phẫu thuật viên cấy tóc giàu kinh nghiệm (Hình 5.10). Đường chân tóc phẳng táo bạo hơn và chỉ nên cân nhắc ở một nam giới trưởng thành hói nhẹ và rụng tóc ổn định."
           },
           {
             "type": "image",
@@ -1580,15 +1556,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "trông hơi kém tự nhiên hơn và có thể khiến việc chải tóc ngược ra sau kém đẹp. Tuy vậy, thiết kế tam giác vẫn rất đẹp dưới bàn tay của phẫu thuật viên cấy tóc giàu kinh nghiệm (Hình 5.10). Đường chân tóc phẳng táo bạo hơn và chỉ nên cân nhắc ở một nam giới trưởng thành hói nhẹ và rụng tóc ổn định."
-          },
-          {
-            "type": "paragraph",
             "text": "Đường chân tóc hình lưỡi liềm rất hiếm dùng nên không nằm trong các mẫu thiết kế. Nếu có từng được HÌNH 5.8. Các mẫu không thuộc phân loại Norwood– Hamilton. Hình minh họa ba kiểu hói không có trong phân loại Norwood–Hamilton. Hàng trên là góc nhìn vùng trán và vùng đỉnh đầu của cùng một bệnh nhân chỉ rụng tóc vùng đỉnh đầu. Hàng giữa là hai trong nhiều kiểu của chỏm tóc trán cô lập. Hàng dưới là các kiểu rụng tóc lan tỏa, có thể (1) theo mẫu với tóc mỏng do thu nhỏ nang tóc ở vùng đỉnh trong khi tóc dày ở vùng chẩm và vùng đỉnh bên (rụng tóc lan tỏa theo mẫu) hoặc (2) lan rộng toàn bộ da đầu (rụng tóc lan tỏa không theo mẫu)."
           },
           {
             "type": "paragraph",
-            "text": "sử dụng, nên dùng cho nam giới lớn tuổi có vùng trán thưa tóc nhưng ít rụng ở các vùng khác."
+            "text": "Sử dụng, nên dùng cho nam giới lớn tuổi có vùng trán thưa tóc nhưng ít rụng ở các vùng khác."
           },
           {
             "type": "paragraph",
@@ -1631,7 +1603,7 @@ window.BOOK_CHAPTERS = [
         "blocks": [
           {
             "type": "paragraph",
-            "text": "có thể dễ dàng lau sạch bằng khăn khô khi cần điều chỉnh. Bất kể kiểu dáng nào, bước đầu tiên là tạo điểm MFP, thường sẽ nằm hơi ra sau so với điểm trichion, hay MFP tự nhiên của bệnh nhân. Nếu nối trán-thái dương, bước tiếp theo là xác định đỉnh ở mỗi bên. Nếu dùng thiết kế bầu dục hoặc tam giác, đỉnh nhìn chung sẽ nằm hơi vào trong và ra sau so với đỉnh giải phẫu (AA). Nếu dùng thiết kế phẳng, đỉnh sẽ nằm ra ngoài và ra trước so với AA. Bước cuối cùng là tạo các điểm LP. Ở kiểu bầu dục, cần đảm bảo chúng nằm ngang bằng hoặc hơi thấp hơn đỉnh đã thiết kế khi nhìn nghiêng. Ở các kiểu phẳng và tam giác, các điểm LP sẽ cần nằm cao hơn đỉnh. Khi thiết kế nối trán-đỉnh giữa đầu, bước đầu tiên vẫn là chọn điểm MFP, được đặt cao hơn một chút (tức 8–12 cm) so với kiểu nối trán-thái dương. Bước tiếp theo là thiết kế vùng giữa da đầu nếu chưa còn tóc. Một thiết kế bầu dục, lòng máng hoặc tam giác sau đó được vẽ, nối với vùng giữa da đầu và kiểm tra sự đối xứng."
+            "text": "Có thể dễ dàng lau sạch bằng khăn khô khi cần điều chỉnh. Bất kể kiểu dáng nào, bước đầu tiên là tạo điểm MFP, thường sẽ nằm hơi ra sau so với điểm trichion, hay MFP tự nhiên của bệnh nhân. Nếu nối trán-thái dương, bước tiếp theo là xác định đỉnh ở mỗi bên. Nếu dùng thiết kế bầu dục hoặc tam giác, đỉnh nhìn chung sẽ nằm hơi vào trong và ra sau so với đỉnh giải phẫu (AA). Nếu dùng thiết kế phẳng, đỉnh sẽ nằm ra ngoài và ra trước so với AA. Bước cuối cùng là tạo các điểm LP. Ở kiểu bầu dục, cần đảm bảo chúng nằm ngang bằng hoặc hơi thấp hơn đỉnh đã thiết kế khi nhìn nghiêng. Ở các kiểu phẳng và tam giác, các điểm LP sẽ cần nằm cao hơn đỉnh. Khi thiết kế nối trán-đỉnh giữa đầu, bước đầu tiên vẫn là chọn điểm MFP, được đặt cao hơn một chút (tức 8–12 cm) so với kiểu nối trán-thái dương. Bước tiếp theo là thiết kế vùng giữa da đầu nếu chưa còn tóc. Một thiết kế bầu dục, lòng máng hoặc tam giác sau đó được vẽ, nối với vùng giữa da đầu và kiểm tra sự đối xứng."
           },
           {
             "type": "paragraph",
@@ -1790,7 +1762,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "tác giả Tóc cấy có vẻ ngoài thiếu tự nhiên về mặt thẩm mỹ là di chứng đáng tiếc phổ biến của phẫu thuật mảnh ghép lớn từ mười đến hai mươi sợi và thiết kế đường chân tóc kém được thực hiện từ thập niên 1960 đến thập niên 1990. Bệnh nhân có những ca phẫu thuật thiếu tự nhiên về thẩm mỹ coi việc sửa chữa vùng cấy là bắt buộc chứ không phải tùy chọn."
+            "text": "Tác giả Tóc cấy có vẻ ngoài thiếu tự nhiên về mặt thẩm mỹ là di chứng đáng tiếc phổ biến của phẫu thuật mảnh ghép lớn từ mười đến hai mươi sợi và thiết kế đường chân tóc kém được thực hiện từ thập niên 1960 đến thập niên 1990. Bệnh nhân có những ca phẫu thuật thiếu tự nhiên về thẩm mỹ coi việc sửa chữa vùng cấy là bắt buộc chứ không phải tùy chọn."
           },
           {
             "type": "paragraph",
@@ -1806,11 +1778,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Bệnh nhân có các mảnh ghép lớn dạng búi."
-          },
-          {
-            "type": "paragraph",
-            "text": "và 3) triệt lông bằng laser để giảm không xâm lấn các nang tóc có sắc tố không mong muốn (Hình 6.6 và 6., Bảng 6.1). Trong buổi tư vấn, tất cả lựa chọn cần được trao đổi với bệnh nhân. Mức độ cải thiện thẩm mỹ và số lượng quy trình thủ thuật cần thiết phải được thảo luận. Như với mọi quy trình cấy tóc, điều thiết yếu là bệnh nhân và bác sĩ phải có kỳ vọng thực tế về những gì quy trình chỉnh sửa có thể và không thể đạt được."
+            "text": "Bệnh nhân có các mảnh ghép lớn dạng búi và 3) triệt lông bằng laser để giảm không xâm lấn các nang tóc có sắc tố không mong muốn (Hình 6.6 và 6., Bảng 6.1). Trong buổi tư vấn, tất cả lựa chọn cần được trao đổi với bệnh nhân. Mức độ cải thiện thẩm mỹ và số lượng quy trình thủ thuật cần thiết phải được thảo luận. Như với mọi quy trình cấy tóc, điều thiết yếu là bệnh nhân và bác sĩ phải có kỳ vọng thực tế về những gì quy trình chỉnh sửa có thể và không thể đạt được."
           },
           {
             "type": "paragraph",
@@ -1981,7 +1949,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "tác giả Nina Otberg, MD, Andreas Finner, MD, và Jerry Shapiro, MD"
+            "text": "Tác giả Nina Otberg, MD, Andreas Finner, MD, và Jerry Shapiro, MD"
           },
           {
             "type": "subheading",
@@ -2049,7 +2017,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "rụng tóc có sẹo, cần hai mẫu sinh thiết để xác định chắc chắn chẩn đoán."
+            "text": "Rụng tóc có sẹo, cần hai mẫu sinh thiết để xác định chắc chắn chẩn đoán."
           },
           {
             "type": "paragraph",
@@ -2114,7 +2082,7 @@ window.BOOK_CHAPTERS = [
         "blocks": [
           {
             "type": "paragraph",
-            "text": "kiểu hình lâm sàng dạng lưới so với DLE. Tuy nhiên, thường gặp các đặc điểm lâm sàng chồng lấp với DLE. Bệnh nhân than phiền ngứa, cảm giác nóng rát và nhạy cảm ở da đầu."
+            "text": "Kiểu hình lâm sàng dạng lưới so với DLE. Tuy nhiên, thường gặp các đặc điểm lâm sàng chồng lấp với DLE. Bệnh nhân than phiền ngứa, cảm giác nóng rát và nhạy cảm ở da đầu."
           },
           {
             "type": "paragraph",
@@ -2168,7 +2136,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "tuyến bã. Ở giai đoạn bệnh muộn hơn, các nang lông bị thay thế hoàn toàn bằng các dải xơ. Khác với DLE và LPP, viêm da vùng ranh giới (interface dermatitis) thường không có, và sợi chun (elastic fibers) được bảo tồn và dày lên trong PPB. Xử trí và Điều trị Triamcinolone acetonide tiêm nội tổn thương ở nồng độ 10 mg/cc mỗi bốn đến sáu tuần phối hợp với corticosteroid bôi tại chỗ là lựa chọn điều trị đầu tay. Hydroxychloroquine, prednisone đường uống và isotretinoin đã cho thấy một số hiệu quả trong điều trị PPB. Phẫu thuật phục hồi tóc là một lựa chọn cho PPB nếu tình trạng ổn định khi không điều trị và bệnh nhân có nguồn tóc hiến phù hợp. Vì các dấu hiệu và triệu chứng viêm trên lâm sàng thường không có, mức độ hoạt động của bệnh đôi khi khó đánh giá. Chụp ảnh, nghiệm pháp giật tóc nhẹ và đo kích thước tổn thương có thể giúp xác định các các vùng bệnh đang hoạt động. Một vùng thử nghiệm nhỏ với số lượng mảnh ghép hạn chế (hai mươi đến ba mươi mảnh ghép trên cm2 với tổng số tối đa 100 mảnh ghép) sáu tháng đến một năm trước một buổi cấy lớn hơn sẽ giúp giảm thiểu nguy cơ tiến triển bệnh và bảo đảm thành công của thủ thuật cấy tóc (Hình 7.4A,B)."
+            "text": "Tuyến bã. Ở giai đoạn bệnh muộn hơn, các nang lông bị thay thế hoàn toàn bằng các dải xơ. Khác với DLE và LPP, viêm da vùng ranh giới (interface dermatitis) thường không có, và sợi chun (elastic fibers) được bảo tồn và dày lên trong PPB. Xử trí và Điều trị Triamcinolone acetonide tiêm nội tổn thương ở nồng độ 10 mg/cc mỗi bốn đến sáu tuần phối hợp với corticosteroid bôi tại chỗ là lựa chọn điều trị đầu tay. Hydroxychloroquine, prednisone đường uống và isotretinoin đã cho thấy một số hiệu quả trong điều trị PPB. Phẫu thuật phục hồi tóc là một lựa chọn cho PPB nếu tình trạng ổn định khi không điều trị và bệnh nhân có nguồn tóc hiến phù hợp. Vì các dấu hiệu và triệu chứng viêm trên lâm sàng thường không có, mức độ hoạt động của bệnh đôi khi khó đánh giá. Chụp ảnh, nghiệm pháp giật tóc nhẹ và đo kích thước tổn thương có thể giúp xác định các các vùng bệnh đang hoạt động. Một vùng thử nghiệm nhỏ với số lượng mảnh ghép hạn chế (hai mươi đến ba mươi mảnh ghép trên cm2 với tổng số tối đa 100 mảnh ghép) sáu tháng đến một năm trước một buổi cấy lớn hơn sẽ giúp giảm thiểu nguy cơ tiến triển bệnh và bảo đảm thành công của thủ thuật cấy tóc (Hình 7.4A,B)."
           },
           {
             "type": "image",
@@ -2249,15 +2217,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "sinh như mupirocin, axit fusidic 1.5% và erythromycin 2%, và các chất làm sạch kháng khuẩn."
+            "text": "Sinh như mupirocin, axit fusidic 1.5% và erythromycin 2%, và các chất làm sạch kháng khuẩn."
           },
           {
             "type": "paragraph",
-            "text": "giúp giảm viêm và các triệu chứng ngứa, rát, đau. nồng độ 10 mg/cc mỗi 4 đến 6 tuần có thể giúp giảm viêm và làm giảm các triệu chứng như ngứa, nóng rát và đau. bệnh lẫn khởi phát FD đều xảy ra sau phẫu thuật da đầu, cấy tóc."
-          },
-          {
-            "type": "paragraph",
-            "text": "các thuốc kháng khuẩn đã được mô tả là hữu ích."
+            "text": "Giúp giảm viêm và các triệu chứng ngứa, rát, đau. nồng độ 10 mg/cc mỗi 4 đến 6 tuần có thể giúp giảm viêm và làm giảm các triệu chứng như ngứa, nóng rát và đau. bệnh lẫn khởi phát FD đều xảy ra sau phẫu thuật da đầu, cấy tóc các thuốc kháng khuẩn đã được mô tả là hữu ích."
           },
           {
             "type": "image",
@@ -2279,7 +2243,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "nam giới da trắng. Cơ chế bệnh sinh của DF có thể bao gồm tắc nang lông, bã nhờn, androgen, bội nhiễm vi khuẩn dary bacterial overpopulation) cũng như đáp ứng bất thường của vật chủ với kháng nguyên vi khuẩn. Biểu hiện lâm sàng DF thường biểu hiện với các nốt bùng nhùng, áp xe và đường xoang, thường xuyên có hiện tượng tự phát chảy mủ, cũng như kèm theo ban đỏ- đỏ, sẩn nang lông và mụn mủ. Các tổn thương ban đầu thường gặp ở vùng đỉnh đầu và da đầu vùng chẩm."
+            "text": "Nam giới da trắng. Cơ chế bệnh sinh của DF có thể bao gồm tắc nang lông, bã nhờn, androgen, bội nhiễm vi khuẩn dary bacterial overpopulation) cũng như đáp ứng bất thường của vật chủ với kháng nguyên vi khuẩn. Biểu hiện lâm sàng DF thường biểu hiện với các nốt bùng nhùng, áp xe và đường xoang, thường xuyên có hiện tượng tự phát chảy mủ, cũng như kèm theo ban đỏ- đỏ, sẩn nang lông và mụn mủ. Các tổn thương ban đầu thường gặp ở vùng đỉnh đầu và da đầu vùng chẩm."
           },
           {
             "type": "paragraph",
@@ -2287,7 +2251,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Bệnh mạn, tái phát có thể gây rụng tóc sẹo, sẹo phì đại, lồi. Tiến triển mạn, tái phát có thể gây rụng tóc có sẹo, có thể xuất hiện dưới dạng sẹo phì đại hoặc sẹo lồi. Mô bệnh học Đặc điểm mô học chính là thâm nhiễm trong nang lông và thâm nhiễm bạch cầu trung tính quanh nang lông kèm tắc nghẽn nang lông ở tổn thương sớm. Ở các giai đoạn tiến triển hơn, các đường rò xoang thông nối nhau lót bởi biểu mô vảy, thủng nang lông, và áp xe quanh nang lông cũng như trung bì sâu là những dấu hiệu điển hình. Xử trí và Điều trị Điều trị đa mô thức đã được báo cáo mang lại kết quả thành công; bao gồm việc sử dụng kháng sinh toàn thân, như minocycline, tetracycline, cloxacillin, erythromycin, cephalosporin hoặc clindamycin, corticosteroid tiêm trong tổn thương (intralesional corticosteroids) và prednisolone uống. Lợi ích của kháng sinh toàn thân nhiều khả năng là do tác dụng chống viêm hơn là do tác dụng kháng khuẩn. Isotretinoin với liều 0. mg/kg/ngày đã cho thấy sự thuyên giảm kéo dài. Rạch và dẫn lưu các nốt đau, kháng trị, khâu thông túi kèm nạo thành nang, cắt bỏ toàn bộ da đầu kèm ghép da"
+            "text": "Bệnh mạn, tái phát có thể gây rụng tóc sẹo, sẹo phì đại, lồi. Tiến triển mạn, tái phát có thể gây rụng tóc có sẹo, có thể xuất hiện dưới dạng sẹo phì đại hoặc sẹo lồi. Mô bệnh học Đặc điểm mô học chính là thâm nhiễm trong nang lông và thâm nhiễm bạch cầu trung tính quanh nang lông kèm tắc nghẽn nang lông ở tổn thương sớm. Ở các giai đoạn tiến triển hơn, các đường rò xoang thông nối nhau lót bởi biểu mô vảy, thủng nang lông, và áp xe quanh nang lông cũng như trung bì sâu là những dấu hiệu điển hình. Xử trí và Điều trị Điều trị đa mô thức đã được báo cáo mang lại kết quả thành công; bao gồm việc sử dụng kháng sinh toàn thân, như minocycline, tetracycline, cloxacillin, erythromycin, cephalosporin hoặc clindamycin, corticosteroid tiêm trong tổn thương (intralesional corticosteroids) và prednisolone uống. Lợi ích của kháng sinh toàn thân nhiều khả năng là do tác dụng chống viêm hơn là do tác dụng kháng khuẩn. Isotretinoin với liều 0. mg/kg/ngày đã cho thấy sự thuyên giảm kéo dài. Rạch và dẫn lưu các nốt đau, kháng trị, khâu thông túi kèm nạo thành nang, cắt bỏ toàn bộ da đầu kèm ghép da đã được báo cáo nhưng chỉ nên là ngoại lệ cho các trường hợp nặng và kháng trị. Thu gọn da đầu có thể được cân nhắc cho các vùng đã ổn định nhỏ hơn. Phẫu thuật phục hồi tóc có thể đặc biệt khó khăn do mô sẹo phì đại hoặc sẹo lồi. Một vùng thử nghiệm nhỏ có thể giúp ước tính tỷ lệ sống của mảnh ghép."
           },
           {
             "type": "image",
@@ -2298,10 +2262,6 @@ window.BOOK_CHAPTERS = [
             "caption": "Hình minh họa trang 70 — Phẫu thuật Cấy tóc (Marc R. Avram & Nicole E. Rogers)",
             "chapter": "7",
             "source": "Tài liệu dịch tiếng Việt — Phẫu thuật Cấy tóc (Marc R. Avram & Nicole E. Rogers)."
-          },
-          {
-            "type": "paragraph",
-            "text": "đã được báo cáo nhưng chỉ nên là ngoại lệ cho các trường hợp nặng và kháng trị. Thu gọn da đầu có thể được cân nhắc cho các vùng đã ổn định nhỏ hơn. Phẫu thuật phục hồi tóc có thể đặc biệt khó khăn do mô sẹo phì đại hoặc sẹo lồi. Một vùng thử nghiệm nhỏ có thể giúp ước tính tỷ lệ sống của mảnh ghép."
           },
           {
             "type": "subheading",
@@ -2339,7 +2299,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "kháng sinh toàn thân, và isotretinoin đường uống. Phẫu thuật phục hồi tóc có thể được cân nhắc cho các tổn thương đã ngừng tiến triển. Tóm tắt Rụng tóc có sẹo nguyên phát có thể do nhiều rối loạn nang tóc do viêm ở da đầu gây ra, dẫn đến sự phá hủy tuyến bã."
+            "text": "Kháng sinh toàn thân, và isotretinoin đường uống. Phẫu thuật phục hồi tóc có thể được cân nhắc cho các tổn thương đã ngừng tiến triển. Tóm tắt Rụng tóc có sẹo nguyên phát có thể do nhiều rối loạn nang tóc do viêm ở da đầu gây ra, dẫn đến sự phá hủy tuyến bã."
           },
           {
             "type": "paragraph",
@@ -2396,7 +2356,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "thay đổi đặc hiệu, và việc phát hiện bệnh lý nền có thể khó khăn. Trên lâm sàng, lỗ nang lông biến mất, và mô bệnh học cho thấy xơ sẹo lan rộng kèm xơ hóa, mất sợi chun và các cấu trúc phần phụ."
+            "text": "Thay đổi đặc hiệu, và việc phát hiện bệnh lý nền có thể khó khăn. Trên lâm sàng, lỗ nang lông biến mất, và mô bệnh học cho thấy xơ sẹo lan rộng kèm xơ hóa, mất sợi chun và các cấu trúc phần phụ."
           },
           {
             "type": "paragraph",
@@ -2448,7 +2408,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Ở giai đoạn bệnh hoạt động, điều trị đầy đủ, kịp thời có thể ngăn tiến triển rụng tóc và nguy cơ"
+            "text": "Ở giai đoạn bệnh hoạt động, điều trị đầy đủ, kịp thời có thể ngăn tiến triển rụng tóc và nguy cơ cias. Am J Dermatopathol 2006; 28: 236–59."
           },
           {
             "type": "image",
@@ -2462,11 +2422,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "cias. Am J Dermatopathol 2006; 28: 236–59."
-          },
-          {
-            "type": "paragraph",
-            "text": "findings and treatment. Clin Dermatol 2001; 19: 211–5."
+            "text": "Findings and treatment. Clin Dermatol 2001; 19: 211–5."
           },
           {
             "type": "paragraph",
@@ -2565,7 +2521,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "matology 1997; 192: 334–6."
+            "text": "Matology 1997; 192: 334–6."
           },
           {
             "type": "paragraph",
@@ -2589,7 +2545,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "tol Ther 2004; 17: 164–76."
+            "text": "Tol Ther 2004; 17: 164–76."
           }
         ]
       },
@@ -2600,15 +2556,15 @@ window.BOOK_CHAPTERS = [
         "blocks": [
           {
             "type": "paragraph",
-            "text": "trellon P, Ruiz-Maldonado R. Lupus ban đỏ dạng đĩa ở trẻ em: đặc điểm lâm sàng, mô bệnh học, theo dõi 27 ca bệnh. Pediatr Dermatol 2003; 20: 103–7. u vàng kết hợp với lupus ban đỏ dạng đĩa. J Cutan Pathol 1992; 19: 156–8. Các dấu ấn trong lupus ban đỏ ở da chỉ điểm tổn thương hệ thống. Nghiên cứu đa trung tâm 296 bệnh nhân. Acta Derm Venereol 1997; 77: 305–8."
+            "text": "Trellon P, Ruiz-Maldonado R. Lupus ban đỏ dạng đĩa ở trẻ em: đặc điểm lâm sàng, mô bệnh học, theo dõi 27 ca bệnh. Pediatr Dermatol 2003; 20: 103–7. u vàng kết hợp với lupus ban đỏ dạng đĩa. J Cutan Pathol 1992; 19: 156–8. Các dấu ấn trong lupus ban đỏ ở da chỉ điểm tổn thương hệ thống. Nghiên cứu đa trung tâm 296 bệnh nhân. Acta Derm Venereol 1997; 77: 305–8."
           },
           {
             "type": "paragraph",
-            "text": "sang thương lupus ban đỏ dạng đĩa. Cutis 1985; 19. Sulica VI KG. Ung thư biểu mô tế bào vảy da đầu phát sinh trên sang thương lupus ban đỏ dạng đĩa. Am mô học theo phân tích mô hình. Clin Dermatol 2001; kỹ thuật và phác đồ ứng dụng trong chẩn đoán rụng tóc. Adv Dermatol 1994; 9:"
+            "text": "Sang thương lupus ban đỏ dạng đĩa. Cutis 1985; 19. Sulica VI KG. Ung thư biểu mô tế bào vảy da đầu phát sinh trên sang thương lupus ban đỏ dạng đĩa. Am mô học theo phân tích mô hình. Clin Dermatol 2001; kỹ thuật và phác đồ ứng dụng trong chẩn đoán rụng tóc. Adv Dermatol 1994; 9:"
           },
           {
             "type": "paragraph",
-            "text": "loại dựa trên tiêu chuẩn vi thể. J Cutan Pathol H. Điều trị lupus ban đỏ ở da bằng đánh giá isotretinoin trong lupus ban đỏ ở da mạn móng, thực quản và mắt ở bệnh nhân bị lichen phẳng ở miệng. Oral Surg Oral Med Oral Pathol 27. Tan E MM, Ball N, Shapiro J. Rụng tóc có sẹo nguyên Lichen phẳng nang lông: báo cáo 30 ca và tổng quan y văn. Int J Dermatol 2003; 74: 784–6."
+            "text": "Loại dựa trên tiêu chuẩn vi thể. J Cutan Pathol H. Điều trị lupus ban đỏ ở da bằng đánh giá isotretinoin trong lupus ban đỏ ở da mạn móng, thực quản và mắt ở bệnh nhân bị lichen phẳng ở miệng. Oral Surg Oral Med Oral Pathol 27. Tan E MM, Ball N, Shapiro J. Rụng tóc có sẹo nguyên Lichen phẳng nang lông: báo cáo 30 ca và tổng quan y văn. Int J Dermatol 2003; 74: 784–6."
           },
           {
             "type": "paragraph",
@@ -2636,7 +2592,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "response to rifampin. Cutis 1988; 42: 512–5."
+            "text": "Response to rifampin. Cutis 1988; 42: 512–5."
           },
           {
             "type": "paragraph",
@@ -2644,11 +2600,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "perifolliculitis capitis with osteomyelitis. Ann Plast Surg 1987; 18: 241–4."
+            "text": "Perifolliculitis capitis with osteomyelitis. Ann Plast Surg 1987; 18: 241–4."
           },
           {
             "type": "paragraph",
-            "text": "noma arising in dissecting perifolliculitis of the scalp."
+            "text": "Noma arising in dissecting perifolliculitis of the scalp."
           },
           {
             "type": "paragraph",
@@ -2656,11 +2612,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "a review of the literature. Dermatol Online J 2003; 9:8."
+            "text": "A review of the literature. Dermatol Online J 2003; 9:8."
           },
           {
             "type": "paragraph",
-            "text": "control with alternate-day corticosteroids. Ann Plast Surg 1980; 4: 166–9."
+            "text": "Control with alternate-day corticosteroids. Ann Plast Surg 1980; 4: 166–9."
           },
           {
             "type": "paragraph",
@@ -2668,11 +2624,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "male: a case report and review of the literature. Cutis 2001; 67: 37–40."
+            "text": "Male: a case report and review of the literature. Cutis 2001; 67: 37–40."
           },
           {
             "type": "paragraph",
-            "text": "ders. Dermatol Clin 1988; 6: 407–12."
+            "text": "Ders. Dermatol Clin 1988; 6: 407–12."
           },
           {
             "type": "paragraph",
@@ -2680,7 +2636,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "cytic folliculitis: the early lesion of acne necrotica (varitol 1989; 21: 323."
+            "text": "Cytic folliculitis: the early lesion of acne necrotica (varitol 1989; 21: 323."
           },
           {
             "type": "paragraph",
@@ -2692,7 +2648,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "transplantation to correct cleft lip moustache alopecia."
+            "text": "Transplantation to correct cleft lip moustache alopecia."
           },
           {
             "type": "paragraph",
@@ -2700,11 +2656,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "the scalp. Clin Plast Surg 1982; 9: 179–96."
+            "text": "The scalp. Clin Plast Surg 1982; 9: 179–96."
           },
           {
             "type": "paragraph",
-            "text": "scalp. Facial Plast Surg 1989; 6: 224–50."
+            "text": "Scalp. Facial Plast Surg 1989; 6: 224–50."
           },
           {
             "type": "paragraph",
@@ -2719,15 +2675,15 @@ window.BOOK_CHAPTERS = [
         "blocks": [
           {
             "type": "paragraph",
-            "text": "wide coup de sabre without cutaneous excision by Surg 1999; 104: 2108–11."
+            "text": "Wide coup de sabre without cutaneous excision by Surg 1999; 104: 2108–11."
           },
           {
             "type": "paragraph",
-            "text": "ing]. Hautarzt 2003; 54: 1185–9."
+            "text": "Ing]. Hautarzt 2003; 54: 1185–9."
           },
           {
             "type": "paragraph",
-            "text": "and Areas of Cicatricial Alopecia, Vol. 4. New York:"
+            "text": "And Areas of Cicatricial Alopecia, Vol. 4. New York:"
           },
           {
             "type": "paragraph",
@@ -2761,7 +2717,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "tác giả."
+            "text": "Tác giả."
           },
           {
             "type": "subheading",
@@ -2801,7 +2757,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Cấy lông mi có thể được sử dụng để cải thiện thẩm mỹ cũng như để tái tạo. Những ứng viên phù hợp cần thể hiện sự hiểu biết đầy đủ về các nguy cơ, lợi ích, lựa chọn thay thế và các di chứng"
+            "text": "Cấy lông mi có thể được sử dụng để cải thiện thẩm mỹ cũng như để tái tạo. Những ứng viên phù hợp cần thể hiện sự hiểu biết đầy đủ về các nguy cơ, lợi ích, lựa chọn thay thế và các di chứng thường gặp, đồng thời có kỳ vọng thực tế về kết quả của thủ thuật. Như với mọi thủ thuật thẩm mỹ, ứng viên cấy lông mi cũng cần được sàng lọc cẩn thận về rối loạn mặc cảm ngoại hình. Bệnh nhân có tiền sử tật nhổ tóc hoặc hành vi nhổ lông mày, lông mi ám ảnh có thể hưởng lợi từ thủ thuật này (Hình 8.3)."
           },
           {
             "type": "image",
@@ -2812,10 +2768,6 @@ window.BOOK_CHAPTERS = [
             "caption": "Hình minh họa trang 82 — Phẫu thuật Cấy tóc (Marc R. Avram & Nicole E. Rogers)",
             "chapter": "8",
             "source": "Tài liệu dịch tiếng Việt — Phẫu thuật Cấy tóc (Marc R. Avram & Nicole E. Rogers)."
-          },
-          {
-            "type": "paragraph",
-            "text": "thường gặp, đồng thời có kỳ vọng thực tế về kết quả của thủ thuật. Như với mọi thủ thuật thẩm mỹ, ứng viên cấy lông mi cũng cần được sàng lọc cẩn thận về rối loạn mặc cảm ngoại hình. Bệnh nhân có tiền sử tật nhổ tóc hoặc hành vi nhổ lông mày, lông mi ám ảnh có thể hưởng lợi từ thủ thuật này (Hình 8.3)."
           },
           {
             "type": "paragraph",
@@ -2837,7 +2789,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "bệnh nhân chấn thương. Bệnh nhân tật nhổ tóc đã hồi phục phải ‘‘không nhổ’’ ít nhất một năm và được cảnh báo rằng tái phát hành vi nhổ lông mi sẽ gây nguy cơ cho hàng mi cấy. Cần hỏi bệnh nhân về việc sử dụng mi nối dán keo và mi giả dạng dải, vì chúng có thể làm tổn hại mi hiện có cũng như mi đã cấy. Chống chỉ định tuyệt đối và chống chỉ định tương đối liệt kê ở Bảng 8.2."
+            "text": "Bệnh nhân chấn thương. Bệnh nhân tật nhổ tóc đã hồi phục phải ‘‘không nhổ’’ ít nhất một năm và được cảnh báo rằng tái phát hành vi nhổ lông mi sẽ gây nguy cơ cho hàng mi cấy. Cần hỏi bệnh nhân về việc sử dụng mi nối dán keo và mi giả dạng dải, vì chúng có thể làm tổn hại mi hiện có cũng như mi đã cấy. Chống chỉ định tuyệt đối và chống chỉ định tương đối liệt kê ở Bảng 8.2."
           },
           {
             "type": "subheading",
@@ -2872,7 +2824,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "l Thu hoạch nhỏ tiêm theo đường (ví dụ: 5 cm × 0. cm), đóng vết mổ kiểu trichophytic bằng một lớp khâu"
+            "text": "L Thu hoạch nhỏ tiêm theo đường (ví dụ: 5 cm × 0. cm), đóng vết mổ kiểu trichophytic bằng một lớp khâu"
           },
           {
             "type": "image",
@@ -2900,7 +2852,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "vắt chỉ Monocryl 5–0. Cắt bỏ vùng có kích thước này cho phép chọn lọc kỹ lưỡng các mảnh ghép chất lượng tốt nhất (chủ yếu đơn vị nang hai sợi). Phẫu tích l Kỹ thuật viên phẫu thuật #1: Các mảnh ghép đơn nang được cắt tỉa cực gọn cẩn thận dưới độ phóng đại cao, giữ lại chiều dài sợi tóc ~10 cm."
+            "text": "Vắt chỉ Monocryl 5–0. Cắt bỏ vùng có kích thước này cho phép chọn lọc kỹ lưỡng các mảnh ghép chất lượng tốt nhất (chủ yếu đơn vị nang hai sợi). Phẫu tích l Kỹ thuật viên phẫu thuật #1: Các mảnh ghép đơn nang được cắt tỉa cực gọn cẩn thận dưới độ phóng đại cao, giữ lại chiều dài sợi tóc ~10 cm."
           },
           {
             "type": "paragraph",
@@ -2908,7 +2860,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "l Kỹ thuật viên phẫu thuật #2: luồn thân tóc vào kim mắt Pháp (đơn hoặc đôi, tùy ý), giữ mảnh ghép ẩm bằng nước muối sinh lý trên bề mặt lạnh (Hình 8.8). HÌNH 8.6. Vẻ thẩm mỹ được cải thiện là nhờ tăng số lượng và chiều dài lông mi. Vùng nhận/Mí mắt l Có bằng chứng cho thấy tiêm gây tê bằng máy tính an toàn hơn (kiểm soát kim bằng đầu ngón tay qua tay cầm giúp hướng kim ra xa các cấu trúc nhạy cảm), thoải mái hơn (thấm thuốc chậm, được bộ vi xử lý máy tính kiểm soát nghĩa là bệnh nhân hầu như không cảm thấy mũi tiêm) và hiệu quả hơn (ít lãng phí thuốc tê và chấn thương tối thiểu cho mí mắt, vì chỉ cần một đến hai mũi tiêm cho mỗi mí) đối với bệnh nhân so với tiêm tay. Chúng tôi sử dụng hệ thống tiêm máy tính (CompuMed/The Wand) (lidocaine 2%"
+            "text": "L Kỹ thuật viên phẫu thuật #2: luồn thân tóc vào kim mắt Pháp (đơn hoặc đôi, tùy ý), giữ mảnh ghép ẩm bằng nước muối sinh lý trên bề mặt lạnh (Hình 8.8). HÌNH 8.6. Vẻ thẩm mỹ được cải thiện là nhờ tăng số lượng và chiều dài lông mi. Vùng nhận/Mí mắt l Có bằng chứng cho thấy tiêm gây tê bằng máy tính an toàn hơn (kiểm soát kim bằng đầu ngón tay qua tay cầm giúp hướng kim ra xa các cấu trúc nhạy cảm), thoải mái hơn (thấm thuốc chậm, được bộ vi xử lý máy tính kiểm soát nghĩa là bệnh nhân hầu như không cảm thấy mũi tiêm) và hiệu quả hơn (ít lãng phí thuốc tê và chấn thương tối thiểu cho mí mắt, vì chỉ cần một đến hai mũi tiêm cho mỗi mí) đối với bệnh nhân so với tiêm tay. Chúng tôi sử dụng hệ thống tiêm máy tính (CompuMed/The Wand) (lidocaine 2%"
           },
           {
             "type": "image",
@@ -2932,15 +2884,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Phẫu thuật cấy tóc tháng sau phẫu thuật cấy lông mi với hai mươi lăm sợi mỗi mí mắt."
+            "text": "Phẫu thuật cấy tóc tháng sau phẫu thuật cấy lông mi với hai mươi lăm sợi mỗi mí mắt với epinephrine 1:100.000), bắt đầu bằng một sẩn phù ở bờ ngoài mí mắt, sau đó đi nông và hướng vào trong dọc theo mí mắt song song với bờ mí trong khi quan sát đầu kim ở mọi thời điểm. Thuốc tê tại chỗ được phân tán khắp mí mắt bằng cách xoa bóp chậm và nhẹ nhàng."
           },
           {
             "type": "paragraph",
-            "text": "với epinephrine 1:100.000), bắt đầu bằng một sẩn phù ở bờ ngoài mí mắt, sau đó đi nông và hướng vào trong dọc theo mí mắt song song với bờ mí trong khi quan sát đầu kim ở mọi thời điểm. Thuốc tê tại chỗ được phân tán khắp mí mắt bằng cách xoa bóp chậm và nhẹ nhàng."
-          },
-          {
-            "type": "paragraph",
-            "text": "l Phẫu thuật viên: Sử dụng kính lúp phóng đại và một kim mắt Pháp chuyên dụng nhỏ, bắt đầu thực hiện cấy ghép. Cần chú ý đảm bảo đúng hướng, vị trí và độ cong. Khuyến cáo kiểu vào kim so le, thoát kim giữa các lông mi hiện có tại bờ mí mắt. BẢNG 8.2. Chống chỉ định Chống chỉ định tuyệt đối (ứng viên không phù hợp) -Tật nhổ tóc (đang hoạt động hoặc trong vòng 1 năm) -Viêm mí mắt/bờ mí (đang hoạt động hoặc trong 1 năm) -Rối loạn chảy máu -Rối loạn mặc cảm ngoại hình -Bộ da đầu/rụng tóc toàn thể Chống chỉ định tương đối (có thể làm thủ thuật khó hơn hoặc kết quả khó dự đoán hơn) -Thuốc làm loãng máu -Tăng huyết áp -Khó lành thương -Rụng tóc từng mảng ở mí mắt -Các bệnh tự miễn ảnh hưởng đến mắt, mí mắt hoặc tuyến lệ -Chiều dài tóc da đầu <4 cm -Bất thường giải phẫu mí (2° thứ phát sau chấn thương) -Bệnh nhân hiểu kém về việc chăm sóc lông mi thường quy -Tóc vùng cho rất “xoăn tít” hoặc tóc rất thô, thẳng 1) Đưa kim vào (cách bờ mí ~6–9 mm), đi nông về phía bờ mí mắt 2) Đầu kim thoát ra tại bờ mí (Hình 8.9) 3) Tháo sợi tóc khỏi kim mắt và chuyển kim rỗng ra khỏi phẫu trường (để KTV #2 xỏ lại) 4) Kéo tóc qua theo chuyển động hướng lên/thẳng đứng, định hướng độ cong của tóc và gốc nang phù hợp 5) Gốc nang phải được đặt dưới da, ngay quá điểm vào kim. 6) Cắt tỉa tóc đến chiều dài ~2. cm 7) Lặp lại."
+            "text": "L Phẫu thuật viên: Sử dụng kính lúp phóng đại và một kim mắt Pháp chuyên dụng nhỏ, bắt đầu thực hiện cấy ghép. Cần chú ý đảm bảo đúng hướng, vị trí và độ cong. Khuyến cáo kiểu vào kim so le, thoát kim giữa các lông mi hiện có tại bờ mí mắt. BẢNG 8.2. Chống chỉ định Chống chỉ định tuyệt đối (ứng viên không phù hợp) -Tật nhổ tóc (đang hoạt động hoặc trong vòng 1 năm) -Viêm mí mắt/bờ mí (đang hoạt động hoặc trong 1 năm) -Rối loạn chảy máu -Rối loạn mặc cảm ngoại hình -Bộ da đầu/rụng tóc toàn thể Chống chỉ định tương đối (có thể làm thủ thuật khó hơn hoặc kết quả khó dự đoán hơn) -Thuốc làm loãng máu -Tăng huyết áp -Khó lành thương -Rụng tóc từng mảng ở mí mắt -Các bệnh tự miễn ảnh hưởng đến mắt, mí mắt hoặc tuyến lệ -Chiều dài tóc da đầu <4 cm -Bất thường giải phẫu mí (2° thứ phát sau chấn thương) -Bệnh nhân hiểu kém về việc chăm sóc lông mi thường quy -Tóc vùng cho rất “xoăn tít” hoặc tóc rất thô, thẳng 1) Đưa kim vào (cách bờ mí ~6–9 mm), đi nông về phía bờ mí mắt 2) Đầu kim thoát ra tại bờ mí (Hình 8.9) 3) Tháo sợi tóc khỏi kim mắt và chuyển kim rỗng ra khỏi phẫu trường (để KTV #2 xỏ lại) 4) Kéo tóc qua theo chuyển động hướng lên/thẳng đứng, định hướng độ cong của tóc và gốc nang phù hợp 5) Gốc nang phải được đặt dưới da, ngay quá điểm vào kim. 6) Cắt tỉa tóc đến chiều dài ~2. cm 7) Lặp lại."
           },
           {
             "type": "paragraph",
@@ -2962,7 +2910,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "lúc này để giảm thiểu chấn thương cho lông mi đã cấy."
+            "text": "Lúc này để giảm thiểu chấn thương cho lông mi đã cấy."
           },
           {
             "type": "subheading",
@@ -3065,11 +3013,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "org/PDF/ISHRS_Practice_Census_Survey_Report_2007."
+            "text": "Org/PDF/ISHRS_Practice_Census_Survey_Report_2007."
           },
           {
             "type": "paragraph",
-            "text": "pdf."
+            "text": "Pdf."
           },
           {
             "type": "paragraph",
@@ -3077,7 +3025,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "htm."
+            "text": "Htm."
           },
           {
             "type": "paragraph",
@@ -3085,7 +3033,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "thường được dung nạp tốt, với rất ít tác dụng phụ bất lợi được báo cáo. Các tác dụng phụ đã biết của các chất tương tự prostaglandin nhỏ mắt bao gồm sẫm màu da mi mắt và mống mắt, tình trạng này có thể vĩnh viễn cũng như gây kích ứng mắt. Việc ngừng điều trị sẽ dẫn đến đảo ngược hiệu quả mọc lông mi theo thời gian."
+            "text": "Thường được dung nạp tốt, với rất ít tác dụng phụ bất lợi được báo cáo. Các tác dụng phụ đã biết của các chất tương tự prostaglandin nhỏ mắt bao gồm sẫm màu da mi mắt và mống mắt, tình trạng này có thể vĩnh viễn cũng như gây kích ứng mắt. Việc ngừng điều trị sẽ dẫn đến đảo ngược hiệu quả mọc lông mi theo thời gian."
           },
           {
             "type": "paragraph",
@@ -3124,7 +3072,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "nhận thức được việc chăm sóc định kỳ cần thiết và được cung cấp các dịch vụ hỗ trợ (ví dụ: cắt tỉa, nhuộm màu và uốn mi), mức độ hài lòng với thủ thuật là cực kỳ cao. Do tính chất tinh tế của thủ thuật và nguy cơ xảy ra biến chứng vĩnh viễn, khuyến cáo rằng các bác sĩ và kỹ thuật viên không nên thực hiện phẫu thuật cấy lông mi trước khi được đào tạo chuyên môn phù hợp. Tác giả cũng khuyến khích tất cả bác sĩ lấy đồng thuận sau khi được giải thích đầy đủ từ mọi bệnh nhân yêu cầu phẫu thuật cấy lông mi, bao gồm các rủi ro, lợi ích, lựa chọn thay thế, cũng như kinh nghiệm của phẫu thuật viên thực hiện thủ thuật."
+            "text": "Nhận thức được việc chăm sóc định kỳ cần thiết và được cung cấp các dịch vụ hỗ trợ (ví dụ: cắt tỉa, nhuộm màu và uốn mi), mức độ hài lòng với thủ thuật là cực kỳ cao. Do tính chất tinh tế của thủ thuật và nguy cơ xảy ra biến chứng vĩnh viễn, khuyến cáo rằng các bác sĩ và kỹ thuật viên không nên thực hiện phẫu thuật cấy lông mi trước khi được đào tạo chuyên môn phù hợp. Tác giả cũng khuyến khích tất cả bác sĩ lấy đồng thuận sau khi được giải thích đầy đủ từ mọi bệnh nhân yêu cầu phẫu thuật cấy lông mi, bao gồm các rủi ro, lợi ích, lựa chọn thay thế, cũng như kinh nghiệm của phẫu thuật viên thực hiện thủ thuật."
           },
           {
             "type": "image",
@@ -3138,11 +3086,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "reconstructive procedure trends. http://www.plasticsurgery."
+            "text": "Reconstructive procedure trends. http://www.plasticsurgery."
           },
           {
             "type": "paragraph",
-            "text": "zur Wimpernbildung. Dtch Med Wochenschr. 1914; 19:958."
+            "text": "Zur Wimpernbildung. Dtch Med Wochenschr. 1914; 19:958."
           },
           {
             "type": "paragraph",
@@ -3154,7 +3102,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "as eyelashes. Review of the literature and a case report."
+            "text": "As eyelashes. Review of the literature and a case report."
           },
           {
             "type": "paragraph",
@@ -3166,7 +3114,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "on Eyelash Transplantation, Los Angeles CA, October 23, 2006."
+            "text": "On Eyelash Transplantation, Los Angeles CA, October 23, 2006."
           },
           {
             "type": "paragraph",
@@ -3174,11 +3122,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "sis in a patient treated with topical latanoprost. Cutis 2001; 67:109–110."
+            "text": "Sis in a patient treated with topical latanoprost. Cutis 2001; 67:109–110."
           },
           {
             "type": "paragraph",
-            "text": "lashes. Arch Ophthalmol. 1997; 115:1206–1208."
+            "text": "Lashes. Arch Ophthalmol. 1997; 115:1206–1208."
           },
           {
             "type": "paragraph",
@@ -3201,7 +3149,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "và tự thân. Carlos J. Puig, DO."
+            "text": "Và tự thân. Carlos J. Puig, DO."
           }
         ]
       }
@@ -3231,7 +3179,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "bởi Một trong những điều yên tâm nhất về phẫu thuật phục hồi tóc, đối với cả bệnh nhân và phẫu thuật viên, là nguy cơ biến chứng rất thấp. Dù không có hệ thống đăng ký nào theo dõi dữ liệu biến chứng phẫu thuật phục hồi tóc, đa số phẫu thuật viên báo cáo tỷ lệ biến chứng dưới 1%. Thậm chí tần suất mắc các tình huống cấp cứu đe dọa tính mạng còn thấp hơn nữa trong phẫu thuật phục hồi tóc. Trong ba mươi lăm năm qua, tác giả được thông báo qua trao đổi cá nhân về năm ca ngừng tim, dẫn dẫn đến ba ca tử vong, một ca khiếm khuyết thần kinh nặng, một hội chứng ‘‘khóa trong’’ và ba ca nhồi máu cơ tim xảy ra trong các thủ thuật phẫu thuật phục hồi tóc."
+            "text": "Bởi Một trong những điều yên tâm nhất về phẫu thuật phục hồi tóc, đối với cả bệnh nhân và phẫu thuật viên, là nguy cơ biến chứng rất thấp. Dù không có hệ thống đăng ký nào theo dõi dữ liệu biến chứng phẫu thuật phục hồi tóc, đa số phẫu thuật viên báo cáo tỷ lệ biến chứng dưới 1%. Thậm chí tần suất mắc các tình huống cấp cứu đe dọa tính mạng còn thấp hơn nữa trong phẫu thuật phục hồi tóc. Trong ba mươi lăm năm qua, tác giả được thông báo qua trao đổi cá nhân về năm ca ngừng tim, dẫn dẫn đến ba ca tử vong, một ca khiếm khuyết thần kinh nặng, một hội chứng ‘‘khóa trong’’ và ba ca nhồi máu cơ tim xảy ra trong các thủ thuật phẫu thuật phục hồi tóc."
           },
           {
             "type": "paragraph",
@@ -3291,7 +3239,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "tóc người chứng kiến không qua đào tạo y khoa chính quy, nhưng được đào tạo ở mức hỗ trợ sự sống cơ bản (BLS) có thể khử rung tim cho bệnh nhân càng sớm càng tốt trong hồi sức. Máy khử rung tim tự động (AED) là thiết bị hướng dẫn bằng giọng nói cho người vận hành qua quy trình dán các miếng điện cực, đọc và phân tích nhịp tim, đồng thời khuyến cáo về sự cần thiết khử rung tim cho bệnh nhân. Sau đó thiết bị nhắc người vận hành yêu cầu mọi người tham gia hồi sức tránh tiếp xúc hoàn toàn với bệnh nhân và nhấn nút sốc điện. Bác sĩ không còn cần phải duy trì kỹ năng đọc băng ghi nhịp tim nữa vì AED đã thực hiện việc đó thay cho họ. Vì có thể vận hành bởi người dân không chuyên, AED đã trở nên phổ biến tại khách sạn, sân bay, trường học, tòa án, trung tâm thương mại, bệnh viện và phòng khám bác sĩ. Vì khử rung tim sớm là một trong hai yếu tố duy nhất trong ACLS tương quan với tỷ lệ sống sót khi xuất viện, nên phẫu thuật viên phục hồi tóc tối thiểu cần có khả năng thực hiện BLS kèm khử rung tim. Biến số thứ ba thiết yếu cho sự phát triển kế hoạch ứng phó cấp cứu phù hợp cho một cơ sở phục hồi tóc là thời gian đáp ứng của lực lượng EMS. Thời gian lực lượng EMS di chuyển đến cơ sở càng lâu, bác sĩ càng cần có khả năng thực hiện xử trí chuyên sâu hơn. Hầu hết khu vực đô thị tại Hoa Kỳ có thời gian đáp ứng EMS là năm hoặc tám phút. Khi thời gian đáp ứng EMS kéo dài quá mười phút, phẫu thuật viên cấy tóc được khuyến cáo thực hiện ứng phó ở mức ACLS cho tình huống cấp cứu."
+            "text": "Tóc người chứng kiến không qua đào tạo y khoa chính quy, nhưng được đào tạo ở mức hỗ trợ sự sống cơ bản (BLS) có thể khử rung tim cho bệnh nhân càng sớm càng tốt trong hồi sức. Máy khử rung tim tự động (AED) là thiết bị hướng dẫn bằng giọng nói cho người vận hành qua quy trình dán các miếng điện cực, đọc và phân tích nhịp tim, đồng thời khuyến cáo về sự cần thiết khử rung tim cho bệnh nhân. Sau đó thiết bị nhắc người vận hành yêu cầu mọi người tham gia hồi sức tránh tiếp xúc hoàn toàn với bệnh nhân và nhấn nút sốc điện. Bác sĩ không còn cần phải duy trì kỹ năng đọc băng ghi nhịp tim nữa vì AED đã thực hiện việc đó thay cho họ. Vì có thể vận hành bởi người dân không chuyên, AED đã trở nên phổ biến tại khách sạn, sân bay, trường học, tòa án, trung tâm thương mại, bệnh viện và phòng khám bác sĩ. Vì khử rung tim sớm là một trong hai yếu tố duy nhất trong ACLS tương quan với tỷ lệ sống sót khi xuất viện, nên phẫu thuật viên phục hồi tóc tối thiểu cần có khả năng thực hiện BLS kèm khử rung tim. Biến số thứ ba thiết yếu cho sự phát triển kế hoạch ứng phó cấp cứu phù hợp cho một cơ sở phục hồi tóc là thời gian đáp ứng của lực lượng EMS. Thời gian lực lượng EMS di chuyển đến cơ sở càng lâu, bác sĩ càng cần có khả năng thực hiện xử trí chuyên sâu hơn. Hầu hết khu vực đô thị tại Hoa Kỳ có thời gian đáp ứng EMS là năm hoặc tám phút. Khi thời gian đáp ứng EMS kéo dài quá mười phút, phẫu thuật viên cấy tóc được khuyến cáo thực hiện ứng phó ở mức ACLS cho tình huống cấp cứu."
           },
           {
             "type": "subheading",
@@ -3398,11 +3346,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Đây là các thứ tự ưu tiên theo ABCD trong y học cấp cứu, được nêu trong khóa học BLS của Hiệp hội Tim mạch Hoa Kỳ: Đường thở, Hô hấp, Tuần hoàn và Khử rung tim. Quy tắc áp dụng phác đồ này rất đơn giản: Tìm ra, Xử lý, Kiểm tra lại..."
-          },
-          {
-            "type": "paragraph",
-            "text": "và nếu bệnh nhân không cải thiện thì bắt đầu lại và thực hiện lại toàn bộ quy trình."
+            "text": "Đây là các thứ tự ưu tiên theo ABCD trong y học cấp cứu, được nêu trong khóa học BLS của Hiệp hội Tim mạch Hoa Kỳ: Đường thở, Hô hấp, Tuần hoàn và Khử rung tim. Quy tắc áp dụng phác đồ này rất đơn giản: Tìm ra, Xử lý, Kiểm tra lại và nếu bệnh nhân không cải thiện thì bắt đầu lại và thực hiện lại toàn bộ quy trình."
           },
           {
             "type": "paragraph",
@@ -3526,8 +3470,8 @@ window.BOOK_CHAPTERS = [
             "text": "4. Mọi cơ sở phải có máy AED và mọi nhân viên phải biết vị trí cũng như cách sử dụng. 5. Mọi cơ sở thực hiện phẫu thuật phải có hộp hoặc xe thuốc cấp cứu gồm:"
           },
           {
-            "type": "paragraph",
-            "text": "a. Dụng cụ đường thở cấp cứu (mặt nạ bảo hộ, ống nội khí quản cỡ 6, 7, 8 và đèn soi thanh quản) b. Oxy bổ sung c."
+            "type": "bullet",
+            "text": "Dụng cụ đường thở cấp cứu (mặt nạ bảo hộ, ống nội khí quản cỡ 6, 7, 8 và đèn soi thanh quản) b. Oxy bổ sung c."
           },
           {
             "type": "paragraph",
@@ -3554,20 +3498,20 @@ window.BOOK_CHAPTERS = [
             "text": "Ghi chép người đã liên hệ và thời gian liên hệ."
           },
           {
-            "type": "paragraph",
-            "text": "b. Nếu chưa liên hệ dịch vụ cứu hộ, quản lý phòng khám sẽ liên hệ dịch vụ vận chuyển phù hợp để thực hiện vận chuyển bệnh nhân."
+            "type": "bullet",
+            "text": "Nếu chưa liên hệ dịch vụ cứu hộ, quản lý phòng khám sẽ liên hệ dịch vụ vận chuyển phù hợp để thực hiện vận chuyển bệnh nhân."
           },
           {
-            "type": "paragraph",
-            "text": "c. Điều phối viên điều dưỡng đặt phần mô hiến còn lại của bệnh nhân vào dung dịch bảo quản ưu tiên của bác sĩ, trong túi zip kín, đặt trong khay làm mát tiếp xúc gián tiếp, dán nhãn đầy đủ tên bệnh nhân, ngày và giờ lấy mô. Mô hiến phải luôn đi cùng bệnh nhân."
+            "type": "bullet",
+            "text": "Điều phối viên điều dưỡng đặt phần mô hiến còn lại của bệnh nhân vào dung dịch bảo quản ưu tiên của bác sĩ, trong túi zip kín, đặt trong khay làm mát tiếp xúc gián tiếp, dán nhãn đầy đủ tên bệnh nhân, ngày và giờ lấy mô. Mô hiến phải luôn đi cùng bệnh nhân."
           },
           {
-            "type": "paragraph",
-            "text": "d. Bác sĩ cơ hữu sẽ sắp xếp với cơ sở tiếp nhận để hoàn tất việc cấy mô ngay khi bác sĩ tiếp nhận đánh giá bệnh nhân đã ổn định."
+            "type": "bullet",
+            "text": "Bác sĩ cơ hữu sẽ sắp xếp với cơ sở tiếp nhận để hoàn tất việc cấy mô ngay khi bác sĩ tiếp nhận đánh giá bệnh nhân đã ổn định."
           },
           {
-            "type": "paragraph",
-            "text": "e. Điều phối viên điều dưỡng đảm bảo Bộ dụng cụ cấy ghép sơ tán khẩn cấp sẵn sàng cho bác sĩ và bệnh nhân tại địa điểm thay thế. Kính hiển vi cũng có thể cần chuyển theo để hoàn tất thủ thuật. Phẫu thuật cấy tóc hệ thần kinh tự chủ và dẫn đến giãn mạch và nhịp tim chậm. Chúng thường liên quan đến sự giảm pCO2 do tăng thông khí vì lo âu. Phản ứng này phổ biến hơn ở bệnh nhân phẫu thuật lần đầu, thường xảy ra trong giai đoạn gây tê hoặc giai đoạn lấy mô vùng cho của thủ thuật."
+            "type": "bullet",
+            "text": "Điều phối viên điều dưỡng đảm bảo Bộ dụng cụ cấy ghép sơ tán khẩn cấp sẵn sàng cho bác sĩ và bệnh nhân tại địa điểm thay thế. Kính hiển vi cũng có thể cần chuyển theo để hoàn tất thủ thuật. Phẫu thuật cấy tóc hệ thần kinh tự chủ và dẫn đến giãn mạch và nhịp tim chậm. Chúng thường liên quan đến sự giảm pCO2 do tăng thông khí vì lo âu. Phản ứng này phổ biến hơn ở bệnh nhân phẫu thuật lần đầu, thường xảy ra trong giai đoạn gây tê hoặc giai đoạn lấy mô vùng cho của thủ thuật."
           },
           {
             "type": "paragraph",
@@ -3658,7 +3602,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "of a dental patient in cardiac arrest. Aust Dent J."
+            "text": "Of a dental patient in cardiac arrest. Aust Dent J."
           },
           {
             "type": "paragraph",
@@ -3666,7 +3610,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "by very young, untrained children. Prehosp Emerg Care 2002;6:295–298."
+            "text": "By very young, untrained children. Prehosp Emerg Care 2002;6:295–298."
           },
           {
             "type": "paragraph",
@@ -3682,11 +3626,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "solutions. Hair Transplant Forum 2004;14:4."
+            "text": "Solutions. Hair Transplant Forum 2004;14:4."
           },
           {
             "type": "paragraph",
-            "text": "plant Forum 1993;3:4–5."
+            "text": "Plant Forum 1993;3:4–5."
           },
           {
             "type": "paragraph",
@@ -3724,7 +3668,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "bởi Nicole E. Rogers, MD và Marc R. Avram, MD"
+            "text": "Bởi Nicole E. Rogers, MD và Marc R. Avram, MD"
           },
           {
             "type": "subheading",
@@ -3748,11 +3692,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "HÌNH 10.2. Ví dụ về thiết bị của Welch Allyn dùng để soi da (Ảnh do Welch Allyn cung cấp)."
-          },
-          {
-            "type": "paragraph",
-            "text": "sự phản xạ do lớp sừng (stratum corneum) tạo ra. Bộ chuyển đổi DermLite II có thể được sử dụng riêng lẻ hoặc có thể gắn vào máy ảnh như Nikon Coolpix P5100 hoặc Sony DSC-W170. Việc lưu hình ảnh thành tệp kỹ thuật số giúp đánh giá chính xác mật độ tóc hoặc sử dụng hình ảnh cho mục đích khác. Nhà sản xuất cũng bán bộ năm lưới đo, có thể gắn vào máy ảnh. Vào ngày phẫu thuật, bác sĩ cấy tóc có thể dùng để chụp vùng cho (Hình 10.4). Sau đó, bác sĩ có thể dùng hình ảnh vào lúc khác hoặc cho mục đích khác ngoài lập kế hoạch phẫu thuật. Một thiết bị khác là Proscope HR (Bodelin Technologies, Lake Oswego, OR) được dùng trong y học cũng như trong nghiên cứu điều tra và pháp y. Thiết bị cầm tay, trọng lượng nhẹ này có hình dáng như một máy sấy tóc nhỏ và có thể đưa sát da đầu (Hình 10.5). Máy cũng có bộ đèn LED phân cực có thể chiếu lên vùng da đầu cần quan sát. Camera tích hợp truyền hình ảnh qua dây cáp lên màn hình máy tính thông qua phần mềm chuyên dụng đi kèm chương trình. Vì thiết bị có lỗ mở tới thấu kính và không ép dẹt sợi tóc bằng một tấm kính đơn, máy chụp được tóc ở góc mọc thẳng đứng tự nhiên (Hình 10.6)."
+            "text": "HÌNH 10.2. Ví dụ về thiết bị của Welch Allyn dùng để soi da (Ảnh do Welch Allyn cung cấp) sự phản xạ do lớp sừng (stratum corneum) tạo ra. Bộ chuyển đổi DermLite II có thể được sử dụng riêng lẻ hoặc có thể gắn vào máy ảnh như Nikon Coolpix P5100 hoặc Sony DSC-W170. Việc lưu hình ảnh thành tệp kỹ thuật số giúp đánh giá chính xác mật độ tóc hoặc sử dụng hình ảnh cho mục đích khác. Nhà sản xuất cũng bán bộ năm lưới đo, có thể gắn vào máy ảnh. Vào ngày phẫu thuật, bác sĩ cấy tóc có thể dùng để chụp vùng cho (Hình 10.4). Sau đó, bác sĩ có thể dùng hình ảnh vào lúc khác hoặc cho mục đích khác ngoài lập kế hoạch phẫu thuật. Một thiết bị khác là Proscope HR (Bodelin Technologies, Lake Oswego, OR) được dùng trong y học cũng như trong nghiên cứu điều tra và pháp y. Thiết bị cầm tay, trọng lượng nhẹ này có hình dáng như một máy sấy tóc nhỏ và có thể đưa sát da đầu (Hình 10.5). Máy cũng có bộ đèn LED phân cực có thể chiếu lên vùng da đầu cần quan sát. Camera tích hợp truyền hình ảnh qua dây cáp lên màn hình máy tính thông qua phần mềm chuyên dụng đi kèm chương trình. Vì thiết bị có lỗ mở tới thấu kính và không ép dẹt sợi tóc bằng một tấm kính đơn, máy chụp được tóc ở góc mọc thẳng đứng tự nhiên (Hình 10.6)."
           },
           {
             "type": "paragraph",
@@ -3764,7 +3704,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Nhiều bác sĩ báo cáo rằng hình ảnh phóng đại, phân cực của nang lông (hair follicle) trên cơ thể sống (in vivo) cung cấp manh mối chẩn đoán rụng tóc. Hầu hết bệnh nhân đến phẫu thuật cấy tóc đều mắc tình trạng rụng tóc nội tiết tố nam điển hình, biểu hiện bằng các nang lông thu nhỏ. Số khác có thể bị rụng tóc có sẹo, vấn đề được trình bày chi tiết trong một chương khác của sách này. Dù các bệnh lý này không loại trừ phẫu thuật cấy tóc, nhưng chỉ nên cấy khi tình trạng rụng tóc của bệnh nhân"
+            "text": "Nhiều bác sĩ báo cáo rằng hình ảnh phóng đại, phân cực của nang lông (hair follicle) trên cơ thể sống (in vivo) cung cấp manh mối chẩn đoán rụng tóc. Hầu hết bệnh nhân đến phẫu thuật cấy tóc đều mắc tình trạng rụng tóc nội tiết tố nam điển hình, biểu hiện bằng các nang lông thu nhỏ. Số khác có thể bị rụng tóc có sẹo, vấn đề được trình bày chi tiết trong một chương khác của sách này. Dù các bệnh lý này không loại trừ phẫu thuật cấy tóc, nhưng chỉ nên cấy khi tình trạng rụng tóc của bệnh nhân đã ổn định và không tiến triển. Trong các trường hợp này, dùng thấu kính phóng đại phân cực rất hữu ích để phát hiện tình trạng sẹo ở thượng bì da đầu. Rụng tóc có sẹo ly tâm trung tâm hay ‘‘lược nóng’’ (thường gặp ở phụ nữ Mỹ gốc Phi) có thể biểu hiện dạng da bóng và không còn nang lông. Lichen phẳng nang lông (LPP) có thể biểu hiện là da hồng ban kèm bong vảy nhẹ. Bệnh cũng có thể làm giảm số lượng nang lông thấy được tùy theo mức độ sẹo."
           },
           {
             "type": "image",
@@ -3788,10 +3728,6 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "đã ổn định và không tiến triển. Trong các trường hợp này, dùng thấu kính phóng đại phân cực rất hữu ích để phát hiện tình trạng sẹo ở thượng bì da đầu. Rụng tóc có sẹo ly tâm trung tâm hay ‘‘lược nóng’’ (thường gặp ở phụ nữ Mỹ gốc Phi) có thể biểu hiện dạng da bóng và không còn nang lông. Lichen phẳng nang lông (LPP) có thể biểu hiện là da hồng ban kèm bong vảy nhẹ. Bệnh cũng có thể làm giảm số lượng nang lông thấy được tùy theo mức độ sẹo."
-          },
-          {
-            "type": "paragraph",
             "text": "Tương tự, một số rối loạn tóc di truyền hoặc tự miễn có thể được quan sát bằng soi da phân cực."
           },
           {
@@ -3800,7 +3736,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "tóc thuôn nhọn, tóc gãy, chấm vàng và cụm sợi lông tơ (vellus hairs) ngắn. Bất thường cấu trúc tóc cũng có thể quan sát được. Monelethrix được nhận diện qua thân tóc có các đốt hình bầu dục đều và chỗ thắt ngắt quãng. Hội chứng Netherton (Netherton syndrome), với dấu hiệu nứt tóc lồng que (trichorrhexis invaginata) hay tóc tre, cũng có thể thấy. Ngoài ra, viêm da tiết bã (seborrheic dermatitis), vảy nến và tật nhổ tóc đều có thể được làm rõ thêm bằng đánh giá soi da."
+            "text": "Tóc thuôn nhọn, tóc gãy, chấm vàng và cụm sợi lông tơ (vellus hairs) ngắn. Bất thường cấu trúc tóc cũng có thể quan sát được. Monelethrix được nhận diện qua thân tóc có các đốt hình bầu dục đều và chỗ thắt ngắt quãng. Hội chứng Netherton (Netherton syndrome), với dấu hiệu nứt tóc lồng que (trichorrhexis invaginata) hay tóc tre, cũng có thể thấy. Ngoài ra, viêm da tiết bã (seborrheic dermatitis), vảy nến và tật nhổ tóc đều có thể được làm rõ thêm bằng đánh giá soi da."
           },
           {
             "type": "subheading",
@@ -3842,11 +3778,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Madison, NJ). Phẫu thuật cấy tóc HÌNH 10.6. Ảnh kỹ thuật số vùng da đầu chụp bằng thiết bị Proscope HRTM."
-          },
-          {
-            "type": "paragraph",
-            "text": "một điểm đặt trên da đầu, ví dụ cách 15 cm về phía sau tính từ vùng gian mày. Sau đó, sau sáu đến mười hai tháng dùng finasteride, minoxidil hoặc sau phẫu thuật cấy tóc, các ảnh tiếp theo có thể được chụp tại cùng vị trí đó và so sánh với ảnh ban đầu để nhằm đánh giá hiệu quả của các phương pháp điều trị khác nhau."
+            "text": "Madison, NJ). Phẫu thuật cấy tóc HÌNH 10.6. Ảnh kỹ thuật số vùng da đầu chụp bằng thiết bị Proscope HRTM một điểm đặt trên da đầu, ví dụ cách 15 cm về phía sau tính từ vùng gian mày. Sau đó, sau sáu đến mười hai tháng dùng finasteride, minoxidil hoặc sau phẫu thuật cấy tóc, các ảnh tiếp theo có thể được chụp tại cùng vị trí đó và so sánh với ảnh ban đầu để nhằm đánh giá hiệu quả của các phương pháp điều trị khác nhau."
           },
           {
             "type": "paragraph",
@@ -3911,7 +3843,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "ở thân tóc. Phương pháp này gồm gom tóc từ vùng vuông 2 cm × 2 cm (4 cm2) (Hình 10.10a) và đo diện tích mặt cắt ngang của bó tóc tạo thành (Hình 10.10b). Thiết bị dùng một lò xo bên trong để nén tóc đến cùng một lực định trước mỗi lần kích hoạt (Hình 10.11)."
+            "text": "Ở thân tóc. Phương pháp này gồm gom tóc từ vùng vuông 2 cm × 2 cm (4 cm2) (Hình 10.10a) và đo diện tích mặt cắt ngang của bó tóc tạo thành (Hình 10.10b). Thiết bị dùng một lò xo bên trong để nén tóc đến cùng một lực định trước mỗi lần kích hoạt (Hình 10.11)."
           },
           {
             "type": "paragraph",
@@ -4014,7 +3946,7 @@ window.BOOK_CHAPTERS = [
         "blocks": [
           {
             "type": "paragraph",
-            "text": "các khoảng cách khác nhau tính từ da đầu. Do đó, các phép đo tóc giữa các nghiên cứu cũng có thể thay đổi tùy theo việc nhà nghiên cứu đo chiều rộng tóc ở vị trí gần hay xa da đầu."
+            "text": "Các khoảng cách khác nhau tính từ da đầu. Do đó, các phép đo tóc giữa các nghiên cứu cũng có thể thay đổi tùy theo việc nhà nghiên cứu đo chiều rộng tóc ở vị trí gần hay xa da đầu."
           },
           {
             "type": "paragraph",
@@ -4050,11 +3982,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Phẫu thuật cấy tóc và nhuộm tóc da đầu."
-          },
-          {
-            "type": "paragraph",
-            "text": "đến ba ngày sau khi cắt nhằm xác định tóc giai đoạn anagen là tóc đang mọc và tóc giai đoạn telogen là tóc ngừng mọc (Hình 10.16). Nhiều ảnh hơn được chụp tại thời điểm ba và sáu tháng sau khi cắt. Bằng cách này, các nhà nghiên cứu không chỉ đo được mật độ và đường kính tóc như trên, mà còn đo được tốc độ mọc tóc (mm/ngày) và tỷ lệ anagen/telogen. Phần mềm được báo cáo đạt độ chính xác và độ lặp lại lên đến 99%, ngay cả giữa những người thực hiện khác nhau. Các nhà nghiên cứu đã áp dụng thiết bị này để đo hiệu quả của các phương pháp điều trị rụng tóc cũng như tăng lông và rậm lông. Một thiết bị khá mới gọi là Trichoscan Smart có thể đếm thủ công các đơn vị nang."
+            "text": "Phẫu thuật cấy tóc và nhuộm tóc da đầu đến ba ngày sau khi cắt nhằm xác định tóc giai đoạn anagen là tóc đang mọc và tóc giai đoạn telogen là tóc ngừng mọc (Hình 10.16). Nhiều ảnh hơn được chụp tại thời điểm ba và sáu tháng sau khi cắt. Bằng cách này, các nhà nghiên cứu không chỉ đo được mật độ và đường kính tóc như trên, mà còn đo được tốc độ mọc tóc (mm/ngày) và tỷ lệ anagen/telogen. Phần mềm được báo cáo đạt độ chính xác và độ lặp lại lên đến 99%, ngay cả giữa những người thực hiện khác nhau. Các nhà nghiên cứu đã áp dụng thiết bị này để đo hiệu quả của các phương pháp điều trị rụng tóc cũng như tăng lông và rậm lông. Một thiết bị khá mới gọi là Trichoscan Smart có thể đếm thủ công các đơn vị nang."
           },
           {
             "type": "subheading",
@@ -4112,7 +4040,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "matol. 2006; 55:799–806."
+            "text": "Matol. 2006; 55:799–806."
           },
           {
             "type": "paragraph",
@@ -4120,7 +4048,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "for measuring hair quantity, hair loss, and hair growth."
+            "text": "For measuring hair quantity, hair loss, and hair growth."
           },
           {
             "type": "paragraph",
@@ -4128,7 +4056,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "hair loss in women. Hair Transplant Forum Intl May/ June 2008."
+            "text": "Hair loss in women. Hair Transplant Forum Intl May/ June 2008."
           },
           {
             "type": "paragraph",
@@ -4165,7 +4093,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "dravram.com. Ảnh Trước và Sau Cấy Tóc Phẫu thuật cấy tóc mang lại mái tóc cấy trông tự nhiên đồng nhất cho cả nam và nữ."
+            "text": "Dravram.com. Ảnh Trước và Sau Cấy Tóc Phẫu thuật cấy tóc mang lại mái tóc cấy trông tự nhiên đồng nhất cho cả nam và nữ."
           },
           {
             "type": "paragraph",
@@ -4189,7 +4117,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "tóc cấy trông thiếu tự nhiên, kiểu ‘‘cắm búi’’ trên vùng da đầu trán. Điều này, với nhiều bệnh nhân, đã dẫn đến nỗi lo lắng mới về mặt thẩm mỹ và tâm lý."
+            "text": "Tóc cấy trông thiếu tự nhiên, kiểu ‘‘cắm búi’’ trên vùng da đầu trán. Điều này, với nhiều bệnh nhân, đã dẫn đến nỗi lo lắng mới về mặt thẩm mỹ và tâm lý."
           },
           {
             "type": "paragraph",

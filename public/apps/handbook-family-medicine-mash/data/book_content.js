@@ -811,7 +811,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "đa văn hóa Tất cả các cuộc tư vấn đều liên quan đến việc thu hẹp khoảng cách văn hóa do sự khác biệt về giá trị, niềm tin, hoàn cảnh kinh tế xã hội, trình độ học vấn hoặc cách sử dụng ngôn ngữ gây ra. Tại Nam Phi, khoảng cách đa văn hóa này thường khá lớn. Điều này không chỉ gây khó khăn cho bệnh nhân mà còn khiến người hành nghề y tế căng thẳng vì sự không chắc chắn. Cuộc tư vấn thường kéo dài hơn và điều này làm giảm sự kiên nhẫn của người hành nghề y tế, người luôn ý thức được thời gian có hạn. Bằng cách giải quyết các vấn đề đa văn hóa một cách chuyên nghiệp và tôn trọng, bạn có thể giành được sự tin tưởng của bệnh nhân và xây dựng mối quan hệ. Các khía cạnh mà người chuyên nghiệp cần xem xét bao gồm cách xưng hô chính xác, vai trò của những người thân thiết, niềm tin và những hạn chế liên quan đến thực phẩm và chế độ ăn uống, tôn giáo, thói quen vệ sinh cá nhân và trang phục phù hợp. Khi giao tiếp với bất kỳ bệnh nhân nào, hãy nhớ rằng những khía cạnh sau đây có thể giúp bạn hợp tác tốt hơn với họ:"
+            "text": "Đa văn hóa Tất cả các cuộc tư vấn đều liên quan đến việc thu hẹp khoảng cách văn hóa do sự khác biệt về giá trị, niềm tin, hoàn cảnh kinh tế xã hội, trình độ học vấn hoặc cách sử dụng ngôn ngữ gây ra. Tại Nam Phi, khoảng cách đa văn hóa này thường khá lớn. Điều này không chỉ gây khó khăn cho bệnh nhân mà còn khiến người hành nghề y tế căng thẳng vì sự không chắc chắn. Cuộc tư vấn thường kéo dài hơn và điều này làm giảm sự kiên nhẫn của người hành nghề y tế, người luôn ý thức được thời gian có hạn. Bằng cách giải quyết các vấn đề đa văn hóa một cách chuyên nghiệp và tôn trọng, bạn có thể giành được sự tin tưởng của bệnh nhân và xây dựng mối quan hệ. Các khía cạnh mà người chuyên nghiệp cần xem xét bao gồm cách xưng hô chính xác, vai trò của những người thân thiết, niềm tin và những hạn chế liên quan đến thực phẩm và chế độ ăn uống, tôn giáo, thói quen vệ sinh cá nhân và trang phục phù hợp. Khi giao tiếp với bất kỳ bệnh nhân nào, hãy nhớ rằng những khía cạnh sau đây có thể giúp bạn hợp tác tốt hơn với họ:"
           },
           {
             "type": "bullet",
@@ -1372,7 +1372,7 @@ window.BOOK_CHAPTERS = [
         "blocks": [
           {
             "type": "paragraph",
-            "text": "đoạn Đánh giá là bản tóm tắt có cơ sở về tình trạng gần đây nhất của bệnh nhân, có xem xét đến thông tin hiện có và kết luận của riêng bạn sau khi bạn đã suy luận và cấu trúc thông tin. Mục đích của việc đánh giá là xác định và mô tả rõ ràng tất cả những thách thức của bệnh nhân theo cách giúp bạn và bệnh nhân lập kế hoạch quản lý sức khỏe của họ."
+            "text": "Đoạn Đánh giá là bản tóm tắt có cơ sở về tình trạng gần đây nhất của bệnh nhân, có xem xét đến thông tin hiện có và kết luận của riêng bạn sau khi bạn đã suy luận và cấu trúc thông tin. Mục đích của việc đánh giá là xác định và mô tả rõ ràng tất cả những thách thức của bệnh nhân theo cách giúp bạn và bệnh nhân lập kế hoạch quản lý sức khỏe của họ."
           },
           {
             "type": "image",
@@ -1487,7 +1487,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "nhu cầu của riêng bạn."
+            "text": "Nhu cầu của riêng bạn."
           },
           {
             "type": "paragraph",
@@ -2229,7 +2229,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "đình Tư duy hướng đến gia đình là đặc điểm trung tâm, nổi bật của chăm sóc sức khỏe ban đầu hướng đến gia đình. Thực hành chăm sóc hướng đến gia đình không nhất thiết có nghĩa là có các thành viên gia đình trong phòng khám hoặc đến thăm nhà – mặc dù đôi khi nó bao gồm cả những điều này. Tư duy hướng đến gia đình là một cách tiếp cận đối với chăm sóc sức khỏe ban đầu thường quy cho từng bệnh nhân, coi gia đình hoặc hộ gia đình là một phần không thể thiếu trong việc thu thập thông tin, lập luận lâm sàng và chăm sóc bệnh nhân. Các chương trước đã nhấn mạnh tầm quan trọng của kỹ năng giao tiếp, lấy bệnh nhân làm trung tâm và các nguyên tắc của y học gia đình. Chúng tạo thành một phần kiến thức và kỹ năng cốt lõi cần thiết cho chăm sóc sức khỏe ban đầu hướng đến gia đình và sẽ không được nhắc lại ở đây. Chương này đề cập đến vai trò của gia đình trong sức khỏe và bệnh tật, nêu bật kiến thức và kỹ năng cần thiết để thực hành chăm sóc sức khỏe ban đầu hướng đến gia đình, và phác thảo cơ sở lý thuyết cho cách tiếp cận này. Sáu nghiên cứu minh họa tầm quan trọng của việc tư duy hướng đến gia đình trong thực hành chăm sóc sức khỏe ban đầu và bao gồm các bài tập thực hành để củng cố kiến thức và kỹ năng thiết yếu của bạn. Đáp án cho một số bài tập được trình bày trong sách giáo khoa, số khác nhằm khuyến khích suy ngẫm và tự học. Nhiều vấn đề thường gặp trong chăm sóc sức khỏe ban đầu không chỉ có một đáp án đúng duy nhất. Các biện pháp can thiệp của bạn sẽ bị ảnh hưởng bởi mức độ quan tâm, kiến thức và kỹ năng của bạn, sở thích và giá trị của bệnh nhân và gia đình họ, cũng như nguồn lực sẵn có. Hãy thảo luận câu trả lời của bạn với giảng viên và các chuyên gia giàu kinh nghiệm khác để tối đa hóa việc học tập của bạn. Cần lưu ý rằng việc sử dụng thuật ngữ \"gia đình\" trong văn bản này bao gồm bất kỳ nhóm gốc nào, tức là một nhóm thân thiết, nuôi dưỡng, cùng chia sẻ quá khứ, hiện tại và tương lai – gắn kết về mặt sinh học, pháp lý hoặc xã hội (McDaniel và cộng sự, 2005). Trong một số trường hợp, có thể nên xem xét hộ gia đình hơn là chỉ gia đình hạt nhân."
+            "text": "Đình Tư duy hướng đến gia đình là đặc điểm trung tâm, nổi bật của chăm sóc sức khỏe ban đầu hướng đến gia đình. Thực hành chăm sóc hướng đến gia đình không nhất thiết có nghĩa là có các thành viên gia đình trong phòng khám hoặc đến thăm nhà – mặc dù đôi khi nó bao gồm cả những điều này. Tư duy hướng đến gia đình là một cách tiếp cận đối với chăm sóc sức khỏe ban đầu thường quy cho từng bệnh nhân, coi gia đình hoặc hộ gia đình là một phần không thể thiếu trong việc thu thập thông tin, lập luận lâm sàng và chăm sóc bệnh nhân. Các chương trước đã nhấn mạnh tầm quan trọng của kỹ năng giao tiếp, lấy bệnh nhân làm trung tâm và các nguyên tắc của y học gia đình. Chúng tạo thành một phần kiến thức và kỹ năng cốt lõi cần thiết cho chăm sóc sức khỏe ban đầu hướng đến gia đình và sẽ không được nhắc lại ở đây. Chương này đề cập đến vai trò của gia đình trong sức khỏe và bệnh tật, nêu bật kiến thức và kỹ năng cần thiết để thực hành chăm sóc sức khỏe ban đầu hướng đến gia đình, và phác thảo cơ sở lý thuyết cho cách tiếp cận này. Sáu nghiên cứu minh họa tầm quan trọng của việc tư duy hướng đến gia đình trong thực hành chăm sóc sức khỏe ban đầu và bao gồm các bài tập thực hành để củng cố kiến thức và kỹ năng thiết yếu của bạn. Đáp án cho một số bài tập được trình bày trong sách giáo khoa, số khác nhằm khuyến khích suy ngẫm và tự học. Nhiều vấn đề thường gặp trong chăm sóc sức khỏe ban đầu không chỉ có một đáp án đúng duy nhất. Các biện pháp can thiệp của bạn sẽ bị ảnh hưởng bởi mức độ quan tâm, kiến thức và kỹ năng của bạn, sở thích và giá trị của bệnh nhân và gia đình họ, cũng như nguồn lực sẵn có. Hãy thảo luận câu trả lời của bạn với giảng viên và các chuyên gia giàu kinh nghiệm khác để tối đa hóa việc học tập của bạn. Cần lưu ý rằng việc sử dụng thuật ngữ \"gia đình\" trong văn bản này bao gồm bất kỳ nhóm gốc nào, tức là một nhóm thân thiết, nuôi dưỡng, cùng chia sẻ quá khứ, hiện tại và tương lai – gắn kết về mặt sinh học, pháp lý hoặc xã hội (McDaniel và cộng sự, 2005). Trong một số trường hợp, có thể nên xem xét hộ gia đình hơn là chỉ gia đình hạt nhân."
           }
         ]
       },
@@ -2672,7 +2672,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "đối với gia đình Gia đình của bệnh nhân bị mất chức năng vĩnh viễn đáng kể sẽ trải qua sự xáo trộn lớn và phải thích nghi để tránh rơi vào vòng xoáy tiêu cực (Hình 3.7). Các thành viên trong gia đình có thể trải qua nhiều mất mát khác nhau như mất các hoạt động xã hội, mất hy vọng và ước mơ về tương lai hoặc kế hoạch tận hưởng cuộc sống hưu trí. Điều này có thể dẫn đến sự cô lập. Người chăm sóc bệnh nhân đột quỵ có thể trải qua nhiều cung bậc cảm xúc khác nhau, chẳng hạn như lo lắng liệu họ có đang cung cấp sự chăm sóc tốt nhất hay không, thất vọng vì không thể phục hồi chức năng và tức giận vì cuộc sống bị xáo trộn. Có mối liên hệ chặt chẽ giữa việc thích nghi với khuyết tật và một số biến số tâm lý xã hội trong gia đình, bao gồm..."
+            "text": "Đối với gia đình Gia đình của bệnh nhân bị mất chức năng vĩnh viễn đáng kể sẽ trải qua sự xáo trộn lớn và phải thích nghi để tránh rơi vào vòng xoáy tiêu cực (Hình 3.7). Các thành viên trong gia đình có thể trải qua nhiều mất mát khác nhau như mất các hoạt động xã hội, mất hy vọng và ước mơ về tương lai hoặc kế hoạch tận hưởng cuộc sống hưu trí. Điều này có thể dẫn đến sự cô lập. Người chăm sóc bệnh nhân đột quỵ có thể trải qua nhiều cung bậc cảm xúc khác nhau, chẳng hạn như lo lắng liệu họ có đang cung cấp sự chăm sóc tốt nhất hay không, thất vọng vì không thể phục hồi chức năng và tức giận vì cuộc sống bị xáo trộn. Có mối liên hệ chặt chẽ giữa việc thích nghi với khuyết tật và một số biến số tâm lý xã hội trong gia đình, bao gồm..."
           },
           {
             "type": "paragraph",
@@ -2727,7 +2727,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "đoạn đầu của khuyết tật Các chiến lược can thiệp và điều trị sớm có sự tham gia của gia đình sẽ cải thiện kết quả (Crouch, 1987). Bác sĩ gia đình có vị trí thuận lợi để dự đoán các vấn đề gây căng thẳng cho gia đình và can thiệp sớm, ví dụ như bằng cách cung cấp thông tin và hỗ trợ, đồng thời huy động các nguồn lực khác. Việc thăm nhà giúp có được kiến thức trực tiếp về gia đình và cùng họ xây dựng kế hoạch quản lý toàn diện. Áp dụng các nguyên tắc thực hành gia đình như chăm sóc liên tục, toàn diện và phối hợp sẽ tạo điều kiện thuận lợi cho việc chăm sóc lấy gia đình làm trung tâm và sự tham gia của các thành viên khác trong nhóm chăm sóc ban đầu, chẳng hạn như chuyên viên trị liệu nghề nghiệp, chuyên viên vật lý trị liệu, nhân viên xã hội, điều dưỡng trưởng khu vực và nhân viên phục hồi chức năng cộng đồng, khi họ có mặt. Thách thức là cung cấp dịch vụ chăm sóc chất lượng cho những người mắc bệnh mãn tính hoặc khuyết tật và gia đình của họ, những người mà cuộc sống cũng bị gián đoạn (Bresick, Harvey, 1997)."
+            "text": "Đoạn đầu của khuyết tật Các chiến lược can thiệp và điều trị sớm có sự tham gia của gia đình sẽ cải thiện kết quả (Crouch, 1987). Bác sĩ gia đình có vị trí thuận lợi để dự đoán các vấn đề gây căng thẳng cho gia đình và can thiệp sớm, ví dụ như bằng cách cung cấp thông tin và hỗ trợ, đồng thời huy động các nguồn lực khác. Việc thăm nhà giúp có được kiến thức trực tiếp về gia đình và cùng họ xây dựng kế hoạch quản lý toàn diện. Áp dụng các nguyên tắc thực hành gia đình như chăm sóc liên tục, toàn diện và phối hợp sẽ tạo điều kiện thuận lợi cho việc chăm sóc lấy gia đình làm trung tâm và sự tham gia của các thành viên khác trong nhóm chăm sóc ban đầu, chẳng hạn như chuyên viên trị liệu nghề nghiệp, chuyên viên vật lý trị liệu, nhân viên xã hội, điều dưỡng trưởng khu vực và nhân viên phục hồi chức năng cộng đồng, khi họ có mặt. Thách thức là cung cấp dịch vụ chăm sóc chất lượng cho những người mắc bệnh mãn tính hoặc khuyết tật và gia đình của họ, những người mà cuộc sống cũng bị gián đoạn (Bresick, Harvey, 1997)."
           },
           {
             "type": "subheading",
@@ -2735,7 +2735,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "điểm xuất viện."
+            "text": "Điểm xuất viện."
           },
           {
             "type": "bullet",
@@ -3085,7 +3085,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "đánh giá sức khỏe gia đình và xác định gia đình có nguy cơ Các câu hỏi sau đây giúp xác định gia đình có nguy cơ và thực hiện đánh giá sức khỏe gia đình (McWilliam, 1993):"
+            "text": "Đánh giá sức khỏe gia đình và xác định gia đình có nguy cơ Các câu hỏi sau đây giúp xác định gia đình có nguy cơ và thực hiện đánh giá sức khỏe gia đình (McWilliam, 1993):"
           },
           {
             "type": "bullet",
@@ -3160,7 +3160,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "đình' Bạn nên biết về các công cụ đánh giá chức năng gia đình và hỗ trợ ra quyết định. Chúng bao gồm Family APGAR (Smilkstein, 1978) và Family Circle (Frower và cộng sự, 1982). Từ viết tắt PRACTICE là một hướng dẫn để xem xét các khía cạnh chính của chức năng gia đình: Các vấn đề hiện tại, Vai trò, Tình cảm, Mô hình giao tiếp, Thời điểm trong vòng đời, Tiền sử bệnh tật, Đối phó với căng thẳng, Sinh thái và văn hóa (Christie-Seely, 1984). Năm câu hỏi được liệt kê trong Nghiên cứu 1 bao gồm phần lớn các nội dung tương tự. Bạn có thể thấy chúng dễ sử dụng hơn. Hiểu biết về vòng đời gia đình giúp xác định các giai đoạn mà gia đình có nguy cơ căng thẳng và bệnh tật cao hơn khi chuyển từ giai đoạn phát triển này sang giai đoạn tiếp theo. Ví dụ, trẻ em bước vào tuổi vị thành niên cần cha mẹ linh hoạt hơn và cho phép tự lập hơn. Nghiên cứu 3 cho thấy sự cứng nhắc của cha mẹ có thể dẫn đến sự đổ vỡ các mối quan hệ và các vấn đề về hành vi."
+            "text": "Đình' Bạn nên biết về các công cụ đánh giá chức năng gia đình và hỗ trợ ra quyết định. Chúng bao gồm Family APGAR (Smilkstein, 1978) và Family Circle (Frower và cộng sự, 1982). Từ viết tắt PRACTICE là một hướng dẫn để xem xét các khía cạnh chính của chức năng gia đình: Các vấn đề hiện tại, Vai trò, Tình cảm, Mô hình giao tiếp, Thời điểm trong vòng đời, Tiền sử bệnh tật, Đối phó với căng thẳng, Sinh thái và văn hóa (Christie-Seely, 1984). Năm câu hỏi được liệt kê trong Nghiên cứu 1 bao gồm phần lớn các nội dung tương tự. Bạn có thể thấy chúng dễ sử dụng hơn. Hiểu biết về vòng đời gia đình giúp xác định các giai đoạn mà gia đình có nguy cơ căng thẳng và bệnh tật cao hơn khi chuyển từ giai đoạn phát triển này sang giai đoạn tiếp theo. Ví dụ, trẻ em bước vào tuổi vị thành niên cần cha mẹ linh hoạt hơn và cho phép tự lập hơn. Nghiên cứu 3 cho thấy sự cứng nhắc của cha mẹ có thể dẫn đến sự đổ vỡ các mối quan hệ và các vấn đề về hành vi."
           },
           {
             "type": "subheading",
@@ -3645,7 +3645,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "nghiệm:"
+            "text": "Nghiệm:"
           },
           {
             "type": "bullet",
@@ -3700,7 +3700,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "đẩy sức khỏe (Maria Christodoulou) Mô hình sức khỏe toàn diện coi sức khỏe là một quá trình liên tục, chứ không phải là thứ chúng ta có hoặc không có (Hình 4.1). Một mặt, con người có thể trải nghiệm trạng thái khỏe mạnh cao độ, được định nghĩa là \"chăm sóc tốt bản thân về thể chất, sử dụng trí óc một cách tích cực, thể hiện cảm xúc hiệu quả, tham gia sáng tạo vào các hoạt động với những người xung quanh và quan tâm đến môi trường vật chất, tâm lý và tinh thần của mình\" (Travis & Ryan, 2004). Mặt khác, con người có thể chết yểu như một phần của quá trình suy thoái dần dần, từ dấu hiệu đến triệu chứng, rồi đến bệnh tật và cuối cùng là khuyết tật. Ở đâu đó giữa hai thái cực này, một điểm trung lập không thể phân biệt được giữa bệnh tật hay trạng thái khỏe mạnh, và các dấu hiệu và triệu chứng mơ hồ không thể được dán nhãn là bệnh tật rất phổ biến. Điều trị y tế thường tìm cách đưa con người trở lại điểm trung lập này. Mô hình chăm sóc sức khỏe toàn diện mở rộng phương pháp y tế bằng cách tập trung có ý thức vào việc hỗ trợ con người phát triển vượt ra ngoài điểm này. Sự phát triển được định nghĩa là sự gia tăng nhận thức về bản thân, kiến thức và ý thức, cho phép trải nghiệm cuộc sống rộng mở hơn. Điều này đôi khi có thể diễn ra thông qua và cùng với bệnh tật, chứ không phải bất chấp nó."
+            "text": "Đẩy sức khỏe (Maria Christodoulou) Mô hình sức khỏe toàn diện coi sức khỏe là một quá trình liên tục, chứ không phải là thứ chúng ta có hoặc không có (Hình 4.1). Một mặt, con người có thể trải nghiệm trạng thái khỏe mạnh cao độ, được định nghĩa là \"chăm sóc tốt bản thân về thể chất, sử dụng trí óc một cách tích cực, thể hiện cảm xúc hiệu quả, tham gia sáng tạo vào các hoạt động với những người xung quanh và quan tâm đến môi trường vật chất, tâm lý và tinh thần của mình\" (Travis & Ryan, 2004). Mặt khác, con người có thể chết yểu như một phần của quá trình suy thoái dần dần, từ dấu hiệu đến triệu chứng, rồi đến bệnh tật và cuối cùng là khuyết tật. Ở đâu đó giữa hai thái cực này, một điểm trung lập không thể phân biệt được giữa bệnh tật hay trạng thái khỏe mạnh, và các dấu hiệu và triệu chứng mơ hồ không thể được dán nhãn là bệnh tật rất phổ biến. Điều trị y tế thường tìm cách đưa con người trở lại điểm trung lập này. Mô hình chăm sóc sức khỏe toàn diện mở rộng phương pháp y tế bằng cách tập trung có ý thức vào việc hỗ trợ con người phát triển vượt ra ngoài điểm này. Sự phát triển được định nghĩa là sự gia tăng nhận thức về bản thân, kiến thức và ý thức, cho phép trải nghiệm cuộc sống rộng mở hơn. Điều này đôi khi có thể diễn ra thông qua và cùng với bệnh tật, chứ không phải bất chấp nó."
           },
           {
             "type": "image",
@@ -4117,7 +4117,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "chủng (cân nhắc tiêm nhắc lại uốn ván-bạch hầu, rubella)"
+            "text": "Chủng (cân nhắc tiêm nhắc lại uốn ván-bạch hầu, rubella)"
           },
           {
             "type": "bullet",
@@ -4598,7 +4598,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "quan trọng hơn những vấn đề khác, mặc dù đúng là khi bệnh nhân đang đau dữ dội, họ khó có thể tập trung vào các vấn đề tâm lý xã hội cho đến khi cơn đau được kiểm soát."
+            "text": "Quan trọng hơn những vấn đề khác, mặc dù đúng là khi bệnh nhân đang đau dữ dội, họ khó có thể tập trung vào các vấn đề tâm lý xã hội cho đến khi cơn đau được kiểm soát."
           },
           {
             "type": "paragraph",
@@ -4963,7 +4963,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "đau bụng (Hannes Steinberg) Những bệnh nhân sau đây có thể cần được chăm sóc khẩn cấp nếu họ có triệu chứng đau bụng (Được điều chỉnh từ PACK: Đơn vị Chuyển giao Kiến thức, Viện Phổi Đại học Cape Town và Chính phủ tỉnh Western Cape, 2015):"
+            "text": "Đau bụng (Hannes Steinberg) Những bệnh nhân sau đây có thể cần được chăm sóc khẩn cấp nếu họ có triệu chứng đau bụng (Được điều chỉnh từ PACK: Đơn vị Chuyển giao Kiến thức, Viện Phổi Đại học Cape Town và Chính phủ tỉnh Western Cape, 2015):"
           },
           {
             "type": "bullet",
@@ -5459,7 +5459,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "đau lưng (Don O'Mahoney) Đau lưng dưới (LBP) được định nghĩa là cơn đau xảy ra ở phía sau, trong khu vực giữa đáy lồng ngực và nếp gấp mông. Đánh giá ban đầu nên (Mash, Blitz-Lindeque, 2006):"
+            "text": "Đau lưng (Don O'Mahoney) Đau lưng dưới (LBP) được định nghĩa là cơn đau xảy ra ở phía sau, trong khu vực giữa đáy lồng ngực và nếp gấp mông. Đánh giá ban đầu nên (Mash, Blitz-Lindeque, 2006):"
           },
           {
             "type": "bullet",
@@ -5732,7 +5732,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "ở vú (Ramprakash Kaswa) Mô vú bao gồm mô mỡ, mô tuyến và dây chằng nâng đỡ. Các triệu chứng chính của bệnh lý tuyến vú được phân loại thành ba nhóm:"
+            "text": "Ở vú (Ramprakash Kaswa) Mô vú bao gồm mô mỡ, mô tuyến và dây chằng nâng đỡ. Các triệu chứng chính của bệnh lý tuyến vú được phân loại thành ba nhóm:"
           },
           {
             "type": "paragraph",
@@ -5963,7 +5963,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "đau ngực (Klaus von Pressentin) Ưu tiên hàng đầu là loại trừ các nguyên nhân gây đau ngực đe dọa tính mạng, đồng thời tôn trọng trải nghiệm của bệnh nhân. Triệu chứng rất khó chịu. Hãy bắt đầu bằng cách loại trừ các nguyên nhân tim mạch và hô hấp vì chúng là những nguyên nhân quan trọng nhất. tỷ lệ mắc bệnh và tử vong. Sau đó, tập trung vào các cấu trúc khác trong và xung quanh ngực và vùng bụng trên. (chẳng hạn như thực quản, thành ngực, đầu và cổ)."
+            "text": "Đau ngực (Klaus von Pressentin) Ưu tiên hàng đầu là loại trừ các nguyên nhân gây đau ngực đe dọa tính mạng, đồng thời tôn trọng trải nghiệm của bệnh nhân. Triệu chứng rất khó chịu. Hãy bắt đầu bằng cách loại trừ các nguyên nhân tim mạch và hô hấp vì chúng là những nguyên nhân quan trọng nhất. tỷ lệ mắc bệnh và tử vong. Sau đó, tập trung vào các cấu trúc khác trong và xung quanh ngực và vùng bụng trên. (chẳng hạn như thực quản, thành ngực, đầu và cổ)."
           },
           {
             "type": "paragraph",
@@ -6245,7 +6245,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "điểm khuôn mặt khác thường (Selma Smith) Một đứa trẻ có đặc điểm khuôn mặt bất thường hoặc dị dạng có thể chỉ đơn giản là khác biệt về ngoại hình so với cha mẹ và cộng đồng địa phương mà không có bất kỳ dị tật nào gây hậu quả về mặt y tế, hoặc em bé có thể có những dị tật cần được điều tra thêm. Các dị tật nhỏ có thể bao gồm mí mắt xếch, răng mọc tự nhiên, lưỡi gà đôi, nếp gấp mí mắt, mắt cách xa nhau/gần nhau, sống mũi thấp hoặc tai xoay ra phía sau, trong khi các dị tật lớn là ví dụ như tật nứt đốt sống hoặc chứng loạn sản sụn. Càng nhiều dị tật xuất hiện, nguy cơ trẻ mắc các vấn đề bẩm sinh cần được chăm sóc thêm càng lớn (Falk, 2004)."
+            "text": "Điểm khuôn mặt khác thường (Selma Smith) Một đứa trẻ có đặc điểm khuôn mặt bất thường hoặc dị dạng có thể chỉ đơn giản là khác biệt về ngoại hình so với cha mẹ và cộng đồng địa phương mà không có bất kỳ dị tật nào gây hậu quả về mặt y tế, hoặc em bé có thể có những dị tật cần được điều tra thêm. Các dị tật nhỏ có thể bao gồm mí mắt xếch, răng mọc tự nhiên, lưỡi gà đôi, nếp gấp mí mắt, mắt cách xa nhau/gần nhau, sống mũi thấp hoặc tai xoay ra phía sau, trong khi các dị tật lớn là ví dụ như tật nứt đốt sống hoặc chứng loạn sản sụn. Càng nhiều dị tật xuất hiện, nguy cơ trẻ mắc các vấn đề bẩm sinh cần được chăm sóc thêm càng lớn (Falk, 2004)."
           },
           {
             "type": "subheading",
@@ -6664,11 +6664,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "5.13.2 Bước 2: Loại trừ các tình trạng đe dọa tính mạng để xác định mức độ chăm sóc phù hợp. Hãy xem xét các dấu hiệu cảnh báo đỏ này khi đánh giá các trường hợp 'ngất xỉu, co giật và các triệu chứng bất thường', vì chúng có thể chỉ ra một tình trạng nghiêm trọng không nên bỏ sót (rối loạn nhịp tim, hẹp van động mạch chủ, tai biến mạch máu não, khối u chiếm chỗ...)."
-          },
-          {
-            "type": "paragraph",
-            "text": "các tổn thương như u tân sinh hoặc tụ máu dưới màng cứng, nhiễm trùng nặng và hạ đường huyết):"
+            "text": "5.13.2 Bước 2: Loại trừ các tình trạng đe dọa tính mạng để xác định mức độ chăm sóc phù hợp. Hãy xem xét các dấu hiệu cảnh báo đỏ này khi đánh giá các trường hợp 'ngất xỉu, co giật và các triệu chứng bất thường', vì chúng có thể chỉ ra một tình trạng nghiêm trọng không nên bỏ sót (rối loạn nhịp tim, hẹp van động mạch chủ, tai biến mạch máu não, khối u chiếm chỗ...) các tổn thương như u tân sinh hoặc tụ máu dưới màng cứng, nhiễm trùng nặng và hạ đường huyết):"
           },
           {
             "type": "bullet",
@@ -7025,7 +7021,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "không chắc chắn."
+            "text": "Không chắc chắn."
           },
           {
             "type": "bullet",
@@ -7378,7 +7374,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "giá trị."
+            "text": "Giá trị."
           },
           {
             "type": "paragraph",
@@ -8004,7 +8000,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "điểm dùng thuốc."
+            "text": "Điểm dùng thuốc."
           },
           {
             "type": "bullet",
@@ -8336,7 +8332,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "ở tai (Louis Jenkins) Phần này đề cập đến các triệu chứng liên quan trực tiếp đến tai (đau, chảy dịch, ù tai), trong khi các triệu chứng liên quan khác (chóng mặt, hoa mắt) được đề cập ở phần khác."
+            "text": "Ở tai (Louis Jenkins) Phần này đề cập đến các triệu chứng liên quan trực tiếp đến tai (đau, chảy dịch, ù tai), trong khi các triệu chứng liên quan khác (chóng mặt, hoa mắt) được đề cập ở phần khác."
           },
           {
             "type": "subheading",
@@ -8749,7 +8745,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "ở bộ phận sinh dục (Indiran Govender, Henry Okonta) Phương pháp tiếp cận theo hội chứng được sử dụng để đánh giá và quản lý bệnh nhân có các triệu chứng ở bộ phận sinh dục do các bệnh lây truyền qua đường tình dục (STIs). Một phương pháp tiếp cận đối với dịch tiết âm đạo được mô tả trong phần 5.40 (Các bệnh lây truyền qua đường tình dục, Hướng dẫn quản lý quốc gia, 2015)."
+            "text": "Ở bộ phận sinh dục (Indiran Govender, Henry Okonta) Phương pháp tiếp cận theo hội chứng được sử dụng để đánh giá và quản lý bệnh nhân có các triệu chứng ở bộ phận sinh dục do các bệnh lây truyền qua đường tình dục (STIs). Một phương pháp tiếp cận đối với dịch tiết âm đạo được mô tả trong phần 5.40 (Các bệnh lây truyền qua đường tình dục, Hướng dẫn quản lý quốc gia, 2015)."
           },
           {
             "type": "subheading",
@@ -8824,7 +8820,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "ở trẻ em (Selma Smith) Sự phát triển của trẻ sơ sinh và trẻ nhỏ bình thường, khỏe mạnh thường tuân theo đường trung bình hoặc một \"đường cong\" nằm trong hoặc giữa các phân vị giống nhau trên biểu đồ tăng trưởng. Sự tăng trưởng của trẻ nên được theo dõi thường xuyên trên biểu đồ tăng trưởng để so sánh với phần còn lại của dân số và xác định những sai lệch so với chuẩn mực. Khi mô hình tăng trưởng lệch đáng kể (vượt qua hai phân vị trở lên) so với chuẩn mực, đó là điều đáng lo ngại và cần phải điều tra nguyên nhân. Việc đo lường và lập biểu đồ theo chuỗi sẽ hữu ích hơn so với chỉ đo một lần vì chính mô hình hoặc xu hướng tăng trưởng mới là điều quan trọng. Có sẵn các biểu đồ tăng trưởng thể hiện cân nặng theo tuổi, chiều dài/chiều cao theo tuổi và cân nặng theo chiều dài/chiều cao. Vị trí phần trăm của trẻ trên các biểu đồ cân nặng theo tuổi, chiều dài/chiều cao theo tuổi và cân nặng theo chiều dài/chiều cao thường tương tự nhau. Biểu đồ cân nặng theo tuổi được sử dụng thường xuyên hơn vì việc không tăng cân đầy đủ thường là dấu hiệu đầu tiên của bệnh tật hoặc suy dinh dưỡng, trong khi các biểu đồ khác được tham khảo định kỳ hoặc khi có sự sai lệch trên biểu đồ cân nặng theo tuổi cần được điều tra thêm."
+            "text": "Ở trẻ em (Selma Smith) Sự phát triển của trẻ sơ sinh và trẻ nhỏ bình thường, khỏe mạnh thường tuân theo đường trung bình hoặc một \"đường cong\" nằm trong hoặc giữa các phân vị giống nhau trên biểu đồ tăng trưởng. Sự tăng trưởng của trẻ nên được theo dõi thường xuyên trên biểu đồ tăng trưởng để so sánh với phần còn lại của dân số và xác định những sai lệch so với chuẩn mực. Khi mô hình tăng trưởng lệch đáng kể (vượt qua hai phân vị trở lên) so với chuẩn mực, đó là điều đáng lo ngại và cần phải điều tra nguyên nhân. Việc đo lường và lập biểu đồ theo chuỗi sẽ hữu ích hơn so với chỉ đo một lần vì chính mô hình hoặc xu hướng tăng trưởng mới là điều quan trọng. Có sẵn các biểu đồ tăng trưởng thể hiện cân nặng theo tuổi, chiều dài/chiều cao theo tuổi và cân nặng theo chiều dài/chiều cao. Vị trí phần trăm của trẻ trên các biểu đồ cân nặng theo tuổi, chiều dài/chiều cao theo tuổi và cân nặng theo chiều dài/chiều cao thường tương tự nhau. Biểu đồ cân nặng theo tuổi được sử dụng thường xuyên hơn vì việc không tăng cân đầy đủ thường là dấu hiệu đầu tiên của bệnh tật hoặc suy dinh dưỡng, trong khi các biểu đồ khác được tham khảo định kỳ hoặc khi có sự sai lệch trên biểu đồ cân nặng theo tuổi cần được điều tra thêm."
           },
           {
             "type": "paragraph",
@@ -9147,11 +9143,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "1. Đau đầu khởi phát đột ngột: Hầu hết bệnh nhân bị đau đầu lành tính đều có tiền sử bị đau đầu tương tự trước đó. Bất kỳ bệnh nhân nào lần đầu tiên bị đau đầu dữ dội đều cần được đánh giá thêm. Ví dụ, xuất huyết dưới màng não biểu hiện bằng cơn đau đầu khởi phát đột ngột và rất dữ dội. 2. Đau đầu theo kiểu ngày càng nặng: Đây là loại đau đầu tiến triển trong nhiều tuần hoặc nhiều tháng, nhưng đặc trưng bởi tình trạng ngày càng nặng hơn và không có giai đoạn thuyên giảm. Có thể xuất hiện tổn thương dạng u hoặc ung thư."
-          },
-          {
-            "type": "paragraph",
-            "text": "theo cách này. 3. Đau đầu kèm bệnh toàn thân: Đau đầu ở bệnh nhân bị bệnh cấp tính, kèm theo các triệu chứng như sốt, phát ban, đổ mồ hôi, cứng cổ. Viêm màng não có thể biểu hiện theo cách này. 4. Các dấu hiệu hoặc triệu chứng thần kinh khu trú: Ví dụ, các dấu hiệu hoặc triệu chứng vận động hoặc cảm giác (không bao gồm triệu chứng tiền triệu thị giác hoặc cảm giác điển hình trong một số trường hợp đau nửa đầu). 5. Phù gai thị: Tăng áp lực nội sọ ảnh hưởng đến hình dạng đĩa thị giác, có thể quan sát được khi soi đáy mắt. Đĩa thị giác trở nên hồng hơn, các tĩnh mạch võng mạc giãn rộng hơn và đường viền sắc nét của đĩa thị giác bị mờ và không rõ ràng. 6. Đau đầu do ho, tập thể dục hoặc nghiệm pháp Valsalva: Những hoạt động này làm tăng áp lực nội sọ và nếu chúng gây ra đau đầu thì cho thấy áp lực nội sọ đã tăng cao. Đau đầu do tăng áp lực nội sọ cũng có thể khiến bệnh nhân tỉnh giấc. 7. Đau đầu trong thai kỳ hoặc sau sinh: Đau đầu có thể khó điều trị hoặc là dấu hiệu của một bệnh lý tiềm ẩn nghiêm trọng hơn. Có thể liên quan đến tiền sản giật sắp xảy ra. 8. Đau đầu mới xuất hiện ở người có tiền sử ung thư hoặc HIV: Đau đầu xuất hiện lần đầu tiên thường do các bệnh lý như di căn trong ung thư hoặc nhiễm trùng trong HIV (ví dụ như viêm màng não do nấm Cryptococcus). 9. Đau đầu sau chấn thương: Có thể là dấu hiệu của bệnh lý nội sọ. 10. Đau đầu kèm theo đau hàm khi nhai: Có thể do viêm động mạch thái dương."
+            "text": "1. Đau đầu khởi phát đột ngột: Hầu hết bệnh nhân bị đau đầu lành tính đều có tiền sử bị đau đầu tương tự trước đó. Bất kỳ bệnh nhân nào lần đầu tiên bị đau đầu dữ dội đều cần được đánh giá thêm. Ví dụ, xuất huyết dưới màng não biểu hiện bằng cơn đau đầu khởi phát đột ngột và rất dữ dội. 2. Đau đầu theo kiểu ngày càng nặng: Đây là loại đau đầu tiến triển trong nhiều tuần hoặc nhiều tháng, nhưng đặc trưng bởi tình trạng ngày càng nặng hơn và không có giai đoạn thuyên giảm. Có thể xuất hiện tổn thương dạng u hoặc ung thư theo cách này. 3. Đau đầu kèm bệnh toàn thân: Đau đầu ở bệnh nhân bị bệnh cấp tính, kèm theo các triệu chứng như sốt, phát ban, đổ mồ hôi, cứng cổ. Viêm màng não có thể biểu hiện theo cách này. 4. Các dấu hiệu hoặc triệu chứng thần kinh khu trú: Ví dụ, các dấu hiệu hoặc triệu chứng vận động hoặc cảm giác (không bao gồm triệu chứng tiền triệu thị giác hoặc cảm giác điển hình trong một số trường hợp đau nửa đầu). 5. Phù gai thị: Tăng áp lực nội sọ ảnh hưởng đến hình dạng đĩa thị giác, có thể quan sát được khi soi đáy mắt. Đĩa thị giác trở nên hồng hơn, các tĩnh mạch võng mạc giãn rộng hơn và đường viền sắc nét của đĩa thị giác bị mờ và không rõ ràng. 6. Đau đầu do ho, tập thể dục hoặc nghiệm pháp Valsalva: Những hoạt động này làm tăng áp lực nội sọ và nếu chúng gây ra đau đầu thì cho thấy áp lực nội sọ đã tăng cao. Đau đầu do tăng áp lực nội sọ cũng có thể khiến bệnh nhân tỉnh giấc. 7. Đau đầu trong thai kỳ hoặc sau sinh: Đau đầu có thể khó điều trị hoặc là dấu hiệu của một bệnh lý tiềm ẩn nghiêm trọng hơn. Có thể liên quan đến tiền sản giật sắp xảy ra. 8. Đau đầu mới xuất hiện ở người có tiền sử ung thư hoặc HIV: Đau đầu xuất hiện lần đầu tiên thường do các bệnh lý như di căn trong ung thư hoặc nhiễm trùng trong HIV (ví dụ như viêm màng não do nấm Cryptococcus). 9. Đau đầu sau chấn thương: Có thể là dấu hiệu của bệnh lý nội sọ. 10. Đau đầu kèm theo đau hàm khi nhai: Có thể do viêm động mạch thái dương."
           },
           {
             "type": "paragraph",
@@ -9574,7 +9566,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "đề về hệ cơ xương khớp (Mosedi Namane) Hai bệnh khớp mãn tính phổ biến nhất thường gặp tại phòng khám bác sĩ gia đình là thoái hóa khớp (OA) và viêm khớp dạng thấp (RA). Đau mô mềm lan rộng mãn tính phổ biến nhất là hội chứng đau cơ xơ hóa (FMS). Đôi khi, bệnh nhân có thể biểu hiện đau cơ xương khớp cấp tính hoặc mãn tính khu vực, ví dụ như chỉ ảnh hưởng đến cổ, cánh tay, chân hoặc bàn chân. Mãn tính đề cập đến các tình trạng kéo dài hơn tám tuần. Cấp tính có thể có nghĩa là sự khởi phát gần đây của một tình trạng mới hoặc trong những trường hợp khác, nó có thể đề cập đến sự tái phát của một tình trạng mãn tính. Với cơn đau cấp tính, trước tiên cần loại trừ tiền sử chấn thương trước khi tìm hiểu các nguyên nhân khác. Cần đặc biệt chú ý đến những bệnh nhân không khỏe có sốt, tiền sử sụt cân, các triệu chứng toàn thân và/hoặc các bệnh kèm theo như nhiễm HIV hoặc tiểu đường. Những bệnh nhân này có thể cần được chuyển đến bệnh viện để điều trị nội trú và do đó nên được thảo luận với bác sĩ chuyên khoa giàu kinh nghiệm. Tiến hành sàng lọc nhanh hệ cơ xương khớp cho bệnh nhân có triệu chứng đau lan rộng (Mash, 2015d). Nếu bệnh nhân có thể thực hiện tất cả các hoạt động một cách thoải mái và các triệu chứng khởi phát cấp tính, hãy loại trừ các bệnh lý thường gặp như nhiễm virus (ví dụ: cúm) hoặc đau cơ sau tập thể dục. Nếu bệnh nhân không thể thực hiện tất cả các hoạt động sàng lọc hệ cơ xương khớp một cách thoải mái, hãy tiến hành đánh giá hệ cơ xương khớp chi tiết. Ngoài việc xác định xem cơn đau là cấp tính hay mãn tính, năm khái niệm sau đây cần được xem xét khi đánh giá các khớp (Baer, 2014)."
+            "text": "Đề về hệ cơ xương khớp (Mosedi Namane) Hai bệnh khớp mãn tính phổ biến nhất thường gặp tại phòng khám bác sĩ gia đình là thoái hóa khớp (OA) và viêm khớp dạng thấp (RA). Đau mô mềm lan rộng mãn tính phổ biến nhất là hội chứng đau cơ xơ hóa (FMS). Đôi khi, bệnh nhân có thể biểu hiện đau cơ xương khớp cấp tính hoặc mãn tính khu vực, ví dụ như chỉ ảnh hưởng đến cổ, cánh tay, chân hoặc bàn chân. Mãn tính đề cập đến các tình trạng kéo dài hơn tám tuần. Cấp tính có thể có nghĩa là sự khởi phát gần đây của một tình trạng mới hoặc trong những trường hợp khác, nó có thể đề cập đến sự tái phát của một tình trạng mãn tính. Với cơn đau cấp tính, trước tiên cần loại trừ tiền sử chấn thương trước khi tìm hiểu các nguyên nhân khác. Cần đặc biệt chú ý đến những bệnh nhân không khỏe có sốt, tiền sử sụt cân, các triệu chứng toàn thân và/hoặc các bệnh kèm theo như nhiễm HIV hoặc tiểu đường. Những bệnh nhân này có thể cần được chuyển đến bệnh viện để điều trị nội trú và do đó nên được thảo luận với bác sĩ chuyên khoa giàu kinh nghiệm. Tiến hành sàng lọc nhanh hệ cơ xương khớp cho bệnh nhân có triệu chứng đau lan rộng (Mash, 2015d). Nếu bệnh nhân có thể thực hiện tất cả các hoạt động một cách thoải mái và các triệu chứng khởi phát cấp tính, hãy loại trừ các bệnh lý thường gặp như nhiễm virus (ví dụ: cúm) hoặc đau cơ sau tập thể dục. Nếu bệnh nhân không thể thực hiện tất cả các hoạt động sàng lọc hệ cơ xương khớp một cách thoải mái, hãy tiến hành đánh giá hệ cơ xương khớp chi tiết. Ngoài việc xác định xem cơn đau là cấp tính hay mãn tính, năm khái niệm sau đây cần được xem xét khi đánh giá các khớp (Baer, 2014)."
           },
           {
             "type": "subheading",
@@ -9582,7 +9574,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "đó có thực sự là viêm khớp không? Có nhiều cấu trúc gây đau khác nhau mà bệnh nhân có thể hiểu nhầm là đau khớp."
+            "text": "Đó có thực sự là viêm khớp không? Có nhiều cấu trúc gây đau khác nhau mà bệnh nhân có thể hiểu nhầm là đau khớp."
           },
           {
             "type": "bullet",
@@ -9637,7 +9629,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "điểm hệ thống liên quan không? Hầu hết các bệnh thấp khớp đều là bệnh toàn thân. Do đó, điều quan trọng là phải xem xét tất cả các hệ thống cơ quan khi khám bệnh nhân. Các triệu chứng có thể bao gồm sụt cân, sốt không rõ nguyên nhân, phát ban, ớn lạnh và các khuyết tật mới xuất hiện. Viêm khớp vảy nến có thể có các triệu chứng điển hình như phát ban da và bất thường ở móng. Viêm khớp phản ứng có thể xảy ra sau nhiễm trùng đường tiết niệu sinh dục hoặc đường ruột. Sốt thấp khớp có thể xảy ra sau nhiễm trùng liên cầu khuẩn."
+            "text": "Điểm hệ thống liên quan không? Hầu hết các bệnh thấp khớp đều là bệnh toàn thân. Do đó, điều quan trọng là phải xem xét tất cả các hệ thống cơ quan khi khám bệnh nhân. Các triệu chứng có thể bao gồm sụt cân, sốt không rõ nguyên nhân, phát ban, ớn lạnh và các khuyết tật mới xuất hiện. Viêm khớp vảy nến có thể có các triệu chứng điển hình như phát ban da và bất thường ở móng. Viêm khớp phản ứng có thể xảy ra sau nhiễm trùng đường tiết niệu sinh dục hoặc đường ruột. Sốt thấp khớp có thể xảy ra sau nhiễm trùng liên cầu khuẩn."
           },
           {
             "type": "paragraph",
@@ -9901,7 +9893,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "đề tình dục (Louis Jenkins) Các vấn đề sức khỏe tình dục thường không được giải quyết thấu đáo trong cuộc gặp gỡ ngắn ngủi với bệnh nhân, nơi mà lời phàn nàn ban đầu có thể không phải là lý do thực sự của chuyến thăm khám. Họ cần thời gian, sự tin tưởng và sự riêng tư để bệnh nhân có thể chia sẻ những lo ngại này. Cần phải lưu ý đến các chuẩn mực văn hóa, ví dụ, trong một số nền văn hóa, đàn ông sẽ không tiết lộ các vấn đề tình dục của mình cho bác sĩ nữ. Cần phải tìm hiểu được lời phàn nàn thực sự từ bệnh nhân và sau đó cũng tìm cách giải quyết vấn đề này cùng với bạn tình của họ ở một giai đoạn nào đó."
+            "text": "Đề tình dục (Louis Jenkins) Các vấn đề sức khỏe tình dục thường không được giải quyết thấu đáo trong cuộc gặp gỡ ngắn ngủi với bệnh nhân, nơi mà lời phàn nàn ban đầu có thể không phải là lý do thực sự của chuyến thăm khám. Họ cần thời gian, sự tin tưởng và sự riêng tư để bệnh nhân có thể chia sẻ những lo ngại này. Cần phải lưu ý đến các chuẩn mực văn hóa, ví dụ, trong một số nền văn hóa, đàn ông sẽ không tiết lộ các vấn đề tình dục của mình cho bác sĩ nữ. Cần phải tìm hiểu được lời phàn nàn thực sự từ bệnh nhân và sau đó cũng tìm cách giải quyết vấn đề này cùng với bạn tình của họ ở một giai đoạn nào đó."
           },
           {
             "type": "subheading",
@@ -10163,7 +10155,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "đề khó ngủ (Beverley Schweitzer) Mất ngủ được đặc trưng bởi tình trạng thiếu ngủ ảnh hưởng tiêu cực đến hoạt động ban ngày. Các triệu chứng của mất ngủ bao gồm cảm giác mệt mỏi, cáu gắt, suy giảm khả năng tập trung và hiệu suất làm việc. Người bệnh có thể tìm cách tự điều trị bằng rượu và các chất khác. Mất ngủ có liên quan đến bệnh tiểu đường và bệnh tim mạch."
+            "text": "Đề khó ngủ (Beverley Schweitzer) Mất ngủ được đặc trưng bởi tình trạng thiếu ngủ ảnh hưởng tiêu cực đến hoạt động ban ngày. Các triệu chứng của mất ngủ bao gồm cảm giác mệt mỏi, cáu gắt, suy giảm khả năng tập trung và hiệu suất làm việc. Người bệnh có thể tìm cách tự điều trị bằng rượu và các chất khác. Mất ngủ có liên quan đến bệnh tiểu đường và bệnh tim mạch."
           },
           {
             "type": "subheading",
@@ -10294,7 +10286,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "đang bị căng thẳng (Beverley Schweitzer) Căng thẳng xảy ra khi một người nhận thấy yêu cầu của một tình huống vượt quá khả năng đáp ứng của bản thân. Căng thẳng liên quan đến những tình huống cụ thể, trong khi lo lắng có thể mang tính tổng quát và kéo dài ngay cả khi không có tác nhân gây căng thẳng hoặc tác nhân gây căng thẳng không còn hiện diện. Các tác nhân gây căng thẳng phổ biến ở Nam Phi bao gồm tội phạm, thất nghiệp, thành viên gia đình sử dụng ma túy, băng đảng, xung đột gia đình, nghèo đói, mất an ninh lương thực, nợ nần, điều kiện sống tồi tệ và lo lắng về con cái. Người dân thường trình bày các triệu chứng với nhà cung cấp dịch vụ chăm sóc sức khỏe ban đầu do các vấn đề tiềm ẩn trong cuộc sống. Người bị căng thẳng có thể biểu hiện nhiều triệu chứng về thể chất và tâm lý như đau cơ (đặc biệt là ở lưng trên và cổ), đau đầu, chóng mặt, buồn nôn, ợ nóng, khó chịu ở bụng, mệt mỏi, mất ngủ, đi tiểu nhiều lần, tim đập nhanh, đau ngực (đặc biệt là dưới vú), cáu gắt, trí nhớ và khả năng tập trung kém và nhiều triệu chứng khác – một số triệu chứng có thể mơ hồ, khó hiểu và mang tính đặc thù văn hóa như \"đau tĩnh mạch cổ\" hoặc \"suy nghĩ quá nhiều\". Trước khi vội vàng gán cho ai đó nhãn \"căng thẳng\", hãy xem xét liệu họ có mắc bệnh lý nào khác, đang dùng thuốc hoặc có yếu tố nào khác không. rối loạn tâm thần cụ thể gây ra các triệu chứng của họ. Khi khám, người ta có thể nhận thấy huyết áp hoặc nhịp tim tăng cao, dễ giật mình (phản ứng thái quá với những kích thích nhỏ) hoặc không thể thư giãn thể hiện qua việc ngồi cứng đờ. Những người bị căng thẳng thường khiến bác sĩ cũng cảm thấy căng thẳng. Họ có thể ngắt lời, hỏi dồn dập hoặc lặp lại lời nói. Họ có thể cần được trấn an nhiều nhưng lại không đáp lại những lời trấn an lặp đi lặp lại. Khi đã nhận biết được các dấu hiệu và triệu chứng của căng thẳng, người ta có thể mời bệnh nhân thảo luận về những yếu tố gây căng thẳng cho họ. Việc lắng nghe một người nói về những điều khiến họ phiền muộn không có nghĩa là bạn phải giải quyết vấn đề. Bản thân việc lắng nghe đã có tác dụng trị liệu. Mặt khác, có thể có những can thiệp đơn giản nhưng tạo ra sự khác biệt đáng kể – số điện thoại liên lạc của dịch vụ trợ giúp pháp lý, thông tin về luật điều kiện dịch vụ cơ bản, nhóm hỗ trợ người nghiện ma túy (dành cho gia đình người nghiện), trung tâm hỗ trợ phụ huynh, hoặc tư vấn về điều kiện nhận trợ cấp xã hội. Điều quan trọng là phải có danh sách thông tin liên lạc của các nguồn lực này. Hãy giúp người đó nhận ra mối liên hệ giữa các triệu chứng của họ và những vấn đề tiềm ẩn trong cuộc sống. Cách tiếp cận giải quyết vấn đề có thể rất hữu ích. Hãy cùng bệnh nhân động não tìm ra các phương án. Viết ra những giải pháp khả thi – ngay cả những giải pháp không thực tế vì chúng có thể khơi gợi những khả năng sáng tạo. Bệnh nhân thường làm bác sĩ ngạc nhiên với những ý tưởng sáng tạo của họ. Nghỉ ốm có thể được cấp khi bị căng thẳng và cần nghỉ ngơi. Tuy nhiên, đây chỉ là biện pháp tạm thời và nguyên nhân gây ra... Cần phải giải quyết vấn đề căng thẳng để ngăn ngừa tái phát."
+            "text": "Đang bị căng thẳng (Beverley Schweitzer) Căng thẳng xảy ra khi một người nhận thấy yêu cầu của một tình huống vượt quá khả năng đáp ứng của bản thân. Căng thẳng liên quan đến những tình huống cụ thể, trong khi lo lắng có thể mang tính tổng quát và kéo dài ngay cả khi không có tác nhân gây căng thẳng hoặc tác nhân gây căng thẳng không còn hiện diện. Các tác nhân gây căng thẳng phổ biến ở Nam Phi bao gồm tội phạm, thất nghiệp, thành viên gia đình sử dụng ma túy, băng đảng, xung đột gia đình, nghèo đói, mất an ninh lương thực, nợ nần, điều kiện sống tồi tệ và lo lắng về con cái. Người dân thường trình bày các triệu chứng với nhà cung cấp dịch vụ chăm sóc sức khỏe ban đầu do các vấn đề tiềm ẩn trong cuộc sống. Người bị căng thẳng có thể biểu hiện nhiều triệu chứng về thể chất và tâm lý như đau cơ (đặc biệt là ở lưng trên và cổ), đau đầu, chóng mặt, buồn nôn, ợ nóng, khó chịu ở bụng, mệt mỏi, mất ngủ, đi tiểu nhiều lần, tim đập nhanh, đau ngực (đặc biệt là dưới vú), cáu gắt, trí nhớ và khả năng tập trung kém và nhiều triệu chứng khác – một số triệu chứng có thể mơ hồ, khó hiểu và mang tính đặc thù văn hóa như \"đau tĩnh mạch cổ\" hoặc \"suy nghĩ quá nhiều\". Trước khi vội vàng gán cho ai đó nhãn \"căng thẳng\", hãy xem xét liệu họ có mắc bệnh lý nào khác, đang dùng thuốc hoặc có yếu tố nào khác không. rối loạn tâm thần cụ thể gây ra các triệu chứng của họ. Khi khám, người ta có thể nhận thấy huyết áp hoặc nhịp tim tăng cao, dễ giật mình (phản ứng thái quá với những kích thích nhỏ) hoặc không thể thư giãn thể hiện qua việc ngồi cứng đờ. Những người bị căng thẳng thường khiến bác sĩ cũng cảm thấy căng thẳng. Họ có thể ngắt lời, hỏi dồn dập hoặc lặp lại lời nói. Họ có thể cần được trấn an nhiều nhưng lại không đáp lại những lời trấn an lặp đi lặp lại. Khi đã nhận biết được các dấu hiệu và triệu chứng của căng thẳng, người ta có thể mời bệnh nhân thảo luận về những yếu tố gây căng thẳng cho họ. Việc lắng nghe một người nói về những điều khiến họ phiền muộn không có nghĩa là bạn phải giải quyết vấn đề. Bản thân việc lắng nghe đã có tác dụng trị liệu. Mặt khác, có thể có những can thiệp đơn giản nhưng tạo ra sự khác biệt đáng kể – số điện thoại liên lạc của dịch vụ trợ giúp pháp lý, thông tin về luật điều kiện dịch vụ cơ bản, nhóm hỗ trợ người nghiện ma túy (dành cho gia đình người nghiện), trung tâm hỗ trợ phụ huynh, hoặc tư vấn về điều kiện nhận trợ cấp xã hội. Điều quan trọng là phải có danh sách thông tin liên lạc của các nguồn lực này. Hãy giúp người đó nhận ra mối liên hệ giữa các triệu chứng của họ và những vấn đề tiềm ẩn trong cuộc sống. Cách tiếp cận giải quyết vấn đề có thể rất hữu ích. Hãy cùng bệnh nhân động não tìm ra các phương án. Viết ra những giải pháp khả thi – ngay cả những giải pháp không thực tế vì chúng có thể khơi gợi những khả năng sáng tạo. Bệnh nhân thường làm bác sĩ ngạc nhiên với những ý tưởng sáng tạo của họ. Nghỉ ốm có thể được cấp khi bị căng thẳng và cần nghỉ ngơi. Tuy nhiên, đây chỉ là biện pháp tạm thời và nguyên nhân gây ra... Cần phải giải quyết vấn đề căng thẳng để ngăn ngừa tái phát."
           },
           {
             "type": "paragraph",
@@ -10333,7 +10325,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "định tự tử (Beverley Schweitzer) Những người có ý định tự tử thường cố gắng thoát khỏi một tình huống mà họ cho là không thể vượt qua. Tự tử có thể là một nỗ lực để tìm kiếm sự giải thoát khỏi những cảm xúc quá lớn như xấu hổ, tội lỗi, bị từ chối, mất mát, cô đơn hoặc cảm giác mình là gánh nặng cho người khác – thường là một phần của rối loạn trầm cảm nặng. Việc hỏi bệnh nhân về ý định tự tử không dẫn đến việc tự tử, nhưng thường mang lại sự nhẹ nhõm cho người đang trải qua những suy nghĩ đáng sợ này. Mỗi bệnh nhân bị trầm cảm, hoặc các tình trạng nguy cơ cao khác, nên được hỏi về ý nghĩ tự tử trong mỗi lần khám. Nếu có ý định tự tử, cần hỏi về kế hoạch. Ví dụ: \"Đây có thể là một câu hỏi khó, nhưng liệu có bao giờ tình trạng của bạn trở nên tồi tệ đến mức bạn cảm thấy mình thà chết đi còn hơn?\" hoặc \"Bạn có bao giờ nghĩ đến việc tự làm hại bản thân không?\" Nếu có, có thể tiếp tục hỏi \"Bạn đã có kế hoạch nào chưa?\" Ví dụ như thu thập một liều thuốc gây chết người, chuẩn bị dây thừng, thuốc độc hoặc ống để tự tử và viết thư tuyệt mệnh. Nếu người đó có súng, phải thu giữ nó. Nếu một người đã đe dọa sử dụng súng của họ đối với bản thân hoặc người khác, cảnh sát có nghĩa vụ phải thu giữ súng, ngay cả đối với người được cấp phép sử dụng. Điều tương tự cũng áp dụng cho bất kỳ người nào có bệnh tâm thần, có xu hướng bạo lực hoặc phụ thuộc vào rượu hoặc ma túy. Vi phạm nghĩa vụ bảo mật không thể bị xem nhẹ so với nguy cơ đe dọa đến sức khỏe của bệnh nhân hoặc bên thứ ba."
+            "text": "Định tự tử (Beverley Schweitzer) Những người có ý định tự tử thường cố gắng thoát khỏi một tình huống mà họ cho là không thể vượt qua. Tự tử có thể là một nỗ lực để tìm kiếm sự giải thoát khỏi những cảm xúc quá lớn như xấu hổ, tội lỗi, bị từ chối, mất mát, cô đơn hoặc cảm giác mình là gánh nặng cho người khác – thường là một phần của rối loạn trầm cảm nặng. Việc hỏi bệnh nhân về ý định tự tử không dẫn đến việc tự tử, nhưng thường mang lại sự nhẹ nhõm cho người đang trải qua những suy nghĩ đáng sợ này. Mỗi bệnh nhân bị trầm cảm, hoặc các tình trạng nguy cơ cao khác, nên được hỏi về ý nghĩ tự tử trong mỗi lần khám. Nếu có ý định tự tử, cần hỏi về kế hoạch. Ví dụ: \"Đây có thể là một câu hỏi khó, nhưng liệu có bao giờ tình trạng của bạn trở nên tồi tệ đến mức bạn cảm thấy mình thà chết đi còn hơn?\" hoặc \"Bạn có bao giờ nghĩ đến việc tự làm hại bản thân không?\" Nếu có, có thể tiếp tục hỏi \"Bạn đã có kế hoạch nào chưa?\" Ví dụ như thu thập một liều thuốc gây chết người, chuẩn bị dây thừng, thuốc độc hoặc ống để tự tử và viết thư tuyệt mệnh. Nếu người đó có súng, phải thu giữ nó. Nếu một người đã đe dọa sử dụng súng của họ đối với bản thân hoặc người khác, cảnh sát có nghĩa vụ phải thu giữ súng, ngay cả đối với người được cấp phép sử dụng. Điều tương tự cũng áp dụng cho bất kỳ người nào có bệnh tâm thần, có xu hướng bạo lực hoặc phụ thuộc vào rượu hoặc ma túy. Vi phạm nghĩa vụ bảo mật không thể bị xem nhẹ so với nguy cơ đe dọa đến sức khỏe của bệnh nhân hoặc bên thứ ba."
           },
           {
             "type": "subheading",
@@ -10519,7 +10511,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "đạo (Hannes Steinberg) Chu kỳ kinh nguyệt bình thường kéo dài 28 ngày, mặc dù một số phụ nữ có thể có chu kỳ ngắn hơn, khoảng 21 ngày. Thời gian hành kinh có thể kéo dài từ 5 đến 7 ngày với tổng lượng máu mất khoảng 40 ml. Sự sai lệch so với bình thường được liên quan đến các thuật ngữ sau:"
+            "text": "Đạo (Hannes Steinberg) Chu kỳ kinh nguyệt bình thường kéo dài 28 ngày, mặc dù một số phụ nữ có thể có chu kỳ ngắn hơn, khoảng 21 ngày. Thời gian hành kinh có thể kéo dài từ 5 đến 7 ngày với tổng lượng máu mất khoảng 40 ml. Sự sai lệch so với bình thường được liên quan đến các thuật ngữ sau:"
           },
           {
             "type": "bullet",
@@ -10611,7 +10603,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "với tử cung to."
+            "text": "Với tử cung to."
           },
           {
             "type": "bullet",
@@ -10794,7 +10786,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "đạo do vi khuẩn Quá trình này dường như bắt đầu bằng sự giảm số lượng vi khuẩn Lactobacillus, dẫn đến giảm sản xuất peroxidase trong âm đạo, do đó làm tăng độ pH của âm đạo. Điều này cho phép sự phát triển quá mức của các vi khuẩn kỵ khí tùy ý như Gardnerella vaginalis, Mycoplasma homonis, các loài Mobiluncus và các vi khuẩn kỵ khí khác. Chẩn đoán được xác nhận nếu có ba trong số các dấu hiệu sau:"
+            "text": "Đạo do vi khuẩn Quá trình này dường như bắt đầu bằng sự giảm số lượng vi khuẩn Lactobacillus, dẫn đến giảm sản xuất peroxidase trong âm đạo, do đó làm tăng độ pH của âm đạo. Điều này cho phép sự phát triển quá mức của các vi khuẩn kỵ khí tùy ý như Gardnerella vaginalis, Mycoplasma homonis, các loài Mobiluncus và các vi khuẩn kỵ khí khác. Chẩn đoán được xác nhận nếu có ba trong số các dấu hiệu sau:"
           },
           {
             "type": "bullet",
@@ -10937,7 +10929,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "triệu chứng."
+            "text": "Triệu chứng."
           },
           {
             "type": "subheading",
@@ -11163,7 +11155,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "đối với chứng thở khò khè (Arina Schlemmer) Tiếng thở khò khè có thể là khi hít vào, thở ra, khu trú hoặc lan tỏa và có âm vực cao hoặc thấp. Nguyên nhân gây thở khò khè có thể được phân loại dựa trên vị trí của chúng trong một trong ba khu vực sau (Irwin, 2015): 1. Đường thở dưới trong lồng ngực, bao gồm các đường thở có đường kính nhỏ hơn 2 mm."
+            "text": "Đối với chứng thở khò khè (Arina Schlemmer) Tiếng thở khò khè có thể là khi hít vào, thở ra, khu trú hoặc lan tỏa và có âm vực cao hoặc thấp. Nguyên nhân gây thở khò khè có thể được phân loại dựa trên vị trí của chúng trong một trong ba khu vực sau (Irwin, 2015): 1. Đường thở dưới trong lồng ngực, bao gồm các đường thở có đường kính nhỏ hơn 2 mm."
           },
           {
             "type": "paragraph",
@@ -11175,7 +11167,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "suyễn nếu:"
+            "text": "Suyễn nếu:"
           },
           {
             "type": "bullet",
@@ -11283,7 +11275,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "áp (Thierry Ngoyi) Việc quản lý lâm sàng nên dựa trên các hướng dẫn mới nhất của Nam Phi được Hiệp hội Tăng huyết áp Nam Phi công bố lần cuối vào năm 2014 (Seedat, Rayner, Veriava, 2014) (xem Hình 6.1)."
+            "text": "Áp (Thierry Ngoyi) Việc quản lý lâm sàng nên dựa trên các hướng dẫn mới nhất của Nam Phi được Hiệp hội Tăng huyết áp Nam Phi công bố lần cuối vào năm 2014 (Seedat, Rayner, Veriava, 2014) (xem Hình 6.1)."
           },
           {
             "type": "subheading",
@@ -11537,11 +11529,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Đánh giá và lập kế hoạch theo bối cảnh: Các vấn đề về lối sống có thể cần sự tham gia của gia đình. Giảm căng thẳng tâm lý xã hội cũng có thể hỗ trợ."
-          },
-          {
-            "type": "paragraph",
-            "text": "sự tuân thủ và giảm huyết áp."
+            "text": "Đánh giá và lập kế hoạch theo bối cảnh: Các vấn đề về lối sống có thể cần sự tham gia của gia đình. Giảm căng thẳng tâm lý xã hội cũng có thể hỗ trợ sự tuân thủ và giảm huyết áp."
           },
           {
             "type": "subheading",
@@ -11628,7 +11616,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "dịch bệnh."
+            "text": "Dịch bệnh."
           },
           {
             "type": "bullet",
@@ -11786,7 +11774,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "đường loại 2 (Paul Kapp) Bệnh tiểu đường là một căn bệnh đa hệ thống, gây ảnh hưởng nghiêm trọng. Năm 2011, ước tính có 366 triệu người trên toàn thế giới mắc bệnh tiểu đường, trong đó 80% sống ở các nước có thu nhập thấp và trung bình. Tại Nam Phi, 6,5% dân số trưởng thành mắc bệnh tiểu đường (khoảng 2 triệu người). Tuy nhiên, 50-85% người mắc bệnh tiểu đường vẫn chưa được chẩn đoán và 67% trong số những người được chẩn đoán có mức hemoglobin glycated (HbA1c) cao hơn mức mục tiêu (7%). Khi được chẩn đoán, 20% đã có biến chứng. Tiểu đường 2 (kháng insulin) chiếm 90% tổng số bệnh nhân, tiểu đường 1 (thiếu insulin) chiếm 5% và phần còn lại do nhiều nguyên nhân khác nhau."
+            "text": "Đường loại 2 (Paul Kapp) Bệnh tiểu đường là một căn bệnh đa hệ thống, gây ảnh hưởng nghiêm trọng. Năm 2011, ước tính có 366 triệu người trên toàn thế giới mắc bệnh tiểu đường, trong đó 80% sống ở các nước có thu nhập thấp và trung bình. Tại Nam Phi, 6,5% dân số trưởng thành mắc bệnh tiểu đường (khoảng 2 triệu người). Tuy nhiên, 50-85% người mắc bệnh tiểu đường vẫn chưa được chẩn đoán và 67% trong số những người được chẩn đoán có mức hemoglobin glycated (HbA1c) cao hơn mức mục tiêu (7%). Khi được chẩn đoán, 20% đã có biến chứng. Tiểu đường 2 (kháng insulin) chiếm 90% tổng số bệnh nhân, tiểu đường 1 (thiếu insulin) chiếm 5% và phần còn lại do nhiều nguyên nhân khác nhau."
           },
           {
             "type": "paragraph",
@@ -11802,11 +11790,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "đe dọa tính mạng • Hạ đường huyết: Biểu hiện bằng tim đập nhanh, đổ mồ hôi, đói, lú lẫn, hôn mê và nôn mửa. Đường huyết < 4 mmol/l. Điều trị bằng glucose đường uống và cho ăn nếu bệnh nhân tỉnh táo. Truyền tĩnh mạch 50 ml dung dịch glucose 50% nếu bệnh nhân bị suy giảm chức năng nhận thức."
+            "text": "Đe dọa tính mạng • Hạ đường huyết: Biểu hiện bằng tim đập nhanh, đổ mồ hôi, đói, lú lẫn, hôn mê và nôn mửa. Đường huyết < 4 mmol/l. Điều trị bằng glucose đường uống và cho ăn nếu bệnh nhân tỉnh táo. Truyền tĩnh mạch 50 ml dung dịch glucose 50% nếu bệnh nhân bị suy giảm chức năng nhận thức."
           },
           {
             "type": "paragraph",
-            "text": "mức độ ý thức. Nếu đang dùng thuốc uống tác dụng kéo dài hoặc insulin, có thể cần nhập viện, tùy thuộc vào mức độ nghiêm trọng và đáp ứng."
+            "text": "Mức độ ý thức. Nếu đang dùng thuốc uống tác dụng kéo dài hoặc insulin, có thể cần nhập viện, tùy thuộc vào mức độ nghiêm trọng và đáp ứng."
           },
           {
             "type": "bullet",
@@ -12608,7 +12596,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "động kinh (Tôi Govender, LH Mabuza, HI Okonta) Bệnh động kinh là một bệnh mãn tính đặc trưng bởi các cơn co giật tái phát, không rõ nguyên nhân. Ở đa số bệnh nhân động kinh, không tìm thấy nguyên nhân cụ thể."
+            "text": "Động kinh (Tôi Govender, LH Mabuza, HI Okonta) Bệnh động kinh là một bệnh mãn tính đặc trưng bởi các cơn co giật tái phát, không rõ nguyên nhân. Ở đa số bệnh nhân động kinh, không tìm thấy nguyên nhân cụ thể."
           },
           {
             "type": "subheading",
@@ -12866,7 +12854,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "đường hô hấp dưới (Paul Kapp) Nhiễm trùng đường hô hấp dưới được điều trị theo các nguyên tắc sau:"
+            "text": "Đường hô hấp dưới (Paul Kapp) Nhiễm trùng đường hô hấp dưới được điều trị theo các nguyên tắc sau:"
           },
           {
             "type": "paragraph",
@@ -13128,7 +13116,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "điều trị các biến chứng."
+            "text": "Điều trị các biến chứng."
           },
           {
             "type": "bullet",
@@ -13383,7 +13371,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "bệnh (và các yếu tố nguy cơ khác như tiểu đường và/hoặc các biến cố mạch máu khác như đột quỵ) trong gia đình và có thể được sử dụng như một công cụ để thúc đẩy sức khỏe và phòng ngừa bệnh tật trong gia đình bệnh nhân. Những vấn đề cần được quan tâm là... Những vấn đề được xem xét trong cuộc họp gia đình/hội nghị gia đình bao gồm:"
+            "text": "Bệnh (và các yếu tố nguy cơ khác như tiểu đường và/hoặc các biến cố mạch máu khác như đột quỵ) trong gia đình và có thể được sử dụng như một công cụ để thúc đẩy sức khỏe và phòng ngừa bệnh tật trong gia đình bệnh nhân. Những vấn đề cần được quan tâm là... Những vấn đề được xem xét trong cuộc họp gia đình/hội nghị gia đình bao gồm:"
           },
           {
             "type": "bullet",
@@ -13485,7 +13473,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "đột quỵ (Francois Coetzee) Đột quỵ hoặc tai biến mạch máu não không may là những biến cố thường gặp ở bệnh nhân cao tuổi và bệnh nhân có sức khỏe yếu."
+            "text": "Đột quỵ (Francois Coetzee) Đột quỵ hoặc tai biến mạch máu não không may là những biến cố thường gặp ở bệnh nhân cao tuổi và bệnh nhân có sức khỏe yếu."
           },
           {
             "type": "paragraph",
@@ -13501,7 +13489,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "is section is focused on the management of ischemic strokes."
+            "text": "Is section is focused on the management of ischemic strokes."
           },
           {
             "type": "subheading",
@@ -13988,7 +13976,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "đi kèm. Lo âu thường đi kèm với trầm cảm và cần xem xét cả rối loạn lo âu. Cần xem xét rối loạn sử dụng rượu hoặc lạm dụng chất gây nghiện khác. Trầm cảm cũng có thể đi kèm với các bệnh mãn tính khác như tiểu đường, bạo lực gia đình, ung thư hoặc khuyết tật."
+            "text": "Đi kèm. Lo âu thường đi kèm với trầm cảm và cần xem xét cả rối loạn lo âu. Cần xem xét rối loạn sử dụng rượu hoặc lạm dụng chất gây nghiện khác. Trầm cảm cũng có thể đi kèm với các bệnh mãn tính khác như tiểu đường, bạo lực gia đình, ung thư hoặc khuyết tật."
           },
           {
             "type": "paragraph",
@@ -14316,7 +14304,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "đến cộng đồng Năm nguyên tắc của COPC được thể hiện trong Hình 7.1 và được thảo luận chi tiết hơn bên dưới."
+            "text": "Đến cộng đồng Năm nguyên tắc của COPC được thể hiện trong Hình 7.1 và được thảo luận chi tiết hơn bên dưới."
           },
           {
             "type": "subheading",
@@ -14344,7 +14332,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "toàn bộ vòng đời."
+            "text": "Toàn bộ vòng đời."
           },
           {
             "type": "subheading",
@@ -14383,7 +14371,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "đến cộng đồng Quá trình COPC cũng có thể được hiểu là một chuỗi các bước, thường mang tính chất tuần hoàn."
+            "text": "Đến cộng đồng Quá trình COPC cũng có thể được hiểu là một chuỗi các bước, thường mang tính chất tuần hoàn."
           },
           {
             "type": "paragraph",
@@ -14395,7 +14383,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "điểm Trong hơn một trăm năm qua, các dịch vụ y tế đã dần chuyển vào các cơ sở tập trung – phòng khám, bệnh viện và việc thăm khám tại nhà hầu như đã biến mất. Vì không gian từ nhà đến phòng khám là nơi bệnh tật và sức khỏe kém chủ yếu xảy ra, điều quan trọng là các bác sĩ lâm sàng cần lấy lại vị thế đã mất này bằng cách chuyển từ các cơ sở tập trung về nhà và cộng đồng. Sử dụng hình ảnh ẩn dụ về một trận bóng đá, điều đó có nghĩa là chuyển từ lối chơi phòng thủ trong khung thành của mình (chăm sóc được cung cấp tại bệnh viện) sang lối chơi ghi bàn chống lại bệnh tật tại những nơi mọi người sinh sống và làm việc – nhà, nhà máy và nông trại. Khi nghĩ về nhà, chúng ta thường nghĩ đến nhà cửa, nhà trọ, ký túc xá hoặc những nơi trú ẩn cố định khác. Tuy nhiên, có những người sống trên đường phố. Chúng tôi bắt đầu thực hiện y tế đường phố ở khu vực nội thành để đáp ứng nhu cầu chăm sóc sức khỏe của họ. Trong quá trình này, chúng tôi phát hiện ra rằng có rất nhiều đối tượng sống trên đường phố, từ cá nhân đến gia đình, trẻ em và người già, người nghiện ma túy, gái mại dâm, người không có giấy tờ tùy thân và những người buôn bán xuyên biên giới. Chúng tôi cũng phát hiện ra rằng nhiều người trong số họ có 'địa chỉ cố định' – những nơi mà người ta có thể tìm thấy họ cả ban đêm lẫn ban ngày. Ví dụ, bằng cách sử dụng GPS trên ứng dụng Aitahealth™, chúng tôi có thể cung cấp cho họ địa chỉ nhà. Và chúng tôi phát hiện ra rằng nhiều người trong số họ không được tiếp cận với dịch vụ chăm sóc sức khỏe (Tiến sĩ Matilda Mohale, trao đổi cá nhân, ngày 17 tháng 2 năm 2016)."
+            "text": "Điểm Trong hơn một trăm năm qua, các dịch vụ y tế đã dần chuyển vào các cơ sở tập trung – phòng khám, bệnh viện và việc thăm khám tại nhà hầu như đã biến mất. Vì không gian từ nhà đến phòng khám là nơi bệnh tật và sức khỏe kém chủ yếu xảy ra, điều quan trọng là các bác sĩ lâm sàng cần lấy lại vị thế đã mất này bằng cách chuyển từ các cơ sở tập trung về nhà và cộng đồng. Sử dụng hình ảnh ẩn dụ về một trận bóng đá, điều đó có nghĩa là chuyển từ lối chơi phòng thủ trong khung thành của mình (chăm sóc được cung cấp tại bệnh viện) sang lối chơi ghi bàn chống lại bệnh tật tại những nơi mọi người sinh sống và làm việc – nhà, nhà máy và nông trại. Khi nghĩ về nhà, chúng ta thường nghĩ đến nhà cửa, nhà trọ, ký túc xá hoặc những nơi trú ẩn cố định khác. Tuy nhiên, có những người sống trên đường phố. Chúng tôi bắt đầu thực hiện y tế đường phố ở khu vực nội thành để đáp ứng nhu cầu chăm sóc sức khỏe của họ. Trong quá trình này, chúng tôi phát hiện ra rằng có rất nhiều đối tượng sống trên đường phố, từ cá nhân đến gia đình, trẻ em và người già, người nghiện ma túy, gái mại dâm, người không có giấy tờ tùy thân và những người buôn bán xuyên biên giới. Chúng tôi cũng phát hiện ra rằng nhiều người trong số họ có 'địa chỉ cố định' – những nơi mà người ta có thể tìm thấy họ cả ban đêm lẫn ban ngày. Ví dụ, bằng cách sử dụng GPS trên ứng dụng Aitahealth™, chúng tôi có thể cung cấp cho họ địa chỉ nhà. Và chúng tôi phát hiện ra rằng nhiều người trong số họ không được tiếp cận với dịch vụ chăm sóc sức khỏe (Tiến sĩ Matilda Mohale, trao đổi cá nhân, ngày 17 tháng 2 năm 2016)."
           },
           {
             "type": "image",
@@ -14429,7 +14417,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "đồng như một phản ứng hệ thống Phương pháp COPC có thể cung cấp khuôn khổ cho tất cả các dịch vụ chăm sóc sức khỏe từ nhà đến bệnh viện, phòng khám hoặc cơ sở hành nghề và ngược lại. Đó là một phương pháp tiếp cận hệ thống đối với chăm sóc sức khỏe ban đầu, do đó phù hợp với các bác sĩ gia đình bất kể họ làm việc ở đâu trong hệ thống y tế cấp huyện. COPC cho phép các bác sĩ gia đình tổ chức các dịch vụ chăm sóc sức khỏe cấp huyện của họ để đáp ứng nhu cầu của người dân trong các khu vực địa lý xác định theo một chuỗi liên kết các bệnh viện cấp huyện với các phòng khám và đội ngũ y tế phường. Điều này cho phép họ hỗ trợ sự phối hợp và tính liên tục của việc chăm sóc giữa và trong các đội ngũ y tế phường, phòng khám chăm sóc ban đầu và bệnh viện cấp huyện về mặt mối quan hệ, quản lý và luồng thông tin, từ đó cung cấp sự tích hợp dịch vụ liền mạch xung quanh người sử dụng (Marcus, 2013). COPC cho phép họ áp dụng nguyên tắc thực hành lấy người bệnh làm trung tâm của McWinney, mở rộng từ bệnh nhân đến gia đình và bối cảnh xã hội của họ. Đây là không gian xã hội quan trọng còn thiếu trong tổ chức chăm sóc sức khỏe ban đầu và quản lý bệnh tật hiện nay. Cách tiếp cận COPC cũng hỗ trợ phát triển năng lực vì nó bắt đầu từ giả định rằng chăm sóc sức khỏe thành công phụ thuộc vào việc mọi người học cách chịu trách nhiệm về sức khỏe của chính mình và việc chăm sóc sức khỏe của người khác. Tóm lại, bằng cách coi COPC như một phản ứng mang tính hệ thống, nó làm cho việc tham gia của cộng đồng trở thành một phần không thể thiếu trong tất cả các khía cạnh. Các vai trò chuyên môn mà bác sĩ gia đình đảm nhiệm được thể hiện trong Hình 7.3."
+            "text": "Đồng như một phản ứng hệ thống Phương pháp COPC có thể cung cấp khuôn khổ cho tất cả các dịch vụ chăm sóc sức khỏe từ nhà đến bệnh viện, phòng khám hoặc cơ sở hành nghề và ngược lại. Đó là một phương pháp tiếp cận hệ thống đối với chăm sóc sức khỏe ban đầu, do đó phù hợp với các bác sĩ gia đình bất kể họ làm việc ở đâu trong hệ thống y tế cấp huyện. COPC cho phép các bác sĩ gia đình tổ chức các dịch vụ chăm sóc sức khỏe cấp huyện của họ để đáp ứng nhu cầu của người dân trong các khu vực địa lý xác định theo một chuỗi liên kết các bệnh viện cấp huyện với các phòng khám và đội ngũ y tế phường. Điều này cho phép họ hỗ trợ sự phối hợp và tính liên tục của việc chăm sóc giữa và trong các đội ngũ y tế phường, phòng khám chăm sóc ban đầu và bệnh viện cấp huyện về mặt mối quan hệ, quản lý và luồng thông tin, từ đó cung cấp sự tích hợp dịch vụ liền mạch xung quanh người sử dụng (Marcus, 2013). COPC cho phép họ áp dụng nguyên tắc thực hành lấy người bệnh làm trung tâm của McWinney, mở rộng từ bệnh nhân đến gia đình và bối cảnh xã hội của họ. Đây là không gian xã hội quan trọng còn thiếu trong tổ chức chăm sóc sức khỏe ban đầu và quản lý bệnh tật hiện nay. Cách tiếp cận COPC cũng hỗ trợ phát triển năng lực vì nó bắt đầu từ giả định rằng chăm sóc sức khỏe thành công phụ thuộc vào việc mọi người học cách chịu trách nhiệm về sức khỏe của chính mình và việc chăm sóc sức khỏe của người khác. Tóm lại, bằng cách coi COPC như một phản ứng mang tính hệ thống, nó làm cho việc tham gia của cộng đồng trở thành một phần không thể thiếu trong tất cả các khía cạnh. Các vai trò chuyên môn mà bác sĩ gia đình đảm nhiệm được thể hiện trong Hình 7.3."
           },
           {
             "type": "image",
@@ -14448,11 +14436,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Tại COPC, các bác sĩ lâm sàng cần hiểu rõ các yếu tố xã hội ảnh hưởng đến sức khỏe địa phương, cụ thể là tuổi tác, nguồn gốc, chủng tộc, tầng lớp xã hội, giới tính, văn hóa và tín ngưỡng. Quá trình đào tạo của họ đảm bảo họ quen thuộc hơn với các yếu tố quyết định sức khỏe về mặt xã hội, vốn \"dựa trên số liệu thống kê trung bình quốc gia hoặc khu vực, ít liên quan đến sự phân bố sức khỏe trong dân số và cộng đồng\" (Stareld, 2006). Thông tin về các yếu tố xã hội nằm ngoài phạm vi đào tạo của họ về quản lý bệnh tật và khó có thể áp dụng thực tiễn các xu hướng xã hội chung trung bình cho từng bệnh nhân cụ thể trong từng cộng đồng cụ thể. Nghèo đói, giáo dục, chủng tộc, tôn giáo và các bất bình đẳng xã hội khác thường có vẻ quá sức, khó giải quyết và khiến các bác sĩ lâm sàng cảm thấy bất lực. Do đó, họ có xu hướng coi chúng như thông tin nền trong chăm sóc cá nhân, chỉ là phần chú thích cho điều trị lâm sàng. Tất nhiên, có những cách khác để phản hồi thông tin xã hội hoặc theo ngữ cảnh. Các bác sĩ gia đình và các bác sĩ chăm sóc sức khỏe ban đầu khác cần sử dụng thông tin đó theo cách tương tự như họ sử dụng thông tin về bệnh tật và tình trạng y tế. Các yếu tố xã hội rộng lớn quyết định sức khỏe không thể dễ dàng áp dụng xuống cấp độ địa phương và không thể giải thích được sự khác biệt tồn tại giữa những người sống trong điều kiện và hoàn cảnh tương tự, ngay cả khi chúng có thể được chứng minh là yếu tố quyết định kết quả sức khỏe khi được tổng hợp ở cấp độ xã hội. Trong điểm này, chúng không khác gì dữ liệu tổng hợp về bệnh tiểu đường hoặc HIV, có thể đúng trong trường hợp tổng quát, nhưng vẫn cần được điều chỉnh và áp dụng cho từng bệnh nhân theo phương pháp lấy bệnh nhân làm trung tâm. Tóm lại, các bác sĩ cần hiểu rõ cộng đồng địa phương và những đặc điểm riêng biệt của nó một cách chi tiết, thay vì chỉ nhìn nhận \"cộng đồng\" theo nghĩa các yếu tố xã hội tổng quát, chung chung. Sự quen thuộc với cộng đồng địa phương này cho phép họ nắm bắt được những cách thức cụ thể mà các vấn đề rộng lớn hơn biểu hiện hoặc cách các vấn đề khác làm thay đổi bức tranh chung. Các bác sĩ gia đình cần thu thập và sử dụng thông tin về sức khỏe và xã hội đặc thù của cộng đồng mình và đặc thù của những cá nhân mà họ chăm sóc. Các nhà lâm sàng cũng cần suy nghĩ về khái niệm xã hội theo một cách khác. Việc hiểu các yếu tố xã hội và môi trường như những yếu tố điều chỉnh rủi ro sức khỏe trong một hệ sinh thái xã hội, thay vì coi chúng là những yếu tố quyết định (không thể thay đổi), sẽ thực tế hơn (Glass, McAtee, 2006). Sự thay đổi trong tư duy này tạo ra không gian để chúng tác động lên thế giới (khả năng hành động). Khi các yếu tố xã hội được xem là yếu tố điều chỉnh rủi ro, người ta có thể tương tác với chúng vừa như những hạn chế vừa như những yếu tố thúc đẩy. Nói cách khác, con người có thể tác động lên thế giới của họ để ảnh hưởng đến các rủi ro. Trong COPC, các nhóm y tế phường thường xuyên thu thập thông tin kinh tế - xã hội và nhân khẩu học thiết yếu về các cá nhân và gia đình, cùng với thông tin sức khỏe liên quan bằng cách sử dụng các đánh giá tình trạng sức khỏe hộ gia đình và cá nhân (ví dụ, tại Tshwane, sử dụng hệ thống Đăng ký Hộ gia đình Aitahealth™ hoặc HHR và Đánh giá Tình trạng Sức khỏe)."
-          },
-          {
-            "type": "paragraph",
-            "text": "hoặc HSA). Họ cũng thu thập thông tin về các tổ chức và thể chế trong khu vực cộng đồng được xác định để xác định sức mạnh, phạm vi và khả năng tiếp cận các nguồn lực chăm sóc sức khỏe địa phương (ví dụ: Đánh giá Hỗ trợ Thể chế Địa phương hoặc LISA). Những thông tin này cung cấp cho tất cả các cấp độ nhân viên y tế, từ nhân viên y tế cộng đồng trở lên, thông tin cụ thể về cá nhân, gia đình và cộng đồng theo thời gian thực và địa điểm để giúp các nhà cung cấp dịch vụ đáp ứng nhu cầu của người dùng và đảm bảo rằng các hoạt động của họ được dựa trên cơ sở khoa học và có thể đo lường được. COPC được thiết kế để chứa nhiều dữ liệu và có tính chuyên sâu cao. Trên thực tế, dữ liệu rất quan trọng để đảm bảo các bác sĩ gia đình có thể hoàn thành đầy đủ vai trò của mình. Trong thực tiễn, dữ liệu COPC có tầm quan trọng tương đương với dữ liệu lâm sàng như huyết áp, số lượng tế bào CD4 hoặc kết quả xét nghiệm lao từ GeneXpert. Do đó, các bác sĩ gia đình nên:"
+            "text": "Tại COPC, các bác sĩ lâm sàng cần hiểu rõ các yếu tố xã hội ảnh hưởng đến sức khỏe địa phương, cụ thể là tuổi tác, nguồn gốc, chủng tộc, tầng lớp xã hội, giới tính, văn hóa và tín ngưỡng. Quá trình đào tạo của họ đảm bảo họ quen thuộc hơn với các yếu tố quyết định sức khỏe về mặt xã hội, vốn \"dựa trên số liệu thống kê trung bình quốc gia hoặc khu vực, ít liên quan đến sự phân bố sức khỏe trong dân số và cộng đồng\" (Stareld, 2006). Thông tin về các yếu tố xã hội nằm ngoài phạm vi đào tạo của họ về quản lý bệnh tật và khó có thể áp dụng thực tiễn các xu hướng xã hội chung trung bình cho từng bệnh nhân cụ thể trong từng cộng đồng cụ thể. Nghèo đói, giáo dục, chủng tộc, tôn giáo và các bất bình đẳng xã hội khác thường có vẻ quá sức, khó giải quyết và khiến các bác sĩ lâm sàng cảm thấy bất lực. Do đó, họ có xu hướng coi chúng như thông tin nền trong chăm sóc cá nhân, chỉ là phần chú thích cho điều trị lâm sàng. Tất nhiên, có những cách khác để phản hồi thông tin xã hội hoặc theo ngữ cảnh. Các bác sĩ gia đình và các bác sĩ chăm sóc sức khỏe ban đầu khác cần sử dụng thông tin đó theo cách tương tự như họ sử dụng thông tin về bệnh tật và tình trạng y tế. Các yếu tố xã hội rộng lớn quyết định sức khỏe không thể dễ dàng áp dụng xuống cấp độ địa phương và không thể giải thích được sự khác biệt tồn tại giữa những người sống trong điều kiện và hoàn cảnh tương tự, ngay cả khi chúng có thể được chứng minh là yếu tố quyết định kết quả sức khỏe khi được tổng hợp ở cấp độ xã hội. Trong điểm này, chúng không khác gì dữ liệu tổng hợp về bệnh tiểu đường hoặc HIV, có thể đúng trong trường hợp tổng quát, nhưng vẫn cần được điều chỉnh và áp dụng cho từng bệnh nhân theo phương pháp lấy bệnh nhân làm trung tâm. Tóm lại, các bác sĩ cần hiểu rõ cộng đồng địa phương và những đặc điểm riêng biệt của nó một cách chi tiết, thay vì chỉ nhìn nhận \"cộng đồng\" theo nghĩa các yếu tố xã hội tổng quát, chung chung. Sự quen thuộc với cộng đồng địa phương này cho phép họ nắm bắt được những cách thức cụ thể mà các vấn đề rộng lớn hơn biểu hiện hoặc cách các vấn đề khác làm thay đổi bức tranh chung. Các bác sĩ gia đình cần thu thập và sử dụng thông tin về sức khỏe và xã hội đặc thù của cộng đồng mình và đặc thù của những cá nhân mà họ chăm sóc. Các nhà lâm sàng cũng cần suy nghĩ về khái niệm xã hội theo một cách khác. Việc hiểu các yếu tố xã hội và môi trường như những yếu tố điều chỉnh rủi ro sức khỏe trong một hệ sinh thái xã hội, thay vì coi chúng là những yếu tố quyết định (không thể thay đổi), sẽ thực tế hơn (Glass, McAtee, 2006). Sự thay đổi trong tư duy này tạo ra không gian để chúng tác động lên thế giới (khả năng hành động). Khi các yếu tố xã hội được xem là yếu tố điều chỉnh rủi ro, người ta có thể tương tác với chúng vừa như những hạn chế vừa như những yếu tố thúc đẩy. Nói cách khác, con người có thể tác động lên thế giới của họ để ảnh hưởng đến các rủi ro. Trong COPC, các nhóm y tế phường thường xuyên thu thập thông tin kinh tế - xã hội và nhân khẩu học thiết yếu về các cá nhân và gia đình, cùng với thông tin sức khỏe liên quan bằng cách sử dụng các đánh giá tình trạng sức khỏe hộ gia đình và cá nhân (ví dụ, tại Tshwane, sử dụng hệ thống Đăng ký Hộ gia đình Aitahealth™ hoặc HHR và Đánh giá Tình trạng Sức khỏe) hoặc HSA). Họ cũng thu thập thông tin về các tổ chức và thể chế trong khu vực cộng đồng được xác định để xác định sức mạnh, phạm vi và khả năng tiếp cận các nguồn lực chăm sóc sức khỏe địa phương (ví dụ: Đánh giá Hỗ trợ Thể chế Địa phương hoặc LISA). Những thông tin này cung cấp cho tất cả các cấp độ nhân viên y tế, từ nhân viên y tế cộng đồng trở lên, thông tin cụ thể về cá nhân, gia đình và cộng đồng theo thời gian thực và địa điểm để giúp các nhà cung cấp dịch vụ đáp ứng nhu cầu của người dùng và đảm bảo rằng các hoạt động của họ được dựa trên cơ sở khoa học và có thể đo lường được. COPC được thiết kế để chứa nhiều dữ liệu và có tính chuyên sâu cao. Trên thực tế, dữ liệu rất quan trọng để đảm bảo các bác sĩ gia đình có thể hoàn thành đầy đủ vai trò của mình. Trong thực tiễn, dữ liệu COPC có tầm quan trọng tương đương với dữ liệu lâm sàng như huyết áp, số lượng tế bào CD4 hoặc kết quả xét nghiệm lao từ GeneXpert. Do đó, các bác sĩ gia đình nên:"
           },
           {
             "type": "bullet",
@@ -14715,7 +14699,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "đồng Diễn đàn sức khỏe cộng đồng là một hiệp hội tự nguyện gồm nhiều cá nhân và tổ chức khác nhau, trực tiếp hoặc gián tiếp đóng góp vào sức khỏe trong một cộng đồng cụ thể. Như đã mô tả trong \"Hướng dẫn thực hành về xây dựng cộng đồng\" Mô hình Chăm sóc Y tế Định hướng Ban đầu (COPC) (Marcus, 2015) được thiết kế nhằm:"
+            "text": "Đồng Diễn đàn sức khỏe cộng đồng là một hiệp hội tự nguyện gồm nhiều cá nhân và tổ chức khác nhau, trực tiếp hoặc gián tiếp đóng góp vào sức khỏe trong một cộng đồng cụ thể. Như đã mô tả trong \"Hướng dẫn thực hành về xây dựng cộng đồng\" Mô hình Chăm sóc Y tế Định hướng Ban đầu (COPC) (Marcus, 2015) được thiết kế nhằm:"
           },
           {
             "type": "bullet",
@@ -15191,11 +15175,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Xét về mặt hệ thống, một tổ chức có mục đích và lý do tồn tại, đồng thời có các cấu trúc nội bộ để hỗ trợ điều đó."
-          },
-          {
-            "type": "paragraph",
-            "text": "để hoàn thành mục đích của nó như được thể hiện trong sơ đồ SIPOC (nhà cung cấp, đầu vào, quy trình, đầu ra và khách hàng) (Hình 8.3). Theo Scholtes (1998), cần có ba năng lực lãnh đạo chính để đối phó với thời đại hiện đại. Tính phức tạp của tổ chức: 1."
+            "text": "Xét về mặt hệ thống, một tổ chức có mục đích và lý do tồn tại, đồng thời có các cấu trúc nội bộ để hỗ trợ điều đó để hoàn thành mục đích của nó như được thể hiện trong sơ đồ SIPOC (nhà cung cấp, đầu vào, quy trình, đầu ra và khách hàng) (Hình 8.3). Theo Scholtes (1998), cần có ba năng lực lãnh đạo chính để đối phó với thời đại hiện đại. Tính phức tạp của tổ chức: 1."
           },
           {
             "type": "paragraph",
@@ -15256,11 +15236,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "8.5.2 'Chúng ta': Chuyển đổi mối quan hệ giữa các cá nhân Chuyển đổi mối quan hệ giữa các cá nhân là về việc phát triển các mối quan hệ có tác động, sự kết nối và sức mạnh tổng hợp. Đó là về sự hiểu biết sâu sắc về sự liên kết giữa tất cả các thành viên trong một tổ chức và nhu cầu làm chủ nghệ thuật giao tiếp. Lãnh đạo được định nghĩa là đạt được các mục tiêu của tổ chức thông qua người khác và tất cả đều xoay quanh các mối quan hệ. Khả năng ảnh hưởng đến người khác là yếu tố cốt lõi của khả năng lãnh đạo hiệu quả. Giao tiếp kém hiệu quả và các mối quan hệ đổ vỡ hoặc yếu kém là một trong những trở ngại lớn đối với hiệu suất hoạt động của tổ chức. Trong quá trình chuyển đổi văn hóa tổ chức tại Trung tâm Y tế Retreat, đây nổi lên như một vấn đề trọng tâm (Mash, De Sa, Christodoulou, 2016). Nhân viên mong muốn một văn hóa tổ chức chuyển từ sự kiểm soát độc đoán và không chia sẻ thông tin sang một văn hóa đề cao sự minh bạch, tôn trọng, làm việc nhóm, ghi nhận thành tích, công bằng, giao tiếp cởi mở, trách nhiệm giải trình và sự quan tâm. Tám trong số mười giá trị mong muốn hàng đầu đều hướng đến việc cải thiện."
-          },
-          {
-            "type": "paragraph",
-            "text": "các mối quan hệ."
+            "text": "8.5.2 'Chúng ta': Chuyển đổi mối quan hệ giữa các cá nhân Chuyển đổi mối quan hệ giữa các cá nhân là về việc phát triển các mối quan hệ có tác động, sự kết nối và sức mạnh tổng hợp. Đó là về sự hiểu biết sâu sắc về sự liên kết giữa tất cả các thành viên trong một tổ chức và nhu cầu làm chủ nghệ thuật giao tiếp. Lãnh đạo được định nghĩa là đạt được các mục tiêu của tổ chức thông qua người khác và tất cả đều xoay quanh các mối quan hệ. Khả năng ảnh hưởng đến người khác là yếu tố cốt lõi của khả năng lãnh đạo hiệu quả. Giao tiếp kém hiệu quả và các mối quan hệ đổ vỡ hoặc yếu kém là một trong những trở ngại lớn đối với hiệu suất hoạt động của tổ chức. Trong quá trình chuyển đổi văn hóa tổ chức tại Trung tâm Y tế Retreat, đây nổi lên như một vấn đề trọng tâm (Mash, De Sa, Christodoulou, 2016). Nhân viên mong muốn một văn hóa tổ chức chuyển từ sự kiểm soát độc đoán và không chia sẻ thông tin sang một văn hóa đề cao sự minh bạch, tôn trọng, làm việc nhóm, ghi nhận thành tích, công bằng, giao tiếp cởi mở, trách nhiệm giải trình và sự quan tâm. Tám trong số mười giá trị mong muốn hàng đầu đều hướng đến việc cải thiện các mối quan hệ."
           },
           {
             "type": "paragraph",
@@ -15358,7 +15334,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "cung cấp dịch vụ Xem xét dữ liệu được thu thập thường xuyên về các bệnh cụ thể (Health Systems Trust, 2016) ro và thiết kế an toàn cho bệnh nhân (Van Deventer, Robert, Wright, 2016) là các phương pháp tiếp cận (Bowie, 2014) để cải thiện quan hệ đối tác giữa bệnh nhân và nhà"
+            "text": "Cung cấp dịch vụ Xem xét dữ liệu được thu thập thường xuyên về các bệnh cụ thể (Health Systems Trust, 2016) ro và thiết kế an toàn cho bệnh nhân (Van Deventer, Robert, Wright, 2016) là các phương pháp tiếp cận (Bowie, 2014) để cải thiện quan hệ đối tác giữa bệnh nhân và nhà"
           },
           {
             "type": "image",
@@ -15643,7 +15619,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "đồng nghiệp Các bác sĩ gia đình đảm nhiệm nhiều vai trò (Mash, Ogunbanjo và cộng sự 2015) và nhiều người trong số họ làm việc trong khu vực công mới tốt nghiệp. Họ cần được hỗ trợ trong vai trò mới, đặc biệt là để phát triển các năng lực lãnh đạo cần thiết. Một diễn đàn bác sĩ gia đình hoặc nhóm các bác sĩ lâm sàng làm việc trong môi trường tương tự và chịu trách nhiệm quản trị lâm sàng có thể là nơi để hỗ trợ và đánh giá đồng nghiệp. Huấn luyện chuyên môn, hỗ trợ từ các đồng nghiệp cấp cao, liên kết với các nhóm chuyên môn có liên quan, chẳng hạn như Học viện Bác sĩ Gia đình, và tham gia vào các ngày chăm sóc sức khỏe nhân viên đều là những cách có thể tạo ra một môi trường hỗ trợ, giúp xây dựng khả năng phục hồi cho nhân viên."
+            "text": "Đồng nghiệp Các bác sĩ gia đình đảm nhiệm nhiều vai trò (Mash, Ogunbanjo và cộng sự 2015) và nhiều người trong số họ làm việc trong khu vực công mới tốt nghiệp. Họ cần được hỗ trợ trong vai trò mới, đặc biệt là để phát triển các năng lực lãnh đạo cần thiết. Một diễn đàn bác sĩ gia đình hoặc nhóm các bác sĩ lâm sàng làm việc trong môi trường tương tự và chịu trách nhiệm quản trị lâm sàng có thể là nơi để hỗ trợ và đánh giá đồng nghiệp. Huấn luyện chuyên môn, hỗ trợ từ các đồng nghiệp cấp cao, liên kết với các nhóm chuyên môn có liên quan, chẳng hạn như Học viện Bác sĩ Gia đình, và tham gia vào các ngày chăm sóc sức khỏe nhân viên đều là những cách có thể tạo ra một môi trường hỗ trợ, giúp xây dựng khả năng phục hồi cho nhân viên."
           }
         ]
       },
@@ -15756,7 +15732,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "đóng góp vào việc phát triển các nhóm? Bạn sẽ nhớ sáu vai trò của bác sĩ gia đình đã được xác định ở vùng cận Sahara châu Phi vào năm 2008 (Mash và cộng sự, 2008). Từ nghiên cứu này, rõ ràng là ở khu vực này, việc thực hành y học gia đình được xem là bao gồm toàn bộ đội ngũ lâm sàng rộng hơn, với các y tá chuyên khoa và nhân viên y tế trung cấp cũng được coi là một phần của chuyên ngành Y học Gia đình và cần có các kỹ năng y học gia đình. Các nhà nghiên cứu cho rằng vai trò của bác sĩ gia đình trong đội ngũ này khi đó trở thành người hướng dẫn, người giảng dạy và người tư vấn (Mash và cộng sự, 2008)."
+            "text": "Đóng góp vào việc phát triển các nhóm? Bạn sẽ nhớ sáu vai trò của bác sĩ gia đình đã được xác định ở vùng cận Sahara châu Phi vào năm 2008 (Mash và cộng sự, 2008). Từ nghiên cứu này, rõ ràng là ở khu vực này, việc thực hành y học gia đình được xem là bao gồm toàn bộ đội ngũ lâm sàng rộng hơn, với các y tá chuyên khoa và nhân viên y tế trung cấp cũng được coi là một phần của chuyên ngành Y học Gia đình và cần có các kỹ năng y học gia đình. Các nhà nghiên cứu cho rằng vai trò của bác sĩ gia đình trong đội ngũ này khi đó trở thành người hướng dẫn, người giảng dạy và người tư vấn (Mash và cộng sự, 2008)."
           },
           {
             "type": "image",
@@ -15821,7 +15797,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "đòi hỏi phải chú ý đồng thời đến tất cả chúng."
+            "text": "Đòi hỏi phải chú ý đồng thời đến tất cả chúng."
           },
           {
             "type": "paragraph",
@@ -15844,7 +15820,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "để xây dựng các mối quan hệ tạo điều kiện cho việc học hỏi? Thảo luận là cốt lõi của các cuộc họp nhóm nhỏ. Bầu không khí của cuộc họp cần phải sao cho mọi người đều cảm thấy có thể đóng góp ý tưởng và tham gia vào vấn đề đang được thảo luận. Cho đến khi tinh thần cộng đồng thực hành được thiết lập, bác sĩ gia đình có thể dẫn dắt quá trình này, nhưng cũng có thể do một người khác trong nhóm đảm nhiệm. Mặc dù người lãnh đạo nhóm có thể có ý tưởng rõ ràng về mục đích chung và các nhiệm vụ cần thực hiện, nhưng trách nhiệm của họ là nuôi dưỡng sự tham gia lẫn nhau cần thiết để tạo ra cộng đồng. Nhóm có thể cần một cá nhân đứng ra dẫn dắt để duy trì sự tập trung vào việc giải quyết mục đích chung. Với nhận thức rằng mọi người trong nhóm đều quan tâm đến mục đích chung đã đưa họ đến cuộc họp, có thể đặt ra kỳ vọng rằng mỗi người sẽ chịu trách nhiệm chuẩn bị cho mỗi cuộc họp và đóng góp tích cực. Trong giai đoạn đầu, vì đây thường là cách làm việc mới đối với nhiều nhóm chăm sóc sức khỏe ban đầu, kỳ vọng này cần được quản lý một cách thực tế. Tùy thuộc vào mức độ quen biết của nhóm với người lãnh đạo, người đó có thể cần khuyến khích sự tương tác trong các nhóm nhỏ hơn của cuộc họp cho đến khi mỗi người phát triển được sự tự tin để bày tỏ ý kiến của mình trong nhóm lớn hơn. Sự hoạt động của một cộng đồng thực hành phụ thuộc vào việc các thành viên cá nhân có thể phát triển các mối quan hệ tôn trọng lẫn nhau, cho phép sự tham gia ngay cả khi ý kiến và cách tiếp cận có thể khác nhau. Nó cần xây dựng vốn kiến thức chung và điều này sẽ được thực hiện tốt nhất trong một môi trường nơi các khác biệt có thể được khám phá, những hiểu biết mới đạt được và các kế hoạch hoạt động được thương lượng. Để đạt được các mục tiêu phát triển (hoặc học tập), một người cần phải vượt ra khỏi vùng an toàn hiện tại để tiến vào \"vùng phát triển gần nhất\", hay nói cách khác, chuyển từ những gì bạn hiện có thể tự làm được sang những gì bạn có thể làm được nếu nhận được sự giúp đỡ và hỗ trợ (Vygotsky, 1978). Đây là bước cần được xem xét khi cân nhắc làm mọi việc theo cách khác. Một cộng đồng thực hành có thể là nguồn động lực để mọi người lựa chọn bước vào vùng phát triển tiếp theo của mình. Tuy nhiên, các thành viên trong cộng đồng cũng cần phải nhạy cảm với việc vùng phát triển đó có thể khác nhau đối với mỗi người. Hướng tới vùng phát triển gần nhất là đặt ra những mục tiêu khả thi nhưng đầy thách thức. Điều này đòi hỏi sự dễ bị tổn thương ở các thành viên trong cộng đồng, theo nghĩa là yêu cầu họ cam kết tích cực tham gia vào quá trình thay đổi. Việc chuyển đổi các cuộc họp nhóm nhỏ thành các cuộc đối thoại phát triển trong cộng đồng thực hành đòi hỏi sự chú ý đến quy trình trong nhóm. Thường thì việc nhóm xác định ngay từ đầu các \"quy tắc tham gia\" là rất hữu ích, ví dụ như đúng giờ, cam kết, tham gia tích cực, lắng nghe tôn trọng và tham dự thường xuyên. Nếu Nếu các cuộc trò chuyện nhằm góp phần tạo ra những cách làm việc mới, thì điều cần thiết là khuyến khích sự lắng nghe tích cực của mỗi người để họ tham gia trọn vẹn vào nội dung thảo luận và đặt câu hỏi nhằm khám phá những khả năng mới, tạo ra cái gọi là đối thoại sáng tạo."
+            "text": "Để xây dựng các mối quan hệ tạo điều kiện cho việc học hỏi? Thảo luận là cốt lõi của các cuộc họp nhóm nhỏ. Bầu không khí của cuộc họp cần phải sao cho mọi người đều cảm thấy có thể đóng góp ý tưởng và tham gia vào vấn đề đang được thảo luận. Cho đến khi tinh thần cộng đồng thực hành được thiết lập, bác sĩ gia đình có thể dẫn dắt quá trình này, nhưng cũng có thể do một người khác trong nhóm đảm nhiệm. Mặc dù người lãnh đạo nhóm có thể có ý tưởng rõ ràng về mục đích chung và các nhiệm vụ cần thực hiện, nhưng trách nhiệm của họ là nuôi dưỡng sự tham gia lẫn nhau cần thiết để tạo ra cộng đồng. Nhóm có thể cần một cá nhân đứng ra dẫn dắt để duy trì sự tập trung vào việc giải quyết mục đích chung. Với nhận thức rằng mọi người trong nhóm đều quan tâm đến mục đích chung đã đưa họ đến cuộc họp, có thể đặt ra kỳ vọng rằng mỗi người sẽ chịu trách nhiệm chuẩn bị cho mỗi cuộc họp và đóng góp tích cực. Trong giai đoạn đầu, vì đây thường là cách làm việc mới đối với nhiều nhóm chăm sóc sức khỏe ban đầu, kỳ vọng này cần được quản lý một cách thực tế. Tùy thuộc vào mức độ quen biết của nhóm với người lãnh đạo, người đó có thể cần khuyến khích sự tương tác trong các nhóm nhỏ hơn của cuộc họp cho đến khi mỗi người phát triển được sự tự tin để bày tỏ ý kiến của mình trong nhóm lớn hơn. Sự hoạt động của một cộng đồng thực hành phụ thuộc vào việc các thành viên cá nhân có thể phát triển các mối quan hệ tôn trọng lẫn nhau, cho phép sự tham gia ngay cả khi ý kiến và cách tiếp cận có thể khác nhau. Nó cần xây dựng vốn kiến thức chung và điều này sẽ được thực hiện tốt nhất trong một môi trường nơi các khác biệt có thể được khám phá, những hiểu biết mới đạt được và các kế hoạch hoạt động được thương lượng. Để đạt được các mục tiêu phát triển (hoặc học tập), một người cần phải vượt ra khỏi vùng an toàn hiện tại để tiến vào \"vùng phát triển gần nhất\", hay nói cách khác, chuyển từ những gì bạn hiện có thể tự làm được sang những gì bạn có thể làm được nếu nhận được sự giúp đỡ và hỗ trợ (Vygotsky, 1978). Đây là bước cần được xem xét khi cân nhắc làm mọi việc theo cách khác. Một cộng đồng thực hành có thể là nguồn động lực để mọi người lựa chọn bước vào vùng phát triển tiếp theo của mình. Tuy nhiên, các thành viên trong cộng đồng cũng cần phải nhạy cảm với việc vùng phát triển đó có thể khác nhau đối với mỗi người. Hướng tới vùng phát triển gần nhất là đặt ra những mục tiêu khả thi nhưng đầy thách thức. Điều này đòi hỏi sự dễ bị tổn thương ở các thành viên trong cộng đồng, theo nghĩa là yêu cầu họ cam kết tích cực tham gia vào quá trình thay đổi. Việc chuyển đổi các cuộc họp nhóm nhỏ thành các cuộc đối thoại phát triển trong cộng đồng thực hành đòi hỏi sự chú ý đến quy trình trong nhóm. Thường thì việc nhóm xác định ngay từ đầu các \"quy tắc tham gia\" là rất hữu ích, ví dụ như đúng giờ, cam kết, tham gia tích cực, lắng nghe tôn trọng và tham dự thường xuyên. Nếu Nếu các cuộc trò chuyện nhằm góp phần tạo ra những cách làm việc mới, thì điều cần thiết là khuyến khích sự lắng nghe tích cực của mỗi người để họ tham gia trọn vẹn vào nội dung thảo luận và đặt câu hỏi nhằm khám phá những khả năng mới, tạo ra cái gọi là đối thoại sáng tạo."
           },
           {
             "type": "image",
@@ -16108,11 +16084,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Chương này đã đề cập đến sự phát triển chuyên môn của đội ngũ chăm sóc sức khỏe ban đầu. Chúng ta đã khám phá việc tạo ra một cộng đồng thực hành tập trung vào mục đích chung là làm điều gì đó khác biệt để tạo ra tác động."
-          },
-          {
-            "type": "paragraph",
-            "text": "có tác động tích cực đến kết quả sức khỏe của bệnh nhân đến khám tại cơ sở của họ. Bên cạnh việc học tập tại nơi làm việc này, còn có yêu cầu pháp lý từ các cơ quan cấp phép hành nghề y tế đối với các chuyên gia chăm sóc sức khỏe đang hành nghề, đó là phải tuân thủ các yêu cầu về phát triển chuyên môn liên tục (CPD). Việc đào tạo chuyên môn liên tục (CPD) ở Nam Phi chủ yếu được thực hiện thông qua các bài giảng lý thuyết. Điều này không nhất thiết là xấu, nhưng nhìn chung việc học tập sẽ được thúc đẩy hơn khi sử dụng các kỹ thuật tương tác và thảo luận. Tuy nhiên, nhược điểm lớn nhất của hệ thống này là hoạt động CPD thường được đánh giá dựa trên thời gian dành cho nó chứ không phải dựa trên sự thay đổi về kết quả điều trị của bệnh nhân. Vì việc lựa chọn tham gia CPD nào thuộc về người hành nghề, nên họ thường chọn tham dự một buổi học về chủ đề mà họ đã quen thuộc, thay vì tự nguyện bước ra khỏi vùng an toàn của mình. Nội dung của các hoạt động CPD có thể tập trung vào các lĩnh vực mà thực hành cần thay đổi, chẳng hạn như các kết quả ưu tiên quốc gia, hoặc các lĩnh vực thực hành khó khăn hơn như thay đổi hành vi và tuân thủ điều trị. Phát triển chuyên môn liên tục (CPD) có thể được sử dụng để đáp ứng nhu cầu của đội ngũ chăm sóc sức khỏe ban đầu, bằng cách tạo ra các cuộc thảo luận nhóm nhỏ tương tác và các hội thảo về các vấn đề được xác định tại cơ sở, tiểu khu hoặc quận nơi cần cải thiện. Việc chuyển đổi từ các chương trình CPD dựa trên sở thích cá nhân (hoặc tài trợ của các công ty dược phẩm) sang các cơ hội có thể thay đổi thực tiễn và giúp nhân viên y tế làm tốt hơn công việc của họ, sẽ xứng đáng với thuật ngữ phát triển chuyên môn. Mỗi đội ngũ chăm sóc sức khỏe ban đầu có thể sử dụng những thay đổi mà họ đã xác định là cần thiết tại cơ sở của mình để phát triển \"chương trình giảng dạy\" CPD riêng. Một lợi thế của việc này là sự kích thích được tạo ra bởi việc học tập cùng nhau và tác động tiềm tàng của áp lực từ đồng nghiệp để thay đổi thực tiễn. Hội đồng Chuyên môn Y tế Nam Phi cho phép hồ sơ học tập và kiểm toán thực hành được tính vào 30 đơn vị giáo dục thường xuyên (CEU) cần thiết mỗi năm. Chi tiết về cách thức ghi nhận điều này có sẵn tại http://www.hpcsa.co.za/Content/Docs/DentaltherapyDocs/learning_portfolio.pdf. Tất nhiên, việc ghi chép đầy đủ các hoạt động của một cộng đồng thực hành sẽ đáp ứng các yêu cầu cho hoạt động phát triển chuyên môn liên tục cấp độ 3 này."
+            "text": "Chương này đã đề cập đến sự phát triển chuyên môn của đội ngũ chăm sóc sức khỏe ban đầu. Chúng ta đã khám phá việc tạo ra một cộng đồng thực hành tập trung vào mục đích chung là làm điều gì đó khác biệt để tạo ra tác động có tác động tích cực đến kết quả sức khỏe của bệnh nhân đến khám tại cơ sở của họ. Bên cạnh việc học tập tại nơi làm việc này, còn có yêu cầu pháp lý từ các cơ quan cấp phép hành nghề y tế đối với các chuyên gia chăm sóc sức khỏe đang hành nghề, đó là phải tuân thủ các yêu cầu về phát triển chuyên môn liên tục (CPD). Việc đào tạo chuyên môn liên tục (CPD) ở Nam Phi chủ yếu được thực hiện thông qua các bài giảng lý thuyết. Điều này không nhất thiết là xấu, nhưng nhìn chung việc học tập sẽ được thúc đẩy hơn khi sử dụng các kỹ thuật tương tác và thảo luận. Tuy nhiên, nhược điểm lớn nhất của hệ thống này là hoạt động CPD thường được đánh giá dựa trên thời gian dành cho nó chứ không phải dựa trên sự thay đổi về kết quả điều trị của bệnh nhân. Vì việc lựa chọn tham gia CPD nào thuộc về người hành nghề, nên họ thường chọn tham dự một buổi học về chủ đề mà họ đã quen thuộc, thay vì tự nguyện bước ra khỏi vùng an toàn của mình. Nội dung của các hoạt động CPD có thể tập trung vào các lĩnh vực mà thực hành cần thay đổi, chẳng hạn như các kết quả ưu tiên quốc gia, hoặc các lĩnh vực thực hành khó khăn hơn như thay đổi hành vi và tuân thủ điều trị. Phát triển chuyên môn liên tục (CPD) có thể được sử dụng để đáp ứng nhu cầu của đội ngũ chăm sóc sức khỏe ban đầu, bằng cách tạo ra các cuộc thảo luận nhóm nhỏ tương tác và các hội thảo về các vấn đề được xác định tại cơ sở, tiểu khu hoặc quận nơi cần cải thiện. Việc chuyển đổi từ các chương trình CPD dựa trên sở thích cá nhân (hoặc tài trợ của các công ty dược phẩm) sang các cơ hội có thể thay đổi thực tiễn và giúp nhân viên y tế làm tốt hơn công việc của họ, sẽ xứng đáng với thuật ngữ phát triển chuyên môn. Mỗi đội ngũ chăm sóc sức khỏe ban đầu có thể sử dụng những thay đổi mà họ đã xác định là cần thiết tại cơ sở của mình để phát triển \"chương trình giảng dạy\" CPD riêng. Một lợi thế của việc này là sự kích thích được tạo ra bởi việc học tập cùng nhau và tác động tiềm tàng của áp lực từ đồng nghiệp để thay đổi thực tiễn. Hội đồng Chuyên môn Y tế Nam Phi cho phép hồ sơ học tập và kiểm toán thực hành được tính vào 30 đơn vị giáo dục thường xuyên (CEU) cần thiết mỗi năm. Chi tiết về cách thức ghi nhận điều này có sẵn tại http://www.hpcsa.co.za/Content/Docs/DentaltherapyDocs/learning_portfolio.pdf. Tất nhiên, việc ghi chép đầy đủ các hoạt động của một cộng đồng thực hành sẽ đáp ứng các yêu cầu cho hoạt động phát triển chuyên môn liên tục cấp độ 3 này."
           }
         ]
       }
@@ -16159,7 +16131,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "đức Đạo đức học là một thuật ngữ chung bao gồm nhiều cách hiểu và xem xét đời sống đạo đức (Beauchamp, Childress, 2001). Hiệp hội Y tế Thế giới (WMA) định nghĩa đạo đức học là \"nghiên cứu về đạo đức – sự suy ngẫm và phân tích cẩn thận và có hệ thống về các quyết định và hành vi đạo đức, dù trong quá khứ, hiện tại hay tương lai\" (Williams, 2009). Đạo đức đề cập đến các quy ước xã hội về hành vi đúng và sai được chia sẻ rộng rãi đến mức chúng trở thành... Được đa số người dân trong một xã hội ổn định chấp nhận. Mục đích của lý thuyết đạo đức là nhằm nâng cao tính rõ ràng, trật tự hệ thống và độ chính xác của lập luận trong tư duy của chúng ta về đạo đức. Đạo đức học là vấn đề biết điều tốt nhất nên làm trong một tình huống cụ thể, trong khi luân lý là về những gì thực sự được thực hiện trong thực tế. Nói một cách thực tiễn, khi đối mặt với hai hoặc nhiều giá trị quan trọng như nhau nhưng lại mâu thuẫn, làm thế nào để chúng ta đưa ra lựa chọn đúng đắn?"
+            "text": "Đức Đạo đức học là một thuật ngữ chung bao gồm nhiều cách hiểu và xem xét đời sống đạo đức (Beauchamp, Childress, 2001). Hiệp hội Y tế Thế giới (WMA) định nghĩa đạo đức học là \"nghiên cứu về đạo đức – sự suy ngẫm và phân tích cẩn thận và có hệ thống về các quyết định và hành vi đạo đức, dù trong quá khứ, hiện tại hay tương lai\" (Williams, 2009). Đạo đức đề cập đến các quy ước xã hội về hành vi đúng và sai được chia sẻ rộng rãi đến mức chúng trở thành... Được đa số người dân trong một xã hội ổn định chấp nhận. Mục đích của lý thuyết đạo đức là nhằm nâng cao tính rõ ràng, trật tự hệ thống và độ chính xác của lập luận trong tư duy của chúng ta về đạo đức. Đạo đức học là vấn đề biết điều tốt nhất nên làm trong một tình huống cụ thể, trong khi luân lý là về những gì thực sự được thực hiện trong thực tế. Nói một cách thực tiễn, khi đối mặt với hai hoặc nhiều giá trị quan trọng như nhau nhưng lại mâu thuẫn, làm thế nào để chúng ta đưa ra lựa chọn đúng đắn?"
           },
           {
             "type": "subheading",
@@ -16206,7 +16178,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "tình huống. Vấn đề với trực giác là nó mang tính chủ quan; nó không có tính hệ thống cũng không phản xạ và có thể rất khác nhau giữa các cá nhân (Williams, 2015). Do đó, chúng ta thiếu một phương pháp có hệ thống để diễn đạt những tình huống khó xử về mặt đạo đức, tức là một phương pháp hoặc khuôn khổ để hướng dẫn chúng ta trên con đường ra quyết định. Cuối cùng, một số hành động của chúng ta thiếu sự biện minh, khiến chúng ta luôn nghi ngờ liệu mình có làm điều đúng đắn trong những tình huống xung đột đạo đức hay không. Do đó, phần lớn công việc đã thực hiện cho đến nay đều nhằm mục đích lấp đầy khoảng trống này – nhằm giới thiệu một phương pháp lý thuyết hỗ trợ việc ra quyết định lâm sàng."
+            "text": "Tình huống. Vấn đề với trực giác là nó mang tính chủ quan; nó không có tính hệ thống cũng không phản xạ và có thể rất khác nhau giữa các cá nhân (Williams, 2015). Do đó, chúng ta thiếu một phương pháp có hệ thống để diễn đạt những tình huống khó xử về mặt đạo đức, tức là một phương pháp hoặc khuôn khổ để hướng dẫn chúng ta trên con đường ra quyết định. Cuối cùng, một số hành động của chúng ta thiếu sự biện minh, khiến chúng ta luôn nghi ngờ liệu mình có làm điều đúng đắn trong những tình huống xung đột đạo đức hay không. Do đó, phần lớn công việc đã thực hiện cho đến nay đều nhằm mục đích lấp đầy khoảng trống này – nhằm giới thiệu một phương pháp lý thuyết hỗ trợ việc ra quyết định lâm sàng."
           },
           {
             "type": "subheading",
@@ -16214,7 +16186,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "đức Lý luận và tư duy đạo đức đã phát triển theo thời gian. Một cách đơn giản để hiểu sự tiến triển này của lý thuyết đạo đức theo thời gian là xem xét ba giai đoạn tư duy đạo đức:"
+            "text": "Đức Lý luận và tư duy đạo đức đã phát triển theo thời gian. Một cách đơn giản để hiểu sự tiến triển này của lý thuyết đạo đức theo thời gian là xem xét ba giai đoạn tư duy đạo đức:"
           },
           {
             "type": "bullet",
@@ -16242,7 +16214,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "đại Thời kỳ hiện đại được mở đầu bởi Thời đại Khai sáng. Kỷ nguyên Khoa học kéo dài ít nhiều từ thế kỷ XVII đến thế kỷ XX, khi Newton là người hùng của thời đại, và khi y học có một bước ngoặt mạnh mẽ và không thể đảo ngược theo hướng khoa học. Trong thời kỳ hiện đại, đạo đức không được coi là một đặc điểm tự nhiên của đời sống con người mà là thứ cần được thiết kế và đưa vào hành vi của con người (Bauman, 1993). Một kết quả quan trọng khác của kỷ nguyên khoa học hiện đại này là mô hình y sinh học theo chủ nghĩa giản lược. Tính khách quan và tính duy lý thuần túy được coi trọng hơn tất cả mọi thứ khác. Phù hợp với thời đại đó, đạo đức hiện đại mang tính phổ quát và khách quan, dựa trên các lý thuyết trừu tượng. Các quy tắc, quy định ứng xử và nguyên tắc. Trước tiên, chúng ta sẽ thảo luận về các lý thuyết đạo đức khác nhau. Mặc dù các lý thuyết như đạo đức đức hạnh và đạo đức học biện chứng được phát triển trước thời kỳ hiện đại, nhưng để đơn giản và thuận tiện, tất cả chúng sẽ được thảo luận như một phần của đạo đức hiện đại."
+            "text": "Đại Thời kỳ hiện đại được mở đầu bởi Thời đại Khai sáng. Kỷ nguyên Khoa học kéo dài ít nhiều từ thế kỷ XVII đến thế kỷ XX, khi Newton là người hùng của thời đại, và khi y học có một bước ngoặt mạnh mẽ và không thể đảo ngược theo hướng khoa học. Trong thời kỳ hiện đại, đạo đức không được coi là một đặc điểm tự nhiên của đời sống con người mà là thứ cần được thiết kế và đưa vào hành vi của con người (Bauman, 1993). Một kết quả quan trọng khác của kỷ nguyên khoa học hiện đại này là mô hình y sinh học theo chủ nghĩa giản lược. Tính khách quan và tính duy lý thuần túy được coi trọng hơn tất cả mọi thứ khác. Phù hợp với thời đại đó, đạo đức hiện đại mang tính phổ quát và khách quan, dựa trên các lý thuyết trừu tượng. Các quy tắc, quy định ứng xử và nguyên tắc. Trước tiên, chúng ta sẽ thảo luận về các lý thuyết đạo đức khác nhau. Mặc dù các lý thuyết như đạo đức đức hạnh và đạo đức học biện chứng được phát triển trước thời kỳ hiện đại, nhưng để đơn giản và thuận tiện, tất cả chúng sẽ được thảo luận như một phần của đạo đức hiện đại."
           },
           {
             "type": "subheading",
@@ -16250,11 +16222,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "đức phổ quát Phần lớn sự phát triển lý thuyết bắt đầu với các lý thuyết đạo đức phổ quát rộng rãi dựa trên nền tảng phương Tây."
+            "text": "Đức phổ quát Phần lớn sự phát triển lý thuyết bắt đầu với các lý thuyết đạo đức phổ quát rộng rãi dựa trên nền tảng phương Tây."
           },
           {
             "type": "paragraph",
-            "text": "triết học (Beauchamp, Childress, 2001). Nghiên cứu trường hợp sau đây sẽ được sử dụng để minh họa tầm quan trọng của vấn đề này. Các đặc điểm của những lý thuyết đạo đức chính, được tóm tắt trong Bảng 10.1."
+            "text": "Triết học (Beauchamp, Childress, 2001). Nghiên cứu trường hợp sau đây sẽ được sử dụng để minh họa tầm quan trọng của vấn đề này. Các đặc điểm của những lý thuyết đạo đức chính, được tóm tắt trong Bảng 10.1."
           },
           {
             "type": "paragraph",
@@ -16385,7 +16357,7 @@ window.BOOK_CHAPTERS = [
         "blocks": [
           {
             "type": "paragraph",
-            "text": "e Nguni nói umuntu ngumuntu ngabantu (một người là một người qua nhiều người) mô tả cách Cá nhân được gắn kết chặt chẽ với cộng đồng (dữ liệu chưa được công bố, Augustine Shutte, Khoa Triết học, Đại học Cape Town). Không giống như khái niệm nhân cách phương Tây định nghĩa một người là lý trí, tự chủ, cá nhân và tách biệt với người khác, quan niệm truyền thống của người châu Phi về nhân cách mang tính quan hệ, cộng đồng và mở rộng. Sự tương hỗ và phụ thuộc lẫn nhau được phản ánh trong khái niệm ubuntu của người châu Phi (Tôi là tôi bởi vì tất cả chúng ta là ai). Gia đình hoặc cộng đồng được coi là tác nhân đạo đức vì gia đình là khía cạnh quan trọng nhất của bản sắc. Một chiều ngang và chiều dọc của sự tồn tại được mô tả, trong đó một người được kết nối với những người đang sống, tổ tiên và những người chưa sinh ra. Lòng kính trọng sâu sắc đối với người lớn tuổi được vun đắp và quyền uy của những người lớn tuổi này được trao cho trách nhiệm đạo đức xã hội nhằm thúc đẩy lợi ích cộng đồng và gia đình (Mkhize, 2004). Trong tình huống được mô tả trước đó, những người theo chủ nghĩa cộng đồng sẽ không quan tâm đến việc quyền nào đang bị đe dọa, mà thay vào đó sẽ quan tâm đến việc các giá trị và mối quan hệ cộng đồng sẽ bị ảnh hưởng như thế nào. Đơn vị gia đình sẽ được coi là một cộng đồng nhỏ tự thân. Yêu cầu không tiết lộ thông tin của ông Khomo sẽ bị xem là thiếu cam kết đối với phúc lợi của gia đình ông. Theo lý thuyết này, nhiễm HIV sẽ gây ra rủi ro nghiêm trọng đến tính mạng của vợ và con, và do đó, việc xâm phạm quyền của ông Khomo sẽ được cho phép."
+            "text": "E Nguni nói umuntu ngumuntu ngabantu (một người là một người qua nhiều người) mô tả cách Cá nhân được gắn kết chặt chẽ với cộng đồng (dữ liệu chưa được công bố, Augustine Shutte, Khoa Triết học, Đại học Cape Town). Không giống như khái niệm nhân cách phương Tây định nghĩa một người là lý trí, tự chủ, cá nhân và tách biệt với người khác, quan niệm truyền thống của người châu Phi về nhân cách mang tính quan hệ, cộng đồng và mở rộng. Sự tương hỗ và phụ thuộc lẫn nhau được phản ánh trong khái niệm ubuntu của người châu Phi (Tôi là tôi bởi vì tất cả chúng ta là ai). Gia đình hoặc cộng đồng được coi là tác nhân đạo đức vì gia đình là khía cạnh quan trọng nhất của bản sắc. Một chiều ngang và chiều dọc của sự tồn tại được mô tả, trong đó một người được kết nối với những người đang sống, tổ tiên và những người chưa sinh ra. Lòng kính trọng sâu sắc đối với người lớn tuổi được vun đắp và quyền uy của những người lớn tuổi này được trao cho trách nhiệm đạo đức xã hội nhằm thúc đẩy lợi ích cộng đồng và gia đình (Mkhize, 2004). Trong tình huống được mô tả trước đó, những người theo chủ nghĩa cộng đồng sẽ không quan tâm đến việc quyền nào đang bị đe dọa, mà thay vào đó sẽ quan tâm đến việc các giá trị và mối quan hệ cộng đồng sẽ bị ảnh hưởng như thế nào. Đơn vị gia đình sẽ được coi là một cộng đồng nhỏ tự thân. Yêu cầu không tiết lộ thông tin của ông Khomo sẽ bị xem là thiếu cam kết đối với phúc lợi của gia đình ông. Theo lý thuyết này, nhiễm HIV sẽ gây ra rủi ro nghiêm trọng đến tính mạng của vợ và con, và do đó, việc xâm phạm quyền của ông Khomo sẽ được cho phép."
           },
           {
             "type": "subheading",
@@ -16401,7 +16373,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "đến cách tiếp cận dựa trên các trường hợp thực tế, trong đó các nghiên cứu trường hợp thực tiễn được xem xét và sau đó được phát triển thành các khái quát. Phương pháp nghiên cứu trường hợp cụ thể tập trung vào việc ra quyết định thực tiễn trong các trường hợp cụ thể. Trong trường hợp của gia đình Khomos, bạn sẽ xem xét các đặc điểm cụ thể của trường hợp này hơn là nhìn vào các nguyên tắc và lý thuyết phổ quát như chủ nghĩa vị lợi hay quyền con người. Bạn cũng sẽ xem xét các trường hợp khác mà việc vi phạm tính bảo mật là cần thiết. Trường hợp Tarasoff là một ví dụ. Trong trường hợp này, một sinh viên đại học đã nói với nhà tâm lý học của mình, trong sự tin tưởng tuyệt đối của mối quan hệ trị liệu, rằng anh ta đang yêu một cô gái trẻ tên là Tatiana Tarasoff. Anh ta thú nhận rằng mình có ý định giết cô ấy vì tình yêu đơn phương. Nhà trị liệu quyết định phá vỡ sự bảo mật và báo cáo mối đe dọa cho cảnh sát trường, nhưng họ đã không thành công trong việc ngăn chặn thủ phạm giết hại cô Tarasoff. Vụ việc này đã trở thành một trường hợp điển hình trong việc đánh giá quyền và đôi khi là nghĩa vụ phá vỡ sự bảo mật để ngăn chặn tổn hại cho người khác. Quyền cá nhân kết thúc khi mối nguy hiểm công cộng bắt đầu. Một ví dụ gần đây hơn là trường hợp của Stephen Kelly vào tháng 2 năm 2001 (Chalmers, 2002). Stephen Kelly là một người nghiện ma túy tiêm tĩnh mạch 33 tuổi, bị nhiễm HIV khi đang ở trong tù. Anh ta được một y tá tư vấn về giảm thiểu tác hại khi ở trong tù. Sau khi ra tù, anh ta có quan hệ với Anne Craig. Stephen có quan hệ tình dục với cô ấy, nhưng không tiết lộ tình trạng nhiễm HIV của mình cho cô ấy biết. Hơn nữa, anh ta nói với cô ấy rằng việc sử dụng bao cao su là không cần thiết. Sau đó, Anne xét nghiệm dương tính với HIV. Vụ án được đưa ra Tòa án Tối cao ở Glasgow vào tháng 2 năm 2001. Stephen Kelly bị kết tội gây thương tích cho người khác một cách liều lĩnh và bị kết án 5 năm tù. Ba câu hỏi quan trọng nảy sinh từ vụ án này: 1. Stephen có nghĩa vụ đạo đức phải thông báo cho Anne về tình trạng nhiễm HIV của mình không? 2."
+            "text": "Đến cách tiếp cận dựa trên các trường hợp thực tế, trong đó các nghiên cứu trường hợp thực tiễn được xem xét và sau đó được phát triển thành các khái quát. Phương pháp nghiên cứu trường hợp cụ thể tập trung vào việc ra quyết định thực tiễn trong các trường hợp cụ thể. Trong trường hợp của gia đình Khomos, bạn sẽ xem xét các đặc điểm cụ thể của trường hợp này hơn là nhìn vào các nguyên tắc và lý thuyết phổ quát như chủ nghĩa vị lợi hay quyền con người. Bạn cũng sẽ xem xét các trường hợp khác mà việc vi phạm tính bảo mật là cần thiết. Trường hợp Tarasoff là một ví dụ. Trong trường hợp này, một sinh viên đại học đã nói với nhà tâm lý học của mình, trong sự tin tưởng tuyệt đối của mối quan hệ trị liệu, rằng anh ta đang yêu một cô gái trẻ tên là Tatiana Tarasoff. Anh ta thú nhận rằng mình có ý định giết cô ấy vì tình yêu đơn phương. Nhà trị liệu quyết định phá vỡ sự bảo mật và báo cáo mối đe dọa cho cảnh sát trường, nhưng họ đã không thành công trong việc ngăn chặn thủ phạm giết hại cô Tarasoff. Vụ việc này đã trở thành một trường hợp điển hình trong việc đánh giá quyền và đôi khi là nghĩa vụ phá vỡ sự bảo mật để ngăn chặn tổn hại cho người khác. Quyền cá nhân kết thúc khi mối nguy hiểm công cộng bắt đầu. Một ví dụ gần đây hơn là trường hợp của Stephen Kelly vào tháng 2 năm 2001 (Chalmers, 2002). Stephen Kelly là một người nghiện ma túy tiêm tĩnh mạch 33 tuổi, bị nhiễm HIV khi đang ở trong tù. Anh ta được một y tá tư vấn về giảm thiểu tác hại khi ở trong tù. Sau khi ra tù, anh ta có quan hệ với Anne Craig. Stephen có quan hệ tình dục với cô ấy, nhưng không tiết lộ tình trạng nhiễm HIV của mình cho cô ấy biết. Hơn nữa, anh ta nói với cô ấy rằng việc sử dụng bao cao su là không cần thiết. Sau đó, Anne xét nghiệm dương tính với HIV. Vụ án được đưa ra Tòa án Tối cao ở Glasgow vào tháng 2 năm 2001. Stephen Kelly bị kết tội gây thương tích cho người khác một cách liều lĩnh và bị kết án 5 năm tù. Ba câu hỏi quan trọng nảy sinh từ vụ án này: 1. Stephen có nghĩa vụ đạo đức phải thông báo cho Anne về tình trạng nhiễm HIV của mình không? 2."
           },
           {
             "type": "paragraph",
@@ -16479,7 +16451,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "đức y học Vấn đề với các lý thuyết và quy tắc ứng xử là đã hình thành một khoảng cách lớn giữa các lý thuyết trừu tượng phổ quát và các tình huống khó xử về đạo đức trong y học thực tế. Trong nỗ lực thu hẹp khoảng cách này và làm cho các lý thuyết đạo đức dễ áp dụng hơn vào các tình huống khó xử lâm sàng, một phương pháp tiếp cận dựa trên nguyên tắc đã được phát triển khoảng 25 năm trước tại Hoa Kỳ (Winkler, 1993). Bốn nguyên tắc này là: 1. Tự chủ 2. Thiện nguyện 3. Không gây hại 4. Công lý."
+            "text": "Đức y học Vấn đề với các lý thuyết và quy tắc ứng xử là đã hình thành một khoảng cách lớn giữa các lý thuyết trừu tượng phổ quát và các tình huống khó xử về đạo đức trong y học thực tế. Trong nỗ lực thu hẹp khoảng cách này và làm cho các lý thuyết đạo đức dễ áp dụng hơn vào các tình huống khó xử lâm sàng, một phương pháp tiếp cận dựa trên nguyên tắc đã được phát triển khoảng 25 năm trước tại Hoa Kỳ (Winkler, 1993). Bốn nguyên tắc này là: 1. Tự chủ 2. Thiện nguyện 3. Không gây hại 4. Công lý."
           },
           {
             "type": "subheading",
@@ -16558,15 +16530,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "đình Rõ ràng là chúng ta cần xác định bản chất của các vấn đề đạo đức mà chúng ta gặp phải trong y học gia đình và quyết định xem các lý thuyết và nguyên tắc này có thể áp dụng và phù hợp với chuyên ngành của chúng ta như thế nào."
+            "text": "Đình Rõ ràng là chúng ta cần xác định bản chất của các vấn đề đạo đức mà chúng ta gặp phải trong y học gia đình và quyết định xem các lý thuyết và nguyên tắc này có thể áp dụng và phù hợp với chuyên ngành của chúng ta như thế nào."
           },
           {
             "type": "paragraph",
-            "text": "Theo Christie & Hoffmaster (1986), đạo đức ứng dụng trong thực hành y khoa gia đình phải dựa trên nền tảng của..."
-          },
-          {
-            "type": "paragraph",
-            "text": "triết lý nền tảng của ngành học. Theo đó, 'bản chất của y học gia đình đặt ra những ràng buộc đối với đạo đức trong y học gia đình'."
+            "text": "Theo Christie & Hoffmaster (1986), đạo đức ứng dụng trong thực hành y khoa gia đình phải dựa trên nền tảng của triết lý nền tảng của ngành học. Theo đó, 'bản chất của y học gia đình đặt ra những ràng buộc đối với đạo đức trong y học gia đình'."
           },
           {
             "type": "subheading",
@@ -16816,7 +16784,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "các tình huống:"
+            "text": "Các tình huống:"
           },
           {
             "type": "bullet",
@@ -17003,7 +16971,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "về tính ứng dụng: Chất lượng khoa học của bài báo là gì? Đánh giá Tôi được đánh giá như thế nào dựa trên các tiêu chí nêu trên? Sự phản ứng lại Tôi có thể sử dụng thông tin này như thế nào?"
+            "text": "Về tính ứng dụng: Chất lượng khoa học của bài báo là gì? Đánh giá Tôi được đánh giá như thế nào dựa trên các tiêu chí nêu trên? Sự phản ứng lại Tôi có thể sử dụng thông tin này như thế nào?"
           }
         ]
       },

@@ -41,11 +41,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Cần phải rèn luyện cho con người tư duy \"vượt ra ngoài khuôn khổ\" và xem xét những biểu hiện không điển hình của các bệnh thường gặp. Việc điều trị viêm ruột thừa cấp tính là một ví dụ lý tưởng về cách các nguyên tắc chung được nêu trong chương này có thể được áp dụng hiệu quả vào việc chăm sóc các bệnh lý đường tiêu hóa và được thảo luận chi tiết bên dưới. Bác sĩ lâm sàng nên áp dụng các nguyên tắc này khi xem xét các bệnh lý khác được thảo luận trong các chương tiếp theo. Cần nhớ rằng tất cả thông tin đều đã lỗi thời và những hiểu biết và kinh nghiệm mới có thể được cập nhật."
-          },
-          {
-            "type": "paragraph",
-            "text": "nên luôn luôn theo đuổi (Bảng 1–1). Đau bụng vẫn là triệu chứng phổ biến nhất tại các khoa cấp cứu ở Mỹ. Dân số Mỹ đang già đi dần, với số lượng người cao tuổi (được định nghĩa là trên 64 tuổi) dự kiến sẽ đạt 20% vào năm 2030. Hiện nay, người cao tuổi chiếm 20% tổng số lượt khám tại khoa cấp cứu."
+            "text": "Cần phải rèn luyện cho con người tư duy \"vượt ra ngoài khuôn khổ\" và xem xét những biểu hiện không điển hình của các bệnh thường gặp. Việc điều trị viêm ruột thừa cấp tính là một ví dụ lý tưởng về cách các nguyên tắc chung được nêu trong chương này có thể được áp dụng hiệu quả vào việc chăm sóc các bệnh lý đường tiêu hóa và được thảo luận chi tiết bên dưới. Bác sĩ lâm sàng nên áp dụng các nguyên tắc này khi xem xét các bệnh lý khác được thảo luận trong các chương tiếp theo. Cần nhớ rằng tất cả thông tin đều đã lỗi thời và những hiểu biết và kinh nghiệm mới có thể được cập nhật nên luôn luôn theo đuổi (Bảng 1–1). Đau bụng vẫn là triệu chứng phổ biến nhất tại các khoa cấp cứu ở Mỹ. Dân số Mỹ đang già đi dần, với số lượng người cao tuổi (được định nghĩa là trên 64 tuổi) dự kiến sẽ đạt 20% vào năm 2030. Hiện nay, người cao tuổi chiếm 20% tổng số lượt khám tại khoa cấp cứu."
           },
           {
             "type": "paragraph",
@@ -53,7 +49,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "tuổi thọ và tỷ lệ tử vong. Việc chẩn đoán ban đầu bệnh nhân bị đau bụng cấp tính có thể khó khăn và thường không chính xác ở người cao tuổi, trẻ nhỏ và phụ nữ trong độ tuổi sinh sản. Bệnh sử và khám thực thể phải dựa trên sự hiểu biết thấu đáo về giải phẫu và sinh lý học của đau bụng. Chúng vẫn là bước đầu tiên quan trọng trong việc điều trị hiệu quả. Các xét nghiệm cận lâm sàng có giá trị hạn chế. Xét nghiệm máu toàn phần Xét nghiệm công thức máu toàn phần (CBC), xét nghiệm chức năng gan (LFT), phân tích nước tiểu và xét nghiệm thai kỳ là hữu ích nhất, đặc biệt khi kết quả bất thường. Chụp cắt lớp vi tính (CT) (CT) đã mang lại sự cải thiện lớn nhất trong việc chăm sóc bệnh nhân bị đau bụng cấp tính. Giá trị của nó đối với từng bệnh nhân cụ thể phụ thuộc vào kinh nghiệm của từng cơ sở y tế trong việc sử dụng phương pháp này."
+            "text": "Tuổi thọ và tỷ lệ tử vong. Việc chẩn đoán ban đầu bệnh nhân bị đau bụng cấp tính có thể khó khăn và thường không chính xác ở người cao tuổi, trẻ nhỏ và phụ nữ trong độ tuổi sinh sản. Bệnh sử và khám thực thể phải dựa trên sự hiểu biết thấu đáo về giải phẫu và sinh lý học của đau bụng. Chúng vẫn là bước đầu tiên quan trọng trong việc điều trị hiệu quả. Các xét nghiệm cận lâm sàng có giá trị hạn chế. Xét nghiệm máu toàn phần Xét nghiệm công thức máu toàn phần (CBC), xét nghiệm chức năng gan (LFT), phân tích nước tiểu và xét nghiệm thai kỳ là hữu ích nhất, đặc biệt khi kết quả bất thường. Chụp cắt lớp vi tính (CT) (CT) đã mang lại sự cải thiện lớn nhất trong việc chăm sóc bệnh nhân bị đau bụng cấp tính. Giá trị của nó đối với từng bệnh nhân cụ thể phụ thuộc vào kinh nghiệm của từng cơ sở y tế trong việc sử dụng phương pháp này."
           },
           {
             "type": "subheading",
@@ -105,11 +101,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "bụng cấp tính. (tiếp theo) Loại Đặc điểm chẩn đoán chính Huyết học/Miễn dịch học Tiền sử bệnh, đau quanh khớp, tràn dịch khớp. Cơn khủng hoảng hồng cầu hình liềm Sinh thiết da: viêm mạch hoại tử ban xuất huyết Henoch-Schönlein bạch cầu kèm lắng đọng IgA và C3 ARF có hồng cầu biến dạng trên tiêu bản phết máu Hội chứng tán huyết urê huyết Mức độ chất ức chế esterase C1 thấp Phù mạch thần kinh di truyền Nồng độ tryptase trong huyết thanh Bệnh tế bào mast toàn và histamine trong nước tiểu cao; số thân lượng tế bào mast trong mô tăng."
+            "text": "Bụng cấp tính. (tiếp theo) Loại Đặc điểm chẩn đoán chính Huyết học/Miễn dịch học Tiền sử bệnh, đau quanh khớp, tràn dịch khớp. Cơn khủng hoảng hồng cầu hình liềm Sinh thiết da: viêm mạch hoại tử ban xuất huyết Henoch-Schönlein bạch cầu kèm lắng đọng IgA và C3 ARF có hồng cầu biến dạng trên tiêu bản phết máu Hội chứng tán huyết urê huyết Mức độ chất ức chế esterase C1 thấp Phù mạch thần kinh di truyền Nồng độ tryptase trong huyết thanh Bệnh tế bào mast toàn và histamine trong nước tiểu cao; số thân lượng tế bào mast trong mô tăng."
           },
           {
             "type": "paragraph",
-            "text": "xuất huyết giảm tiểu cầu do Sốt, lú lẫn, giảm tiểu cầu, hồng huyết khối cầu biến dạng Truyền nhiễm Sốt, hạ huyết áp, phát ban Độc tố tụ cầu (định nghĩa ca bệnh của CDC) Sốt, phát ban, đau co thắt, nhiễm Bệnh Bornholm enterovirus (coxsackie/echo) Yersinia enterocolitica Tiêu chảy, sốt, cấy phân dương tính, viêm ruột non Sốt, mệt mỏi, tiêu chảy, khối u vùng hạ sườn phải và cổ trướng, sinh thiết dương tính."
+            "text": "Xuất huyết giảm tiểu cầu do Sốt, lú lẫn, giảm tiểu cầu, hồng huyết khối cầu biến dạng Truyền nhiễm Sốt, hạ huyết áp, phát ban Độc tố tụ cầu (định nghĩa ca bệnh của CDC) Sốt, phát ban, đau co thắt, nhiễm Bệnh Bornholm enterovirus (coxsackie/echo) Yersinia enterocolitica Tiêu chảy, sốt, cấy phân dương tính, viêm ruột non Sốt, mệt mỏi, tiêu chảy, khối u vùng hạ sườn phải và cổ trướng, sinh thiết dương tính."
           },
           {
             "type": "paragraph",
@@ -129,7 +125,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "cấp tính. (tiếp theo) Loại Đặc điểm chẩn đoán chính Hội chứng đau bụng chức Xem Camilleri, 2006, được trích dẫn năng trong văn bản. Hội chứng ruột kích thích Tiêu chí Manning hoặc Rome III Thận Sỏi thận/sỏi niệu quản Tiểu máu và kết quả chụp CT dương tính Hoại tử nhú Tiểu máu, bệnh lý tắc nghẽn đường tiết niệu, tiểu đường, bệnh hồng cầu hình liềm ACTH, hormone adrenocorticotropic; ANA, kháng thể kháng nhân; ARF, suy thận cấp; CDC, Trung tâm Kiểm soát và Phòng ngừa Dịch bệnh; CT, chụp cắt lớp vi tính; CTA, chụp mạch CT; CTPA, chụp mạch phổi CT; tư thế chụp trước sau; delta-ALA, axit deltaaminolevulinic (xét nghiệm); DFA, kháng thể huỳnh quang trực tiếp; ECG, điện tâm đồ; EEG, điện não đồ; IgA, immunoglobulin A; LFTs, xét nghiệm chức năng gan; MRA, chụp mạch cộng hưởng từ; P-ANCA, kháng thể kháng tế bào chất trung tính quanh nhân; PCR, phản ứng chuỗi polymerase (khuếch đại); RBC, hồng cầu; RLQ, góc phần tư dưới bên phải; T4, thyroxine; TSH, hormone kích thích tuyến giáp; V/ ˙Q, thông khí-tưới máu.˙ Cartwright SL, Knudson MP. Đánh giá cơn đau bụng cấp tính ở"
+            "text": "Cấp tính. (tiếp theo) Loại Đặc điểm chẩn đoán chính Hội chứng đau bụng chức Xem Camilleri, 2006, được trích dẫn năng trong văn bản. Hội chứng ruột kích thích Tiêu chí Manning hoặc Rome III Thận Sỏi thận/sỏi niệu quản Tiểu máu và kết quả chụp CT dương tính Hoại tử nhú Tiểu máu, bệnh lý tắc nghẽn đường tiết niệu, tiểu đường, bệnh hồng cầu hình liềm ACTH, hormone adrenocorticotropic; ANA, kháng thể kháng nhân; ARF, suy thận cấp; CDC, Trung tâm Kiểm soát và Phòng ngừa Dịch bệnh; CT, chụp cắt lớp vi tính; CTA, chụp mạch CT; CTPA, chụp mạch phổi CT; tư thế chụp trước sau; delta-ALA, axit deltaaminolevulinic (xét nghiệm); DFA, kháng thể huỳnh quang trực tiếp; ECG, điện tâm đồ; EEG, điện não đồ; IgA, immunoglobulin A; LFTs, xét nghiệm chức năng gan; MRA, chụp mạch cộng hưởng từ; P-ANCA, kháng thể kháng tế bào chất trung tính quanh nhân; PCR, phản ứng chuỗi polymerase (khuếch đại); RBC, hồng cầu; RLQ, góc phần tư dưới bên phải; T4, thyroxine; TSH, hormone kích thích tuyến giáp; V/ ˙Q, thông khí-tưới máu.˙ Cartwright SL, Knudson MP. Đánh giá cơn đau bụng cấp tính ở"
           }
         ]
       },
@@ -352,11 +348,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Việc lựa chọn phương pháp chẩn đoán hình ảnh phù hợp ở phụ nữ bị viêm ruột thừa đã được thảo luận trước đó. Nguy cơ gây hại cho thai nhi do tiếp xúc với bức xạ ion hóa của chụp CT cần được so sánh với độ chính xác tương đối thấp của siêu âm, đặc biệt là trong trường hợp..."
-          },
-          {
-            "type": "paragraph",
-            "text": "tam cá nguyệt thứ ba. Trình độ chuyên môn về hình ảnh tại cơ sở y tế của mình, đặc biệt là trong bối cảnh vai trò ngày càng tăng của MRI, vẫn rất quan trọng và nên được xem xét trong lựa chọn phương pháp chẩn đoán cuối cùng của bác sĩ lâm sàng."
+            "text": "Việc lựa chọn phương pháp chẩn đoán hình ảnh phù hợp ở phụ nữ bị viêm ruột thừa đã được thảo luận trước đó. Nguy cơ gây hại cho thai nhi do tiếp xúc với bức xạ ion hóa của chụp CT cần được so sánh với độ chính xác tương đối thấp của siêu âm, đặc biệt là trong trường hợp tam cá nguyệt thứ ba. Trình độ chuyên môn về hình ảnh tại cơ sở y tế của mình, đặc biệt là trong bối cảnh vai trò ngày càng tăng của MRI, vẫn rất quan trọng và nên được xem xét trong lựa chọn phương pháp chẩn đoán cuối cùng của bác sĩ lâm sàng."
           },
           {
             "type": "paragraph",
@@ -476,7 +468,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "vật chủ (Hình 2–1). Sự tương tác ba chiều giữa thành phần di truyền của vật chủ, phản ứng miễn dịch niêm mạc (bao gồm cả phản ứng liên quan đến hàng rào biểu mô) và mối quan hệ của nó với hệ vi sinh vật cộng sinh có thể bị ảnh hưởng thêm bởi các yếu tố môi trường cụ thể tác động đến nguy cơ mắc bệnh suốt đời. Mặc dù ảnh hưởng của các biến thể gen cụ thể, như các yếu tố nguy cơ nội sinh xác định rõ ràng khả năng mắc bệnh này, đã được chấp nhận rộng rãi, nhưng chỉ có một số ít yếu tố môi trường được chứng minh rõ ràng là có thể làm thay đổi các bệnh này hoặc điều chỉnh nguy cơ mắc bệnh suốt đời. Chúng bao gồm sử dụng thuốc lá, phẫu thuật cắt ruột thừa, sử dụng kháng sinh và các tác nhân gây bệnh đường miệng khác. Thuốc tránh thai. Bản thân chúng không gây ra bệnh nhưng có khả năng làm thay đổi các khía cạnh đã được xác định hoặc chưa được xác định về mặt di truyền của các thành phần quan trọng nhất nằm dưới cơ chế sinh bệnh miễn dịch của bệnh này: vi khuẩn đường ruột, hàng rào biểu mô và phản ứng miễn dịch niêm mạc. Trong ba yếu tố sau, yếu tố có ảnh hưởng được hiểu rõ nhất—yếu tố cho đến nay đã tạo ra nhiều thông tin nhất, dẫn đến những dạng bệnh mới và thú vị."
+            "text": "Vật chủ (Hình 2–1). Sự tương tác ba chiều giữa thành phần di truyền của vật chủ, phản ứng miễn dịch niêm mạc (bao gồm cả phản ứng liên quan đến hàng rào biểu mô) và mối quan hệ của nó với hệ vi sinh vật cộng sinh có thể bị ảnh hưởng thêm bởi các yếu tố môi trường cụ thể tác động đến nguy cơ mắc bệnh suốt đời. Mặc dù ảnh hưởng của các biến thể gen cụ thể, như các yếu tố nguy cơ nội sinh xác định rõ ràng khả năng mắc bệnh này, đã được chấp nhận rộng rãi, nhưng chỉ có một số ít yếu tố môi trường được chứng minh rõ ràng là có thể làm thay đổi các bệnh này hoặc điều chỉnh nguy cơ mắc bệnh suốt đời. Chúng bao gồm sử dụng thuốc lá, phẫu thuật cắt ruột thừa, sử dụng kháng sinh và các tác nhân gây bệnh đường miệng khác. Thuốc tránh thai. Bản thân chúng không gây ra bệnh nhưng có khả năng làm thay đổi các khía cạnh đã được xác định hoặc chưa được xác định về mặt di truyền của các thành phần quan trọng nhất nằm dưới cơ chế sinh bệnh miễn dịch của bệnh này: vi khuẩn đường ruột, hàng rào biểu mô và phản ứng miễn dịch niêm mạc. Trong ba yếu tố sau, yếu tố có ảnh hưởng được hiểu rõ nhất—yếu tố cho đến nay đã tạo ra nhiều thông tin nhất, dẫn đến những dạng bệnh mới và thú vị."
           },
           {
             "type": "paragraph",
@@ -531,7 +523,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "ruột. 1. Viêm sinh lý 2. Các loại cấu trúc lympho biểu mô có tổ chức đặc biệt (ví dụ: mảng Peyer) 3. Khả năng dung nạp qua đường miệng 4. Sản xuất và tiết immunoglobulin A"
+            "text": "Ruột. 1. Viêm sinh lý 2. Các loại cấu trúc lympho biểu mô có tổ chức đặc biệt (ví dụ: mảng Peyer) 3. Khả năng dung nạp qua đường miệng 4. Sản xuất và tiết immunoglobulin A"
           },
           {
             "type": "paragraph",
@@ -555,11 +547,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Loại miễn dịch Thụ thể Miễn dịch bẩm sinh (nhanh TLR2 chóng, được lập trình sẵn) TLR4 TLR5 TLR9 CRP NOD2 Miễn dịch thích ứng hoặc miễn TCR dịch đặc hiệu (phản ứng chậm BCR nhưng có trí nhớ) IL-23R CRP, protein phản ứng C; HLA, kháng nguyên bạch cầu người; IEC, tế bào biểu mô ruột; IL-23R, thụ thể IL-23; LPS, lipopolysaccharide; NOD2, protein chứa miền oligomer hóa nucleotide 2; TLR, thụ thể giống Toll."
-          },
-          {
-            "type": "paragraph",
-            "text": "nhưng chúng tập trung đặc biệt nhiều trên các tế bào trình diện kháng nguyên (APC) chuyên nghiệp (tế bào dendritic, đại thực bào và tế bào B) và không chuyên nghiệp (tế bào biểu mô ruột). Miễn dịch thích ứng hoặc miễn dịch đặc hiệu có phản ứng chậm và được đặc trưng bởi trí nhớ. Loại miễn dịch này đặc trưng cho phản ứng miễn dịch bắt nguồn từ tế bào T và tế bào B và đòi hỏi sự hấp thụ, xử lý và trình diện kháng nguyên bởi các tế bào trình diện kháng nguyên (APC) cho các loại tế bào lympho (tế bào T và tế bào B) liên quan đến phản ứng miễn dịch thích ứng. Hơn nữa, miễn dịch bẩm sinh Miễn dịch tự thân và miễn dịch thích ứng tương tác với nhau"
+            "text": "Loại miễn dịch Thụ thể Miễn dịch bẩm sinh (nhanh TLR2 chóng, được lập trình sẵn) TLR4 TLR5 TLR9 CRP NOD2 Miễn dịch thích ứng hoặc miễn TCR dịch đặc hiệu (phản ứng chậm BCR nhưng có trí nhớ) IL-23R CRP, protein phản ứng C; HLA, kháng nguyên bạch cầu người; IEC, tế bào biểu mô ruột; IL-23R, thụ thể IL-23; LPS, lipopolysaccharide; NOD2, protein chứa miền oligomer hóa nucleotide 2; TLR, thụ thể giống Toll nhưng chúng tập trung đặc biệt nhiều trên các tế bào trình diện kháng nguyên (APC) chuyên nghiệp (tế bào dendritic, đại thực bào và tế bào B) và không chuyên nghiệp (tế bào biểu mô ruột). Miễn dịch thích ứng hoặc miễn dịch đặc hiệu có phản ứng chậm và được đặc trưng bởi trí nhớ. Loại miễn dịch này đặc trưng cho phản ứng miễn dịch bắt nguồn từ tế bào T và tế bào B và đòi hỏi sự hấp thụ, xử lý và trình diện kháng nguyên bởi các tế bào trình diện kháng nguyên (APC) cho các loại tế bào lympho (tế bào T và tế bào B) liên quan đến phản ứng miễn dịch thích ứng. Hơn nữa, miễn dịch bẩm sinh Miễn dịch tự thân và miễn dịch thích ứng tương tác với nhau"
           }
         ]
       },
@@ -739,11 +727,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Mục tiêu Trị liệuCơ chế Kháng nguyên Loại bỏ chủng vi khuẩn gây bệnh. Kháng sinh/men vi sinh (VSL#3) Tương tác giữa tế bào T và tế Thao túng sự kích thích đồng thờiKháng thể chống CD3 (visilizumab), kháng thể bào trình diện kháng nguyên (APC) ↓ Các cytokine gây viêm hoặc Các chất trung gian gây viêm Chất ức chế protease, mesalamineNgăn chặn tín hiệu viêm ↑ Hàng rào biểu mô và sự phục hồiChức năng và sự phục hồi của hàng rào APC, tế bào trình diện kháng nguyên; IFNγ, interferon-γ; IL, interleukin; MP, mercaptopurine; TNF, yếu tố hoại tử khối u."
-          },
-          {
-            "type": "paragraph",
-            "text": "của metalloproteinase và các protease khác, dẫn đến sự thoái hóa chất nền và phá hủy mô. Có lẽ tác hại nghiêm trọng nhất là hậu quả cuối cùng của các cytokine gây viêm này. và các chất trung gian, bao gồm protease và các chất chuyển hóa oxy phản ứng, dẫn đến sự phá vỡ và thoái hóa hàng rào biểu mô, dẫn đến sự hấp thụ nhiều hơn các kháng nguyên gây viêm trong bối cảnh hệ miễn dịch bẩm sinh hoạt động mạnh."
+            "text": "Mục tiêu Trị liệuCơ chế Kháng nguyên Loại bỏ chủng vi khuẩn gây bệnh. Kháng sinh/men vi sinh (VSL#3) Tương tác giữa tế bào T và tế Thao túng sự kích thích đồng thờiKháng thể chống CD3 (visilizumab), kháng thể bào trình diện kháng nguyên (APC) ↓ Các cytokine gây viêm hoặc Các chất trung gian gây viêm Chất ức chế protease, mesalamineNgăn chặn tín hiệu viêm ↑ Hàng rào biểu mô và sự phục hồiChức năng và sự phục hồi của hàng rào APC, tế bào trình diện kháng nguyên; IFNγ, interferon-γ; IL, interleukin; MP, mercaptopurine; TNF, yếu tố hoại tử khối u của metalloproteinase và các protease khác, dẫn đến sự thoái hóa chất nền và phá hủy mô. Có lẽ tác hại nghiêm trọng nhất là hậu quả cuối cùng của các cytokine gây viêm này. và các chất trung gian, bao gồm protease và các chất chuyển hóa oxy phản ứng, dẫn đến sự phá vỡ và thoái hóa hàng rào biểu mô, dẫn đến sự hấp thụ nhiều hơn các kháng nguyên gây viêm trong bối cảnh hệ miễn dịch bẩm sinh hoạt động mạnh."
           },
           {
             "type": "paragraph",
@@ -751,7 +735,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "chống CD40 (ch4D12), CTLA4-1g (abatacept), azathioprine/6-MP ↑ các cytokine chống viêmCytokine và thụ thể màng Kháng TNF (Infliximab, adalimumab, certolizumab pegol), kháng IL-12, kháng IFNγ, kháng IL-6R Kháng thể chống α4β7 (natalizumab, LDP-02)Tuyển dụng tế bào Ngăn chặn sự di chuyển của tế bào T hoặc địa chỉ tế bào nội mô yếu tố tăng trưởng biểu bì"
+            "text": "Chống CD40 (ch4D12), CTLA4-1g (abatacept), azathioprine/6-MP ↑ các cytokine chống viêmCytokine và thụ thể màng Kháng TNF (Infliximab, adalimumab, certolizumab pegol), kháng IL-12, kháng IFNγ, kháng IL-6R Kháng thể chống α4β7 (natalizumab, LDP-02)Tuyển dụng tế bào Ngăn chặn sự di chuyển của tế bào T hoặc địa chỉ tế bào nội mô yếu tố tăng trưởng biểu bì"
           },
           {
             "type": "paragraph",
@@ -1300,7 +1284,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "can thiệp cal. Hơn nữa, ở hầu hết bệnh nhân, tỷ lệ thành công của liệu pháp phẫu thuật rất cao, và có các lựa chọn bảo tồn cơ vòng hậu môn."
+            "text": "Can thiệp cal. Hơn nữa, ở hầu hết bệnh nhân, tỷ lệ thành công của liệu pháp phẫu thuật rất cao, và có các lựa chọn bảo tồn cơ vòng hậu môn."
           },
           {
             "type": "paragraph",
@@ -1455,7 +1439,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "bệnh nhân béo phì) không cho phép thực hiện phẫu thuật nối trực tràng-đại tràng và hậu môn nhân tạo, đã từng cắt bỏ một phần ruột non, loạn sản nặng ở niêm mạc trực tràng đoạn xa, và theo nguyện vọng của bệnh nhân."
+            "text": "Bệnh nhân béo phì) không cho phép thực hiện phẫu thuật nối trực tràng-đại tràng và hậu môn nhân tạo, đã từng cắt bỏ một phần ruột non, loạn sản nặng ở niêm mạc trực tràng đoạn xa, và theo nguyện vọng của bệnh nhân."
           },
           {
             "type": "subheading",
@@ -2457,7 +2441,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "phân đã hình thành. Các xét nghiệm miễn dịch trong phân, bao gồm cả xét nghiệm ELISA với độ nhạy và độ đặc hiệu được báo cáo gần đạt 100%, hiện đang được các phòng thí nghiệm lâm sàng sử dụng rộng rãi. Mặc dù hiện nay hiếm khi cần thiết, độ nhạy và độ đặc hiệu của việc xét nghiệm dịch hút tá tràng và sinh thiết niêm mạc để tìm ký sinh trùng sốt rét cũng gần đạt 100%. Nên loại trừ chẩn đoán này ở các thành viên trong gia đình của bệnh nhân có triệu chứng."
+            "text": "Phân đã hình thành. Các xét nghiệm miễn dịch trong phân, bao gồm cả xét nghiệm ELISA với độ nhạy và độ đặc hiệu được báo cáo gần đạt 100%, hiện đang được các phòng thí nghiệm lâm sàng sử dụng rộng rãi. Mặc dù hiện nay hiếm khi cần thiết, độ nhạy và độ đặc hiệu của việc xét nghiệm dịch hút tá tràng và sinh thiết niêm mạc để tìm ký sinh trùng sốt rét cũng gần đạt 100%. Nên loại trừ chẩn đoán này ở các thành viên trong gia đình của bệnh nhân có triệu chứng."
           },
           {
             "type": "paragraph",
@@ -2646,11 +2630,7 @@ window.BOOK_CHAPTERS = [
         "blocks": [
           {
             "type": "paragraph",
-            "text": "Thiếu máu cục bộ ruột là do giảm lưu lượng máu đến ruột, thường gặp nhất là do tắc nghẽn, co thắt mạch máu hoặc giảm tưới máu tuần hoàn mạc treo. Nó được phân loại là cấp tính hoặc mãn tính, tùy thuộc vào tốc độ và mức độ suy giảm lưu lượng máu và liệu nó là từng đợt hay liên tục, như có thể xảy ra trong thiếu máu cục bộ mạc treo mãn tính. Thiếu máu cục bộ có thể liên quan đến ruột non hoặc đại tràng. Thiếu máu cục bộ ruột non cấp tính là một trường hợp cấp cứu y tế và phẫu thuật cần chẩn đoán kịp thời và phương pháp tiếp cận phối hợp, đa ngành. Ngược lại, thiếu máu cục bộ đại tràng cấp tính (tức là viêm đại tràng thiếu máu cục bộ) hiếm khi là một tình trạng cấp cứu. Thiếu máu cục bộ ruột cấp tính có thể được phân loại thêm là do động mạch so với tĩnh mạch, do tắc mạch so với do huyết khối, và do tắc nghẽn so với không do tắc nghẽn. Các nguyên nhân khác gây thiếu máu cục bộ ruột bao gồm nghẹt ruột."
-          },
-          {
-            "type": "paragraph",
-            "text": "các tắc nghẽn (dính ruột, thoát vị, ung thư di căn, lồng ruột) và viêm mạch máu (lupus ban đỏ hệ thống, viêm đa động mạch dạng nốt)."
+            "text": "Thiếu máu cục bộ ruột là do giảm lưu lượng máu đến ruột, thường gặp nhất là do tắc nghẽn, co thắt mạch máu hoặc giảm tưới máu tuần hoàn mạc treo. Nó được phân loại là cấp tính hoặc mãn tính, tùy thuộc vào tốc độ và mức độ suy giảm lưu lượng máu và liệu nó là từng đợt hay liên tục, như có thể xảy ra trong thiếu máu cục bộ mạc treo mãn tính. Thiếu máu cục bộ có thể liên quan đến ruột non hoặc đại tràng. Thiếu máu cục bộ ruột non cấp tính là một trường hợp cấp cứu y tế và phẫu thuật cần chẩn đoán kịp thời và phương pháp tiếp cận phối hợp, đa ngành. Ngược lại, thiếu máu cục bộ đại tràng cấp tính (tức là viêm đại tràng thiếu máu cục bộ) hiếm khi là một tình trạng cấp cứu. Thiếu máu cục bộ ruột cấp tính có thể được phân loại thêm là do động mạch so với tĩnh mạch, do tắc mạch so với do huyết khối, và do tắc nghẽn so với không do tắc nghẽn. Các nguyên nhân khác gây thiếu máu cục bộ ruột bao gồm nghẹt ruột các tắc nghẽn (dính ruột, thoát vị, ung thư di căn, lồng ruột) và viêm mạch máu (lupus ban đỏ hệ thống, viêm đa động mạch dạng nốt)."
           }
         ]
       },
@@ -2923,7 +2903,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "lupus ban đỏ hệ thống, viêm đa động mạch dạng nốt). Chụp mạch máu có thể vừa có tác dụng chẩn đoán vừa có tác dụng điều trị. Biểu hiện lâm sàng Các dấu hiệu và triệu chứng của NOMI có thể tương tự như của AMI. Bệnh nhân mắc NOMI thường là người cao tuổi mắc bệnh mạch máu lan tỏa, nhưng NOMI cũng có thể gặp ở bệnh nhân viêm mạch máu hoặc đang dùng thuốc co mạch. Các yếu tố nguy cơ bao gồm các tình trạng như nhồi máu cơ tim với giảm cung lượng tim, suy tim sung huyết, rối loạn nhịp tim, nhiễm trùng huyết, mất nước và sốc; các loại thuốc như thuốc lợi tiểu, digoxin và thuốc chủ vận adrenergic; và các liệu pháp như lọc máu. Vasopressin và angiotensin là những chất trung gian có khả năng gây co mạch mạnh. NOMI cũng đã được báo cáo sau khi sử dụng cocaine. Tỷ lệ tử vong do NOMI cao vì nhiều lý do, bao gồm tuổi cao của bệnh nhân, các bệnh lý đi kèm và khó khăn trong việc chẩn đoán và đảo ngược tình trạng thiếu máu cục bộ một khi nó đã bắt đầu. Khi nghi ngờ mắc NOMI, chụp mạch là tiêu chuẩn vàng để chẩn đoán và điều trị (Hình 6–6)."
+            "text": "Lupus ban đỏ hệ thống, viêm đa động mạch dạng nốt). Chụp mạch máu có thể vừa có tác dụng chẩn đoán vừa có tác dụng điều trị. Biểu hiện lâm sàng Các dấu hiệu và triệu chứng của NOMI có thể tương tự như của AMI. Bệnh nhân mắc NOMI thường là người cao tuổi mắc bệnh mạch máu lan tỏa, nhưng NOMI cũng có thể gặp ở bệnh nhân viêm mạch máu hoặc đang dùng thuốc co mạch. Các yếu tố nguy cơ bao gồm các tình trạng như nhồi máu cơ tim với giảm cung lượng tim, suy tim sung huyết, rối loạn nhịp tim, nhiễm trùng huyết, mất nước và sốc; các loại thuốc như thuốc lợi tiểu, digoxin và thuốc chủ vận adrenergic; và các liệu pháp như lọc máu. Vasopressin và angiotensin là những chất trung gian có khả năng gây co mạch mạnh. NOMI cũng đã được báo cáo sau khi sử dụng cocaine. Tỷ lệ tử vong do NOMI cao vì nhiều lý do, bao gồm tuổi cao của bệnh nhân, các bệnh lý đi kèm và khó khăn trong việc chẩn đoán và đảo ngược tình trạng thiếu máu cục bộ một khi nó đã bắt đầu. Khi nghi ngờ mắc NOMI, chụp mạch là tiêu chuẩn vàng để chẩn đoán và điều trị (Hình 6–6)."
           },
           {
             "type": "subheading",
@@ -2946,11 +2926,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Tỷ lệ sống sót là 56% khi triệu chứng kéo dài dưới 12 giờ, 56% khi triệu chứng kéo dài từ 12 đến 24 giờ, và chỉ 18% khi triệu chứng kéo dài hơn 24 giờ. Tỷ lệ sống sót là 90% trong trường hợp chụp mạch sớm ở những bệnh nhân không bị viêm phúc mạc; tuy nhiên, ở những bệnh nhân đã bị nhồi máu ruột, tỷ lệ tử vong thấp hơn."
-          },
-          {
-            "type": "paragraph",
-            "text": "là 80%. Trong bản tóm tắt dữ liệu từ 3692 bệnh nhân bị nhồi máu cơ tim cấp tính (AMI) từ năm 1966–2002, Schoots và các đồng nghiệp nhận thấy rằng mặc dù tỷ lệ sống sót chung đã được cải thiện trong bốn thập kỷ qua, tỷ lệ tử vong trong bệnh viện vẫn ở mức cao, đạt 88% đối với huyết khối động mạch mạc treo tràng trên (SMA), 86% Đối với NOMI, tỷ lệ là 70% đối với tắc mạch mạc treo tràng trên và 44% đối với huyết khối tĩnh mạch mạc treo tràng trên."
+            "text": "Tỷ lệ sống sót là 56% khi triệu chứng kéo dài dưới 12 giờ, 56% khi triệu chứng kéo dài từ 12 đến 24 giờ, và chỉ 18% khi triệu chứng kéo dài hơn 24 giờ. Tỷ lệ sống sót là 90% trong trường hợp chụp mạch sớm ở những bệnh nhân không bị viêm phúc mạc; tuy nhiên, ở những bệnh nhân đã bị nhồi máu ruột, tỷ lệ tử vong thấp hơn là 80%. Trong bản tóm tắt dữ liệu từ 3692 bệnh nhân bị nhồi máu cơ tim cấp tính (AMI) từ năm 1966–2002, Schoots và các đồng nghiệp nhận thấy rằng mặc dù tỷ lệ sống sót chung đã được cải thiện trong bốn thập kỷ qua, tỷ lệ tử vong trong bệnh viện vẫn ở mức cao, đạt 88% đối với huyết khối động mạch mạc treo tràng trên (SMA), 86% Đối với NOMI, tỷ lệ là 70% đối với tắc mạch mạc treo tràng trên và 44% đối với huyết khối tĩnh mạch mạc treo tràng trên."
           },
           {
             "type": "paragraph",
@@ -3154,11 +3130,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "FDA Thai kỳ Giải thích Loại A Các nghiên cứu có kiểm soát trên động vật và phụ nữ đã cho thấy không có rủi ro nào trong ba tháng đầu thai kỳ, và khả năng gây hại cho thai nhi là rất thấp. Hoặc là các nghiên cứu trên động vật chưa chứng B minh được nguy cơ đối với thai nhi nhưng lại không có nghiên cứu có đối chứng nào trên phụ nữ mang thai, hoặc là các nghiên cứu trên động vật đã..."
-          },
-          {
-            "type": "paragraph",
-            "text": "cho thấy tác dụng phụ không mong muốn, nhưng tác dụng phụ này không được xác nhận trong các nghiên cứu có đối chứng ở phụ nữ trong ba tháng đầu thai kỳ. C Chưa có nghiên cứu có đối chứng nào được thực hiện trên người, và các nghiên cứu trên động vật đã cho thấy các tác dụng phụ, hoặc không có nghiên cứu trên cả người và động vật; chỉ nên dùng nếu lợi ích tiềm năng lớn hơn rủi ro."
+            "text": "FDA Thai kỳ Giải thích Loại A Các nghiên cứu có kiểm soát trên động vật và phụ nữ đã cho thấy không có rủi ro nào trong ba tháng đầu thai kỳ, và khả năng gây hại cho thai nhi là rất thấp. Hoặc là các nghiên cứu trên động vật chưa chứng B minh được nguy cơ đối với thai nhi nhưng lại không có nghiên cứu có đối chứng nào trên phụ nữ mang thai, hoặc là các nghiên cứu trên động vật đã cho thấy tác dụng phụ không mong muốn, nhưng tác dụng phụ này không được xác nhận trong các nghiên cứu có đối chứng ở phụ nữ trong ba tháng đầu thai kỳ. C Chưa có nghiên cứu có đối chứng nào được thực hiện trên người, và các nghiên cứu trên động vật đã cho thấy các tác dụng phụ, hoặc không có nghiên cứu trên cả người và động vật; chỉ nên dùng nếu lợi ích tiềm năng lớn hơn rủi ro."
           },
           {
             "type": "paragraph",
@@ -3198,15 +3170,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "FDA Mang thai Thuốc Khuyến nghị dành cho phụ nữ mang thaiLoại Thuốc kháng axit Nhôm chứa Không Rủi ro thấp nhất: hấp thụ tối thiểu có Chứa canxi Không Rủi ro thấp nhất: hấp thụ tối thiểu có Magie chứa Không Rủi ro thấp nhất: hấp thụ tối thiểu có Magie trisilicat Không Tránh sử dụng lâu dài hoặc với liều cao."
+            "text": "FDA Mang thai Thuốc Khuyến nghị dành cho phụ nữ mang thaiLoại Thuốc kháng axit Nhôm chứa Không Rủi ro thấp nhất: hấp thụ tối thiểu có Chứa canxi Không Rủi ro thấp nhất: hấp thụ tối thiểu có Magie chứa Không Rủi ro thấp nhất: hấp thụ tối thiểu có Magie trisilicat Không Tránh sử dụng lâu dài hoặc với liều cao có Natri bicacbonat Không Không an toàn: nhiễm kiềm có Chất bảo vệ niêm mạc Sucralfate Rủi ro thấp Thuốc đối kháng thụ thể H2 B Cimetidine Dữ liệu được kiểm soát: rủi ro thấp Famotidine Thiếu dữ liệu về an toàn Nizatidine Dữ liệu trên người còn hạn chế:"
           },
           {
             "type": "paragraph",
-            "text": "có Natri bicacbonat Không Không an toàn: nhiễm kiềm có Chất bảo vệ niêm mạc Sucralfate Rủi ro thấp Thuốc đối kháng thụ thể H2 B Cimetidine Dữ liệu được kiểm soát: rủi ro thấp Famotidine Thiếu dữ liệu về an toàn Nizatidine Dữ liệu trên người còn hạn chế:"
-          },
-          {
-            "type": "paragraph",
-            "text": "nguy cơ thấp ở động vật. B Ranitidine Rủi ro thấp Thuốc ức chế bơm proton Esomeprazole Dữ liệu hạn chế: rủi ro thấp Lansoprazole Dữ liệu hạn chế: rủi ro thấp C Omeprazole Đã có báo cáo về độc tính đối với phôi và thai nhi, nhưng các bộ dữ liệu lớn cho thấy nguy cơ thấp."
+            "text": "Nguy cơ thấp ở động vật. B Ranitidine Rủi ro thấp Thuốc ức chế bơm proton Esomeprazole Dữ liệu hạn chế: rủi ro thấp Lansoprazole Dữ liệu hạn chế: rủi ro thấp C Omeprazole Đã có báo cáo về độc tính đối với phôi và thai nhi, nhưng các bộ dữ liệu lớn cho thấy nguy cơ thấp."
           },
           {
             "type": "paragraph",
@@ -3352,11 +3320,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Vào giai đoạn cuối thai kỳ, thường là tam cá nguyệt thứ ba. Các bệnh khác liên quan đến nôn mửa dữ dội bao gồm huyết khối tĩnh mạch gan hoặc hội chứng Budd-Chiari, có thể được chẩn đoán bằng siêu âm Doppler. Bệnh celiac có thể được chẩn đoán bằng kháng thể IgA chống transglutaminase mô và kháng thể IgA chống endomysial hoặc nội soi, hoặc cả hai. Vi khuẩn Helicobacter pylori có thể được chẩn đoán bằng xét nghiệm huyết thanh, nội soi hoặc xét nghiệm hơi thở hydro. Nôn mửa quá mức thường không gây tăng huyết áp."
-          },
-          {
-            "type": "paragraph",
-            "text": "trong các xét nghiệm máu chức năng gan hoặc suy thận, trừ khi có tình trạng mất nước nghiêm trọng."
+            "text": "Vào giai đoạn cuối thai kỳ, thường là tam cá nguyệt thứ ba. Các bệnh khác liên quan đến nôn mửa dữ dội bao gồm huyết khối tĩnh mạch gan hoặc hội chứng Budd-Chiari, có thể được chẩn đoán bằng siêu âm Doppler. Bệnh celiac có thể được chẩn đoán bằng kháng thể IgA chống transglutaminase mô và kháng thể IgA chống endomysial hoặc nội soi, hoặc cả hai. Vi khuẩn Helicobacter pylori có thể được chẩn đoán bằng xét nghiệm huyết thanh, nội soi hoặc xét nghiệm hơi thở hydro. Nôn mửa quá mức thường không gây tăng huyết áp trong các xét nghiệm máu chức năng gan hoặc suy thận, trừ khi có tình trạng mất nước nghiêm trọng."
           },
           {
             "type": "subheading",
@@ -3383,11 +3347,7 @@ window.BOOK_CHAPTERS = [
         "blocks": [
           {
             "type": "paragraph",
-            "text": "Táo bón khởi phát đột ngột và tình trạng táo bón mãn tính trầm trọng hơn là những phàn nàn thường gặp trong thai kỳ. Một số thay đổi sinh lý được cho là góp phần gây ra vấn đề này, bao gồm việc uống ít nước trong bối cảnh buồn nôn và nôn mửa, bổ sung sắt, nằm nghỉ ngơi hoặc giảm vận động, và những thay đổi nội tiết tố như tăng progesterone."
-          },
-          {
-            "type": "paragraph",
-            "text": "và estrogen, được cho là có tác dụng ức chế phức hợp vận động di chuyển và làm chậm thời gian vận chuyển từ miệng đến manh tràng. Biểu hiện lâm sàng"
+            "text": "Táo bón khởi phát đột ngột và tình trạng táo bón mãn tính trầm trọng hơn là những phàn nàn thường gặp trong thai kỳ. Một số thay đổi sinh lý được cho là góp phần gây ra vấn đề này, bao gồm việc uống ít nước trong bối cảnh buồn nôn và nôn mửa, bổ sung sắt, nằm nghỉ ngơi hoặc giảm vận động, và những thay đổi nội tiết tố như tăng progesterone và estrogen, được cho là có tác dụng ức chế phức hợp vận động di chuyển và làm chậm thời gian vận chuyển từ miệng đến manh tràng. Biểu hiện lâm sàng"
           },
           {
             "type": "subheading",
@@ -4312,7 +4272,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "mang thai. Guntupalli SR, Steinrub J. Bệnh gan và thai kỳ: Tổng quan về chẩn đoán và quản lý. Crit Care Med."
+            "text": "Mang thai. Guntupalli SR, Steinrub J. Bệnh gan và thai kỳ: Tổng quan về chẩn đoán và quản lý. Crit Care Med."
           },
           {
             "type": "paragraph",
@@ -4514,7 +4474,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "vào thời điểm sinh và mũi tiêm vắc-xin viêm gan B đầu tiên trước khi xuất viện."
+            "text": "Vào thời điểm sinh và mũi tiêm vắc-xin viêm gan B đầu tiên trước khi xuất viện."
           },
           {
             "type": "subheading",
@@ -4627,7 +4587,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "kỹ thuật trong việc đánh giá nhiều chức năng gan khác nhau"
+            "text": "Kỹ thuật trong việc đánh giá nhiều chức năng gan khác nhau"
           },
           {
             "type": "paragraph",
@@ -4720,7 +4680,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Nội soi đường tiêu hóa trên đã thay thế phần lớn các nghiên cứu chụp X-quang huỳnh quang như phương pháp chẩn đoán chính ở bệnh nhân nghi ngờ mắc bệnh lý dạ dày hoặc tá tràng. Tuy nhiên, nếu nội soi bị chống chỉ định hoặc không thành công, thì chụp X-quang đường tiêu hóa trên được thực hiện tốt là xét nghiệm chẩn đoán nhạy cảm tiếp theo. Ngoài ra,"
+            "text": "Nội soi đường tiêu hóa trên đã thay thế phần lớn các nghiên cứu chụp X-quang huỳnh quang như phương pháp chẩn đoán chính ở bệnh nhân nghi ngờ mắc bệnh lý dạ dày hoặc tá tràng. Tuy nhiên, nếu nội soi bị chống chỉ định hoặc không thành công, thì chụp X-quang đường tiêu hóa trên được thực hiện tốt là xét nghiệm chẩn đoán nhạy cảm tiếp theo. Ngoài ra, nhỏ chứa bari (mũi tên đen) trên thành bên trái. Ngoài việc hiển thị hình thái học của dạ dày ở bệnh nhân sau phẫu thuật giảm béo, với các trường hợp nghi ngờ xoắn dạ dày hoặc tắc nghẽn đường ra dạ dày, các nghiên cứu đường tiêu hóa trên cũng dễ dàng phát hiện các bất thường niêm mạc và dưới niêm mạc làm biến dạng thành dạ dày với độ nhạy cao. Gần đây hơn, chụp cắt lớp vi tính đa lát cắt (MDCT) với chất cản quang trung tính đã được đề xuất như một xét nghiệm hình ảnh tuyệt vời để đánh giá thành dạ dày, đặc biệt là trong việc đánh giá các khối u dạ dày. Các phương pháp chẩn đoán khác được sử dụng để chẩn đoán và phân giai đoạn các khối u dạ dày bao gồm siêu âm, siêu âm nội soi (EUS),"
           },
           {
             "type": "image",
@@ -4728,10 +4688,6 @@ window.BOOK_CHAPTERS = [
             "caption": "Hình 9–3. Hẹp và loét do loét dạ dày tá tràng. Hình ảnh chụp thực quản cản quang kép tư thế đứng cho thấy một chỗ hẹp trơn nhẵn, thuôn dần ở phần xa thực quản phía trên thoát vị hoành (mũi tên trắng). Cũng lưu ý một vết loét nhỏ chứa bari (mũi tên đen) trên thành bên trái.",
             "figureCode": "Hình 9–3",
             "page": 120
-          },
-          {
-            "type": "paragraph",
-            "text": "nhỏ chứa bari (mũi tên đen) trên thành bên trái. Ngoài việc hiển thị hình thái học của dạ dày ở bệnh nhân sau phẫu thuật giảm béo, với các trường hợp nghi ngờ xoắn dạ dày hoặc tắc nghẽn đường ra dạ dày, các nghiên cứu đường tiêu hóa trên cũng dễ dàng phát hiện các bất thường niêm mạc và dưới niêm mạc làm biến dạng thành dạ dày với độ nhạy cao. Gần đây hơn, chụp cắt lớp vi tính đa lát cắt (MDCT) với chất cản quang trung tính đã được đề xuất như một xét nghiệm hình ảnh tuyệt vời để đánh giá thành dạ dày, đặc biệt là trong việc đánh giá các khối u dạ dày. Các phương pháp chẩn đoán khác được sử dụng để chẩn đoán và phân giai đoạn các khối u dạ dày bao gồm siêu âm, siêu âm nội soi (EUS),"
           },
           {
             "type": "paragraph",
@@ -4927,7 +4883,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "nhân octreotide cho thấy sự bắt giữ chất phóng xạ tăng lên ở ruột non đoạn cuối (mũi tên)."
+            "text": "Nhân octreotide cho thấy sự bắt giữ chất phóng xạ tăng lên ở ruột non đoạn cuối (mũi tên)."
           },
           {
             "type": "image",
@@ -5102,7 +5058,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Trên phim CT, thiếu máu cục bộ đại tràng có thể lan tỏa hoặc khu trú, theo từng đoạn, hoặc thậm chí cục bộ. Các phát hiện hình ảnh có thể bao gồm thành dày lên, nếp gấp giãn rộng hoặc mất nếp gấp ở các đoạn ruột bị ảnh hưởng (do phù dưới niêm mạc, xuất huyết, hoặc cả hai). Nếu phù nề chiếm ưu thế, đoạn bị ảnh hưởng sẽ có thành dày hơn, giảm đậm độ và lớp trong xù xì. Ngược lại, thành dày lên sẽ xuất hiện đậm độ cao hơn nếu xuất huyết niêm mạc và dưới niêm mạc hoặc tăng tưới máu phản ứng chiếm ưu thế. Sau khi tiêm thuốc cản quang chứa iốt, thành ruột thiếu máu cục bộ có thể cho thấy sự tăng cường thành không đồng nhất hoặc thậm chí không có sự tăng cường thành với các vùng giảm đậm độ. Đôi khi, các phát hiện riêng biệt như vệt quanh đại tràng có thể được tìm thấy trong mô mỡ mạc treo xung quanh. Mặc dù thành dày lên là phát hiện phổ biến nhất, nhưng dường như sự giảm hoặc thậm chí không có sự tăng cường thành là phát hiện CT đặc hiệu nhất đối với thiếu máu cục bộ ruột (Hình 9–21)."
+            "text": "Trên phim CT, thiếu máu cục bộ đại tràng có thể lan tỏa hoặc khu trú, theo từng đoạn, hoặc thậm chí cục bộ. Các phát hiện hình ảnh có thể bao gồm thành dày lên, nếp gấp giãn rộng hoặc mất nếp gấp ở các đoạn ruột bị ảnh hưởng (do phù dưới niêm mạc, xuất huyết, hoặc cả hai). Nếu phù nề chiếm ưu thế, đoạn bị ảnh hưởng sẽ có thành dày hơn, giảm đậm độ và lớp trong xù xì. Ngược lại, thành dày lên sẽ xuất hiện đậm độ cao hơn nếu xuất huyết niêm mạc và dưới niêm mạc hoặc tăng tưới máu phản ứng chiếm ưu thế. Sau khi tiêm thuốc cản quang chứa iốt, thành ruột thiếu máu cục bộ có thể cho thấy sự tăng cường thành không đồng nhất hoặc thậm chí không có sự tăng cường thành với các vùng giảm đậm độ. Đôi khi, các phát hiện riêng biệt như vệt quanh đại tràng có thể được tìm thấy trong mô mỡ mạc treo xung quanh. Mặc dù thành dày lên là phát hiện phổ biến nhất, nhưng dường như sự giảm hoặc thậm chí không có sự tăng cường thành là phát hiện CT đặc hiệu nhất đối với thiếu máu cục bộ ruột (Hình 9–21) sự ngấm thuốc cản quang của thành."
           },
           {
             "type": "image",
@@ -5117,10 +5073,6 @@ window.BOOK_CHAPTERS = [
             "caption": "Hình 9–21B. Viêm đại tràng do thiếu máu cục bộ — B: Hình ảnh MDCT cắt ngang cho thấy dày thành đoạn đại tràng trái/xích-ma (mũi tên).",
             "figureCode": "Hình 9–21B",
             "page": 129
-          },
-          {
-            "type": "paragraph",
-            "text": "sự ngấm thuốc cản quang của thành."
           }
         ]
       },
@@ -5174,11 +5126,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Siêu âm qua trực tràng (TRUS) đã được áp dụng để phân giai đoạn ung thư trực tràng trong nhiều năm. Khả năng hiển thị các lớp khác nhau của thành trực tràng là ưu điểm chính của nó. Vấn đề chính của TRUS là việc phân giai đoạn quá mức đối với các khối u T2 do phản ứng mô quanh khối u lan rộng bao quanh khối u đang phát triển. TRUS còn có một số hạn chế khác, chẳng hạn như phụ thuộc vào người thực hiện, hạn chế đối với các khối u nằm cách hậu môn 8-10 cm khi sử dụng đầu dò cứng, và không thể..."
-          },
-          {
-            "type": "paragraph",
-            "text": "để đánh giá các khối u gây hẹp hoặc màng bao trực tràng. Điều này có thể giải thích việc sử dụng rộng rãi hơn hình ảnh cộng hưởng từ (MRI) gần đây vì những hạn chế này không áp dụng cho MRI. Các chuỗi hình ảnh tối ưu cho chụp cộng hưởng từ nội soi trực tràng là chuỗi hình ảnh đa mặt phẳng T2-weighted và chuỗi hình ảnh trục T1-weighted. Hình ảnh T2-weighted thể hiện rõ ràng cấu trúc giải phẫu hậu môn trực tràng bình thường và cho phép phân biệt các lớp thành trực tràng. Hình ảnh T1-weighted đặc biệt hữu ích để xác định mức độ lan rộng của tổn thương trong mô mỡ mạc treo trực tràng."
+            "text": "Siêu âm qua trực tràng (TRUS) đã được áp dụng để phân giai đoạn ung thư trực tràng trong nhiều năm. Khả năng hiển thị các lớp khác nhau của thành trực tràng là ưu điểm chính của nó. Vấn đề chính của TRUS là việc phân giai đoạn quá mức đối với các khối u T2 do phản ứng mô quanh khối u lan rộng bao quanh khối u đang phát triển. TRUS còn có một số hạn chế khác, chẳng hạn như phụ thuộc vào người thực hiện, hạn chế đối với các khối u nằm cách hậu môn 8-10 cm khi sử dụng đầu dò cứng, và không thể để đánh giá các khối u gây hẹp hoặc màng bao trực tràng. Điều này có thể giải thích việc sử dụng rộng rãi hơn hình ảnh cộng hưởng từ (MRI) gần đây vì những hạn chế này không áp dụng cho MRI. Các chuỗi hình ảnh tối ưu cho chụp cộng hưởng từ nội soi trực tràng là chuỗi hình ảnh đa mặt phẳng T2-weighted và chuỗi hình ảnh trục T1-weighted. Hình ảnh T2-weighted thể hiện rõ ràng cấu trúc giải phẫu hậu môn trực tràng bình thường và cho phép phân biệt các lớp thành trực tràng. Hình ảnh T1-weighted đặc biệt hữu ích để xác định mức độ lan rộng của tổn thương trong mô mỡ mạc treo trực tràng."
           },
           {
             "type": "paragraph",
@@ -5235,7 +5183,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "U mạch máu là khối u gan lành tính phổ biến nhất. U mạch máu thường đơn độc (80%), có kích thước nhỏ hơn 4 cm đường kính và thường nằm ở ngoại vi. U mạch máu khổng lồ có kích thước lớn hơn 10 cm đường kính và thường chứa một vùng xơ hóa hoặc thoái hóa dạng nang giống như khe hở ở trung tâm. U mạch máu điển hình xuất hiện tăng âm đồng nhất trên siêu âm với sự tăng cường âm thanh. Hình ảnh kinh điển trên CT là một tổn thương giảm đậm độ được xác định rõ ràng cho thấy các ổ tăng cường hình cầu ở ngoại vi trong giai đoạn chụp sớm sau khi tiêm thuốc cản quang. Trên hình ảnh chụp muộn, khối u thường cho thấy sự lấp đầy hướng tâm với sự tăng cường âm thanh kéo dài ở giai đoạn muộn. Các phát hiện trên MRI trong u mạch máu phản ánh bản chất mạch máu của chúng. Trên hình ảnh T1 và T2, các tổn thương cho thấy"
+            "text": "U mạch máu là khối u gan lành tính phổ biến nhất. U mạch máu thường đơn độc (80%), có kích thước nhỏ hơn 4 cm đường kính và thường nằm ở ngoại vi. U mạch máu khổng lồ có kích thước lớn hơn 10 cm đường kính và thường chứa một vùng xơ hóa hoặc thoái hóa dạng nang giống như khe hở ở trung tâm. U mạch máu điển hình xuất hiện tăng âm đồng nhất trên siêu âm với sự tăng cường âm thanh. Hình ảnh kinh điển trên CT là một tổn thương giảm đậm độ được xác định rõ ràng cho thấy các ổ tăng cường hình cầu ở ngoại vi trong giai đoạn chụp sớm sau khi tiêm thuốc cản quang. Trên hình ảnh chụp muộn, khối u thường cho thấy sự lấp đầy hướng tâm với sự tăng cường âm thanh kéo dài ở giai đoạn muộn. Các phát hiện trên MRI trong u mạch máu phản ánh bản chất mạch máu của chúng. Trên hình ảnh T1 và T2, các tổn thương cho thấy quang cho thấy sự tăng cường tín hiệu không hoàn toàn dạng nốt ở ngoại vi (mũi tên) của tổn thương. Cường độ tín hiệu giảm và tăng rõ rệt tương ứng. Hình ảnh T1-weighted động thu được sau khi tiêm gadolinium cũng cho thấy mô hình tăng cường hướng tâm dạng nốt ngoại vi tiến triển đến đồng nhất. Tuy nhiên, ở 94% các u mạch máu lớn, trung tâm giảm cường độ tín hiệu vẫn tồn tại trên hình ảnh chụp muộn do mức độ xơ hóa và thoái hóa dạng nang khác nhau (Hình 9–25)."
           },
           {
             "type": "image",
@@ -5253,15 +5201,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "quang cho thấy sự tăng cường tín hiệu không hoàn toàn dạng nốt ở ngoại vi (mũi tên) của tổn thương. Cường độ tín hiệu giảm và tăng rõ rệt tương ứng. Hình ảnh T1-weighted động thu được sau khi tiêm gadolinium cũng cho thấy mô hình tăng cường hướng tâm dạng nốt ngoại vi tiến triển đến đồng nhất. Tuy nhiên, ở 94% các u mạch máu lớn, trung tâm giảm cường độ tín hiệu vẫn tồn tại trên hình ảnh chụp muộn do mức độ xơ hóa và thoái hóa dạng nang khác nhau (Hình 9–25)."
-          },
-          {
-            "type": "paragraph",
             "text": "Tăng sản nốt khu trú (FNH) là một khối u lành tính hiếm gặp (3%), chủ yếu được chẩn đoán ở phụ nữ không có triệu chứng trong độ tuổi từ 30 đến 50. Kích thước của FNH dao động từ 0,5 đến 15 cm, trung bình là 5 cm ở kích thước lớn nhất. Trên CT, FNH thường được thấy là một vùng giảm đậm độ đơn độc với sự tăng cường mạnh mẽ ngay lập tức (96%) và đồng nhất (85%) sau khi tiêm thuốc cản quang."
           },
           {
             "type": "paragraph",
-            "text": "Sự hiện diện của sẹo trung tâm tăng cường đã được báo cáo xảy ra trong 14–43% trường hợp (Hình 9–26A). Các đặc điểm MRI điển hình của FNH là đồng đậm độ trên ảnh T1 và T2, đồng nhất (96%), tăng sinh mạch máu và sự hiện diện của..."
+            "text": "Sự hiện diện của sẹo trung tâm tăng cường đã được báo cáo xảy ra trong 14–43% trường hợp (Hình 9–26A). Các đặc điểm MRI điển hình của FNH là đồng đậm độ trên ảnh T1 và T2, đồng nhất (96%), tăng sinh mạch máu và sự hiện diện của đồng nhất tăng sinh mạch máu (mũi tên) với sự hiện diện của sẹo trung tâm (đầu mũi tên đen). của một vết sẹo trung tâm, có cường độ tín hiệu cao trên ảnh T2 do các thành phần mạch máu và đường mật cũng như sự hiện diện của mô đệm nhầy (Hình 9–26B)."
           },
           {
             "type": "image",
@@ -5269,10 +5213,6 @@ window.BOOK_CHAPTERS = [
             "caption": "Hình 9–26B, C. Tăng sản nốt khu trú (FNH) của gan — các hình ảnh cắt lớp tái tạo mặt phẳng vành và mặt cắt ngang bổ sung (mũi tên).",
             "figureCode": "Hình 9–26B,C",
             "page": 132
-          },
-          {
-            "type": "paragraph",
-            "text": "đồng nhất tăng sinh mạch máu (mũi tên) với sự hiện diện của sẹo trung tâm (đầu mũi tên đen). của một vết sẹo trung tâm, có cường độ tín hiệu cao trên ảnh T2 do các thành phần mạch máu và đường mật cũng như sự hiện diện của mô đệm nhầy (Hình 9–26B)."
           },
           {
             "type": "paragraph",
@@ -5411,7 +5351,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "mặt cắt ngang, khác pha cho thấy sự giảm tín hiệu đáng kể ở gan, phù hợp với tình trạng gan nhiễm mỡ. Vị trí điển hình quanh dây chằng và quanh tĩnh mạch cửa, không có hiệu ứng khối u, ranh giới khu vực có góc cạnh sắc nét, hình dạng không tròn, không có sự dịch chuyển hoặc biến dạng mạch máu, và phân bố theo thùy hoặc phân đoạn."
+            "text": "Mặt cắt ngang, khác pha cho thấy sự giảm tín hiệu đáng kể ở gan, phù hợp với tình trạng gan nhiễm mỡ. Vị trí điển hình quanh dây chằng và quanh tĩnh mạch cửa, không có hiệu ứng khối u, ranh giới khu vực có góc cạnh sắc nét, hình dạng không tròn, không có sự dịch chuyển hoặc biến dạng mạch máu, và phân bố theo thùy hoặc phân đoạn."
           },
           {
             "type": "paragraph",
@@ -5454,7 +5394,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "hội chứng và bệnh tắc nghẽn tĩnh mạch, bởi vì trong tình trạng sung huyết gan thụ động, tĩnh mạch chủ dưới và các tĩnh mạch gan bị giãn bất thường do máu trào ngược từ tim."
+            "text": "Hội chứng và bệnh tắc nghẽn tĩnh mạch, bởi vì trong tình trạng sung huyết gan thụ động, tĩnh mạch chủ dưới và các tĩnh mạch gan bị giãn bất thường do máu trào ngược từ tim."
           }
         ]
       },
@@ -5775,7 +5715,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "ít mạch máu, được bao bọc này thường là đa nang. Chúng có thể chứa các vách ngăn bên trong, các nhú tiết đặc và đôi khi có vôi hóa và vách ngăn ngoại vi. Nghiên cứu MDCT không tiêm thuốc cản quang"
+            "text": "Ít mạch máu, được bao bọc này thường là đa nang. Chúng có thể chứa các vách ngăn bên trong, các nhú tiết đặc và đôi khi có vôi hóa và vách ngăn ngoại vi. Nghiên cứu MDCT không tiêm thuốc cản quang"
           },
           {
             "type": "image",
@@ -5962,11 +5902,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Hệ miễn dịch suy yếu của cơ thể là do các khiếm khuyết bẩm sinh hoặc các tổn thương thứ phát mắc phải trong giai đoạn trưởng thành do nhiều tác nhân gây bệnh khác nhau, bao gồm thiếu hụt dinh dưỡng hoặc các tác động do điều trị y khoa gây ra."
-          },
-          {
-            "type": "paragraph",
-            "text": "các can thiệp y tế (ví dụ: liệu pháp ức chế miễn dịch). Ngoài ra, gánh nặng bệnh mãn tính liên quan đến tuổi già và, ở mức độ thấp hơn, sự suy giảm sinh lý chưa được hiểu rõ của hệ thống phòng vệ cơ thể liên quan đến lão hóa đóng vai trò quan trọng trong sự phát triển các triệu chứng đường tiêu hóa ở người cao tuổi. Mô tả chi tiết về bản chất và cơ chế của các biểu hiện đường tiêu hóa của từng bệnh miễn dịch nguyên phát và mắc phải (thứ phát) riêng lẻ..."
+            "text": "Hệ miễn dịch suy yếu của cơ thể là do các khiếm khuyết bẩm sinh hoặc các tổn thương thứ phát mắc phải trong giai đoạn trưởng thành do nhiều tác nhân gây bệnh khác nhau, bao gồm thiếu hụt dinh dưỡng hoặc các tác động do điều trị y khoa gây ra các can thiệp y tế (ví dụ: liệu pháp ức chế miễn dịch). Ngoài ra, gánh nặng bệnh mãn tính liên quan đến tuổi già và, ở mức độ thấp hơn, sự suy giảm sinh lý chưa được hiểu rõ của hệ thống phòng vệ cơ thể liên quan đến lão hóa đóng vai trò quan trọng trong sự phát triển các triệu chứng đường tiêu hóa ở người cao tuổi. Mô tả chi tiết về bản chất và cơ chế của các biểu hiện đường tiêu hóa của từng bệnh miễn dịch nguyên phát và mắc phải (thứ phát) riêng lẻ..."
           },
           {
             "type": "paragraph",
@@ -6042,7 +5978,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "các hội chứng suy giảm miễn dịch này có thể là kết quả của nhiều tác nhân gây hại khác nhau, chẳng hạn như tác nhân vật lý (ví dụ: bức xạ), hóa chất (ví dụ: thuốc hóa trị, steroid, thuốc ức chế miễn dịch như methotrexate) hoặc tác nhân truyền nhiễm (ví dụ:"
+            "text": "Các hội chứng suy giảm miễn dịch này có thể là kết quả của nhiều tác nhân gây hại khác nhau, chẳng hạn như tác nhân vật lý (ví dụ: bức xạ), hóa chất (ví dụ: thuốc hóa trị, steroid, thuốc ức chế miễn dịch như methotrexate) hoặc tác nhân truyền nhiễm (ví dụ:"
           },
           {
             "type": "paragraph",
@@ -6264,11 +6200,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "ăn. Hàng rào chống trào ngược của chỗ nối thực quản-dạ dày rất phức tạp về mặt giải phẫu và sinh lý, và dễ bị tổn thương bởi một số cơ chế trào ngược tiềm tàng. Cơ chế chống trào ngược chính là cơ vòng thực quản dưới (LES), một đoạn cơ trơn ở phần dưới thực quản co thắt liên tục để duy trì sự giãn nở."
-          },
-          {
-            "type": "paragraph",
-            "text": "một áp suất xấp xỉ 15 mm Hg cao hơn áp suất trong dạ dày. Hai kiểu rối loạn chức năng LES chính là (1) LES hạ huyết áp và (2) thoáng qua bệnh lý Giãn cơ vòng thực quản dưới (LES). Sự gián đoạn về mặt giải phẫu của chỗ nối thực quản-dạ dày, thường liên quan đến thoát vị hoành, góp phần vào cơ chế bệnh sinh của bệnh trào ngược bằng cách làm suy giảm chức năng LES. Thoát vị hoành lớn làm tăng nguy cơ giãn LES thoáng qua và tăng nguy cơ viêm thực quản. Giãn LES thoáng qua chiếm phần lớn các trường hợp trào ngược ở những người có LES bình thường."
+            "text": "Ăn. Hàng rào chống trào ngược của chỗ nối thực quản-dạ dày rất phức tạp về mặt giải phẫu và sinh lý, và dễ bị tổn thương bởi một số cơ chế trào ngược tiềm tàng. Cơ chế chống trào ngược chính là cơ vòng thực quản dưới (LES), một đoạn cơ trơn ở phần dưới thực quản co thắt liên tục để duy trì sự giãn nở một áp suất xấp xỉ 15 mm Hg cao hơn áp suất trong dạ dày. Hai kiểu rối loạn chức năng LES chính là (1) LES hạ huyết áp và (2) thoáng qua bệnh lý Giãn cơ vòng thực quản dưới (LES). Sự gián đoạn về mặt giải phẫu của chỗ nối thực quản-dạ dày, thường liên quan đến thoát vị hoành, góp phần vào cơ chế bệnh sinh của bệnh trào ngược bằng cách làm suy giảm chức năng LES. Thoát vị hoành lớn làm tăng nguy cơ giãn LES thoáng qua và tăng nguy cơ viêm thực quản. Giãn LES thoáng qua chiếm phần lớn các trường hợp trào ngược ở những người có LES bình thường."
           },
           {
             "type": "subheading",
@@ -6280,7 +6212,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "áp lực và bệnh trào ngược nhẹ trên lâm sàng. Áp lực cơ vòng thực quản dưới (LES) thấp mãn tính là cơ chế GERD chủ yếu ở những bệnh nhân mắc bệnh trào ngược nặng, chẳng hạn như ở bệnh nhân xơ cứng bì. Các yếu tố dạ dày có thể đóng vai trò quan trọng trong việc gây ra bệnh trào ngược dạ dày thực quản (GERD). Các yếu tố dạ dày thúc đẩy GERD bao gồm tăng thể tích dạ dày sau bữa ăn, tăng áp lực dạ dày do béo phì, nằm nghỉ sau bữa ăn và chậm làm rỗng dạ dày hoặc liệt dạ dày, có thể do nguyên nhân vô căn hoặc do thuốc gây ra. Tăng sự căng giãn dạ dày có thể gây tăng sự giãn cơ vòng thực quản dưới (LES) tạm thời và thể tích dịch trào ngược, đặc biệt ở những bệnh nhân GERD có thoát vị hoành lớn. Chậm làm rỗng dạ dày, hay liệt dạ dày, có thể xuất hiện ở khoảng 15% bệnh nhân GERD và thường bị chẩn đoán thiếu. Các yếu tố khác làm giảm áp lực LES và góp phần gây ra GERD là thuốc, lối sống và việc ăn một số loại thực phẩm nhất định. Một số loại thuốc có thể làm trầm trọng thêm GERD bằng cách giảm áp lực LES; những loại khác có thể gây viêm thực quản do tổn thương niêm mạc trực tiếp (Bảng 11–1). Một số loại thực phẩm, đồ uống và hành vi sẽ gây ợ nóng bằng cách giảm áp lực LES (Bảng 11–2). Thực phẩm nhiều chất béo, bạc hà, sô cô la, đồ uống có chứa caffeine, rượu và thuốc lá đều có thể làm giảm áp lực LES."
+            "text": "Áp lực và bệnh trào ngược nhẹ trên lâm sàng. Áp lực cơ vòng thực quản dưới (LES) thấp mãn tính là cơ chế GERD chủ yếu ở những bệnh nhân mắc bệnh trào ngược nặng, chẳng hạn như ở bệnh nhân xơ cứng bì. Các yếu tố dạ dày có thể đóng vai trò quan trọng trong việc gây ra bệnh trào ngược dạ dày thực quản (GERD). Các yếu tố dạ dày thúc đẩy GERD bao gồm tăng thể tích dạ dày sau bữa ăn, tăng áp lực dạ dày do béo phì, nằm nghỉ sau bữa ăn và chậm làm rỗng dạ dày hoặc liệt dạ dày, có thể do nguyên nhân vô căn hoặc do thuốc gây ra. Tăng sự căng giãn dạ dày có thể gây tăng sự giãn cơ vòng thực quản dưới (LES) tạm thời và thể tích dịch trào ngược, đặc biệt ở những bệnh nhân GERD có thoát vị hoành lớn. Chậm làm rỗng dạ dày, hay liệt dạ dày, có thể xuất hiện ở khoảng 15% bệnh nhân GERD và thường bị chẩn đoán thiếu. Các yếu tố khác làm giảm áp lực LES và góp phần gây ra GERD là thuốc, lối sống và việc ăn một số loại thực phẩm nhất định. Một số loại thuốc có thể làm trầm trọng thêm GERD bằng cách giảm áp lực LES; những loại khác có thể gây viêm thực quản do tổn thương niêm mạc trực tiếp (Bảng 11–1). Một số loại thực phẩm, đồ uống và hành vi sẽ gây ợ nóng bằng cách giảm áp lực LES (Bảng 11–2). Thực phẩm nhiều chất béo, bạc hà, sô cô la, đồ uống có chứa caffeine, rượu và thuốc lá đều có thể làm giảm áp lực LES."
           },
           {
             "type": "subheading",
@@ -6308,7 +6240,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "về bệnh trào ngược dạ dày thực quản (GERD). Khó nuốt Đau khi nuốt Giảm cân Chảy máu đường tiêu hóa (GI) Tiền sử gia đình mắc ung thư đường tiêu hóa trên Thiếu máu Tuổi cao"
+            "text": "Về bệnh trào ngược dạ dày thực quản (GERD). Khó nuốt Đau khi nuốt Giảm cân Chảy máu đường tiêu hóa (GI) Tiền sử gia đình mắc ung thư đường tiêu hóa trên Thiếu máu Tuổi cao"
           },
           {
             "type": "subheading",
@@ -6700,7 +6632,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "ở bệnh nhân mắc bệnh thực quản Barrett. Các yếu tố lâm sàng Chế độ ăn ít trái cây và rau quả. Chỉ số khối cơ thể cao. Giới tính nam Tuổi già Hút thuốc lá Lạm dụng rượu bia; Làm việc ở tư thế khom lưng; Ít sử dụng thuốc ức chế bơm proton; Ít triệu chứng ợ nóng; Sử dụng thuốc làm giãn cơ vòng thực quản dưới."
+            "text": "Ở bệnh nhân mắc bệnh thực quản Barrett. Các yếu tố lâm sàng Chế độ ăn ít trái cây và rau quả. Chỉ số khối cơ thể cao. Giới tính nam Tuổi già Hút thuốc lá Lạm dụng rượu bia; Làm việc ở tư thế khom lưng; Ít sử dụng thuốc ức chế bơm proton; Ít triệu chứng ợ nóng; Sử dụng thuốc làm giãn cơ vòng thực quản dưới."
           },
           {
             "type": "paragraph",
@@ -6975,7 +6907,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "vận chuyển và có thể làm trầm trọng thêm các triệu chứng ứ đọng hầu họng. Mặt khác, cơ thắt thực quản trên (UES) giảm trương lực có thể dẫn đến trào ngược thực quản-họng và hít sặc không liên quan đến nuốt. Vì nhiều cấu trúc thần kinh cơ tham gia vào quá trình nuốt cũng tham gia vào quá trình nói, nên chứng rối loạn phát âm và khàn giọng thường gặp ở những bệnh nhân này. Hơn nữa, bệnh nhân thường có bằng chứng về các khiếm khuyết thần kinh cơ ở các bộ phận khác của cơ thể. Nhiều bệnh nhân bị rối loạn nuốt vùng hầu họng có ý thức và chức năng nhận thức bị suy giảm, điều này có thể gây khó khăn trong việc đánh giá."
+            "text": "Vận chuyển và có thể làm trầm trọng thêm các triệu chứng ứ đọng hầu họng. Mặt khác, cơ thắt thực quản trên (UES) giảm trương lực có thể dẫn đến trào ngược thực quản-họng và hít sặc không liên quan đến nuốt. Vì nhiều cấu trúc thần kinh cơ tham gia vào quá trình nuốt cũng tham gia vào quá trình nói, nên chứng rối loạn phát âm và khàn giọng thường gặp ở những bệnh nhân này. Hơn nữa, bệnh nhân thường có bằng chứng về các khiếm khuyết thần kinh cơ ở các bộ phận khác của cơ thể. Nhiều bệnh nhân bị rối loạn nuốt vùng hầu họng có ý thức và chức năng nhận thức bị suy giảm, điều này có thể gây khó khăn trong việc đánh giá."
           },
           {
             "type": "subheading",
@@ -7228,8 +7160,8 @@ window.BOOK_CHAPTERS = [
             "text": "LES tăng huyết áp, LES siêu co"
           },
           {
-            "type": "paragraph",
-            "text": "b. Rối loạn dẫn truyền thần kinh ức chế (1) Co thắt thực quản lan tỏa (2) Achalasia"
+            "type": "bullet",
+            "text": "Rối loạn dẫn truyền thần kinh ức chế (1) Co thắt thực quản lan tỏa (2) Achalasia"
           },
           {
             "type": "bullet",
@@ -8077,11 +8009,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "bảo vệ niêm mạc và thúc đẩy loét. Việc điều trị bệnh nhân loét đã được cách mạng hóa kể từ khi phát triển các loại thuốc ức chế axit như thuốc chẹn thụ thể histamine-2 (H2) và thuốc ức chế bơm proton, syn- Các prostaglandin gây viêm như misoprostol và các chất ức chế COX-2 chọn lọc. Cho đến nay, H. pylori và việc sử dụng NSAID và aspirin là nguyên nhân gây ra hầu hết các trường hợp loét dạ dày tá tràng. Chỉ một phần nhỏ các vết loét có liên quan đến khối u hoặc do tình trạng tăng tiết axit như hội chứng Zollinger-Ellison."
+            "text": "Bảo vệ niêm mạc và thúc đẩy loét. Việc điều trị bệnh nhân loét đã được cách mạng hóa kể từ khi phát triển các loại thuốc ức chế axit như thuốc chẹn thụ thể histamine-2 (H2) và thuốc ức chế bơm proton, syn- Các prostaglandin gây viêm như misoprostol và các chất ức chế COX-2 chọn lọc. Cho đến nay, H. pylori và việc sử dụng NSAID và aspirin là nguyên nhân gây ra hầu hết các trường hợp loét dạ dày tá tràng. Chỉ một phần nhỏ các vết loét có liên quan đến khối u hoặc do tình trạng tăng tiết axit như hội chứng Zollinger-Ellison."
           },
           {
             "type": "paragraph",
-            "text": "hội chứng và các rối loạn hiếm gặp khác. Tỷ lệ mắc bệnh loét dạ dày và loét tá tràng ở các nước phát triển đã tăng nhanh trong suốt thế kỷ 19 và đạt đỉnh điểm vào nửa đầu thế kỷ 20. Tuy nhiên, kể từ những năm 1950, tỷ lệ mắc và tỷ lệ hiện mắc của cả hai loại loét này đã giảm dần. Tỷ lệ nhiễm H. pylori trong dân số nói chung cũng giảm."
+            "text": "Hội chứng và các rối loạn hiếm gặp khác. Tỷ lệ mắc bệnh loét dạ dày và loét tá tràng ở các nước phát triển đã tăng nhanh trong suốt thế kỷ 19 và đạt đỉnh điểm vào nửa đầu thế kỷ 20. Tuy nhiên, kể từ những năm 1950, tỷ lệ mắc và tỷ lệ hiện mắc của cả hai loại loét này đã giảm dần. Tỷ lệ nhiễm H. pylori trong dân số nói chung cũng giảm."
           },
           {
             "type": "paragraph",
@@ -8339,23 +8271,23 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "cộng thêm Amoxicillin, 1 g, hai lần mỗi ngày, trong 7–14 ngày. chất ức chế bơm proton cộng thêm Clarithromycin, 500 mg, hai lần mỗi ngày. cộng thêm Metronidazole, 500 mg, hai lần mỗi ngày, trong 7–14 ngày. Liệu pháp bốn thuốc Bismuth subsalicylate, 525 mg, bốn lần mỗi ngày."
+            "text": "Cộng thêm Amoxicillin, 1 g, hai lần mỗi ngày, trong 7–14 ngày. chất ức chế bơm proton cộng thêm Clarithromycin, 500 mg, hai lần mỗi ngày. cộng thêm Metronidazole, 500 mg, hai lần mỗi ngày, trong 7–14 ngày. Liệu pháp bốn thuốc Bismuth subsalicylate, 525 mg, bốn lần mỗi ngày."
           },
           {
             "type": "paragraph",
-            "text": "cộng thêm Metronidazole, 250 mg uống bốn lần mỗi ngày. cộng thêm Tetracycline, 500 mg uống bốn lần mỗi ngày. cộng thêm Dùng PPI hai lần mỗi ngày (hoặc ranitidine, 150 mg uống hai lần mỗi ngày) trong 10–14 ngày. Liệu pháp ba thuốc dựa trên Levofloxacin PPI hai lần mỗi ngày cộng thêm Levofloxacin, 250–500 mg, hai lần mỗi ngày."
+            "text": "Cộng thêm Metronidazole, 250 mg uống bốn lần mỗi ngày. cộng thêm Tetracycline, 500 mg uống bốn lần mỗi ngày. cộng thêm Dùng PPI hai lần mỗi ngày (hoặc ranitidine, 150 mg uống hai lần mỗi ngày) trong 10–14 ngày. Liệu pháp ba thuốc dựa trên Levofloxacin PPI hai lần mỗi ngày cộng thêm Levofloxacin, 250–500 mg, hai lần mỗi ngày."
           },
           {
             "type": "paragraph",
-            "text": "cộng thêm Amoxicillin, 1 g, hai lần mỗi ngày, trong 10 ngày. Liệu pháp tuần tự PPI hai lần mỗi ngày Tỷ lệ diệt trừ tổng thể > 90%; được khuyến nghị sử dụng cho cộng thêm Amoxicillin, 1 g hai lần mỗi ngày trong 5 ngày đầu, sau đó dùng PPI hai lần mỗi ngày."
+            "text": "Cộng thêm Amoxicillin, 1 g, hai lần mỗi ngày, trong 10 ngày. Liệu pháp tuần tự PPI hai lần mỗi ngày Tỷ lệ diệt trừ tổng thể > 90%; được khuyến nghị sử dụng cho cộng thêm Amoxicillin, 1 g hai lần mỗi ngày trong 5 ngày đầu, sau đó dùng PPI hai lần mỗi ngày."
           },
           {
             "type": "paragraph",
-            "text": "cộng thêm Clarithromycin, 500 mg hai lần mỗi ngày, và tinidazole, 500 mg hai lần mỗi ngày, trong 5 ngày tiếp theo."
+            "text": "Cộng thêm Clarithromycin, 500 mg hai lần mỗi ngày, và tinidazole, 500 mg hai lần mỗi ngày, trong 5 ngày tiếp theo."
           },
           {
             "type": "paragraph",
-            "text": "bệnh lý, hoặc các rối loạn không liên quan đến đường tiêu hóa khác cũng như những người không có triệu chứng. Thành công của việc diệt trừ H. pylori phụ thuộc vào loại và thời gian điều trị, sự tuân thủ của bệnh nhân và các yếu tố vi khuẩn như kháng kháng sinh. Có nhiều phác đồ điều trị để diệt trừ H. pylori và hầu hết đều bao gồm việc sử dụng thuốc ức chế bơm proton kết hợp với hai loại kháng sinh trong 7–14 ngày (Bảng 15–3). Một số loại kháng sinh thường được sử dụng là amoxicillin, clarithromycin, metronidazole và tetracycline; trị ít nhất 10 ngày."
+            "text": "Bệnh lý, hoặc các rối loạn không liên quan đến đường tiêu hóa khác cũng như những người không có triệu chứng. Thành công của việc diệt trừ H. pylori phụ thuộc vào loại và thời gian điều trị, sự tuân thủ của bệnh nhân và các yếu tố vi khuẩn như kháng kháng sinh. Có nhiều phác đồ điều trị để diệt trừ H. pylori và hầu hết đều bao gồm việc sử dụng thuốc ức chế bơm proton kết hợp với hai loại kháng sinh trong 7–14 ngày (Bảng 15–3). Một số loại kháng sinh thường được sử dụng là amoxicillin, clarithromycin, metronidazole và tetracycline; trị ít nhất 10 ngày."
           },
           {
             "type": "paragraph",
@@ -8363,7 +8295,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "liệu pháp điều trị bậc hai hoặc điều trị cứu vãn, nhưng cũng có thể được xem xét cho liệu pháp điều trị ban đầu."
+            "text": "Liệu pháp điều trị bậc hai hoặc điều trị cứu vãn, nhưng cũng có thể được xem xét cho liệu pháp điều trị ban đầu."
           },
           {
             "type": "paragraph",
@@ -8518,7 +8450,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "kiểm tra kích thích Tăng tuyệt đối nồng độ gastrin ≥ 120 pg/mL: (Kết quả xét nghiệm secretin dương tính) Hiện tượng ZES: Tiến hành xác định vị trí khối u: Xạ trị định vị (SRS) +/- Siêu âm nội soi (EUS)/Chụp cộng hưởng từ (MRI)/Chụp cắt lớp vi tính (CT scan) Không có di căn gan.Di căn gan hiện diện Đánh giá tình trạng củaĐiều trị y tế:"
+            "text": "Kiểm tra kích thích Tăng tuyệt đối nồng độ gastrin ≥ 120 pg/mL: (Kết quả xét nghiệm secretin dương tính) Hiện tượng ZES: Tiến hành xác định vị trí khối u: Xạ trị định vị (SRS) +/- Siêu âm nội soi (EUS)/Chụp cộng hưởng từ (MRI)/Chụp cắt lớp vi tính (CT scan) Không có di căn gan.Di căn gan hiện diện Đánh giá tình trạng củaĐiều trị y tế:"
           },
           {
             "type": "paragraph",
@@ -8828,7 +8760,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "đường tiêu hóa trên. Giảm cân ngoài ý muốn Chán ăn Cảm giác no sớm Nôn mửa Đau khi nuốt Khó nuốt Tiền sử xuất huyết đường tiêu hóa (GI) thiếu máu do thiếu sắt Vàng da Khối u ở bụng Bệnh hạch bạch huyết Tiền sử gia đình mắc bệnh ung thư đường tiêu hóa trên."
+            "text": "Đường tiêu hóa trên. Giảm cân ngoài ý muốn Chán ăn Cảm giác no sớm Nôn mửa Đau khi nuốt Khó nuốt Tiền sử xuất huyết đường tiêu hóa (GI) thiếu máu do thiếu sắt Vàng da Khối u ở bụng Bệnh hạch bạch huyết Tiền sử gia đình mắc bệnh ung thư đường tiêu hóa trên."
           },
           {
             "type": "paragraph",
@@ -8876,7 +8808,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "chứng khó tiêu chức năng không do nhiễm H. pylori (nội soi bình thường) và thất bại trong một thử nghiệm PPI thích hợp. 1. Đánh giá lại các triệu chứng và chẩn đoán. 2. Cân nhắc các nguyên nhân khác gây đau bụng (tuyến tụy, đại tràng, đường mật) 3. Bệnh nhân có triệu chứng chậm làm rỗng dạ dày không?"
+            "text": "Chứng khó tiêu chức năng không do nhiễm H. pylori (nội soi bình thường) và thất bại trong một thử nghiệm PPI thích hợp. 1. Đánh giá lại các triệu chứng và chẩn đoán. 2. Cân nhắc các nguyên nhân khác gây đau bụng (tuyến tụy, đại tràng, đường mật) 3. Bệnh nhân có triệu chứng chậm làm rỗng dạ dày không?"
           },
           {
             "type": "paragraph",
@@ -8884,7 +8816,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "thuốc tăng nhu động ruột Hình 17–2. Quản lý chứng khó tiêu chức năng. IBS, hội chứng ruột kích thích; PPI, thuốc ức chế bơm proton. (Được điều chỉnh, với sự cho phép, từ Talley NJ; Hiệp hội Tiêu hóa Hoa Kỳ. Tuyên bố quan điểm y tế của Hiệp hội Tiêu hóa Hoa Kỳ: đánh giá chứng khó tiêu."
+            "text": "Thuốc tăng nhu động ruột Hình 17–2. Quản lý chứng khó tiêu chức năng. IBS, hội chứng ruột kích thích; PPI, thuốc ức chế bơm proton. (Được điều chỉnh, với sự cho phép, từ Talley NJ; Hiệp hội Tiêu hóa Hoa Kỳ. Tuyên bố quan điểm y tế của Hiệp hội Tiêu hóa Hoa Kỳ: đánh giá chứng khó tiêu."
           },
           {
             "type": "paragraph",
@@ -9238,7 +9170,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "thành mạch và tiếp hợp với hệ thần kinh ruột (ENS). Hệ thần kinh ruột (ENS) là một nhánh độc lập của hệ thần kinh ngoại biên, được chia thành hai đám rối: đám rối dưới niêm mạc (Meissner) và đám rối cơ ruột (Auerbach). Đám rối Auerbach nằm giữa lớp cơ vòng giữa và lớp cơ dọc ngoài. Các đám rối này trực tiếp..."
+            "text": "Thành mạch và tiếp hợp với hệ thần kinh ruột (ENS). Hệ thần kinh ruột (ENS) là một nhánh độc lập của hệ thần kinh ngoại biên, được chia thành hai đám rối: đám rối dưới niêm mạc (Meissner) và đám rối cơ ruột (Auerbach). Đám rối Auerbach nằm giữa lớp cơ vòng giữa và lớp cơ dọc ngoài. Các đám rối này trực tiếp..."
           },
           {
             "type": "paragraph",
@@ -9694,11 +9626,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "dạng nặng của bệnh. Tóm lại, béo phì là một vấn đề sức khỏe cộng đồng lớn cần được phòng ngừa và điều trị tích cực. Phẫu thuật giảm cân đã được công nhận từ nhiều thập kỷ nay là phương pháp điều trị hiệu quả cho người béo phì. Điều này đã dẫn đến sự gia tăng đáng kể các ca phẫu thuật này, và hiện nay, chỉ riêng tại Hoa Kỳ, mỗi năm có hơn 140.000 ca phẫu thuật giảm béo được thực hiện. Điều trị béo phì bằng phẫu thuật thường giúp giảm cân hơn 100 pound (khoảng 45 kg). Do đó, không có gì ngạc nhiên khi nhiều bệnh nhân trải qua các cuộc phẫu thuật này đều có cân nặng lý tưởng."
-          },
-          {
-            "type": "paragraph",
-            "text": "có thể giúp cải thiện đáng kể các bệnh lý đi kèm. Phẫu thuật giảm béo có thể không phải là phương pháp điều trị béo phì lý tưởng. Tuy nhiên, hiện nay phẫu thuật là phương pháp điều trị hiệu quả và lâu dài nhất cho người béo phì so với bất kỳ liệu pháp nào khác xét về giảm cân, giảm nhẹ các bệnh lý đi kèm, giảm nguy cơ tử vong và giảm chi phí chăm sóc sức khỏe dài hạn."
+            "text": "Dạng nặng của bệnh. Tóm lại, béo phì là một vấn đề sức khỏe cộng đồng lớn cần được phòng ngừa và điều trị tích cực. Phẫu thuật giảm cân đã được công nhận từ nhiều thập kỷ nay là phương pháp điều trị hiệu quả cho người béo phì. Điều này đã dẫn đến sự gia tăng đáng kể các ca phẫu thuật này, và hiện nay, chỉ riêng tại Hoa Kỳ, mỗi năm có hơn 140.000 ca phẫu thuật giảm béo được thực hiện. Điều trị béo phì bằng phẫu thuật thường giúp giảm cân hơn 100 pound (khoảng 45 kg). Do đó, không có gì ngạc nhiên khi nhiều bệnh nhân trải qua các cuộc phẫu thuật này đều có cân nặng lý tưởng có thể giúp cải thiện đáng kể các bệnh lý đi kèm. Phẫu thuật giảm béo có thể không phải là phương pháp điều trị béo phì lý tưởng. Tuy nhiên, hiện nay phẫu thuật là phương pháp điều trị hiệu quả và lâu dài nhất cho người béo phì so với bất kỳ liệu pháp nào khác xét về giảm cân, giảm nhẹ các bệnh lý đi kèm, giảm nguy cơ tử vong và giảm chi phí chăm sóc sức khỏe dài hạn."
           }
         ]
       },
@@ -9737,11 +9665,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Sau khi chỉ số BMI được xác định, nguy cơ sức khỏe được đánh giá dựa trên phân loại BMI và sự hiện diện hoặc không có các bệnh lý đi kèm liên quan đến cân nặng. (Viện Y tế Quốc gia) Các khuyến nghị điều trị của Viện Y tế Quốc gia (NIH) bắt đầu bằng \"chế độ ăn uống lành mạnh, tập thể dục và thay đổi lối sống\" dành cho những người có nguy cơ sức khỏe thấp và tối thiểu, sau đó khuyến nghị bổ sung thêm..."
-          },
-          {
-            "type": "paragraph",
-            "text": "chế độ ăn kiêng, điều trị bằng thuốc hoặc phẫu thuật bariatric khi nguy cơ sức khỏe tăng lên mức “nguy cơ sức khỏe cực kỳ cao” (Bảng 19–2). Các khuyến nghị điều trị giảm cân này về mặt lý thuyết dựa trên ba thông số: (1) đánh giá"
+            "text": "Sau khi chỉ số BMI được xác định, nguy cơ sức khỏe được đánh giá dựa trên phân loại BMI và sự hiện diện hoặc không có các bệnh lý đi kèm liên quan đến cân nặng. (Viện Y tế Quốc gia) Các khuyến nghị điều trị của Viện Y tế Quốc gia (NIH) bắt đầu bằng \"chế độ ăn uống lành mạnh, tập thể dục và thay đổi lối sống\" dành cho những người có nguy cơ sức khỏe thấp và tối thiểu, sau đó khuyến nghị bổ sung thêm chế độ ăn kiêng, điều trị bằng thuốc hoặc phẫu thuật bariatric khi nguy cơ sức khỏe tăng lên mức “nguy cơ sức khỏe cực kỳ cao” (Bảng 19–2). Các khuyến nghị điều trị giảm cân này về mặt lý thuyết dựa trên ba thông số: (1) đánh giá"
           },
           {
             "type": "paragraph",
@@ -9881,11 +9805,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Phẫu thuật thắt dạ dày bằng vòng silicon điều chỉnh được (ASGB) là một thủ thuật hạn chế lượng thức ăn tương đối mới, đang ngày càng phổ biến đối với bệnh nhân, bác sĩ phẫu thuật và bác sĩ chăm sóc sức khỏe ban đầu, và đã được FDA phê duyệt sử dụng tại Hoa Kỳ vào năm 2001. Nhìn chung, khoảng một phần tư các thủ thuật phẫu thuật giảm cân trên toàn thế giới thuộc loại này."
-          },
-          {
-            "type": "paragraph",
-            "text": "và hiện nay hầu như chỉ được thực hiện bằng phương pháp nội soi. Trong thủ thuật thắt dạ dày bằng silicon điều chỉnh được bằng nội soi (LASGB), một thiết bị dạng đai có vỏ silicon (tức là vòng thắt) được quấn quanh phần trên của dạ dày gần góc His. Điều này dẫn đến việc chia dạ dày thành một túi nhỏ 30 mL ở phía gần và một phần dạ dày còn lại lớn hơn ở phía xa, liền kề với túi nhỏ đó. Phần bên trong của vòng thắt có một túi chứa dịch có thể bơm hơi, được gắn vào một ống thông. Ống thông này được gắn vào một cổng nằm ngay dưới da thành bụng. Có thể tiếp cận cổng này qua da bằng một ống tiêm và kim để thêm hoặc bớt dung dịch muối sinh lý từ túi, từ đó siết chặt hoặc nới lỏng vòng thắt tương ứng. Vì vậy, vòng thắt có thể \"điều chỉnh được\". Bệnh nhân được điều chỉnh vòng thắt tùy thuộc vào mức độ giảm cân hoặc các triệu chứng cho thấy vòng thắt quá chặt. Ưu điểm của phẫu thuật LASGB là nhanh chóng, tương đối an toàn và không cần cắt hoặc khâu dạ dày. Khả năng điều chỉnh của vòng thắt cũng được cho là một lợi thế, giúp tăng tính bền vững của việc giảm cân. Nhược điểm của LASGB là tốc độ giảm cân chậm hơn đáng kể so với các phương pháp phẫu thuật giảm béo khác; với LASGB, có thể cần đến 2-3 năm để đạt được mức giảm cân tương đương với mức giảm cân đạt được trong 12-18 tháng với GBP và BPD. Một số chuyên gia cho rằng những người trải qua LASGB sẽ không bao giờ đạt được mức giảm cân tối đa tương đương với GBP hoặc BPD. Tuy nhiên, điều này còn gây tranh cãi, với một số nhà nghiên cứu cho rằng mặc dù tốc độ giảm cân chậm hơn với LASGB so với GBP, nhưng hiệu quả giảm cân lâu dài là như nhau."
+            "text": "Phẫu thuật thắt dạ dày bằng vòng silicon điều chỉnh được (ASGB) là một thủ thuật hạn chế lượng thức ăn tương đối mới, đang ngày càng phổ biến đối với bệnh nhân, bác sĩ phẫu thuật và bác sĩ chăm sóc sức khỏe ban đầu, và đã được FDA phê duyệt sử dụng tại Hoa Kỳ vào năm 2001. Nhìn chung, khoảng một phần tư các thủ thuật phẫu thuật giảm cân trên toàn thế giới thuộc loại này và hiện nay hầu như chỉ được thực hiện bằng phương pháp nội soi. Trong thủ thuật thắt dạ dày bằng silicon điều chỉnh được bằng nội soi (LASGB), một thiết bị dạng đai có vỏ silicon (tức là vòng thắt) được quấn quanh phần trên của dạ dày gần góc His. Điều này dẫn đến việc chia dạ dày thành một túi nhỏ 30 mL ở phía gần và một phần dạ dày còn lại lớn hơn ở phía xa, liền kề với túi nhỏ đó. Phần bên trong của vòng thắt có một túi chứa dịch có thể bơm hơi, được gắn vào một ống thông. Ống thông này được gắn vào một cổng nằm ngay dưới da thành bụng. Có thể tiếp cận cổng này qua da bằng một ống tiêm và kim để thêm hoặc bớt dung dịch muối sinh lý từ túi, từ đó siết chặt hoặc nới lỏng vòng thắt tương ứng. Vì vậy, vòng thắt có thể \"điều chỉnh được\". Bệnh nhân được điều chỉnh vòng thắt tùy thuộc vào mức độ giảm cân hoặc các triệu chứng cho thấy vòng thắt quá chặt. Ưu điểm của phẫu thuật LASGB là nhanh chóng, tương đối an toàn và không cần cắt hoặc khâu dạ dày. Khả năng điều chỉnh của vòng thắt cũng được cho là một lợi thế, giúp tăng tính bền vững của việc giảm cân. Nhược điểm của LASGB là tốc độ giảm cân chậm hơn đáng kể so với các phương pháp phẫu thuật giảm béo khác; với LASGB, có thể cần đến 2-3 năm để đạt được mức giảm cân tương đương với mức giảm cân đạt được trong 12-18 tháng với GBP và BPD. Một số chuyên gia cho rằng những người trải qua LASGB sẽ không bao giờ đạt được mức giảm cân tối đa tương đương với GBP hoặc BPD. Tuy nhiên, điều này còn gây tranh cãi, với một số nhà nghiên cứu cho rằng mặc dù tốc độ giảm cân chậm hơn với LASGB so với GBP, nhưng hiệu quả giảm cân lâu dài là như nhau."
           },
           {
             "type": "subheading",
@@ -10179,7 +10099,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "ruột. 1. Các bệnh trong đó rối loạn tiêu hóa trong lòng ruột là yếu tố chủ yếu."
+            "text": "Ruột. 1. Các bệnh trong đó rối loạn tiêu hóa trong lòng ruột là yếu tố chủ yếu."
           },
           {
             "type": "bullet",
@@ -10199,7 +10119,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "qua niêm mạc là chủ yếu."
+            "text": "Qua niêm mạc là chủ yếu."
           },
           {
             "type": "bullet",
@@ -10259,7 +10179,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "động."
+            "text": "Động."
           },
           {
             "type": "bullet",
@@ -10279,7 +10199,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "đạo."
+            "text": "Đạo."
           },
           {
             "type": "bullet",
@@ -10339,7 +10259,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "ruột non; tác động của axit mật và axit béo hydroxyl hóa không được hấp thu lên niêm mạc đại tràng. chế độ ăn uống độ ăn không được hấp thụ thanh mạc do quá trình bệnh lý. Thiếu sắt, riboflavin, niacin Thiếu vitamin A, kẽm, axit béo thiết yếu, niacin Bernstein CN, Leslie WD, Leboff MS. Đánh giá kỹ thuật của AGA về bệnh loãng xương trong bệnh lý đường tiêu hóa. Gastroenterology."
+            "text": "Ruột non; tác động của axit mật và axit béo hydroxyl hóa không được hấp thu lên niêm mạc đại tràng. chế độ ăn uống độ ăn không được hấp thụ thanh mạc do quá trình bệnh lý. Thiếu sắt, riboflavin, niacin Thiếu vitamin A, kẽm, axit béo thiết yếu, niacin Bernstein CN, Leslie WD, Leboff MS. Đánh giá kỹ thuật của AGA về bệnh loãng xương trong bệnh lý đường tiêu hóa. Gastroenterology."
           },
           {
             "type": "subheading",
@@ -10461,8 +10381,8 @@ window.BOOK_CHAPTERS = [
             "text": "Vi khuẩn đặc trưng trong niêm mạc"
           },
           {
-            "type": "paragraph",
-            "text": "b. Viêm ruột do Mycobacterium avium–intracellulare: tương tự như bệnh Whipple nhưng vi khuẩn kháng axit c. Thiếu hụt immunoglobulin nghiêm trọng"
+            "type": "bullet",
+            "text": "Viêm ruột do Mycobacterium avium–intracellulare: tương tự như bệnh Whipple nhưng vi khuẩn kháng axit c. Thiếu hụt immunoglobulin nghiêm trọng"
           },
           {
             "type": "bullet",
@@ -10477,8 +10397,8 @@ window.BOOK_CHAPTERS = [
             "text": "Có thể có sự hiện diện của thể hoạt động Giardia."
           },
           {
-            "type": "paragraph",
-            "text": "d. Bệnh thiếu hụt abetalipoprotein máu."
+            "type": "bullet",
+            "text": "Bệnh thiếu hụt abetalipoprotein máu."
           },
           {
             "type": "bullet",
@@ -10505,8 +10425,8 @@ window.BOOK_CHAPTERS = [
             "text": "Các tế bào u lympho ác tính xâm nhập vào lớp biểu mô, lớp đệm và lớp dưới niêm mạc."
           },
           {
-            "type": "paragraph",
-            "text": "b. Bệnh giãn mạch bạch huyết ruột."
+            "type": "bullet",
+            "text": "Bệnh giãn mạch bạch huyết ruột."
           },
           {
             "type": "bullet",
@@ -10517,8 +10437,8 @@ window.BOOK_CHAPTERS = [
             "text": "Các mạch bạch huyết giãn rộng ở lớp màng nhầy và lớp dưới niêm mạc"
           },
           {
-            "type": "paragraph",
-            "text": "c. Viêm ruột tăng bạch cầu ái toan."
+            "type": "bullet",
+            "text": "Viêm ruột tăng bạch cầu ái toan."
           },
           {
             "type": "bullet",
@@ -10529,8 +10449,8 @@ window.BOOK_CHAPTERS = [
             "text": "Sự thâm nhiễm rải rác của lớp màng nhầy với các cụm bạch cầu ái toan."
           },
           {
-            "type": "paragraph",
-            "text": "d. Bệnh tế bào mast."
+            "type": "bullet",
+            "text": "Bệnh tế bào mast."
           },
           {
             "type": "bullet",
@@ -10541,8 +10461,8 @@ window.BOOK_CHAPTERS = [
             "text": "Sự thâm nhiễm rải rác của tế bào mast, bạch cầu ái toan và bạch cầu trung tính vào lớp màng nhầy."
           },
           {
-            "type": "paragraph",
-            "text": "e. Bệnh amyloidosis."
+            "type": "bullet",
+            "text": "Bệnh amyloidosis."
           },
           {
             "type": "bullet",
@@ -10561,8 +10481,8 @@ window.BOOK_CHAPTERS = [
             "text": "U hạt không hoại tử và viêm ở lớp màng nhầy và lớp dưới niêm mạc"
           },
           {
-            "type": "paragraph",
-            "text": "g. Bệnh Giardia."
+            "type": "bullet",
+            "text": "Bệnh Giardia."
           },
           {
             "type": "bullet",
@@ -10577,8 +10497,8 @@ window.BOOK_CHAPTERS = [
             "text": "Viêm nhẹ đến nặng ở lớp màng nhầy"
           },
           {
-            "type": "paragraph",
-            "text": "h. Bệnh cầu trùng."
+            "type": "bullet",
+            "text": "Bệnh cầu trùng."
           },
           {
             "type": "bullet",
@@ -10621,8 +10541,8 @@ window.BOOK_CHAPTERS = [
             "text": "Viêm lớp đệm niêm mạc"
           },
           {
-            "type": "paragraph",
-            "text": "b. Bệnh sprue kháng trị: mô học không thể phân biệt được với bệnh sprue do bệnh celiac; xét nghiệm miễn dịch tế bào có thể cho thấy các tế bào lympho nội biểu mô bất thường. c. Bệnh sprue nhiệt đới"
+            "type": "bullet",
+            "text": "Bệnh sprue kháng trị: mô học không thể phân biệt được với bệnh sprue do bệnh celiac; xét nghiệm miễn dịch tế bào có thể cho thấy các tế bào lympho nội biểu mô bất thường. c. Bệnh sprue nhiệt đới"
           },
           {
             "type": "bullet",
@@ -10637,8 +10557,8 @@ window.BOOK_CHAPTERS = [
             "text": "Viêm lớp đệm niêm mạc"
           },
           {
-            "type": "paragraph",
-            "text": "d. Viêm dạ dày ruột do virus: không thể phân biệt được với tổn thương nhẹ đến trung bình do bệnh nhiệt đới hoặc bệnh celiac. e. Tăng sinh vi khuẩn trong lòng ruột: có thể bình thường hoặc không thể phân biệt được với tổn thương nhẹ đến trung bình do bệnh nhiệt đới hoặc bệnh celiac. f. Thiếu folate hoặc vitamin B12, viêm ruột cấp tính do xạ trị."
+            "type": "bullet",
+            "text": "Viêm dạ dày ruột do virus: không thể phân biệt được với tổn thương nhẹ đến trung bình do bệnh nhiệt đới hoặc bệnh celiac. e. Tăng sinh vi khuẩn trong lòng ruột: có thể bình thường hoặc không thể phân biệt được với tổn thương nhẹ đến trung bình do bệnh nhiệt đới hoặc bệnh celiac. f. Thiếu folate hoặc vitamin B12, viêm ruột cấp tính do xạ trị."
           },
           {
             "type": "bullet",
@@ -10844,7 +10764,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "độ ăn không chứa gluten. Tuân thủ chế độ ăn uống kém Hội chứng ruột kích thích cùng tồn tại viêm đại tràng vi thể Thiếu men lactase Hội chứng tăng sinh vi khuẩn ruột non (SIBO) U lympho Đường dẫn chịu nhiệt Tỷ lệ mắc ung thư ruột non, thực quản và họng cũng có thể tăng ở bệnh celiac nhưng bằng chứng hiện có ít thuyết phục hơn so với ung thư hạch."
+            "text": "Độ ăn không chứa gluten. Tuân thủ chế độ ăn uống kém Hội chứng ruột kích thích cùng tồn tại viêm đại tràng vi thể Thiếu men lactase Hội chứng tăng sinh vi khuẩn ruột non (SIBO) U lympho Đường dẫn chịu nhiệt Tỷ lệ mắc ung thư ruột non, thực quản và họng cũng có thể tăng ở bệnh celiac nhưng bằng chứng hiện có ít thuyết phục hơn so với ung thư hạch."
           },
           {
             "type": "paragraph",
@@ -11180,7 +11100,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "ở ruột non đoạn gần."
+            "text": "Ở ruột non đoạn gần."
           },
           {
             "type": "subheading",
@@ -11211,8 +11131,8 @@ window.BOOK_CHAPTERS = [
             "text": "Viêm ruột do xạ trị"
           },
           {
-            "type": "paragraph",
-            "text": "c. Dính ruột gây tắc nghẽn một phần d. Ứ trệ quai ruột sau phẫu thuật cắt dạ dày Billroth II e. Rò rỉ"
+            "type": "bullet",
+            "text": "Dính ruột gây tắc nghẽn một phần d. Ứ trệ quai ruột sau phẫu thuật cắt dạ dày Billroth II e. Rò rỉ"
           },
           {
             "type": "bullet",
@@ -11341,7 +11261,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "hơn 230.000 lượt nhập viện mỗi năm tại Hoa Kỳ Các tiểu bang này có tỷ lệ tử vong là 2,5 trên 100.000 người mỗi năm. Mặc dù bệnh túi thừa đã được mô tả từ đầu những năm 1700, nhưng bệnh túi thừa vẫn hiếm gặp cho đến thế kỷ 20. Hiện nay, ước tính bệnh túi thừa ảnh hưởng đến dưới 5% người ở độ tuổi 40, 30% người ở độ tuổi 60 và 50-65% người ở độ tuổi 80. Ngoại lệ là ở những người ăn chay, tỷ lệ mắc bệnh túi thừa thấp hơn nhiều, có lẽ do chế độ ăn nhiều chất xơ hơn. Nam và nữ bị ảnh hưởng như nhau. Tỷ lệ mắc và phân bố"
+            "text": "Hơn 230.000 lượt nhập viện mỗi năm tại Hoa Kỳ Các tiểu bang này có tỷ lệ tử vong là 2,5 trên 100.000 người mỗi năm. Mặc dù bệnh túi thừa đã được mô tả từ đầu những năm 1700, nhưng bệnh túi thừa vẫn hiếm gặp cho đến thế kỷ 20. Hiện nay, ước tính bệnh túi thừa ảnh hưởng đến dưới 5% người ở độ tuổi 40, 30% người ở độ tuổi 60 và 50-65% người ở độ tuổi 80. Ngoại lệ là ở những người ăn chay, tỷ lệ mắc bệnh túi thừa thấp hơn nhiều, có lẽ do chế độ ăn nhiều chất xơ hơn. Nam và nữ bị ảnh hưởng như nhau. Tỷ lệ mắc và phân bố"
           },
           {
             "type": "paragraph",
@@ -11717,7 +11637,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "không có dấu hiệu nhiễm trùng toàn thân, không có dấu hiệu liệt ruột và tình trạng chức năng tốt. Nên xem xét điều trị nội trú cho những bệnh nhân có biểu hiện nặng hơn, không thể chịu đựng được... Các yếu tố cần xem xét thêm bao gồm: thiếu sự hỗ trợ cần thiết, độ tin cậy của bệnh nhân thấp và khả năng hiểu biết kém của bệnh nhân về các dấu hiệu cần tìm kiếm sự chăm sóc y tế (sốt, đau ngày càng tăng, không thể uống đủ chất lỏng). Việc nhập viện và truyền kháng sinh tĩnh mạch thường được khuyến cáo cho người cao tuổi, người suy giảm miễn dịch, người mắc các bệnh lý kèm theo nghiêm trọng và người bị sốt cao hoặc tăng bạch cầu đáng kể."
+            "text": "Không có dấu hiệu nhiễm trùng toàn thân, không có dấu hiệu liệt ruột và tình trạng chức năng tốt. Nên xem xét điều trị nội trú cho những bệnh nhân có biểu hiện nặng hơn, không thể chịu đựng được... Các yếu tố cần xem xét thêm bao gồm: thiếu sự hỗ trợ cần thiết, độ tin cậy của bệnh nhân thấp và khả năng hiểu biết kém của bệnh nhân về các dấu hiệu cần tìm kiếm sự chăm sóc y tế (sốt, đau ngày càng tăng, không thể uống đủ chất lỏng). Việc nhập viện và truyền kháng sinh tĩnh mạch thường được khuyến cáo cho người cao tuổi, người suy giảm miễn dịch, người mắc các bệnh lý kèm theo nghiêm trọng và người bị sốt cao hoặc tăng bạch cầu đáng kể."
           },
           {
             "type": "paragraph",
@@ -11781,7 +11701,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "dung dịch muối sinh lý. Điều này cho phép cắt bỏ phần đại tràng bị bệnh và nối trực tiếp (thủ thuật một thì). Tỷ lệ nhiễm trùng liên quan đến thủ thuật một thì sau khi rửa ruột trên bàn mổ là dưới 20%, với tỷ lệ rò rỉ miệng nối dưới 6%."
+            "text": "Dung dịch muối sinh lý. Điều này cho phép cắt bỏ phần đại tràng bị bệnh và nối trực tiếp (thủ thuật một thì). Tỷ lệ nhiễm trùng liên quan đến thủ thuật một thì sau khi rửa ruột trên bàn mổ là dưới 20%, với tỷ lệ rò rỉ miệng nối dưới 6%."
           },
           {
             "type": "paragraph",
@@ -11828,11 +11748,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Việc chảy máu thường không gây đau, mặc dù bệnh nhân có thể bị chuột rút do tác dụng nhuận tràng của máu trong ruột. Khi khám, có thể thấy da tái nhợt, nhịp tim nhanh, hạ huyết áp tư thế đứng hoặc sốc khi xuất huyết ồ ạt. Tuy nhiên, trong một nghiên cứu trên các bệnh nhân bị chảy máu được phát hiện trên chụp động mạch, chỉ có 30% bị nhịp tim nhanh. Bụng có thể hơi chướng với nhu động ruột hoạt động. Khám trực tràng thấy máu rõ rệt, có thể từ đỏ tươi đến tím tái. Nên xem xét rửa dạ dày qua ống thông mũi."
-          },
-          {
-            "type": "paragraph",
-            "text": "để đánh giá khả năng chảy máu từ đường tiêu hóa trên."
+            "text": "Việc chảy máu thường không gây đau, mặc dù bệnh nhân có thể bị chuột rút do tác dụng nhuận tràng của máu trong ruột. Khi khám, có thể thấy da tái nhợt, nhịp tim nhanh, hạ huyết áp tư thế đứng hoặc sốc khi xuất huyết ồ ạt. Tuy nhiên, trong một nghiên cứu trên các bệnh nhân bị chảy máu được phát hiện trên chụp động mạch, chỉ có 30% bị nhịp tim nhanh. Bụng có thể hơi chướng với nhu động ruột hoạt động. Khám trực tràng thấy máu rõ rệt, có thể từ đỏ tươi đến tím tái. Nên xem xét rửa dạ dày qua ống thông mũi để đánh giá khả năng chảy máu từ đường tiêu hóa trên."
           },
           {
             "type": "subheading",
@@ -11998,15 +11914,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "dụng chưa hiệu quả ở Hoa Kỳ. Chưa đến một nửa dân số hiện tuân thủ các khuyến nghị sàng lọc tiêu chuẩn, bất chấp nhiều lựa chọn sẵn có. Sàng lọc ung thư đại trực tràng còn tụt hậu xa so với sàng lọc các bệnh ung thư phổ biến khác, chẳng hạn như ung thư vú, ung thư cổ tử cung và ung thư tuyến tiền liệt. Theo kết quả gần đây của Trung tâm Thống kê Y tế Quốc gia, chỉ có 54% người Mỹ từ 50 tuổi trở lên đã trải qua bất kỳ loại sàng lọc nào."
+            "text": "Dụng chưa hiệu quả ở Hoa Kỳ. Chưa đến một nửa dân số hiện tuân thủ các khuyến nghị sàng lọc tiêu chuẩn, bất chấp nhiều lựa chọn sẵn có. Sàng lọc ung thư đại trực tràng còn tụt hậu xa so với sàng lọc các bệnh ung thư phổ biến khác, chẳng hạn như ung thư vú, ung thư cổ tử cung và ung thư tuyến tiền liệt. Theo kết quả gần đây của Trung tâm Thống kê Y tế Quốc gia, chỉ có 54% người Mỹ từ 50 tuổi trở lên đã trải qua bất kỳ loại sàng lọc nào."
           },
           {
             "type": "paragraph",
-            "text": "tràng, chỉ có 42% đã được sàng lọc."
-          },
-          {
-            "type": "paragraph",
-            "text": "trong khoảng thời gian được khuyến nghị. Hiện nay, các vấn đề về độ nhạy, độ đặc hiệu và sự chấp nhận của bệnh nhân đang hạn chế các phương pháp sàng lọc ung thư đại trực tràng hiện có. Một số yếu tố góp phần vào việc không tuân thủ sàng lọc ung thư đại trực tràng, bao gồm nhận thức sai lệch về nguy cơ (đặc biệt nếu bệnh nhân không có triệu chứng và không có tiền sử gia đình mắc ung thư đại trực tràng), các hạn chế về chế độ ăn uống hoặc việc chuẩn bị thuốc nhuận tràng gây khó chịu, tính xâm lấn của các thủ thuật và cảm giác khó chịu, đau đớn và xấu hổ liên quan đến một số kỹ thuật sàng lọc."
+            "text": "Tràng, chỉ có 42% đã được sàng lọc trong khoảng thời gian được khuyến nghị. Hiện nay, các vấn đề về độ nhạy, độ đặc hiệu và sự chấp nhận của bệnh nhân đang hạn chế các phương pháp sàng lọc ung thư đại trực tràng hiện có. Một số yếu tố góp phần vào việc không tuân thủ sàng lọc ung thư đại trực tràng, bao gồm nhận thức sai lệch về nguy cơ (đặc biệt nếu bệnh nhân không có triệu chứng và không có tiền sử gia đình mắc ung thư đại trực tràng), các hạn chế về chế độ ăn uống hoặc việc chuẩn bị thuốc nhuận tràng gây khó chịu, tính xâm lấn của các thủ thuật và cảm giác khó chịu, đau đớn và xấu hổ liên quan đến một số kỹ thuật sàng lọc."
           },
           {
             "type": "paragraph",
@@ -12180,15 +12092,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "đình hoặc di truyền. Danh mục rủi ro gia đình Khuyến nghị sàng lọc Người thân ruột thịt (bậc nhất) Tương tự như mức độ rủi ro trung mắc ung thư đại trực tràng hoặc bình nhưng bắt đầu từ tuổi 40."
+            "text": "Đình hoặc di truyền. Danh mục rủi ro gia đình Khuyến nghị sàng lọc Người thân ruột thịt (bậc nhất) Tương tự như mức độ rủi ro trung mắc ung thư đại trực tràng hoặc bình nhưng bắt đầu từ tuổi 40."
           },
           {
             "type": "paragraph",
-            "text": "polyp tuyến ở độ tuổi ≥ 60, hoặc có 2 người thân bậc hai mắc bệnh. mắc ung thư đại trực tràng Hai hoặc nhiều người thân ruột Nội soi đại tràng 5 năm một lần, thịt mắc ung thư đại tràng, hoặc bắt đầu từ tuổi 40 hoặc 10 năm một người thân ruột thịt mắc trước thời điểm chẩn đoán sớm ung thư đại tràng hoặc polyp nhất trong gia đình, tùy theo điều tuyến được chẩn đoán ở độ tuổi kiện nào đến trước."
-          },
-          {
-            "type": "paragraph",
-            "text": "dưới 60 tuổi. Một người thân bậc hai hoặc bất Tương tự như rủi ro trung bình kỳ người thân bậc ba nàob,c mắc ung thư đại trực tràng aNgười thân bậc nhất bao gồm bệnh nhân, anh chị em ruột và con cái. bNgười thân bậc hai bao gồm ông bà, cô dì chú bác."
+            "text": "Polyp tuyến ở độ tuổi ≥ 60, hoặc có 2 người thân bậc hai mắc bệnh. mắc ung thư đại trực tràng Hai hoặc nhiều người thân ruột Nội soi đại tràng 5 năm một lần, thịt mắc ung thư đại tràng, hoặc bắt đầu từ tuổi 40 hoặc 10 năm một người thân ruột thịt mắc trước thời điểm chẩn đoán sớm ung thư đại tràng hoặc polyp nhất trong gia đình, tùy theo điều tuyến được chẩn đoán ở độ tuổi kiện nào đến trước dưới 60 tuổi. Một người thân bậc hai hoặc bất Tương tự như rủi ro trung bình kỳ người thân bậc ba nàob,c mắc ung thư đại trực tràng aNgười thân bậc nhất bao gồm bệnh nhân, anh chị em ruột và con cái. bNgười thân bậc hai bao gồm ông bà, cô dì chú bác."
           },
           {
             "type": "paragraph",
@@ -12340,7 +12248,7 @@ window.BOOK_CHAPTERS = [
         "blocks": [
           {
             "type": "paragraph",
-            "text": "nội soi đại tràng sigma mềm. Phương pháp kết hợp này bao gồm xét nghiệm máu ẩn trong phân (FOBT) hàng năm và nội soi đại tràng sigma 5 năm một lần. Xét nghiệm máu ẩn được thực hiện trước khi nội soi đại tràng sigma vì kết quả dương tính sẽ cần nội soi đại tràng toàn bộ. Một nghiên cứu không ngẫu nhiên duy nhất đã báo cáo giảm 43% số ca tử vong liên quan đến ung thư đại trực tràng nhờ phương pháp kết hợp này so với chỉ nội soi đại tràng sigma đơn thuần. Ngoài ra, phương pháp này có thể tăng gấp bốn lần tỷ lệ phát hiện u tuyến so với chỉ xét nghiệm FOBT đơn thuần. Tuy nhiên, các nghiên cứu gần đây hơn không cho thấy kết quả khả quan như vậy. Việc bổ sung FOBT vào nội soi đại tràng phân (FS) ước tính chỉ làm tăng tỷ lệ phát hiện u tuyến từ 70% lên 75%. Thêm vào đó, việc thực hiện một lần nội soi đại tràng phân và FOBT không hiệu quả bằng xét nghiệm FOBT hai năm một lần trong việc phát hiện ung thư đại trực tràng trong khoảng thời gian 16 năm. Việc thiếu cải thiện trong phát hiện được ghi nhận trong nghiên cứu đối chứng dài hạn này có thể là do thiếu sự tuân thủ liên quan đến việc thực hiện nội soi đại tràng phân."
+            "text": "Nội soi đại tràng sigma mềm. Phương pháp kết hợp này bao gồm xét nghiệm máu ẩn trong phân (FOBT) hàng năm và nội soi đại tràng sigma 5 năm một lần. Xét nghiệm máu ẩn được thực hiện trước khi nội soi đại tràng sigma vì kết quả dương tính sẽ cần nội soi đại tràng toàn bộ. Một nghiên cứu không ngẫu nhiên duy nhất đã báo cáo giảm 43% số ca tử vong liên quan đến ung thư đại trực tràng nhờ phương pháp kết hợp này so với chỉ nội soi đại tràng sigma đơn thuần. Ngoài ra, phương pháp này có thể tăng gấp bốn lần tỷ lệ phát hiện u tuyến so với chỉ xét nghiệm FOBT đơn thuần. Tuy nhiên, các nghiên cứu gần đây hơn không cho thấy kết quả khả quan như vậy. Việc bổ sung FOBT vào nội soi đại tràng phân (FS) ước tính chỉ làm tăng tỷ lệ phát hiện u tuyến từ 70% lên 75%. Thêm vào đó, việc thực hiện một lần nội soi đại tràng phân và FOBT không hiệu quả bằng xét nghiệm FOBT hai năm một lần trong việc phát hiện ung thư đại trực tràng trong khoảng thời gian 16 năm. Việc thiếu cải thiện trong phát hiện được ghi nhận trong nghiên cứu đối chứng dài hạn này có thể là do thiếu sự tuân thủ liên quan đến việc thực hiện nội soi đại tràng phân."
           }
         ]
       },
@@ -12378,11 +12286,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Các đặc điểm của nội soi đại tràng ban đầu cũng là một yếu tố dự báo quan trọng cho sự xuất hiện tân sinh sau này. Một nghiên cứu tiền cứu gần đây xem xét tỷ lệ mắc tân sinh tiến triển trong vòng 5,5 năm sau khi nội soi đại tràng sàng lọc đã cho thấy mối liên hệ chặt chẽ giữa kết quả nội soi đại tràng ban đầu và tỷ lệ các tổn thương nghiêm trọng được phát hiện trong thời gian theo dõi. Người ta đã chứng minh rằng nội soi đại tràng ban đầu là có lợi nhất vì nó mang lại lợi ích chính là cắt bỏ polyp và các lần khám tiếp theo có thể không mang lại lợi ích đáng kể ngoại trừ ở những người có nguy cơ cao mắc u tuyến tiến triển trong tương lai. Do đó, quan điểm hiện nay là cần phải nỗ lực hơn nữa để đảm bảo nội soi đại tràng ban đầu đạt chất lượng cao nhất nhằm phát hiện u tuyến tốt nhất. Đồng thời, Nhóm đặc nhiệm đa xã hội về ung thư đại trực tràng của Hoa Kỳ và Nhóm đặc nhiệm về chất lượng nội soi của Hiệp hội Nội soi tiêu hóa Hoa Kỳ/Cao đẳng Tiêu hóa Hoa Kỳ đã đề xuất một số yếu tố có thể đo lường được của nội soi đại tràng thường quy để làm chỉ số chất lượng. Chúng bao gồm tỷ lệ đưa ống nội soi vào manh tràng thích hợp, làm sạch đại tràng đầy đủ với lượng phân tồn dư tối thiểu và thời gian rút ống nội soi tối thiểu từ manh tràng là 6 phút. Mặc dù hiện nay người ta cho rằng những phương pháp này sẽ dẫn đến kết quả tốt hơn về chất lượng, nhưng hiện chưa có nghiên cứu dựa trên dân số nào ở Hoa Kỳ đánh giá tác động của việc đo lường các chỉ số chất lượng được đề xuất đối với hiệu quả của nội soi đại tràng sàng lọc. Tuy nhiên, người ta dự đoán rằng độ chính xác (độ nhạy) của nội soi đại tràng có thể được tăng lên thông qua các sáng kiến cải thiện chất lượng để nâng cao hiệu quả. Mặc dù nội soi đại tràng có thể không phát hiện được tổn thương, nhưng nó vẫn được coi là phương pháp sàng lọc nhạy nhất. Ưu điểm của phương pháp này, ngoài việc chẩn đoán và điều trị tổn thương trong một lần thực hiện, bao gồm khoảng thời gian “bảo vệ” dài trong trường hợp cắt polyp và sự hài lòng của bệnh nhân được cải thiện nhờ sử dụng thuốc an thần tĩnh mạch. Tuy nhiên, nội soi đại tràng có chi phí và rủi ro cao hơn so với các phương pháp sàng lọc khác. Các biến chứng nghiêm trọng liên quan đến nội soi đại tràng bao gồm chảy máu và thủng, và mặc dù cực kỳ hiếm gặp, nhưng chúng xảy ra với tỷ lệ cao hơn so với các lựa chọn sàng lọc khác. Nội soi đại tràng có thể là phương pháp sàng lọc “ưu tiên” đối với một số người, nhưng điều quan trọng cần nhấn mạnh là bằng chứng về hiệu quả của nó là gián tiếp và không có thử nghiệm đối chứng ngẫu nhiên nào chứng minh tính ưu việt của nội soi đại tràng so với các phương pháp khác."
-          },
-          {
-            "type": "paragraph",
-            "text": "các phương pháp sàng lọc khác. Ngoài ra, không có thông tin trực tiếp nào cho thấy chương trình theo dõi nội soi đại tràng định kỳ dẫn đến giảm tỷ lệ mắc hoặc tử vong do ung thư đại trực tràng ở những người có nguy cơ trung bình."
+            "text": "Các đặc điểm của nội soi đại tràng ban đầu cũng là một yếu tố dự báo quan trọng cho sự xuất hiện tân sinh sau này. Một nghiên cứu tiền cứu gần đây xem xét tỷ lệ mắc tân sinh tiến triển trong vòng 5,5 năm sau khi nội soi đại tràng sàng lọc đã cho thấy mối liên hệ chặt chẽ giữa kết quả nội soi đại tràng ban đầu và tỷ lệ các tổn thương nghiêm trọng được phát hiện trong thời gian theo dõi. Người ta đã chứng minh rằng nội soi đại tràng ban đầu là có lợi nhất vì nó mang lại lợi ích chính là cắt bỏ polyp và các lần khám tiếp theo có thể không mang lại lợi ích đáng kể ngoại trừ ở những người có nguy cơ cao mắc u tuyến tiến triển trong tương lai. Do đó, quan điểm hiện nay là cần phải nỗ lực hơn nữa để đảm bảo nội soi đại tràng ban đầu đạt chất lượng cao nhất nhằm phát hiện u tuyến tốt nhất. Đồng thời, Nhóm đặc nhiệm đa xã hội về ung thư đại trực tràng của Hoa Kỳ và Nhóm đặc nhiệm về chất lượng nội soi của Hiệp hội Nội soi tiêu hóa Hoa Kỳ/Cao đẳng Tiêu hóa Hoa Kỳ đã đề xuất một số yếu tố có thể đo lường được của nội soi đại tràng thường quy để làm chỉ số chất lượng. Chúng bao gồm tỷ lệ đưa ống nội soi vào manh tràng thích hợp, làm sạch đại tràng đầy đủ với lượng phân tồn dư tối thiểu và thời gian rút ống nội soi tối thiểu từ manh tràng là 6 phút. Mặc dù hiện nay người ta cho rằng những phương pháp này sẽ dẫn đến kết quả tốt hơn về chất lượng, nhưng hiện chưa có nghiên cứu dựa trên dân số nào ở Hoa Kỳ đánh giá tác động của việc đo lường các chỉ số chất lượng được đề xuất đối với hiệu quả của nội soi đại tràng sàng lọc. Tuy nhiên, người ta dự đoán rằng độ chính xác (độ nhạy) của nội soi đại tràng có thể được tăng lên thông qua các sáng kiến cải thiện chất lượng để nâng cao hiệu quả. Mặc dù nội soi đại tràng có thể không phát hiện được tổn thương, nhưng nó vẫn được coi là phương pháp sàng lọc nhạy nhất. Ưu điểm của phương pháp này, ngoài việc chẩn đoán và điều trị tổn thương trong một lần thực hiện, bao gồm khoảng thời gian “bảo vệ” dài trong trường hợp cắt polyp và sự hài lòng của bệnh nhân được cải thiện nhờ sử dụng thuốc an thần tĩnh mạch. Tuy nhiên, nội soi đại tràng có chi phí và rủi ro cao hơn so với các phương pháp sàng lọc khác. Các biến chứng nghiêm trọng liên quan đến nội soi đại tràng bao gồm chảy máu và thủng, và mặc dù cực kỳ hiếm gặp, nhưng chúng xảy ra với tỷ lệ cao hơn so với các lựa chọn sàng lọc khác. Nội soi đại tràng có thể là phương pháp sàng lọc “ưu tiên” đối với một số người, nhưng điều quan trọng cần nhấn mạnh là bằng chứng về hiệu quả của nó là gián tiếp và không có thử nghiệm đối chứng ngẫu nhiên nào chứng minh tính ưu việt của nội soi đại tràng so với các phương pháp khác các phương pháp sàng lọc khác. Ngoài ra, không có thông tin trực tiếp nào cho thấy chương trình theo dõi nội soi đại tràng định kỳ dẫn đến giảm tỷ lệ mắc hoặc tử vong do ung thư đại trực tràng ở những người có nguy cơ trung bình."
           }
         ]
       },
@@ -12490,7 +12394,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "u tuyến. Những người có tiền sử gia đình bao gồm nhiều người mắc ung thư, những người được chẩn đoán mắc hai hoặc nhiều loại ung thư nguyên phát, hoặc có khối u được chẩn đoán ở độ tuổi trẻ, nên được đánh giá tiền sử gia đình kỹ lưỡng hơn đối với người thân bậc nhất, bậc hai và bậc ba để xác định xem có bằng chứng về kiểu di truyền trội trên nhiễm sắc thể thường hoặc kiểu di truyền lặn trên nhiễm sắc thể thường hay không."
+            "text": "U tuyến. Những người có tiền sử gia đình bao gồm nhiều người mắc ung thư, những người được chẩn đoán mắc hai hoặc nhiều loại ung thư nguyên phát, hoặc có khối u được chẩn đoán ở độ tuổi trẻ, nên được đánh giá tiền sử gia đình kỹ lưỡng hơn đối với người thân bậc nhất, bậc hai và bậc ba để xác định xem có bằng chứng về kiểu di truyền trội trên nhiễm sắc thể thường hoặc kiểu di truyền lặn trên nhiễm sắc thể thường hay không."
           },
           {
             "type": "subheading",
@@ -12586,7 +12490,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "ở độ tuổi trẻ. Các gia đình mắc hội chứng Lynch ban đầu được xác định là có ba trường hợp ung thư đại trực tràng trở lên, trong đó ít nhất một trường hợp được chẩn đoán trước 50 tuổi, theo tiêu chí Amsterdam; tuy nhiên, các nghiên cứu bổ sung đã chứng minh rằng phổ ung thư trong các gia đình này bao gồm các loại ung thư khác, chẳng hạn như ung thư đường tiêu hóa, phụ khoa, đường tiết niệu và u tuyến bã nhờn ở da. Vì có tới 50% gia đình mắc hội chứng Lynch không đáp ứng các tiêu chí Amsterdam cổ điển, nên các tiêu chí chẩn đoán lâm sàng đã được mở rộng và sửa đổi để cải thiện độ nhạy chẩn đoán. Như đã nêu trong hướng dẫn Bethesda sửa đổi gần đây (Bảng 23–3), nên nghi ngờ mắc hội chứng Lynch ở những gia đình có nhiều người thân mắc ung thư đại trực tràng hoặc các khối u ngoài đại tràng liên quan, hoặc cả hai, và ở những cá nhân được chẩn đoán mắc ung thư đại trực tràng ở độ tuổi trẻ, mắc ung thư đại trực tràng đồng thời hoặc không đồng thời, hoặc phát triển nhiều khối u liên quan đến HNPCC. Hình 23–1 cho thấy sơ đồ phả hệ của một gia đình đáp ứng các tiêu chí của hội chứng Lynch."
+            "text": "Ở độ tuổi trẻ. Các gia đình mắc hội chứng Lynch ban đầu được xác định là có ba trường hợp ung thư đại trực tràng trở lên, trong đó ít nhất một trường hợp được chẩn đoán trước 50 tuổi, theo tiêu chí Amsterdam; tuy nhiên, các nghiên cứu bổ sung đã chứng minh rằng phổ ung thư trong các gia đình này bao gồm các loại ung thư khác, chẳng hạn như ung thư đường tiêu hóa, phụ khoa, đường tiết niệu và u tuyến bã nhờn ở da. Vì có tới 50% gia đình mắc hội chứng Lynch không đáp ứng các tiêu chí Amsterdam cổ điển, nên các tiêu chí chẩn đoán lâm sàng đã được mở rộng và sửa đổi để cải thiện độ nhạy chẩn đoán. Như đã nêu trong hướng dẫn Bethesda sửa đổi gần đây (Bảng 23–3), nên nghi ngờ mắc hội chứng Lynch ở những gia đình có nhiều người thân mắc ung thư đại trực tràng hoặc các khối u ngoài đại tràng liên quan, hoặc cả hai, và ở những cá nhân được chẩn đoán mắc ung thư đại trực tràng ở độ tuổi trẻ, mắc ung thư đại trực tràng đồng thời hoặc không đồng thời, hoặc phát triển nhiều khối u liên quan đến HNPCC. Hình 23–1 cho thấy sơ đồ phả hệ của một gia đình đáp ứng các tiêu chí của hội chứng Lynch."
           }
         ]
       },
@@ -12768,7 +12672,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "thuốc ức chế cyclooxygenase-2 [COX-2] hoặc sulindac) để kiểm soát sự phát triển của polyp. Khi bệnh nhân được phát hiện mắc u tuyến ruột kết, nội soi đường tiêu hóa trên được khuyến cáo để đánh giá xem có u tuyến ở tá tràng và bóng Vater hay không. Nên sử dụng ống nội soi đường tiêu hóa trên có góc nhìn bên để kiểm tra bóng Vater và thực hiện sinh thiết. U tuyến tá tràng hoặc bóng Vater có thể được điều trị bằng phương pháp cắt bỏ nội soi hoặc dùng thuốc (thuốc ức chế COX-2, sulindac) để giảm số lượng polyp. Trong những trường hợp hiếm gặp, có thể xuất hiện sự lan rộng của u tuyến, loạn sản nặng hoặc ung thư biểu mô tuyến, cần phải phẫu thuật cắt bỏ tá tràng. Bệnh nhân mắc"
+            "text": "Thuốc ức chế cyclooxygenase-2 [COX-2] hoặc sulindac) để kiểm soát sự phát triển của polyp. Khi bệnh nhân được phát hiện mắc u tuyến ruột kết, nội soi đường tiêu hóa trên được khuyến cáo để đánh giá xem có u tuyến ở tá tràng và bóng Vater hay không. Nên sử dụng ống nội soi đường tiêu hóa trên có góc nhìn bên để kiểm tra bóng Vater và thực hiện sinh thiết. U tuyến tá tràng hoặc bóng Vater có thể được điều trị bằng phương pháp cắt bỏ nội soi hoặc dùng thuốc (thuốc ức chế COX-2, sulindac) để giảm số lượng polyp. Trong những trường hợp hiếm gặp, có thể xuất hiện sự lan rộng của u tuyến, loạn sản nặng hoặc ung thư biểu mô tuyến, cần phải phẫu thuật cắt bỏ tá tràng. Bệnh nhân mắc"
           },
           {
             "type": "paragraph",
@@ -12888,7 +12792,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "ung thư. Hội chứng Cowden có liên quan đến đột biến gen PTEN. Trái ngược với bệnh đa polyp vị thành niên, dường như không có nguy cơ gia tăng ung thư đường tiêu hóa ở hội chứng Cowden. CÁC BỆNH LÝ TIÊU HÓA KHÁC"
+            "text": "Ung thư. Hội chứng Cowden có liên quan đến đột biến gen PTEN. Trái ngược với bệnh đa polyp vị thành niên, dường như không có nguy cơ gia tăng ung thư đường tiêu hóa ở hội chứng Cowden. CÁC BỆNH LÝ TIÊU HÓA KHÁC"
           }
         ]
       },
@@ -13161,7 +13065,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "bón (IBS-C) với táo bón chức năng. Chức năng Triệu chứng Táo bón IBS-C +++ ± Đau hoặc khó chịu ở bụng +++ + Đầy hơi hoặc chướng bụng Cảm giác tắc nghẽn hậu môn trực tràng + +++ + +++ Thao tác bằng tay +++ +++ < 3 lần đi đại tiện/tuần +++ +++ Phân cứng, vón cục +++ +++ Căng thẳng Cảm giác chưa được sơ tán hoàn toàn +++ +++ Những bệnh nhân này được gọi là IBS hỗn hợp (IBS-M), có phân cứng hơn 25% thời gian và phân lỏng hơn 25% thời gian. Một nhóm nhỏ (4%) bệnh nhân mắc IBS không phân loại (IBS-U), không có cả phân lỏng lẫn phân cứng quá 25% thời gian. Những bệnh nhân có thói quen đi tiêu thay đổi từ loại này sang loại khác trong nhiều tháng hoặc nhiều năm được gọi là \"người thay đổi luân phiên\"."
+            "text": "Bón (IBS-C) với táo bón chức năng. Chức năng Triệu chứng Táo bón IBS-C +++ ± Đau hoặc khó chịu ở bụng +++ + Đầy hơi hoặc chướng bụng Cảm giác tắc nghẽn hậu môn trực tràng + +++ + +++ Thao tác bằng tay +++ +++ < 3 lần đi đại tiện/tuần +++ +++ Phân cứng, vón cục +++ +++ Căng thẳng Cảm giác chưa được sơ tán hoàn toàn +++ +++ Những bệnh nhân này được gọi là IBS hỗn hợp (IBS-M), có phân cứng hơn 25% thời gian và phân lỏng hơn 25% thời gian. Một nhóm nhỏ (4%) bệnh nhân mắc IBS không phân loại (IBS-U), không có cả phân lỏng lẫn phân cứng quá 25% thời gian. Những bệnh nhân có thói quen đi tiêu thay đổi từ loại này sang loại khác trong nhiều tháng hoặc nhiều năm được gọi là \"người thay đổi luân phiên\"."
           },
           {
             "type": "subheading",
@@ -13169,7 +13073,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "đồng mắc với các bệnh khác — Ngoài đường tiêu hóa Các triệu chứng liên quan đến hội chứng ruột kích thích (IBS) bao gồm đau lưng; đau đầu; các triệu chứng tiết niệu như tiểu đêm, tiểu nhiều lần và tiểu gấp; bàng quang không được làm trống hoàn toàn; và ở phụ nữ, đau khi giao hợp."
+            "text": "Đồng mắc với các bệnh khác — Ngoài đường tiêu hóa Các triệu chứng liên quan đến hội chứng ruột kích thích (IBS) bao gồm đau lưng; đau đầu; các triệu chứng tiết niệu như tiểu đêm, tiểu nhiều lần và tiểu gấp; bàng quang không được làm trống hoàn toàn; và ở phụ nữ, đau khi giao hợp."
           },
           {
             "type": "paragraph",
@@ -13233,7 +13137,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "ngờ mắc hội chứng ruột kích thích (IBS). Tuổi > 50 năm Tóm tắt bệnh sử và các triệu chứng. Giảm cân được ghi nhận Triệu chứng về đêm Giới tính nam Tiền sử gia đình mắc ung thư đại tràng Thiếu máu Chảy máu trực tràng Việc sử dụng kháng sinh gần đây Việc khám xét nhằm loại trừ bất kỳ triệu chứng cảnh báo nào như vậy, được trình bày chi tiết trong Bảng 24–5. Một nghiên cứu quan sát theo dõi kéo dài 24 tháng cho thấy rằng, trong trường hợp không có các dấu hiệu cảnh báo, sau khi thu thập đầy đủ tiền sử bệnh, khám lâm sàng và điều tra, không có bệnh nhân IBS nào đáp ứng tiêu chí Rome II (tiêu chí Rome trước đây) được chẩn đoán mắc bệnh khác. Ngược lại, một số lượng đáng kể những người không đáp ứng tiêu chí Rome II vẫn được chẩn đoán cuối cùng là IBS, cho thấy rằng tiêu chí Rome trong trường hợp không có triệu chứng cảnh báo có tính đặc hiệu cao nhưng độ nhạy không cao. Một nghiên cứu gần đây hơn, xem xét một loạt các dấu hiệu cảnh báo, cho thấy rằng tuổi trên 50 khi bắt đầu xuất hiện triệu chứng, giới tính nam, có máu trong phân và máu trên giấy vệ sinh đều là những yếu tố dự báo cho chẩn đoán bệnh lý thực thể."
+            "text": "Ngờ mắc hội chứng ruột kích thích (IBS). Tuổi > 50 năm Tóm tắt bệnh sử và các triệu chứng. Giảm cân được ghi nhận Triệu chứng về đêm Giới tính nam Tiền sử gia đình mắc ung thư đại tràng Thiếu máu Chảy máu trực tràng Việc sử dụng kháng sinh gần đây Việc khám xét nhằm loại trừ bất kỳ triệu chứng cảnh báo nào như vậy, được trình bày chi tiết trong Bảng 24–5. Một nghiên cứu quan sát theo dõi kéo dài 24 tháng cho thấy rằng, trong trường hợp không có các dấu hiệu cảnh báo, sau khi thu thập đầy đủ tiền sử bệnh, khám lâm sàng và điều tra, không có bệnh nhân IBS nào đáp ứng tiêu chí Rome II (tiêu chí Rome trước đây) được chẩn đoán mắc bệnh khác. Ngược lại, một số lượng đáng kể những người không đáp ứng tiêu chí Rome II vẫn được chẩn đoán cuối cùng là IBS, cho thấy rằng tiêu chí Rome trong trường hợp không có triệu chứng cảnh báo có tính đặc hiệu cao nhưng độ nhạy không cao. Một nghiên cứu gần đây hơn, xem xét một loạt các dấu hiệu cảnh báo, cho thấy rằng tuổi trên 50 khi bắt đầu xuất hiện triệu chứng, giới tính nam, có máu trong phân và máu trên giấy vệ sinh đều là những yếu tố dự báo cho chẩn đoán bệnh lý thực thể."
           },
           {
             "type": "paragraph",
@@ -13300,7 +13204,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "khoai lang, đào, việt quất, dâu tây, bột ngô, cháo yến mạch, đu đủ, xoài, kiwi) Rượu bia Hạt giống lớn Ngũ cốc Corn Flakes, Rice Krispies và Special K Quả nho Các loại hạt Bánh quế, bánh kếp Sôcôla Vỏ khoai tây Bánh quy giòn (bánh quy graham, bánh Wheat Thins ít muối, bánh quy bông cải xanh và súp lơ sống Chất béo gạo, bánh quy mặn không muối) Bắp cải Đồ chiên rán Sữa chua hữu cơ (Hy Lạp: Total, Stonyfield Farm) Salad bắp cải Đồ uống có ga Cá và tôm Thịt nguội Siro ngô giàu fructose Lòng trắng trứng Rau diếp Iceberg Snapple, Gatorade Thịt bò hầm kiểu Bourguignon, mềm tan trong miệng. Bỏng ngô Tỏi, hành tây Súp đậu lăng, súp gà và rau củ tự làm Sản phẩm từ sữa (lactose) Tất cả các chất tạo ngọt nhân tạo (Splenda, Equal,"
+            "text": "Khoai lang, đào, việt quất, dâu tây, bột ngô, cháo yến mạch, đu đủ, xoài, kiwi) Rượu bia Hạt giống lớn Ngũ cốc Corn Flakes, Rice Krispies và Special K Quả nho Các loại hạt Bánh quế, bánh kếp Sôcôla Vỏ khoai tây Bánh quy giòn (bánh quy graham, bánh Wheat Thins ít muối, bánh quy bông cải xanh và súp lơ sống Chất béo gạo, bánh quy mặn không muối) Bắp cải Đồ chiên rán Sữa chua hữu cơ (Hy Lạp: Total, Stonyfield Farm) Salad bắp cải Đồ uống có ga Cá và tôm Thịt nguội Siro ngô giàu fructose Lòng trắng trứng Rau diếp Iceberg Snapple, Gatorade Thịt bò hầm kiểu Bourguignon, mềm tan trong miệng. Bỏng ngô Tỏi, hành tây Súp đậu lăng, súp gà và rau củ tự làm Sản phẩm từ sữa (lactose) Tất cả các chất tạo ngọt nhân tạo (Splenda, Equal,"
           },
           {
             "type": "paragraph",
@@ -13360,11 +13264,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Bệnh Celiac xảy ra ở khoảng 1 trong 250 người tại Hoa Kỳ. Bệnh có thể được xác định thông qua phân tích máu về nồng độ immunoglobulin A (IgA), kháng thể kháng endomysial và kháng thể kháng transglutaminase. Nồng độ IgA nên ở mức..."
-          },
-          {
-            "type": "paragraph",
-            "text": "đã được kiểm tra, vì tình trạng thiếu hụt IgA phổ biến hơn ở bệnh nhân mắc bệnh celiac. Bệnh nhân có kháng thể dương tính hoặc trong"
+            "text": "Bệnh Celiac xảy ra ở khoảng 1 trong 250 người tại Hoa Kỳ. Bệnh có thể được xác định thông qua phân tích máu về nồng độ immunoglobulin A (IgA), kháng thể kháng endomysial và kháng thể kháng transglutaminase. Nồng độ IgA nên ở mức đã được kiểm tra, vì tình trạng thiếu hụt IgA phổ biến hơn ở bệnh nhân mắc bệnh celiac. Bệnh nhân có kháng thể dương tính hoặc trong"
           },
           {
             "type": "paragraph",
@@ -13376,7 +13276,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "được thực hiện trong quá trình nội soi thực quản dạ dày tá tràng. Các phát hiện đại thể khi nội soi bao gồm:"
+            "text": "Được thực hiện trong quá trình nội soi thực quản dạ dày tá tràng. Các phát hiện đại thể khi nội soi bao gồm:"
           },
           {
             "type": "paragraph",
@@ -13396,7 +13296,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "amoxicillin-clavulanate cộng với metronidazole; phối hợp cephalosporin với metronidazole, norfloxacin hoặc rifaximin. Một đợt điều trị duy nhất trong 7-10 ngày có thể cải thiện triệu chứng và có tác dụng kéo dài nhiều tháng. Tuy nhiên, một số bệnh nhân cần điều trị kéo dài (ví dụ: 1-2 tháng) trước khi thấy đáp ứng. Thông thường không cần thiết phải lặp lại các xét nghiệm chẩn đoán nếu các triệu chứng hoặc các chỉ số khách quan về kém hấp thu đáp ứng với điều trị. Trong một nghiên cứu, rifaximin đã được chứng minh là giúp giảm các triệu chứng đầy hơi và chướng bụng. Một trăm hai mươi bốn bệnh nhân đã được dùng rifaximin (400 mg hai lần mỗi ngày) so với giả dược trong 10 ngày. Bệnh nhân báo cáo giảm đầy hơi và chướng bụng sau 10 ngày (P = 0,03) và 20 ngày (P = 0,02). Có sự giảm bài tiết khí hydro trong hơi thở ở những người đáp ứng (P = 0,01). Chẩn đoán phân biệt IBS-D được trình bày chi tiết trong Bảng 24–7."
+            "text": "Amoxicillin-clavulanate cộng với metronidazole; phối hợp cephalosporin với metronidazole, norfloxacin hoặc rifaximin. Một đợt điều trị duy nhất trong 7-10 ngày có thể cải thiện triệu chứng và có tác dụng kéo dài nhiều tháng. Tuy nhiên, một số bệnh nhân cần điều trị kéo dài (ví dụ: 1-2 tháng) trước khi thấy đáp ứng. Thông thường không cần thiết phải lặp lại các xét nghiệm chẩn đoán nếu các triệu chứng hoặc các chỉ số khách quan về kém hấp thu đáp ứng với điều trị. Trong một nghiên cứu, rifaximin đã được chứng minh là giúp giảm các triệu chứng đầy hơi và chướng bụng. Một trăm hai mươi bốn bệnh nhân đã được dùng rifaximin (400 mg hai lần mỗi ngày) so với giả dược trong 10 ngày. Bệnh nhân báo cáo giảm đầy hơi và chướng bụng sau 10 ngày (P = 0,03) và 20 ngày (P = 0,02). Có sự giảm bài tiết khí hydro trong hơi thở ở những người đáp ứng (P = 0,01). Chẩn đoán phân biệt IBS-D được trình bày chi tiết trong Bảng 24–7."
           },
           {
             "type": "subheading",
@@ -13404,7 +13304,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "kèm tiêu chảy (IBS-D). viêm đại tràng vi thể Bệnh Celiac Bệnh Giardia kém hấp thu lactose Bệnh sprue nhiệt đới sự phát triển quá mức của vi khuẩn ruột non kém hấp thu muối mật Ung thư đại tràng"
+            "text": "Kèm tiêu chảy (IBS-D). viêm đại tràng vi thể Bệnh Celiac Bệnh Giardia kém hấp thu lactose Bệnh sprue nhiệt đới sự phát triển quá mức của vi khuẩn ruột non kém hấp thu muối mật Ung thư đại tràng"
           },
           {
             "type": "subheading",
@@ -13643,7 +13543,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "ở bệnh nhân nội trú tại Hoa Kỳ. Năm 2002, có 243.332 ca nhập viện vì viêm tụy cấp với thời gian nằm viện trung bình là 4 ngày và chi phí trung bình lên tới 11.402 đô la. Tỷ lệ mắc viêm tụy cấp dường như đang tăng lên mà không có bất kỳ thay đổi nào về tỷ lệ tử vong ngắn hạn hoặc dài hạn."
+            "text": "Ở bệnh nhân nội trú tại Hoa Kỳ. Năm 2002, có 243.332 ca nhập viện vì viêm tụy cấp với thời gian nằm viện trung bình là 4 ngày và chi phí trung bình lên tới 11.402 đô la. Tỷ lệ mắc viêm tụy cấp dường như đang tăng lên mà không có bất kỳ thay đổi nào về tỷ lệ tử vong ngắn hạn hoặc dài hạn."
           },
           {
             "type": "subheading",
@@ -13727,11 +13627,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Tìm kiếm sự chăm sóc. Lipase huyết thanh là một chỉ số nhạy cảm và đặc hiệu hơn amylase. Sự kết hợp cả amylase và lipase huyết thanh dường như không làm tăng độ chính xác."
-          },
-          {
-            "type": "paragraph",
-            "text": "để chẩn đoán. Mức độ tăng của cả amylase và lipase trong huyết thanh không tương quan với mức độ nghiêm trọng của viêm tụy cấp, và việc đánh giá hàng ngày nồng độ men tụy trong huyết thanh cũng không giúp xác định tình trạng lâm sàng xấu đi hay hồi phục."
+            "text": "Tìm kiếm sự chăm sóc. Lipase huyết thanh là một chỉ số nhạy cảm và đặc hiệu hơn amylase. Sự kết hợp cả amylase và lipase huyết thanh dường như không làm tăng độ chính xác để chẩn đoán. Mức độ tăng của cả amylase và lipase trong huyết thanh không tương quan với mức độ nghiêm trọng của viêm tụy cấp, và việc đánh giá hàng ngày nồng độ men tụy trong huyết thanh cũng không giúp xác định tình trạng lâm sàng xấu đi hay hồi phục."
           },
           {
             "type": "paragraph",
@@ -13780,7 +13676,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Chẩn đoán viêm tụy thường được đưa ra khi có tiền sử đau bụng cấp tính và nồng độ amylase trong huyết thanh tăng gấp ba lần."
+            "text": "Chẩn đoán viêm tụy thường được đưa ra khi có tiền sử đau bụng cấp tính và nồng độ amylase trong huyết thanh tăng gấp ba lần hoặc lipase, hoặc cả hai, hoặc kết quả chụp CT bụng bất thường cho thấy những thay đổi phù hợp với viêm tụy cấp."
           },
           {
             "type": "image",
@@ -13795,10 +13691,6 @@ window.BOOK_CHAPTERS = [
             "caption": "Hình 25–3B. Viêm tụy cấp do sỏi mật — B: Hình ảnh CT tái tạo mặt phẳng vành cho thấy toàn cảnh ổ tụ dịch viêm tụy cấp.",
             "figureCode": "Hình 25–3B",
             "page": 310
-          },
-          {
-            "type": "paragraph",
-            "text": "hoặc lipase, hoặc cả hai, hoặc kết quả chụp CT bụng bất thường cho thấy những thay đổi phù hợp với viêm tụy cấp."
           },
           {
             "type": "subheading",
@@ -13830,11 +13722,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Viêm tụy vô căn Kết quả chụp CT âm tính, xét nghiệm huyết thanh âm tính, bao gồm cả xét nghiệm lipid và chuyển hóa. MRCP, EUS (nếu có) Sỏi ống mật chủ, tụy chia đôi, nang ống mật chủ, viêm tụy mạn kèm sỏi ống tụy. Liệu pháp nội soi Ca phẫu thuật Cắt bỏ túi mật Túi mật tại chỗ Hình 25–4. Thuật toán đánh giá và quản lý viêm tụy vô căn. CBD, ống mật chủ; CT, chụp cắt lớp vi tính; ERCP, chụp mật tụy ngược dòng nội soi; EUS, siêu âm nội soi; MRCP, chụp mật tụy cộng hưởng từ; PD, ống tụy."
-          },
-          {
-            "type": "paragraph",
-            "text": "được chia thành các yếu tố nguy cơ gây bệnh nặng khi nhập viện và các yếu tố dự báo bệnh nặng khi nhập viện hoặc trong thời gian bệnh nhân nằm viện. Các yếu tố nguy cơ gây viêm tụy cấp nặng khi nhập viện bao gồm tuổi cao (> 55 tuổi), béo phì (chỉ số chuyển hóa cơ bản ≥ 30) và bệnh lý kèm theo. Cũng có bằng chứng hỗ trợ"
+            "text": "Viêm tụy vô căn Kết quả chụp CT âm tính, xét nghiệm huyết thanh âm tính, bao gồm cả xét nghiệm lipid và chuyển hóa. MRCP, EUS (nếu có) Sỏi ống mật chủ, tụy chia đôi, nang ống mật chủ, viêm tụy mạn kèm sỏi ống tụy. Liệu pháp nội soi Ca phẫu thuật Cắt bỏ túi mật Túi mật tại chỗ Hình 25–4. Thuật toán đánh giá và quản lý viêm tụy vô căn. CBD, ống mật chủ; CT, chụp cắt lớp vi tính; ERCP, chụp mật tụy ngược dòng nội soi; EUS, siêu âm nội soi; MRCP, chụp mật tụy cộng hưởng từ; PD, ống tụy được chia thành các yếu tố nguy cơ gây bệnh nặng khi nhập viện và các yếu tố dự báo bệnh nặng khi nhập viện hoặc trong thời gian bệnh nhân nằm viện. Các yếu tố nguy cơ gây viêm tụy cấp nặng khi nhập viện bao gồm tuổi cao (> 55 tuổi), béo phì (chỉ số chuyển hóa cơ bản ≥ 30) và bệnh lý kèm theo. Cũng có bằng chứng hỗ trợ"
           },
           {
             "type": "subheading",
@@ -13842,7 +13730,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "được chẩn đoán bằng nội soi.a Tổn thương bóng Vater Sỏi ống mật chủ Viêm tụy mãn tính Sỏi mật nhỏ hoặc cặn lắng trong túi mật Tuyến tụy chia đôi Ung thư tuyến tụy Rối loạn chức năng cơ vòng OddiaLoại trừ chứng tăng lipid máu và các loại thuốc đang sử dụng."
+            "text": "Được chẩn đoán bằng nội soi.a Tổn thương bóng Vater Sỏi ống mật chủ Viêm tụy mãn tính Sỏi mật nhỏ hoặc cặn lắng trong túi mật Tuyến tụy chia đôi Ung thư tuyến tụy Rối loạn chức năng cơ vòng OddiaLoại trừ chứng tăng lipid máu và các loại thuốc đang sử dụng."
           },
           {
             "type": "paragraph",
@@ -13962,7 +13850,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "rượu) gây ra. Cuối cùng, giả thuyết hoại tử-xơ hóa mô tả viêm tụy mạn như một quá trình liên tục bắt đầu từ một đợt viêm tụy cấp; tổn thương và tái cấu trúc sau đó dẫn đến xơ hóa tụy. Giả thuyết này càng được củng cố thêm bởi quan sát về sự tiến triển thành viêm tụy mạn từ thời thơ ấu đến tuổi trưởng thành ở những bệnh nhân mắc một chứng rối loạn hiếm gặp được gọi là viêm tụy di truyền. Chứng rối loạn này, do đột biến tăng chức năng ở trypsinogen cation gây ra, dẫn đến các đợt viêm tụy cấp tái phát và sau đó là viêm tụy mạn. Những giải thích này không nhất thiết phải loại trừ lẫn nhau, và một mô hình thống nhất giải thích chính xác các cơ chế dẫn đến suy giảm bài tiết bicarbonate ở ống dẫn và những thay đổi viêm không đồng đều được thấy trên xét nghiệm mô học vẫn còn cần được nghiên cứu thêm. Cần làm rõ thêm. Những nghiên cứu gần đây về đặc điểm của tế bào hình sao tuyến tụy (PSC) đã cung cấp thêm hiểu biết về các phản ứng tế bào cơ bản đằng sau sự phát triển của viêm tụy mạn."
+            "text": "Rượu) gây ra. Cuối cùng, giả thuyết hoại tử-xơ hóa mô tả viêm tụy mạn như một quá trình liên tục bắt đầu từ một đợt viêm tụy cấp; tổn thương và tái cấu trúc sau đó dẫn đến xơ hóa tụy. Giả thuyết này càng được củng cố thêm bởi quan sát về sự tiến triển thành viêm tụy mạn từ thời thơ ấu đến tuổi trưởng thành ở những bệnh nhân mắc một chứng rối loạn hiếm gặp được gọi là viêm tụy di truyền. Chứng rối loạn này, do đột biến tăng chức năng ở trypsinogen cation gây ra, dẫn đến các đợt viêm tụy cấp tái phát và sau đó là viêm tụy mạn. Những giải thích này không nhất thiết phải loại trừ lẫn nhau, và một mô hình thống nhất giải thích chính xác các cơ chế dẫn đến suy giảm bài tiết bicarbonate ở ống dẫn và những thay đổi viêm không đồng đều được thấy trên xét nghiệm mô học vẫn còn cần được nghiên cứu thêm. Cần làm rõ thêm. Những nghiên cứu gần đây về đặc điểm của tế bào hình sao tuyến tụy (PSC) đã cung cấp thêm hiểu biết về các phản ứng tế bào cơ bản đằng sau sự phát triển của viêm tụy mạn."
           },
           {
             "type": "paragraph",
@@ -14241,7 +14129,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "đặc trưng trong viêm tụy tự miễn. Các phát hiện ngoài tuyến tụy Kết quả mô bệnh học Bệnh viêm ruột, chủ yếu là viêm loét Tình trạng thâm nhiễm lympho bào và đại tràng. tương bào lan rộng kèm theo xơ hóa dày đặc. Hẹp ống mật, đặc biệt là hẹp dài Các tế bào viêm tập trung thành từng không có dạng chuỗi hạt. cụm trong thành của các tĩnh mạch nhỏ và dây thần kinh."
+            "text": "Đặc trưng trong viêm tụy tự miễn. Các phát hiện ngoài tuyến tụy Kết quả mô bệnh học Bệnh viêm ruột, chủ yếu là viêm loét Tình trạng thâm nhiễm lympho bào và đại tràng. tương bào lan rộng kèm theo xơ hóa dày đặc. Hẹp ống mật, đặc biệt là hẹp dài Các tế bào viêm tập trung thành từng không có dạng chuỗi hạt. cụm trong thành của các tĩnh mạch nhỏ và dây thần kinh."
           },
           {
             "type": "paragraph",
@@ -14700,11 +14588,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Nội soi ổ bụng kèm xét nghiệm tế bào học Có thể cắt bỏ Điều trị phẫu thuật Hình 28–1. Thuật toán chẩn đoán và điều trị ung thư tuyến tụy nghi ngờ. CT, chụp cắt lớp vi tính; ERCP, chụp mật tụy ngược dòng nội soi; EUS, siêu âm nội soi; FNA, chọc hút kim nhỏ; MRCP, chụp mật tụy cộng hưởng từ."
-          },
-          {
-            "type": "paragraph",
-            "text": "do bác sĩ và bệnh nhân thảo luận trước khi phẫu thuật cắt bỏ tuyến tụy. Đối với những bệnh nhân có khối u khu trú ở thân và đuôi tụy, có thể cắt bỏ theo tiêu chí chụp CT xoắn ốc, nên xem xét nội soi ổ bụng trước khi phẫu thuật vì các khối u này thường ở giai đoạn tiến triển khi được phát hiện và tỷ lệ di căn không ngờ tới đến phúc mạc có thể lên tới 50%."
+            "text": "Nội soi ổ bụng kèm xét nghiệm tế bào học Có thể cắt bỏ Điều trị phẫu thuật Hình 28–1. Thuật toán chẩn đoán và điều trị ung thư tuyến tụy nghi ngờ. CT, chụp cắt lớp vi tính; ERCP, chụp mật tụy ngược dòng nội soi; EUS, siêu âm nội soi; FNA, chọc hút kim nhỏ; MRCP, chụp mật tụy cộng hưởng từ do bác sĩ và bệnh nhân thảo luận trước khi phẫu thuật cắt bỏ tuyến tụy. Đối với những bệnh nhân có khối u khu trú ở thân và đuôi tụy, có thể cắt bỏ theo tiêu chí chụp CT xoắn ốc, nên xem xét nội soi ổ bụng trước khi phẫu thuật vì các khối u này thường ở giai đoạn tiến triển khi được phát hiện và tỷ lệ di căn không ngờ tới đến phúc mạc có thể lên tới 50%."
           },
           {
             "type": "paragraph",
@@ -15062,7 +14946,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "tạo ảnh dải hẹp hoặc tạo ảnh đa dải), cho phép hình dung hình thái và mạch máu ở lớp dưới niêm mạc, tăng cường khả năng nhận biết các cạnh của polyp và bất kỳ đặc điểm ác tính nào của bác sĩ nội soi."
+            "text": "Tạo ảnh dải hẹp hoặc tạo ảnh đa dải), cho phép hình dung hình thái và mạch máu ở lớp dưới niêm mạc, tăng cường khả năng nhận biết các cạnh của polyp và bất kỳ đặc điểm ác tính nào của bác sĩ nội soi."
           },
           {
             "type": "paragraph",
@@ -15222,7 +15106,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "đường tiêu hóa trên. Tuổi > 60 Sốc (huyết áp tâm thu < 100 mm Hg); mạch > 100 nhịp/phút. Nguồn chảy máu là do khối u ác tính hoặc giãn tĩnh mạch. Khởi phát trong bệnh viện Bệnh đồng mắc Chảy máu đang diễn tiến (nôn ra máu, máu đỏ tươi trong ống thông mũi dạ dày, hoặc đi ngoài ra máu) Chảy máu tái phát Rối loạn đông máu nghiêm trọng"
+            "text": "Đường tiêu hóa trên. Tuổi > 60 Sốc (huyết áp tâm thu < 100 mm Hg); mạch > 100 nhịp/phút. Nguồn chảy máu là do khối u ác tính hoặc giãn tĩnh mạch. Khởi phát trong bệnh viện Bệnh đồng mắc Chảy máu đang diễn tiến (nôn ra máu, máu đỏ tươi trong ống thông mũi dạ dày, hoặc đi ngoài ra máu) Chảy máu tái phát Rối loạn đông máu nghiêm trọng"
           },
           {
             "type": "paragraph",
@@ -15258,7 +15142,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "ngoại trú sau xuất huyết đường tiêu hóa trên cấp tính. Kiểm toán quốc gia về xuất huyết đường tiêu hóa trên cấp"
+            "text": "Ngoại trú sau xuất huyết đường tiêu hóa trên cấp tính. Kiểm toán quốc gia về xuất huyết đường tiêu hóa trên cấp"
           },
           {
             "type": "paragraph",
@@ -15392,11 +15276,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Những liệu pháp này có thể không có lợi trong trường hợp chảy máu tích cực của loét xơ hóa hoặc loét xuyên thấu. Liệu pháp tiêm đơn trị liệu không được coi là hiệu quả bằng các liệu pháp đơn trị liệu khác và không nên được sử dụng như phương pháp điều trị duy nhất. Dữ liệu mới nổi cho thấy rằng liều cao của liệu pháp tiêm (ví dụ: sử dụng tổng cộng 20–30 mL dung dịch tiêm) có thể có lợi và hiệu quả hơn so với thể tích thấp hơn (< 10 mL) thường được sử dụng; tuy nhiên, liều cao epinephrine tiêm có thể gây nguy hiểm."
-          },
-          {
-            "type": "paragraph",
-            "text": "có nhiều khả năng gây ra các tác dụng phụ về tim mạch (đặc biệt khi tiêm vào vùng thực quản). Việc sử dụng các phương pháp nhiệt để kiểm soát chảy máu đường tiêu hóa trên không do giãn tĩnh mạch khá phổ biến. Hiện nay, phương pháp đốt điện lưỡng cực được sử dụng rộng rãi nhất, vì nó có ưu điểm là có thể được sử dụng vuông góc hoặc tiếp tuyến. Mạch máu bị chảy được ép lại và sau đó được đông máu để tạo ra \"đông máu kết dính\". Các đầu dò lớn hơn 10 French có thể được đưa vào thông qua một dụng cụ điều trị và nhìn chung hiệu quả hơn các đầu dò nhỏ hơn 7 French. Công suất tương đối thấp (15–20 watt) được sử dụng trong thời gian dài (xung 8 đến 12 giây) cho mỗi xung điều trị. Thông thường, bốn đến sáu xung được sử dụng để điều trị hiệu quả. Điểm kết thúc của điều trị đạt được khi mạch máu liên quan hoàn toàn phẳng ra và không còn chảy máu nữa. Các liệu pháp kết hợp thường được sử dụng và thường bao gồm liệu pháp tiêm với dung dịch epinephrine pha loãng 1:10.000, kết hợp với kỹ thuật đông máu nhiệt. Có sẵn các đầu dò cho phép cả tiêm và đốt điện. Liệu pháp kết hợp là một phương pháp an toàn và hiệu quả. Chỉ có dữ liệu hạn chế so sánh trực tiếp các liệu pháp nội soi. Lin và cộng sự đã so sánh tiêm epinephrine đơn thuần với đốt điện lưỡng cực đơn thuần và liệu pháp kết hợp ở 96 bệnh nhân đang chảy máu hoặc có mạch máu nhìn thấy được nhưng không chảy máu. Mặc dù tỷ lệ cầm máu ban đầu tương tự nhau ở cả ba nhóm, nhưng tỷ lệ chảy máu tái phát giảm đáng kể ở nhóm điều trị kết hợp. Do đó, liệu pháp kết hợp mang lại khả năng kiểm soát chảy máu bền vững hơn so với các liệu pháp đơn lẻ."
+            "text": "Những liệu pháp này có thể không có lợi trong trường hợp chảy máu tích cực của loét xơ hóa hoặc loét xuyên thấu. Liệu pháp tiêm đơn trị liệu không được coi là hiệu quả bằng các liệu pháp đơn trị liệu khác và không nên được sử dụng như phương pháp điều trị duy nhất. Dữ liệu mới nổi cho thấy rằng liều cao của liệu pháp tiêm (ví dụ: sử dụng tổng cộng 20–30 mL dung dịch tiêm) có thể có lợi và hiệu quả hơn so với thể tích thấp hơn (< 10 mL) thường được sử dụng; tuy nhiên, liều cao epinephrine tiêm có thể gây nguy hiểm có nhiều khả năng gây ra các tác dụng phụ về tim mạch (đặc biệt khi tiêm vào vùng thực quản). Việc sử dụng các phương pháp nhiệt để kiểm soát chảy máu đường tiêu hóa trên không do giãn tĩnh mạch khá phổ biến. Hiện nay, phương pháp đốt điện lưỡng cực được sử dụng rộng rãi nhất, vì nó có ưu điểm là có thể được sử dụng vuông góc hoặc tiếp tuyến. Mạch máu bị chảy được ép lại và sau đó được đông máu để tạo ra \"đông máu kết dính\". Các đầu dò lớn hơn 10 French có thể được đưa vào thông qua một dụng cụ điều trị và nhìn chung hiệu quả hơn các đầu dò nhỏ hơn 7 French. Công suất tương đối thấp (15–20 watt) được sử dụng trong thời gian dài (xung 8 đến 12 giây) cho mỗi xung điều trị. Thông thường, bốn đến sáu xung được sử dụng để điều trị hiệu quả. Điểm kết thúc của điều trị đạt được khi mạch máu liên quan hoàn toàn phẳng ra và không còn chảy máu nữa. Các liệu pháp kết hợp thường được sử dụng và thường bao gồm liệu pháp tiêm với dung dịch epinephrine pha loãng 1:10.000, kết hợp với kỹ thuật đông máu nhiệt. Có sẵn các đầu dò cho phép cả tiêm và đốt điện. Liệu pháp kết hợp là một phương pháp an toàn và hiệu quả. Chỉ có dữ liệu hạn chế so sánh trực tiếp các liệu pháp nội soi. Lin và cộng sự đã so sánh tiêm epinephrine đơn thuần với đốt điện lưỡng cực đơn thuần và liệu pháp kết hợp ở 96 bệnh nhân đang chảy máu hoặc có mạch máu nhìn thấy được nhưng không chảy máu. Mặc dù tỷ lệ cầm máu ban đầu tương tự nhau ở cả ba nhóm, nhưng tỷ lệ chảy máu tái phát giảm đáng kể ở nhóm điều trị kết hợp. Do đó, liệu pháp kết hợp mang lại khả năng kiểm soát chảy máu bền vững hơn so với các liệu pháp đơn lẻ."
           },
           {
             "type": "paragraph",
@@ -15423,7 +15303,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "nhân được hưởng lợi từ nội soi kiểm tra lại và điều trị chưa được xác định đầy đủ trong các nghiên cứu ở các quần thể phương Tây, nhưng nội soi kiểm tra lại có thể là biện pháp thận trọng ở những bệnh nhân có nguy cơ cao, chẳng hạn như những người mắc nhiều bệnh đồng thời hoặc những người có kết quả nội soi ban đầu không tối ưu do khó khăn về kỹ thuật hoặc khả năng quan sát kém."
+            "text": "Nhân được hưởng lợi từ nội soi kiểm tra lại và điều trị chưa được xác định đầy đủ trong các nghiên cứu ở các quần thể phương Tây, nhưng nội soi kiểm tra lại có thể là biện pháp thận trọng ở những bệnh nhân có nguy cơ cao, chẳng hạn như những người mắc nhiều bệnh đồng thời hoặc những người có kết quả nội soi ban đầu không tối ưu do khó khăn về kỹ thuật hoặc khả năng quan sát kém."
           },
           {
             "type": "paragraph",
@@ -15431,7 +15311,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "đường kính và sự hiện diện của hạ huyết áp. Điều trị nội soi làm giảm nhu cầu phẫu thuật mà không làm tăng tỷ lệ biến chứng. Ở hầu hết bệnh nhân, nên thử điều trị nội soi lần thứ hai trước khi sử dụng các phương pháp khác, chẳng hạn như phẫu thuật."
+            "text": "Đường kính và sự hiện diện của hạ huyết áp. Điều trị nội soi làm giảm nhu cầu phẫu thuật mà không làm tăng tỷ lệ biến chứng. Ở hầu hết bệnh nhân, nên thử điều trị nội soi lần thứ hai trước khi sử dụng các phương pháp khác, chẳng hạn như phẫu thuật."
           },
           {
             "type": "paragraph",
@@ -15481,7 +15361,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "trên phổ biến và tỷ lệ mắc bệnh.a Nguồn Tỷ lệ hiện mắc (%) 24.3 Loét tá tràng 23.4 Loét dạ dày 21.3 Loét dạ dày 10.3 Giãn tĩnh mạch thực quản dạ dày 7.2 Vết rách Mallory-Weiss 6.3 Viêm thực quản 5.8 Viêm tá tràng ăn mòn Tần suất >5% trong khảo sát về chảy máu do Hiệp hội Nội soi Tiêu hóa Hoa Kỳ thực hiện trên 2225 bệnh nhân."
+            "text": "Trên phổ biến và tỷ lệ mắc bệnh.a Nguồn Tỷ lệ hiện mắc (%) 24.3 Loét tá tràng 23.4 Loét dạ dày 21.3 Loét dạ dày 10.3 Giãn tĩnh mạch thực quản dạ dày 7.2 Vết rách Mallory-Weiss 6.3 Viêm thực quản 5.8 Viêm tá tràng ăn mòn Tần suất >5% trong khảo sát về chảy máu do Hiệp hội Nội soi Tiêu hóa Hoa Kỳ thực hiện trên 2225 bệnh nhân."
           },
           {
             "type": "subheading",
@@ -15489,7 +15369,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "tiêu hóa trên.a Bệnh trào ngược dạ dày thực quản Chấn thương do dị vật Loét thực quản Tổn thương Cameron Hội chứng Dieulafoy Loét do căng thẳng Sự ăn mòn do thuốc gây ra U mạch máu Bụng dưa hấu bệnh lý dạ dày do tăng áp lực tĩnh mạch cửa Rò động mạch chủ ruột Giãn mao mạch do bức xạ Khối u lành tính Khối u ác tính Hội chứng nevus bọng nước cao su xanh Hội chứng Osler-Weber-Rendu (giãn mao mạch xuất huyết di truyền) Hemobilia Viêm tụy do xuất huyết Nhiễm trùng (virus cytomegalovirus, virus herpes simplex) Loét miệng Hội chứng Zollinger-Ellison Tần suất < 5%."
+            "text": "Tiêu hóa trên.a Bệnh trào ngược dạ dày thực quản Chấn thương do dị vật Loét thực quản Tổn thương Cameron Hội chứng Dieulafoy Loét do căng thẳng Sự ăn mòn do thuốc gây ra U mạch máu Bụng dưa hấu bệnh lý dạ dày do tăng áp lực tĩnh mạch cửa Rò động mạch chủ ruột Giãn mao mạch do bức xạ Khối u lành tính Khối u ác tính Hội chứng nevus bọng nước cao su xanh Hội chứng Osler-Weber-Rendu (giãn mao mạch xuất huyết di truyền) Hemobilia Viêm tụy do xuất huyết Nhiễm trùng (virus cytomegalovirus, virus herpes simplex) Loét miệng Hội chứng Zollinger-Ellison Tần suất < 5%."
           },
           {
             "type": "paragraph",
@@ -15529,11 +15409,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Nội soi đường tiêu hóa trên là phương pháp chính để phát hiện loét dạ dày tá tràng, do sự kết hợp giữa độ nhạy và độ đặc hiệu cao, cũng như khả năng cung cấp liệu pháp nội soi. Mặc dù chụp X-quang có thuốc cản quang barium có thể phát hiện loét dạ dày tá tràng, nhưng nên tránh trong trường hợp cấp tính, vì barium gây cản trở các phương pháp điều trị nội soi tiếp theo và các phương pháp chẩn đoán hình ảnh khác. Ở những bệnh nhân bị chảy máu đường tiêu hóa trên kéo dài mà không xác định được nguyên nhân trên nội soi đường tiêu hóa trên, hoặc những người bị chảy máu tái phát không kiểm soát được bằng nội soi đường tiêu hóa trên, chụp mạch có thể xác định nguồn chảy máu và cung cấp phương pháp điều trị (bằng cách đặt vòng xoắn hoặc thuyên tắc động mạch liên quan). Chẩn đoán phân biệt Vì các triệu chứng của bệnh loét dạ dày tá tràng không đặc hiệu, cần xem xét các nguyên nhân khác gây đau vùng thượng vị, bao gồm bệnh trào ngược dạ dày thực quản, chứng khó tiêu không do loét, sỏi mật, sỏi ống mật chủ, bệnh lý tuyến tụy và ung thư. Tuy nhiên, những tình trạng này thường không liên quan đến chảy máu đường tiêu hóa. Chẩn đoán phân biệt các tổn thương được thấy trên nội soi có vẻ như là loét dạ dày tá tràng bao gồm tổn thương do thuốc kháng viêm không steroid (NSAID), nguyên nhân nhiễm trùng và bệnh ác tính."
-          },
-          {
-            "type": "paragraph",
-            "text": "bao gồm cả ung thư biểu mô tuyến và u lympho. Bệnh thiếu máu cục bộ là nguyên nhân gây chảy máu ở đường tiêu hóa trên, điều này khá hiếm gặp."
+            "text": "Nội soi đường tiêu hóa trên là phương pháp chính để phát hiện loét dạ dày tá tràng, do sự kết hợp giữa độ nhạy và độ đặc hiệu cao, cũng như khả năng cung cấp liệu pháp nội soi. Mặc dù chụp X-quang có thuốc cản quang barium có thể phát hiện loét dạ dày tá tràng, nhưng nên tránh trong trường hợp cấp tính, vì barium gây cản trở các phương pháp điều trị nội soi tiếp theo và các phương pháp chẩn đoán hình ảnh khác. Ở những bệnh nhân bị chảy máu đường tiêu hóa trên kéo dài mà không xác định được nguyên nhân trên nội soi đường tiêu hóa trên, hoặc những người bị chảy máu tái phát không kiểm soát được bằng nội soi đường tiêu hóa trên, chụp mạch có thể xác định nguồn chảy máu và cung cấp phương pháp điều trị (bằng cách đặt vòng xoắn hoặc thuyên tắc động mạch liên quan). Chẩn đoán phân biệt Vì các triệu chứng của bệnh loét dạ dày tá tràng không đặc hiệu, cần xem xét các nguyên nhân khác gây đau vùng thượng vị, bao gồm bệnh trào ngược dạ dày thực quản, chứng khó tiêu không do loét, sỏi mật, sỏi ống mật chủ, bệnh lý tuyến tụy và ung thư. Tuy nhiên, những tình trạng này thường không liên quan đến chảy máu đường tiêu hóa. Chẩn đoán phân biệt các tổn thương được thấy trên nội soi có vẻ như là loét dạ dày tá tràng bao gồm tổn thương do thuốc kháng viêm không steroid (NSAID), nguyên nhân nhiễm trùng và bệnh ác tính bao gồm cả ung thư biểu mô tuyến và u lympho. Bệnh thiếu máu cục bộ là nguyên nhân gây chảy máu ở đường tiêu hóa trên, điều này khá hiếm gặp."
           },
           {
             "type": "subheading",
@@ -15636,11 +15512,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Mặc dù theo quy luật tự nhiên, vết rách Mallory-Weiss có thể tự lành, nhưng bệnh nhân vẫn có thể bị chảy máu kéo dài hoặc chảy máu tái phát. Điều này dễ xảy ra hơn với các vết rách sâu hơn hoặc ở..."
-          },
-          {
-            "type": "paragraph",
-            "text": "bệnh nhân đang dùng thuốc chống đông máu. Cũng có thể xảy ra thủng (hội chứng Boerhaave) một cách tự phát, do nôn mửa nhiều lần, hoặc sau khi điều trị nội soi dẫn đến viêm trung thất."
+            "text": "Mặc dù theo quy luật tự nhiên, vết rách Mallory-Weiss có thể tự lành, nhưng bệnh nhân vẫn có thể bị chảy máu kéo dài hoặc chảy máu tái phát. Điều này dễ xảy ra hơn với các vết rách sâu hơn hoặc ở bệnh nhân đang dùng thuốc chống đông máu. Cũng có thể xảy ra thủng (hội chứng Boerhaave) một cách tự phát, do nôn mửa nhiều lần, hoặc sau khi điều trị nội soi dẫn đến viêm trung thất."
           },
           {
             "type": "subheading",
@@ -16320,7 +16192,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "sớm mức độ nghiêm trọng trong xuất huyết đường ruột dưới"
+            "text": "Sớm mức độ nghiêm trọng trong xuất huyết đường ruột dưới"
           },
           {
             "type": "paragraph",
@@ -16355,7 +16227,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "ruột. Phân đen là bất thường đối với chảy máu động mạch do bệnh túi thừa. Phân dương tính với Guaiac và thiếu máu do thiếu sắt không phù hợp với chảy máu do túi thừa. Hơn 75% túi thừa nằm ở đại tràng trái. Túi thừa chảy máu được phát hiện trong quá trình chụp mạch thường xảy ra ở đại tràng phải, trong khi 60% túi thừa chảy máu được chẩn đoán bằng nội soi đại tràng nằm ở đại tràng trái. Phần lớn các trường hợp chảy máu do túi thừa tự cầm máu. Nội soi đại tràng thường là thủ thuật chẩn đoán ban đầu được thực hiện để loại trừ các tổn thương khác và xác định vị trí chảy máu, vị trí này chỉ được tìm thấy trong chưa đến 22% trường hợp. Nội soi đại tràng khẩn cấp làm tăng khả năng phát hiện vị trí chảy máu. Nếu chảy máu không rõ nguồn gốc kéo dài hoặc tái phát, có thể thực hiện chụp xạ hình hồng cầu có gắn thẻ, sau đó là chụp mạch ngay lập tức nếu kết quả dương tính, hoặc có thể lặp lại nội soi đại tràng nếu kết quả âm tính. Một thuật toán để xử lý chảy máu do túi thừa được trình bày trong Chương 21 (xem Hình 21–4)."
+            "text": "Ruột. Phân đen là bất thường đối với chảy máu động mạch do bệnh túi thừa. Phân dương tính với Guaiac và thiếu máu do thiếu sắt không phù hợp với chảy máu do túi thừa. Hơn 75% túi thừa nằm ở đại tràng trái. Túi thừa chảy máu được phát hiện trong quá trình chụp mạch thường xảy ra ở đại tràng phải, trong khi 60% túi thừa chảy máu được chẩn đoán bằng nội soi đại tràng nằm ở đại tràng trái. Phần lớn các trường hợp chảy máu do túi thừa tự cầm máu. Nội soi đại tràng thường là thủ thuật chẩn đoán ban đầu được thực hiện để loại trừ các tổn thương khác và xác định vị trí chảy máu, vị trí này chỉ được tìm thấy trong chưa đến 22% trường hợp. Nội soi đại tràng khẩn cấp làm tăng khả năng phát hiện vị trí chảy máu. Nếu chảy máu không rõ nguồn gốc kéo dài hoặc tái phát, có thể thực hiện chụp xạ hình hồng cầu có gắn thẻ, sau đó là chụp mạch ngay lập tức nếu kết quả dương tính, hoặc có thể lặp lại nội soi đại tràng nếu kết quả âm tính. Một thuật toán để xử lý chảy máu do túi thừa được trình bày trong Chương 21 (xem Hình 21–4)."
           },
           {
             "type": "paragraph",
@@ -16500,11 +16372,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Các biến chứng nghiêm trọng hiếm gặp bao gồm rò trực tràng âm đạo, hẹp hậu môn hoặc trực tràng."
-          },
-          {
-            "type": "paragraph",
-            "text": "và thủng, được cho là do sự tích tụ khí dễ cháy. Chuẩn bị ruột hoàn toàn là phương pháp an toàn nhất, vì đã có những báo cáo hiếm gặp về hiện tượng nổ khí trong quá trình đông máu bằng plasma argon khi sử dụng phương pháp thụt tháo. Trong quá trình theo dõi dài hạn từ 1 đến 5 năm, chảy máu tái phát xảy ra ở 0-8% bệnh nhân."
+            "text": "Các biến chứng nghiêm trọng hiếm gặp bao gồm rò trực tràng âm đạo, hẹp hậu môn hoặc trực tràng và thủng, được cho là do sự tích tụ khí dễ cháy. Chuẩn bị ruột hoàn toàn là phương pháp an toàn nhất, vì đã có những báo cáo hiếm gặp về hiện tượng nổ khí trong quá trình đông máu bằng plasma argon khi sử dụng phương pháp thụt tháo. Trong quá trình theo dõi dài hạn từ 1 đến 5 năm, chảy máu tái phát xảy ra ở 0-8% bệnh nhân."
           },
           {
             "type": "paragraph",
@@ -16679,11 +16547,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Siêu âm nội soi (EUS) cũng có độ nhạy và độ đặc hiệu lần lượt là 88–97% và 96–100%; tuy nhiên, kỹ thuật này có tính xâm lấn."
-          },
-          {
-            "type": "paragraph",
-            "text": "và cần gây mê. Do đó, vai trò của EUS chưa được xác định rõ ràng ở hầu hết các trung tâm có sẵn MRCP. Trước đây, ERCP là phương pháp chẩn đoán được ưu tiên lựa chọn với độ chính xác tương tự như MRCP; tuy nhiên, nó có tỷ lệ biến chứng cao tới 15%, bao gồm viêm đường mật, viêm tụy, thủng và chảy máu. Với độ chính xác được cải thiện và sự sẵn có ngày càng tăng của các phương pháp ít xâm lấn hơn, ERCP không còn được coi là phương pháp chẩn đoán hàng đầu nữa."
+            "text": "Siêu âm nội soi (EUS) cũng có độ nhạy và độ đặc hiệu lần lượt là 88–97% và 96–100%; tuy nhiên, kỹ thuật này có tính xâm lấn và cần gây mê. Do đó, vai trò của EUS chưa được xác định rõ ràng ở hầu hết các trung tâm có sẵn MRCP. Trước đây, ERCP là phương pháp chẩn đoán được ưu tiên lựa chọn với độ chính xác tương tự như MRCP; tuy nhiên, nó có tỷ lệ biến chứng cao tới 15%, bao gồm viêm đường mật, viêm tụy, thủng và chảy máu. Với độ chính xác được cải thiện và sự sẵn có ngày càng tăng của các phương pháp ít xâm lấn hơn, ERCP không còn được coi là phương pháp chẩn đoán hàng đầu nữa."
           },
           {
             "type": "subheading",
@@ -17057,7 +16921,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "loét ruột non.(tiếp theo) Bệnh Celiac Viêm ruột kết mạn tính không rõ nguyên nhân viêm dạ dày ruột tăng bạch cầu ái toan Dị ứng thực phẩm Bệnh ghép chống chủ Ngộ độc kim loại nặng Giảm gammaglobulin máu Thiếu máu cục bộ Viêm ruột lympho bào Suy dinh dưỡng Túi thừa Meckel kèm niêm mạc dạ dày lạc chỗ Bức xạ Suy thận Hội chứng Zollinger-Ellison NSAID, thuốc chống viêm không steroid."
+            "text": "Loét ruột non.(tiếp theo) Bệnh Celiac Viêm ruột kết mạn tính không rõ nguyên nhân viêm dạ dày ruột tăng bạch cầu ái toan Dị ứng thực phẩm Bệnh ghép chống chủ Ngộ độc kim loại nặng Giảm gammaglobulin máu Thiếu máu cục bộ Viêm ruột lympho bào Suy dinh dưỡng Túi thừa Meckel kèm niêm mạc dạ dày lạc chỗ Bức xạ Suy thận Hội chứng Zollinger-Ellison NSAID, thuốc chống viêm không steroid."
           },
           {
             "type": "paragraph",
@@ -17108,7 +16972,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "triển khai. Nên thực hiện một cuộc kiểm tra nội soi đường tiêu hóa trên tiêu chuẩn trước khi sử dụng thiết bị để phát hiện bất kỳ bất thường nào có thể làm phức tạp việc đưa viên nang vào. Các phương pháp đưa viên nang khác bao gồm đặt viên nang vào dạ dày bằng cách đưa nó qua một ống dẫn và sau đó đưa nó vào ruột non bằng cách sử dụng dây thòng lọng hoặc lưới."
+            "text": "Triển khai. Nên thực hiện một cuộc kiểm tra nội soi đường tiêu hóa trên tiêu chuẩn trước khi sử dụng thiết bị để phát hiện bất kỳ bất thường nào có thể làm phức tạp việc đưa viên nang vào. Các phương pháp đưa viên nang khác bao gồm đặt viên nang vào dạ dày bằng cách đưa nó qua một ống dẫn và sau đó đưa nó vào ruột non bằng cách sử dụng dây thòng lọng hoặc lưới."
           },
           {
             "type": "subheading",
@@ -17176,7 +17040,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "ở bệnh nhân nghi ngờ mắc bệnh Crohn ruột non. Đau bụng Tiêu chảy Giảm cân Các bất thường không đặc hiệu trên hình ảnh ruột non Tốc độ lắng máu tăng cao Thiếu máu Nồng độ albumin huyết thanh thấp"
+            "text": "Ở bệnh nhân nghi ngờ mắc bệnh Crohn ruột non. Đau bụng Tiêu chảy Giảm cân Các bất thường không đặc hiệu trên hình ảnh ruột non Tốc độ lắng máu tăng cao Thiếu máu Nồng độ albumin huyết thanh thấp"
           },
           {
             "type": "paragraph",
@@ -17393,7 +17257,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "đến có các dấu hiệu và triệu chứng tắc nghẽn thực quản hoàn toàn hoặc thủng thực quản rõ rệt. Trong hầu hết các trường hợp, việc khai thác bệnh sử cẩn thận sẽ giúp chẩn đoán chính xác. Bệnh sử có thể kém tin cậy hơn ở trẻ em dưới 5 tuổi, người mắc bệnh tâm thần và những bệnh nhân không hợp tác. Ở những đối tượng này, các triệu chứng và các xét nghiệm chẩn đoán quan trọng hơn để làm rõ chẩn đoán."
+            "text": "Đến có các dấu hiệu và triệu chứng tắc nghẽn thực quản hoàn toàn hoặc thủng thực quản rõ rệt. Trong hầu hết các trường hợp, việc khai thác bệnh sử cẩn thận sẽ giúp chẩn đoán chính xác. Bệnh sử có thể kém tin cậy hơn ở trẻ em dưới 5 tuổi, người mắc bệnh tâm thần và những bệnh nhân không hợp tác. Ở những đối tượng này, các triệu chứng và các xét nghiệm chẩn đoán quan trọng hơn để làm rõ chẩn đoán."
           },
           {
             "type": "paragraph",
@@ -17547,11 +17411,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "1. Gây mê an thần — Khi lập kế hoạch lấy dị vật, quyết định đầu tiên là xác định loại gây mê an thần phù hợp nhất cho bệnh nhân. Nhiều bệnh nhân nuốt phải dị vật không phải là ứng cử viên thích hợp cho gây mê an thần tỉnh táo. Tiền sử nghiện rượu, lạm dụng ma túy hoặc một số bệnh lý tâm thần có thể khiến họ khó gây mê và làm tăng nguy cơ biến chứng trong quá trình thực hiện thủ thuật. Gây mê toàn thân với đặt nội khí quản mang lại hiệu quả gây mê sâu hơn."
-          },
-          {
-            "type": "paragraph",
-            "text": "và các biện pháp bảo vệ đường thở bổ sung có thể cần thiết trong một số trường hợp nhất định. 2. Lựa chọn loại nội soi — Quyết định thứ hai liên quan đến việc sử dụng loại nội soi nào. Nội soi nhìn thẳng (một kênh hoặc hai kênh) hoặc nội soi nhìn ngang đều có vai trò riêng, và việc lựa chọn không nên tùy tiện. Nội soi nhìn thẳng có lợi thế hơn nội soi nhìn ngang trong việc quan sát thực quản và hầu hết các phần của dạ dày và ruột non. Nội soi hai kênh cũng đặc biệt hữu ích để loại bỏ các vật thể dài vì các phụ kiện có thể được đưa qua cả hai kênh, điều này có thể giúp định vị vật thể để bắt giữ hoặc giữ nó ở vị trí thẳng để lấy ra."
+            "text": "1. Gây mê an thần — Khi lập kế hoạch lấy dị vật, quyết định đầu tiên là xác định loại gây mê an thần phù hợp nhất cho bệnh nhân. Nhiều bệnh nhân nuốt phải dị vật không phải là ứng cử viên thích hợp cho gây mê an thần tỉnh táo. Tiền sử nghiện rượu, lạm dụng ma túy hoặc một số bệnh lý tâm thần có thể khiến họ khó gây mê và làm tăng nguy cơ biến chứng trong quá trình thực hiện thủ thuật. Gây mê toàn thân với đặt nội khí quản mang lại hiệu quả gây mê sâu hơn và các biện pháp bảo vệ đường thở bổ sung có thể cần thiết trong một số trường hợp nhất định. 2. Lựa chọn loại nội soi — Quyết định thứ hai liên quan đến việc sử dụng loại nội soi nào. Nội soi nhìn thẳng (một kênh hoặc hai kênh) hoặc nội soi nhìn ngang đều có vai trò riêng, và việc lựa chọn không nên tùy tiện. Nội soi nhìn thẳng có lợi thế hơn nội soi nhìn ngang trong việc quan sát thực quản và hầu hết các phần của dạ dày và ruột non. Nội soi hai kênh cũng đặc biệt hữu ích để loại bỏ các vật thể dài vì các phụ kiện có thể được đưa qua cả hai kênh, điều này có thể giúp định vị vật thể để bắt giữ hoặc giữ nó ở vị trí thẳng để lấy ra."
           },
           {
             "type": "paragraph",
@@ -17605,7 +17465,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "ống bao ngoài và đặc biệt hữu ích khi xử lý các dị vật sắc nhọn (Hình 34–4). Mũ chụp bảo vệ được gắn vào đoạn uốn cong của nội soi và được gập lại để tránh làm ảnh hưởng đến khả năng quan sát nội soi. Sau khi dị vật được giữ bằng dụng cụ thích hợp"
+            "text": "Ống bao ngoài và đặc biệt hữu ích khi xử lý các dị vật sắc nhọn (Hình 34–4). Mũ chụp bảo vệ được gắn vào đoạn uốn cong của nội soi và được gập lại để tránh làm ảnh hưởng đến khả năng quan sát nội soi. Sau khi dị vật được giữ bằng dụng cụ thích hợp"
           },
           {
             "type": "image",
@@ -18183,11 +18043,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Ống nội soi siêu âm quét xuyên tâm là dụng cụ đầu tiên được sử dụng khi EUS ra đời vào những năm 1980 (Hình 36–1). Đầu dò siêu âm được gắn ở đầu ống nội soi và xoay 360 độ để cung cấp hình ảnh mặt cắt ngang vuông góc với trục dọc của ống nội soi (Hình 36–2). Hệ thống quang học quan sát nội soi được gắn ở phía gần đầu dò siêu âm và cung cấp góc nhìn xiên của..."
-          },
-          {
-            "type": "paragraph",
-            "text": "lumen. Để khắc phục vấn đề sóng siêu âm truyền qua một lumen chứa đầy không khí, một quả bóng có thể chứa đầy nước được bao quanh đầu dò siêu âm. Nhiều tần số siêu âm khác nhau từ 5 đến 20 MHz được sử dụng. Ống nội soi siêu âm mảng tuyến tính cung cấp hình ảnh siêu âm dọc theo trục dài của ống nội soi, thường là trong một cung 80 đến 105 độ (Hình 36-2 và 36-3). Điều này rất quan trọng để cho phép chụp ảnh đồng thời kim và tổn thương mục tiêu trong quá trình EUS-FNA. Có nhiều loại kim khác nhau, bao gồm kim 19-, 22-, và Kim 25-gauge có thể luồn qua kênh làm việc của nội soi."
+            "text": "Ống nội soi siêu âm quét xuyên tâm là dụng cụ đầu tiên được sử dụng khi EUS ra đời vào những năm 1980 (Hình 36–1). Đầu dò siêu âm được gắn ở đầu ống nội soi và xoay 360 độ để cung cấp hình ảnh mặt cắt ngang vuông góc với trục dọc của ống nội soi (Hình 36–2). Hệ thống quang học quan sát nội soi được gắn ở phía gần đầu dò siêu âm và cung cấp góc nhìn xiên của lumen. Để khắc phục vấn đề sóng siêu âm truyền qua một lumen chứa đầy không khí, một quả bóng có thể chứa đầy nước được bao quanh đầu dò siêu âm. Nhiều tần số siêu âm khác nhau từ 5 đến 20 MHz được sử dụng. Ống nội soi siêu âm mảng tuyến tính cung cấp hình ảnh siêu âm dọc theo trục dài của ống nội soi, thường là trong một cung 80 đến 105 độ (Hình 36-2 và 36-3). Điều này rất quan trọng để cho phép chụp ảnh đồng thời kim và tổn thương mục tiêu trong quá trình EUS-FNA. Có nhiều loại kim khác nhau, bao gồm kim 19-, 22-, và Kim 25-gauge có thể luồn qua kênh làm việc của nội soi."
           },
           {
             "type": "paragraph",
@@ -18228,7 +18084,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "hiện bằng cách bơm bóng ở đầu đầu dò hoặc bằng cách đổ đầy nước vào lòng đường tiêu hóa, hoặc cả hai. Khi đã thiết lập được một giao diện nước đủ tốt, hình ảnh siêu âm nội soi (EUS) nên được thu thập vuông góc với tổn thương cần khảo sát vì hình ảnh xiên thường làm biến dạng thành đường tiêu hóa và dẫn đến kết quả sai lệch."
+            "text": "Hiện bằng cách bơm bóng ở đầu đầu dò hoặc bằng cách đổ đầy nước vào lòng đường tiêu hóa, hoặc cả hai. Khi đã thiết lập được một giao diện nước đủ tốt, hình ảnh siêu âm nội soi (EUS) nên được thu thập vuông góc với tổn thương cần khảo sát vì hình ảnh xiên thường làm biến dạng thành đường tiêu hóa và dẫn đến kết quả sai lệch."
           },
           {
             "type": "paragraph",
@@ -18330,7 +18186,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "đoạn T và N của ung thư đường tiêu hóa. Giai đoạn N Giai đoạn T Phương thức Ung thư thực quản 50% 50–60% CT — 60% THÚ CƯNG 76–90% 75% EUS — 87% EUS-FNA Ung thư dạ dày 77–89% 50–75% CT đa dãy đầu dò 71–83% 52% Chụp cộng hưởng từ (MRI) 65–92% 50–87% EUS Ung thư trực tràng 76% 62% CT Chụp cộng hưởng từ cuộn dây nội trực tràng 75–85% 65–76% 70–88% 64–80% EUS CT, chụp cắt lớp vi tính; EUS, siêu âm nội soi; FNA, chọc hút kim nhỏ; MRI, chụp cộng hưởng từ; PET, chụp cắt lớp phát xạ positron."
+            "text": "Đoạn T và N của ung thư đường tiêu hóa. Giai đoạn N Giai đoạn T Phương thức Ung thư thực quản 50% 50–60% CT — 60% THÚ CƯNG 76–90% 75% EUS — 87% EUS-FNA Ung thư dạ dày 77–89% 50–75% CT đa dãy đầu dò 71–83% 52% Chụp cộng hưởng từ (MRI) 65–92% 50–87% EUS Ung thư trực tràng 76% 62% CT Chụp cộng hưởng từ cuộn dây nội trực tràng 75–85% 65–76% 70–88% 64–80% EUS CT, chụp cắt lớp vi tính; EUS, siêu âm nội soi; FNA, chọc hút kim nhỏ; MRI, chụp cộng hưởng từ; PET, chụp cắt lớp phát xạ positron."
           },
           {
             "type": "paragraph",
@@ -18548,7 +18404,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "U nang tuyến thanh dịch có thể xuất hiện ở bất kỳ vị trí nào trong tuyến tụy, thường gặp ở phụ nữ trên 60 tuổi. Trên hình ảnh X-quang hoặc siêu âm nội soi, chúng thường có dạng vi nang."
+            "text": "U nang tuyến thanh dịch có thể xuất hiện ở bất kỳ vị trí nào trong tuyến tụy, thường gặp ở phụ nữ trên 60 tuổi. Trên hình ảnh X-quang hoặc siêu âm nội soi, chúng thường có dạng vi nang và ít phổ biến hơn là dạng nang lớn hoặc đặc do sự hiện diện của nhiều nang nhỏ tạo nên hình ảnh khối đồng nhất giảm âm. Vôi hóa trung tâm là dấu hiệu đặc trưng nhưng chỉ được thấy ở khoảng 10% u nang tuyến thanh dịch. Sự chuyển dạng ác tính rất hiếm gặp, và những u nang này thường có thể được theo dõi."
           },
           {
             "type": "image",
@@ -18563,10 +18419,6 @@ window.BOOK_CHAPTERS = [
             "caption": "Hình 36–13B. Siêu âm nội soi thành dạ dày — B: Thành dạ dày dày bất thường mất phân tầng.",
             "figureCode": "Hình 36–13B",
             "page": 412
-          },
-          {
-            "type": "paragraph",
-            "text": "và ít phổ biến hơn là dạng nang lớn hoặc đặc do sự hiện diện của nhiều nang nhỏ tạo nên hình ảnh khối đồng nhất giảm âm. Vôi hóa trung tâm là dấu hiệu đặc trưng nhưng chỉ được thấy ở khoảng 10% u nang tuyến thanh dịch. Sự chuyển dạng ác tính rất hiếm gặp, và những u nang này thường có thể được theo dõi."
           },
           {
             "type": "paragraph",
@@ -18612,7 +18464,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "các ổ tăng âm, các dải tăng âm, thùy hóa, nang, vôi hóa, giãn ống chính, ống chính không đều, thành ống chính tăng âm và các nhánh bên có thể nhìn thấy (Hình 36–15). Một nghiên cứu hồi cứu gần đây ghi nhận rằng sự hiện diện của ba hoặc nhiều tiêu chí EUS có độ nhạy 83% và độ đặc hiệu 80% trong chẩn đoán viêm tụy mạn tính."
+            "text": "Các ổ tăng âm, các dải tăng âm, thùy hóa, nang, vôi hóa, giãn ống chính, ống chính không đều, thành ống chính tăng âm và các nhánh bên có thể nhìn thấy (Hình 36–15). Một nghiên cứu hồi cứu gần đây ghi nhận rằng sự hiện diện của ba hoặc nhiều tiêu chí EUS có độ nhạy 83% và độ đặc hiệu 80% trong chẩn đoán viêm tụy mạn tính."
           },
           {
             "type": "image",
@@ -18770,7 +18622,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "ác tính. Tính đặc hiệu Kỹ thuật chẩn đoán Độ nhạy 94% 100% Chất cản quang 80.6% 92.3% Siêu âm đàn hồi (khối u tuyến tụy) 97% 100% DIA/FISH (các loại ung thư khác nhau) 87% 100% Tế bào học tiêu chuẩn DIA, phân tích hình ảnh kỹ thuật số; FISH, lai huỳnh quang tại chỗ."
+            "text": "Ác tính. Tính đặc hiệu Kỹ thuật chẩn đoán Độ nhạy 94% 100% Chất cản quang 80.6% 92.3% Siêu âm đàn hồi (khối u tuyến tụy) 97% 100% DIA/FISH (các loại ung thư khác nhau) 87% 100% Tế bào học tiêu chuẩn DIA, phân tích hình ảnh kỹ thuật số; FISH, lai huỳnh quang tại chỗ."
           },
           {
             "type": "paragraph",
@@ -19075,7 +18927,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "đây. Tỷ lệ phần trăm các trường hợp Gây ra Nguyên nhân do bệnh lý gan (n = 406; 55%)"
+            "text": "Đây. Tỷ lệ phần trăm các trường hợp Gây ra Nguyên nhân do bệnh lý gan (n = 406; 55%)"
           },
           {
             "type": "subheading",
@@ -19083,7 +18935,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "suy giảm chức năng gan."
+            "text": "Suy giảm chức năng gan."
           },
           {
             "type": "subheading",
@@ -19723,7 +19575,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "đến suy gan cấp tính. Các tác nhân đơn lẻ liên quan đến độc tính gan Allopurinol Labetalol Amiodarone Lisinopril Amphetamine/ecstasy Metformin Dapsone Methyldopa Diclofenac Nefazodone Didanosine Axit nicotinic Disulfiram Ofloxacin Efavirenz Phenytoin Etoposide Propylthiouracil Flutamide PZA Gemtuzumab Quetiapine Halothane Thuốc statin Imipramine Sulfonamide Isoflurane Tolcapone Isoniazid Troglitazone Ketoconazole Axit valproic Các tác nhân kết hợp có độc tính cao hơn Amoxicillin–clavulanate Rifampin–isoniazid Trimethoprim–sulfamethoxazole Các sản phẩm thảo dược/thực phẩm chức năng có liên quan đến độc tính đối với gan."
+            "text": "Đến suy gan cấp tính. Các tác nhân đơn lẻ liên quan đến độc tính gan Allopurinol Labetalol Amiodarone Lisinopril Amphetamine/ecstasy Metformin Dapsone Methyldopa Diclofenac Nefazodone Didanosine Axit nicotinic Disulfiram Ofloxacin Efavirenz Phenytoin Etoposide Propylthiouracil Flutamide PZA Gemtuzumab Quetiapine Halothane Thuốc statin Imipramine Sulfonamide Isoflurane Tolcapone Isoniazid Troglitazone Ketoconazole Axit valproic Các tác nhân kết hợp có độc tính cao hơn Amoxicillin–clavulanate Rifampin–isoniazid Trimethoprim–sulfamethoxazole Các sản phẩm thảo dược/thực phẩm chức năng có liên quan đến độc tính đối với gan."
           },
           {
             "type": "paragraph",
@@ -19841,11 +19693,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Các xét nghiệm chẩn đoán phù hợp với các tình huống lâm sàng khác nhau phát hiện các kháng nguyên và kháng thể virus đặc hiệu trong huyết thanh bằng phương pháp miễn dịch enzyme nhạy hoặc phương pháp miễn dịch phóng xạ. Những cân nhắc chung Mặc dù các virus viêm gan đã được nghiên cứu kỹ lưỡng, nhưng cơ chế bệnh sinh, chẩn đoán và điều trị viêm gan virus mạn tính vẫn tiếp tục là trọng tâm của nghiên cứu. Các xét nghiệm nhạy và đặc hiệu hiện có sẵn cho cả năm dạng (A đến E) của viêm gan virus (Bảng 39–1). Tuy nhiên, ít nhất 5–20% trường hợp viêm gan cấp tính và mạn tính không thể quy cho bất kỳ dạng viêm gan virus nào đã biết và dường như không phải do các tình trạng nhiễm độc, chuyển hóa hoặc di truyền gây ra. Chúng bao gồm 5–20% trường hợp viêm gan virus cấp tính, 10–20% trường hợp viêm gan mạn tính và khoảng 50% trường hợp viêm gan tối cấp. Liệu có thêm các virus chưa được xác định nào gây ra bệnh gan cấp tính hoặc mạn tính hay không vẫn là một câu hỏi chưa được giải đáp; cho đến nay, bất chấp những nghiên cứu chuyên sâu, chưa có virus viêm gan nào khác được xác định. Chương này tập trung vào các đặc điểm lâm sàng của năm dạng đã biết."
-          },
-          {
-            "type": "paragraph",
-            "text": "các loại vi rút gây ra hầu hết các trường hợp viêm gan cấp tính và mãn tính đã được xác định (Bảng Biểu hiện lâm sàng"
+            "text": "Các xét nghiệm chẩn đoán phù hợp với các tình huống lâm sàng khác nhau phát hiện các kháng nguyên và kháng thể virus đặc hiệu trong huyết thanh bằng phương pháp miễn dịch enzyme nhạy hoặc phương pháp miễn dịch phóng xạ. Những cân nhắc chung Mặc dù các virus viêm gan đã được nghiên cứu kỹ lưỡng, nhưng cơ chế bệnh sinh, chẩn đoán và điều trị viêm gan virus mạn tính vẫn tiếp tục là trọng tâm của nghiên cứu. Các xét nghiệm nhạy và đặc hiệu hiện có sẵn cho cả năm dạng (A đến E) của viêm gan virus (Bảng 39–1). Tuy nhiên, ít nhất 5–20% trường hợp viêm gan cấp tính và mạn tính không thể quy cho bất kỳ dạng viêm gan virus nào đã biết và dường như không phải do các tình trạng nhiễm độc, chuyển hóa hoặc di truyền gây ra. Chúng bao gồm 5–20% trường hợp viêm gan virus cấp tính, 10–20% trường hợp viêm gan mạn tính và khoảng 50% trường hợp viêm gan tối cấp. Liệu có thêm các virus chưa được xác định nào gây ra bệnh gan cấp tính hoặc mạn tính hay không vẫn là một câu hỏi chưa được giải đáp; cho đến nay, bất chấp những nghiên cứu chuyên sâu, chưa có virus viêm gan nào khác được xác định. Chương này tập trung vào các đặc điểm lâm sàng của năm dạng đã biết các loại vi rút gây ra hầu hết các trường hợp viêm gan cấp tính và mãn tính đã được xác định (Bảng Biểu hiện lâm sàng"
           },
           {
             "type": "subheading",
@@ -19881,7 +19729,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "không có triệu chứng lâm sàng. Nhiễm trùng mãn Không có 90% trẻ sơ sinh, 50% tính trẻ nhỏ, 20% trẻ em, < 1% người lớn HBV, virus viêm gan B. Đối với những bệnh nhân bị ứ mật nghiêm trọng (như xảy ra trong viêm gan A và phổ biến hơn nữa là viêm gan E), siêu âm có thể hữu ích trong việc loại trừ tắc nghẽn đường mật ngoài gan."
+            "text": "Không có triệu chứng lâm sàng. Nhiễm trùng mãn Không có 90% trẻ sơ sinh, 50% tính trẻ nhỏ, 20% trẻ em, < 1% người lớn HBV, virus viêm gan B. Đối với những bệnh nhân bị ứ mật nghiêm trọng (như xảy ra trong viêm gan A và phổ biến hơn nữa là viêm gan E), siêu âm có thể hữu ích trong việc loại trừ tắc nghẽn đường mật ngoài gan."
           },
           {
             "type": "paragraph",
@@ -20004,11 +19852,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Các biện pháp chung để ngăn ngừa sự lây lan của nhiễm trùng HAV bao gồm nguồn nước sạch và vệ sinh môi trường đúng cách (ví dụ: xử lý nước thải, loại bỏ nhà ở quá tải, v.v.). Vắc xin HAV bất hoạt có hiệu quả bảo vệ từ 94–100% sau hai liều, với tác dụng phụ không đáng kể. Hai loại vắc xin như vậy đã được cấp phép tại Hoa Kỳ vào năm 1995–1996 và hiện có sẵn trên toàn thế giới. Việc giới thiệu chúng tại Hoa Kỳ trùng hợp với sự suy giảm số ca mắc viêm gan A mới được báo cáo tại Hoa Kỳ từ mức trung bình hàng năm là 28.000 ca trong những năm 1980 và 1990 xuống còn 7.600 ca vào năm 2003. Năm 2006, do các cụm ca viêm gan A còn sót lại, bao gồm cả các trường hợp nặng và thậm chí tử vong ở người lớn khỏe mạnh, Ủy ban Tư vấn về Thực hành Tiêm chủng đã khuyến nghị tiêm phòng viêm gan A định kỳ cho trẻ em 1 tuổi. Các khuyến nghị về tiêm phòng cho những người khác trong các nhóm có nguy cơ mắc viêm gan A cao hơn được liệt kê bên dưới."
-          },
-          {
-            "type": "paragraph",
-            "text": "trong Bảng 39–3. Globulin miễn dịch cũng đã được chứng minh là an toàn và hiệu quả như một biện pháp dự phòng trước và sau khi tiếp xúc với nhiễm trùng HAV. Đối với dự phòng trước khi tiếp xúc, nếu cần bảo vệ ngay lập tức, du khách nên được tiêm chủng thụ động bằng globulin miễn dịch và bắt đầu liệu trình tiêm chủng chủ động bằng vắc xin; trong trường hợp này, tiêm chủng thụ động trước khi tiếp xúc cần một liều globulin miễn dịch tiêm bắp duy nhất (0,02 mL/kg). Đối với dự phòng sau khi tiếp xúc, cùng liều lượng đó, được tiêm trong vòng 10-14 ngày sau khi tiếp xúc, có hiệu quả khoảng 85% và thường ngăn chặn hoặc làm giảm mức độ nghiêm trọng, và làm cho nhiễm trùng HAV không biểu hiện lâm sàng (tạo ra sự kết hợp giữa miễn dịch thụ động và miễn dịch lâu dài sau khi nhiễm trùng cấp tính). Trong trường hợp không có tiêm chủng chủ động đồng thời như vậy, sự bảo vệ thụ động do globulin miễn dịch cung cấp chỉ kéo dài vài tháng."
+            "text": "Các biện pháp chung để ngăn ngừa sự lây lan của nhiễm trùng HAV bao gồm nguồn nước sạch và vệ sinh môi trường đúng cách (ví dụ: xử lý nước thải, loại bỏ nhà ở quá tải, v.v.). Vắc xin HAV bất hoạt có hiệu quả bảo vệ từ 94–100% sau hai liều, với tác dụng phụ không đáng kể. Hai loại vắc xin như vậy đã được cấp phép tại Hoa Kỳ vào năm 1995–1996 và hiện có sẵn trên toàn thế giới. Việc giới thiệu chúng tại Hoa Kỳ trùng hợp với sự suy giảm số ca mắc viêm gan A mới được báo cáo tại Hoa Kỳ từ mức trung bình hàng năm là 28.000 ca trong những năm 1980 và 1990 xuống còn 7.600 ca vào năm 2003. Năm 2006, do các cụm ca viêm gan A còn sót lại, bao gồm cả các trường hợp nặng và thậm chí tử vong ở người lớn khỏe mạnh, Ủy ban Tư vấn về Thực hành Tiêm chủng đã khuyến nghị tiêm phòng viêm gan A định kỳ cho trẻ em 1 tuổi. Các khuyến nghị về tiêm phòng cho những người khác trong các nhóm có nguy cơ mắc viêm gan A cao hơn được liệt kê bên dưới trong Bảng 39–3. Globulin miễn dịch cũng đã được chứng minh là an toàn và hiệu quả như một biện pháp dự phòng trước và sau khi tiếp xúc với nhiễm trùng HAV. Đối với dự phòng trước khi tiếp xúc, nếu cần bảo vệ ngay lập tức, du khách nên được tiêm chủng thụ động bằng globulin miễn dịch và bắt đầu liệu trình tiêm chủng chủ động bằng vắc xin; trong trường hợp này, tiêm chủng thụ động trước khi tiếp xúc cần một liều globulin miễn dịch tiêm bắp duy nhất (0,02 mL/kg). Đối với dự phòng sau khi tiếp xúc, cùng liều lượng đó, được tiêm trong vòng 10-14 ngày sau khi tiếp xúc, có hiệu quả khoảng 85% và thường ngăn chặn hoặc làm giảm mức độ nghiêm trọng, và làm cho nhiễm trùng HAV không biểu hiện lâm sàng (tạo ra sự kết hợp giữa miễn dịch thụ động và miễn dịch lâu dài sau khi nhiễm trùng cấp tính). Trong trường hợp không có tiêm chủng chủ động đồng thời như vậy, sự bảo vệ thụ động do globulin miễn dịch cung cấp chỉ kéo dài vài tháng."
           },
           {
             "type": "subheading",
@@ -20309,7 +20153,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "giai đoạn xơ gan). Mặc dù chưa được chứng minh một cách chắc chắn, dữ liệu cho thấy liệu pháp kháng virus thành công có tiềm năng ngăn ngừa hoặc làm chậm quá trình tiến triển thành xơ gan, suy gan mất bù và thậm chí là ung thư biểu mô tế bào gan (HCC). Các khuyến nghị dành cho bệnh nhân viêm gan B mạn tính đủ điều kiện điều trị được tóm tắt trong Bảng 39–4; sáu liệu pháp đã được phê duyệt và hiện có sẵn để điều trị viêm gan B mạn tính (Bảng 39–5)."
+            "text": "Giai đoạn xơ gan). Mặc dù chưa được chứng minh một cách chắc chắn, dữ liệu cho thấy liệu pháp kháng virus thành công có tiềm năng ngăn ngừa hoặc làm chậm quá trình tiến triển thành xơ gan, suy gan mất bù và thậm chí là ung thư biểu mô tế bào gan (HCC). Các khuyến nghị dành cho bệnh nhân viêm gan B mạn tính đủ điều kiện điều trị được tóm tắt trong Bảng 39–4; sáu liệu pháp đã được phê duyệt và hiện có sẵn để điều trị viêm gan B mạn tính (Bảng 39–5)."
           },
           {
             "type": "paragraph",
@@ -20562,7 +20406,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "bệnh nhân chạy thận nhân tạo, người nhận ghép tạng). Xét nghiệm Western blot tái tổ hợp (RIBA) đã được thay thế bằng xét nghiệm RNA HCV để xác nhận kết quả dương tính với kháng thể kháng HCV. Thông thường, RNA HCV có thể được phát hiện trong huyết thanh từ 7 đến 21 ngày sau khi tiếp xúc bằng một trong ba phương pháp khuếch đại hiện có (PCR, khuếch đại qua trung gian phiên mã [TMA] và DNA chuỗi nhánh [bDNA])."
+            "text": "Bệnh nhân chạy thận nhân tạo, người nhận ghép tạng). Xét nghiệm Western blot tái tổ hợp (RIBA) đã được thay thế bằng xét nghiệm RNA HCV để xác nhận kết quả dương tính với kháng thể kháng HCV. Thông thường, RNA HCV có thể được phát hiện trong huyết thanh từ 7 đến 21 ngày sau khi tiếp xúc bằng một trong ba phương pháp khuếch đại hiện có (PCR, khuếch đại qua trung gian phiên mã [TMA] và DNA chuỗi nhánh [bDNA])."
           },
           {
             "type": "paragraph",
@@ -21129,7 +20973,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "bệnh herpes dạng vi khuẩn, bạch biến, nhược cơ, thiếu máu ác tính và bệnh celiac."
+            "text": "Bệnh herpes dạng vi khuẩn, bạch biến, nhược cơ, thiếu máu ác tính và bệnh celiac."
           },
           {
             "type": "subheading",
@@ -21196,11 +21040,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Deflazacort (một dẫn xuất của prednisolone với nguy cơ loãng xương và đái tháo đường thấp hơn) đã được sử dụng để giúp hạn chế các tác dụng phụ liên quan đến prednisone. Tuy nhiên, không có đủ bằng chứng để chứng minh chúng tương đương hoặc vượt trội hơn."
-          },
-          {
-            "type": "paragraph",
-            "text": "trước khi dùng prednisone. Azathioprine đã được sử dụng như liệu pháp đơn trị để điều trị AIH, nhưng chỉ sau khi đã đạt được và duy trì được sự thuyên giảm, rồi sau đó giảm dần liều corticosteroid. Nhiều bác sĩ không sử dụng azathioprine đơn độc trừ khi có lý do thuyết phục để tránh corticosteroid, vì bằng chứng cho thấy corticosteroid vượt trội hơn nhiều thuốc điều hòa miễn dịch khác trong việc gây ra sự thuyên giảm. Các tác dụng phụ tiềm ẩn của azathioprine bao gồm giảm bạch cầu, viêm tụy và viêm gan do thuốc. Cyclosporine đã được sử dụng với một số kết quả khả quan."
+            "text": "Deflazacort (một dẫn xuất của prednisolone với nguy cơ loãng xương và đái tháo đường thấp hơn) đã được sử dụng để giúp hạn chế các tác dụng phụ liên quan đến prednisone. Tuy nhiên, không có đủ bằng chứng để chứng minh chúng tương đương hoặc vượt trội hơn trước khi dùng prednisone. Azathioprine đã được sử dụng như liệu pháp đơn trị để điều trị AIH, nhưng chỉ sau khi đã đạt được và duy trì được sự thuyên giảm, rồi sau đó giảm dần liều corticosteroid. Nhiều bác sĩ không sử dụng azathioprine đơn độc trừ khi có lý do thuyết phục để tránh corticosteroid, vì bằng chứng cho thấy corticosteroid vượt trội hơn nhiều thuốc điều hòa miễn dịch khác trong việc gây ra sự thuyên giảm. Các tác dụng phụ tiềm ẩn của azathioprine bao gồm giảm bạch cầu, viêm tụy và viêm gan do thuốc. Cyclosporine đã được sử dụng với một số kết quả khả quan."
           },
           {
             "type": "paragraph",
@@ -21232,7 +21072,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "ứng viên phù hợp."
+            "text": "Ứng viên phù hợp."
           },
           {
             "type": "paragraph",
@@ -21391,7 +21231,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "hình thức. Cuối cùng, hướng dẫn về chế độ ăn uống nên nhấn mạnh việc tránh các thực phẩm giàu đồng, bao gồm gan, sô cô la, hải sản và các loại hạt. Roberts EA, Schilsky ML; Khoa Tiêu hóa và Dinh dưỡng, Bệnh viện Nhi đồng Toronto, Ontario, Canada. Hướng dẫn thực hành về bệnh Wilson. Gan học."
+            "text": "Hình thức. Cuối cùng, hướng dẫn về chế độ ăn uống nên nhấn mạnh việc tránh các thực phẩm giàu đồng, bao gồm gan, sô cô la, hải sản và các loại hạt. Roberts EA, Schilsky ML; Khoa Tiêu hóa và Dinh dưỡng, Bệnh viện Nhi đồng Toronto, Ontario, Canada. Hướng dẫn thực hành về bệnh Wilson. Gan học."
           }
         ]
       },
@@ -21410,7 +21250,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "sung vitamin B6, 50 mg mỗi tuần."
+            "text": "Sung vitamin B6, 50 mg mỗi tuần."
           },
           {
             "type": "subheading",
@@ -21454,11 +21294,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Việc đánh giá nồng độ α1-AT thường là bước đầu tiên trong quá trình chẩn đoán bệnh nhân nghi ngờ thiếu hụt α1-AT. Đối với những người có nồng độ α1-AT lưu hành thấp, xét nghiệm mô học (pityping) sẽ được thực hiện để tìm kiếm các alen bất thường."
-          },
-          {
-            "type": "paragraph",
-            "text": "có thể dẫn đến thiếu hụt hoặc hình thành các dạng α1-AT bất thường. Đối với bệnh nhân mắc bệnh gan, cần đánh giá mô học của... Mẫu sinh thiết gan cho thấy sự hiện diện của các hạt cầu dương tính với axit periodic-Schiff và kháng diastase."
+            "text": "Việc đánh giá nồng độ α1-AT thường là bước đầu tiên trong quá trình chẩn đoán bệnh nhân nghi ngờ thiếu hụt α1-AT. Đối với những người có nồng độ α1-AT lưu hành thấp, xét nghiệm mô học (pityping) sẽ được thực hiện để tìm kiếm các alen bất thường có thể dẫn đến thiếu hụt hoặc hình thành các dạng α1-AT bất thường. Đối với bệnh nhân mắc bệnh gan, cần đánh giá mô học của... Mẫu sinh thiết gan cho thấy sự hiện diện của các hạt cầu dương tính với axit periodic-Schiff và kháng diastase."
           },
           {
             "type": "paragraph",
@@ -21502,15 +21338,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Sinh thiết gan để đánh giá nồng độ sắt và chỉ số sắt trong gan được chỉ định nếu nồng độ ferritin huyết thanh > 1000 mcg/dL, các xét nghiệm chức năng gan bất thường hoặc phát hiện gan to khi khám lâm sàng. Những cân nhắc chung Hầu hết các trường hợp bệnh nhiễm sắc tố sắt trên toàn thế giới và hơn 90% trường hợp ở Hoa Kỳ là do di truyền lặn trên nhiễm sắc thể thường với hai bản sao của đột biến chính (C282Y) của gen HFE. Những người có kiểu gen này được gọi là thể đồng hợp tử C282Y. Bệnh này chiếm từ 10 đến 15% dân số người da trắng."
-          },
-          {
-            "type": "paragraph",
-            "text": "là những cá thể dị hợp tử, sở hữu một bản sao của đột biến chính. Đột biến này được cho là có nguồn gốc từ hơn 6000 năm trước trong dòng dõi người Celt hoặc Viking. Người ta đã đưa ra giả thuyết rằng đột biến này có thể có tiềm năng chọn lọc tự nhiên..."
-          },
-          {
-            "type": "paragraph",
-            "text": "có lợi thế tích cực, giúp ngăn ngừa tình trạng thiếu sắt trong điều kiện nguồn tài nguyên khan hiếm như thịt đỏ. Ước tính tỷ lệ mắc bệnh đồng hợp tử đối với đột biến C282Y trong các quần thể có nguồn gốc Bắc Âu cao tới 5 trên 1000 người. Tỷ lệ mắc bệnh thay đổi theo giới tính và sắc tộc. Bệnh phổ biến hơn ở nam giới, điều này được cho là do lượng sắt tiêu thụ trong chế độ ăn uống tăng lên cũng như sự mất sắt ở phụ nữ trong thời kỳ kinh nguyệt. Bệnh hiếm gặp ở người Mỹ gốc Phi, người Mỹ gốc Mexico và..."
+            "text": "Sinh thiết gan để đánh giá nồng độ sắt và chỉ số sắt trong gan được chỉ định nếu nồng độ ferritin huyết thanh > 1000 mcg/dL, các xét nghiệm chức năng gan bất thường hoặc phát hiện gan to khi khám lâm sàng. Những cân nhắc chung Hầu hết các trường hợp bệnh nhiễm sắc tố sắt trên toàn thế giới và hơn 90% trường hợp ở Hoa Kỳ là do di truyền lặn trên nhiễm sắc thể thường với hai bản sao của đột biến chính (C282Y) của gen HFE. Những người có kiểu gen này được gọi là thể đồng hợp tử C282Y. Bệnh này chiếm từ 10 đến 15% dân số người da trắng là những cá thể dị hợp tử, sở hữu một bản sao của đột biến chính. Đột biến này được cho là có nguồn gốc từ hơn 6000 năm trước trong dòng dõi người Celt hoặc Viking. Người ta đã đưa ra giả thuyết rằng đột biến này có thể có tiềm năng chọn lọc tự nhiên có lợi thế tích cực, giúp ngăn ngừa tình trạng thiếu sắt trong điều kiện nguồn tài nguyên khan hiếm như thịt đỏ. Ước tính tỷ lệ mắc bệnh đồng hợp tử đối với đột biến C282Y trong các quần thể có nguồn gốc Bắc Âu cao tới 5 trên 1000 người. Tỷ lệ mắc bệnh thay đổi theo giới tính và sắc tộc. Bệnh phổ biến hơn ở nam giới, điều này được cho là do lượng sắt tiêu thụ trong chế độ ăn uống tăng lên cũng như sự mất sắt ở phụ nữ trong thời kỳ kinh nguyệt. Bệnh hiếm gặp ở người Mỹ gốc Phi, người Mỹ gốc Mexico và..."
           },
           {
             "type": "paragraph",
@@ -21617,7 +21445,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "đột biến gen khác đã được xác định gây ra tình trạng thừa di truyền lặn trên nhiễm sắc thể thường với kiểu hình giống với bệnh nhiễm sắt di truyền liên quan đến gen H Đó là gen HJV trên nhiễm sắc thể 1, gen HAMP trên nhiễm thể 19 và gen TfR2 trên nhiễm sắc thể 7. Cả ba đột biến n"
+            "text": "Đột biến gen khác đã được xác định gây ra tình trạng thừa di truyền lặn trên nhiễm sắc thể thường với kiểu hình giống với bệnh nhiễm sắt di truyền liên quan đến gen H Đó là gen HJV trên nhiễm sắc thể 1, gen HAMP trên nhiễm thể 19 và gen TfR2 trên nhiễm sắc thể 7. Cả ba đột biến n"
           },
           {
             "type": "subheading",
@@ -21641,7 +21469,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "cidin. Điều này dẫn đến các tác dụng tương tự như nồng độ hepcidin thấp với sự phân bố sắt chủ yếu ở tế bào gan, tương tự như bệnh liên quan đến HFE. Việc nhận biết các gen khác nhau này và ảnh hưởng của protein của chúng đến quá trình chuyển hóa sắt đã dẫn đến một phân loại mới về hội chứng thừa sắt trong cơ sở dữ liệu Di truyền Mendel trực tuyến ở người (OMIM) (xem Bảng 41–1)."
+            "text": "Cidin. Điều này dẫn đến các tác dụng tương tự như nồng độ hepcidin thấp với sự phân bố sắt chủ yếu ở tế bào gan, tương tự như bệnh liên quan đến HFE. Việc nhận biết các gen khác nhau này và ảnh hưởng của protein của chúng đến quá trình chuyển hóa sắt đã dẫn đến một phân loại mới về hội chứng thừa sắt trong cơ sở dữ liệu Di truyền Mendel trực tuyến ở người (OMIM) (xem Bảng 41–1)."
           },
           {
             "type": "paragraph",
@@ -21653,7 +21481,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "quá tải, trong khi đó, chỉ riêng đột biến HFE hoặc TfR2 dẫn đến kiểu hình nhẹ hơn, phát triển muộn hơn trong cuộc sống, hoặc thậm chí không phát triển. Hiện nay, rõ ràng không chỉ các đột biến ở nhiều gen có thể dẫn đến kiểu hình bệnh nhiễm sắc tố sắt mà còn nhiều tổ hợp đột biến khác nhau có thể chịu trách nhiệm cho sự biểu hiện khác nhau của bệnh."
+            "text": "Quá tải, trong khi đó, chỉ riêng đột biến HFE hoặc TfR2 dẫn đến kiểu hình nhẹ hơn, phát triển muộn hơn trong cuộc sống, hoặc thậm chí không phát triển. Hiện nay, rõ ràng không chỉ các đột biến ở nhiều gen có thể dẫn đến kiểu hình bệnh nhiễm sắc tố sắt mà còn nhiều tổ hợp đột biến khác nhau có thể chịu trách nhiệm cho sự biểu hiện khác nhau của bệnh."
           },
           {
             "type": "paragraph",
@@ -21856,11 +21684,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Người Ai Cập cổ đại đã nhận thấy điều này và liên kết việc sử dụng bia với nhiều yếu tố khác nhau."
-          },
-          {
-            "type": "paragraph",
-            "text": "với bệnh cổ trướng, và người Hy Lạp cổ đại đã mô tả mối liên hệ giữa bệnh này với chứng vàng da và xuất huyết đường tiêu hóa."
+            "text": "Người Ai Cập cổ đại đã nhận thấy điều này và liên kết việc sử dụng bia với nhiều yếu tố khác nhau với bệnh cổ trướng, và người Hy Lạp cổ đại đã mô tả mối liên hệ giữa bệnh này với chứng vàng da và xuất huyết đường tiêu hóa."
           },
           {
             "type": "subheading",
@@ -22142,7 +21966,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "đối với bệnh gan do rượu. Cần có thêm nghiên cứu Hiệu quả đã Liệu pháp không hiệu quả được chứng minh Corticosteroid Yếu tố chống hoại tử Vitamin E khối u SAMe Polyenylphosphatidylcholine Propylthiouracil Cây kế sữa Thuốc tăng cường thể chất Disulfiram Yếu tố dự báo thành công lâu dài. Bệnh nhân nhiễm HCV mãn tính nên kiêng hoàn toàn rượu bia do nguy cơ làm bệnh gan tiến triển nhanh."
+            "text": "Đối với bệnh gan do rượu. Cần có thêm nghiên cứu Hiệu quả đã Liệu pháp không hiệu quả được chứng minh Corticosteroid Yếu tố chống hoại tử Vitamin E khối u SAMe Polyenylphosphatidylcholine Propylthiouracil Cây kế sữa Thuốc tăng cường thể chất Disulfiram Yếu tố dự báo thành công lâu dài. Bệnh nhân nhiễm HCV mãn tính nên kiêng hoàn toàn rượu bia do nguy cơ làm bệnh gan tiến triển nhanh."
           },
           {
             "type": "subheading",
@@ -22297,7 +22121,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "bệnh nhiễm trùng này ảnh hưởng đến 1,8% dân số Hoa Kỳ. Các nghiên cứu dựa trên dân số đã chỉ ra rằng NAFLD phổ biến hơn ở nam giới so với nữ giới. Bệnh này phổ biến hơn ở người gốc Tây Ban Nha so với người da trắng và phổ biến hơn ở người da trắng so với người da đen. Người ta cho rằng tỷ lệ mắc NAFLD sẽ tăng lên theo thời gian song song với sự gia tăng của dịch bệnh."
+            "text": "Bệnh nhiễm trùng này ảnh hưởng đến 1,8% dân số Hoa Kỳ. Các nghiên cứu dựa trên dân số đã chỉ ra rằng NAFLD phổ biến hơn ở nam giới so với nữ giới. Bệnh này phổ biến hơn ở người gốc Tây Ban Nha so với người da trắng và phổ biến hơn ở người da trắng so với người da đen. Người ta cho rằng tỷ lệ mắc NAFLD sẽ tăng lên theo thời gian song song với sự gia tăng của dịch bệnh."
           },
           {
             "type": "subheading",
@@ -22305,7 +22129,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "đường và tăng lipid máu Kháng insulin là yếu tố nguy cơ quan trọng nhất dẫn đến bệnh gan nhiễm mỡ không do rượu (NAFLD). Vì kháng insulin cũng là dấu hiệu đặc trưng của hội chứng chuyển hóa, nên không có gì ngạc nhiên khi có mối liên hệ chặt chẽ giữa NAFLD và hội chứng chuyển hóa. Thực tế, gan nhiễm mỡ có thể chỉ đơn giản là biểu hiện ở gan của hội chứng chuyển hóa. Hội chứng chuyển hóa thường được định nghĩa là sự cùng tồn tại của ba hoặc nhiều hơn các dấu hiệu sau:"
+            "text": "Đường và tăng lipid máu Kháng insulin là yếu tố nguy cơ quan trọng nhất dẫn đến bệnh gan nhiễm mỡ không do rượu (NAFLD). Vì kháng insulin cũng là dấu hiệu đặc trưng của hội chứng chuyển hóa, nên không có gì ngạc nhiên khi có mối liên hệ chặt chẽ giữa NAFLD và hội chứng chuyển hóa. Thực tế, gan nhiễm mỡ có thể chỉ đơn giản là biểu hiện ở gan của hội chứng chuyển hóa. Hội chứng chuyển hóa thường được định nghĩa là sự cùng tồn tại của ba hoặc nhiều hơn các dấu hiệu sau:"
           },
           {
             "type": "paragraph",
@@ -22603,7 +22427,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "ngắn Lactulose làm giảm nồng độ. Không có sự tương quan giữa nồng độ trong huyết tương và mức độ bệnh não gan. Hiệu ứng hiệp đồng với NH3 Mercaptan Không có sự tương quan giữa nồng độ trong huyết tương và mức độ bệnh não gan."
+            "text": "Ngắn Lactulose làm giảm nồng độ. Không có sự tương quan giữa nồng độ trong huyết tương và mức độ bệnh não gan. Hiệu ứng hiệp đồng với NH3 Mercaptan Không có sự tương quan giữa nồng độ trong huyết tương và mức độ bệnh não gan."
           },
           {
             "type": "paragraph",
@@ -22667,7 +22491,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "thống cửa mạn tính (PSE). Tiêu chí chẩn đoán thông thường Bệnh gan mạn tính đã được ghi nhận Bằng chứng về sự thông nối tĩnh mạch cửa-hệ thống"
+            "text": "Thống cửa mạn tính (PSE). Tiêu chí chẩn đoán thông thường Bệnh gan mạn tính đã được ghi nhận Bằng chứng về sự thông nối tĩnh mạch cửa-hệ thống"
           },
           {
             "type": "bullet",
@@ -22753,7 +22577,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "năng điều khiển xe và khả năng thích ứng với các tình huống giao thông. Thực tế, người hướng dẫn đã phải can thiệp vào việc lái xe của 5 trong số 14 bệnh nhân mắc MHE để tránh tai nạn. Điều quan trọng cần nhấn mạnh là khả năng lái xe có thể bị suy giảm rõ rệt ở những bệnh nhân xơ gan và MHE, và những bệnh nhân này cùng gia đình của họ nên được thông báo về nguy cơ này."
+            "text": "Năng điều khiển xe và khả năng thích ứng với các tình huống giao thông. Thực tế, người hướng dẫn đã phải can thiệp vào việc lái xe của 5 trong số 14 bệnh nhân mắc MHE để tránh tai nạn. Điều quan trọng cần nhấn mạnh là khả năng lái xe có thể bị suy giảm rõ rệt ở những bệnh nhân xơ gan và MHE, và những bệnh nhân này cùng gia đình của họ nên được thông báo về nguy cơ này."
           },
           {
             "type": "paragraph",
@@ -22808,11 +22632,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Rifaximin Thuốc kháng sinh hấp thu kém (200 mg, 3 lần/ngày) Các phương pháp điều trị khác Kẽm Không có thử nghiệm lâm sàng ngẫu nhiên quy mô lớn. Natri benzoat. Một vài thử nghiệm nhỏ cho thấy liều dùng 5,0 g hai lần mỗi ngày là phù hợp."
-          },
-          {
-            "type": "paragraph",
-            "text": "có lợi; không có thử nghiệm lâm sàng ngẫu nhiên quy mô lớn. Vancomycin Chỉ thử nghiệm quy mô nhỏ RCT, thử nghiệm đối chứng ngẫu nhiên."
+            "text": "Rifaximin Thuốc kháng sinh hấp thu kém (200 mg, 3 lần/ngày) Các phương pháp điều trị khác Kẽm Không có thử nghiệm lâm sàng ngẫu nhiên quy mô lớn. Natri benzoat. Một vài thử nghiệm nhỏ cho thấy liều dùng 5,0 g hai lần mỗi ngày là phù hợp có lợi; không có thử nghiệm lâm sàng ngẫu nhiên quy mô lớn. Vancomycin Chỉ thử nghiệm quy mô nhỏ RCT, thử nghiệm đối chứng ngẫu nhiên."
           },
           {
             "type": "paragraph",
@@ -22888,7 +22708,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "áp tĩnh mạch cửa Xơ gan Viêm gan do rượu Viêm gan tối cấp và viêm gan bán tối cấp Bệnh tắc nghẽn tĩnh mạch gan (bao gồm hội chứng Budd-Chiari) Suy tim sung huyết Viêm màng ngoài tim co thắt Hạ albumin máu Hội chứng thận hư Bệnh ruột mất protein Suy dinh dưỡng nghiêm trọng Bệnh lý phúc mạc Tràn dịch màng bụng ác tính (carcinomatosis mesothelioma) Bệnh lý buồng trứng (ung thư buồng trứng, u lành tính) Viêm phúc mạc nhiễm trùng (lao, nấm, v.v.) Viêm dạ dày ruột tăng bạch cầu ái toan viêm phúc mạc u hạt tinh bột Bệnh sarcoidosis hiếm gặp, bệnh Whipple Bệnh khác Bệnh phù niêm Tràn dịch ổ bụng do tuyến tụy (nang giả, ống dẫn bị gián đoạn) Tràn dịch ổ bụng do thận Tràn dịch dưỡng chấp ổ bụng (u lympho, giãn mạch bạch huyết ruột, v.v.) Tràn dịch dưỡng chấp ổ bụng giả (màu đục) Tuy nhiên, ở những bệnh nhân bị cổ trướng kháng trị, mặc dù thể tích nội mạch đã tăng lên, nồng độ renin huyết thanh, ADH, aldosterone và norepinephrine vẫn tăng cao một cách bất thường."
+            "text": "Áp tĩnh mạch cửa Xơ gan Viêm gan do rượu Viêm gan tối cấp và viêm gan bán tối cấp Bệnh tắc nghẽn tĩnh mạch gan (bao gồm hội chứng Budd-Chiari) Suy tim sung huyết Viêm màng ngoài tim co thắt Hạ albumin máu Hội chứng thận hư Bệnh ruột mất protein Suy dinh dưỡng nghiêm trọng Bệnh lý phúc mạc Tràn dịch màng bụng ác tính (carcinomatosis mesothelioma) Bệnh lý buồng trứng (ung thư buồng trứng, u lành tính) Viêm phúc mạc nhiễm trùng (lao, nấm, v.v.) Viêm dạ dày ruột tăng bạch cầu ái toan viêm phúc mạc u hạt tinh bột Bệnh sarcoidosis hiếm gặp, bệnh Whipple Bệnh khác Bệnh phù niêm Tràn dịch ổ bụng do tuyến tụy (nang giả, ống dẫn bị gián đoạn) Tràn dịch ổ bụng do thận Tràn dịch dưỡng chấp ổ bụng (u lympho, giãn mạch bạch huyết ruột, v.v.) Tràn dịch dưỡng chấp ổ bụng giả (màu đục) Tuy nhiên, ở những bệnh nhân bị cổ trướng kháng trị, mặc dù thể tích nội mạch đã tăng lên, nồng độ renin huyết thanh, ADH, aldosterone và norepinephrine vẫn tăng cao một cách bất thường."
           },
           {
             "type": "paragraph",
@@ -22952,11 +22772,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Chẩn đoán xơ gan có thể được thực hiện dựa trên hai dấu hiệu lâm sàng và hai kết quả xét nghiệm. Hai dấu hiệu lâm sàng đó là run tay và cổ trướng; hai kết quả xét nghiệm là hạ albumin máu (nồng độ albumin huyết thanh < 2,8 g/dL)."
-          },
-          {
-            "type": "paragraph",
-            "text": "và kéo dài thời gian prothrombin (tỷ lệ chuẩn hóa quốc tế [INR] > 1,6). Tuy nhiên, sự hiện diện của các dấu hiệu thực thể “kinh điển” (ví dụ: sườn phình to, tiếng gõ đục di chuyển và sóng dịch) chỉ chính xác khoảng 60-70% trong việc dự đoán sự hiện diện của cổ trướng."
+            "text": "Chẩn đoán xơ gan có thể được thực hiện dựa trên hai dấu hiệu lâm sàng và hai kết quả xét nghiệm. Hai dấu hiệu lâm sàng đó là run tay và cổ trướng; hai kết quả xét nghiệm là hạ albumin máu (nồng độ albumin huyết thanh < 2,8 g/dL) và kéo dài thời gian prothrombin (tỷ lệ chuẩn hóa quốc tế [INR] > 1,6). Tuy nhiên, sự hiện diện của các dấu hiệu thực thể “kinh điển” (ví dụ: sườn phình to, tiếng gõ đục di chuyển và sóng dịch) chỉ chính xác khoảng 60-70% trong việc dự đoán sự hiện diện của cổ trướng."
           },
           {
             "type": "subheading",
@@ -22964,7 +22780,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "để xác định nguyên nhân. Thông số hữu ích nhất để phân loại cổ trướng là độ chênh lệch albumin giữa huyết thanh và dịch ổ bụng (SAAG), được tính bằng cách trừ nồng độ albumin trong dịch ổ bụng khỏi nồng độ albumin trong huyết thanh."
+            "text": "Để xác định nguyên nhân. Thông số hữu ích nhất để phân loại cổ trướng là độ chênh lệch albumin giữa huyết thanh và dịch ổ bụng (SAAG), được tính bằng cách trừ nồng độ albumin trong dịch ổ bụng khỏi nồng độ albumin trong huyết thanh."
           },
           {
             "type": "paragraph",
@@ -23059,7 +22875,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "đường tĩnh mạch cảnh (TIPS) để điều trị cổ trướng kháng trị. Chọc hút dịch màng bụng MẸO (N = 156) (N = 149) Tràn dịch ổ bụng tái phát 139 (89%) 63 (42%) Cái chết 78 (50%) 65 (44%) Tỷ lệ sống sót không cần ghép tạng 28% sau 36 tháng theo phương pháp 38% thống kê bảo hiểm nhân thọ."
+            "text": "Đường tĩnh mạch cảnh (TIPS) để điều trị cổ trướng kháng trị. Chọc hút dịch màng bụng MẸO (N = 156) (N = 149) Tràn dịch ổ bụng tái phát 139 (89%) 63 (42%) Cái chết 78 (50%) 65 (44%) Tỷ lệ sống sót không cần ghép tạng 28% sau 36 tháng theo phương pháp 38% thống kê bảo hiểm nhân thọ."
           },
           {
             "type": "subheading",
@@ -23131,7 +22947,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "tự phát (SBP).a Đặc điểm lâm sàngb % Bệnh nhân 69 Sốt 59 Đau bụng 54 Trạng thái tinh thần thay đổi 49 Đau vùng bụng 32 Tiêu chảy 30 Đảo 21 Hạ huyết áp 17 Hạ thân nhiệt a. Biểu hiện lâm sàng có thể khác nhau, từ ít triệu chứng hoặc không có triệu chứng đến đau bụng dữ dội và sốt. b. Các dấu hiệu và triệu chứng ở 489 bệnh nhân mắc SBP."
+            "text": "Tự phát (SBP).a Đặc điểm lâm sàngb % Bệnh nhân 69 Sốt 59 Đau bụng 54 Trạng thái tinh thần thay đổi 49 Đau vùng bụng 32 Tiêu chảy 30 Đảo 21 Hạ huyết áp 17 Hạ thân nhiệt a. Biểu hiện lâm sàng có thể khác nhau, từ ít triệu chứng hoặc không có triệu chứng đến đau bụng dữ dội và sốt. b. Các dấu hiệu và triệu chứng ở 489 bệnh nhân mắc SBP."
           },
           {
             "type": "paragraph",
@@ -23143,7 +22959,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "đầu tiên (SBP). Tham số Giá trị dự báo huyết áp tâm thu Bilirubin > 2,5 mg/dL Thời gian prothrombin (INR) > 1.6 Tổng lượng protein trong dịch cổ trướng < 1,0 g/dL < 130 Natri huyết thanh < 2.6 Albumin huyết thanh < 100,000 Tiểu cầu Có 40% khả năng mắc SBP. Do đó, tất cả bệnh nhân xơ gan có tiền sử xuất huyết tiêu hóa gần đây nên được điều trị dự phòng bằng kháng sinh để ngăn ngừa SBP."
+            "text": "Đầu tiên (SBP). Tham số Giá trị dự báo huyết áp tâm thu Bilirubin > 2,5 mg/dL Thời gian prothrombin (INR) > 1.6 Tổng lượng protein trong dịch cổ trướng < 1,0 g/dL < 130 Natri huyết thanh < 2.6 Albumin huyết thanh < 100,000 Tiểu cầu Có 40% khả năng mắc SBP. Do đó, tất cả bệnh nhân xơ gan có tiền sử xuất huyết tiêu hóa gần đây nên được điều trị dự phòng bằng kháng sinh để ngăn ngừa SBP."
           },
           {
             "type": "subheading",
@@ -23238,11 +23054,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Suy giảm chức năng thận (creatinin huyết thanh > 1,5 mg/dL) nhưng không đáp ứng tiêu chí của bệnh thận mạn tính loại 1. Suy thận trước thận là tình trạng tiền thiếu máu cục bộ và có thể dẫn đến hoại tử ống thận do thiếu máu cục bộ."
-          },
-          {
-            "type": "paragraph",
-            "text": "những nỗ lực không hiệu quả nhằm tăng thể tích. Hậu quả này xảy ra một phần do giảm sức cản mạch máu toàn thân và giãn mạch tiểu động mạch tạng. Sự giãn mạch tạng là kết quả của việc tăng tổng hợp oxit nitric. Sự kết hợp của giảm sức cản mạch máu toàn thân"
+            "text": "Suy giảm chức năng thận (creatinin huyết thanh > 1,5 mg/dL) nhưng không đáp ứng tiêu chí của bệnh thận mạn tính loại 1. Suy thận trước thận là tình trạng tiền thiếu máu cục bộ và có thể dẫn đến hoại tử ống thận do thiếu máu cục bộ những nỗ lực không hiệu quả nhằm tăng thể tích. Hậu quả này xảy ra một phần do giảm sức cản mạch máu toàn thân và giãn mạch tiểu động mạch tạng. Sự giãn mạch tạng là kết quả của việc tăng tổng hợp oxit nitric. Sự kết hợp của giảm sức cản mạch máu toàn thân"
           },
           {
             "type": "paragraph",
@@ -23405,7 +23217,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "xơ gan (Bảng 47–1). Xuất huyết giãn tĩnh mạch, viêm phúc mạc do vi khuẩn tự phát và hội chứng gan thận là những nguyên nhân chính gây ra tỷ lệ mắc bệnh và tử vong cao ở bệnh nhân xơ gan. Giãn tĩnh mạch thực quản phát triển với tỷ lệ 5–8% mỗi năm ở bệnh nhân xơ gan và tăng áp lực tĩnh mạch cửa, và có tới 80% bệnh nhân xơ gan cuối cùng sẽ phát triển biến chứng này. Xuất huyết do giãn tĩnh mạch xảy ra ở 25–35% bệnh nhân xơ gan và có giãn tĩnh mạch thực quản-dạ dày lớn. Phần lớn các trường hợp chảy máu xảy ra trong năm đầu tiên."
+            "text": "Xơ gan (Bảng 47–1). Xuất huyết giãn tĩnh mạch, viêm phúc mạc do vi khuẩn tự phát và hội chứng gan thận là những nguyên nhân chính gây ra tỷ lệ mắc bệnh và tử vong cao ở bệnh nhân xơ gan. Giãn tĩnh mạch thực quản phát triển với tỷ lệ 5–8% mỗi năm ở bệnh nhân xơ gan và tăng áp lực tĩnh mạch cửa, và có tới 80% bệnh nhân xơ gan cuối cùng sẽ phát triển biến chứng này. Xuất huyết do giãn tĩnh mạch xảy ra ở 25–35% bệnh nhân xơ gan và có giãn tĩnh mạch thực quản-dạ dày lớn. Phần lớn các trường hợp chảy máu xảy ra trong năm đầu tiên."
           },
           {
             "type": "paragraph",
@@ -23417,11 +23229,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Tăng áp lực tĩnh mạch cửa phát triển do hai yếu tố chính: (1) tăng sức cản trong gan, và (2) tăng lưu lượng máu tĩnh mạch cửa. Trong xơ gan, sự tương tác giữa tăng lưu lượng máu tĩnh mạch cửa và tăng sức cản mạch máu gan và mạch máu bàng hệ cửa dẫn đến một chu kỳ làm trầm trọng thêm tình trạng tăng áp lực tĩnh mạch cửa. Sự giãn mạch toàn thân xảy ra do sự giải phóng tăng lên của các chất giãn mạch nội tiết thần kinh (ví dụ: oxit nitric, glucagon, yếu tố hoại tử khối u, prostaglandin, và các cytokine khác) dẫn đến hệ tuần hoàn hoạt động quá mức. Điều này càng trở nên phức tạp hơn do sự hình thành mạch máu mới, làm tăng lưu lượng máu nội tạng. Sức cản tăng lên một phần là do sự xâm lấn của các xoang mạch, sự lắng đọng collagen, sự cắt tỉa cây mạch máu và sự tái tạo dạng nốt. Những yếu tố này, cùng với sự biểu hiện quá mức của các chất co mạch nội sinh (ví dụ: endothelin và leukotriene) và sự sản xuất không đủ các chất giãn mạch nội sinh (chủ yếu là oxit nitric), chịu trách nhiệm cho sự gia tăng sức cản trong gan và sức cản bàng hệ cửa, dẫn đến sự phát triển của cổ trướng hoặc tràn dịch màng phổi, hoặc cả hai, và sự hình thành giãn tĩnh mạch thực quản."
-          },
-          {
-            "type": "paragraph",
-            "text": "và bệnh lý dạ dày do tăng áp lực tĩnh mạch cửa (PHG). Mục tiêu của điều trị"
+            "text": "Tăng áp lực tĩnh mạch cửa phát triển do hai yếu tố chính: (1) tăng sức cản trong gan, và (2) tăng lưu lượng máu tĩnh mạch cửa. Trong xơ gan, sự tương tác giữa tăng lưu lượng máu tĩnh mạch cửa và tăng sức cản mạch máu gan và mạch máu bàng hệ cửa dẫn đến một chu kỳ làm trầm trọng thêm tình trạng tăng áp lực tĩnh mạch cửa. Sự giãn mạch toàn thân xảy ra do sự giải phóng tăng lên của các chất giãn mạch nội tiết thần kinh (ví dụ: oxit nitric, glucagon, yếu tố hoại tử khối u, prostaglandin, và các cytokine khác) dẫn đến hệ tuần hoàn hoạt động quá mức. Điều này càng trở nên phức tạp hơn do sự hình thành mạch máu mới, làm tăng lưu lượng máu nội tạng. Sức cản tăng lên một phần là do sự xâm lấn của các xoang mạch, sự lắng đọng collagen, sự cắt tỉa cây mạch máu và sự tái tạo dạng nốt. Những yếu tố này, cùng với sự biểu hiện quá mức của các chất co mạch nội sinh (ví dụ: endothelin và leukotriene) và sự sản xuất không đủ các chất giãn mạch nội sinh (chủ yếu là oxit nitric), chịu trách nhiệm cho sự gia tăng sức cản trong gan và sức cản bàng hệ cửa, dẫn đến sự phát triển của cổ trướng hoặc tràn dịch màng phổi, hoặc cả hai, và sự hình thành giãn tĩnh mạch thực quản và bệnh lý dạ dày do tăng áp lực tĩnh mạch cửa (PHG). Mục tiêu của điều trị"
           },
           {
             "type": "subheading",
@@ -23493,7 +23301,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "cửa: Độ chênh áp lực tĩnh mạch gan Đo độ chênh áp tĩnh mạch gan (HVPG) cung cấp thông tin cho việc chẩn đoán, tiên lượng và quản lý tăng áp tĩnh mạch cửa. HVPG là sự khác biệt giữa áp lực tĩnh mạch gan bị tắc nghẽn và áp lực tĩnh mạch gan tự do. Áp lực tĩnh mạch cửa bình thường (HVPG) nằm trong khoảng từ 1 đến 5 mm Hg, với giá trị lớn hơn 5 mm Hg cho thấy sự hiện diện của tăng áp tĩnh mạch cửa. Ở bệnh nhân xơ gan xoang, HVPG dự đoán chính xác độ chênh áp tĩnh mạch cửa. HVPG lớn hơn 10 mm Hg là dấu hiệu dự báo sự phát triển của giãn tĩnh mạch thực quản. Giảm HVPG bằng thuốc hơn 10% sau 1 năm so với giá trị đo ban đầu làm giảm đáng kể nguy cơ phát triển giãn tĩnh mạch thực quản. Tương tự, tăng HVPG 10% làm tăng đáng kể nguy cơ phát triển giãn tĩnh mạch thực quản. Việc xác định chỉ số HPVG của bệnh nhân cũng giúp dự đoán chảy máu do giãn tĩnh mạch thực quản, sự phát triển của suy gan mất bù, xác định đáp ứng với điều trị lâm sàng và ước tính khả năng sống sót của bệnh nhân. Chảy máu do giãn tĩnh mạch thực quản có thể xảy ra ở những bệnh nhân có chỉ số HPVG lớn hơn 12 mm Hg. Ở những bệnh nhân bị chảy máu cấp tính hoặc đang diễn ra, chỉ số HPVG lớn hơn 20 mm Hg có liên quan đến chảy máu tái phát sớm hoặc chảy máu không kiểm soát được, thời gian nằm trong đơn vị chăm sóc tích cực lâu hơn, thời gian nằm viện kéo dài hơn, nhu cầu truyền máu cao hơn và xác suất sống sót thấp hơn. Bệnh nhân đạt được mức giảm HPVG xuống dưới 12 mm Hg hoặc giảm HPVG 20% sau khi điều trị bằng thuốc ít có khả năng bị cổ trướng, viêm phúc mạc do vi khuẩn tự phát, hội chứng gan thận và bệnh não gan. Thật không may, chỉ có 35-45% bệnh nhân được điều trị đáp ứng với mức giảm HPVG 20%. Bệnh nhân không đạt được HVPG dưới 12 mm Hg, hoặc không giảm 20% so với HVPG ban đầu sau điều trị bằng thuốc, có nguy cơ cao hơn mắc các biến chứng của tăng áp lực tĩnh mạch cửa và xác suất tử vong cao hơn. Việc đo lại HVPG sau 1-3 tháng kể từ khi bắt đầu điều trị giúp định hướng các quyết định"
+            "text": "Cửa: Độ chênh áp lực tĩnh mạch gan Đo độ chênh áp tĩnh mạch gan (HVPG) cung cấp thông tin cho việc chẩn đoán, tiên lượng và quản lý tăng áp tĩnh mạch cửa. HVPG là sự khác biệt giữa áp lực tĩnh mạch gan bị tắc nghẽn và áp lực tĩnh mạch gan tự do. Áp lực tĩnh mạch cửa bình thường (HVPG) nằm trong khoảng từ 1 đến 5 mm Hg, với giá trị lớn hơn 5 mm Hg cho thấy sự hiện diện của tăng áp tĩnh mạch cửa. Ở bệnh nhân xơ gan xoang, HVPG dự đoán chính xác độ chênh áp tĩnh mạch cửa. HVPG lớn hơn 10 mm Hg là dấu hiệu dự báo sự phát triển của giãn tĩnh mạch thực quản. Giảm HVPG bằng thuốc hơn 10% sau 1 năm so với giá trị đo ban đầu làm giảm đáng kể nguy cơ phát triển giãn tĩnh mạch thực quản. Tương tự, tăng HVPG 10% làm tăng đáng kể nguy cơ phát triển giãn tĩnh mạch thực quản. Việc xác định chỉ số HPVG của bệnh nhân cũng giúp dự đoán chảy máu do giãn tĩnh mạch thực quản, sự phát triển của suy gan mất bù, xác định đáp ứng với điều trị lâm sàng và ước tính khả năng sống sót của bệnh nhân. Chảy máu do giãn tĩnh mạch thực quản có thể xảy ra ở những bệnh nhân có chỉ số HPVG lớn hơn 12 mm Hg. Ở những bệnh nhân bị chảy máu cấp tính hoặc đang diễn ra, chỉ số HPVG lớn hơn 20 mm Hg có liên quan đến chảy máu tái phát sớm hoặc chảy máu không kiểm soát được, thời gian nằm trong đơn vị chăm sóc tích cực lâu hơn, thời gian nằm viện kéo dài hơn, nhu cầu truyền máu cao hơn và xác suất sống sót thấp hơn. Bệnh nhân đạt được mức giảm HPVG xuống dưới 12 mm Hg hoặc giảm HPVG 20% sau khi điều trị bằng thuốc ít có khả năng bị cổ trướng, viêm phúc mạc do vi khuẩn tự phát, hội chứng gan thận và bệnh não gan. Thật không may, chỉ có 35-45% bệnh nhân được điều trị đáp ứng với mức giảm HPVG 20%. Bệnh nhân không đạt được HVPG dưới 12 mm Hg, hoặc không giảm 20% so với HVPG ban đầu sau điều trị bằng thuốc, có nguy cơ cao hơn mắc các biến chứng của tăng áp lực tĩnh mạch cửa và xác suất tử vong cao hơn. Việc đo lại HVPG sau 1-3 tháng kể từ khi bắt đầu điều trị giúp định hướng các quyết định"
           }
         ]
       },
@@ -24035,11 +23843,7 @@ window.BOOK_CHAPTERS = [
         "blocks": [
           {
             "type": "paragraph",
-            "text": "Ngộ độc gan do acetaminophen là nguyên nhân thường gặp nhất gây suy gan cấp tính ở Hoa Kỳ và có khả năng là nguyên nhân (hoặc là yếu tố chính góp phần) gây tăng men gan thường thấy trong các xét nghiệm thường quy. Uống quá nhiều acetaminophen (>10–15 g), thường được sử dụng trong các vụ tự tử, chắc chắn dẫn đến tổn thương gan từ tăng men gan đến suy gan cấp tính và ở một số bệnh nhân dẫn đến tử vong hoặc cần ghép gan. Ở liều điều trị ( ≤ 4 g/ngày), acetaminophen thường an toàn và dung nạp tốt. Tuy nhiên, biên độ an toàn ở những bệnh nhân thường xuyên sử dụng rượu dường như bị giảm và những người này có nguy cơ cao hơn bị tổn thương gan do acetaminophen. Các yếu tố làm tăng nguy cơ tổn thương gan do acetaminophen ở những bệnh nhân không có ý định tự tử bao gồm liều lượng đã uống và việc bệnh nhân có thường xuyên sử dụng rượu hay không. Đầu tiên và quan trọng nhất là liều lượng acetaminophen. Bệnh nhân có thể đã đánh giá thấp hoặc ước tính sai lượng đã uống, đặc biệt là vì acetaminophen có trong nhiều sản phẩm kết hợp được sử dụng rộng rãi. Việc uống 4 g acetaminophen dùng đơn độc hoặc kết hợp với opioid đã được chứng minh là làm tăng nồng độ aminotransferase lên hơn ba lần giới hạn trên bình thường ở 31–44% người khỏe mạnh. Thứ hai là việc sử dụng rượu đồng thời. CYP2E1 là phân nhóm cytochrome P450 tham gia vào quá trình chuyển hóa ethanol và chuyển hóa acetaminophen. CYP2E1 được cảm ứng ở những bệnh nhân thường xuyên sử dụng rượu, do đó có khả năng dẫn đến việc chuyển hóa nhiều acetaminophen hơn để tạo ra chất chuyển hóa phản ứng N-acetyl-p-benzoquinone imine (NAPQI). Ở những người thường xuyên sử dụng rượu, liều lượng acetaminophen gần hoặc thậm chí có thể nằm trong phạm vi điều trị được đề xuất."
-          },
-          {
-            "type": "paragraph",
-            "text": "có thể dẫn đến tổn thương gan. Ngoài ra, nồng độ glutathione nội bào (đóng vai trò chính trong việc liên kết với NAPQI, dẫn đến việc bài tiết chất này dưới dạng axit mercapturic) bị giảm ở những bệnh nhân thường xuyên sử dụng rượu, càng làm tăng nguy cơ tổn thương."
+            "text": "Ngộ độc gan do acetaminophen là nguyên nhân thường gặp nhất gây suy gan cấp tính ở Hoa Kỳ và có khả năng là nguyên nhân (hoặc là yếu tố chính góp phần) gây tăng men gan thường thấy trong các xét nghiệm thường quy. Uống quá nhiều acetaminophen (>10–15 g), thường được sử dụng trong các vụ tự tử, chắc chắn dẫn đến tổn thương gan từ tăng men gan đến suy gan cấp tính và ở một số bệnh nhân dẫn đến tử vong hoặc cần ghép gan. Ở liều điều trị ( ≤ 4 g/ngày), acetaminophen thường an toàn và dung nạp tốt. Tuy nhiên, biên độ an toàn ở những bệnh nhân thường xuyên sử dụng rượu dường như bị giảm và những người này có nguy cơ cao hơn bị tổn thương gan do acetaminophen. Các yếu tố làm tăng nguy cơ tổn thương gan do acetaminophen ở những bệnh nhân không có ý định tự tử bao gồm liều lượng đã uống và việc bệnh nhân có thường xuyên sử dụng rượu hay không. Đầu tiên và quan trọng nhất là liều lượng acetaminophen. Bệnh nhân có thể đã đánh giá thấp hoặc ước tính sai lượng đã uống, đặc biệt là vì acetaminophen có trong nhiều sản phẩm kết hợp được sử dụng rộng rãi. Việc uống 4 g acetaminophen dùng đơn độc hoặc kết hợp với opioid đã được chứng minh là làm tăng nồng độ aminotransferase lên hơn ba lần giới hạn trên bình thường ở 31–44% người khỏe mạnh. Thứ hai là việc sử dụng rượu đồng thời. CYP2E1 là phân nhóm cytochrome P450 tham gia vào quá trình chuyển hóa ethanol và chuyển hóa acetaminophen. CYP2E1 được cảm ứng ở những bệnh nhân thường xuyên sử dụng rượu, do đó có khả năng dẫn đến việc chuyển hóa nhiều acetaminophen hơn để tạo ra chất chuyển hóa phản ứng N-acetyl-p-benzoquinone imine (NAPQI). Ở những người thường xuyên sử dụng rượu, liều lượng acetaminophen gần hoặc thậm chí có thể nằm trong phạm vi điều trị được đề xuất có thể dẫn đến tổn thương gan. Ngoài ra, nồng độ glutathione nội bào (đóng vai trò chính trong việc liên kết với NAPQI, dẫn đến việc bài tiết chất này dưới dạng axit mercapturic) bị giảm ở những bệnh nhân thường xuyên sử dụng rượu, càng làm tăng nguy cơ tổn thương."
           }
         ]
       },
@@ -24398,7 +24202,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "độ IIIa). Người mang virus viêm gan B Nam giới châu Á trên 40 tuổi Phụ nữ châu Á trên 50 tuổi Tất cả những người mang virus viêm gan B bị xơ gan Tiền sử gia đình mắc ung thư biểu mô tế bào gan (HCC)."
+            "text": "Độ IIIa). Người mang virus viêm gan B Nam giới châu Á trên 40 tuổi Phụ nữ châu Á trên 50 tuổi Tất cả những người mang virus viêm gan B bị xơ gan Tiền sử gia đình mắc ung thư biểu mô tế bào gan (HCC)."
           },
           {
             "type": "paragraph",
@@ -24688,7 +24492,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "phân bổ (Hình 50–1). CHỈ ĐỊNH GHÉP TẠNG Có rất nhiều chỉ định cho việc ghép gan; các chỉ định phổ biến và không phổ biến được liệt kê trong Bảng 50–1."
+            "text": "Phân bổ (Hình 50–1). CHỈ ĐỊNH GHÉP TẠNG Có rất nhiều chỉ định cho việc ghép gan; các chỉ định phổ biến và không phổ biến được liệt kê trong Bảng 50–1."
           }
         ]
       },
@@ -24990,7 +24794,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "thần kinh) Dị tật tim bẩm sinh Bệnh tim phổi tiến triển nặng không thể Không tuân thủ điều trị y tế. Các bệnh lý tâm chữa khỏi. thần làm suy giảm khả năng đưa ra quyết định hoặc tuân thủ điều trị sau ghép tạng của bệnh nhân. Lạm dụng ma túy hoặc rượu bia tích cực Nhiễm HIV. Ung thư biểu mô tế bào gan với mức độ bệnh lan rộng hơn các tiêu chí do UNOS đề ra."
+            "text": "Thần kinh) Dị tật tim bẩm sinh Bệnh tim phổi tiến triển nặng không thể Không tuân thủ điều trị y tế. Các bệnh lý tâm chữa khỏi. thần làm suy giảm khả năng đưa ra quyết định hoặc tuân thủ điều trị sau ghép tạng của bệnh nhân. Lạm dụng ma túy hoặc rượu bia tích cực Nhiễm HIV. Ung thư biểu mô tế bào gan với mức độ bệnh lan rộng hơn các tiêu chí do UNOS đề ra."
           },
           {
             "type": "paragraph",
@@ -25164,7 +24968,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "chứng giảm bạch cầu đơn nhân. Phương pháp điều trị điển hình bao gồm liệu pháp steroid liều cao và, nếu không hiệu quả, sẽ sử dụng các thuốc ức chế miễn dịch mạnh hơn. Chúng bao gồm OKT3, chất ức chế thụ thể CD3; Thymoglobulin, chất gây suy giảm tế bào lympho không chọn lọc; hoặc daclizumab và basiliximab, là các kháng thể đơn dòng ức chế thụ thể IL-2."
+            "text": "Chứng giảm bạch cầu đơn nhân. Phương pháp điều trị điển hình bao gồm liệu pháp steroid liều cao và, nếu không hiệu quả, sẽ sử dụng các thuốc ức chế miễn dịch mạnh hơn. Chúng bao gồm OKT3, chất ức chế thụ thể CD3; Thymoglobulin, chất gây suy giảm tế bào lympho không chọn lọc; hoặc daclizumab và basiliximab, là các kháng thể đơn dòng ức chế thụ thể IL-2."
           },
           {
             "type": "paragraph",
@@ -25184,7 +24988,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "ức chế, rụng tóc Prednisone Tăng đường huyết, loét dạ dày tá tràng, loãng xương, bầm tím, đục thủy tinh thể, bệnh cơ, trầm cảm, rối loạn tâm thần Rapamune Suy tủy xương, rối loạn điện giải, phù nề, tăng lipid máu Tacrolimus Độc tính thận, tăng huyết áp, rụng tóc, tăng cholesterol máu, độc tính thần kinh (bao gồm run rẩy, co giật, đau đầu), tiểu đường, buồn nôn, nôn mửa"
+            "text": "Ức chế, rụng tóc Prednisone Tăng đường huyết, loét dạ dày tá tràng, loãng xương, bầm tím, đục thủy tinh thể, bệnh cơ, trầm cảm, rối loạn tâm thần Rapamune Suy tủy xương, rối loạn điện giải, phù nề, tăng lipid máu Tacrolimus Độc tính thận, tăng huyết áp, rụng tóc, tăng cholesterol máu, độc tính thần kinh (bao gồm run rẩy, co giật, đau đầu), tiểu đường, buồn nôn, nôn mửa"
           }
         ]
       },
@@ -25253,11 +25057,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "cytomegalovirus (CMV). Trạng thái CMV Rủi ro Phòng ngừa Người hiến âm tính/Người nhận âm tính Thấp Valacyclovir Người hiến âm tính/Người nhận dương Vừa phải Valacyclovir tính Người hiến dương tính/Người nhận Vừa phải Valgancyclovir dương tính Người hiến dương tính/Người nhận âm Cao Valgancyclovir ± globulin miễn dịch tính tăng cường chống CMV (CytoGam)"
+            "text": "Cytomegalovirus (CMV). Trạng thái CMV Rủi ro Phòng ngừa Người hiến âm tính/Người nhận âm tính Thấp Valacyclovir Người hiến âm tính/Người nhận dương Vừa phải Valacyclovir tính Người hiến dương tính/Người nhận Vừa phải Valgancyclovir dương tính Người hiến dương tính/Người nhận âm Cao Valgancyclovir ± globulin miễn dịch tính tăng cường chống CMV (CytoGam)"
           },
           {
             "type": "paragraph",
-            "text": "viêm võng mạc hoặc viêm đại tràng do CMVKhởi phát bệnh CMV Virus Papilloma, PTLD Nấm đặc hữu, phân bố hạn chế về mặt địa lý"
+            "text": "Viêm võng mạc hoặc viêm đại tràng do CMVKhởi phát bệnh CMV Virus Papilloma, PTLD Nấm đặc hữu, phân bố hạn chế về mặt địa lý"
           }
         ]
       },
@@ -25388,7 +25192,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "ức chế miễn dịch thường dùng sau ghép gan. Thuốc Công dụng Danh mục FDA Corticosteroid Bảo trì, chống từ chối B Prednisone, prednisolone B Methylprednisolone D Azathioprine BẢO TRÌ Imuran C Cyclosporin A (CyA) BẢO TRÌ Công thức của Novartis Sandimmune C Viên nang Cyclosporine BẢO TRÌ Nhũ tương vi mô chung Công thức bào chế cyclosporine Neoral C Bảo trì, chống Tacrolimus hoặc FK506 từ chối Prograf C Mycophenolate mofetil BẢO TRÌ CellCept C Sirolimus BẢO TRÌ Các chất cứu trợ được sử dụng để điều trị tình trạng thải ghép hoặc gây ra phản ứng đào thải."
+            "text": "Ức chế miễn dịch thường dùng sau ghép gan. Thuốc Công dụng Danh mục FDA Corticosteroid Bảo trì, chống từ chối B Prednisone, prednisolone B Methylprednisolone D Azathioprine BẢO TRÌ Imuran C Cyclosporin A (CyA) BẢO TRÌ Công thức của Novartis Sandimmune C Viên nang Cyclosporine BẢO TRÌ Nhũ tương vi mô chung Công thức bào chế cyclosporine Neoral C Bảo trì, chống Tacrolimus hoặc FK506 từ chối Prograf C Mycophenolate mofetil BẢO TRÌ CellCept C Sirolimus BẢO TRÌ Các chất cứu trợ được sử dụng để điều trị tình trạng thải ghép hoặc gây ra phản ứng đào thải."
           },
           {
             "type": "paragraph",
@@ -25453,11 +25257,7 @@ window.BOOK_CHAPTERS = [
         "blocks": [
           {
             "type": "paragraph",
-            "text": "Trong thập kỷ qua, tiên lượng cho bệnh nhân trải qua ghép gan đã được cải thiện đáng kể. Đối với một số bệnh lý, chẳng hạn như bệnh amyloidosis, ghép gan là phương pháp chữa khỏi; đối với những bệnh khác, khả năng tái phát là có thể xảy ra. Tái phát viêm gan C hoặc ung thư biểu mô tế bào gan có liên quan đến..."
-          },
-          {
-            "type": "paragraph",
-            "text": "tiên lượng dè dặt; các bệnh lý khác, chẳng hạn như viêm gan tự miễn, xơ gan mật nguyên phát và viêm đường mật xơ cứng nguyên phát, có tỷ lệ sống sót 5 năm tốt (Bảng 50–11). Hầu hết bệnh nhân trải qua ghép gan không gặp phải các biến chứng liên quan đến gan mà chỉ gặp các biến chứng do ức chế miễn dịch kéo dài."
+            "text": "Trong thập kỷ qua, tiên lượng cho bệnh nhân trải qua ghép gan đã được cải thiện đáng kể. Đối với một số bệnh lý, chẳng hạn như bệnh amyloidosis, ghép gan là phương pháp chữa khỏi; đối với những bệnh khác, khả năng tái phát là có thể xảy ra. Tái phát viêm gan C hoặc ung thư biểu mô tế bào gan có liên quan đến tiên lượng dè dặt; các bệnh lý khác, chẳng hạn như viêm gan tự miễn, xơ gan mật nguyên phát và viêm đường mật xơ cứng nguyên phát, có tỷ lệ sống sót 5 năm tốt (Bảng 50–11). Hầu hết bệnh nhân trải qua ghép gan không gặp phải các biến chứng liên quan đến gan mà chỉ gặp các biến chứng do ức chế miễn dịch kéo dài."
           }
         ]
       },
@@ -25491,11 +25291,7 @@ window.BOOK_CHAPTERS = [
         "blocks": [
           {
             "type": "paragraph",
-            "text": "Viêm gan B tái phát không phổ biến sau khi ghép tạng. Nguy cơ tái phát cao nhất ở những bệnh nhân dương tính với kháng nguyên e viêm gan B hoặc có tải lượng virus cao tại thời điểm ghép tạng. Liệu pháp dự phòng đã trở thành quy trình thường quy tại hầu hết các trung tâm ghép tạng sau khi ghép tạng. Thông thường, bệnh nhân được truyền globulin miễn dịch viêm gan B (HBIG) trong tối đa 6 tháng hoặc vô thời hạn sau khi ghép tạng. Nhìn chung, nồng độ kháng thể bề mặt viêm gan B được theo dõi và HBIG được truyền cho bệnh nhân."
-          },
-          {
-            "type": "paragraph",
-            "text": "khi nồng độ giảm xuống dưới 500 IU/mL. Việc sử dụng các chất tương tự nucleotide và nucleoside khác nhau giữa các trung tâm. Tuy nhiên, nhiều chương trình hiện nay sử dụng kết hợp HBIG và các chất tương tự nucleotide hoặc nucleoside như entecavir, lamivudine và ade- Adefovir được sử dụng ít phổ biến hơn do nguy cơ gây độc thận thấp. Lamivudine thường nên tránh sử dụng do tỷ lệ kháng thuốc cao."
+            "text": "Viêm gan B tái phát không phổ biến sau khi ghép tạng. Nguy cơ tái phát cao nhất ở những bệnh nhân dương tính với kháng nguyên e viêm gan B hoặc có tải lượng virus cao tại thời điểm ghép tạng. Liệu pháp dự phòng đã trở thành quy trình thường quy tại hầu hết các trung tâm ghép tạng sau khi ghép tạng. Thông thường, bệnh nhân được truyền globulin miễn dịch viêm gan B (HBIG) trong tối đa 6 tháng hoặc vô thời hạn sau khi ghép tạng. Nhìn chung, nồng độ kháng thể bề mặt viêm gan B được theo dõi và HBIG được truyền cho bệnh nhân khi nồng độ giảm xuống dưới 500 IU/mL. Việc sử dụng các chất tương tự nucleotide và nucleoside khác nhau giữa các trung tâm. Tuy nhiên, nhiều chương trình hiện nay sử dụng kết hợp HBIG và các chất tương tự nucleotide hoặc nucleoside như entecavir, lamivudine và ade- Adefovir được sử dụng ít phổ biến hơn do nguy cơ gây độc thận thấp. Lamivudine thường nên tránh sử dụng do tỷ lệ kháng thuốc cao."
           }
         ]
       }
@@ -25647,7 +25443,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "được thực hiện một cách hợp lý và từng bước. Cholestyramine có hiệu quả ở hơn 90% bệnh nhân và nên là thuốc điều trị đầu tiên. Liều khởi đầu thường là 4 g, hai đến ba lần một ngày, và thường thấy các triệu chứng được cải thiện trong vòng 2-4 ngày."
+            "text": "Được thực hiện một cách hợp lý và từng bước. Cholestyramine có hiệu quả ở hơn 90% bệnh nhân và nên là thuốc điều trị đầu tiên. Liều khởi đầu thường là 4 g, hai đến ba lần một ngày, và thường thấy các triệu chứng được cải thiện trong vòng 2-4 ngày."
           },
           {
             "type": "paragraph",
@@ -25997,11 +25793,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "MDR3 (ABCB4)ABCG5/G8 Cholesterol Phosphatidylcholine (CH)* (PC)** Túi đơn lớp (CH+PC) ~ 500 Å trạng thái không ổn định Túi đa lớp (CH+PC) ~ 5000 Å không ổn định Tinh thể Sỏi cholesterol cholesterol Hình 53–2. Sự hình thành, phát triển và kết tụ của các tinh thể cholesterol trong lớp gel mucin ở bề mặt niêm mạc."
-          },
-          {
-            "type": "paragraph",
-            "text": "của thành túi mật (xem chi tiết trong văn bản). Đây có thể là một điều kiện tiên quyết quan trọng khác cho quá trình hình thành sỏi mật. Một tỷ lệ cao bệnh nhân bị sỏi mật có biểu hiện bất thường về khả năng làm rỗng túi mật. Các nghiên cứu về khả năng vận động của túi mật bằng siêu âm đã chỉ ra rằng bệnh nhân bị sỏi mật có thể tích túi mật lúc đói và thể tích còn lại tăng lên, và tỷ lệ làm rỗng túi mật giảm (Hình 53–3). Tỷ lệ mắc sỏi mật tăng lên trong các trường hợp liên quan đến việc làm rỗng túi mật không thường xuyên hoặc bị suy giảm, chẳng hạn như nhịn ăn, nuôi dưỡng qua đường tĩnh mạch hoặc mang thai, và ở những bệnh nhân sử dụng thuốc ức chế khả năng vận động của túi mật."
+            "text": "MDR3 (ABCB4)ABCG5/G8 Cholesterol Phosphatidylcholine (CH)* (PC)** Túi đơn lớp (CH+PC) ~ 500 Å trạng thái không ổn định Túi đa lớp (CH+PC) ~ 5000 Å không ổn định Tinh thể Sỏi cholesterol cholesterol Hình 53–2. Sự hình thành, phát triển và kết tụ của các tinh thể cholesterol trong lớp gel mucin ở bề mặt niêm mạc của thành túi mật (xem chi tiết trong văn bản). Đây có thể là một điều kiện tiên quyết quan trọng khác cho quá trình hình thành sỏi mật. Một tỷ lệ cao bệnh nhân bị sỏi mật có biểu hiện bất thường về khả năng làm rỗng túi mật. Các nghiên cứu về khả năng vận động của túi mật bằng siêu âm đã chỉ ra rằng bệnh nhân bị sỏi mật có thể tích túi mật lúc đói và thể tích còn lại tăng lên, và tỷ lệ làm rỗng túi mật giảm (Hình 53–3). Tỷ lệ mắc sỏi mật tăng lên trong các trường hợp liên quan đến việc làm rỗng túi mật không thường xuyên hoặc bị suy giảm, chẳng hạn như nhịn ăn, nuôi dưỡng qua đường tĩnh mạch hoặc mang thai, và ở những bệnh nhân sử dụng thuốc ức chế khả năng vận động của túi mật."
           },
           {
             "type": "paragraph",
@@ -26144,11 +25936,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Thường có sốt nhẹ, nhưng cũng có thể xuất hiện ớn lạnh hoặc rét run. Tăng bạch cầu nhẹ đến vừa là phổ biến. Nồng độ bilirubin huyết thanh và men gan có thể tăng nhẹ ở một số bệnh nhân, nhưng nếu tăng đáng kể thì có thể gợi ý tắc nghẽn ống mật kèm theo viêm túi mật cấp tính. Tình trạng này cũng có thể xảy ra khi có những thay đổi phù nề, viêm nhiễm ở ống mật. Nồng độ amylase huyết thanh thường bình thường; nếu tăng đáng kể, đó là dấu hiệu của viêm tụy. Viêm túi mật mãn tính là tình trạng viêm mạn tính của thành túi mật do các đợt viêm túi mật cấp tính và bán cấp tái phát hoặc do kích thích cơ học niêm mạc túi mật bởi sỏi mật. Tình trạng này có thể tiến triển từ không triệu chứng đến có triệu chứng. Ở 10–30% bệnh nhân bị viêm túi mật cấp tính, các biến chứng nghiêm trọng như hoại tử túi mật, tràn mủ túi mật hoặc thủng túi mật xảy ra. Rò giữa túi mật và ruột xảy ra ở dưới 1% tổng số bệnh nhân bị sỏi mật. Rò mật-tiêu hóa có thể biểu hiện bằng viêm đường mật ngược dòng hoặc hội chứng kém hấp thu axit mật. Trong khoảng 60% trường hợp, các lỗ rò nằm giữa túi mật và..."
-          },
-          {
-            "type": "paragraph",
-            "text": "tá tràng và vẫn không có triệu chứng. Sự di chuyển của sỏi lớn qua lỗ rò có thể gây tắc ruột do sỏi mật, đặc biệt là ở hồi tràng cuối. Khí trong mật là một dấu hiệu quan trọng của lỗ rò đường mật - tiêu hóa. Chụp cộng hưởng từ đường mật (MRC) có thể hữu ích trong chẩn đoán trường hợp này."
+            "text": "Thường có sốt nhẹ, nhưng cũng có thể xuất hiện ớn lạnh hoặc rét run. Tăng bạch cầu nhẹ đến vừa là phổ biến. Nồng độ bilirubin huyết thanh và men gan có thể tăng nhẹ ở một số bệnh nhân, nhưng nếu tăng đáng kể thì có thể gợi ý tắc nghẽn ống mật kèm theo viêm túi mật cấp tính. Tình trạng này cũng có thể xảy ra khi có những thay đổi phù nề, viêm nhiễm ở ống mật. Nồng độ amylase huyết thanh thường bình thường; nếu tăng đáng kể, đó là dấu hiệu của viêm tụy. Viêm túi mật mãn tính là tình trạng viêm mạn tính của thành túi mật do các đợt viêm túi mật cấp tính và bán cấp tái phát hoặc do kích thích cơ học niêm mạc túi mật bởi sỏi mật. Tình trạng này có thể tiến triển từ không triệu chứng đến có triệu chứng. Ở 10–30% bệnh nhân bị viêm túi mật cấp tính, các biến chứng nghiêm trọng như hoại tử túi mật, tràn mủ túi mật hoặc thủng túi mật xảy ra. Rò giữa túi mật và ruột xảy ra ở dưới 1% tổng số bệnh nhân bị sỏi mật. Rò mật-tiêu hóa có thể biểu hiện bằng viêm đường mật ngược dòng hoặc hội chứng kém hấp thu axit mật. Trong khoảng 60% trường hợp, các lỗ rò nằm giữa túi mật và tá tràng và vẫn không có triệu chứng. Sự di chuyển của sỏi lớn qua lỗ rò có thể gây tắc ruột do sỏi mật, đặc biệt là ở hồi tràng cuối. Khí trong mật là một dấu hiệu quan trọng của lỗ rò đường mật - tiêu hóa. Chụp cộng hưởng từ đường mật (MRC) có thể hữu ích trong chẩn đoán trường hợp này."
           },
           {
             "type": "paragraph",
@@ -26327,7 +26115,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "nhóm điều trị bảo tồn và nhóm phẫu thuật cắt bỏ túi mật nội soi sớm. Trong thời gian theo dõi trung bình khoảng 5 năm, 24% bệnh nhân giữ nguyên túi mật tái phát các biến cố đường mật (viêm đường mật, viêm túi mật cấp tính, đau đường mật và vàng da) so với chỉ 7% (viêm đường mật, đau đường mật) ở nhóm phẫu thuật cắt bỏ túi mật. Tỷ lệ tử vong muộn không khác biệt đáng kể giữa hai nhóm."
+            "text": "Nhóm điều trị bảo tồn và nhóm phẫu thuật cắt bỏ túi mật nội soi sớm. Trong thời gian theo dõi trung bình khoảng 5 năm, 24% bệnh nhân giữ nguyên túi mật tái phát các biến cố đường mật (viêm đường mật, viêm túi mật cấp tính, đau đường mật và vàng da) so với chỉ 7% (viêm đường mật, đau đường mật) ở nhóm phẫu thuật cắt bỏ túi mật. Tỷ lệ tử vong muộn không khác biệt đáng kể giữa hai nhóm."
           }
         ]
       },

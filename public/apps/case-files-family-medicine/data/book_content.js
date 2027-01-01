@@ -39,7 +39,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "dụ: bệnh tiểu đường loại 2 ở người gốc Tây Ban Nha)."
+            "text": "Dụ: bệnh tiểu đường loại 2 ở người gốc Tây Ban Nha)."
           },
           {
             "type": "bullet",
@@ -62,8 +62,8 @@ window.BOOK_CHAPTERS = [
             "text": "3. Tiền sử bệnh lý: a. Cần nêu chi tiết các bệnh mãn tính như tăng huyết áp, tiểu đường, bệnh đường hô hấp phản ứng, suy tim sung huyết, đau thắt ngực hoặc đột quỵ."
           },
           {
-            "type": "paragraph",
-            "text": "i. Tuổi khởi phát, mức độ nghiêm trọng, sự ảnh hưởng đến các cơ quan đích. ii. Các loại thuốc đang dùng để điều trị bệnh cụ thể, bao gồm bất kỳ thay đổi nào gần đây về thuốc và lý do của (các) thay đổi đó. iii."
+            "type": "bullet",
+            "text": "Tuổi khởi phát, mức độ nghiêm trọng, sự ảnh hưởng đến các cơ quan đích. ii. Các loại thuốc đang dùng để điều trị bệnh cụ thể, bao gồm bất kỳ thay đổi nào gần đây về thuốc và lý do của (các) thay đổi đó. iii."
           },
           {
             "type": "paragraph",
@@ -488,7 +488,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "về việc tập thể dục."
+            "text": "Về việc tập thể dục."
           },
           {
             "type": "paragraph",
@@ -520,7 +520,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "đàn ông ở Hoa Kỳ."
+            "text": "Đàn ông ở Hoa Kỳ."
           },
           {
             "type": "bullet",
@@ -623,7 +623,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "a Trong tất cả các phân loại, FEV1 /FVC < 0,7. Dữ liệu từ Sáng kiến Toàn cầu về Bệnh Phổi Mãn tính (Global Initiative for Chronic Lung Disease Inc.). Chiến lược toàn cầu về chẩn đoán, quản lý và phòng ngừa bệnh phổi tắc nghẽn mãn tính (báo cáo năm 2019). Có sẵn tại https://goldcopd.org/wp-content/uploads/2018/11/ GOLD-2019-v1.7-FINAL-14Nov2018-WMS.pdf Khi bệnh phổi tắc nghẽn mãn tính (COPD) tiến triển, chức năng phổi tiếp tục suy giảm và xuất hiện khó thở. Khó thở là triệu chứng ban đầu chính của COPD. Khó thở cũng có xu hướng nặng hơn theo thời gian – ban đầu, khó thở chỉ xảy ra khi gắng sức đáng kể, sau đó là khi vận động nhẹ, và cuối cùng là khi nghỉ ngơi. Đến khi khó thở xuất hiện, chức năng phổi (được đo bằng FEV1 ) đã giảm khoảng một nửa, và bệnh COPD đã tồn tại nhiều năm. Khi đánh giá bệnh nhân bị khó thở, điều quan trọng là phải xem xét các chẩn đoán khác. Cần lưu ý rằng 85% nguyên nhân gây khó thở là một trong những tình trạng sau: suy tim sung huyết, COPD, hen suyễn, bệnh phổi kẽ, viêm phổi và rối loạn tâm thần (bao gồm cả lo âu). Khám lâm sàng bệnh nhân mắc COPD nhẹ hoặc trung bình, không trong giai đoạn cấp tính, thường cho kết quả bình thường. Khi bệnh tiến triển, bệnh nhân thường có biểu hiện “lồng ngực hình thùng” (đường kính trước-sau tăng) và tiếng tim xa do phổi bị giãn quá mức. Âm thanh hô hấp cũng có thể xa, và có thể nghe thấy tiếng thở khò khè thì thở ra với pha thở ra kéo dài. Ở giai đoạn muộn, họ có thể bị teo cơ và suy nhược cơ thể. Trong đợt cấp tính, bệnh nhân thường tỏ ra lo lắng và thở nhanh; họ có thể sử dụng các cơ hô hấp phụ, thường có tiếng thở khò khè hoặc ran phổi, và có thể có dấu hiệu tím tái. Hình ảnh X-quang ngực ở bệnh nhân COPD thường bình thường cho đến khi bệnh tiến triển nặng. Trong các trường hợp nặng hơn, có thể thấy phổi bị giãn nở quá mức với đường kính trước sau tăng lên và cơ hoành bị phẳng. Các bọng khí - những vùng phá hủy nhu mô phổi - cũng có thể được nhìn thấy trên phim X- quang trong các trường hợp bệnh nặng hơn."
+            "text": "A Trong tất cả các phân loại, FEV1 /FVC < 0,7. Dữ liệu từ Sáng kiến Toàn cầu về Bệnh Phổi Mãn tính (Global Initiative for Chronic Lung Disease Inc.). Chiến lược toàn cầu về chẩn đoán, quản lý và phòng ngừa bệnh phổi tắc nghẽn mãn tính (báo cáo năm 2019). Có sẵn tại https://goldcopd.org/wp-content/uploads/2018/11/ GOLD-2019-v1.7-FINAL-14Nov2018-WMS.pdf Khi bệnh phổi tắc nghẽn mãn tính (COPD) tiến triển, chức năng phổi tiếp tục suy giảm và xuất hiện khó thở. Khó thở là triệu chứng ban đầu chính của COPD. Khó thở cũng có xu hướng nặng hơn theo thời gian – ban đầu, khó thở chỉ xảy ra khi gắng sức đáng kể, sau đó là khi vận động nhẹ, và cuối cùng là khi nghỉ ngơi. Đến khi khó thở xuất hiện, chức năng phổi (được đo bằng FEV1 ) đã giảm khoảng một nửa, và bệnh COPD đã tồn tại nhiều năm. Khi đánh giá bệnh nhân bị khó thở, điều quan trọng là phải xem xét các chẩn đoán khác. Cần lưu ý rằng 85% nguyên nhân gây khó thở là một trong những tình trạng sau: suy tim sung huyết, COPD, hen suyễn, bệnh phổi kẽ, viêm phổi và rối loạn tâm thần (bao gồm cả lo âu). Khám lâm sàng bệnh nhân mắc COPD nhẹ hoặc trung bình, không trong giai đoạn cấp tính, thường cho kết quả bình thường. Khi bệnh tiến triển, bệnh nhân thường có biểu hiện “lồng ngực hình thùng” (đường kính trước-sau tăng) và tiếng tim xa do phổi bị giãn quá mức. Âm thanh hô hấp cũng có thể xa, và có thể nghe thấy tiếng thở khò khè thì thở ra với pha thở ra kéo dài. Ở giai đoạn muộn, họ có thể bị teo cơ và suy nhược cơ thể. Trong đợt cấp tính, bệnh nhân thường tỏ ra lo lắng và thở nhanh; họ có thể sử dụng các cơ hô hấp phụ, thường có tiếng thở khò khè hoặc ran phổi, và có thể có dấu hiệu tím tái. Hình ảnh X-quang ngực ở bệnh nhân COPD thường bình thường cho đến khi bệnh tiến triển nặng. Trong các trường hợp nặng hơn, có thể thấy phổi bị giãn nở quá mức với đường kính trước sau tăng lên và cơ hoành bị phẳng. Các bọng khí - những vùng phá hủy nhu mô phổi - cũng có thể được nhìn thấy trên phim X- quang trong các trường hợp bệnh nặng hơn."
           },
           {
             "type": "paragraph",
@@ -848,8 +848,8 @@ window.BOOK_CHAPTERS = [
             "text": "Các khớp lớn bao gồm vai, khuỷu tay, hông, đầu gối và mắt cá chân."
           },
           {
-            "type": "paragraph",
-            "text": "b. Các khớp nhỏ bao gồm cổ tay, khớp MCP, PIP, các khớp MTP từ thứ 2 đến thứ 5 và các khớp liên đốt ngón cái. Dữ liệu từ Aletaha D, Neogi T, Silman AJ, et al. Tiêu chí phân loại viêm khớp dạng thấp. Viêm khớp dạng thấp. 2010;62(9);2569-2581."
+            "type": "bullet",
+            "text": "Các khớp nhỏ bao gồm cổ tay, khớp MCP, PIP, các khớp MTP từ thứ 2 đến thứ 5 và các khớp liên đốt ngón cái. Dữ liệu từ Aletaha D, Neogi T, Silman AJ, et al. Tiêu chí phân loại viêm khớp dạng thấp. Viêm khớp dạng thấp. 2010;62(9);2569-2581."
           },
           {
             "type": "paragraph",
@@ -1035,7 +1035,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "bệnh lậu Tích cực Có thể gây sinh non, mù lòa."
+            "text": "Bệnh lậu Tích cực Có thể gây sinh non, mù lòa."
           },
           {
             "type": "paragraph",
@@ -1154,11 +1154,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "cần thiết. B. Lấy và gửi mẫu máu để xét nghiệm sàng lọc ba hoặc bốn chỉ số khi bệnh nhân đã tiến triển nặng."
+            "text": "Cần thiết. B. Lấy và gửi mẫu máu để xét nghiệm sàng lọc ba hoặc bốn chỉ số khi bệnh nhân đã tiến triển nặng."
           },
           {
             "type": "paragraph",
-            "text": "tuổi mẹ. C. Sàng lọc độ mờ da gáy và xét nghiệm hCG và PAPP-A. D. Đề nghị bệnh nhân dùng CVS. E. Thảo luận về xét nghiệm ADN tự do trong tế bào."
+            "text": "Tuổi mẹ. C. Sàng lọc độ mờ da gáy và xét nghiệm hCG và PAPP-A. D. Đề nghị bệnh nhân dùng CVS. E. Thảo luận về xét nghiệm ADN tự do trong tế bào."
           },
           {
             "type": "paragraph",
@@ -1166,7 +1166,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "tam cá nguyệt."
+            "text": "Tam cá nguyệt."
           },
           {
             "type": "paragraph",
@@ -1198,11 +1198,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Tư vấn di truyền nên được cung cấp cho bất kỳ phụ nữ nào sắp bước sang tuổi 35."
-          },
-          {
-            "type": "paragraph",
-            "text": "hoặc lớn tuổi hơn vào ngày dự kiến sinh (EDD)."
+            "text": "Tư vấn di truyền nên được cung cấp cho bất kỳ phụ nữ nào sắp bước sang tuổi 35 hoặc lớn tuổi hơn vào ngày dự kiến sinh (EDD)."
           },
           {
             "type": "paragraph",
@@ -2631,7 +2627,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "bạo lực."
+            "text": "Bạo lực."
           }
         ]
       },
@@ -2734,7 +2730,19 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Bảng 12–1 • CHẨN ĐOÁN PHÂN BIỆT ĐAU CHI DƯỚI: (1) Viêm khớp nhiễm khuẩn (Cấp cứu): Khởi phát cấp tính, sốt, đau và sưng khớp, giảm vận động; chọc hút dịch khớp xét nghiệm bạch cầu, nhuộm Gram, cấy và tinh thể; điều trị kháng sinh tĩnh mạch và cắt lọc phẫu thuật. (2) Đứt gân hoặc bong gân/căng cơ: Chấn thương cấp, bầm tím, phù nề, ấn đau; mất vận động cơ tương ứng (đứt gân bánh chè mất duỗi gối; đứt gân gót Achilles mất gấp gan chân — nghiệm pháp Thompson dương tính); xử trí ngắn hạn RICE/NSAIDs, dài hạn cân nhắc siêu âm hoặc phẫu thuật khâu gân. (3) Tổn thương dây chằng & sụn chêm khớp gối/cổ chân: Dây chằng chéo trước (ACL: nghiệm pháp Lachman gập gối 20° và ngăn kéo trước gập gối 90°); dây chằng bên trong/ngoài (MCL/LCL: nghiệm pháp Valgus/Varus gập gối 30°); rách sụn chêm (nghiệm pháp McMurray); dây chằng sên mác trước cổ chân (ATFL: ngăn kéo trước cổ chân). Áp dụng quy tắc Ottawa cho chỉ định X-quang cổ chân/gối; ngắn hạn PRICE/NSAIDs, dài hạn vật lý trị liệu hoặc MRI nếu không cải thiện sau 6 tuần. (4) Thoái hóa khớp (Osteoarthritis): Đau mạn tính, lạo xạo khớp gối, hạn chế tầm vận động; nghiệm pháp FABER (Gấp, Dạng, Xoay ngoài khớp háng) gây đau vùng bẹn; điều trị acetaminophen, NSAIDs, giảm cân, tập cơ tứ đầu đùi, tiêm khớp hoặc thay khớp. Long term: Stabilization, strengthening, PT; consider MRI if not improved in 6 weeks of Short term: PRICE (protection, rest, ice, Protect (air stirrup brace for ankle, knee compression, and elevation)/NSAIDs conservative care immobilizer) ness for meniscus injury, tender on collaterals if MCL Anterior knee swelling for ACL and joint line tender Special tests for increased ligament laxity. Laxity of ligament when compared to contralateral joint stabilize upper leg, and pull forward on tibia Lachman’s—ACL: flex knee to 20 degrees, can be a sign of a torn ligament: or LCL tear pop and acute swelling of anterior Meniscus tear acute from twisting (as part of torn cartilage flips into motion; report knee “locking up” injury or chronic from repetitive Ligament sprain ACL injury associated with loud knee joint during ambulation) Bảng 12–1 • CHẨN ĐOÁN PHÂN BIỆT ĐAU CHI DƯỚI: (1) Viêm khớp nhiễm khuẩn (Cấp cứu): Khởi phát cấp tính, sốt, đau và sưng khớp, giảm vận động; chọc hút dịch khớp xét nghiệm bạch cầu, nhuộm Gram, cấy và tinh thể; điều trị kháng sinh tĩnh mạch và cắt lọc phẫu thuật. (2) Đứt gân hoặc bong gân/căng cơ: Chấn thương cấp, bầm tím, phù nề, ấn đau; mất vận động cơ tương ứng (đứt gân bánh chè mất duỗi gối; đứt gân gót Achilles mất gấp gan chân — nghiệm pháp Thompson dương tính); xử trí ngắn hạn RICE/NSAIDs, dài hạn cân nhắc siêu âm hoặc phẫu thuật khâu gân. (3) Tổn thương dây chằng & sụn chêm khớp gối/cổ chân: Dây chằng chéo trước (ACL: nghiệm pháp Lachman gập gối 20° và ngăn kéo trước gập gối 90°); dây chằng bên trong/ngoài (MCL/LCL: nghiệm pháp Valgus/Varus gập gối 30°); rách sụn chêm (nghiệm pháp McMurray); dây chằng sên mác trước cổ chân (ATFL: ngăn kéo trước cổ chân). Áp dụng quy tắc Ottawa cho chỉ định X-quang cổ chân/gối; ngắn hạn PRICE/NSAIDs, dài hạn vật lý trị liệu hoặc MRI nếu không cải thiện sau 6 tuần. (4) Thoái hóa khớp (Osteoarthritis): Đau mạn tính, lạo xạo khớp gối, hạn chế tầm vận động; nghiệm pháp FABER (Gấp, Dạng, Xoay ngoài khớp háng) gây đau vùng bẹn; điều trị acetaminophen, NSAIDs, giảm cân, tập cơ tứ đầu đùi, tiêm khớp hoặc thay khớp. Differential (Continued) Ligament tears frequently require surgical repair abduct and externally rotate lower leg, feeling for meniscus, start with knee adducted and internal directed force on knee, medial-directed force on Anterior drawer for ATFL of ankle: stabilize ankle directed force on knee, lateral-directed force on McMurray—Menisci: flex knee past 90 degrees, palpable clunk on medial meniscus as you fully Anterior drawer—ACL: flex knee to 90 degrees, Valgus—MCL: 30-degree knee flexion, medialextend the leg from initial position; for lateral with one hand and pull forward on heel with pull forward on upper tibia while stabilizing Varus—LCL: 30-degree knee flexion, lateralother hand upper leg rotated ankle ankle Long term: Stabilization, strengthening, PT; MRI if not improved in 6 weeks of conservative care NSAIDs; consider x-ray. Tendon rupture often Gram stain and culture, crystal analysis, intra Short term: RICE (rest, ice to reduce swelling Joint aspiration and fluid analysis for WBCs, and pain, compression, and elevation) requires surgical repair Edema, erythema, tenderness, warmth to palpation Ultrasound Lack of movement of associated muscle: patellar Achilles tendon rupture associated with lack of tendon rupture—lack of quadriceps extension muscle strain Acute injury Ecchymosis, edema, erythema, tenderness plantar flexion (Thompson test) (continued) mobility; recent skin infection or (emergency) Acute timeline, fever, joint pain and swelling, and decreased Bảng 12–1 • CHẨN ĐOÁN PHÂN BIỆT ĐAU CHI DƯỚI: (1) Viêm khớp nhiễm khuẩn (Cấp cứu): Khởi phát cấp tính, sốt, đau và sưng khớp, giảm vận động; chọc hút dịch khớp xét nghiệm bạch cầu, nhuộm Gram, cấy và tinh thể; điều trị kháng sinh tĩnh mạch và cắt lọc phẫu thuật. (2) Đứt gân hoặc bong gân/căng cơ: Chấn thương cấp, bầm tím, phù nề, ấn đau; mất vận động cơ tương ứng (đứt gân bánh chè mất duỗi gối; đứt gân gót Achilles mất gấp gan chân — nghiệm pháp Thompson dương tính); xử trí ngắn hạn RICE/NSAIDs, dài hạn cân nhắc siêu âm hoặc phẫu thuật khâu gân. (3) Tổn thương dây chằng & sụn chêm khớp gối/cổ chân: Dây chằng chéo trước (ACL: nghiệm pháp Lachman gập gối 20° và ngăn kéo trước gập gối 90°); dây chằng bên trong/ngoài (MCL/LCL: nghiệm pháp Valgus/Varus gập gối 30°); rách sụn chêm (nghiệm pháp McMurray); dây chằng sên mác trước cổ chân (ATFL: ngăn kéo trước cổ chân). Áp dụng quy tắc Ottawa cho chỉ định X-quang cổ chân/gối; ngắn hạn PRICE/NSAIDs, dài hạn vật lý trị liệu hoặc MRI nếu không cải thiện sau 6 tuần. (4) Thoái hóa khớp (Osteoarthritis): Đau mạn tính, lạo xạo khớp gối, hạn chế tầm vận động; nghiệm pháp FABER (Gấp, Dạng, Xoay ngoài khớp háng) gây đau vùng bẹn; điều trị acetaminophen, NSAIDs, giảm cân, tập cơ tứ đầu đùi, tiêm khớp hoặc thay khớp. Tendon rupture or Differential Septic joint venous antibiotics, and surgical debridement Joint steroid or hyaluronic acid injections Joint replacement for lifestyle-limiting Acetaminophen, NSAIDs, weight loss if PT with straight leg raises for quad strengthening chronic pain overweight ABduction, and External Rotation (FABER test) Hip examination elicits groin pain on Flexion, knee and hip Chronic pain Knee crepitus, restricted ROM PT, physical therapy; ROM, range of motion; WBC, white blood cell. joint surgery Osteoarthritis of"
+            "text": "Bảng 12–1:"
+          },
+          {
+            "type": "bullet",
+            "text": "CHẨN ĐOÁN PHÂN BIỆT ĐAU CHI DƯỚI: (1) Viêm khớp nhiễm khuẩn (Cấp cứu): Khởi phát cấp tính, sốt, đau và sưng khớp, giảm vận động; chọc hút dịch khớp xét nghiệm bạch cầu, nhuộm Gram, cấy và tinh thể; điều trị kháng sinh tĩnh mạch và cắt lọc phẫu thuật. (2) Đứt gân hoặc bong gân/căng cơ: Chấn thương cấp, bầm tím, phù nề, ấn đau; mất vận động cơ tương ứng (đứt gân bánh chè mất duỗi gối; đứt gân gót Achilles mất gấp gan chân — nghiệm pháp Thompson dương tính); xử trí ngắn hạn RICE/NSAIDs, dài hạn cân nhắc siêu âm hoặc phẫu thuật khâu gân. (3) Tổn thương dây chằng & sụn chêm khớp gối/cổ chân: Dây chằng chéo trước (ACL: nghiệm pháp Lachman gập gối 20° và ngăn kéo trước gập gối 90°); dây chằng bên trong/ngoài (MCL/LCL: nghiệm pháp Valgus/Varus gập gối 30°); rách sụn chêm (nghiệm pháp McMurray); dây chằng sên mác trước cổ chân (ATFL: ngăn kéo trước cổ chân). Áp dụng quy tắc Ottawa cho chỉ định X-quang cổ chân/gối; ngắn hạn PRICE/NSAIDs, dài hạn vật lý trị liệu hoặc MRI nếu không cải thiện sau 6 tuần. (4) Thoái hóa khớp (Osteoarthritis): Đau mạn tính, lạo xạo khớp gối, hạn chế tầm vận động; nghiệm pháp FABER (Gấp, Dạng, Xoay ngoài khớp háng) gây đau vùng bẹn; điều trị acetaminophen, NSAIDs, giảm cân, tập cơ tứ đầu đùi, tiêm khớp hoặc thay khớp. Long term: Stabilization, strengthening, PT; consider MRI if not improved in 6 weeks of Short term: PRICE (protection, rest, ice, Protect (air stirrup brace for ankle, knee compression, and elevation)/NSAIDs conservative care immobilizer) ness for meniscus injury, tender on collaterals if MCL Anterior knee swelling for ACL and joint line tender Special tests for increased ligament laxity. Laxity of ligament when compared to contralateral joint stabilize upper leg, and pull forward on tibia Lachman’s—ACL: flex knee to 20 degrees, can be a sign of a torn ligament: or LCL tear pop and acute swelling of anterior Meniscus tear acute from twisting (as part of torn cartilage flips into motion; report knee “locking up” injury or chronic from repetitive Ligament sprain ACL injury associated with loud knee joint during ambulation) Bảng 12–1"
+          },
+          {
+            "type": "bullet",
+            "text": "CHẨN ĐOÁN PHÂN BIỆT ĐAU CHI DƯỚI: (1) Viêm khớp nhiễm khuẩn (Cấp cứu): Khởi phát cấp tính, sốt, đau và sưng khớp, giảm vận động; chọc hút dịch khớp xét nghiệm bạch cầu, nhuộm Gram, cấy và tinh thể; điều trị kháng sinh tĩnh mạch và cắt lọc phẫu thuật. (2) Đứt gân hoặc bong gân/căng cơ: Chấn thương cấp, bầm tím, phù nề, ấn đau; mất vận động cơ tương ứng (đứt gân bánh chè mất duỗi gối; đứt gân gót Achilles mất gấp gan chân — nghiệm pháp Thompson dương tính); xử trí ngắn hạn RICE/NSAIDs, dài hạn cân nhắc siêu âm hoặc phẫu thuật khâu gân. (3) Tổn thương dây chằng & sụn chêm khớp gối/cổ chân: Dây chằng chéo trước (ACL: nghiệm pháp Lachman gập gối 20° và ngăn kéo trước gập gối 90°); dây chằng bên trong/ngoài (MCL/LCL: nghiệm pháp Valgus/Varus gập gối 30°); rách sụn chêm (nghiệm pháp McMurray); dây chằng sên mác trước cổ chân (ATFL: ngăn kéo trước cổ chân). Áp dụng quy tắc Ottawa cho chỉ định X-quang cổ chân/gối; ngắn hạn PRICE/NSAIDs, dài hạn vật lý trị liệu hoặc MRI nếu không cải thiện sau 6 tuần. (4) Thoái hóa khớp (Osteoarthritis): Đau mạn tính, lạo xạo khớp gối, hạn chế tầm vận động; nghiệm pháp FABER (Gấp, Dạng, Xoay ngoài khớp háng) gây đau vùng bẹn; điều trị acetaminophen, NSAIDs, giảm cân, tập cơ tứ đầu đùi, tiêm khớp hoặc thay khớp. Differential (Continued) Ligament tears frequently require surgical repair abduct and externally rotate lower leg, feeling for meniscus, start with knee adducted and internal directed force on knee, medial-directed force on Anterior drawer for ATFL of ankle: stabilize ankle directed force on knee, lateral-directed force on McMurray—Menisci: flex knee past 90 degrees, palpable clunk on medial meniscus as you fully Anterior drawer—ACL: flex knee to 90 degrees, Valgus—MCL: 30-degree knee flexion, medialextend the leg from initial position; for lateral with one hand and pull forward on heel with pull forward on upper tibia while stabilizing Varus—LCL: 30-degree knee flexion, lateralother hand upper leg rotated ankle ankle Long term: Stabilization, strengthening, PT; MRI if not improved in 6 weeks of conservative care NSAIDs; consider x-ray. Tendon rupture often Gram stain and culture, crystal analysis, intra Short term: RICE (rest, ice to reduce swelling Joint aspiration and fluid analysis for WBCs, and pain, compression, and elevation) requires surgical repair Edema, erythema, tenderness, warmth to palpation Ultrasound Lack of movement of associated muscle: patellar Achilles tendon rupture associated with lack of tendon rupture—lack of quadriceps extension muscle strain Acute injury Ecchymosis, edema, erythema, tenderness plantar flexion (Thompson test) (continued) mobility; recent skin infection or (emergency) Acute timeline, fever, joint pain and swelling, and decreased Bảng 12–1"
+          },
+          {
+            "type": "bullet",
+            "text": "CHẨN ĐOÁN PHÂN BIỆT ĐAU CHI DƯỚI: (1) Viêm khớp nhiễm khuẩn (Cấp cứu): Khởi phát cấp tính, sốt, đau và sưng khớp, giảm vận động; chọc hút dịch khớp xét nghiệm bạch cầu, nhuộm Gram, cấy và tinh thể; điều trị kháng sinh tĩnh mạch và cắt lọc phẫu thuật. (2) Đứt gân hoặc bong gân/căng cơ: Chấn thương cấp, bầm tím, phù nề, ấn đau; mất vận động cơ tương ứng (đứt gân bánh chè mất duỗi gối; đứt gân gót Achilles mất gấp gan chân — nghiệm pháp Thompson dương tính); xử trí ngắn hạn RICE/NSAIDs, dài hạn cân nhắc siêu âm hoặc phẫu thuật khâu gân. (3) Tổn thương dây chằng & sụn chêm khớp gối/cổ chân: Dây chằng chéo trước (ACL: nghiệm pháp Lachman gập gối 20° và ngăn kéo trước gập gối 90°); dây chằng bên trong/ngoài (MCL/LCL: nghiệm pháp Valgus/Varus gập gối 30°); rách sụn chêm (nghiệm pháp McMurray); dây chằng sên mác trước cổ chân (ATFL: ngăn kéo trước cổ chân). Áp dụng quy tắc Ottawa cho chỉ định X-quang cổ chân/gối; ngắn hạn PRICE/NSAIDs, dài hạn vật lý trị liệu hoặc MRI nếu không cải thiện sau 6 tuần. (4) Thoái hóa khớp (Osteoarthritis): Đau mạn tính, lạo xạo khớp gối, hạn chế tầm vận động; nghiệm pháp FABER (Gấp, Dạng, Xoay ngoài khớp háng) gây đau vùng bẹn; điều trị acetaminophen, NSAIDs, giảm cân, tập cơ tứ đầu đùi, tiêm khớp hoặc thay khớp. Tendon rupture or Differential Septic joint venous antibiotics, and surgical debridement Joint steroid or hyaluronic acid injections Joint replacement for lifestyle-limiting Acetaminophen, NSAIDs, weight loss if PT with straight leg raises for quad strengthening chronic pain overweight ABduction, and External Rotation (FABER test) Hip examination elicits groin pain on Flexion, knee and hip Chronic pain Knee crepitus, restricted ROM PT, physical therapy; ROM, range of motion; WBC, white blood cell. joint surgery Osteoarthritis of"
           },
           {
             "type": "subheading",
@@ -2901,11 +2909,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Việc khai thác bệnh sử đầy đủ và khám thực thể là rất cần thiết trong chẩn đoán."
-          },
-          {
-            "type": "paragraph",
-            "text": "và điều trị các chấn thương cơ xương khớp."
+            "text": "Việc khai thác bệnh sử đầy đủ và khám thực thể là rất cần thiết trong chẩn đoán và điều trị các chấn thương cơ xương khớp."
           },
           {
             "type": "bullet",
@@ -3287,7 +3291,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "nguyên nhân. D. Lặp lại xét nghiệm nước tiểu bằng kính hiển vi sau 6 tuần."
+            "text": "Nguyên nhân. D. Lặp lại xét nghiệm nước tiểu bằng kính hiển vi sau 6 tuần."
           },
           {
             "type": "paragraph",
@@ -3335,11 +3339,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Tiểu máu vi thể có thể do nhiễm trùng, viêm, viêm cầu thận..."
-          },
-          {
-            "type": "paragraph",
-            "text": "các bệnh về thận, sỏi thận hoặc khối u."
+            "text": "Tiểu máu vi thể có thể do nhiễm trùng, viêm, viêm cầu thận các bệnh về thận, sỏi thận hoặc khối u."
           },
           {
             "type": "bullet",
@@ -3611,7 +3611,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "ác tính."
+            "text": "Ác tính."
           }
         ]
       },
@@ -4196,7 +4196,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "đục thủy tinh thể, tăng nhãn áp và thoái hóa điểm vàng, vì vậy nên xem xét việc chuyển tuyến khám mắt định kỳ. Viễn thị và thoái hóa điểm vàng. Tỷ lệ mắc viễn thị tăng theo tuổi tác. Bệnh nhân gặp khó khăn trong việc tập trung vào các vật ở gần trong khi thị lực nhìn xa vẫn còn nguyên vẹn. Thoái hóa điểm vàng (AMD) là nguyên nhân hàng đầu gây mất thị lực nghiêm trọng ở người cao tuổi. AMD có những đặc điểm sau:"
+            "text": "Đục thủy tinh thể, tăng nhãn áp và thoái hóa điểm vàng, vì vậy nên xem xét việc chuyển tuyến khám mắt định kỳ. Viễn thị và thoái hóa điểm vàng. Tỷ lệ mắc viễn thị tăng theo tuổi tác. Bệnh nhân gặp khó khăn trong việc tập trung vào các vật ở gần trong khi thị lực nhìn xa vẫn còn nguyên vẹn. Thoái hóa điểm vàng (AMD) là nguyên nhân hàng đầu gây mất thị lực nghiêm trọng ở người cao tuổi. AMD có những đặc điểm sau:"
           },
           {
             "type": "subheading",
@@ -4313,7 +4313,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "tuổi 50."
+            "text": "Tuổi 50."
           },
           {
             "type": "paragraph",
@@ -4345,7 +4345,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "thiếu máu, hạ huyết áp tư thế đứng và loét do nằm lâu."
+            "text": "Thiếu máu, hạ huyết áp tư thế đứng và loét do nằm lâu."
           },
           {
             "type": "paragraph",
@@ -4543,7 +4543,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "tự nó B. Chỉ định xét nghiệm nhanh liên cầu khuẩn và điều trị nếu kết quả dương tính. C. Kê đơn amoxicillin cho trường hợp nghi ngờ nhiễm trùng do vi khuẩn. D. Chỉ định chụp X-quang ngực để loại trừ khả năng viêm phổi."
+            "text": "Tự nó B. Chỉ định xét nghiệm nhanh liên cầu khuẩn và điều trị nếu kết quả dương tính. C. Kê đơn amoxicillin cho trường hợp nghi ngờ nhiễm trùng do vi khuẩn. D. Chỉ định chụp X-quang ngực để loại trừ khả năng viêm phổi."
           },
           {
             "type": "paragraph",
@@ -4583,7 +4583,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "nguyên nhân."
+            "text": "Nguyên nhân."
           },
           {
             "type": "bullet",
@@ -4603,7 +4603,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "viêm tai giữa."
+            "text": "Viêm tai giữa."
           }
         ]
       },
@@ -5093,7 +5093,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "phóng điện?"
+            "text": "Phóng điện?"
           },
           {
             "type": "paragraph",
@@ -5615,7 +5615,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "viêm phổi cộng đồng (CAP)."
+            "text": "Viêm phổi cộng đồng (CAP)."
           },
           {
             "type": "bullet",
@@ -5642,7 +5642,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "tình trạng?"
+            "text": "Tình trạng?"
           },
           {
             "type": "subheading",
@@ -5873,7 +5873,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "không góp phần làm trầm trọng thêm các triệu chứng của bệnh nhân."
+            "text": "Không góp phần làm trầm trọng thêm các triệu chứng của bệnh nhân."
           }
         ]
       },
@@ -6202,7 +6202,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "người Mỹ Trái tim Sự kết hợp MỘT Không có triệu chứng khi thực hiện các TÔI hoạt động bình thường; không có bằng chứng khách quan về bệnh tim mạch."
+            "text": "Người Mỹ Trái tim Sự kết hợp MỘT Không có triệu chứng khi thực hiện các TÔI hoạt động bình thường; không có bằng chứng khách quan về bệnh tim mạch."
           },
           {
             "type": "paragraph",
@@ -6658,7 +6658,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "thanh thiếu niên?"
+            "text": "Thanh thiếu niên?"
           },
           {
             "type": "subheading",
@@ -7204,7 +7204,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "người bị lên cơn co giật tại phòng cấp cứu."
+            "text": "Người bị lên cơn co giật tại phòng cấp cứu."
           },
           {
             "type": "paragraph",
@@ -7430,7 +7430,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "bất kỳ tình trạng sức khỏe nào khác. D. Cho cô ấy dùng thuốc ziprasidone (Geodon) để điều trị ảo giác."
+            "text": "Bất kỳ tình trạng sức khỏe nào khác. D. Cho cô ấy dùng thuốc ziprasidone (Geodon) để điều trị ảo giác."
           },
           {
             "type": "paragraph",
@@ -7724,11 +7724,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Ngay cả việc giảm cân từ 5% đến 15% cũng có thể làm giảm đáng kể các biến chứng."
-          },
-          {
-            "type": "paragraph",
-            "text": "có liên quan đến béo phì."
+            "text": "Ngay cả việc giảm cân từ 5% đến 15% cũng có thể làm giảm đáng kể các biến chứng có liên quan đến béo phì."
           }
         ]
       },
@@ -8042,11 +8038,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "b Không có sẵn tại Hoa Kỳ."
+            "text": "B Không có sẵn tại Hoa Kỳ."
           },
           {
             "type": "paragraph",
-            "text": "c Hiện không có sẵn trên toàn thế giới."
+            "text": "C Hiện không có sẵn trên toàn thế giới."
           },
           {
             "type": "paragraph",
@@ -8141,11 +8137,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Đau đầu từng cơn chỉ xuất hiện ở một bên cơ thể và có thể khu trú ở..."
-          },
-          {
-            "type": "paragraph",
-            "text": "vùng hốc mắt, vùng trên hốc mắt hoặc vùng thái dương."
+            "text": "Đau đầu từng cơn chỉ xuất hiện ở một bên cơ thể và có thể khu trú ở vùng hốc mắt, vùng trên hốc mắt hoặc vùng thái dương."
           },
           {
             "type": "bullet",
@@ -8573,7 +8565,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "dịch vụ hỗ trợ. C. Loại trừ chứng rối loạn đông máu trước khi hỏi về việc bị lạm dụng. D. Chỉ định chụp X-quang vùng bụng. E. Chuyển đến khoa tâm thần."
+            "text": "Dịch vụ hỗ trợ. C. Loại trừ chứng rối loạn đông máu trước khi hỏi về việc bị lạm dụng. D. Chỉ định chụp X-quang vùng bụng. E. Chuyển đến khoa tâm thần."
           },
           {
             "type": "paragraph",
@@ -8585,11 +8577,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "dịch vụ E. Chụp CT sọ não không tiêm thuốc cản quang cho bệnh nhân nội trú 36.3 Trong số những thương tích sau đây, loại thương tích nào có khả năng nhất là do bị ngược đãi gây ra?"
+            "text": "Dịch vụ E. Chụp CT sọ não không tiêm thuốc cản quang cho bệnh nhân nội trú 36.3 Trong số những thương tích sau đây, loại thương tích nào có khả năng nhất là do bị ngược đãi gây ra?"
           },
           {
             "type": "paragraph",
-            "text": "trẻ mới biết đi? A. Ba hoặc bốn vết bầm tím trên cẳng chân và đầu gối. B. Gãy xương chày dạng xoắn ốc C. Gãy xương sườn sau di lệch D. Vết rách trên trán 36.4 Một người đàn ông 80 tuổi sống tại một viện dưỡng lão địa phương đến khám tại phòng khám của bạn vì những vết xước không rõ nguyên nhân trên cánh tay và những vết bầm tím dạng dải trên cổ tay và mắt cá chân, phù hợp với việc bị trói buộc."
+            "text": "Trẻ mới biết đi? A. Ba hoặc bốn vết bầm tím trên cẳng chân và đầu gối. B. Gãy xương chày dạng xoắn ốc C. Gãy xương sườn sau di lệch D. Vết rách trên trán 36.4 Một người đàn ông 80 tuổi sống tại một viện dưỡng lão địa phương đến khám tại phòng khám của bạn vì những vết xước không rõ nguyên nhân trên cánh tay và những vết bầm tím dạng dải trên cổ tay và mắt cá chân, phù hợp với việc bị trói buộc."
           },
           {
             "type": "paragraph",
@@ -9169,11 +9161,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Cụ mắc bệnh Parkinson giai đoạn nặng, tăng huyết áp và tiểu đường, và đã được nuôi dưỡng qua ống thông mũi dạ dày (NGT) kể từ khi phẫu thuật. Vào ngày thứ hai sau phẫu thuật, cụ được ghi nhận là bị ho và nôn. Bốn ngày sau, cụ có nhiệt độ 38,8°C (102°F), nhịp tim 90 nhịp/phút, nhịp thở 25 nhịp/phút, huyết áp 120/70 mmHg và độ bão hòa oxy 87% trong không khí phòng. Cụ ho có đờm, theo mô tả của nhân viên điều dưỡng là \"có mùi và vẻ ngoài hôi thối\". Nghe phổi cho thấy tiếng ran ở bên phải, và chụp X-quang ngực cho thấy thâm nhiễm rải rác ở phổi phải. Bước tiếp theo thích hợp nhất trong việc xử lý tình huống này là gì? A. Lấy mẫu đờm khạc ra để nuôi cấy. B. Điều trị theo kinh nghiệm bằng kháng sinh. C. Đặt ống thông dạ dày qua da bằng nội soi (PEG) để theo dõi lâu dài."
-          },
-          {
-            "type": "paragraph",
-            "text": "cho ăn. D. Điều trị bằng thuốc ức chế bơm proton (PPI)."
+            "text": "Cụ mắc bệnh Parkinson giai đoạn nặng, tăng huyết áp và tiểu đường, và đã được nuôi dưỡng qua ống thông mũi dạ dày (NGT) kể từ khi phẫu thuật. Vào ngày thứ hai sau phẫu thuật, cụ được ghi nhận là bị ho và nôn. Bốn ngày sau, cụ có nhiệt độ 38,8°C (102°F), nhịp tim 90 nhịp/phút, nhịp thở 25 nhịp/phút, huyết áp 120/70 mmHg và độ bão hòa oxy 87% trong không khí phòng. Cụ ho có đờm, theo mô tả của nhân viên điều dưỡng là \"có mùi và vẻ ngoài hôi thối\". Nghe phổi cho thấy tiếng ran ở bên phải, và chụp X-quang ngực cho thấy thâm nhiễm rải rác ở phổi phải. Bước tiếp theo thích hợp nhất trong việc xử lý tình huống này là gì? A. Lấy mẫu đờm khạc ra để nuôi cấy. B. Điều trị theo kinh nghiệm bằng kháng sinh. C. Đặt ống thông dạ dày qua da bằng nội soi (PEG) để theo dõi lâu dài cho ăn. D. Điều trị bằng thuốc ức chế bơm proton (PPI)."
           },
           {
             "type": "paragraph",
@@ -9221,7 +9209,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "tiếp tục ở bệnh nhân sốt sau phẫu thuật."
+            "text": "Tiếp tục ở bệnh nhân sốt sau phẫu thuật."
           }
         ]
       },
@@ -9324,7 +9312,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "bệnh viêm thanh quản cấp tính Sinh lý bệnh. Viêm thanh quản cấp là một nguyên nhân rất phổ biến gây tắc nghẽn đường thở ở trẻ em từ 6 tháng đến 6 tuổi, và là nguyên nhân hàng đầu gây nhập viện ở trẻ em dưới 4 tuổi. Đây là một bệnh nhiễm virus gây viêm vùng dưới thanh quản, dẫn đến các triệu chứng đặc trưng như ho sủa, khàn giọng, thở rít và các mức độ khó thở khác nhau, nặng hơn vào ban đêm. Hội chứng croup bao gồm viêm thanh quản khí quản, viêm thanh quản khí quản phế quản, viêm thanh quản khí quản phế quản phổi và croup co thắt. Viêm thanh quản cấp thường xảy ra vào mùa thu và mùa đông. Virus á cúm (I, II, III) chịu trách nhiệm cho đến 80% các trường hợp viêm thanh quản cấp, trong đó virus á cúm I chiếm phần lớn các trường hợp và nhập viện. Các tác nhân gây bệnh khác bao gồm enterovirus, human bocavirus, virus cúm A và B, RSV, rhinovirus và adenovirus theo thứ tự tần suất gần đúng. Ở những cộng đồng có tỷ lệ tiêm chủng sởi thấp, sởi nên được liệt kê là một nguyên nhân hiếm gặp nhưng có thể xảy ra. Virus cúm A có liên quan đến các trường hợp suy hô hấp nặng ở trẻ em."
+            "text": "Bệnh viêm thanh quản cấp tính Sinh lý bệnh. Viêm thanh quản cấp là một nguyên nhân rất phổ biến gây tắc nghẽn đường thở ở trẻ em từ 6 tháng đến 6 tuổi, và là nguyên nhân hàng đầu gây nhập viện ở trẻ em dưới 4 tuổi. Đây là một bệnh nhiễm virus gây viêm vùng dưới thanh quản, dẫn đến các triệu chứng đặc trưng như ho sủa, khàn giọng, thở rít và các mức độ khó thở khác nhau, nặng hơn vào ban đêm. Hội chứng croup bao gồm viêm thanh quản khí quản, viêm thanh quản khí quản phế quản, viêm thanh quản khí quản phế quản phổi và croup co thắt. Viêm thanh quản cấp thường xảy ra vào mùa thu và mùa đông. Virus á cúm (I, II, III) chịu trách nhiệm cho đến 80% các trường hợp viêm thanh quản cấp, trong đó virus á cúm I chiếm phần lớn các trường hợp và nhập viện. Các tác nhân gây bệnh khác bao gồm enterovirus, human bocavirus, virus cúm A và B, RSV, rhinovirus và adenovirus theo thứ tự tần suất gần đúng. Ở những cộng đồng có tỷ lệ tiêm chủng sởi thấp, sởi nên được liệt kê là một nguyên nhân hiếm gặp nhưng có thể xảy ra. Virus cúm A có liên quan đến các trường hợp suy hô hấp nặng ở trẻ em."
           },
           {
             "type": "paragraph",
@@ -9787,11 +9775,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Dữ liệu từ Danh sách các loại thuốc thường bị lạm dụng. (Sửa đổi tháng 3 năm 2020). Lấy từ Viện Quốc gia về Lạm dụng Thuốc (NIDA). https://www.drugabuse.gov/drugs-abuse/commonly-used-drugs-charts. Truy cập ngày 26 tháng 5 năm 2020."
-          },
-          {
-            "type": "paragraph",
-            "text": "và có nguy cơ cao mắc chứng rối loạn sử dụng rượu (AUD). Định nghĩa về các mức độ uống rượu khác nhau bao gồm:"
+            "text": "Dữ liệu từ Danh sách các loại thuốc thường bị lạm dụng. (Sửa đổi tháng 3 năm 2020). Lấy từ Viện Quốc gia về Lạm dụng Thuốc (NIDA). https://www.drugabuse.gov/drugs-abuse/commonly-used-drugs-charts. Truy cập ngày 26 tháng 5 năm 2020 và có nguy cơ cao mắc chứng rối loạn sử dụng rượu (AUD). Định nghĩa về các mức độ uống rượu khác nhau bao gồm:"
           },
           {
             "type": "paragraph",
@@ -10045,7 +10029,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "rung nhĩ/cuồng nhĩ Rối loạn nhịp tim nhịp nhanh tái nhập AV Rối loạn nhịp tim bẩm sinh (ví dụ: hội chứng Wolff-Parkinson-White, hội chứng Brugada, hội chứng QT kéo dài) Nhịp nhanh nhĩ đa ổ Nhịp tim nhanh kịch phát trên thất Nhịp ngoại tâm thu nhĩ (PAC) (thường gặp nhất) Nhịp ngoại tâm thu thất (PVC) Nhịp tim chậm xoang Hội chứng xoang bệnh lý Nhịp tim nhanh xoang Rung thất Nhịp nhanh thất (VT) Thuốc Thuốc kháng cholinergic (ví dụ: thuốc thông mũi) Hội chứng cai thuốc chẹn beta Thuốc hít (ví dụ: thuốc chủ vận beta tác dụng ngắn) Các chất kích thích hệ thần kinh giao cảm (ví dụ: epinephrine) Thuốc giãn mạch (ví dụ: nitrat) Rối loạn chuyển hóa Bất thường điện giải Cường giáp/suy giáp Hạ đường huyết U tủy thượng thận Các chất khác Rượu bia Amphetamines Cocaine Cần sa Nicotine Thiếu máu Các bệnh lý không liên quan đến tim mạch khác Bài tập Sốt Giảm thể tích máu Nhấn mạnh ngất do phản xạ phế vị Bệnh Paget xương Mang thai Bệnh phổi Rối loạn tâm thần Rối loạn lo âu lan tỏa Các rối loạn lo âu khác Rối loạn hoảng sợ Rối loạn thể chất Bệnh tim cấu trúc Bệnh cơ tim (tức là phì đại) Khối u (ví dụ: u nhầy tâm nhĩ) Bệnh van tim (ví dụ: sa van hai lá) Không cần điều tra thêm. Ngoại tâm thu thất (PVC) khi có bệnh tim mạch đã biết, rối loạn chuyển hóa hoặc các triệu chứng đáng lo ngại (ví dụ: ngất xỉu) cần được điều tra thích hợp do nguy cơ rối loạn nhịp tim gây tử vong tăng cao, bao gồm nhịp nhanh thất (VT) hoặc rung thất. Nhịp nhanh trên thất. Nhịp nhanh trên thất (SVT) đề cập đến bất kỳ nhịp tim nhanh nào không có nguồn gốc từ thất. Định nghĩa này bao gồm nhịp nhanh xoang, có thể là phản ứng sinh lý đối với các tình trạng như căng thẳng, sốt, nhiễm trùng hoặc cường giáp. Hầu hết các SVT đều là kịch phát, khởi phát đột ngột, gần như ngay lập tức và có nhịp đều đặn. Người bị SVT kịch phát (PSVT) có thể cảm thấy nhịp tim của họ tăng từ 60 lên 200 nhịp/phút ngay lập tức. PSVT thường gặp nhất là nhịp nhanh tái nhập nút nhĩ thất (AV) hoặc là một phần của hội chứng Wolff-Parkinson- White (WPW). Hội chứng WPW được gây ra bởi một đường dẫn phụ bỏ qua nút AV và dẫn truyền các xung điện giữa tâm nhĩ và tâm thất. Dấu hiệu ECG kinh điển là đường lên bị nhòe của phức hợp QRS được gọi là \"sóng delta\". WPW làm tăng nguy cơ mắc các rối loạn nhịp tim nguy hiểm và có thể dẫn đến đột tử do tim. Bệnh có thể được điều trị bằng phương pháp triệt đốt đường dẫn phụ bằng catheter. Khoảng QT kéo dài. Kéo dài khoảng QT là một phát hiện phổ biến khác làm tăng nguy cơ các biến cố tim mạch. Khoảng QT kéo dài có liên quan đến nhiều loại thuốc khác nhau, bao gồm kháng sinh macrolide, thuốc chống nôn, thuốc chống loạn nhịp tim, thuốc chống loạn thần và thuốc chống trầm cảm. Khoảng QT kéo dài được định nghĩa là QTC 1 Khoảng QT lớn hơn 470 mili giây ở nam giới hoặc 480 mili giây ở nữ giới. Bất kỳ bệnh nhân nào có khoảng QT lớn hơn 500 mili giây đều có nguy cơ cao bị rối loạn nhịp tim nguy hiểm."
+            "text": "Rung nhĩ/cuồng nhĩ Rối loạn nhịp tim nhịp nhanh tái nhập AV Rối loạn nhịp tim bẩm sinh (ví dụ: hội chứng Wolff-Parkinson-White, hội chứng Brugada, hội chứng QT kéo dài) Nhịp nhanh nhĩ đa ổ Nhịp tim nhanh kịch phát trên thất Nhịp ngoại tâm thu nhĩ (PAC) (thường gặp nhất) Nhịp ngoại tâm thu thất (PVC) Nhịp tim chậm xoang Hội chứng xoang bệnh lý Nhịp tim nhanh xoang Rung thất Nhịp nhanh thất (VT) Thuốc Thuốc kháng cholinergic (ví dụ: thuốc thông mũi) Hội chứng cai thuốc chẹn beta Thuốc hít (ví dụ: thuốc chủ vận beta tác dụng ngắn) Các chất kích thích hệ thần kinh giao cảm (ví dụ: epinephrine) Thuốc giãn mạch (ví dụ: nitrat) Rối loạn chuyển hóa Bất thường điện giải Cường giáp/suy giáp Hạ đường huyết U tủy thượng thận Các chất khác Rượu bia Amphetamines Cocaine Cần sa Nicotine Thiếu máu Các bệnh lý không liên quan đến tim mạch khác Bài tập Sốt Giảm thể tích máu Nhấn mạnh ngất do phản xạ phế vị Bệnh Paget xương Mang thai Bệnh phổi Rối loạn tâm thần Rối loạn lo âu lan tỏa Các rối loạn lo âu khác Rối loạn hoảng sợ Rối loạn thể chất Bệnh tim cấu trúc Bệnh cơ tim (tức là phì đại) Khối u (ví dụ: u nhầy tâm nhĩ) Bệnh van tim (ví dụ: sa van hai lá) Không cần điều tra thêm. Ngoại tâm thu thất (PVC) khi có bệnh tim mạch đã biết, rối loạn chuyển hóa hoặc các triệu chứng đáng lo ngại (ví dụ: ngất xỉu) cần được điều tra thích hợp do nguy cơ rối loạn nhịp tim gây tử vong tăng cao, bao gồm nhịp nhanh thất (VT) hoặc rung thất. Nhịp nhanh trên thất. Nhịp nhanh trên thất (SVT) đề cập đến bất kỳ nhịp tim nhanh nào không có nguồn gốc từ thất. Định nghĩa này bao gồm nhịp nhanh xoang, có thể là phản ứng sinh lý đối với các tình trạng như căng thẳng, sốt, nhiễm trùng hoặc cường giáp. Hầu hết các SVT đều là kịch phát, khởi phát đột ngột, gần như ngay lập tức và có nhịp đều đặn. Người bị SVT kịch phát (PSVT) có thể cảm thấy nhịp tim của họ tăng từ 60 lên 200 nhịp/phút ngay lập tức. PSVT thường gặp nhất là nhịp nhanh tái nhập nút nhĩ thất (AV) hoặc là một phần của hội chứng Wolff-Parkinson- White (WPW). Hội chứng WPW được gây ra bởi một đường dẫn phụ bỏ qua nút AV và dẫn truyền các xung điện giữa tâm nhĩ và tâm thất. Dấu hiệu ECG kinh điển là đường lên bị nhòe của phức hợp QRS được gọi là \"sóng delta\". WPW làm tăng nguy cơ mắc các rối loạn nhịp tim nguy hiểm và có thể dẫn đến đột tử do tim. Bệnh có thể được điều trị bằng phương pháp triệt đốt đường dẫn phụ bằng catheter. Khoảng QT kéo dài. Kéo dài khoảng QT là một phát hiện phổ biến khác làm tăng nguy cơ các biến cố tim mạch. Khoảng QT kéo dài có liên quan đến nhiều loại thuốc khác nhau, bao gồm kháng sinh macrolide, thuốc chống nôn, thuốc chống loạn nhịp tim, thuốc chống loạn thần và thuốc chống trầm cảm. Khoảng QT kéo dài được định nghĩa là QTC 1 Khoảng QT lớn hơn 470 mili giây ở nam giới hoặc 480 mili giây ở nữ giới. Bất kỳ bệnh nhân nào có khoảng QT lớn hơn 500 mili giây đều có nguy cơ cao bị rối loạn nhịp tim nguy hiểm."
           },
           {
             "type": "paragraph",
@@ -10556,11 +10540,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Những bệnh nhân được lựa chọn kỹ lưỡng có thể hưởng lợi từ việc truyền thuốc qua đường tĩnh mạch."
-          },
-          {
-            "type": "paragraph",
-            "text": "sự biểu hiện của rtPA."
+            "text": "Những bệnh nhân được lựa chọn kỹ lưỡng có thể hưởng lợi từ việc truyền thuốc qua đường tĩnh mạch sự biểu hiện của rtPA."
           },
           {
             "type": "bullet",
@@ -10747,11 +10727,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "bệnh lậu Bệnh lậu do vi khuẩn N. gonorrhoeae gây ra. Nhiễm trùng này có thể lây từ người sang người qua quan hệ tình dục âm đạo, miệng hoặc hậu môn. Ở nam giới, bệnh lậu có thể gây tiểu khó và tiết dịch ở dương vật. Ở phụ nữ, nhiễm trùng có thể không có triệu chứng cho đến khi xuất hiện các biến chứng như viêm vùng chậu (PID). USPSTF khuyến cáo nên sàng lọc định kỳ cho phụ nữ hoạt động tình dục dưới 24 tuổi và phụ nữ lớn tuổi có nguy cơ; hiện chưa có đủ bằng chứng để hỗ trợ việc sàng lọc định kỳ ở nam giới không có triệu chứng. Xét nghiệm bệnh lậu được thực hiện tương tự như, và thường được thực hiện đồng thời với, xét nghiệm chlamydia. Phương pháp điều trị được khuyến cáo cho bệnh lậu là tiêm bắp một liều duy nhất ceftriaxone 250 mg cùng với điều trị chlamydia như đã mô tả trước đó do nguy cơ đồng nhiễm cao."
+            "text": "Bệnh lậu Bệnh lậu do vi khuẩn N. gonorrhoeae gây ra. Nhiễm trùng này có thể lây từ người sang người qua quan hệ tình dục âm đạo, miệng hoặc hậu môn. Ở nam giới, bệnh lậu có thể gây tiểu khó và tiết dịch ở dương vật. Ở phụ nữ, nhiễm trùng có thể không có triệu chứng cho đến khi xuất hiện các biến chứng như viêm vùng chậu (PID). USPSTF khuyến cáo nên sàng lọc định kỳ cho phụ nữ hoạt động tình dục dưới 24 tuổi và phụ nữ lớn tuổi có nguy cơ; hiện chưa có đủ bằng chứng để hỗ trợ việc sàng lọc định kỳ ở nam giới không có triệu chứng. Xét nghiệm bệnh lậu được thực hiện tương tự như, và thường được thực hiện đồng thời với, xét nghiệm chlamydia. Phương pháp điều trị được khuyến cáo cho bệnh lậu là tiêm bắp một liều duy nhất ceftriaxone 250 mg cùng với điều trị chlamydia như đã mô tả trước đó do nguy cơ đồng nhiễm cao."
           },
           {
             "type": "paragraph",
-            "text": "bệnh giang mai Bệnh giang mai là biểu hiện của sự nhiễm trùng do xoắn khuẩn Treponema pallidum gây ra. Bệnh giang mai có thể có triệu chứng hoặc không có triệu chứng (tiềm ẩn). Giang mai có triệu chứng thường được chia thành ba giai đoạn dựa trên triệu chứng và thời gian kể từ khi tiếp xúc."
+            "text": "Bệnh giang mai Bệnh giang mai là biểu hiện của sự nhiễm trùng do xoắn khuẩn Treponema pallidum gây ra. Bệnh giang mai có thể có triệu chứng hoặc không có triệu chứng (tiềm ẩn). Giang mai có triệu chứng thường được chia thành ba giai đoạn dựa trên triệu chứng và thời gian kể từ khi tiếp xúc."
           },
           {
             "type": "paragraph",
@@ -11112,7 +11092,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "lượng tiêu thụ."
+            "text": "Lượng tiêu thụ."
           },
           {
             "type": "bullet",
@@ -11465,7 +11445,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "bệnh sởi Virus herpes người loại 6 là một loại virus phổ biến, lây nhiễm cho hầu hết trẻ em trước 3 tuổi, mặc dù hầu hết các trường hợp nhiễm bệnh đều không có triệu chứng. Virus này có thời gian ủ bệnh từ 1 đến 2 tuần và gây ra bệnh tiền triệu với các triệu chứng hô hấp nhẹ và sốt cao. Bệnh tiền triệu này thường không kéo dài quá 5 ngày. Sau khi hạ sốt, một phát ban dát sẩn đỏ đặc trưng xuất hiện đột ngột trên thân mình và lan nhanh xuống các chi, nhưng không ảnh hưởng đến mặt. Phát ban thường biến mất trong vòng 1 đến 2 ngày. Chẩn đoán chủ yếu dựa vào lâm sàng, dựa trên tiền sử bệnh và khám lâm sàng. Do tính chất ngắn ngủi của bệnh, thường không cần điều trị gì khác ngoài acetaminophen và trấn an bệnh nhân."
+            "text": "Bệnh sởi Virus herpes người loại 6 là một loại virus phổ biến, lây nhiễm cho hầu hết trẻ em trước 3 tuổi, mặc dù hầu hết các trường hợp nhiễm bệnh đều không có triệu chứng. Virus này có thời gian ủ bệnh từ 1 đến 2 tuần và gây ra bệnh tiền triệu với các triệu chứng hô hấp nhẹ và sốt cao. Bệnh tiền triệu này thường không kéo dài quá 5 ngày. Sau khi hạ sốt, một phát ban dát sẩn đỏ đặc trưng xuất hiện đột ngột trên thân mình và lan nhanh xuống các chi, nhưng không ảnh hưởng đến mặt. Phát ban thường biến mất trong vòng 1 đến 2 ngày. Chẩn đoán chủ yếu dựa vào lâm sàng, dựa trên tiền sử bệnh và khám lâm sàng. Do tính chất ngắn ngủi của bệnh, thường không cần điều trị gì khác ngoài acetaminophen và trấn an bệnh nhân."
           },
           {
             "type": "paragraph",
@@ -11652,7 +11632,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "thema migrans (mắt bò)."
+            "text": "Thema migrans (mắt bò)."
           }
         ]
       },
@@ -12190,7 +12170,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "secretagogues: Sulfonylureasc* Insulin Insulin that also slow GI motility; hypoglycemia with insulin Agents that also slow GI insufficiency, insulin- Renal disease, agents Moderate renal HF, liver disease deficient DM motility tions, polyuria, dehydration, hypoglycemia with insulin glycemia, weight loss Injection, nausea, ↑ risk of Injection, nausea, ↑ risk of Urinary and genital infec exacerbate tendency to hyperkalemia and DKA; weight gain, fractures, requirements Peripheral edema, HF, macular edema see text BP; acute kidney injury, 0.5-1.0 Do not cause hypogly cause hypoglycemia; tying, ↓ glucagon Pramlintide 0.25-0.5 Reduce postprandial cemia, ↓ weight and UTI’s, bone fractures 0.5-1.0 Weight loss, do not rosiglitazone 0.5-1.4 Lower insulin gliflozin, ertugliflozin excretion Canagliflozin, dapa glutide, exenatide, Albiglutide, dula gliflozin, empa Pioglitazone, Amylin agonistsc,d*** Slow gastric emp agonistsc*** ↑ Insulin, ↓ gluca gon, slow gastric tance, ↑ glucose ↑ Renal glucose Thiazolidinedionesc*** ↓ Insulin resis utilization Sodium-glucose cotransporter 2 GLP-1 receptor inhibitors*** Parenteral thyroid, pancreatic disease medullary carcinoma of diet, exercise 1-3 Other health benefits Compliance difficult, long- Table 51–1 Not limited Known safety profile Injection, weight gain, term success low secretagogues hypoglycemia rarely pancreatitis, thy roid cancers Low-calorie, low-fat Note: Some agents used to treat type 2 DM are not included in table (see text). liraglutide, lixisena tide, semaglutide See text and bHbA1c reduction (absolute) depends partly on starting HbA1c. emptying, satiety Insulinc,d**** ↑ Glucose utiliza anabolic actions glucose produc tance, ↑ insulin tion, ↓ hepatic tion and other ↓ Insulin resis GI, gastrointestinal; HbA1c, hemoglobin A1c. secretion cUsed for treatment of type 2 diabetes. therapy and physi Medical nutrition cal activityc* Metformin được xếp vào nhóm thuốc loại B trong thai kỳ và được cho là an toàn cho phụ nữ đang cho con bú. Đây là thuốc uống được lựa chọn hàng đầu trong điều trị đái tháo đường type 2 ở trẻ em trên 10 tuổi. Sulfonylureas. Sulfonylureas là những thuốc uống đầu tiên được sử dụng để điều trị bệnh tiểu đường loại 2. Tác dụng chính của chúng là kích thích tiết insulin. Các thuốc này kích thích tế bào beta tuyến tụy tiết insulin. Nhược điểm bao gồm nguy cơ hạ đường huyết đáng kể, tăng cân, đáp ứng kém ở 20% bệnh nhân và xu hướng thuốc mất hiệu quả theo thời gian. Thuốc chủ vận peptide giống glucagon-1 (GLP-1). Thuốc chủ vận peptide giống glucagon-1 (GLP-1), hay còn gọi là chất bắt chước incretin GLP-1, là các peptide tổng hợp kích thích giải phóng insulin. Nhóm thuốc này có thể được sử dụng như liệu pháp bổ trợ cho bệnh nhân tiểu đường type 2 có kiểm soát đường huyết không đầy đủ trong khi đang dùng metformin, sulfonylurea và/hoặc thiazolidinedione (TZD). Một lợi ích rõ rệt của nhóm thuốc này là cảm giác no sớm và giảm cân sau đó, giúp cải thiện việc kiểm soát chế độ ăn uống. Nên tránh sử dụng nhóm thuốc này ở bệnh nhân bị liệt dạ dày do tiểu đường. Tác dụng phụ bao gồm hạ đường huyết khi dùng cùng với sulfonylurea (nhưng không xảy ra khi dùng cùng với metformin), buồn nôn, nôn mửa, tiêu chảy và viêm tụy cấp tính. Thuốc ức chế Dipeptidyl Peptidase-4. Thuốc ức chế dipeptidyl peptidase-4 (DPP-4) hoạt động thông qua một loại enzyme làm bất hoạt các hormone incretin GLP-1 và polypeptide kích thích tiết insulin phụ thuộc glucose (GIP). GIP và GLP-1 kích thích tổng hợp và giải phóng insulin từ các tế bào beta tuyến tụy theo cách phụ thuộc vào glucose. GLP-1 cũng làm giảm tiết glucagon từ các tế bào alpha tuyến tụy theo cơ chế phụ thuộc glucose, dẫn đến giảm sản xuất glucose ở gan. Nhóm thuốc này có thể được sử dụng đơn độc hoặc kết hợp với metformin, sulfonylurea hoặc TZD như liệu pháp điều trị bậc hai. Tác dụng phụ bao gồm các triệu chứng đường hô hấp trên và phản ứng quá mẫn nghiêm trọng (ví dụ: cần điều chỉnh liều để cân bằng giữa hạ đường huyết và kiểm soát đường huyết trước bữa ăn, sốc phản vệ và/hoặc phù mạch). Các thuốc nhóm thiazolidinedione (TZD) hay glitazone kích hoạt các thụ thể PPAR (thụ thể kích hoạt tăng sinh peroxisome), dẫn đến cải thiện độ nhạy insulin trong cơ và mô mỡ. Tác dụng phụ bao gồm giảm quá trình tân tạo glucose ở gan và tăng cường sử dụng glucose ở ngoại vi. Kể từ khi được đưa ra thị trường, một số thuốc thuộc nhóm này đã bị rút khỏi thị trường do làm tăng nguy cơ mắc các biến cố tim mạch. Các loại thuốc khác. Meglitinides là thuốc kích thích tiết insulin tác dụng ngắn, làm tăng tiết insulin từ tuyến tụy và hoạt động tương tự như sulfonylureas. Thuốc ức chế alpha-glucosidase (ví dụ: acarbose) làm chậm quá trình hấp thu carbohydrate bằng cách ức chế alpha-glucosidase trong ruột non, làm giảm tình trạng tăng đường huyết sau bữa ăn. Pramlintide là một chất bắt chước amylin có tác dụng sinh lý tương đương với amylin ở người, một hormone điều hòa đường huyết được tổng hợp bởi các tế bào beta tuyến tụy và được giải phóng cùng với insulin để đáp ứng với bữa ăn. Nó ức chế sự tiết glucagon quá mức trong các đợt tăng đường huyết (ví dụ: sau bữa ăn) ở bệnh nhân đái tháo đường loại 1 hoặc loại 2 và không làm suy giảm phản ứng glucagon bình thường đối với hạ đường huyết."
+            "text": "Secretagogues: Sulfonylureasc* Insulin Insulin that also slow GI motility; hypoglycemia with insulin Agents that also slow GI insufficiency, insulin- Renal disease, agents Moderate renal HF, liver disease deficient DM motility tions, polyuria, dehydration, hypoglycemia with insulin glycemia, weight loss Injection, nausea, ↑ risk of Injection, nausea, ↑ risk of Urinary and genital infec exacerbate tendency to hyperkalemia and DKA; weight gain, fractures, requirements Peripheral edema, HF, macular edema see text BP; acute kidney injury, 0.5-1.0 Do not cause hypogly cause hypoglycemia; tying, ↓ glucagon Pramlintide 0.25-0.5 Reduce postprandial cemia, ↓ weight and UTI’s, bone fractures 0.5-1.0 Weight loss, do not rosiglitazone 0.5-1.4 Lower insulin gliflozin, ertugliflozin excretion Canagliflozin, dapa glutide, exenatide, Albiglutide, dula gliflozin, empa Pioglitazone, Amylin agonistsc,d*** Slow gastric emp agonistsc*** ↑ Insulin, ↓ gluca gon, slow gastric tance, ↑ glucose ↑ Renal glucose Thiazolidinedionesc*** ↓ Insulin resis utilization Sodium-glucose cotransporter 2 GLP-1 receptor inhibitors*** Parenteral thyroid, pancreatic disease medullary carcinoma of diet, exercise 1-3 Other health benefits Compliance difficult, long- Table 51–1 Not limited Known safety profile Injection, weight gain, term success low secretagogues hypoglycemia rarely pancreatitis, thy roid cancers Low-calorie, low-fat Note: Some agents used to treat type 2 DM are not included in table (see text). liraglutide, lixisena tide, semaglutide See text and bHbA1c reduction (absolute) depends partly on starting HbA1c. emptying, satiety Insulinc,d**** ↑ Glucose utiliza anabolic actions glucose produc tance, ↑ insulin tion, ↓ hepatic tion and other ↓ Insulin resis GI, gastrointestinal; HbA1c, hemoglobin A1c. secretion cUsed for treatment of type 2 diabetes. therapy and physi Medical nutrition cal activityc* Metformin được xếp vào nhóm thuốc loại B trong thai kỳ và được cho là an toàn cho phụ nữ đang cho con bú. Đây là thuốc uống được lựa chọn hàng đầu trong điều trị đái tháo đường type 2 ở trẻ em trên 10 tuổi. Sulfonylureas. Sulfonylureas là những thuốc uống đầu tiên được sử dụng để điều trị bệnh tiểu đường loại 2. Tác dụng chính của chúng là kích thích tiết insulin. Các thuốc này kích thích tế bào beta tuyến tụy tiết insulin. Nhược điểm bao gồm nguy cơ hạ đường huyết đáng kể, tăng cân, đáp ứng kém ở 20% bệnh nhân và xu hướng thuốc mất hiệu quả theo thời gian. Thuốc chủ vận peptide giống glucagon-1 (GLP-1). Thuốc chủ vận peptide giống glucagon-1 (GLP-1), hay còn gọi là chất bắt chước incretin GLP-1, là các peptide tổng hợp kích thích giải phóng insulin. Nhóm thuốc này có thể được sử dụng như liệu pháp bổ trợ cho bệnh nhân tiểu đường type 2 có kiểm soát đường huyết không đầy đủ trong khi đang dùng metformin, sulfonylurea và/hoặc thiazolidinedione (TZD). Một lợi ích rõ rệt của nhóm thuốc này là cảm giác no sớm và giảm cân sau đó, giúp cải thiện việc kiểm soát chế độ ăn uống. Nên tránh sử dụng nhóm thuốc này ở bệnh nhân bị liệt dạ dày do tiểu đường. Tác dụng phụ bao gồm hạ đường huyết khi dùng cùng với sulfonylurea (nhưng không xảy ra khi dùng cùng với metformin), buồn nôn, nôn mửa, tiêu chảy và viêm tụy cấp tính. Thuốc ức chế Dipeptidyl Peptidase-4. Thuốc ức chế dipeptidyl peptidase-4 (DPP-4) hoạt động thông qua một loại enzyme làm bất hoạt các hormone incretin GLP-1 và polypeptide kích thích tiết insulin phụ thuộc glucose (GIP). GIP và GLP-1 kích thích tổng hợp và giải phóng insulin từ các tế bào beta tuyến tụy theo cách phụ thuộc vào glucose. GLP-1 cũng làm giảm tiết glucagon từ các tế bào alpha tuyến tụy theo cơ chế phụ thuộc glucose, dẫn đến giảm sản xuất glucose ở gan. Nhóm thuốc này có thể được sử dụng đơn độc hoặc kết hợp với metformin, sulfonylurea hoặc TZD như liệu pháp điều trị bậc hai. Tác dụng phụ bao gồm các triệu chứng đường hô hấp trên và phản ứng quá mẫn nghiêm trọng (ví dụ: cần điều chỉnh liều để cân bằng giữa hạ đường huyết và kiểm soát đường huyết trước bữa ăn, sốc phản vệ và/hoặc phù mạch). Các thuốc nhóm thiazolidinedione (TZD) hay glitazone kích hoạt các thụ thể PPAR (thụ thể kích hoạt tăng sinh peroxisome), dẫn đến cải thiện độ nhạy insulin trong cơ và mô mỡ. Tác dụng phụ bao gồm giảm quá trình tân tạo glucose ở gan và tăng cường sử dụng glucose ở ngoại vi. Kể từ khi được đưa ra thị trường, một số thuốc thuộc nhóm này đã bị rút khỏi thị trường do làm tăng nguy cơ mắc các biến cố tim mạch. Các loại thuốc khác. Meglitinides là thuốc kích thích tiết insulin tác dụng ngắn, làm tăng tiết insulin từ tuyến tụy và hoạt động tương tự như sulfonylureas. Thuốc ức chế alpha-glucosidase (ví dụ: acarbose) làm chậm quá trình hấp thu carbohydrate bằng cách ức chế alpha-glucosidase trong ruột non, làm giảm tình trạng tăng đường huyết sau bữa ăn. Pramlintide là một chất bắt chước amylin có tác dụng sinh lý tương đương với amylin ở người, một hormone điều hòa đường huyết được tổng hợp bởi các tế bào beta tuyến tụy và được giải phóng cùng với insulin để đáp ứng với bữa ăn. Nó ức chế sự tiết glucagon quá mức trong các đợt tăng đường huyết (ví dụ: sau bữa ăn) ở bệnh nhân đái tháo đường loại 1 hoặc loại 2 và không làm suy giảm phản ứng glucagon bình thường đối với hạ đường huyết."
           },
           {
             "type": "paragraph",
@@ -12467,11 +12447,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Ở bệnh nhân cao tuổi có các triệu chứng mới, cần xem xét các tác dụng phụ của thuốc."
-          },
-          {
-            "type": "paragraph",
-            "text": "có sự chênh lệch rất lớn."
+            "text": "Ở bệnh nhân cao tuổi có các triệu chứng mới, cần xem xét các tác dụng phụ của thuốc có sự chênh lệch rất lớn."
           },
           {
             "type": "bullet",
@@ -12690,11 +12666,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Nghỉ ngơi tại giường không mang lại lợi ích đáng kể nào cho bất kỳ loại đau lưng cấp tính nào."
-          },
-          {
-            "type": "paragraph",
-            "text": "và có thể kéo dài cơn đau và làm chậm quá trình hồi phục."
+            "text": "Nghỉ ngơi tại giường không mang lại lợi ích đáng kể nào cho bất kỳ loại đau lưng cấp tính nào và có thể kéo dài cơn đau và làm chậm quá trình hồi phục."
           }
         ]
       },
@@ -12900,7 +12872,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "bệnh lý ở trẻ em? A. Một đứa trẻ 3 tuổi khỏe mạnh, phát triển bình thường trước đó bắt đầu mất khả năng kiểm soát bàng quang và không còn nói được thành câu do sự thoái hóa phát triển bình thường ở trẻ mới biết đi. B. Việc trẻ không sử dụng được từ đơn nào trước 12 tháng tuổi là lý do cần chuyển ngay đến chuyên gia trị liệu ngôn ngữ. C. Trẻ em mắc chứng rối loạn phổ tự kỷ hiếm khi trưởng thành thành người lớn tự lập."
+            "text": "Bệnh lý ở trẻ em? A. Một đứa trẻ 3 tuổi khỏe mạnh, phát triển bình thường trước đó bắt đầu mất khả năng kiểm soát bàng quang và không còn nói được thành câu do sự thoái hóa phát triển bình thường ở trẻ mới biết đi. B. Việc trẻ không sử dụng được từ đơn nào trước 12 tháng tuổi là lý do cần chuyển ngay đến chuyên gia trị liệu ngôn ngữ. C. Trẻ em mắc chứng rối loạn phổ tự kỷ hiếm khi trưởng thành thành người lớn tự lập."
           },
           {
             "type": "paragraph",
@@ -13536,7 +13508,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "bộ điều khiển."
+            "text": "Bộ điều khiển."
           },
           {
             "type": "bullet",
@@ -13942,11 +13914,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "D. Một phụ nữ châu Á 45 tuổi bị gãy xương hông do ngã từ thang."
-          },
-          {
-            "type": "paragraph",
-            "text": "trong khi dọn dẹp máng xối nhà cô ấy E. Một phụ nữ Mỹ gốc Phi 55 tuổi đã sử dụng steroid dạng hít trong 10 năm để điều trị hen suyễn nhưng chưa bao giờ dùng steroid dạng uống."
+            "text": "D. Một phụ nữ châu Á 45 tuổi bị gãy xương hông do ngã từ thang trong khi dọn dẹp máng xối nhà cô ấy E. Một phụ nữ Mỹ gốc Phi 55 tuổi đã sử dụng steroid dạng hít trong 10 năm để điều trị hen suyễn nhưng chưa bao giờ dùng steroid dạng uống."
           },
           {
             "type": "paragraph",
@@ -14145,11 +14113,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Được chuyển thể với sự cho phép từ Usatine RP, Smith MA, Mayeaux EJ, et al. Tập bản đồ màu và tóm tắt Y học gia đình, ấn bản thứ 3. 2019. Các từ viết tắt: ASU, chất không xà phòng hóa từ bơ và đậu nành; CBT, liệu pháp nhận thức hành vi; IBS, hội chứng ruột kích thích; MSG, bột ngọt; PPD, rối loạn tâm sinh lý; PT, vật lý trị liệu; SNRI, thuốc ức chế tái hấp thu serotoninnorepinephrine; TCA, thuốc chống trầm cảm ba vòng; TENS, kích thích thần kinh điện xuyên da; TMJ, khớp thái dương hàm."
-          },
-          {
-            "type": "paragraph",
-            "text": "và các mục tiêu có thể đạt được. Việc quản lý ban đầu nên bao gồm các liệu pháp không dùng thuốc, bao gồm các bài tập có mục tiêu như vật lý trị liệu hoặc các chương trình phục hồi chức năng chuyên biệt theo nghề nghiệp, các can thiệp tâm lý như tư vấn hoặc liệu pháp nhận thức hành vi, và các phương pháp bổ sung hoặc thay thế như..."
+            "text": "Được chuyển thể với sự cho phép từ Usatine RP, Smith MA, Mayeaux EJ, et al. Tập bản đồ màu và tóm tắt Y học gia đình, ấn bản thứ 3. 2019. Các từ viết tắt: ASU, chất không xà phòng hóa từ bơ và đậu nành; CBT, liệu pháp nhận thức hành vi; IBS, hội chứng ruột kích thích; MSG, bột ngọt; PPD, rối loạn tâm sinh lý; PT, vật lý trị liệu; SNRI, thuốc ức chế tái hấp thu serotoninnorepinephrine; TCA, thuốc chống trầm cảm ba vòng; TENS, kích thích thần kinh điện xuyên da; TMJ, khớp thái dương hàm và các mục tiêu có thể đạt được. Việc quản lý ban đầu nên bao gồm các liệu pháp không dùng thuốc, bao gồm các bài tập có mục tiêu như vật lý trị liệu hoặc các chương trình phục hồi chức năng chuyên biệt theo nghề nghiệp, các can thiệp tâm lý như tư vấn hoặc liệu pháp nhận thức hành vi, và các phương pháp bổ sung hoặc thay thế như..."
           },
           {
             "type": "paragraph",
@@ -14525,11 +14489,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "càng lớn tuổi. C. Giữ sách tranh ở phía bên phải của trẻ để cố gắng cải thiện khả năng nhìn bằng mắt phải của trẻ."
+            "text": "Càng lớn tuổi. C. Giữ sách tranh ở phía bên phải của trẻ để cố gắng cải thiện khả năng nhìn bằng mắt phải của trẻ."
           },
           {
             "type": "paragraph",
-            "text": "ánh nhìn chăm chú. D. Rất có thể đứa trẻ sẽ cần phẫu thuật để khắc phục vấn đề này. E. Hiện tại chưa cần can thiệp gì, nhưng trẻ có thể sẽ cần đeo kính khi bắt đầu đi học."
+            "text": "Ánh nhìn chăm chú. D. Rất có thể đứa trẻ sẽ cần phẫu thuật để khắc phục vấn đề này. E. Hiện tại chưa cần can thiệp gì, nhưng trẻ có thể sẽ cần đeo kính khi bắt đầu đi học."
           },
           {
             "type": "paragraph",
@@ -14541,11 +14505,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "C. Cô ấy nên hoãn mọi mũi tiêm phòng cho đến sau khi sinh con. D. Cô ấy có thể sử dụng bất kỳ loại thuốc không cần kê đơn nào nếu cần, vì chúng an toàn."
-          },
-          {
-            "type": "paragraph",
-            "text": "trong thời kỳ mang thai. E. Cô ấy nên được tầm soát tiểu đường thai kỳ vào tuần thứ 24 đến 28 của thai kỳ. R8. Một phụ nữ 40 tuổi đến khám với một khối u sờ thấy được ở vùng cổ trước, khối u này đã từ từ lớn lên trong năm qua."
+            "text": "C. Cô ấy nên hoãn mọi mũi tiêm phòng cho đến sau khi sinh con. D. Cô ấy có thể sử dụng bất kỳ loại thuốc không cần kê đơn nào nếu cần, vì chúng an toàn trong thời kỳ mang thai. E. Cô ấy nên được tầm soát tiểu đường thai kỳ vào tuần thứ 24 đến 28 của thai kỳ. R8. Một phụ nữ 40 tuổi đến khám với một khối u sờ thấy được ở vùng cổ trước, khối u này đã từ từ lớn lên trong năm qua."
           },
           {
             "type": "paragraph",
@@ -14569,7 +14529,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "xung quanh anh ấy E. Chỉ nói tiếng Anh hoặc tiếng Tây Ban Nha ở nhà để giảm bớt rào cản ngôn ngữ. lú lẫn R11. Một bé trai 7 tháng tuổi đến khám sức khỏe định kỳ lần đầu. Mẹ bé cho biết chưa bao giờ đưa bé đi khám bác sĩ vì gia đình không có bảo hiểm và bé vẫn khỏe mạnh ở nhà."
+            "text": "Xung quanh anh ấy E. Chỉ nói tiếng Anh hoặc tiếng Tây Ban Nha ở nhà để giảm bớt rào cản ngôn ngữ. lú lẫn R11. Một bé trai 7 tháng tuổi đến khám sức khỏe định kỳ lần đầu. Mẹ bé cho biết chưa bao giờ đưa bé đi khám bác sĩ vì gia đình không có bảo hiểm và bé vẫn khỏe mạnh ở nhà."
           },
           {
             "type": "paragraph",

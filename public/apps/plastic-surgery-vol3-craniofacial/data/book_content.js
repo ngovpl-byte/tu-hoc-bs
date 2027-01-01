@@ -249,7 +249,7 @@ window.BOOK_CHAPTERS = [
         "blocks": [
           {
             "type": "paragraph",
-            "text": "giữa TPF nông và cân thái dương sâu (đôi khi được gọi là khoang dưới cân) cùng mỡ/mạc mà nó chứa đựng vừa là một chủ đề gây tranh cãi vừa rất quan trọng (Hình 1.4). Tầm quan trọng của nó bắt nguồn từ việc dây thần kinh mặt đi qua khoang này từ sâu ra nông ngay phía trên cung gò má. Một lớp mạc thứ ba đã được mô tả trong khoang này (giữa lớp nông và lớp sâu), và được gọi là mạc mang tai thái dương, mạc dưới cân trên sọ, hoặc mạc vô danh. Thuật ngữ “lớp mạc” được sử dụng khá tương đối, vì chưa có sự đồng thuận chung về việc mô liên kết phải dày bao nhiêu thì mới được coi là một “lớp mạc”."
+            "text": "Giữa TPF nông và cân thái dương sâu (đôi khi được gọi là khoang dưới cân) cùng mỡ/mạc mà nó chứa đựng vừa là một chủ đề gây tranh cãi vừa rất quan trọng (Hình 1.4). Tầm quan trọng của nó bắt nguồn từ việc dây thần kinh mặt đi qua khoang này từ sâu ra nông ngay phía trên cung gò má. Một lớp mạc thứ ba đã được mô tả trong khoang này (giữa lớp nông và lớp sâu), và được gọi là mạc mang tai thái dương, mạc dưới cân trên sọ, hoặc mạc vô danh. Thuật ngữ “lớp mạc” được sử dụng khá tương đối, vì chưa có sự đồng thuận chung về việc mô liên kết phải dày bao nhiêu thì mới được coi là một “lớp mạc”."
           },
           {
             "type": "paragraph",
@@ -324,7 +324,7 @@ window.BOOK_CHAPTERS = [
         "blocks": [
           {
             "type": "paragraph",
-            "text": "thành các dây chằng trực tiếp, hay dây chằng xương da, và các dây chằng gián tiếp. Dây chằng trực tiếp chạy thẳng từ màng xương đến trung bì, bao gồm dây chằng gò má và dây chằng hàm dưới. Dây chằng gián tiếp đại diện cho sự hợp nhất giữa mạc nông và mạc sâu, bao gồm các dây chằng mang tai và dây chằng da cơ cắn (Hình 1.9, và xem Hình 1.2C). Các dây chằng giữ cố định gián tiếp phần da di động cùng mạc nông liên quan mật thiết với nó (SMAS) vào mạc sâu tương đối bất động và các cấu trúc bên dưới (cơ cắn và tuyến mang tai)."
+            "text": "Thành các dây chằng trực tiếp, hay dây chằng xương da, và các dây chằng gián tiếp. Dây chằng trực tiếp chạy thẳng từ màng xương đến trung bì, bao gồm dây chằng gò má và dây chằng hàm dưới. Dây chằng gián tiếp đại diện cho sự hợp nhất giữa mạc nông và mạc sâu, bao gồm các dây chằng mang tai và dây chằng da cơ cắn (Hình 1.9, và xem Hình 1.2C). Các dây chằng giữ cố định gián tiếp phần da di động cùng mạc nông liên quan mật thiết với nó (SMAS) vào mạc sâu tương đối bất động và các cấu trúc bên dưới (cơ cắn và tuyến mang tai)."
           },
           {
             "type": "paragraph",
@@ -399,7 +399,7 @@ window.BOOK_CHAPTERS = [
         "blocks": [
           {
             "type": "paragraph",
-            "text": "nắp tai đến 1 cm phía trên lông mày ngoài hoặc 1,5 cm phía ngoài của khóe mắt ngoài dường như là một mốc đánh dấu khá chính xác của nhánh lớn nhất của thần kinh trán. Với sự biến thiên lớn này trong giải phẫu bề mặt, chính mặt phẳng của dây thần kinh (độ sâu) mới là quan trọng nhất (xem Hình 1.4). Sau khi thoát ra khỏi tuyến mang tai, dây thần kinh được bảo vệ bởi cân mặt sâu (cân mang tai cơ cắn) nằm trên cơ cắn. Trong các thủ thuật tầng giữa mặt (ví dụ: căng da mặt), phẫu tích thường ở mức nông hơn cân mặt sâu (vốn bảo vệ dây thần kinh nằm sâu bên dưới). Ở vùng thái dương, dây thần kinh nằm ở mặt dưới của cân thái dương nông (xem Hình 1.5A ). Tại đây việc bóc tách thường nằm sâu hơn dây thần kinh, hoặc ngay nông hơn hoặc sâu hơn cân thái dương sâu (hoặc lá nông của cân thái dương sâu)."
+            "text": "Nắp tai đến 1 cm phía trên lông mày ngoài hoặc 1,5 cm phía ngoài của khóe mắt ngoài dường như là một mốc đánh dấu khá chính xác của nhánh lớn nhất của thần kinh trán. Với sự biến thiên lớn này trong giải phẫu bề mặt, chính mặt phẳng của dây thần kinh (độ sâu) mới là quan trọng nhất (xem Hình 1.4). Sau khi thoát ra khỏi tuyến mang tai, dây thần kinh được bảo vệ bởi cân mặt sâu (cân mang tai cơ cắn) nằm trên cơ cắn. Trong các thủ thuật tầng giữa mặt (ví dụ: căng da mặt), phẫu tích thường ở mức nông hơn cân mặt sâu (vốn bảo vệ dây thần kinh nằm sâu bên dưới). Ở vùng thái dương, dây thần kinh nằm ở mặt dưới của cân thái dương nông (xem Hình 1.5A ). Tại đây việc bóc tách thường nằm sâu hơn dây thần kinh, hoặc ngay nông hơn hoặc sâu hơn cân thái dương sâu (hoặc lá nông của cân thái dương sâu)."
           },
           {
             "type": "paragraph",
@@ -466,7 +466,7 @@ window.BOOK_CHAPTERS = [
         "blocks": [
           {
             "type": "paragraph",
-            "text": "cơ trán ở phía trước và cơ chẩm ở phía sau. Da di chuyển cùng với cân trên sọ do sự gắn kết chặt chẽ giữa chúng. Điều này rất quan trọng trong trẻ hóa cung mày, nơi mà việc làm suy yếu các cơ hạ mày cho phép cân trên sọ dịch chuyển ra sau dẫn đến nâng cung mày."
+            "text": "Cơ trán ở phía trước và cơ chẩm ở phía sau. Da di chuyển cùng với cân trên sọ do sự gắn kết chặt chẽ giữa chúng. Điều này rất quan trọng trong trẻ hóa cung mày, nơi mà việc làm suy yếu các cơ hạ mày cho phép cân trên sọ dịch chuyển ra sau dẫn đến nâng cung mày."
           },
           {
             "type": "paragraph",
@@ -628,7 +628,7 @@ window.BOOK_CHAPTERS = [
         "blocks": [
           {
             "type": "paragraph",
-            "text": "giác của đầu; gồm thần kinh gò má thái dương, thần kinh gò má mặt, và dây thần kinh dưới ổ mắt (infraorbital nerve) (Hình 1.13B, và xem Hình 1.12). ZTN xuyên qua cơ thái dương và lộ ra qua cân thái dương sâu ở vị trí 17 mm về phía ngoài và 7 mm Hình 1. Sự cung cấp thần kinh cảm giác của mặt."
+            "text": "Giác của đầu; gồm thần kinh gò má thái dương, thần kinh gò má mặt, và dây thần kinh dưới ổ mắt (infraorbital nerve) (Hình 1.13B, và xem Hình 1.12). ZTN xuyên qua cơ thái dương và lộ ra qua cân thái dương sâu ở vị trí 17 mm về phía ngoài và 7 mm Hình 1. Sự cung cấp thần kinh cảm giác của mặt."
           },
           {
             "type": "paragraph",
@@ -1008,7 +1008,7 @@ window.BOOK_CHAPTERS = [
         "blocks": [
           {
             "type": "paragraph",
-            "text": "không thuận rồi đâm kim tại vị trí chóp chân răng cối nhỏ thứ hai. Kim được đẩy sâu 5–8 mm và tiêm 2 cc (Hình 2.7). Khi sử dụng đường tiếp cận qua da, đâm kim tại trung điểm của đường nối giữa khóe miệng và bờ dưới xương hàm dưới. Đẩy Trên ổ mắt Trên ròng rọc Gò máthái dương Lệ Dưới ròng rọc Mũi ngoài Gò má mặt Taithái dương Hạ ổ mắt Tai lớn Ngang cổ Hình 2. Mi dưới, má trong và phần dưới của mũi có thể được gây tê bằng phong bế thần kinh dưới ổ mắt. Có thể sờ thấy lỗ dưới ổ mắt ở khoảng 1 cm dưới bờ ổ mắt, ngay phía trong đường giữa đồng tử (X)."
+            "text": "Không thuận rồi đâm kim tại vị trí chóp chân răng cối nhỏ thứ hai. Kim được đẩy sâu 5–8 mm và tiêm 2 cc (Hình 2.7). Khi sử dụng đường tiếp cận qua da, đâm kim tại trung điểm của đường nối giữa khóe miệng và bờ dưới xương hàm dưới. Đẩy Trên ổ mắt Trên ròng rọc Gò máthái dương Lệ Dưới ròng rọc Mũi ngoài Gò má mặt Taithái dương Hạ ổ mắt Tai lớn Ngang cổ Hình 2. Mi dưới, má trong và phần dưới của mũi có thể được gây tê bằng phong bế thần kinh dưới ổ mắt. Có thể sờ thấy lỗ dưới ổ mắt ở khoảng 1 cm dưới bờ ổ mắt, ngay phía trong đường giữa đồng tử (X)."
           },
           {
             "type": "paragraph",
@@ -1249,7 +1249,7 @@ window.BOOK_CHAPTERS = [
         "blocks": [
           {
             "type": "paragraph",
-            "text": "thương, có mất mô hay không, cũng như tình trạng của màng xương và xương sọ bên dưới. Những vết cắt đơn giản do vật sắc nhọn chỉ cần đóng vết thương đơn thuần. Những đòn đánh vào đầu do bị tấn công, ngã và tai nạn giao thông thường làm dập nát phần mềm ép vào hộp sọ, dẫn đến vết rách nham nhở, toác mô. Trong các tổn thương này, cảm quan ban đầu có thể là có mất mô, nhưng sau khi kiểm tra cẩn thận và sắp xếp lại các vạt mô một cách có hệ thống (như ghép các mảnh xếp hình), sẽ thấy thực tế mất rất ít mô."
+            "text": "Thương, có mất mô hay không, cũng như tình trạng của màng xương và xương sọ bên dưới. Những vết cắt đơn giản do vật sắc nhọn chỉ cần đóng vết thương đơn thuần. Những đòn đánh vào đầu do bị tấn công, ngã và tai nạn giao thông thường làm dập nát phần mềm ép vào hộp sọ, dẫn đến vết rách nham nhở, toác mô. Trong các tổn thương này, cảm quan ban đầu có thể là có mất mô, nhưng sau khi kiểm tra cẩn thận và sắp xếp lại các vạt mô một cách có hệ thống (như ghép các mảnh xếp hình), sẽ thấy thực tế mất rất ít mô."
           },
           {
             "type": "paragraph",
@@ -1494,7 +1494,7 @@ window.BOOK_CHAPTERS = [
         "blocks": [
           {
             "type": "paragraph",
-            "text": "dương nông có thể được chuyển xuống tai. Theo cách tương tự, các tĩnh mạch có thể được phục hồi kỳ đầu hoặc bằng các đoạn ghép tĩnh mạch. Dây thần kinh có thể được phục hồi nếu xác định được; tuy nhiên đáng ngạc nhiên là một số tai được nối lại mà không cần phục hồi thần kinh vẫn được báo cáo là có cảm giác tốt. Băng bảo vệ được đặt để cho phép theo dõi lâm sàng sự tổn hại động mạch hoặc tĩnh mạch."
+            "text": "Dương nông có thể được chuyển xuống tai. Theo cách tương tự, các tĩnh mạch có thể được phục hồi kỳ đầu hoặc bằng các đoạn ghép tĩnh mạch. Dây thần kinh có thể được phục hồi nếu xác định được; tuy nhiên đáng ngạc nhiên là một số tai được nối lại mà không cần phục hồi thần kinh vẫn được báo cáo là có cảm giác tốt. Băng bảo vệ được đặt để cho phép theo dõi lâm sàng sự tổn hại động mạch hoặc tĩnh mạch."
           },
           {
             "type": "paragraph",
@@ -1573,7 +1573,7 @@ window.BOOK_CHAPTERS = [
         "blocks": [
           {
             "type": "paragraph",
-            "text": "mặt ngang và động mạch thái dương nông. Các nhánh tuần hoàn bàng hệ phong phú và đám rối trung bì vững mạnh cung cấp sự tưới máu đáng tin cậy sau chấn thương và tái tạo. Dây thần kinh mặt thoát ra từ lỗ trâm chũm. Nó chia thành năm nhánh chính bên trong nhu mô tuyến mang tai (parotid gland). Các nhánh thái dương và nhánh gò má chạy qua cung gò má (zygomatic arch), nhánh má đi trên cơ cắn cùng với ống tuyến mang tai. Nhánh bờ hàm dưới thường vòng xuống dưới bờ dưới xương hàm dưới, nhưng hiếm khi quá 2 cm, rồi đi lên phía trên bờ hàm dưới ở trước động mạch và tĩnh mạch mặt. Các nhánh gò má và nhánh má đặc biệt có nguy cơ bị tổn thương do vết rách vùng má."
+            "text": "Mặt ngang và động mạch thái dương nông. Các nhánh tuần hoàn bàng hệ phong phú và đám rối trung bì vững mạnh cung cấp sự tưới máu đáng tin cậy sau chấn thương và tái tạo. Dây thần kinh mặt thoát ra từ lỗ trâm chũm. Nó chia thành năm nhánh chính bên trong nhu mô tuyến mang tai (parotid gland). Các nhánh thái dương và nhánh gò má chạy qua cung gò má (zygomatic arch), nhánh má đi trên cơ cắn cùng với ống tuyến mang tai. Nhánh bờ hàm dưới thường vòng xuống dưới bờ dưới xương hàm dưới, nhưng hiếm khi quá 2 cm, rồi đi lên phía trên bờ hàm dưới ở trước động mạch và tĩnh mạch mặt. Các nhánh gò má và nhánh má đặc biệt có nguy cơ bị tổn thương do vết rách vùng má."
           },
           {
             "type": "subheading",
@@ -1945,7 +1945,7 @@ window.BOOK_CHAPTERS = [
         "blocks": [
           {
             "type": "paragraph",
-            "text": "cần phải được xác nhận bằng chụp cắt lớp vi tính (CT scan). Gãy xương hàm dưới có thể được phát hiện bằng cách kéo hàm ra trước hoặc dùng tay tạo áp lực lên phần trước của xương hàm dưới trong khi nâng đỡ góc hàm. Sự mất vững, tiếng lạo xạo và đau có thể được ghi nhận khi thực hiện nghiệm pháp này. Phù nề và xuất huyết có thể che lấp sự bất đối xứng vùng mặt. Chảy máu từ vết rách các mạch máu đi kèm gãy xương mặt có thể ngụy trang một tình trạng rò dịch não tủy (cerebrospinal fluid leak). Chảy máu hoặc chảy dịch từ ống tai có thể cho thấy rách ống tai, trật khớp lồi cầu, hoặc gãy hố sọ giữa kèm rò dịch não tủy (CSF). Chảy máu từ mũi có thể báo hiệu chấn thương mũi hoặc vách ngăn, gãy Le Fort, gãy mũisàng, gãy ổ mắt hoặc gãy hố sọ trước."
+            "text": "Cần phải được xác nhận bằng chụp cắt lớp vi tính (CT scan). Gãy xương hàm dưới có thể được phát hiện bằng cách kéo hàm ra trước hoặc dùng tay tạo áp lực lên phần trước của xương hàm dưới trong khi nâng đỡ góc hàm. Sự mất vững, tiếng lạo xạo và đau có thể được ghi nhận khi thực hiện nghiệm pháp này. Phù nề và xuất huyết có thể che lấp sự bất đối xứng vùng mặt. Chảy máu từ vết rách các mạch máu đi kèm gãy xương mặt có thể ngụy trang một tình trạng rò dịch não tủy (cerebrospinal fluid leak). Chảy máu hoặc chảy dịch từ ống tai có thể cho thấy rách ống tai, trật khớp lồi cầu, hoặc gãy hố sọ giữa kèm rò dịch não tủy (CSF). Chảy máu từ mũi có thể báo hiệu chấn thương mũi hoặc vách ngăn, gãy Le Fort, gãy mũisàng, gãy ổ mắt hoặc gãy hố sọ trước."
           },
           {
             "type": "paragraph",
@@ -2036,7 +2036,7 @@ window.BOOK_CHAPTERS = [
         "blocks": [
           {
             "type": "paragraph",
-            "text": "nhiễm trùng hơn theo kinh nghiệm của các tác giả so với các xoang được điều trị bằng lấp đầy khoang. Nếu thành sau (xoang trán) bị khuyết, không cần phải ghép xương đối với các khuyết hổng khu trú, nhưng cần nhấn mạnh rằng sàn hố sọ trước (anterior cranial fossa) phải được tái tạo bằng xương. Trong kỹ thuật sọ hóa (cranialization), thành sau của xoang trán được cắt bỏ, biến xoang trán thành một phần của khoang nội sọ. “Khoang chết” (“dead space”) có thể được lấp đầy bằng xương xốp37 hoặc để mở. Mọi sự thông thương với mũi qua ống mũi trán (nasofrontal duct) hoặc với các xoang sàng (ethmoid sinuses) cần được bịt kín bằng các mảnh ghép xương được tạo hình cẩn thận."
+            "text": "Nhiễm trùng hơn theo kinh nghiệm của các tác giả so với các xoang được điều trị bằng lấp đầy khoang. Nếu thành sau (xoang trán) bị khuyết, không cần phải ghép xương đối với các khuyết hổng khu trú, nhưng cần nhấn mạnh rằng sàn hố sọ trước (anterior cranial fossa) phải được tái tạo bằng xương. Trong kỹ thuật sọ hóa (cranialization), thành sau của xoang trán được cắt bỏ, biến xoang trán thành một phần của khoang nội sọ. “Khoang chết” (“dead space”) có thể được lấp đầy bằng xương xốp37 hoặc để mở. Mọi sự thông thương với mũi qua ống mũi trán (nasofrontal duct) hoặc với các xoang sàng (ethmoid sinuses) cần được bịt kín bằng các mảnh ghép xương được tạo hình cẩn thận."
           },
           {
             "type": "paragraph",
@@ -2289,7 +2289,7 @@ window.BOOK_CHAPTERS = [
         "blocks": [
           {
             "type": "paragraph",
-            "text": "định rằng hầu hết các trường hợp gãy xương mũi xảy ra ở các phần mỏng của xương mũi. Trong loạt ca của Kazanjian và Converse, 80% trong số 190 ca gãy xương mũi xảy ra tại điểm nối giữa phần dày và phần mỏng của xương mũi. Một lực trực tiếp có cường độ vừa phải từ phía bên có thể chỉ làm gãy một xương mũi với sự di lệch vào trong hốc mũi (bình diện I). Khi lực có cường độ tăng lên, một số di lệch của xương mũi bên đối diện sẽ xảy ra và gãy xương có thể không hoàn toàn hoặc gãy cành tươi, đòi hỏi phải bẻ gãy hoàn toàn để đưa các mỏm mũi về đường giữa (bình diện II). Trong những chấn thương do va chạm trực diện nặng hơn (bình diện III), mỏm trán của xương hàm trên có thể bắt đầu gãy và có thể bị lún ở một bên."
+            "text": "Định rằng hầu hết các trường hợp gãy xương mũi xảy ra ở các phần mỏng của xương mũi. Trong loạt ca của Kazanjian và Converse, 80% trong số 190 ca gãy xương mũi xảy ra tại điểm nối giữa phần dày và phần mỏng của xương mũi. Một lực trực tiếp có cường độ vừa phải từ phía bên có thể chỉ làm gãy một xương mũi với sự di lệch vào trong hốc mũi (bình diện I). Khi lực có cường độ tăng lên, một số di lệch của xương mũi bên đối diện sẽ xảy ra và gãy xương có thể không hoàn toàn hoặc gãy cành tươi, đòi hỏi phải bẻ gãy hoàn toàn để đưa các mỏm mũi về đường giữa (bình diện II). Trong những chấn thương do va chạm trực diện nặng hơn (bình diện III), mỏm trán của xương hàm trên có thể bắt đầu gãy và có thể bị lún ở một bên."
           },
           {
             "type": "paragraph",
@@ -2585,7 +2585,7 @@ window.BOOK_CHAPTERS = [
         "blocks": [
           {
             "type": "paragraph",
-            "text": "chứng vốn luôn liên quan đến sàn ổ mắt. Song thị có thể kéo dài dai dẳng khi đường gãy lan rộng hơn, đặc biệt nếu đường gãy lan ra làm vỡ vụn sàn dưới ổ mắt. Tình trạng song thị này có thể do đụng dập cơ, kẹt mô mềm quanh cơ, hoặc kẹt cơ thực sự hay đơn giản là sự chùng xuống của võng cơ. Phần gãy ở ổ mắt thông với các đường gãy ở bờ dưới ổ mắt. Thường thì một hoặc hai mảnh xương hàm trên nhỏ ở bờ dưới ổ mắt bị gãy liền kề với chỗ tiếp nối của nó với xương gò má, và được gọi là \"các mảnh hình bướm\". Các đường gãy bờ này dẫn đến mất vững đáng kể bờ ổ mắt với sự di lệch xuống dưới và ra sau. Vách ổ mắt bám vào bờ ổ mắt và cũng bị di lệch xuống dưới và ra sau tạo ra một lực kéo xuống dưới đối với mi mắt dưới."
+            "text": "Chứng vốn luôn liên quan đến sàn ổ mắt. Song thị có thể kéo dài dai dẳng khi đường gãy lan rộng hơn, đặc biệt nếu đường gãy lan ra làm vỡ vụn sàn dưới ổ mắt. Tình trạng song thị này có thể do đụng dập cơ, kẹt mô mềm quanh cơ, hoặc kẹt cơ thực sự hay đơn giản là sự chùng xuống của võng cơ. Phần gãy ở ổ mắt thông với các đường gãy ở bờ dưới ổ mắt. Thường thì một hoặc hai mảnh xương hàm trên nhỏ ở bờ dưới ổ mắt bị gãy liền kề với chỗ tiếp nối của nó với xương gò má, và được gọi là \"các mảnh hình bướm\". Các đường gãy bờ này dẫn đến mất vững đáng kể bờ ổ mắt với sự di lệch xuống dưới và ra sau. Vách ổ mắt bám vào bờ ổ mắt và cũng bị di lệch xuống dưới và ra sau tạo ra một lực kéo xuống dưới đối với mi mắt dưới."
           },
           {
             "type": "paragraph",
@@ -2806,7 +2806,7 @@ window.BOOK_CHAPTERS = [
         "blocks": [
           {
             "type": "paragraph",
-            "text": "gian ngắn. Có thể cần phải bơm rửa cục máu đông khỏi lòng xoang và loại bỏ các mảnh xương hoại tử. Hiếm khi các lỗ thông xoang hàm trên bị tắc nghẽn do gãy xương và đòi hỏi phải phẫu thuật nội soi xoang. Ở những bệnh nhân có bệnh lý xoang từ trước, đợt bùng phát cấp tính có thể là một yếu tố gây biến chứng. Sự dẫn lưu xoang thích hợp vào mũi phải được xác nhận bằng việc bơm rửa tự do nước muối sinh lý vào mũi tại thời điểm bộc lộ theo kiểu CaldwellLuc. Nếu không, một lỗ rò xoang miệng dai dẳng có thể hình thành ở vùng dưới môi. Rối loạn chức năng của các cơ vận nhãn ngoài xuất hiện do tổn thương từ lực gãy xương (đụng dập) hoặc ít gặp hơn là do sự cản trở của các đoạn xương, tổn thương sàn ổ mắt hoặc sự kẹt mỡ hay cơ."
+            "text": "Gian ngắn. Có thể cần phải bơm rửa cục máu đông khỏi lòng xoang và loại bỏ các mảnh xương hoại tử. Hiếm khi các lỗ thông xoang hàm trên bị tắc nghẽn do gãy xương và đòi hỏi phải phẫu thuật nội soi xoang. Ở những bệnh nhân có bệnh lý xoang từ trước, đợt bùng phát cấp tính có thể là một yếu tố gây biến chứng. Sự dẫn lưu xoang thích hợp vào mũi phải được xác nhận bằng việc bơm rửa tự do nước muối sinh lý vào mũi tại thời điểm bộc lộ theo kiểu CaldwellLuc. Nếu không, một lỗ rò xoang miệng dai dẳng có thể hình thành ở vùng dưới môi. Rối loạn chức năng của các cơ vận nhãn ngoài xuất hiện do tổn thương từ lực gãy xương (đụng dập) hoặc ít gặp hơn là do sự cản trở của các đoạn xương, tổn thương sàn ổ mắt hoặc sự kẹt mỡ hay cơ."
           },
           {
             "type": "paragraph",
@@ -2933,7 +2933,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "phân loại Le Fort trong gãy xương mặt Gãy hình tháp hoặc Le Fort gãy tầng II Các lực đòn đánh vào phần giữa xương hàm trên (central maxilla), đặc biệt là những lực tác động trực diện, thường dẫn đến gãy xương với một mảnh giữa hàm trên có hình tháp. Đây là “mảnh giữa hàm trên” trong gãy Le Fort II và đường gãy bắt đầu từ phía trên mức chóp các răng hàm trên sang hai bên và ra sau ở trụ gò má hàm trên (zygomaticomaxillary buttress) rồi lan qua các chân bướm tương tự như trong gãy Le Fort I. Các đường gãy đi vào trong và lên trên để đi qua phần trong của bờ dưới ổ mắt (inferior orbital rim) và băng qua mũi nhằm tách rời một mảnh giữa hàm trên hình tháp khỏi các cấu trúc sọ và tầng giữa mặt ở phía trên."
+            "text": "Phân loại Le Fort trong gãy xương mặt Gãy hình tháp hoặc Le Fort gãy tầng II Các lực đòn đánh vào phần giữa xương hàm trên (central maxilla), đặc biệt là những lực tác động trực diện, thường dẫn đến gãy xương với một mảnh giữa hàm trên có hình tháp. Đây là “mảnh giữa hàm trên” trong gãy Le Fort II và đường gãy bắt đầu từ phía trên mức chóp các răng hàm trên sang hai bên và ra sau ở trụ gò má hàm trên (zygomaticomaxillary buttress) rồi lan qua các chân bướm tương tự như trong gãy Le Fort I. Các đường gãy đi vào trong và lên trên để đi qua phần trong của bờ dưới ổ mắt (inferior orbital rim) và băng qua mũi nhằm tách rời một mảnh giữa hàm trên hình tháp khỏi các cấu trúc sọ và tầng giữa mặt ở phía trên."
           },
           {
             "type": "paragraph",
@@ -2964,7 +2964,7 @@ window.BOOK_CHAPTERS = [
         "blocks": [
           {
             "type": "paragraph",
-            "text": "nhân được đặt vào cố định hai hàm. Đường gãy nên được bộc lộ ở tầng Le Fort I qua một đường rạch rãnh lợi má và qua cả hai mi dưới để nắn chỉnh và cố định tại các trụ gò má hàm trên và trụ mũi hàm trên cũng như tại các bờ dưới ổ mắt. Nhu cầu Hình 3. Chụp cắt lớp vi tính 3D sọ mặt nhìn thẳng của tổn thương kiểu Le Fort III trước và sau nắn chỉnh hở và cố định bên trong."
+            "text": "Nhân được đặt vào cố định hai hàm. Đường gãy nên được bộc lộ ở tầng Le Fort I qua một đường rạch rãnh lợi má và qua cả hai mi dưới để nắn chỉnh và cố định tại các trụ gò má hàm trên và trụ mũi hàm trên cũng như tại các bờ dưới ổ mắt. Nhu cầu Hình 3. Chụp cắt lớp vi tính 3D sọ mặt nhìn thẳng của tổn thương kiểu Le Fort III trước và sau nắn chỉnh hở và cố định bên trong."
           },
           {
             "type": "paragraph",
@@ -3399,7 +3399,7 @@ window.BOOK_CHAPTERS = [
         "blocks": [
           {
             "type": "paragraph",
-            "text": "và vùng tại chỗ đã sạch nhiễm trùng nhờ cắt lọc, dẫn lưu, kháng sinh và thay băng."
+            "text": "Và vùng tại chỗ đã sạch nhiễm trùng nhờ cắt lọc, dẫn lưu, kháng sinh và thay băng."
           },
           {
             "type": "subheading",
@@ -3474,7 +3474,7 @@ window.BOOK_CHAPTERS = [
         "blocks": [
           {
             "type": "paragraph",
-            "text": "xét đầu tiên là chiều ngang mặt. Trong các ca gãy ít nghiêm trọng, việc điều chỉnh chiều ngang mặt không khó khăn và đường tiếp cận đơn thuần phía trước là đủ. Việc kiểm soát chiều ngang mặt trong các chấn thương nặng hơn đòi hỏi phải bóc tách toàn diện hơn và nắn chỉnh từng thành phần gãy theo tất cả các mốc ngoại vi và nền sọ."
+            "text": "Xét đầu tiên là chiều ngang mặt. Trong các ca gãy ít nghiêm trọng, việc điều chỉnh chiều ngang mặt không khó khăn và đường tiếp cận đơn thuần phía trước là đủ. Việc kiểm soát chiều ngang mặt trong các chấn thương nặng hơn đòi hỏi phải bóc tách toàn diện hơn và nắn chỉnh từng thành phần gãy theo tất cả các mốc ngoại vi và nền sọ."
           },
           {
             "type": "paragraph",
@@ -3561,7 +3561,7 @@ window.BOOK_CHAPTERS = [
         "blocks": [
           {
             "type": "paragraph",
-            "text": "lợi và khoảng trống ở cung răng. Các vết rách nướu và xương ổ răng này đôi khi lan rộng một khoảng đáng kể dọc theo sàn miệng hoặc vòm miệng. Hình 3. Khám lồi cầu. Dùng một tay giữ xương hàm dưới, và sờ nắn vùng lồi cầu bằng hai tay với một ngón đặt trong ống tai và một ngón đặt trên chỏm lồi cầu. Cử động bất thường, hoặc tiếng lạo xạo, gợi ý gãy lồi cầu."
+            "text": "Lợi và khoảng trống ở cung răng. Các vết rách nướu và xương ổ răng này đôi khi lan rộng một khoảng đáng kể dọc theo sàn miệng hoặc vòm miệng. Hình 3. Khám lồi cầu. Dùng một tay giữ xương hàm dưới, và sờ nắn vùng lồi cầu bằng hai tay với một ngón đặt trong ống tai và một ngón đặt trên chỏm lồi cầu. Cử động bất thường, hoặc tiếng lạo xạo, gợi ý gãy lồi cầu."
           },
           {
             "type": "paragraph",
@@ -3897,7 +3897,7 @@ window.BOOK_CHAPTERS = [
         "blocks": [
           {
             "type": "paragraph",
-            "text": "khiến bệnh nhân bắt buộc phải thở bằng miệng. Mức độ biểu hiện rất đa dạng, và cả thể nặng lẫn thể nhẹ đều có thể được quan sát thấy trong cùng một gia đình. Chiến lược điều trị dính khớp sọ mặt có thể là hai thì10–12 (trán ổ mắt trước, sau đó tiến xương mặt sau) hoặc tiến khối trán mặt nguyên khối (frontofacial monobloc advancement), ưu tiên kết hợp kéo giãn xương. Bất cứ khi nào xuất hiện, tật hai mắt xa nhau có thể được chỉnh sửa vào khoảng 4–5 tuổi, thường bằng kỹ thuật tịnh tiến ổ Hình 32. Phẫu thuật di động ổ mắt kiểu hộp (boxshift). (A) Trước khi di động ổ mắt; (B) sau khi di động ổ mắt. mắt (Hình 32.2), bởi vì trong bệnh Crouzon, cung hàm trên bình thường (ít nhất là theo chiều ngang)."
+            "text": "Khiến bệnh nhân bắt buộc phải thở bằng miệng. Mức độ biểu hiện rất đa dạng, và cả thể nặng lẫn thể nhẹ đều có thể được quan sát thấy trong cùng một gia đình. Chiến lược điều trị dính khớp sọ mặt có thể là hai thì10–12 (trán ổ mắt trước, sau đó tiến xương mặt sau) hoặc tiến khối trán mặt nguyên khối (frontofacial monobloc advancement), ưu tiên kết hợp kéo giãn xương. Bất cứ khi nào xuất hiện, tật hai mắt xa nhau có thể được chỉnh sửa vào khoảng 4–5 tuổi, thường bằng kỹ thuật tịnh tiến ổ Hình 32. Phẫu thuật di động ổ mắt kiểu hộp (boxshift). (A) Trước khi di động ổ mắt; (B) sau khi di động ổ mắt. mắt (Hình 32.2), bởi vì trong bệnh Crouzon, cung hàm trên bình thường (ít nhất là theo chiều ngang)."
           },
           {
             "type": "paragraph",
@@ -4036,7 +4036,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "ổ mắt được thực hiện tại các xoang sàng ở hai bên mảnh sàng (cribriform plate). Đôi khi, mảnh sàng có sự bất thường nghiêm trọng với các rãnh khứu giác (olfactory grooves) tách rời xa nhau và chạy sát thành trong ổ mắt. Trong những trường hợp này, việc hy sinh các dây thần kinh khứu giác (olfactory nerves) là không thể tránh khỏi trong quá trình cắt bỏ rộng phần trong."
+            "text": "Ổ mắt được thực hiện tại các xoang sàng ở hai bên mảnh sàng (cribriform plate). Đôi khi, mảnh sàng có sự bất thường nghiêm trọng với các rãnh khứu giác (olfactory grooves) tách rời xa nhau và chạy sát thành trong ổ mắt. Trong những trường hợp này, việc hy sinh các dây thần kinh khứu giác (olfactory nerves) là không thể tránh khỏi trong quá trình cắt bỏ rộng phần trong."
           },
           {
             "type": "paragraph",
@@ -4135,7 +4135,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "cuối thập niên 1940, 33 Tessier10 đã thực sự phát triển kỹ thuật tiến xương kiểu Le Fort III, với các đường cắt xương của ông sâu hơn so với các đường cắt của Gillies, nằm phía sau bộ máy lệ (lacrimal apparatus). Tiến xương mặt thường thuộc kiểu Le Fort III."
+            "text": "Cuối thập niên 1940, 33 Tessier10 đã thực sự phát triển kỹ thuật tiến xương kiểu Le Fort III, với các đường cắt xương của ông sâu hơn so với các đường cắt của Gillies, nằm phía sau bộ máy lệ (lacrimal apparatus). Tiến xương mặt thường thuộc kiểu Le Fort III."
           }
         ]
       },
@@ -4146,7 +4146,7 @@ window.BOOK_CHAPTERS = [
         "blocks": [
           {
             "type": "paragraph",
-            "text": "thường có tình trạng lùi tầng mặt ở các mức độ khác nhau. Theo nguyên tắc, chúng tôi ưu tiên trì hoãn việc tiến xương mặt cho đến khi có bộ răng vĩnh viễn và có thể đạt được tương quan khớp cắn ổn định. Khi biến dạng ở mức độ trung bình, không có khó khăn nào trong việc thuyết phục bệnh nhân và gia đình chờ đợi. Ở những bệnh nhân có biến dạng nặng hơn, áp lực xã hội và tâm lý là rất lớn, cũng như những đòi hỏi từ gia đình và thường là cả từ đứa trẻ."
+            "text": "Thường có tình trạng lùi tầng mặt ở các mức độ khác nhau. Theo nguyên tắc, chúng tôi ưu tiên trì hoãn việc tiến xương mặt cho đến khi có bộ răng vĩnh viễn và có thể đạt được tương quan khớp cắn ổn định. Khi biến dạng ở mức độ trung bình, không có khó khăn nào trong việc thuyết phục bệnh nhân và gia đình chờ đợi. Ở những bệnh nhân có biến dạng nặng hơn, áp lực xã hội và tâm lý là rất lớn, cũng như những đòi hỏi từ gia đình và thường là cả từ đứa trẻ."
           },
           {
             "type": "paragraph",
@@ -4225,7 +4225,7 @@ window.BOOK_CHAPTERS = [
         "blocks": [
           {
             "type": "paragraph",
-            "text": "phải được theo dõi cẩn thận, đặc biệt trong bối cảnh mất máu trước và trong phẫu thuật cùng với khả năng dẫn đến bệnh lý đông máu (coagulopathy). Liệu pháp kháng sinh dự phòng thường không kéo dài quá 48 giờ theo các hướng dẫn đối với một phẫu thuật sọ mặt xâm lấn có các khoang nhiễm bẩn bị bộc lộ (xoang sàng, xoang trán nếu có)."
+            "text": "Phải được theo dõi cẩn thận, đặc biệt trong bối cảnh mất máu trước và trong phẫu thuật cùng với khả năng dẫn đến bệnh lý đông máu (coagulopathy). Liệu pháp kháng sinh dự phòng thường không kéo dài quá 48 giờ theo các hướng dẫn đối với một phẫu thuật sọ mặt xâm lấn có các khoang nhiễm bẩn bị bộc lộ (xoang sàng, xoang trán nếu có)."
           },
           {
             "type": "paragraph",
@@ -4650,7 +4650,7 @@ window.BOOK_CHAPTERS = [
         "blocks": [
           {
             "type": "paragraph",
-            "text": "giai đoạn sớm của rối loạn nội khớp được bắt đầu bằng điều trị nội khoa và khớp cắn. Nếu bệnh nhân thất bại với điều trị không xâm lấn, hoặc đến khám ở giai đoạn thoái hóa khớp tiến triển, can thiệp phẫu thuật sẽ được chỉ định. Loại điều trị phẫu thuật được định hướng vào nguyên nhân tiềm ẩn của rối loạn khớp."
+            "text": "Giai đoạn sớm của rối loạn nội khớp được bắt đầu bằng điều trị nội khoa và khớp cắn. Nếu bệnh nhân thất bại với điều trị không xâm lấn, hoặc đến khám ở giai đoạn thoái hóa khớp tiến triển, can thiệp phẫu thuật sẽ được chỉ định. Loại điều trị phẫu thuật được định hướng vào nguyên nhân tiềm ẩn của rối loạn khớp."
           },
           {
             "type": "subheading",
@@ -4717,7 +4717,7 @@ window.BOOK_CHAPTERS = [
         "blocks": [
           {
             "type": "paragraph",
-            "text": "bệnh nhi. Tái tạo tự thân là phương pháp được ưu tiên ở bệnh nhân đang độ tuổi phát triển do tiềm năng tăng trưởng của mảnh ghép. Trong suốt cuộc đời, khớp nhân tạo cũng tiềm ẩn nguy cơ thất bại, nhiễm trùng và phải thay thế."
+            "text": "Bệnh nhi. Tái tạo tự thân là phương pháp được ưu tiên ở bệnh nhân đang độ tuổi phát triển do tiềm năng tăng trưởng của mảnh ghép. Trong suốt cuộc đời, khớp nhân tạo cũng tiềm ẩn nguy cơ thất bại, nhiễm trùng và phải thay thế."
           },
           {
             "type": "paragraph",
@@ -4784,7 +4784,7 @@ window.BOOK_CHAPTERS = [
         "blocks": [
           {
             "type": "paragraph",
-            "text": "cơ giới, cũng cần được thu thập. VỊ TRÍ HÌNH 4. CHỈ TRỰC TUYẾN Khám thực thể (physical examination) bao gồm đo số khối cơ thể (body mass index), huyết áp (blood pressure) và chu vi vòng cổ."
+            "text": "Cơ giới, cũng cần được thu thập. VỊ TRÍ HÌNH 4. CHỈ TRỰC TUYẾN Khám thực thể (physical examination) bao gồm đo số khối cơ thể (body mass index), huyết áp (blood pressure) và chu vi vòng cổ."
           },
           {
             "type": "paragraph",
@@ -4863,7 +4863,7 @@ window.BOOK_CHAPTERS = [
         "blocks": [
           {
             "type": "paragraph",
-            "text": "ngách tiền đình nằm ngang được thực hiện từ răng hàm lớn thứ nhất bên này sang răng hàm lớn thứ nhất đối diện. Phẫu tích dưới màng xương bộc lộ mặt trước xương hàm trên ra phía sau đến mỏm chân bướm và các bờ lỗ quả lê ở phía trước. Dây thần kinh dưới ổ mắt (infraorbital nerve) được quan sát thấy và cần chú ý không banh kéo thô bạo trực tiếp lên dây thần kinh. Gai mũi trước được cắt bỏ và sàn mũi được nâng lên; việc này bao gồm cả tách vách ngăn ra khỏi xương hàm trên."
+            "text": "Ngách tiền đình nằm ngang được thực hiện từ răng hàm lớn thứ nhất bên này sang răng hàm lớn thứ nhất đối diện. Phẫu tích dưới màng xương bộc lộ mặt trước xương hàm trên ra phía sau đến mỏm chân bướm và các bờ lỗ quả lê ở phía trước. Dây thần kinh dưới ổ mắt (infraorbital nerve) được quan sát thấy và cần chú ý không banh kéo thô bạo trực tiếp lên dây thần kinh. Gai mũi trước được cắt bỏ và sàn mũi được nâng lên; việc này bao gồm cả tách vách ngăn ra khỏi xương hàm trên."
           },
           {
             "type": "paragraph",
@@ -4942,7 +4942,7 @@ window.BOOK_CHAPTERS = [
         "blocks": [
           {
             "type": "paragraph",
-            "text": "khớp cắn có thể đạt được nhờ kích hoạt vi sai các khí cụ kéo giãn. Không cần ghép xương, và hiện có sẵn các thiết bị đặt bên trong không đòi hỏi phải phẫu thuật lần hai để tháo bỏ. Kéo giãn xương hàm trên theo chiều ngang đã được mô tả nhằm giải phóng đường thở mũi bị hẹp. Trong một nhóm nhỏ bệnh nhân mắc OSA nhẹ, nới rộng xương hàm trên theo chiều ngang có hỗ trợ phẫu thuật đã mang lại hiệu quả, với AHI trung bình cải thiện từ 19 xuống 7. Tương tự như các thủ thuật can thiệp mũi khác, việc chỉ chỉnh sửa đường thở mũi đơn thuần chỉ hữu ích trong các trường hợp nhẹ."
+            "text": "Khớp cắn có thể đạt được nhờ kích hoạt vi sai các khí cụ kéo giãn. Không cần ghép xương, và hiện có sẵn các thiết bị đặt bên trong không đòi hỏi phải phẫu thuật lần hai để tháo bỏ. Kéo giãn xương hàm trên theo chiều ngang đã được mô tả nhằm giải phóng đường thở mũi bị hẹp. Trong một nhóm nhỏ bệnh nhân mắc OSA nhẹ, nới rộng xương hàm trên theo chiều ngang có hỗ trợ phẫu thuật đã mang lại hiệu quả, với AHI trung bình cải thiện từ 19 xuống 7. Tương tự như các thủ thuật can thiệp mũi khác, việc chỉ chỉnh sửa đường thở mũi đơn thuần chỉ hữu ích trong các trường hợp nhẹ."
           },
           {
             "type": "subheading",
@@ -5207,7 +5207,7 @@ window.BOOK_CHAPTERS = [
         "blocks": [
           {
             "type": "paragraph",
-            "text": "hàm. Mất máu có thể đáng kể trong phẫu thuật hàm mặt (maxillofacial surgery) và ngay cả lượng máu nhỏ cũng có thể gây ra những ảnh hưởng lâm sàng nghiêm trọng ở nhóm bệnh nhân nhi. Các kỹ thuật tiêu chuẩn gồm nâng cao đầu, gây mê hạ huyết áp, hiến máu tự thân và dùng erythropoietin trước phẫu thuật là những biện pháp bổ trợ hữu ích để giảm mất máu, đặc biệt ở nhóm bệnh nhân trẻ tuổi. Trước khi thực hiện các đường rạch, súc miệng bằng dung dịch kháng khuẩn giúp giảm thiểu lượng vi khuẩn trong khoang miệng. Thoa steroid tại chỗ lên môi để giảm đau và sưng liên quan đến việc banh kéo kéo dài. Steroid đường tĩnh mạch cũng có thể hữu ích để giảm phù nề sau phẫu thuật."
+            "text": "Hàm. Mất máu có thể đáng kể trong phẫu thuật hàm mặt (maxillofacial surgery) và ngay cả lượng máu nhỏ cũng có thể gây ra những ảnh hưởng lâm sàng nghiêm trọng ở nhóm bệnh nhân nhi. Các kỹ thuật tiêu chuẩn gồm nâng cao đầu, gây mê hạ huyết áp, hiến máu tự thân và dùng erythropoietin trước phẫu thuật là những biện pháp bổ trợ hữu ích để giảm mất máu, đặc biệt ở nhóm bệnh nhân trẻ tuổi. Trước khi thực hiện các đường rạch, súc miệng bằng dung dịch kháng khuẩn giúp giảm thiểu lượng vi khuẩn trong khoang miệng. Thoa steroid tại chỗ lên môi để giảm đau và sưng liên quan đến việc banh kéo kéo dài. Steroid đường tĩnh mạch cũng có thể hữu ích để giảm phù nề sau phẫu thuật."
           },
           {
             "type": "paragraph",
@@ -5286,7 +5286,7 @@ window.BOOK_CHAPTERS = [
         "blocks": [
           {
             "type": "paragraph",
-            "text": "trên có thể được chẻ thành hai hoặc nhiều mảnh để cho phép mở rộng đồng thời."
+            "text": "Trên có thể được chẻ thành hai hoặc nhiều mảnh để cho phép mở rộng đồng thời."
           },
           {
             "type": "subheading",
@@ -5365,7 +5365,7 @@ window.BOOK_CHAPTERS = [
         "blocks": [
           {
             "type": "paragraph",
-            "text": "phẫu thuật đòi hỏi phải cắt xương cả hai hàm và cố định chính xác chúng vào vị trí đã được xác định bởi kế hoạch điều trị. Nếu việc lập kế hoạch điều trị, phẫu thuật trên mẫu hàm và chế tác máng phẫu thuật được thực hiện đúng đắn, mỗi xương hàm sẽ có thể được đặt vào vị trí mong muốn một cách chuẩn xác. Các đường cắt xương hàm dưới được bắt đầu trước nhưng dừng lại trước khi hoàn thành việc cắt xương. Đường cắt xương hàm trên được thực hiện, và xương hàm trên được đặt vào vị trí mới bằng máng trung gian."
+            "text": "Phẫu thuật đòi hỏi phải cắt xương cả hai hàm và cố định chính xác chúng vào vị trí đã được xác định bởi kế hoạch điều trị. Nếu việc lập kế hoạch điều trị, phẫu thuật trên mẫu hàm và chế tác máng phẫu thuật được thực hiện đúng đắn, mỗi xương hàm sẽ có thể được đặt vào vị trí mong muốn một cách chuẩn xác. Các đường cắt xương hàm dưới được bắt đầu trước nhưng dừng lại trước khi hoàn thành việc cắt xương. Đường cắt xương hàm trên được thực hiện, và xương hàm trên được đặt vào vị trí mới bằng máng trung gian."
           },
           {
             "type": "paragraph",
@@ -5381,11 +5381,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Đưa phẫu thuật tạo hình cằm (genioplasty) vào kế hoạch điều trị có thể là một biện pháp hỗ trợ đắc lực cho các di chuyển xương hàm dưới, bằng cách bù trừ sự sụp mô mềm thứ phát sau dịch chuyển xương hàm dưới ra sau hoặc tăng cường di chuyển xương hàm dưới ra trước. Khi được thực hiện bất đối xứng, phẫu thuật tạo hình cằm cũng có thể điều chỉnh những bất đối xứng nhỏ của xương hàm dưới."
-          },
-          {
-            "type": "paragraph",
-            "text": "một cưa tịnh tiến, đường giữa xương hàm dưới được đánh dấu nhẹ để hỗ trợ cố định tâm. Đường cắt xương ngang được thực hiện dưới các lỗ cằm khoảng 3 mm nhằm bảo vệ đường đi trong xương của các thần kinh cằm và các chân răng nanh. Hướng của đường cắt xương có thể thay đổi tùy thuộc vào loại điều chỉnh cần thiết. Đoạn xương được huy động sau đó được cố định vào vị trí mong muốn bằng nẹp và vít, sử dụng mốc đường giữa làm kim chỉ nam. Cơ cằm sau đó được phục hồi và niêm mạc được đóng lại."
+            "text": "Đưa phẫu thuật tạo hình cằm (genioplasty) vào kế hoạch điều trị có thể là một biện pháp hỗ trợ đắc lực cho các di chuyển xương hàm dưới, bằng cách bù trừ sự sụp mô mềm thứ phát sau dịch chuyển xương hàm dưới ra sau hoặc tăng cường di chuyển xương hàm dưới ra trước. Khi được thực hiện bất đối xứng, phẫu thuật tạo hình cằm cũng có thể điều chỉnh những bất đối xứng nhỏ của xương hàm dưới một cưa tịnh tiến, đường giữa xương hàm dưới được đánh dấu nhẹ để hỗ trợ cố định tâm. Đường cắt xương ngang được thực hiện dưới các lỗ cằm khoảng 3 mm nhằm bảo vệ đường đi trong xương của các thần kinh cằm và các chân răng nanh. Hướng của đường cắt xương có thể thay đổi tùy thuộc vào loại điều chỉnh cần thiết. Đoạn xương được huy động sau đó được cố định vào vị trí mong muốn bằng nẹp và vít, sử dụng mốc đường giữa làm kim chỉ nam. Cơ cằm sau đó được phục hồi và niêm mạc được đóng lại."
           },
           {
             "type": "subheading",
@@ -5405,7 +5401,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "khiến việc đóng lỗ rò bị đe dọa, các đoạn xương có thể được ép lại tại các khe hở xương ổ răng để giảm sức căng của miệng đóng. Chỉnh nha hậu phẫu và phục hình răng có thể khắc phục hầu hết mọi bất thường về thẩm mỹ răng sau phẫu thuật."
+            "text": "Khiến việc đóng lỗ rò bị đe dọa, các đoạn xương có thể được ép lại tại các khe hở xương ổ răng để giảm sức căng của miệng đóng. Chỉnh nha hậu phẫu và phục hình răng có thể khắc phục hầu hết mọi bất thường về thẩm mỹ răng sau phẫu thuật."
           },
           {
             "type": "paragraph",
@@ -5528,7 +5524,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "không đầy đủ đã tiến triển thành VPI sau phẫu thuật. Dựa trên các kết quả này, Phillips et al. kết luận rằng đánh giá tiền phẫu có thể dự đoán được tiếng nói và chức năng vòm hầu (velopharyngeal function) sau phẫu thuật."
+            "text": "Không đầy đủ đã tiến triển thành VPI sau phẫu thuật. Dựa trên các kết quả này, Phillips et al. kết luận rằng đánh giá tiền phẫu có thể dự đoán được tiếng nói và chức năng vòm hầu (velopharyngeal function) sau phẫu thuật."
           }
         ]
       },
@@ -5539,7 +5535,7 @@ window.BOOK_CHAPTERS = [
         "blocks": [
           {
             "type": "paragraph",
-            "text": "có thể đạt được hiệu quả tích cực lên khả năng phát âm, điều này có thể phải trả giá bằng chức năng vòm hầu. Các nghiên cứu tiền cứu, có đối chứng tiếp theo sẽ hữu ích trong việc làm sáng tỏ mối quan hệ giữa phẫu thuật trượt xương hàm trên ra trước và tiếng nói."
+            "text": "Có thể đạt được hiệu quả tích cực lên khả năng phát âm, điều này có thể phải trả giá bằng chức năng vòm hầu. Các nghiên cứu tiền cứu, có đối chứng tiếp theo sẽ hữu ích trong việc làm sáng tỏ mối quan hệ giữa phẫu thuật trượt xương hàm trên ra trước và tiếng nói."
           },
           {
             "type": "paragraph",
@@ -5610,7 +5606,7 @@ window.BOOK_CHAPTERS = [
         "blocks": [
           {
             "type": "paragraph",
-            "text": "xảy ra ở trẻ em do các yếu tố giải phẫu nội tại. Bên cạnh giải phẫu đặc thù của bệnh nhi, sự tăng trưởng và phát triển trong tương lai phải được tính đến khi xử trí những tổn thương này. Sự thấu hiểu ngày càng tăng về độ đàn hồi và tính hữu ích của chỉnh nha muộn giúp bác sĩ yên tâm hơn với chiến lược bảo tồn. Khi quyết định giữa xử trí phẫu thuật và bảo tồn đối với gãy xương mặt ở trẻ em, người thầy thuốc về cơ bản đang cân nhắc giữa nguy cơ rối loạn tăng trưởng (growth disturbance) với lợi ích của việc nắn chỉnh chính xác và cố định vững chắc (rigid fixation). Sự phát triển sọ mặt, cùng với độ đàn hồi của khung xương sọ và các cấu trúc nâng đỡ ở trẻ em, thường tạo điều kiện cho một tiếp cận ít xâm lấn hơn để xử trí các chấn thương phức tạp này."
+            "text": "Xảy ra ở trẻ em do các yếu tố giải phẫu nội tại. Bên cạnh giải phẫu đặc thù của bệnh nhi, sự tăng trưởng và phát triển trong tương lai phải được tính đến khi xử trí những tổn thương này. Sự thấu hiểu ngày càng tăng về độ đàn hồi và tính hữu ích của chỉnh nha muộn giúp bác sĩ yên tâm hơn với chiến lược bảo tồn. Khi quyết định giữa xử trí phẫu thuật và bảo tồn đối với gãy xương mặt ở trẻ em, người thầy thuốc về cơ bản đang cân nhắc giữa nguy cơ rối loạn tăng trưởng (growth disturbance) với lợi ích của việc nắn chỉnh chính xác và cố định vững chắc (rigid fixation). Sự phát triển sọ mặt, cùng với độ đàn hồi của khung xương sọ và các cấu trúc nâng đỡ ở trẻ em, thường tạo điều kiện cho một tiếp cận ít xâm lấn hơn để xử trí các chấn thương phức tạp này."
           },
           {
             "type": "subheading",
@@ -5816,7 +5812,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "rò dịch não tủy, phòng ngừa (prevention) nhiễm trùng (infection), và phục hồi thẩm mỹ đường nét sọ mặt. Phải đạt được một xoang có chức năng với khả năng dẫn lưu đầy đủ trong suốt quá trình tăng trưởng và phát triển. Đường rạch vành đai (coronal incision) cho phép mở sọ và ORIF (Hình 31.15–31.17). Sau khi bộc lộ các vị trí gãy bằng bóc tách dưới màng xương, các mảnh xương gãy phải được lấy ra để kiểm tra màng cứng bên dưới. Khối máu tụ ngoài màng cứng được hút sạch và các vết rách màng cứng được đội ngũ phẫu thuật thần kinh nhi phục hồi. Các mảnh xương sau đó được đặt lại vị trí cũ và cố định. Phải hết sức thận trọng khi thao tác với các gãy xương trán thái dương ổ mắt do vị trí nằm gần động mạch màng não giữa."
+            "text": "Rò dịch não tủy, phòng ngừa (prevention) nhiễm trùng (infection), và phục hồi thẩm mỹ đường nét sọ mặt. Phải đạt được một xoang có chức năng với khả năng dẫn lưu đầy đủ trong suốt quá trình tăng trưởng và phát triển. Đường rạch vành đai (coronal incision) cho phép mở sọ và ORIF (Hình 31.15–31.17). Sau khi bộc lộ các vị trí gãy bằng bóc tách dưới màng xương, các mảnh xương gãy phải được lấy ra để kiểm tra màng cứng bên dưới. Khối máu tụ ngoài màng cứng được hút sạch và các vết rách màng cứng được đội ngũ phẫu thuật thần kinh nhi phục hồi. Các mảnh xương sau đó được đặt lại vị trí cũ và cố định. Phải hết sức thận trọng khi thao tác với các gãy xương trán thái dương ổ mắt do vị trí nằm gần động mạch màng não giữa."
           },
           {
             "type": "paragraph",
@@ -7075,7 +7071,7 @@ window.BOOK_CHAPTERS = [
         "blocks": [
           {
             "type": "paragraph",
-            "text": "đã được đánh giá. Tất cả bệnh nhân đều duy trì được thị lực. Tật lệch trục ổ mắt thẳng đứng mức độ nhẹ xuất hiện ở một bệnh nhân (4,8%), nhưng không cần điều trị. Song thị ngang nhẹ xuất hiện ở 4 bệnh nhân (19%), không gây trở ngại về chức năng. Thụt nhãn cầu xuất hiện ở một bệnh nhân (4,8%). Lộn mi dưới xuất hiện ở 10 bệnh nhân (47,6%), được đánh giá là nhẹ ở 4 bệnh nhân (19%), trung bình ở 3 bệnh nhân (14,3%) và nặng ở 3 bệnh nhân (14,3%)."
+            "text": "Đã được đánh giá. Tất cả bệnh nhân đều duy trì được thị lực. Tật lệch trục ổ mắt thẳng đứng mức độ nhẹ xuất hiện ở một bệnh nhân (4,8%), nhưng không cần điều trị. Song thị ngang nhẹ xuất hiện ở 4 bệnh nhân (19%), không gây trở ngại về chức năng. Thụt nhãn cầu xuất hiện ở một bệnh nhân (4,8%). Lộn mi dưới xuất hiện ở 10 bệnh nhân (47,6%), được đánh giá là nhẹ ở 4 bệnh nhân (19%), trung bình ở 3 bệnh nhân (14,3%) và nặng ở 3 bệnh nhân (14,3%)."
           },
           {
             "type": "paragraph",
@@ -7150,7 +7146,7 @@ window.BOOK_CHAPTERS = [
         "blocks": [
           {
             "type": "paragraph",
-            "text": "trong tái tạo môi Cấu trúc dạng lớp của môi gồm có ba lớp: niêm mạc, cơ và da. Ở phía ngoài, phần da của môi bao quanh và chuyển tiếp vào phần môi niêm mạc. Vùng chuyển tiếp giữa hai khu vực này được đặc trưng bởi gờ da niêm mạc, hay bờ môi đỏ (vermillion border). Tại đường giữa môi trên, có một chỗ lõm hình chữ V của gờ da niêm mạc được gọi là cung Cupid (Cupid’s bow). Phía trên cung Cupid, một rãnh lõm thẳng đứng gọi là nhân trung được giới hạn ở hai bên bởi các gờ nhô lên gọi là mào nhân trung hay cột nhân trung (Hình 10.1). Môi đỏ (vermillion) tạo nên nét thẩm mỹ chính của môi trên và môi dưới. Môi đỏ được cấu tạo bởi niêm mạc biến đổi không có các tuyến nước bọt phụ. Màu sắc đặc trưng của môi đỏ bắt nguồn từ nguồn cấp máu phong phú nằm ngay dưới một cấu trúc biểu mô rất mỏng."
+            "text": "Trong tái tạo môi Cấu trúc dạng lớp của môi gồm có ba lớp: niêm mạc, cơ và da. Ở phía ngoài, phần da của môi bao quanh và chuyển tiếp vào phần môi niêm mạc. Vùng chuyển tiếp giữa hai khu vực này được đặc trưng bởi gờ da niêm mạc, hay bờ môi đỏ (vermillion border). Tại đường giữa môi trên, có một chỗ lõm hình chữ V của gờ da niêm mạc được gọi là cung Cupid (Cupid’s bow). Phía trên cung Cupid, một rãnh lõm thẳng đứng gọi là nhân trung được giới hạn ở hai bên bởi các gờ nhô lên gọi là mào nhân trung hay cột nhân trung (Hình 10.1). Môi đỏ (vermillion) tạo nên nét thẩm mỹ chính của môi trên và môi dưới. Môi đỏ được cấu tạo bởi niêm mạc biến đổi không có các tuyến nước bọt phụ. Màu sắc đặc trưng của môi đỏ bắt nguồn từ nguồn cấp máu phong phú nằm ngay dưới một cấu trúc biểu mô rất mỏng."
           },
           {
             "type": "paragraph",
@@ -7221,7 +7217,7 @@ window.BOOK_CHAPTERS = [
         "blocks": [
           {
             "type": "paragraph",
-            "text": "trên. Khuyết hổng có thể chỉ ở da hoặc khuyết môi toàn bề dày. Vạt cánh quạt có thể là vạt tiêu chuẩn hoặc toàn bề dày và dựa trên hệ mạch máu quanh miệng. Các mép môi được bảo tồn và các vạt được xoay quanh chúng; do đó giải phẫu của miệng được duy trì."
+            "text": "Trên. Khuyết hổng có thể chỉ ở da hoặc khuyết môi toàn bề dày. Vạt cánh quạt có thể là vạt tiêu chuẩn hoặc toàn bề dày và dựa trên hệ mạch máu quanh miệng. Các mép môi được bảo tồn và các vạt được xoay quanh chúng; do đó giải phẫu của miệng được duy trì."
           },
           {
             "type": "paragraph",
@@ -7312,7 +7308,7 @@ window.BOOK_CHAPTERS = [
         "blocks": [
           {
             "type": "paragraph",
-            "text": "gây chít hẹp. Việc sử dụng Doppler để kiểm tra động mạch tạo nên một mạng lưới an toàn quan trọng. Một loại vạt mới hơn cực kỳ hữu ích trong tái tạo vùng mặt dưới và môi là vạt dưới cằm (submental flap). Vạt này dựa trên nhánh dưới cằm của động mạch mặt, cung cấp các nhánh xuyên cho vùng da bên trên. Các nhánh xuyên này chạy dọc theo bụng trước cơ hai thân, vốn có thể được lấy cùng với vạt. Vạt này mang lại sự tương đồng xuất sắc về màu sắc và cấu trúc bề mặt cho vùng mặt dưới, với ưu điểm bổ sung là vùng cho (donor site) được giấu dưới cằm nơi bệnh nhân không nhìn thấy."
+            "text": "Gây chít hẹp. Việc sử dụng Doppler để kiểm tra động mạch tạo nên một mạng lưới an toàn quan trọng. Một loại vạt mới hơn cực kỳ hữu ích trong tái tạo vùng mặt dưới và môi là vạt dưới cằm (submental flap). Vạt này dựa trên nhánh dưới cằm của động mạch mặt, cung cấp các nhánh xuyên cho vùng da bên trên. Các nhánh xuyên này chạy dọc theo bụng trước cơ hai thân, vốn có thể được lấy cùng với vạt. Vạt này mang lại sự tương đồng xuất sắc về màu sắc và cấu trúc bề mặt cho vùng mặt dưới, với ưu điểm bổ sung là vùng cho (donor site) được giấu dưới cằm nơi bệnh nhân không nhìn thấy."
           },
           {
             "type": "subheading",
@@ -7605,7 +7601,7 @@ window.BOOK_CHAPTERS = [
         "blocks": [
           {
             "type": "paragraph",
-            "text": "vạt tai tự do gồm phần gờ luân lên và chân gờ luân. Sáu mươi ba tháng sau chấn thương, sau khi lành thương và hết phù, vạt trán thứ hai được thực hiện để tái tạo bề mặt mũi. Hình ảnh bệnh nhân 8 năm sau chấn thương ban đầu với môi đối xứng, không còn co kéo trong hay ngoài miệng, tầng giữa mặt, độ nhô mũi và diện mạo mũi đều được cải thiện."
+            "text": "Vạt tai tự do gồm phần gờ luân lên và chân gờ luân. Sáu mươi ba tháng sau chấn thương, sau khi lành thương và hết phù, vạt trán thứ hai được thực hiện để tái tạo bề mặt mũi. Hình ảnh bệnh nhân 8 năm sau chấn thương ban đầu với môi đối xứng, không còn co kéo trong hay ngoài miệng, tầng giữa mặt, độ nhô mũi và diện mạo mũi đều được cải thiện."
           },
           {
             "type": "paragraph",
@@ -7680,7 +7676,7 @@ window.BOOK_CHAPTERS = [
         "blocks": [
           {
             "type": "paragraph",
-            "text": "trong tái tạo môi và viền môi. Mặc dù môi và viền môi là những mô chuyên biệt không dễ tái tạo, vạt FAMM sở hữu các đặc điểm tương tự mô môi, khiến nó trở thành một lựa chọn khi gặp phải các tổn khuyết như vậy. Trong bài báo này, giải phẫu, kỹ thuật bóc tách và ứng dụng lâm sàng cho việc sử dụng vạt FAMM trong tái tạo môi và viền môi được thảo luận. 11. Mathy JA, Pribaz JJ."
+            "text": "Trong tái tạo môi và viền môi. Mặc dù môi và viền môi là những mô chuyên biệt không dễ tái tạo, vạt FAMM sở hữu các đặc điểm tương tự mô môi, khiến nó trở thành một lựa chọn khi gặp phải các tổn khuyết như vậy. Trong bài báo này, giải phẫu, kỹ thuật bóc tách và ứng dụng lâm sàng cho việc sử dụng vạt FAMM trong tái tạo môi và viền môi được thảo luận. 11. Mathy JA, Pribaz JJ."
           },
           {
             "type": "paragraph",
@@ -7767,7 +7763,7 @@ window.BOOK_CHAPTERS = [
         "blocks": [
           {
             "type": "paragraph",
-            "text": "diễn ra nhưng kiểm soát nó nhanh chóng trước khi hệ miễn dịch (immune system) bị áp đảo hoặc mảnh ghép bị tổn thương. Thải ghép không chỉ kích thích các tế bào T độc mà còn kích thích cả các tế bào điều hòa. Khi đó, hiện tượng khảm mô lâu dài sẽ xuất hiện ngay cả khi chưa từng được chứng minh ở bệnh nhân được ghép. Các kết quả quan sát được trong quá trình theo dõi lâu dài (longterm followup) của nhóm chúng tôi ủng hộ giả thuyết này, khi chúng tôi đã đạt được trạng thái ổn định miễn dịch bất kể sự suy giảm mạnh của liệu pháp ức chế miễn dịch."
+            "text": "Diễn ra nhưng kiểm soát nó nhanh chóng trước khi hệ miễn dịch (immune system) bị áp đảo hoặc mảnh ghép bị tổn thương. Thải ghép không chỉ kích thích các tế bào T độc mà còn kích thích cả các tế bào điều hòa. Khi đó, hiện tượng khảm mô lâu dài sẽ xuất hiện ngay cả khi chưa từng được chứng minh ở bệnh nhân được ghép. Các kết quả quan sát được trong quá trình theo dõi lâu dài (longterm followup) của nhóm chúng tôi ủng hộ giả thuyết này, khi chúng tôi đã đạt được trạng thái ổn định miễn dịch bất kể sự suy giảm mạnh của liệu pháp ức chế miễn dịch."
           },
           {
             "type": "paragraph",
@@ -7834,7 +7830,7 @@ window.BOOK_CHAPTERS = [
         "blocks": [
           {
             "type": "paragraph",
-            "text": "trong thùng đá tiêu chuẩn trong dung dịch bảo tồn. Một số dung dịch bảo tồn cơ quan đã được các nhóm khác nhau sử dụng nhưng chưa có dung dịch nào được nghiên cứu dành riêng cho CTA. Khi tất cả các cơ quan đã được thu nhận và mặt nạ nhựa resin, được chuẩn bị trong lúc phẫu thuật, được lắp vào mặt người hiến, thi hài sẽ được bàn giao lại cho gia đình. Chúng tôi đã thử nghiệm một số phương pháp hoàn tạo diện mạo và việc sử dụng nhựa resin cứng là hiệu quả nhất, vì có thể thực hiện trong khoảng thời gian tương đương với lúc thu nhận mảnh ghép (Hình 20.1–20.5)."
+            "text": "Trong thùng đá tiêu chuẩn trong dung dịch bảo tồn. Một số dung dịch bảo tồn cơ quan đã được các nhóm khác nhau sử dụng nhưng chưa có dung dịch nào được nghiên cứu dành riêng cho CTA. Khi tất cả các cơ quan đã được thu nhận và mặt nạ nhựa resin, được chuẩn bị trong lúc phẫu thuật, được lắp vào mặt người hiến, thi hài sẽ được bàn giao lại cho gia đình. Chúng tôi đã thử nghiệm một số phương pháp hoàn tạo diện mạo và việc sử dụng nhựa resin cứng là hiệu quả nhất, vì có thể thực hiện trong khoảng thời gian tương đương với lúc thu nhận mảnh ghép (Hình 20.1–20.5)."
           },
           {
             "type": "subheading",
@@ -7909,7 +7905,7 @@ window.BOOK_CHAPTERS = [
         "blocks": [
           {
             "type": "paragraph",
-            "text": "mạch cảnh, vì động mạch mặt rất dễ bị tổn thương vào cuối thì bóc tách. Các catheter ống lệ cũng cần được cố định chắc chắn (Hình 20.31). Thi thể được bàn giao lại cho gia đình cùng với một mặt nạ nhựa resin vẽ màu đã chuẩn bị trong quá trình phẫu thuật, như đã giải thích trước đó (xem Hình 20.4, 20.5). Chúng tôi khuyến cáo những người phụ trách việc tái tạo khuôn mặt nên ở lại cho đến khi hoàn tất việc lấy tất cả các tạng để tạo điều kiện phục hồi tốt nhất có thể."
+            "text": "Mạch cảnh, vì động mạch mặt rất dễ bị tổn thương vào cuối thì bóc tách. Các catheter ống lệ cũng cần được cố định chắc chắn (Hình 20.31). Thi thể được bàn giao lại cho gia đình cùng với một mặt nạ nhựa resin vẽ màu đã chuẩn bị trong quá trình phẫu thuật, như đã giải thích trước đó (xem Hình 20.4, 20.5). Chúng tôi khuyến cáo những người phụ trách việc tái tạo khuôn mặt nên ở lại cho đến khi hoàn tất việc lấy tất cả các tạng để tạo điều kiện phục hồi tốt nhất có thể."
           },
           {
             "type": "subheading",
@@ -8222,7 +8218,7 @@ window.BOOK_CHAPTERS = [
         "blocks": [
           {
             "type": "paragraph",
-            "text": "tái tạo mũi Phương pháp tiếp cận truyền thống Theo truyền thống, các phẫu thuật viên tìm cách “lấp đầy lỗ hổng” và có được một vết thương lành. Khuyết hổng quyết định cách sửa chữa. Thiết kế và kích thước của một mảnh ghép da hoặc vạt được xác định bởi khuyết hổng biểu kiến, nhưng thường bị biến dạng. Sẹo và tổn thương thêm tại vùng cho là những mối bận tâm hàng đầu. Một kế hoạch toàn diện nhằm khôi phục nhiều đặc điểm khuôn mặt ba chiều, độc lập hiếm khi được hình dung. Sự nhấn mạnh được đặt vào việc chuyển mô (mảnh ghép da hoặc vạt), cấp máu (blood supply), hoặc việc thay thế các lớp giải phẫu (che phủ, lớp lót, nâng đỡ). Nếu không đặt giá đỡ nâng đỡ thì đầu, các lực lành thương không được kiểm soát sẽ dẫn đến sẹo co rút, biến dạng hình đệm cắm kim (pincushioning), và xẹp đường thở."
+            "text": "Tái tạo mũi Phương pháp tiếp cận truyền thống Theo truyền thống, các phẫu thuật viên tìm cách “lấp đầy lỗ hổng” và có được một vết thương lành. Khuyết hổng quyết định cách sửa chữa. Thiết kế và kích thước của một mảnh ghép da hoặc vạt được xác định bởi khuyết hổng biểu kiến, nhưng thường bị biến dạng. Sẹo và tổn thương thêm tại vùng cho là những mối bận tâm hàng đầu. Một kế hoạch toàn diện nhằm khôi phục nhiều đặc điểm khuôn mặt ba chiều, độc lập hiếm khi được hình dung. Sự nhấn mạnh được đặt vào việc chuyển mô (mảnh ghép da hoặc vạt), cấp máu (blood supply), hoặc việc thay thế các lớp giải phẫu (che phủ, lớp lót, nâng đỡ). Nếu không đặt giá đỡ nâng đỡ thì đầu, các lực lành thương không được kiểm soát sẽ dẫn đến sẹo co rút, biến dạng hình đệm cắm kim (pincushioning), và xẹp đường thở."
           },
           {
             "type": "paragraph",
@@ -8317,7 +8313,7 @@ window.BOOK_CHAPTERS = [
         "blocks": [
           {
             "type": "paragraph",
-            "text": "thành các vùng dựa trên độ dày của da. Millard30 hình dung các mốc giải phẫu chính trên mặt như các “đơn vị” và khuyến nghị thay thế toàn bộ chúng bằng mô “tương đồng”, có màu sắc và kết cấu tương tự, để tránh kiểu tái tạo dạng dát mảng."
+            "text": "Thành các vùng dựa trên độ dày của da. Millard30 hình dung các mốc giải phẫu chính trên mặt như các “đơn vị” và khuyến nghị thay thế toàn bộ chúng bằng mô “tương đồng”, có màu sắc và kết cấu tương tự, để tránh kiểu tái tạo dạng dát mảng."
           },
           {
             "type": "subheading",
@@ -8795,7 +8791,7 @@ window.BOOK_CHAPTERS = [
         "blocks": [
           {
             "type": "paragraph",
-            "text": "vùng cho và tái tạo lại rãnh mũi mặt. Thao tác này giúp loại bỏ lực căng sang bên và lực căng thẳng đứng tác động lên phần mở rộng mũi má, phần vạt này di chuyển cùng vạt má để tái tạo bề mặt khuyết hổng nguyên phát. Khả năng tưới máu của phần mở rộng ngẫu nhiên này là tốt, nhưng có thể bị tổn hại do lực căng. 4. Phần mỡ dưới da thừa được cắt bỏ để phù hợp với độ dày của vạt so với độ sâu của nền nhận."
+            "text": "Vùng cho và tái tạo lại rãnh mũi mặt. Thao tác này giúp loại bỏ lực căng sang bên và lực căng thẳng đứng tác động lên phần mở rộng mũi má, phần vạt này di chuyển cùng vạt má để tái tạo bề mặt khuyết hổng nguyên phát. Khả năng tưới máu của phần mở rộng ngẫu nhiên này là tốt, nhưng có thể bị tổn hại do lực căng. 4. Phần mỡ dưới da thừa được cắt bỏ để phù hợp với độ dày của vạt so với độ sâu của nền nhận."
           },
           {
             "type": "subheading",
@@ -8878,7 +8874,7 @@ window.BOOK_CHAPTERS = [
         "blocks": [
           {
             "type": "paragraph",
-            "text": "sẹo vạt mũi má có thể được giấu trong rãnh mũi má, nhưng má sẽ bị phẳng đi và có thể đòi hỏi phải cắt bỏ mô má trong bên đối diện để cải thiện sự đối xứng với bên má đối diện. Vạt mũi má thường chuyển theo cả râu ở nam giới."
+            "text": "Sẹo vạt mũi má có thể được giấu trong rãnh mũi má, nhưng má sẽ bị phẳng đi và có thể đòi hỏi phải cắt bỏ mô má trong bên đối diện để cải thiện sự đối xứng với bên má đối diện. Vạt mũi má thường chuyển theo cả râu ở nam giới."
           },
           {
             "type": "paragraph",
@@ -9135,11 +9131,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Tái tạo mũi thẩm mỹ Sống mũi Thành bên Thành bên Nẹp cánh mũi Nẹp cánh mũi Trụ chống trụ mũi Đỉnh Hình 6. Nâng đỡ phân đơn vị. Cả lớp da che phủ và lớp lót của mũi tái tạo đều phải được nâng đỡ, tạo hình và chống đỡ lại sự co rút vết thương, lực căng và trọng lực. Lớp cấu trúc nâng đỡ ở giữa của mũi phải được thay thế. Mặc dù không có sụn trong cánh mũi, bờ lỗ mũi vẫn phải được nâng đỡ trong quá trình phục hồi. Nếu bị thiếu hụt, các mảnh ghép xương hoặc sụn cho sống mũi, đỉnh mũi, cánh mũi, trụ mũi và thành bên được thiết kế theo hình dạng và kích thước bình thường. Khi được đặt dưới lớp da mỏng mềm mại bên ngoài, chúng sẽ tái tạo trực quan đường nét bề mặt bình thường, đồng thời nâng đỡ và duy trì vị trí lỗ mũi, hình dạng và đường thở."
-          },
-          {
-            "type": "paragraph",
-            "text": "nếu khả năng tưới máu của vạt còn nghi ngờ và cần phẫu thuật sơ bộ vì các lý do khác (chuẩn bị trước lớp lót, trì hoãn vạt bản lề lật [hingeover flap]). Tuy nhiên, trừ khi cần thiết, nên tránh việc trì hoãn. Việc này làm tăng thêm các giai đoạn phẫu thuật, chi phí và kéo dài toàn bộ quá trình tái tạo. Có thể khó xác định chính xác các yêu cầu của khuyết hổng cho đến khi sửa chữa triệt để. Một khi đã rạch để trì hoãn, kích thước và đường nét của vạt trì hoãn không thể thay đổi được."
+            "text": "Tái tạo mũi thẩm mỹ Sống mũi Thành bên Thành bên Nẹp cánh mũi Nẹp cánh mũi Trụ chống trụ mũi Đỉnh Hình 6. Nâng đỡ phân đơn vị. Cả lớp da che phủ và lớp lót của mũi tái tạo đều phải được nâng đỡ, tạo hình và chống đỡ lại sự co rút vết thương, lực căng và trọng lực. Lớp cấu trúc nâng đỡ ở giữa của mũi phải được thay thế. Mặc dù không có sụn trong cánh mũi, bờ lỗ mũi vẫn phải được nâng đỡ trong quá trình phục hồi. Nếu bị thiếu hụt, các mảnh ghép xương hoặc sụn cho sống mũi, đỉnh mũi, cánh mũi, trụ mũi và thành bên được thiết kế theo hình dạng và kích thước bình thường. Khi được đặt dưới lớp da mỏng mềm mại bên ngoài, chúng sẽ tái tạo trực quan đường nét bề mặt bình thường, đồng thời nâng đỡ và duy trì vị trí lỗ mũi, hình dạng và đường thở nếu khả năng tưới máu của vạt còn nghi ngờ và cần phẫu thuật sơ bộ vì các lý do khác (chuẩn bị trước lớp lót, trì hoãn vạt bản lề lật [hingeover flap]). Tuy nhiên, trừ khi cần thiết, nên tránh việc trì hoãn. Việc này làm tăng thêm các giai đoạn phẫu thuật, chi phí và kéo dài toàn bộ quá trình tái tạo. Có thể khó xác định chính xác các yêu cầu của khuyết hổng cho đến khi sửa chữa triệt để. Một khi đã rạch để trì hoãn, kích thước và đường nét của vạt trì hoãn không thể thay đổi được."
           },
           {
             "type": "paragraph",
@@ -9301,7 +9293,7 @@ window.BOOK_CHAPTERS = [
         "blocks": [
           {
             "type": "paragraph",
-            "text": "phức hợp 2. đẩy lớp lót còn lại 3. tạo lớp lót trước (prelamination) cho vạt trán 4. gập đầu xa vạt trán 5. vạt thứ hai (vạt trán, vạt rãnh mũi má, vạt động mạch mặt cơ niêm mạc hoặc bất kỳ mô thừa tại chỗ nào có thể tận dụng) 6. vạt lót lật bản lề 7. vạt lót trong mũi (intranasal lining flaps) 8. mảnh ghép da làm lớp lót 9. chuyển vạt vi phẫu từ Mảnh ghép da phức hợp Mảnh ghép phức hợp gồm da và sụn lấy từ tai có thể phục hồi tổn khuyết da và sụn tại tam giác mềm và bờ lỗ mũi hoặc các tổn khuyết đơn độc ở sàn mũi. Thường gặp nhất là mảnh ghép dạng bánh kẹp hai hoặc ba lớp gồm da chứa sụn hoặc mỡ được lấy từ chân gờ luân, vành gờ luân (helical rim) hoặc dái tai. Chúng sống được nếu đặt trên nền nhận cấp máu tốt, khâu cẩn thận và bất động tốt. Mảnh ghép đáng tin cậy nhất khi kích thước nhỏ hơn 1,5 cm."
+            "text": "Phức hợp 2. đẩy lớp lót còn lại 3. tạo lớp lót trước (prelamination) cho vạt trán 4. gập đầu xa vạt trán 5. vạt thứ hai (vạt trán, vạt rãnh mũi má, vạt động mạch mặt cơ niêm mạc hoặc bất kỳ mô thừa tại chỗ nào có thể tận dụng) 6. vạt lót lật bản lề 7. vạt lót trong mũi (intranasal lining flaps) 8. mảnh ghép da làm lớp lót 9. chuyển vạt vi phẫu từ Mảnh ghép da phức hợp Mảnh ghép phức hợp gồm da và sụn lấy từ tai có thể phục hồi tổn khuyết da và sụn tại tam giác mềm và bờ lỗ mũi hoặc các tổn khuyết đơn độc ở sàn mũi. Thường gặp nhất là mảnh ghép dạng bánh kẹp hai hoặc ba lớp gồm da chứa sụn hoặc mỡ được lấy từ chân gờ luân, vành gờ luân (helical rim) hoặc dái tai. Chúng sống được nếu đặt trên nền nhận cấp máu tốt, khâu cẩn thận và bất động tốt. Mảnh ghép đáng tin cậy nhất khi kích thước nhỏ hơn 1,5 cm."
           },
           {
             "type": "paragraph",
@@ -9447,7 +9439,7 @@ window.BOOK_CHAPTERS = [
         "blocks": [
           {
             "type": "paragraph",
-            "text": "máu bởi nhánh động mạch mặt và góc, nhánh vách mũi của động mạch môi trên, hoặc các mạch máu sàng Thành bên mũi được tưới máu từ các nhánh của động mạch mặt và động mạch góc cấp máu cho chân cánh mũi cùng bên và vòm giữa. Vách mũi nằm ở trung tâm được tưới máu ở phía dưới từ các nhánh vách mũi hai bên của động mạch môi trên, xuất phát từ động mạch mặt. Động mạch môi trên đi vào trong xuyên qua cơ vòng miệng dọc theo ranh giới daniêm mạc môi trên. Nhánh vách mũi của nó tách ra ngay phía ngoài gờ nhân trung (philtral column) và đi thẳng lên trên, phía ngoài gai mũi, để cấp máu cho màng sụn-niêm mạc vách mũi cùng bên. Nhánh vách mũi nằm ở nền trụ mũi trong phạm vi 1.0–1.2 cm tính từ gai mũi, giữa mặt phẳng trước của môi trên và bờ dưới lỗ quả lê."
+            "text": "Máu bởi nhánh động mạch mặt và góc, nhánh vách mũi của động mạch môi trên, hoặc các mạch máu sàng Thành bên mũi được tưới máu từ các nhánh của động mạch mặt và động mạch góc cấp máu cho chân cánh mũi cùng bên và vòm giữa. Vách mũi nằm ở trung tâm được tưới máu ở phía dưới từ các nhánh vách mũi hai bên của động mạch môi trên, xuất phát từ động mạch mặt. Động mạch môi trên đi vào trong xuyên qua cơ vòng miệng dọc theo ranh giới daniêm mạc môi trên. Nhánh vách mũi của nó tách ra ngay phía ngoài gờ nhân trung (philtral column) và đi thẳng lên trên, phía ngoài gai mũi, để cấp máu cho màng sụn-niêm mạc vách mũi cùng bên. Nhánh vách mũi nằm ở nền trụ mũi trong phạm vi 1.0–1.2 cm tính từ gai mũi, giữa mặt phẳng trước của môi trên và bờ dưới lỗ quả lê."
           },
           {
             "type": "paragraph",
@@ -9601,7 +9593,7 @@ window.BOOK_CHAPTERS = [
         "blocks": [
           {
             "type": "paragraph",
-            "text": "hợp sẽ phục hồi nền tảng xương ở trung tâm trong khi niêm mạc ở bên phải và bên trái vách ngăn được lật sang hai bên và khâu vào bờ ngoài của khiếm khuyết để tạo lớp lót hoàn chỉnh cho vòm. Các mảnh ghép sụn phân đơn vị nguyên phát được đặt vào vị trí để nâng đỡ và tạo hình cho vạt trán che phủ. Trong Khuôn mẫu lót Khuôn mẫu che phủ Cắt cánh Hình 6.34 (A–C) Vạt trán gập để làm lớp lót – thiết kế và chuyển vạt. Dựa trên các mẫu khuôn chính xác, một vạt trán toàn bộ bề dày được bóc tách mà không làm mỏng nhằm cung cấp da che phủ bên ngoài cùng với phần kéo dài ở đầu xa sẽ được gập vào trong để thay thế lớp lót mũi bị thiếu hụt."
+            "text": "Hợp sẽ phục hồi nền tảng xương ở trung tâm trong khi niêm mạc ở bên phải và bên trái vách ngăn được lật sang hai bên và khâu vào bờ ngoài của khiếm khuyết để tạo lớp lót hoàn chỉnh cho vòm. Các mảnh ghép sụn phân đơn vị nguyên phát được đặt vào vị trí để nâng đỡ và tạo hình cho vạt trán che phủ. Trong Khuôn mẫu lót Khuôn mẫu che phủ Cắt cánh Hình 6.34 (A–C) Vạt trán gập để làm lớp lót – thiết kế và chuyển vạt. Dựa trên các mẫu khuôn chính xác, một vạt trán toàn bộ bề dày được bóc tách mà không làm mỏng nhằm cung cấp da che phủ bên ngoài cùng với phần kéo dài ở đầu xa sẽ được gập vào trong để thay thế lớp lót mũi bị thiếu hụt."
           },
           {
             "type": "paragraph",
@@ -9688,7 +9680,7 @@ window.BOOK_CHAPTERS = [
         "blocks": [
           {
             "type": "paragraph",
-            "text": "trong lớp mỡ dưới da giữa cơ trán và da bên ngoài của vạt trán cận đường giữa để sửa chữa các khiếm khuyết mũi mức độ vừa phải ở bờ lỗ mũi và cánh mũi. Sụn sống được bên trong mô mềm được cấp máu tốt và nâng đỡ bờ lỗ mũi. Một mảnh ghép da toàn bộ bề dày sau tai được khâu vào khiếm khuyết lớp lót, hướng bề mặt thô ráp ra ngoài. Mặt sâu của cơ trán cấp máu cho mảnh ghép da bên dưới. Mảnh ghép sụn vùi đóng vai trò như một giá “nẹp” lớp lót được ghép da, tương tự như nẹp ngoài của Gillies."
+            "text": "Trong lớp mỡ dưới da giữa cơ trán và da bên ngoài của vạt trán cận đường giữa để sửa chữa các khiếm khuyết mũi mức độ vừa phải ở bờ lỗ mũi và cánh mũi. Sụn sống được bên trong mô mềm được cấp máu tốt và nâng đỡ bờ lỗ mũi. Một mảnh ghép da toàn bộ bề dày sau tai được khâu vào khiếm khuyết lớp lót, hướng bề mặt thô ráp ra ngoài. Mặt sâu của cơ trán cấp máu cho mảnh ghép da bên dưới. Mảnh ghép sụn vùi đóng vai trò như một giá “nẹp” lớp lót được ghép da, tương tự như nẹp ngoài của Gillies."
           },
           {
             "type": "paragraph",
@@ -9842,7 +9834,7 @@ window.BOOK_CHAPTERS = [
         "blocks": [
           {
             "type": "paragraph",
-            "text": "định vị nhiều dải da này có thể đe dọa dòng máu nuôi. Cuống mạch đến từng dải da cũng có nguy cơ bị tổn thương trong các thì tiếp theo, điều này có thể làm tổn hại sự cấp máu vốn đã bị hạn chế bởi các sẹo giữa các đảo da. Điều này có thể được minh chứng bằng việc họ phải cần thêm một vạt tự do thứ hai để khắc phục hoại tử lớp lót trụ mũi trong lần chỉnh sửa. Sẹo da giữa các dải có thể dẫn đến co rút da và hạn chế độ mềm mại của lớp lót. Do giá nâng đỡ nguyên phát không thể đặt dưới các mảnh ghép da bên ngoài ban đầu, hiện tượng sụp mô mềm và co rút da có thể xảy ra. Quan trọng nhất là không có mô dư thừa để cứu vãn một khiếm khuyết trong thiết kế vạt hoặc một biến chứng."
+            "text": "Định vị nhiều dải da này có thể đe dọa dòng máu nuôi. Cuống mạch đến từng dải da cũng có nguy cơ bị tổn thương trong các thì tiếp theo, điều này có thể làm tổn hại sự cấp máu vốn đã bị hạn chế bởi các sẹo giữa các đảo da. Điều này có thể được minh chứng bằng việc họ phải cần thêm một vạt tự do thứ hai để khắc phục hoại tử lớp lót trụ mũi trong lần chỉnh sửa. Sẹo da giữa các dải có thể dẫn đến co rút da và hạn chế độ mềm mại của lớp lót. Do giá nâng đỡ nguyên phát không thể đặt dưới các mảnh ghép da bên ngoài ban đầu, hiện tượng sụp mô mềm và co rút da có thể xảy ra. Quan trọng nhất là không có mô dư thừa để cứu vãn một khiếm khuyết trong thiết kế vạt hoặc một biến chứng."
           },
           {
             "type": "paragraph",
@@ -10362,7 +10354,7 @@ window.BOOK_CHAPTERS = [
         "blocks": [
           {
             "type": "paragraph",
-            "text": "nguyên nhân của các bất thường phát triển tai là do thiếu máu mô trong tử cung xuất phát từ tắc động mạch bàn đạp hoặc xuất huyết vào các mô tại chỗ. Điều này cho thấy những dị tật này phát sinh từ một sự cố trong quá trình phát triển của thai nhi hơn là do nguồn gốc di truyền. Điều thú vị là tác giả đã điều trị cho ít nhất 15 bệnh nhân tai nhỏ có người anh/chị em sinh đôi cùng trứng bình thường đã được xác nhận. Chỉ có hai cặp bệnh nhân sinh đôi cùng trứng của tác giả có sự tương đồng về dị tật tai ngoài; một cặp là sinh đôi hình ảnh phản chiếu cùng trứng, và cặp còn lại đều bị tai nhỏ bên phải. Điểm đáng chú ý ở cặp thứ hai là mỗi bé trai trong cặp sinh đôi bị tai nhỏ bên phải này cũng có dấu hiệu và triệu chứng hẹp môn vị cách nhau trong vòng 2 ngày và đã được phẫu thuật khi được 6 tuần tuổi (Hình 7.3)."
+            "text": "Nguyên nhân của các bất thường phát triển tai là do thiếu máu mô trong tử cung xuất phát từ tắc động mạch bàn đạp hoặc xuất huyết vào các mô tại chỗ. Điều này cho thấy những dị tật này phát sinh từ một sự cố trong quá trình phát triển của thai nhi hơn là do nguồn gốc di truyền. Điều thú vị là tác giả đã điều trị cho ít nhất 15 bệnh nhân tai nhỏ có người anh/chị em sinh đôi cùng trứng bình thường đã được xác nhận. Chỉ có hai cặp bệnh nhân sinh đôi cùng trứng của tác giả có sự tương đồng về dị tật tai ngoài; một cặp là sinh đôi hình ảnh phản chiếu cùng trứng, và cặp còn lại đều bị tai nhỏ bên phải. Điểm đáng chú ý ở cặp thứ hai là mỗi bé trai trong cặp sinh đôi bị tai nhỏ bên phải này cũng có dấu hiệu và triệu chứng hẹp môn vị cách nhau trong vòng 2 ngày và đã được phẫu thuật khi được 6 tuần tuổi (Hình 7.3)."
           },
           {
             "type": "subheading",
@@ -10524,7 +10516,7 @@ window.BOOK_CHAPTERS = [
         "blocks": [
           {
             "type": "paragraph",
-            "text": "sẹo phải nằm ở ngoại vi vùng vành tai dự kiến. Khi sử dụng đường rạch vành đai (coronal incision) để tiếp cận tầng mặt trên hoặc lấy mảnh ghép xương sọ, cần đặc biệt cẩn thận để sẹo không nằm chênh vênh lên vùng gờ luân trên trong tương lai (the future)."
+            "text": "Sẹo phải nằm ở ngoại vi vùng vành tai dự kiến. Khi sử dụng đường rạch vành đai (coronal incision) để tiếp cận tầng mặt trên hoặc lấy mảnh ghép xương sọ, cần đặc biệt cẩn thận để sẹo không nằm chênh vênh lên vùng gờ luân trên trong tương lai (the future)."
           },
           {
             "type": "subheading",
@@ -10615,7 +10607,7 @@ window.BOOK_CHAPTERS = [
         "blocks": [
           {
             "type": "paragraph",
-            "text": "vành tai hay sốt, mà qua hồng ban (erythema) tại chỗ, phù nề, cảm giác bập bềnh kín đáo, chảy dịch, hoặc kết hợp các dấu hiệu trên. Do đó, việc theo dõi thường xuyên và tiến hành điều trị tích cực ngay lập tức có thể ngăn chặn tình trạng nhiễm trùng lan rộng."
+            "text": "Vành tai hay sốt, mà qua hồng ban (erythema) tại chỗ, phù nề, cảm giác bập bềnh kín đáo, chảy dịch, hoặc kết hợp các dấu hiệu trên. Do đó, việc theo dõi thường xuyên và tiến hành điều trị tích cực ngay lập tức có thể ngăn chặn tình trạng nhiễm trùng lan rộng."
           },
           {
             "type": "paragraph",
@@ -10801,7 +10793,7 @@ window.BOOK_CHAPTERS = [
         "blocks": [
           {
             "type": "paragraph",
-            "text": "một mảnh sụn phụ vào khối nền bằng chỉ thép (Hình 7.10), nên vành tai tạo ra bị dày và cần nhiều sụn sườn hơn để cắt lấy từ ngực cùng với biến dạng vùng cho ở thành ngực kèm theo. Tuy nhiên, Nagata đã áp dụng kỹ thuật lấy sụn của mình có bảo tồn màng sụn (perichondrium) – một kỹ thuật mà ông báo cáo là giúp loại bỏ biến dạng thành ngực. Nhiều mối chỉ khâu kim loại (wire sutures) được dùng để cố định hai mảnh này với nhau (cũng như đính gờ luân) được đặt trên các bề mặt sụn ngoài và nằm dưới lớp da bao phủ tai mỏng (Hình 7.10), do đó có nguy cơ bị lộ chỉ qua da. Tanzer đã báo cáo hiện tượng lộ chỉ kim loại ở 20 trong số 44 ca của ông, và ông chỉ dùng số lượng chỉ khâu cho mỗi tai bằng một phần tư so với Nagata."
+            "text": "Một mảnh sụn phụ vào khối nền bằng chỉ thép (Hình 7.10), nên vành tai tạo ra bị dày và cần nhiều sụn sườn hơn để cắt lấy từ ngực cùng với biến dạng vùng cho ở thành ngực kèm theo. Tuy nhiên, Nagata đã áp dụng kỹ thuật lấy sụn của mình có bảo tồn màng sụn (perichondrium) – một kỹ thuật mà ông báo cáo là giúp loại bỏ biến dạng thành ngực. Nhiều mối chỉ khâu kim loại (wire sutures) được dùng để cố định hai mảnh này với nhau (cũng như đính gờ luân) được đặt trên các bề mặt sụn ngoài và nằm dưới lớp da bao phủ tai mỏng (Hình 7.10), do đó có nguy cơ bị lộ chỉ qua da. Tanzer đã báo cáo hiện tượng lộ chỉ kim loại ở 20 trong số 44 ca của ông, và ông chỉ dùng số lượng chỉ khâu cho mỗi tai bằng một phần tư so với Nagata."
           },
           {
             "type": "paragraph",
@@ -10892,7 +10884,7 @@ window.BOOK_CHAPTERS = [
         "blocks": [
           {
             "type": "paragraph",
-            "text": "xuất hiện. Bất cứ điều gì cản trở quá trình này đều tạo ra tai vểnh. Dị tật phổ biến nhất phát sinh do gờ đối luân không tạo được nếp gấp. Điều này làm mở rộng góc vỏ tai hố thuyền lên tới 150° hoặc hơn (Hình 7.28), làm phẳng trụ trên và ở dạng nặng là thân gờ đối luân cùng trụ dưới. Trong những trường hợp cực đoan, nếp cuộn gờ luân có thể không có, và điều này tạo ra một đôi tai phẳng, hình vỏ sò không có các nếp cuộn."
+            "text": "Xuất hiện. Bất cứ điều gì cản trở quá trình này đều tạo ra tai vểnh. Dị tật phổ biến nhất phát sinh do gờ đối luân không tạo được nếp gấp. Điều này làm mở rộng góc vỏ tai hố thuyền lên tới 150° hoặc hơn (Hình 7.28), làm phẳng trụ trên và ở dạng nặng là thân gờ đối luân cùng trụ dưới. Trong những trường hợp cực đoan, nếp cuộn gờ luân có thể không có, và điều này tạo ra một đôi tai phẳng, hình vỏ sò không có các nếp cuộn."
           },
           {
             "type": "paragraph",
@@ -11335,7 +11327,7 @@ window.BOOK_CHAPTERS = [
         "blocks": [
           {
             "type": "paragraph",
-            "text": "thuật trượt vạt da sụn gờ luân được trình bày. Kỹ thuật mổ được sử dụng trong các ca này được mô tả chi tiết. Nguyên lý nền tảng của quy trình phẫu thuật là trượt phần bờ gờ luân nguyên vẹn lân cận dưới dạng một vạt có cuống da sau tai rộng. Khuyết hổng trên thực tế được chuyển sang phần dái tai có khả năng co giãn tốt. Gờ luân được tái tạo hài hòa hơn với cấu trúc của tai bình thường so với khi sửa chữa bằng một số phương pháp khác từng được đề xuất. Tính an toàn kết hợp với sự tiết kiệm mô và thời gian."
+            "text": "Thuật trượt vạt da sụn gờ luân được trình bày. Kỹ thuật mổ được sử dụng trong các ca này được mô tả chi tiết. Nguyên lý nền tảng của quy trình phẫu thuật là trượt phần bờ gờ luân nguyên vẹn lân cận dưới dạng một vạt có cuống da sau tai rộng. Khuyết hổng trên thực tế được chuyển sang phần dái tai có khả năng co giãn tốt. Gờ luân được tái tạo hài hòa hơn với cấu trúc của tai bình thường so với khi sửa chữa bằng một số phương pháp khác từng được đề xuất. Tính an toàn kết hợp với sự tiết kiệm mô và thời gian."
           },
           {
             "type": "subheading",
@@ -11726,7 +11718,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "căng chặt làm giảm hoặc triệt tiêu mối tương quan này không chỉ là điều không mong muốn, mà chắc chắn sẽ dẫn đến một kết quả thẩm mỹ kém hơn. Trái lại, môi dưới có khả năng chịu đựng tình trạng mất mô tốt hơn mà không có những thay đổi đáng kể về diện mạo nhìn nghiêng, và có thể chịu được việc mất một phần ba chiều rộng trước khi sự căng chặt hoặc bất đối xứng bắt đầu lộ rõ."
+            "text": "Căng chặt làm giảm hoặc triệt tiêu mối tương quan này không chỉ là điều không mong muốn, mà chắc chắn sẽ dẫn đến một kết quả thẩm mỹ kém hơn. Trái lại, môi dưới có khả năng chịu đựng tình trạng mất mô tốt hơn mà không có những thay đổi đáng kể về diện mạo nhìn nghiêng, và có thể chịu được việc mất một phần ba chiều rộng trước khi sự căng chặt hoặc bất đối xứng bắt đầu lộ rõ."
           },
           {
             "type": "paragraph",
@@ -11836,7 +11828,7 @@ window.BOOK_CHAPTERS = [
         "blocks": [
           {
             "type": "paragraph",
-            "text": "mép môi. Một lần nữa, chiều rộng của vạt thường bằng một nửa chiều rộng của khiếm khuyết và có cùng chiều cao với khiếm khuyết. Sử dụng kỹ thuật này, các khiếm khuyết liên quan đến khóe mép môi và tới 50% môi dưới hoặc môi trên có thể được tái tạo thỏa đáng với kết quả thẩm mỹ và chức năng chấp nhận được. Tuy nhiên, trong trường hợp này, vì vạt được xoay nên không cần cắt rời cuống vạt. Một nhược điểm là hiện tượng tù góc mép môi thường thấy. Tuy nhiên, điều này hiếm khi đòi hỏi bất kỳ sự chỉnh sửa nào (Hình 10.9). Một số biến thể của vạt chuyển môi cũng đã được mô tả."
+            "text": "Mép môi. Một lần nữa, chiều rộng của vạt thường bằng một nửa chiều rộng của khiếm khuyết và có cùng chiều cao với khiếm khuyết. Sử dụng kỹ thuật này, các khiếm khuyết liên quan đến khóe mép môi và tới 50% môi dưới hoặc môi trên có thể được tái tạo thỏa đáng với kết quả thẩm mỹ và chức năng chấp nhận được. Tuy nhiên, trong trường hợp này, vì vạt được xoay nên không cần cắt rời cuống vạt. Một nhược điểm là hiện tượng tù góc mép môi thường thấy. Tuy nhiên, điều này hiếm khi đòi hỏi bất kỳ sự chỉnh sửa nào (Hình 10.9). Một số biến thể của vạt chuyển môi cũng đã được mô tả."
           },
           {
             "type": "paragraph",
@@ -11907,11 +11899,7 @@ window.BOOK_CHAPTERS = [
         "blocks": [
           {
             "type": "paragraph",
-            "text": "Áp dụng kỹ thuật này, Kroll ghi nhận rằng việc chuyển phần mô dư thừa của môi trên đã cải thiện diện mạo và thể tích của môi dưới, đặc biệt là ở gần đường giữa. Ngược lại, Williams và các cộng sự21,22 đã tái tạo các khuyết hổng này bằng cách thực hiện đồng thời vạt trượt má BernardBurow cải tiến kết hợp với vạt xuyên môi có cuống ở phía trong (Abbé). Trái ngược với kỹ thuật của Kroll, họ cho rằng tật miệng nhỏ ít phát triển hơn và hướng của nút cơ khóe miệng (modiolus) không bị xáo trộn. Kỹ thuật của Kroll được mô tả cho các khuyết hổng môi dưới, trong khi phương pháp của Williams et al. có thể được sử dụng cho cả các khuyết hổng ở trên và dưới."
-          },
-          {
-            "type": "paragraph",
-            "text": "của môi và má. Có thể thực hiện nối vi phẫu thần kinh giữa thần kinh bì cẳng tay ngoài và đầu cắt của dây thần kinh cằm để tái phân bố thần kinh cảm giác. Có thể sử dụng vạt mặt dưới lưỡi để tạo lại bờ môi đỏ, mặc dù cần phải thực hiện thủ thuật thứ hai. Sau khi tái tạo bằng vạt, xăm y tế cũng có thể được sử dụng để tạo môi đỏ với kết quả thẩm mỹ chấp nhận được. Dù thường được dùng nhất cho môi dưới, vạt cẳng tay quay cũng đã được sử dụng để tái tạo toàn bộ môi trên. Khả năng khép kín miệng (oral competence) và tính thẩm mỹ được tối ưu hóa bằng cách đặt gân cơ gan tay dài dưới độ căng thích hợp. Quặm môi có thể phát triển nếu gân cơ gan tay dài được đặt quá căng (dạng dây cung), và lộn môi có thể phát triển nếu lực căng đặt lên gân không đủ."
+            "text": "Áp dụng kỹ thuật này, Kroll ghi nhận rằng việc chuyển phần mô dư thừa của môi trên đã cải thiện diện mạo và thể tích của môi dưới, đặc biệt là ở gần đường giữa. Ngược lại, Williams và các cộng sự21,22 đã tái tạo các khuyết hổng này bằng cách thực hiện đồng thời vạt trượt má BernardBurow cải tiến kết hợp với vạt xuyên môi có cuống ở phía trong (Abbé). Trái ngược với kỹ thuật của Kroll, họ cho rằng tật miệng nhỏ ít phát triển hơn và hướng của nút cơ khóe miệng (modiolus) không bị xáo trộn. Kỹ thuật của Kroll được mô tả cho các khuyết hổng môi dưới, trong khi phương pháp của Williams et al. có thể được sử dụng cho cả các khuyết hổng ở trên và dưới của môi và má. Có thể thực hiện nối vi phẫu thần kinh giữa thần kinh bì cẳng tay ngoài và đầu cắt của dây thần kinh cằm để tái phân bố thần kinh cảm giác. Có thể sử dụng vạt mặt dưới lưỡi để tạo lại bờ môi đỏ, mặc dù cần phải thực hiện thủ thuật thứ hai. Sau khi tái tạo bằng vạt, xăm y tế cũng có thể được sử dụng để tạo môi đỏ với kết quả thẩm mỹ chấp nhận được. Dù thường được dùng nhất cho môi dưới, vạt cẳng tay quay cũng đã được sử dụng để tái tạo toàn bộ môi trên. Khả năng khép kín miệng (oral competence) và tính thẩm mỹ được tối ưu hóa bằng cách đặt gân cơ gan tay dài dưới độ căng thích hợp. Quặm môi có thể phát triển nếu gân cơ gan tay dài được đặt quá căng (dạng dây cung), và lộn môi có thể phát triển nếu lực căng đặt lên gân không đủ."
           },
           {
             "type": "paragraph",
@@ -11986,7 +11974,7 @@ window.BOOK_CHAPTERS = [
         "blocks": [
           {
             "type": "paragraph",
-            "text": "của bệnh nhân cũng quan trọng không kém. Độ nhão mô da lớn hơn ở bệnh nhân lớn tuổi sẽ cho phép thực hiện các tái tạo mà vốn dĩ không thể thực hiện được, hoặc chắc chắn sẽ phức tạp hơn nhiều ở bệnh nhân trẻ tuổi. Các vết thương má nhỏ hơn thường có thể được chuyển thành hình elip và khâu đóng trực tiếp. Điều quan trọng là phải nhận biết các đường căng da khi nghỉ (relaxed skin tension lines) và giữ cho mọi vết sẹo song song với các đường này nếu có thể. Ở bệnh nhân cao tuổi, các đường này thường dễ nhận thấy và các đường rạch có thể được lập kế hoạch một cách thích hợp."
+            "text": "Của bệnh nhân cũng quan trọng không kém. Độ nhão mô da lớn hơn ở bệnh nhân lớn tuổi sẽ cho phép thực hiện các tái tạo mà vốn dĩ không thể thực hiện được, hoặc chắc chắn sẽ phức tạp hơn nhiều ở bệnh nhân trẻ tuổi. Các vết thương má nhỏ hơn thường có thể được chuyển thành hình elip và khâu đóng trực tiếp. Điều quan trọng là phải nhận biết các đường căng da khi nghỉ (relaxed skin tension lines) và giữ cho mọi vết sẹo song song với các đường này nếu có thể. Ở bệnh nhân cao tuổi, các đường này thường dễ nhận thấy và các đường rạch có thể được lập kế hoạch một cách thích hợp."
           },
           {
             "type": "paragraph",
@@ -12172,7 +12160,7 @@ window.BOOK_CHAPTERS = [
         "blocks": [
           {
             "type": "paragraph",
-            "text": "được chỉ định để cấy ghép nha khoa về sau. Điều này có thể được thực hiện trong phẫu thuật thì đầu ở những bệnh nhân có khuyết hổng xương hàm dưới do cắt bỏ tổn thương lành tính hoặc chấn thương; nếu không, các thủ thuật này sẽ được thực hiện ở thì hai."
+            "text": "Được chỉ định để cấy ghép nha khoa về sau. Điều này có thể được thực hiện trong phẫu thuật thì đầu ở những bệnh nhân có khuyết hổng xương hàm dưới do cắt bỏ tổn thương lành tính hoặc chấn thương; nếu không, các thủ thuật này sẽ được thực hiện ở thì hai."
           },
           {
             "type": "paragraph",
@@ -12255,7 +12243,7 @@ window.BOOK_CHAPTERS = [
         "blocks": [
           {
             "type": "paragraph",
-            "text": "không nên ngần ngại hạ bậc thang tái tạo. Đánh giá khuyết hổng cần bao gồm kích thước, thể tích và các thành phần mô mềm liên quan, chiều dài và vị trí khuyết hổng xương hàm dưới, các mạch máu nhận hiện có và chất lượng vùng da bên ngoài."
+            "text": "Không nên ngần ngại hạ bậc thang tái tạo. Đánh giá khuyết hổng cần bao gồm kích thước, thể tích và các thành phần mô mềm liên quan, chiều dài và vị trí khuyết hổng xương hàm dưới, các mạch máu nhận hiện có và chất lượng vùng da bên ngoài."
           },
           {
             "type": "paragraph",
@@ -12338,7 +12326,7 @@ window.BOOK_CHAPTERS = [
         "blocks": [
           {
             "type": "paragraph",
-            "text": "vạt hiện có và các ứng dụng lâm sàng của nó trong tái tạo niêm mạc má. Bảng 12.2 cung cấp hướng dẫn lựa chọn vạt cho các khuyết hổng má đa dạng. Hình 12. Hai dải da riêng biệt được thu nhận theo dạng chimeric với định vị Doppler trước phẫu thuật nhằm xác định vị trí các nhánh xuyên."
+            "text": "Vạt hiện có và các ứng dụng lâm sàng của nó trong tái tạo niêm mạc má. Bảng 12.2 cung cấp hướng dẫn lựa chọn vạt cho các khuyết hổng má đa dạng. Hình 12. Hai dải da riêng biệt được thu nhận theo dạng chimeric với định vị Doppler trước phẫu thuật nhằm xác định vị trí các nhánh xuyên."
           },
           {
             "type": "paragraph",
@@ -12532,7 +12520,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "tái tạo lưỡi, với các kết quả khả quan (Hình 12.7). Các tác giả khuyến cáo áp dụng vạt này trên lâm sàng, đặc biệt trong các khuyết hổng niêm mạc miệng (oral mucosa) mỏng và khuyết hổng lưỡi loại I (cắt nửa lưỡi) (Bảng 12.2 và 12.3) Vạt cánh tay ngoài Nguồn cấp máu của vạt cánh tay ngoài đến từ nhánh da (cutaneous branch) của động mạch bên quay sau (posterior radial collateral artery), nằm trong vách gian cơ ngoài (lateral intermuscular septum) của cánh tay. Cuống mạch cung cấp từ bốn đến bảy nhánh cho lớp da phủ bên trên. Vạt được thiết kế bằng cách kẻ một đường nối giữa lồi củ delta (deltoid tuberosity) và mỏm trên lồi cầu ngoài xương cánh tay (lateral epicondyle of the humerus). Các nhánh xuyên vách da nằm dọc theo phần dưới của đường này."
+            "text": "Tái tạo lưỡi, với các kết quả khả quan (Hình 12.7). Các tác giả khuyến cáo áp dụng vạt này trên lâm sàng, đặc biệt trong các khuyết hổng niêm mạc miệng (oral mucosa) mỏng và khuyết hổng lưỡi loại I (cắt nửa lưỡi) (Bảng 12.2 và 12.3) Vạt cánh tay ngoài Nguồn cấp máu của vạt cánh tay ngoài đến từ nhánh da (cutaneous branch) của động mạch bên quay sau (posterior radial collateral artery), nằm trong vách gian cơ ngoài (lateral intermuscular septum) của cánh tay. Cuống mạch cung cấp từ bốn đến bảy nhánh cho lớp da phủ bên trên. Vạt được thiết kế bằng cách kẻ một đường nối giữa lồi củ delta (deltoid tuberosity) và mỏm trên lồi cầu ngoài xương cánh tay (lateral epicondyle of the humerus). Các nhánh xuyên vách da nằm dọc theo phần dưới của đường này."
           },
           {
             "type": "paragraph",
@@ -12591,7 +12579,7 @@ window.BOOK_CHAPTERS = [
         "blocks": [
           {
             "type": "paragraph",
-            "text": "hoặc nhánh ngoài của các mạch ngực lưng. Các nhánh xuyên có thể được phát hiện bằng Doppler dạng bút ở vị trí 4 cm dưới gai vai (nhánh trong), hoặc 10 cm dưới nách và 2 cm phía trong đường nách sau (nhánh ngoài). Phẫu tích vạt được bắt đầu từ bờ trên của vạt bằng một đường rạch ngay trên cơ lưng rộng. Sau khi xác định được nhánh xuyên, tiếp tục phẫu tích trong cơ và phẫu tích cuống mạch chính. Rạch bờ dưới của vạt và bóc tách nâng vạt khỏi cơ lưng rộng."
+            "text": "Hoặc nhánh ngoài của các mạch ngực lưng. Các nhánh xuyên có thể được phát hiện bằng Doppler dạng bút ở vị trí 4 cm dưới gai vai (nhánh trong), hoặc 10 cm dưới nách và 2 cm phía trong đường nách sau (nhánh ngoài). Phẫu tích vạt được bắt đầu từ bờ trên của vạt bằng một đường rạch ngay trên cơ lưng rộng. Sau khi xác định được nhánh xuyên, tiếp tục phẫu tích trong cơ và phẫu tích cuống mạch chính. Rạch bờ dưới của vạt và bóc tách nâng vạt khỏi cơ lưng rộng."
           },
           {
             "type": "paragraph",
@@ -12774,11 +12762,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Các đầu xa của mạch mác, vốn có thể tách rời khỏi xương mác, được thắt và cắt rời. Cuống mạch được bóc tách khỏi cơ gấp ngón chân cái dài (FHL). FHL được tách ra bằng cách luồn ngón trỏ vào giữa FHL Hình 12. Hai đoạn xương mác được cố định vào nẹp tái tạo. Cuống mạch được đặt sang bên trái để vươn tới động mạch giáp trên và tĩnh mạch cảnh giữa bên phải."
-          },
-          {
-            "type": "paragraph",
-            "text": "và vách gian cơ sau, nhằm bảo vệ các nhánh xuyên vách da. Phần vách gian cơ sau còn lại không chứa các nhánh xuyên được cắt rời. Cơ dép có thể được lấy kèm cùng các nhánh xuyên cơ da thường được xác định ở 1/3 gần của động mạch mác. Cơ dép có thể được thu hoạch kích thước 6 × 14 cm, thậm chí lên đến một nửa cơ dép mà không gây tỷ lệ mắc bệnh tại vị trí cho đáng kể."
+            "text": "Các đầu xa của mạch mác, vốn có thể tách rời khỏi xương mác, được thắt và cắt rời. Cuống mạch được bóc tách khỏi cơ gấp ngón chân cái dài (FHL). FHL được tách ra bằng cách luồn ngón trỏ vào giữa FHL Hình 12. Hai đoạn xương mác được cố định vào nẹp tái tạo. Cuống mạch được đặt sang bên trái để vươn tới động mạch giáp trên và tĩnh mạch cảnh giữa bên phải và vách gian cơ sau, nhằm bảo vệ các nhánh xuyên vách da. Phần vách gian cơ sau còn lại không chứa các nhánh xuyên được cắt rời. Cơ dép có thể được lấy kèm cùng các nhánh xuyên cơ da thường được xác định ở 1/3 gần của động mạch mác. Cơ dép có thể được thu hoạch kích thước 6 × 14 cm, thậm chí lên đến một nửa cơ dép mà không gây tỷ lệ mắc bệnh tại vị trí cho đáng kể."
           }
         ]
       },
@@ -12876,7 +12860,7 @@ window.BOOK_CHAPTERS = [
         "blocks": [
           {
             "type": "paragraph",
-            "text": "tăng dần nhằm ngăn ngừa khít hàm (trismus) sau phẫu thuật trước ngày hậu phẫu thứ 7."
+            "text": "Tăng dần nhằm ngăn ngừa khít hàm (trismus) sau phẫu thuật trước ngày hậu phẫu thứ 7."
           },
           {
             "type": "paragraph",
@@ -13563,7 +13547,7 @@ window.BOOK_CHAPTERS = [
         "blocks": [
           {
             "type": "paragraph",
-            "text": "trạng hội chứng một bên phổ biến nhất liên quan đến liệt mặt là chứng mặt nhỏ một bên (hemifacial microsomia). Mọi mô của khuôn mặt đều có thể bị ảnh hưởng ở các mức độ khác nhau, bao gồm cả hệ cơ do dây thần kinh mặt chi phối. Dạng liệt mặt bẩm sinh hai bên phổ biến nhất là hậu quả của hội chứng Möbius (Möbius syndrome). Các ảnh hưởng chức năng của liệt mặt bẩm sinh có xu hướng xấu dần theo thời gian khi tác động của trọng lực và quá trình lão hóa chiếm ưu thế."
+            "text": "Trạng hội chứng một bên phổ biến nhất liên quan đến liệt mặt là chứng mặt nhỏ một bên (hemifacial microsomia). Mọi mô của khuôn mặt đều có thể bị ảnh hưởng ở các mức độ khác nhau, bao gồm cả hệ cơ do dây thần kinh mặt chi phối. Dạng liệt mặt bẩm sinh hai bên phổ biến nhất là hậu quả của hội chứng Möbius (Möbius syndrome). Các ảnh hưởng chức năng của liệt mặt bẩm sinh có xu hướng xấu dần theo thời gian khi tác động của trọng lực và quá trình lão hóa chiếm ưu thế."
           },
           {
             "type": "paragraph",
@@ -13926,7 +13910,7 @@ window.BOOK_CHAPTERS = [
         "blocks": [
           {
             "type": "paragraph",
-            "text": "tác giả giàu kinh nghiệm đã sử dụng đầu gần của thần kinh bắp chân làm thần kinh bắt chéo mặt. Đoạn gần từ hố khoeo (popliteal fossa) đến giữa bắp chân rất mảnh, không có nhánh bên, và có kích thước tương thích tuyệt vời cho cả các nhánh được chọn của dây thần kinh số VII lẫn dây thần kinh vận động cơ thon (motor nerve to gracilis)."
+            "text": "Tác giả giàu kinh nghiệm đã sử dụng đầu gần của thần kinh bắp chân làm thần kinh bắt chéo mặt. Đoạn gần từ hố khoeo (popliteal fossa) đến giữa bắp chân rất mảnh, không có nhánh bên, và có kích thước tương thích tuyệt vời cho cả các nhánh được chọn của dây thần kinh số VII lẫn dây thần kinh vận động cơ thon (motor nerve to gracilis)."
           },
           {
             "type": "subheading",
@@ -14005,7 +13989,7 @@ window.BOOK_CHAPTERS = [
         "blocks": [
           {
             "type": "paragraph",
-            "text": "hình thức phẫu thuật này vì họ thường có hoạt động của dây thần kinh số VII rất hạn chế hoặc không có, trong khi hoạt động của dây thần kinh số V bình thường nên các cơ cắn của họ vẫn bình thường. Chúng tôi ưu tiên thực hiện từng bên riêng biệt cách nhau ít nhất 2 tháng. Biên độ vận động của cơ và cử động biểu cảm khuôn mặt đạt được rất khả quan. Phân bố thần kinh cho mảnh ghép cơ thon phân đoạn bằng thần kinh vận động cơ cắn hiện là phương pháp tái tạo được ưu tiên cho những bệnh nhân này. Phương pháp này đã được chứng minh là cực kỳ hiệu quả trong việc cải thiện tình trạng hở môi dưới và chảy nước dãi cũng như các bất thường về phát âm, đặc biệt là những âm đòi hỏi sự kết hợp của hai môi."
+            "text": "Hình thức phẫu thuật này vì họ thường có hoạt động của dây thần kinh số VII rất hạn chế hoặc không có, trong khi hoạt động của dây thần kinh số V bình thường nên các cơ cắn của họ vẫn bình thường. Chúng tôi ưu tiên thực hiện từng bên riêng biệt cách nhau ít nhất 2 tháng. Biên độ vận động của cơ và cử động biểu cảm khuôn mặt đạt được rất khả quan. Phân bố thần kinh cho mảnh ghép cơ thon phân đoạn bằng thần kinh vận động cơ cắn hiện là phương pháp tái tạo được ưu tiên cho những bệnh nhân này. Phương pháp này đã được chứng minh là cực kỳ hiệu quả trong việc cải thiện tình trạng hở môi dưới và chảy nước dãi cũng như các bất thường về phát âm, đặc biệt là những âm đòi hỏi sự kết hợp của hai môi."
           },
           {
             "type": "paragraph",
@@ -14222,7 +14206,7 @@ window.BOOK_CHAPTERS = [
         "blocks": [
           {
             "type": "paragraph",
-            "text": "triển đối với các lĩnh vực nghiên cứu mới. Biểu cảm của mắt là một lĩnh vực cho đến nay vẫn chưa được định hướng vào việc nâng khóe miệng và môi trên. Chức năng cơ vòng miệng (orbicularis oris) hoặc việc tái tạo các cơ hạ vẫn chưa được giải quyết. Cuối cùng, hiện vẫn chưa có phương pháp hiệu quả nào để xử trí đồng vận (synkinesis). Đây là một hiện tượng cực kỳ phiền toái với những tác động về mặt tâm lý xã hội và chức năng. Chúng ta mới chỉ bắt đầu nhận thấy kỹ thuật tiêm Botox có thể mang lại hiệu quả như thế nào ở các vùng cơ hoạt động quá mức khác, và có lẽ một mức độ kiểm soát đồng vận nhất định sẽ phát triển cùng với kỹ thuật này. Vẫn còn nhiều việc phải làm cho bệnh nhân liệt mặt, và nghiên cứu cùng sự phát triển sâu hơn trong lĩnh vực này sẽ tiếp tục mang lại những cải thiện."
+            "text": "Triển đối với các lĩnh vực nghiên cứu mới. Biểu cảm của mắt là một lĩnh vực cho đến nay vẫn chưa được định hướng vào việc nâng khóe miệng và môi trên. Chức năng cơ vòng miệng (orbicularis oris) hoặc việc tái tạo các cơ hạ vẫn chưa được giải quyết. Cuối cùng, hiện vẫn chưa có phương pháp hiệu quả nào để xử trí đồng vận (synkinesis). Đây là một hiện tượng cực kỳ phiền toái với những tác động về mặt tâm lý xã hội và chức năng. Chúng ta mới chỉ bắt đầu nhận thấy kỹ thuật tiêm Botox có thể mang lại hiệu quả như thế nào ở các vùng cơ hoạt động quá mức khác, và có lẽ một mức độ kiểm soát đồng vận nhất định sẽ phát triển cùng với kỹ thuật này. Vẫn còn nhiều việc phải làm cho bệnh nhân liệt mặt, và nghiên cứu cùng sự phát triển sâu hơn trong lĩnh vực này sẽ tiếp tục mang lại những cải thiện."
           },
           {
             "type": "subheading",
@@ -14500,7 +14484,7 @@ window.BOOK_CHAPTERS = [
         "blocks": [
           {
             "type": "paragraph",
-            "text": "tái tạo hầu thực quản Cổ đông cứng thường được định nghĩa là tình trạng xơ hóa nặng ở vùng cổ không còn các mặt phẳng mô. Cổ đông cứng là hậu quả của phẫu thuật vùng cổ (như nạo vét hạch cổ) kết hợp với xạ trị. Các đường rò hầuda (pharyngocutaneous fistulas) kéo dài thường dẫn đến những trường hợp cổ đông cứng nặng nề nhất. Có ba vấn đề chính liên quan đến việc xử trí cổ đông cứng trong quá trình tái tạo: (1) nguy cơ vỡ động mạch cảnh; (2) thiếu hụt mạch nhận; và (3) khuyết hổng da cổ hoặc khí quản đi kèm. Trong cổ đông cứng, động mạch cảnh và tĩnh mạch cảnh trong thường bị bao bọc trong mô xơ. Việc phẫu tích quanh các mạch máu lớn này trong lúc cắt bỏ đường rò và mô sẹo cũng như chuẩn bị mạch nhận có thể dễ dàng làm vỡ các mạch máu vốn đã bị tổn thương này, dẫn đến tỷ lệ mắc bệnh và tử vong cao."
+            "text": "Tái tạo hầu thực quản Cổ đông cứng thường được định nghĩa là tình trạng xơ hóa nặng ở vùng cổ không còn các mặt phẳng mô. Cổ đông cứng là hậu quả của phẫu thuật vùng cổ (như nạo vét hạch cổ) kết hợp với xạ trị. Các đường rò hầuda (pharyngocutaneous fistulas) kéo dài thường dẫn đến những trường hợp cổ đông cứng nặng nề nhất. Có ba vấn đề chính liên quan đến việc xử trí cổ đông cứng trong quá trình tái tạo: (1) nguy cơ vỡ động mạch cảnh; (2) thiếu hụt mạch nhận; và (3) khuyết hổng da cổ hoặc khí quản đi kèm. Trong cổ đông cứng, động mạch cảnh và tĩnh mạch cảnh trong thường bị bao bọc trong mô xơ. Việc phẫu tích quanh các mạch máu lớn này trong lúc cắt bỏ đường rò và mô sẹo cũng như chuẩn bị mạch nhận có thể dễ dàng làm vỡ các mạch máu vốn đã bị tổn thương này, dẫn đến tỷ lệ mắc bệnh và tử vong cao."
           },
           {
             "type": "paragraph",
@@ -14571,7 +14555,7 @@ window.BOOK_CHAPTERS = [
         "blocks": [
           {
             "type": "paragraph",
-            "text": "cổ khi thanh quản còn nguyên vẹn Đại đa số các khối u phát sinh ở thực quản cổ là ác tính, và cần cắt thanh quản để đạt diện cắt sạch u và phòng ngừa hít sặc khi cắt bỏ cơ nhẫn hầu. Đối với các khối u lành tính (benign tumors) như u tế bào Schwann và u tế bào hạt (granular cell tumors), diện cắt hẹp hơn có thể chấp nhận được, nhưng việc cắt bỏ một phần cơ nhẫn hầu làm tăng nguy cơ trào ngược và hít sặc. Do đó, tái tạo các khuyết hổng thực quản cổ đơn độc có thể gặp nhiều thách thức. Khi thanh quản và khí quản còn nguyên vẹn, việc bộc lộ thực quản cổ bị hạn chế, khiến việc tái tạo khó khăn về mặt kỹ thuật. Do không gian quanh thực quản hẹp, chuyển mô tự do (free tissue transfer) mang lại sự linh hoạt tốt nhất để đặt vạt; một vạt mỏng cũng cần thiết vì lý do tương tự."
+            "text": "Cổ khi thanh quản còn nguyên vẹn Đại đa số các khối u phát sinh ở thực quản cổ là ác tính, và cần cắt thanh quản để đạt diện cắt sạch u và phòng ngừa hít sặc khi cắt bỏ cơ nhẫn hầu. Đối với các khối u lành tính (benign tumors) như u tế bào Schwann và u tế bào hạt (granular cell tumors), diện cắt hẹp hơn có thể chấp nhận được, nhưng việc cắt bỏ một phần cơ nhẫn hầu làm tăng nguy cơ trào ngược và hít sặc. Do đó, tái tạo các khuyết hổng thực quản cổ đơn độc có thể gặp nhiều thách thức. Khi thanh quản và khí quản còn nguyên vẹn, việc bộc lộ thực quản cổ bị hạn chế, khiến việc tái tạo khó khăn về mặt kỹ thuật. Do không gian quanh thực quản hẹp, chuyển mô tự do (free tissue transfer) mang lại sự linh hoạt tốt nhất để đặt vạt; một vạt mỏng cũng cần thiết vì lý do tương tự."
           },
           {
             "type": "paragraph",
@@ -14646,7 +14630,7 @@ window.BOOK_CHAPTERS = [
         "blocks": [
           {
             "type": "paragraph",
-            "text": "quản và van phát âm Thực quản BlomSinger® Khí quản và khí từ phổi Hình 13. Chọc thông khí thực quản được thực hiện để tạo đường thông giữa khí quản và thực quản mới nhằm phục hồi giọng nói. Một van phát âm một chiều được đặt vào vị trí chọc để luồng khí từ phổi có thể đi qua van vào thực quản mới, tạo ra rung động và phát âm. Vạt da rung tốt hơn vạt ruột."
+            "text": "Quản và van phát âm Thực quản BlomSinger® Khí quản và khí từ phổi Hình 13. Chọc thông khí thực quản được thực hiện để tạo đường thông giữa khí quản và thực quản mới nhằm phục hồi giọng nói. Một van phát âm một chiều được đặt vào vị trí chọc để luồng khí từ phổi có thể đi qua van vào thực quản mới, tạo ra rung động và phát âm. Vạt da rung tốt hơn vạt ruột."
           },
           {
             "type": "subheading",
@@ -15441,7 +15425,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "loạn sản xơ liên quan đến việc bao bọc ống thị giác, đặc biệt ở những bệnh nhân có thị lực bình thường. Lee et al. gợi ý rằng, mặc dù chẩn đoán hình ảnh cho thấy sự bao bọc ống thị giác gây hẹp ống, nhưng chỉ riêng điều này không dẫn đến mất thị lực. Do đó, giải áp dự phòng dây thần kinh thị giác không được chỉ định chỉ dựa trên sự hiện diện của việc bao bọc ống thị giác mà không có các triệu chứng thị giác, vì kết quả chẩn đoán hình ảnh như vậy không tương quan với mất thị lực. Hơn nữa, giải áp dây thần kinh thị giác có thể liên quan đến nguy cơ thị lực không cải thiện sau giải áp hoặc thậm chí mù lòa, mặc dù các rủi ro này dường như thấp khi được thực hiện bởi các phẫu thuật viên giàu kinh nghiệm."
+            "text": "Loạn sản xơ liên quan đến việc bao bọc ống thị giác, đặc biệt ở những bệnh nhân có thị lực bình thường. Lee et al. gợi ý rằng, mặc dù chẩn đoán hình ảnh cho thấy sự bao bọc ống thị giác gây hẹp ống, nhưng chỉ riêng điều này không dẫn đến mất thị lực. Do đó, giải áp dự phòng dây thần kinh thị giác không được chỉ định chỉ dựa trên sự hiện diện của việc bao bọc ống thị giác mà không có các triệu chứng thị giác, vì kết quả chẩn đoán hình ảnh như vậy không tương quan với mất thị lực. Hơn nữa, giải áp dây thần kinh thị giác có thể liên quan đến nguy cơ thị lực không cải thiện sau giải áp hoặc thậm chí mù lòa, mặc dù các rủi ro này dường như thấp khi được thực hiện bởi các phẫu thuật viên giàu kinh nghiệm."
           },
           {
             "type": "paragraph",
@@ -15579,7 +15563,7 @@ window.BOOK_CHAPTERS = [
         "blocks": [
           {
             "type": "paragraph",
-            "text": "gồ nhô. Đặt các mũi khâu treo màng cứng để giảm thiểu khoang chết giữa màng cứng và mảnh ghép (Hình 15.8). Để tránh sờ thấy hoặc nhìn thấy chỗ gồ dụng cụ, chúng tôi ưu tiên dùng nẹp vít độ nhô thấp ở vùng trước đường chân tóc. Đôi khi phương tiện cố định được đặt lọt vào rãnh nhỏ mài trên mảnh ghép và xương tự nhiên lân cận để nẹp vít không nhô cao hơn bề mặt ghép và xương kế cận (Hình 15.9). Khi ghép xương, một bậc khấc được mài dọc bờ xương tự nhiên để lồng mảnh ghép vào (Hình 15.10). Cách này giúp tăng nâng đỡ và tăng diện tích tiếp xúc giữa mảnh ghép với xương tự nhiên kế cận."
+            "text": "Gồ nhô. Đặt các mũi khâu treo màng cứng để giảm thiểu khoang chết giữa màng cứng và mảnh ghép (Hình 15.8). Để tránh sờ thấy hoặc nhìn thấy chỗ gồ dụng cụ, chúng tôi ưu tiên dùng nẹp vít độ nhô thấp ở vùng trước đường chân tóc. Đôi khi phương tiện cố định được đặt lọt vào rãnh nhỏ mài trên mảnh ghép và xương tự nhiên lân cận để nẹp vít không nhô cao hơn bề mặt ghép và xương kế cận (Hình 15.9). Khi ghép xương, một bậc khấc được mài dọc bờ xương tự nhiên để lồng mảnh ghép vào (Hình 15.10). Cách này giúp tăng nâng đỡ và tăng diện tích tiếp xúc giữa mảnh ghép với xương tự nhiên kế cận."
           },
           {
             "type": "paragraph",
@@ -16030,7 +16014,7 @@ window.BOOK_CHAPTERS = [
         "blocks": [
           {
             "type": "paragraph",
-            "text": "cứu của VA và các nghiên cứu khác đã khuyến khích mở rộng nguyên tắc này sang các vị trí khác với những thành công trái chiều trong nỗ lực tránh hoàn toàn việc phẫu thuật. Các phác đồ hóa trị trước xạ trị hoặc đồng thời đã được sử dụng và đạt được tỷ lệ bảo tồn cơ quan 62%. Phẫu thuật cứu vãn (phẫu thuật cho tình trạng u còn tồn tại hoặc tái phát) có thể được sử dụng nếu điều trị phối hợp không thành công. Việc sử dụng hóa trị như một biện pháp bổ trợ cho xạ trị trong bối cảnh hậu phẫu cũng đã được ủng hộ nhưng các báo cáo về sự thành công của nó còn nhiều ý kiến trái chiều. Việc áp dụng các kỹ thuật cắt bỏ và tái tạo mới dường như đã làm giảm nguy cơ biến chứng đối với phẫu thuật được thực hiện sau xạ trị triệt căn và hóa trị."
+            "text": "Cứu của VA và các nghiên cứu khác đã khuyến khích mở rộng nguyên tắc này sang các vị trí khác với những thành công trái chiều trong nỗ lực tránh hoàn toàn việc phẫu thuật. Các phác đồ hóa trị trước xạ trị hoặc đồng thời đã được sử dụng và đạt được tỷ lệ bảo tồn cơ quan 62%. Phẫu thuật cứu vãn (phẫu thuật cho tình trạng u còn tồn tại hoặc tái phát) có thể được sử dụng nếu điều trị phối hợp không thành công. Việc sử dụng hóa trị như một biện pháp bổ trợ cho xạ trị trong bối cảnh hậu phẫu cũng đã được ủng hộ nhưng các báo cáo về sự thành công của nó còn nhiều ý kiến trái chiều. Việc áp dụng các kỹ thuật cắt bỏ và tái tạo mới dường như đã làm giảm nguy cơ biến chứng đối với phẫu thuật được thực hiện sau xạ trị triệt căn và hóa trị."
           },
           {
             "type": "paragraph",
@@ -16287,7 +16271,7 @@ window.BOOK_CHAPTERS = [
         "blocks": [
           {
             "type": "paragraph",
-            "text": "hơn. Phải cẩn trọng để bảo tồn ít nhất một động mạch lưỡi cùng một dây thần kinh lưỡi và dây thần kinh hạ thiệt. Một chiếc lưỡi mất cảm giác và/hoặc bất động là một trở ngại gần như không thể khắc phục đối với việc phục hồi chức năng. Những vấn đề này sẽ ảnh hưởng đến việc phát âm và nuốt, tác động lớn đến chất lượng cuộc sống."
+            "text": "Hơn. Phải cẩn trọng để bảo tồn ít nhất một động mạch lưỡi cùng một dây thần kinh lưỡi và dây thần kinh hạ thiệt. Một chiếc lưỡi mất cảm giác và/hoặc bất động là một trở ngại gần như không thể khắc phục đối với việc phục hồi chức năng. Những vấn đề này sẽ ảnh hưởng đến việc phát âm và nuốt, tác động lớn đến chất lượng cuộc sống."
           },
           {
             "type": "paragraph",
@@ -16694,7 +16678,7 @@ window.BOOK_CHAPTERS = [
         "blocks": [
           {
             "type": "paragraph",
-            "text": "sàng: (1) vùng amidan, chiếm phần lớn thành bên hầu và tiếp nối với đáy lưỡi, khẩu cái mềm và tam giác sau hàm (retromolar trigone); (2) đáy lưỡi; (3) khẩu cái mềm; và (4) thành sau hầu. Chi phối thần kinh của hầu qua đám rối hầu (pharyngeal plexus), với các nhánh đóng góp từ dây thần kinh thiệt hầu (dây thần kinh sọ IX: cảm giác) và dây thần kinh lang thang (dây thần kinh sọ X: vận động và cảm giác)."
+            "text": "Sàng: (1) vùng amidan, chiếm phần lớn thành bên hầu và tiếp nối với đáy lưỡi, khẩu cái mềm và tam giác sau hàm (retromolar trigone); (2) đáy lưỡi; (3) khẩu cái mềm; và (4) thành sau hầu. Chi phối thần kinh của hầu qua đám rối hầu (pharyngeal plexus), với các nhánh đóng góp từ dây thần kinh thiệt hầu (dây thần kinh sọ IX: cảm giác) và dây thần kinh lang thang (dây thần kinh sọ X: vận động và cảm giác)."
           },
           {
             "type": "paragraph",
@@ -16844,7 +16828,7 @@ window.BOOK_CHAPTERS = [
         "blocks": [
           {
             "type": "paragraph",
-            "text": "hạch đơn độc cùng bên, nhỏ hơn hoặc bằng 3 cm về đường kính N2a Một hạch đơn độc cùng bên, lớn hơn 3 cm nhưng nhỏ hơn 6 cm N2b Nhiều hạch cùng bên, không có hạch nào lớn hơn 6 cm N2c Các hạch hai bên hoặc đối bên, không có hạch nào lớn hơn 6 cm N3 Có một hoặc nhiều hạch lớn hơn 6 cm."
+            "text": "Hạch đơn độc cùng bên, nhỏ hơn hoặc bằng 3 cm về đường kính N2a Một hạch đơn độc cùng bên, lớn hơn 3 cm nhưng nhỏ hơn 6 cm N2b Nhiều hạch cùng bên, không có hạch nào lớn hơn 6 cm N2c Các hạch hai bên hoặc đối bên, không có hạch nào lớn hơn 6 cm N3 Có một hoặc nhiều hạch lớn hơn 6 cm."
           },
           {
             "type": "paragraph",
@@ -17117,7 +17101,7 @@ window.BOOK_CHAPTERS = [
         "blocks": [
           {
             "type": "paragraph",
-            "text": "một bên (unilateral nasal airway obstruction), chảy nước mũi (rhinorrhea), viêm xoang (sinusitis), chảy máu cam (epistaxis), và thỉnh thoảng là các vấn đề về răng như đau răng, tê bì và lung lay răng. Các triệu chứng muộn bao gồm tổn thương thần kinh sọ (cranial nerve deficits), lồi mắt (proptosis), đau và sưng nề mặt, loét thủng vòm miệng, và khít hàm (trismus), tất cả đều là các dấu hiệu đáng ngại và thường phản ánh bệnh tiến xa (advanced disease). Yếu tố then chốt để chẩn đoán sớm là mức độ nghi ngờ cảnh giác cao và thăm khám nội soi ống cứng hoặc ống mềm kỹ lưỡng toàn bộ khoang mũi nhằm loại trừ bệnh lành tính (benign disease) như bệnh polyp mũi hoặc viêm xoang cấp hay mạn tính không biến chứng."
+            "text": "Một bên (unilateral nasal airway obstruction), chảy nước mũi (rhinorrhea), viêm xoang (sinusitis), chảy máu cam (epistaxis), và thỉnh thoảng là các vấn đề về răng như đau răng, tê bì và lung lay răng. Các triệu chứng muộn bao gồm tổn thương thần kinh sọ (cranial nerve deficits), lồi mắt (proptosis), đau và sưng nề mặt, loét thủng vòm miệng, và khít hàm (trismus), tất cả đều là các dấu hiệu đáng ngại và thường phản ánh bệnh tiến xa (advanced disease). Yếu tố then chốt để chẩn đoán sớm là mức độ nghi ngờ cảnh giác cao và thăm khám nội soi ống cứng hoặc ống mềm kỹ lưỡng toàn bộ khoang mũi nhằm loại trừ bệnh lành tính (benign disease) như bệnh polyp mũi hoặc viêm xoang cấp hay mạn tính không biến chứng."
           },
           {
             "type": "paragraph",
@@ -17133,7 +17117,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "áp dụng trong xử trí các ung thư xoang cạnh mũi. Đường tiếp cận này mang lại khả năng quan sát tuyệt vời với các ống nội soi góc nghiêng, khả năng cắt bỏ xương bằng khoan tốc độ cao và mô mềm bằng dụng cụ vi cắt lọc (microdebriders), đồng thời cũng có thể được hỗ trợ bởi hệ thống định vị phẫu thuật trong mổ. Tuy nhiên, phương pháp tiếp cận này đòi hỏi sự thành thạo cao đối với công nghệ và kinh nghiệm về các kỹ thuật nội soi, cũng như khả năng chuyển đổi sang đường mổ mở khi cần thiết. Một số hạn chế bao gồm không thể phục hồi các khuyết hổng lớn, khó tiếp cận ổ mắt, và cần có một trợ thủ phẫu thuật giàu kinh nghiệm để thực hiện kỹ thuật hai tay."
+            "text": "Áp dụng trong xử trí các ung thư xoang cạnh mũi. Đường tiếp cận này mang lại khả năng quan sát tuyệt vời với các ống nội soi góc nghiêng, khả năng cắt bỏ xương bằng khoan tốc độ cao và mô mềm bằng dụng cụ vi cắt lọc (microdebriders), đồng thời cũng có thể được hỗ trợ bởi hệ thống định vị phẫu thuật trong mổ. Tuy nhiên, phương pháp tiếp cận này đòi hỏi sự thành thạo cao đối với công nghệ và kinh nghiệm về các kỹ thuật nội soi, cũng như khả năng chuyển đổi sang đường mổ mở khi cần thiết. Một số hạn chế bao gồm không thể phục hồi các khuyết hổng lớn, khó tiếp cận ổ mắt, và cần có một trợ thủ phẫu thuật giàu kinh nghiệm để thực hiện kỹ thuật hai tay."
           },
           {
             "type": "paragraph",
@@ -17638,7 +17622,7 @@ window.BOOK_CHAPTERS = [
         "blocks": [
           {
             "type": "paragraph",
-            "text": "teo da, teo cơ thái dương và hõm thái dương liên quan cùng biến dạng hình đồng hồ cát đã được báo cáo. Tình trạng teo da do không sử dụng này là tạm thời, và bệnh nhân nên được tư vấn thích hợp. Sa mi (eyelid ptosis) là biến chứng thường gặp thứ hai. Về mặt lý thuyết, lác mắt có thể xảy ra do liều cao và tiêm sâu ở vùng thái dương hoặc vùng mày. Một số bệnh nhân đã phát triển kháng thể chống lại BTXA, khiến thuốc tương đối mất hiệu quả. Tỷ lệ này ước tính xảy ra ở hơn 7% số bệnh nhân được điều trị. Việc sử dụng các độc tố botulinum không phải typ A cho những bệnh nhân kháng typ A (typ A 2169) hiện đang được nghiên cứu. Mặc dù BTXA đóng vai trò lớn trong việc phát hiện các điểm kích hoạt và là yếu tố tiên lượng trong các giai đoạn đầu phát triển thủ thuật này, hiện tại chúng tôi không sử dụng nó thường quy."
+            "text": "Teo da, teo cơ thái dương và hõm thái dương liên quan cùng biến dạng hình đồng hồ cát đã được báo cáo. Tình trạng teo da do không sử dụng này là tạm thời, và bệnh nhân nên được tư vấn thích hợp. Sa mi (eyelid ptosis) là biến chứng thường gặp thứ hai. Về mặt lý thuyết, lác mắt có thể xảy ra do liều cao và tiêm sâu ở vùng thái dương hoặc vùng mày. Một số bệnh nhân đã phát triển kháng thể chống lại BTXA, khiến thuốc tương đối mất hiệu quả. Tỷ lệ này ước tính xảy ra ở hơn 7% số bệnh nhân được điều trị. Việc sử dụng các độc tố botulinum không phải typ A cho những bệnh nhân kháng typ A (typ A 2169) hiện đang được nghiên cứu. Mặc dù BTXA đóng vai trò lớn trong việc phát hiện các điểm kích hoạt và là yếu tố tiên lượng trong các giai đoạn đầu phát triển thủ thuật này, hiện tại chúng tôi không sử dụng nó thường quy."
           },
           {
             "type": "paragraph",
@@ -17816,7 +17800,7 @@ window.BOOK_CHAPTERS = [
         "blocks": [
           {
             "type": "paragraph",
-            "text": "nhổ bỏ. Đối với các điểm kích hoạt vùng chẩm, cơ bán gai đầu ở phía trong thần kinh chẩm lớn được cắt bỏ. Phẫu thuật vách ngăn và cuốn mũi được thực hiện ở những bệnh nhân có bằng chứng vẹo vách ngăn và phì đại cuốn mũi, đồng thời có đặc điểm lâm sàng gợi ý các yếu tố kích hoạt đau nửa đầu từ vách ngăn và cuốn mũi."
+            "text": "Nhổ bỏ. Đối với các điểm kích hoạt vùng chẩm, cơ bán gai đầu ở phía trong thần kinh chẩm lớn được cắt bỏ. Phẫu thuật vách ngăn và cuốn mũi được thực hiện ở những bệnh nhân có bằng chứng vẹo vách ngăn và phì đại cuốn mũi, đồng thời có đặc điểm lâm sàng gợi ý các yếu tố kích hoạt đau nửa đầu từ vách ngăn và cuốn mũi."
           }
         ]
       }
@@ -18145,7 +18129,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "hầu được thực hiện càng sớm càng tốt dựa trên đánh giá phát âm và nội soi mũi hầu (nasopharyngoscopy). Với sự cải thiện liên tục trong tạo hình mũi thì đầu, việc chỉnh sửa thì hai các dị tật mũi thường có thể trì hoãn cho đến khi sự phát triển của khuôn mặt hoàn tất. Tuy nhiên, nếu có dị tật mũi hoặc CĐ tiền sản Chẩn đoán gen Tư vấn tiền sản Sàng lọc các bệnh lý toàn thân Công tác xã hội, đánh giá nhi khoa Sinh 1–6 tuần Tạo hình mũi ổ răng trước phẫu 3–4 tháng Phẫu thuật môi Một hoặc nhiều thì Đặt nẹp mũi sau phẫu thuật 9 tháng–1 năm Phẫu thuật vòm TMH TMH sàng lọc bệnh tai giữa 2½ tuổi Đánh giá phát âm VPI (4 tuổi) Can thiệp sớm 7–9 tuổi Ghép xương ổ răng Chỉnh sửa môi mũi Chỉnh nha Chỉnh hình xương hàm (trưởng thành) 17 tuổi Đánh giá cuối Hình 23."
+            "text": "Hầu được thực hiện càng sớm càng tốt dựa trên đánh giá phát âm và nội soi mũi hầu (nasopharyngoscopy). Với sự cải thiện liên tục trong tạo hình mũi thì đầu, việc chỉnh sửa thì hai các dị tật mũi thường có thể trì hoãn cho đến khi sự phát triển của khuôn mặt hoàn tất. Tuy nhiên, nếu có dị tật mũi hoặc CĐ tiền sản Chẩn đoán gen Tư vấn tiền sản Sàng lọc các bệnh lý toàn thân Công tác xã hội, đánh giá nhi khoa Sinh 1–6 tuần Tạo hình mũi ổ răng trước phẫu 3–4 tháng Phẫu thuật môi Một hoặc nhiều thì Đặt nẹp mũi sau phẫu thuật 9 tháng–1 năm Phẫu thuật vòm TMH TMH sàng lọc bệnh tai giữa 2½ tuổi Đánh giá phát âm VPI (4 tuổi) Can thiệp sớm 7–9 tuổi Ghép xương ổ răng Chỉnh sửa môi mũi Chỉnh nha Chỉnh hình xương hàm (trưởng thành) 17 tuổi Đánh giá cuối Hình 23."
           },
           {
             "type": "paragraph",
@@ -18418,7 +18402,7 @@ window.BOOK_CHAPTERS = [
         "blocks": [
           {
             "type": "paragraph",
-            "text": "chốt được đặt ở trung tâm cơ, đối diện các điểm CPHL và CPHL′ rồi kéo xuống dưới để làm cân bằng cung Cupid. Việc này nhằm đảm bảo đặt chính xác từng mũi khâu cơ. Mũi khâu đầu tiên được đưa qua bờ phía đuôi của vách ngăn mũi, bắt lấy đỉnh cơ (vốn ban đầu bám ở phía trên và ngoài chân cánh mũi bên khe hở) trong vạt trượt theo kiểu mũi khâu đệm và neo vào vách ngăn."
+            "text": "Chốt được đặt ở trung tâm cơ, đối diện các điểm CPHL và CPHL′ rồi kéo xuống dưới để làm cân bằng cung Cupid. Việc này nhằm đảm bảo đặt chính xác từng mũi khâu cơ. Mũi khâu đầu tiên được đưa qua bờ phía đuôi của vách ngăn mũi, bắt lấy đỉnh cơ (vốn ban đầu bám ở phía trên và ngoài chân cánh mũi bên khe hở) trong vạt trượt theo kiểu mũi khâu đệm và neo vào vách ngăn."
           },
           {
             "type": "paragraph",
@@ -18608,7 +18592,7 @@ window.BOOK_CHAPTERS = [
         "blocks": [
           {
             "type": "paragraph",
-            "text": "giới giữa da và niêm mạc, để lại lượng mô dồi dào trên vùng quả lê và xương tiền hàm. Bóc tách dưới màng xương được tiến hành từ vách ngăn dọc theo nền mũi đến bờ quả lê để nâng vạt mô tại chỗ. Vạt tại chỗ này sẽ được dùng để sửa chữa khiếm khuyết nền mũi Bóc tách, giải phóng cơ và nâng Kỹ thuật và phạm vi bóc tách cơ tương tự như trong khe hở toàn bộ. Bóc tách cơ ít hơn thường có xu hướng để lại các chỗ bám cơ bất thường vào chân cánh mũi, điều này sẽ gây di lệch chân cánh mũi sang bên và xuống dưới trong các biến dạng thứ phát. Vạt OM được nâng lên như trong các ca khe hở toàn bộ."
+            "text": "Giới giữa da và niêm mạc, để lại lượng mô dồi dào trên vùng quả lê và xương tiền hàm. Bóc tách dưới màng xương được tiến hành từ vách ngăn dọc theo nền mũi đến bờ quả lê để nâng vạt mô tại chỗ. Vạt tại chỗ này sẽ được dùng để sửa chữa khiếm khuyết nền mũi Bóc tách, giải phóng cơ và nâng Kỹ thuật và phạm vi bóc tách cơ tương tự như trong khe hở toàn bộ. Bóc tách cơ ít hơn thường có xu hướng để lại các chỗ bám cơ bất thường vào chân cánh mũi, điều này sẽ gây di lệch chân cánh mũi sang bên và xuống dưới trong các biến dạng thứ phát. Vạt OM được nâng lên như trong các ca khe hở toàn bộ."
           },
           {
             "type": "subheading",
@@ -18687,7 +18671,7 @@ window.BOOK_CHAPTERS = [
         "blocks": [
           {
             "type": "paragraph",
-            "text": "môi và dụng cụ định hình mũi bằng silicone. Dụng cụ định hình mũi được giữ trong lỗ mũi bằng các dải băng dán. Hình 23.42 (A,B) Bé gái 3 tháng tuổi có khe hở môi thể ẩn bên trái. (C,D) Hình ảnh hậu phẫu lúc 7 tuổi. tương tự như kỹ thuật được mô tả ở đây, ngoại trừ mũi khâu cố định cơ vào vách ngăn (septal anchoring muscle suture). Đã có sự khác biệt có ý nghĩa thống kê giữa các số đo chiều cao đứng của môi (VR, VL) và chiều dài ngang (HR, HL), cũng như giữa các số đo từ điểm giữa chân trụ mũi đến các điểm CPHR và CPHL, giữa các số đo ban đầu trong mổ và các số đo tại thời điểm 3 tháng."
+            "text": "Môi và dụng cụ định hình mũi bằng silicone. Dụng cụ định hình mũi được giữ trong lỗ mũi bằng các dải băng dán. Hình 23.42 (A,B) Bé gái 3 tháng tuổi có khe hở môi thể ẩn bên trái. (C,D) Hình ảnh hậu phẫu lúc 7 tuổi. tương tự như kỹ thuật được mô tả ở đây, ngoại trừ mũi khâu cố định cơ vào vách ngăn (septal anchoring muscle suture). Đã có sự khác biệt có ý nghĩa thống kê giữa các số đo chiều cao đứng của môi (VR, VL) và chiều dài ngang (HR, HL), cũng như giữa các số đo từ điểm giữa chân trụ mũi đến các điểm CPHR và CPHL, giữa các số đo ban đầu trong mổ và các số đo tại thời điểm 3 tháng."
           },
           {
             "type": "paragraph",
@@ -18877,7 +18861,7 @@ window.BOOK_CHAPTERS = [
         "blocks": [
           {
             "type": "paragraph",
-            "text": "đồng thì (synchronous nasolabial repair) đã được xác lập: Duy trì sự đối xứng Đảm bảo sự liên tục của cơ thì đầu Thiết kế kích thước và hình dạng nhân trung phù hợp Tạo củ môi giữa từ các thành phần môi bên Định vị/cố định các sụn cánh mũi dưới và điêu khắc đỉnh mũi cùng trụ mũi. Các kỹ thuật dựa trên các nguyên tắc này nằm trong vốn kỹ năng của một phẫu thuật viên được đào tạo bài bản chuyên điều trị trẻ khe hở môi. Chỉ có các gờ nhân trung và lúm đồng tiền dường như vượt quá tay nghề của phẫu thuật viên. Việc nắn chỉnh chỉnh hình răng mặt trước phẫu thuật đối với xương tiền hàm là cần thiết để cho phép đóng đồng thì vòm miệng nguyên phát. Phẫu thuật viên phải sửa chữa khe hở môi hai bên và chỉnh sửa dị tật mũi theo ba chiều dựa trên hiểu biết về những thay đổi dự kiến trong chiều thứ tư."
+            "text": "Đồng thì (synchronous nasolabial repair) đã được xác lập: Duy trì sự đối xứng Đảm bảo sự liên tục của cơ thì đầu Thiết kế kích thước và hình dạng nhân trung phù hợp Tạo củ môi giữa từ các thành phần môi bên Định vị/cố định các sụn cánh mũi dưới và điêu khắc đỉnh mũi cùng trụ mũi. Các kỹ thuật dựa trên các nguyên tắc này nằm trong vốn kỹ năng của một phẫu thuật viên được đào tạo bài bản chuyên điều trị trẻ khe hở môi. Chỉ có các gờ nhân trung và lúm đồng tiền dường như vượt quá tay nghề của phẫu thuật viên. Việc nắn chỉnh chỉnh hình răng mặt trước phẫu thuật đối với xương tiền hàm là cần thiết để cho phép đóng đồng thì vòm miệng nguyên phát. Phẫu thuật viên phải sửa chữa khe hở môi hai bên và chỉnh sửa dị tật mũi theo ba chiều dựa trên hiểu biết về những thay đổi dự kiến trong chiều thứ tư."
           },
           {
             "type": "paragraph",
@@ -18952,7 +18936,7 @@ window.BOOK_CHAPTERS = [
         "blocks": [
           {
             "type": "paragraph",
-            "text": "gồm việc xoay các vạt dây đeo hai cuống (bipedicled strap flaps) từ thềm lỗ mũi (nostril sills). Quy trình này mang lại chiều dài trụ mũi khiêm tốn, và có xu hướng mất đi chiều cao đạt được ban đầu. Phương pháp thứ hai là quy trình vạt chẽ ba (forked flap procedure), do Millard nghĩ ra và phổ biến rộng rãi. Có hai biến thể dựa trên ý tưởng vạt chẽ ba này. Đối với nhũ nhi có phần tiền môi (prolabium) rộng, các nhánh (tines) của vạt chẽ ba có thể được chuyển trực tiếp vào trụ mũi hoặc được lưu trữ tạm thời bên dưới thềm mũi và “rút ra sử dụng” về sau ở giai đoạn đầu thời thơ ấu."
+            "text": "Gồm việc xoay các vạt dây đeo hai cuống (bipedicled strap flaps) từ thềm lỗ mũi (nostril sills). Quy trình này mang lại chiều dài trụ mũi khiêm tốn, và có xu hướng mất đi chiều cao đạt được ban đầu. Phương pháp thứ hai là quy trình vạt chẽ ba (forked flap procedure), do Millard nghĩ ra và phổ biến rộng rãi. Có hai biến thể dựa trên ý tưởng vạt chẽ ba này. Đối với nhũ nhi có phần tiền môi (prolabium) rộng, các nhánh (tines) của vạt chẽ ba có thể được chuyển trực tiếp vào trụ mũi hoặc được lưu trữ tạm thời bên dưới thềm mũi và “rút ra sử dụng” về sau ở giai đoạn đầu thời thơ ấu."
           },
           {
             "type": "paragraph",
@@ -18996,7 +18980,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "lợi thế mà khe hở môi hai bên có được so với thể một bên tương ứng. 2. Đảm bảo tính liên tục của cơ. Việc tạo hình một vòng cơ miệng hoàn chỉnh cho phép chức năng môi bình thường, loại bỏ các khối phồng hai bên và giảm thiểu sự biến dạng nhân trung về sau cùng sự giãn rộng khoảng cách gian cánh mũi. 3."
+            "text": "Lợi thế mà khe hở môi hai bên có được so với thể một bên tương ứng. 2. Đảm bảo tính liên tục của cơ. Việc tạo hình một vòng cơ miệng hoàn chỉnh cho phép chức năng môi bình thường, loại bỏ các khối phồng hai bên và giảm thiểu sự biến dạng nhân trung về sau cùng sự giãn rộng khoảng cách gian cánh mũi. 3."
           },
           {
             "type": "paragraph",
@@ -19035,7 +19019,7 @@ window.BOOK_CHAPTERS = [
         "blocks": [
           {
             "type": "paragraph",
-            "text": "người trưởng thành khi 5 tuổi, nhưng sau phẫu thuật sửa chữa khe hở môi hai bên, củ môi lại phát triển tụt lại phía sau. Do đó, nó phải được tạo dáng đầy đặn nhất có thể nhằm dự phòng cho sự tăng trưởng kém này. Ngoài ra còn có yếu tố chiều không gian thứ tư không thể dự đoán được là mức độ lộ răng cửa giữa. Mặc dù phẫu thuật viên đã nỗ lực tạo dựng một củ môi giữa đầy đặn, việc làm đầy tăng cường có thể vẫn cần thiết sau khi các răng cửa giữa vĩnh viễn mọc và sau khi xương hàm trên đã ở vị trí bình thường theo chiều dọc giữa."
+            "text": "Người trưởng thành khi 5 tuổi, nhưng sau phẫu thuật sửa chữa khe hở môi hai bên, củ môi lại phát triển tụt lại phía sau. Do đó, nó phải được tạo dáng đầy đặn nhất có thể nhằm dự phòng cho sự tăng trưởng kém này. Ngoài ra còn có yếu tố chiều không gian thứ tư không thể dự đoán được là mức độ lộ răng cửa giữa. Mặc dù phẫu thuật viên đã nỗ lực tạo dựng một củ môi giữa đầy đặn, việc làm đầy tăng cường có thể vẫn cần thiết sau khi các răng cửa giữa vĩnh viễn mọc và sau khi xương hàm trên đã ở vị trí bình thường theo chiều dọc giữa."
           },
           {
             "type": "paragraph",
@@ -19185,7 +19169,7 @@ window.BOOK_CHAPTERS = [
         "blocks": [
           {
             "type": "paragraph",
-            "text": "cánh mũi dưới Các sụn cánh mũi dưới bị sụp/xòe rộng được bộc lộ qua các đường rạch bờ mũi hai bên (tiếp cận “bán mở”). Mô mỡ sợi được bóc tách khỏi mặt trước và giữa các sụn; thao tác này được hỗ trợ bằng cách dùng que gòn nâng ở mặt dưới niêm mạc. Việc bóc tách được tiếp tục qua phần lưng của vách ngăn để bộc lộ các sụn mũi bên trên Dưới sự quan sát trực tiếp, một mũi khâu đệm ngang bằng chỉ polydioxanone 5–0 (kim cắt ngược P2, Ethicon) được đặt giữa các gối sụn và để chưa buộc. Một mũi khâu đệm khác được đâm xuyên qua từng sụn mũi bên trên và sau đó qua trụ ngoài cùng bên."
+            "text": "Cánh mũi dưới Các sụn cánh mũi dưới bị sụp/xòe rộng được bộc lộ qua các đường rạch bờ mũi hai bên (tiếp cận “bán mở”). Mô mỡ sợi được bóc tách khỏi mặt trước và giữa các sụn; thao tác này được hỗ trợ bằng cách dùng que gòn nâng ở mặt dưới niêm mạc. Việc bóc tách được tiếp tục qua phần lưng của vách ngăn để bộc lộ các sụn mũi bên trên Dưới sự quan sát trực tiếp, một mũi khâu đệm ngang bằng chỉ polydioxanone 5–0 (kim cắt ngược P2, Ethicon) được đặt giữa các gối sụn và để chưa buộc. Một mũi khâu đệm khác được đâm xuyên qua từng sụn mũi bên trên và sau đó qua trụ ngoài cùng bên."
           },
           {
             "type": "paragraph",
@@ -19264,7 +19248,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "cphs-cphs 1. NA cphi-cphi 4.5a 6.5 ± 1.1 sn-sto 11.2a 16.0 ± 0. Các điều chỉnh kỹ thuật cho các biến thể hai bên Hình 24.13 (A) Khe hở môi/vòm miệng toàn bộ hai bên. (B) Sau khi sửa chữa mũi môi đồng thời lúc 6 tháng tuổi. (C,D,E) Lúc 4 tháng sau mổ."
+            "text": "Cphs-cphs 1. NA cphi-cphi 4.5a 6.5 ± 1.1 sn-sto 11.2a 16.0 ± 0. Các điều chỉnh kỹ thuật cho các biến thể hai bên Hình 24.13 (A) Khe hở môi/vòm miệng toàn bộ hai bên. (B) Sau khi sửa chữa mũi môi đồng thời lúc 6 tháng tuổi. (C,D,E) Lúc 4 tháng sau mổ."
           },
           {
             "type": "paragraph",
@@ -19292,7 +19276,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "cphs-cphs 2. NA cphi-cphi 4.5a 6.5 ± 1.1 sn-sto 13.0a 16.0 ± 0.8 ls-sto 7.0a 5.3 ± 1. Các điều chỉnh kỹ thuật cho các biến thể hai bên Nhân trắc học trong mổ. Độ nhô mũi và trụ mũi phát triển chậm được tạo hình lớn hơn bình thường nhưng chỉ trong giới hạn 1 Bệnh nhân Bình thường (6– Trong mổ 12 tháng) Giá trị chuẩn biểu thị dạng chuẩn ± SD. aGiá trị ngoài SD. NA: không có."
+            "text": "Cphs-cphs 2. NA cphi-cphi 4.5a 6.5 ± 1.1 sn-sto 13.0a 16.0 ± 0.8 ls-sto 7.0a 5.3 ± 1. Các điều chỉnh kỹ thuật cho các biến thể hai bên Nhân trắc học trong mổ. Độ nhô mũi và trụ mũi phát triển chậm được tạo hình lớn hơn bình thường nhưng chỉ trong giới hạn 1 Bệnh nhân Bình thường (6– Trong mổ 12 tháng) Giá trị chuẩn biểu thị dạng chuẩn ± SD. aGiá trị ngoài SD. NA: không có."
           },
           {
             "type": "paragraph",
@@ -19323,7 +19307,7 @@ window.BOOK_CHAPTERS = [
         "blocks": [
           {
             "type": "paragraph",
-            "text": "đồng thời Dính môi và GPP Dính môi và GPP Hình 24. Thuật toán chỉnh sửa khe hở môi hai bên bất đối xứng (toàn bộ/không hoàn toàn) và khe hở bên đối diện không hoàn toàn hoặc thể nhẹ hơn. DFO, chỉnh hình răng mặt; RA, xoaytiến; GPP, tạo hình màng xương nướu. (Được sửa đổi từ Yuzuriha S, Oh AK, Mulliken JB."
+            "text": "Đồng thời Dính môi và GPP Dính môi và GPP Hình 24. Thuật toán chỉnh sửa khe hở môi hai bên bất đối xứng (toàn bộ/không hoàn toàn) và khe hở bên đối diện không hoàn toàn hoặc thể nhẹ hơn. DFO, chỉnh hình răng mặt; RA, xoaytiến; GPP, tạo hình màng xương nướu. (Được sửa đổi từ Yuzuriha S, Oh AK, Mulliken JB."
           },
           {
             "type": "paragraph",
@@ -19620,7 +19604,7 @@ window.BOOK_CHAPTERS = [
         "blocks": [
           {
             "type": "paragraph",
-            "text": "xác định thời điểm cẩn thận theo sự tăng trưởng của trẻ, đặc biệt là xương hàm dưới. Hiện có một số tranh cãi về sự tăng trưởng “bắt kịp” (“catchup” growth) của xương hàm dưới ở trẻ mắc chuỗi Pierre Robin; về cơ bản, có bằng chứng rõ ràng về sự tăng trưởng bổ sung khởi phát trong năm đầu đời, nhưng sau đó sự tăng trưởng tương đương với trẻ bình thường. Trẻ mắc các hội chứng có xu hướng tăng trưởng kém hơn các trường hợp không có hội chứng. Đánh giá phim đo sọ muộn luôn cho thấy trẻ mắc chuỗi Pierre Robin có xương hàm dưới nhỏ hơn bình thường. Việc phẫu thuật đóng vòm làm hẹp diện tích hô hấp hiệu dụng và có thể dẫn đến suy hô hấp. Nếu xương hàm dưới đạt được kích thước hợp lý trong năm đầu đời, phẫu thuật sửa chữa vòm vẫn có thể được thực hiện an toàn trước 1 tuổi."
+            "text": "Xác định thời điểm cẩn thận theo sự tăng trưởng của trẻ, đặc biệt là xương hàm dưới. Hiện có một số tranh cãi về sự tăng trưởng “bắt kịp” (“catchup” growth) của xương hàm dưới ở trẻ mắc chuỗi Pierre Robin; về cơ bản, có bằng chứng rõ ràng về sự tăng trưởng bổ sung khởi phát trong năm đầu đời, nhưng sau đó sự tăng trưởng tương đương với trẻ bình thường. Trẻ mắc các hội chứng có xu hướng tăng trưởng kém hơn các trường hợp không có hội chứng. Đánh giá phim đo sọ muộn luôn cho thấy trẻ mắc chuỗi Pierre Robin có xương hàm dưới nhỏ hơn bình thường. Việc phẫu thuật đóng vòm làm hẹp diện tích hô hấp hiệu dụng và có thể dẫn đến suy hô hấp. Nếu xương hàm dưới đạt được kích thước hợp lý trong năm đầu đời, phẫu thuật sửa chữa vòm vẫn có thể được thực hiện an toàn trước 1 tuổi."
           },
           {
             "type": "paragraph",
@@ -19703,7 +19687,7 @@ window.BOOK_CHAPTERS = [
         "blocks": [
           {
             "type": "paragraph",
-            "text": "của chất lỏng. chẳng hạn như núm vú lamb, núm vú tiêu chuẩn cắt chữ thập và các núm vú mềm dài giúp đưa chất lỏng vào phần sau của lưỡi. Các bình bú có dòng chảy đặc biệt như bình chảy theo trọng lực và bình bóp cho phép người chăm sóc kiểm soát cẩn thận tốc độ dòng chảy (Hình 25.5) Chiến lược của từng kỹ thuật (technique) là giảm thiểu sức cản dòng chảy, với tốc độ dòng có thể kiểm soát nhằm đạt thể tích tối ưu và giảm thiểu tối đa sức lực của trẻ. Tất cả các kỹ thuật này đều hiệu quả, và việc lựa chọn nhìn chung dựa trên sở thích cá nhân cùng sự tiếp nhận phương pháp của trẻ. Những cân nhắc quan trọng khác bao gồm tư thế nâng cao đầu khi cho ăn và theo dõi cẩn thận thời gian bú cũng như lượng thể tích ăn vào. Động tác nuốt liên quan đến sự tương tác phức tạp giữa lưỡi và hầu."
+            "text": "Của chất lỏng. chẳng hạn như núm vú lamb, núm vú tiêu chuẩn cắt chữ thập và các núm vú mềm dài giúp đưa chất lỏng vào phần sau của lưỡi. Các bình bú có dòng chảy đặc biệt như bình chảy theo trọng lực và bình bóp cho phép người chăm sóc kiểm soát cẩn thận tốc độ dòng chảy (Hình 25.5) Chiến lược của từng kỹ thuật (technique) là giảm thiểu sức cản dòng chảy, với tốc độ dòng có thể kiểm soát nhằm đạt thể tích tối ưu và giảm thiểu tối đa sức lực của trẻ. Tất cả các kỹ thuật này đều hiệu quả, và việc lựa chọn nhìn chung dựa trên sở thích cá nhân cùng sự tiếp nhận phương pháp của trẻ. Những cân nhắc quan trọng khác bao gồm tư thế nâng cao đầu khi cho ăn và theo dõi cẩn thận thời gian bú cũng như lượng thể tích ăn vào. Động tác nuốt liên quan đến sự tương tác phức tạp giữa lưỡi và hầu."
           },
           {
             "type": "paragraph",
@@ -19767,7 +19751,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "von Langenbeck Khe hở vòm miệng ở trẻ lớn hơn sau khi sửa chữa khe hở so với việc điều chỉnh khớp cắn bằng sự kết hợp giữa điều trị chỉnh nha (orthodontic treatment) và phẫu thuật chỉnh hình xương hàm (orthognathic surgery)."
+            "text": "Von Langenbeck Khe hở vòm miệng ở trẻ lớn hơn sau khi sửa chữa khe hở so với việc điều chỉnh khớp cắn bằng sự kết hợp giữa điều trị chỉnh nha (orthodontic treatment) và phẫu thuật chỉnh hình xương hàm (orthognathic surgery)."
           }
         ]
       },
@@ -19778,7 +19762,7 @@ window.BOOK_CHAPTERS = [
         "blocks": [
           {
             "type": "paragraph",
-            "text": "khe hở vòm miệng. Trẻ bị khe hở vòm miệng kết hợp với một hội chứng đã xác định phải được đánh giá kỹ lưỡng và có lập kế hoạch cùng thời điểm điều trị được cá thể hóa. Những trẻ nhũ nhi chậm phát triển sâu sắc và tiên lượng thời gian sống bị rút ngắn nghiêm trọng nên được trì hoãn can thiệp phẫu thuật hoặc chỉ nên thực hiện phẫu thuật tạo hình khẩu cái trong những trường hợp đặc biệt. Ngoài ra, trẻ có hội chứng có thể tăng tần suất mắc các bất thường tim mạch, đòi hỏi phải có các cân nhắc cụ thể về gây mê và các cân nhắc hậu phẫu."
+            "text": "Khe hở vòm miệng. Trẻ bị khe hở vòm miệng kết hợp với một hội chứng đã xác định phải được đánh giá kỹ lưỡng và có lập kế hoạch cùng thời điểm điều trị được cá thể hóa. Những trẻ nhũ nhi chậm phát triển sâu sắc và tiên lượng thời gian sống bị rút ngắn nghiêm trọng nên được trì hoãn can thiệp phẫu thuật hoặc chỉ nên thực hiện phẫu thuật tạo hình khẩu cái trong những trường hợp đặc biệt. Ngoài ra, trẻ có hội chứng có thể tăng tần suất mắc các bất thường tim mạch, đòi hỏi phải có các cân nhắc cụ thể về gây mê và các cân nhắc hậu phẫu."
           },
           {
             "type": "paragraph",
@@ -19857,7 +19841,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "niêm mạc (Hình 25.11). Mặc dù niêm mạc miệng có độ dày hợp lý, sự bám dính của niêm mạc mũi vào cơ khiến việc phẫu tích ở bên này trở nên khó khăn và đôi khi dẫn đến thủng niêm mạc. Sommerlad đã mô tả việc sử dụng kính hiển vi để phẫu tích cơ nhằm giảm tổn thương niêm mạc mũi. Gân cơ căng được giải phóng ngay phía trong móc chân bướm, và cơ nâng được xếp chồng lên nhau để tạo sức căng thích hợp cho vị trí sửa chữa. Điều này được cho là tương tự như sự xếp chồng cơ đạt được nhờ phương pháp tạo hình chữ Z đối xứng kép của Furlow. Kỹ thuật này đã cho thấy kết quả phát âm xuất sắc trong các đánh giá ban đầu. Cả Cutting và Sommerlad114 đều đề xuất \"sửa chữa lại\" cơ nâng khi tạo hình khe hở vòm thì đầu vẫn dẫn đến thiểu năng màn hầu (velopharyngeal insufficiency)."
+            "text": "Niêm mạc (Hình 25.11). Mặc dù niêm mạc miệng có độ dày hợp lý, sự bám dính của niêm mạc mũi vào cơ khiến việc phẫu tích ở bên này trở nên khó khăn và đôi khi dẫn đến thủng niêm mạc. Sommerlad đã mô tả việc sử dụng kính hiển vi để phẫu tích cơ nhằm giảm tổn thương niêm mạc mũi. Gân cơ căng được giải phóng ngay phía trong móc chân bướm, và cơ nâng được xếp chồng lên nhau để tạo sức căng thích hợp cho vị trí sửa chữa. Điều này được cho là tương tự như sự xếp chồng cơ đạt được nhờ phương pháp tạo hình chữ Z đối xứng kép của Furlow. Kỹ thuật này đã cho thấy kết quả phát âm xuất sắc trong các đánh giá ban đầu. Cả Cutting và Sommerlad114 đều đề xuất \"sửa chữa lại\" cơ nâng khi tạo hình khe hở vòm thì đầu vẫn dẫn đến thiểu năng màn hầu (velopharyngeal insufficiency)."
           },
           {
             "type": "paragraph",
@@ -19924,7 +19908,7 @@ window.BOOK_CHAPTERS = [
         "blocks": [
           {
             "type": "paragraph",
-            "text": "miệng. Không thể tránh khỏi việc có các bề mặt khuyết hổng, vốn có thể rỉ máu trong 12–24 h. Có thể giảm chảy máu bằng cách phẫu thuật kéo dài dưới 90–120 min vì epinephrine vẫn còn tác dụng trong quá trình hồi tỉnh sau gây mê. Ép nhẹ lên vị trí sửa chữa vòm cứng khi kết thúc thủ thuật cũng thường giúp kiểm soát chảy máu."
+            "text": "Miệng. Không thể tránh khỏi việc có các bề mặt khuyết hổng, vốn có thể rỉ máu trong 12–24 h. Có thể giảm chảy máu bằng cách phẫu thuật kéo dài dưới 90–120 min vì epinephrine vẫn còn tác dụng trong quá trình hồi tỉnh sau gây mê. Ép nhẹ lên vị trí sửa chữa vòm cứng khi kết thúc thủ thuật cũng thường giúp kiểm soát chảy máu."
           },
           {
             "type": "paragraph",
@@ -20272,7 +20256,7 @@ window.BOOK_CHAPTERS = [
         "blocks": [
           {
             "type": "paragraph",
-            "text": "hạn chế tại đường khớp xương tiền hàm ở những bệnh nhân có khe hở môi và vòm miệng toàn bộ hai bên khiến bác sĩ chỉnh nha không thể đạt được sự sắp xếp cung răng phù hợp cần thiết cho việc ghép xương thành công. Điều này có thể gặp trong các trường hợp khe hở được điều trị muộn hoặc không được điều trị ở trẻ được nhận nuôi, khi việc thiếu một cơ vòng miệng (oral muscle sphincter) được phục hồi đã không thể uốn nắn xương tiền hàm nhô ra trong thời thơ ấu. Trong những trường hợp hiếm gặp này, cần phải tiến hành đẩy lùi xương tiền hàm (premaxilla setback). Kỹ thuật này bao gồm tách xương tiền hàm khỏi xương lá mía và cắt bỏ một hàm được đẩy lùi về đúng hàng với các đoạn bé."
+            "text": "Hạn chế tại đường khớp xương tiền hàm ở những bệnh nhân có khe hở môi và vòm miệng toàn bộ hai bên khiến bác sĩ chỉnh nha không thể đạt được sự sắp xếp cung răng phù hợp cần thiết cho việc ghép xương thành công. Điều này có thể gặp trong các trường hợp khe hở được điều trị muộn hoặc không được điều trị ở trẻ được nhận nuôi, khi việc thiếu một cơ vòng miệng (oral muscle sphincter) được phục hồi đã không thể uốn nắn xương tiền hàm nhô ra trong thời thơ ấu. Trong những trường hợp hiếm gặp này, cần phải tiến hành đẩy lùi xương tiền hàm (premaxilla setback). Kỹ thuật này bao gồm tách xương tiền hàm khỏi xương lá mía và cắt bỏ một hàm được đẩy lùi về đúng hàng với các đoạn bé."
           },
           {
             "type": "paragraph",
@@ -20316,7 +20300,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "khe hở hai bên và một tỷ lệ rất thấp (3%) cần ghép xương thứ phát (secondary bone grafting). Tình trạng tăng khớp cắn chéo phía trước (anterior crossbite) đã được báo cáo ở các bệnh nhân được điều trị bằng tạo hình nướu màng xương (gingivoperiosteoplasty GPP), nhưng họ dường như không cần phẫu thuật chỉnh hình xương hàm (orthognathic surgery) thường xuyên hơn so với nhóm chứng, mặc dù thời gian theo dõi được thừa nhận là quá ngắn để có thể kết luận chắc chắn. Tuy nhiên, những tác giả khác lại kém lạc quan hơn trong các đánh giá của họ về chính những bệnh nhân này. Henkel và Gundlach đã báo cáo rối loạn phát triển theo chiều dọc của xương hàm trên ở 42% bệnh nhân khe hở một bên và 40% bệnh nhân khe hở hai bên được điều trị bằng kỹ thuật của Millard."
+            "text": "Khe hở hai bên và một tỷ lệ rất thấp (3%) cần ghép xương thứ phát (secondary bone grafting). Tình trạng tăng khớp cắn chéo phía trước (anterior crossbite) đã được báo cáo ở các bệnh nhân được điều trị bằng tạo hình nướu màng xương (gingivoperiosteoplasty GPP), nhưng họ dường như không cần phẫu thuật chỉnh hình xương hàm (orthognathic surgery) thường xuyên hơn so với nhóm chứng, mặc dù thời gian theo dõi được thừa nhận là quá ngắn để có thể kết luận chắc chắn. Tuy nhiên, những tác giả khác lại kém lạc quan hơn trong các đánh giá của họ về chính những bệnh nhân này. Henkel và Gundlach đã báo cáo rối loạn phát triển theo chiều dọc của xương hàm trên ở 42% bệnh nhân khe hở một bên và 40% bệnh nhân khe hở hai bên được điều trị bằng kỹ thuật của Millard."
           },
           {
             "type": "subheading",
@@ -21165,7 +21149,7 @@ window.BOOK_CHAPTERS = [
         "blocks": [
           {
             "type": "paragraph",
-            "text": "thực thể cẩn thận ở tất cả các bệnh nhân có thể là ứng viên điều trị phẫu thuật vòm hầu. Bệnh nhân cần được đánh giá các dấu chứng của chẩn đoán hội chứng (ví dụ: hội chứng mất đoạn 22q11.2) có thể ảnh hưởng đến việc xử trí và kết quả của họ, hoặc các hội chứng (như chuỗi Pierre Robin) có thể làm tăng nguy cơ tắc nghẽn đường thở trên sau mổ."
+            "text": "Thực thể cẩn thận ở tất cả các bệnh nhân có thể là ứng viên điều trị phẫu thuật vòm hầu. Bệnh nhân cần được đánh giá các dấu chứng của chẩn đoán hội chứng (ví dụ: hội chứng mất đoạn 22q11.2) có thể ảnh hưởng đến việc xử trí và kết quả của họ, hoặc các hội chứng (như chuỗi Pierre Robin) có thể làm tăng nguy cơ tắc nghẽn đường thở trên sau mổ."
           },
           {
             "type": "paragraph",
@@ -21197,7 +21181,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "khẩu cái cứng và khẩu cái mềm tại bờ khe hở ở một bên và từ nền lưỡi gà đến móc cánh chân bướm ở bên đối diện. Vạt có cuống phía sau được bóc tách ở bình diện dưới niêm mạc mũi, từ đó tạo thành một vạt cơ niêm mạc phía miệng. Cần cẩn thận giải phóng hoàn toàn các sợi cơ nâng khỏi bờ sau của khẩu cái cứng nhằm cho phép xoay vạt hoàn toàn về phía sau và tái định vị cơ nâng theo hướng ngang. Vạt đối bên được bóc tách ở bình diện dưới niêm mạc miệng, tạo thành một vạt niêm mạc có cuống phía trước."
+            "text": "Khẩu cái cứng và khẩu cái mềm tại bờ khe hở ở một bên và từ nền lưỡi gà đến móc cánh chân bướm ở bên đối diện. Vạt có cuống phía sau được bóc tách ở bình diện dưới niêm mạc mũi, từ đó tạo thành một vạt cơ niêm mạc phía miệng. Cần cẩn thận giải phóng hoàn toàn các sợi cơ nâng khỏi bờ sau của khẩu cái cứng nhằm cho phép xoay vạt hoàn toàn về phía sau và tái định vị cơ nâng theo hướng ngang. Vạt đối bên được bóc tách ở bình diện dưới niêm mạc miệng, tạo thành một vạt niêm mạc có cuống phía trước."
           },
           {
             "type": "paragraph",
@@ -21335,7 +21319,7 @@ window.BOOK_CHAPTERS = [
         "blocks": [
           {
             "type": "paragraph",
-            "text": "vạt tạo hình hầu vòng cơ thắt tại vị trí cố gắng đóng vòm hầu. Với cải tiến này, kết quả thành công đã đạt được ở 93% bệnh nhân."
+            "text": "Vạt tạo hình hầu vòng cơ thắt tại vị trí cố gắng đóng vòm hầu. Với cải tiến này, kết quả thành công đã đạt được ở 93% bệnh nhân."
           },
           {
             "type": "subheading",
@@ -21683,7 +21667,7 @@ window.BOOK_CHAPTERS = [
         "blocks": [
           {
             "type": "paragraph",
-            "text": "bờ môi đỏ Căn nguyên (etiology) và điều trị khuyết môi đỏ hoặc lệch bờ môi đỏ tương tự như xử trí biến dạng môi ngắn/nhân trung. Xử trí sẹo (scar management), cắt hình thoi (diamond excision), tạo hình chữ Z (Zplasty), cũng như các kỹ thuật sắp xếp lại mô tại chỗ (đường rạch giảm căng, tạo hình chữ M, vạt trượt VY) nên được sử dụng khi cần thiết để điều chỉnh bất kỳ tình trạng lệch nhẹ bờ môi đỏ nào. Đối với trường hợp khuyết môi đỏ nặng hơn, cần tháo bỏ toàn bộ chỗ sửa chữa cũ và thực hiện lại từ đầu."
+            "text": "Bờ môi đỏ Căn nguyên (etiology) và điều trị khuyết môi đỏ hoặc lệch bờ môi đỏ tương tự như xử trí biến dạng môi ngắn/nhân trung. Xử trí sẹo (scar management), cắt hình thoi (diamond excision), tạo hình chữ Z (Zplasty), cũng như các kỹ thuật sắp xếp lại mô tại chỗ (đường rạch giảm căng, tạo hình chữ M, vạt trượt VY) nên được sử dụng khi cần thiết để điều chỉnh bất kỳ tình trạng lệch nhẹ bờ môi đỏ nào. Đối với trường hợp khuyết môi đỏ nặng hơn, cần tháo bỏ toàn bộ chỗ sửa chữa cũ và thực hiện lại từ đầu."
           },
           {
             "type": "subheading",
@@ -22015,7 +21999,7 @@ window.BOOK_CHAPTERS = [
         "blocks": [
           {
             "type": "paragraph",
-            "text": "hẹp chân cánh mũi. Thao tác này có thể được kết hợp với phẫu thuật cắt bỏ hình nêm (wedge excision) một phần hoặc toàn bộ bề dày của da và niêm mạc từ chân cánh mũi hoặc ngưỡng lỗ mũi tùy thuộc vào kích thước lỗ mũi (Hình 29.25). Đối với các trường hợp di lệch chân cánh mũi nặng hơn, việc giải phóng chân cánh mũi khỏi các cấu trúc xung quanh và cấu trúc sâu, kèm theo tái định vị sau đó, có thể là lựa chọn tối ưu."
+            "text": "Hẹp chân cánh mũi. Thao tác này có thể được kết hợp với phẫu thuật cắt bỏ hình nêm (wedge excision) một phần hoặc toàn bộ bề dày của da và niêm mạc từ chân cánh mũi hoặc ngưỡng lỗ mũi tùy thuộc vào kích thước lỗ mũi (Hình 29.25). Đối với các trường hợp di lệch chân cánh mũi nặng hơn, việc giải phóng chân cánh mũi khỏi các cấu trúc xung quanh và cấu trúc sâu, kèm theo tái định vị sau đó, có thể là lựa chọn tối ưu."
           },
           {
             "type": "paragraph",
@@ -22181,7 +22165,7 @@ window.BOOK_CHAPTERS = [
         "blocks": [
           {
             "type": "paragraph",
-            "text": "xương hàm trên hơn 50 năm. Mặc dù ca cắt xương hàm dưới đầu tiên được Hullihan báo cáo vào năm 1846, nhưng chính Blair và Kostecka đã cùng nhau công bố loạt ca lớn đầu tiên nhằm giải quyết tình trạng bất cân xứng hàm mặt. Những ca phẫu thuật ban đầu này được thực hiện trên ghế nha khoa ở tư thế ngồi với phương pháp an thần đơn giản bằng ether. Các đường cắt xương kín bằng cách luồn cưa Gigli qua da vào cành cao xương hàm dưới chỉ mất không quá 15 phút để thực hiện."
+            "text": "Xương hàm trên hơn 50 năm. Mặc dù ca cắt xương hàm dưới đầu tiên được Hullihan báo cáo vào năm 1846, nhưng chính Blair và Kostecka đã cùng nhau công bố loạt ca lớn đầu tiên nhằm giải quyết tình trạng bất cân xứng hàm mặt. Những ca phẫu thuật ban đầu này được thực hiện trên ghế nha khoa ở tư thế ngồi với phương pháp an thần đơn giản bằng ether. Các đường cắt xương kín bằng cách luồn cưa Gigli qua da vào cành cao xương hàm dưới chỉ mất không quá 15 phút để thực hiện."
           },
           {
             "type": "paragraph",
@@ -22467,7 +22451,7 @@ window.BOOK_CHAPTERS = [
         "blocks": [
           {
             "type": "paragraph",
-            "text": "phát triển với nguồn gốc không gian riêng biệt trong các đơn vị mô tiền thân của chúng. Trung mô đường giữa của các vùng mũi và mắt có nguồn gốc, phân bố thần kinh và cấp máu khác biệt so với tất cả các thành phần trung mô xung quanh. Khi tính đến tất cả các vùng phát triển, sự xuất hiện của khe hở sọ mặt không gì khác hơn là một sự tiến triển có trật tự của các trạng thái thiếu hụt trong các vùng tiền thân, dẫn đến sự khiếm khuyết ở các mức độ khác nhau của ma trận chức năng mô mềm hoặc xương bên dưới. Các quan sát giải phẫu và lâm sàng của Tessier cùng hệ thống phân loại của ông hoàn toàn tương thích với bản đồ này."
+            "text": "Phát triển với nguồn gốc không gian riêng biệt trong các đơn vị mô tiền thân của chúng. Trung mô đường giữa của các vùng mũi và mắt có nguồn gốc, phân bố thần kinh và cấp máu khác biệt so với tất cả các thành phần trung mô xung quanh. Khi tính đến tất cả các vùng phát triển, sự xuất hiện của khe hở sọ mặt không gì khác hơn là một sự tiến triển có trật tự của các trạng thái thiếu hụt trong các vùng tiền thân, dẫn đến sự khiếm khuyết ở các mức độ khác nhau của ma trận chức năng mô mềm hoặc xương bên dưới. Các quan sát giải phẫu và lâm sàng của Tessier cùng hệ thống phân loại của ông hoàn toàn tương thích với bản đồ này."
           },
           {
             "type": "paragraph",
@@ -23105,7 +23089,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "hội chứng. Đột biến gen FGFR3 và TWIST nên được xét nghiệm trong các trường hợp dính khớp sọ nghi ngờ có di truyền gia đình. Dính khớp lambda xuất hiện rất hiếm nên rất khó xác định tỷ lệ mắc của các trường hợp di truyền. Đã có một vài báo cáo ca bệnh ghi nhận dính khớp lambda trong các gia đình. Các tác động môi trường lên sinh học đường khớp cũng được cho là thúc đẩy hiện tượng dính khớp. Sự chèn ép đầu trước sinh, do đa thai, kích thước thai nhi lớn, ngôi thai bất thường trong tử cung, hoặc các bất thường tử cung, đã được báo cáo có liên quan đến dính khớp sọ không hội chứng."
+            "text": "Hội chứng. Đột biến gen FGFR3 và TWIST nên được xét nghiệm trong các trường hợp dính khớp sọ nghi ngờ có di truyền gia đình. Dính khớp lambda xuất hiện rất hiếm nên rất khó xác định tỷ lệ mắc của các trường hợp di truyền. Đã có một vài báo cáo ca bệnh ghi nhận dính khớp lambda trong các gia đình. Các tác động môi trường lên sinh học đường khớp cũng được cho là thúc đẩy hiện tượng dính khớp. Sự chèn ép đầu trước sinh, do đa thai, kích thước thai nhi lớn, ngôi thai bất thường trong tử cung, hoặc các bất thường tử cung, đã được báo cáo có liên quan đến dính khớp sọ không hội chứng."
           },
           {
             "type": "paragraph",
@@ -23808,15 +23792,11 @@ window.BOOK_CHAPTERS = [
         "blocks": [
           {
             "type": "paragraph",
-            "text": "hiện phải vận dụng đánh giá lâm sàng tốt nhất của mình để xác định việc trì hoãn phẫu thuật mở rộng hộp sọ bao lâu là an toàn. Số lượng khớp sọ bị dính, sự hiện diện của các khớp sọ mở rộng giúp giải áp, và mức độ biến dạng sọ khi thăm khám đều là những yếu tố có thể ảnh hưởng đến thời điểm thực hiện các thủ thuật giải áp sọ."
+            "text": "Hiện phải vận dụng đánh giá lâm sàng tốt nhất của mình để xác định việc trì hoãn phẫu thuật mở rộng hộp sọ bao lâu là an toàn. Số lượng khớp sọ bị dính, sự hiện diện của các khớp sọ mở rộng giúp giải áp, và mức độ biến dạng sọ khi thăm khám đều là những yếu tố có thể ảnh hưởng đến thời điểm thực hiện các thủ thuật giải áp sọ."
           },
           {
             "type": "paragraph",
-            "text": "Nếu mối lo ngại về tăng áp lực nội sọ ở mức thấp, thì nhiều khả năng trẻ càng lớn tại thời điểm phẫu thuật, kết quả lâu dài sẽ càng Trong tất cả các dị tật sọ mặt bẩm sinh, điều trị dính khớp sọ dạng hội chứng có thể mang lại một số thách thức lớn nhất. Mặc dù đại đa số y văn đã công bố đều là hồi cứu và mang tính giai thoại, nhưng người ta vẫn học hỏi được nhiều điều từ quan sát. Các mục tiêu điều trị đã nêu ở trên, bao gồm bình thường hóa cả chức năng lẫn diện mạo, cần phải đạt được một cách an toàn nhất và với càng ít ca mổ càng tốt. Việc xử trí dính khớp sọ dạng hội chứng đòi hỏi một đội ngũ các chuyên gia tận tâm, và lý tưởng nhất là dành riêng cho các trung tâm vừa có sự quan tâm chuyên sâu đến các vấn đề phức tạp này, vừa có đủ chuyên môn để cung cấp dịch vụ chăm sóc an toàn và hiệu quả."
-          },
-          {
-            "type": "paragraph",
-            "text": "theo phổ bệnh, biểu hiện với tật đầu ngắn (brachycephaly) mức độ vừa phải hơn (đặc biệt khi có khớp trán hoặc khớp dọc tách đôi mang lại mức độ giải áp nhất định), tác giả sẽ trì hoãn phẫu thuật cho đến khi các khuyết hổng xương mở đã đóng lại, hoặc màng cứng bắt đầu trở nên căng. Khi mức độ biến dạng sọ tiến triển dọc theo thang đo độ nặng, tật đầu cao (turricephaly) tiến triển sẽ xuất hiện. Nếu để tiến triển vượt qua giai đoạn trung bình, chiều cao hộp sọ tăng có thể cực kỳ khó chỉnh sửa về sau, do đó biến tật đầu cao mức độ rõ rệt thành một chỉ định tương đối cho can thiệp phẫu thuật sớm hơn."
+            "text": "Nếu mối lo ngại về tăng áp lực nội sọ ở mức thấp, thì nhiều khả năng trẻ càng lớn tại thời điểm phẫu thuật, kết quả lâu dài sẽ càng Trong tất cả các dị tật sọ mặt bẩm sinh, điều trị dính khớp sọ dạng hội chứng có thể mang lại một số thách thức lớn nhất. Mặc dù đại đa số y văn đã công bố đều là hồi cứu và mang tính giai thoại, nhưng người ta vẫn học hỏi được nhiều điều từ quan sát. Các mục tiêu điều trị đã nêu ở trên, bao gồm bình thường hóa cả chức năng lẫn diện mạo, cần phải đạt được một cách an toàn nhất và với càng ít ca mổ càng tốt. Việc xử trí dính khớp sọ dạng hội chứng đòi hỏi một đội ngũ các chuyên gia tận tâm, và lý tưởng nhất là dành riêng cho các trung tâm vừa có sự quan tâm chuyên sâu đến các vấn đề phức tạp này, vừa có đủ chuyên môn để cung cấp dịch vụ chăm sóc an toàn và hiệu quả theo phổ bệnh, biểu hiện với tật đầu ngắn (brachycephaly) mức độ vừa phải hơn (đặc biệt khi có khớp trán hoặc khớp dọc tách đôi mang lại mức độ giải áp nhất định), tác giả sẽ trì hoãn phẫu thuật cho đến khi các khuyết hổng xương mở đã đóng lại, hoặc màng cứng bắt đầu trở nên căng. Khi mức độ biến dạng sọ tiến triển dọc theo thang đo độ nặng, tật đầu cao (turricephaly) tiến triển sẽ xuất hiện. Nếu để tiến triển vượt qua giai đoạn trung bình, chiều cao hộp sọ tăng có thể cực kỳ khó chỉnh sửa về sau, do đó biến tật đầu cao mức độ rõ rệt thành một chỉ định tương đối cho can thiệp phẫu thuật sớm hơn."
           },
           {
             "type": "paragraph",
@@ -23911,11 +23891,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Sự phổ biến của Le Fort III có thể do một số lý do, bao gồm: chỉ định mở rộng hố sọ trước và đưa Hình 35. Tạo hình hộp sọ vòm giữa có thể giải áp hiệu quả cho các trẻ nhũ nhi bị dính toàn bộ khớp sọ. Thủ thuật này bao gồm việc lấy bỏ và đặt lại cẩn thận các xương đỉnh bị lõm bất thường. tầng giữa mặt hiếm khi trùng khớp về mặt thời điểm; tầng giữa mặt thường đòi hỏi mức độ đưa ra trước chênh lệch (thông thường gấp hai đến ba lần mức độ đưa ra trước cần thiết cho vùng trán); và tỷ lệ biến chứng được báo cáo đối với các phẫu thuật đưa khối trán mặt ra trước cao hơn nhiều so với các phẫu thuật dưới sọ (do bắt buộc phải phá vỡ sàn trước của hố sọ trán, làm khoang nội sọ thông thương với các xoang mũi)."
-          },
-          {
-            "type": "paragraph",
-            "text": "cho phép điều chỉnh hướng kéo giãn (distraction vector) sau phẫu thuật và có tỷ lệ biến chứng thấp hơn (kỹ thuật này được báo cáo là đã dùng để cứu vãn các trường hợp thất bại của thiết bị bán vùi). Vì nhiều lý do, việc đưa khối tầng mặt giữa ra trước ở trẻ chưa trưởng thành xương cần tập trung đặt các gồ má (malar eminences) ở vị trí chỉnh sửa quá mức, và không nên Hình 35. Các gờ xương phía sau ăn sâu vào chỗ lõm màng cứng thường gặp ở bệnh nhân dính toàn bộ khớp sọ, đặc biệt là hội chứng Pfeiffer. tìm cách chuẩn hóa tương quan khớp cắn theo bất kỳ cách nào."
+            "text": "Sự phổ biến của Le Fort III có thể do một số lý do, bao gồm: chỉ định mở rộng hố sọ trước và đưa Hình 35. Tạo hình hộp sọ vòm giữa có thể giải áp hiệu quả cho các trẻ nhũ nhi bị dính toàn bộ khớp sọ. Thủ thuật này bao gồm việc lấy bỏ và đặt lại cẩn thận các xương đỉnh bị lõm bất thường. tầng giữa mặt hiếm khi trùng khớp về mặt thời điểm; tầng giữa mặt thường đòi hỏi mức độ đưa ra trước chênh lệch (thông thường gấp hai đến ba lần mức độ đưa ra trước cần thiết cho vùng trán); và tỷ lệ biến chứng được báo cáo đối với các phẫu thuật đưa khối trán mặt ra trước cao hơn nhiều so với các phẫu thuật dưới sọ (do bắt buộc phải phá vỡ sàn trước của hố sọ trán, làm khoang nội sọ thông thương với các xoang mũi) cho phép điều chỉnh hướng kéo giãn (distraction vector) sau phẫu thuật và có tỷ lệ biến chứng thấp hơn (kỹ thuật này được báo cáo là đã dùng để cứu vãn các trường hợp thất bại của thiết bị bán vùi). Vì nhiều lý do, việc đưa khối tầng mặt giữa ra trước ở trẻ chưa trưởng thành xương cần tập trung đặt các gồ má (malar eminences) ở vị trí chỉnh sửa quá mức, và không nên Hình 35. Các gờ xương phía sau ăn sâu vào chỗ lõm màng cứng thường gặp ở bệnh nhân dính toàn bộ khớp sọ, đặc biệt là hội chứng Pfeiffer. tìm cách chuẩn hóa tương quan khớp cắn theo bất kỳ cách nào."
           },
           {
             "type": "paragraph",
@@ -23934,7 +23910,7 @@ window.BOOK_CHAPTERS = [
         "blocks": [
           {
             "type": "paragraph",
-            "text": "trước khi đạt trạng thái cân bằng sau 3–4 ngày. Khi lượng máu mất ước tính tiệm cận phần lớn tổng thể tích máu tính toán của bệnh nhân, cần theo dõi nguy cơ rối loạn đông máu do pha loãng (dilutional coagulopathies). Rối loạn thăng bằng kiềm – toan cũng có thể xảy ra trong mổ do Hình 35.10 (A) Phẫu thuật đưa khối trán mặt ra trước nguyên khối giúp mở rộng đồng thời hố sọ trước và đưa tầng mặt giữa ra trước. (B) Tuy nhiên, thủ thuật này tạo ra sự thông thương giữa các xoang và khoang nội sọ, đòi hỏi phải đặt một hàng rào sinh học (như vạt màng xương sọ) để ngăn cách hai khoang này, hoặc sử dụng kỹ thuật kéo giãn xương."
+            "text": "Trước khi đạt trạng thái cân bằng sau 3–4 ngày. Khi lượng máu mất ước tính tiệm cận phần lớn tổng thể tích máu tính toán của bệnh nhân, cần theo dõi nguy cơ rối loạn đông máu do pha loãng (dilutional coagulopathies). Rối loạn thăng bằng kiềm – toan cũng có thể xảy ra trong mổ do Hình 35.10 (A) Phẫu thuật đưa khối trán mặt ra trước nguyên khối giúp mở rộng đồng thời hố sọ trước và đưa tầng mặt giữa ra trước. (B) Tuy nhiên, thủ thuật này tạo ra sự thông thương giữa các xoang và khoang nội sọ, đòi hỏi phải đặt một hàng rào sinh học (như vạt màng xương sọ) để ngăn cách hai khoang này, hoặc sử dụng kỹ thuật kéo giãn xương."
           },
           {
             "type": "paragraph",
@@ -24017,7 +23993,7 @@ window.BOOK_CHAPTERS = [
         "blocks": [
           {
             "type": "paragraph",
-            "text": "và phát triển. Các can thiệp đặc biệt quan trọng trong và sau quá trình kéo giãn nhằm ngăn ngừa các chuyển động không mong muốn (nghĩa là cắn hở phía trước, lệch sang bên) và trong giai đoạn quanh phẫu thuật hai hàm."
+            "text": "Và phát triển. Các can thiệp đặc biệt quan trọng trong và sau quá trình kéo giãn nhằm ngăn ngừa các chuyển động không mong muốn (nghĩa là cắn hở phía trước, lệch sang bên) và trong giai đoạn quanh phẫu thuật hai hàm."
           },
           {
             "type": "subheading",
@@ -24085,7 +24061,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "xảy ra ở các cặp song sinh cùng trứng có chung bánh nhau (một bánh nhau) và tuần hoàn không đồng đều. Lập luận chống lại điều này là quan sát thấy sự bất tương đồng không chỉ giới hạn ở các cặp song sinh một bánh nhau mà còn được quan sát thấy ở các cặp hai bánh nhau. Sự bất tương đồng ở các cặp song sinh cùng trứng dường như bác bỏ thuyết chất sinh quái thai của CFM; tuy nhiên, các cặp song sinh cùng trứng đã được báo cáo là phản ứng với các chất sinh quái thai gây rối loạn phát triển trong tử cung (in utero) theo cách bất tương đồng."
+            "text": "Xảy ra ở các cặp song sinh cùng trứng có chung bánh nhau (một bánh nhau) và tuần hoàn không đồng đều. Lập luận chống lại điều này là quan sát thấy sự bất tương đồng không chỉ giới hạn ở các cặp song sinh một bánh nhau mà còn được quan sát thấy ở các cặp hai bánh nhau. Sự bất tương đồng ở các cặp song sinh cùng trứng dường như bác bỏ thuyết chất sinh quái thai của CFM; tuy nhiên, các cặp song sinh cùng trứng đã được báo cáo là phản ứng với các chất sinh quái thai gây rối loạn phát triển trong tử cung (in utero) theo cách bất tương đồng."
           },
           {
             "type": "paragraph",
@@ -24167,7 +24143,7 @@ window.BOOK_CHAPTERS = [
         "blocks": [
           {
             "type": "paragraph",
-            "text": "triển vành tai, xương hàm dưới và xương hàm trên. Tuy nhiên, tình trạng kém phát triển cũng có thể liên quan đến các cấu trúc giải phẫu lân cận: xương gò má, các mỏm chân bướm của xương bướm, xương thái dương (tai giữa; mỏm chũm nhỏ và không có tế bào khí), xương trán, dây thần kinh mặt, các cơ nhai, tuyến mang tai, mô da và dưới da, lưỡi, khẩu cái mềm, hầu và sàn mũi."
+            "text": "Triển vành tai, xương hàm dưới và xương hàm trên. Tuy nhiên, tình trạng kém phát triển cũng có thể liên quan đến các cấu trúc giải phẫu lân cận: xương gò má, các mỏm chân bướm của xương bướm, xương thái dương (tai giữa; mỏm chũm nhỏ và không có tế bào khí), xương trán, dây thần kinh mặt, các cơ nhai, tuyến mang tai, mô da và dưới da, lưỡi, khẩu cái mềm, hầu và sàn mũi."
           },
           {
             "type": "paragraph",
@@ -24246,7 +24222,7 @@ window.BOOK_CHAPTERS = [
         "blocks": [
           {
             "type": "paragraph",
-            "text": "pháp đo thính lực đường khí và đường xương cùng chụp cắt lớp xương thái dương, đã đánh giá 57 bệnh nhân mắc CFM. Người ta quan sát thấy mức độ biến dạng vành tai theo Meurman không tương quan chính xác với chức năng thính giác. Loại giảm thính lực (hearing loss), mặc dù thường được cho là có nguồn gốc dẫn truyền, chỉ có thể được xác định bằng phương pháp đo thính lực. Chụp cắt lớp, chứ không phải hình thái vành tai, mới là chỉ số duy nhất phản ánh cấu trúc tai giữa. Tai không bị tổn thương cũng có thể tiềm ẩn những bất thường về cấu trúc và chức năng và cần được đánh giá."
+            "text": "Pháp đo thính lực đường khí và đường xương cùng chụp cắt lớp xương thái dương, đã đánh giá 57 bệnh nhân mắc CFM. Người ta quan sát thấy mức độ biến dạng vành tai theo Meurman không tương quan chính xác với chức năng thính giác. Loại giảm thính lực (hearing loss), mặc dù thường được cho là có nguồn gốc dẫn truyền, chỉ có thể được xác định bằng phương pháp đo thính lực. Chụp cắt lớp, chứ không phải hình thái vành tai, mới là chỉ số duy nhất phản ánh cấu trúc tai giữa. Tai không bị tổn thương cũng có thể tiềm ẩn những bất thường về cấu trúc và chức năng và cần được đánh giá."
           },
           {
             "type": "paragraph",
@@ -24495,7 +24471,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "facial plane. (B) Midline construct of the B plane. (C) Midline construct of the C plane. Thiểu sản nửa mặt Hình 36. Trên, ba mặt phẳng đứng của mặt. Các nét vẽ riêng trên cùng phim Xquang tương ứng cấu trúc từ góc nhìn nghiêng tại hoặc gần ba mặt phẳng chỉ định. Dưới, (A) đường thẳng nối Mce, Mp, Mi và Mg tạo cấu trúc phân đoạn có các góc biểu thị bất đối xứng cấu trúc trong cắn, cắn chéo do xương và sự lệch đường giữa răng. Ở một tỷ lệ nhỏ bệnh nhân, vùng trán ổ mắt có thể bị khiếm khuyết. Cùng với những thiếu hụt về xương, thường có tình trạng thiểu sản mô mềm ở các mức độ khác nhau."
+            "text": "Facial plane. (B) Midline construct of the B plane. (C) Midline construct of the C plane. Thiểu sản nửa mặt Hình 36. Trên, ba mặt phẳng đứng của mặt. Các nét vẽ riêng trên cùng phim Xquang tương ứng cấu trúc từ góc nhìn nghiêng tại hoặc gần ba mặt phẳng chỉ định. Dưới, (A) đường thẳng nối Mce, Mp, Mi và Mg tạo cấu trúc phân đoạn có các góc biểu thị bất đối xứng cấu trúc trong cắn, cắn chéo do xương và sự lệch đường giữa răng. Ở một tỷ lệ nhỏ bệnh nhân, vùng trán ổ mắt có thể bị khiếm khuyết. Cùng với những thiếu hụt về xương, thường có tình trạng thiểu sản mô mềm ở các mức độ khác nhau."
           },
           {
             "type": "paragraph",
@@ -24613,7 +24589,7 @@ window.BOOK_CHAPTERS = [
         "blocks": [
           {
             "type": "paragraph",
-            "text": "để tái tạo khuyết hổng xương hàm dưới loại III (khuyết cành cao và lồi cầu) (Hình 36.25). Qua đường rạch vành đai, kết hợp với đường rạch Risdon dưới hàm, Hình 36. Ví dụ một bệnh nhân bị thiểu sản nửa mặt sọ mức độ trung bình được kéo giãn một bên xương hàm dưới phải. (A) Lưu ý các đặc điểm điển hình gồm lệch điểm cằm và nghiêng mặt phẳng khớp cắn về bên tổn thương. (B) Kết quả hậu phẫu cho thấy cải thiện vị trí điểm cằm và đường nét mô mềm. màng xương. Vị trí dự kiến của hố ổ chảo được xác định qua đường rạch vành đai. Nếu khuyết cung gò má, cấu trúc này sẽ là một phần của quá trình tái tạo bằng mảnh ghép xương. Đầu sụn của mào chậu hoặc mảnh ghép xương sườn hai tầng được đặt vào một rãnh trên cung gò má tái tạo, và phần sụn này mô phỏng lồi cầu giúp ngăn ngừa cứng khớp (ankylosis)."
+            "text": "Để tái tạo khuyết hổng xương hàm dưới loại III (khuyết cành cao và lồi cầu) (Hình 36.25). Qua đường rạch vành đai, kết hợp với đường rạch Risdon dưới hàm, Hình 36. Ví dụ một bệnh nhân bị thiểu sản nửa mặt sọ mức độ trung bình được kéo giãn một bên xương hàm dưới phải. (A) Lưu ý các đặc điểm điển hình gồm lệch điểm cằm và nghiêng mặt phẳng khớp cắn về bên tổn thương. (B) Kết quả hậu phẫu cho thấy cải thiện vị trí điểm cằm và đường nét mô mềm. màng xương. Vị trí dự kiến của hố ổ chảo được xác định qua đường rạch vành đai. Nếu khuyết cung gò má, cấu trúc này sẽ là một phần của quá trình tái tạo bằng mảnh ghép xương. Đầu sụn của mào chậu hoặc mảnh ghép xương sườn hai tầng được đặt vào một rãnh trên cung gò má tái tạo, và phần sụn này mô phỏng lồi cầu giúp ngăn ngừa cứng khớp (ankylosis)."
           },
           {
             "type": "paragraph",
@@ -24771,7 +24747,7 @@ window.BOOK_CHAPTERS = [
         "blocks": [
           {
             "type": "paragraph",
-            "text": "đổi trong tương quan của bộ răng hàm trên và hàm dưới cũng như sự thay đổi hướng của mặt phẳng cắn, khóe miệng (oral commissure) và vị trí của cằm. Nhìn chung, và đặc biệt là ở trẻ đang phát triển, việc kích hoạt thiết bị tiếp tục cho đến khi biến dạng được chỉnh quá mức (ví dụ: khớp cắn chéo phía trước [anterior crossbite] ở bệnh nhân bị cả hai bên, và hạ thấp khóe miệng cùng mặt phẳng cắn ở bên tổn thương xuống thấp hơn bên đối diện ở bệnh nhân bị một bên). Mức độ chỉnh quá mức chịu ảnh hưởng bởi mức độ tăng trưởng sọ mặt còn lại dự kiến sau kéo dãn."
+            "text": "Đổi trong tương quan của bộ răng hàm trên và hàm dưới cũng như sự thay đổi hướng của mặt phẳng cắn, khóe miệng (oral commissure) và vị trí của cằm. Nhìn chung, và đặc biệt là ở trẻ đang phát triển, việc kích hoạt thiết bị tiếp tục cho đến khi biến dạng được chỉnh quá mức (ví dụ: khớp cắn chéo phía trước [anterior crossbite] ở bệnh nhân bị cả hai bên, và hạ thấp khóe miệng cùng mặt phẳng cắn ở bên tổn thương xuống thấp hơn bên đối diện ở bệnh nhân bị một bên). Mức độ chỉnh quá mức chịu ảnh hưởng bởi mức độ tăng trưởng sọ mặt còn lại dự kiến sau kéo dãn."
           },
           {
             "type": "paragraph",
@@ -24988,7 +24964,7 @@ window.BOOK_CHAPTERS = [
         "blocks": [
           {
             "type": "paragraph",
-            "text": "cứng bì khu trú và PHA. Mặc dù các sợi collagen trung bì có vẻ xếp chặt hơn ở những bệnh nhân mắc PHA, chúng không bị đồng nhất hóa và phân mảnh như thấy trong ECDS. Các sợi chun được bảo tồn và các phần phụ của da (nang lông và tuyến bã) kém phát triển trong PHA so với sự phá hủy các sợi chun và teo các phần phụ của da thấy trong ECDS/xơ cứng bì khu trú. Quá trình thần kinh Một số biểu hiện lâm sàng ủng hộ nguồn gốc thần kinh của PHA."
+            "text": "Cứng bì khu trú và PHA. Mặc dù các sợi collagen trung bì có vẻ xếp chặt hơn ở những bệnh nhân mắc PHA, chúng không bị đồng nhất hóa và phân mảnh như thấy trong ECDS. Các sợi chun được bảo tồn và các phần phụ của da (nang lông và tuyến bã) kém phát triển trong PHA so với sự phá hủy các sợi chun và teo các phần phụ của da thấy trong ECDS/xơ cứng bì khu trú. Quá trình thần kinh Một số biểu hiện lâm sàng ủng hộ nguồn gốc thần kinh của PHA."
           },
           {
             "type": "paragraph",
@@ -25178,7 +25154,7 @@ window.BOOK_CHAPTERS = [
         "blocks": [
           {
             "type": "paragraph",
-            "text": "mạch lấy cùng với vạt cơ da cơ lưng rộng (latissimus dorsi) đã được mô tả. Vạt bả vai và vạt cạnh bả vai Vạt mạc mỡ bả vai và cạnh bả vai dựa trên cuống mạch mũ bả vai là những vạt hữu ích nhất để phục hồi thể tích khuôn mặt. Các ưu điểm bao gồm thu hoạch tương đối thuận lợi, sẹo vùng cho ở thân sau và khiếm khuyết chức năng tối thiểu. Nhược điểm là việc đặt bệnh nhân ở tư thế nằm sấp hoặc nằm nghiêng để lấy vạt."
+            "text": "Mạch lấy cùng với vạt cơ da cơ lưng rộng (latissimus dorsi) đã được mô tả. Vạt bả vai và vạt cạnh bả vai Vạt mạc mỡ bả vai và cạnh bả vai dựa trên cuống mạch mũ bả vai là những vạt hữu ích nhất để phục hồi thể tích khuôn mặt. Các ưu điểm bao gồm thu hoạch tương đối thuận lợi, sẹo vùng cho ở thân sau và khiếm khuyết chức năng tối thiểu. Nhược điểm là việc đặt bệnh nhân ở tư thế nằm sấp hoặc nằm nghiêng để lấy vạt."
           },
           {
             "type": "paragraph",
@@ -25518,7 +25494,7 @@ window.BOOK_CHAPTERS = [
         "blocks": [
           {
             "type": "paragraph",
-            "text": "sau của lưỡi và tắc nghẽn đường thở trên. Những tác giả khác khẳng định rằng khe hở có thể có lợi và đóng vai trò như một đường thông miệng mũi cho không khí."
+            "text": "Sau của lưỡi và tắc nghẽn đường thở trên. Những tác giả khác khẳng định rằng khe hở có thể có lợi và đóng vai trò như một đường thông miệng mũi cho không khí."
           },
           {
             "type": "subheading",
@@ -25597,7 +25573,7 @@ window.BOOK_CHAPTERS = [
         "blocks": [
           {
             "type": "paragraph",
-            "text": "dưới vào trong khối cơ của lưỡi. Một số tác giả đã mô tả việc sử dụng các phương pháp khác nhau để thực hiện điều này, bao gồm kim Keith hoặc một dùi xương. Các mũi khâu sau đó thường được buộc cố định qua một nút cúc. Nên đặt một ống thông mũi hầu và lưu lại trong 2–3 ngày. Thức ăn nên được cung cấp qua ống thông dạ dày mũi để tránh động tác mút trong khi lành thương. Những trẻ này nên được theo dõi tại khoa hồi sức tích cực trong giai đoạn hậu phẫu vì việc rút nội khí quản phải được thực hiện một cách thận trọng và để đảm bảo đường thở vẫn thông thoáng sau đó."
+            "text": "Dưới vào trong khối cơ của lưỡi. Một số tác giả đã mô tả việc sử dụng các phương pháp khác nhau để thực hiện điều này, bao gồm kim Keith hoặc một dùi xương. Các mũi khâu sau đó thường được buộc cố định qua một nút cúc. Nên đặt một ống thông mũi hầu và lưu lại trong 2–3 ngày. Thức ăn nên được cung cấp qua ống thông dạ dày mũi để tránh động tác mút trong khi lành thương. Những trẻ này nên được theo dõi tại khoa hồi sức tích cực trong giai đoạn hậu phẫu vì việc rút nội khí quản phải được thực hiện một cách thận trọng và để đảm bảo đường thở vẫn thông thoáng sau đó."
           },
           {
             "type": "paragraph",
@@ -25672,7 +25648,7 @@ window.BOOK_CHAPTERS = [
         "blocks": [
           {
             "type": "paragraph",
-            "text": "xương mặt trước xương hàm Bergoin và cộng sự38 mô tả một thủ thuật gọi là “cố định xương móng hàm dưới” (Hyomandibulopexie). Trong kỹ thuật này, mặt trước bụng của lưỡi và xương hàm dưới được neo vào xương móng bằng các mũi chỉ nylon bện 30. Kỹ thuật này hiếm khi được sử dụng vì người ta cảm thấy nó cản trở sự phát triển tiềm năng của xương hàm dưới và gây khó khăn cho việc đặt nội khí quản cho trẻ."
+            "text": "Xương mặt trước xương hàm Bergoin và cộng sự38 mô tả một thủ thuật gọi là “cố định xương móng hàm dưới” (Hyomandibulopexie). Trong kỹ thuật này, mặt trước bụng của lưỡi và xương hàm dưới được neo vào xương móng bằng các mũi chỉ nylon bện 30. Kỹ thuật này hiếm khi được sử dụng vì người ta cảm thấy nó cản trở sự phát triển tiềm năng của xương hàm dưới và gây khó khăn cho việc đặt nội khí quản cho trẻ."
           },
           {
             "type": "subheading",
@@ -25842,7 +25818,7 @@ window.BOOK_CHAPTERS = [
         "blocks": [
           {
             "type": "paragraph",
-            "text": "kém, những trẻ này còn trải qua phản xạ điều kiện hóa hành vi. Cho bú có thể là một trải nghiệm khó chịu với cảm giác buồn nôn, sặc và nôn ói. Sự củng cố tiêu cực này có thể cần được can thiệp bởi một chuyên gia tâm lý hành vi phối hợp cùng một chuyên gia dinh dưỡng."
+            "text": "Kém, những trẻ này còn trải qua phản xạ điều kiện hóa hành vi. Cho bú có thể là một trải nghiệm khó chịu với cảm giác buồn nôn, sặc và nôn ói. Sự củng cố tiêu cực này có thể cần được can thiệp bởi một chuyên gia tâm lý hành vi phối hợp cùng một chuyên gia dinh dưỡng."
           },
           {
             "type": "paragraph",
@@ -25913,7 +25889,7 @@ window.BOOK_CHAPTERS = [
         "blocks": [
           {
             "type": "paragraph",
-            "text": "toàn diện, chẳng hạn như vấn đề đường thở, tụt lưỡi (glossoptosis) và việc nuôi dưỡng các bệnh nhân này. Bài báo đã thảo luận về sự khác biệt trong các lựa chọn điều trị do sự khác biệt về mức độ nghiêm trọng giữa các phân nhóm PRS đơn độc và theo hội chứng. Phẫu thuật dính môi lưỡi cho thấy kết quả thuận lợi trong nghiên cứu này ở nhóm PRS đơn độc."
+            "text": "Toàn diện, chẳng hạn như vấn đề đường thở, tụt lưỡi (glossoptosis) và việc nuôi dưỡng các bệnh nhân này. Bài báo đã thảo luận về sự khác biệt trong các lựa chọn điều trị do sự khác biệt về mức độ nghiêm trọng giữa các phân nhóm PRS đơn độc và theo hội chứng. Phẫu thuật dính môi lưỡi cho thấy kết quả thuận lợi trong nghiên cứu này ở nhóm PRS đơn độc."
           },
           {
             "type": "paragraph",
@@ -26083,7 +26059,7 @@ window.BOOK_CHAPTERS = [
         "blocks": [
           {
             "type": "paragraph",
-            "text": "mức độ kéo dài xương hàm dưới thích hợp và những thay đổi khớp cắn kèm theo. Mối tương quan giữa véctơ đứng (cành cao) và véc-tơ ngang (thân xương) phải nhỏ hơn 90°. Các véctơ này sẽ tạo ra sự xoay ngược chiều kim đồng hồ rõ rệt của xương hàm dưới giúp đóng khớp cắn hở và tạo ra khớp cắn hở giữa vùng sau răng cối và phần sau của xương hàm trên. Các máng nâng khớp (bite blocks) phía sau được đặt và giảm dần theo kích thước dọc để kiểm soát sự phát triển của xương hàm trên phía sau, đóng khớp cắn hở bằng cách tăng kích thước dọc của xương hàm trên phía sau."
+            "text": "Mức độ kéo dài xương hàm dưới thích hợp và những thay đổi khớp cắn kèm theo. Mối tương quan giữa véctơ đứng (cành cao) và véc-tơ ngang (thân xương) phải nhỏ hơn 90°. Các véctơ này sẽ tạo ra sự xoay ngược chiều kim đồng hồ rõ rệt của xương hàm dưới giúp đóng khớp cắn hở và tạo ra khớp cắn hở giữa vùng sau răng cối và phần sau của xương hàm trên. Các máng nâng khớp (bite blocks) phía sau được đặt và giảm dần theo kích thước dọc để kiểm soát sự phát triển của xương hàm trên phía sau, đóng khớp cắn hở bằng cách tăng kích thước dọc của xương hàm trên phía sau."
           },
           {
             "type": "paragraph",
@@ -26111,7 +26087,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "and neck. 3rd ed. New York: Oxford University Press; 3. Treacher Collins E. Case with symmetric congenital notches in the outer part of each lid and defective development of the malar bones. Trans Ophthalmol Soc dysostose mandibulo-faciale. Bull Schweiz Akad Med Các phẫu thuật thứ phát Hình 39.11 (A) Hình ảnh nhìn thẳng trước mổ của bé gái 3 tuổi. Bệnh nhân có khuyết mi nặng, kém phát triển vùng gò má hàm trên, hàm nhỏ và cắn hở phía trước. (B) Lúc 5 tuổi, sau ghép xương vùng gò má hàm trên và kéo giãn xương hàm dưới hai bên hai chiều. Chú ý cấu trúc xương mới tại các vùng liên gò má và tầng dưới mặt. (C) Hình ảnh sau mổ lúc 17 tuổi; thể tích đã được bổ sung cho các gồ má sau kỹ thuật kéo giãn tạo xương của các mảnh ghép xương."
+            "text": "And neck. 3rd ed. New York: Oxford University Press; 3. Treacher Collins E. Case with symmetric congenital notches in the outer part of each lid and defective development of the malar bones. Trans Ophthalmol Soc dysostose mandibulo-faciale. Bull Schweiz Akad Med Các phẫu thuật thứ phát Hình 39.11 (A) Hình ảnh nhìn thẳng trước mổ của bé gái 3 tuổi. Bệnh nhân có khuyết mi nặng, kém phát triển vùng gò má hàm trên, hàm nhỏ và cắn hở phía trước. (B) Lúc 5 tuổi, sau ghép xương vùng gò má hàm trên và kéo giãn xương hàm dưới hai bên hai chiều. Chú ý cấu trúc xương mới tại các vùng liên gò má và tầng dưới mặt. (C) Hình ảnh sau mổ lúc 17 tuổi; thể tích đã được bổ sung cho các gồ má sau kỹ thuật kéo giãn tạo xương của các mảnh ghép xương."
           },
           {
             "type": "paragraph",
@@ -26344,7 +26320,7 @@ window.BOOK_CHAPTERS = [
         "blocks": [
           {
             "type": "paragraph",
-            "text": "tiếp tục cho đến khi rút các ống dẫn lưu. Bằng cách duy trì ngưỡng chỉ định thấp để cho bệnh nhân đặt túi giãn dùng lại kháng sinh khi nghi ngờ bắt đầu có nhiễm trùng, hầu hết các trường hợp nhiễm trùng đều có thể được kiểm soát trước khi có khả năng làm mất túi giãn."
+            "text": "Tiếp tục cho đến khi rút các ống dẫn lưu. Bằng cách duy trì ngưỡng chỉ định thấp để cho bệnh nhân đặt túi giãn dùng lại kháng sinh khi nghi ngờ bắt đầu có nhiễm trùng, hầu hết các trường hợp nhiễm trùng đều có thể được kiểm soát trước khi có khả năng làm mất túi giãn."
           },
           {
             "type": "paragraph",
@@ -27166,7 +27142,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "phẫu thuật tạo hình mũi kín đã được đề xuất để cắt bỏ u bì nông ở mũi nông, kỹ thuật này có thể tỏ ra hữu ích. Đối với các tổn thương nghi ngờ/xác định có lan rộng vào trong sọ, việc không cắt bỏ hoàn toàn đường rò có thể dẫn đến hình thành áp xe, viêm màng não, hoặc viêm tủy xương."
+            "text": "Phẫu thuật tạo hình mũi kín đã được đề xuất để cắt bỏ u bì nông ở mũi nông, kỹ thuật này có thể tỏ ra hữu ích. Đối với các tổn thương nghi ngờ/xác định có lan rộng vào trong sọ, việc không cắt bỏ hoàn toàn đường rò có thể dẫn đến hình thành áp xe, viêm màng não, hoặc viêm tủy xương."
           },
           {
             "type": "paragraph",
@@ -27731,7 +27707,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "lượng mô mềm không đủ đã được tạo ra để đạt được sự đóng kín thành công mà không phải hy sinh chiếc chân thứ ba dùng chung. Giãn mô (tissue expansion) đại diện cho một bước tiến lớn trong khả năng cung cấp độ che phủ mô mềm đầy đủ cho phẫu thuật tách song sinh dính liền. Mặc dù Neumann lần đầu tiên giới thiệu khái niệm này vào năm 1957, nhưng mãi đến năm 1976, giãn mô mới trở nên phổ biến với sự ra đời của túi giãn da (expander) Radovan. Kể từ đó, giãn mô đã được các phẫu thuật viên tạo hình sử dụng rộng rãi cho nhiều tình trạng cần thêm da. Báo cáo đầu tiên về việc sử dụng thành công giãn mô để tách song sinh dính liền là của Zuker và các cộng sự vào năm 1986 cho ca phẫu thuật tách thành công một cặp song sinh dính ụ ngồi. Năm túi giãn da dưới da và hai túi giãn da trong phúc mạc đã được sử dụng."
+            "text": "Lượng mô mềm không đủ đã được tạo ra để đạt được sự đóng kín thành công mà không phải hy sinh chiếc chân thứ ba dùng chung. Giãn mô (tissue expansion) đại diện cho một bước tiến lớn trong khả năng cung cấp độ che phủ mô mềm đầy đủ cho phẫu thuật tách song sinh dính liền. Mặc dù Neumann lần đầu tiên giới thiệu khái niệm này vào năm 1957, nhưng mãi đến năm 1976, giãn mô mới trở nên phổ biến với sự ra đời của túi giãn da (expander) Radovan. Kể từ đó, giãn mô đã được các phẫu thuật viên tạo hình sử dụng rộng rãi cho nhiều tình trạng cần thêm da. Báo cáo đầu tiên về việc sử dụng thành công giãn mô để tách song sinh dính liền là của Zuker và các cộng sự vào năm 1986 cho ca phẫu thuật tách thành công một cặp song sinh dính ụ ngồi. Năm túi giãn da dưới da và hai túi giãn da trong phúc mạc đã được sử dụng."
           },
           {
             "type": "paragraph",

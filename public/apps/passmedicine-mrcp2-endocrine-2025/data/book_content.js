@@ -95,7 +95,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "hormone (ví dụ như bệnh Cushing do dư thừa ACTH, bệnh to đầu chi do dư thừa GH hoặc vô kinh và tiết sữa bất thường do dư thừa hormone tăng trưởng)."
+            "text": "Hormone (ví dụ như bệnh Cushing do dư thừa ACTH, bệnh to đầu chi do dư thừa GH hoặc vô kinh và tiết sữa bất thường do dư thừa hormone tăng trưởng)."
           },
           {
             "type": "paragraph",
@@ -107,7 +107,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "bằng suy tuyến yên toàn thân sự căng giãn màng cứng trong/xung quanh hố tuyến yên (gây đau đầu) chèn ép giao thoa thị giác (gây bán manh hai bên thái dương do các sợi thần kinh mũi bắt chéo) hiện: xét nghiệm máu tuyến yên (bao gồm GH, prolactin, ACTH, FSH, LSH và TFTs), và kiểm tra thị trường chính thức."
+            "text": "Bằng suy tuyến yên toàn thân sự căng giãn màng cứng trong/xung quanh hố tuyến yên (gây đau đầu) chèn ép giao thoa thị giác (gây bán manh hai bên thái dương do các sợi thần kinh mũi bắt chéo) hiện: xét nghiệm máu tuyến yên (bao gồm GH, prolactin, ACTH, FSH, LSH và TFTs), và kiểm tra thị trường chính thức."
           },
           {
             "type": "paragraph",
@@ -126,7 +126,7 @@ window.BOOK_CHAPTERS = [
         "blocks": [
           {
             "type": "paragraph",
-            "text": "và các chất điều hòa thần kinh như pasireotide Phẫu thuật qua đường xương bướm Một xét nghiệm máu lúc đói được tiến hành và cho kết quả đường huyết là 9,2. mm/lít."
+            "text": "Và các chất điều hòa thần kinh như pasireotide Phẫu thuật qua đường xương bướm Một xét nghiệm máu lúc đói được tiến hành và cho kết quả đường huyết là 9,2. mm/lít."
           },
           {
             "type": "paragraph",
@@ -457,11 +457,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "đều bị thiếu khoảng 5-8 lít dịch; ban đầu nên sử dụng dung dịch muối đẳng trương, ngay cả khi bệnh nhân bị nhiễm toan nặng (xem ví dụ về phác đồ truyền dịch bên dưới). Insulin: Truyền tĩnh mạch nên được bắt đầu với liều 0,1 đơn vị/kg/giờ; khi đường huyết < 14 mmol/l, nên bắt đầu truyền dịch dextrose 10% với tốc độ 125 ml/giờ, bổ sung vào phác đồ natri clorua 0,9%. Điều chỉnh rối loạn điện giải: Nồng độ kali huyết thanh thường cao khi nhập viện mặc dù tổng lượng kali trong cơ thể thấp."
+            "text": "Đều bị thiếu khoảng 5-8 lít dịch; ban đầu nên sử dụng dung dịch muối đẳng trương, ngay cả khi bệnh nhân bị nhiễm toan nặng (xem ví dụ về phác đồ truyền dịch bên dưới). Insulin: Truyền tĩnh mạch nên được bắt đầu với liều 0,1 đơn vị/kg/giờ; khi đường huyết < 14 mmol/l, nên bắt đầu truyền dịch dextrose 10% với tốc độ 125 ml/giờ, bổ sung vào phác đồ natri clorua 0,9%. Điều chỉnh rối loạn điện giải: Nồng độ kali huyết thanh thường cao khi nhập viện mặc dù tổng lượng kali trong cơ thể thấp."
           },
           {
             "type": "paragraph",
-            "text": "serum potassium is often high on admission despite total body potassium being low Ví dụ về phác đồ bù dịch của JBDS cho bệnh nhân có huyết áp tâm thu lúc nhập viện từ 90mmHg trở lên. Dịch Âm lượng Dung dịch natri clorua 0,9% (1 lít) 1000ml trong giờ đầu tiên 0,9% natri clorua 1L với kali clorua 0,9% natri clorua 1L với kali clorua 0,9% natri clorua 1L với kali clorua 0,9% natri clorua 1L với kali clorua 0,9% natri clorua 1L với kali clorua Xin lưu ý rằng việc truyền dịch chậm hơn có thể được chỉ định ở người trẻ tuổi (18-25 tuổi) vì họ có nguy cơ phù não cao hơn. Hướng dẫn về kali của JBDS Nồng độ kali trong 24 giờ đầu tiên giờ (mmol/L) Trên 5,5 Không Nồng độ kali trong máu thường giảm nhanh sau khi điều trị bằng insulin, dẫn đến hạ kali máu. Do đó, có thể cần bổ sung kali vào dịch truyền thay thế. Nếu tốc độ truyền kali lớn hơn 20 mmol/giờ, cần theo dõi tim mạch. Nên tiếp tục sử dụng insulin tác dụng kéo dài, ngừng sử dụng insulin tác dụng ngắn. 1000ml trong 2 ngày tiếp theo giờ 1000ml trong 2 ngày tiếp theo giờ 1000ml trong 4 ngày tiếp theo giờ 1000ml trong 4 ngày tiếp theo giờ 1000ml trong 6 ngày tiếp theo giờ Bổ sung kali tính bằng mmol/L dung dịch truyền Nồng độ kali trong 24 giờ đầu (mmol/L) 3.5-5.5 40 Dưới 3,5 Cần xem xét lại tình trạng bệnh nhân cấp cao vì cần bổ sung kali. Tiêu chuẩn hồi phục DKA được định nghĩa như sau:"
+            "text": "Serum potassium is often high on admission despite total body potassium being low Ví dụ về phác đồ bù dịch của JBDS cho bệnh nhân có huyết áp tâm thu lúc nhập viện từ 90mmHg trở lên. Dịch Âm lượng Dung dịch natri clorua 0,9% (1 lít) 1000ml trong giờ đầu tiên 0,9% natri clorua 1L với kali clorua 0,9% natri clorua 1L với kali clorua 0,9% natri clorua 1L với kali clorua 0,9% natri clorua 1L với kali clorua 0,9% natri clorua 1L với kali clorua Xin lưu ý rằng việc truyền dịch chậm hơn có thể được chỉ định ở người trẻ tuổi (18-25 tuổi) vì họ có nguy cơ phù não cao hơn. Hướng dẫn về kali của JBDS Nồng độ kali trong 24 giờ đầu tiên giờ (mmol/L) Trên 5,5 Không Nồng độ kali trong máu thường giảm nhanh sau khi điều trị bằng insulin, dẫn đến hạ kali máu. Do đó, có thể cần bổ sung kali vào dịch truyền thay thế. Nếu tốc độ truyền kali lớn hơn 20 mmol/giờ, cần theo dõi tim mạch. Nên tiếp tục sử dụng insulin tác dụng kéo dài, ngừng sử dụng insulin tác dụng ngắn. 1000ml trong 2 ngày tiếp theo giờ 1000ml trong 2 ngày tiếp theo giờ 1000ml trong 4 ngày tiếp theo giờ 1000ml trong 4 ngày tiếp theo giờ 1000ml trong 6 ngày tiếp theo giờ Bổ sung kali tính bằng mmol/L dung dịch truyền Nồng độ kali trong 24 giờ đầu (mmol/L) 3.5-5.5 40 Dưới 3,5 Cần xem xét lại tình trạng bệnh nhân cấp cao vì cần bổ sung kali. Tiêu chuẩn hồi phục DKA được định nghĩa như sau:"
           },
           {
             "type": "paragraph",
@@ -798,7 +798,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "metformin + thuốc ức chế DPP-4 metformin + pioglitazone metformin + sulfonylurea metformin + thuốc ức chế SGLT-2 (nếu đáp ứng tiêu chí NICE) Liệu pháp bậc ba Liệu pháp đơn trị SGLT-2 Nếu bệnh nhân không có nguy cơ mắc bệnh tim mạch, bệnh tim mạch đã được chẩn đoán hoặc suy tim mãn tính:"
+            "text": "Metformin + thuốc ức chế DPP-4 metformin + pioglitazone metformin + sulfonylurea metformin + thuốc ức chế SGLT-2 (nếu đáp ứng tiêu chí NICE) Liệu pháp bậc ba Liệu pháp đơn trị SGLT-2 Nếu bệnh nhân không có nguy cơ mắc bệnh tim mạch, bệnh tim mạch đã được chẩn đoán hoặc suy tim mãn tính:"
           }
         ]
       },
@@ -813,7 +813,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "insulin và metformin. Về các loại thuốc khác, khuyến cáo của NICE: \"Xem xét lại sự cần thiết tiếp tục sử dụng các liệu pháp hạ đường huyết khác\". NICE khuyến nghị bắt đầu với insulin NPH người (isophane, tác dụng trung bình) dùng trước khi đi ngủ hoặc hai lần mỗi ngày tùy theo nhu cầu."
+            "text": "Insulin và metformin. Về các loại thuốc khác, khuyến cáo của NICE: \"Xem xét lại sự cần thiết tiếp tục sử dụng các liệu pháp hạ đường huyết khác\". NICE khuyến nghị bắt đầu với insulin NPH người (isophane, tác dụng trung bình) dùng trước khi đi ngủ hoặc hai lần mỗi ngày tùy theo nhu cầu."
           },
           {
             "type": "paragraph",
@@ -1016,7 +1016,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "potassium may therefore need to be added to the replacement Nếu tốc độ truyền kali lớn hơn 20 mmol/giờ thì có thể cần theo dõi tim mạch."
+            "text": "Potassium may therefore need to be added to the replacement Nếu tốc độ truyền kali lớn hơn 20 mmol/giờ thì có thể cần theo dõi tim mạch."
           },
           {
             "type": "paragraph",
@@ -1032,7 +1032,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "máu, hạ đường huyết, hội chứng suy hô hấp cấp tính, tổn thương thận cấp tính hypokalaemia, hypoglycaemia acute respiratory distress syndrome acute kidney injury"
+            "text": "Máu, hạ đường huyết, hội chứng suy hô hấp cấp tính, tổn thương thận cấp tính hypokalaemia, hypoglycaemia acute respiratory distress syndrome acute kidney injury"
           },
           {
             "type": "bullet",
@@ -1115,7 +1115,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "đã được điều trị hơn 3 tuần. gần đây đã nhận được các khóa học lặp lại"
+            "text": "Đã được điều trị hơn 3 tuần. gần đây đã nhận được các khóa học lặp lại"
           }
         ]
       },
@@ -1158,7 +1158,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "người đang điều trị HIV; người có vấn đề sức khỏe tâm thần nghiêm trọng; người đang dùng thuốc có thể gây rối loạn lipid máu như thuốc chống loạn thần, corticosteroid hoặc thuốc ức chế miễn dịch; người mắc các rối loạn tự miễn dịch/rối loạn viêm hệ thống như lupus ban đỏ hệ thống. Đo nồng độ lipid Khi đo lượng lipid, cần kiểm tra cả cholesterol toàn phần và HDL để đưa ra đánh giá chính xác nhất về nguy cơ mắc bệnh tim mạch. Cần kiểm tra đầy đủ hồ sơ lipid (bao gồm cả triglyceride) trước khi bắt đầu sử dụng statin. Không cần lấy mẫu khi nhịn ăn. Giải thích kết quả QRISK2 Trong phần lớn các trường hợp bệnh nhân, kết quả đo cholesterol sẽ được nhập vào công cụ QRISK2. Tuy nhiên, nếu mức cholesterol của bệnh nhân rất cao, chúng ta nên xem xét khả năng mắc chứng tăng lipid máu gia đình. NICE khuyến nghị rằng chúng ta nên xem xét khả năng mắc chứng tăng cholesterol máu gia đình và tiến hành điều tra thêm nếu: mức cholesterol toàn phần lớn hơn 7,5 mmol/L và/hoặc có tiền sử cá nhân hoặc gia đình mắc bệnh tim mạch vành sớm (một biến cố xảy ra trước 60 tuổi ở người bệnh hoặc người thân ruột thịt [cha mẹ, anh chị em, con cái])."
+            "text": "Người đang điều trị HIV; người có vấn đề sức khỏe tâm thần nghiêm trọng; người đang dùng thuốc có thể gây rối loạn lipid máu như thuốc chống loạn thần, corticosteroid hoặc thuốc ức chế miễn dịch; người mắc các rối loạn tự miễn dịch/rối loạn viêm hệ thống như lupus ban đỏ hệ thống. Đo nồng độ lipid Khi đo lượng lipid, cần kiểm tra cả cholesterol toàn phần và HDL để đưa ra đánh giá chính xác nhất về nguy cơ mắc bệnh tim mạch. Cần kiểm tra đầy đủ hồ sơ lipid (bao gồm cả triglyceride) trước khi bắt đầu sử dụng statin. Không cần lấy mẫu khi nhịn ăn. Giải thích kết quả QRISK2 Trong phần lớn các trường hợp bệnh nhân, kết quả đo cholesterol sẽ được nhập vào công cụ QRISK2. Tuy nhiên, nếu mức cholesterol của bệnh nhân rất cao, chúng ta nên xem xét khả năng mắc chứng tăng lipid máu gia đình. NICE khuyến nghị rằng chúng ta nên xem xét khả năng mắc chứng tăng cholesterol máu gia đình và tiến hành điều tra thêm nếu: mức cholesterol toàn phần lớn hơn 7,5 mmol/L và/hoặc có tiền sử cá nhân hoặc gia đình mắc bệnh tim mạch vành sớm (một biến cố xảy ra trước 60 tuổi ở người bệnh hoặc người thân ruột thịt [cha mẹ, anh chị em, con cái])."
           },
           {
             "type": "paragraph",
@@ -1194,11 +1194,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "tổng lượng chất béo nên chiếm <= 30% tổng năng lượng; chất béo bão hòa nên chiếm <= 7% tổng năng lượng; lượng cholesterol trong chế độ ăn nên < 300 mg/ngày; nên thay thế chất béo bão hòa bằng chất béo không bão hòa đơn và chất béo không bão hòa đa nếu có thể; thay thế chất béo bão hòa và chất béo không bão hòa đơn bằng dầu ô liu, dầu hạt cải hoặc các loại bơ thực vật làm từ các loại dầu này; chọn các loại thực phẩm giàu tinh bột nguyên hạt; giảm lượng đường và các sản phẩm thực phẩm chứa đường tinh luyện, bao gồm cả fructose; ăn ít nhất 5 phần trái cây và rau quả mỗi ngày; ăn ít nhất 2 phần cá mỗi tuần, bao gồm một phần cá béo. Ăn ít nhất 4 đến 5 phần các loại hạt, quả hạch và đậu không ướp muối mỗi tuần."
+            "text": "Tổng lượng chất béo nên chiếm <= 30% tổng năng lượng; chất béo bão hòa nên chiếm <= 7% tổng năng lượng; lượng cholesterol trong chế độ ăn nên < 300 mg/ngày; nên thay thế chất béo bão hòa bằng chất béo không bão hòa đơn và chất béo không bão hòa đa nếu có thể; thay thế chất béo bão hòa và chất béo không bão hòa đơn bằng dầu ô liu, dầu hạt cải hoặc các loại bơ thực vật làm từ các loại dầu này; chọn các loại thực phẩm giàu tinh bột nguyên hạt; giảm lượng đường và các sản phẩm thực phẩm chứa đường tinh luyện, bao gồm cả fructose; ăn ít nhất 5 phần trái cây và rau quả mỗi ngày; ăn ít nhất 2 phần cá mỗi tuần, bao gồm một phần cá béo. Ăn ít nhất 4 đến 5 phần các loại hạt, quả hạch và đậu không ướp muối mỗi tuần."
           },
           {
             "type": "paragraph",
-            "text": "mục tiêu hoạt động thể chất ít nhất 150 phút vận động aerobic cường độ trung bình hoặc 75 phút vận động aerobic cường độ cao, hoặc kết hợp cả hai. Không có hướng dẫn cụ thể Uống rượu Nên khuyến khích những người hút thuốc bỏ thuốc lá. smokers should be encouraged to quit nào được đưa ra về quản lý cân nặng, bệnh nhân thừa cân nên được quản lý theo hướng dẫn liên quan của NICE."
+            "text": "Mục tiêu hoạt động thể chất ít nhất 150 phút vận động aerobic cường độ trung bình hoặc 75 phút vận động aerobic cường độ cao, hoặc kết hợp cả hai. Không có hướng dẫn cụ thể Uống rượu Nên khuyến khích những người hút thuốc bỏ thuốc lá. smokers should be encouraged to quit nào được đưa ra về quản lý cân nặng, bệnh nhân thừa cân nên được quản lý theo hướng dẫn liên quan của NICE."
           },
           {
             "type": "paragraph",
@@ -1265,7 +1265,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "bệnh, người ta cho rằng nó do phản ứng tự miễn dịch chống lại một kháng nguyên tự thân, có thể là thụ thể TSH viêm vùng hốc mắt. Tình trạng viêm này dẫn đến sự lắng đọng glycosaminoglycan và collagen trong các cơ."
+            "text": "Bệnh, người ta cho rằng nó do phản ứng tự miễn dịch chống lại một kháng nguyên tự thân, có thể là thụ thể TSH viêm vùng hốc mắt. Tình trạng viêm này dẫn đến sự lắng đọng glycosaminoglycan và collagen trong các cơ."
           },
           {
             "type": "paragraph",
@@ -1281,7 +1281,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "giác, một trong những biến chứng nghiêm trọng nhất của bệnh lý mắt do tuyến giáp, xảy ra khi các cơ vận nhãn phì đại chèn ép dây thần kinh thị giác ở đỉnh hốc mắt gây giảm thị lực, rối loạn nhận biết màu sắc và khiếm khuyết thị trường. Cần can thiệp y tế khẩn cấp để ngăn ngừa mất thị lực vĩnh viễn."
+            "text": "Giác, một trong những biến chứng nghiêm trọng nhất của bệnh lý mắt do tuyến giáp, xảy ra khi các cơ vận nhãn phì đại chèn ép dây thần kinh thị giác ở đỉnh hốc mắt gây giảm thị lực, rối loạn nhận biết màu sắc và khiếm khuyết thị trường. Cần can thiệp y tế khẩn cấp để ngăn ngừa mất thị lực vĩnh viễn."
           },
           {
             "type": "paragraph",
@@ -1289,7 +1289,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "nhận thấy sự thay đổi về cường độ hoặc chất lượng thị giác màu ở một hoặc cả hai mắt; tiền sử mắt đột ngột \"lồi ra\" (bán trật nhãn cầu); đục giác mạc rõ rệt; giác mạc vẫn nhìn thấy được khi mí mắt nhắm; phù gai thị. Sách giáo khoa Sách giáo khoa năng suất cao"
+            "text": "Nhận thấy sự thay đổi về cường độ hoặc chất lượng thị giác màu ở một hoặc cả hai mắt; tiền sử mắt đột ngột \"lồi ra\" (bán trật nhãn cầu); đục giác mạc rõ rệt; giác mạc vẫn nhìn thấy được khi mí mắt nhắm; phù gai thị. Sách giáo khoa Sách giáo khoa năng suất cao"
           }
         ]
       },
@@ -1360,7 +1360,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "đây, người ta cho rằng chứng tăng aldosteron nguyên phát thường do u tuyến thượng thận gây ra, được gọi là hội chứng Conn. Tuy nhiên, các nghiên cứu gần đây đã chỉ ra rằng tăng sản tuyến thượng thận vô căn hai bên là nguyên nhân phổ biến nhất. Việc phân biệt giữa hai trường hợp này rất quan trọng vì nó quyết định phương pháp điều trị. Nguyên nhân Đặc trưng tăng huyết áp Ngày càng được công nhận nhưng vẫn chưa được chẩn đoán đầy đủ là nguyên nhân gây tăng huyết áp: hạ kali máu, Tăng sản tuyến thượng thận vô căn hai bên: nguyên nhân của khoảng 60-70% trường hợp; u tuyến thượng thận: 20-30% trường hợp. tăng sản một bên, tăng aldosteron gia đình, ung thư tuyến thượng thận ví dụ như yếu cơ."
+            "text": "Đây, người ta cho rằng chứng tăng aldosteron nguyên phát thường do u tuyến thượng thận gây ra, được gọi là hội chứng Conn. Tuy nhiên, các nghiên cứu gần đây đã chỉ ra rằng tăng sản tuyến thượng thận vô căn hai bên là nguyên nhân phổ biến nhất. Việc phân biệt giữa hai trường hợp này rất quan trọng vì nó quyết định phương pháp điều trị. Nguyên nhân Đặc trưng tăng huyết áp Ngày càng được công nhận nhưng vẫn chưa được chẩn đoán đầy đủ là nguyên nhân gây tăng huyết áp: hạ kali máu, Tăng sản tuyến thượng thận vô căn hai bên: nguyên nhân của khoảng 60-70% trường hợp; u tuyến thượng thận: 20-30% trường hợp. tăng sản một bên, tăng aldosteron gia đình, ung thư tuyến thượng thận ví dụ như yếu cơ."
           },
           {
             "type": "paragraph",
@@ -1596,11 +1596,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "thuốc kháng histamine: cyclizine hoặc promethazine dạng uống Tiếp tục buồn nôn và nôn mửa, không thể giữ được chất lỏng hoặc thuốc chống nôn dạng uống trong dạ dày. Tình trạng buồn nôn và nôn mửa kéo dài kèm theo nhiễm ceton niệu và/hoặc sụt cân (hơn 5% trọng lượng cơ thể), mặc dù đã được điều trị bằng thuốc chống nôn đường uống. Một bệnh lý kèm theo đã được xác nhận hoặc nghi ngờ (ví dụ: cô ấy không dung nạp được thuốc kháng sinh đường uống để điều trị nhiễm trùng đường tiết niệu) Phụ nữ mắc chứng nôn nghén nặng có thể bị mất nước, sụt cân và rối loạn điện giải. Các biến chứng khác bao gồm:"
+            "text": "Thuốc kháng histamine: cyclizine hoặc promethazine dạng uống Tiếp tục buồn nôn và nôn mửa, không thể giữ được chất lỏng hoặc thuốc chống nôn dạng uống trong dạ dày. Tình trạng buồn nôn và nôn mửa kéo dài kèm theo nhiễm ceton niệu và/hoặc sụt cân (hơn 5% trọng lượng cơ thể), mặc dù đã được điều trị bằng thuốc chống nôn đường uống. Một bệnh lý kèm theo đã được xác nhận hoặc nghi ngờ (ví dụ: cô ấy không dung nạp được thuốc kháng sinh đường uống để điều trị nhiễm trùng đường tiết niệu) Phụ nữ mắc chứng nôn nghén nặng có thể bị mất nước, sụt cân và rối loạn điện giải. Các biến chứng khác bao gồm:"
           },
           {
             "type": "paragraph",
-            "text": "tổn thương thận cấp tính Viêm thực quản do bệnh não Wernicke, hội chứng Mallory-Weiss, huyết khối tĩnh mạch. kết quả thai nhi Q Phenothiazine: thuốc phối hợp uống prochlorperazine hoặc chlorpromazine; doxylamine/pyridoxine: liệu pháp đơn trị pyridoxine (vitamin B6) thực tế được sử dụng phổ biến bên ngoài Vương quốc Anh như một phương pháp điều trị đầu tay cho chứng buồn nôn và nôn khi mang thai (NVP). Tuy nhiên, liệu pháp đơn trị pyridoxine không được khuyến cáo trong hướng dẫn của RCOG về thuốc điều trị bậc hai. Ondansetron đường uống: Việc sử dụng ondansetron trong ba tháng đầu thai kỳ có liên quan đến nguy cơ nhỏ trẻ sơ sinh bị sứt môi/hở hàm ếch. Cơ quan Quản lý Thuốc và Sản phẩm Chăm sóc Sức khỏe (MHRA) khuyến cáo rằng nếu sử dụng ondansetron thì cần thảo luận về những rủi ro này với phụ nữ mang thai. Metoclopramide hoặc domperidone đường uống: Metoclopramide có thể gây ra các tác dụng phụ ngoại tháp. Do đó, không nên sử dụng quá 5 ngày. Có thể cần nhập viện để truyền dịch tĩnh mạch."
+            "text": "Tổn thương thận cấp tính Viêm thực quản do bệnh não Wernicke, hội chứng Mallory-Weiss, huyết khối tĩnh mạch. kết quả thai nhi Q Phenothiazine: thuốc phối hợp uống prochlorperazine hoặc chlorpromazine; doxylamine/pyridoxine: liệu pháp đơn trị pyridoxine (vitamin B6) thực tế được sử dụng phổ biến bên ngoài Vương quốc Anh như một phương pháp điều trị đầu tay cho chứng buồn nôn và nôn khi mang thai (NVP). Tuy nhiên, liệu pháp đơn trị pyridoxine không được khuyến cáo trong hướng dẫn của RCOG về thuốc điều trị bậc hai. Ondansetron đường uống: Việc sử dụng ondansetron trong ba tháng đầu thai kỳ có liên quan đến nguy cơ nhỏ trẻ sơ sinh bị sứt môi/hở hàm ếch. Cơ quan Quản lý Thuốc và Sản phẩm Chăm sóc Sức khỏe (MHRA) khuyến cáo rằng nếu sử dụng ondansetron thì cần thảo luận về những rủi ro này với phụ nữ mang thai. Metoclopramide hoặc domperidone đường uống: Metoclopramide có thể gây ra các tác dụng phụ ngoại tháp. Do đó, không nên sử dụng quá 5 ngày. Có thể cần nhập viện để truyền dịch tĩnh mạch."
           },
           {
             "type": "paragraph",
@@ -1793,7 +1793,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "dung dịch muối sinh lý 0,9% 82% dung dịch muối sinh lý 0,45% 12% 0.45 % normal saline 12% Giải pháp của Hartmann 2% Insulin tiêm tĩnh mạch 1% Chẩn đoán cơ bản là tình trạng tăng đường huyết thẩm thấu cao (HHS) do nhiễm trùng đường hô hấp dưới gây ra. Chẩn đoán được đưa ra khi bệnh nhân biểu hiện tăng đường huyết và giảm thể tích máu rõ rệt với độ thẩm thấu huyết thanh > 320 mosm/kg mà không có tình trạng nhiễm ceton hoặc nhiễm toan rõ rệt. Bệnh nhân này có biểu hiện lâm sàng khô với lượng đường huyết là 56 và độ thẩm thấu tính toán là 2(161+4,9) + 56 + 15 = 403 mosm/kg kèm theo nhiễm ceton nhẹ."
+            "text": "Dung dịch muối sinh lý 0,9% 82% dung dịch muối sinh lý 0,45% 12% 0.45 % normal saline 12% Giải pháp của Hartmann 2% Insulin tiêm tĩnh mạch 1% Chẩn đoán cơ bản là tình trạng tăng đường huyết thẩm thấu cao (HHS) do nhiễm trùng đường hô hấp dưới gây ra. Chẩn đoán được đưa ra khi bệnh nhân biểu hiện tăng đường huyết và giảm thể tích máu rõ rệt với độ thẩm thấu huyết thanh > 320 mosm/kg mà không có tình trạng nhiễm ceton hoặc nhiễm toan rõ rệt. Bệnh nhân này có biểu hiện lâm sàng khô với lượng đường huyết là 56 và độ thẩm thấu tính toán là 2(161+4,9) + 56 + 15 = 403 mosm/kg kèm theo nhiễm ceton nhẹ."
           },
           {
             "type": "paragraph",
@@ -1805,7 +1805,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "chẳng hạn như nhồi máu cơ tim, đột quỵ."
+            "text": "Chẳng hạn như nhồi máu cơ tim, đột quỵ."
           },
           {
             "type": "subheading",
@@ -1837,7 +1837,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "rối loạn tuyến yên (ví dụ: khối u, chiếu xạ, thâm nhiễm) Liệu pháp glucocorticoid ngoại sinh"
+            "text": "Rối loạn tuyến yên (ví dụ: khối u, chiếu xạ, thâm nhiễm) Liệu pháp glucocorticoid ngoại sinh"
           },
           {
             "type": "paragraph",
@@ -1926,7 +1926,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "cường giáp do điều trị quá liều, giảm mật độ khoáng xương, làm trầm trọng thêm chứng đau thắt ngực và rung nhĩ. Tương tác sắt, canxi cacbonat iron, calcium carbonate chính cần lưu ý: Liều khởi đầu của levothyroxine nên thấp hơn ở bệnh nhân cao tuổi và những người mắc bệnh tim thiếu máu cục bộ."
+            "text": "Cường giáp do điều trị quá liều, giảm mật độ khoáng xương, làm trầm trọng thêm chứng đau thắt ngực và rung nhĩ. Tương tác sắt, canxi cacbonat iron, calcium carbonate chính cần lưu ý: Liều khởi đầu của levothyroxine nên thấp hơn ở bệnh nhân cao tuổi và những người mắc bệnh tim thiếu máu cục bộ."
           },
           {
             "type": "paragraph",
@@ -2071,7 +2071,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "đây, người ta cho rằng chứng tăng aldosteron nguyên phát thường do u tuyến thượng thận gây ra, được gọi là hội chứng Conn. Tuy nhiên, các nghiên cứu gần đây đã chỉ ra rằng tăng sản tuyến thượng thận vô căn hai bên là nguyên nhân phổ biến nhất. Việc phân biệt giữa hai trường hợp này rất quan trọng vì nó quyết định phương pháp điều trị. Nguyên nhân Quan trọng với tôi Ít quan trọng hơn Tăng sản tuyến thượng thận vô căn hai bên: nguyên nhân của khoảng 60-70% trường hợp. U tuyến thượng thận: 20-30% trường hợp tăng sản một bên, tăng aldosteron gia đình, ung thư tuyến thượng thận Đặc trưng tăng huyết áp Ngày càng được công nhận nhưng vẫn chưa được chẩn đoán đầy đủ là nguyên nhân gây tăng huyết áp: hạ kali Các hướng dẫn Sự quản lý máu, ví dụ như yếu cơ. Đây là một triệu chứng điển hình trong các xét nghiệm, nhưng các nghiên cứu cho thấy triệu chứng này chỉ xuất hiện ở 10-40% bệnh nhân, và phổ biến hơn ở những người bị u tuyến thượng thận. nhiễm kiềm chuyển hóa chẩn đoán khác nhau nhưng một số bệnh nhân cần được sàng lọc bệnh cường aldosteron nguyên phát, ví dụ như tăng huyết áp kèm hạ kali máu và tăng huyết áp kháng trị."
+            "text": "Đây, người ta cho rằng chứng tăng aldosteron nguyên phát thường do u tuyến thượng thận gây ra, được gọi là hội chứng Conn. Tuy nhiên, các nghiên cứu gần đây đã chỉ ra rằng tăng sản tuyến thượng thận vô căn hai bên là nguyên nhân phổ biến nhất. Việc phân biệt giữa hai trường hợp này rất quan trọng vì nó quyết định phương pháp điều trị. Nguyên nhân Quan trọng với tôi Ít quan trọng hơn Tăng sản tuyến thượng thận vô căn hai bên: nguyên nhân của khoảng 60-70% trường hợp. U tuyến thượng thận: 20-30% trường hợp tăng sản một bên, tăng aldosteron gia đình, ung thư tuyến thượng thận Đặc trưng tăng huyết áp Ngày càng được công nhận nhưng vẫn chưa được chẩn đoán đầy đủ là nguyên nhân gây tăng huyết áp: hạ kali Các hướng dẫn Sự quản lý máu, ví dụ như yếu cơ. Đây là một triệu chứng điển hình trong các xét nghiệm, nhưng các nghiên cứu cho thấy triệu chứng này chỉ xuất hiện ở 10-40% bệnh nhân, và phổ biến hơn ở những người bị u tuyến thượng thận. nhiễm kiềm chuyển hóa chẩn đoán khác nhau nhưng một số bệnh nhân cần được sàng lọc bệnh cường aldosteron nguyên phát, ví dụ như tăng huyết áp kèm hạ kali máu và tăng huyết áp kháng trị."
           },
           {
             "type": "paragraph",
@@ -2128,7 +2128,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "cường giáp do điều trị quá liều, giảm mật độ khoáng xương, làm trầm trọng thêm chứng đau thắt ngực và rung nhĩ. Tương tác sắt, canxi cacbonat iron, calcium carbonate chính cần lưu ý: Liều khởi đầu của levothyroxine nên thấp hơn ở bệnh nhân cao tuổi và những người mắc bệnh tim thiếu máu cục bộ."
+            "text": "Cường giáp do điều trị quá liều, giảm mật độ khoáng xương, làm trầm trọng thêm chứng đau thắt ngực và rung nhĩ. Tương tác sắt, canxi cacbonat iron, calcium carbonate chính cần lưu ý: Liều khởi đầu của levothyroxine nên thấp hơn ở bệnh nhân cao tuổi và những người mắc bệnh tim thiếu máu cục bộ."
           },
           {
             "type": "paragraph",
@@ -2164,7 +2164,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "bệnh nhân tiểu đường loại 1 đã biết, có tiền sử bệnh võng mạc tiểu đường và giai đoạn 3. Bệnh thận mãn tính. Cô ấy thường uống 32 đơn vị Lantus vào ban đêm và Liều lượng Novomix thay đổi tùy theo bữa ăn, tuy nhiên do bệnh nhân kém ăn nên họ không thể ăn uống bình thường."
+            "text": "Bệnh nhân tiểu đường loại 1 đã biết, có tiền sử bệnh võng mạc tiểu đường và giai đoạn 3. Bệnh thận mãn tính. Cô ấy thường uống 32 đơn vị Lantus vào ban đêm và Liều lượng Novomix thay đổi tùy theo bữa ăn, tuy nhiên do bệnh nhân kém ăn nên họ không thể ăn uống bình thường."
           },
           {
             "type": "paragraph",
@@ -2176,7 +2176,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "đang bảo vệ. Đường huyết mao mạch là 26 và ketone là 4,9. Động mạch Kết quả xét nghiệm khí máu như sau: 7,32 độ pH 11,6 kPa pO2 3,32 kPa pCO2 Bicarbonat 14 mmol/l Lượng kiềm dư -6,5 mmol/l Lactate 2,1 mmol/l Bệnh nhân hiện đang được truyền dịch hồi sức đúng cách. Hình thức truyền dịch nào?"
+            "text": "Đang bảo vệ. Đường huyết mao mạch là 26 và ketone là 4,9. Động mạch Kết quả xét nghiệm khí máu như sau: 7,32 độ pH 11,6 kPa pO2 3,32 kPa pCO2 Bicarbonat 14 mmol/l Lượng kiềm dư -6,5 mmol/l Lactate 2,1 mmol/l Bệnh nhân hiện đang được truyền dịch hồi sức đúng cách. Hình thức truyền dịch nào?"
           },
           {
             "type": "paragraph",
@@ -2224,7 +2224,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "serum potassium is often high on admission despite total body fluids be stopped Ví dụ về phác đồ bù dịch của JBDS cho bệnh nhân có huyết áp tâm thu lúc nhập viện từ 90mmHg trở lên. Dịch Âm lượng 1000ml trong giờ đầu tiên Dung dịch natri clorua 0,9% (1 lít) 0,9% natri clorua 1L với kali clorua 0,9% natri clorua 1L với kali clorua chloride 0,9% natri clorua 1L với kali clorua 0,9% natri clorua 1L với kali clorua chloride 0,9% natri clorua 1L với kali clorua chloride Xin lưu ý rằng việc truyền dịch chậm hơn có thể được chỉ định ở người trẻ tuổi (18-25 tuổi) vì họ có nguy cơ phù não cao hơn. Hướng dẫn về kali của JBDS Nồng độ kali trong 24 giờ đầu tiên giờ (mmol/L) Trên 5,5 Không Nồng độ kali trong máu thường giảm nhanh sau khi điều trị bằng insulin, dẫn đến hạ kali máu. Do đó, có thể cần bổ sung kali vào dịch truyền thay thế."
+            "text": "Serum potassium is often high on admission despite total body fluids be stopped Ví dụ về phác đồ bù dịch của JBDS cho bệnh nhân có huyết áp tâm thu lúc nhập viện từ 90mmHg trở lên. Dịch Âm lượng 1000ml trong giờ đầu tiên Dung dịch natri clorua 0,9% (1 lít) 0,9% natri clorua 1L với kali clorua 0,9% natri clorua 1L với kali clorua chloride 0,9% natri clorua 1L với kali clorua 0,9% natri clorua 1L với kali clorua chloride 0,9% natri clorua 1L với kali clorua chloride Xin lưu ý rằng việc truyền dịch chậm hơn có thể được chỉ định ở người trẻ tuổi (18-25 tuổi) vì họ có nguy cơ phù não cao hơn. Hướng dẫn về kali của JBDS Nồng độ kali trong 24 giờ đầu tiên giờ (mmol/L) Trên 5,5 Không Nồng độ kali trong máu thường giảm nhanh sau khi điều trị bằng insulin, dẫn đến hạ kali máu. Do đó, có thể cần bổ sung kali vào dịch truyền thay thế."
           }
         ]
       },
@@ -2599,7 +2599,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "dung nạp glucose đường uống (OGTT) là xét nghiệm được lựa chọn cho phụ nữ đã từng bị tiểu đường thai kỳ: nên thực hiện OGTT càng sớm càng tốt sau khi đăng ký khám thai và vào tuần thứ 24-28 nếu kết quả xét nghiệm lần đầu bình thường. NICE cũng khuyến nghị rằng việc tự theo dõi đường huyết sớm là một lựa chọn thay thế cho OGTT; phụ nữ có bất kỳ yếu tố nguy cơ nào khác nên được đề nghị làm OGTT vào tuần thứ 24-28."
+            "text": "Dung nạp glucose đường uống (OGTT) là xét nghiệm được lựa chọn cho phụ nữ đã từng bị tiểu đường thai kỳ: nên thực hiện OGTT càng sớm càng tốt sau khi đăng ký khám thai và vào tuần thứ 24-28 nếu kết quả xét nghiệm lần đầu bình thường. NICE cũng khuyến nghị rằng việc tự theo dõi đường huyết sớm là một lựa chọn thay thế cho OGTT; phụ nữ có bất kỳ yếu tố nguy cơ nào khác nên được đề nghị làm OGTT vào tuần thứ 24-28."
           },
           {
             "type": "paragraph",
@@ -2688,7 +2688,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "gần): giảm tái hấp thu HCO3- ở ống lượn gần gây hạ kali máu."
+            "text": "Gần): giảm tái hấp thu HCO3- ở ống lượn gần gây hạ kali máu."
           },
           {
             "type": "paragraph",
@@ -2834,7 +2834,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "đây, người ta cho rằng chứng tăng aldosteron nguyên phát thường do u tuyến thượng thận gây ra, được gọi là hội chứng Conn. Tuy nhiên, các nghiên cứu gần đây đã chỉ ra rằng tăng sản tuyến thượng thận vô căn hai bên là nguyên nhân phổ biến nhất. Việc phân biệt giữa hai trường hợp này rất quan trọng vì nó quyết định phương pháp điều trị. Nguyên nhân Đặc trưng tăng huyết áp Ngày càng được công nhận nhưng vẫn chưa được chẩn đoán đầy đủ là nguyên nhân gây tăng huyết áp: hạ kali Điều tra Tăng sản tuyến thượng thận vô căn hai bên: nguyên nhân của khoảng 60-70% trường hợp; u tuyến thượng thận: 20-30% trường hợp. tăng sản một bên, tăng aldosteron gia đình, ung thư tuyến thượng thận máu, ví dụ như yếu cơ."
+            "text": "Đây, người ta cho rằng chứng tăng aldosteron nguyên phát thường do u tuyến thượng thận gây ra, được gọi là hội chứng Conn. Tuy nhiên, các nghiên cứu gần đây đã chỉ ra rằng tăng sản tuyến thượng thận vô căn hai bên là nguyên nhân phổ biến nhất. Việc phân biệt giữa hai trường hợp này rất quan trọng vì nó quyết định phương pháp điều trị. Nguyên nhân Đặc trưng tăng huyết áp Ngày càng được công nhận nhưng vẫn chưa được chẩn đoán đầy đủ là nguyên nhân gây tăng huyết áp: hạ kali Điều tra Tăng sản tuyến thượng thận vô căn hai bên: nguyên nhân của khoảng 60-70% trường hợp; u tuyến thượng thận: 20-30% trường hợp. tăng sản một bên, tăng aldosteron gia đình, ung thư tuyến thượng thận máu, ví dụ như yếu cơ."
           },
           {
             "type": "paragraph",
@@ -2912,7 +2912,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "thống nhất các mục tiêu cá nhân với bệnh nhân để khuyến khích động lực. Nên kiểm tra HbA1c 3-6 tháng một lần cho đến khi ổn định, sau đó kiểm tra 6 tháng một lần. NICE khuyến khích chúng ta xem xét nới lỏng các mục tiêu \"tùy từng trường hợp cụ thể, đặc biệt lưu ý đến những người lớn tuổi hoặc yếu ớt, đối với người lớn mắc bệnh tiểu đường loại 2\". Năm 2015, hướng dẫn đã thay đổi, theo đó mục tiêu HbA1c hiện phụ thuộc vào phương pháp điều trị:"
+            "text": "Thống nhất các mục tiêu cá nhân với bệnh nhân để khuyến khích động lực. Nên kiểm tra HbA1c 3-6 tháng một lần cho đến khi ổn định, sau đó kiểm tra 6 tháng một lần. NICE khuyến khích chúng ta xem xét nới lỏng các mục tiêu \"tùy từng trường hợp cụ thể, đặc biệt lưu ý đến những người lớn tuổi hoặc yếu ớt, đối với người lớn mắc bệnh tiểu đường loại 2\". Năm 2015, hướng dẫn đã thay đổi, theo đó mục tiêu HbA1c hiện phụ thuộc vào phương pháp điều trị:"
           },
           {
             "type": "paragraph",
@@ -2975,15 +2975,15 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "metformin + thuốc ức chế DPP-4 metformin + pioglitazone metformin + sulfonylurea metformin + thuốc ức chế SGLT-2 (nếu đáp ứng tiêu chí NICE) Liệu pháp bậc ba Nếu bệnh nhân không kiểm soát được bệnh bằng liệu pháp kép, thì có thể lựa chọn các phương án sau: metformin Liệu pháp tiếp theo + thuốc ức chế DPP-4 + sulfonylurea; metformin + pioglitazone + sulfonylurea; metformin + (pioglitazone hoặc sulfonylurea hoặc thuốc ức chế DPP-4) + SGLT-2 nếu đáp ứng một số tiêu chí của NICE. điều trị dựa trên insulin Nếu liệu pháp ba thuốc không hiệu quả hoặc không dung nạp tốt, hãy cân nhắc thay thế một trong các loại thuốc bằng thuốc bắt chước Thuốc bắt chước GLP-1 chỉ nên được thêm vào liệu pháp insulin dưới sự giám sát của chuyên gia. Nên tiếp tục sử dụng Ví dụ thực tế: bạn xem GLP-1: BMI ≥ 35 kg/m² và có các vấn đề tâm lý hoặc y tế cụ thể khác liên quan đến béo phì hoặc BMI < 35 kg/m² và việc điều trị bằng insulin sẽ gây ảnh hưởng đáng kể đến công việc hoặc việc giảm cân sẽ có lợi cho họ; chỉ tiếp tục điều trị nếu có sự giảm ít nhất 11 mmol/mol [1,0%] HbA1c và giảm cân ít nhất 3% trọng lượng cơ thể ban đầu trong 6 tháng."
+            "text": "Metformin + thuốc ức chế DPP-4 metformin + pioglitazone metformin + sulfonylurea metformin + thuốc ức chế SGLT-2 (nếu đáp ứng tiêu chí NICE) Liệu pháp bậc ba Nếu bệnh nhân không kiểm soát được bệnh bằng liệu pháp kép, thì có thể lựa chọn các phương án sau: metformin Liệu pháp tiếp theo + thuốc ức chế DPP-4 + sulfonylurea; metformin + pioglitazone + sulfonylurea; metformin + (pioglitazone hoặc sulfonylurea hoặc thuốc ức chế DPP-4) + SGLT-2 nếu đáp ứng một số tiêu chí của NICE. điều trị dựa trên insulin Nếu liệu pháp ba thuốc không hiệu quả hoặc không dung nạp tốt, hãy cân nhắc thay thế một trong các loại thuốc bằng thuốc bắt chước Thuốc bắt chước GLP-1 chỉ nên được thêm vào liệu pháp insulin dưới sự giám sát của chuyên gia. Nên tiếp tục sử dụng Ví dụ thực tế: bạn xem GLP-1: BMI ≥ 35 kg/m² và có các vấn đề tâm lý hoặc y tế cụ thể khác liên quan đến béo phì hoặc BMI < 35 kg/m² và việc điều trị bằng insulin sẽ gây ảnh hưởng đáng kể đến công việc hoặc việc giảm cân sẽ có lợi cho họ; chỉ tiếp tục điều trị nếu có sự giảm ít nhất 11 mmol/mol [1,0%] HbA1c và giảm cân ít nhất 3% trọng lượng cơ thể ban đầu trong 6 tháng."
           },
           {
             "type": "paragraph",
-            "text": "insulin và metformin. Về các loại thuốc khác, khuyến cáo của NICE: \"Xem xét lại sự cần thiết tiếp tục sử dụng các liệu pháp hạ đường huyết khác\". NICE khuyến nghị bắt đầu với insulin NPH người (isophane, tác dụng trung bình) dùng trước khi đi ngủ hoặc hai lần mỗi ngày tùy theo nhu cầu."
+            "text": "Insulin và metformin. Về các loại thuốc khác, khuyến cáo của NICE: \"Xem xét lại sự cần thiết tiếp tục sử dụng các liệu pháp hạ đường huyết khác\". NICE khuyến nghị bắt đầu với insulin NPH người (isophane, tác dụng trung bình) dùng trước khi đi ngủ hoặc hai lần mỗi ngày tùy theo nhu cầu."
           },
           {
             "type": "paragraph",
-            "text": "xét một bệnh nhân tiểu đường loại 2 đã được chẩn đoán và đang dùng metformin liều tối đa. Chỉ số HbA1c của bệnh nhân là 55 mmol/mol (7,2%). Bạn không thêm thuốc khác vì bệnh nhân chưa đạt đến ngưỡng 58 mmol/mol (7,5%). Một bệnh nhân tiểu đường loại 2 khác được phát hiện có chỉ số HbA1c là 62 mmol/mol (7,8%) trong lần khám định kỳ hàng năm. Hiện tại bệnh nhân này đang dùng metformin liều tối đa. Bạn chọn thêm thuốc sulfonylurea."
+            "text": "Xét một bệnh nhân tiểu đường loại 2 đã được chẩn đoán và đang dùng metformin liều tối đa. Chỉ số HbA1c của bệnh nhân là 55 mmol/mol (7,2%). Bạn không thêm thuốc khác vì bệnh nhân chưa đạt đến ngưỡng 58 mmol/mol (7,5%). Một bệnh nhân tiểu đường loại 2 khác được phát hiện có chỉ số HbA1c là 62 mmol/mol (7,8%) trong lần khám định kỳ hàng năm. Hiện tại bệnh nhân này đang dùng metformin liều tối đa. Bạn chọn thêm thuốc sulfonylurea."
           },
           {
             "type": "image",
@@ -3199,7 +3199,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "dung nạp glucose đường uống (OGTT) là xét nghiệm được lựa chọn cho phụ nữ đã từng bị tiểu đường thai kỳ: nên thực hiện OGTT càng sớm càng tốt sau khi đăng ký khám thai và vào tuần thứ 24-28 nếu kết quả xét nghiệm lần đầu bình thường. NICE cũng khuyến nghị rằng việc tự theo dõi đường huyết sớm là một lựa chọn thay thế cho OGTT; phụ nữ có bất kỳ yếu tố nguy cơ nào khác nên được đề nghị làm OGTT vào tuần thứ 24-28."
+            "text": "Dung nạp glucose đường uống (OGTT) là xét nghiệm được lựa chọn cho phụ nữ đã từng bị tiểu đường thai kỳ: nên thực hiện OGTT càng sớm càng tốt sau khi đăng ký khám thai và vào tuần thứ 24-28 nếu kết quả xét nghiệm lần đầu bình thường. NICE cũng khuyến nghị rằng việc tự theo dõi đường huyết sớm là một lựa chọn thay thế cho OGTT; phụ nữ có bất kỳ yếu tố nguy cơ nào khác nên được đề nghị làm OGTT vào tuần thứ 24-28."
           },
           {
             "type": "paragraph",
@@ -3207,7 +3207,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "phụ nữ có chỉ số BMI > 27 kg/m²: ngừng sử dụng thuốc hạ đường huyết đường uống, ngoại trừ metformin, và bắt đầu dùng insulin. Axit folic 5 mg/ngày từ trước khi thụ thai đến tuần thứ 12 của thai kỳ; siêu âm sàng lọc dị tật chi tiết ở tuần thứ 20, bao gồm hình ảnh bốn buồng tim và đường dẫn máu ra khỏi tim. Kiểm soát đường huyết chặt chẽ giúp giảm tỷ lệ biến chứng và điều trị bệnh võng mạc, vì bệnh này có thể trở nặng hơn trong thai kỳ."
+            "text": "Phụ nữ có chỉ số BMI > 27 kg/m²: ngừng sử dụng thuốc hạ đường huyết đường uống, ngoại trừ metformin, và bắt đầu dùng insulin. Axit folic 5 mg/ngày từ trước khi thụ thai đến tuần thứ 12 của thai kỳ; siêu âm sàng lọc dị tật chi tiết ở tuần thứ 20, bao gồm hình ảnh bốn buồng tim và đường dẫn máu ra khỏi tim. Kiểm soát đường huyết chặt chẽ giúp giảm tỷ lệ biến chứng và điều trị bệnh võng mạc, vì bệnh này có thể trở nặng hơn trong thai kỳ."
           },
           {
             "type": "paragraph",
@@ -3349,7 +3349,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "rối loạn tuyến yên (ví dụ: khối u, chiếu xạ, thâm nhiễm) Liệu pháp glucocorticoid ngoại sinh Q Các MSH này cũng được sản xuất. Chúng có tác dụng kích thích các tế bào hắc tố trong da sản sinh ra nhiều melanin hơn, sắc tố chịu trách nhiệm cho màu da. Bệnh Addison nguyên phát có liên quan đến tăng sắc tố da, trong khi suy tuyến thượng thận thứ phát thì không. Bệnh bạch biến, rụng lông mu ở phụ nữ. Hạ huyết áp, hạ đường huyết, hạ natri máu và tăng kali máu có thể được thấy. Cơn khủng hoảng: suy sụp, sốc, sốt gây bệnh lao Di căn (ví dụ như ung thư biểu mô phế quản) nhiễm trùng huyết do não mô cầu (hội chứng Waterhouse-Friderichsen) HIV hội chứng kháng phospholipid Sách giáo khoa Sách giáo khoa năng suất cao"
+            "text": "Rối loạn tuyến yên (ví dụ: khối u, chiếu xạ, thâm nhiễm) Liệu pháp glucocorticoid ngoại sinh Q Các MSH này cũng được sản xuất. Chúng có tác dụng kích thích các tế bào hắc tố trong da sản sinh ra nhiều melanin hơn, sắc tố chịu trách nhiệm cho màu da. Bệnh Addison nguyên phát có liên quan đến tăng sắc tố da, trong khi suy tuyến thượng thận thứ phát thì không. Bệnh bạch biến, rụng lông mu ở phụ nữ. Hạ huyết áp, hạ đường huyết, hạ natri máu và tăng kali máu có thể được thấy. Cơn khủng hoảng: suy sụp, sốc, sốt gây bệnh lao Di căn (ví dụ như ung thư biểu mô phế quản) nhiễm trùng huyết do não mô cầu (hội chứng Waterhouse-Friderichsen) HIV hội chứng kháng phospholipid Sách giáo khoa Sách giáo khoa năng suất cao"
           },
           {
             "type": "paragraph",
@@ -3752,7 +3752,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "đường (DKA) có thể là biến chứng của bệnh đái tháo đường type 1 hoặc là biểu hiện đầu tiên, chiếm khoảng 6% các trường hợp. Hiếm khi, trong điều kiện căng thẳng tột độ, bệnh nhân đái tháo đường type 2 cũng có thể phát triển DKA."
+            "text": "Đường (DKA) có thể là biến chứng của bệnh đái tháo đường type 1 hoặc là biểu hiện đầu tiên, chiếm khoảng 6% các trường hợp. Hiếm khi, trong điều kiện căng thẳng tột độ, bệnh nhân đái tháo đường type 2 cũng có thể phát triển DKA."
           },
           {
             "type": "paragraph",
@@ -3760,7 +3760,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "đều bị mất khoảng 5-8 lít dịch; ban đầu nên sử dụng dung dịch muối đẳng trương, ngay cả khi bệnh nhân bị nhiễm toan nặng."
+            "text": "Đều bị mất khoảng 5-8 lít dịch; ban đầu nên sử dụng dung dịch muối đẳng trương, ngay cả khi bệnh nhân bị nhiễm toan nặng."
           },
           {
             "type": "paragraph",
@@ -3772,7 +3772,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "in hypokalaemia potassium may therefore need to be added to the replacement fluids Ví dụ về phác đồ bù dịch của JBDS cho bệnh nhân có huyết áp tâm thu lúc nhập viện từ 90mmHg trở lên. Dịch Âm lượng 1000ml trong giờ đầu tiên Dung dịch natri clorua 0,9% (1 lít) 0,9% natri clorua 1L với kali clorua 0,9% natri clorua 1L với kali clorua 0,9% natri clorua 1L với kali clorua 0,9% natri clorua 1L với kali clorua chloride 0,9% natri clorua 1L với kali clorua Xin lưu ý rằng việc truyền dịch chậm hơn có thể được chỉ định ở người trẻ tuổi (18-25 tuổi) vì họ có nguy cơ phù não cao hơn. Hướng dẫn về kali của JBDS Nồng độ kali trong 24 giờ đầu tiên giờ (mmol/L) Trên 5,5 Không 3.5-5.5 40 Nếu tốc độ truyền kali lớn hơn 20 mmol/giờ thì có thể cần theo dõi tim mạch; nên tiếp tục sử dụng insulin tác dụng kéo dài, ngừng sử dụng insulin tác dụng ngắn. 1000ml trong 2 ngày tiếp theo giờ 1000ml trong 2 ngày tiếp theo giờ 1000ml trong 4 ngày tiếp theo giờ 1000ml trong 4 ngày tiếp theo giờ hours 1000ml trong 6 ngày tiếp theo giờ Bổ sung kali tính bằng mmol/L dung dịch truyền infusion solution Nồng độ kali trong 24 giờ đầu tiên giờ (mmol/L) Dưới 3,5 Cần xem xét lại tình trạng bệnh nhân cấp cao vì cần bổ sung kali. Tiêu chuẩn hồi phục DKA được định nghĩa như sau:"
+            "text": "In hypokalaemia potassium may therefore need to be added to the replacement fluids Ví dụ về phác đồ bù dịch của JBDS cho bệnh nhân có huyết áp tâm thu lúc nhập viện từ 90mmHg trở lên. Dịch Âm lượng 1000ml trong giờ đầu tiên Dung dịch natri clorua 0,9% (1 lít) 0,9% natri clorua 1L với kali clorua 0,9% natri clorua 1L với kali clorua 0,9% natri clorua 1L với kali clorua 0,9% natri clorua 1L với kali clorua chloride 0,9% natri clorua 1L với kali clorua Xin lưu ý rằng việc truyền dịch chậm hơn có thể được chỉ định ở người trẻ tuổi (18-25 tuổi) vì họ có nguy cơ phù não cao hơn. Hướng dẫn về kali của JBDS Nồng độ kali trong 24 giờ đầu tiên giờ (mmol/L) Trên 5,5 Không 3.5-5.5 40 Nếu tốc độ truyền kali lớn hơn 20 mmol/giờ thì có thể cần theo dõi tim mạch; nên tiếp tục sử dụng insulin tác dụng kéo dài, ngừng sử dụng insulin tác dụng ngắn. 1000ml trong 2 ngày tiếp theo giờ 1000ml trong 2 ngày tiếp theo giờ 1000ml trong 4 ngày tiếp theo giờ 1000ml trong 4 ngày tiếp theo giờ hours 1000ml trong 6 ngày tiếp theo giờ Bổ sung kali tính bằng mmol/L dung dịch truyền infusion solution Nồng độ kali trong 24 giờ đầu tiên giờ (mmol/L) Dưới 3,5 Cần xem xét lại tình trạng bệnh nhân cấp cao vì cần bổ sung kali. Tiêu chuẩn hồi phục DKA được định nghĩa như sau:"
           },
           {
             "type": "paragraph",
@@ -3901,7 +3901,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "hormone (ví dụ như bệnh Cushing do dư thừa ACTH, bệnh to đầu chi do dư thừa GH hoặc vô kinh và tiết sữa do dư thừa prolactin); thiếu hụt một hoặc nhiều hormone (do chèn ép tuyến yên hoạt động bình thường); các khối u không hoạt động, do đó, biểu hiện bằng suy tuyến yên toàn thân; căng màng cứng trong/ xung quanh hố tuyến yên (gây đau đầu); chèn ép giao thoa thị giác (gây bán manh hai bên thái dương do các sợi thần kinh mũi bắt chéo)."
+            "text": "Hormone (ví dụ như bệnh Cushing do dư thừa ACTH, bệnh to đầu chi do dư thừa GH hoặc vô kinh và tiết sữa do dư thừa prolactin); thiếu hụt một hoặc nhiều hormone (do chèn ép tuyến yên hoạt động bình thường); các khối u không hoạt động, do đó, biểu hiện bằng suy tuyến yên toàn thân; căng màng cứng trong/ xung quanh hố tuyến yên (gây đau đầu); chèn ép giao thoa thị giác (gây bán manh hai bên thái dương do các sợi thần kinh mũi bắt chéo)."
           },
           {
             "type": "paragraph",
@@ -3913,7 +3913,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "hiện: xét nghiệm máu tuyến yên (bao gồm GH, prolactin, ACTH, FSH, LSH và TFTs), và kiểm tra thị trường chính thức. Chụp cộng hưởng từ não có thuốc cản quang tuyến yên tiết prolactin thường được điều trị đầu tiên bằng thuốc chủ vận dopamine (ví dụ: cabergoline hoặc bromocriptine)."
+            "text": "Hiện: xét nghiệm máu tuyến yên (bao gồm GH, prolactin, ACTH, FSH, LSH và TFTs), và kiểm tra thị trường chính thức. Chụp cộng hưởng từ não có thuốc cản quang tuyến yên tiết prolactin thường được điều trị đầu tiên bằng thuốc chủ vận dopamine (ví dụ: cabergoline hoặc bromocriptine)."
           },
           {
             "type": "paragraph",
@@ -4044,7 +4044,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "đã được điều trị hơn 3 tuần. gần đây đã nhận được các khóa học lặp lại Sách giáo khoa năng suất cao Sách giáo khoa mở rộng 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24"
+            "text": "Đã được điều trị hơn 3 tuần. gần đây đã nhận được các khóa học lặp lại Sách giáo khoa năng suất cao Sách giáo khoa mở rộng 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24"
           },
           {
             "type": "subheading",
@@ -4407,7 +4407,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "bất kỳ tác động nào đến công việc của anh ấy. Insulin cũng sẽ thúc đẩy tăng cân và giữ nước, muối, do đó ít được ưa chuộng hơn. Pioglitazone gây tăng cân và giữ nước, vì vậy thực sự không phải là một lựa chọn phù hợp."
+            "text": "Bất kỳ tác động nào đến công việc của anh ấy. Insulin cũng sẽ thúc đẩy tăng cân và giữ nước, muối, do đó ít được ưa chuộng hơn. Pioglitazone gây tăng cân và giữ nước, vì vậy thực sự không phải là một lựa chọn phù hợp."
           },
           {
             "type": "paragraph",
@@ -4471,11 +4471,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "metformin + thuốc ức chế DPP-4 metformin + pioglitazone metformin + sulfonylurea metformin + thuốc ức chế SGLT-2 (nếu đáp ứng tiêu chí NICE) Liệu pháp bậc ba Nếu bệnh nhân không kiểm soát được bệnh bằng liệu pháp kép, thì có thể lựa chọn các phương án sau: metformin Liệu pháp tiếp theo Nếu liệu pháp ba thuốc không hiệu quả hoặc không dung nạp tốt, hãy cân nhắc thay thế một trong các loại thuốc bằng thuốc Thuốc bắt chước GLP-1 chỉ nên được thêm vào liệu pháp insulin dưới sự giám sát của chuyên gia. Bắt đầu dùng insulin + thuốc ức chế DPP-4 + sulfonylurea; metformin + pioglitazone + sulfonylurea; metformin + (pioglitazone hoặc sulfonylurea hoặc thuốc ức chế DPP-4) + SGLT-2 nếu đáp ứng một số tiêu chí của NICE. điều trị dựa trên insulin bắt chước GLP-1: BMI ≥ 35 kg/m² và có các vấn đề tâm lý hoặc y tế cụ thể khác liên quan đến béo phì hoặc BMI < 35 kg/ m² và việc điều trị bằng insulin sẽ gây ảnh hưởng đáng kể đến công việc hoặc việc giảm cân sẽ có lợi cho họ; chỉ tiếp tục điều trị nếu có sự giảm ít nhất 11 mmol/mol [1,0%] HbA1c và giảm cân ít nhất 3% trọng lượng cơ thể ban đầu trong 6 tháng. Ví dụ thực tế: bạn xem Nên tiếp tục sử dụng metformin. Về các loại thuốc khác, khuyến cáo của NICE: \"Xem xét lại sự cần thiết tiếp tục sử dụng các liệu pháp hạ đường huyết khác\". NICE khuyến nghị bắt đầu với insulin NPH người (isophane, tác dụng trung bình) dùng trước khi đi ngủ hoặc hai lần mỗi ngày tùy theo nhu cầu."
+            "text": "Metformin + thuốc ức chế DPP-4 metformin + pioglitazone metformin + sulfonylurea metformin + thuốc ức chế SGLT-2 (nếu đáp ứng tiêu chí NICE) Liệu pháp bậc ba Nếu bệnh nhân không kiểm soát được bệnh bằng liệu pháp kép, thì có thể lựa chọn các phương án sau: metformin Liệu pháp tiếp theo Nếu liệu pháp ba thuốc không hiệu quả hoặc không dung nạp tốt, hãy cân nhắc thay thế một trong các loại thuốc bằng thuốc Thuốc bắt chước GLP-1 chỉ nên được thêm vào liệu pháp insulin dưới sự giám sát của chuyên gia. Bắt đầu dùng insulin + thuốc ức chế DPP-4 + sulfonylurea; metformin + pioglitazone + sulfonylurea; metformin + (pioglitazone hoặc sulfonylurea hoặc thuốc ức chế DPP-4) + SGLT-2 nếu đáp ứng một số tiêu chí của NICE. điều trị dựa trên insulin bắt chước GLP-1: BMI ≥ 35 kg/m² và có các vấn đề tâm lý hoặc y tế cụ thể khác liên quan đến béo phì hoặc BMI < 35 kg/ m² và việc điều trị bằng insulin sẽ gây ảnh hưởng đáng kể đến công việc hoặc việc giảm cân sẽ có lợi cho họ; chỉ tiếp tục điều trị nếu có sự giảm ít nhất 11 mmol/mol [1,0%] HbA1c và giảm cân ít nhất 3% trọng lượng cơ thể ban đầu trong 6 tháng. Ví dụ thực tế: bạn xem Nên tiếp tục sử dụng metformin. Về các loại thuốc khác, khuyến cáo của NICE: \"Xem xét lại sự cần thiết tiếp tục sử dụng các liệu pháp hạ đường huyết khác\". NICE khuyến nghị bắt đầu với insulin NPH người (isophane, tác dụng trung bình) dùng trước khi đi ngủ hoặc hai lần mỗi ngày tùy theo nhu cầu."
           },
           {
             "type": "paragraph",
-            "text": "xét một bệnh nhân tiểu đường loại 2 đã được chẩn đoán và đang dùng metformin liều tối đa. Chỉ số HbA1c của bệnh nhân là 55 mmol/mol (7,2%). Bạn không thêm thuốc khác vì bệnh nhân chưa đạt đến ngưỡng 58 mmol/mol (7,5%). Một bệnh nhân tiểu đường loại 2 khác được phát hiện có chỉ số HbA1c là 62 mmol/mol (7,8%) trong lần khám định kỳ hàng năm. Hiện tại bệnh nhân này đang dùng metformin liều tối đa. Bạn chọn thêm thuốc sulfonylurea."
+            "text": "Xét một bệnh nhân tiểu đường loại 2 đã được chẩn đoán và đang dùng metformin liều tối đa. Chỉ số HbA1c của bệnh nhân là 55 mmol/mol (7,2%). Bạn không thêm thuốc khác vì bệnh nhân chưa đạt đến ngưỡng 58 mmol/mol (7,5%). Một bệnh nhân tiểu đường loại 2 khác được phát hiện có chỉ số HbA1c là 62 mmol/mol (7,8%) trong lần khám định kỳ hàng năm. Hiện tại bệnh nhân này đang dùng metformin liều tối đa. Bạn chọn thêm thuốc sulfonylurea."
           },
           {
             "type": "image",
@@ -4610,7 +4610,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "mất ham muốn tình dục tiết sữa Các triệu chứng khác có thể xuất hiện cùng với u tuyến yên lớn. Chẩn đoán Chụp cộng hưởng từ (MRI) Sự quản lý"
+            "text": "Mất ham muốn tình dục tiết sữa Các triệu chứng khác có thể xuất hiện cùng với u tuyến yên lớn. Chẩn đoán Chụp cộng hưởng từ (MRI) Sự quản lý"
           },
           {
             "type": "paragraph",
@@ -4713,7 +4713,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "hyperkalaemia hyponatraemia hypoglycaemia metabolic acidosis"
+            "text": "Hyperkalaemia hyponatraemia hypoglycaemia metabolic acidosis"
           },
           {
             "type": "paragraph",
@@ -4918,7 +4918,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "thị giác, một trong những biến chứng nghiêm trọng nhất của bệnh lý mắt do tuyến giáp, xảy ra khi các cơ vận nhãn phì đại chèn ép dây thần kinh thị giác ở đỉnh hốc mắt làm giảm thị lực và khả năng nhận biết màu sắc. Lác mắt và nhìn đôi Theo dõi bệnh nhân mắc bệnh lý mắt do tuyến giáp đã được chẩn đoán."
+            "text": "Thị giác, một trong những biến chứng nghiêm trọng nhất của bệnh lý mắt do tuyến giáp, xảy ra khi các cơ vận nhãn phì đại chèn ép dây thần kinh thị giác ở đỉnh hốc mắt làm giảm thị lực và khả năng nhận biết màu sắc. Lác mắt và nhìn đôi Theo dõi bệnh nhân mắc bệnh lý mắt do tuyến giáp đã được chẩn đoán."
           },
           {
             "type": "paragraph",
@@ -4930,7 +4930,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "cường độ hoặc chất lượng thị giác màu ở một hoặc cả hai mắt; tiền sử mắt đột ngột \"lồi ra\" (bán trật nhãn cầu); đục giác mạc rõ rệt; giác mạc vẫn nhìn thấy được khi mí mắt nhắm; phù gai thị. Sách giáo khoa năng suất cao"
+            "text": "Cường độ hoặc chất lượng thị giác màu ở một hoặc cả hai mắt; tiền sử mắt đột ngột \"lồi ra\" (bán trật nhãn cầu); đục giác mạc rõ rệt; giác mạc vẫn nhìn thấy được khi mí mắt nhắm; phù gai thị. Sách giáo khoa năng suất cao"
           },
           {
             "type": "subheading",
@@ -5124,7 +5124,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "ờng giáp cận lâm sàng là một bệnh lý đang ngày càng được công nhận rộng rãi. Nó được định nghĩa như sau:"
+            "text": "Ờng giáp cận lâm sàng là một bệnh lý đang ngày càng được công nhận rộng rãi. Nó được định nghĩa như sau:"
           },
           {
             "type": "paragraph",
@@ -5179,7 +5179,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "genetic testing for mutations in the SLC12A3 gene Sự quản lý Bổ sung kali và magiê đường uống; có thể sử dụng thuốc lợi tiểu giữ kali nếu vẫn còn hạ kali máu/có triệu chứng. + Sách giáo khoa Sách giáo khoa năng suất cao Sách giáo khoa mở rộng 1 2 3 4 5 6 7 8 9 10 11 12"
+            "text": "Genetic testing for mutations in the SLC12A3 gene Sự quản lý Bổ sung kali và magiê đường uống; có thể sử dụng thuốc lợi tiểu giữ kali nếu vẫn còn hạ kali máu/có triệu chứng. + Sách giáo khoa Sách giáo khoa năng suất cao Sách giáo khoa mở rộng 1 2 3 4 5 6 7 8 9 10 11 12"
           },
           {
             "type": "subheading",
@@ -5262,7 +5262,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "tỷ lệ LH:FSH tăng cao Nồng độ testosterone có thể bình thường hoặc tăng nhẹ. SHBG ở mức bình thường đến thấp."
+            "text": "Tỷ lệ LH:FSH tăng cao Nồng độ testosterone có thể bình thường hoặc tăng nhẹ. SHBG ở mức bình thường đến thấp."
           },
           {
             "type": "paragraph",
@@ -5349,7 +5349,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "calcitonin - tác dụng nhanh hơn so với bisphosphonates; steroid trong điều trị bệnh sarcoidosis."
+            "text": "Calcitonin - tác dụng nhanh hơn so với bisphosphonates; steroid trong điều trị bệnh sarcoidosis."
           },
           {
             "type": "paragraph",
@@ -5432,7 +5432,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "thai kỳ - nuôi dạy con như một bé gái; cắt bỏ tinh hoàn hai bên (tăng nguy cơ ung thư tinh hoàn do tinh hoàn ẩn); liệu pháp estrogen. Sách giáo khoa Sách giáo khoa năng suất cao Sách giáo khoa mở rộng 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22"
+            "text": "Thai kỳ - nuôi dạy con như một bé gái; cắt bỏ tinh hoàn hai bên (tăng nguy cơ ung thư tinh hoàn do tinh hoàn ẩn); liệu pháp estrogen. Sách giáo khoa Sách giáo khoa năng suất cao Sách giáo khoa mở rộng 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22"
           },
           {
             "type": "subheading",
@@ -5471,7 +5471,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "gia, việc chẩn đoán CAH được thực hiện bằng cách sàng lọc trẻ sơ sinh, tìm kiếm nồng độ 17-hydroxyprogesterone (17OHP) trong huyết thanh tăng cao. Tuy nhiên, phương pháp này chưa được thực hiện ở Anh; xét nghiệm kích thích ACTH được sử dụng để xác nhận chẩn đoán."
+            "text": "Gia, việc chẩn đoán CAH được thực hiện bằng cách sàng lọc trẻ sơ sinh, tìm kiếm nồng độ 17-hydroxyprogesterone (17OHP) trong huyết thanh tăng cao. Tuy nhiên, phương pháp này chưa được thực hiện ở Anh; xét nghiệm kích thích ACTH được sử dụng để xác nhận chẩn đoán."
           },
           {
             "type": "paragraph",
@@ -5606,7 +5606,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "tổn thương thận cấp tính Viêm thực quản do bệnh não Wernicke, hội chứng Mallory-Weiss, huyết khối tĩnh mạch. kết quả thai nhi Thuốc kháng histamine: cyclizine hoặc promethazine dạng uống; thuốc phenothiazine: prochlorperazine hoặc chlorpromazine dạng uống; thuốc phối hợp doxylamine/pyridoxine: pyridoxine (vitamin B6) dạng đơn trị liệu thực tế được sử dụng phổ biến bên ngoài Vương quốc Anh như một phương pháp điều trị đầu tay cho chứng buồn nôn và nôn khi mang thai (NVP). Tuy nhiên, hướng dẫn của RCOG không khuyến cáo sử dụng pyridoxine dạng đơn trị liệu như thuốc điều trị bậc hai. Ondansetron đường uống: Việc sử dụng ondansetron trong ba tháng đầu thai kỳ có liên quan đến nguy cơ nhỏ trẻ sơ sinh bị sứt môi/hở hàm ếch. Cơ quan Quản lý Thuốc và Sản phẩm Chăm sóc Sức khỏe (MHRA) khuyến cáo rằng nếu sử dụng ondansetron thì cần thảo luận về những rủi ro này với phụ nữ mang thai. Metoclopramide hoặc domperidone đường uống: Metoclopramide có thể gây ra các tác dụng phụ ngoại tháp. Do đó, không nên sử dụng quá 5 ngày. Có thể cần nhập viện để truyền dịch tĩnh mạch."
+            "text": "Tổn thương thận cấp tính Viêm thực quản do bệnh não Wernicke, hội chứng Mallory-Weiss, huyết khối tĩnh mạch. kết quả thai nhi Thuốc kháng histamine: cyclizine hoặc promethazine dạng uống; thuốc phenothiazine: prochlorperazine hoặc chlorpromazine dạng uống; thuốc phối hợp doxylamine/pyridoxine: pyridoxine (vitamin B6) dạng đơn trị liệu thực tế được sử dụng phổ biến bên ngoài Vương quốc Anh như một phương pháp điều trị đầu tay cho chứng buồn nôn và nôn khi mang thai (NVP). Tuy nhiên, hướng dẫn của RCOG không khuyến cáo sử dụng pyridoxine dạng đơn trị liệu như thuốc điều trị bậc hai. Ondansetron đường uống: Việc sử dụng ondansetron trong ba tháng đầu thai kỳ có liên quan đến nguy cơ nhỏ trẻ sơ sinh bị sứt môi/hở hàm ếch. Cơ quan Quản lý Thuốc và Sản phẩm Chăm sóc Sức khỏe (MHRA) khuyến cáo rằng nếu sử dụng ondansetron thì cần thảo luận về những rủi ro này với phụ nữ mang thai. Metoclopramide hoặc domperidone đường uống: Metoclopramide có thể gây ra các tác dụng phụ ngoại tháp. Do đó, không nên sử dụng quá 5 ngày. Có thể cần nhập viện để truyền dịch tĩnh mạch."
           },
           {
             "type": "paragraph",
@@ -5723,11 +5723,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "loại hormone (ví dụ như bệnh Cushing do dư thừa ACTH, bệnh to đầu chi do dư thừa GH hoặc vô kinh và tiết sữa do dư thừa prolactin); thiếu hụt một hoặc nhiều hormone (do chèn ép tuyến yên hoạt động bình thường); các khối u không hoạt động, do đó, biểu hiện bằng suy tuyến yên toàn thân; căng màng cứng trong/xung quanh hố tuyến yên (gây đau đầu); chèn ép giao thoa thị giác (gây bán manh hai bên thái dương do các sợi thần kinh mũi bắt chéo)."
+            "text": "Loại hormone (ví dụ như bệnh Cushing do dư thừa ACTH, bệnh to đầu chi do dư thừa GH hoặc vô kinh và tiết sữa do dư thừa prolactin); thiếu hụt một hoặc nhiều hormone (do chèn ép tuyến yên hoạt động bình thường); các khối u không hoạt động, do đó, biểu hiện bằng suy tuyến yên toàn thân; căng màng cứng trong/xung quanh hố tuyến yên (gây đau đầu); chèn ép giao thoa thị giác (gây bán manh hai bên thái dương do các sợi thần kinh mũi bắt chéo)."
           },
           {
             "type": "paragraph",
-            "text": "hiện: xét nghiệm máu tuyến yên (bao gồm GH, prolactin, ACTH, FSH, LSH và TFTs), và kiểm tra thị trường chính thức. Chụp cộng hưởng từ não có thuốc cản quang tuyến yên tiết prolactin thường được điều trị đầu tiên bằng thuốc chủ vận dopamine (ví dụ: cabergoline hoặc bromocriptine)."
+            "text": "Hiện: xét nghiệm máu tuyến yên (bao gồm GH, prolactin, ACTH, FSH, LSH và TFTs), và kiểm tra thị trường chính thức. Chụp cộng hưởng từ não có thuốc cản quang tuyến yên tiết prolactin thường được điều trị đầu tiên bằng thuốc chủ vận dopamine (ví dụ: cabergoline hoặc bromocriptine)."
           },
           {
             "type": "subheading",
@@ -5838,11 +5838,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "huyết học: tăng độ nhớt máu (có thể dẫn đến nhồi máu cơ tim, đột quỵ và huyết khối động mạch ngoại biên). + Lượng dịch mất do bù dịch trong hội fluid replacement chứng HHS ước tính nằm trong khoảng 100 - 220 ml/kg dung dịch natri clorua 0,9% truyền tĩnh mạch. Thường được truyền với tốc độ 0,5 - 1 lít/giờ tùy thuộc vào tình trạng lâm sàng. đánh giá Nên theo dõi nồng độ kali và bổ sung vào dịch truyền tùy thuộc vào nồng độ insulin. Biến chứng mạch máu có thể xảy ra do độ nhớt máu cao:"
+            "text": "Huyết học: tăng độ nhớt máu (có thể dẫn đến nhồi máu cơ tim, đột quỵ và huyết khối động mạch ngoại biên). + Lượng dịch mất do bù dịch trong hội fluid replacement chứng HHS ước tính nằm trong khoảng 100 - 220 ml/kg dung dịch natri clorua 0,9% truyền tĩnh mạch. Thường được truyền với tốc độ 0,5 - 1 lít/giờ tùy thuộc vào tình trạng lâm sàng. đánh giá Nên theo dõi nồng độ kali và bổ sung vào dịch truyền tùy thuộc vào nồng độ insulin. Biến chứng mạch máu có thể xảy ra do độ nhớt máu cao:"
           },
           {
             "type": "paragraph",
-            "text": "chẳng hạn như nhồi máu cơ tim, đột quỵ."
+            "text": "Chẳng hạn như nhồi máu cơ tim, đột quỵ."
           },
           {
             "type": "subheading",
@@ -5968,7 +5968,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "hormone giải phóng hormone tăng trưởng (GHRH)-arginine kiểm tra kích thích × Xét nghiệm Domperidone × nồng độ hormone tăng trưởng × × Đo lường protein liên kết yếu tố tăng trưởng giống insulin × Xét nghiệm dung nạp glucose 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 -"
+            "text": "Hormone giải phóng hormone tăng trưởng (GHRH)-arginine kiểm tra kích thích × Xét nghiệm Domperidone × nồng độ hormone tăng trưởng × × Đo lường protein liên kết yếu tố tăng trưởng giống insulin × Xét nghiệm dung nạp glucose 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 -"
           },
           {
             "type": "paragraph",
@@ -5976,7 +5976,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "hormone giải phóng hormone tăng trưởng (GHRH)-arginine kiểm tra kích thích Xét nghiệm kích thích Arginine-GHRH được sử dụng để đánh giá sự tiết hormone tăng trưởng (GH). ở những bệnh nhân mắc bệnh tim thiếu máu cục bộ hoặc động kinh, nơi insulin kiểm tra dung sai sẽ không phù hợp Xét nghiệm Domperidone 1% nồng độ hormone tăng trưởng 3% Growth hormone levels 3% 40% 28% Đo lường protein liên kết yếu tố tăng trưởng giống insulin Xét nghiệm dung nạp glucose 27% Các biểu hiện lâm sàng của thiếu hóc môn tăng trưởng (GHD) không đặc hiệu và bao gồm mệt mỏi, tâm trạng chán nản, chất lượng cuộc sống kém, mất khối lượng cơ bắp và béo bụng. Nồng độ IGF-1 thấp trong bối cảnh lâm sàng như vậy có thể là dấu hiệu của GHD, cần được xác nhận bằng các xét nghiệm động học về sự tiết hóc môn tăng trưởng. Xét nghiệm dung nạp insulin (ITT) được coi là tiêu chuẩn vàng để đánh giá sự tiết hóc môn tăng trưởng, mặc dù cần phải được thực hiện cẩn thận trong môi trường được giám sát chặt chẽ do nguy cơ hạ đường huyết."
+            "text": "Hormone giải phóng hormone tăng trưởng (GHRH)-arginine kiểm tra kích thích Xét nghiệm kích thích Arginine-GHRH được sử dụng để đánh giá sự tiết hormone tăng trưởng (GH). ở những bệnh nhân mắc bệnh tim thiếu máu cục bộ hoặc động kinh, nơi insulin kiểm tra dung sai sẽ không phù hợp Xét nghiệm Domperidone 1% nồng độ hormone tăng trưởng 3% Growth hormone levels 3% 40% 28% Đo lường protein liên kết yếu tố tăng trưởng giống insulin Xét nghiệm dung nạp glucose 27% Các biểu hiện lâm sàng của thiếu hóc môn tăng trưởng (GHD) không đặc hiệu và bao gồm mệt mỏi, tâm trạng chán nản, chất lượng cuộc sống kém, mất khối lượng cơ bắp và béo bụng. Nồng độ IGF-1 thấp trong bối cảnh lâm sàng như vậy có thể là dấu hiệu của GHD, cần được xác nhận bằng các xét nghiệm động học về sự tiết hóc môn tăng trưởng. Xét nghiệm dung nạp insulin (ITT) được coi là tiêu chuẩn vàng để đánh giá sự tiết hóc môn tăng trưởng, mặc dù cần phải được thực hiện cẩn thận trong môi trường được giám sát chặt chẽ do nguy cơ hạ đường huyết."
           },
           {
             "type": "paragraph",
@@ -6068,7 +6068,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "mất nước, lợi tiểu thẩm thấu (ví dụ: hôn mê do đái tháo nhạt không nhiễm ceton), đái tháo nhạt do truyền dịch muối sinh lý quá mức."
+            "text": "Mất nước, lợi tiểu thẩm thấu (ví dụ: hôn mê do đái tháo nhạt không nhiễm ceton), đái tháo nhạt do truyền dịch muối sinh lý quá mức."
           },
           {
             "type": "paragraph",
@@ -6182,7 +6182,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "genetic testing for mutations in the SLC12A3 gene Sự quản lý Bổ sung kali và magiê đường uống; có thể sử dụng thuốc lợi tiểu giữ kali nếu vẫn còn hạ kali máu/có triệu chứng. + Sách giáo khoa Sách giáo khoa năng suất cao Sách giáo khoa mở rộng 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21"
+            "text": "Genetic testing for mutations in the SLC12A3 gene Sự quản lý Bổ sung kali và magiê đường uống; có thể sử dụng thuốc lợi tiểu giữ kali nếu vẫn còn hạ kali máu/có triệu chứng. + Sách giáo khoa Sách giáo khoa năng suất cao Sách giáo khoa mở rộng 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21"
           },
           {
             "type": "subheading",
@@ -6222,7 +6222,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "đều bị thiếu khoảng 5-8 lít dịch, ban đầu sử dụng dung dịch muối đẳng trương, ngay cả khi bệnh nhân bị nhiễm toan nặng (xem ví dụ về phác đồ truyền dịch bên dưới). Insulin: Nên bắt đầu truyền tĩnh mạch với liều 0,1 đơn vị/kg/giờ. Khi đường huyết < 14 mmol/l, nên bắt đầu truyền dịch dextrose 10% với tốc độ 125 ml/giờ, bổ sung vào phác đồ natri clorua 0,9%. Điều chỉnh rối loạn điện giải: Nồng độ kali huyết thanh thường cao khi nhập viện mặc dù tổng lượng kali trong cơ thể thấp. Nồng độ này thường giảm nhanh sau khi điều trị bằng insulin, dẫn đến hạ kali máu. Do đó, có thể cần bổ sung kali vào dịch truyền thay thế. Nếu tốc độ truyền kali lớn hơn 20 mmol/giờ, cần theo dõi tim mạch. Nên tiếp tục sử dụng insulin tác dụng kéo dài, ngừng sử dụng insulin tác dụng ngắn."
+            "text": "Đều bị thiếu khoảng 5-8 lít dịch, ban đầu sử dụng dung dịch muối đẳng trương, ngay cả khi bệnh nhân bị nhiễm toan nặng (xem ví dụ về phác đồ truyền dịch bên dưới). Insulin: Nên bắt đầu truyền tĩnh mạch với liều 0,1 đơn vị/kg/giờ. Khi đường huyết < 14 mmol/l, nên bắt đầu truyền dịch dextrose 10% với tốc độ 125 ml/giờ, bổ sung vào phác đồ natri clorua 0,9%. Điều chỉnh rối loạn điện giải: Nồng độ kali huyết thanh thường cao khi nhập viện mặc dù tổng lượng kali trong cơ thể thấp. Nồng độ này thường giảm nhanh sau khi điều trị bằng insulin, dẫn đến hạ kali máu. Do đó, có thể cần bổ sung kali vào dịch truyền thay thế. Nếu tốc độ truyền kali lớn hơn 20 mmol/giờ, cần theo dõi tim mạch. Nên tiếp tục sử dụng insulin tác dụng kéo dài, ngừng sử dụng insulin tác dụng ngắn."
           },
           {
             "type": "paragraph",
@@ -6449,7 +6449,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "bệnh đái tháo nhạt hoàn toàn ở vùng sọ não 37% bệnh đái tháo nhạt do thận 21% Nephrogenic diabetes insipidus 21% 37% Bệnh đái tháo nhạt một phần vùng sọ não chứng khát nước nguyên phát 3% Primary polydipsia 3% Xét nghiệm hạn chế nước: Độ thẩm thấu nước tiểu sau khi hạn chế nước: thấp; Độ thẩm thấu nước tiểu sau khi dùng desmopressin: cao."
+            "text": "Bệnh đái tháo nhạt hoàn toàn ở vùng sọ não 37% bệnh đái tháo nhạt do thận 21% Nephrogenic diabetes insipidus 21% 37% Bệnh đái tháo nhạt một phần vùng sọ não chứng khát nước nguyên phát 3% Primary polydipsia 3% Xét nghiệm hạn chế nước: Độ thẩm thấu nước tiểu sau khi hạn chế nước: thấp; Độ thẩm thấu nước tiểu sau khi dùng desmopressin: cao."
           },
           {
             "type": "paragraph",
@@ -6703,11 +6703,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "metformin + thuốc ức chế DPP-4 metformin + pioglitazone metformin + sulfonylurea metformin + thuốc ức chế SGLT-2 (nếu đáp ứng tiêu chí NICE) Liệu pháp bậc ba Nếu bệnh nhân không kiểm soát được bệnh bằng liệu pháp kép, thì có thể lựa chọn các phương án sau: metformin Liệu pháp tiếp theo Nếu liệu pháp ba thuốc không hiệu quả hoặc không dung nạp tốt, hãy cân nhắc thay thế một trong các loại thuốc bằng thuốc Thuốc bắt chước GLP-1 chỉ nên được thêm vào liệu pháp insulin dưới sự giám sát của chuyên gia. Nên tiếp tục sử dụng + thuốc ức chế DPP-4 + sulfonylurea; metformin + pioglitazone + sulfonylurea; metformin + (pioglitazone hoặc sulfonylurea hoặc thuốc ức chế DPP-4) + SGLT-2 nếu đáp ứng một số tiêu chí của NICE. điều trị dựa trên insulin bắt chước GLP-1: BMI ≥ 35 kg/m² và có các vấn đề tâm lý hoặc y tế cụ thể khác liên quan đến béo phì hoặc BMI < 35 kg/ m² và việc điều trị bằng insulin sẽ gây ảnh hưởng đáng kể đến công việc hoặc việc giảm cân sẽ có lợi cho họ; chỉ tiếp tục điều trị nếu có sự giảm ít nhất 11 mmol/mol [1,0%] HbA1c và giảm cân ít nhất 3% trọng lượng cơ thể ban đầu trong 6 tháng."
+            "text": "Metformin + thuốc ức chế DPP-4 metformin + pioglitazone metformin + sulfonylurea metformin + thuốc ức chế SGLT-2 (nếu đáp ứng tiêu chí NICE) Liệu pháp bậc ba Nếu bệnh nhân không kiểm soát được bệnh bằng liệu pháp kép, thì có thể lựa chọn các phương án sau: metformin Liệu pháp tiếp theo Nếu liệu pháp ba thuốc không hiệu quả hoặc không dung nạp tốt, hãy cân nhắc thay thế một trong các loại thuốc bằng thuốc Thuốc bắt chước GLP-1 chỉ nên được thêm vào liệu pháp insulin dưới sự giám sát của chuyên gia. Nên tiếp tục sử dụng + thuốc ức chế DPP-4 + sulfonylurea; metformin + pioglitazone + sulfonylurea; metformin + (pioglitazone hoặc sulfonylurea hoặc thuốc ức chế DPP-4) + SGLT-2 nếu đáp ứng một số tiêu chí của NICE. điều trị dựa trên insulin bắt chước GLP-1: BMI ≥ 35 kg/m² và có các vấn đề tâm lý hoặc y tế cụ thể khác liên quan đến béo phì hoặc BMI < 35 kg/ m² và việc điều trị bằng insulin sẽ gây ảnh hưởng đáng kể đến công việc hoặc việc giảm cân sẽ có lợi cho họ; chỉ tiếp tục điều trị nếu có sự giảm ít nhất 11 mmol/mol [1,0%] HbA1c và giảm cân ít nhất 3% trọng lượng cơ thể ban đầu trong 6 tháng."
           },
           {
             "type": "paragraph",
-            "text": "insulin và metformin. Về các loại thuốc khác, khuyến cáo của NICE: \"Xem xét lại sự cần thiết tiếp tục sử dụng các liệu pháp hạ đường huyết khác\". NICE khuyến nghị bắt đầu với insulin NPH người (isophane, tác dụng trung bình) dùng trước khi đi ngủ hoặc hai lần mỗi ngày. nhu cầu Ví dụ thực tế: bạn xem xét một bệnh nhân tiểu đường loại 2 đã được chẩn đoán và đang dùng metformin liều tối đa."
+            "text": "Insulin và metformin. Về các loại thuốc khác, khuyến cáo của NICE: \"Xem xét lại sự cần thiết tiếp tục sử dụng các liệu pháp hạ đường huyết khác\". NICE khuyến nghị bắt đầu với insulin NPH người (isophane, tác dụng trung bình) dùng trước khi đi ngủ hoặc hai lần mỗi ngày. nhu cầu Ví dụ thực tế: bạn xem xét một bệnh nhân tiểu đường loại 2 đã được chẩn đoán và đang dùng metformin liều tối đa."
           },
           {
             "type": "paragraph",
@@ -6901,7 +6901,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "liệu pháp corticosteroid Nguyên nhân phụ thuộc ACTH Bệnh Cushing (u tuyến yên tiết ACTH) tiết ACTH lạc chỗ do khối u ác tính U tuyến thượng thận không phụ thuộc ACTH adrenal adenoma Các triệu chứng chung phù hợp với hội chứng Cushing."
+            "text": "Liệu pháp corticosteroid Nguyên nhân phụ thuộc ACTH Bệnh Cushing (u tuyến yên tiết ACTH) tiết ACTH lạc chỗ do khối u ác tính U tuyến thượng thận không phụ thuộc ACTH adrenal adenoma Các triệu chứng chung phù hợp với hội chứng Cushing."
           },
           {
             "type": "paragraph",
@@ -7036,7 +7036,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "propranolol: thuốc này thường được sử dụng khi chẩn đoán để kiểm soát các triệu chứng cường giáp như run tay; carbimazole: ngăn chặn peroxidase tuyến giáp liên kết và iốt hóa các gốc tyrosine trên thyroglobulin làm giảm sản xuất hormone tuyến giáp. Mất bạch cầu hạt là một tác dụng phụ quan trọng cần lưu ý. điều trị bằng iốt phóng xạ Sách giáo khoa Sách giáo khoa năng suất cao"
+            "text": "Propranolol: thuốc này thường được sử dụng khi chẩn đoán để kiểm soát các triệu chứng cường giáp như run tay; carbimazole: ngăn chặn peroxidase tuyến giáp liên kết và iốt hóa các gốc tyrosine trên thyroglobulin làm giảm sản xuất hormone tuyến giáp. Mất bạch cầu hạt là một tác dụng phụ quan trọng cần lưu ý. điều trị bằng iốt phóng xạ Sách giáo khoa Sách giáo khoa năng suất cao"
           },
           {
             "type": "paragraph",
@@ -7075,11 +7075,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "chính: Thyroxine an toàn trong thai kỳ; nồng độ hormone kích thích tuyến giáp trong huyết thanh được đo ở mỗi tam cá nguyệt và 6-8 tuần sau sinh."
+            "text": "Chính: Thyroxine an toàn trong thai kỳ; nồng độ hormone kích thích tuyến giáp trong huyết thanh được đo ở mỗi tam cá nguyệt và 6-8 tuần sau sinh."
           },
           {
             "type": "paragraph",
-            "text": "thai kỳ; việc cho con bú vẫn an toàn khi đang dùng thyroxine."
+            "text": "Thai kỳ; việc cho con bú vẫn an toàn khi đang dùng thyroxine."
           },
           {
             "type": "subheading",
@@ -7236,7 +7236,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "đề xuất là phác đồ tiêm insulin nền-bolus nhiều lần mỗi ngày, thay vì phác đồ insulin hỗn hợp hai lần mỗi ngày. Phác đồ tiêm insulin được lựa chọn cho tất cả người lớn là insulin detemir hai lần mỗi ngày. Insulin glargine hoặc insulin detemir một lần mỗi ngày là một lựa chọn thay thế. Các loại insulin tác dụng nhanh được tiêm trước bữa ăn, thay vì insulin hòa tan tác dụng nhanh của người hoặc động vật, được sử dụng để thay thế insulin trong bữa ăn cho người lớn mắc bệnh tiểu đường loại 1."
+            "text": "Đề xuất là phác đồ tiêm insulin nền-bolus nhiều lần mỗi ngày, thay vì phác đồ insulin hỗn hợp hai lần mỗi ngày. Phác đồ tiêm insulin được lựa chọn cho tất cả người lớn là insulin detemir hai lần mỗi ngày. Insulin glargine hoặc insulin detemir một lần mỗi ngày là một lựa chọn thay thế. Các loại insulin tác dụng nhanh được tiêm trước bữa ăn, thay vì insulin hòa tan tác dụng nhanh của người hoặc động vật, được sử dụng để thay thế insulin trong bữa ăn cho người lớn mắc bệnh tiểu đường loại 1."
           },
           {
             "type": "paragraph",
@@ -7396,7 +7396,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "giờ. Calcitonin (chiết xuất từ cá hồi) cũng can thiệp vào hoạt động của tế bào hủy xương cũng như làm tăng bài tiết canxi qua thận."
+            "text": "Giờ. Calcitonin (chiết xuất từ cá hồi) cũng can thiệp vào hoạt động của tế bào hủy xương cũng như làm tăng bài tiết canxi qua thận."
           },
           {
             "type": "paragraph",
@@ -7408,7 +7408,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "calcitonin - tác dụng nhanh hơn so với bisphosphonates; steroid trong điều trị bệnh sarcoidosis."
+            "text": "Calcitonin - tác dụng nhanh hơn so với bisphosphonates; steroid trong điều trị bệnh sarcoidosis."
           },
           {
             "type": "paragraph",
@@ -7475,7 +7475,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "đều bị mất khoảng 5-8 lít dịch; ban đầu nên sử dụng dung dịch muối đẳng trương, ngay cả khi bệnh nhân bị nhiễm toan nặng. Vui lòng xem ví dụ về chế độ truyền dịch bên dưới. insulin Nên bắt đầu truyền dịch tĩnh mạch với liều 0,1 đơn vị/kg/giờ khi đường huyết < 14 mmol/l. Nên bắt đầu truyền dịch dextrose 10% với tốc độ 125 ml/giờ, kết hợp với dung dịch natri clorua 0,9%. Điều chỉnh rối loạn điện giải: nồng độ kali huyết thanh thường cao khi nhập viện mặc dù tổng lượng kali trong cơ thể thấp; nồng độ này thường giảm nhanh sau khi điều trị bằng insulin, dẫn đến hạ kali máu. Do đó, có thể cần bổ sung kali vào dịch truyền thay thế. Nếu tốc độ truyền kali lớn hơn 20 mmol/giờ thì có thể cần theo dõi tim mạch. Nên tiếp tục sử dụng insulin tác dụng kéo dài, ngừng sử dụng insulin tác dụng ngắn. Dịch Âm lượng 1000ml trong giờ đầu tiên Dung dịch natri clorua 0,9% (1 lít) 0,9% natri clorua 1L với kali clorua 0,9% natri clorua 1L với kali clorua 0,9% natri clorua 1L với kali clorua 0,9% natri clorua 1L với kali clorua 0,9% natri clorua 1L với kali clorua Xin lưu ý rằng việc truyền dịch chậm hơn có thể được chỉ định ở người trẻ tuổi (18-25 tuổi) vì họ có nguy cơ phù não cao hơn. Hướng dẫn về kali của JBDS Nồng độ kali trong 24 giờ đầu (mmol/L) Trên 5,5 Không 3.5-5.5 40 Dưới 3,5 Cần xem xét lại tình trạng bệnh nhân cấp cao vì cần bổ sung kali. Tiêu chuẩn hồi phục DKA được định nghĩa như sau: pH >7,3 và ketone trong máu < 0,6 mmol/L và 1000ml trong 2 ngày tiếp theo giờ 1000ml trong 2 ngày tiếp theo giờ 1000ml trong 4 ngày tiếp theo giờ 1000ml trong 4 ngày tiếp theo giờ 1000ml trong 6 ngày tiếp theo giờ Bổ sung kali tính bằng mmol/L dung dịch truyền bicarbonate > 15,0 mmol/L Các điểm bổ sung Biến chứng Biến chứng có thể xảy ra do chính bệnh nhiễm toan ceton do tiểu đường hoặc do quá"
+            "text": "Đều bị mất khoảng 5-8 lít dịch; ban đầu nên sử dụng dung dịch muối đẳng trương, ngay cả khi bệnh nhân bị nhiễm toan nặng. Vui lòng xem ví dụ về chế độ truyền dịch bên dưới. insulin Nên bắt đầu truyền dịch tĩnh mạch với liều 0,1 đơn vị/kg/giờ khi đường huyết < 14 mmol/l. Nên bắt đầu truyền dịch dextrose 10% với tốc độ 125 ml/giờ, kết hợp với dung dịch natri clorua 0,9%. Điều chỉnh rối loạn điện giải: nồng độ kali huyết thanh thường cao khi nhập viện mặc dù tổng lượng kali trong cơ thể thấp; nồng độ này thường giảm nhanh sau khi điều trị bằng insulin, dẫn đến hạ kali máu. Do đó, có thể cần bổ sung kali vào dịch truyền thay thế. Nếu tốc độ truyền kali lớn hơn 20 mmol/giờ thì có thể cần theo dõi tim mạch. Nên tiếp tục sử dụng insulin tác dụng kéo dài, ngừng sử dụng insulin tác dụng ngắn. Dịch Âm lượng 1000ml trong giờ đầu tiên Dung dịch natri clorua 0,9% (1 lít) 0,9% natri clorua 1L với kali clorua 0,9% natri clorua 1L với kali clorua 0,9% natri clorua 1L với kali clorua 0,9% natri clorua 1L với kali clorua 0,9% natri clorua 1L với kali clorua Xin lưu ý rằng việc truyền dịch chậm hơn có thể được chỉ định ở người trẻ tuổi (18-25 tuổi) vì họ có nguy cơ phù não cao hơn. Hướng dẫn về kali của JBDS Nồng độ kali trong 24 giờ đầu (mmol/L) Trên 5,5 Không 3.5-5.5 40 Dưới 3,5 Cần xem xét lại tình trạng bệnh nhân cấp cao vì cần bổ sung kali. Tiêu chuẩn hồi phục DKA được định nghĩa như sau: pH >7,3 và ketone trong máu < 0,6 mmol/L và 1000ml trong 2 ngày tiếp theo giờ 1000ml trong 2 ngày tiếp theo giờ 1000ml trong 4 ngày tiếp theo giờ 1000ml trong 4 ngày tiếp theo giờ 1000ml trong 6 ngày tiếp theo giờ Bổ sung kali tính bằng mmol/L dung dịch truyền bicarbonate > 15,0 mmol/L Các điểm bổ sung Biến chứng Biến chứng có thể xảy ra do chính bệnh nhiễm toan ceton do tiểu đường hoặc do quá"
           },
           {
             "type": "bullet",
@@ -7790,11 +7790,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "metformin + thuốc ức chế DPP-4 metformin + pioglitazone metformin + sulfonylurea metformin + thuốc ức chế SGLT-2 (nếu đáp ứng tiêu chí NICE) Liệu pháp bậc ba Nếu bệnh nhân không kiểm soát được bệnh bằng liệu pháp kép, thì có thể lựa chọn các phương án sau: metformin Liệu pháp tiếp theo Nếu liệu pháp ba thuốc không hiệu quả hoặc không dung nạp tốt, hãy cân nhắc thay thế một trong các loại thuốc bằng thuốc Thuốc bắt chước GLP-1 chỉ nên được thêm vào liệu pháp insulin dưới sự giám sát của chuyên gia. Bắt đầu dùng insulin + thuốc ức chế DPP-4 + sulfonylurea; metformin + pioglitazone + sulfonylurea; metformin + (pioglitazone hoặc sulfonylurea hoặc thuốc ức chế DPP-4) + SGLT-2 nếu đáp ứng một số tiêu chí của NICE. điều trị dựa trên insulin bắt chước GLP-1: BMI ≥ 35 kg/m² và có các vấn đề tâm lý hoặc y tế cụ thể khác liên quan đến béo phì hoặc BMI < 35 kg/ m² và việc điều trị bằng insulin sẽ gây ảnh hưởng đáng kể đến công việc hoặc việc giảm cân sẽ có lợi cho họ; chỉ tiếp tục điều trị nếu có sự giảm ít nhất 11 mmol/mol [1,0%] HbA1c và giảm cân ít nhất 3% trọng lượng cơ thể ban đầu trong 6 tháng. Ví dụ thực tế: bạn xem Nên tiếp tục sử dụng metformin. Về các loại thuốc khác, khuyến cáo của NICE: \"Xem xét lại sự cần thiết tiếp tục sử dụng các liệu pháp hạ đường huyết khác\". NICE khuyến nghị bắt đầu với insulin NPH người (isophane, tác dụng trung bình) dùng trước khi đi ngủ hoặc hai lần mỗi ngày tùy theo nhu cầu."
+            "text": "Metformin + thuốc ức chế DPP-4 metformin + pioglitazone metformin + sulfonylurea metformin + thuốc ức chế SGLT-2 (nếu đáp ứng tiêu chí NICE) Liệu pháp bậc ba Nếu bệnh nhân không kiểm soát được bệnh bằng liệu pháp kép, thì có thể lựa chọn các phương án sau: metformin Liệu pháp tiếp theo Nếu liệu pháp ba thuốc không hiệu quả hoặc không dung nạp tốt, hãy cân nhắc thay thế một trong các loại thuốc bằng thuốc Thuốc bắt chước GLP-1 chỉ nên được thêm vào liệu pháp insulin dưới sự giám sát của chuyên gia. Bắt đầu dùng insulin + thuốc ức chế DPP-4 + sulfonylurea; metformin + pioglitazone + sulfonylurea; metformin + (pioglitazone hoặc sulfonylurea hoặc thuốc ức chế DPP-4) + SGLT-2 nếu đáp ứng một số tiêu chí của NICE. điều trị dựa trên insulin bắt chước GLP-1: BMI ≥ 35 kg/m² và có các vấn đề tâm lý hoặc y tế cụ thể khác liên quan đến béo phì hoặc BMI < 35 kg/ m² và việc điều trị bằng insulin sẽ gây ảnh hưởng đáng kể đến công việc hoặc việc giảm cân sẽ có lợi cho họ; chỉ tiếp tục điều trị nếu có sự giảm ít nhất 11 mmol/mol [1,0%] HbA1c và giảm cân ít nhất 3% trọng lượng cơ thể ban đầu trong 6 tháng. Ví dụ thực tế: bạn xem Nên tiếp tục sử dụng metformin. Về các loại thuốc khác, khuyến cáo của NICE: \"Xem xét lại sự cần thiết tiếp tục sử dụng các liệu pháp hạ đường huyết khác\". NICE khuyến nghị bắt đầu với insulin NPH người (isophane, tác dụng trung bình) dùng trước khi đi ngủ hoặc hai lần mỗi ngày tùy theo nhu cầu."
           },
           {
             "type": "paragraph",
-            "text": "xét một bệnh nhân tiểu đường loại 2 đã được chẩn đoán và đang dùng metformin liều tối đa. Chỉ số HbA1c của bệnh nhân là 55 mmol/mol (7,2%). Bạn không thêm thuốc khác vì bệnh nhân chưa đạt đến ngưỡng 58 mmol/mol (7,5%). Một bệnh nhân tiểu đường loại 2 khác được phát hiện có chỉ số HbA1c là 62 mmol/mol (7,8%) trong lần khám định kỳ hàng năm. Hiện tại bệnh nhân này đang dùng metformin liều tối đa. Bạn chọn thêm thuốc sulfonylurea. Điều chỉnh yếu tố rủi ro Tăng huyết áp Tuổi dưới 80 năm 140/90 mmHg 135/85 mmHg 150/90 mmHg 145/85 mmHg Tuổi > 80 năm Thuốc chống kết tập tiểu cầu Chất béo Mục tiêu huyết áp giống như đối với bệnh nhân không mắc tiểu đường loại 2. bệnh tiểu đường (xem bảng bên dưới) Thuốc ức chế men chuyển ACE hoặc thuốc chẹn thụ thể angiotensin II (ARB) là lựa chọn điều trị đầu tiên."
+            "text": "Xét một bệnh nhân tiểu đường loại 2 đã được chẩn đoán và đang dùng metformin liều tối đa. Chỉ số HbA1c của bệnh nhân là 55 mmol/mol (7,2%). Bạn không thêm thuốc khác vì bệnh nhân chưa đạt đến ngưỡng 58 mmol/mol (7,5%). Một bệnh nhân tiểu đường loại 2 khác được phát hiện có chỉ số HbA1c là 62 mmol/mol (7,8%) trong lần khám định kỳ hàng năm. Hiện tại bệnh nhân này đang dùng metformin liều tối đa. Bạn chọn thêm thuốc sulfonylurea. Điều chỉnh yếu tố rủi ro Tăng huyết áp Tuổi dưới 80 năm 140/90 mmHg 135/85 mmHg 150/90 mmHg 145/85 mmHg Tuổi > 80 năm Thuốc chống kết tập tiểu cầu Chất béo Mục tiêu huyết áp giống như đối với bệnh nhân không mắc tiểu đường loại 2. bệnh tiểu đường (xem bảng bên dưới) Thuốc ức chế men chuyển ACE hoặc thuốc chẹn thụ thể angiotensin II (ARB) là lựa chọn điều trị đầu tiên."
           }
         ]
       },
@@ -8160,7 +8160,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "testosterone và gonadotropin có thể giúp tăng sản xuất tinh trùng nếu muốn có con sau này trong cuộc sống. Sách giáo khoa Sách giáo khoa năng suất cao Sách giáo khoa mở rộng Phương tiện truyền thông"
+            "text": "Testosterone và gonadotropin có thể giúp tăng sản xuất tinh trùng nếu muốn có con sau này trong cuộc sống. Sách giáo khoa Sách giáo khoa năng suất cao Sách giáo khoa mở rộng Phương tiện truyền thông"
           },
           {
             "type": "paragraph",
@@ -8311,7 +8311,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "gia, việc chẩn đoán CAH được thực hiện bằng cách sàng lọc trẻ sơ sinh, tìm kiếm nồng độ 17-hydroxyprogesterone (17OHP) trong huyết thanh tăng cao. Tuy nhiên, phương pháp này chưa được thực hiện ở Anh; xét nghiệm kích thích ACTH được sử dụng để xác nhận chẩn đoán."
+            "text": "Gia, việc chẩn đoán CAH được thực hiện bằng cách sàng lọc trẻ sơ sinh, tìm kiếm nồng độ 17-hydroxyprogesterone (17OHP) trong huyết thanh tăng cao. Tuy nhiên, phương pháp này chưa được thực hiện ở Anh; xét nghiệm kích thích ACTH được sử dụng để xác nhận chẩn đoán."
           },
           {
             "type": "paragraph",
@@ -8402,7 +8402,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "chỉ số BMI > 30 kg/m², tiền sử sinh con to (cân nặng từ 4,5 kg trở lên), tiền sử tiểu đường thai kỳ. Để sàng lọc tiểu đường thai kỳ, xét nghiệm Ngưỡng chẩn đoán bệnh tiểu đường thai kỳ Quản lý bệnh tiểu đường thai kỳ: Phụ nữ mới được người thân ruột thịt mắc bệnh tiểu đường, gia đình có tỷ lệ mắc bệnh tiểu đường cao (người Nam Á, người da đen). (Vùng Caribe và Trung Đông) thai chết lưu không rõ nguyên nhân trong lần mang thai trước dung nạp glucose đường uống (OGTT) là xét nghiệm được lựa chọn cho phụ nữ đã từng bị tiểu đường thai kỳ: nên thực hiện OGTT càng sớm càng tốt sau khi đăng ký khám thai và vào tuần thứ 24-28 nếu kết quả xét nghiệm lần đầu bình thường."
+            "text": "Chỉ số BMI > 30 kg/m², tiền sử sinh con to (cân nặng từ 4,5 kg trở lên), tiền sử tiểu đường thai kỳ. Để sàng lọc tiểu đường thai kỳ, xét nghiệm Ngưỡng chẩn đoán bệnh tiểu đường thai kỳ Quản lý bệnh tiểu đường thai kỳ: Phụ nữ mới được người thân ruột thịt mắc bệnh tiểu đường, gia đình có tỷ lệ mắc bệnh tiểu đường cao (người Nam Á, người da đen). (Vùng Caribe và Trung Đông) thai chết lưu không rõ nguyên nhân trong lần mang thai trước dung nạp glucose đường uống (OGTT) là xét nghiệm được lựa chọn cho phụ nữ đã từng bị tiểu đường thai kỳ: nên thực hiện OGTT càng sớm càng tốt sau khi đăng ký khám thai và vào tuần thứ 24-28 nếu kết quả xét nghiệm lần đầu bình thường."
           },
           {
             "type": "paragraph",
@@ -8414,7 +8414,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "chẩn đoán mắc bệnh nên được khám tại phòng khám phối hợp tiểu đường và chăm sóc trước sinh trong vòng một tuần. Phụ nữ nên được hướng dẫn về cách tự theo dõi lượng đường trong máu, tư vấn về chế độ ăn uống (bao gồm ăn các thực phẩm có chỉ số đường huyết thấp) và tập thể dục nếu mức đường huyết lúc đói < 7 mmol/lít. Nên thử nghiệm chế độ ăn uống và tập thể dục. Nếu mục tiêu kiểm soát đường huyết không đạt được trong vòng 1-2 tuần sau khi thay đổi chế độ ăn/tập thể dục, nên bắt đầu dùng metformin. Nếu vẫn không đạt được mục tiêu, cần bổ sung insulin vào liệu trình kết hợp chế độ ăn/tập thể dục/metformin. Bệnh tiểu đường thai kỳ được điều trị bằng insulin tác dụng ngắn, chứ không phải insulin tác dụng dài. Nếu tại thời điểm chẩn đoán, mức đường huyết lúc đói >= 7 mmol/l thì nên bắt đầu điều trị bằng insulin. Nếu nồng độ glucose trong huyết tương nằm trong khoảng 6-6,9 mmol/l, và có dấu hiệu biến chứng như thai to hoặc đa ối, Quản lý bệnh tiểu đường sẵn có Các mục tiêu tự theo dõi sức khỏe cho phụ nữ mang thai (tiểu đường trước khi sinh và tiểu đường thai kỳ) Thời gian Mục tiêu 5,3 mmol/l Nhịn ăn 1 giờ sau bữa ăn 7,8 mmol/l, hoặc: 2 giờ sau bữa ăn 6,4 mmol/l Q Nên cung cấp insulin. Chỉ nên kê toa glibenclamide cho những phụ nữ không thể những người dung nạp metformin hoặc những người không đạt được mục tiêu kiểm soát đường huyết dùng metformin nhưng từ chối điều trị bằng insulin."
+            "text": "Chẩn đoán mắc bệnh nên được khám tại phòng khám phối hợp tiểu đường và chăm sóc trước sinh trong vòng một tuần. Phụ nữ nên được hướng dẫn về cách tự theo dõi lượng đường trong máu, tư vấn về chế độ ăn uống (bao gồm ăn các thực phẩm có chỉ số đường huyết thấp) và tập thể dục nếu mức đường huyết lúc đói < 7 mmol/lít. Nên thử nghiệm chế độ ăn uống và tập thể dục. Nếu mục tiêu kiểm soát đường huyết không đạt được trong vòng 1-2 tuần sau khi thay đổi chế độ ăn/tập thể dục, nên bắt đầu dùng metformin. Nếu vẫn không đạt được mục tiêu, cần bổ sung insulin vào liệu trình kết hợp chế độ ăn/tập thể dục/metformin. Bệnh tiểu đường thai kỳ được điều trị bằng insulin tác dụng ngắn, chứ không phải insulin tác dụng dài. Nếu tại thời điểm chẩn đoán, mức đường huyết lúc đói >= 7 mmol/l thì nên bắt đầu điều trị bằng insulin. Nếu nồng độ glucose trong huyết tương nằm trong khoảng 6-6,9 mmol/l, và có dấu hiệu biến chứng như thai to hoặc đa ối, Quản lý bệnh tiểu đường sẵn có Các mục tiêu tự theo dõi sức khỏe cho phụ nữ mang thai (tiểu đường trước khi sinh và tiểu đường thai kỳ) Thời gian Mục tiêu 5,3 mmol/l Nhịn ăn 1 giờ sau bữa ăn 7,8 mmol/l, hoặc: 2 giờ sau bữa ăn 6,4 mmol/l Q Nên cung cấp insulin. Chỉ nên kê toa glibenclamide cho những phụ nữ không thể những người dung nạp metformin hoặc những người không đạt được mục tiêu kiểm soát đường huyết dùng metformin nhưng từ chối điều trị bằng insulin."
           },
           {
             "type": "paragraph",
@@ -8544,15 +8544,15 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "metformin + thuốc ức chế DPP-4 metformin + pioglitazone Nếu bệnh nhân có nguy cơ mắc bệnh tim mạch, đã mắc bệnh tim mạch hoặc suy tim mãn tính: Liệu pháp đơn trị SGLT-2 Nếu bệnh nhân không có nguy cơ mắc bệnh tim mạch, bệnh tim mạch đã được chẩn đoán hoặc suy tim mãn tính:"
+            "text": "Metformin + thuốc ức chế DPP-4 metformin + pioglitazone Nếu bệnh nhân có nguy cơ mắc bệnh tim mạch, đã mắc bệnh tim mạch hoặc suy tim mãn tính: Liệu pháp đơn trị SGLT-2 Nếu bệnh nhân không có nguy cơ mắc bệnh tim mạch, bệnh tim mạch đã được chẩn đoán hoặc suy tim mãn tính:"
           },
           {
             "type": "paragraph",
-            "text": "metformin + sulfonylurea; metformin + thuốc ức chế SGLT-2 (nếu đáp ứng tiêu chí NICE) Liệu pháp bậc ba Nếu bệnh nhân không kiểm soát được bệnh bằng liệu pháp kép, thì có thể lựa chọn các phương án sau: metformin Liệu pháp tiếp theo Nếu liệu pháp ba thuốc không hiệu quả hoặc không dung nạp tốt, hãy cân nhắc thay thế một trong các loại thuốc bằng thuốc Thuốc bắt chước GLP-1 chỉ nên được thêm vào liệu pháp insulin dưới sự giám sát của chuyên gia. Nên tiếp tục sử Ví dụ thực tế + thuốc ức chế DPP-4 + sulfonylurea; metformin + pioglitazone + sulfonylurea; metformin + (pioglitazone hoặc sulfonylurea hoặc thuốc ức chế DPP-4) + SGLT-2 nếu đáp ứng một số tiêu chí của NICE. điều trị dựa trên insulin bắt chước GLP-1: BMI ≥ 35 kg/m² và có các vấn đề tâm lý hoặc y tế cụ thể khác liên quan đến béo phì hoặc BMI < 35 kg/ m² và việc điều trị bằng insulin sẽ gây ảnh hưởng đáng kể đến công việc hoặc việc giảm cân sẽ có lợi cho họ; chỉ tiếp tục điều trị nếu có sự giảm ít nhất 11 mmol/mol [1,0%] HbA1c và giảm cân ít nhất 3% trọng lượng cơ thể ban đầu trong 6 tháng."
+            "text": "Metformin + sulfonylurea; metformin + thuốc ức chế SGLT-2 (nếu đáp ứng tiêu chí NICE) Liệu pháp bậc ba Nếu bệnh nhân không kiểm soát được bệnh bằng liệu pháp kép, thì có thể lựa chọn các phương án sau: metformin Liệu pháp tiếp theo Nếu liệu pháp ba thuốc không hiệu quả hoặc không dung nạp tốt, hãy cân nhắc thay thế một trong các loại thuốc bằng thuốc Thuốc bắt chước GLP-1 chỉ nên được thêm vào liệu pháp insulin dưới sự giám sát của chuyên gia. Nên tiếp tục sử Ví dụ thực tế + thuốc ức chế DPP-4 + sulfonylurea; metformin + pioglitazone + sulfonylurea; metformin + (pioglitazone hoặc sulfonylurea hoặc thuốc ức chế DPP-4) + SGLT-2 nếu đáp ứng một số tiêu chí của NICE. điều trị dựa trên insulin bắt chước GLP-1: BMI ≥ 35 kg/m² và có các vấn đề tâm lý hoặc y tế cụ thể khác liên quan đến béo phì hoặc BMI < 35 kg/ m² và việc điều trị bằng insulin sẽ gây ảnh hưởng đáng kể đến công việc hoặc việc giảm cân sẽ có lợi cho họ; chỉ tiếp tục điều trị nếu có sự giảm ít nhất 11 mmol/mol [1,0%] HbA1c và giảm cân ít nhất 3% trọng lượng cơ thể ban đầu trong 6 tháng."
           },
           {
             "type": "paragraph",
-            "text": "dụng insulin và metformin. Về các loại thuốc khác, khuyến cáo của NICE: \"Xem xét lại sự cần thiết tiếp tục sử dụng các liệu pháp hạ đường huyết khác\". NICE khuyến nghị bắt đầu với insulin NPH người (isophane, tác dụng trung bình) dùng trước khi đi ngủ hoặc hai lần mỗi ngày tùy theo nhu cầu."
+            "text": "Dụng insulin và metformin. Về các loại thuốc khác, khuyến cáo của NICE: \"Xem xét lại sự cần thiết tiếp tục sử dụng các liệu pháp hạ đường huyết khác\". NICE khuyến nghị bắt đầu với insulin NPH người (isophane, tác dụng trung bình) dùng trước khi đi ngủ hoặc hai lần mỗi ngày tùy theo nhu cầu."
           },
           {
             "type": "paragraph",
@@ -8781,7 +8781,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "natri huyết thanh tăng, điều này củng cố chẩn đoán hạ natri máu do giảm thể tích tuần hoàn. Nếu nồng độ natri huyết thanh giảm, một chẩn đoán khác như hội chứng tiết hormone chống bài niệu không thích hợp (SIADH) có thể xảy ra."
+            "text": "Natri huyết thanh tăng, điều này củng cố chẩn đoán hạ natri máu do giảm thể tích tuần hoàn. Nếu nồng độ natri huyết thanh giảm, một chẩn đoán khác như hội chứng tiết hormone chống bài niệu không thích hợp (SIADH) có thể xảy ra."
           },
           {
             "type": "paragraph",
@@ -8805,7 +8805,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "hiện tượng chết tế bào theo chương trình (apoptosis) của tế bào thần kinh đệm (và có thể cả tế bào oligodendrocyte). Tế bào thần kinh đệm và tế bào oligodendrocyte (các tế bào của hệ thống tế bào thần kinh đệm) rất quan trọng cho quá trình myelin hóa bình thường."
+            "text": "Hiện tượng chết tế bào theo chương trình (apoptosis) của tế bào thần kinh đệm (và có thể cả tế bào oligodendrocyte). Tế bào thần kinh đệm và tế bào oligodendrocyte (các tế bào của hệ thống tế bào thần kinh đệm) rất quan trọng cho quá trình myelin hóa bình thường."
           }
         ]
       },
@@ -8951,7 +8951,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "testosterone 4,8 nmol/l (giới hạn trên của mức bình thường là 2,1 nmol/l) Tỷ lệ LH:FSH 2.1 đường huyết lúc đói 5,0 mmol/l fasting glucose 5.0 mmol/l Mối quan tâm chính của cô ấy là chứng rậm lông."
+            "text": "Testosterone 4,8 nmol/l (giới hạn trên của mức bình thường là 2,1 nmol/l) Tỷ lệ LH:FSH 2.1 đường huyết lúc đói 5,0 mmol/l fasting glucose 5.0 mmol/l Mối quan tâm chính của cô ấy là chứng rậm lông."
           },
           {
             "type": "paragraph",
@@ -8963,7 +8963,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "testosterone 4,8 nmol/l (giới hạn trên của mức bình thường là 2,1 nmol/l) Tỷ lệ LH:FSH 2.1 đường huyết lúc đói 5,0 mmol/l fasting glucose 5.0 mmol/l Mối quan tâm chính của cô ấy là chứng rậm lông."
+            "text": "Testosterone 4,8 nmol/l (giới hạn trên của mức bình thường là 2,1 nmol/l) Tỷ lệ LH:FSH 2.1 đường huyết lúc đói 5,0 mmol/l fasting glucose 5.0 mmol/l Mối quan tâm chính của cô ấy là chứng rậm lông."
           },
           {
             "type": "paragraph",
@@ -9066,11 +9066,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "quang trong ít nhất 3 ngày trước khi tiến hành điều trị ban đầu, khám âm đạo để loại trừ sa tạng chậu và kiểm tra khả năng co thắt cơ sàn chậu tự nguyện (bài tập Kegel), xét nghiệm nước tiểu bằng que thử và nuôi cấy vi khuẩn. Các xét nghiệm niệu động học không bắt buộc thường quy trước khi bắt đầu điều trị bảo tồn ban đầu cho chứng tiểu không tự chủ, nhưng có thể được xem xét nếu chẩn đoán không chắc chắn, nghi ngờ tiểu không tự chủ hỗn hợp hoặc có kế hoạch phẫu thuật."
+            "text": "Quang trong ít nhất 3 ngày trước khi tiến hành điều trị ban đầu, khám âm đạo để loại trừ sa tạng chậu và kiểm tra khả năng co thắt cơ sàn chậu tự nguyện (bài tập Kegel), xét nghiệm nước tiểu bằng que thử và nuôi cấy vi khuẩn. Các xét nghiệm niệu động học không bắt buộc thường quy trước khi bắt đầu điều trị bảo tồn ban đầu cho chứng tiểu không tự chủ, nhưng có thể được xem xét nếu chẩn đoán không chắc chắn, nghi ngờ tiểu không tự chủ hỗn hợp hoặc có kế hoạch phẫu thuật."
           },
           {
             "type": "paragraph",
-            "text": "chứng chủ yếu: tập luyện bàng quang (kéo dài tối thiểu 6 tuần, mục đích là tăng dần khoảng thời gian giữa các lần đi tiểu); thuốc ổn định bàng quang: thuốc kháng cholinergic là lựa chọn hàng đầu. NICE khuyến nghị sử dụng oxybutynin (dạng phóng thích tức thì), tolterodine (dạng phóng thích tức thì) hoặc darifenacin (dạng uống một lần mỗi ngày); tránh sử dụng oxybutynin dạng phóng thích tức thì ở phụ nữ lớn tuổi yếu ớt; solifenacin là một thuốc kháng cholinergic thay thế; mirabegron (một chất chủ vận beta-3) có thể hữu ích nếu có lo ngại về tác dụng phụ kháng cholinergic ở bệnh nhân cao tuổi yếu ớt."
+            "text": "Chứng chủ yếu: tập luyện bàng quang (kéo dài tối thiểu 6 tuần, mục đích là tăng dần khoảng thời gian giữa các lần đi tiểu); thuốc ổn định bàng quang: thuốc kháng cholinergic là lựa chọn hàng đầu. NICE khuyến nghị sử dụng oxybutynin (dạng phóng thích tức thì), tolterodine (dạng phóng thích tức thì) hoặc darifenacin (dạng uống một lần mỗi ngày); tránh sử dụng oxybutynin dạng phóng thích tức thì ở phụ nữ lớn tuổi yếu ớt; solifenacin là một thuốc kháng cholinergic thay thế; mirabegron (một chất chủ vận beta-3) có thể hữu ích nếu có lo ngại về tác dụng phụ kháng cholinergic ở bệnh nhân cao tuổi yếu ớt."
           },
           {
             "type": "paragraph",
@@ -9137,7 +9137,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "hợp insulin tác dụng trung bình với insulin tác dụng nhanh hoặc insulin hòa tan. Novomix 30: 30% insulin aspart (tác dụng nhanh), 70% insulin aspart protamine (tác dụng trung bình) Humalog Mix25: 25% insulin lispro (tác dụng nhanh), 75% insulin lispro protamine (tác dụng trung bình); Humalog Mix50: 50% insulin lispro, 50% insulin lispro protamine Humulin M3: insulin isophane hai pha (người, prb) - 30% hòa tan (tác dụng ngắn), 70% isophane (tác dụng trung bình) Insuman Comb 15: insulin isophane hai pha (người, prb) - 30% hòa tan (tác dụng ngắn), 70% isophane (tác dụng trung bình) Điều quan trọng là phải luân phiên vị trí tiêm để ngăn ngừa chứng loạn dưỡng mỡ. Có sẵn máy bơm insulin ('truyền insulin dưới da liên tục') cung cấp liều insulin nền liên tục và liều bổ sung do bệnh nhân tự kích hoạt vào giờ ăn."
+            "text": "Hợp insulin tác dụng trung bình với insulin tác dụng nhanh hoặc insulin hòa tan. Novomix 30: 30% insulin aspart (tác dụng nhanh), 70% insulin aspart protamine (tác dụng trung bình) Humalog Mix25: 25% insulin lispro (tác dụng nhanh), 75% insulin lispro protamine (tác dụng trung bình); Humalog Mix50: 50% insulin lispro, 50% insulin lispro protamine Humulin M3: insulin isophane hai pha (người, prb) - 30% hòa tan (tác dụng ngắn), 70% isophane (tác dụng trung bình) Insuman Comb 15: insulin isophane hai pha (người, prb) - 30% hòa tan (tác dụng ngắn), 70% isophane (tác dụng trung bình) Điều quan trọng là phải luân phiên vị trí tiêm để ngăn ngừa chứng loạn dưỡng mỡ. Có sẵn máy bơm insulin ('truyền insulin dưới da liên tục') cung cấp liều insulin nền liên tục và liều bổ sung do bệnh nhân tự kích hoạt vào giờ ăn."
           },
           {
             "type": "paragraph",
@@ -9220,7 +9220,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "người ta cho rằng nó do phản ứng tự miễn dịch chống lại một kháng nguyên tự thân, có thể là thụ thể TSH viêm vùng hốc mắt."
+            "text": "Người ta cho rằng nó do phản ứng tự miễn dịch chống lại một kháng nguyên tự thân, có thể là thụ thể TSH viêm vùng hốc mắt."
           },
           {
             "type": "paragraph",
@@ -9240,7 +9240,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "giác, một trong những biến chứng nghiêm trọng nhất của bệnh lý mắt do tuyến giáp, xảy ra khi các cơ vận nhãn phì đại chèn ép dây thần kinh thị giác ở đỉnh hốc mắt gây giảm thị lực, rối loạn nhận biết màu sắc và khiếm khuyết thị trường. Cần can thiệp y tế khẩn cấp để ngăn ngừa mất thị lực vĩnh viễn."
+            "text": "Giác, một trong những biến chứng nghiêm trọng nhất của bệnh lý mắt do tuyến giáp, xảy ra khi các cơ vận nhãn phì đại chèn ép dây thần kinh thị giác ở đỉnh hốc mắt gây giảm thị lực, rối loạn nhận biết màu sắc và khiếm khuyết thị trường. Cần can thiệp y tế khẩn cấp để ngăn ngừa mất thị lực vĩnh viễn."
           },
           {
             "type": "paragraph",
@@ -9248,7 +9248,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "không rõ nguyên nhân; nhận thấy sự thay đổi về cường độ hoặc chất lượng màu sắc ở một hoặc cả hai mắt."
+            "text": "Không rõ nguyên nhân; nhận thấy sự thay đổi về cường độ hoặc chất lượng màu sắc ở một hoặc cả hai mắt."
           },
           {
             "type": "paragraph",
@@ -9341,15 +9341,15 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "metformin + thuốc ức chế DPP-4 metformin + pioglitazone metformin + sulfonylurea metformin + thuốc ức chế SGLT-2 (nếu đáp ứng tiêu chí NICE) Liệu pháp bậc ba Nếu bệnh nhân không kiểm soát được bệnh bằng liệu pháp kép, thì có thể lựa chọn các phương án sau: metformin Liệu pháp tiếp theo + thuốc ức chế DPP-4 + sulfonylurea; metformin + pioglitazone + sulfonylurea; metformin + (pioglitazone hoặc sulfonylurea hoặc thuốc ức chế DPP-4) + SGLT-2 nếu đáp ứng một số tiêu chí của NICE. điều trị dựa trên insulin Nếu liệu pháp ba thuốc không hiệu quả hoặc không dung nạp tốt, hãy cân nhắc thay thế một trong các loại thuốc bằng thuốc bắt chước Thuốc bắt chước GLP-1 chỉ nên được thêm vào liệu pháp insulin dưới sự giám sát của chuyên gia. Nên tiếp tục sử dụng Ví dụ thực tế: bạn xem GLP-1: BMI ≥ 35 kg/m² và có các vấn đề tâm lý hoặc y tế cụ thể khác liên quan đến béo phì hoặc BMI < 35 kg/m² và việc điều trị bằng insulin sẽ gây ảnh hưởng đáng kể đến công việc hoặc việc giảm cân sẽ có lợi cho họ; chỉ tiếp tục điều trị nếu có sự giảm ít nhất 11 mmol/mol [1,0%] HbA1c và giảm cân ít nhất 3% trọng lượng cơ thể ban đầu trong 6 tháng."
+            "text": "Metformin + thuốc ức chế DPP-4 metformin + pioglitazone metformin + sulfonylurea metformin + thuốc ức chế SGLT-2 (nếu đáp ứng tiêu chí NICE) Liệu pháp bậc ba Nếu bệnh nhân không kiểm soát được bệnh bằng liệu pháp kép, thì có thể lựa chọn các phương án sau: metformin Liệu pháp tiếp theo + thuốc ức chế DPP-4 + sulfonylurea; metformin + pioglitazone + sulfonylurea; metformin + (pioglitazone hoặc sulfonylurea hoặc thuốc ức chế DPP-4) + SGLT-2 nếu đáp ứng một số tiêu chí của NICE. điều trị dựa trên insulin Nếu liệu pháp ba thuốc không hiệu quả hoặc không dung nạp tốt, hãy cân nhắc thay thế một trong các loại thuốc bằng thuốc bắt chước Thuốc bắt chước GLP-1 chỉ nên được thêm vào liệu pháp insulin dưới sự giám sát của chuyên gia. Nên tiếp tục sử dụng Ví dụ thực tế: bạn xem GLP-1: BMI ≥ 35 kg/m² và có các vấn đề tâm lý hoặc y tế cụ thể khác liên quan đến béo phì hoặc BMI < 35 kg/m² và việc điều trị bằng insulin sẽ gây ảnh hưởng đáng kể đến công việc hoặc việc giảm cân sẽ có lợi cho họ; chỉ tiếp tục điều trị nếu có sự giảm ít nhất 11 mmol/mol [1,0%] HbA1c và giảm cân ít nhất 3% trọng lượng cơ thể ban đầu trong 6 tháng."
           },
           {
             "type": "paragraph",
-            "text": "insulin và metformin. Về các loại thuốc khác, khuyến cáo của NICE: \"Xem xét lại sự cần thiết tiếp tục sử dụng các liệu pháp hạ đường huyết khác\". NICE khuyến nghị bắt đầu với insulin NPH người (isophane, tác dụng trung bình) dùng trước khi đi ngủ hoặc hai lần mỗi ngày tùy theo nhu cầu."
+            "text": "Insulin và metformin. Về các loại thuốc khác, khuyến cáo của NICE: \"Xem xét lại sự cần thiết tiếp tục sử dụng các liệu pháp hạ đường huyết khác\". NICE khuyến nghị bắt đầu với insulin NPH người (isophane, tác dụng trung bình) dùng trước khi đi ngủ hoặc hai lần mỗi ngày tùy theo nhu cầu."
           },
           {
             "type": "paragraph",
-            "text": "xét một bệnh nhân tiểu đường loại 2 đã được chẩn đoán và đang dùng metformin liều tối đa. Chỉ số HbA1c của bệnh nhân là 55 mmol/mol (7,2%). Bạn không thêm thuốc khác vì bệnh nhân chưa đạt đến ngưỡng 58 mmol/mol (7,5%). Một bệnh nhân tiểu đường loại 2 khác được phát hiện có chỉ số HbA1c là 62 mmol/mol (7,8%) trong lần khám định kỳ hàng năm. Hiện tại bệnh nhân này đang dùng metformin liều tối đa. Bạn chọn thêm thuốc sulfonylurea. Điều chỉnh yếu tố rủi ro Mục tiêu huyết áp đối với bệnh tăng huyết áp cũng giống như đối với bệnh nhân không mắc bệnh tiểu đường loại 2 (xem bảng bên dưới)."
+            "text": "Xét một bệnh nhân tiểu đường loại 2 đã được chẩn đoán và đang dùng metformin liều tối đa. Chỉ số HbA1c của bệnh nhân là 55 mmol/mol (7,2%). Bạn không thêm thuốc khác vì bệnh nhân chưa đạt đến ngưỡng 58 mmol/mol (7,5%). Một bệnh nhân tiểu đường loại 2 khác được phát hiện có chỉ số HbA1c là 62 mmol/mol (7,8%) trong lần khám định kỳ hàng năm. Hiện tại bệnh nhân này đang dùng metformin liều tối đa. Bạn chọn thêm thuốc sulfonylurea. Điều chỉnh yếu tố rủi ro Mục tiêu huyết áp đối với bệnh tăng huyết áp cũng giống như đối với bệnh nhân không mắc bệnh tiểu đường loại 2 (xem bảng bên dưới)."
           },
           {
             "type": "paragraph",
@@ -9488,11 +9488,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "nhớt máu (có thể dẫn đến nhồi máu cơ tim, đột quỵ và huyết khối động mạch ngoại biên) + Không nên dùng thuốc này trừ khi lượng đường trong máu ngừng giảm trong khi truyền dịch tĩnh mạch. Phòng ngừa huyết khối tĩnh mạch: bệnh nhân có nguy cơ bị huyết khối do độ nhớt máu cao."
+            "text": "Nhớt máu (có thể dẫn đến nhồi máu cơ tim, đột quỵ và huyết khối động mạch ngoại biên) + Không nên dùng thuốc này trừ khi lượng đường trong máu ngừng giảm trong khi truyền dịch tĩnh mạch. Phòng ngừa huyết khối tĩnh mạch: bệnh nhân có nguy cơ bị huyết khối do độ nhớt máu cao."
           },
           {
             "type": "paragraph",
-            "text": "chẳng hạn như nhồi máu cơ tim, đột quỵ."
+            "text": "Chẳng hạn như nhồi máu cơ tim, đột quỵ."
           }
         ]
       },
@@ -9543,7 +9543,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "gia, việc chẩn đoán CAH được thực hiện bằng cách sàng lọc trẻ sơ sinh, tìm kiếm nồng độ 17-hydroxyprogesterone (17OHP) trong huyết thanh tăng cao. Tuy nhiên, phương pháp này chưa được thực hiện ở Anh; xét nghiệm kích thích ACTH được sử dụng để xác nhận chẩn đoán."
+            "text": "Gia, việc chẩn đoán CAH được thực hiện bằng cách sàng lọc trẻ sơ sinh, tìm kiếm nồng độ 17-hydroxyprogesterone (17OHP) trong huyết thanh tăng cao. Tuy nhiên, phương pháp này chưa được thực hiện ở Anh; xét nghiệm kích thích ACTH được sử dụng để xác nhận chẩn đoán."
           },
           {
             "type": "paragraph",
@@ -9610,7 +9610,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "thai chết lưu không rõ nguyên nhân trong lần mang thai trước Để sàng lọc tiểu đường thai kỳ, xét nghiệm Ngưỡng chẩn đoán bệnh tiểu đường thai kỳ Quản lý bệnh tiểu đường thai kỳ: Phụ nữ mới được dung nạp glucose đường uống (OGTT) là xét nghiệm được lựa chọn cho phụ nữ đã từng bị tiểu đường thai kỳ: nên thực hiện OGTT càng sớm càng tốt sau khi đăng ký khám thai và vào tuần thứ 24-28 nếu kết quả xét nghiệm lần đầu bình thường. NICE cũng khuyến nghị rằng việc tự theo dõi đường huyết sớm là một lựa chọn thay thế cho OGTT; phụ nữ có bất kỳ yếu tố nguy cơ nào khác nên được đề nghị làm OGTT vào tuần thứ 24-28."
+            "text": "Thai chết lưu không rõ nguyên nhân trong lần mang thai trước Để sàng lọc tiểu đường thai kỳ, xét nghiệm Ngưỡng chẩn đoán bệnh tiểu đường thai kỳ Quản lý bệnh tiểu đường thai kỳ: Phụ nữ mới được dung nạp glucose đường uống (OGTT) là xét nghiệm được lựa chọn cho phụ nữ đã từng bị tiểu đường thai kỳ: nên thực hiện OGTT càng sớm càng tốt sau khi đăng ký khám thai và vào tuần thứ 24-28 nếu kết quả xét nghiệm lần đầu bình thường. NICE cũng khuyến nghị rằng việc tự theo dõi đường huyết sớm là một lựa chọn thay thế cho OGTT; phụ nữ có bất kỳ yếu tố nguy cơ nào khác nên được đề nghị làm OGTT vào tuần thứ 24-28."
           },
           {
             "type": "paragraph",
@@ -9618,11 +9618,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "chẩn đoán mắc bệnh nên được khám tại phòng khám phối hợp tiểu đường và chăm sóc trước sinh trong vòng một tuần. Phụ nữ nên được hướng dẫn về cách tự theo dõi lượng đường trong máu, tư vấn về chế độ ăn uống (bao gồm ăn các thực phẩm có chỉ số đường huyết thấp) và tập thể dục nếu mức đường huyết lúc đói < 7 mmol/lít. Nên thử nghiệm chế độ ăn uống và tập thể dục. Nếu mục tiêu kiểm soát đường huyết không đạt được trong vòng 1-2 tuần sau khi thay đổi chế độ ăn/tập thể dục, nên bắt đầu dùng metformin. Nếu vẫn không đạt được mục tiêu, cần bổ sung insulin vào liệu trình kết hợp chế độ ăn/tập thể dục/metformin. Bệnh tiểu đường thai kỳ được điều trị bằng insulin tác dụng ngắn, chứ không phải insulin tác dụng dài. Nếu tại thời điểm chẩn đoán, mức đường huyết lúc đói >= 7 mmol/l thì nên bắt đầu điều trị bằng insulin. Nếu nồng độ glucose trong huyết tương nằm trong khoảng 6-6,9 mmol/l, và có dấu hiệu biến chứng như thai to hoặc đa ối, nên chỉ định insulin. Glibenclamide chỉ nên được chỉ định cho những phụ nữ không dung nạp metformin hoặc những người không đạt được mục tiêu kiểm soát glucose."
+            "text": "Chẩn đoán mắc bệnh nên được khám tại phòng khám phối hợp tiểu đường và chăm sóc trước sinh trong vòng một tuần. Phụ nữ nên được hướng dẫn về cách tự theo dõi lượng đường trong máu, tư vấn về chế độ ăn uống (bao gồm ăn các thực phẩm có chỉ số đường huyết thấp) và tập thể dục nếu mức đường huyết lúc đói < 7 mmol/lít. Nên thử nghiệm chế độ ăn uống và tập thể dục. Nếu mục tiêu kiểm soát đường huyết không đạt được trong vòng 1-2 tuần sau khi thay đổi chế độ ăn/tập thể dục, nên bắt đầu dùng metformin. Nếu vẫn không đạt được mục tiêu, cần bổ sung insulin vào liệu trình kết hợp chế độ ăn/tập thể dục/metformin. Bệnh tiểu đường thai kỳ được điều trị bằng insulin tác dụng ngắn, chứ không phải insulin tác dụng dài. Nếu tại thời điểm chẩn đoán, mức đường huyết lúc đói >= 7 mmol/l thì nên bắt đầu điều trị bằng insulin. Nếu nồng độ glucose trong huyết tương nằm trong khoảng 6-6,9 mmol/l, và có dấu hiệu biến chứng như thai to hoặc đa ối, nên chỉ định insulin. Glibenclamide chỉ nên được chỉ định cho những phụ nữ không dung nạp metformin hoặc những người không đạt được mục tiêu kiểm soát glucose."
           },
           {
             "type": "paragraph",
-            "text": "dùng metformin nhưng từ chối điều trị bằng insulin. Quản lý bệnh tiểu đường sẵn có Các mục tiêu tự theo dõi sức khỏe cho phụ nữ mang thai (tiểu đường trước khi sinh và tiểu đường thai kỳ) Thời gian Mục tiêu 5,3 mmol/l Nhịn ăn 1 giờ sau bữa ăn 7,8 mmol/l, hoặc: 2 giờ sau bữa ăn 6,4 mmol/l Giảm cân cho phụ nữ có chỉ số BMI > 27 kg/m² Ngừng sử dụng các thuốc hạ đường huyết đường uống, ngoại trừ metformin, và bắt đầu dùng insulin Axit folic 5 mg/ngày từ trước khi thụ thai đến tuần thứ 12 của thai kỳ. Siêu âm dị tật chi tiết ở tuần thứ 20, bao gồm hình ảnh bốn buồng tim. tim và các đường dẫn máu ra khỏi tim Kiểm soát đường huyết chặt chẽ giúp giảm tỷ lệ biến chứng. Điều trị bệnh võng mạc vì bệnh có thể trở nặng hơn trong thai kỳ. Sách giáo khoa năng suất cao"
+            "text": "Dùng metformin nhưng từ chối điều trị bằng insulin. Quản lý bệnh tiểu đường sẵn có Các mục tiêu tự theo dõi sức khỏe cho phụ nữ mang thai (tiểu đường trước khi sinh và tiểu đường thai kỳ) Thời gian Mục tiêu 5,3 mmol/l Nhịn ăn 1 giờ sau bữa ăn 7,8 mmol/l, hoặc: 2 giờ sau bữa ăn 6,4 mmol/l Giảm cân cho phụ nữ có chỉ số BMI > 27 kg/m² Ngừng sử dụng các thuốc hạ đường huyết đường uống, ngoại trừ metformin, và bắt đầu dùng insulin Axit folic 5 mg/ngày từ trước khi thụ thai đến tuần thứ 12 của thai kỳ. Siêu âm dị tật chi tiết ở tuần thứ 20, bao gồm hình ảnh bốn buồng tim. tim và các đường dẫn máu ra khỏi tim Kiểm soát đường huyết chặt chẽ giúp giảm tỷ lệ biến chứng. Điều trị bệnh võng mạc vì bệnh có thể trở nặng hơn trong thai kỳ. Sách giáo khoa năng suất cao"
           },
           {
             "type": "paragraph",
@@ -9701,7 +9701,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "chính: Thyroxine an toàn trong thai kỳ; nồng độ hormone kích thích tuyến giáp trong huyết thanh được đo ở mỗi tam cá nguyệt và 6-8 tuần sau sinh; phụ nữ cần tăng liều thyroxine trong thai kỳ lên đến"
+            "text": "Chính: Thyroxine an toàn trong thai kỳ; nồng độ hormone kích thích tuyến giáp trong huyết thanh được đo ở mỗi tam cá nguyệt và 6-8 tuần sau sinh; phụ nữ cần tăng liều thyroxine trong thai kỳ lên đến"
           },
           {
             "type": "subheading",
@@ -9785,7 +9785,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "tiêu chảy nhiễm toan ống thận (loại 1 và 2) acetazolamide nhiễm toan ceton do tiểu đường được điều trị một phần Hội chứng RTA loại 3 (hỗn hợp) cực kỳ hiếm gặp, do thiếu hụt men carbonic anhydrase II gây ra tình trạng hạ kali máu. Sự giảm aldosterone trong RTA loại 4 (tăng kali máu) dẫn đến giảm bài tiết amoni ở ống lượn gần. Các nguyên nhân gây tăng kali máu bao gồm suy giảm chức năng aldosteron, bệnh tiểu đường."
+            "text": "Tiêu chảy nhiễm toan ống thận (loại 1 và 2) acetazolamide nhiễm toan ceton do tiểu đường được điều trị một phần Hội chứng RTA loại 3 (hỗn hợp) cực kỳ hiếm gặp, do thiếu hụt men carbonic anhydrase II gây ra tình trạng hạ kali máu. Sự giảm aldosterone trong RTA loại 4 (tăng kali máu) dẫn đến giảm bài tiết amoni ở ống lượn gần. Các nguyên nhân gây tăng kali máu bao gồm suy giảm chức năng aldosteron, bệnh tiểu đường."
           }
         ]
       },
@@ -9927,7 +9927,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "kháng sinh phổ rộng và bổ sung K+ thích hợp bằng insulin1. đường (DKA) có thể là biến chứng của bệnh đái tháo đường type 1 hoặc là biểu hiện đầu tiên, chiếm khoảng 6% các trường hợp. Hiếm khi, trong điều kiện căng thẳng tột độ, bệnh nhân đái tháo đường type 2 cũng có thể phát triển DKA."
+            "text": "Kháng sinh phổ rộng và bổ sung K+ thích hợp bằng insulin1. đường (DKA) có thể là biến chứng của bệnh đái tháo đường type 1 hoặc là biểu hiện đầu tiên, chiếm khoảng 6% các trường hợp. Hiếm khi, trong điều kiện căng thẳng tột độ, bệnh nhân đái tháo đường type 2 cũng có thể phát triển DKA."
           },
           {
             "type": "paragraph",
@@ -9935,7 +9935,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "đều bị mất khoảng 5-8 lít dịch; ban đầu nên sử dụng dung dịch muối đẳng trương, ngay cả khi bệnh nhân bị nhiễm toan nặng. Vui lòng xem ví dụ về chế độ truyền dịch bên dưới. insulin Nên bắt đầu truyền dịch tĩnh mạch với liều 0,1 đơn vị/kg/giờ khi đường huyết < 14 mmol/l. Nên bắt đầu truyền dịch dextrose 10% với tốc độ 125 ml/giờ, kết hợp với dung dịch natri clorua 0,9%. Điều chỉnh rối loạn điện giải: nồng độ kali huyết thanh thường cao khi nhập viện mặc dù tổng lượng kali trong cơ thể thấp; nồng độ này thường giảm nhanh sau khi điều trị bằng insulin, dẫn đến hạ kali máu. Do đó, có thể cần bổ sung kali vào dịch truyền thay thế. Nếu tốc độ truyền kali lớn hơn 20 mmol/giờ thì có thể cần theo dõi tim mạch. Nên tiếp tục sử dụng insulin tác dụng kéo dài, ngừng sử dụng insulin tác dụng ngắn. Dịch Âm lượng 1000ml trong giờ đầu tiên Dung dịch natri clorua 0,9% (1 lít) 0,9% natri clorua 1L với kali clorua 0,9% natri clorua 1L với kali clorua 0,9% natri clorua 1L với kali clorua 0,9% natri clorua 1L với kali clorua 0,9% natri clorua 1L với kali clorua Xin lưu ý rằng việc truyền dịch chậm hơn có thể được chỉ định ở người trẻ tuổi (18-25 tuổi) vì họ có nguy cơ phù não cao hơn. Hướng dẫn về kali của JBDS Nồng độ kali trong 24 giờ đầu (mmol/L) Trên 5,5 Không 3.5-5.5 40 Dưới 3,5 Cần xem xét lại tình trạng bệnh nhân cấp cao vì cần bổ sung kali. Tiêu chuẩn hồi phục DKA được định nghĩa như sau: pH >7,3 và ketone trong máu < 0,6 mmol/L và 1000ml trong 2 ngày tiếp theo giờ 1000ml trong 2 ngày tiếp theo giờ 1000ml trong 4 ngày tiếp theo giờ 1000ml trong 4 ngày tiếp theo giờ 1000ml trong 6 ngày tiếp theo giờ Bổ sung kali tính bằng mmol/L dung dịch truyền bicarbonate > 15,0 mmol/L Các điểm bổ sung Biến chứng Biến chứng có thể xảy ra do chính bệnh nhiễm toan ceton do tiểu đường hoặc do quá"
+            "text": "Đều bị mất khoảng 5-8 lít dịch; ban đầu nên sử dụng dung dịch muối đẳng trương, ngay cả khi bệnh nhân bị nhiễm toan nặng. Vui lòng xem ví dụ về chế độ truyền dịch bên dưới. insulin Nên bắt đầu truyền dịch tĩnh mạch với liều 0,1 đơn vị/kg/giờ khi đường huyết < 14 mmol/l. Nên bắt đầu truyền dịch dextrose 10% với tốc độ 125 ml/giờ, kết hợp với dung dịch natri clorua 0,9%. Điều chỉnh rối loạn điện giải: nồng độ kali huyết thanh thường cao khi nhập viện mặc dù tổng lượng kali trong cơ thể thấp; nồng độ này thường giảm nhanh sau khi điều trị bằng insulin, dẫn đến hạ kali máu. Do đó, có thể cần bổ sung kali vào dịch truyền thay thế. Nếu tốc độ truyền kali lớn hơn 20 mmol/giờ thì có thể cần theo dõi tim mạch. Nên tiếp tục sử dụng insulin tác dụng kéo dài, ngừng sử dụng insulin tác dụng ngắn. Dịch Âm lượng 1000ml trong giờ đầu tiên Dung dịch natri clorua 0,9% (1 lít) 0,9% natri clorua 1L với kali clorua 0,9% natri clorua 1L với kali clorua 0,9% natri clorua 1L với kali clorua 0,9% natri clorua 1L với kali clorua 0,9% natri clorua 1L với kali clorua Xin lưu ý rằng việc truyền dịch chậm hơn có thể được chỉ định ở người trẻ tuổi (18-25 tuổi) vì họ có nguy cơ phù não cao hơn. Hướng dẫn về kali của JBDS Nồng độ kali trong 24 giờ đầu (mmol/L) Trên 5,5 Không 3.5-5.5 40 Dưới 3,5 Cần xem xét lại tình trạng bệnh nhân cấp cao vì cần bổ sung kali. Tiêu chuẩn hồi phục DKA được định nghĩa như sau: pH >7,3 và ketone trong máu < 0,6 mmol/L và 1000ml trong 2 ngày tiếp theo giờ 1000ml trong 2 ngày tiếp theo giờ 1000ml trong 4 ngày tiếp theo giờ 1000ml trong 4 ngày tiếp theo giờ 1000ml trong 6 ngày tiếp theo giờ Bổ sung kali tính bằng mmol/L dung dịch truyền bicarbonate > 15,0 mmol/L Các điểm bổ sung Biến chứng Biến chứng có thể xảy ra do chính bệnh nhiễm toan ceton do tiểu đường hoặc do quá"
           },
           {
             "type": "bullet",
@@ -10196,7 +10196,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "genetic testing for mutations in the SLC12A3 gene Sự quản lý Bổ sung kali và magiê đường uống; có thể sử dụng thuốc lợi tiểu giữ kali nếu vẫn còn hạ kali máu/có triệu chứng. + Sách giáo khoa Sách giáo khoa năng suất cao Sách giáo khoa mở rộng 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23"
+            "text": "Genetic testing for mutations in the SLC12A3 gene Sự quản lý Bổ sung kali và magiê đường uống; có thể sử dụng thuốc lợi tiểu giữ kali nếu vẫn còn hạ kali máu/có triệu chứng. + Sách giáo khoa Sách giáo khoa năng suất cao Sách giáo khoa mở rộng 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23"
           },
           {
             "type": "subheading",
@@ -10434,7 +10434,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "thống nhất các mục tiêu cá nhân với bệnh nhân để khuyến khích động lực. Nên kiểm tra HbA1c 3-6 tháng một lần cho đến khi ổn định, sau đó kiểm tra 6 tháng một lần. NICE khuyến khích chúng ta xem xét nới lỏng các mục tiêu \"tùy từng trường hợp cụ thể, đặc biệt lưu tâm đến những người lớn tuổi hoặc yếu ớt\"."
+            "text": "Thống nhất các mục tiêu cá nhân với bệnh nhân để khuyến khích động lực. Nên kiểm tra HbA1c 3-6 tháng một lần cho đến khi ổn định, sau đó kiểm tra 6 tháng một lần. NICE khuyến khích chúng ta xem xét nới lỏng các mục tiêu \"tùy từng trường hợp cụ thể, đặc biệt lưu tâm đến những người lớn tuổi hoặc yếu ớt\"."
           },
           {
             "type": "paragraph",
@@ -10470,7 +10470,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "metformin + thuốc ức chế DPP-4 metformin + pioglitazone metformin + sulfonylurea metformin + thuốc ức chế SGLT-2 (nếu đáp ứng tiêu chí NICE) Liệu pháp bậc ba Nếu bệnh nhân không kiểm soát được bệnh bằng liệu pháp kép, các lựa chọn sau đây có thể được xem xét: metformin + thuốc ức chế DPP-4 + sulfonylurea metformin + DPP-4 inhibitor + sulfonylurea Liệu pháp tiếp theo Nếu liệu pháp ba thuốc không hiệu quả hoặc không dung nạp tốt, hãy cân nhắc thay thế một trong các loại thuốc bằng thuốc bắt chước Thuốc bắt chước GLP-1 chỉ nên được thêm vào liệu pháp insulin dưới sự giám sát của chuyên gia. Nên tiếp tục sử dụng Ví dụ thực tế: bạn xem metformin + pioglitazone + sulfonylurea metformin + (pioglitazone hoặc sulfonylurea hoặc thuốc ức chế DPP-4) + SGLT-2 nếu đáp ứng một số tiêu chí NICE nhất định điều trị dựa trên insulin GLP-1: BMI ≥ 35 kg/m² và có các vấn đề tâm lý hoặc y tế cụ thể khác liên quan đến béo phì hoặc BMI < 35 kg/m² và việc điều trị bằng insulin sẽ gây ảnh hưởng đáng kể đến công việc hoặc việc giảm cân sẽ có lợi cho họ; chỉ tiếp tục điều trị nếu có sự giảm ít nhất 11 mmol/mol [1,0%] HbA1c và giảm cân ít nhất 3% trọng lượng cơ thể ban đầu trong 6 tháng."
+            "text": "Metformin + thuốc ức chế DPP-4 metformin + pioglitazone metformin + sulfonylurea metformin + thuốc ức chế SGLT-2 (nếu đáp ứng tiêu chí NICE) Liệu pháp bậc ba Nếu bệnh nhân không kiểm soát được bệnh bằng liệu pháp kép, các lựa chọn sau đây có thể được xem xét: metformin + thuốc ức chế DPP-4 + sulfonylurea metformin + DPP-4 inhibitor + sulfonylurea Liệu pháp tiếp theo Nếu liệu pháp ba thuốc không hiệu quả hoặc không dung nạp tốt, hãy cân nhắc thay thế một trong các loại thuốc bằng thuốc bắt chước Thuốc bắt chước GLP-1 chỉ nên được thêm vào liệu pháp insulin dưới sự giám sát của chuyên gia. Nên tiếp tục sử dụng Ví dụ thực tế: bạn xem metformin + pioglitazone + sulfonylurea metformin + (pioglitazone hoặc sulfonylurea hoặc thuốc ức chế DPP-4) + SGLT-2 nếu đáp ứng một số tiêu chí NICE nhất định điều trị dựa trên insulin GLP-1: BMI ≥ 35 kg/m² và có các vấn đề tâm lý hoặc y tế cụ thể khác liên quan đến béo phì hoặc BMI < 35 kg/m² và việc điều trị bằng insulin sẽ gây ảnh hưởng đáng kể đến công việc hoặc việc giảm cân sẽ có lợi cho họ; chỉ tiếp tục điều trị nếu có sự giảm ít nhất 11 mmol/mol [1,0%] HbA1c và giảm cân ít nhất 3% trọng lượng cơ thể ban đầu trong 6 tháng."
           }
         ]
       },
@@ -10481,11 +10481,11 @@ window.BOOK_CHAPTERS = [
         "blocks": [
           {
             "type": "paragraph",
-            "text": "insulin và metformin. Về các loại thuốc khác, khuyến cáo của NICE: \"Xem xét lại sự cần thiết tiếp tục sử dụng các liệu pháp hạ đường huyết khác\". NICE khuyến nghị bắt đầu với insulin NPH người (isophane, tác dụng trung bình) dùng trước khi đi ngủ hoặc hai lần mỗi ngày tùy theo nhu cầu."
+            "text": "Insulin và metformin. Về các loại thuốc khác, khuyến cáo của NICE: \"Xem xét lại sự cần thiết tiếp tục sử dụng các liệu pháp hạ đường huyết khác\". NICE khuyến nghị bắt đầu với insulin NPH người (isophane, tác dụng trung bình) dùng trước khi đi ngủ hoặc hai lần mỗi ngày tùy theo nhu cầu."
           },
           {
             "type": "paragraph",
-            "text": "xét một bệnh nhân tiểu đường loại 2 đã được chẩn đoán và đang dùng metformin liều tối đa. Chỉ số HbA1c của bệnh nhân là 55 mmol/mol (7,2%). Bạn không thêm thuốc khác vì bệnh nhân chưa đạt đến ngưỡng 58 mmol/mol (7,5%). Một bệnh nhân tiểu đường loại 2 khác được phát hiện có chỉ số HbA1c là 62 mmol/mol (7,8%) trong lần khám định kỳ hàng năm. Hiện tại bệnh nhân này đang dùng metformin liều tối đa. Bạn chọn thêm thuốc sulfonylurea."
+            "text": "Xét một bệnh nhân tiểu đường loại 2 đã được chẩn đoán và đang dùng metformin liều tối đa. Chỉ số HbA1c của bệnh nhân là 55 mmol/mol (7,2%). Bạn không thêm thuốc khác vì bệnh nhân chưa đạt đến ngưỡng 58 mmol/mol (7,5%). Một bệnh nhân tiểu đường loại 2 khác được phát hiện có chỉ số HbA1c là 62 mmol/mol (7,8%) trong lần khám định kỳ hàng năm. Hiện tại bệnh nhân này đang dùng metformin liều tối đa. Bạn chọn thêm thuốc sulfonylurea."
           },
           {
             "type": "image",
@@ -10612,7 +10612,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "duloxetine, gabapentin hoặc pregabalin. Nếu thuốc điều trị bước đầu không hiệu quả, hãy thử một trong 3 loại thuốc còn lại. Tramadol có thể được sử dụng như \"liệu pháp cứu nguy\" cho các đợt đau thần kinh cấp tính. Capsaicin bôi tại chỗ có thể được sử dụng cho đau thần kinh khu trú (ví dụ như đau dây thần kinh sau zona). Các phòng khám quản lý đau có thể hữu ích cho những bệnh nhân gặp vấn đề kháng thuốc. Liệt dạ dày Xảy ra do rối loạn thần kinh tự chủ, các triệu chứng bao gồm kiểm soát đường huyết thất thường, đầy hơi và nôn mửa. Các lựa chọn điều trị bao gồm metoclopramide, domperidone hoặc erythromycin (thuốc tăng cường nhu động ruột). Tiêu chảy mãn tính thường xảy ra vào ban đêm often occurs at night Bệnh trào ngược dạ dày thực quản"
+            "text": "Duloxetine, gabapentin hoặc pregabalin. Nếu thuốc điều trị bước đầu không hiệu quả, hãy thử một trong 3 loại thuốc còn lại. Tramadol có thể được sử dụng như \"liệu pháp cứu nguy\" cho các đợt đau thần kinh cấp tính. Capsaicin bôi tại chỗ có thể được sử dụng cho đau thần kinh khu trú (ví dụ như đau dây thần kinh sau zona). Các phòng khám quản lý đau có thể hữu ích cho những bệnh nhân gặp vấn đề kháng thuốc. Liệt dạ dày Xảy ra do rối loạn thần kinh tự chủ, các triệu chứng bao gồm kiểm soát đường huyết thất thường, đầy hơi và nôn mửa. Các lựa chọn điều trị bao gồm metoclopramide, domperidone hoặc erythromycin (thuốc tăng cường nhu động ruột). Tiêu chảy mãn tính thường xảy ra vào ban đêm often occurs at night Bệnh trào ngược dạ dày thực quản"
           },
           {
             "type": "subheading",
@@ -10715,11 +10715,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "quang trong ít nhất 3 ngày trước khi tiến hành điều trị ban đầu, khám âm đạo để loại trừ sa tạng chậu và kiểm tra khả năng co thắt cơ sàn chậu tự nguyện (bài tập Kegel), xét nghiệm nước tiểu bằng que thử và nuôi cấy vi khuẩn. Các xét nghiệm niệu động học không bắt buộc thường quy trước khi bắt đầu điều trị bảo tồn ban đầu cho chứng tiểu không tự chủ, nhưng có thể được xem xét nếu chẩn đoán không chắc chắn, nghi ngờ tiểu không tự chủ hỗn hợp hoặc có kế hoạch phẫu thuật."
+            "text": "Quang trong ít nhất 3 ngày trước khi tiến hành điều trị ban đầu, khám âm đạo để loại trừ sa tạng chậu và kiểm tra khả năng co thắt cơ sàn chậu tự nguyện (bài tập Kegel), xét nghiệm nước tiểu bằng que thử và nuôi cấy vi khuẩn. Các xét nghiệm niệu động học không bắt buộc thường quy trước khi bắt đầu điều trị bảo tồn ban đầu cho chứng tiểu không tự chủ, nhưng có thể được xem xét nếu chẩn đoán không chắc chắn, nghi ngờ tiểu không tự chủ hỗn hợp hoặc có kế hoạch phẫu thuật."
           },
           {
             "type": "paragraph",
-            "text": "chứng chủ yếu: tập luyện bàng quang (kéo dài tối thiểu 6 tuần, mục đích là tăng dần khoảng thời gian giữa các lần đi tiểu); thuốc ổn định bàng quang: thuốc kháng cholinergic là lựa chọn hàng đầu."
+            "text": "Chứng chủ yếu: tập luyện bàng quang (kéo dài tối thiểu 6 tuần, mục đích là tăng dần khoảng thời gian giữa các lần đi tiểu); thuốc ổn định bàng quang: thuốc kháng cholinergic là lựa chọn hàng đầu."
           },
           {
             "type": "paragraph",
@@ -10826,7 +10826,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "chính: Thyroxine an toàn trong thai kỳ; nồng độ hormone kích thích tuyến giáp trong huyết thanh được đo ở mỗi tam cá nguyệt và 6-8 tuần sau sinh; phụ nữ cần tăng liều thyroxine trong thai kỳ lên đến Sách giáo khoa Sách giáo khoa năng suất cao"
+            "text": "Chính: Thyroxine an toàn trong thai kỳ; nồng độ hormone kích thích tuyến giáp trong huyết thanh được đo ở mỗi tam cá nguyệt và 6-8 tuần sau sinh; phụ nữ cần tăng liều thyroxine trong thai kỳ lên đến Sách giáo khoa Sách giáo khoa năng suất cao"
           }
         ]
       },
@@ -10964,7 +10964,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "ăng thẩm thấu không nhiễm ceton 86% Nhiễm toan ceton do đường huyết bình thường Nhiễm toan ceton do đói 9% 1% Nhiễm trùng đường tiết niệu Nhiễm toan ceton do đường huyết bình thường Vấn đề này có thể tránh được bằng cách giảm liều thuốc ức chế SGLT-2 khi bệnh nhân đạt được mục tiêu kiểm soát đường huyết."
+            "text": "Ăng thẩm thấu không nhiễm ceton 86% Nhiễm toan ceton do đường huyết bình thường Nhiễm toan ceton do đói 9% 1% Nhiễm trùng đường tiết niệu Nhiễm toan ceton do đường huyết bình thường Vấn đề này có thể tránh được bằng cách giảm liều thuốc ức chế SGLT-2 khi bệnh nhân đạt được mục tiêu kiểm soát đường huyết."
           },
           {
             "type": "subheading",
@@ -10992,7 +10992,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "về độ thẩm thấu nước tiểu: Độ thẩm thấu nước tiểu cao bất thường (>100 mOsm/kg) so với độ thẩm thấu huyết thanh, vì bình thường thận sẽ làm loãng nước tiểu khi độ thẩm thấu huyết thanh thấp. Nồng độ natri trong nước tiểu: Nồng độ natri trong nước tiểu thường cao (>40 mmol/L) do tác động của ADH lên các ống thận. Sự quản lý *BNF (Cẩm nang thuốc quốc gia Anh) cho biết điều này đã được báo cáo với glimepiride và glipizide."
+            "text": "Về độ thẩm thấu nước tiểu: Độ thẩm thấu nước tiểu cao bất thường (>100 mOsm/kg) so với độ thẩm thấu huyết thanh, vì bình thường thận sẽ làm loãng nước tiểu khi độ thẩm thấu huyết thanh thấp. Nồng độ natri trong nước tiểu: Nồng độ natri trong nước tiểu thường cao (>40 mmol/L) do tác động của ADH lên các ống thận. Sự quản lý *BNF (Cẩm nang thuốc quốc gia Anh) cho biết điều này đã được báo cáo với glimepiride và glipizide."
           },
           {
             "type": "paragraph",
@@ -11031,11 +11031,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "đều bị thiếu khoảng 5-8 lít dịch; ban đầu nên sử dụng dung dịch muối đẳng trương, ngay cả khi bệnh nhân bị nhiễm toan nặng (xem ví dụ về phác đồ truyền dịch bên dưới). Insulin: Truyền tĩnh mạch nên được bắt đầu với liều 0,1 đơn vị/kg/giờ; khi đường huyết < 14 mmol/l, nên bắt đầu truyền dịch dextrose 10% với tốc độ 125 ml/giờ, bổ sung vào phác đồ natri clorua 0,9%. Điều chỉnh rối loạn điện giải: Nồng độ kali huyết thanh thường cao khi nhập viện mặc dù tổng lượng kali trong cơ thể thấp."
+            "text": "Đều bị thiếu khoảng 5-8 lít dịch; ban đầu nên sử dụng dung dịch muối đẳng trương, ngay cả khi bệnh nhân bị nhiễm toan nặng (xem ví dụ về phác đồ truyền dịch bên dưới). Insulin: Truyền tĩnh mạch nên được bắt đầu với liều 0,1 đơn vị/kg/giờ; khi đường huyết < 14 mmol/l, nên bắt đầu truyền dịch dextrose 10% với tốc độ 125 ml/giờ, bổ sung vào phác đồ natri clorua 0,9%. Điều chỉnh rối loạn điện giải: Nồng độ kali huyết thanh thường cao khi nhập viện mặc dù tổng lượng kali trong cơ thể thấp."
           },
           {
             "type": "paragraph",
-            "text": "serum potassium is often high on admission despite total body potassium being low Ví dụ về phác đồ bù dịch của JBDS cho bệnh nhân có huyết áp tâm thu lúc nhập viện từ 90mmHg trở lên. Dịch Âm lượng Dung dịch natri clorua 0,9% (1 lít) 1000ml trong giờ đầu tiên 0,9% natri clorua 1L với kali clorua 0,9% natri clorua 1L với kali clorua 0,9% natri clorua 1L với kali clorua 0,9% natri clorua 1L với kali clorua 0,9% natri clorua 1L với kali clorua Xin lưu ý rằng việc truyền dịch chậm hơn có thể được chỉ định ở người trẻ tuổi (18-25 tuổi) vì họ có nguy cơ phù não cao hơn. Hướng dẫn về kali của JBDS Nồng độ kali trong 24 giờ đầu tiên giờ (mmol/L) Trên 5,5 Không Nồng độ kali trong máu thường giảm nhanh sau khi điều trị bằng insulin, dẫn đến hạ kali máu. Do đó, có thể cần bổ sung kali vào dịch truyền thay thế. Nếu tốc độ truyền kali lớn hơn 20 mmol/giờ, cần theo dõi tim mạch. Nên tiếp tục sử dụng insulin tác dụng kéo dài, ngừng sử dụng insulin tác dụng ngắn. 1000ml trong 2 ngày tiếp theo giờ 1000ml trong 2 ngày tiếp theo giờ 1000ml trong 4 ngày tiếp theo giờ 1000ml trong 4 ngày tiếp theo giờ 1000ml trong 6 ngày tiếp theo giờ Bổ sung kali tính bằng mmol/L dung dịch truyền Nồng độ kali trong 24 giờ đầu (mmol/L) 3.5-5.5 40 Dưới 3,5 Cần xem xét lại tình trạng bệnh nhân cấp cao vì cần bổ sung kali. Tiêu chuẩn hồi phục DKA được định nghĩa như sau:"
+            "text": "Serum potassium is often high on admission despite total body potassium being low Ví dụ về phác đồ bù dịch của JBDS cho bệnh nhân có huyết áp tâm thu lúc nhập viện từ 90mmHg trở lên. Dịch Âm lượng Dung dịch natri clorua 0,9% (1 lít) 1000ml trong giờ đầu tiên 0,9% natri clorua 1L với kali clorua 0,9% natri clorua 1L với kali clorua 0,9% natri clorua 1L với kali clorua 0,9% natri clorua 1L với kali clorua 0,9% natri clorua 1L với kali clorua Xin lưu ý rằng việc truyền dịch chậm hơn có thể được chỉ định ở người trẻ tuổi (18-25 tuổi) vì họ có nguy cơ phù não cao hơn. Hướng dẫn về kali của JBDS Nồng độ kali trong 24 giờ đầu tiên giờ (mmol/L) Trên 5,5 Không Nồng độ kali trong máu thường giảm nhanh sau khi điều trị bằng insulin, dẫn đến hạ kali máu. Do đó, có thể cần bổ sung kali vào dịch truyền thay thế. Nếu tốc độ truyền kali lớn hơn 20 mmol/giờ, cần theo dõi tim mạch. Nên tiếp tục sử dụng insulin tác dụng kéo dài, ngừng sử dụng insulin tác dụng ngắn. 1000ml trong 2 ngày tiếp theo giờ 1000ml trong 2 ngày tiếp theo giờ 1000ml trong 4 ngày tiếp theo giờ 1000ml trong 4 ngày tiếp theo giờ 1000ml trong 6 ngày tiếp theo giờ Bổ sung kali tính bằng mmol/L dung dịch truyền Nồng độ kali trong 24 giờ đầu (mmol/L) 3.5-5.5 40 Dưới 3,5 Cần xem xét lại tình trạng bệnh nhân cấp cao vì cần bổ sung kali. Tiêu chuẩn hồi phục DKA được định nghĩa như sau:"
           },
           {
             "type": "paragraph",
@@ -11075,11 +11075,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "đều bị thiếu khoảng 5-8 lít dịch; ban đầu nên sử dụng dung dịch muối đẳng trương, ngay cả khi bệnh nhân bị nhiễm toan nặng (xem ví dụ về phác đồ truyền dịch bên dưới). Insulin: Truyền tĩnh mạch nên được bắt đầu với liều 0,1 đơn vị/kg/giờ; khi đường huyết < 14 mmol/l, nên bắt đầu truyền dịch dextrose 10% với tốc độ 125 ml/giờ, bổ sung vào phác đồ natri clorua 0,9%. Điều chỉnh rối loạn điện giải: Nồng độ kali huyết thanh thường cao khi nhập viện mặc dù tổng lượng kali trong cơ thể thấp."
+            "text": "Đều bị thiếu khoảng 5-8 lít dịch; ban đầu nên sử dụng dung dịch muối đẳng trương, ngay cả khi bệnh nhân bị nhiễm toan nặng (xem ví dụ về phác đồ truyền dịch bên dưới). Insulin: Truyền tĩnh mạch nên được bắt đầu với liều 0,1 đơn vị/kg/giờ; khi đường huyết < 14 mmol/l, nên bắt đầu truyền dịch dextrose 10% với tốc độ 125 ml/giờ, bổ sung vào phác đồ natri clorua 0,9%. Điều chỉnh rối loạn điện giải: Nồng độ kali huyết thanh thường cao khi nhập viện mặc dù tổng lượng kali trong cơ thể thấp."
           },
           {
             "type": "paragraph",
-            "text": "serum potassium is often high on admission despite total body potassium being low Ví dụ về phác đồ bù dịch của JBDS cho bệnh nhân có huyết áp tâm thu lúc nhập viện từ 90mmHg trở lên. Dịch Âm lượng Dung dịch natri clorua 0,9% (1 lít) 1000ml trong giờ đầu tiên 0,9% natri clorua 1L với kali clorua 0,9% natri clorua 1L với kali clorua 0,9% natri clorua 1L với kali clorua 0,9% natri clorua 1L với kali clorua 0,9% natri clorua 1L với kali clorua Xin lưu ý rằng việc truyền dịch chậm hơn có thể được chỉ định ở người trẻ tuổi (18-25 tuổi) vì họ có nguy cơ phù não cao hơn. Hướng dẫn về kali của JBDS Nồng độ kali trong 24 giờ đầu tiên giờ (mmol/L) Trên 5,5 Không Nồng độ kali trong máu thường giảm nhanh sau khi điều trị bằng insulin, dẫn đến hạ kali máu. Do đó, có thể cần bổ sung kali vào dịch truyền thay thế. Nếu tốc độ truyền kali lớn hơn 20 mmol/giờ, cần theo dõi tim mạch. Nên tiếp tục sử dụng insulin tác dụng kéo dài, ngừng sử dụng insulin tác dụng ngắn. 1000ml trong 2 ngày tiếp theo giờ 1000ml trong 2 ngày tiếp theo giờ 1000ml trong 4 ngày tiếp theo giờ 1000ml trong 4 ngày tiếp theo giờ 1000ml trong 6 ngày tiếp theo giờ Bổ sung kali tính bằng mmol/L dung dịch truyền Nồng độ kali trong 24 giờ đầu (mmol/L) 3.5-5.5 40 Dưới 3,5 Cần xem xét lại tình trạng bệnh nhân cấp cao vì cần bổ sung kali. Tiêu chuẩn hồi phục DKA được định nghĩa như sau:"
+            "text": "Serum potassium is often high on admission despite total body potassium being low Ví dụ về phác đồ bù dịch của JBDS cho bệnh nhân có huyết áp tâm thu lúc nhập viện từ 90mmHg trở lên. Dịch Âm lượng Dung dịch natri clorua 0,9% (1 lít) 1000ml trong giờ đầu tiên 0,9% natri clorua 1L với kali clorua 0,9% natri clorua 1L với kali clorua 0,9% natri clorua 1L với kali clorua 0,9% natri clorua 1L với kali clorua 0,9% natri clorua 1L với kali clorua Xin lưu ý rằng việc truyền dịch chậm hơn có thể được chỉ định ở người trẻ tuổi (18-25 tuổi) vì họ có nguy cơ phù não cao hơn. Hướng dẫn về kali của JBDS Nồng độ kali trong 24 giờ đầu tiên giờ (mmol/L) Trên 5,5 Không Nồng độ kali trong máu thường giảm nhanh sau khi điều trị bằng insulin, dẫn đến hạ kali máu. Do đó, có thể cần bổ sung kali vào dịch truyền thay thế. Nếu tốc độ truyền kali lớn hơn 20 mmol/giờ, cần theo dõi tim mạch. Nên tiếp tục sử dụng insulin tác dụng kéo dài, ngừng sử dụng insulin tác dụng ngắn. 1000ml trong 2 ngày tiếp theo giờ 1000ml trong 2 ngày tiếp theo giờ 1000ml trong 4 ngày tiếp theo giờ 1000ml trong 4 ngày tiếp theo giờ 1000ml trong 6 ngày tiếp theo giờ Bổ sung kali tính bằng mmol/L dung dịch truyền Nồng độ kali trong 24 giờ đầu (mmol/L) 3.5-5.5 40 Dưới 3,5 Cần xem xét lại tình trạng bệnh nhân cấp cao vì cần bổ sung kali. Tiêu chuẩn hồi phục DKA được định nghĩa như sau:"
           },
           {
             "type": "paragraph",
@@ -11299,7 +11299,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "đau đầu. rối loạn thị giác (điển hình là bán manh hai bên thái dương (trường thị giác bên) hoặc bán manh góc phần tư thái dương trên), các triệu chứng và dấu hiệu của suy tuyến yên. Sự quản lý"
+            "text": "Đau đầu. rối loạn thị giác (điển hình là bán manh hai bên thái dương (trường thị giác bên) hoặc bán manh góc phần tư thái dương trên), các triệu chứng và dấu hiệu của suy tuyến yên. Sự quản lý"
           },
           {
             "type": "paragraph",
@@ -11671,11 +11671,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "huyết học: tăng độ nhớt máu (có thể dẫn đến nhồi máu cơ tim, đột quỵ và huyết khối động mạch ngoại biên). + Biến chứng mạch máu có thể xảy ra do độ nhớt máu cao:"
+            "text": "Huyết học: tăng độ nhớt máu (có thể dẫn đến nhồi máu cơ tim, đột quỵ và huyết khối động mạch ngoại biên). + Biến chứng mạch máu có thể xảy ra do độ nhớt máu cao:"
           },
           {
             "type": "paragraph",
-            "text": "chẳng hạn như nhồi máu cơ tim, đột quỵ."
+            "text": "Chẳng hạn như nhồi máu cơ tim, đột quỵ."
           }
         ]
       },
@@ -11722,7 +11722,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "chính: Thyroxine an toàn trong thai kỳ; nồng độ hormone kích thích tuyến giáp trong huyết thanh được đo ở mỗi tam cá nguyệt và 6-8 tuần sau sinh; phụ nữ cần tăng liều thyroxine trong thai kỳ lên đến Sách giáo khoa Sách giáo khoa năng suất cao"
+            "text": "Chính: Thyroxine an toàn trong thai kỳ; nồng độ hormone kích thích tuyến giáp trong huyết thanh được đo ở mỗi tam cá nguyệt và 6-8 tuần sau sinh; phụ nữ cần tăng liều thyroxine trong thai kỳ lên đến Sách giáo khoa Sách giáo khoa năng suất cao"
           },
           {
             "type": "subheading",
@@ -11774,7 +11774,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "chính: Thyroxine an toàn trong thai kỳ; nồng độ hormone kích thích tuyến giáp trong huyết thanh được đo ở mỗi tam cá nguyệt và 6-8 tuần sau sinh; phụ nữ cần tăng liều thyroxine trong thai kỳ lên đến 50% ngay từ tuần thứ 4-6 của Sách giáo khoa Sách giáo khoa năng suất cao"
+            "text": "Chính: Thyroxine an toàn trong thai kỳ; nồng độ hormone kích thích tuyến giáp trong huyết thanh được đo ở mỗi tam cá nguyệt và 6-8 tuần sau sinh; phụ nữ cần tăng liều thyroxine trong thai kỳ lên đến 50% ngay từ tuần thứ 4-6 của Sách giáo khoa Sách giáo khoa năng suất cao"
           }
         ]
       },
@@ -12098,11 +12098,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "metformin + thuốc ức chế DPP-4 metformin + pioglitazone metformin + sulfonylurea metformin + thuốc ức chế SGLT-2 (nếu đáp ứng tiêu chí NICE) Liệu pháp bậc ba Nếu bệnh nhân không kiểm soát được bệnh bằng liệu pháp kép, thì có thể lựa chọn các phương án sau: metformin Liệu pháp tiếp theo Nếu liệu pháp ba thuốc không hiệu quả hoặc không dung nạp tốt, hãy cân nhắc thay thế một trong các loại thuốc bằng thuốc Thuốc bắt chước GLP-1 chỉ nên được thêm vào liệu pháp insulin dưới sự giám sát của chuyên gia. Bắt đầu dùng insulin + thuốc ức chế DPP-4 + sulfonylurea; metformin + pioglitazone + sulfonylurea; metformin + (pioglitazone hoặc sulfonylurea hoặc thuốc ức chế DPP-4) + SGLT-2 nếu đáp ứng một số tiêu chí của NICE. điều trị dựa trên insulin bắt chước GLP-1: BMI ≥ 35 kg/m² và có các vấn đề tâm lý hoặc y tế cụ thể khác liên quan đến béo phì hoặc BMI < 35 kg/ m² và việc điều trị bằng insulin sẽ gây ảnh hưởng đáng kể đến công việc hoặc việc giảm cân sẽ có lợi cho họ; chỉ tiếp tục điều trị nếu có sự giảm ít nhất 11 mmol/mol [1,0%] HbA1c và giảm cân ít nhất 3% trọng lượng cơ thể ban đầu trong 6 tháng. Ví dụ thực tế: bạn xem Nên tiếp tục sử dụng metformin. Về các loại thuốc khác, khuyến cáo của NICE: \"Xem xét lại sự cần thiết tiếp tục sử dụng các liệu pháp hạ đường huyết khác\". NICE khuyến nghị bắt đầu với insulin NPH người (isophane, tác dụng trung bình) dùng trước khi đi ngủ hoặc hai lần mỗi ngày tùy theo nhu cầu."
+            "text": "Metformin + thuốc ức chế DPP-4 metformin + pioglitazone metformin + sulfonylurea metformin + thuốc ức chế SGLT-2 (nếu đáp ứng tiêu chí NICE) Liệu pháp bậc ba Nếu bệnh nhân không kiểm soát được bệnh bằng liệu pháp kép, thì có thể lựa chọn các phương án sau: metformin Liệu pháp tiếp theo Nếu liệu pháp ba thuốc không hiệu quả hoặc không dung nạp tốt, hãy cân nhắc thay thế một trong các loại thuốc bằng thuốc Thuốc bắt chước GLP-1 chỉ nên được thêm vào liệu pháp insulin dưới sự giám sát của chuyên gia. Bắt đầu dùng insulin + thuốc ức chế DPP-4 + sulfonylurea; metformin + pioglitazone + sulfonylurea; metformin + (pioglitazone hoặc sulfonylurea hoặc thuốc ức chế DPP-4) + SGLT-2 nếu đáp ứng một số tiêu chí của NICE. điều trị dựa trên insulin bắt chước GLP-1: BMI ≥ 35 kg/m² và có các vấn đề tâm lý hoặc y tế cụ thể khác liên quan đến béo phì hoặc BMI < 35 kg/ m² và việc điều trị bằng insulin sẽ gây ảnh hưởng đáng kể đến công việc hoặc việc giảm cân sẽ có lợi cho họ; chỉ tiếp tục điều trị nếu có sự giảm ít nhất 11 mmol/mol [1,0%] HbA1c và giảm cân ít nhất 3% trọng lượng cơ thể ban đầu trong 6 tháng. Ví dụ thực tế: bạn xem Nên tiếp tục sử dụng metformin. Về các loại thuốc khác, khuyến cáo của NICE: \"Xem xét lại sự cần thiết tiếp tục sử dụng các liệu pháp hạ đường huyết khác\". NICE khuyến nghị bắt đầu với insulin NPH người (isophane, tác dụng trung bình) dùng trước khi đi ngủ hoặc hai lần mỗi ngày tùy theo nhu cầu."
           },
           {
             "type": "paragraph",
-            "text": "xét một bệnh nhân tiểu đường loại 2 đã được chẩn đoán và đang dùng metformin liều tối đa. Chỉ số HbA1c của bệnh nhân là 55 mmol/mol (7,2%). Bạn không thêm thuốc khác vì bệnh nhân chưa đạt đến ngưỡng 58 mmol/mol (7,5%). Một bệnh nhân tiểu đường loại 2 khác được phát hiện có chỉ số HbA1c là 62 mmol/mol (7,8%) trong lần khám định kỳ hàng năm. Hiện tại bệnh nhân này đang dùng metformin liều tối đa. Bạn chọn thêm thuốc sulfonylurea. Điều chỉnh yếu tố rủi ro Tăng huyết áp Tuổi dưới 80 năm 140/90 mmHg 135/85 mmHg Tuổi > 80 năm 150/90 mmHg 145/85 mmHg Thuốc chống kết tập tiểu cầu Chất béo Mục tiêu huyết áp giống như đối với bệnh nhân không mắc tiểu đường loại 2. bệnh tiểu đường (xem bảng bên dưới) Thuốc ức chế men chuyển ACE hoặc thuốc chẹn thụ thể angiotensin II (ARB) là lựa chọn điều trị đầu tiên."
+            "text": "Xét một bệnh nhân tiểu đường loại 2 đã được chẩn đoán và đang dùng metformin liều tối đa. Chỉ số HbA1c của bệnh nhân là 55 mmol/mol (7,2%). Bạn không thêm thuốc khác vì bệnh nhân chưa đạt đến ngưỡng 58 mmol/mol (7,5%). Một bệnh nhân tiểu đường loại 2 khác được phát hiện có chỉ số HbA1c là 62 mmol/mol (7,8%) trong lần khám định kỳ hàng năm. Hiện tại bệnh nhân này đang dùng metformin liều tối đa. Bạn chọn thêm thuốc sulfonylurea. Điều chỉnh yếu tố rủi ro Tăng huyết áp Tuổi dưới 80 năm 140/90 mmHg 135/85 mmHg Tuổi > 80 năm 150/90 mmHg 145/85 mmHg Thuốc chống kết tập tiểu cầu Chất béo Mục tiêu huyết áp giống như đối với bệnh nhân không mắc tiểu đường loại 2. bệnh tiểu đường (xem bảng bên dưới) Thuốc ức chế men chuyển ACE hoặc thuốc chẹn thụ thể angiotensin II (ARB) là lựa chọn điều trị đầu tiên."
           },
           {
             "type": "paragraph",
@@ -12244,7 +12244,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "thiazide thuốc kháng axit chứa canxi mất nước Bệnh Addison Bệnh Paget ở xương thường không ảnh"
+            "text": "Thiazide thuốc kháng axit chứa canxi mất nước Bệnh Addison Bệnh Paget ở xương thường không ảnh"
           },
           {
             "type": "paragraph",
@@ -12396,7 +12396,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "ối với các kỳ thi, việc có thể phân loại các nguyên nhân gây hạ kali máu thành những nguyên nhân liên quan đến tăng huyết áp và những nguyên nhân không liên quan là rất hữu ích. Hạ kali máu kèm tăng huyết áp Hội chứng Cushing Hội chứng Conn (tăng aldosteron nguyên phát) Hội chứng Liddle: Thiếu hụt 11-beta hydroxylase* Carbenoxolone, một loại thuốc chống loét dạ dày, và việc tiêu thụ quá nhiều cam thảo có thể gây ra hạ kali máu liên quan đến tăng huyết áp. Hạ kali máu không kèm tăng huyết áp, thuốc lợi tiểu Mất dịch đường tiêu hóa (ví dụ: tiêu chảy, nôn mửa), nhiễm toan ống thận (loại 1 và 2) Hội chứng Bartter, Hội chứng Gitelman *Thiếu hụt 21-hydroxylase, chiếm 90% các trường hợp tăng sản tuyến thượng thận bẩm sinh, không liên quan đến tăng huyết áp."
+            "text": "Ối với các kỳ thi, việc có thể phân loại các nguyên nhân gây hạ kali máu thành những nguyên nhân liên quan đến tăng huyết áp và những nguyên nhân không liên quan là rất hữu ích. Hạ kali máu kèm tăng huyết áp Hội chứng Cushing Hội chứng Conn (tăng aldosteron nguyên phát) Hội chứng Liddle: Thiếu hụt 11-beta hydroxylase* Carbenoxolone, một loại thuốc chống loét dạ dày, và việc tiêu thụ quá nhiều cam thảo có thể gây ra hạ kali máu liên quan đến tăng huyết áp. Hạ kali máu không kèm tăng huyết áp, thuốc lợi tiểu Mất dịch đường tiêu hóa (ví dụ: tiêu chảy, nôn mửa), nhiễm toan ống thận (loại 1 và 2) Hội chứng Bartter, Hội chứng Gitelman *Thiếu hụt 21-hydroxylase, chiếm 90% các trường hợp tăng sản tuyến thượng thận bẩm sinh, không liên quan đến tăng huyết áp."
           },
           {
             "type": "paragraph",
@@ -12786,7 +12786,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "genetic testing for mutations in the SLC12A3 gene Sự quản lý Bổ sung kali và magiê đường uống; có thể sử dụng thuốc lợi tiểu giữ kali nếu vẫn còn hạ kali máu/có triệu chứng. + Sách giáo khoa Sách giáo khoa năng suất cao Sách giáo khoa mở rộng 1 2 3 4 5 6 7 8 9 10 11 12"
+            "text": "Genetic testing for mutations in the SLC12A3 gene Sự quản lý Bổ sung kali và magiê đường uống; có thể sử dụng thuốc lợi tiểu giữ kali nếu vẫn còn hạ kali máu/có triệu chứng. + Sách giáo khoa Sách giáo khoa năng suất cao Sách giáo khoa mở rộng 1 2 3 4 5 6 7 8 9 10 11 12"
           },
           {
             "type": "subheading",
@@ -12822,7 +12822,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "liệu pháp corticosteroid Nguyên nhân phụ thuộc ACTH Bệnh Cushing (u tuyến yên tiết ACTH) tiết ACTH lạc chỗ do khối u ác tính U tuyến thượng thận không phụ thuộc ACTH adrenal adenoma Các triệu chứng chung phù hợp với hội chứng Cushing."
+            "text": "Liệu pháp corticosteroid Nguyên nhân phụ thuộc ACTH Bệnh Cushing (u tuyến yên tiết ACTH) tiết ACTH lạc chỗ do khối u ác tính U tuyến thượng thận không phụ thuộc ACTH adrenal adenoma Các triệu chứng chung phù hợp với hội chứng Cushing."
           },
           {
             "type": "paragraph",
@@ -12925,7 +12925,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "hyperkalaemia hyponatraemia hypoglycaemia metabolic acidosis"
+            "text": "Hyperkalaemia hyponatraemia hypoglycaemia metabolic acidosis"
           },
           {
             "type": "paragraph",
@@ -12960,7 +12960,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "hyperkalaemia hyponatraemia hypoglycaemia metabolic acidosis"
+            "text": "Hyperkalaemia hyponatraemia hypoglycaemia metabolic acidosis"
           },
           {
             "type": "paragraph",
@@ -13046,7 +13046,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "hyperkalaemia hyponatraemia hypoglycaemia metabolic acidosis"
+            "text": "Hyperkalaemia hyponatraemia hypoglycaemia metabolic acidosis"
           },
           {
             "type": "paragraph",
@@ -13093,7 +13093,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "genetic testing for mutations in the SLC12A3 gene Sự quản lý Bổ sung kali và magiê đường uống; có thể sử dụng thuốc lợi tiểu giữ kali nếu vẫn còn hạ kali máu/có triệu chứng."
+            "text": "Genetic testing for mutations in the SLC12A3 gene Sự quản lý Bổ sung kali và magiê đường uống; có thể sử dụng thuốc lợi tiểu giữ kali nếu vẫn còn hạ kali máu/có triệu chứng."
           },
           {
             "type": "subheading",
@@ -13184,7 +13184,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "đây, người ta cho rằng chứng tăng aldosteron nguyên phát thường do u tuyến thượng thận gây ra, được gọi là hội chứng Conn. Tuy nhiên, các nghiên cứu gần đây đã chỉ ra rằng tăng sản tuyến thượng thận vô căn hai bên là nguyên nhân phổ biến nhất. Việc phân biệt giữa hai trường hợp này rất quan trọng vì nó quyết định phương pháp điều trị. Nguyên nhân Đặc trưng tăng huyết áp Quan trọng với tôi Ít quan trọng hơn Tăng sản tuyến thượng thận vô căn hai bên: nguyên nhân của khoảng 60-70% trường hợp. U tuyến thượng thận: 20-30% trường hợp tăng sản một bên, tăng aldosteron gia đình, ung thư tuyến thượng thận Ngày càng được công nhận nhưng vẫn chưa được chẩn đoán đầy đủ là nguyên nhân gây tăng huyết áp: hạ kali Các hướng dẫn Sự quản lý máu, ví dụ như yếu cơ. Đây là một triệu chứng điển hình trong các xét nghiệm, nhưng các nghiên cứu cho thấy triệu chứng này chỉ xuất hiện ở 10-40% bệnh nhân, và phổ biến hơn ở những người bị u tuyến thượng thận. nhiễm kiềm chuyển hóa chẩn đoán khác nhau nhưng một số bệnh nhân cần được sàng lọc bệnh cường aldosteron nguyên phát, ví dụ như tăng huyết áp kèm hạ kali máu và tăng huyết áp kháng trị."
+            "text": "Đây, người ta cho rằng chứng tăng aldosteron nguyên phát thường do u tuyến thượng thận gây ra, được gọi là hội chứng Conn. Tuy nhiên, các nghiên cứu gần đây đã chỉ ra rằng tăng sản tuyến thượng thận vô căn hai bên là nguyên nhân phổ biến nhất. Việc phân biệt giữa hai trường hợp này rất quan trọng vì nó quyết định phương pháp điều trị. Nguyên nhân Đặc trưng tăng huyết áp Quan trọng với tôi Ít quan trọng hơn Tăng sản tuyến thượng thận vô căn hai bên: nguyên nhân của khoảng 60-70% trường hợp. U tuyến thượng thận: 20-30% trường hợp tăng sản một bên, tăng aldosteron gia đình, ung thư tuyến thượng thận Ngày càng được công nhận nhưng vẫn chưa được chẩn đoán đầy đủ là nguyên nhân gây tăng huyết áp: hạ kali Các hướng dẫn Sự quản lý máu, ví dụ như yếu cơ. Đây là một triệu chứng điển hình trong các xét nghiệm, nhưng các nghiên cứu cho thấy triệu chứng này chỉ xuất hiện ở 10-40% bệnh nhân, và phổ biến hơn ở những người bị u tuyến thượng thận. nhiễm kiềm chuyển hóa chẩn đoán khác nhau nhưng một số bệnh nhân cần được sàng lọc bệnh cường aldosteron nguyên phát, ví dụ như tăng huyết áp kèm hạ kali máu và tăng huyết áp kháng trị."
           },
           {
             "type": "paragraph",
@@ -13481,7 +13481,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "về độ thẩm thấu nước tiểu: Độ thẩm thấu nước tiểu cao bất thường (>100 mOsm/kg) so với độ thẩm thấu huyết thanh, vì bình thường thận sẽ làm loãng nước tiểu khi độ thẩm thấu huyết thanh thấp. Sự quản lý *BNF (Cẩm nang thuốc quốc gia Anh) cho biết điều này đã được báo cáo với glimepiride và glipizide."
+            "text": "Về độ thẩm thấu nước tiểu: Độ thẩm thấu nước tiểu cao bất thường (>100 mOsm/kg) so với độ thẩm thấu huyết thanh, vì bình thường thận sẽ làm loãng nước tiểu khi độ thẩm thấu huyết thanh thấp. Sự quản lý *BNF (Cẩm nang thuốc quốc gia Anh) cho biết điều này đã được báo cáo với glimepiride và glipizide."
           },
           {
             "type": "paragraph",
@@ -13595,7 +13595,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "dung nạp glucose đường uống (OGTT) là xét nghiệm được lựa chọn cho phụ nữ đã từng bị tiểu đường thai kỳ: nên thực hiện OGTT càng sớm càng tốt sau khi đăng ký khám thai và vào tuần thứ 24-28 nếu kết quả xét nghiệm lần đầu bình thường. NICE cũng khuyến nghị rằng việc tự theo dõi đường huyết sớm là một lựa chọn thay thế cho OGTT; phụ nữ có bất kỳ yếu tố nguy cơ nào khác nên được đề nghị làm OGTT vào tuần thứ 24-28."
+            "text": "Dung nạp glucose đường uống (OGTT) là xét nghiệm được lựa chọn cho phụ nữ đã từng bị tiểu đường thai kỳ: nên thực hiện OGTT càng sớm càng tốt sau khi đăng ký khám thai và vào tuần thứ 24-28 nếu kết quả xét nghiệm lần đầu bình thường. NICE cũng khuyến nghị rằng việc tự theo dõi đường huyết sớm là một lựa chọn thay thế cho OGTT; phụ nữ có bất kỳ yếu tố nguy cơ nào khác nên được đề nghị làm OGTT vào tuần thứ 24-28."
           },
           {
             "type": "paragraph",
@@ -13687,7 +13687,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "cường giáp do điều trị quá liều, giảm mật độ khoáng xương, làm trầm trọng thêm chứng đau thắt ngực và rung nhĩ. Tương tác sắt, canxi cacbonat iron, calcium carbonate"
+            "text": "Cường giáp do điều trị quá liều, giảm mật độ khoáng xương, làm trầm trọng thêm chứng đau thắt ngực và rung nhĩ. Tương tác sắt, canxi cacbonat iron, calcium carbonate"
           }
         ]
       },
@@ -13730,7 +13730,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "cường tuyến cận giáp nguyên phát 71% cường tuyến cận giáp thứ phát 6% Secondary hyperparathyroidism 6% Bệnh Sarcoidosis 4% Tăng năng tuyến cận giáp thứ phát 4% Nhiễm toan ống thận loại 1 16% Quan trọng với tôi Ít quan trọng hơn Chẩn đoán có khả năng nhất ở đây là cường tuyến cận giáp nguyên phát do... U tuyến cận giáp hoặc tăng sản tuyến cận giáp. Các phát hiện sinh hóa kinh điển là nồng độ canxi huyết thanh cao và phốt phát thấp. Hormone tuyến cận giáp Mức độ hoặc cao hoặc bình thường một cách bất thường."
+            "text": "Cường tuyến cận giáp nguyên phát 71% cường tuyến cận giáp thứ phát 6% Secondary hyperparathyroidism 6% Bệnh Sarcoidosis 4% Tăng năng tuyến cận giáp thứ phát 4% Nhiễm toan ống thận loại 1 16% Quan trọng với tôi Ít quan trọng hơn Chẩn đoán có khả năng nhất ở đây là cường tuyến cận giáp nguyên phát do... U tuyến cận giáp hoặc tăng sản tuyến cận giáp. Các phát hiện sinh hóa kinh điển là nồng độ canxi huyết thanh cao và phốt phát thấp. Hormone tuyến cận giáp Mức độ hoặc cao hoặc bình thường một cách bất thường."
           },
           {
             "type": "paragraph",
@@ -13762,7 +13762,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "polydipsia, polyuria depression anorexia, nausea, constipation loét dạ dày tá tràng, viêm tụy, đau xương/gãy xương, sỏi thận tăng huyết áp Hiệp hội Tăng huyết áp, hội chứng đa u nội tiết: MEN I và II Điều tra máu bloods bệnh lý xương sọ dạng đốm, viêm xương dạng nang, xơ nang. Sự đối đãi canxi cao, phốt phát thấp Nồng độ PTH có thể tăng cao hoặc (không phù hợp, do nồng độ canxi tăng cao) ở mức bình thường. quét trừ technetium-MIBI Kết quả chụp X-quang:"
+            "text": "Polydipsia, polyuria depression anorexia, nausea, constipation loét dạ dày tá tràng, viêm tụy, đau xương/gãy xương, sỏi thận tăng huyết áp Hiệp hội Tăng huyết áp, hội chứng đa u nội tiết: MEN I và II Điều tra máu bloods bệnh lý xương sọ dạng đốm, viêm xương dạng nang, xơ nang. Sự đối đãi canxi cao, phốt phát thấp Nồng độ PTH có thể tăng cao hoặc (không phù hợp, do nồng độ canxi tăng cao) ở mức bình thường. quét trừ technetium-MIBI Kết quả chụp X-quang:"
           },
           {
             "type": "paragraph",
@@ -13869,7 +13869,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "hormone (ví dụ như bệnh Cushing do dư thừa ACTH, bệnh to đầu chi do dư thừa GH hoặc vô kinh và tiết sữa do dư thừa prolactin)."
+            "text": "Hormone (ví dụ như bệnh Cushing do dư thừa ACTH, bệnh to đầu chi do dư thừa GH hoặc vô kinh và tiết sữa do dư thừa prolactin)."
           },
           {
             "type": "paragraph",
@@ -13881,11 +13881,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "bằng suy tuyến yên toàn thân; sự căng giãn màng cứng trong/xung quanh hố tuyến yên (gây đau đầu); sự chèn ép giao thoa thị giác (gây bán manh hai bên thái dương do các sợi thần kinh mũi bắt chéo)."
+            "text": "Bằng suy tuyến yên toàn thân; sự căng giãn màng cứng trong/xung quanh hố tuyến yên (gây đau đầu); sự chèn ép giao thoa thị giác (gây bán manh hai bên thái dương do các sợi thần kinh mũi bắt chéo)."
           },
           {
             "type": "paragraph",
-            "text": "hiện: xét nghiệm máu tuyến yên (bao gồm GH, prolactin, ACTH, FSH, LSH và TFTs), và kiểm tra thị trường chính thức. Chụp cộng hưởng từ não có thuốc cản quang tuyến yên tiết prolactin thường được điều trị đầu tiên bằng thuốc chủ vận dopamine (ví dụ: cabergoline hoặc bromocriptine)."
+            "text": "Hiện: xét nghiệm máu tuyến yên (bao gồm GH, prolactin, ACTH, FSH, LSH và TFTs), và kiểm tra thị trường chính thức. Chụp cộng hưởng từ não có thuốc cản quang tuyến yên tiết prolactin thường được điều trị đầu tiên bằng thuốc chủ vận dopamine (ví dụ: cabergoline hoặc bromocriptine)."
           },
           {
             "type": "paragraph",
@@ -13932,7 +13932,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "ngón tay dùi trống, sưng mô mềm ở bàn tay và bàn chân, hình thành xương mới ở màng xương Kháng thể tự thân Kháng thể kích thích thụ thể TSH (90%) Kháng thể kháng peroxidase tuyến giáp (75%) Chụp xạ hình tuyến giáp cho thấy sự hấp thụ iốt phóng xạ tăng cao, đồng nhất và lan tỏa."
+            "text": "Ngón tay dùi trống, sưng mô mềm ở bàn tay và bàn chân, hình thành xương mới ở màng xương Kháng thể tự thân Kháng thể kích thích thụ thể TSH (90%) Kháng thể kháng peroxidase tuyến giáp (75%) Chụp xạ hình tuyến giáp cho thấy sự hấp thụ iốt phóng xạ tăng cao, đồng nhất và lan tỏa."
           },
           {
             "type": "image",
@@ -14183,7 +14183,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "mất nước, lợi tiểu thẩm thấu (ví dụ: hôn mê do đái tháo nhạt không nhiễm ceton), đái tháo nhạt do truyền dịch muối sinh lý quá mức."
+            "text": "Mất nước, lợi tiểu thẩm thấu (ví dụ: hôn mê do đái tháo nhạt không nhiễm ceton), đái tháo nhạt do truyền dịch muối sinh lý quá mức."
           },
           {
             "type": "paragraph",
@@ -14306,7 +14306,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "cường giáp do điều trị quá liều, giảm mật độ khoáng xương, làm trầm trọng thêm chứng đau thắt ngực và rung nhĩ. Tương tác chính cần lưu ý: Liều khởi đầu của levothyroxine nên thấp hơn ở bệnh nhân cao tuổi và những người mắc bệnh tim thiếu máu cục bộ."
+            "text": "Cường giáp do điều trị quá liều, giảm mật độ khoáng xương, làm trầm trọng thêm chứng đau thắt ngực và rung nhĩ. Tương tác chính cần lưu ý: Liều khởi đầu của levothyroxine nên thấp hơn ở bệnh nhân cao tuổi và những người mắc bệnh tim thiếu máu cục bộ."
           },
           {
             "type": "paragraph",
@@ -14381,7 +14381,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "thống nhất các mục tiêu cá nhân với bệnh nhân để khuyến khích động lực. Nên kiểm tra HbA1c 3-6 tháng một lần cho đến khi ổn định, sau đó kiểm tra 6 tháng một lần. NICE khuyến khích chúng ta xem xét nới lỏng các mục tiêu \"tùy từng trường hợp cụ thể, đặc biệt lưu ý đến những người lớn tuổi hoặc yếu ớt, đối với người lớn mắc bệnh tiểu đường loại 2\". Năm 2015, hướng dẫn đã thay đổi, theo đó mục tiêu HbA1c hiện phụ thuộc vào phương pháp điều trị:"
+            "text": "Thống nhất các mục tiêu cá nhân với bệnh nhân để khuyến khích động lực. Nên kiểm tra HbA1c 3-6 tháng một lần cho đến khi ổn định, sau đó kiểm tra 6 tháng một lần. NICE khuyến khích chúng ta xem xét nới lỏng các mục tiêu \"tùy từng trường hợp cụ thể, đặc biệt lưu ý đến những người lớn tuổi hoặc yếu ớt, đối với người lớn mắc bệnh tiểu đường loại 2\". Năm 2015, hướng dẫn đã thay đổi, theo đó mục tiêu HbA1c hiện phụ thuộc vào phương pháp điều trị:"
           },
           {
             "type": "paragraph",
@@ -14413,15 +14413,15 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "metformin + thuốc ức chế DPP-4 metformin + pioglitazone metformin + sulfonylurea metformin + thuốc ức chế SGLT-2 (nếu đáp ứng tiêu chí NICE) Liệu pháp bậc ba Nếu bệnh nhân không kiểm soát được bệnh bằng liệu pháp kép, thì có thể lựa chọn các phương án sau: metformin Liệu pháp tiếp theo + thuốc ức chế DPP-4 + sulfonylurea; metformin + pioglitazone + sulfonylurea; metformin + (pioglitazone hoặc sulfonylurea hoặc thuốc ức chế DPP-4) + SGLT-2 nếu đáp ứng một số tiêu chí của NICE. điều trị dựa trên insulin Nếu liệu pháp ba thuốc không hiệu quả hoặc không dung nạp tốt, hãy cân nhắc thay thế một trong các loại thuốc bằng thuốc bắt chước Thuốc bắt chước GLP-1 chỉ nên được thêm vào liệu pháp insulin dưới sự giám sát của chuyên gia. Nên tiếp tục sử dụng Ví dụ thực tế: bạn xem GLP-1: BMI ≥ 35 kg/m² và có các vấn đề tâm lý hoặc y tế cụ thể khác liên quan đến béo phì hoặc BMI < 35 kg/m² và việc điều trị bằng insulin sẽ gây ảnh hưởng đáng kể đến công việc hoặc việc giảm cân sẽ có lợi cho họ; chỉ tiếp tục điều trị nếu có sự giảm ít nhất 11 mmol/mol [1,0%] HbA1c và giảm cân ít nhất 3% trọng lượng cơ thể ban đầu trong 6 tháng."
+            "text": "Metformin + thuốc ức chế DPP-4 metformin + pioglitazone metformin + sulfonylurea metformin + thuốc ức chế SGLT-2 (nếu đáp ứng tiêu chí NICE) Liệu pháp bậc ba Nếu bệnh nhân không kiểm soát được bệnh bằng liệu pháp kép, thì có thể lựa chọn các phương án sau: metformin Liệu pháp tiếp theo + thuốc ức chế DPP-4 + sulfonylurea; metformin + pioglitazone + sulfonylurea; metformin + (pioglitazone hoặc sulfonylurea hoặc thuốc ức chế DPP-4) + SGLT-2 nếu đáp ứng một số tiêu chí của NICE. điều trị dựa trên insulin Nếu liệu pháp ba thuốc không hiệu quả hoặc không dung nạp tốt, hãy cân nhắc thay thế một trong các loại thuốc bằng thuốc bắt chước Thuốc bắt chước GLP-1 chỉ nên được thêm vào liệu pháp insulin dưới sự giám sát của chuyên gia. Nên tiếp tục sử dụng Ví dụ thực tế: bạn xem GLP-1: BMI ≥ 35 kg/m² và có các vấn đề tâm lý hoặc y tế cụ thể khác liên quan đến béo phì hoặc BMI < 35 kg/m² và việc điều trị bằng insulin sẽ gây ảnh hưởng đáng kể đến công việc hoặc việc giảm cân sẽ có lợi cho họ; chỉ tiếp tục điều trị nếu có sự giảm ít nhất 11 mmol/mol [1,0%] HbA1c và giảm cân ít nhất 3% trọng lượng cơ thể ban đầu trong 6 tháng."
           },
           {
             "type": "paragraph",
-            "text": "insulin và metformin. Về các loại thuốc khác, khuyến cáo của NICE: \"Xem xét lại sự cần thiết tiếp tục sử dụng các liệu pháp hạ đường huyết khác\". NICE khuyến nghị bắt đầu với insulin NPH người (isophane, tác dụng trung bình) dùng trước khi đi ngủ hoặc hai lần mỗi ngày tùy theo nhu cầu."
+            "text": "Insulin và metformin. Về các loại thuốc khác, khuyến cáo của NICE: \"Xem xét lại sự cần thiết tiếp tục sử dụng các liệu pháp hạ đường huyết khác\". NICE khuyến nghị bắt đầu với insulin NPH người (isophane, tác dụng trung bình) dùng trước khi đi ngủ hoặc hai lần mỗi ngày tùy theo nhu cầu."
           },
           {
             "type": "paragraph",
-            "text": "xét một bệnh nhân tiểu đường loại 2 đã được chẩn đoán và đang dùng metformin liều tối đa. Chỉ số HbA1c của bệnh nhân là 55 mmol/mol (7,2%). Bạn không thêm thuốc khác vì bệnh nhân chưa đạt đến ngưỡng 58 mmol/mol (7,5%). Một bệnh nhân tiểu đường loại 2 khác được phát hiện có chỉ số HbA1c là 62 mmol/mol (7,8%) trong lần khám định kỳ hàng năm. Hiện tại bệnh nhân này đang dùng metformin liều tối đa. Bạn chọn thêm thuốc sulfonylurea. Điều chỉnh yếu tố rủi ro Mục tiêu huyết áp đối với bệnh tăng huyết áp cũng giống như đối với bệnh nhân không mắc bệnh tiểu đường loại 2 (xem bảng bên dưới)."
+            "text": "Xét một bệnh nhân tiểu đường loại 2 đã được chẩn đoán và đang dùng metformin liều tối đa. Chỉ số HbA1c của bệnh nhân là 55 mmol/mol (7,2%). Bạn không thêm thuốc khác vì bệnh nhân chưa đạt đến ngưỡng 58 mmol/mol (7,5%). Một bệnh nhân tiểu đường loại 2 khác được phát hiện có chỉ số HbA1c là 62 mmol/mol (7,8%) trong lần khám định kỳ hàng năm. Hiện tại bệnh nhân này đang dùng metformin liều tối đa. Bạn chọn thêm thuốc sulfonylurea. Điều chỉnh yếu tố rủi ro Mục tiêu huyết áp đối với bệnh tăng huyết áp cũng giống như đối với bệnh nhân không mắc bệnh tiểu đường loại 2 (xem bảng bên dưới)."
           },
           {
             "type": "paragraph",
@@ -14516,15 +14516,15 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "metformin + thuốc ức chế DPP-4 metformin + pioglitazone metformin + sulfonylurea metformin + thuốc ức chế SGLT-2 (nếu đáp ứng tiêu chí NICE) Liệu pháp bậc ba Nếu bệnh nhân không kiểm soát được bệnh bằng liệu pháp kép, các lựa chọn sau đây có thể được xem xét: metformin + thuốc ức chế DPP-4 + sulfonylurea metformin + DPP-4 inhibitor + sulfonylurea Liệu pháp tiếp theo Nếu liệu pháp ba thuốc không hiệu quả hoặc không dung nạp tốt, hãy cân nhắc thay thế một trong các loại thuốc bằng thuốc bắt chước Thuốc bắt chước GLP-1 chỉ nên được thêm vào liệu pháp insulin dưới sự giám sát của chuyên gia. Nên tiếp tục sử dụng Ví dụ thực tế: bạn xem metformin + pioglitazone + sulfonylurea metformin + (pioglitazone hoặc sulfonylurea hoặc thuốc ức chế DPP-4) + SGLT-2 nếu đáp ứng một số tiêu chí NICE nhất định điều trị dựa trên insulin GLP-1: BMI ≥ 35 kg/m² và có các vấn đề tâm lý hoặc y tế cụ thể khác liên quan đến béo phì hoặc BMI < 35 kg/m² và việc điều trị bằng insulin sẽ gây ảnh hưởng đáng kể đến công việc hoặc việc giảm cân sẽ có lợi cho họ; chỉ tiếp tục điều trị nếu có sự giảm ít nhất 11 mmol/mol [1,0%] HbA1c và giảm cân ít nhất 3% trọng lượng cơ thể ban đầu trong 6 tháng."
+            "text": "Metformin + thuốc ức chế DPP-4 metformin + pioglitazone metformin + sulfonylurea metformin + thuốc ức chế SGLT-2 (nếu đáp ứng tiêu chí NICE) Liệu pháp bậc ba Nếu bệnh nhân không kiểm soát được bệnh bằng liệu pháp kép, các lựa chọn sau đây có thể được xem xét: metformin + thuốc ức chế DPP-4 + sulfonylurea metformin + DPP-4 inhibitor + sulfonylurea Liệu pháp tiếp theo Nếu liệu pháp ba thuốc không hiệu quả hoặc không dung nạp tốt, hãy cân nhắc thay thế một trong các loại thuốc bằng thuốc bắt chước Thuốc bắt chước GLP-1 chỉ nên được thêm vào liệu pháp insulin dưới sự giám sát của chuyên gia. Nên tiếp tục sử dụng Ví dụ thực tế: bạn xem metformin + pioglitazone + sulfonylurea metformin + (pioglitazone hoặc sulfonylurea hoặc thuốc ức chế DPP-4) + SGLT-2 nếu đáp ứng một số tiêu chí NICE nhất định điều trị dựa trên insulin GLP-1: BMI ≥ 35 kg/m² và có các vấn đề tâm lý hoặc y tế cụ thể khác liên quan đến béo phì hoặc BMI < 35 kg/m² và việc điều trị bằng insulin sẽ gây ảnh hưởng đáng kể đến công việc hoặc việc giảm cân sẽ có lợi cho họ; chỉ tiếp tục điều trị nếu có sự giảm ít nhất 11 mmol/mol [1,0%] HbA1c và giảm cân ít nhất 3% trọng lượng cơ thể ban đầu trong 6 tháng."
           },
           {
             "type": "paragraph",
-            "text": "insulin và metformin. Về các loại thuốc khác, khuyến cáo của NICE: \"Xem xét lại sự cần thiết tiếp tục sử dụng các liệu pháp hạ đường huyết khác\". NICE khuyến nghị bắt đầu với insulin NPH người (isophane, tác dụng trung bình) dùng trước khi đi ngủ hoặc hai lần mỗi ngày tùy theo nhu cầu."
+            "text": "Insulin và metformin. Về các loại thuốc khác, khuyến cáo của NICE: \"Xem xét lại sự cần thiết tiếp tục sử dụng các liệu pháp hạ đường huyết khác\". NICE khuyến nghị bắt đầu với insulin NPH người (isophane, tác dụng trung bình) dùng trước khi đi ngủ hoặc hai lần mỗi ngày tùy theo nhu cầu."
           },
           {
             "type": "paragraph",
-            "text": "xét một bệnh nhân tiểu đường loại 2 đã được chẩn đoán và đang dùng metformin liều tối đa. Chỉ số HbA1c của bệnh nhân là 55 mmol/mol (7,2%). Bạn không thêm thuốc khác vì bệnh nhân chưa đạt đến ngưỡng 58 mmol/mol (7,5%). Một bệnh nhân tiểu đường loại 2 khác được phát hiện có chỉ số HbA1c là 62 mmol/mol (7,8%) trong lần khám định kỳ hàng năm. Hiện tại bệnh nhân này đang dùng metformin liều tối đa. Bạn chọn thêm thuốc sulfonylurea. Điều chỉnh yếu tố rủi ro Mục tiêu huyết áp đối với bệnh tăng huyết áp cũng giống như đối với bệnh nhân không mắc bệnh tiểu đường loại 2 (xem bảng bên dưới)."
+            "text": "Xét một bệnh nhân tiểu đường loại 2 đã được chẩn đoán và đang dùng metformin liều tối đa. Chỉ số HbA1c của bệnh nhân là 55 mmol/mol (7,2%). Bạn không thêm thuốc khác vì bệnh nhân chưa đạt đến ngưỡng 58 mmol/mol (7,5%). Một bệnh nhân tiểu đường loại 2 khác được phát hiện có chỉ số HbA1c là 62 mmol/mol (7,8%) trong lần khám định kỳ hàng năm. Hiện tại bệnh nhân này đang dùng metformin liều tối đa. Bạn chọn thêm thuốc sulfonylurea. Điều chỉnh yếu tố rủi ro Mục tiêu huyết áp đối với bệnh tăng huyết áp cũng giống như đối với bệnh nhân không mắc bệnh tiểu đường loại 2 (xem bảng bên dưới)."
           },
           {
             "type": "paragraph",
@@ -14690,11 +14690,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "metformin + thuốc ức chế DPP-4 metformin + pioglitazone metformin + sulfonylurea metformin + thuốc ức chế SGLT-2 (nếu đáp ứng tiêu chí NICE) Liệu pháp bậc ba Nếu bệnh nhân không kiểm soát được bệnh bằng liệu pháp kép, thì có thể lựa chọn các phương án sau: metformin Liệu pháp tiếp theo Nếu liệu pháp ba thuốc không hiệu quả hoặc không dung nạp tốt, hãy cân nhắc thay thế một trong các loại thuốc bằng thuốc Thuốc bắt chước GLP-1 chỉ nên được thêm vào liệu pháp insulin dưới sự giám sát của chuyên gia. Bắt đầu dùng insulin + thuốc ức chế DPP-4 + sulfonylurea; metformin + pioglitazone + sulfonylurea; metformin + (pioglitazone hoặc sulfonylurea hoặc thuốc ức chế DPP-4) + SGLT-2 nếu đáp ứng một số tiêu chí của NICE. điều trị dựa trên insulin bắt chước GLP-1: BMI ≥ 35 kg/m² và có các vấn đề tâm lý hoặc y tế cụ thể khác liên quan đến béo phì hoặc BMI < 35 kg/ m² và việc điều trị bằng insulin sẽ gây ảnh hưởng đáng kể đến công việc hoặc việc giảm cân sẽ có lợi cho họ; chỉ tiếp tục điều trị nếu có sự giảm ít nhất 11 mmol/mol [1,0%] HbA1c và giảm cân ít nhất 3% trọng lượng cơ thể ban đầu trong 6 tháng. Ví dụ thực tế: bạn xem Nên tiếp tục sử dụng metformin. Về các loại thuốc khác, khuyến cáo của NICE: \"Xem xét lại sự cần thiết tiếp tục sử dụng các liệu pháp hạ đường huyết khác\". NICE khuyến nghị bắt đầu với insulin NPH người (isophane, tác dụng trung bình) dùng trước khi đi ngủ hoặc hai lần mỗi ngày tùy theo nhu cầu."
+            "text": "Metformin + thuốc ức chế DPP-4 metformin + pioglitazone metformin + sulfonylurea metformin + thuốc ức chế SGLT-2 (nếu đáp ứng tiêu chí NICE) Liệu pháp bậc ba Nếu bệnh nhân không kiểm soát được bệnh bằng liệu pháp kép, thì có thể lựa chọn các phương án sau: metformin Liệu pháp tiếp theo Nếu liệu pháp ba thuốc không hiệu quả hoặc không dung nạp tốt, hãy cân nhắc thay thế một trong các loại thuốc bằng thuốc Thuốc bắt chước GLP-1 chỉ nên được thêm vào liệu pháp insulin dưới sự giám sát của chuyên gia. Bắt đầu dùng insulin + thuốc ức chế DPP-4 + sulfonylurea; metformin + pioglitazone + sulfonylurea; metformin + (pioglitazone hoặc sulfonylurea hoặc thuốc ức chế DPP-4) + SGLT-2 nếu đáp ứng một số tiêu chí của NICE. điều trị dựa trên insulin bắt chước GLP-1: BMI ≥ 35 kg/m² và có các vấn đề tâm lý hoặc y tế cụ thể khác liên quan đến béo phì hoặc BMI < 35 kg/ m² và việc điều trị bằng insulin sẽ gây ảnh hưởng đáng kể đến công việc hoặc việc giảm cân sẽ có lợi cho họ; chỉ tiếp tục điều trị nếu có sự giảm ít nhất 11 mmol/mol [1,0%] HbA1c và giảm cân ít nhất 3% trọng lượng cơ thể ban đầu trong 6 tháng. Ví dụ thực tế: bạn xem Nên tiếp tục sử dụng metformin. Về các loại thuốc khác, khuyến cáo của NICE: \"Xem xét lại sự cần thiết tiếp tục sử dụng các liệu pháp hạ đường huyết khác\". NICE khuyến nghị bắt đầu với insulin NPH người (isophane, tác dụng trung bình) dùng trước khi đi ngủ hoặc hai lần mỗi ngày tùy theo nhu cầu."
           },
           {
             "type": "paragraph",
-            "text": "xét một bệnh nhân tiểu đường loại 2 đã được chẩn đoán và đang dùng metformin liều tối đa. Chỉ số HbA1c của bệnh nhân là 55 mmol/mol (7,2%). Bạn không thêm thuốc khác vì bệnh nhân chưa đạt đến ngưỡng 58 mmol/mol (7,5%). Một bệnh nhân tiểu đường loại 2 khác được phát hiện có chỉ số HbA1c là 62 mmol/mol (7,8%) trong lần khám định kỳ hàng năm. Hiện tại bệnh nhân này đang dùng metformin liều tối đa. Bạn chọn thêm thuốc sulfonylurea. Điều chỉnh yếu tố rủi ro Tăng huyết áp Tuổi dưới 80 năm 140/90 mmHg 135/85 mmHg Tuổi > 80 năm 150/90 mmHg 145/85 mmHg Thuốc chống kết tập tiểu cầu Chất béo Mục tiêu huyết áp giống như đối với bệnh nhân không mắc tiểu đường loại 2. bệnh tiểu đường (xem bảng bên dưới) Thuốc ức chế men chuyển ACE hoặc thuốc chẹn thụ thể angiotensin II (ARB) là lựa chọn điều trị đầu tiên."
+            "text": "Xét một bệnh nhân tiểu đường loại 2 đã được chẩn đoán và đang dùng metformin liều tối đa. Chỉ số HbA1c của bệnh nhân là 55 mmol/mol (7,2%). Bạn không thêm thuốc khác vì bệnh nhân chưa đạt đến ngưỡng 58 mmol/mol (7,5%). Một bệnh nhân tiểu đường loại 2 khác được phát hiện có chỉ số HbA1c là 62 mmol/mol (7,8%) trong lần khám định kỳ hàng năm. Hiện tại bệnh nhân này đang dùng metformin liều tối đa. Bạn chọn thêm thuốc sulfonylurea. Điều chỉnh yếu tố rủi ro Tăng huyết áp Tuổi dưới 80 năm 140/90 mmHg 135/85 mmHg Tuổi > 80 năm 150/90 mmHg 145/85 mmHg Thuốc chống kết tập tiểu cầu Chất béo Mục tiêu huyết áp giống như đối với bệnh nhân không mắc tiểu đường loại 2. bệnh tiểu đường (xem bảng bên dưới) Thuốc ức chế men chuyển ACE hoặc thuốc chẹn thụ thể angiotensin II (ARB) là lựa chọn điều trị đầu tiên."
           },
           {
             "type": "paragraph",
@@ -14973,7 +14973,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "đều bị thiếu khoảng 5-8 lít dịch, ban đầu sử dụng dung dịch muối đẳng trương, ngay cả khi bệnh nhân bị nhiễm toan nặng (xem ví dụ về phác đồ truyền dịch bên dưới). Insulin: Nên bắt đầu truyền tĩnh mạch với liều 0,1 đơn vị/kg/giờ. Khi đường huyết < 14 mmol/l, nên bắt đầu truyền dịch dextrose 10% với tốc độ 125 ml/giờ, bổ sung vào phác đồ natri clorua 0,9%. Điều chỉnh rối loạn điện giải: Nồng độ kali huyết thanh thường cao khi nhập viện mặc dù tổng lượng kali trong cơ thể thấp. Nồng độ này thường giảm nhanh sau khi điều trị bằng insulin, dẫn đến hạ kali máu. Do đó, có thể cần bổ sung kali vào dịch truyền thay thế. Nếu tốc độ truyền kali lớn hơn 20 mmol/giờ, cần theo dõi tim mạch. Nên tiếp tục sử dụng insulin tác dụng kéo dài, ngừng sử dụng insulin tác dụng ngắn."
+            "text": "Đều bị thiếu khoảng 5-8 lít dịch, ban đầu sử dụng dung dịch muối đẳng trương, ngay cả khi bệnh nhân bị nhiễm toan nặng (xem ví dụ về phác đồ truyền dịch bên dưới). Insulin: Nên bắt đầu truyền tĩnh mạch với liều 0,1 đơn vị/kg/giờ. Khi đường huyết < 14 mmol/l, nên bắt đầu truyền dịch dextrose 10% với tốc độ 125 ml/giờ, bổ sung vào phác đồ natri clorua 0,9%. Điều chỉnh rối loạn điện giải: Nồng độ kali huyết thanh thường cao khi nhập viện mặc dù tổng lượng kali trong cơ thể thấp. Nồng độ này thường giảm nhanh sau khi điều trị bằng insulin, dẫn đến hạ kali máu. Do đó, có thể cần bổ sung kali vào dịch truyền thay thế. Nếu tốc độ truyền kali lớn hơn 20 mmol/giờ, cần theo dõi tim mạch. Nên tiếp tục sử dụng insulin tác dụng kéo dài, ngừng sử dụng insulin tác dụng ngắn."
           },
           {
             "type": "paragraph",
@@ -15167,7 +15167,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "suy tuyến thượng thận nguyên phát (trong đó nồng độ ACTH rất cao)."
+            "text": "Suy tuyến thượng thận nguyên phát (trong đó nồng độ ACTH rất cao)."
           },
           {
             "type": "paragraph",
@@ -15218,7 +15218,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "giảm ham muốn tình dục, rối loạn cương dương, mệt mỏi, giảm khối lượng và sức mạnh cơ bắp, giảm sự phát triển lông mặt, suy giảm khả năng dung nạp glucose. Sách giáo khoa Sách giáo khoa năng suất cao Sách giáo khoa mở rộng Phương tiện truyền thông"
+            "text": "Giảm ham muốn tình dục, rối loạn cương dương, mệt mỏi, giảm khối lượng và sức mạnh cơ bắp, giảm sự phát triển lông mặt, suy giảm khả năng dung nạp glucose. Sách giáo khoa Sách giáo khoa năng suất cao Sách giáo khoa mở rộng Phương tiện truyền thông"
           },
           {
             "type": "paragraph",
@@ -15282,15 +15282,15 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "metformin + thuốc ức chế DPP-4 metformin + pioglitazone Nếu bệnh nhân có nguy cơ mắc bệnh tim mạch, đã mắc bệnh tim mạch hoặc suy tim mãn tính: Liệu pháp đơn trị SGLT-2 Nếu bệnh nhân không có nguy cơ mắc bệnh tim mạch, bệnh tim mạch đã được chẩn đoán hoặc suy tim mãn tính:"
+            "text": "Metformin + thuốc ức chế DPP-4 metformin + pioglitazone Nếu bệnh nhân có nguy cơ mắc bệnh tim mạch, đã mắc bệnh tim mạch hoặc suy tim mãn tính: Liệu pháp đơn trị SGLT-2 Nếu bệnh nhân không có nguy cơ mắc bệnh tim mạch, bệnh tim mạch đã được chẩn đoán hoặc suy tim mãn tính:"
           },
           {
             "type": "paragraph",
-            "text": "metformin + sulfonylurea; metformin + thuốc ức chế SGLT-2 (nếu đáp ứng tiêu chí NICE) Liệu pháp bậc ba Nếu bệnh nhân không kiểm soát được bệnh bằng liệu pháp kép, thì có thể lựa chọn các phương án sau: metformin Liệu pháp tiếp theo Nếu liệu pháp ba thuốc không hiệu quả hoặc không dung nạp tốt, hãy cân nhắc thay thế một trong các loại thuốc bằng thuốc Thuốc bắt chước GLP-1 chỉ nên được thêm vào liệu pháp insulin dưới sự giám sát của chuyên gia. Nên tiếp tục sử Ví dụ thực tế + thuốc ức chế DPP-4 + sulfonylurea; metformin + pioglitazone + sulfonylurea; metformin + (pioglitazone hoặc sulfonylurea hoặc thuốc ức chế DPP-4) + SGLT-2 nếu đáp ứng một số tiêu chí của NICE. điều trị dựa trên insulin bắt chước GLP-1: BMI ≥ 35 kg/m² và có các vấn đề tâm lý hoặc y tế cụ thể khác liên quan đến béo phì hoặc BMI < 35 kg/ m² và việc điều trị bằng insulin sẽ gây ảnh hưởng đáng kể đến công việc hoặc việc giảm cân sẽ có lợi cho họ; chỉ tiếp tục điều trị nếu có sự giảm ít nhất 11 mmol/mol [1,0%] HbA1c và giảm cân ít nhất 3% trọng lượng cơ thể ban đầu trong 6 tháng."
+            "text": "Metformin + sulfonylurea; metformin + thuốc ức chế SGLT-2 (nếu đáp ứng tiêu chí NICE) Liệu pháp bậc ba Nếu bệnh nhân không kiểm soát được bệnh bằng liệu pháp kép, thì có thể lựa chọn các phương án sau: metformin Liệu pháp tiếp theo Nếu liệu pháp ba thuốc không hiệu quả hoặc không dung nạp tốt, hãy cân nhắc thay thế một trong các loại thuốc bằng thuốc Thuốc bắt chước GLP-1 chỉ nên được thêm vào liệu pháp insulin dưới sự giám sát của chuyên gia. Nên tiếp tục sử Ví dụ thực tế + thuốc ức chế DPP-4 + sulfonylurea; metformin + pioglitazone + sulfonylurea; metformin + (pioglitazone hoặc sulfonylurea hoặc thuốc ức chế DPP-4) + SGLT-2 nếu đáp ứng một số tiêu chí của NICE. điều trị dựa trên insulin bắt chước GLP-1: BMI ≥ 35 kg/m² và có các vấn đề tâm lý hoặc y tế cụ thể khác liên quan đến béo phì hoặc BMI < 35 kg/ m² và việc điều trị bằng insulin sẽ gây ảnh hưởng đáng kể đến công việc hoặc việc giảm cân sẽ có lợi cho họ; chỉ tiếp tục điều trị nếu có sự giảm ít nhất 11 mmol/mol [1,0%] HbA1c và giảm cân ít nhất 3% trọng lượng cơ thể ban đầu trong 6 tháng."
           },
           {
             "type": "paragraph",
-            "text": "dụng insulin và metformin. Về các loại thuốc khác, khuyến cáo của NICE: \"Xem xét lại sự cần thiết tiếp tục sử dụng các liệu pháp hạ đường huyết khác\". NICE khuyến nghị bắt đầu với insulin NPH người (isophane, tác dụng trung bình) dùng trước khi đi ngủ hoặc hai lần mỗi ngày tùy theo nhu cầu."
+            "text": "Dụng insulin và metformin. Về các loại thuốc khác, khuyến cáo của NICE: \"Xem xét lại sự cần thiết tiếp tục sử dụng các liệu pháp hạ đường huyết khác\". NICE khuyến nghị bắt đầu với insulin NPH người (isophane, tác dụng trung bình) dùng trước khi đi ngủ hoặc hai lần mỗi ngày tùy theo nhu cầu."
           },
           {
             "type": "paragraph",
@@ -15357,7 +15357,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "chính: Thyroxine an toàn trong thai kỳ; nồng độ hormone kích thích tuyến giáp trong huyết thanh được đo ở mỗi tam cá nguyệt và 6-8 tuần sau sinh; phụ nữ cần tăng liều thyroxine trong thai kỳ lên đến Sách giáo khoa Sách giáo khoa năng suất cao"
+            "text": "Chính: Thyroxine an toàn trong thai kỳ; nồng độ hormone kích thích tuyến giáp trong huyết thanh được đo ở mỗi tam cá nguyệt và 6-8 tuần sau sinh; phụ nữ cần tăng liều thyroxine trong thai kỳ lên đến Sách giáo khoa Sách giáo khoa năng suất cao"
           },
           {
             "type": "subheading",
@@ -15389,7 +15389,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "cấp tính hay mãn tính? Cấp tính: phát triển trong vòng < 48 giờ. Mãn tính: phát triển trong vòng > 48 giờ. Mức độ nghiêm trọng của hạ natri máu: nồng độ natri là bao nhiêu?"
+            "text": "Cấp tính hay mãn tính? Cấp tính: phát triển trong vòng < 48 giờ. Mãn tính: phát triển trong vòng > 48 giờ. Mức độ nghiêm trọng của hạ natri máu: nồng độ natri là bao nhiêu?"
           },
           {
             "type": "paragraph",
@@ -15409,7 +15409,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "natri huyết thanh tăng, điều này củng cố chẩn đoán hạ natri máu do giảm thể tích tuần hoàn. Nếu nồng độ natri huyết thanh giảm, một chẩn đoán khác như hội chứng tiết hormone chống bài niệu không thích hợp (SIADH) có thể xảy ra."
+            "text": "Natri huyết thanh tăng, điều này củng cố chẩn đoán hạ natri máu do giảm thể tích tuần hoàn. Nếu nồng độ natri huyết thanh giảm, một chẩn đoán khác như hội chứng tiết hormone chống bài niệu không thích hợp (SIADH) có thể xảy ra."
           },
           {
             "type": "paragraph",
@@ -15536,7 +15536,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "metformin + thuốc ức chế DPP-4 metformin + pioglitazone metformin + sulfonylurea metformin + thuốc ức chế SGLT-2 (nếu đáp ứng tiêu chí NICE) Liệu pháp bậc ba Liệu pháp đơn trị SGLT-2 Nếu bệnh nhân không có nguy cơ mắc bệnh tim mạch, bệnh tim mạch đã được chẩn đoán hoặc suy tim mãn tính:"
+            "text": "Metformin + thuốc ức chế DPP-4 metformin + pioglitazone metformin + sulfonylurea metformin + thuốc ức chế SGLT-2 (nếu đáp ứng tiêu chí NICE) Liệu pháp bậc ba Liệu pháp đơn trị SGLT-2 Nếu bệnh nhân không có nguy cơ mắc bệnh tim mạch, bệnh tim mạch đã được chẩn đoán hoặc suy tim mãn tính:"
           },
           {
             "type": "paragraph",
@@ -15551,7 +15551,7 @@ window.BOOK_CHAPTERS = [
         "blocks": [
           {
             "type": "paragraph",
-            "text": "insulin và metformin. Về các loại thuốc khác, khuyến cáo của NICE: \"Xem xét lại sự cần thiết tiếp tục sử dụng các liệu pháp hạ đường huyết khác\". NICE khuyến nghị bắt đầu với insulin NPH người (isophane, tác dụng trung bình) dùng trước khi đi ngủ hoặc hai lần mỗi ngày tùy theo nhu cầu."
+            "text": "Insulin và metformin. Về các loại thuốc khác, khuyến cáo của NICE: \"Xem xét lại sự cần thiết tiếp tục sử dụng các liệu pháp hạ đường huyết khác\". NICE khuyến nghị bắt đầu với insulin NPH người (isophane, tác dụng trung bình) dùng trước khi đi ngủ hoặc hai lần mỗi ngày tùy theo nhu cầu."
           },
           {
             "type": "paragraph",
@@ -15678,7 +15678,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "đây, người ta cho rằng chứng tăng aldosteron nguyên phát thường do u tuyến thượng thận gây ra, được gọi là hội chứng Conn. Tuy nhiên, các nghiên cứu gần đây đã chỉ ra rằng tăng sản tuyến thượng thận vô căn hai bên là nguyên nhân phổ biến nhất. Việc phân biệt giữa hai trường hợp này rất quan trọng vì nó quyết định phương pháp điều trị. Nguyên nhân U tuyến Conn 46% Tăng huyết áp ác tính 1% 2% U tuyến thượng thận 6% Hẹp động mạch thận Tăng sản tuyến thượng thận vô căn hai bên: nguyên nhân của khoảng 60-70% trường hợp; u tuyến thượng thận: 20-30% trường hợp. tăng sản một bên, tăng aldosteron gia đình ung thư tuyến thượng thận Đặc trưng tăng huyết áp Ngày càng được công nhận nhưng vẫn chưa được chẩn đoán đầy đủ là nguyên nhân gây tăng huyết áp: hạ kali máu, Các hướng dẫn chẩn Sự quản lý ví dụ như yếu cơ. Đây là một triệu chứng điển hình trong các xét nghiệm, nhưng các nghiên cứu cho thấy triệu chứng này chỉ xuất hiện ở 10-40% bệnh nhân, và phổ biến hơn ở những người bị u tuyến thượng thận. nhiễm kiềm chuyển hóa đoán khác nhau nhưng một số bệnh nhân cần được sàng lọc bệnh cường aldosteron nguyên phát, ví dụ như tăng huyết áp kèm hạ kali máu và tăng huyết áp kháng trị."
+            "text": "Đây, người ta cho rằng chứng tăng aldosteron nguyên phát thường do u tuyến thượng thận gây ra, được gọi là hội chứng Conn. Tuy nhiên, các nghiên cứu gần đây đã chỉ ra rằng tăng sản tuyến thượng thận vô căn hai bên là nguyên nhân phổ biến nhất. Việc phân biệt giữa hai trường hợp này rất quan trọng vì nó quyết định phương pháp điều trị. Nguyên nhân U tuyến Conn 46% Tăng huyết áp ác tính 1% 2% U tuyến thượng thận 6% Hẹp động mạch thận Tăng sản tuyến thượng thận vô căn hai bên: nguyên nhân của khoảng 60-70% trường hợp; u tuyến thượng thận: 20-30% trường hợp. tăng sản một bên, tăng aldosteron gia đình ung thư tuyến thượng thận Đặc trưng tăng huyết áp Ngày càng được công nhận nhưng vẫn chưa được chẩn đoán đầy đủ là nguyên nhân gây tăng huyết áp: hạ kali máu, Các hướng dẫn chẩn Sự quản lý ví dụ như yếu cơ. Đây là một triệu chứng điển hình trong các xét nghiệm, nhưng các nghiên cứu cho thấy triệu chứng này chỉ xuất hiện ở 10-40% bệnh nhân, và phổ biến hơn ở những người bị u tuyến thượng thận. nhiễm kiềm chuyển hóa đoán khác nhau nhưng một số bệnh nhân cần được sàng lọc bệnh cường aldosteron nguyên phát, ví dụ như tăng huyết áp kèm hạ kali máu và tăng huyết áp kháng trị."
           },
           {
             "type": "paragraph",
@@ -15770,7 +15770,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "chính: Dipeptidyl peptidase-4 (DPP-4), chất ức chế DPP-4 làm tăng nồng độ incretin. (GLP-1 và GIP) bằng cách giảm sự phân hủy ngoại vi của chúng Hướng dẫn của NICE về thuốc ức chế DPP-4"
+            "text": "Chính: Dipeptidyl peptidase-4 (DPP-4), chất ức chế DPP-4 làm tăng nồng độ incretin. (GLP-1 và GIP) bằng cách giảm sự phân hủy ngoại vi của chúng Hướng dẫn của NICE về thuốc ức chế DPP-4"
           },
           {
             "type": "paragraph",
@@ -15920,7 +15920,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "chủ yếu lên thụ thể V2 - sự đối kháng với thụ thể V2 dẫn đến lợi tiểu chọn lọc, bảo toàn chất điện giải. Nên tránh sử dụng ở bệnh nhân bị hạ natri máu do giảm thể tích tuần hoàn. Thuốc đối kháng thụ thể Vasopressin/ADH có thể kích thích các thụ thể khát, dẫn đến mong muốn uống nước. Chúng có thể gây độc cho gan ở bệnh nhân mắc bệnh gan tiềm ẩn. Biến chứng của điều trị Hội chứng mất myelin do thẩm thấu (mất myelin cầu não trung tâm) có thể xảy ra do điều chỉnh quá mức tình trạng hạ natri máu nghiêm trọng."
+            "text": "Chủ yếu lên thụ thể V2 - sự đối kháng với thụ thể V2 dẫn đến lợi tiểu chọn lọc, bảo toàn chất điện giải. Nên tránh sử dụng ở bệnh nhân bị hạ natri máu do giảm thể tích tuần hoàn. Thuốc đối kháng thụ thể Vasopressin/ADH có thể kích thích các thụ thể khát, dẫn đến mong muốn uống nước. Chúng có thể gây độc cho gan ở bệnh nhân mắc bệnh gan tiềm ẩn. Biến chứng của điều trị Hội chứng mất myelin do thẩm thấu (mất myelin cầu não trung tâm) có thể xảy ra do điều chỉnh quá mức tình trạng hạ natri máu nghiêm trọng."
           },
           {
             "type": "paragraph",
@@ -15999,11 +15999,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "dẫn đến hạ natri máu. Nguyên nhân gây ra hội chứng SIADH Loại Ví dụ Bệnh ác tính Ung thư phổi tế bào nhỏ cũng có thể do: ung thư tuyến tụy, ung thư tuyến tiền liệt đột quỵ Thần kinh xuất huyết dưới màng nhện xuất huyết dưới màng cứng viêm màng não/viêm não/áp xe bệnh lao Nhiễm trùng viêm phổi Infections tuberculosis pneumonia Thuốc sulfonylureas* SSRIs, thuốc chống trầm cảm ba vòng carbamazepine vincristine cyclophosphamide Các nguyên nhân khác bệnh rối loạn chuyển hóa porphyrin áp lực dương cuối thì thở ra (PEEP) Các xét nghiệm Sự quản lý Việc điều chỉnh phải được thực hiện từ từ để tránh gây ra bệnh thoái hóa myelin cầu não trung tâm."
+            "text": "Dẫn đến hạ natri máu. Nguyên nhân gây ra hội chứng SIADH Loại Ví dụ Bệnh ác tính Ung thư phổi tế bào nhỏ cũng có thể do: ung thư tuyến tụy, ung thư tuyến tiền liệt đột quỵ Thần kinh xuất huyết dưới màng nhện xuất huyết dưới màng cứng viêm màng não/viêm não/áp xe bệnh lao Nhiễm trùng viêm phổi Infections tuberculosis pneumonia Thuốc sulfonylureas* SSRIs, thuốc chống trầm cảm ba vòng carbamazepine vincristine cyclophosphamide Các nguyên nhân khác bệnh rối loạn chuyển hóa porphyrin áp lực dương cuối thì thở ra (PEEP) Các xét nghiệm Sự quản lý Việc điều chỉnh phải được thực hiện từ từ để tránh gây ra bệnh thoái hóa myelin cầu não trung tâm."
           },
           {
             "type": "paragraph",
-            "text": "về độ thẩm thấu nước tiểu: Độ thẩm thấu nước tiểu cao bất thường (>100 mOsm/kg) so với độ thẩm thấu huyết thanh, vì bình thường thận sẽ làm loãng nước tiểu khi độ thẩm thấu huyết thanh thấp. Nồng độ natri trong nước tiểu: Nồng độ natri trong nước tiểu thường cao (>40 mmol/L) do tác động của ADH lên các ống thận."
+            "text": "Về độ thẩm thấu nước tiểu: Độ thẩm thấu nước tiểu cao bất thường (>100 mOsm/kg) so với độ thẩm thấu huyết thanh, vì bình thường thận sẽ làm loãng nước tiểu khi độ thẩm thấu huyết thanh thấp. Nồng độ natri trong nước tiểu: Nồng độ natri trong nước tiểu thường cao (>40 mmol/L) do tác động của ADH lên các ống thận."
           },
           {
             "type": "paragraph",
@@ -16173,7 +16173,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "mất nước, lợi tiểu thẩm thấu (ví dụ: hôn mê do đái tháo nhạt không nhiễm ceton), đái tháo nhạt do truyền dịch muối sinh lý quá mức."
+            "text": "Mất nước, lợi tiểu thẩm thấu (ví dụ: hôn mê do đái tháo nhạt không nhiễm ceton), đái tháo nhạt do truyền dịch muối sinh lý quá mức."
           },
           {
             "type": "paragraph",
@@ -16264,7 +16264,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "metformin + thuốc ức chế DPP-4 metformin + pioglitazone metformin + sulfonylurea metformin + thuốc ức chế SGLT-2 (nếu đáp ứng tiêu chí NICE) Liệu pháp bậc ba Liệu pháp đơn trị SGLT-2 Nếu bệnh nhân không có nguy cơ mắc bệnh tim mạch, bệnh tim mạch đã được chẩn đoán hoặc suy tim mãn tính:"
+            "text": "Metformin + thuốc ức chế DPP-4 metformin + pioglitazone metformin + sulfonylurea metformin + thuốc ức chế SGLT-2 (nếu đáp ứng tiêu chí NICE) Liệu pháp bậc ba Liệu pháp đơn trị SGLT-2 Nếu bệnh nhân không có nguy cơ mắc bệnh tim mạch, bệnh tim mạch đã được chẩn đoán hoặc suy tim mãn tính:"
           },
           {
             "type": "paragraph",
@@ -16272,7 +16272,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "insulin và metformin. Về các loại thuốc khác, khuyến cáo của NICE: \"Xem xét lại sự cần thiết tiếp tục sử dụng các liệu pháp hạ đường huyết khác\". NICE khuyến nghị bắt đầu với insulin NPH người (isophane, tác dụng trung bình) dùng trước khi đi ngủ hoặc hai lần mỗi ngày tùy theo nhu cầu."
+            "text": "Insulin và metformin. Về các loại thuốc khác, khuyến cáo của NICE: \"Xem xét lại sự cần thiết tiếp tục sử dụng các liệu pháp hạ đường huyết khác\". NICE khuyến nghị bắt đầu với insulin NPH người (isophane, tác dụng trung bình) dùng trước khi đi ngủ hoặc hai lần mỗi ngày tùy theo nhu cầu."
           },
           {
             "type": "paragraph",
@@ -16375,15 +16375,15 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "metformin + thuốc ức chế DPP-4 metformin + pioglitazone metformin + sulfonylurea metformin + thuốc ức chế SGLT-2 (nếu đáp ứng tiêu chí NICE) Liệu pháp bậc ba Nếu bệnh nhân không kiểm soát được bệnh bằng liệu pháp kép, các lựa chọn sau đây có thể được xem xét: metformin + thuốc ức chế DPP-4 + sulfonylurea metformin + DPP-4 inhibitor + sulfonylurea Liệu pháp tiếp theo Nếu liệu pháp ba thuốc không hiệu quả hoặc không dung nạp tốt, hãy cân nhắc thay thế một trong các loại thuốc bằng thuốc bắt chước Thuốc bắt chước GLP-1 chỉ nên được thêm vào liệu pháp insulin dưới sự giám sát của chuyên gia. Nên tiếp tục sử dụng Ví dụ thực tế: bạn xem metformin + pioglitazone + sulfonylurea metformin + (pioglitazone hoặc sulfonylurea hoặc thuốc ức chế DPP-4) + SGLT-2 nếu đáp ứng một số tiêu chí NICE nhất định điều trị dựa trên insulin GLP-1: BMI ≥ 35 kg/m² và có các vấn đề tâm lý hoặc y tế cụ thể khác liên quan đến béo phì hoặc BMI < 35 kg/m² và việc điều trị bằng insulin sẽ gây ảnh hưởng đáng kể đến công việc hoặc việc giảm cân sẽ có lợi cho họ; chỉ tiếp tục điều trị nếu có sự giảm ít nhất 11 mmol/mol [1,0%] HbA1c và giảm cân ít nhất 3% trọng lượng cơ thể ban đầu trong 6 tháng."
+            "text": "Metformin + thuốc ức chế DPP-4 metformin + pioglitazone metformin + sulfonylurea metformin + thuốc ức chế SGLT-2 (nếu đáp ứng tiêu chí NICE) Liệu pháp bậc ba Nếu bệnh nhân không kiểm soát được bệnh bằng liệu pháp kép, các lựa chọn sau đây có thể được xem xét: metformin + thuốc ức chế DPP-4 + sulfonylurea metformin + DPP-4 inhibitor + sulfonylurea Liệu pháp tiếp theo Nếu liệu pháp ba thuốc không hiệu quả hoặc không dung nạp tốt, hãy cân nhắc thay thế một trong các loại thuốc bằng thuốc bắt chước Thuốc bắt chước GLP-1 chỉ nên được thêm vào liệu pháp insulin dưới sự giám sát của chuyên gia. Nên tiếp tục sử dụng Ví dụ thực tế: bạn xem metformin + pioglitazone + sulfonylurea metformin + (pioglitazone hoặc sulfonylurea hoặc thuốc ức chế DPP-4) + SGLT-2 nếu đáp ứng một số tiêu chí NICE nhất định điều trị dựa trên insulin GLP-1: BMI ≥ 35 kg/m² và có các vấn đề tâm lý hoặc y tế cụ thể khác liên quan đến béo phì hoặc BMI < 35 kg/m² và việc điều trị bằng insulin sẽ gây ảnh hưởng đáng kể đến công việc hoặc việc giảm cân sẽ có lợi cho họ; chỉ tiếp tục điều trị nếu có sự giảm ít nhất 11 mmol/mol [1,0%] HbA1c và giảm cân ít nhất 3% trọng lượng cơ thể ban đầu trong 6 tháng."
           },
           {
             "type": "paragraph",
-            "text": "insulin và metformin. Về các loại thuốc khác, khuyến cáo của NICE: \"Xem xét lại sự cần thiết tiếp tục sử dụng các liệu pháp hạ đường huyết khác\". NICE khuyến nghị bắt đầu với insulin NPH người (isophane, tác dụng trung bình) dùng trước khi đi ngủ hoặc hai lần mỗi ngày tùy theo nhu cầu."
+            "text": "Insulin và metformin. Về các loại thuốc khác, khuyến cáo của NICE: \"Xem xét lại sự cần thiết tiếp tục sử dụng các liệu pháp hạ đường huyết khác\". NICE khuyến nghị bắt đầu với insulin NPH người (isophane, tác dụng trung bình) dùng trước khi đi ngủ hoặc hai lần mỗi ngày tùy theo nhu cầu."
           },
           {
             "type": "paragraph",
-            "text": "xét một bệnh nhân tiểu đường loại 2 đã được chẩn đoán và đang dùng metformin liều tối đa. Chỉ số HbA1c của bệnh nhân là 55 mmol/mol (7,2%). Bạn không thêm thuốc khác vì bệnh nhân chưa đạt đến ngưỡng 58 mmol/mol (7,5%). Một bệnh nhân tiểu đường loại 2 khác được phát hiện có chỉ số HbA1c là 62 mmol/mol (7,8%) trong lần khám định kỳ hàng năm. Hiện tại bệnh nhân này đang dùng metformin liều tối đa. Bạn chọn thêm thuốc sulfonylurea. Điều chỉnh yếu tố rủi ro Mục tiêu huyết áp đối với bệnh tăng huyết áp cũng giống như đối với bệnh nhân không mắc bệnh tiểu đường loại 2 (xem bảng bên dưới)."
+            "text": "Xét một bệnh nhân tiểu đường loại 2 đã được chẩn đoán và đang dùng metformin liều tối đa. Chỉ số HbA1c của bệnh nhân là 55 mmol/mol (7,2%). Bạn không thêm thuốc khác vì bệnh nhân chưa đạt đến ngưỡng 58 mmol/mol (7,5%). Một bệnh nhân tiểu đường loại 2 khác được phát hiện có chỉ số HbA1c là 62 mmol/mol (7,8%) trong lần khám định kỳ hàng năm. Hiện tại bệnh nhân này đang dùng metformin liều tối đa. Bạn chọn thêm thuốc sulfonylurea. Điều chỉnh yếu tố rủi ro Mục tiêu huyết áp đối với bệnh tăng huyết áp cũng giống như đối với bệnh nhân không mắc bệnh tiểu đường loại 2 (xem bảng bên dưới)."
           },
           {
             "type": "paragraph",
@@ -16490,7 +16490,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "hormone (ví dụ như bệnh Cushing do dư thừa ACTH, bệnh to đầu chi do dư thừa GH hoặc vô kinh và tiết sữa do dư thừa prolactin); thiếu hụt một hoặc nhiều hormone (do chèn ép tuyến yên hoạt động bình thường); các khối u không hoạt động, do đó, biểu hiện bằng suy tuyến yên toàn thân; căng màng cứng trong/ xung quanh hố tuyến yên (gây đau đầu); chèn ép giao thoa thị giác (gây bán manh hai bên thái dương do các sợi thần kinh mũi bắt chéo)."
+            "text": "Hormone (ví dụ như bệnh Cushing do dư thừa ACTH, bệnh to đầu chi do dư thừa GH hoặc vô kinh và tiết sữa do dư thừa prolactin); thiếu hụt một hoặc nhiều hormone (do chèn ép tuyến yên hoạt động bình thường); các khối u không hoạt động, do đó, biểu hiện bằng suy tuyến yên toàn thân; căng màng cứng trong/ xung quanh hố tuyến yên (gây đau đầu); chèn ép giao thoa thị giác (gây bán manh hai bên thái dương do các sợi thần kinh mũi bắt chéo)."
           },
           {
             "type": "paragraph",
@@ -16502,7 +16502,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "hiện: xét nghiệm máu tuyến yên (bao gồm GH, prolactin, ACTH, FSH, LSH và TFTs), và kiểm tra thị trường chính thức. Chụp cộng hưởng từ não có thuốc cản quang tuyến yên tiết prolactin thường được điều trị đầu tiên bằng thuốc chủ vận dopamine (ví dụ: cabergoline hoặc bromocriptine)."
+            "text": "Hiện: xét nghiệm máu tuyến yên (bao gồm GH, prolactin, ACTH, FSH, LSH và TFTs), và kiểm tra thị trường chính thức. Chụp cộng hưởng từ não có thuốc cản quang tuyến yên tiết prolactin thường được điều trị đầu tiên bằng thuốc chủ vận dopamine (ví dụ: cabergoline hoặc bromocriptine)."
           },
           {
             "type": "paragraph",
@@ -16569,7 +16569,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "người ta cho rằng nó do phản ứng tự miễn dịch chống lại một kháng nguyên tự thân, có thể là thụ thể TSH viêm vùng hốc mắt."
+            "text": "Người ta cho rằng nó do phản ứng tự miễn dịch chống lại một kháng nguyên tự thân, có thể là thụ thể TSH viêm vùng hốc mắt."
           },
           {
             "type": "paragraph",
@@ -16581,11 +16581,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "mi là biến chứng phổ biến nhất của bệnh lý mắt do tuyến giáp gây ra, do hiện tượng co rút mi mắt và lồi mắt (lồi mắt) giác mạc bị hở quá mức, làm gián đoạn màng nước mắt bình thường gây khô, kích ứng và loét giác mạc. Các triệu chứng bao gồm cảm giác có dị vật trong mắt, đau và sợ ánh sáng. Trong trường hợp nặng, có thể dẫn đến sẹo giác mạc và suy giảm thị lực."
+            "text": "Mi là biến chứng phổ biến nhất của bệnh lý mắt do tuyến giáp gây ra, do hiện tượng co rút mi mắt và lồi mắt (lồi mắt) giác mạc bị hở quá mức, làm gián đoạn màng nước mắt bình thường gây khô, kích ứng và loét giác mạc. Các triệu chứng bao gồm cảm giác có dị vật trong mắt, đau và sợ ánh sáng. Trong trường hợp nặng, có thể dẫn đến sẹo giác mạc và suy giảm thị lực."
           },
           {
             "type": "paragraph",
-            "text": "giác, một trong những biến chứng nghiêm trọng nhất của bệnh lý mắt do tuyến giáp, xảy ra khi các cơ vận nhãn phì đại chèn ép dây thần kinh thị giác ở đỉnh hốc mắt gây giảm thị lực, rối loạn nhận biết màu sắc và khiếm khuyết thị trường. Cần can thiệp y tế khẩn cấp để ngăn ngừa mất thị lực vĩnh viễn."
+            "text": "Giác, một trong những biến chứng nghiêm trọng nhất của bệnh lý mắt do tuyến giáp, xảy ra khi các cơ vận nhãn phì đại chèn ép dây thần kinh thị giác ở đỉnh hốc mắt gây giảm thị lực, rối loạn nhận biết màu sắc và khiếm khuyết thị trường. Cần can thiệp y tế khẩn cấp để ngăn ngừa mất thị lực vĩnh viễn."
           },
           {
             "type": "paragraph",
@@ -16747,7 +16747,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "metformin + thuốc ức chế DPP-4 metformin + pioglitazone metformin + sulfonylurea metformin + thuốc ức chế SGLT-2 (nếu đáp ứng tiêu chí NICE) Liệu pháp bậc ba Nếu bệnh nhân có nguy cơ mắc bệnh tim mạch, đã mắc bệnh tim mạch hoặc suy tim mãn tính: Liệu pháp đơn trị SGLT-2 Nếu bệnh nhân không có nguy cơ mắc bệnh tim mạch, bệnh tim mạch đã được chẩn đoán hoặc suy tim mãn tính:"
+            "text": "Metformin + thuốc ức chế DPP-4 metformin + pioglitazone metformin + sulfonylurea metformin + thuốc ức chế SGLT-2 (nếu đáp ứng tiêu chí NICE) Liệu pháp bậc ba Nếu bệnh nhân có nguy cơ mắc bệnh tim mạch, đã mắc bệnh tim mạch hoặc suy tim mãn tính: Liệu pháp đơn trị SGLT-2 Nếu bệnh nhân không có nguy cơ mắc bệnh tim mạch, bệnh tim mạch đã được chẩn đoán hoặc suy tim mãn tính:"
           },
           {
             "type": "paragraph",
@@ -16755,7 +16755,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "insulin và metformin. Về các loại thuốc khác, khuyến cáo của NICE: \"Xem xét lại sự cần thiết tiếp tục sử dụng các liệu pháp hạ đường huyết khác\". NICE khuyến nghị bắt đầu với insulin NPH người (isophane, tác dụng trung bình) dùng trước khi đi ngủ hoặc hai lần mỗi ngày tùy theo nhu cầu."
+            "text": "Insulin và metformin. Về các loại thuốc khác, khuyến cáo của NICE: \"Xem xét lại sự cần thiết tiếp tục sử dụng các liệu pháp hạ đường huyết khác\". NICE khuyến nghị bắt đầu với insulin NPH người (isophane, tác dụng trung bình) dùng trước khi đi ngủ hoặc hai lần mỗi ngày tùy theo nhu cầu."
           },
           {
             "type": "paragraph",
@@ -16865,7 +16865,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "đều bị mất khoảng 5-8 lít dịch; ban đầu nên sử dụng dung dịch muối đẳng trương, ngay cả khi bệnh nhân bị nhiễm toan nặng. Vui lòng xem ví dụ về chế độ truyền dịch bên dưới. insulin Nên bắt đầu truyền dịch tĩnh mạch với liều 0,1 đơn vị/kg/giờ khi đường huyết < 14 mmol/l. Nên bắt đầu truyền dịch dextrose 10% với tốc độ 125 ml/giờ, kết hợp với dung dịch natri clorua 0,9%. Điều chỉnh rối loạn điện giải: nồng độ kali huyết thanh thường cao khi nhập viện mặc dù tổng lượng kali trong cơ thể thấp; nồng độ này thường giảm nhanh sau khi điều trị bằng insulin, dẫn đến hạ kali máu. Do đó, có thể cần bổ sung kali vào dịch truyền thay thế. Nếu tốc độ truyền kali lớn hơn 20 mmol/giờ thì có thể cần theo dõi tim mạch. Nên tiếp tục sử dụng insulin tác dụng kéo dài, ngừng sử dụng insulin tác dụng ngắn. Dịch Âm lượng Dung dịch natri clorua 0,9% (1 lít) 1000ml trong giờ đầu tiên 0,9% natri clorua 1L với kali clorua 0,9% natri clorua 1L với kali clorua 0,9% natri clorua 1L với kali clorua 0,9% natri clorua 1L với kali clorua 0,9% natri clorua 1L với kali clorua Xin lưu ý rằng việc truyền dịch chậm hơn có thể được chỉ định ở người trẻ tuổi (18-25 tuổi) vì họ có nguy cơ phù não cao hơn. Hướng dẫn về kali của JBDS Nồng độ kali trong 24 giờ đầu (mmol/L) Trên 5,5 Không 3.5-5.5 40 Dưới 3,5 Cần xem xét lại tình trạng bệnh nhân cấp cao vì cần bổ sung kali. Tiêu chuẩn hồi phục DKA được định nghĩa như sau: pH >7,3 và ketone trong máu < 0,6 mmol/L và 1000ml trong 2 ngày tiếp theo giờ 1000ml trong 2 ngày tiếp theo giờ 1000ml trong 4 ngày tiếp theo giờ 1000ml trong 4 ngày tiếp theo giờ 1000ml trong 6 ngày tiếp theo giờ Bổ sung kali tính bằng mmol/L dung dịch truyền bicarbonate > 15,0 mmol/L Các điểm bổ sung Biến chứng Biến chứng có thể xảy ra do chính bệnh nhiễm toan ceton do tiểu đường hoặc do quá"
+            "text": "Đều bị mất khoảng 5-8 lít dịch; ban đầu nên sử dụng dung dịch muối đẳng trương, ngay cả khi bệnh nhân bị nhiễm toan nặng. Vui lòng xem ví dụ về chế độ truyền dịch bên dưới. insulin Nên bắt đầu truyền dịch tĩnh mạch với liều 0,1 đơn vị/kg/giờ khi đường huyết < 14 mmol/l. Nên bắt đầu truyền dịch dextrose 10% với tốc độ 125 ml/giờ, kết hợp với dung dịch natri clorua 0,9%. Điều chỉnh rối loạn điện giải: nồng độ kali huyết thanh thường cao khi nhập viện mặc dù tổng lượng kali trong cơ thể thấp; nồng độ này thường giảm nhanh sau khi điều trị bằng insulin, dẫn đến hạ kali máu. Do đó, có thể cần bổ sung kali vào dịch truyền thay thế. Nếu tốc độ truyền kali lớn hơn 20 mmol/giờ thì có thể cần theo dõi tim mạch. Nên tiếp tục sử dụng insulin tác dụng kéo dài, ngừng sử dụng insulin tác dụng ngắn. Dịch Âm lượng Dung dịch natri clorua 0,9% (1 lít) 1000ml trong giờ đầu tiên 0,9% natri clorua 1L với kali clorua 0,9% natri clorua 1L với kali clorua 0,9% natri clorua 1L với kali clorua 0,9% natri clorua 1L với kali clorua 0,9% natri clorua 1L với kali clorua Xin lưu ý rằng việc truyền dịch chậm hơn có thể được chỉ định ở người trẻ tuổi (18-25 tuổi) vì họ có nguy cơ phù não cao hơn. Hướng dẫn về kali của JBDS Nồng độ kali trong 24 giờ đầu (mmol/L) Trên 5,5 Không 3.5-5.5 40 Dưới 3,5 Cần xem xét lại tình trạng bệnh nhân cấp cao vì cần bổ sung kali. Tiêu chuẩn hồi phục DKA được định nghĩa như sau: pH >7,3 và ketone trong máu < 0,6 mmol/L và 1000ml trong 2 ngày tiếp theo giờ 1000ml trong 2 ngày tiếp theo giờ 1000ml trong 4 ngày tiếp theo giờ 1000ml trong 4 ngày tiếp theo giờ 1000ml trong 6 ngày tiếp theo giờ Bổ sung kali tính bằng mmol/L dung dịch truyền bicarbonate > 15,0 mmol/L Các điểm bổ sung Biến chứng Biến chứng có thể xảy ra do chính bệnh nhiễm toan ceton do tiểu đường hoặc do quá"
           },
           {
             "type": "bullet",
@@ -16920,11 +16920,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "loại hormone (ví dụ như bệnh Cushing do dư thừa ACTH, bệnh to đầu chi do dư thừa GH hoặc vô kinh và tiết sữa do dư thừa prolactin); thiếu hụt một hoặc nhiều hormone (do chèn ép tuyến yên hoạt động bình thường); các khối u không hoạt động, do đó, biểu hiện bằng suy tuyến yên toàn thân; căng màng cứng trong/xung quanh hố tuyến yên (gây đau đầu); chèn ép giao thoa thị giác (gây bán manh hai bên thái dương do các sợi thần kinh mũi bắt chéo)."
+            "text": "Loại hormone (ví dụ như bệnh Cushing do dư thừa ACTH, bệnh to đầu chi do dư thừa GH hoặc vô kinh và tiết sữa do dư thừa prolactin); thiếu hụt một hoặc nhiều hormone (do chèn ép tuyến yên hoạt động bình thường); các khối u không hoạt động, do đó, biểu hiện bằng suy tuyến yên toàn thân; căng màng cứng trong/xung quanh hố tuyến yên (gây đau đầu); chèn ép giao thoa thị giác (gây bán manh hai bên thái dương do các sợi thần kinh mũi bắt chéo)."
           },
           {
             "type": "paragraph",
-            "text": "hiện: xét nghiệm máu tuyến yên (bao gồm GH, prolactin, ACTH, FSH, LSH và TFTs), và kiểm tra thị trường chính thức. Chụp cộng hưởng từ não có thuốc cản quang tuyến yên tiết prolactin thường được điều trị đầu tiên bằng thuốc chủ vận dopamine (ví dụ: cabergoline hoặc bromocriptine)."
+            "text": "Hiện: xét nghiệm máu tuyến yên (bao gồm GH, prolactin, ACTH, FSH, LSH và TFTs), và kiểm tra thị trường chính thức. Chụp cộng hưởng từ não có thuốc cản quang tuyến yên tiết prolactin thường được điều trị đầu tiên bằng thuốc chủ vận dopamine (ví dụ: cabergoline hoặc bromocriptine)."
           },
           {
             "type": "subheading",
@@ -17047,7 +17047,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "metformin + thuốc ức chế DPP-4 metformin + pioglitazone metformin + sulfonylurea metformin + thuốc ức chế SGLT-2 (nếu đáp ứng tiêu chí NICE) Liệu pháp bậc ba Liệu pháp đơn trị SGLT-2 Nếu bệnh nhân không có nguy cơ mắc bệnh tim mạch, bệnh tim mạch đã được chẩn đoán hoặc suy tim mãn tính:"
+            "text": "Metformin + thuốc ức chế DPP-4 metformin + pioglitazone metformin + sulfonylurea metformin + thuốc ức chế SGLT-2 (nếu đáp ứng tiêu chí NICE) Liệu pháp bậc ba Liệu pháp đơn trị SGLT-2 Nếu bệnh nhân không có nguy cơ mắc bệnh tim mạch, bệnh tim mạch đã được chẩn đoán hoặc suy tim mãn tính:"
           },
           {
             "type": "paragraph",
@@ -17055,7 +17055,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "insulin và metformin. Về các loại thuốc khác, khuyến cáo của NICE: \"Xem xét lại sự cần thiết tiếp tục sử dụng các liệu pháp hạ đường huyết khác\". NICE khuyến nghị bắt đầu với insulin NPH người (isophane, tác dụng trung bình) dùng trước khi đi ngủ hoặc hai lần mỗi ngày tùy theo nhu cầu."
+            "text": "Insulin và metformin. Về các loại thuốc khác, khuyến cáo của NICE: \"Xem xét lại sự cần thiết tiếp tục sử dụng các liệu pháp hạ đường huyết khác\". NICE khuyến nghị bắt đầu với insulin NPH người (isophane, tác dụng trung bình) dùng trước khi đi ngủ hoặc hai lần mỗi ngày tùy theo nhu cầu."
           },
           {
             "type": "paragraph",
@@ -17134,11 +17134,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "huyết học: tăng độ nhớt máu (có thể dẫn đến nhồi máu cơ tim, đột quỵ và huyết khối động mạch ngoại biên). + Không nên dùng thuốc này trừ khi lượng đường trong máu ngừng giảm trong khi truyền dịch tĩnh mạch. Phòng ngừa huyết khối tĩnh mạch: bệnh nhân có nguy cơ bị huyết khối do độ nhớt máu cao. Biến chứng mạch máu có thể xảy ra do độ nhớt máu cao:"
+            "text": "Huyết học: tăng độ nhớt máu (có thể dẫn đến nhồi máu cơ tim, đột quỵ và huyết khối động mạch ngoại biên). + Không nên dùng thuốc này trừ khi lượng đường trong máu ngừng giảm trong khi truyền dịch tĩnh mạch. Phòng ngừa huyết khối tĩnh mạch: bệnh nhân có nguy cơ bị huyết khối do độ nhớt máu cao. Biến chứng mạch máu có thể xảy ra do độ nhớt máu cao:"
           },
           {
             "type": "paragraph",
-            "text": "chẳng hạn như nhồi máu cơ tim, đột quỵ."
+            "text": "Chẳng hạn như nhồi máu cơ tim, đột quỵ."
           },
           {
             "type": "subheading",
@@ -17185,11 +17185,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "trong ít nhất 3 ngày trước khi tiến hành điều trị ban đầu, khám âm đạo để loại trừ sa tạng chậu và kiểm tra khả năng co thắt cơ sàn chậu tự nguyện (bài tập Kegel), xét nghiệm nước tiểu bằng que thử và nuôi cấy vi khuẩn. Các xét nghiệm niệu động học không bắt buộc thường quy trước khi bắt đầu điều trị bảo tồn ban đầu cho chứng tiểu không tự chủ, nhưng có thể được xem xét nếu chẩn đoán không chắc chắn, nghi ngờ tiểu không tự chủ hỗn hợp hoặc có kế hoạch phẫu thuật."
+            "text": "Trong ít nhất 3 ngày trước khi tiến hành điều trị ban đầu, khám âm đạo để loại trừ sa tạng chậu và kiểm tra khả năng co thắt cơ sàn chậu tự nguyện (bài tập Kegel), xét nghiệm nước tiểu bằng que thử và nuôi cấy vi khuẩn. Các xét nghiệm niệu động học không bắt buộc thường quy trước khi bắt đầu điều trị bảo tồn ban đầu cho chứng tiểu không tự chủ, nhưng có thể được xem xét nếu chẩn đoán không chắc chắn, nghi ngờ tiểu không tự chủ hỗn hợp hoặc có kế hoạch phẫu thuật."
           },
           {
             "type": "paragraph",
-            "text": "chủ yếu: tập luyện bàng quang (kéo dài tối thiểu 6 tuần, mục đích là tăng dần khoảng thời gian giữa các lần đi tiểu); thuốc ổn định bàng quang: thuốc kháng cholinergic là lựa chọn hàng đầu. NICE khuyến nghị sử dụng oxybutynin (dạng phóng thích tức thì), tolterodine (dạng phóng thích tức thì) hoặc darifenacin (dạng uống một lần mỗi ngày); tránh sử dụng oxybutynin dạng phóng thích tức thì ở phụ nữ lớn tuổi yếu ớt; solifenacin là một thuốc kháng cholinergic thay thế; mirabegron (một chất chủ vận beta-3) có thể hữu ích nếu có lo ngại về tác dụng phụ kháng cholinergic ở bệnh nhân cao tuổi yếu ớt; nếu tiểu đêm gây khó chịu là một triệu chứng, có thể xem xét sử dụng desmopressin. Đối với phụ nữ bị bàng quang hoạt động quá mức mà không đáp ứng với điều trị không phẫu thuật: nếu các xét nghiệm niệu động học xác định rằng sự hoạt động quá mức của cơ bàng quang là nguyên nhân gây ra các triệu chứng bàng quang hoạt động quá mức của cô ấy, thì hãy xem xét tiêm độc tố botulinum loại A vào thành bàng quang."
+            "text": "Chủ yếu: tập luyện bàng quang (kéo dài tối thiểu 6 tuần, mục đích là tăng dần khoảng thời gian giữa các lần đi tiểu); thuốc ổn định bàng quang: thuốc kháng cholinergic là lựa chọn hàng đầu. NICE khuyến nghị sử dụng oxybutynin (dạng phóng thích tức thì), tolterodine (dạng phóng thích tức thì) hoặc darifenacin (dạng uống một lần mỗi ngày); tránh sử dụng oxybutynin dạng phóng thích tức thì ở phụ nữ lớn tuổi yếu ớt; solifenacin là một thuốc kháng cholinergic thay thế; mirabegron (một chất chủ vận beta-3) có thể hữu ích nếu có lo ngại về tác dụng phụ kháng cholinergic ở bệnh nhân cao tuổi yếu ớt; nếu tiểu đêm gây khó chịu là một triệu chứng, có thể xem xét sử dụng desmopressin. Đối với phụ nữ bị bàng quang hoạt động quá mức mà không đáp ứng với điều trị không phẫu thuật: nếu các xét nghiệm niệu động học xác định rằng sự hoạt động quá mức của cơ bàng quang là nguyên nhân gây ra các triệu chứng bàng quang hoạt động quá mức của cô ấy, thì hãy xem xét tiêm độc tố botulinum loại A vào thành bàng quang."
           },
           {
             "type": "subheading",
@@ -17340,7 +17340,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "tổn thương thận cấp tính Viêm thực quản do bệnh não Wernicke, hội chứng Mallory-Weiss, huyết khối tĩnh mạch. kết quả thai nhi Q Thuốc kháng histamine: cyclizine hoặc promethazine dạng uống; thuốc phenothiazine: prochlorperazine hoặc chlorpromazine dạng uống; thuốc phối hợp doxylamine/pyridoxine: pyridoxine (vitamin B6) dạng đơn trị liệu thực tế được sử dụng phổ biến bên ngoài Vương quốc Anh như một phương pháp điều trị đầu tay cho chứng buồn nôn và nôn khi mang thai (NVP). Tuy nhiên, hướng dẫn của RCOG không khuyến cáo sử dụng pyridoxine dạng đơn trị liệu như thuốc điều trị bậc hai. Ondansetron đường uống: Việc sử dụng ondansetron trong ba tháng đầu thai kỳ có liên quan đến nguy cơ nhỏ trẻ sơ sinh bị sứt môi/hở hàm ếch. Cơ quan Quản lý Thuốc và Sản phẩm Chăm sóc Sức khỏe (MHRA) khuyến cáo rằng nếu sử dụng ondansetron thì cần thảo luận về những rủi ro này với phụ nữ mang thai. Metoclopramide hoặc domperidone đường uống: Metoclopramide có thể gây ra các tác dụng phụ ngoại tháp. Do đó, không nên sử dụng quá 5 ngày. Có thể cần nhập viện để truyền dịch tĩnh mạch."
+            "text": "Tổn thương thận cấp tính Viêm thực quản do bệnh não Wernicke, hội chứng Mallory-Weiss, huyết khối tĩnh mạch. kết quả thai nhi Q Thuốc kháng histamine: cyclizine hoặc promethazine dạng uống; thuốc phenothiazine: prochlorperazine hoặc chlorpromazine dạng uống; thuốc phối hợp doxylamine/pyridoxine: pyridoxine (vitamin B6) dạng đơn trị liệu thực tế được sử dụng phổ biến bên ngoài Vương quốc Anh như một phương pháp điều trị đầu tay cho chứng buồn nôn và nôn khi mang thai (NVP). Tuy nhiên, hướng dẫn của RCOG không khuyến cáo sử dụng pyridoxine dạng đơn trị liệu như thuốc điều trị bậc hai. Ondansetron đường uống: Việc sử dụng ondansetron trong ba tháng đầu thai kỳ có liên quan đến nguy cơ nhỏ trẻ sơ sinh bị sứt môi/hở hàm ếch. Cơ quan Quản lý Thuốc và Sản phẩm Chăm sóc Sức khỏe (MHRA) khuyến cáo rằng nếu sử dụng ondansetron thì cần thảo luận về những rủi ro này với phụ nữ mang thai. Metoclopramide hoặc domperidone đường uống: Metoclopramide có thể gây ra các tác dụng phụ ngoại tháp. Do đó, không nên sử dụng quá 5 ngày. Có thể cần nhập viện để truyền dịch tĩnh mạch."
           },
           {
             "type": "paragraph",
@@ -17407,7 +17407,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "chất vận chuyển đồng thời natri-glucose 2 (SGLT-2) trong ống lượn gần của thận để giảm tái hấp thu glucose và tăng bài tiết glucose qua nước tiểu."
+            "text": "Chất vận chuyển đồng thời natri-glucose 2 (SGLT-2) trong ống lượn gần của thận để giảm tái hấp thu glucose và tăng bài tiết glucose qua nước tiểu."
           },
           {
             "type": "paragraph",
@@ -17454,7 +17454,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "huyết lúc đói lớn hơn hoặc bằng 7,0 mmol/l, đường huyết ngẫu nhiên lớn hơn hoặc bằng 11,1 mmol/l (hoặc sau khi làm xét nghiệm dung nạp glucose đường uống 75g)."
+            "text": "Huyết lúc đói lớn hơn hoặc bằng 7,0 mmol/l, đường huyết ngẫu nhiên lớn hơn hoặc bằng 11,1 mmol/l (hoặc sau khi làm xét nghiệm dung nạp glucose đường uống 75g)."
           },
           {
             "type": "paragraph",
@@ -17470,7 +17470,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "bệnh hemoglobin, thiếu máu tán huyết, thiếu máu do thiếu sắt chưa được điều trị, nghi ngờ tiểu đường thai kỳ, trẻ em HIV Những người mắc bệnh thận mãn tính, những người đang dùng thuốc có thể gây tăng đường huyết (ví dụ như corticosteroid)."
+            "text": "Bệnh hemoglobin, thiếu máu tán huyết, thiếu máu do thiếu sắt chưa được điều trị, nghi ngờ tiểu đường thai kỳ, trẻ em HIV Những người mắc bệnh thận mãn tính, những người đang dùng thuốc có thể gây tăng đường huyết (ví dụ như corticosteroid)."
           },
           {
             "type": "image",
@@ -17571,7 +17571,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "gia, việc chẩn đoán CAH được thực hiện bằng cách sàng lọc trẻ sơ sinh, tìm kiếm nồng độ 17-hydroxyprogesterone (17OHP) trong huyết thanh tăng cao. Tuy nhiên, phương pháp này chưa được thực hiện ở Anh; xét nghiệm kích thích ACTH được sử dụng để xác nhận chẩn đoán."
+            "text": "Gia, việc chẩn đoán CAH được thực hiện bằng cách sàng lọc trẻ sơ sinh, tìm kiếm nồng độ 17-hydroxyprogesterone (17OHP) trong huyết thanh tăng cao. Tuy nhiên, phương pháp này chưa được thực hiện ở Anh; xét nghiệm kích thích ACTH được sử dụng để xác nhận chẩn đoán."
           },
           {
             "type": "paragraph",
@@ -17798,7 +17798,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "insulin determir (Levemir): dùng một hoặc hai lần mỗi ngày; insulin glargine (Lantus): dùng một lần mỗi ngày. Các chế phẩm trộn sẵn kết Khởi phát Đỉnh cao Khoảng thời gian Phẳng hồ sơ Tối đa 24 giờ Các loại insulin tương tự insulin người tác dụng nhanh có tác dụng nhanh hơn và thời gian tác dụng ngắn hơn so với insulin hòa tan (xem bên dưới) có thể được sử dụng làm liều bolus trong phác đồ 'basal-bolus' (insulin 'bolus' tác dụng nhanh/ngắn trước bữa ăn kết hợp với insulin 'basal' tác dụng trung bình/dài một hoặc hai lần mỗi ngày). Insulin aspart: NovoRapid; Insulin lispro: Humalog ngắn, ví dụ như insulin hòa tan: Actrapid (insulin người, pyr), Humulin S (insulin người, prb) có thể được sử dụng làm liều bolus trong phác đồ \"basal-bolus\"."
+            "text": "Insulin determir (Levemir): dùng một hoặc hai lần mỗi ngày; insulin glargine (Lantus): dùng một lần mỗi ngày. Các chế phẩm trộn sẵn kết Khởi phát Đỉnh cao Khoảng thời gian Phẳng hồ sơ Tối đa 24 giờ Các loại insulin tương tự insulin người tác dụng nhanh có tác dụng nhanh hơn và thời gian tác dụng ngắn hơn so với insulin hòa tan (xem bên dưới) có thể được sử dụng làm liều bolus trong phác đồ 'basal-bolus' (insulin 'bolus' tác dụng nhanh/ngắn trước bữa ăn kết hợp với insulin 'basal' tác dụng trung bình/dài một hoặc hai lần mỗi ngày). Insulin aspart: NovoRapid; Insulin lispro: Humalog ngắn, ví dụ như insulin hòa tan: Actrapid (insulin người, pyr), Humulin S (insulin người, prb) có thể được sử dụng làm liều bolus trong phác đồ \"basal-bolus\"."
           },
           {
             "type": "paragraph",
@@ -17806,7 +17806,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "hợp insulin tác dụng trung bình với insulin tác dụng nhanh hoặc insulin hòa tan. Novomix 30: 30% insulin aspart (tác dụng nhanh), 70% insulin aspart protamine (tác dụng trung bình) Sử dụng insulin Đa số bệnh nhân tiêm insulin dưới da. Việc luân phiên vị trí tiêm rất quan trọng để ngăn ngừa chứng loạn dưỡng mỡ. Có sẵn máy bơm insulin ('truyền insulin dưới da liên tục') cung cấp liều insulin nền liên tục và liều bổ sung do bệnh nhân tự kích hoạt vào giờ ăn."
+            "text": "Hợp insulin tác dụng trung bình với insulin tác dụng nhanh hoặc insulin hòa tan. Novomix 30: 30% insulin aspart (tác dụng nhanh), 70% insulin aspart protamine (tác dụng trung bình) Sử dụng insulin Đa số bệnh nhân tiêm insulin dưới da. Việc luân phiên vị trí tiêm rất quan trọng để ngăn ngừa chứng loạn dưỡng mỡ. Có sẵn máy bơm insulin ('truyền insulin dưới da liên tục') cung cấp liều insulin nền liên tục và liều bổ sung do bệnh nhân tự kích hoạt vào giờ ăn."
           },
           {
             "type": "paragraph",
@@ -17897,7 +17897,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "chính: Thyroxine an toàn trong thai kỳ; nồng độ hormone kích thích tuyến giáp trong huyết thanh được đo ở mỗi tam cá nguyệt và 6-8 tuần sau sinh; phụ nữ cần tăng liều thyroxine trong thai kỳ lên đến Sách giáo khoa Sách giáo khoa năng suất cao"
+            "text": "Chính: Thyroxine an toàn trong thai kỳ; nồng độ hormone kích thích tuyến giáp trong huyết thanh được đo ở mỗi tam cá nguyệt và 6-8 tuần sau sinh; phụ nữ cần tăng liều thyroxine trong thai kỳ lên đến Sách giáo khoa Sách giáo khoa năng suất cao"
           },
           {
             "type": "subheading",
@@ -17992,15 +17992,15 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "metformin + thuốc ức chế DPP-4 metformin + pioglitazone Nếu bệnh nhân có nguy cơ mắc bệnh tim mạch, đã mắc bệnh tim mạch hoặc suy tim mãn tính: Liệu pháp đơn trị SGLT-2 Nếu bệnh nhân không có nguy cơ mắc bệnh tim mạch, bệnh tim mạch đã được chẩn đoán hoặc suy tim mãn tính:"
+            "text": "Metformin + thuốc ức chế DPP-4 metformin + pioglitazone Nếu bệnh nhân có nguy cơ mắc bệnh tim mạch, đã mắc bệnh tim mạch hoặc suy tim mãn tính: Liệu pháp đơn trị SGLT-2 Nếu bệnh nhân không có nguy cơ mắc bệnh tim mạch, bệnh tim mạch đã được chẩn đoán hoặc suy tim mãn tính:"
           },
           {
             "type": "paragraph",
-            "text": "metformin + sulfonylurea; metformin + thuốc ức chế SGLT-2 (nếu đáp ứng tiêu chí NICE) Liệu pháp bậc ba Nếu bệnh nhân không kiểm soát được bệnh bằng liệu pháp kép, thì có thể lựa chọn các phương án sau: metformin Liệu pháp tiếp theo Nếu liệu pháp ba thuốc không hiệu quả hoặc không dung nạp tốt, hãy cân nhắc thay thế một trong các loại thuốc bằng thuốc Thuốc bắt chước GLP-1 chỉ nên được thêm vào liệu pháp insulin dưới sự giám sát của chuyên gia. Nên tiếp tục sử Ví dụ thực tế + thuốc ức chế DPP-4 + sulfonylurea; metformin + pioglitazone + sulfonylurea; metformin + (pioglitazone hoặc sulfonylurea hoặc thuốc ức chế DPP-4) + SGLT-2 nếu đáp ứng một số tiêu chí của NICE. điều trị dựa trên insulin bắt chước GLP-1: BMI ≥ 35 kg/m² và có các vấn đề tâm lý hoặc y tế cụ thể khác liên quan đến béo phì hoặc BMI < 35 kg/ m² và việc điều trị bằng insulin sẽ gây ảnh hưởng đáng kể đến công việc hoặc việc giảm cân sẽ có lợi cho họ; chỉ tiếp tục điều trị nếu có sự giảm ít nhất 11 mmol/mol [1,0%] HbA1c và giảm cân ít nhất 3% trọng lượng cơ thể ban đầu trong 6 tháng."
+            "text": "Metformin + sulfonylurea; metformin + thuốc ức chế SGLT-2 (nếu đáp ứng tiêu chí NICE) Liệu pháp bậc ba Nếu bệnh nhân không kiểm soát được bệnh bằng liệu pháp kép, thì có thể lựa chọn các phương án sau: metformin Liệu pháp tiếp theo Nếu liệu pháp ba thuốc không hiệu quả hoặc không dung nạp tốt, hãy cân nhắc thay thế một trong các loại thuốc bằng thuốc Thuốc bắt chước GLP-1 chỉ nên được thêm vào liệu pháp insulin dưới sự giám sát của chuyên gia. Nên tiếp tục sử Ví dụ thực tế + thuốc ức chế DPP-4 + sulfonylurea; metformin + pioglitazone + sulfonylurea; metformin + (pioglitazone hoặc sulfonylurea hoặc thuốc ức chế DPP-4) + SGLT-2 nếu đáp ứng một số tiêu chí của NICE. điều trị dựa trên insulin bắt chước GLP-1: BMI ≥ 35 kg/m² và có các vấn đề tâm lý hoặc y tế cụ thể khác liên quan đến béo phì hoặc BMI < 35 kg/ m² và việc điều trị bằng insulin sẽ gây ảnh hưởng đáng kể đến công việc hoặc việc giảm cân sẽ có lợi cho họ; chỉ tiếp tục điều trị nếu có sự giảm ít nhất 11 mmol/mol [1,0%] HbA1c và giảm cân ít nhất 3% trọng lượng cơ thể ban đầu trong 6 tháng."
           },
           {
             "type": "paragraph",
-            "text": "dụng insulin và metformin. Về các loại thuốc khác, khuyến cáo của NICE: \"Xem xét lại sự cần thiết tiếp tục sử dụng các liệu pháp hạ đường huyết khác\". NICE khuyến nghị bắt đầu với insulin NPH người (isophane, tác dụng trung bình) dùng trước khi đi ngủ hoặc hai lần mỗi ngày tùy theo nhu cầu."
+            "text": "Dụng insulin và metformin. Về các loại thuốc khác, khuyến cáo của NICE: \"Xem xét lại sự cần thiết tiếp tục sử dụng các liệu pháp hạ đường huyết khác\". NICE khuyến nghị bắt đầu với insulin NPH người (isophane, tác dụng trung bình) dùng trước khi đi ngủ hoặc hai lần mỗi ngày tùy theo nhu cầu."
           },
           {
             "type": "paragraph",
@@ -18541,7 +18541,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "người ta cho rằng nó do phản ứng tự miễn dịch chống lại một kháng nguyên tự thân, có thể là thụ thể TSH viêm vùng hốc mắt."
+            "text": "Người ta cho rằng nó do phản ứng tự miễn dịch chống lại một kháng nguyên tự thân, có thể là thụ thể TSH viêm vùng hốc mắt."
           },
           {
             "type": "paragraph",
@@ -18553,11 +18553,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "mi là biến chứng phổ biến nhất của bệnh lý mắt do tuyến giáp gây ra, do hiện tượng co rút mi mắt và lồi mắt (lồi mắt) giác mạc bị hở quá mức, làm gián đoạn màng nước mắt bình thường gây khô, kích ứng và loét giác mạc. Các triệu chứng bao gồm cảm giác có dị vật trong mắt, đau và sợ ánh sáng. Trong trường hợp nặng, có thể dẫn đến sẹo giác mạc và suy giảm thị lực."
+            "text": "Mi là biến chứng phổ biến nhất của bệnh lý mắt do tuyến giáp gây ra, do hiện tượng co rút mi mắt và lồi mắt (lồi mắt) giác mạc bị hở quá mức, làm gián đoạn màng nước mắt bình thường gây khô, kích ứng và loét giác mạc. Các triệu chứng bao gồm cảm giác có dị vật trong mắt, đau và sợ ánh sáng. Trong trường hợp nặng, có thể dẫn đến sẹo giác mạc và suy giảm thị lực."
           },
           {
             "type": "paragraph",
-            "text": "giác, một trong những biến chứng nghiêm trọng nhất của bệnh lý mắt do tuyến giáp, xảy ra khi các cơ vận nhãn phì đại chèn ép dây thần kinh thị giác ở đỉnh hốc mắt gây giảm thị lực, rối loạn nhận biết màu sắc và khiếm khuyết thị trường. Cần can thiệp y tế khẩn cấp để ngăn ngừa mất thị lực vĩnh viễn."
+            "text": "Giác, một trong những biến chứng nghiêm trọng nhất của bệnh lý mắt do tuyến giáp, xảy ra khi các cơ vận nhãn phì đại chèn ép dây thần kinh thị giác ở đỉnh hốc mắt gây giảm thị lực, rối loạn nhận biết màu sắc và khiếm khuyết thị trường. Cần can thiệp y tế khẩn cấp để ngăn ngừa mất thị lực vĩnh viễn."
           },
           {
             "type": "paragraph",
@@ -18706,7 +18706,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "gabapentin hoặc pregabalin. Nếu thuốc điều trị bước đầu không hiệu quả, hãy thử một trong 3 loại thuốc còn lại. Tramadol có thể được sử dụng như \"liệu pháp cứu nguy\" cho các đợt đau thần kinh cấp tính. Bệnh lý thần kinh tự chủ đường tiêu hóa Liệt dạ dày Xảy ra do rối loạn thần kinh tự chủ, các triệu chứng bao gồm kiểm soát đường huyết thất thường, đầy hơi và nôn mửa. Các lựa chọn điều trị bao gồm metoclopramide, domperidone hoặc erythromycin (thuốc tăng cường nhu động ruột). Tiêu chảy mãn tính thường xảy ra vào ban đêm often occurs at night Bệnh trào ngược dạ dày thực quản gây ra bởi sự giảm áp lực cơ thắt thực quản dưới (LES). Liên kết ĐẸP Hướng dẫn điều trị đau thần kinh năm 2013 ĐẸP Hướng dẫn điều trị bệnh tiểu đường loại 2 năm 2022 6 4 13 7"
+            "text": "Gabapentin hoặc pregabalin. Nếu thuốc điều trị bước đầu không hiệu quả, hãy thử một trong 3 loại thuốc còn lại. Tramadol có thể được sử dụng như \"liệu pháp cứu nguy\" cho các đợt đau thần kinh cấp tính. Bệnh lý thần kinh tự chủ đường tiêu hóa Liệt dạ dày Xảy ra do rối loạn thần kinh tự chủ, các triệu chứng bao gồm kiểm soát đường huyết thất thường, đầy hơi và nôn mửa. Các lựa chọn điều trị bao gồm metoclopramide, domperidone hoặc erythromycin (thuốc tăng cường nhu động ruột). Tiêu chảy mãn tính thường xảy ra vào ban đêm often occurs at night Bệnh trào ngược dạ dày thực quản gây ra bởi sự giảm áp lực cơ thắt thực quản dưới (LES). Liên kết ĐẸP Hướng dẫn điều trị đau thần kinh năm 2013 ĐẸP Hướng dẫn điều trị bệnh tiểu đường loại 2 năm 2022 6 4 13 7"
           },
           {
             "type": "subheading",
@@ -18793,7 +18793,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "metformin + thuốc ức chế DPP-4 metformin + pioglitazone metformin + sulfonylurea metformin + thuốc ức chế SGLT-2 (nếu đáp ứng tiêu chí NICE) Liệu pháp bậc ba Liệu pháp đơn trị SGLT-2 Nếu bệnh nhân không có nguy cơ mắc bệnh tim mạch, bệnh tim mạch đã được chẩn đoán hoặc suy tim mãn tính:"
+            "text": "Metformin + thuốc ức chế DPP-4 metformin + pioglitazone metformin + sulfonylurea metformin + thuốc ức chế SGLT-2 (nếu đáp ứng tiêu chí NICE) Liệu pháp bậc ba Liệu pháp đơn trị SGLT-2 Nếu bệnh nhân không có nguy cơ mắc bệnh tim mạch, bệnh tim mạch đã được chẩn đoán hoặc suy tim mãn tính:"
           },
           {
             "type": "paragraph",
@@ -18801,7 +18801,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "insulin và metformin. Về các loại thuốc khác, khuyến cáo của NICE: \"Xem xét lại sự cần thiết tiếp tục sử dụng các liệu pháp hạ đường huyết khác\". NICE khuyến nghị bắt đầu với insulin NPH người (isophane, tác dụng trung bình) dùng trước khi đi ngủ hoặc hai lần mỗi ngày tùy theo nhu cầu."
+            "text": "Insulin và metformin. Về các loại thuốc khác, khuyến cáo của NICE: \"Xem xét lại sự cần thiết tiếp tục sử dụng các liệu pháp hạ đường huyết khác\". NICE khuyến nghị bắt đầu với insulin NPH người (isophane, tác dụng trung bình) dùng trước khi đi ngủ hoặc hai lần mỗi ngày tùy theo nhu cầu."
           },
           {
             "type": "paragraph",
@@ -18956,7 +18956,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "liệu pháp corticosteroid Nguyên nhân phụ thuộc ACTH Bệnh Cushing (u tuyến yên tiết ACTH) tiết ACTH lạc chỗ do khối u ác tính U tuyến thượng thận không phụ thuộc ACTH adrenal adenoma Các triệu chứng chung phù hợp với hội chứng Cushing."
+            "text": "Liệu pháp corticosteroid Nguyên nhân phụ thuộc ACTH Bệnh Cushing (u tuyến yên tiết ACTH) tiết ACTH lạc chỗ do khối u ác tính U tuyến thượng thận không phụ thuộc ACTH adrenal adenoma Các triệu chứng chung phù hợp với hội chứng Cushing."
           },
           {
             "type": "paragraph",
@@ -19217,7 +19217,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "iết PTH. ví dụ: thứ phát sau phẫu thuật tuyến giáp* nồng độ canxi thấp, phốt phát cao được điều trị bằng alfacalcidol Các triệu chứng chính của suy tuyến cận giáp là do hạ canxi máu: co cứng cơ, chuột rút và co Hội chứng giả suy tuyến cận giáp thắt cơ, dị cảm quanh miệng."
+            "text": "Iết PTH. ví dụ: thứ phát sau phẫu thuật tuyến giáp* nồng độ canxi thấp, phốt phát cao được điều trị bằng alfacalcidol Các triệu chứng chính của suy tuyến cận giáp là do hạ canxi máu: co cứng cơ, chuột rút và co Hội chứng giả suy tuyến cận giáp thắt cơ, dị cảm quanh miệng."
           },
           {
             "type": "paragraph",
@@ -19391,7 +19391,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "metformin + thuốc ức chế DPP-4 metformin + pioglitazone metformin + sulfonylurea metformin + thuốc ức chế SGLT-2 (nếu đáp ứng tiêu chí NICE) Liệu pháp bậc ba Nếu bệnh nhân có nguy cơ mắc bệnh tim mạch, đã mắc bệnh tim mạch hoặc suy tim mãn tính: Liệu pháp đơn trị SGLT-2 Nếu bệnh nhân không có nguy cơ mắc bệnh tim mạch, bệnh tim mạch đã được chẩn đoán hoặc suy tim mãn tính:"
+            "text": "Metformin + thuốc ức chế DPP-4 metformin + pioglitazone metformin + sulfonylurea metformin + thuốc ức chế SGLT-2 (nếu đáp ứng tiêu chí NICE) Liệu pháp bậc ba Nếu bệnh nhân có nguy cơ mắc bệnh tim mạch, đã mắc bệnh tim mạch hoặc suy tim mãn tính: Liệu pháp đơn trị SGLT-2 Nếu bệnh nhân không có nguy cơ mắc bệnh tim mạch, bệnh tim mạch đã được chẩn đoán hoặc suy tim mãn tính:"
           },
           {
             "type": "paragraph",
@@ -19399,7 +19399,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "insulin và metformin. Về các loại thuốc khác, khuyến cáo của NICE: \"Xem xét lại sự cần thiết tiếp tục sử dụng các liệu pháp hạ đường huyết khác\". NICE khuyến nghị bắt đầu với insulin NPH người (isophane, tác dụng trung bình) dùng trước khi đi ngủ hoặc hai lần mỗi ngày tùy theo nhu cầu."
+            "text": "Insulin và metformin. Về các loại thuốc khác, khuyến cáo của NICE: \"Xem xét lại sự cần thiết tiếp tục sử dụng các liệu pháp hạ đường huyết khác\". NICE khuyến nghị bắt đầu với insulin NPH người (isophane, tác dụng trung bình) dùng trước khi đi ngủ hoặc hai lần mỗi ngày tùy theo nhu cầu."
           },
           {
             "type": "paragraph",
@@ -19478,7 +19478,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "thống nhất các mục tiêu cá nhân với bệnh nhân để khuyến khích động lực. Nên kiểm tra HbA1c 3-6 tháng một lần cho đến khi ổn định, sau đó kiểm tra 6 tháng một lần. NICE khuyến khích chúng ta xem xét nới lỏng các mục tiêu \"tùy từng trường hợp cụ thể, đặc biệt lưu ý đến những người lớn tuổi hoặc yếu ớt, đối với người lớn mắc bệnh tiểu đường loại 2\". Năm 2015, hướng dẫn đã thay đổi, theo đó mục tiêu HbA1c hiện phụ thuộc vào phương pháp điều trị:"
+            "text": "Thống nhất các mục tiêu cá nhân với bệnh nhân để khuyến khích động lực. Nên kiểm tra HbA1c 3-6 tháng một lần cho đến khi ổn định, sau đó kiểm tra 6 tháng một lần. NICE khuyến khích chúng ta xem xét nới lỏng các mục tiêu \"tùy từng trường hợp cụ thể, đặc biệt lưu ý đến những người lớn tuổi hoặc yếu ớt, đối với người lớn mắc bệnh tiểu đường loại 2\". Năm 2015, hướng dẫn đã thay đổi, theo đó mục tiêu HbA1c hiện phụ thuộc vào phương pháp điều trị:"
           },
           {
             "type": "paragraph",
@@ -19510,15 +19510,15 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "metformin + thuốc ức chế DPP-4 metformin + pioglitazone metformin + sulfonylurea metformin + thuốc ức chế SGLT-2 (nếu đáp ứng tiêu chí NICE) Liệu pháp bậc ba Nếu bệnh nhân không kiểm soát được bệnh bằng liệu pháp kép, các lựa chọn sau đây có thể được xem xét: metformin + thuốc ức chế DPP-4 + sulfonylurea metformin + DPP-4 inhibitor + sulfonylurea Liệu pháp tiếp theo Nếu liệu pháp ba thuốc không hiệu quả hoặc không dung nạp tốt, hãy cân nhắc thay thế một trong các loại thuốc bằng thuốc bắt chước Thuốc bắt chước GLP-1 chỉ nên được thêm vào liệu pháp insulin dưới sự giám sát của chuyên gia. Nên tiếp tục sử dụng Ví dụ thực tế: bạn xem metformin + pioglitazone + sulfonylurea metformin + (pioglitazone hoặc sulfonylurea hoặc thuốc ức chế DPP-4) + SGLT-2 nếu đáp ứng một số tiêu chí NICE nhất định điều trị dựa trên insulin GLP-1: BMI ≥ 35 kg/m² và có các vấn đề tâm lý hoặc y tế cụ thể khác liên quan đến béo phì hoặc BMI < 35 kg/m² và việc điều trị bằng insulin sẽ gây ảnh hưởng đáng kể đến công việc hoặc việc giảm cân sẽ có lợi cho họ; chỉ tiếp tục điều trị nếu có sự giảm ít nhất 11 mmol/mol [1,0%] HbA1c và giảm cân ít nhất 3% trọng lượng cơ thể ban đầu trong 6 tháng."
+            "text": "Metformin + thuốc ức chế DPP-4 metformin + pioglitazone metformin + sulfonylurea metformin + thuốc ức chế SGLT-2 (nếu đáp ứng tiêu chí NICE) Liệu pháp bậc ba Nếu bệnh nhân không kiểm soát được bệnh bằng liệu pháp kép, các lựa chọn sau đây có thể được xem xét: metformin + thuốc ức chế DPP-4 + sulfonylurea metformin + DPP-4 inhibitor + sulfonylurea Liệu pháp tiếp theo Nếu liệu pháp ba thuốc không hiệu quả hoặc không dung nạp tốt, hãy cân nhắc thay thế một trong các loại thuốc bằng thuốc bắt chước Thuốc bắt chước GLP-1 chỉ nên được thêm vào liệu pháp insulin dưới sự giám sát của chuyên gia. Nên tiếp tục sử dụng Ví dụ thực tế: bạn xem metformin + pioglitazone + sulfonylurea metformin + (pioglitazone hoặc sulfonylurea hoặc thuốc ức chế DPP-4) + SGLT-2 nếu đáp ứng một số tiêu chí NICE nhất định điều trị dựa trên insulin GLP-1: BMI ≥ 35 kg/m² và có các vấn đề tâm lý hoặc y tế cụ thể khác liên quan đến béo phì hoặc BMI < 35 kg/m² và việc điều trị bằng insulin sẽ gây ảnh hưởng đáng kể đến công việc hoặc việc giảm cân sẽ có lợi cho họ; chỉ tiếp tục điều trị nếu có sự giảm ít nhất 11 mmol/mol [1,0%] HbA1c và giảm cân ít nhất 3% trọng lượng cơ thể ban đầu trong 6 tháng."
           },
           {
             "type": "paragraph",
-            "text": "insulin và metformin. Về các loại thuốc khác, khuyến cáo của NICE: \"Xem xét lại sự cần thiết tiếp tục sử dụng các liệu pháp hạ đường huyết khác\". NICE khuyến nghị bắt đầu với insulin NPH người (isophane, tác dụng trung bình) dùng trước khi đi ngủ hoặc hai lần mỗi ngày tùy theo nhu cầu."
+            "text": "Insulin và metformin. Về các loại thuốc khác, khuyến cáo của NICE: \"Xem xét lại sự cần thiết tiếp tục sử dụng các liệu pháp hạ đường huyết khác\". NICE khuyến nghị bắt đầu với insulin NPH người (isophane, tác dụng trung bình) dùng trước khi đi ngủ hoặc hai lần mỗi ngày tùy theo nhu cầu."
           },
           {
             "type": "paragraph",
-            "text": "xét một bệnh nhân tiểu đường loại 2 đã được chẩn đoán và đang dùng metformin liều tối đa. Chỉ số HbA1c của bệnh nhân là 55 mmol/mol (7,2%). Bạn không thêm thuốc khác vì bệnh nhân chưa đạt đến ngưỡng 58 mmol/mol (7,5%). Một bệnh nhân tiểu đường loại 2 khác được phát hiện có chỉ số HbA1c là 62 mmol/mol (7,8%) trong lần khám định kỳ hàng năm. Hiện tại bệnh nhân này đang dùng metformin liều tối đa. Bạn chọn thêm thuốc sulfonylurea. Điều chỉnh yếu tố rủi ro Mục tiêu huyết áp đối với bệnh tăng huyết áp cũng giống như đối với bệnh nhân không mắc bệnh tiểu đường loại 2 (xem bảng bên dưới)."
+            "text": "Xét một bệnh nhân tiểu đường loại 2 đã được chẩn đoán và đang dùng metformin liều tối đa. Chỉ số HbA1c của bệnh nhân là 55 mmol/mol (7,2%). Bạn không thêm thuốc khác vì bệnh nhân chưa đạt đến ngưỡng 58 mmol/mol (7,5%). Một bệnh nhân tiểu đường loại 2 khác được phát hiện có chỉ số HbA1c là 62 mmol/mol (7,8%) trong lần khám định kỳ hàng năm. Hiện tại bệnh nhân này đang dùng metformin liều tối đa. Bạn chọn thêm thuốc sulfonylurea. Điều chỉnh yếu tố rủi ro Mục tiêu huyết áp đối với bệnh tăng huyết áp cũng giống như đối với bệnh nhân không mắc bệnh tiểu đường loại 2 (xem bảng bên dưới)."
           },
           {
             "type": "paragraph",
@@ -20076,7 +20076,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "lú lẫn, ngất xỉu, hôn mê, co giật, hạ huyết áp, nhịp tim nhanh, hạ thân nhiệt, hạ natri máu, tăng kali máu, hạ đường huyết, đau bụng hoặc chuột rút. Sự quản lý Nhiễm trùng huyết hoặc phẫu thuật gây ra đợt cấp tính của suy chức năng mãn tính (ví dụ: bệnh Addison, suy tuyến yên), xuất huyết tuyến thượng thận (ví dụ: hội chứng Waterhouse-Friderichsen, nhiễm trùng màng não do não mô cầu cấp tính), cai thuốc steroid (nguyên nhân phổ biến nhất), quản lý không đầy đủ theo \"quy tắc ngày ốm\" hoặc bệnh lý kèm theo (thường là viêm dạ dày ruột) ở bệnh nhân mắc bệnh Addison tiềm ẩn."
+            "text": "Lú lẫn, ngất xỉu, hôn mê, co giật, hạ huyết áp, nhịp tim nhanh, hạ thân nhiệt, hạ natri máu, tăng kali máu, hạ đường huyết, đau bụng hoặc chuột rút. Sự quản lý Nhiễm trùng huyết hoặc phẫu thuật gây ra đợt cấp tính của suy chức năng mãn tính (ví dụ: bệnh Addison, suy tuyến yên), xuất huyết tuyến thượng thận (ví dụ: hội chứng Waterhouse-Friderichsen, nhiễm trùng màng não do não mô cầu cấp tính), cai thuốc steroid (nguyên nhân phổ biến nhất), quản lý không đầy đủ theo \"quy tắc ngày ốm\" hoặc bệnh lý kèm theo (thường là viêm dạ dày ruột) ở bệnh nhân mắc bệnh Addison tiềm ẩn."
           },
           {
             "type": "paragraph",
@@ -20260,7 +20260,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "người đang điều trị HIV; người có vấn đề sức khỏe tâm thần nghiêm trọng; người đang dùng thuốc có thể gây rối loạn lipid máu như thuốc chống loạn thần, corticosteroid hoặc thuốc ức chế miễn dịch; người mắc các rối loạn tự miễn dịch/rối loạn viêm hệ thống như lupus ban đỏ hệ thống. Đo nồng độ lipid Khi đo lượng lipid, cần kiểm tra cả cholesterol toàn phần và HDL để đưa ra đánh giá chính xác nhất về nguy cơ mắc bệnh tim mạch. Cần kiểm tra đầy đủ hồ sơ lipid (bao gồm cả triglyceride) trước khi bắt đầu sử dụng statin. Không cần lấy mẫu khi nhịn ăn."
+            "text": "Người đang điều trị HIV; người có vấn đề sức khỏe tâm thần nghiêm trọng; người đang dùng thuốc có thể gây rối loạn lipid máu như thuốc chống loạn thần, corticosteroid hoặc thuốc ức chế miễn dịch; người mắc các rối loạn tự miễn dịch/rối loạn viêm hệ thống như lupus ban đỏ hệ thống. Đo nồng độ lipid Khi đo lượng lipid, cần kiểm tra cả cholesterol toàn phần và HDL để đưa ra đánh giá chính xác nhất về nguy cơ mắc bệnh tim mạch. Cần kiểm tra đầy đủ hồ sơ lipid (bao gồm cả triglyceride) trước khi bắt đầu sử dụng statin. Không cần lấy mẫu khi nhịn ăn."
           },
           {
             "type": "paragraph",
@@ -20296,7 +20296,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "tổng lượng chất béo nên chiếm <= 30% tổng năng lượng; chất béo bão hòa nên chiếm <= 7% tổng năng lượng; lượng cholesterol trong chế độ ăn nên < 300 mg/ngày; nên thay thế chất béo bão hòa bằng chất béo không bão hòa đơn và chất béo không bão hòa đa nếu có thể; thay thế chất béo bão hòa và chất béo không bão hòa đơn bằng dầu ô liu, dầu hạt cải hoặc các loại bơ thực vật làm từ các loại dầu này; chọn các loại thực phẩm giàu tinh bột nguyên hạt; giảm lượng đường và các sản phẩm thực phẩm chứa đường tinh luyện, bao gồm cả fructose; ăn ít nhất 5 phần trái cây và rau quả mỗi ngày; ăn ít nhất 2 phần cá mỗi tuần, bao gồm một phần cá béo. Ăn ít nhất 4 đến 5 phần các loại hạt, quả hạch và đậu không ướp muối mỗi tuần. Không có hướng dẫn cụ thể Uống rượu Nên khuyến khích những người hút thuốc bỏ thuốc lá. smokers should be encouraged to quit nào được đưa ra về quản lý cân nặng, bệnh nhân thừa cân nên được quản lý theo hướng dẫn liên quan của NICE."
+            "text": "Tổng lượng chất béo nên chiếm <= 30% tổng năng lượng; chất béo bão hòa nên chiếm <= 7% tổng năng lượng; lượng cholesterol trong chế độ ăn nên < 300 mg/ngày; nên thay thế chất béo bão hòa bằng chất béo không bão hòa đơn và chất béo không bão hòa đa nếu có thể; thay thế chất béo bão hòa và chất béo không bão hòa đơn bằng dầu ô liu, dầu hạt cải hoặc các loại bơ thực vật làm từ các loại dầu này; chọn các loại thực phẩm giàu tinh bột nguyên hạt; giảm lượng đường và các sản phẩm thực phẩm chứa đường tinh luyện, bao gồm cả fructose; ăn ít nhất 5 phần trái cây và rau quả mỗi ngày; ăn ít nhất 2 phần cá mỗi tuần, bao gồm một phần cá béo. Ăn ít nhất 4 đến 5 phần các loại hạt, quả hạch và đậu không ướp muối mỗi tuần. Không có hướng dẫn cụ thể Uống rượu Nên khuyến khích những người hút thuốc bỏ thuốc lá. smokers should be encouraged to quit nào được đưa ra về quản lý cân nặng, bệnh nhân thừa cân nên được quản lý theo hướng dẫn liên quan của NICE."
           }
         ]
       },
@@ -20604,7 +20604,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "cường giáp do điều trị quá liều, giảm mật độ khoáng xương, làm trầm trọng thêm chứng đau thắt ngực và rung nhĩ. Tương tác sắt, canxi cacbonat iron, calcium carbonate Sau khi thay đổi liều thyroxine, cần kiểm tra chức năng tuyến giáp sau 8-12 tuần. Mục tiêu điều trị là \"bình thường hóa\" mức hormone kích thích tuyến giáp (TSH). Vì đa số người khỏe mạnh có giá trị TSH từ 0,5-2,5 mU/l nên hiện nay người ta cho rằng nên hướng đến mức TSH trong khoảng này. Phụ nữ bị suy giáp mãn tính khi mang thai nên tăng liều levothyroxine ít nhất 25-50 microgam do nhu cầu tăng cao trong thai kỳ. Cần theo dõi TSH cẩn thận, hướng đến mức thấp trong phạm vi bình thường. Hiện chưa có bằng chứng nào hỗ trợ liệu pháp kết hợp levothyroxine và liothyronine."
+            "text": "Cường giáp do điều trị quá liều, giảm mật độ khoáng xương, làm trầm trọng thêm chứng đau thắt ngực và rung nhĩ. Tương tác sắt, canxi cacbonat iron, calcium carbonate Sau khi thay đổi liều thyroxine, cần kiểm tra chức năng tuyến giáp sau 8-12 tuần. Mục tiêu điều trị là \"bình thường hóa\" mức hormone kích thích tuyến giáp (TSH). Vì đa số người khỏe mạnh có giá trị TSH từ 0,5-2,5 mU/l nên hiện nay người ta cho rằng nên hướng đến mức TSH trong khoảng này. Phụ nữ bị suy giáp mãn tính khi mang thai nên tăng liều levothyroxine ít nhất 25-50 microgam do nhu cầu tăng cao trong thai kỳ. Cần theo dõi TSH cẩn thận, hướng đến mức thấp trong phạm vi bình thường. Hiện chưa có bằng chứng nào hỗ trợ liệu pháp kết hợp levothyroxine và liothyronine."
           },
           {
             "type": "paragraph",
@@ -20715,15 +20715,15 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "metformin + thuốc ức chế DPP-4 metformin + pioglitazone metformin + sulfonylurea metformin + thuốc ức chế SGLT-2 (nếu đáp ứng tiêu chí NICE) Liệu pháp bậc ba Nếu bệnh nhân không kiểm soát được bệnh bằng liệu pháp kép, các lựa chọn sau đây có thể được xem xét: metformin + thuốc ức chế DPP-4 + sulfonylurea metformin + DPP-4 inhibitor + sulfonylurea Liệu pháp tiếp theo Nếu liệu pháp ba thuốc không hiệu quả hoặc không dung nạp tốt, hãy cân nhắc thay thế một trong các loại thuốc bằng thuốc bắt chước Thuốc bắt chước GLP-1 chỉ nên được thêm vào liệu pháp insulin dưới sự giám sát của chuyên gia. Nên tiếp tục sử dụng Ví dụ thực tế: bạn xem metformin + pioglitazone + sulfonylurea metformin + (pioglitazone hoặc sulfonylurea hoặc thuốc ức chế DPP-4) + SGLT-2 nếu đáp ứng một số tiêu chí NICE nhất định điều trị dựa trên insulin GLP-1: BMI ≥ 35 kg/m² và có các vấn đề tâm lý hoặc y tế cụ thể khác liên quan đến béo phì hoặc BMI < 35 kg/m² và việc điều trị bằng insulin sẽ gây ảnh hưởng đáng kể đến công việc hoặc việc giảm cân sẽ có lợi cho họ; chỉ tiếp tục điều trị nếu có sự giảm ít nhất 11 mmol/mol [1,0%] HbA1c và giảm cân ít nhất 3% trọng lượng cơ thể ban đầu trong 6 tháng."
+            "text": "Metformin + thuốc ức chế DPP-4 metformin + pioglitazone metformin + sulfonylurea metformin + thuốc ức chế SGLT-2 (nếu đáp ứng tiêu chí NICE) Liệu pháp bậc ba Nếu bệnh nhân không kiểm soát được bệnh bằng liệu pháp kép, các lựa chọn sau đây có thể được xem xét: metformin + thuốc ức chế DPP-4 + sulfonylurea metformin + DPP-4 inhibitor + sulfonylurea Liệu pháp tiếp theo Nếu liệu pháp ba thuốc không hiệu quả hoặc không dung nạp tốt, hãy cân nhắc thay thế một trong các loại thuốc bằng thuốc bắt chước Thuốc bắt chước GLP-1 chỉ nên được thêm vào liệu pháp insulin dưới sự giám sát của chuyên gia. Nên tiếp tục sử dụng Ví dụ thực tế: bạn xem metformin + pioglitazone + sulfonylurea metformin + (pioglitazone hoặc sulfonylurea hoặc thuốc ức chế DPP-4) + SGLT-2 nếu đáp ứng một số tiêu chí NICE nhất định điều trị dựa trên insulin GLP-1: BMI ≥ 35 kg/m² và có các vấn đề tâm lý hoặc y tế cụ thể khác liên quan đến béo phì hoặc BMI < 35 kg/m² và việc điều trị bằng insulin sẽ gây ảnh hưởng đáng kể đến công việc hoặc việc giảm cân sẽ có lợi cho họ; chỉ tiếp tục điều trị nếu có sự giảm ít nhất 11 mmol/mol [1,0%] HbA1c và giảm cân ít nhất 3% trọng lượng cơ thể ban đầu trong 6 tháng."
           },
           {
             "type": "paragraph",
-            "text": "insulin và metformin. Về các loại thuốc khác, khuyến cáo của NICE: \"Xem xét lại sự cần thiết tiếp tục sử dụng các liệu pháp hạ đường huyết khác\". NICE khuyến nghị bắt đầu với insulin NPH người (isophane, tác dụng trung bình) dùng trước khi đi ngủ hoặc hai lần mỗi ngày tùy theo nhu cầu."
+            "text": "Insulin và metformin. Về các loại thuốc khác, khuyến cáo của NICE: \"Xem xét lại sự cần thiết tiếp tục sử dụng các liệu pháp hạ đường huyết khác\". NICE khuyến nghị bắt đầu với insulin NPH người (isophane, tác dụng trung bình) dùng trước khi đi ngủ hoặc hai lần mỗi ngày tùy theo nhu cầu."
           },
           {
             "type": "paragraph",
-            "text": "xét một bệnh nhân tiểu đường loại 2 đã được chẩn đoán và đang dùng metformin liều tối đa. Chỉ số HbA1c của bệnh nhân là 55 mmol/mol (7,2%). Bạn không thêm thuốc khác vì bệnh nhân chưa đạt đến ngưỡng 58 mmol/mol (7,5%). Một bệnh nhân tiểu đường loại 2 khác được phát hiện có chỉ số HbA1c là 62 mmol/mol (7,8%) trong lần khám định kỳ hàng năm. Hiện tại bệnh nhân này đang dùng metformin liều tối đa. Bạn chọn thêm thuốc sulfonylurea. Điều chỉnh yếu tố rủi ro Mục tiêu huyết áp đối với bệnh tăng huyết áp cũng giống như đối với bệnh nhân không mắc bệnh tiểu đường loại 2 (xem bảng bên dưới)."
+            "text": "Xét một bệnh nhân tiểu đường loại 2 đã được chẩn đoán và đang dùng metformin liều tối đa. Chỉ số HbA1c của bệnh nhân là 55 mmol/mol (7,2%). Bạn không thêm thuốc khác vì bệnh nhân chưa đạt đến ngưỡng 58 mmol/mol (7,5%). Một bệnh nhân tiểu đường loại 2 khác được phát hiện có chỉ số HbA1c là 62 mmol/mol (7,8%) trong lần khám định kỳ hàng năm. Hiện tại bệnh nhân này đang dùng metformin liều tối đa. Bạn chọn thêm thuốc sulfonylurea. Điều chỉnh yếu tố rủi ro Mục tiêu huyết áp đối với bệnh tăng huyết áp cũng giống như đối với bệnh nhân không mắc bệnh tiểu đường loại 2 (xem bảng bên dưới)."
           },
           {
             "type": "paragraph",
@@ -20840,7 +20840,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "huyết lúc đói lớn hơn hoặc bằng 7,0 mmol/l, đường huyết ngẫu nhiên lớn hơn hoặc bằng 11,1 mmol/l (hoặc sau khi làm xét nghiệm dung nạp glucose đường uống 75g)."
+            "text": "Huyết lúc đói lớn hơn hoặc bằng 7,0 mmol/l, đường huyết ngẫu nhiên lớn hơn hoặc bằng 11,1 mmol/l (hoặc sau khi làm xét nghiệm dung nạp glucose đường uống 75g)."
           },
           {
             "type": "paragraph",
@@ -20852,7 +20852,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "bệnh hemoglobin, thiếu máu tán huyết, thiếu máu do thiếu sắt chưa được điều trị, nghi ngờ tiểu đường thai kỳ, trẻ em HIV Những người mắc bệnh thận mãn tính, những người đang dùng thuốc có thể gây tăng đường huyết (ví dụ như corticosteroid)."
+            "text": "Bệnh hemoglobin, thiếu máu tán huyết, thiếu máu do thiếu sắt chưa được điều trị, nghi ngờ tiểu đường thai kỳ, trẻ em HIV Những người mắc bệnh thận mãn tính, những người đang dùng thuốc có thể gây tăng đường huyết (ví dụ như corticosteroid)."
           },
           {
             "type": "paragraph",
@@ -20979,7 +20979,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "nhanh hơn; Tránh việc điều chỉnh liều dựa trên chỉ số thay thế không chính xác của đường huyết; Xác nhận sự hồi phục của DKA nếu ngừng truyền FRII khi nồng độ ketone trong máu < 0,6 mmol/L. Mặc dù DKA vẫn là một bệnh lý nghiêm trọng, tỷ lệ tử vong đã giảm từ 8% xuống dưới 1% trong 20 năm qua. Sinh lý bệnh Các yếu tố gây ra DKA phổ biến nhất là nhiễm trùng, bỏ sót liều insulin và nhồi máu cơ tim. Đặc trưng đau bụng, tiểu nhiều, khát nhiều, mất nước Hô hấp Kussmaul (thở sâu quá mức) Hơi thở có mùi axeton (mùi \"kẹo lê\") Tiêu chí chẩn đoán Bệnh tiểu đường Mỹ Hiệp hội (2009) Các điểm chính: glucose > 13,8 mmol/ l, pH < 7,30, bicarbonate huyết thanh < 18 mmol/l khoảng trống anion > 10 nhiễm ceton Sự quản lý Nguyên tắc chính trong điều trị là bù dịch cho hầu hết fluid replacement bệnh nhân mắc DKA, với lượng dịch thiếu hụt khoảng 5-8 lít."
+            "text": "Nhanh hơn; Tránh việc điều chỉnh liều dựa trên chỉ số thay thế không chính xác của đường huyết; Xác nhận sự hồi phục của DKA nếu ngừng truyền FRII khi nồng độ ketone trong máu < 0,6 mmol/L. Mặc dù DKA vẫn là một bệnh lý nghiêm trọng, tỷ lệ tử vong đã giảm từ 8% xuống dưới 1% trong 20 năm qua. Sinh lý bệnh Các yếu tố gây ra DKA phổ biến nhất là nhiễm trùng, bỏ sót liều insulin và nhồi máu cơ tim. Đặc trưng đau bụng, tiểu nhiều, khát nhiều, mất nước Hô hấp Kussmaul (thở sâu quá mức) Hơi thở có mùi axeton (mùi \"kẹo lê\") Tiêu chí chẩn đoán Bệnh tiểu đường Mỹ Hiệp hội (2009) Các điểm chính: glucose > 13,8 mmol/ l, pH < 7,30, bicarbonate huyết thanh < 18 mmol/l khoảng trống anion > 10 nhiễm ceton Sự quản lý Nguyên tắc chính trong điều trị là bù dịch cho hầu hết fluid replacement bệnh nhân mắc DKA, với lượng dịch thiếu hụt khoảng 5-8 lít."
           },
           {
             "type": "paragraph",
@@ -21228,7 +21228,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "đều bị mất khoảng 5-8 lít dịch; ban đầu nên sử dụng dung dịch muối đẳng trương, ngay cả khi bệnh nhân bị nhiễm toan nặng. Vui lòng xem ví dụ về chế độ truyền dịch bên dưới. insulin Nên bắt đầu truyền dịch tĩnh mạch với liều 0,1 đơn vị/kg/giờ khi đường huyết < 14 mmol/l. Nên bắt đầu truyền dịch dextrose 10% với tốc độ 125 ml/giờ, kết hợp với dung dịch natri clorua 0,9%. Điều chỉnh rối loạn điện giải: nồng độ kali huyết thanh thường cao khi nhập viện mặc dù tổng lượng kali trong cơ thể thấp; nồng độ này thường giảm nhanh sau khi điều trị bằng insulin, dẫn đến hạ kali máu. Do đó, có thể cần bổ sung kali vào dịch truyền thay thế. Nếu tốc độ truyền kali lớn hơn 20 mmol/giờ thì có thể cần theo dõi tim mạch. Nên tiếp tục sử dụng insulin tác dụng kéo dài, ngừng sử dụng insulin tác dụng ngắn. Dịch Âm lượng 1000ml trong giờ đầu tiên Dung dịch natri clorua 0,9% (1 lít) 0,9% natri clorua 1L với kali clorua 0,9% natri clorua 1L với kali clorua 0,9% natri clorua 1L với kali clorua 0,9% natri clorua 1L với kali clorua 0,9% natri clorua 1L với kali clorua Xin lưu ý rằng việc truyền dịch chậm hơn có thể được chỉ định ở người trẻ tuổi (18-25 tuổi) vì họ có nguy cơ phù não cao hơn. Hướng dẫn về kali của JBDS Nồng độ kali trong 24 giờ đầu (mmol/L) Trên 5,5 Không 3.5-5.5 40 Dưới 3,5 Cần xem xét lại tình trạng bệnh nhân cấp cao vì cần bổ sung kali. Tiêu chuẩn hồi phục DKA được định nghĩa như sau: pH >7,3 và ketone trong máu < 0,6 mmol/L và 1000ml trong 2 ngày tiếp theo giờ 1000ml trong 2 ngày tiếp theo giờ 1000ml trong 4 ngày tiếp theo giờ 1000ml trong 4 ngày tiếp theo giờ 1000ml trong 6 ngày tiếp theo giờ Bổ sung kali tính bằng mmol/L dung dịch truyền bicarbonate > 15,0 mmol/L Các điểm bổ sung Biến chứng Biến chứng có thể xảy ra do chính bệnh nhiễm toan ceton do tiểu đường hoặc do quá"
+            "text": "Đều bị mất khoảng 5-8 lít dịch; ban đầu nên sử dụng dung dịch muối đẳng trương, ngay cả khi bệnh nhân bị nhiễm toan nặng. Vui lòng xem ví dụ về chế độ truyền dịch bên dưới. insulin Nên bắt đầu truyền dịch tĩnh mạch với liều 0,1 đơn vị/kg/giờ khi đường huyết < 14 mmol/l. Nên bắt đầu truyền dịch dextrose 10% với tốc độ 125 ml/giờ, kết hợp với dung dịch natri clorua 0,9%. Điều chỉnh rối loạn điện giải: nồng độ kali huyết thanh thường cao khi nhập viện mặc dù tổng lượng kali trong cơ thể thấp; nồng độ này thường giảm nhanh sau khi điều trị bằng insulin, dẫn đến hạ kali máu. Do đó, có thể cần bổ sung kali vào dịch truyền thay thế. Nếu tốc độ truyền kali lớn hơn 20 mmol/giờ thì có thể cần theo dõi tim mạch. Nên tiếp tục sử dụng insulin tác dụng kéo dài, ngừng sử dụng insulin tác dụng ngắn. Dịch Âm lượng 1000ml trong giờ đầu tiên Dung dịch natri clorua 0,9% (1 lít) 0,9% natri clorua 1L với kali clorua 0,9% natri clorua 1L với kali clorua 0,9% natri clorua 1L với kali clorua 0,9% natri clorua 1L với kali clorua 0,9% natri clorua 1L với kali clorua Xin lưu ý rằng việc truyền dịch chậm hơn có thể được chỉ định ở người trẻ tuổi (18-25 tuổi) vì họ có nguy cơ phù não cao hơn. Hướng dẫn về kali của JBDS Nồng độ kali trong 24 giờ đầu (mmol/L) Trên 5,5 Không 3.5-5.5 40 Dưới 3,5 Cần xem xét lại tình trạng bệnh nhân cấp cao vì cần bổ sung kali. Tiêu chuẩn hồi phục DKA được định nghĩa như sau: pH >7,3 và ketone trong máu < 0,6 mmol/L và 1000ml trong 2 ngày tiếp theo giờ 1000ml trong 2 ngày tiếp theo giờ 1000ml trong 4 ngày tiếp theo giờ 1000ml trong 4 ngày tiếp theo giờ 1000ml trong 6 ngày tiếp theo giờ Bổ sung kali tính bằng mmol/L dung dịch truyền bicarbonate > 15,0 mmol/L Các điểm bổ sung Biến chứng Biến chứng có thể xảy ra do chính bệnh nhiễm toan ceton do tiểu đường hoặc do quá"
           },
           {
             "type": "bullet",
@@ -21458,15 +21458,15 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "metformin + thuốc ức chế DPP-4 metformin + pioglitazone Nếu bệnh nhân có nguy cơ mắc bệnh tim mạch, đã mắc bệnh tim mạch hoặc suy tim mãn tính: Liệu pháp đơn trị SGLT-2 Nếu bệnh nhân không có nguy cơ mắc bệnh tim mạch, bệnh tim mạch đã được chẩn đoán hoặc suy tim mãn tính:"
+            "text": "Metformin + thuốc ức chế DPP-4 metformin + pioglitazone Nếu bệnh nhân có nguy cơ mắc bệnh tim mạch, đã mắc bệnh tim mạch hoặc suy tim mãn tính: Liệu pháp đơn trị SGLT-2 Nếu bệnh nhân không có nguy cơ mắc bệnh tim mạch, bệnh tim mạch đã được chẩn đoán hoặc suy tim mãn tính:"
           },
           {
             "type": "paragraph",
-            "text": "metformin + sulfonylurea; metformin + thuốc ức chế SGLT-2 (nếu đáp ứng tiêu chí NICE) Liệu pháp bậc ba Nếu bệnh nhân không kiểm soát được bệnh bằng liệu pháp kép, thì có thể lựa chọn các phương án sau: metformin Liệu pháp tiếp theo Nếu liệu pháp ba thuốc không hiệu quả hoặc không dung nạp tốt, hãy cân nhắc thay thế một trong các loại thuốc bằng thuốc Thuốc bắt chước GLP-1 chỉ nên được thêm vào liệu pháp insulin dưới sự giám sát của chuyên gia. Nên tiếp tục sử Ví dụ thực tế + thuốc ức chế DPP-4 + sulfonylurea; metformin + pioglitazone + sulfonylurea; metformin + (pioglitazone hoặc sulfonylurea hoặc thuốc ức chế DPP-4) + SGLT-2 nếu đáp ứng một số tiêu chí của NICE. điều trị dựa trên insulin bắt chước GLP-1: BMI ≥ 35 kg/m² và có các vấn đề tâm lý hoặc y tế cụ thể khác liên quan đến béo phì hoặc BMI < 35 kg/ m² và việc điều trị bằng insulin sẽ gây ảnh hưởng đáng kể đến công việc hoặc việc giảm cân sẽ có lợi cho họ; chỉ tiếp tục điều trị nếu có sự giảm ít nhất 11 mmol/mol [1,0%] HbA1c và giảm cân ít nhất 3% trọng lượng cơ thể ban đầu trong 6 tháng."
+            "text": "Metformin + sulfonylurea; metformin + thuốc ức chế SGLT-2 (nếu đáp ứng tiêu chí NICE) Liệu pháp bậc ba Nếu bệnh nhân không kiểm soát được bệnh bằng liệu pháp kép, thì có thể lựa chọn các phương án sau: metformin Liệu pháp tiếp theo Nếu liệu pháp ba thuốc không hiệu quả hoặc không dung nạp tốt, hãy cân nhắc thay thế một trong các loại thuốc bằng thuốc Thuốc bắt chước GLP-1 chỉ nên được thêm vào liệu pháp insulin dưới sự giám sát của chuyên gia. Nên tiếp tục sử Ví dụ thực tế + thuốc ức chế DPP-4 + sulfonylurea; metformin + pioglitazone + sulfonylurea; metformin + (pioglitazone hoặc sulfonylurea hoặc thuốc ức chế DPP-4) + SGLT-2 nếu đáp ứng một số tiêu chí của NICE. điều trị dựa trên insulin bắt chước GLP-1: BMI ≥ 35 kg/m² và có các vấn đề tâm lý hoặc y tế cụ thể khác liên quan đến béo phì hoặc BMI < 35 kg/ m² và việc điều trị bằng insulin sẽ gây ảnh hưởng đáng kể đến công việc hoặc việc giảm cân sẽ có lợi cho họ; chỉ tiếp tục điều trị nếu có sự giảm ít nhất 11 mmol/mol [1,0%] HbA1c và giảm cân ít nhất 3% trọng lượng cơ thể ban đầu trong 6 tháng."
           },
           {
             "type": "paragraph",
-            "text": "dụng insulin và metformin. Về các loại thuốc khác, khuyến cáo của NICE: \"Xem xét lại sự cần thiết tiếp tục sử dụng các liệu pháp hạ đường huyết khác\". NICE khuyến nghị bắt đầu với insulin NPH người (isophane, tác dụng trung bình) dùng trước khi đi ngủ hoặc hai lần mỗi ngày tùy theo nhu cầu."
+            "text": "Dụng insulin và metformin. Về các loại thuốc khác, khuyến cáo của NICE: \"Xem xét lại sự cần thiết tiếp tục sử dụng các liệu pháp hạ đường huyết khác\". NICE khuyến nghị bắt đầu với insulin NPH người (isophane, tác dụng trung bình) dùng trước khi đi ngủ hoặc hai lần mỗi ngày tùy theo nhu cầu."
           },
           {
             "type": "paragraph",
@@ -21644,11 +21644,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "mi là biến chứng phổ biến nhất của bệnh lý mắt do tuyến giáp gây ra, do hiện tượng co rút mi mắt và lồi mắt (lồi mắt) giác mạc bị hở quá mức, làm gián đoạn màng nước mắt bình thường gây khô, kích ứng và loét giác mạc. Các triệu chứng bao gồm cảm giác có dị vật trong mắt, đau và sợ ánh sáng. Trong trường hợp nặng, có thể dẫn đến sẹo giác mạc và suy giảm thị lực."
+            "text": "Mi là biến chứng phổ biến nhất của bệnh lý mắt do tuyến giáp gây ra, do hiện tượng co rút mi mắt và lồi mắt (lồi mắt) giác mạc bị hở quá mức, làm gián đoạn màng nước mắt bình thường gây khô, kích ứng và loét giác mạc. Các triệu chứng bao gồm cảm giác có dị vật trong mắt, đau và sợ ánh sáng. Trong trường hợp nặng, có thể dẫn đến sẹo giác mạc và suy giảm thị lực."
           },
           {
             "type": "paragraph",
-            "text": "giác, một trong những biến chứng nghiêm trọng nhất của bệnh lý mắt do tuyến giáp, xảy ra khi các cơ vận nhãn phì đại chèn ép dây thần kinh thị giác ở đỉnh hốc mắt gây giảm thị lực, rối loạn nhận biết màu sắc và khiếm khuyết thị trường. Cần can thiệp y tế khẩn cấp để ngăn ngừa mất thị lực vĩnh viễn."
+            "text": "Giác, một trong những biến chứng nghiêm trọng nhất của bệnh lý mắt do tuyến giáp, xảy ra khi các cơ vận nhãn phì đại chèn ép dây thần kinh thị giác ở đỉnh hốc mắt gây giảm thị lực, rối loạn nhận biết màu sắc và khiếm khuyết thị trường. Cần can thiệp y tế khẩn cấp để ngăn ngừa mất thị lực vĩnh viễn."
           },
           {
             "type": "paragraph",
@@ -21695,7 +21695,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "ỏi tiếp theo Trước đây, người ta cho rằng chứng tăng aldosteron nguyên phát thường do u tuyến thượng thận gây ra, được gọi là hội chứng Conn. Tuy nhiên, các nghiên cứu gần đây đã chỉ ra rằng tăng sản tuyến thượng thận vô căn hai bên là nguyên nhân phổ biến nhất. Việc phân biệt giữa hai trường hợp này rất quan trọng."
+            "text": "Ỏi tiếp theo Trước đây, người ta cho rằng chứng tăng aldosteron nguyên phát thường do u tuyến thượng thận gây ra, được gọi là hội chứng Conn. Tuy nhiên, các nghiên cứu gần đây đã chỉ ra rằng tăng sản tuyến thượng thận vô căn hai bên là nguyên nhân phổ biến nhất. Việc phân biệt giữa hai trường hợp này rất quan trọng."
           },
           {
             "type": "paragraph",
@@ -21851,7 +21851,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "đều bị mất khoảng 5-8 lít dịch; ban đầu nên sử dụng dung dịch muối đẳng trương, ngay cả khi bệnh nhân bị nhiễm toan nặng."
+            "text": "Đều bị mất khoảng 5-8 lít dịch; ban đầu nên sử dụng dung dịch muối đẳng trương, ngay cả khi bệnh nhân bị nhiễm toan nặng."
           },
           {
             "type": "paragraph",
@@ -22199,7 +22199,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "liệu pháp corticosteroid Nguyên nhân phụ thuộc ACTH Bệnh Cushing (u tuyến yên tiết ACTH) tiết ACTH lạc chỗ do khối u ác tính U tuyến thượng thận không phụ thuộc ACTH adrenal adenoma Các triệu chứng chung phù hợp với hội chứng Cushing."
+            "text": "Liệu pháp corticosteroid Nguyên nhân phụ thuộc ACTH Bệnh Cushing (u tuyến yên tiết ACTH) tiết ACTH lạc chỗ do khối u ác tính U tuyến thượng thận không phụ thuộc ACTH adrenal adenoma Các triệu chứng chung phù hợp với hội chứng Cushing."
           },
           {
             "type": "paragraph",
@@ -22290,7 +22290,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "gõ nhẹ vào vùng tuyến mang tai gây co giật cơ mặt, thường thấy ở khoảng 70% bệnh nhân hạ canxi máu và khoảng 10% người có nồng độ canxi máu bình thường. Sách giáo khoa Sách giáo khoa năng suất cao Sách giáo khoa mở rộng Phương tiện truyền thông"
+            "text": "Gõ nhẹ vào vùng tuyến mang tai gây co giật cơ mặt, thường thấy ở khoảng 70% bệnh nhân hạ canxi máu và khoảng 10% người có nồng độ canxi máu bình thường. Sách giáo khoa Sách giáo khoa năng suất cao Sách giáo khoa mở rộng Phương tiện truyền thông"
           },
           {
             "type": "paragraph",
@@ -22692,7 +22692,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "dung nạp glucose đường uống (OGTT) là xét nghiệm được lựa chọn cho phụ nữ đã từng bị tiểu đường thai kỳ: nên thực hiện OGTT càng sớm càng tốt sau khi đăng ký khám thai và vào tuần thứ 24-28 nếu kết quả xét nghiệm lần đầu bình thường. NICE cũng khuyến nghị rằng việc tự theo dõi đường huyết sớm là một lựa chọn thay thế cho OGTT; phụ nữ có bất kỳ yếu tố nguy cơ nào khác nên được đề nghị làm OGTT vào tuần thứ 24-28."
+            "text": "Dung nạp glucose đường uống (OGTT) là xét nghiệm được lựa chọn cho phụ nữ đã từng bị tiểu đường thai kỳ: nên thực hiện OGTT càng sớm càng tốt sau khi đăng ký khám thai và vào tuần thứ 24-28 nếu kết quả xét nghiệm lần đầu bình thường. NICE cũng khuyến nghị rằng việc tự theo dõi đường huyết sớm là một lựa chọn thay thế cho OGTT; phụ nữ có bất kỳ yếu tố nguy cơ nào khác nên được đề nghị làm OGTT vào tuần thứ 24-28."
           },
           {
             "type": "paragraph",
@@ -22700,7 +22700,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "phụ nữ có chỉ số BMI > 27 kg/m²: ngừng sử dụng thuốc hạ đường huyết đường uống, ngoại trừ metformin, và bắt đầu dùng insulin. Axit folic 5 mg/ngày từ trước khi thụ thai đến tuần thứ 12 của thai kỳ; siêu âm sàng lọc dị tật chi tiết ở tuần thứ 20, bao gồm hình ảnh bốn buồng tim và đường dẫn máu ra khỏi tim. Kiểm soát đường huyết chặt chẽ giúp giảm tỷ lệ biến chứng và điều trị bệnh võng mạc, vì bệnh này có thể trở nặng hơn trong thai kỳ."
+            "text": "Phụ nữ có chỉ số BMI > 27 kg/m²: ngừng sử dụng thuốc hạ đường huyết đường uống, ngoại trừ metformin, và bắt đầu dùng insulin. Axit folic 5 mg/ngày từ trước khi thụ thai đến tuần thứ 12 của thai kỳ; siêu âm sàng lọc dị tật chi tiết ở tuần thứ 20, bao gồm hình ảnh bốn buồng tim và đường dẫn máu ra khỏi tim. Kiểm soát đường huyết chặt chẽ giúp giảm tỷ lệ biến chứng và điều trị bệnh võng mạc, vì bệnh này có thể trở nặng hơn trong thai kỳ."
           }
         ]
       },
@@ -22731,7 +22731,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "giảm ham muốn tình dục, rối loạn cương dương, mệt mỏi, giảm khối lượng và sức mạnh cơ bắp, giảm sự phát triển lông mặt, suy giảm khả năng dung nạp glucose. Sách giáo khoa Sách giáo khoa năng suất cao Sách giáo khoa mở rộng Phương tiện truyền thông"
+            "text": "Giảm ham muốn tình dục, rối loạn cương dương, mệt mỏi, giảm khối lượng và sức mạnh cơ bắp, giảm sự phát triển lông mặt, suy giảm khả năng dung nạp glucose. Sách giáo khoa Sách giáo khoa năng suất cao Sách giáo khoa mở rộng Phương tiện truyền thông"
           },
           {
             "type": "paragraph",
@@ -22854,7 +22854,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "đau đầu. rối loạn thị giác (điển hình là bán manh hai bên thái dương (trường thị giác bên) hoặc bán manh góc phần tư thái dương trên), các triệu chứng và dấu hiệu của suy tuyến yên."
+            "text": "Đau đầu. rối loạn thị giác (điển hình là bán manh hai bên thái dương (trường thị giác bên) hoặc bán manh góc phần tư thái dương trên), các triệu chứng và dấu hiệu của suy tuyến yên."
           },
           {
             "type": "paragraph",

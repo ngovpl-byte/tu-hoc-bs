@@ -1207,11 +1207,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "thu được khi quyết định về sự cần thiết của hóa trị bổ trợ."
+            "text": "Thu được khi quyết định về sự cần thiết của hóa trị bổ trợ."
           },
           {
-            "type": "paragraph",
-            "text": "v. Theo dõi bệnh nhân sau phẫu thuật và thực hiện hóa trị theo định kỳ sự điều chỉnh của CEA."
+            "type": "bullet",
+            "text": "Theo dõi bệnh nhân sau phẫu thuật và thực hiện hóa trị theo định kỳ sự điều chỉnh của CEA."
           }
         ]
       },
@@ -4991,7 +4991,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "ngay cả khi kết quả xét nghiệm AFB âm tính. – Xét nghiệm huyết thanh học virus gây suy giảm miễn dịch ở người (HIV) được thực hiện trên tất cả bệnh nhân có kết quả xét nghiệm dương tính với bệnh lao. – Xét nghiệm cấy máu được thực hiện. – Xét nghiệm khuếch đại axit nucleic (PCR) được thực hiện. – Xét nghiệm ELISpot (enzyme-linked immunospot) đặc hiệu được thực hiện. – Đối với bệnh nhân kháng rifampicin, xét nghiệm Xpert MTB/RIF hiện đang được WHO khuyến nghị như một xét nghiệm chính xác hơn để chẩn đoán lao phổi và phát hiện tình trạng kháng rifampicin."
+            "text": "Ngay cả khi kết quả xét nghiệm AFB âm tính. – Xét nghiệm huyết thanh học virus gây suy giảm miễn dịch ở người (HIV) được thực hiện trên tất cả bệnh nhân có kết quả xét nghiệm dương tính với bệnh lao. – Xét nghiệm cấy máu được thực hiện. – Xét nghiệm khuếch đại axit nucleic (PCR) được thực hiện. – Xét nghiệm ELISpot (enzyme-linked immunospot) đặc hiệu được thực hiện. – Đối với bệnh nhân kháng rifampicin, xét nghiệm Xpert MTB/RIF hiện đang được WHO khuyến nghị như một xét nghiệm chính xác hơn để chẩn đoán lao phổi và phát hiện tình trạng kháng rifampicin."
           },
           {
             "type": "paragraph",
@@ -5268,7 +5268,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "khỏe mạnh hoặc bị suy giảm miễn dịch; (vii) cung cấp hỗ trợ liên tục, theo dõi sự cải thiện và đề phòng các biến chứng; và (viii) cải thiện tình trạng dinh dưỡng và bổ sung pyridoxine và vitamin."
+            "text": "Khỏe mạnh hoặc bị suy giảm miễn dịch; (vii) cung cấp hỗ trợ liên tục, theo dõi sự cải thiện và đề phòng các biến chứng; và (viii) cải thiện tình trạng dinh dưỡng và bổ sung pyridoxine và vitamin."
           },
           {
             "type": "subheading",
@@ -5794,7 +5794,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "sườn nằm ngang và hình bóng tim bị \"kéo dài\"."
+            "text": "Sườn nằm ngang và hình bóng tim bị \"kéo dài\"."
           },
           {
             "type": "paragraph",
@@ -5806,7 +5806,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "bệnh ung thư. (iii) Xét nghiệm công thức máu toàn phần:"
+            "text": "Bệnh ung thư. (iii) Xét nghiệm công thức máu toàn phần:"
           },
           {
             "type": "paragraph",
@@ -6276,7 +6276,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "huyết khối tắc mạch (iii) Chụp mạch phổi bằng CT (CTPA):"
+            "text": "Huyết khối tắc mạch (iii) Chụp mạch phổi bằng CT (CTPA):"
           },
           {
             "type": "paragraph",
@@ -6686,7 +6686,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "điểm trong vòng 24–48 giờ (Hình 2.6.2)."
+            "text": "Điểm trong vòng 24–48 giờ (Hình 2.6.2)."
           },
           {
             "type": "paragraph",
@@ -7180,7 +7180,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "trái tim – Vôi hóa van hai lá (có thể xuất hiện [hình ảnh nhìn từ bên]) – 'Đường Kerley B' (có thể xuất hiện trong các trường hợp nặng) – Tình trạng sung huyết phổi ở thùy trên – Phù phổi trong suy tim trái (ii) Điện tâm đồ:"
+            "text": "Trái tim – Vôi hóa van hai lá (có thể xuất hiện [hình ảnh nhìn từ bên]) – 'Đường Kerley B' (có thể xuất hiện trong các trường hợp nặng) – Tình trạng sung huyết phổi ở thùy trên – Phù phổi trong suy tim trái (ii) Điện tâm đồ:"
           },
           {
             "type": "paragraph",
@@ -7208,7 +7208,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "huyết tương Lưu lượng tim Thể tích máu."
+            "text": "Huyết tương Lưu lượng tim Thể tích máu."
           },
           {
             "type": "subheading",
@@ -9229,7 +9229,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "động mạch cảnh trong. D. Nó có liên quan đến tiếng thổi động mạch cảnh."
+            "text": "Động mạch cảnh trong. D. Nó có liên quan đến tiếng thổi động mạch cảnh."
           },
           {
             "type": "paragraph",
@@ -9463,8 +9463,8 @@ window.BOOK_CHAPTERS = [
             "text": "Hầu hết bệnh nhân không cần làm các xét nghiệm. • Bệnh nhân có tiền sử nghi ngờ nguyên nhân nghiêm trọng gây đau lưng sẽ cần điều tra:"
           },
           {
-            "type": "paragraph",
-            "text": "i. Xét nghiệm công thức máu toàn phần ii. Phim máu iii. Tốc độ lắng máu hồng cầu Bảng 3.3.1 Các hội chứng rễ thần kinh thường gặp của bệnh lý đĩa đệm cột sống Đĩa không gian Rễ Các cơ bị ảnh hưởng Phân bổ đau đớn C4–5 C5 Cơ delta, cơ nhị đầu Xương bả vai trong, vai C5–6 C6 Cơ duỗi cổ tay Cánh tay ngoài Ngón cái, ngón trỏ Phân phối của Các triệu chứng cảm giác Phản xạ bị ảnh hưởng Vai Cơ bắp tay Cơ tam đầu C6–7 C7 Cơ cánh tay quay Xương bả vai trong Ngón tay giữa Cơ tam đầu C7–T1 C8 Các cơ nội tại của bàn tay: Cẳng tay trong, ngón thứ tư và thứ năm. Gập ngón tay L3–4 L4 Cơ tứ đầu Đùi trước Qua khớp gối Phản xạ co giật đầu gối L4–5 L5 Peronei Ngón chân cái, mu bàn chân L5–S1 S1 Cơ bắp chân, cơ mông Ngón chân cái Đế ngoài của Con bê chân Phản xạ mắt cá chân Nguồn: Andreoli TE, Benjamin IJ, Griggs RC, Wing EJ. Andreoli and Carpenter's Cecil Essentials of Medicine. Ấn bản thứ 8."
+            "type": "bullet",
+            "text": "Xét nghiệm công thức máu toàn phần ii. Phim máu iii. Tốc độ lắng máu hồng cầu Bảng 3.3.1 Các hội chứng rễ thần kinh thường gặp của bệnh lý đĩa đệm cột sống Đĩa không gian Rễ Các cơ bị ảnh hưởng Phân bổ đau đớn C4–5 C5 Cơ delta, cơ nhị đầu Xương bả vai trong, vai C5–6 C6 Cơ duỗi cổ tay Cánh tay ngoài Ngón cái, ngón trỏ Phân phối của Các triệu chứng cảm giác Phản xạ bị ảnh hưởng Vai Cơ bắp tay Cơ tam đầu C6–7 C7 Cơ cánh tay quay Xương bả vai trong Ngón tay giữa Cơ tam đầu C7–T1 C8 Các cơ nội tại của bàn tay: Cẳng tay trong, ngón thứ tư và thứ năm. Gập ngón tay L3–4 L4 Cơ tứ đầu Đùi trước Qua khớp gối Phản xạ co giật đầu gối L4–5 L5 Peronei Ngón chân cái, mu bàn chân L5–S1 S1 Cơ bắp chân, cơ mông Ngón chân cái Đế ngoài của Con bê chân Phản xạ mắt cá chân Nguồn: Andreoli TE, Benjamin IJ, Griggs RC, Wing EJ. Andreoli and Carpenter's Cecil Essentials of Medicine. Ấn bản thứ 8."
           },
           {
             "type": "paragraph",
@@ -11900,7 +11900,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "khớp lang Sự bào mòn xương và sụn Trật khớp bán phần và lệch trụ Dịch khớp bị viêm Hội chứng ống cổ tay U nang Baker Không liên quan đến khớp Nốt thấp khớp: Dưới da, phổi, củng mạc Bệnh phổi Viêm mạch máu, đặc biệt là ở da và dây thần kinh ngoại biên. Viêm màng phổi và màng tim Viêm củng mạc và viêm thượng củng mạc Loét chân Hội chứng Felty Nguồn: Andreoli TE, Benjamin IJ, Griggs RC, Wing EJ. Andreoli and Carpenter's Cecil Essentials of Medicine. Ấn bản thứ 8."
+            "text": "Khớp lang Sự bào mòn xương và sụn Trật khớp bán phần và lệch trụ Dịch khớp bị viêm Hội chứng ống cổ tay U nang Baker Không liên quan đến khớp Nốt thấp khớp: Dưới da, phổi, củng mạc Bệnh phổi Viêm mạch máu, đặc biệt là ở da và dây thần kinh ngoại biên. Viêm màng phổi và màng tim Viêm củng mạc và viêm thượng củng mạc Loét chân Hội chứng Felty Nguồn: Andreoli TE, Benjamin IJ, Griggs RC, Wing EJ. Andreoli and Carpenter's Cecil Essentials of Medicine. Ấn bản thứ 8."
           },
           {
             "type": "bullet",
@@ -12195,7 +12195,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "ức chế miễn dịch:"
+            "text": "Ức chế miễn dịch:"
           },
           {
             "type": "bullet",
@@ -12919,7 +12919,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "heparin, thyroxin, thuốc an thần và thuốc chống co giật – Các bệnh lý: Đa u tủy, xơ nang, tăng homocysteine máu, tăng homocysteine niệu, chán ăn tâm thần, nhiễm HIV, bệnh tế bào mast toàn thân và viêm khớp dạng thấp 5."
+            "text": "Heparin, thyroxin, thuốc an thần và thuốc chống co giật – Các bệnh lý: Đa u tủy, xơ nang, tăng homocysteine máu, tăng homocysteine niệu, chán ăn tâm thần, nhiễm HIV, bệnh tế bào mast toàn thân và viêm khớp dạng thấp 5."
           },
           {
             "type": "paragraph",
@@ -20532,8 +20532,8 @@ window.BOOK_CHAPTERS = [
             "text": "Viêm cầu thận có thể là các loại sau:"
           },
           {
-            "type": "paragraph",
-            "text": "i. Bệnh thay đổi tối thiểu (5%–10%) (Hình 7.2.1) ii. Xơ hóa cầu thận từng phần khu trú (20%–25%) (Hình 7.2.2) iii. Bệnh thận màng (25%–30%) (Hình 7.2.3) iv. Viêm cầu thận tăng sinh và xơ hóa (15%–30%) v. Viêm cầu thận mao mạch gian mạch (5%) A Tế bào chân giả bị biến dạng quá trình bàn chân Bình thường tầng hầm màng B"
+            "type": "bullet",
+            "text": "Bệnh thay đổi tối thiểu (5%–10%) (Hình 7.2.1) ii. Xơ hóa cầu thận từng phần khu trú (20%–25%) (Hình 7.2.2) iii. Bệnh thận màng (25%–30%) (Hình 7.2.3) iv. Viêm cầu thận tăng sinh và xơ hóa (15%–30%) v. Viêm cầu thận mao mạch gian mạch (5%) A Tế bào chân giả bị biến dạng quá trình bàn chân Bình thường tầng hầm màng B"
           },
           {
             "type": "image",
@@ -21469,7 +21469,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "bệnh lý tăng sinh steroid dẫn đến ức chế quá trình tạo hồng cầu. 5. Thiếu sắt, vitamin B12 và folate, và mất protein Câu 3. Chỉ định lọc máu trong trường hợp suy thận mạn tính là gì?"
+            "text": "Bệnh lý tăng sinh steroid dẫn đến ức chế quá trình tạo hồng cầu. 5. Thiếu sắt, vitamin B12 và folate, và mất protein Câu 3. Chỉ định lọc máu trong trường hợp suy thận mạn tính là gì?"
           },
           {
             "type": "bullet",
@@ -21995,7 +21995,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "đường hô hấp."
+            "text": "Đường hô hấp."
           },
           {
             "type": "subheading",

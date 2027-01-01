@@ -15,7 +15,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "nghiên cứu sinh học và bệnh lý học, đồng thời làm rõ tầm quan trọng lâm sàng của chúng."
+            "text": "Nghiên cứu sinh học và bệnh lý học, đồng thời làm rõ tầm quan trọng lâm sàng của chúng."
           },
           {
             "type": "paragraph",
@@ -292,7 +292,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "chất thải Rụng tóc từng mảng Lan tỏa và rụng tóc do di truyền Androgenetic alopecia mãn tính Khu trú và cấp tính Rụng tóc từng mảng Rụng tóc do chấn thương Rụng tóc giả khu trú và mãn tính Brocq Chứng nghiện giật tóc Có liên quan Bệnh tiết bã nhờn rụng tóc do di truyền chứng tăng androgen bẩm triệu chứng sinh ở nữ giới (SAHA) Viêm Viêm nang lông rụng lông Viêm tiểu quản dạng chùm Nấm da đầu Lichen planopilaris Lupus ban đỏ Tăng sừng dày sừng nang lông Follicular keratosis xe tải dán decal Monilethrix Những thay nang lông hyperkeratosis Loạn sản ngoại bì đổi ở ngoại bì Sự tiến hóa Tiến bộ rụng tóc do di truyền Các vụ phun Rụng tóc từng mảng trào liên tiếp Không thể đảo ngược Rụng tóc do sẹo Tự thoái hóa giai đoạn tăng trưởng hoặc giai đoạn nghỉ ngơi chất thải rụng tóc từng mảng effluviums Patchy alopecia areata"
+            "text": "Chất thải Rụng tóc từng mảng Lan tỏa và rụng tóc do di truyền Androgenetic alopecia mãn tính Khu trú và cấp tính Rụng tóc từng mảng Rụng tóc do chấn thương Rụng tóc giả khu trú và mãn tính Brocq Chứng nghiện giật tóc Có liên quan Bệnh tiết bã nhờn rụng tóc do di truyền chứng tăng androgen bẩm triệu chứng sinh ở nữ giới (SAHA) Viêm Viêm nang lông rụng lông Viêm tiểu quản dạng chùm Nấm da đầu Lichen planopilaris Lupus ban đỏ Tăng sừng dày sừng nang lông Follicular keratosis xe tải dán decal Monilethrix Những thay nang lông hyperkeratosis Loạn sản ngoại bì đổi ở ngoại bì Sự tiến hóa Tiến bộ rụng tóc do di truyền Các vụ phun Rụng tóc từng mảng trào liên tiếp Không thể đảo ngược Rụng tóc do sẹo Tự thoái hóa giai đoạn tăng trưởng hoặc giai đoạn nghỉ ngơi chất thải rụng tóc từng mảng effluviums Patchy alopecia areata"
           },
           {
             "type": "bullet",
@@ -394,7 +394,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Trichogram Loại nghiên cứu này cho phép chúng ta xác định công thức tóc—tức là sự phân bố tóc theo phần trăm,5,7 trong mỗi giai đoạn tóc. Ở người trưởng thành, số lượng tóc trên da đầu bình thường dao động từ 100.000 đến 150.000 sợi. Chúng mọc trung bình từ 0,35 đến 0,44 mm/ngày và quá trình mọc tóc diễn ra theo chu kỳ. Chu kỳ tóc bao gồm ba giai đoạn (Hình 2.7): giai đoạn tăng trưởng hoặc anagen, giai đoạn chuyển tiếp hoặc catagen, (Một) (b) (c) (d)"
+            "text": "Trichogram Loại nghiên cứu này cho phép chúng ta xác định công thức tóc—tức là sự phân bố tóc theo phần trăm,5,7 trong mỗi giai đoạn tóc. Ở người trưởng thành, số lượng tóc trên da đầu bình thường dao động từ 100.000 đến 150.000 sợi. Chúng mọc trung bình từ 0,35 đến 0,44 mm/ngày và quá trình mọc tóc diễn ra theo chu kỳ. Chu kỳ tóc bao gồm ba giai đoạn (Hình 2.7): giai đoạn tăng trưởng hoặc anagen, giai đoạn chuyển tiếp hoặc catagen, (a) (b) (c) (d)"
           },
           {
             "type": "image",
@@ -408,7 +408,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "và giai đoạn rụng hoặc telogen. Mỗi sợi tóc ở giai đoạn telogen, sau khi rụng, sẽ được thay thế bằng một sợi tóc anagen mới, và tỷ lệ tóc anagen/telogen vẫn duy trì ổn định. Về mặt sơ đồ, pha anagen kéo dài trung bình 3 năm (2-4 năm ở nam giới và 4-6 năm ở nữ giới), pha catagen 3 tuần và pha telogen 3 tháng. Điều này giải thích rằng ở mỗi giai đoạn của chu kỳ tóc, 80%– 85% tóc đang ở giai đoạn anagen, 1%–2% ở giai đoạn catagen và 15%– 20% ở giai đoạn telogen. Tỷ lệ tóc ở giai đoạn tăng trưởng (anagen) cao hơn ở phụ nữ (85%–90%), trong khi chỉ có 10%–15% tóc ở giai đoạn nghỉ ngơi (telogen). Bình thường, mỗi ngày rụng trung bình 25–60 sợi tóc. Việc lấy mẫu được thực hiện với sự hỗ trợ của kẹp Kocher cong có hàm được phủ cao su. Một hàng khoảng năm sợi tóc được giật mạnh theo hướng mọc ra khỏi da ở ba vùng khác nhau: vùng chẩm, vùng trán-thái dương và vùng thái dương-đỉnh đầu (Hình 2.8). Điều quan trọng là phải lấy mẫu trên tóc chưa được gội trong ba ngày, vì gội hoặc chải sẽ loại bỏ tóc ở giai đoạn telogen và do đó dẫn đến việc ước tính quá cao tỷ lệ anagen/telogen. Nhổ tóc theo hướng mọc ra. (a)(b)"
+            "text": "Và giai đoạn rụng hoặc telogen. Mỗi sợi tóc ở giai đoạn telogen, sau khi rụng, sẽ được thay thế bằng một sợi tóc anagen mới, và tỷ lệ tóc anagen/telogen vẫn duy trì ổn định. Về mặt sơ đồ, pha anagen kéo dài trung bình 3 năm (2-4 năm ở nam giới và 4-6 năm ở nữ giới), pha catagen 3 tuần và pha telogen 3 tháng. Điều này giải thích rằng ở mỗi giai đoạn của chu kỳ tóc, 80%– 85% tóc đang ở giai đoạn anagen, 1%–2% ở giai đoạn catagen và 15%– 20% ở giai đoạn telogen. Tỷ lệ tóc ở giai đoạn tăng trưởng (anagen) cao hơn ở phụ nữ (85%–90%), trong khi chỉ có 10%–15% tóc ở giai đoạn nghỉ ngơi (telogen). Bình thường, mỗi ngày rụng trung bình 25–60 sợi tóc. Việc lấy mẫu được thực hiện với sự hỗ trợ của kẹp Kocher cong có hàm được phủ cao su. Một hàng khoảng năm sợi tóc được giật mạnh theo hướng mọc ra khỏi da ở ba vùng khác nhau: vùng chẩm, vùng trán-thái dương và vùng thái dương-đỉnh đầu (Hình 2.8). Điều quan trọng là phải lấy mẫu trên tóc chưa được gội trong ba ngày, vì gội hoặc chải sẽ loại bỏ tóc ở giai đoạn telogen và do đó dẫn đến việc ước tính quá cao tỷ lệ anagen/telogen. Nhổ tóc theo hướng mọc ra. (a)(b)"
           },
           {
             "type": "image",
@@ -497,7 +497,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "một cuộc tấn công. Sợi tóc ở giai đoạn anagen này có đầu nhọn, không có chất nền, không có lớp vỏ và thường bị đổi màu. Quá trình sừng hóa bị khiếm khuyết. Điều này Hiện tượng này hiếm khi xuất hiện trên một sợi tóc bình thường (Hình 2.15). - “Tóc hình dấu chấm than” trong chứng rụng tóc từng mảng. Đây là một sợi tóc đang trong giai đoạn tăng trưởng, dài khoảng 3 cm tính từ gốc, có hình dạng tua rua và bị gãy ở phía trên phần phình ra ở đầu (Hình 2.15). Nó gần như có thể nhìn thấy rõ trong chứng rụng tóc từng mảng tiến triển (Hình 2.3 và 2.4)."
+            "text": "Một cuộc tấn công. Sợi tóc ở giai đoạn anagen này có đầu nhọn, không có chất nền, không có lớp vỏ và thường bị đổi màu. Quá trình sừng hóa bị khiếm khuyết. Điều này Hiện tượng này hiếm khi xuất hiện trên một sợi tóc bình thường (Hình 2.15). - “Tóc hình dấu chấm than” trong chứng rụng tóc từng mảng. Đây là một sợi tóc đang trong giai đoạn tăng trưởng, dài khoảng 3 cm tính từ gốc, có hình dạng tua rua và bị gãy ở phía trên phần phình ra ở đầu (Hình 2.15). Nó gần như có thể nhìn thấy rõ trong chứng rụng tóc từng mảng tiến triển (Hình 2.3 và 2.4)."
           },
           {
             "type": "paragraph",
@@ -1360,7 +1360,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "và chứng rụng tóc từng mảng (tóc thưa và dễ gãy). Các bệnh lý liên quan khác là bệnh vảy cá thông thường và chứng đỏ da bẩm sinh dạng vảy cá. Bệnh loạn dưỡng tóc cũng có thể liên quan đến bệnh vảy cá, một bệnh lý cần được loại trừ. Kính hiển vi quang học. Tóc tre hay trichorrhexis invagi-nata là một hình ảnh điển hình: phần gốc của sợi tóc có hình chén trong khi phần còn lại của sợi tóc bị biến dạng phồng lên. Lông mày và lông mi cũng có thể bị ảnh hưởng. Kính hiển vi điện tử. Hình ảnh tương tự như hình ảnh quan sát được bằng kính hiển vi quang học (Hình 4.12). Đầu xa của sợi tóc cũng có thể xuất hiện như một cái cọc gôn do tóc bị gãy ở nút thắt của chứng tóc xoắn ngược. Soi da đầu: Tóc bị gãy ở chỗ nốt sần hoặc nút thắt, nơi thân tóc trông giống như một cây tre. Đặc điểm điển hình bao gồm hình dạng chén ở đầu gần và sự biến dạng phồng lên của phần còn lại của thân tóc. Đầu xa của thân tóc có hình dạng giống như cọc gôn do gãy cục bộ. Bệnh loạn sản tóc Hội chứng loạn sản tóc (Trichothiodystrophy) là một hội chứng phức tạp do hàm lượng hợp chất lưu huỳnh trong tóc thấp dẫn đến chứng loạn sản tóc đặc hiệu (“ tóc loạn sản”) kết hợp với các biểu hiện lâm sàng khác như chậm phát triển tâm thần vận động, bệnh vảy cá, loạn sản móng, chứng đầu nhỏ, nhạy cảm với ánh sáng, cùng nhiều khuyết tật khác. Có một số biến thể của hội chứng này: BIDS, IBIDS, PIBIDS, SIBIDS, ONMRS, hoặc các hội chứng Pollitt, Tay, Sabinas và tóc giòn của người Amish. Di truyền học. Các đột biến của gen TTD, ERCC2, C7orf11, ERCC3, GTF2H5, XPC và GTF2H4 đã được báo cáo, lần lượt được định vị tại 19q13.2-q13.3, 19q13.3, 7p14.1, 2q21, 6q25.3, 3p25 và 6p21.3.56–61 Chẩn đoán lâm sàng. Bệnh nhân là trẻ sơ sinh mắc bệnh vảy cá bẩm sinh, tóc thưa, ngắn và dễ gãy."
+            "text": "Và chứng rụng tóc từng mảng (tóc thưa và dễ gãy). Các bệnh lý liên quan khác là bệnh vảy cá thông thường và chứng đỏ da bẩm sinh dạng vảy cá. Bệnh loạn dưỡng tóc cũng có thể liên quan đến bệnh vảy cá, một bệnh lý cần được loại trừ. Kính hiển vi quang học. Tóc tre hay trichorrhexis invagi-nata là một hình ảnh điển hình: phần gốc của sợi tóc có hình chén trong khi phần còn lại của sợi tóc bị biến dạng phồng lên. Lông mày và lông mi cũng có thể bị ảnh hưởng. Kính hiển vi điện tử. Hình ảnh tương tự như hình ảnh quan sát được bằng kính hiển vi quang học (Hình 4.12). Đầu xa của sợi tóc cũng có thể xuất hiện như một cái cọc gôn do tóc bị gãy ở nút thắt của chứng tóc xoắn ngược. Soi da đầu: Tóc bị gãy ở chỗ nốt sần hoặc nút thắt, nơi thân tóc trông giống như một cây tre. Đặc điểm điển hình bao gồm hình dạng chén ở đầu gần và sự biến dạng phồng lên của phần còn lại của thân tóc. Đầu xa của thân tóc có hình dạng giống như cọc gôn do gãy cục bộ. Bệnh loạn sản tóc Hội chứng loạn sản tóc (Trichothiodystrophy) là một hội chứng phức tạp do hàm lượng hợp chất lưu huỳnh trong tóc thấp dẫn đến chứng loạn sản tóc đặc hiệu (“ tóc loạn sản”) kết hợp với các biểu hiện lâm sàng khác như chậm phát triển tâm thần vận động, bệnh vảy cá, loạn sản móng, chứng đầu nhỏ, nhạy cảm với ánh sáng, cùng nhiều khuyết tật khác. Có một số biến thể của hội chứng này: BIDS, IBIDS, PIBIDS, SIBIDS, ONMRS, hoặc các hội chứng Pollitt, Tay, Sabinas và tóc giòn của người Amish. Di truyền học. Các đột biến của gen TTD, ERCC2, C7orf11, ERCC3, GTF2H5, XPC và GTF2H4 đã được báo cáo, lần lượt được định vị tại 19q13.2-q13.3, 19q13.3, 7p14.1, 2q21, 6q25.3, 3p25 và 6p21.3.56–61 Chẩn đoán lâm sàng. Bệnh nhân là trẻ sơ sinh mắc bệnh vảy cá bẩm sinh, tóc thưa, ngắn và dễ gãy."
           },
           {
             "type": "image",
@@ -1588,7 +1588,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "nốt ruồi lông len Đây là một dạng tóc xoăn cục bộ, bẩm sinh, không do di truyền. Nó có thể xuất hiện ở một vị trí riêng lẻ hoặc nhiều vị trí. Đây là dạng lâm sàng thường gặp nhất của hội chứng tóc xoăn/quăn. Khoảng 50% trường hợp có liên quan đến nốt ruồi sắc tố hoặc nốt ruồi biểu bì ở cùng khu vực bị ảnh hưởng hoặc trên đầu. Các biến đổi khác có thể bao gồm các khuyết tật về mắt (đục thủy tinh thể, loạn sản võng mạc, màng đồng tử tồn tại dai dẳng) và răng, cũng như như viêm lợi, chậm phát triển và chậm nói, và rụng tóc hình tam giác bẩm sinh. Chưa có phát hiện di truyền nào được báo cáo. Chẩn đoán lâm sàng. Quan sát thấy một hoặc một số vùng tóc xoăn, mỏng và nhạt màu, được bao quanh bởi tóc bình thường. Mảng tổn thương đơn độc là biểu hiện thường gặp nhất, nhưng đôi khi cũng có trường hợp đa ổ (Hình 4.30). Các nốt ruồi sắc tố và nốt ruồi biểu bì có thể xuất hiện cùng một vùng da bị ảnh hưởng hoặc ở các vùng khác trên đầu. Kính hiển vi quang học. Dưới kính hiển vi quang học, sợi tóc trông rất mỏng, phẳng, nhẹ và có hình dạng như một quả cầu. Mặt cắt ngang có hình bầu dục. Mô bệnh học. Một khu vực gồm các mô phân tử thu nhỏ được nhóm lại... Các nang gen được quan sát thấy. Hình ảnh hiển vi điện tử quét cho thấy sợi tóc có dạng phẳng và xoăn, mặt cắt ngang hình bầu dục. Quan sát thấy hiện tượng xoắn dọc và các rãnh dọc theo trục. Có thể thấy số lượng tế bào trong lớp biểu bì ít hơn. Soi da đầu. Quan sát thấy những phát hiện tương tự như ở tóc xoăn nói chung, nhưng ở vùng da hẹp hơn. khu vực. Điều trị. Vì đây là chứng loạn sản tóc khu trú, phẫu thuật là một phương pháp điều trị thay thế cần được xem xét."
+            "text": "Nốt ruồi lông len Đây là một dạng tóc xoăn cục bộ, bẩm sinh, không do di truyền. Nó có thể xuất hiện ở một vị trí riêng lẻ hoặc nhiều vị trí. Đây là dạng lâm sàng thường gặp nhất của hội chứng tóc xoăn/quăn. Khoảng 50% trường hợp có liên quan đến nốt ruồi sắc tố hoặc nốt ruồi biểu bì ở cùng khu vực bị ảnh hưởng hoặc trên đầu. Các biến đổi khác có thể bao gồm các khuyết tật về mắt (đục thủy tinh thể, loạn sản võng mạc, màng đồng tử tồn tại dai dẳng) và răng, cũng như như viêm lợi, chậm phát triển và chậm nói, và rụng tóc hình tam giác bẩm sinh. Chưa có phát hiện di truyền nào được báo cáo. Chẩn đoán lâm sàng. Quan sát thấy một hoặc một số vùng tóc xoăn, mỏng và nhạt màu, được bao quanh bởi tóc bình thường. Mảng tổn thương đơn độc là biểu hiện thường gặp nhất, nhưng đôi khi cũng có trường hợp đa ổ (Hình 4.30). Các nốt ruồi sắc tố và nốt ruồi biểu bì có thể xuất hiện cùng một vùng da bị ảnh hưởng hoặc ở các vùng khác trên đầu. Kính hiển vi quang học. Dưới kính hiển vi quang học, sợi tóc trông rất mỏng, phẳng, nhẹ và có hình dạng như một quả cầu. Mặt cắt ngang có hình bầu dục. Mô bệnh học. Một khu vực gồm các mô phân tử thu nhỏ được nhóm lại... Các nang gen được quan sát thấy. Hình ảnh hiển vi điện tử quét cho thấy sợi tóc có dạng phẳng và xoăn, mặt cắt ngang hình bầu dục. Quan sát thấy hiện tượng xoắn dọc và các rãnh dọc theo trục. Có thể thấy số lượng tế bào trong lớp biểu bì ít hơn. Soi da đầu. Quan sát thấy những phát hiện tương tự như ở tóc xoăn nói chung, nhưng ở vùng da hẹp hơn. khu vực. Điều trị. Vì đây là chứng loạn sản tóc khu trú, phẫu thuật là một phương pháp điều trị thay thế cần được xem xét."
           },
           {
             "type": "image",
@@ -1910,7 +1910,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "viền. Giai đoạn 3: Rụng tóc hoàn toàn ở đỉnh đầu, vẫn còn một vùng da đầu rất thưa (Hình 5.7). Phân loại đa yếu tố Bouhanna. Phân loại đa yếu tố cho phép đánh giá tốt hơn về giới tính nam hoặc chứng rụng tóc do di truyền ở nữ giới. Việc đánh giá chính xác các thông số khách quan khác nhau giúp xác định các chỉ định y tế và phẫu thuật, thông qua việc đánh giá mức độ hói và vùng có tóc, độ chùng và độ dày của da đầu, cũng như khả năng che phủ của tóc dựa trên mật độ, đường kính, hình dạng, chiều dài, tốc độ mọc và màu tóc."
+            "text": "Viền. Giai đoạn 3: Rụng tóc hoàn toàn ở đỉnh đầu, vẫn còn một vùng da đầu rất thưa (Hình 5.7). Phân loại đa yếu tố Bouhanna. Phân loại đa yếu tố cho phép đánh giá tốt hơn về giới tính nam hoặc chứng rụng tóc do di truyền ở nữ giới. Việc đánh giá chính xác các thông số khách quan khác nhau giúp xác định các chỉ định y tế và phẫu thuật, thông qua việc đánh giá mức độ hói và vùng có tóc, độ chùng và độ dày của da đầu, cũng như khả năng che phủ của tóc dựa trên mật độ, đường kính, hình dạng, chiều dài, tốc độ mọc và màu tóc."
           },
           {
             "type": "paragraph",
@@ -3410,7 +3410,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "và b). Khía cạnh lâm sàng của chứng rụng tóc thứ phát do đội tóc giả tương tự như đã mô tả ở trên. • Rụng tóc do chải tóc mạnh và lặp đi lặp lại. Điều này sẽ gây ra hiện tượng tụt nếp nhăn ở vùng trán thái dương ở những bệnh nhân da đen có tóc yếu tự nhiên (xem Chương 12). (a)(b)"
+            "text": "Và b). Khía cạnh lâm sàng của chứng rụng tóc thứ phát do đội tóc giả tương tự như đã mô tả ở trên. • Rụng tóc do chải tóc mạnh và lặp đi lặp lại. Điều này sẽ gây ra hiện tượng tụt nếp nhăn ở vùng trán thái dương ở những bệnh nhân da đen có tóc yếu tự nhiên (xem Chương 12). (a)(b)"
           },
           {
             "type": "bullet",
@@ -3900,7 +3900,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "các tuyến, và cuối cùng là sự phá hủy tóc, tạo ra các u hạt xung quanh các mảnh tóc còn sót lại. Giãn nang lông dạng mụn trứng cá là một dấu hiệu sớm và kéo dài. Mụn hoại tử Tình trạng này thường ảnh hưởng đến người lớn. Nó được đặc trưng bởi các sẩn nang lông đỏ xuất hiện ở đường chân tóc phía trước và ở vùng đỉnh đầu, trải qua quá trình hoại tử trung tâm, dẫn đến các mảng rụng tóc nhỏ (Hình 11.16). Đây là một tình trạng mãn tính và tái phát không đều đặn. Các tổn thương được mô tả là gây đau và ngứa. Kết quả mô học cho thấy sự giãn nở nang lông ban đầu với sự thâm nhiễm hỗn hợp (tế bào lympho và bạch cầu trung tính) xung quanh và bên trong phễu nang lông, tiếp theo là sự hoại tử tế bào riêng lẻ của tế bào sừng trong lớp vỏ rễ ngoài và biểu bì xung quanh."
+            "text": "Các tuyến, và cuối cùng là sự phá hủy tóc, tạo ra các u hạt xung quanh các mảnh tóc còn sót lại. Giãn nang lông dạng mụn trứng cá là một dấu hiệu sớm và kéo dài. Mụn hoại tử Tình trạng này thường ảnh hưởng đến người lớn. Nó được đặc trưng bởi các sẩn nang lông đỏ xuất hiện ở đường chân tóc phía trước và ở vùng đỉnh đầu, trải qua quá trình hoại tử trung tâm, dẫn đến các mảng rụng tóc nhỏ (Hình 11.16). Đây là một tình trạng mãn tính và tái phát không đều đặn. Các tổn thương được mô tả là gây đau và ngứa. Kết quả mô học cho thấy sự giãn nở nang lông ban đầu với sự thâm nhiễm hỗn hợp (tế bào lympho và bạch cầu trung tính) xung quanh và bên trong phễu nang lông, tiếp theo là sự hoại tử tế bào riêng lẻ của tế bào sừng trong lớp vỏ rễ ngoài và biểu bì xung quanh."
           },
           {
             "type": "image",
@@ -4848,7 +4848,7 @@ window.BOOK_CHAPTERS = [
         "blocks": [
           {
             "type": "paragraph",
-            "text": "một số trường hợp) rụng tóc do lược nóng Ngừng kéo tóc Hot comb alopecia Stop the hair Cấy ghép tóc ở một số trường hợp Tóc giả (trong some cases Hairpieces (in một số trường hợp) Viêm nang lông và Ngừng cạo hoặc kéo Địa phương liệu pháp kháng sinh liệu pháp kháng sinh đường uống Viêm nang lông sẹo lồi Ngừng cạo râu Cắt bỏ (cần thận viêm nang lông giả pseudo-folliculitis tóc liệu pháp kháng sinh tại chỗ liệu pháp kháng sinh đường uống Corticosteroid trọng) tiêm nội tổn thương Viêm mô tế bào lan rộng Rạch/dẫn lưu Áp xe dao động liệu pháp kháng sinh đường uống Corticosteroid đường uống Isotrétinoïn ở da đầu Cắt bỏ (cần thận (40 mg/ngày) Kẽm sulfat (400 trọng) mg mỗi lần uống)"
+            "text": "Một số trường hợp) rụng tóc do lược nóng Ngừng kéo tóc Hot comb alopecia Stop the hair Cấy ghép tóc ở một số trường hợp Tóc giả (trong some cases Hairpieces (in một số trường hợp) Viêm nang lông và Ngừng cạo hoặc kéo Địa phương liệu pháp kháng sinh liệu pháp kháng sinh đường uống Viêm nang lông sẹo lồi Ngừng cạo râu Cắt bỏ (cần thận viêm nang lông giả pseudo-folliculitis tóc liệu pháp kháng sinh tại chỗ liệu pháp kháng sinh đường uống Corticosteroid trọng) tiêm nội tổn thương Viêm mô tế bào lan rộng Rạch/dẫn lưu Áp xe dao động liệu pháp kháng sinh đường uống Corticosteroid đường uống Isotrétinoïn ở da đầu Cắt bỏ (cần thận (40 mg/ngày) Kẽm sulfat (400 trọng) mg mỗi lần uống)"
           },
           {
             "type": "paragraph",
@@ -5006,7 +5006,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "và kiểm tra toàn bộ da đầu để tìm bất kỳ tổn thương nào hiện có. Sau đó, bệnh nhân sẽ được đánh giá xem họ có phù hợp với phẫu thuật, điều trị nội khoa, hoặc cả hai hay không. Thiết kế đường chân tóc là một thách thức đối với cả nam và nữ. Phần lớn các bác sĩ phẫu thuật sử dụng phương pháp ước lượng bằng mắt thường hoặc một số hình thức đo lường khác, điều này vừa tốn thời gian vừa gây mất thẩm mỹ. và khó đạt được vẻ ngoài đối xứng. Tôi sử dụng thiết bị tạo đường chân tóc bằng laser do tôi phát triển11 (Hình 13.4); sau đó tôi điều chỉnh hình dạng và tạo các đường không đều khi cần thiết. Sau đó, tôi sử dụng phương pháp Chang đã được sửa đổi để tính toán số lượng mô ghép cần cấy ghép. Bệnh nhân cần được thông báo rằng có hai phương pháp lấy nang tóc hiến tặng: phương pháp lấy dải (cấy ghép đơn vị nang tóc [FUT]) và phương pháp chiết tách đơn vị nang tóc (FUE). Công chúng thường thấy quảng cáo rằng “FUE không để lại sẹo và ít đau hơn” so với phương pháp lấy dải có sẹo dài. Bác sĩ phẫu thuật phải thông báo cho bệnh nhân về sự khác biệt của từng kỹ thuật và tư vấn phương pháp nào tốt nhất (FUT hay FUE) cho bệnh nhân. Nếu bác sĩ phẫu thuật không thực hiện FUE và bệnh nhân vẫn muốn thực hiện, họ nên được giới thiệu đến bác sĩ phẫu thuật có chuyên môn về FUE. Ngược lại."
+            "text": "Và kiểm tra toàn bộ da đầu để tìm bất kỳ tổn thương nào hiện có. Sau đó, bệnh nhân sẽ được đánh giá xem họ có phù hợp với phẫu thuật, điều trị nội khoa, hoặc cả hai hay không. Thiết kế đường chân tóc là một thách thức đối với cả nam và nữ. Phần lớn các bác sĩ phẫu thuật sử dụng phương pháp ước lượng bằng mắt thường hoặc một số hình thức đo lường khác, điều này vừa tốn thời gian vừa gây mất thẩm mỹ. và khó đạt được vẻ ngoài đối xứng. Tôi sử dụng thiết bị tạo đường chân tóc bằng laser do tôi phát triển11 (Hình 13.4); sau đó tôi điều chỉnh hình dạng và tạo các đường không đều khi cần thiết. Sau đó, tôi sử dụng phương pháp Chang đã được sửa đổi để tính toán số lượng mô ghép cần cấy ghép. Bệnh nhân cần được thông báo rằng có hai phương pháp lấy nang tóc hiến tặng: phương pháp lấy dải (cấy ghép đơn vị nang tóc [FUT]) và phương pháp chiết tách đơn vị nang tóc (FUE). Công chúng thường thấy quảng cáo rằng “FUE không để lại sẹo và ít đau hơn” so với phương pháp lấy dải có sẹo dài. Bác sĩ phẫu thuật phải thông báo cho bệnh nhân về sự khác biệt của từng kỹ thuật và tư vấn phương pháp nào tốt nhất (FUT hay FUE) cho bệnh nhân. Nếu bác sĩ phẫu thuật không thực hiện FUE và bệnh nhân vẫn muốn thực hiện, họ nên được giới thiệu đến bác sĩ phẫu thuật có chuyên môn về FUE. Ngược lại."
           },
           {
             "type": "paragraph",
@@ -5757,7 +5757,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Vẽ đường chân tóc phía trước trán Bản phác thảo sơ bộ với bút đánh dấu da liễu xác định ranh giới khu vực cần cấy ghép với sự đồng ý của bệnh nhân trước gương (Hình 15.2). (b) (Một)"
+            "text": "Vẽ đường chân tóc phía trước trán Bản phác thảo sơ bộ với bút đánh dấu da liễu xác định ranh giới khu vực cần cấy ghép với sự đồng ý của bệnh nhân trước gương (Hình 15.2). (b) (a)"
           },
           {
             "type": "subheading",
@@ -6068,7 +6068,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "cấy ghép tóc là một phương pháp phẫu thuật thẩm mỹ cho da đầu và tóc trên cơ thể. Diễn biến hậu phẫu sau cấy ghép nang tóc"
+            "text": "Cấy ghép tóc là một phương pháp phẫu thuật thẩm mỹ cho da đầu và tóc trên cơ thể. Diễn biến hậu phẫu sau cấy ghép nang tóc"
           },
           {
             "type": "paragraph",
@@ -6148,7 +6148,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "một áp suất âm khí nén được kiểm soát để nhẹ nhàng lấy từng mảnh ghép từ vùng hiến tặng vào một bình nhỏ được gắn trên tay cầm (Hình 15.19b). Đầu nhổ lông chỉ xuyên qua lớp da bệnh nhân một cách nông, cho đến khi cơ dựng lông bị cắt (sâu khoảng 2 mm). Việc xuyên sâu nông này giúp tránh mọi rủi ro tổn thương mô ghép. Việc cắt đứt hoặc gây tổn thương cho phép tạo ra mô ghép chất lượng tốt hơn (nhiều tế bào hơn xung quanh mô ghép) và rút ngắn thời gian phẫu thuật. Sau khi mô ghép được lấy ra khỏi mô cơ thể, nó được hút qua một ống dẫn vào bình nhỏ. Khi khoảng 50 nang tóc được lấy ra khỏi da đầu, buồng chứa, luôn được làm ẩm bằng dung dịch nước muối sinh lý, sẽ được mở ra và các nang tóc được đặt thủ công vào dung dịch nước muối sinh lý."
+            "text": "Một áp suất âm khí nén được kiểm soát để nhẹ nhàng lấy từng mảnh ghép từ vùng hiến tặng vào một bình nhỏ được gắn trên tay cầm (Hình 15.19b). Đầu nhổ lông chỉ xuyên qua lớp da bệnh nhân một cách nông, cho đến khi cơ dựng lông bị cắt (sâu khoảng 2 mm). Việc xuyên sâu nông này giúp tránh mọi rủi ro tổn thương mô ghép. Việc cắt đứt hoặc gây tổn thương cho phép tạo ra mô ghép chất lượng tốt hơn (nhiều tế bào hơn xung quanh mô ghép) và rút ngắn thời gian phẫu thuật. Sau khi mô ghép được lấy ra khỏi mô cơ thể, nó được hút qua một ống dẫn vào bình nhỏ. Khi khoảng 50 nang tóc được lấy ra khỏi da đầu, buồng chứa, luôn được làm ẩm bằng dung dịch nước muối sinh lý, sẽ được mở ra và các nang tóc được đặt thủ công vào dung dịch nước muối sinh lý."
           },
           {
             "type": "paragraph",
@@ -6188,7 +6188,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "cấy ghép tóc là một phương pháp phẫu thuật thẩm mỹ cho da đầu và tóc trên cơ thể. (a) (c) Rotary punch Contra-angle with hollow axis Handpiece tip to suck and reimplant grafts (d) Piston inside the handpiece operated by electro-pneumatic control on the device (b) Receiver ˜ask for grafts Power unit operated by electro-pneumatic control on the device"
+            "text": "Cấy ghép tóc là một phương pháp phẫu thuật thẩm mỹ cho da đầu và tóc trên cơ thể. (a) (c) Rotary punch Contra-angle with hollow axis Handpiece tip to suck and reimplant grafts (d) Piston inside the handpiece operated by electro-pneumatic control on the device (b) Receiver ˜ask for grafts Power unit operated by electro-pneumatic control on the device"
           },
           {
             "type": "image",
@@ -6232,7 +6232,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "rụng tóc do di truyền ở nam giới Mức độ hói đầu được phân loại thành một trong ba giai đoạn sơ đồ hóa của phân loại đơn giản Bouhanna7. (Hình 15.23) hoặc, chính xác hơn, thông qua phân loại đa yếu tố33 (Hình 15.21a–c). cấy ghép tóc là một phương pháp phẫu thuật thẩm mỹ cho da đầu và tóc trên cơ thể. (a) 4000 (c) (b) 4000 2000 1000 250 250 250 500 250 500"
+            "text": "Rụng tóc do di truyền ở nam giới Mức độ hói đầu được phân loại thành một trong ba giai đoạn sơ đồ hóa của phân loại đơn giản Bouhanna7. (Hình 15.23) hoặc, chính xác hơn, thông qua phân loại đa yếu tố33 (Hình 15.21a–c). cấy ghép tóc là một phương pháp phẫu thuật thẩm mỹ cho da đầu và tóc trên cơ thể. (a) 4000 (c) (b) 4000 2000 1000 250 250 250 500 250 500"
           },
           {
             "type": "image",
@@ -6653,7 +6653,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "được yêu cầu. Trong những trường hợp này, việc hiểu rõ hồ sơ tâm lý là rất quan trọng. Quy trình tương tự như đối với lông mày và được cấy ghép bằng một đơn vị nang tóc, và trong hầu hết các trường hợp là bằng phương pháp cấy ghép nang tóc dài (FUL) hoặc đôi khi là FUE. Trong một vài trường hợp, phương pháp cấy ghép nang tóc (FUE) được thực hiện bằng cách thu hoạch lông ngực (Hình 15.47a–c)."
+            "text": "Được yêu cầu. Trong những trường hợp này, việc hiểu rõ hồ sơ tâm lý là rất quan trọng. Quy trình tương tự như đối với lông mày và được cấy ghép bằng một đơn vị nang tóc, và trong hầu hết các trường hợp là bằng phương pháp cấy ghép nang tóc dài (FUL) hoặc đôi khi là FUE. Trong một vài trường hợp, phương pháp cấy ghép nang tóc (FUE) được thực hiện bằng cách thu hoạch lông ngực (Hình 15.47a–c)."
           },
           {
             "type": "paragraph",
@@ -6737,7 +6737,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "mô hình trong đó việc tiêm DP và tế bào biểu mô của người dẫn đến sự hình thành nang tóc và sự phát triển của tóc tơ. Tuy nhiên, không có nghiên cứu tiếp theo nào từ nhóm này, hoặc sử dụng kỹ thuật này, được báo cáo trong nhiều năm kể từ khi công bố lần đầu."
+            "text": "Mô hình trong đó việc tiêm DP và tế bào biểu mô của người dẫn đến sự hình thành nang tóc và sự phát triển của tóc tơ. Tuy nhiên, không có nghiên cứu tiếp theo nào từ nhóm này, hoặc sử dụng kỹ thuật này, được báo cáo trong nhiều năm kể từ khi công bố lần đầu."
           },
           {
             "type": "paragraph",
@@ -6749,11 +6749,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "HƯỚNG TỚI MỘT MÔ HÌNH MỚI Nghiên cứu hiện tại dường như đang hướng tới một phương pháp điều trị trong đó các tế bào biểu bì và hạ bì được kết hợp trong một khoảng thời gian trước khi cấy ghép. Vì ngày càng rõ ràng rằng việc cấy ghép các tế bào nuôi cấy không dẫn đến sự hình thành nang tóc mới trong cơ thể sống, các nhà nghiên cứu đang cố gắng tạo ra các nang tóc trong ống nghiệm và sau đó cấy ghép chúng. Trong một phương pháp được Qiao báo cáo, các tế bào biểu bì và hạ bì của chuột được nuôi cấy đồng thời trước khi cấy ghép, dẫn đến sự hình thành các \"tóc nguyên thủy\"."
-          },
-          {
-            "type": "paragraph",
-            "text": "sau đó có thể được cấy ghép, dẫn đến sự phát triển của tóc trưởng thành, có chu kỳ sinh trưởng. Cần nhắc lại rằng điều này liên quan đến tế bào động vật, chứ không phải tế bào người. Theo hướng này, Lindner đã mô tả việc tạo ra \"neo-papilla\" bằng cách sử dụng DP người được nuôi cấy và các thành phần của chất nền ngoại bào, sau đó nuôi cấy đồng thời với tế bào sừng và tế bào sắc tố của người. Điều này dẫn đến sự hình thành các nang tóc trong ống nghiệm với cấu trúc giống như lông tơ. sự phát triển của trục. Tương tự, Tsuji và các đồng nghiệp báo cáo rằng các tế bào DP và biểu bì được nuôi cấy có thể được kết hợp trong một loại gel collagen để tạo ra một \"mầm nang lông được thiết kế sinh học\", sau đó có thể được cấy ghép cùng với một sợi chỉ mảnh."
+            "text": "HƯỚNG TỚI MỘT MÔ HÌNH MỚI Nghiên cứu hiện tại dường như đang hướng tới một phương pháp điều trị trong đó các tế bào biểu bì và hạ bì được kết hợp trong một khoảng thời gian trước khi cấy ghép. Vì ngày càng rõ ràng rằng việc cấy ghép các tế bào nuôi cấy không dẫn đến sự hình thành nang tóc mới trong cơ thể sống, các nhà nghiên cứu đang cố gắng tạo ra các nang tóc trong ống nghiệm và sau đó cấy ghép chúng. Trong một phương pháp được Qiao báo cáo, các tế bào biểu bì và hạ bì của chuột được nuôi cấy đồng thời trước khi cấy ghép, dẫn đến sự hình thành các \"tóc nguyên thủy\" sau đó có thể được cấy ghép, dẫn đến sự phát triển của tóc trưởng thành, có chu kỳ sinh trưởng. Cần nhắc lại rằng điều này liên quan đến tế bào động vật, chứ không phải tế bào người. Theo hướng này, Lindner đã mô tả việc tạo ra \"neo-papilla\" bằng cách sử dụng DP người được nuôi cấy và các thành phần của chất nền ngoại bào, sau đó nuôi cấy đồng thời với tế bào sừng và tế bào sắc tố của người. Điều này dẫn đến sự hình thành các nang tóc trong ống nghiệm với cấu trúc giống như lông tơ. sự phát triển của trục. Tương tự, Tsuji và các đồng nghiệp báo cáo rằng các tế bào DP và biểu bì được nuôi cấy có thể được kết hợp trong một loại gel collagen để tạo ra một \"mầm nang lông được thiết kế sinh học\", sau đó có thể được cấy ghép cùng với một sợi chỉ mảnh."
           },
           {
             "type": "paragraph",
@@ -6917,7 +6913,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "phụ nữ. Chúng ta cũng có thể nhận thấy rằng đường cong này không phải là đường thẳng. nhưng theo thang logarit. Điều đó khiến các tác giả cho rằng họ không tạo ra các nang tóc mới mà chỉ cứu một số nang tóc không có khả năng mọc tóc khỏi quá trình tự hủy tế bào. Sau khi khả năng hoạt động được khôi phục, một phiên họp thường niên có thể duy trì nó."
+            "text": "Phụ nữ. Chúng ta cũng có thể nhận thấy rằng đường cong này không phải là đường thẳng. nhưng theo thang logarit. Điều đó khiến các tác giả cho rằng họ không tạo ra các nang tóc mới mà chỉ cứu một số nang tóc không có khả năng mọc tóc khỏi quá trình tự hủy tế bào. Sau khi khả năng hoạt động được khôi phục, một phiên họp thường niên có thể duy trì nó."
           },
           {
             "type": "paragraph",
@@ -6949,7 +6945,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "kinase điều hòa tín hiệu và Akt. Ngoài ra, yếu tố tăng trưởng nguyên bào sợi-7 và beta catenin, cả hai đều là chất kích thích sự phát triển của nang tóc, cũng được kích thích sau khi tiêm PRP. Nghiên cứu của chúng tôi cung cấp thêm bằng chứng hỗ trợ cho tác dụng thúc đẩy tăng trưởng của PRP đối với tóc, bằng cách chứng minh rằng nồng độ Ki-67, một dấu ấn của sự tăng sinh tế bào, tăng lên sau khi tiêm PRP ở người. Ngoài tác dụng thúc đẩy tăng sinh, PRP còn là một chất chống viêm mạnh, có thể ức chế giải phóng cytokine và do đó hạn chế viêm mô cục bộ. Vì AA được đặc trưng bởi sự thâm nhiễm viêm lan rộng, chịu trách nhiệm tiết ra nhiều loại cytokine gây viêm, nên có khả năng tác dụng chống viêm của PRP sẽ mang lại lợi ích lớn trong tình trạng này. Tóm lại, nghiên cứu này cho thấy PRP là một phương pháp điều trị mới cho AA, an toàn và hiệu quả hơn so với TrA, phương pháp điều trị được lựa chọn hiện nay cho AA. Tuy nhiên, cần thêm các nghiên cứu đối chứng và ngẫu nhiên để xác nhận kết quả của chúng tôi trên một nhóm bệnh nhân lớn hơn."
+            "text": "Kinase điều hòa tín hiệu và Akt. Ngoài ra, yếu tố tăng trưởng nguyên bào sợi-7 và beta catenin, cả hai đều là chất kích thích sự phát triển của nang tóc, cũng được kích thích sau khi tiêm PRP. Nghiên cứu của chúng tôi cung cấp thêm bằng chứng hỗ trợ cho tác dụng thúc đẩy tăng trưởng của PRP đối với tóc, bằng cách chứng minh rằng nồng độ Ki-67, một dấu ấn của sự tăng sinh tế bào, tăng lên sau khi tiêm PRP ở người. Ngoài tác dụng thúc đẩy tăng sinh, PRP còn là một chất chống viêm mạnh, có thể ức chế giải phóng cytokine và do đó hạn chế viêm mô cục bộ. Vì AA được đặc trưng bởi sự thâm nhiễm viêm lan rộng, chịu trách nhiệm tiết ra nhiều loại cytokine gây viêm, nên có khả năng tác dụng chống viêm của PRP sẽ mang lại lợi ích lớn trong tình trạng này. Tóm lại, nghiên cứu này cho thấy PRP là một phương pháp điều trị mới cho AA, an toàn và hiệu quả hơn so với TrA, phương pháp điều trị được lựa chọn hiện nay cho AA. Tuy nhiên, cần thêm các nghiên cứu đối chứng và ngẫu nhiên để xác nhận kết quả của chúng tôi trên một nhóm bệnh nhân lớn hơn."
           },
           {
             "type": "paragraph",
@@ -7378,7 +7374,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "tóc giả (10–20) trong thời gian theo dõi 6 tháng."
+            "text": "Tóc giả (10–20) trong thời gian theo dõi 6 tháng."
           },
           {
             "type": "paragraph",
@@ -7973,7 +7969,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Hiện tượng bay lơ lửng là kết quả của quá trình trung hòa điện tích. Vậy thì, những sợi lông sẽ trở nên mềm mại như lươn. Quá trình cố định chất hoạt động bề mặt cation diễn ra tại vị trí có nhóm anion (sulfonic). Bề mặt tóc càng bị biến đổi nhiều, số lượng nhóm anion càng nhiều và càng có nhiều phân tử chất hoạt động bề mặt cation liên kết với bề mặt tóc. Kết quả là, bề mặt tóc trở nên đều hơn, mọi vùng tóc hư tổn đều được trung hòa và làm mượt. Xả sạch bằng nước sẽ loại bỏ chất hoạt động bề mặt cation không cần thiết, giúp tóc được chăm sóc đúng cách khi cần thiết. Điều đáng nhấn mạnh là các chất hoạt động bề mặt cation được sử dụng trong chăm sóc và làm đẹp tóc không có đặc tính tẩy rửa. Chúng bao gồm các chuỗi hydrocarbon (chất béo) dài hơn rõ rệt so với các chất hoạt động bề mặt anion, lưỡng tính và không ion được sử dụng để làm sạch tóc (ví dụ: 17-20 nguyên tử carbon thay vì 12-14). Do đó, chúng có các đặc tính hoàn toàn khác biệt. CH3 (Một) Cl– n = 15–21"
+            "text": "Hiện tượng bay lơ lửng là kết quả của quá trình trung hòa điện tích. Vậy thì, những sợi lông sẽ trở nên mềm mại như lươn. Quá trình cố định chất hoạt động bề mặt cation diễn ra tại vị trí có nhóm anion (sulfonic). Bề mặt tóc càng bị biến đổi nhiều, số lượng nhóm anion càng nhiều và càng có nhiều phân tử chất hoạt động bề mặt cation liên kết với bề mặt tóc. Kết quả là, bề mặt tóc trở nên đều hơn, mọi vùng tóc hư tổn đều được trung hòa và làm mượt. Xả sạch bằng nước sẽ loại bỏ chất hoạt động bề mặt cation không cần thiết, giúp tóc được chăm sóc đúng cách khi cần thiết. Điều đáng nhấn mạnh là các chất hoạt động bề mặt cation được sử dụng trong chăm sóc và làm đẹp tóc không có đặc tính tẩy rửa. Chúng bao gồm các chuỗi hydrocarbon (chất béo) dài hơn rõ rệt so với các chất hoạt động bề mặt anion, lưỡng tính và không ion được sử dụng để làm sạch tóc (ví dụ: 17-20 nguyên tử carbon thay vì 12-14). Do đó, chúng có các đặc tính hoàn toàn khác biệt. CH3 (a) Cl– n = 15–21"
           },
           {
             "type": "subheading",
@@ -7993,7 +7989,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Lĩnh vực polyme silicon. Ban đầu được sử dụng nhờ đặc tính không nhờn và cảm giác nhẹ nhàng, chúng đã được ứng dụng rộng rãi trong nhiều lĩnh vực mỹ phẩm nhờ sức căng bề mặt thấp, mặc dù độ nhớt có thể cao, tính chất kỵ nước, lực liên kết yếu và trơ về mặt hóa học. Trong khi PC phù hợp nhất cho tóc dễ bị hư tổn do oxy hóa ở lớp biểu bì, PDMS mang lại lợi ích tối ưu cho tóc tự nhiên, không bị hư hại hoặc tổn thương vật lý, mang lại cảm giác mượt mà từ gốc đến ngọn và mái tóc nhẹ, mềm mại. Các polyme silicon này trải một lớp màng mỏng, đồng nhất, kỵ nước lên tóc, làm mượt toàn bộ thân tóc, kể cả phần tóc chẻ ngọn (Hình 19.11a), tăng cường độ bóng và bảo vệ tóc khi chải. Để ngăn ngừa sự tích tụ và tình trạng tóc không mong muốn có thể do sử dụng nhiều lần, dầu xả tóc cần được phát triển tỉ mỉ, kỹ lưỡng, có tính đến loại tóc, tác dụng và lợi ích mong muốn, tần suất sử dụng và thói quen chăm sóc tóc (uốn, nhuộm, tẩy, duỗi, làm mềm). Các chất dưỡng tóc phải được pha trộn với các chất dẫn phù hợp nhất có khả năng tăng cường, kéo dài và khuếch đại tác dụng của chúng, đồng thời mang lại cảm giác dễ chịu khi sử dụng, phân bố đều khắp sản phẩm. (b) (Một)"
+            "text": "Lĩnh vực polyme silicon. Ban đầu được sử dụng nhờ đặc tính không nhờn và cảm giác nhẹ nhàng, chúng đã được ứng dụng rộng rãi trong nhiều lĩnh vực mỹ phẩm nhờ sức căng bề mặt thấp, mặc dù độ nhớt có thể cao, tính chất kỵ nước, lực liên kết yếu và trơ về mặt hóa học. Trong khi PC phù hợp nhất cho tóc dễ bị hư tổn do oxy hóa ở lớp biểu bì, PDMS mang lại lợi ích tối ưu cho tóc tự nhiên, không bị hư hại hoặc tổn thương vật lý, mang lại cảm giác mượt mà từ gốc đến ngọn và mái tóc nhẹ, mềm mại. Các polyme silicon này trải một lớp màng mỏng, đồng nhất, kỵ nước lên tóc, làm mượt toàn bộ thân tóc, kể cả phần tóc chẻ ngọn (Hình 19.11a), tăng cường độ bóng và bảo vệ tóc khi chải. Để ngăn ngừa sự tích tụ và tình trạng tóc không mong muốn có thể do sử dụng nhiều lần, dầu xả tóc cần được phát triển tỉ mỉ, kỹ lưỡng, có tính đến loại tóc, tác dụng và lợi ích mong muốn, tần suất sử dụng và thói quen chăm sóc tóc (uốn, nhuộm, tẩy, duỗi, làm mềm). Các chất dưỡng tóc phải được pha trộn với các chất dẫn phù hợp nhất có khả năng tăng cường, kéo dài và khuếch đại tác dụng của chúng, đồng thời mang lại cảm giác dễ chịu khi sử dụng, phân bố đều khắp sản phẩm. (b) (a)"
           },
           {
             "type": "image",

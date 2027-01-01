@@ -234,11 +234,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Phẫu tích sâu Các thần kinh bì mông trên Cơ mông lớn (đã cắt) Các thần kinh bì mông giữa Động mạch và thần kinh mông dưới Thần kinh thẹn Thần kinh cơ bịt trong (và cơ sinh đôi trên) Thần kinh bì đùi DC cùng–ụ ngồi Ụ ngồi Các thần kinh bì mông dưới (đã cắt) Cơ khép lớn Cơ thon Thần kinh tọa Các nhánh cơ của thần kinh tọa Cơ bán gân (đã vén) Cơ bán màng Thần kinh tọa Nhánh khớp Lỗ gân cơ khép Tĩnh mạch và động mạch khoeo Động mạch gối trên trong Mỏm trên lồi cầu trong xương đùi Thần kinh chày Cơ bụng chân (đầu trong) Thần kinh bì bắp chân trong Tĩnh mạch hiển bé Hình 1. Động mạch và thần kinh vùng đùi: phẫu tích sâu (nhìn từ phía sau)."
-          },
-          {
-            "type": "paragraph",
-            "text": "cho các nhánh bì phân đoạn đến da vùng đùi sau. Các cơ mông được chi phối bởi thần kinh mông trên (superior gluteal nerve) và thần kinh mông dưới (inferior gluteal nerve). Thần kinh mông trên đi cùng động mạch mông trên và chia thành nhánh trên và nhánh dưới, đi tương ứng với nhánh trên và nhánh dưới của động mạch mông trên sâu, chi phối cơ mông nhỡ (gluteus medius) và cơ mông bé (gluteus minimus). Nhánh dưới chạy ra ngoài để chi phối thêm cơ căng mạc đùi (tensor fascia latae). Thần kinh mông dưới đi cùng động mạch mông dưới, thoát ra khỏi khung chậu ở dưới cơ hình lê (piriformis) và đi vào cơ mông lớn (gluteus maximus)."
+            "text": "Phẫu tích sâu Các thần kinh bì mông trên Cơ mông lớn (đã cắt) Các thần kinh bì mông giữa Động mạch và thần kinh mông dưới Thần kinh thẹn Thần kinh cơ bịt trong (và cơ sinh đôi trên) Thần kinh bì đùi DC cùng–ụ ngồi Ụ ngồi Các thần kinh bì mông dưới (đã cắt) Cơ khép lớn Cơ thon Thần kinh tọa Các nhánh cơ của thần kinh tọa Cơ bán gân (đã vén) Cơ bán màng Thần kinh tọa Nhánh khớp Lỗ gân cơ khép Tĩnh mạch và động mạch khoeo Động mạch gối trên trong Mỏm trên lồi cầu trong xương đùi Thần kinh chày Cơ bụng chân (đầu trong) Thần kinh bì bắp chân trong Tĩnh mạch hiển bé Hình 1. Động mạch và thần kinh vùng đùi: phẫu tích sâu (nhìn từ phía sau) cho các nhánh bì phân đoạn đến da vùng đùi sau. Các cơ mông được chi phối bởi thần kinh mông trên (superior gluteal nerve) và thần kinh mông dưới (inferior gluteal nerve). Thần kinh mông trên đi cùng động mạch mông trên và chia thành nhánh trên và nhánh dưới, đi tương ứng với nhánh trên và nhánh dưới của động mạch mông trên sâu, chi phối cơ mông nhỡ (gluteus medius) và cơ mông bé (gluteus minimus). Nhánh dưới chạy ra ngoài để chi phối thêm cơ căng mạc đùi (tensor fascia latae). Thần kinh mông dưới đi cùng động mạch mông dưới, thoát ra khỏi khung chậu ở dưới cơ hình lê (piriformis) và đi vào cơ mông lớn (gluteus maximus)."
           },
           {
             "type": "paragraph",
@@ -289,7 +285,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "đùi (Hình 1.9). Lỗ này được phủ bởi một lớp màng của mạc nông (superficial fascia) gọi là mạc sàng (cribriform fascia, bắt nguồn từ tiếng Latin cribrum nghĩa là cái sàng). Ở mặt ngoài của cân sâu (deep fascia, tức cân đùi [fascia lata]) có một vùng dày lên của mô xơ gọi là dải chậu chày (iliotibial band/tract) (Hình 1.10). Ở đầu gần, dải chậu chày bám vào cơ căng mạc đùi (tensor fascia latae) và cùng nhau, đơn vị cơcân này hỗ trợ duy trì động tác duỗi gối."
+            "text": "Đùi (Hình 1.9). Lỗ này được phủ bởi một lớp màng của mạc nông (superficial fascia) gọi là mạc sàng (cribriform fascia, bắt nguồn từ tiếng Latin cribrum nghĩa là cái sàng). Ở mặt ngoài của cân sâu (deep fascia, tức cân đùi [fascia lata]) có một vùng dày lên của mô xơ gọi là dải chậu chày (iliotibial band/tract) (Hình 1.10). Ở đầu gần, dải chậu chày bám vào cơ căng mạc đùi (tensor fascia latae) và cùng nhau, đơn vị cơcân này hỗ trợ duy trì động tác duỗi gối."
           },
           {
             "type": "paragraph",
@@ -360,7 +356,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "nhánh mạch đi tới da phủ bên trên, cơ thon (gracilis) là lựa chọn thường gặp cho vạt cơ hoặc vạt cơda (musculocutaneous flap). Do vị trí và cấu trúc cơ, các cơ khép còn lại không dễ sử dụng cho chuyển vạt."
+            "text": "Nhánh mạch đi tới da phủ bên trên, cơ thon (gracilis) là lựa chọn thường gặp cho vạt cơ hoặc vạt cơda (musculocutaneous flap). Do vị trí và cấu trúc cơ, các cơ khép còn lại không dễ sử dụng cho chuyển vạt."
           },
           {
             "type": "paragraph",
@@ -392,7 +388,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "cơ khép, cơ may (sartorius) và cơ rộng trong (vastus medialis)), nhưng sự phân bố mạch máu chính cho ba khoang đùi xuất phát từ động mạch đùi sâu. Phần lớn các cuống mạch nuôi hệ cơ vùng đùi xuất phát ở hai phần ba gần của đùi từ sáu nhánh chính của động mạch đùi sâu: động mạch mũ đùi ngoài, động mạch mũ đùi trong và bốn động mạch xuyên (Hình 1.18)."
+            "text": "Cơ khép, cơ may (sartorius) và cơ rộng trong (vastus medialis)), nhưng sự phân bố mạch máu chính cho ba khoang đùi xuất phát từ động mạch đùi sâu. Phần lớn các cuống mạch nuôi hệ cơ vùng đùi xuất phát ở hai phần ba gần của đùi từ sáu nhánh chính của động mạch đùi sâu: động mạch mũ đùi ngoài, động mạch mũ đùi trong và bốn động mạch xuyên (Hình 1.18)."
           },
           {
             "type": "paragraph",
@@ -416,11 +412,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Vùng đùi Cơ căng mạc đùi Mũ đùi ngoài đùi ngoài Nhánh lên động mạch mũ đùi ngoài Nhánh ngang ĐM mũ đùi ngoài đùi ngoài ĐM đùi sâu ĐM đùi Nhánh xuống của động mạch mũ đùi ngoài đùi ngoài Cơ rộng giữa Cơ rộng ngoài Cơ thẳng đùi Hình 1. Động mạch mũ đùi ngoài (LCFA). TFL: cơ căng cân đùi."
-          },
-          {
-            "type": "paragraph",
-            "text": "và cơ khép ngắn (adductor brevis) để cấp máu cho khoang khép (Hình 1.21). Khi động mạch đi giữa cơ vuông đùi (quadratus femoris) và cơ khép lớn (adductor magnus), nó chia thành nhánh xuống và nhánh ngang. Nhánh ngang đi ra phía sau xương đùi và nối với nhánh ngang của động mạch mũ đùi ngoài cùng động mạch mông dưới (inferior gluteal artery), tạo thành vòng nối Cơ thẳng đùi TFL làm lưỡi vạt Ngoài Động mạch mũ đùi Mào chậu ngoài Hình 1. Hệ động mạch mũ đùi ngoài. chữ thập. Nhánh xuống của MCFA chia thành nhiều nhánh cơ để cấp máu cho cơ thon (gracilis) trong phần lớn các trường hợp. Hệ MCFA tương đồng với hệ động mạch mũ đùi ngoài ở chỗ tạo thành mạng lưới nhánh cấp máu cho nhiều cơ và vùng da khác nhau, nhưng các nhánh của MCFA có kích thước nhỏ hơn so với nhánh của động mạch mũ đùi ngoài."
+            "text": "Vùng đùi Cơ căng mạc đùi Mũ đùi ngoài đùi ngoài Nhánh lên động mạch mũ đùi ngoài Nhánh ngang ĐM mũ đùi ngoài đùi ngoài ĐM đùi sâu ĐM đùi Nhánh xuống của động mạch mũ đùi ngoài đùi ngoài Cơ rộng giữa Cơ rộng ngoài Cơ thẳng đùi Hình 1. Động mạch mũ đùi ngoài (LCFA). TFL: cơ căng cân đùi và cơ khép ngắn (adductor brevis) để cấp máu cho khoang khép (Hình 1.21). Khi động mạch đi giữa cơ vuông đùi (quadratus femoris) và cơ khép lớn (adductor magnus), nó chia thành nhánh xuống và nhánh ngang. Nhánh ngang đi ra phía sau xương đùi và nối với nhánh ngang của động mạch mũ đùi ngoài cùng động mạch mông dưới (inferior gluteal artery), tạo thành vòng nối Cơ thẳng đùi TFL làm lưỡi vạt Ngoài Động mạch mũ đùi Mào chậu ngoài Hình 1. Hệ động mạch mũ đùi ngoài. chữ thập. Nhánh xuống của MCFA chia thành nhiều nhánh cơ để cấp máu cho cơ thon (gracilis) trong phần lớn các trường hợp. Hệ MCFA tương đồng với hệ động mạch mũ đùi ngoài ở chỗ tạo thành mạng lưới nhánh cấp máu cho nhiều cơ và vùng da khác nhau, nhưng các nhánh của MCFA có kích thước nhỏ hơn so với nhánh của động mạch mũ đùi ngoài."
           }
         ]
       },
@@ -471,7 +463,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "đi xuống trong cơ thắt lưng lớn (psoas major) rồi cuối cùng đi qua lỗ bịt (obturator foramen), ở phía trước trên so với các mạch máu bịt. Thần kinh này chia thành nhánh trước và nhánh sau. Các nhánh từ nhánh trước đảm nhiệm sự phân bố thần kinh da (cutaneous innervation) cho vùng đùi dưới trong (Hình 1.24)."
+            "text": "Đi xuống trong cơ thắt lưng lớn (psoas major) rồi cuối cùng đi qua lỗ bịt (obturator foramen), ở phía trước trên so với các mạch máu bịt. Thần kinh này chia thành nhánh trước và nhánh sau. Các nhánh từ nhánh trước đảm nhiệm sự phân bố thần kinh da (cutaneous innervation) cho vùng đùi dưới trong (Hình 1.24)."
           },
           {
             "type": "paragraph",
@@ -665,7 +657,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "động mạch vẫn nằm ở lớp sâu của khoang sau (posterior compartment), trong đó động mạch mác (peroneal artery) đi sâu hơn và ra ngoài, liên quan mật thiết với xương mác. Động mạch chày sau (posterior tibial artery) đi xuống dọc cẳng chân, ban đầu hơi nông hơn động mạch mác rồi đi sâu vào ngay dưới cân ngang sâu (deep transverse fascia). Khi tiến về phía xa, động mạch này nằm nông dần cho đến khi chỉ còn được phủ bởi da và mỡ dưới da (subcutaneous fat) lúc đi qua cổ chân ở phía sau mắt cá trong (medial malleolus). Thần kinh chày (tibial nerve) đi cùng động mạch chày sau ở vùng bắp chân sau. Khoảng năm nhánh xuyên cân da (fasciocutaneous perforators) chui ra giữa cơ gấp các ngón chân dài (flexor digitorum longus) và cơ dép (soleus) để xuyên qua cân sâu (deep fascia) ra da (Hình 1. và 1.40). Khi động mạch chày sau vòng qua mắt cá trong, nó chia thành các nhánh tận là động mạch gan chân trong và ngoài (medial and lateral plantar arteries)."
+            "text": "Động mạch vẫn nằm ở lớp sâu của khoang sau (posterior compartment), trong đó động mạch mác (peroneal artery) đi sâu hơn và ra ngoài, liên quan mật thiết với xương mác. Động mạch chày sau (posterior tibial artery) đi xuống dọc cẳng chân, ban đầu hơi nông hơn động mạch mác rồi đi sâu vào ngay dưới cân ngang sâu (deep transverse fascia). Khi tiến về phía xa, động mạch này nằm nông dần cho đến khi chỉ còn được phủ bởi da và mỡ dưới da (subcutaneous fat) lúc đi qua cổ chân ở phía sau mắt cá trong (medial malleolus). Thần kinh chày (tibial nerve) đi cùng động mạch chày sau ở vùng bắp chân sau. Khoảng năm nhánh xuyên cân da (fasciocutaneous perforators) chui ra giữa cơ gấp các ngón chân dài (flexor digitorum longus) và cơ dép (soleus) để xuyên qua cân sâu (deep fascia) ra da (Hình 1. và 1.40). Khi động mạch chày sau vòng qua mắt cá trong, nó chia thành các nhánh tận là động mạch gan chân trong và ngoài (medial and lateral plantar arteries)."
           },
           {
             "type": "paragraph",
@@ -716,7 +708,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "cơ mác dài, thần kinh mác chung chia thành thần kinh mác nông và thần kinh mác sâu (Hình 1.41)."
+            "text": "Cơ mác dài, thần kinh mác chung chia thành thần kinh mác nông và thần kinh mác sâu (Hình 1.41)."
           },
           {
             "type": "paragraph",
@@ -803,7 +795,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "xuống dưới từ cẳng chân đến bàn chân, nó đi ra từ vùng sâu của cổ chân để chạy nông hơn mạc giữ gân mác và cấp máu cho vùng xương gót và mắt cá ngoài của cổ chân qua nhiều nhánh (Hình Cân gan chân Cân gan chân (plantar fascia, còn gọi là cân mạc gan chân) là một dải xơ dày giúp cố định các cấu trúc nội tại của bàn chân nằm sâu hơn nó và làm nền vững chắc cho lớp da nhẵn không có lông (glabrous skin) bám chặt ở phía nông. Nó tương đồng với cân gan tay ở bàn tay trong việc tạo nền ổn định cho lớp da phủ trên nhằm chống lại lực trượt và hỗ trợ việc đi lại. Ở gan bàn chân nhiều lớp, cân gan chân là cấu trúc xác định đầu tiên nằm ngay dưới lớp mỡ dưới da (subcutaneous fat). Ở đầu gần, cân gan chân bám vào xương gót và ở đầu xa chia thành năm dải được nối với nhau bởi các sợi ngang, sau đó bám tận vào lớp trung bì (dermis) ở phía xa chỏm xương bàn chân qua các dây chằng da retinacula cutis (Hình 1.45). Nó nối vuông góc ngay phía xa chỏm xương bàn chân với dây chằng ngang xương bàn chân. Cân gan chân không đồng nhất về độ dày chắc; nó khỏe và dày nhất ở vùng trung tâm rồi mỏng dần về phía ngoài và phía xa."
+            "text": "Xuống dưới từ cẳng chân đến bàn chân, nó đi ra từ vùng sâu của cổ chân để chạy nông hơn mạc giữ gân mác và cấp máu cho vùng xương gót và mắt cá ngoài của cổ chân qua nhiều nhánh (Hình Cân gan chân Cân gan chân (plantar fascia, còn gọi là cân mạc gan chân) là một dải xơ dày giúp cố định các cấu trúc nội tại của bàn chân nằm sâu hơn nó và làm nền vững chắc cho lớp da nhẵn không có lông (glabrous skin) bám chặt ở phía nông. Nó tương đồng với cân gan tay ở bàn tay trong việc tạo nền ổn định cho lớp da phủ trên nhằm chống lại lực trượt và hỗ trợ việc đi lại. Ở gan bàn chân nhiều lớp, cân gan chân là cấu trúc xác định đầu tiên nằm ngay dưới lớp mỡ dưới da (subcutaneous fat). Ở đầu gần, cân gan chân bám vào xương gót và ở đầu xa chia thành năm dải được nối với nhau bởi các sợi ngang, sau đó bám tận vào lớp trung bì (dermis) ở phía xa chỏm xương bàn chân qua các dây chằng da retinacula cutis (Hình 1.45). Nó nối vuông góc ngay phía xa chỏm xương bàn chân với dây chằng ngang xương bàn chân. Cân gan chân không đồng nhất về độ dày chắc; nó khỏe và dày nhất ở vùng trung tâm rồi mỏng dần về phía ngoài và phía xa."
           },
           {
             "type": "paragraph",
@@ -890,11 +882,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Sural Nhìn từ mu chân Thần kinh bì TK bì mu chân giữa Thần kinh mác sâu mu chân trong mu chân trong Chi phối Chi phối da ở Chi phối da ở bờ ngoài các cơ chày bờ trong và mu bàn chân, trước, cơ duỗi mu bàn chân, và cổ chân và các bờ kề ngón cái dài, các bờ kề của của ngón 3, 4 và cơ duỗi các ngón ngón 2 và ngón 3 ngón 5 dài và cơ mác ba và khớp cổ chân ĐM cổ chân ngoài Bì mu chân ngoài Các động mạch mu chân trong (nhánh của thần kinh bắp chân) Lưng Lưng Trong ĐM mu ngón chân đốt bàn chân ĐM cung cổ chân chân động mạch Các động mạch ĐM Các động mạch Nhìn từ gan chân Thần kinh gan chân trong Lớp nông Trước và Cảm giác da lòng bàn chân và sâu sau bàn chân, hai bên ngón 1, mác trong ngón 2, 3 và ngón trong, TK mắt cá và mặt trong của Các động mạch ngón 4, cũng như các khớp cổ chân và bàn chân của các ngón chân liên quan Riêng gan chân ngón chân Các động mạch Ngoài mu chân Gan chân Gan chân bì Gan chân chung đốt bàn chân cung TK động mạch ngón chân Các động mạch Hình 1. Giải phẫu bàn chân: thần kinh. Thần kinh bắp chân Lớp nông Trước Chi phối mu chân và mác chày TK ĐM gót chân các vùng da của chân Chày chày Trước Thần kinh hiển và Chi phối da ở Trước sau mặt trong bàn chân, ngoài trong và thường cả vùng ngón cái mắt cá mắt cá bànngón chân Các động mạch Các động mạch khớp Hiển Trước chày ĐM TK Chày chày TK gan chân ngoài Cảm giác da ngón chân 5 và mặt ngoài của ngón 4."
-          },
-          {
-            "type": "paragraph",
-            "text": "từ các hệ thống động mạch chày sau (posterior tibial artery) và động mạch chày trước (anterior tibial artery), hệ thống động mạch mác (peroneal artery) có thể giãn rộng để tăng cường cấp máu cho bàn chân và cổ chân."
+            "text": "Sural Nhìn từ mu chân Thần kinh bì TK bì mu chân giữa Thần kinh mác sâu mu chân trong mu chân trong Chi phối Chi phối da ở Chi phối da ở bờ ngoài các cơ chày bờ trong và mu bàn chân, trước, cơ duỗi mu bàn chân, và cổ chân và các bờ kề ngón cái dài, các bờ kề của của ngón 3, 4 và cơ duỗi các ngón ngón 2 và ngón 3 ngón 5 dài và cơ mác ba và khớp cổ chân ĐM cổ chân ngoài Bì mu chân ngoài Các động mạch mu chân trong (nhánh của thần kinh bắp chân) Lưng Lưng Trong ĐM mu ngón chân đốt bàn chân ĐM cung cổ chân chân động mạch Các động mạch ĐM Các động mạch Nhìn từ gan chân Thần kinh gan chân trong Lớp nông Trước và Cảm giác da lòng bàn chân và sâu sau bàn chân, hai bên ngón 1, mác trong ngón 2, 3 và ngón trong, TK mắt cá và mặt trong của Các động mạch ngón 4, cũng như các khớp cổ chân và bàn chân của các ngón chân liên quan Riêng gan chân ngón chân Các động mạch Ngoài mu chân Gan chân Gan chân bì Gan chân chung đốt bàn chân cung TK động mạch ngón chân Các động mạch Hình 1. Giải phẫu bàn chân: thần kinh. Thần kinh bắp chân Lớp nông Trước Chi phối mu chân và mác chày TK ĐM gót chân các vùng da của chân Chày chày Trước Thần kinh hiển và Chi phối da ở Trước sau mặt trong bàn chân, ngoài trong và thường cả vùng ngón cái mắt cá mắt cá bànngón chân Các động mạch Các động mạch khớp Hiển Trước chày ĐM TK Chày chày TK gan chân ngoài Cảm giác da ngón chân 5 và mặt ngoài của ngón 4 từ các hệ thống động mạch chày sau (posterior tibial artery) và động mạch chày trước (anterior tibial artery), hệ thống động mạch mác (peroneal artery) có thể giãn rộng để tăng cường cấp máu cho bàn chân và cổ chân."
           },
           {
             "type": "subheading",
@@ -1056,11 +1044,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "tuổi già hoặc bệnh lý đi kèm nặng Bảng 2. Tiêu chuẩn thang điểm độ nặng chi dập nát (MESS) Thay đổi Điểm Tổn thương xương/mô mềm Năng lượng thấp (đâm, gãy đơn giản, vết thương hỏa khí dân sự) Năng lượng trung bình (gãy hở/nhiều xương, trật khớp) Năng lượng cao (súng săn tầm gần, hỏa khí quân sự, đè ép) Năng lượng rất cao (như trên + nhiễm bẩn nặng) Thiếu máu cục bộ chi* Mạch giảm hoặc mất; tưới máu bình thường Mất mạch, dị cảm, giảm hồi lưu mao mạch Lạnh, liệt, mất cảm giác, tê bì Huyết áp tâm thu luôn >90 mmHg Hạ huyết áp thoáng qua Hạ huyết áp kéo dài Tuổi <30 tuổi 30–50 tuổi >50 tuổi Điểm tối đa có thể Ngưỡng điểm cắt cụt chi *Nhân đôi điểm nếu thời gian thiếu máu >6 giờ."
+            "text": "Tuổi già hoặc bệnh lý đi kèm nặng Bảng 2. Tiêu chuẩn thang điểm độ nặng chi dập nát (MESS) Thay đổi Điểm Tổn thương xương/mô mềm Năng lượng thấp (đâm, gãy đơn giản, vết thương hỏa khí dân sự) Năng lượng trung bình (gãy hở/nhiều xương, trật khớp) Năng lượng cao (súng săn tầm gần, hỏa khí quân sự, đè ép) Năng lượng rất cao (như trên + nhiễm bẩn nặng) Thiếu máu cục bộ chi* Mạch giảm hoặc mất; tưới máu bình thường Mất mạch, dị cảm, giảm hồi lưu mao mạch Lạnh, liệt, mất cảm giác, tê bì Huyết áp tâm thu luôn >90 mmHg Hạ huyết áp thoáng qua Hạ huyết áp kéo dài Tuổi <30 tuổi 30–50 tuổi >50 tuổi Điểm tối đa có thể Ngưỡng điểm cắt cụt chi *Nhân đôi điểm nếu thời gian thiếu máu >6 giờ."
           },
           {
             "type": "paragraph",
-            "text": "tái thông mạch (revascularization) rõ ràng không hiệu quả hoặc thất bại. Bên cạnh các yếu tố nguy cơ này, một số các yếu tố tiên lượng cho bảo tồn chi đã được xác định. Các yếu tố này bao gồm: cơ chế chấn thương, giải phẫu tổn thương (ví dụ, tổn thương động mạch khoeo có tiên lượng xấu nhất), sự hiện diện của các tổn thương phối hợp, tuổi và tình trạng sức khỏe sinh lý của bệnh nhân, và biểu hiện lâm sàng (ví dụ, sốc, thiếu máu cục bộ chi). Hoàn cảnh môi trường cũng có thể đóng vai trò quyết định khả năng bảo tồn, với tỷ lệ cắt cụt chi cao hơn ở vùng chiến sự, môi trường thiếu thốn và các sự cố thương vong hàng loạt."
+            "text": "Tái thông mạch (revascularization) rõ ràng không hiệu quả hoặc thất bại. Bên cạnh các yếu tố nguy cơ này, một số các yếu tố tiên lượng cho bảo tồn chi đã được xác định. Các yếu tố này bao gồm: cơ chế chấn thương, giải phẫu tổn thương (ví dụ, tổn thương động mạch khoeo có tiên lượng xấu nhất), sự hiện diện của các tổn thương phối hợp, tuổi và tình trạng sức khỏe sinh lý của bệnh nhân, và biểu hiện lâm sàng (ví dụ, sốc, thiếu máu cục bộ chi). Hoàn cảnh môi trường cũng có thể đóng vai trò quyết định khả năng bảo tồn, với tỷ lệ cắt cụt chi cao hơn ở vùng chiến sự, môi trường thiếu thốn và các sự cố thương vong hàng loạt."
           }
         ]
       },
@@ -1111,7 +1099,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "chụp mạch quy ước (conventional angiography) đã chứng minh độ nhạy và độ đặc hiệu cao của chụp cắt lớp vi tính mạch máu (CTA) đối với tổn thương động mạch được xác nhận bằng chụp mạch quy ước. Ngoài ra còn tiết kiệm chi phí đáng kể – tại một cơ sở, mức tiết kiệm vượt quá $13 000 cho mỗi bệnh nhân khi chỉ thực hiện CTA. Không nghi ngờ gì rằng “thời gian là cơ”, và cần tiến hành phục hồi kịp thời mọi tổn thương mạch máu. Theo y văn, tổn thương thiếu máu cục bộ (ischemic injury) vĩnh viễn có thể xảy ra từ 2 đến 12 giờ sau chấn thương. Khoảng dao động rộng này có thể do sự khác biệt về cơ chế chấn thương, sự hiện diện của tuần hoàn bàng hệ (collateral flow) và vị trí tổn thương. Quyết định phục hồi mạch máu vĩnh viễn trong bối cảnh chấn thương chi dưới phụ thuộc vào hoàn cảnh lâm sàng. Có một số tình huống mà bệnh nhân được xử trí tốt nhất bằng đặt cầu nối tạm thời trong lòng mạch (temporary intraluminal shunting) sau khi lấy huyết khối đoạn xa và heparin hóa. Các tình huống này bao gồm: gãy xương không vững, nhiễm bẩn nặng nền vết thương, khuyết hổng mô mềm dẫn đến lộ vùng tái tạo/phục hồi, bệnh nhân không ổn định, thiếu nguồn lực/chuyên môn phẫu thuật phục hồi mạch máu, và chấn thương đe dọa tính mạng đi kèm."
+            "text": "Chụp mạch quy ước (conventional angiography) đã chứng minh độ nhạy và độ đặc hiệu cao của chụp cắt lớp vi tính mạch máu (CTA) đối với tổn thương động mạch được xác nhận bằng chụp mạch quy ước. Ngoài ra còn tiết kiệm chi phí đáng kể – tại một cơ sở, mức tiết kiệm vượt quá $13 000 cho mỗi bệnh nhân khi chỉ thực hiện CTA. Không nghi ngờ gì rằng “thời gian là cơ”, và cần tiến hành phục hồi kịp thời mọi tổn thương mạch máu. Theo y văn, tổn thương thiếu máu cục bộ (ischemic injury) vĩnh viễn có thể xảy ra từ 2 đến 12 giờ sau chấn thương. Khoảng dao động rộng này có thể do sự khác biệt về cơ chế chấn thương, sự hiện diện của tuần hoàn bàng hệ (collateral flow) và vị trí tổn thương. Quyết định phục hồi mạch máu vĩnh viễn trong bối cảnh chấn thương chi dưới phụ thuộc vào hoàn cảnh lâm sàng. Có một số tình huống mà bệnh nhân được xử trí tốt nhất bằng đặt cầu nối tạm thời trong lòng mạch (temporary intraluminal shunting) sau khi lấy huyết khối đoạn xa và heparin hóa. Các tình huống này bao gồm: gãy xương không vững, nhiễm bẩn nặng nền vết thương, khuyết hổng mô mềm dẫn đến lộ vùng tái tạo/phục hồi, bệnh nhân không ổn định, thiếu nguồn lực/chuyên môn phẫu thuật phục hồi mạch máu, và chấn thương đe dọa tính mạng đi kèm."
           },
           {
             "type": "paragraph",
@@ -1151,11 +1139,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Đóng vùng cho vạt ALT Đặt vạt Hình 2. Vạt đùi trước ngoài được tạo đường hầm và đặt vào vị trí kèm đóng thì đầu vùng cho vạt."
-          },
-          {
-            "type": "paragraph",
-            "text": "và là cơ sở của vạt xuyên hiển (saphenous perforator flap), có thể lấy kèm thần kinh để tạo thành vạt có thần kinh chi phối. Ở phía sau, các động mạch bắp chân (trong/ngoài) xuất phát từ thân động mạch khoeo, và có thể là nguồn cung cấp vạt xuyên tại chỗ, bao gồm vạt xuyên động mạch bắp chân trong đáng tin cậy hơn."
+            "text": "Đóng vùng cho vạt ALT Đặt vạt Hình 2. Vạt đùi trước ngoài được tạo đường hầm và đặt vào vị trí kèm đóng thì đầu vùng cho vạt và là cơ sở của vạt xuyên hiển (saphenous perforator flap), có thể lấy kèm thần kinh để tạo thành vạt có thần kinh chi phối. Ở phía sau, các động mạch bắp chân (trong/ngoài) xuất phát từ thân động mạch khoeo, và có thể là nguồn cung cấp vạt xuyên tại chỗ, bao gồm vạt xuyên động mạch bắp chân trong đáng tin cậy hơn."
           },
           {
             "type": "paragraph",
@@ -1194,11 +1178,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "35 cm 4-9 cm 21-26 cm 13-18 cm 35 cm 4-9 cm 21-26 cm B 35 cm 13-18 cm Phần I bao gồm các nhánh xuyên (perforators) xuất hiện ở đoạn xa trong vách sau ngoài giữa cơ mác dài và cơ dép (Hình 2.12–2.15) Ở bàn chân, các nhánh tận của động mạch chày trước, động mạch chày sau và động mạch mác là một nguồn khác cho các vạt xuyên (perforator flaps). Chúng bao gồm vạt xuyên động mạch gót ngoài (nhánh tận của động mạch mác), và các vạt xuyên dựa trên động mạch gan chân trong (vạt giữa bàn chân, vạt vòm gan chân, vạt cơ dạng ngón cái) (Hình 2.16) Vạt cơ Ở vùng đùi, một số cơ tại chỗ có thể được sử dụng để tái tạo các khuyết hổng. Chúng bao gồm vạt cơ thon (gracilis flap), dựa trên nhánh lên của động mạch mũ đùi trong. Với tư cách ĐM chày sau Hình 2. Vị trí của tất cả các cụm nhánh xuyên chính từ (A) động mạch chày sau, (B) động mạch chày trước và (C) động mạch mác. Các vị trí cụm nhánh xuyên này có thể hỗ trợ việc thiết kế và lập kế hoạch vạt xuyên có cuống tại chỗ ở chi dưới."
-          },
-          {
-            "type": "paragraph",
-            "text": "một vạt tại chỗ, vạt này thường được dùng để tái tạo vùng bẹn, tầng sinh môn và vùng ngồi. Vạt cơ may (sartorius flap) dựa trên động mạch đùi nông (cấp máu loại IV), có thể dùng để che phủ khuyết hổng vùng bẹn và mạch máu đùi bị lộ, và hiếm khi được dùng làm vạt cuống dưới để che phủ các khuyết hổng nhỏ vùng gối. Hệ cơ vùng đùi trước có thể che phủ vùng bụng dưới, bẹn và tầng sinh môn, và vùng ngồi, bao gồm vạt cơ thẳng đùi (dựa trên động mạch đùi sâu), vạt cơ rộng ngoài (nhánh xuống của động mạch mũ đùi ngoài (LCFA)) và vạt cơ rộng trong (động mạch đùi nông). Ở phía ngoài, vạt cơ căng mạc đùi (nhánh lên của LCFA) có thể được sử dụng cho các ứng dụng tương tự, và ngoài ra có thể vươn tới vùng mấu chuyển và xương cùng để tái tạo loét tỳ đè. Ở phía sau, vạt cơ nhị đầu đùi (động mạch đùi sâu) chủ yếu được sử dụng để tái tạo loét tỳ đè."
+            "text": "35 cm 4-9 cm 21-26 cm 13-18 cm 35 cm 4-9 cm 21-26 cm B 35 cm 13-18 cm Phần I bao gồm các nhánh xuyên (perforators) xuất hiện ở đoạn xa trong vách sau ngoài giữa cơ mác dài và cơ dép (Hình 2.12–2.15) Ở bàn chân, các nhánh tận của động mạch chày trước, động mạch chày sau và động mạch mác là một nguồn khác cho các vạt xuyên (perforator flaps). Chúng bao gồm vạt xuyên động mạch gót ngoài (nhánh tận của động mạch mác), và các vạt xuyên dựa trên động mạch gan chân trong (vạt giữa bàn chân, vạt vòm gan chân, vạt cơ dạng ngón cái) (Hình 2.16) Vạt cơ Ở vùng đùi, một số cơ tại chỗ có thể được sử dụng để tái tạo các khuyết hổng. Chúng bao gồm vạt cơ thon (gracilis flap), dựa trên nhánh lên của động mạch mũ đùi trong. Với tư cách ĐM chày sau Hình 2. Vị trí của tất cả các cụm nhánh xuyên chính từ (A) động mạch chày sau, (B) động mạch chày trước và (C) động mạch mác. Các vị trí cụm nhánh xuyên này có thể hỗ trợ việc thiết kế và lập kế hoạch vạt xuyên có cuống tại chỗ ở chi dưới một vạt tại chỗ, vạt này thường được dùng để tái tạo vùng bẹn, tầng sinh môn và vùng ngồi. Vạt cơ may (sartorius flap) dựa trên động mạch đùi nông (cấp máu loại IV), có thể dùng để che phủ khuyết hổng vùng bẹn và mạch máu đùi bị lộ, và hiếm khi được dùng làm vạt cuống dưới để che phủ các khuyết hổng nhỏ vùng gối. Hệ cơ vùng đùi trước có thể che phủ vùng bụng dưới, bẹn và tầng sinh môn, và vùng ngồi, bao gồm vạt cơ thẳng đùi (dựa trên động mạch đùi sâu), vạt cơ rộng ngoài (nhánh xuống của động mạch mũ đùi ngoài (LCFA)) và vạt cơ rộng trong (động mạch đùi nông). Ở phía ngoài, vạt cơ căng mạc đùi (nhánh lên của LCFA) có thể được sử dụng cho các ứng dụng tương tự, và ngoài ra có thể vươn tới vùng mấu chuyển và xương cùng để tái tạo loét tỳ đè. Ở phía sau, vạt cơ nhị đầu đùi (động mạch đùi sâu) chủ yếu được sử dụng để tái tạo loét tỳ đè."
           },
           {
             "type": "subheading",
@@ -1234,7 +1214,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "vạt cơ nhỏ hơn đã được mô tả (vạt cơ duỗi ngón cái dài, cơ gấp ngón cái dài, cơ duỗi các ngón chân dài, cơ gấp các ngón chân dài, cơ mác ngắn/dài), nhưng các vạt này tạo khối lượng mô tối thiểu và thường che phủ không tối ưu ở các khuyết hổng lớn hơn."
+            "text": "Vạt cơ nhỏ hơn đã được mô tả (vạt cơ duỗi ngón cái dài, cơ gấp ngón cái dài, cơ duỗi các ngón chân dài, cơ gấp các ngón chân dài, cơ mác ngắn/dài), nhưng các vạt này tạo khối lượng mô tối thiểu và thường che phủ không tối ưu ở các khuyết hổng lớn hơn."
           },
           {
             "type": "paragraph",
@@ -1345,7 +1325,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "cắt lọc phẫu thuật cho đến khi thấy mô sống ở đáy vết thương, trước khi đặt thiết bị hút áp lực âm (NPWT). Các tác giả nhận thấy mô hạt thường xuất hiện vào lần thay băng thứ hai, kèm giảm phù nề vết thương và giảm số lượng vi khuẩn. Tất cả bệnh nhân đều đạt được che phủ vết thương ổn định qua đóng vết thương thì đầu trì hoãn, ghép da hoặc vạt tại chỗ, không cần tái tạo bằng mô tự do. Khi đánh giá xu hướng tái tạo chi dưới, Parrett et al. (2009)50 nhận thấy có xu hướng đi xuống theo thang bậc tái tạo, với tỷ lệ tái tạo bằng vạt tự do giảm dần và việc sử dụng thiết bị hút áp lực âm thường xuyên hơn. Họ cho biết tại trung tâm của mình, hệ thống hút áp lực âm được sử dụng ở 50% các ca gãy xương hở và hầu hết các ca gãy xương chày độ III theo Gustilo, với việc đóng vết thương đạt được thông qua các phương pháp đóng thì đầu trì hoãn, đóng thì hai và ghép da. Điều này không chỉ hiệu quả về chi phí mà còn có thể dẫn đến ít biến chứng hơn liên quan đến các ca phẫu thuật tái tạo kéo dài, bất động sau mổ và các biến chứng liên quan đến vạt như hoại tử và mất vạt. Ngoài ra, hệ thống hút áp lực âm có thể được sử dụng trong các vết thương mở cân (fasciotomy) và xử trí phù nề đường rạch."
+            "text": "Cắt lọc phẫu thuật cho đến khi thấy mô sống ở đáy vết thương, trước khi đặt thiết bị hút áp lực âm (NPWT). Các tác giả nhận thấy mô hạt thường xuất hiện vào lần thay băng thứ hai, kèm giảm phù nề vết thương và giảm số lượng vi khuẩn. Tất cả bệnh nhân đều đạt được che phủ vết thương ổn định qua đóng vết thương thì đầu trì hoãn, ghép da hoặc vạt tại chỗ, không cần tái tạo bằng mô tự do. Khi đánh giá xu hướng tái tạo chi dưới, Parrett et al. (2009)50 nhận thấy có xu hướng đi xuống theo thang bậc tái tạo, với tỷ lệ tái tạo bằng vạt tự do giảm dần và việc sử dụng thiết bị hút áp lực âm thường xuyên hơn. Họ cho biết tại trung tâm của mình, hệ thống hút áp lực âm được sử dụng ở 50% các ca gãy xương hở và hầu hết các ca gãy xương chày độ III theo Gustilo, với việc đóng vết thương đạt được thông qua các phương pháp đóng thì đầu trì hoãn, đóng thì hai và ghép da. Điều này không chỉ hiệu quả về chi phí mà còn có thể dẫn đến ít biến chứng hơn liên quan đến các ca phẫu thuật tái tạo kéo dài, bất động sau mổ và các biến chứng liên quan đến vạt như hoại tử và mất vạt. Ngoài ra, hệ thống hút áp lực âm có thể được sử dụng trong các vết thương mở cân (fasciotomy) và xử trí phù nề đường rạch."
           },
           {
             "type": "paragraph",
@@ -1365,7 +1345,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "lượng lớn các enzym cơ và lactate dehydrogenase được giải phóng, bên cạnh sự tăng creatine kinase. Chẩn đoán tiêu cơ vân (rhabdomyolysis) được củng cố bởi que thử nước tiểu dương tính với hemoglobin, cùng với xác nhận xét nghiệm và định lượng myoglobin. Mức độ nặng của suy thận cấp (acute renal failure) xảy ra sau đó có thể được dự đoán qua sự hiện diện của nồng độ myoglobin niệu >20 mg/L. Suy thận liên quan đến tiêu cơ vân có ba cơ chế chính: (1) tắc nghẽn ống thận (tubular obstruction); (2) tổn thương ống thận do stress oxy hóa; và (3) co mạch (vasoconstriction)."
+            "text": "Lượng lớn các enzym cơ và lactate dehydrogenase được giải phóng, bên cạnh sự tăng creatine kinase. Chẩn đoán tiêu cơ vân (rhabdomyolysis) được củng cố bởi que thử nước tiểu dương tính với hemoglobin, cùng với xác nhận xét nghiệm và định lượng myoglobin. Mức độ nặng của suy thận cấp (acute renal failure) xảy ra sau đó có thể được dự đoán qua sự hiện diện của nồng độ myoglobin niệu >20 mg/L. Suy thận liên quan đến tiêu cơ vân có ba cơ chế chính: (1) tắc nghẽn ống thận (tubular obstruction); (2) tổn thương ống thận do stress oxy hóa; và (3) co mạch (vasoconstriction)."
           },
           {
             "type": "paragraph",
@@ -1448,11 +1428,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "phải cắt cụt chi sau tổn thương chi dưới liên quan đến chấn thương. Những người tham gia nghiên cứu thuộc đoàn hệ LEAP ban đầu đã trải qua cắt cụt chi do chấn thương. Bệnh nhân được phân tầng theo mức độ cắt cụt – trên gối, qua gối và dưới gối. Tại thời điểm 24 tháng, bệnh nhân cắt cụt qua gối có điểm SIP cao nhất. Có mức độ khuyết tật vừa phải ở tất cả các nhóm bệnh nhân."
+            "text": "Phải cắt cụt chi sau tổn thương chi dưới liên quan đến chấn thương. Những người tham gia nghiên cứu thuộc đoàn hệ LEAP ban đầu đã trải qua cắt cụt chi do chấn thương. Bệnh nhân được phân tầng theo mức độ cắt cụt – trên gối, qua gối và dưới gối. Tại thời điểm 24 tháng, bệnh nhân cắt cụt qua gối có điểm SIP cao nhất. Có mức độ khuyết tật vừa phải ở tất cả các nhóm bệnh nhân."
           },
           {
             "type": "paragraph",
-            "text": "di chuyển, và khả năng đi bộ cũng như leo cầu thang. Không có sự khác biệt có ý nghĩa về điểm SIP giữa những bệnh nhân cắt cụt dưới gối và cắt cụt trên gối."
+            "text": "Di chuyển, và khả năng đi bộ cũng như leo cầu thang. Không có sự khác biệt có ý nghĩa về điểm SIP giữa những bệnh nhân cắt cụt dưới gối và cắt cụt trên gối."
           },
           {
             "type": "paragraph",
@@ -1720,7 +1700,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "bẩm sinh hoặc mắc phải. Khi phù mạch bạch huyết (lymphedema) tiến triển, một số thay đổi xảy ra ở các mô khiến lượng mô mỡ cũng như mô xơ tăng lên. Hơn nữa, da (skin) trở nên dày lên, chắc và kém đàn hồi, cuối cùng có hình thái giống như da voi, do đó có thuật ngữ “bệnh chân voi” (elephantiasis)."
+            "text": "Bẩm sinh hoặc mắc phải. Khi phù mạch bạch huyết (lymphedema) tiến triển, một số thay đổi xảy ra ở các mô khiến lượng mô mỡ cũng như mô xơ tăng lên. Hơn nữa, da (skin) trở nên dày lên, chắc và kém đàn hồi, cuối cùng có hình thái giống như da voi, do đó có thuật ngữ “bệnh chân voi” (elephantiasis)."
           },
           {
             "type": "paragraph",
@@ -1779,11 +1759,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Lựa chọn bệnh nhân Điều trị không phẫu thuật Các chiến lược cơ bản của điều trị không phẫu thuật bao gồm sự kết hợp giữa kê cao chi, các bài tập được thiết kế để tối ưu hóa dòng chảy bạch huyết, dẫn lưu bạch huyết bằng tay (manual lymphatic drainage) và liệu pháp băng ép (compression therapy). Nếu đang cân nhắc một thủ thuật tái tạo, nên thực hiện điều trị bảo tồn trước tối thiểu khoảng 6 tháng vì trong khoảng thời gian này phù nề có thể tự thoái lui. Liệu pháp băng ép bằng thiết bị bơm hơi (pneumatic devices) cũng đã trở nên phổ biến. Tuy nhiên, ít nhất về mặt lý thuyết, vẫn có một số lo ngại rằng sự tăng áp lực tạo ra có thể làm tổn thương các mạch bạch huyết còn lại."
-          },
-          {
-            "type": "paragraph",
-            "text": "trong phác đồ điều trị thường quy vì việc rút dịch có thể dẫn đến tăng xơ hóa (fibrosis)."
+            "text": "Lựa chọn bệnh nhân Điều trị không phẫu thuật Các chiến lược cơ bản của điều trị không phẫu thuật bao gồm sự kết hợp giữa kê cao chi, các bài tập được thiết kế để tối ưu hóa dòng chảy bạch huyết, dẫn lưu bạch huyết bằng tay (manual lymphatic drainage) và liệu pháp băng ép (compression therapy). Nếu đang cân nhắc một thủ thuật tái tạo, nên thực hiện điều trị bảo tồn trước tối thiểu khoảng 6 tháng vì trong khoảng thời gian này phù nề có thể tự thoái lui. Liệu pháp băng ép bằng thiết bị bơm hơi (pneumatic devices) cũng đã trở nên phổ biến. Tuy nhiên, ít nhất về mặt lý thuyết, vẫn có một số lo ngại rằng sự tăng áp lực tạo ra có thể làm tổn thương các mạch bạch huyết còn lại trong phác đồ điều trị thường quy vì việc rút dịch có thể dẫn đến tăng xơ hóa (fibrosis)."
           },
           {
             "type": "paragraph",
@@ -2179,7 +2155,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "dehydrogenase trên 400 U/L là những yếu tố tiên lượng độc lập của kết cục bất lợi ở sarcoma xương."
+            "text": "Dehydrogenase trên 400 U/L là những yếu tố tiên lượng độc lập của kết cục bất lợi ở sarcoma xương."
           },
           {
             "type": "paragraph",
@@ -2226,7 +2202,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "nhằm bảo tồn sự toàn vẹn của bệnh nhân, điều này thường khả thi. Việc này giúp tránh nhu cầu thích nghi, sử dụng chi giả (prosthesis) và các vấn đề liên quan đến chi giả. Cần lưu ý một số điểm trong tái tạo khuyết hổng liên quan đến sarcoma khác với phẫu thuật sarcoma ở chi trên: khả năng chịu lực tì đè (weightbearing) vững chắc quan trọng hơn độ linh hoạt khớp ở chi dưới, trong khi bảo tồn hoặc phục hồi cảm giác ở cẳng chân và bàn chân ít quan trọng hơn ở cánh tay hoặc bàn tay: Dù cảm giác nên được bảo tồn tối đa có thể, trong các trường hợp chọn lọc, “chân cà kheo” mất cảm giác vẫn ưu việt hơn cắt cụt chi, đặc biệt ở bệnh nhân cao tuổi vốn gặp khó khăn khi thích nghi với việc sử dụng chi giả. Không thể bảo tồn các dây thần kinh chính và do đó mất cảm giác tự thân nó không phải là chỉ định cắt cụt chi!"
+            "text": "Nhằm bảo tồn sự toàn vẹn của bệnh nhân, điều này thường khả thi. Việc này giúp tránh nhu cầu thích nghi, sử dụng chi giả (prosthesis) và các vấn đề liên quan đến chi giả. Cần lưu ý một số điểm trong tái tạo khuyết hổng liên quan đến sarcoma khác với phẫu thuật sarcoma ở chi trên: khả năng chịu lực tì đè (weightbearing) vững chắc quan trọng hơn độ linh hoạt khớp ở chi dưới, trong khi bảo tồn hoặc phục hồi cảm giác ở cẳng chân và bàn chân ít quan trọng hơn ở cánh tay hoặc bàn tay: Dù cảm giác nên được bảo tồn tối đa có thể, trong các trường hợp chọn lọc, “chân cà kheo” mất cảm giác vẫn ưu việt hơn cắt cụt chi, đặc biệt ở bệnh nhân cao tuổi vốn gặp khó khăn khi thích nghi với việc sử dụng chi giả. Không thể bảo tồn các dây thần kinh chính và do đó mất cảm giác tự thân nó không phải là chỉ định cắt cụt chi!"
           },
           {
             "type": "paragraph",
@@ -2329,19 +2305,15 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "hướng dẫn ung thư học hiện hành (xem Ca lâm sàng 4.2, bên dưới): những dấu hiệu đáng ngờ gợi ý cần mổ lại gồm đường rạch nằm ngang trục chi làm mở thông nhiều khoang cơ, chức năng thần kinh còn nguyên vẹn sau cắt bỏ u vỏ thần kinh ngoại biên ác tính (malignant peripheral nerve sheath tumor) hoặc chức năng vận động cẳng chân bình thường sau cắt bỏ triệt căn các cơ duỗi hoặc cơ gấp."
+            "text": "Hướng dẫn ung thư học hiện hành (xem Ca lâm sàng 4.2, bên dưới): những dấu hiệu đáng ngờ gợi ý cần mổ lại gồm đường rạch nằm ngang trục chi làm mở thông nhiều khoang cơ, chức năng thần kinh còn nguyên vẹn sau cắt bỏ u vỏ thần kinh ngoại biên ác tính (malignant peripheral nerve sheath tumor) hoặc chức năng vận động cẳng chân bình thường sau cắt bỏ triệt căn các cơ duỗi hoặc cơ gấp cho là lành tính đã được cắt bỏ bằng kỹ thuật phẫu thuật khối u lành tính, nhưng đánh giá mô bệnh học sau mổ lại cho thấy một bệnh ác tính ngoài dự kiến."
           },
           {
             "type": "paragraph",
-            "text": "cho là lành tính đã được cắt bỏ bằng kỹ thuật phẫu thuật khối u lành tính, nhưng đánh giá mô bệnh học sau mổ lại cho thấy một bệnh ác tính ngoài dự kiến."
+            "text": "Chuyên ngành ung thư học và được phát hiện qua đánh giá sau mổ (“cắt bỏ ngoài kế hoạch”)."
           },
           {
             "type": "paragraph",
-            "text": "chuyên ngành ung thư học và được phát hiện qua đánh giá sau mổ (“cắt bỏ ngoài kế hoạch”)."
-          },
-          {
-            "type": "paragraph",
-            "text": "vỏ bao”, nhưng đánh giá lâm sàng và/hoặc mô học và/hoặc X-quang xác nhận tổn thương rất đáng ngờ hoặc bệnh ác tính. Phẫu thuật cắt bỏ sarcoma ra khỏi vỏ bao giả (pseudocapsule) dẫn đến tái phát tại chỗ ở tới 90% bệnh nhân."
+            "text": "Vỏ bao”, nhưng đánh giá lâm sàng và/hoặc mô học và/hoặc X-quang xác nhận tổn thương rất đáng ngờ hoặc bệnh ác tính. Phẫu thuật cắt bỏ sarcoma ra khỏi vỏ bao giả (pseudocapsule) dẫn đến tái phát tại chỗ ở tới 90% bệnh nhân."
           },
           {
             "type": "paragraph",
@@ -2353,7 +2325,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "thuật (MRI). Trong tất cả các tình huống này, phải dự liệu trước ít nhất là tình trạng R1. Phẫu thuật cắt bỏ thì hai cần tuân thủ chính xác các nguyên tắc của kỹ thuật phẫu thuật (surgical technique) đối với cắt bỏ triệt để được mô tả dưới đây. Tuyệt đối không được mở vào hoặc làm bộc lộ nền khối u cũ. Nếu gặp khối u tồn dư nhìn thấy được bằng đại thể trong lúc phẫu thuật (tình trạng R2), phẫu thuật chỉnh sửa thì hai ít nhất có thể đưa tình trạng này về mức R1 (Bảng 4.4). Sau các phẫu thuật chỉnh sửa này, xạ trị (radiotherapy) thường được chỉ định để giảm nguy cơ tái phát khối u tại chỗ."
+            "text": "Thuật (MRI). Trong tất cả các tình huống này, phải dự liệu trước ít nhất là tình trạng R1. Phẫu thuật cắt bỏ thì hai cần tuân thủ chính xác các nguyên tắc của kỹ thuật phẫu thuật (surgical technique) đối với cắt bỏ triệt để được mô tả dưới đây. Tuyệt đối không được mở vào hoặc làm bộc lộ nền khối u cũ. Nếu gặp khối u tồn dư nhìn thấy được bằng đại thể trong lúc phẫu thuật (tình trạng R2), phẫu thuật chỉnh sửa thì hai ít nhất có thể đưa tình trạng này về mức R1 (Bảng 4.4). Sau các phẫu thuật chỉnh sửa này, xạ trị (radiotherapy) thường được chỉ định để giảm nguy cơ tái phát khối u tại chỗ."
           },
           {
             "type": "paragraph",
@@ -2500,7 +2472,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "vạt xương vai với một đoạn xương vai ngoài và/hoặc trong dài tới 11 × 3 cm giúp che phủ hoặc lấp đầy các khuyết hổng mô mềm rộng hoặc vật liệu nhân tạo. Đối với các khuyết hổng nhỏ hơn quanh bàn chân, các vạt phức hợp như vạt cánh tay ngoài xương cân da (osteofasciocutaneous lateral arm flap) rất hữu ích. Việc tái tạo các khuyết hổng lớn ở xương dài bằng mô tự thân ở chi dưới khó khăn hơn so với ở chi trên. Điều này là do sự bất tương xứng về hình học và kích thước của các vạt xương lớn nhất ở người, tức là xương mác tự do và mào chậu có cuống mạch dựa trên động mạch mũ chậu sâu. Tuy nhiên, xương có mạch nuôi là một mô sống, năng động, có khả năng phát triển, đề kháng nhiễm trùng và tương đối đề kháng với tia xạ. Các phương pháp khác nhau để tái tạo khuyết hổng xương dài rộng ở chi dưới bằng một hoặc hai xương mác đã được bàn luận ở phần khác trong cuốn sách này và cũng áp dụng tương tự cho tái tạo sau cắt sarcoma (Chương Trong bối cảnh xạ trị bổ trợ, các mảnh ghép xương tự thân hoặc đồng loại vô mạch (avascular allograft), với tỷ lệ biến chứng cao như gãy xương, nhiễm trùng, tích hợp chậm và thay thế bò (creeping substitution), cần được sử dụng hết sức thận trọng và chỉ trong những trường hợp chọn lọc. Khi sử dụng các mảnh ghép này, cần đặc biệt chú trọng đến việc tưới máu dồi dào của nền mô mềm xung quanh và xóa bỏ mọi khoảng chết quanh xương. Điều này giúp tối ưu hóa quá trình thay thế bò của mảnh ghép đồng loại vô mạch và giảm nguy cơ lộ mảnh ghép sau xạ trị."
+            "text": "Vạt xương vai với một đoạn xương vai ngoài và/hoặc trong dài tới 11 × 3 cm giúp che phủ hoặc lấp đầy các khuyết hổng mô mềm rộng hoặc vật liệu nhân tạo. Đối với các khuyết hổng nhỏ hơn quanh bàn chân, các vạt phức hợp như vạt cánh tay ngoài xương cân da (osteofasciocutaneous lateral arm flap) rất hữu ích. Việc tái tạo các khuyết hổng lớn ở xương dài bằng mô tự thân ở chi dưới khó khăn hơn so với ở chi trên. Điều này là do sự bất tương xứng về hình học và kích thước của các vạt xương lớn nhất ở người, tức là xương mác tự do và mào chậu có cuống mạch dựa trên động mạch mũ chậu sâu. Tuy nhiên, xương có mạch nuôi là một mô sống, năng động, có khả năng phát triển, đề kháng nhiễm trùng và tương đối đề kháng với tia xạ. Các phương pháp khác nhau để tái tạo khuyết hổng xương dài rộng ở chi dưới bằng một hoặc hai xương mác đã được bàn luận ở phần khác trong cuốn sách này và cũng áp dụng tương tự cho tái tạo sau cắt sarcoma (Chương Trong bối cảnh xạ trị bổ trợ, các mảnh ghép xương tự thân hoặc đồng loại vô mạch (avascular allograft), với tỷ lệ biến chứng cao như gãy xương, nhiễm trùng, tích hợp chậm và thay thế bò (creeping substitution), cần được sử dụng hết sức thận trọng và chỉ trong những trường hợp chọn lọc. Khi sử dụng các mảnh ghép này, cần đặc biệt chú trọng đến việc tưới máu dồi dào của nền mô mềm xung quanh và xóa bỏ mọi khoảng chết quanh xương. Điều này giúp tối ưu hóa quá trình thay thế bò của mảnh ghép đồng loại vô mạch và giảm nguy cơ lộ mảnh ghép sau xạ trị."
           },
           {
             "type": "paragraph",
@@ -2540,7 +2512,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "phút mỗi ngày trong tuần tiếp theo cho đến khi đạt tổng cộng 1 giờ. Điều này tạo khoảng thời gian hợp lý để tập đi sớm và vận động bằng vật lý trị liệu thích ứng theo từng giai đoạn."
+            "text": "Phút mỗi ngày trong tuần tiếp theo cho đến khi đạt tổng cộng 1 giờ. Điều này tạo khoảng thời gian hợp lý để tập đi sớm và vận động bằng vật lý trị liệu thích ứng theo từng giai đoạn."
           },
           {
             "type": "paragraph",
@@ -2579,7 +2551,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "hóa của mô u, như chụp cắt lớp phát xạ positron (PET), PET CT hoặc phổ cộng hưởng từ (MRS), rất hứa hẹn. Mặc dù đây là lĩnh vực đang phát triển nhanh và số lượng chất đánh dấu phóng xạ ngày càng tăng, các phương pháp này ngày càng chính xác hơn trong việc kiểm soát đáp ứng với điều trị bổ trợ trước mổ và theo dõi sau mổ. Cho đến nay chưa có lịch trình theo dõi được chấp nhận chung cho bệnh lý sarcoma và bệnh nhân nên được đưa vào các nghiên cứu phù hợp."
+            "text": "Hóa của mô u, như chụp cắt lớp phát xạ positron (PET), PET CT hoặc phổ cộng hưởng từ (MRS), rất hứa hẹn. Mặc dù đây là lĩnh vực đang phát triển nhanh và số lượng chất đánh dấu phóng xạ ngày càng tăng, các phương pháp này ngày càng chính xác hơn trong việc kiểm soát đáp ứng với điều trị bổ trợ trước mổ và theo dõi sau mổ. Cho đến nay chưa có lịch trình theo dõi được chấp nhận chung cho bệnh lý sarcoma và bệnh nhân nên được đưa vào các nghiên cứu phù hợp."
           },
           {
             "type": "paragraph",
@@ -2607,7 +2579,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "tích hợp xương (osteointegration) thuận lợi. Phẫu thuật thay thế nhân tạo chủ yếu được sử dụng trong các sarcoma xương nguyên phát có khuyết hổng xương lớn sau cắt bỏ. Tuy nhiên, nhiễm trùng, thất bại cơ học và lỏng khớp là những biến chứng phổ biến nhất của khớp nhân tạo trong bối cảnh xạ trị và hóa trị. Khi đó cần phẫu thuật chỉnh sửa lớn, vốn được mô tả trong các tài liệu chỉnh hình liên quan."
+            "text": "Tích hợp xương (osteointegration) thuận lợi. Phẫu thuật thay thế nhân tạo chủ yếu được sử dụng trong các sarcoma xương nguyên phát có khuyết hổng xương lớn sau cắt bỏ. Tuy nhiên, nhiễm trùng, thất bại cơ học và lỏng khớp là những biến chứng phổ biến nhất của khớp nhân tạo trong bối cảnh xạ trị và hóa trị. Khi đó cần phẫu thuật chỉnh sửa lớn, vốn được mô tả trong các tài liệu chỉnh hình liên quan."
           },
           {
             "type": "paragraph",
@@ -2690,7 +2662,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "biểu hiện không nhất thiết đồng nghĩa với cắt cụt chi. Nếu các sarcoma tái phát tại chỗ có thể được cắt bỏ lại và điều trị bằng phẫu thuật, khoảng hai phần ba số bệnh nhân đạt được lợi ích sống còn lâu dài. Tùy thuộc vào phác đồ trước đó và tổng liều xạ, xạ trị thứ phát (xạ trị áp sát [brachytherapy]) sau khi cắt bỏ tổn thương tái phát tại chỗ cần được đánh giá cùng với bác sĩ chuyên khoa xạ trị ung thư."
+            "text": "Biểu hiện không nhất thiết đồng nghĩa với cắt cụt chi. Nếu các sarcoma tái phát tại chỗ có thể được cắt bỏ lại và điều trị bằng phẫu thuật, khoảng hai phần ba số bệnh nhân đạt được lợi ích sống còn lâu dài. Tùy thuộc vào phác đồ trước đó và tổng liều xạ, xạ trị thứ phát (xạ trị áp sát [brachytherapy]) sau khi cắt bỏ tổn thương tái phát tại chỗ cần được đánh giá cùng với bác sĩ chuyên khoa xạ trị ung thư."
           },
           {
             "type": "paragraph",
@@ -2746,7 +2718,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "phẫu thuật cắt u triệt căn được lập kế hoạch. (B, C) Phẫu thuật cắt u thực hiện theo tiêu chuẩn quốc tế về cắt bỏ rộng, để lại viền mô quanh u sâu ít nhất 2 Hình 4. (A) Khối không đau kích thước 6 × 7 × 5 cm ở bắp chân phải nghi ngờ sarcoma mô mềm. Sinh thiết rạch dọc theo hướng dẫn ung thư học và cm và hai bên ít nhất 4 cm. (D) Bó mạch chày sau và thần kinh chày bị bao bọc nên cũng phải cắt bỏ. (E, F) Thần kinh chày được tái tạo vi phẫu ngay bằng thần kinh bắp chân tự do lấy từ bên đối diện. Thần kinh bắp chân được gập đôi làm mảnh ghép bó để khớp tiết diện với thần kinh chày và đặt xoay 180° nhằm cải thiện tái phân bố thần kinh. (G) Hình ảnh sau mổ đóng thì đầu không còn khoảng chết đáng kể hay da “căng lều” trên các khoang vết thương không được nâng đỡ."
+            "text": "Phẫu thuật cắt u triệt căn được lập kế hoạch. (B, C) Phẫu thuật cắt u thực hiện theo tiêu chuẩn quốc tế về cắt bỏ rộng, để lại viền mô quanh u sâu ít nhất 2 Hình 4. (A) Khối không đau kích thước 6 × 7 × 5 cm ở bắp chân phải nghi ngờ sarcoma mô mềm. Sinh thiết rạch dọc theo hướng dẫn ung thư học và cm và hai bên ít nhất 4 cm. (D) Bó mạch chày sau và thần kinh chày bị bao bọc nên cũng phải cắt bỏ. (E, F) Thần kinh chày được tái tạo vi phẫu ngay bằng thần kinh bắp chân tự do lấy từ bên đối diện. Thần kinh bắp chân được gập đôi làm mảnh ghép bó để khớp tiết diện với thần kinh chày và đặt xoay 180° nhằm cải thiện tái phân bố thần kinh. (G) Hình ảnh sau mổ đóng thì đầu không còn khoảng chết đáng kể hay da “căng lều” trên các khoang vết thương không được nâng đỡ."
           },
           {
             "type": "paragraph",
@@ -2769,7 +2741,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "ảnh hưởng đến xương mác (Hình 4.8B). Do tuổi cao và phạm vi cắt bỏ rộng bao gồm cả các mạch mác, chụp mạch tiền phẫu đã được thực hiện cho thấy khối u giàu mạch máu cũng như các mạch máu phù hợp cho ghép mô tự do và tưới máu chi (các mạch chày sau: Hình 4.8C). Sau sinh thiết rạch một phần cho thấy u mỡ ác tính G2, diện cắt dự kiến được đánh dấu (Hình 4.8D) và bệnh phẩm 13 × 11 cm được phẫu thuật cắt bỏ khối bao gồm một đoạn xương mác (Hình 4.8E, F). Khuyết hổng được đóng bằng vạt cânda cận vai tự do và bắt đầu xạ trị. Hai năm sau, bệnh nhân khỏe mạnh, không có di căn hay tái phát u tại chỗ (Hình 4.8G)."
+            "text": "Ảnh hưởng đến xương mác (Hình 4.8B). Do tuổi cao và phạm vi cắt bỏ rộng bao gồm cả các mạch mác, chụp mạch tiền phẫu đã được thực hiện cho thấy khối u giàu mạch máu cũng như các mạch máu phù hợp cho ghép mô tự do và tưới máu chi (các mạch chày sau: Hình 4.8C). Sau sinh thiết rạch một phần cho thấy u mỡ ác tính G2, diện cắt dự kiến được đánh dấu (Hình 4.8D) và bệnh phẩm 13 × 11 cm được phẫu thuật cắt bỏ khối bao gồm một đoạn xương mác (Hình 4.8E, F). Khuyết hổng được đóng bằng vạt cânda cận vai tự do và bắt đầu xạ trị. Hai năm sau, bệnh nhân khỏe mạnh, không có di căn hay tái phát u tại chỗ (Hình 4.8G)."
           },
           {
             "type": "paragraph",
@@ -2981,7 +2953,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "vững chắc có khả năng nâng đỡ dáng đi và chịu tải trọng, cùng bề mặt gan bàn chân được chi phối thần kinh để mang lại cảm giác bảo vệ. Nếu không có chức năng phù hợp, giá trị của việc tái tạo sẽ giảm đi đáng kể, làm tăng gánh nặng tâm lý và tài chính cho bệnh nhân."
+            "text": "Vững chắc có khả năng nâng đỡ dáng đi và chịu tải trọng, cùng bề mặt gan bàn chân được chi phối thần kinh để mang lại cảm giác bảo vệ. Nếu không có chức năng phù hợp, giá trị của việc tái tạo sẽ giảm đi đáng kể, làm tăng gánh nặng tâm lý và tài chính cho bệnh nhân."
           },
           {
             "type": "paragraph",
@@ -3009,11 +2981,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Các nguyên lý liên kết chéo với chondroitin6sulfate và được phủ một lớp silicone mỏng đóng vai trò như thượng bì (epidermis). Sản phẩm này luôn sẵn có, không cần vùng cho da, chuyển vết thương hở thành vết thương kín và giảm nhu cầu chuyển hóa của bệnh nhân. Tuy nhiên, Integra phải được sử dụng trên vết thương sạch và đòi hỏi một thủ thuật thì hai sau đó để ghép da. Sử dụng đồng thời với liệu pháp hút áp lực âm (negative pressure wound therapy) có thể đẩy nhanh quá trình tân tạo mạch máu. Apligraf là một chất tương đồng thượng bì Hình 5. (A) Bệnh nhân nữ 67 tuổi bị tai nạn giao thông khi đi bộ, dẫn đến tổn thương lột găng ~90% toàn bộ chân trái. (B,C) Tổn thương liên quan đến khuyết hổng động mạch và thần kinh lớn khiến việc bảo tồn không thể thực hiện được và dẫn đến cắt cụt dưới gối. Da được lấy và lọc bỏ mỡ từ mô lột găng để ghép với hy vọng mảnh ghép sống nguyên phát cũng như làm băng sinh học. (D,E) Chỉ khoảng 15% mảnh ghép ban đầu sống nhưng ghi nhận mô hạt khỏe mạnh bên dưới lớp băng sinh học và tạo thành nền thuận lợi cho thủ thuật ghép da thì hai."
-          },
-          {
-            "type": "paragraph",
-            "text": "và trung bì người hai lớp có thể đóng vai trò như một chất thay thế da vĩnh viễn. Lớp thượng bì được tạo bởi tế bào sừng (keratinocytes) người với lớp sừng (stratum corneum) biệt hóa tốt. Lớp trung bì được tạo từ mạng lưới collagen bò typ I tẩm nguyên bào sợi (fibroblasts) người lấy từ bao quy đầu trẻ sơ sinh. Apligraf không gây đáp ứng miễn dịch và lớp trung bì hòa nhập vào nền vết thương. Apligraf đã được chứng minh làm giảm đáng kể thời gian lành loét tĩnh mạch (venous ulcer) so với băng ép."
+            "text": "Các nguyên lý liên kết chéo với chondroitin6sulfate và được phủ một lớp silicone mỏng đóng vai trò như thượng bì (epidermis). Sản phẩm này luôn sẵn có, không cần vùng cho da, chuyển vết thương hở thành vết thương kín và giảm nhu cầu chuyển hóa của bệnh nhân. Tuy nhiên, Integra phải được sử dụng trên vết thương sạch và đòi hỏi một thủ thuật thì hai sau đó để ghép da. Sử dụng đồng thời với liệu pháp hút áp lực âm (negative pressure wound therapy) có thể đẩy nhanh quá trình tân tạo mạch máu. Apligraf là một chất tương đồng thượng bì Hình 5. (A) Bệnh nhân nữ 67 tuổi bị tai nạn giao thông khi đi bộ, dẫn đến tổn thương lột găng ~90% toàn bộ chân trái. (B,C) Tổn thương liên quan đến khuyết hổng động mạch và thần kinh lớn khiến việc bảo tồn không thể thực hiện được và dẫn đến cắt cụt dưới gối. Da được lấy và lọc bỏ mỡ từ mô lột găng để ghép với hy vọng mảnh ghép sống nguyên phát cũng như làm băng sinh học. (D,E) Chỉ khoảng 15% mảnh ghép ban đầu sống nhưng ghi nhận mô hạt khỏe mạnh bên dưới lớp băng sinh học và tạo thành nền thuận lợi cho thủ thuật ghép da thì hai và trung bì người hai lớp có thể đóng vai trò như một chất thay thế da vĩnh viễn. Lớp thượng bì được tạo bởi tế bào sừng (keratinocytes) người với lớp sừng (stratum corneum) biệt hóa tốt. Lớp trung bì được tạo từ mạng lưới collagen bò typ I tẩm nguyên bào sợi (fibroblasts) người lấy từ bao quy đầu trẻ sơ sinh. Apligraf không gây đáp ứng miễn dịch và lớp trung bì hòa nhập vào nền vết thương. Apligraf đã được chứng minh làm giảm đáng kể thời gian lành loét tĩnh mạch (venous ulcer) so với băng ép."
           },
           {
             "type": "paragraph",
@@ -3029,7 +2997,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "kiến thức ngày càng tăng về nhánh xuyên (perforator) và vạt dựa trên nhánh xuyên, về cơ bản bất kỳ nhánh xuyên nào cũng có thể được chọn làm nguồn cấp máu cho vạt da và xoay để che phủ khuyết hổng. Khi việc sử dụng vạt tại chỗ không khả thi do tính chất phức tạp của vết thương, chuyển mô tự do (free tissue transfer) được chỉ định. Vết thương vùng giữa đùi, do đặc điểm giải phẫu nơi xương đùi được bao quanh bởi một lớp mô mềm dày, hiếm khi đòi hỏi tái tạo bằng chuyển mô tự do và thường được tái tạo đầy đủ bằng ghép da hoặc vạt tại chỗ. Các vạt cơ hoặc cơda tại chỗ dựa trên động mạch mũ đùi ngoài hoặc trong có thể được sử dụng khi sẵn có. Ngoài ra, bất kỳ nhánh xuyên nào cũng có thể được chọn làm nguồn cấp máu cho vạt da và xoay để che phủ khuyết hổng. Tuy nhiên, nếu bệnh nhân đã trải qua cắt bỏ rộng hoặc có các cân nhắc đặc biệt như xạ trị sau phẫu thuật, có thể cần che phủ bằng mô tự do."
+            "text": "Kiến thức ngày càng tăng về nhánh xuyên (perforator) và vạt dựa trên nhánh xuyên, về cơ bản bất kỳ nhánh xuyên nào cũng có thể được chọn làm nguồn cấp máu cho vạt da và xoay để che phủ khuyết hổng. Khi việc sử dụng vạt tại chỗ không khả thi do tính chất phức tạp của vết thương, chuyển mô tự do (free tissue transfer) được chỉ định. Vết thương vùng giữa đùi, do đặc điểm giải phẫu nơi xương đùi được bao quanh bởi một lớp mô mềm dày, hiếm khi đòi hỏi tái tạo bằng chuyển mô tự do và thường được tái tạo đầy đủ bằng ghép da hoặc vạt tại chỗ. Các vạt cơ hoặc cơda tại chỗ dựa trên động mạch mũ đùi ngoài hoặc trong có thể được sử dụng khi sẵn có. Ngoài ra, bất kỳ nhánh xuyên nào cũng có thể được chọn làm nguồn cấp máu cho vạt da và xoay để che phủ khuyết hổng. Tuy nhiên, nếu bệnh nhân đã trải qua cắt bỏ rộng hoặc có các cân nhắc đặc biệt như xạ trị sau phẫu thuật, có thể cần che phủ bằng mô tự do."
           },
           {
             "type": "paragraph",
@@ -3041,7 +3009,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "chuyển vạt cho một phần ba dưới cẳng chân. Tương tự khái niệm thang bậc tái tạo (reconstructive ladder), hướng tiếp cận truyền thống này có thể hữu ích nhưng phẫu thuật viên phải cá thể hóa từng vết thương và lựa chọn thủ thuật ban đầu mang lại cơ hội thành công cao nhất và tránh biến chứng."
+            "text": "Chuyển vạt cho một phần ba dưới cẳng chân. Tương tự khái niệm thang bậc tái tạo (reconstructive ladder), hướng tiếp cận truyền thống này có thể hữu ích nhưng phẫu thuật viên phải cá thể hóa từng vết thương và lựa chọn thủ thuật ban đầu mang lại cơ hội thành công cao nhất và tránh biến chứng."
           }
         ]
       },
@@ -3064,19 +3032,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Chụp cắt lớp vi tính mạch máu trước mổ được khuyến cáo có chọn lọc ở những bệnh nhân mất một hoặc nhiều mạch ngoại biên, có khiếm khuyết thần kinh thứ phát sau chấn thương, hoặc gãy hở chi đã được nắn chỉnh và cố định ngoài hoặc kết hợp xương bên trong."
+            "text": "Chụp cắt lớp vi tính mạch máu trước mổ được khuyến cáo có chọn lọc ở những bệnh nhân mất một hoặc nhiều mạch ngoại biên, có khiếm khuyết thần kinh thứ phát sau chấn thương, hoặc gãy hở chi đã được nắn chỉnh và cố định ngoài hoặc kết hợp xương bên trong là chỉ xử trí vết thương tại chỗ mà phải tiếp cận bệnh nhân một cách toàn diện, đồng thời phải cân nhắc tình trạng kinh tế xã hội, tiềm năng phục hồi chức năng, động lực và sự tuân thủ điều trị (compliance) của bệnh nhân."
           },
           {
             "type": "paragraph",
-            "text": "là chỉ xử trí vết thương tại chỗ mà phải tiếp cận bệnh nhân một cách toàn diện, đồng thời phải cân nhắc tình trạng kinh tế xã hội, tiềm năng phục hồi chức năng, động lực và sự tuân thủ điều trị (compliance) của bệnh nhân."
-          },
-          {
-            "type": "paragraph",
-            "text": "Sau khi quyết định tái tạo chi dưới, đánh giá trước mổ đầu tiên phải bắt đầu từ tình trạng mạch máu. Khám thực thể (physical examination) gồm bắt mạch, quan sát màu sắc, thời gian đổ đầy mao mạch và độ căng mô của chi cho phép đánh giá tình trạng ban đầu, và siêu âm Doppler có thể cung cấp thêm thông tin. Việc chụp động mạch trước mổ để tái tạo chi dưới được cân nhắc khi khám thực thể/Doppler cho kết quả tình trạng mạch máu chưa rõ ràng hoặc nghi ngờ bệnh mạch máu mạn tính (Hình 5.5)."
-          },
-          {
-            "type": "paragraph",
-            "text": "của vùng nhận mà không có nguy cơ biến chứng do chọc động mạch vùng bẹn, đồng thời có thể cung cấp thông tin mạch máu của vạt cho giúp thuận lợi cho việc lập kế hoạch và quy trình phẫu thuật. Liên quan đến các chấn thương chi dưới trước đó, việc sử dụng thường quy chụp mạch máu (angiogram) trước mổ vẫn còn gây tranh cãi. Phương pháp này được khuyến cáo có chọn lọc ở những bệnh nhân mất một hoặc nhiều mạch ngoại biên, có khiếm khuyết thần kinh thứ phát sau chấn thương, hoặc gãy hở chi đã được nắn chỉnh và cố định ngoài hoặc cố định trong."
+            "text": "Sau khi quyết định tái tạo chi dưới, đánh giá trước mổ đầu tiên phải bắt đầu từ tình trạng mạch máu. Khám thực thể (physical examination) gồm bắt mạch, quan sát màu sắc, thời gian đổ đầy mao mạch và độ căng mô của chi cho phép đánh giá tình trạng ban đầu, và siêu âm Doppler có thể cung cấp thêm thông tin. Việc chụp động mạch trước mổ để tái tạo chi dưới được cân nhắc khi khám thực thể/Doppler cho kết quả tình trạng mạch máu chưa rõ ràng hoặc nghi ngờ bệnh mạch máu mạn tính (Hình 5.5) của vùng nhận mà không có nguy cơ biến chứng do chọc động mạch vùng bẹn, đồng thời có thể cung cấp thông tin mạch máu của vạt cho giúp thuận lợi cho việc lập kế hoạch và quy trình phẫu thuật. Liên quan đến các chấn thương chi dưới trước đó, việc sử dụng thường quy chụp mạch máu (angiogram) trước mổ vẫn còn gây tranh cãi. Phương pháp này được khuyến cáo có chọn lọc ở những bệnh nhân mất một hoặc nhiều mạch ngoại biên, có khiếm khuyết thần kinh thứ phát sau chấn thương, hoặc gãy hở chi đã được nắn chỉnh và cố định ngoài hoặc cố định trong."
           },
           {
             "type": "paragraph",
@@ -3112,7 +3072,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "khuyến cáo che phủ sớm trong khoảng ngày 7 đến ngày 14 sau vài lần cắt lọc, giúp nhận diện rõ hơn vùng tổn thương. Quan điểm chung đằng sau can thiệp sớm là giảm thiểu nguy cơ gia tăng quần cư vi khuẩn và phản ứng viêm dẫn đến biến chứng. Che phủ cấp tính trước ngày 5–7 thường được chấp nhận là có tiên lượng (prognosis) tốt về mặt giảm nguy cơ nhiễm trùng, tỷ lệ sống của vạt liền xương gãy. Nếu tình trạng bệnh nhân không cho phép thực hiện các cuộc phẫu thuật kéo dài, cần cắt lọc vết thương càng sớm càng tốt và duy trì nền nhận sạch, được tưới máu tốt cho đến khi điều kiện cho phép tái tạo triệt để."
+            "text": "Khuyến cáo che phủ sớm trong khoảng ngày 7 đến ngày 14 sau vài lần cắt lọc, giúp nhận diện rõ hơn vùng tổn thương. Quan điểm chung đằng sau can thiệp sớm là giảm thiểu nguy cơ gia tăng quần cư vi khuẩn và phản ứng viêm dẫn đến biến chứng. Che phủ cấp tính trước ngày 5–7 thường được chấp nhận là có tiên lượng (prognosis) tốt về mặt giảm nguy cơ nhiễm trùng, tỷ lệ sống của vạt liền xương gãy. Nếu tình trạng bệnh nhân không cho phép thực hiện các cuộc phẫu thuật kéo dài, cần cắt lọc vết thương càng sớm càng tốt và duy trì nền nhận sạch, được tưới máu tốt cho đến khi điều kiện cho phép tái tạo triệt để."
           },
           {
             "type": "paragraph",
@@ -3124,11 +3084,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Hình 5. (A) Một bệnh nhân bị viêm tủy xương mạn tính được ghi nhận có khuyết hổng mô mềm. (B) Đã thực hiện cắt lọc hoàn toàn bao gồm cắt bỏ phần xương bị tổn thương. (C) Che phủ bằng vạt đùi trước ngoài được cấp máu tốt kết hợp với mô cơ rộng ngoài cùng liệu pháp kháng sinh trong 6 tuần."
-          },
-          {
-            "type": "paragraph",
-            "text": "làm đầy khoảng chết là những bước quan trọng nhất để điều trị viêm tủy xương và loại vạt dường như ít quan trọng hơn. Khuyết hổng xương có thể được xử trí bằng vạt xương có cuống mạch, ghép xương thì hai, kéo giãn dài xương hoặc kết hợp các kỹ thuật này."
+            "text": "Hình 5. (A) Một bệnh nhân bị viêm tủy xương mạn tính được ghi nhận có khuyết hổng mô mềm. (B) Đã thực hiện cắt lọc hoàn toàn bao gồm cắt bỏ phần xương bị tổn thương. (C) Che phủ bằng vạt đùi trước ngoài được cấp máu tốt kết hợp với mô cơ rộng ngoài cùng liệu pháp kháng sinh trong 6 tuần làm đầy khoảng chết là những bước quan trọng nhất để điều trị viêm tủy xương và loại vạt dường như ít quan trọng hơn. Khuyết hổng xương có thể được xử trí bằng vạt xương có cuống mạch, ghép xương thì hai, kéo giãn dài xương hoặc kết hợp các kỹ thuật này."
           },
           {
             "type": "paragraph",
@@ -3148,11 +3104,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "PHẦN I Che phủ sau cắt bỏ khối u Như mọi phẫu thuật tái tạo khác, mục tiêu của tái tạo sau cắt bỏ khối u là duy trì chất lượng cuộc sống bằng cách bảo tồn chức năng và đạt được tính thẩm mỹ chấp nhận được. Ngoài ra, lớp che phủ phải chịu được điều trị bổ trợ bằng xạ trị và/hoặc hóa trị và đóng vai trò giúp kiểm soát bệnh tại chỗ lâu dài. Phẫu thuật viên cần phối hợp chặt chẽ với bác sĩ ung bướu và phải nắm vững đặc điểm, hành vi của khối u cũng như điều trị bổ trợ để lập kế hoạch và lựa chọn phương pháp tái tạo. Việc biết trước khả năng tái tạo khả thi cho phép phẫu thuật viên ung bướu đạt được diện cắt thoải mái và thỏa đáng, có thể mang lại kết quả tốt hơn. Ghép da luôn là một lựa chọn, đặc biệt đối với các khuyết hổng rất rộng khi không có sẵn vạt che phủ. Nhưng đối với các vết thương Hình 5. (A) Ghi nhận một bệnh nhân bị sarcoma mô mềm vùng gối. (B,C) Sau cắt bỏ rộng bao gồm cả xương, nửa cơ bụng chân được bóc tách nâng lên để tái tạo bề mặt khớp gối. (D) Kết quả lâu dài cho thấy đường nét tốt với chức năng và hình thái chấp nhận được."
-          },
-          {
-            "type": "paragraph",
-            "text": "có chỉ định xạ trị hậu phẫu hoặc nằm trên các khớp và vùng ma sát cao, nên tránh ghép da và cần tái tạo bằng một vạt bền vững. Cần đặc biệt lưu ý đến xạ trị tiền phẫu vì da quanh khối u sẽ trở nên xơ hóa và thiếu máu cục bộ, do đó không cho phép che phủ tại chỗ. Về hóa trị bổ trợ, phẫu thuật vạt tự do không cản trở hóa trị và hóa trị cũng không ảnh hưởng đến tỷ lệ sống của vạt tự do. Tỷ lệ thành công chung được ghi nhận là 96,6% trong một loạt 59 vạt tự do ở 57 bệnh nhân được tái tạo chi dưới sau cắt bỏ khối u, với 12% biến chứng nặng và 7% biến chứng nhẹ. Nhiều loại vạt từ mạc nối lớn, cơ kèm ghép da, vạt cơ–da và vạt xuyên có thể được sử dụng để tái tạo tùy thuộc vào vị trí, kích thước, độ sâu, điều trị bổ trợ, chức năng và tính thẩm mỹ (Hình 5.10)."
+            "text": "PHẦN I Che phủ sau cắt bỏ khối u Như mọi phẫu thuật tái tạo khác, mục tiêu của tái tạo sau cắt bỏ khối u là duy trì chất lượng cuộc sống bằng cách bảo tồn chức năng và đạt được tính thẩm mỹ chấp nhận được. Ngoài ra, lớp che phủ phải chịu được điều trị bổ trợ bằng xạ trị và/hoặc hóa trị và đóng vai trò giúp kiểm soát bệnh tại chỗ lâu dài. Phẫu thuật viên cần phối hợp chặt chẽ với bác sĩ ung bướu và phải nắm vững đặc điểm, hành vi của khối u cũng như điều trị bổ trợ để lập kế hoạch và lựa chọn phương pháp tái tạo. Việc biết trước khả năng tái tạo khả thi cho phép phẫu thuật viên ung bướu đạt được diện cắt thoải mái và thỏa đáng, có thể mang lại kết quả tốt hơn. Ghép da luôn là một lựa chọn, đặc biệt đối với các khuyết hổng rất rộng khi không có sẵn vạt che phủ. Nhưng đối với các vết thương Hình 5. (A) Ghi nhận một bệnh nhân bị sarcoma mô mềm vùng gối. (B,C) Sau cắt bỏ rộng bao gồm cả xương, nửa cơ bụng chân được bóc tách nâng lên để tái tạo bề mặt khớp gối. (D) Kết quả lâu dài cho thấy đường nét tốt với chức năng và hình thái chấp nhận được có chỉ định xạ trị hậu phẫu hoặc nằm trên các khớp và vùng ma sát cao, nên tránh ghép da và cần tái tạo bằng một vạt bền vững. Cần đặc biệt lưu ý đến xạ trị tiền phẫu vì da quanh khối u sẽ trở nên xơ hóa và thiếu máu cục bộ, do đó không cho phép che phủ tại chỗ. Về hóa trị bổ trợ, phẫu thuật vạt tự do không cản trở hóa trị và hóa trị cũng không ảnh hưởng đến tỷ lệ sống của vạt tự do. Tỷ lệ thành công chung được ghi nhận là 96,6% trong một loạt 59 vạt tự do ở 57 bệnh nhân được tái tạo chi dưới sau cắt bỏ khối u, với 12% biến chứng nặng và 7% biến chứng nhẹ. Nhiều loại vạt từ mạc nối lớn, cơ kèm ghép da, vạt cơ–da và vạt xuyên có thể được sử dụng để tái tạo tùy thuộc vào vị trí, kích thước, độ sâu, điều trị bổ trợ, chức năng và tính thẩm mỹ (Hình 5.10)."
           },
           {
             "type": "paragraph",
@@ -3160,7 +3112,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "yếu tố tiên lượng quan trọng để xử trí thành công lộ dụng cụ kết hợp xương. Trong một nghiên cứu hồi cứu của Viol và cs., các tác giả kết luận rằng nếu dụng cụ ổn định về mặt lâm sàng, thời gian lộ dưới 2 tuần, nhiễm trùng được kiểm soát và vị trí dụng cụ nhằm mục đích liền xương, thì có thể tăng khả năng bảo tồn dụng cụ bằng phẫu thuật che phủ mô mềm (Hình 5.11)."
+            "text": "Yếu tố tiên lượng quan trọng để xử trí thành công lộ dụng cụ kết hợp xương. Trong một nghiên cứu hồi cứu của Viol và cs., các tác giả kết luận rằng nếu dụng cụ ổn định về mặt lâm sàng, thời gian lộ dưới 2 tuần, nhiễm trùng được kiểm soát và vị trí dụng cụ nhằm mục đích liền xương, thì có thể tăng khả năng bảo tồn dụng cụ bằng phẫu thuật che phủ mô mềm (Hình 5.11)."
           }
         ]
       },
@@ -3183,7 +3135,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "vạt, đặc biệt là vạt tự do trong 24 giờ đầu là thiết yếu do phần lớn trường hợp huyết khối xảy ra trong khoảng thời gian này. Theo Chen và cs., có tới 85% vạt bị suy giảm tưới máu có thể được cứu vãn khi dấu hiệu đầu tiên của tổn thương mạch máu được phát hiện trên lâm sàng trong 3 ngày đầu sau vi phẫu. Không có phương pháp theo dõi vạt lý tưởng nào, nhưng các kỹ thuật gần đây như đo oxy mô, thiết bị Doppler cấy ghép, đo lưu lượng dòng doppler laser và tiêm thuốc nhuộm huỳnh quang có thể hỗ trợ cho nhận định từ đánh giá lâm sàng, vốn vẫn là “tiêu chuẩn vàng” trong theo dõi."
+            "text": "Vạt, đặc biệt là vạt tự do trong 24 giờ đầu là thiết yếu do phần lớn trường hợp huyết khối xảy ra trong khoảng thời gian này. Theo Chen và cs., có tới 85% vạt bị suy giảm tưới máu có thể được cứu vãn khi dấu hiệu đầu tiên của tổn thương mạch máu được phát hiện trên lâm sàng trong 3 ngày đầu sau vi phẫu. Không có phương pháp theo dõi vạt lý tưởng nào, nhưng các kỹ thuật gần đây như đo oxy mô, thiết bị Doppler cấy ghép, đo lưu lượng dòng doppler laser và tiêm thuốc nhuộm huỳnh quang có thể hỗ trợ cho nhận định từ đánh giá lâm sàng, vốn vẫn là “tiêu chuẩn vàng” trong theo dõi."
           },
           {
             "type": "paragraph",
@@ -3219,7 +3171,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "cũng có thể được đẩy trượt lên trên dưới dạng vạt VY (VY flap) để che phủ vết thương vùng mấu chuyển. Phần da phủ trên cơ và cân đùi (fascia lata) có thể được lấy thành một khối cùng với vạt và có thể kéo dài tới cách trên gối 10 cm."
+            "text": "Cũng có thể được đẩy trượt lên trên dưới dạng vạt VY (VY flap) để che phủ vết thương vùng mấu chuyển. Phần da phủ trên cơ và cân đùi (fascia lata) có thể được lấy thành một khối cùng với vạt và có thể kéo dài tới cách trên gối 10 cm."
           },
           {
             "type": "paragraph",
@@ -3243,7 +3195,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "bảo tồn các nhánh vận động từ thần kinh đùi đến cơ rộng ngoài và cơ căng cân đùi (tensor fascia lata) lân cận. Vùng cho vạt cần được phục hồi bằng cách khâu cẩn thận cân gân của cơ rộng trong và cơ rộng ngoài với nhau ở phía trên xương bánh chè nhằm duy trì biên độ duỗi gối hoàn toàn."
+            "text": "Bảo tồn các nhánh vận động từ thần kinh đùi đến cơ rộng ngoài và cơ căng cân đùi (tensor fascia lata) lân cận. Vùng cho vạt cần được phục hồi bằng cách khâu cẩn thận cân gân của cơ rộng trong và cơ rộng ngoài với nhau ở phía trên xương bánh chè nhằm duy trì biên độ duỗi gối hoàn toàn."
           },
           {
             "type": "paragraph",
@@ -3263,11 +3215,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Cơ thon Cơ này nằm ở mặt trong đùi, kéo dài từ xương mu đến mặt trong khớp gối. Đây là một cơ mỏng và dẹt, nằm giữa cơ khép dài (adductor longus) và cơ may (sartorius) ở phía trước với cơ bán màng (semimembranous) ở phía sau. Cơ có nguyên ủy tại khớp mu và bám tận vào lồi cầu trong xương chày. Chức năng của cơ thon là khép đùi nhưng có thể lấy bỏ được nhờ sự bù trừ của cơ dạng dài và cơ khép lớn. Cơ có kiểu cấp máu loại II (cuống mạch chính là nhánh tận của động mạch mũ đùi trong và một hoặc hai cuống mạch phụ xuất phát từ động mạch đùi nông) và có thể vươn tới che phủ vùng bụng, ụ ngồi, bẹn và tầng sinh môn dưới dạng vạt cơ Cơ may Gân cơ thon (đã cắt) Hình 5. Bóc tách vạt cơ thon. Cơ có kiểu cấp máu loại II (cuống mạch chính là nhánh tận của động mạch mũ đùi trong và một hoặc hai cuống mạch phụ xuất phát từ động mạch đùi nông) và có thể vươn tới che phủ vùng bụng, ụ ngồi, bẹn và tầng sinh môn dưới dạng vạt cơ hoặc vạt cơda."
-          },
-          {
-            "type": "paragraph",
-            "text": "hoặc vạt cơda (Hình 5.14). Chi phối vận động xuất phát từ nhánh trước của thần kinh bịt (obturator nerve) và đi vào cơ thon ở mặt sâu phía trong ngay phía trên điểm đi vào của cuống mạch chính. Thần kinh vận động cho phép sử dụng cơ thon làm vạt cơ chức năng để tái tạo cử động mặt và chi trên (upper extremity). Chi phối cảm giác xuất phát từ thần kinh bì đùi trước (anterior femoral cutaneous nerve) (L2–3), cung cấp cảm giác cho vùng đùi trước-trong."
+            "text": "Cơ thon Cơ này nằm ở mặt trong đùi, kéo dài từ xương mu đến mặt trong khớp gối. Đây là một cơ mỏng và dẹt, nằm giữa cơ khép dài (adductor longus) và cơ may (sartorius) ở phía trước với cơ bán màng (semimembranous) ở phía sau. Cơ có nguyên ủy tại khớp mu và bám tận vào lồi cầu trong xương chày. Chức năng của cơ thon là khép đùi nhưng có thể lấy bỏ được nhờ sự bù trừ của cơ dạng dài và cơ khép lớn. Cơ có kiểu cấp máu loại II (cuống mạch chính là nhánh tận của động mạch mũ đùi trong và một hoặc hai cuống mạch phụ xuất phát từ động mạch đùi nông) và có thể vươn tới che phủ vùng bụng, ụ ngồi, bẹn và tầng sinh môn dưới dạng vạt cơ Cơ may Gân cơ thon (đã cắt) Hình 5. Bóc tách vạt cơ thon. Cơ có kiểu cấp máu loại II (cuống mạch chính là nhánh tận của động mạch mũ đùi trong và một hoặc hai cuống mạch phụ xuất phát từ động mạch đùi nông) và có thể vươn tới che phủ vùng bụng, ụ ngồi, bẹn và tầng sinh môn dưới dạng vạt cơ hoặc vạt cơda hoặc vạt cơda (Hình 5.14). Chi phối vận động xuất phát từ nhánh trước của thần kinh bịt (obturator nerve) và đi vào cơ thon ở mặt sâu phía trong ngay phía trên điểm đi vào của cuống mạch chính. Thần kinh vận động cho phép sử dụng cơ thon làm vạt cơ chức năng để tái tạo cử động mặt và chi trên (upper extremity). Chi phối cảm giác xuất phát từ thần kinh bì đùi trước (anterior femoral cutaneous nerve) (L2–3), cung cấp cảm giác cho vùng đùi trước-trong."
           },
           {
             "type": "paragraph",
@@ -3290,11 +3238,7 @@ window.BOOK_CHAPTERS = [
         "blocks": [
           {
             "type": "paragraph",
-            "text": "Cơ dép Cơ dép (soleus) là một cơ lông vũ kép rất rộng và lớn, nằm sâu dưới cơ bụng chân (gastrocnemius). Cơ có hai bụng cơ, trong và ngoài, được ngăn cách bởi một vách gian cơ đường giữa ở nửa xa. Bụng ngoài có nguyên ủy từ mặt sau chỏm xương mác và mặt sau thân xương mác, còn bụng trong Hình 5. Bóc tách vạt cơ dép. (A) Cơ có kiểu cấp máu loại II (với các cuống mạch chính từ động mạch khoeo, động mạch chày sau và động mạch mác, còn các cuống mạch phụ xuất phát từ động mạch chày sau và động mạch mác cấp máu tương ứng cho phần xa bụng trong và bụng ngoài) và có thể che phủ một phần ba giữa và dưới của cẳng chân. (B–D) Một bệnh nhân bị viêm tủy xương mạn tính ở một phần ba giữa xương chày được tái tạo bằng vạt nửa cơ dép."
-          },
-          {
-            "type": "paragraph",
-            "text": "có nguyên ủy từ một phần ba giữa bờ trong xương chày. Cả hai bụng cơ dép đều bám tận vào xương gót qua gân gót (Achilles tendon). Cơ góp phần gấp gan bàn chân. Cơ dép có thể lấy bỏ được với điều kiện ít nhất một đầu của cơ bụng chân còn nguyên vẹn chức năng. Kiểu cấp máu là loại II (với các cuống mạch chính từ động mạch khoeo, động mạch chày sau (posterior tibial artery) và động mạch mác, còn các cuống mạch phụ xuất phát từ động mạch chày sau và động mạch mác cấp máu tương ứng cho phần xa bụng trong và bụng ngoài), và có thể che phủ một phần ba giữa và dưới của cẳng chân (Hình 5.15A). Thần kinh vận động xuất phát từ thần kinh chày sau và thần kinh khoeo."
+            "text": "Cơ dép Cơ dép (soleus) là một cơ lông vũ kép rất rộng và lớn, nằm sâu dưới cơ bụng chân (gastrocnemius). Cơ có hai bụng cơ, trong và ngoài, được ngăn cách bởi một vách gian cơ đường giữa ở nửa xa. Bụng ngoài có nguyên ủy từ mặt sau chỏm xương mác và mặt sau thân xương mác, còn bụng trong Hình 5. Bóc tách vạt cơ dép. (A) Cơ có kiểu cấp máu loại II (với các cuống mạch chính từ động mạch khoeo, động mạch chày sau và động mạch mác, còn các cuống mạch phụ xuất phát từ động mạch chày sau và động mạch mác cấp máu tương ứng cho phần xa bụng trong và bụng ngoài) và có thể che phủ một phần ba giữa và dưới của cẳng chân. (B–D) Một bệnh nhân bị viêm tủy xương mạn tính ở một phần ba giữa xương chày được tái tạo bằng vạt nửa cơ dép có nguyên ủy từ một phần ba giữa bờ trong xương chày. Cả hai bụng cơ dép đều bám tận vào xương gót qua gân gót (Achilles tendon). Cơ góp phần gấp gan bàn chân. Cơ dép có thể lấy bỏ được với điều kiện ít nhất một đầu của cơ bụng chân còn nguyên vẹn chức năng. Kiểu cấp máu là loại II (với các cuống mạch chính từ động mạch khoeo, động mạch chày sau (posterior tibial artery) và động mạch mác, còn các cuống mạch phụ xuất phát từ động mạch chày sau và động mạch mác cấp máu tương ứng cho phần xa bụng trong và bụng ngoài), và có thể che phủ một phần ba giữa và dưới của cẳng chân (Hình 5.15A). Thần kinh vận động xuất phát từ thần kinh chày sau và thần kinh khoeo."
           },
           {
             "type": "paragraph",
@@ -3302,7 +3246,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "cách mắt cá khoảng 7 cm; vạt nửa cơ dép ngoài đảo ngược có nguồn cấp máu (blood supply) yếu qua các nhánh xuyên (perforator) phụ từ động mạch mác và cung xoay (arc of rotation) ngắn hơn. Nửa xa của cơ có thể được chuyển vị đảo ngược dựa trên các cuống mạch phân đoạn phụ và che phủ một phần ba xa của cẳng chân."
+            "text": "Cách mắt cá khoảng 7 cm; vạt nửa cơ dép ngoài đảo ngược có nguồn cấp máu (blood supply) yếu qua các nhánh xuyên (perforator) phụ từ động mạch mác và cung xoay (arc of rotation) ngắn hơn. Nửa xa của cơ có thể được chuyển vị đảo ngược dựa trên các cuống mạch phân đoạn phụ và che phủ một phần ba xa của cẳng chân."
           },
           {
             "type": "paragraph",
@@ -3322,11 +3266,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Kẻ một đường cách bờ trong xương chày 2 cm về phía trong hoặc dọc theo đường giữa sau cẳng chân. Nếu chỉ sử dụng cơ đơn thuần, đường rạch dọc đường giữa sau giúp tiếp cận rất tốt cả hai đầu cơ. Trong quá trình bóc tách, cần chú ý bảo vệ ĐM bắp chân trong, TK và TM Đầu trong bụng chân (cắt) Thần kinh mác chung Đầu ngoài cơ bụng chân (cắt) TK, TM, ĐM bắp chân ngoài Tĩnh mạch hiển bé và thần kinh bì bắp chân được vén sang bên Bám cơ bụng chân (cắt) Cơ dép Hình 5. Bóc tách vạt cơ bụng chân. Cơ có kiểu cấp máu loại I (cơ trong được cấp máu bởi động mạch bắp chân trong và cơ ngoài được cấp máu bởi động mạch bắp chân ngoài) và giúp che phủ tầng trên mặt xương chày, vùng đùi trên xương bánh chè và vùng gối."
-          },
-          {
-            "type": "paragraph",
-            "text": "các cấu trúc mạch máuthần kinh, đặc biệt là thần kinh hiển và thần kinh bắp chân nằm nông hơn. Ở một phần ba gần, mặt trong của đầu trong dễ dàng được tách khỏi cơ dép. Việc bóc tách bắt đầu từ bờ trong cơ bụng chân và có thể dễ dàng nhận thấy cơ gan chân (plantaris) nằm dưới cơ bụng chân và phía trên cơ dép. Xác định đường đan cơ ở đường giữa, và bằng bóc tách ngón tay, tách cơ dép nằm dưới khỏi cơ bụng chân ở cả phía gần và phía xa. Sau đó tách sắc đường đan cơgân. Ở đầu xa, lớp gân dày được bóc tách sắc khỏi phần gân gót còn lại. Việc cắt ngang nguyên ủy của cơ giúp tăng độ di động tự do. Nếu tạo đường hầm qua vùng cẳng chân gần phía ngoài, cần cẩn thận để không làm tổn thương thần kinh mác sâu (deep peroneal nerve)."
+            "text": "Kẻ một đường cách bờ trong xương chày 2 cm về phía trong hoặc dọc theo đường giữa sau cẳng chân. Nếu chỉ sử dụng cơ đơn thuần, đường rạch dọc đường giữa sau giúp tiếp cận rất tốt cả hai đầu cơ. Trong quá trình bóc tách, cần chú ý bảo vệ ĐM bắp chân trong, TK và TM Đầu trong bụng chân (cắt) Thần kinh mác chung Đầu ngoài cơ bụng chân (cắt) TK, TM, ĐM bắp chân ngoài Tĩnh mạch hiển bé và thần kinh bì bắp chân được vén sang bên Bám cơ bụng chân (cắt) Cơ dép Hình 5. Bóc tách vạt cơ bụng chân. Cơ có kiểu cấp máu loại I (cơ trong được cấp máu bởi động mạch bắp chân trong và cơ ngoài được cấp máu bởi động mạch bắp chân ngoài) và giúp che phủ tầng trên mặt xương chày, vùng đùi trên xương bánh chè và vùng gối các cấu trúc mạch máuthần kinh, đặc biệt là thần kinh hiển và thần kinh bắp chân nằm nông hơn. Ở một phần ba gần, mặt trong của đầu trong dễ dàng được tách khỏi cơ dép. Việc bóc tách bắt đầu từ bờ trong cơ bụng chân và có thể dễ dàng nhận thấy cơ gan chân (plantaris) nằm dưới cơ bụng chân và phía trên cơ dép. Xác định đường đan cơ ở đường giữa, và bằng bóc tách ngón tay, tách cơ dép nằm dưới khỏi cơ bụng chân ở cả phía gần và phía xa. Sau đó tách sắc đường đan cơgân. Ở đầu xa, lớp gân dày được bóc tách sắc khỏi phần gân gót còn lại. Việc cắt ngang nguyên ủy của cơ giúp tăng độ di động tự do. Nếu tạo đường hầm qua vùng cẳng chân gần phía ngoài, cần cẩn thận để không làm tổn thương thần kinh mác sâu (deep peroneal nerve)."
           },
           {
             "type": "paragraph",
@@ -3358,11 +3298,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "PHẦN I Hình 5. Vạt SCIP chỉ được nuôi dưỡng bởi một nhánh xuyên của hệ thống mũ chậu nông. Một diện tích da lớn từ vùng bẹn có thể được cấp máu đầy đủ chỉ bởi một nhánh xuyên duy nhất."
-          },
-          {
-            "type": "paragraph",
-            "text": "và các tĩnh mạch tùy hành từ động mạch và tĩnh mạch đùi nông (superficial femoral artery and vein) tại đỉnh tam giác đùi (Hình 5.19). Phạm vi che phủ mở rộng đến vùng bụng, bẹn và tầng sinh môn. Tĩnh mạch hiển (saphenous vein) có thể được lấy kèm theo vạt để cải thiện dẫn lưu tĩnh mạch. Chi phối cảm giác đến từ thần kinh bì đùi trước trong (L2–3). Khi vạt lấy lệch về phía trước hơn, nó được gọi là vạt đùi trước trong (anteromedial thigh flap) và dựa trên một nhánh của động mạch mũ đùi ngoài xuất phát từ bờ ngoài cơ may. Các cuống phụ được đóng góp bởi những mạch xuyên cơ–da của cơ may và cơ thon (gracilis muscle). Khi vạt được dời lên phía gần về vùng bẹn, có thể tìm thấy một nhánh xuyên từ cơ thon xuất phát từ mạch đùi sâu (profunda femoris vessel) hoặc mạch mũ đùi trong. Tất cả các vạt này đều có thể được bóc tách dưới dạng vạt dựa trên nhánh xuyên và được đặt tên tương ứng là vạt nhánh xuyên đùi trong, vạt nhánh xuyên đùi trước trong và vạt nhánh xuyên cơ thon (nhánh xuyên động mạch mũ đùi trong).115– Đối với vạt vách–da đùi trong, cuống mạch chủ đạo thường nằm tại đỉnh tam giác đùi, cách dây chằng bẹn khoảng 6–8 cm về phía dưới và được giới hạn ở phía trong bởi cơ khép dài (adductor longus) và ở phía ngoài bởi cơ may. Đường rạch phía gần được thực hiện để tìm các mạch máu tại đỉnh tam giác đùi. Phần còn lại của vạt sau đó được rạch và bóc tách dưới cân."
+            "text": "PHẦN I Hình 5. Vạt SCIP chỉ được nuôi dưỡng bởi một nhánh xuyên của hệ thống mũ chậu nông. Một diện tích da lớn từ vùng bẹn có thể được cấp máu đầy đủ chỉ bởi một nhánh xuyên duy nhất và các tĩnh mạch tùy hành từ động mạch và tĩnh mạch đùi nông (superficial femoral artery and vein) tại đỉnh tam giác đùi (Hình 5.19). Phạm vi che phủ mở rộng đến vùng bụng, bẹn và tầng sinh môn. Tĩnh mạch hiển (saphenous vein) có thể được lấy kèm theo vạt để cải thiện dẫn lưu tĩnh mạch. Chi phối cảm giác đến từ thần kinh bì đùi trước trong (L2–3). Khi vạt lấy lệch về phía trước hơn, nó được gọi là vạt đùi trước trong (anteromedial thigh flap) và dựa trên một nhánh của động mạch mũ đùi ngoài xuất phát từ bờ ngoài cơ may. Các cuống phụ được đóng góp bởi những mạch xuyên cơ–da của cơ may và cơ thon (gracilis muscle). Khi vạt được dời lên phía gần về vùng bẹn, có thể tìm thấy một nhánh xuyên từ cơ thon xuất phát từ mạch đùi sâu (profunda femoris vessel) hoặc mạch mũ đùi trong. Tất cả các vạt này đều có thể được bóc tách dưới dạng vạt dựa trên nhánh xuyên và được đặt tên tương ứng là vạt nhánh xuyên đùi trong, vạt nhánh xuyên đùi trước trong và vạt nhánh xuyên cơ thon (nhánh xuyên động mạch mũ đùi trong).115– Đối với vạt vách–da đùi trong, cuống mạch chủ đạo thường nằm tại đỉnh tam giác đùi, cách dây chằng bẹn khoảng 6–8 cm về phía dưới và được giới hạn ở phía trong bởi cơ khép dài (adductor longus) và ở phía ngoài bởi cơ may. Đường rạch phía gần được thực hiện để tìm các mạch máu tại đỉnh tam giác đùi. Phần còn lại của vạt sau đó được rạch và bóc tách dưới cân."
           },
           {
             "type": "paragraph",
@@ -3393,7 +3329,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "ngoài của xương bánh chè. Các nhánh xuyên được xác định bằng siêu âm Doppler gần trung điểm của đường này. Theo kinh nghiệm lâm sàng của chúng tôi, khoảng 90% các nhánh xuyên nằm trong vòng tròn đường kính 3 cm vẽ tại trung điểm của đường thẳng. Vạt da được thiết kế bao gồm nhánh xuyên và sau đó được bóc tách từ bờ trong. Vạt có thể lớn tới 35 × 25 cm chỉ dựa trên một nhánh xuyên duy nhất. Đường rạch đi qua cân sâu và vạt được bóc tách dưới cân cho đến khi tới vách gian cơ giữa cơ thẳng đùi và cơ rộng ngoài. Hiện nay, với hiểu biết sâu rộng hơn về giải phẫu vạt xuyên, các vạt có thể dễ dàng được bóc tách trên cân, chỉ lấy theo một vòng cân nhỏ. Tại thời điểm đó, nhánh xuống của động mạch mũ đùi ngoài được thám sát cùng với nhánh xuyên cấp máu cho vạt da. Vạt có thể được lấy dưới dạng vạt xuyên chỉ gồm nhánh xuyên cấp máu cho da, hoặc kết hợp với cơ rộng ngoài thành vạt cơ–da."
+            "text": "Ngoài của xương bánh chè. Các nhánh xuyên được xác định bằng siêu âm Doppler gần trung điểm của đường này. Theo kinh nghiệm lâm sàng của chúng tôi, khoảng 90% các nhánh xuyên nằm trong vòng tròn đường kính 3 cm vẽ tại trung điểm của đường thẳng. Vạt da được thiết kế bao gồm nhánh xuyên và sau đó được bóc tách từ bờ trong. Vạt có thể lớn tới 35 × 25 cm chỉ dựa trên một nhánh xuyên duy nhất. Đường rạch đi qua cân sâu và vạt được bóc tách dưới cân cho đến khi tới vách gian cơ giữa cơ thẳng đùi và cơ rộng ngoài. Hiện nay, với hiểu biết sâu rộng hơn về giải phẫu vạt xuyên, các vạt có thể dễ dàng được bóc tách trên cân, chỉ lấy theo một vòng cân nhỏ. Tại thời điểm đó, nhánh xuống của động mạch mũ đùi ngoài được thám sát cùng với nhánh xuyên cấp máu cho vạt da. Vạt có thể được lấy dưới dạng vạt xuyên chỉ gồm nhánh xuyên cấp máu cho da, hoặc kết hợp với cơ rộng ngoài thành vạt cơ–da."
           },
           {
             "type": "paragraph",
@@ -3417,7 +3353,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "đã được báo cáo, kích thước vạt dưới 255 cm2 trong vùng cấp máu của nó sẽ an toàn tránh được hoại tử một phần. Đường rạch được thực hiện từ bờ trước trong của vạt giúp xác định bờ trước của cơ lưng rộng. Phẫu tích được tiến hành giữa lớp mỡ và cân sâu (deep fascia) phủ trên cơ. Mặt phẳng này dễ phẫu tích vì nằm trong lớp mô liên kết lỏng lẻo. Trong khi phẫu tích tìm nhánh xuyên, cần thận trọng khi phẫu tích phần gần vì các nhánh da trực tiếp hoặc các nhánh xuyên sát bờ trước rất dễ bị bỏ sót. Sau khi xác định được nhánh xuyên phù hợp, có thể thiết kế vạt tương ứng với khuyết hổng và cuống mạch. Có thể tách riêng nhánh xuyên hoặc lấy kèm một vòng cơ xuống tới cuống mạch chính. Tổng chiều dài cuống mạch phụ thuộc vào vị trí nhánh xuyên và đoạn đi trong cơ của cuống mạch. Chiều dài cuống mạch có thể đạt tới 14–18 cm (Hình 5.24)."
+            "text": "Đã được báo cáo, kích thước vạt dưới 255 cm2 trong vùng cấp máu của nó sẽ an toàn tránh được hoại tử một phần. Đường rạch được thực hiện từ bờ trước trong của vạt giúp xác định bờ trước của cơ lưng rộng. Phẫu tích được tiến hành giữa lớp mỡ và cân sâu (deep fascia) phủ trên cơ. Mặt phẳng này dễ phẫu tích vì nằm trong lớp mô liên kết lỏng lẻo. Trong khi phẫu tích tìm nhánh xuyên, cần thận trọng khi phẫu tích phần gần vì các nhánh da trực tiếp hoặc các nhánh xuyên sát bờ trước rất dễ bị bỏ sót. Sau khi xác định được nhánh xuyên phù hợp, có thể thiết kế vạt tương ứng với khuyết hổng và cuống mạch. Có thể tách riêng nhánh xuyên hoặc lấy kèm một vòng cơ xuống tới cuống mạch chính. Tổng chiều dài cuống mạch phụ thuộc vào vị trí nhánh xuyên và đoạn đi trong cơ của cuống mạch. Chiều dài cuống mạch có thể đạt tới 14–18 cm (Hình 5.24)."
           },
           {
             "type": "paragraph",
@@ -3429,7 +3365,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "nào đó, nhưng mỗi vùng vẫn giữ nguồn cấp máu độc lập. Vạt dạng khảm được định nghĩa là nhiều vùng vạt, mỗi vùng có nguồn cấp máu độc lập và không có bất kỳ sự liên kết thực thể nào, ngoại trừ việc được nối với nhau qua một mạch nguồn chung (Hình 5.26). Cơ thon Nhánh xuống ĐM mũ đùi ngoài Cơ rộng ngoài Đùi trước ngoài vạt xuyên Hình 5. Vạt dạng khảm được định nghĩa là nhiều vùng vạt, mỗi vùng có nguồn cấp máu độc lập và không có bất kỳ sự liên kết thực thể nào ngoại trừ việc được nối với nhau qua một mạch nguồn chung. Hình minh họa ví dụ về tái tạo chi phức tạp bằng cách tiếp cận dạng khảm."
+            "text": "Nào đó, nhưng mỗi vùng vẫn giữ nguồn cấp máu độc lập. Vạt dạng khảm được định nghĩa là nhiều vùng vạt, mỗi vùng có nguồn cấp máu độc lập và không có bất kỳ sự liên kết thực thể nào, ngoại trừ việc được nối với nhau qua một mạch nguồn chung (Hình 5.26). Cơ thon Nhánh xuống ĐM mũ đùi ngoài Cơ rộng ngoài Đùi trước ngoài vạt xuyên Hình 5. Vạt dạng khảm được định nghĩa là nhiều vùng vạt, mỗi vùng có nguồn cấp máu độc lập và không có bất kỳ sự liên kết thực thể nào ngoại trừ việc được nối với nhau qua một mạch nguồn chung. Hình minh họa ví dụ về tái tạo chi phức tạp bằng cách tiếp cận dạng khảm."
           },
           {
             "type": "paragraph",
@@ -3441,7 +3377,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "này. Khi có nhịp đập rõ trên động mạch xuyên, nó có thể được sử dụng thành công làm mạch nhận để nuôi một vạt có kích thước đáng kể. Cách tiếp cận này giúp tăng thêm sự lựa chọn các cuống mạch nhận. Bằng cách sử dụng phương pháp nối nhánh xuyên với nhánh xuyên, thời gian bộc lộ mạch nhận sẽ ít hơn, nâng vạt chỉ cần lấy một đoạn ngắn cuống nhánh xuyên, giảm thiểu nguy cơ tổn thương mạch máu lớn hoặc có thể tận dụng tuần hoàn bàng hệ khi không có dòng chảy rõ rệt của các mạch lớn mà vẫn đạt tỷ lệ sống vạt chấp nhận được (Hình 5.27). Hơn nữa, cần có thêm các nghiên cứu về sinh lý và giải phẫu để đánh giá phạm vi ứng dụng."
+            "text": "Này. Khi có nhịp đập rõ trên động mạch xuyên, nó có thể được sử dụng thành công làm mạch nhận để nuôi một vạt có kích thước đáng kể. Cách tiếp cận này giúp tăng thêm sự lựa chọn các cuống mạch nhận. Bằng cách sử dụng phương pháp nối nhánh xuyên với nhánh xuyên, thời gian bộc lộ mạch nhận sẽ ít hơn, nâng vạt chỉ cần lấy một đoạn ngắn cuống nhánh xuyên, giảm thiểu nguy cơ tổn thương mạch máu lớn hoặc có thể tận dụng tuần hoàn bàng hệ khi không có dòng chảy rõ rệt của các mạch lớn mà vẫn đạt tỷ lệ sống vạt chấp nhận được (Hình 5.27). Hơn nữa, cần có thêm các nghiên cứu về sinh lý và giải phẫu để đánh giá phạm vi ứng dụng."
           },
           {
             "type": "paragraph",
@@ -3512,7 +3448,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "gặp phải khi điều trị bệnh nhân có khuyết hổng xương. Tổn thương bộ xương chi và bộ xương trục thường gặp tại hầu hết các trung tâm y khoa lớn. Cả phẫu thuật viên tạo hình và phẫu thuật viên chấn thương chỉnh hình đều thường xuyên được huy động để điều trị những bệnh nhân phức tạp này. Những bệnh nhân này được chăm sóc tốt nhất bằng phương pháp “chỉnh hình–tạo hình” (orthoplastic) trong môi trường đa chuyên khoa. Sự phát triển của phương pháp chỉnh hình–tạo hình trong bảo tồn chi đòi hỏi sự tham gia của nhiều chuyên ngành khác nhau. Trong mô hình đa chuyên khoa này, phẫu thuật viên chỉnh hình và tạo hình cần được hỗ trợ bởi kỹ thuật viên dụng cụ chỉnh hình, chuyên viên vật lý trị liệu, phẫu thuật viên mạch máu, bác sĩ truyền nhiễm, bác sĩ chẩn đoán hình ảnh cơ xương khớp và đội ngũ điều dưỡng am hiểu về bệnh nhân trải qua tái tạo chi, tái tạo xương và giai đoạn hồi phục."
+            "text": "Gặp phải khi điều trị bệnh nhân có khuyết hổng xương. Tổn thương bộ xương chi và bộ xương trục thường gặp tại hầu hết các trung tâm y khoa lớn. Cả phẫu thuật viên tạo hình và phẫu thuật viên chấn thương chỉnh hình đều thường xuyên được huy động để điều trị những bệnh nhân phức tạp này. Những bệnh nhân này được chăm sóc tốt nhất bằng phương pháp “chỉnh hình–tạo hình” (orthoplastic) trong môi trường đa chuyên khoa. Sự phát triển của phương pháp chỉnh hình–tạo hình trong bảo tồn chi đòi hỏi sự tham gia của nhiều chuyên ngành khác nhau. Trong mô hình đa chuyên khoa này, phẫu thuật viên chỉnh hình và tạo hình cần được hỗ trợ bởi kỹ thuật viên dụng cụ chỉnh hình, chuyên viên vật lý trị liệu, phẫu thuật viên mạch máu, bác sĩ truyền nhiễm, bác sĩ chẩn đoán hình ảnh cơ xương khớp và đội ngũ điều dưỡng am hiểu về bệnh nhân trải qua tái tạo chi, tái tạo xương và giai đoạn hồi phục."
           },
           {
             "type": "paragraph",
@@ -3536,11 +3472,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Kỹ thuật Masquelet đã được sử dụng thành công cho các khuyết hổng xương đoạn chêm lớn hơn 5 cm."
-          },
-          {
-            "type": "paragraph",
-            "text": "với mảnh ghép tự thân không có cuống mạch (nonvascularized autograft). Nguyên tắc tái tạo bằng kỹ thuật Masquelet bắt đầu từ các nguyên lý cơ bản của chuẩn bị vết thương: cắt lọc làm sạch vết thương triệt để các mô mất sức sống và xác định rõ khuyết hổng đoạn thân xương (intercalary defect). Nếu có khuyết hổng mô mềm đi kèm, tiến hành tái tạo bằng vạt nhằm phục hồi lớp phủ mô mềm để tạo điều kiện tái tạo mô mềm vĩnh viễn. Sau đó đặt miếng đệm polymethyl methacrylate vào khuyết hổng. Thì hai được thực hiện sau 6–8 tuần khi lấy bỏ miếng đệm và giữ lại lớp màng sinh học (induced membrane) do miếng đệm kích thích tạo thành."
+            "text": "Kỹ thuật Masquelet đã được sử dụng thành công cho các khuyết hổng xương đoạn chêm lớn hơn 5 cm với mảnh ghép tự thân không có cuống mạch (nonvascularized autograft). Nguyên tắc tái tạo bằng kỹ thuật Masquelet bắt đầu từ các nguyên lý cơ bản của chuẩn bị vết thương: cắt lọc làm sạch vết thương triệt để các mô mất sức sống và xác định rõ khuyết hổng đoạn thân xương (intercalary defect). Nếu có khuyết hổng mô mềm đi kèm, tiến hành tái tạo bằng vạt nhằm phục hồi lớp phủ mô mềm để tạo điều kiện tái tạo mô mềm vĩnh viễn. Sau đó đặt miếng đệm polymethyl methacrylate vào khuyết hổng. Thì hai được thực hiện sau 6–8 tuần khi lấy bỏ miếng đệm và giữ lại lớp màng sinh học (induced membrane) do miếng đệm kích thích tạo thành."
           },
           {
             "type": "paragraph",
@@ -3575,7 +3507,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "ngoại vi. Xương mác rất phù hợp để sử dụng làm mảnh ghép xương có cuống mạch tự do nhờ khả năng cung cấp nguồn xương dồi dào, chiều dài đoạn ghép có cuống mạch lớn và tỷ lệ biến chứng vùng cho chấp nhận được. Có thể lấy tới 26 cm xương vỏ có cuống mạch từ xương mác ở người trưởng thành điển hình. Xương mác có hình tam giác và chủ yếu là xương vỏ với thành phần tủy xương nhỏ. Những đặc điểm giải phẫu này giúp xương chịu được ứng suất góc và xoay, đồng thời tái cấu trúc theo chế độ tì đè tăng dần trong giai đoạn hậu phẫu đối với các khuyết hổng đoạn thân xương."
+            "text": "Ngoại vi. Xương mác rất phù hợp để sử dụng làm mảnh ghép xương có cuống mạch tự do nhờ khả năng cung cấp nguồn xương dồi dào, chiều dài đoạn ghép có cuống mạch lớn và tỷ lệ biến chứng vùng cho chấp nhận được. Có thể lấy tới 26 cm xương vỏ có cuống mạch từ xương mác ở người trưởng thành điển hình. Xương mác có hình tam giác và chủ yếu là xương vỏ với thành phần tủy xương nhỏ. Những đặc điểm giải phẫu này giúp xương chịu được ứng suất góc và xoay, đồng thời tái cấu trúc theo chế độ tì đè tăng dần trong giai đoạn hậu phẫu đối với các khuyết hổng đoạn thân xương."
           },
           {
             "type": "paragraph",
@@ -3591,7 +3523,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "màng xương và cần bảo tồn 6 cm đầu xa xương mác ở người trưởng thành nhằm duy trì độ vững cổ chân. Nếu có nghi ngờ về độ vững cổ chân sau khi lấy xương mác, cần đặt vít liên chàymác (syndesmotic screw) để tăng cường độ vững khớp cổ chân."
+            "text": "Màng xương và cần bảo tồn 6 cm đầu xa xương mác ở người trưởng thành nhằm duy trì độ vững cổ chân. Nếu có nghi ngờ về độ vững cổ chân sau khi lấy xương mác, cần đặt vít liên chàymác (syndesmotic screw) để tăng cường độ vững khớp cổ chân."
           },
           {
             "type": "paragraph",
@@ -3650,7 +3582,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "mảnh ghép xương có cuống mạch tự do khi khuyết hổng đáp ứng tiêu chuẩn cần chuyển xương có cuống mạch tự do. Hệ thống phân loại này là một khung tham chiếu hữu ích để phân tầng điều trị cho những bệnh nhân cần phương pháp Ilizarov và tái tạo mô mềm. Việc đặt khung Ilizarov và tái tạo mô mềm có thể được thực hiện theo thì. Ở những bệnh nhân có nền vết thương bất lợi hoặc không đạt yêu cầu kèm nhiễm trùng tồn dư, có thể đặt miếng đệm kháng sinh (antibiotic spacer) vào khuyết hổng xương tại thời điểm cắt lọc làm sạch vết thương và tái tạo mô mềm. Cố định tạm thời ban đầu được thực hiện bằng khung cố định ngoài, tiếp theo là đặt miếng đệm methylmethacrylate tẩm kháng sinh, rồi che phủ mô mềm vĩnh viễn. Điều này giúp tạo ra lớp vỏ mô mềm ổn định tại thời điểm đặt khung Ilizarov."
+            "text": "Mảnh ghép xương có cuống mạch tự do khi khuyết hổng đáp ứng tiêu chuẩn cần chuyển xương có cuống mạch tự do. Hệ thống phân loại này là một khung tham chiếu hữu ích để phân tầng điều trị cho những bệnh nhân cần phương pháp Ilizarov và tái tạo mô mềm. Việc đặt khung Ilizarov và tái tạo mô mềm có thể được thực hiện theo thì. Ở những bệnh nhân có nền vết thương bất lợi hoặc không đạt yêu cầu kèm nhiễm trùng tồn dư, có thể đặt miếng đệm kháng sinh (antibiotic spacer) vào khuyết hổng xương tại thời điểm cắt lọc làm sạch vết thương và tái tạo mô mềm. Cố định tạm thời ban đầu được thực hiện bằng khung cố định ngoài, tiếp theo là đặt miếng đệm methylmethacrylate tẩm kháng sinh, rồi che phủ mô mềm vĩnh viễn. Điều này giúp tạo ra lớp vỏ mô mềm ổn định tại thời điểm đặt khung Ilizarov."
           },
           {
             "type": "paragraph",
@@ -3662,7 +3594,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "thông qua việc sử dụng cấu trúc lục giác (hexapod construct) và các thuật toán máy tính tinh vi để điều chỉnh biến dạng nền mà không cần thay đổi khung, như đối với khung Ilizarov tiêu chuẩn. Ngoài ra, khung không gian cho phép tỳ đè sớm và tập tầm vận động sớm, điều này có thể giúp cải thiện tỷ lệ liền xương."
+            "text": "Thông qua việc sử dụng cấu trúc lục giác (hexapod construct) và các thuật toán máy tính tinh vi để điều chỉnh biến dạng nền mà không cần thay đổi khung, như đối với khung Ilizarov tiêu chuẩn. Ngoài ra, khung không gian cho phép tỳ đè sớm và tập tầm vận động sớm, điều này có thể giúp cải thiện tỷ lệ liền xương."
           },
           {
             "type": "subheading",
@@ -3682,11 +3614,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Kỹ thuật Capanna (Capanna technique) tận dụng ưu điểm của cả xương ghép đồng loại và tái tạo xương có cuống mạch tự do đối với thân xương đùi.,90– 94 Xương ghép đồng loại đoạn thân xương mang lại sự ổn định ban đầu Hình 7. Hình Xquang ca tái tạo thân xương đùi bằng xương ghép đồng loại thất bại. Bệnh nhân xuất hiện đường rò chảy dịch và gãy dụng cụ kết hợp xương buộc phải tháo bỏ xương ghép đồng loại. Sau đó bệnh nhân được tái tạo bằng vạt xương mác có cuống mạch."
-          },
-          {
-            "type": "paragraph",
-            "text": "và độ bền cơ học, trong khi xương có cuống mạch tự do cho phép tích hợp, tạo khả năng tái cấu trúc xương, duy trì sức sống lâu dài của cấu trúc ghép và liền xương. Kỹ thuật này bao gồm việc cắt xương ghép đồng loại vỏ xương theo đúng kích thước của khuyết hổng xương. Sau đó mở rộng ống tủy của mảnh ghép đồng loại để thuận tiện đặt mảnh ghép xương mác tự do vào trong ống tủy. Thông thường, hai đầu xương mác tự do được để dài hơn mảnh ghép đồng loại để chồng lên đầu gần và đầu xa của đoạn xương. Một rãnh hoặc máng được cắt trong mảnh ghép đồng loại để đặt cuống mạch và tạo thuận lợi cho việc nối vi phẫu. Phương pháp này có thể dùng để tái tạo khuyết hổng của xương đùi, xương chày và xương cánh tay. Nó có thể được áp dụng ngay sau cắt bỏ khối u hoặc trì hoãn trong trường hợp khớp giả của mảnh ghép đồng loại đã đặt trước đó. Đối với bệnh nhân phẫu thuật cắt sarcoma và tái tạo tức thì, xương ghép đồng loại sẽ mang lại độ vững cơ học và cho phép đi lại sớm mà không cần chờ đợi thời gian phì đại của mảnh ghép xương mác tự do."
+            "text": "Kỹ thuật Capanna (Capanna technique) tận dụng ưu điểm của cả xương ghép đồng loại và tái tạo xương có cuống mạch tự do đối với thân xương đùi.,90– 94 Xương ghép đồng loại đoạn thân xương mang lại sự ổn định ban đầu Hình 7. Hình Xquang ca tái tạo thân xương đùi bằng xương ghép đồng loại thất bại. Bệnh nhân xuất hiện đường rò chảy dịch và gãy dụng cụ kết hợp xương buộc phải tháo bỏ xương ghép đồng loại. Sau đó bệnh nhân được tái tạo bằng vạt xương mác có cuống mạch và độ bền cơ học, trong khi xương có cuống mạch tự do cho phép tích hợp, tạo khả năng tái cấu trúc xương, duy trì sức sống lâu dài của cấu trúc ghép và liền xương. Kỹ thuật này bao gồm việc cắt xương ghép đồng loại vỏ xương theo đúng kích thước của khuyết hổng xương. Sau đó mở rộng ống tủy của mảnh ghép đồng loại để thuận tiện đặt mảnh ghép xương mác tự do vào trong ống tủy. Thông thường, hai đầu xương mác tự do được để dài hơn mảnh ghép đồng loại để chồng lên đầu gần và đầu xa của đoạn xương. Một rãnh hoặc máng được cắt trong mảnh ghép đồng loại để đặt cuống mạch và tạo thuận lợi cho việc nối vi phẫu. Phương pháp này có thể dùng để tái tạo khuyết hổng của xương đùi, xương chày và xương cánh tay. Nó có thể được áp dụng ngay sau cắt bỏ khối u hoặc trì hoãn trong trường hợp khớp giả của mảnh ghép đồng loại đã đặt trước đó. Đối với bệnh nhân phẫu thuật cắt sarcoma và tái tạo tức thì, xương ghép đồng loại sẽ mang lại độ vững cơ học và cho phép đi lại sớm mà không cần chờ đợi thời gian phì đại của mảnh ghép xương mác tự do."
           },
           {
             "type": "paragraph",
@@ -3694,7 +3622,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "mảnh ghép đồng loại mà không tăng thêm khối lượng và không cần chỉnh sửa mảnh ghép để thuận lợi cho miệng nối vi phẫu."
+            "text": "Mảnh ghép đồng loại mà không tăng thêm khối lượng và không cần chỉnh sửa mảnh ghép để thuận lợi cho miệng nối vi phẫu."
           },
           {
             "type": "paragraph",
@@ -3757,7 +3685,7 @@ window.BOOK_CHAPTERS = [
         "blocks": [
           {
             "type": "paragraph",
-            "text": "quaytrụ dưới (distal radioulnar joint) được thẳng trục. Trong quá trình tái tạo, mảnh ghép xương mác được đặt tạm thời vào vị trí cuối cùng dự kiến và chụp Xquang với cổ tay ở tư thế trung tính. Điều này cho phép kiểm chứng vị trí giải phẫu phù hợp của xương mác cũng như chiều dài cẳng tay, độ chênh trụ (ulnar variance) và sự tương hợp của khớp quaytrụ dưới. Các miệng nối vi phẫu được thực hiện vào động mạch cánh tay đoạn xa theo kiểu tậnbên (end-toside) hoặc vào động mạch quay hay động mạch trụ, lý tưởng nhất là theo kiểu tậnbên để bảo tồn tối đa dòng máu xuống phần xa chi thể. Các miệng nối tĩnh mạch được thực hiện vào các tĩnh mạch tùy hành (venous comitants) tương ứng hoặc vào tĩnh mạch dưới da."
+            "text": "Quaytrụ dưới (distal radioulnar joint) được thẳng trục. Trong quá trình tái tạo, mảnh ghép xương mác được đặt tạm thời vào vị trí cuối cùng dự kiến và chụp Xquang với cổ tay ở tư thế trung tính. Điều này cho phép kiểm chứng vị trí giải phẫu phù hợp của xương mác cũng như chiều dài cẳng tay, độ chênh trụ (ulnar variance) và sự tương hợp của khớp quaytrụ dưới. Các miệng nối vi phẫu được thực hiện vào động mạch cánh tay đoạn xa theo kiểu tậnbên (end-toside) hoặc vào động mạch quay hay động mạch trụ, lý tưởng nhất là theo kiểu tậnbên để bảo tồn tối đa dòng máu xuống phần xa chi thể. Các miệng nối tĩnh mạch được thực hiện vào các tĩnh mạch tùy hành (venous comitants) tương ứng hoặc vào tĩnh mạch dưới da."
           },
           {
             "type": "paragraph",
@@ -3769,7 +3697,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "hiện có cho thấy biên độ vận động sấp và ngửa chủ động bị giảm. Xương đùi Các khuyết hổng khung xương ở thân xương đùi (femoral shaft) thường phát sinh từ cắt bỏ khối u, mất đoạn do chấn thương, viêm tủy xương mạn tính, thất bại mảnh ghép đồng loại, khớp giả nhiễm trùng và các bất thường bẩm sinh. Xương đùi là xương dài nhất trong cơ thể người và chịu tải trọng dọc trục (axial loading) rất lớn do vị trí trong bộ xương cũng như các ứng suất góc xoay (rotational angular stresses) đáng kể. Các nguyên tắc tái tạo xương như đã trình bày ở trên được áp dụng cho những vấn đề lâm sàng gặp phải."
+            "text": "Hiện có cho thấy biên độ vận động sấp và ngửa chủ động bị giảm. Xương đùi Các khuyết hổng khung xương ở thân xương đùi (femoral shaft) thường phát sinh từ cắt bỏ khối u, mất đoạn do chấn thương, viêm tủy xương mạn tính, thất bại mảnh ghép đồng loại, khớp giả nhiễm trùng và các bất thường bẩm sinh. Xương đùi là xương dài nhất trong cơ thể người và chịu tải trọng dọc trục (axial loading) rất lớn do vị trí trong bộ xương cũng như các ứng suất góc xoay (rotational angular stresses) đáng kể. Các nguyên tắc tái tạo xương như đã trình bày ở trên được áp dụng cho những vấn đề lâm sàng gặp phải."
           },
           {
             "type": "paragraph",
@@ -3805,7 +3733,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "đa số các bệnh nhân này cần tái tạo mô mềm bổ sung dưới dạng vạt mô mềm tự do hoặc có cuống trước hoặc sau phẫu thuật bên cạnh việc tái tạo thân xương chày. Ngoài ra, hai trong số các bệnh nhân này cần ghép xương xốp. Kể từ đó, tái tạo vi phẫu đã phát triển và trở thành phương thức đáng tin cậy để tái tạo thân xương chày."
+            "text": "Đa số các bệnh nhân này cần tái tạo mô mềm bổ sung dưới dạng vạt mô mềm tự do hoặc có cuống trước hoặc sau phẫu thuật bên cạnh việc tái tạo thân xương chày. Ngoài ra, hai trong số các bệnh nhân này cần ghép xương xốp. Kể từ đó, tái tạo vi phẫu đã phát triển và trở thành phương thức đáng tin cậy để tái tạo thân xương chày."
           },
           {
             "type": "paragraph",
@@ -3825,7 +3753,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "nhiều lựa chọn khả dụng cho ghép xương có cuống mạch. Có thể sử dụng mảnh ghép xương sườn có cuống mạch và xoay trên cuống mạch để hỗ trợ tái tạo có cuống mạch cho cột sống ngực. Tuy nhiên, phương pháp này bị giới hạn bởi chiều dài cuống mạch và vị trí gần khung xương lồng ngực. Trong đa số trường hợp cần ghép xương tự do có cuống mạch, và phần lớn các ca này được điều trị hiệu quả bằng mảnh ghép xương mác tự do có cuống mạch (Hình 7.9). Các mạch máu đến và dẫn lưu ở vùng cổ là những mạch thường dùng trong tái tạo vi phẫu đầu mặt cổ, bao gồm các nhánh mạch từ động mạch cảnh ngoài cũng như tĩnh mạch cảnh trong để dẫn lưu tĩnh mạch. Đối với khuyết vùng ngực, ngực-thắt lưng cũng như thắt lưng, có thể sử dụng động mạch và tĩnh mạch gian sườn đoạn tương ứng làm mạch máu nhận. Có thể thực hiện miệng nối tậntận (endtoend anastomoses) với các mạch máu nhận của mảnh ghép xương có cuống mạch. Tuy nhiên, nếu không có mạch gian sườn phù hợp cho dòng máu đến, có thể thực hiện miệng nối tậnbên (endto-side anastomosis) vào động mạch chủ bằng dụng cụ đục lỗ động mạch chủ thường dùng trong phẫu thuật tim, hoặc nối tậnbên vào các mạch máu chậu nếu cần tái tạo cột sống thắt lưng hoặc khung chậu (Hình Việc sử dụng tái tạo xương tự do có cuống mạch cho khuyết cột sống là một phẫu thuật tạo hình tương đối ít gặp. Đa số báo cáo trong y văn là các loạt ca nhỏ hoặc bài viết mô tả kỹ thuật và còn thiếu dữ liệu kết quả dài hạn. Loạt ca công bố lớn nhất gồm 12 bệnh nhân được ghép xương mác tự do có cuống mạch sau cắt bỏ nhiều tầng cột sống. Hai trong số các bệnh nhân này được tái tạo xương mác tự do hai bên đồng thời sau khi cắt một hoặc nhiều thân đốt sống hoặc cắt một phần hay toàn bộ xương cùng. Thành công được đánh giá dựa trên sự liền xương giữa xương mác và xương nguyên thủy."
+            "text": "Nhiều lựa chọn khả dụng cho ghép xương có cuống mạch. Có thể sử dụng mảnh ghép xương sườn có cuống mạch và xoay trên cuống mạch để hỗ trợ tái tạo có cuống mạch cho cột sống ngực. Tuy nhiên, phương pháp này bị giới hạn bởi chiều dài cuống mạch và vị trí gần khung xương lồng ngực. Trong đa số trường hợp cần ghép xương tự do có cuống mạch, và phần lớn các ca này được điều trị hiệu quả bằng mảnh ghép xương mác tự do có cuống mạch (Hình 7.9). Các mạch máu đến và dẫn lưu ở vùng cổ là những mạch thường dùng trong tái tạo vi phẫu đầu mặt cổ, bao gồm các nhánh mạch từ động mạch cảnh ngoài cũng như tĩnh mạch cảnh trong để dẫn lưu tĩnh mạch. Đối với khuyết vùng ngực, ngực-thắt lưng cũng như thắt lưng, có thể sử dụng động mạch và tĩnh mạch gian sườn đoạn tương ứng làm mạch máu nhận. Có thể thực hiện miệng nối tậntận (endtoend anastomoses) với các mạch máu nhận của mảnh ghép xương có cuống mạch. Tuy nhiên, nếu không có mạch gian sườn phù hợp cho dòng máu đến, có thể thực hiện miệng nối tậnbên (endto-side anastomosis) vào động mạch chủ bằng dụng cụ đục lỗ động mạch chủ thường dùng trong phẫu thuật tim, hoặc nối tậnbên vào các mạch máu chậu nếu cần tái tạo cột sống thắt lưng hoặc khung chậu (Hình Việc sử dụng tái tạo xương tự do có cuống mạch cho khuyết cột sống là một phẫu thuật tạo hình tương đối ít gặp. Đa số báo cáo trong y văn là các loạt ca nhỏ hoặc bài viết mô tả kỹ thuật và còn thiếu dữ liệu kết quả dài hạn. Loạt ca công bố lớn nhất gồm 12 bệnh nhân được ghép xương mác tự do có cuống mạch sau cắt bỏ nhiều tầng cột sống. Hai trong số các bệnh nhân này được tái tạo xương mác tự do hai bên đồng thời sau khi cắt một hoặc nhiều thân đốt sống hoặc cắt một phần hay toàn bộ xương cùng. Thành công được đánh giá dựa trên sự liền xương giữa xương mác và xương nguyên thủy."
           },
           {
             "type": "paragraph",
@@ -3833,7 +3761,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "cẳng tay, xương cánh tay ở trẻ đang lớn. Ở mảnh ghép xương có cuống mạch thường quy trên xương chưa trưởng thành, mảnh ghép thường phì đại kèm phát triển. Bổ sung sụn tiếp hợp và đầu xương thực sự cùng mảnh ghép đầu trên xương mác giúp phát triển và thích nghi nhu cầu chức năng mới khi xương lớn. Nghiên cứu CT ở trẻ tái tạo đầu dưới xương quay bằng mảnh ghép đầu xương mác có cuống mạch cho thấy tái cấu trúc tiến triển diện khớp thích nghi hàng cổ tay gần, giúp cải thiện chức năng khớp tái tạo. Khả năng tạo diện khớp có tưới máu, bảo tồn phát triển dọc và thích nghi đến khi xương trưởng thành là nét riêng của tái tạo đầu xương có cuống mạch. Ở bệnh nhân xương chưa trưởng thành cần phát triển để ngừa chênh chiều dài chi hay biến dạng, nên cân nhắc chuyển đầu xương có cuống mạch từ đầu trên xương mác (Hình Chăm sóc hậu phẫu Theo dõi sau phẫu thuật Theo dõi ngay sau mổ ở bệnh nhân chuyển ghép xương tự do có cuống mạch vẫn là theo dõi tín hiệu mạch của vạt. Có nhiều lựa chọn theo dõi sau mổ các ca chuyển mô tự do có cuống mạch."
+            "text": "Cẳng tay, xương cánh tay ở trẻ đang lớn. Ở mảnh ghép xương có cuống mạch thường quy trên xương chưa trưởng thành, mảnh ghép thường phì đại kèm phát triển. Bổ sung sụn tiếp hợp và đầu xương thực sự cùng mảnh ghép đầu trên xương mác giúp phát triển và thích nghi nhu cầu chức năng mới khi xương lớn. Nghiên cứu CT ở trẻ tái tạo đầu dưới xương quay bằng mảnh ghép đầu xương mác có cuống mạch cho thấy tái cấu trúc tiến triển diện khớp thích nghi hàng cổ tay gần, giúp cải thiện chức năng khớp tái tạo. Khả năng tạo diện khớp có tưới máu, bảo tồn phát triển dọc và thích nghi đến khi xương trưởng thành là nét riêng của tái tạo đầu xương có cuống mạch. Ở bệnh nhân xương chưa trưởng thành cần phát triển để ngừa chênh chiều dài chi hay biến dạng, nên cân nhắc chuyển đầu xương có cuống mạch từ đầu trên xương mác (Hình Chăm sóc hậu phẫu Theo dõi sau phẫu thuật Theo dõi ngay sau mổ ở bệnh nhân chuyển ghép xương tự do có cuống mạch vẫn là theo dõi tín hiệu mạch của vạt. Có nhiều lựa chọn theo dõi sau mổ các ca chuyển mô tự do có cuống mạch."
           },
           {
             "type": "paragraph",
@@ -3861,7 +3789,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "cung cấp một khung giá đỡ (scaffold) để sự phát triển xương và quá trình liền xương tiếp theo diễn ra. Việc sử dụng mảnh ghép xương có cuống mạch để tái tạo khung xương mang lại mô xương sống nhằm bắc cầu qua khoảng khuyết xương, nhưng vẫn phụ thuộc vào các quá trình sinh hóa của sự liền xương để đạt được sự liền kết xương vững chắc. Quá trình liền xương là một con đường sinh hóa phức tạp với sự tham gia của nhiều yếu tố tăng trưởng. Yếu tố tối quan trọng đối với sự liền xương là sự tưới máu và phân áp oxy đầy đủ của các mô xung quanh cũng như độ vững của cấu trúc xương ghép để ngăn ngừa cử động qua vị trí tái tạo, vốn có thể dẫn đến khớp giả. Đã có nhiều nghiên cứu về các yếu tố tăng trưởng giữ vai trò thiết yếu trong quá trình liền xương và việc tác động lên chúng như một biện pháp hỗ trợ nhằm giúp đạt được tái tạo khung xương vững chắc."
+            "text": "Cung cấp một khung giá đỡ (scaffold) để sự phát triển xương và quá trình liền xương tiếp theo diễn ra. Việc sử dụng mảnh ghép xương có cuống mạch để tái tạo khung xương mang lại mô xương sống nhằm bắc cầu qua khoảng khuyết xương, nhưng vẫn phụ thuộc vào các quá trình sinh hóa của sự liền xương để đạt được sự liền kết xương vững chắc. Quá trình liền xương là một con đường sinh hóa phức tạp với sự tham gia của nhiều yếu tố tăng trưởng. Yếu tố tối quan trọng đối với sự liền xương là sự tưới máu và phân áp oxy đầy đủ của các mô xung quanh cũng như độ vững của cấu trúc xương ghép để ngăn ngừa cử động qua vị trí tái tạo, vốn có thể dẫn đến khớp giả. Đã có nhiều nghiên cứu về các yếu tố tăng trưởng giữ vai trò thiết yếu trong quá trình liền xương và việc tác động lên chúng như một biện pháp hỗ trợ nhằm giúp đạt được tái tạo khung xương vững chắc."
           },
           {
             "type": "paragraph",
@@ -4166,7 +4094,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "dây thần kinh ngoại biên bị liên quan: có thể có u dây thần kinh (neuroma) bì thực sự, u dây thần kinh của nhánh hướng tâm khớp (joint afferent), và chèn ép thần kinh (nerve entrapment) hoặc một dây thần kinh ngoại biên thứ hai có u dây thần kinh gây ra vùng phân bố đau rộng. Đây là một khái niệm chẩn đoán then chốt, vì điều đó có nghĩa là cần thực hiện phong bế thần kinh (nerve block) trên nhiều hơn một dây thần kinh nếu phong bế đơn độc không thành công, và cũng có thể cần phong bế nhánh hướng tâm của khớp. Hơn nữa, nếu cách tiếp cận này thành công, máy kích thích tủy sống sẽ không còn cần thiết."
+            "text": "Dây thần kinh ngoại biên bị liên quan: có thể có u dây thần kinh (neuroma) bì thực sự, u dây thần kinh của nhánh hướng tâm khớp (joint afferent), và chèn ép thần kinh (nerve entrapment) hoặc một dây thần kinh ngoại biên thứ hai có u dây thần kinh gây ra vùng phân bố đau rộng. Đây là một khái niệm chẩn đoán then chốt, vì điều đó có nghĩa là cần thực hiện phong bế thần kinh (nerve block) trên nhiều hơn một dây thần kinh nếu phong bế đơn độc không thành công, và cũng có thể cần phong bế nhánh hướng tâm của khớp. Hơn nữa, nếu cách tiếp cận này thành công, máy kích thích tủy sống sẽ không còn cần thiết."
           },
           {
             "type": "paragraph",
@@ -4198,7 +4126,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "đó là dây thần kinh bì, vùng da tương ứng dự kiến phải trở nên tê bì."
+            "text": "Đó là dây thần kinh bì, vùng da tương ứng dự kiến phải trở nên tê bì."
           },
           {
             "type": "paragraph",
@@ -4222,7 +4150,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "đoạn dây thần kinh có thể được gửi làm giải phẫu bệnh (pathology) nhưng đây sẽ là dây thần kinh bình thường, vì bản thân u thần kinh nằm trong mô sẹo không bị cắt bỏ. Việc cấy đầu gần dây thần kinh được thực hiện vào phần sâu của cơ duỗi chung các ngón (extensor digitorum communis), là cơ lớn nhất. Cần thận trọng để tránh gập góc dây thần kinh khi đi qua vách gian cơ. Cách tốt nhất để làm điều này là cắt bỏ vách gian cơ về phía gần khoảng 3 cm, đảm bảo đốt cầm máu vách này vì nó chứa các mạch máu (blood vessels). Mép mở cân của khoang trước và khoang ngoài cũng được đốt điện để ngăn chảy máu sau mổ. Không cần thiết phải khâu bao ngoài bó sợi thần kinh vào cơ vì chiều dài dây thần kinh rất dồi dào và khớp gần (khớp gối) được duỗi trong suốt thủ thuật này."
+            "text": "Đoạn dây thần kinh có thể được gửi làm giải phẫu bệnh (pathology) nhưng đây sẽ là dây thần kinh bình thường, vì bản thân u thần kinh nằm trong mô sẹo không bị cắt bỏ. Việc cấy đầu gần dây thần kinh được thực hiện vào phần sâu của cơ duỗi chung các ngón (extensor digitorum communis), là cơ lớn nhất. Cần thận trọng để tránh gập góc dây thần kinh khi đi qua vách gian cơ. Cách tốt nhất để làm điều này là cắt bỏ vách gian cơ về phía gần khoảng 3 cm, đảm bảo đốt cầm máu vách này vì nó chứa các mạch máu (blood vessels). Mép mở cân của khoang trước và khoang ngoài cũng được đốt điện để ngăn chảy máu sau mổ. Không cần thiết phải khâu bao ngoài bó sợi thần kinh vào cơ vì chiều dài dây thần kinh rất dồi dào và khớp gần (khớp gối) được duỗi trong suốt thủ thuật này."
           },
           {
             "type": "paragraph",
@@ -4273,7 +4201,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "bóc tách vào phần trong của hố khoeo để tìm thành phần thứ hai. Nếu không thể xác định chắc chắn các nhánh thần kinh bắp chân, thì bạn phải rạch da ở mặt ngoài đoạn xa cẳng chân, xác định thần kinh bắp chân chung, và kéo nhẹ dây thần kinh để xác định các thành phần ở đầu gần. Ở một số bệnh nhân, ngay cả sau khi cắt bỏ ở đầu gần, vẫn còn một số cảm giác và đau theo phân bố của thần kinh bắp chân. Điều này gần như chắc chắn là do thần kinh bắp chân ngoài gửi một số sợi trục đi cùng với thần kinh mác nông (SPN). Trong tình huống này, sẽ có một nhánh sau từ thần kinh bắp chân có thể được xác định ở vị trí cách cổ chân khoảng 10 cm về phía gần, và nếu cơn đau vẫn dai dẳng sau khi cắt bỏ đầu gần thần kinh bắp chân, thì chỉ định gỡ dính thần kinh mác nông để xác định và cắt bỏ nhánh này."
+            "text": "Bóc tách vào phần trong của hố khoeo để tìm thành phần thứ hai. Nếu không thể xác định chắc chắn các nhánh thần kinh bắp chân, thì bạn phải rạch da ở mặt ngoài đoạn xa cẳng chân, xác định thần kinh bắp chân chung, và kéo nhẹ dây thần kinh để xác định các thành phần ở đầu gần. Ở một số bệnh nhân, ngay cả sau khi cắt bỏ ở đầu gần, vẫn còn một số cảm giác và đau theo phân bố của thần kinh bắp chân. Điều này gần như chắc chắn là do thần kinh bắp chân ngoài gửi một số sợi trục đi cùng với thần kinh mác nông (SPN). Trong tình huống này, sẽ có một nhánh sau từ thần kinh bắp chân có thể được xác định ở vị trí cách cổ chân khoảng 10 cm về phía gần, và nếu cơn đau vẫn dai dẳng sau khi cắt bỏ đầu gần thần kinh bắp chân, thì chỉ định gỡ dính thần kinh mác nông để xác định và cắt bỏ nhánh này."
           },
           {
             "type": "paragraph",
@@ -4285,7 +4213,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "gần hơn, thì nguyên nhân là do u dây thần kinh (neuroma) ở một hoặc nhiều nhánh kinh điển của thần kinh gan chân ngoài, hoặc thậm chí của thần kinh chày, xuất phát từ mặt sau của thần kinh chày hoặc thần kinh gan chân ngoài. Dây thần kinh này được xác định, cắt rời và vùi vào cơ gấp ngón cái dài. Thao tác này thường đòi hỏi vi phẫu bóc tách, gỡ dính trong thần kinh (intraneural neurolysis) nhằm bảo tồn các nhánh cảm giác và vận động đoạn xa của thần kinh gan chân ngoài."
+            "text": "Gần hơn, thì nguyên nhân là do u dây thần kinh (neuroma) ở một hoặc nhiều nhánh kinh điển của thần kinh gan chân ngoài, hoặc thậm chí của thần kinh chày, xuất phát từ mặt sau của thần kinh chày hoặc thần kinh gan chân ngoài. Dây thần kinh này được xác định, cắt rời và vùi vào cơ gấp ngón cái dài. Thao tác này thường đòi hỏi vi phẫu bóc tách, gỡ dính trong thần kinh (intraneural neurolysis) nhằm bảo tồn các nhánh cảm giác và vận động đoạn xa của thần kinh gan chân ngoài."
           },
           {
             "type": "paragraph",
@@ -4416,7 +4344,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "ghi nhận tình trạng mất cảm giác này ở kẽ ngón chân thứ nhất mặt mu, và sẽ có dấu hiệu Tinel bên dưới gân cơ duỗi ngón cái ngắn nơi gân này ép dây thần kinh vào gờ xương nổi bên dưới của khớp nối giữa xương bàn chân thứ nhất và xương chêm. Đây thường là vị trí của chồi xương (exostosis) và là vị trí hay gặp nhất của nang hoạt dịch (ganglion). Gãy/trật khớp Lisfranc thường gặp cũng có thể gây chèn ép tại đây, tương tự như việc đi giày cao gót hoặc giày thể thao chật, chẳng hạn như khi trượt băng. Nếu có chấn thương trực tiếp hoặc phẫu thuật trước đó, việc cắt bỏ dây thần kinh này ở cẳng chân có thể phù hợp hơn; nhưng nếu không có, gỡ dính thần kinh (neurolysis) là lựa chọn thích hợp. Rạch một đường rạch chéo dài 2 cm giữa xương bàn chân thứ nhất, thứ hai và xương chêm. Bảo vệ thần kinh mác nông. Mở cân sâu phủ trên gân chạy chéo hoặc bụng cơ duỗi ngón cái ngắn nhìn thấy được. Cắt bỏ gân này và nâng dây thần kinh lên khỏi chỗ dính vào xương bên dưới. Thường thấy rõ một vết lõm trên dây thần kinh. Ở phía gần, giải phóng dây thần kinh cho đến khi nó lỏng lẻo tại mạc giữ gân duỗi dưới. Ở phía xa, thường có vị trí chèn ép thứ hai bên dưới một dải xơ mỏng ngay trước khi dây thần kinh đi ra vị trí dưới da. Có thể quan sát thấy một nhánh nhỏ chi phối các khớp bànchêm tại đây."
+            "text": "Ghi nhận tình trạng mất cảm giác này ở kẽ ngón chân thứ nhất mặt mu, và sẽ có dấu hiệu Tinel bên dưới gân cơ duỗi ngón cái ngắn nơi gân này ép dây thần kinh vào gờ xương nổi bên dưới của khớp nối giữa xương bàn chân thứ nhất và xương chêm. Đây thường là vị trí của chồi xương (exostosis) và là vị trí hay gặp nhất của nang hoạt dịch (ganglion). Gãy/trật khớp Lisfranc thường gặp cũng có thể gây chèn ép tại đây, tương tự như việc đi giày cao gót hoặc giày thể thao chật, chẳng hạn như khi trượt băng. Nếu có chấn thương trực tiếp hoặc phẫu thuật trước đó, việc cắt bỏ dây thần kinh này ở cẳng chân có thể phù hợp hơn; nhưng nếu không có, gỡ dính thần kinh (neurolysis) là lựa chọn thích hợp. Rạch một đường rạch chéo dài 2 cm giữa xương bàn chân thứ nhất, thứ hai và xương chêm. Bảo vệ thần kinh mác nông. Mở cân sâu phủ trên gân chạy chéo hoặc bụng cơ duỗi ngón cái ngắn nhìn thấy được. Cắt bỏ gân này và nâng dây thần kinh lên khỏi chỗ dính vào xương bên dưới. Thường thấy rõ một vết lõm trên dây thần kinh. Ở phía gần, giải phóng dây thần kinh cho đến khi nó lỏng lẻo tại mạc giữ gân duỗi dưới. Ở phía xa, thường có vị trí chèn ép thứ hai bên dưới một dải xơ mỏng ngay trước khi dây thần kinh đi ra vị trí dưới da. Có thể quan sát thấy một nhánh nhỏ chi phối các khớp bànchêm tại đây."
           },
           {
             "type": "paragraph",
@@ -4443,7 +4371,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "cấy ghép. Vị trí đó vẫn còn đau khi ấn ở khoảng một nửa số bệnh nhân. Việc đi bộ dưới nước sẽ gửi các kích thích mới lên vỏ não để tạo ra sự tái tổ chức vỏ não, và tạo điều kiện cho việc làm quen với cảm giác mới, hoặc tình trạng mất cảm giác, sau khi mất chi phối thần kinh ở vùng da đó. Thủy trị liệu sẽ giúp ích cho 50% số người có hiện tượng mọc chồi nhánh bên từ dây thần kinh nguyên vẹn lân cận—ví dụ từ thần kinh bắp chân (sural), thần kinh mác sâu và thần kinh hiển nếu thần kinh mác nông đã bị cắt bỏ—gây ra dị cảm (paresthesias) từ tuần thứ 3 đến tuần thứ 12 sau phẫu thuật. Khi đã hoàn thành đi bộ dưới nước và bơi lội, có thể bắt đầu chuyển sang xe đạp tập tại chỗ và máy tập elip. Không khuyến khích sử dụng máy chạy bộ. Đến tuần hậu phẫu thứ 4 hoặc thứ 5, bệnh nhân có thể quay lại các bài tập thông thường. Tại thời điểm này, nếu bệnh nhân đã quen dùng thuốc giảm đau gây nghiện, có thể bắt đầu chương trình cai thuốc dưới sự chăm sóc của chuyên gia kiểm soát đau có chứng nhận."
+            "text": "Cấy ghép. Vị trí đó vẫn còn đau khi ấn ở khoảng một nửa số bệnh nhân. Việc đi bộ dưới nước sẽ gửi các kích thích mới lên vỏ não để tạo ra sự tái tổ chức vỏ não, và tạo điều kiện cho việc làm quen với cảm giác mới, hoặc tình trạng mất cảm giác, sau khi mất chi phối thần kinh ở vùng da đó. Thủy trị liệu sẽ giúp ích cho 50% số người có hiện tượng mọc chồi nhánh bên từ dây thần kinh nguyên vẹn lân cận—ví dụ từ thần kinh bắp chân (sural), thần kinh mác sâu và thần kinh hiển nếu thần kinh mác nông đã bị cắt bỏ—gây ra dị cảm (paresthesias) từ tuần thứ 3 đến tuần thứ 12 sau phẫu thuật. Khi đã hoàn thành đi bộ dưới nước và bơi lội, có thể bắt đầu chuyển sang xe đạp tập tại chỗ và máy tập elip. Không khuyến khích sử dụng máy chạy bộ. Đến tuần hậu phẫu thứ 4 hoặc thứ 5, bệnh nhân có thể quay lại các bài tập thông thường. Tại thời điểm này, nếu bệnh nhân đã quen dùng thuốc giảm đau gây nghiện, có thể bắt đầu chương trình cai thuốc dưới sự chăm sóc của chuyên gia kiểm soát đau có chứng nhận."
           },
           {
             "type": "paragraph",
@@ -4455,7 +4383,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "chi được phẫu thuật bắt đầu bước đi bằng cách nhấc từ đầu gối, sau đó nghiêng người về phía trước. Cổ chân thường được hạn chế cử động quá mức, đặc biệt ở những bệnh nhân đã được giải ép ống cổ chân, để cử động cổ chân không làm bung chỉ khâu."
+            "text": "Chi được phẫu thuật bắt đầu bước đi bằng cách nhấc từ đầu gối, sau đó nghiêng người về phía trước. Cổ chân thường được hạn chế cử động quá mức, đặc biệt ở những bệnh nhân đã được giải ép ống cổ chân, để cử động cổ chân không làm bung chỉ khâu."
           },
           {
             "type": "paragraph",
@@ -4463,11 +4391,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Bảng 6. Kết quả giải ép ống cổ chân Nghiên cứu lâm sàng (n)* Rất tốt Tốt Hội chứng ống cổ chân Pfeiffer và Crachhilo67 Mullick và Dellon68 *n = số ca giải ép ống cổ chân trong nghiên cứu."
-          },
-          {
-            "type": "paragraph",
-            "text": "làm rách toạc đường khâu. Chính vì lý do này mà băng cổ chân Robert Jones dày, lớn được dùng để bảo vệ đường khâu cổ chân ở bệnh nhân mất cảm giác bàn chân."
+            "text": "Bảng 6. Kết quả giải ép ống cổ chân Nghiên cứu lâm sàng (n)* Rất tốt Tốt Hội chứng ống cổ chân Pfeiffer và Crachhilo67 Mullick và Dellon68 *n = số ca giải ép ống cổ chân trong nghiên cứu làm rách toạc đường khâu. Chính vì lý do này mà băng cổ chân Robert Jones dày, lớn được dùng để bảo vệ đường khâu cổ chân ở bệnh nhân mất cảm giác bàn chân."
           },
           {
             "type": "paragraph",
@@ -4637,11 +4561,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Lịch sử điều trị vết thương chi dưới hiện đại là một biên niên sử đáng tiếc về tình trạng cắt bỏ lan rộng và cắt cụt triệt để. Có niên đại từ năm 1400 TCN, các tài liệu giấy cói Ai Cập cổ đại đã ghi nhận một số nỗ lực quan sát lâm sàng đầu tiên nhằm xử trí bệnh tật và vết thương bằng cách đắp các dung dịch thuốc, mật ong, mỡ và xơ vải.2– 4 Các bản thảo Hy Lạp như ghi chép của Hippocrates (460–377 TCN) mô tả chi tiết việc rửa vết thương, sử dụng giấm tại chỗ và đắp băng bảo vệ; những nguyên lý nền tảng đã tồn tại qua hàng thiên niên kỷ. Ống tiêm được một thợ cạo người Hy Lạp phát minh vào năm 280 TCN và được ghi nhận là hữu ích để bơm chất lỏng và hút mủ khỏi vết thương. Tên tiếng Hy Lạp của ống tiêm là pyúlkos, Latin hóa thành pyulcus, nghĩa là “dụng cụ hút mủ”, một khí cụ hữu ích bị lãng quên trong gần 2000 năm. Galen, một phẫu thuật viên La Mã, đã đặt ra thuật ngữ sai lầm “pus bonum et laudabile” (mủ tốt Phát triển từ những ý tưởng nền tảng của Koch (1843–1910) về sự phát triển vi sinh vật, Joseph Lister (1827–1912) và Louis Pasteur (1822–1895) lần đầu tiên khởi xướng phương pháp sát khuẩn (antisepsis) và sử dụng acid carbolic (phenol) trên vết thương hở để phòng ngừa nhiễm trùng và giảm tỷ lệ cắt cụt. Một phẫu thuật viên quân y người Nga tên là Carl Reyher (1846–1890) còn khuyến cáo bổ sung làm sạch vết thương cơ học mạnh mẽ, mà ông gọi là cắt lọc (debridement), giúp giảm đáng kể tỷ lệ tử vong ở thương binh trong chiến tranh Nga – Thổ Nhĩ Kỳ. Phẫu thuật viên người Pháp Pierre Joseph Desault (1744–1795) cho rằng tình trạng viêm do chấn thương gây co thắt các mô mềm bị giới hạn bởi cân hoặc cân cơ, hiện tượng mà ông gọi là “étranglement” (thắt nghẹt), tiền thân của hoại thư. Cắt lọc (“giải phóng sự gò bó”) được thực hiện bằng cách rạch qua lớp cân bao bọc để giải áp cho mô đang sưng nề bên dưới. Chiến tranh tiếp tục thúc đẩy tiến bộ trong điều trị vết thương. Trong Chiến tranh thế giới thứ nhất, một phẫu thuật viên người Bỉ, Antoine Depage (1862–1925), đã thúc đẩy cắt lọc vết thương bằng dụng cụ sắc, đóng vết thương thì hai (delayed wound closure) và dựa vào đánh giá vi sinh từ mẫu quệt vết thương để định hướng thời điểm đóng vết thương thứ phát; tất cả đều là những nguyên lý đúng đắn đặt nền móng cho điều trị vết thương hiện đại."
-          },
-          {
-            "type": "paragraph",
-            "text": "những vòng nối động mạch – động mạch đó và bằng cách khảo sát Doppler có chọn lọc các nhánh nối này, có thể lập bản đồ cây mạch máu hiện có bao gồm cả hướng dòng chảy. Khi bổ sung khái niệm vùng cấp máu (angiosome), hệ thống cấp máu càng trở nên rõ ràng hơn. G. Ian Taylor là người đầu tiên khởi xướng khái niệm vùng cấp máu trong giải phẫu người để mô tả một đơn vị mô ba chiều được cấp máu bởi một động mạch nguồn duy nhất. Attinger và cộng sự1 đã phát triển thêm nguyên lý này khi áp dụng cho bàn chân và cổ chân, cuối cùng minh họa sáu vùng cấp máu chuyên biệt của bàn chân xuất phát từ ba động mạch nguồn chính. Toàn bộ nguồn cấp máu cho bàn chân và cổ chân đều đi qua hố khoeo (popliteal fossa) và các nhánh tận của động mạch khoeo: động mạch chày trước, động mạch chày sau và động mạch mác."
+            "text": "Lịch sử điều trị vết thương chi dưới hiện đại là một biên niên sử đáng tiếc về tình trạng cắt bỏ lan rộng và cắt cụt triệt để. Có niên đại từ năm 1400 TCN, các tài liệu giấy cói Ai Cập cổ đại đã ghi nhận một số nỗ lực quan sát lâm sàng đầu tiên nhằm xử trí bệnh tật và vết thương bằng cách đắp các dung dịch thuốc, mật ong, mỡ và xơ vải.2– 4 Các bản thảo Hy Lạp như ghi chép của Hippocrates (460–377 TCN) mô tả chi tiết việc rửa vết thương, sử dụng giấm tại chỗ và đắp băng bảo vệ; những nguyên lý nền tảng đã tồn tại qua hàng thiên niên kỷ. Ống tiêm được một thợ cạo người Hy Lạp phát minh vào năm 280 TCN và được ghi nhận là hữu ích để bơm chất lỏng và hút mủ khỏi vết thương. Tên tiếng Hy Lạp của ống tiêm là pyúlkos, Latin hóa thành pyulcus, nghĩa là “dụng cụ hút mủ”, một khí cụ hữu ích bị lãng quên trong gần 2000 năm. Galen, một phẫu thuật viên La Mã, đã đặt ra thuật ngữ sai lầm “pus bonum et laudabile” (mủ tốt Phát triển từ những ý tưởng nền tảng của Koch (1843–1910) về sự phát triển vi sinh vật, Joseph Lister (1827–1912) và Louis Pasteur (1822–1895) lần đầu tiên khởi xướng phương pháp sát khuẩn (antisepsis) và sử dụng acid carbolic (phenol) trên vết thương hở để phòng ngừa nhiễm trùng và giảm tỷ lệ cắt cụt. Một phẫu thuật viên quân y người Nga tên là Carl Reyher (1846–1890) còn khuyến cáo bổ sung làm sạch vết thương cơ học mạnh mẽ, mà ông gọi là cắt lọc (debridement), giúp giảm đáng kể tỷ lệ tử vong ở thương binh trong chiến tranh Nga – Thổ Nhĩ Kỳ. Phẫu thuật viên người Pháp Pierre Joseph Desault (1744–1795) cho rằng tình trạng viêm do chấn thương gây co thắt các mô mềm bị giới hạn bởi cân hoặc cân cơ, hiện tượng mà ông gọi là “étranglement” (thắt nghẹt), tiền thân của hoại thư. Cắt lọc (“giải phóng sự gò bó”) được thực hiện bằng cách rạch qua lớp cân bao bọc để giải áp cho mô đang sưng nề bên dưới. Chiến tranh tiếp tục thúc đẩy tiến bộ trong điều trị vết thương. Trong Chiến tranh thế giới thứ nhất, một phẫu thuật viên người Bỉ, Antoine Depage (1862–1925), đã thúc đẩy cắt lọc vết thương bằng dụng cụ sắc, đóng vết thương thì hai (delayed wound closure) và dựa vào đánh giá vi sinh từ mẫu quệt vết thương để định hướng thời điểm đóng vết thương thứ phát; tất cả đều là những nguyên lý đúng đắn đặt nền móng cho điều trị vết thương hiện đại những vòng nối động mạch – động mạch đó và bằng cách khảo sát Doppler có chọn lọc các nhánh nối này, có thể lập bản đồ cây mạch máu hiện có bao gồm cả hướng dòng chảy. Khi bổ sung khái niệm vùng cấp máu (angiosome), hệ thống cấp máu càng trở nên rõ ràng hơn. G. Ian Taylor là người đầu tiên khởi xướng khái niệm vùng cấp máu trong giải phẫu người để mô tả một đơn vị mô ba chiều được cấp máu bởi một động mạch nguồn duy nhất. Attinger và cộng sự1 đã phát triển thêm nguyên lý này khi áp dụng cho bàn chân và cổ chân, cuối cùng minh họa sáu vùng cấp máu chuyên biệt của bàn chân xuất phát từ ba động mạch nguồn chính. Toàn bộ nguồn cấp máu cho bàn chân và cổ chân đều đi qua hố khoeo (popliteal fossa) và các nhánh tận của động mạch khoeo: động mạch chày trước, động mạch chày sau và động mạch mác."
           },
           {
             "type": "paragraph",
@@ -4705,7 +4625,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "quản lý nội khoa cho bệnh nhân và giúp tối ưu hóa tình trạng nội khoa của họ, để vết thương có cơ hội lành tốt hơn."
+            "text": "Quản lý nội khoa cho bệnh nhân và giúp tối ưu hóa tình trạng nội khoa của họ, để vết thương có cơ hội lành tốt hơn."
           },
           {
             "type": "paragraph",
@@ -4732,11 +4652,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Nền tảng trong điều trị loét tĩnh mạch là liệu pháp băng ép (compression therapy) kết hợp với chế độ tập luyện giúp tăng hồi lưu tĩnh mạch về tim. Băng ủng Unna có hiệu quả ở bệnh nhân năng động, trong khi băng hai, ba hoặc bốn lớp hiệu quả hơn ở bệnh nhân ít vận động."
-          },
-          {
-            "type": "paragraph",
-            "text": "có thể hưởng lợi từ việc cắt lọc vết thương tích cực và đắp các chế phẩm da nuôi cấy. Để duy trì tình trạng đã lành, bệnh nhân phải mang băng ép suốt đời."
+            "text": "Nền tảng trong điều trị loét tĩnh mạch là liệu pháp băng ép (compression therapy) kết hợp với chế độ tập luyện giúp tăng hồi lưu tĩnh mạch về tim. Băng ủng Unna có hiệu quả ở bệnh nhân năng động, trong khi băng hai, ba hoặc bốn lớp hiệu quả hơn ở bệnh nhân ít vận động có thể hưởng lợi từ việc cắt lọc vết thương tích cực và đắp các chế phẩm da nuôi cấy. Để duy trì tình trạng đã lành, bệnh nhân phải mang băng ép suốt đời."
           },
           {
             "type": "paragraph",
@@ -4752,11 +4668,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Huyết áp tâm thu động mạch cánh tay thường đóng vai trò làm chuẩn tham chiếu để xác định chỉ số cổ chân/cánh tay và gợi ý mức độ thiếu máu cục bộ tương đối. Ngoài ra, áp lực tuyệt đối đo tại cổ chân tương quan tốt với khả năng lành của hầu hết các vết thương mô mềm ở bàn chân. Có thể đặt băng đo huyết áp rộng 12 cm tại vị trí cổ chân. Bằng cách nghe bằng đầu dò Doppler cầm tay 10MHz trên các mạch mu chân và chày sau, mức áp lực tại đó dòng chảy bị tắc có thể được ghi nhận và so sánh với áp lực tắc động mạch cánh tay. Nhìn chung, chỉ số cổ chân cánh tay (ABI) bình thường là 1. hoặc lớn hơn một chút. ABI vượt quá 0."
-          },
-          {
-            "type": "paragraph",
-            "text": "được xem là “chấp nhận được” cho hầu hết các kỹ thuật tái tạo. Ở bệnh nhân đái tháo đường, ABI dưới 0. bắt buộc phải đánh giá thêm. Bệnh nhân có chỉ số từ 0. trở xuống bị đau khi nghỉ, vết thương không lành, hoặc cả hai. Một tổng quan về các bệnh nhân bệnh mạch máu gợi ý rằng chỉ số cổ chân/ cánh tay <0. cho thấy cần thực hiện thủ thuật tái thông mạch máu trước khi tiến hành tái tạo phức tạp. Tuy nhiên, quyết định này phụ thuộc vào nhiều yếu tố và thường đòi hỏi đánh giá toàn diện chi thể. Các phép đo áp lực tuyệt đối <50 mmHg biểu thị bệnh lý động mạch nặng với tiên lượng lành thương kém, mặc dù cả áp lực tuyệt đối lẫn chỉ số cổ chân/ cánh tay đều không phải lúc nào cũng chính xác. Thành động mạch không thể ép xẹp gặp ở 5–30% bệnh nhân đái tháo đường và do vôi hóa lớp áo giữa gây ra, làm tăng giả tạo giá trị của cả hai xét nghiệm."
+            "text": "Huyết áp tâm thu động mạch cánh tay thường đóng vai trò làm chuẩn tham chiếu để xác định chỉ số cổ chân/cánh tay và gợi ý mức độ thiếu máu cục bộ tương đối. Ngoài ra, áp lực tuyệt đối đo tại cổ chân tương quan tốt với khả năng lành của hầu hết các vết thương mô mềm ở bàn chân. Có thể đặt băng đo huyết áp rộng 12 cm tại vị trí cổ chân. Bằng cách nghe bằng đầu dò Doppler cầm tay 10MHz trên các mạch mu chân và chày sau, mức áp lực tại đó dòng chảy bị tắc có thể được ghi nhận và so sánh với áp lực tắc động mạch cánh tay. Nhìn chung, chỉ số cổ chân cánh tay (ABI) bình thường là 1. hoặc lớn hơn một chút. ABI vượt quá 0 được xem là “chấp nhận được” cho hầu hết các kỹ thuật tái tạo. Ở bệnh nhân đái tháo đường, ABI dưới 0. bắt buộc phải đánh giá thêm. Bệnh nhân có chỉ số từ 0. trở xuống bị đau khi nghỉ, vết thương không lành, hoặc cả hai. Một tổng quan về các bệnh nhân bệnh mạch máu gợi ý rằng chỉ số cổ chân/ cánh tay <0. cho thấy cần thực hiện thủ thuật tái thông mạch máu trước khi tiến hành tái tạo phức tạp. Tuy nhiên, quyết định này phụ thuộc vào nhiều yếu tố và thường đòi hỏi đánh giá toàn diện chi thể. Các phép đo áp lực tuyệt đối <50 mmHg biểu thị bệnh lý động mạch nặng với tiên lượng lành thương kém, mặc dù cả áp lực tuyệt đối lẫn chỉ số cổ chân/ cánh tay đều không phải lúc nào cũng chính xác. Thành động mạch không thể ép xẹp gặp ở 5–30% bệnh nhân đái tháo đường và do vôi hóa lớp áo giữa gây ra, làm tăng giả tạo giá trị của cả hai xét nghiệm."
           },
           {
             "type": "paragraph",
@@ -4804,7 +4716,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "rằng sự tăng sinh tế bào nội mô (endothelial cell) xảy ra bên trong các mạch máu nhỏ của bệnh nhân đái tháo đường và do đó dẫn đến tắc nghẽn mạch máu nhỏ. Các nghiên cứu tiến cứu không chứng minh được sự gia tăng tỷ lệ tăng sản lớp nội mạc (intimal hyperplasia) trong các mạch máu nhỏ của những cá nhân này. Tình trạng dày lên của màng đáy mao mạch (capillary basement membrane) đã được ghi nhận rõ ràng, nhưng tình trạng hẹp hoặc tắc nghẽn mao mạch thì không."
+            "text": "Rằng sự tăng sinh tế bào nội mô (endothelial cell) xảy ra bên trong các mạch máu nhỏ của bệnh nhân đái tháo đường và do đó dẫn đến tắc nghẽn mạch máu nhỏ. Các nghiên cứu tiến cứu không chứng minh được sự gia tăng tỷ lệ tăng sản lớp nội mạc (intimal hyperplasia) trong các mạch máu nhỏ của những cá nhân này. Tình trạng dày lên của màng đáy mao mạch (capillary basement membrane) đã được ghi nhận rõ ràng, nhưng tình trạng hẹp hoặc tắc nghẽn mao mạch thì không."
           },
           {
             "type": "paragraph",
@@ -4859,7 +4771,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "bệnh mạch máu ngoại biên) — các biến chứng đã được ghi nhận rõ ràng. Một số ít nghiên cứu đã chứng minh hiệu quả của cilostazol như một điều trị hỗ trợ đối với loét; tuy nhiên, các thử nghiệm này có cỡ mẫu nhỏ và không có nhóm chứng."
+            "text": "Bệnh mạch máu ngoại biên) — các biến chứng đã được ghi nhận rõ ràng. Một số ít nghiên cứu đã chứng minh hiệu quả của cilostazol như một điều trị hỗ trợ đối với loét; tuy nhiên, các thử nghiệm này có cỡ mẫu nhỏ và không có nhóm chứng."
           },
           {
             "type": "paragraph",
@@ -4887,7 +4799,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "mềm hay không. Nếu thấy khí trong các bình diện mô trên phim X-quang, nhiều khả năng đã có hoại thư sinh hơi (gas gangrene) và vết thương trở thành một cấp cứu ngoại khoa. Khí này thường là sản phẩm phụ của vi khuẩn kỵ khí (thường là Clostridia perfringens); khí thường có mùi hôi thối và lan dọc theo các bình diện cân. Cần kiểm tra áp lực khoang ở vùng tổn thương vì tình trạng tăng áp lực khoang ở bàn chân đái tháo đường kèm hoại thư sinh hơi thường bị bỏ sót. Nếu nghi ngờ có ápxe sâu, siêu âm (ultrasound imaging) hoặc chụp cắt lớp vi tính (computed tomography) có thể rất hữu ích."
+            "text": "Mềm hay không. Nếu thấy khí trong các bình diện mô trên phim X-quang, nhiều khả năng đã có hoại thư sinh hơi (gas gangrene) và vết thương trở thành một cấp cứu ngoại khoa. Khí này thường là sản phẩm phụ của vi khuẩn kỵ khí (thường là Clostridia perfringens); khí thường có mùi hôi thối và lan dọc theo các bình diện cân. Cần kiểm tra áp lực khoang ở vùng tổn thương vì tình trạng tăng áp lực khoang ở bàn chân đái tháo đường kèm hoại thư sinh hơi thường bị bỏ sót. Nếu nghi ngờ có ápxe sâu, siêu âm (ultrasound imaging) hoặc chụp cắt lớp vi tính (computed tomography) có thể rất hữu ích."
           },
           {
             "type": "paragraph",
@@ -4950,7 +4862,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "thực hiện hàng tuần thay vì rải rác hơn. Hai nghiên cứu mức độ 2 khác cũng củng cố vai trò then chốt của cắt lọc trong lành thương."
+            "text": "Thực hiện hàng tuần thay vì rải rác hơn. Hai nghiên cứu mức độ 2 khác cũng củng cố vai trò then chốt của cắt lọc trong lành thương."
           },
           {
             "type": "paragraph",
@@ -4958,7 +4870,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "đốt điện nhằm giảm thiểu lượng mô cháy còn sót lại, v.v. Cần tránh các kỹ thuật gây sang chấn như kẹp nát mép da bằng nhíp hoặc kẹp phẫu thuật, đốt cháy mô bằng dao đốt điện, hoặc khâu buộc các khối mô lớn bằng chỉ. Dụng cụ phẫu thuật bao gồm lưỡi dao mổ, kéo Mayo, thìa nạo (curettes) và kìm gặm xương (rongeurs) cũng như các dụng cụ chạy điện gồm cưa lắc (sagittal saw), mũi khoan mài (power burr) và máy cắt lọc thủy lực (VersaJet®, Smith & Nephew, Hull, UK). Việc cắt lọc được thực hiện thường xuyên khi cần thiết cho đến khi vết thương được đánh giá là sạch và sẵn sàng cho tái tạo."
+            "text": "Đốt điện nhằm giảm thiểu lượng mô cháy còn sót lại, v.v. Cần tránh các kỹ thuật gây sang chấn như kẹp nát mép da bằng nhíp hoặc kẹp phẫu thuật, đốt cháy mô bằng dao đốt điện, hoặc khâu buộc các khối mô lớn bằng chỉ. Dụng cụ phẫu thuật bao gồm lưỡi dao mổ, kéo Mayo, thìa nạo (curettes) và kìm gặm xương (rongeurs) cũng như các dụng cụ chạy điện gồm cưa lắc (sagittal saw), mũi khoan mài (power burr) và máy cắt lọc thủy lực (VersaJet®, Smith & Nephew, Hull, UK). Việc cắt lọc được thực hiện thường xuyên khi cần thiết cho đến khi vết thương được đánh giá là sạch và sẵn sàng cho tái tạo."
           },
           {
             "type": "paragraph",
@@ -5002,7 +4914,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "gãy xương và viêm tủy xương (osteomyelitis). Khả năng bất động khung xương mà không cần sử dụng kết hợp xương bên trong (internal fixation) đã giúp bảo tồn chi (limb salvage) cho những trường hợp trước đây phải cắt cụt. Khung cố định duy trì sự thẳng hàng của xương và khớp thông qua cố định ngoài (external fixation) vững chắc mặc dù thường phải cắt bỏ lượng xương đáng kể để điều trị viêm tủy xương và/hoặc chỉnh trục xương. Phương pháp này thực hiện được điều đó mà không cần dùng đến kết hợp xương bên trong bằng nẹp và vít vốn chống chỉ định ở các vết thương nhiễm trùng. Khung cố định Ilizarov đã được chứng minh là giúp rút ngắn thời gian lành thương, giảm nhiễm trùng chân đinh và có thể cho phép tỳ đè sớm bằng cách gắn thêm tấm bảo vệ gan bàn chân."
+            "text": "Gãy xương và viêm tủy xương (osteomyelitis). Khả năng bất động khung xương mà không cần sử dụng kết hợp xương bên trong (internal fixation) đã giúp bảo tồn chi (limb salvage) cho những trường hợp trước đây phải cắt cụt. Khung cố định duy trì sự thẳng hàng của xương và khớp thông qua cố định ngoài (external fixation) vững chắc mặc dù thường phải cắt bỏ lượng xương đáng kể để điều trị viêm tủy xương và/hoặc chỉnh trục xương. Phương pháp này thực hiện được điều đó mà không cần dùng đến kết hợp xương bên trong bằng nẹp và vít vốn chống chỉ định ở các vết thương nhiễm trùng. Khung cố định Ilizarov đã được chứng minh là giúp rút ngắn thời gian lành thương, giảm nhiễm trùng chân đinh và có thể cho phép tỳ đè sớm bằng cách gắn thêm tấm bảo vệ gan bàn chân."
           },
           {
             "type": "paragraph",
@@ -5073,7 +4985,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "động mạch mu chân (dorsalis pedis) có dòng máu xuôi chiều. Nguồn cấp máu (blood supply) cho cơ xuất phát từ động mạch cổ chân ngoài, là một nhánh của động mạch mu chân ngang mức bờ xa của mạc giữ gân duỗi (extensor retinaculum). Bộc lộ đạt được qua một đường rạch cong trên mu bàn chân thông với vết thương cần đóng. Động mạch mu chân có thể được cắt ở phía xa nguyên ủy của các mạch cổ chân ngoài để tăng cung xoay cho chuyển vị cơ."
+            "text": "Động mạch mu chân (dorsalis pedis) có dòng máu xuôi chiều. Nguồn cấp máu (blood supply) cho cơ xuất phát từ động mạch cổ chân ngoài, là một nhánh của động mạch mu chân ngang mức bờ xa của mạc giữ gân duỗi (extensor retinaculum). Bộc lộ đạt được qua một đường rạch cong trên mu bàn chân thông với vết thương cần đóng. Động mạch mu chân có thể được cắt ở phía xa nguyên ủy của các mạch cổ chân ngoài để tăng cung xoay cho chuyển vị cơ."
           },
           {
             "type": "paragraph",
@@ -5085,7 +4997,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "nhánh xuyên (perforator) của động mạch mác (peroneal artery) khi nó xuyên qua màng gian cốt ở vị trí 5 cm phía gần đỉnh mắt cá ngoài. Các mạch máu da sau đó chạy lên trên, ở phía trước xương mác, và thông nối với mạng lưới mạch đi kèm thần kinh mác nông (superficial peroneal nerve)."
+            "text": "Nhánh xuyên (perforator) của động mạch mác (peroneal artery) khi nó xuyên qua màng gian cốt ở vị trí 5 cm phía gần đỉnh mắt cá ngoài. Các mạch máu da sau đó chạy lên trên, ở phía trước xương mác, và thông nối với mạng lưới mạch đi kèm thần kinh mác nông (superficial peroneal nerve)."
           },
           {
             "type": "paragraph",
@@ -5093,11 +5005,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Đối với vạt cân, đường rạch da được thực hiện ở chính giữa khoảng gian cốt giữa xương mác và xương chày để bóc tách các vạt da khỏi cân sâu (deep fascia) bên dưới. Sau đó rạch cân dọc theo bờ trước và lật dần ra sau cho đến khi thấy nhánh xuyên. Các nhánh của thần kinh mác nông chạy bên trong lớp cân và phải được cắt bỏ để cho phép nâng và xoay vạt an toàn."
-          },
-          {
-            "type": "paragraph",
-            "text": "và giải phóng các chỗ bám của nó vào vách ngăn cách khoang cơ trước và khoang cơ ngoài."
+            "text": "Đối với vạt cân, đường rạch da được thực hiện ở chính giữa khoảng gian cốt giữa xương mác và xương chày để bóc tách các vạt da khỏi cân sâu (deep fascia) bên dưới. Sau đó rạch cân dọc theo bờ trước và lật dần ra sau cho đến khi thấy nhánh xuyên. Các nhánh của thần kinh mác nông chạy bên trong lớp cân và phải được cắt bỏ để cho phép nâng và xoay vạt an toàn và giải phóng các chỗ bám của nó vào vách ngăn cách khoang cơ trước và khoang cơ ngoài."
           },
           {
             "type": "paragraph",
@@ -5165,11 +5073,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Gân của các cơ thuộc khoang sau, khoang sau sâu và khoang ngoài cẳng chân đi qua vùng này để vào bàn chân. Một trong những cấu trúc quan trọng và hay bị tổn thương nhất là gân Achilles. Động mạch chày sau (posterior tibial artery) và thần kinh chày (tibial nerve) nằm giữa gân cơ gấp các ngón chân dài (flexor digitorum longus) và gân cơ gấp ngón cái dài (flexor hallucis longus), ở phía sau mắt cá trong (medial malleolus). Các cấu trúc này, cùng với gân cơ chày sau, đi bên dưới mạc giữ gân gấp (flexor retinaculum) (laciniate ligament) để vào bàn chân. Thần kinh bắp chân (sural nerve) và hệ cơ khoang ngoài cẳng chân cũng đi phía sau mắt cá ngoài (lateral malleolus) để vào bàn chân."
-          },
-          {
-            "type": "paragraph",
-            "text": "có thể làm bệnh nhân tàn tật vĩnh viễn hoặc bắt buộc phải cắt cụt dưới gối."
+            "text": "Gân của các cơ thuộc khoang sau, khoang sau sâu và khoang ngoài cẳng chân đi qua vùng này để vào bàn chân. Một trong những cấu trúc quan trọng và hay bị tổn thương nhất là gân Achilles. Động mạch chày sau (posterior tibial artery) và thần kinh chày (tibial nerve) nằm giữa gân cơ gấp các ngón chân dài (flexor digitorum longus) và gân cơ gấp ngón cái dài (flexor hallucis longus), ở phía sau mắt cá trong (medial malleolus). Các cấu trúc này, cùng với gân cơ chày sau, đi bên dưới mạc giữ gân gấp (flexor retinaculum) (laciniate ligament) để vào bàn chân. Thần kinh bắp chân (sural nerve) và hệ cơ khoang ngoài cẳng chân cũng đi phía sau mắt cá ngoài (lateral malleolus) để vào bàn chân có thể làm bệnh nhân tàn tật vĩnh viễn hoặc bắt buộc phải cắt cụt dưới gối."
           }
         ]
       },
@@ -5220,7 +5124,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "mặt ngoài bàn chân và một vùng lõm ghép da tại vùng cho vạt ở mặt sau cẳng chân, điều này có thể gây trở ngại nếu sau này bệnh nhân phải trải qua phẫu thuật cắt cụt dưới gối."
+            "text": "Mặt ngoài bàn chân và một vùng lõm ghép da tại vùng cho vạt ở mặt sau cẳng chân, điều này có thể gây trở ngại nếu sau này bệnh nhân phải trải qua phẫu thuật cắt cụt dưới gối."
           },
           {
             "type": "paragraph",
@@ -5276,7 +5180,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "tình trạng sưng nề này, một số kỹ thuật xử lý có thể hữu ích. Thứ nhất, cần tối ưu hóa dòng chảy ra bằng cách thực hiện hai miệng nối tĩnh mạch. Để giảm thiểu độ dày nổi gồ của vạt, cần đặt vạt dưới một lực căng vừa phải sao cho vạt nằm phẳng và ngang bằng với chiều cao của mô xung quanh. Sau khi vạt đã sống và mảnh ghép da đã lành, liệu pháp băng ép giúp cải thiện hình thể tổng thể."
+            "text": "Tình trạng sưng nề này, một số kỹ thuật xử lý có thể hữu ích. Thứ nhất, cần tối ưu hóa dòng chảy ra bằng cách thực hiện hai miệng nối tĩnh mạch. Để giảm thiểu độ dày nổi gồ của vạt, cần đặt vạt dưới một lực căng vừa phải sao cho vạt nằm phẳng và ngang bằng với chiều cao của mô xung quanh. Sau khi vạt đã sống và mảnh ghép da đã lành, liệu pháp băng ép giúp cải thiện hình thể tổng thể."
           },
           {
             "type": "paragraph",
@@ -5307,11 +5211,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Cắt cụt bàn chân sau Syme lần đầu tiên mô tả phẫu thuật cắt cụt ngang khớp cổ chân vào năm 1843. Từ đó đến nay, các tranh luận về ưu điểm của phương pháp này vẫn tiếp diễn."
-          },
-          {
-            "type": "paragraph",
-            "text": "các vấn đề vùng sau bàn chân, đặc biệt ở bệnh nhân đái tháo đường. Thủ thuật này sử dụng lớp đệm gót (heel pad) làm mô mềm che phủ đầu xa của xương chày và xương mác đã được cắt xương. Phẫu thuật cắt cụt được thực hiện qua đầu xa xương chày và xương mác ngang mức mắt cá trong và mắt cá ngoài. Việc lóc vạt (fillet) lớp đệm gót phải được thực hiện ngang mức màng xương của xương gót và xương sên để tránh làm thủng mô mềm mỏng ngay phía xa cổ chân. Có khuyến cáo nên cải tiến đường tiếp cận của phẫu thuật cắt cụt này bằng cách giữ lại một lát vỏ xương mặt gan chân dày 1 cm của xương gót dính vào lớp đệm gót, và thực hiện kết hợp xương giữa cấu trúc này với đầu xa xương chày đã cắt."
+            "text": "Cắt cụt bàn chân sau Syme lần đầu tiên mô tả phẫu thuật cắt cụt ngang khớp cổ chân vào năm 1843. Từ đó đến nay, các tranh luận về ưu điểm của phương pháp này vẫn tiếp diễn các vấn đề vùng sau bàn chân, đặc biệt ở bệnh nhân đái tháo đường. Thủ thuật này sử dụng lớp đệm gót (heel pad) làm mô mềm che phủ đầu xa của xương chày và xương mác đã được cắt xương. Phẫu thuật cắt cụt được thực hiện qua đầu xa xương chày và xương mác ngang mức mắt cá trong và mắt cá ngoài. Việc lóc vạt (fillet) lớp đệm gót phải được thực hiện ngang mức màng xương của xương gót và xương sên để tránh làm thủng mô mềm mỏng ngay phía xa cổ chân. Có khuyến cáo nên cải tiến đường tiếp cận của phẫu thuật cắt cụt này bằng cách giữ lại một lát vỏ xương mặt gan chân dày 1 cm của xương gót dính vào lớp đệm gót, và thực hiện kết hợp xương giữa cấu trúc này với đầu xa xương chày đã cắt."
           },
           {
             "type": "paragraph",
@@ -5551,11 +5451,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Có hai khoang được gọi là tam giác thắt lưng. Đây là những vùng ở lưng không chứa đầy đủ tất cả các lớp cơ. Tam giác dưới hay tam giác Petit được giới hạn bởi cơ lưng rộng ở phía trong, cơ chéo bụng ngoài ở phía ngoài và mào chậu ở phía dưới. Đáy của tam giác này gồm cơ chéo bụng trong (Hình 9.3). Tam giác trên hay tam giác Grynfeltt được tạo nên Hình 9. Giải phẫu bề mặt và các vùng cấp máu mạch máu của vùng lưng và mông. (1) Động mạch ngang cổ, (2) trên vai, (3) cùng vai ngực, (4) mũ vai, (5) gian sườn sau, (6) ngực lưng, (7) các nhánh xuyên thắt lưng, (8) các nhánh xuyên cùng bên, (9) mông trên, (10) mũ chậu sâu, (11) thẹn trong, (12) mông dưới."
-          },
-          {
-            "type": "paragraph",
-            "text": "bởi xương sườn 12 ở phía trên, cơ vuông thắt lưng ở phía trong và cơ chéo bụng trong ở phía ngoài. Sàn của tam giác gồm cơ ngang bụng (không hiển thị). Không có mạch máu hay dây thần kinh có tên riêng nào đi qua các khoang này. Tam giác thắt lưngsườnbụng được tạo thành bởi cơ chéo bụng ngoài, cơ răng sau dưới, cơ dựng sống và cơ chéo bụng trong."
+            "text": "Có hai khoang được gọi là tam giác thắt lưng. Đây là những vùng ở lưng không chứa đầy đủ tất cả các lớp cơ. Tam giác dưới hay tam giác Petit được giới hạn bởi cơ lưng rộng ở phía trong, cơ chéo bụng ngoài ở phía ngoài và mào chậu ở phía dưới. Đáy của tam giác này gồm cơ chéo bụng trong (Hình 9.3). Tam giác trên hay tam giác Grynfeltt được tạo nên Hình 9. Giải phẫu bề mặt và các vùng cấp máu mạch máu của vùng lưng và mông. (1) Động mạch ngang cổ, (2) trên vai, (3) cùng vai ngực, (4) mũ vai, (5) gian sườn sau, (6) ngực lưng, (7) các nhánh xuyên thắt lưng, (8) các nhánh xuyên cùng bên, (9) mông trên, (10) mũ chậu sâu, (11) thẹn trong, (12) mông dưới bởi xương sườn 12 ở phía trên, cơ vuông thắt lưng ở phía trong và cơ chéo bụng trong ở phía ngoài. Sàn của tam giác gồm cơ ngang bụng (không hiển thị). Không có mạch máu hay dây thần kinh có tên riêng nào đi qua các khoang này. Tam giác thắt lưngsườnbụng được tạo thành bởi cơ chéo bụng ngoài, cơ răng sau dưới, cơ dựng sống và cơ chéo bụng trong."
           },
           {
             "type": "paragraph",
@@ -5662,7 +5558,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "xương cánh tay ở phía ngoài. Qua đó có động mạch mũ cánh tay sau và thần kinh nách đi qua."
+            "text": "Xương cánh tay ở phía ngoài. Qua đó có động mạch mũ cánh tay sau và thần kinh nách đi qua."
           },
           {
             "type": "paragraph",
@@ -5686,11 +5582,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Ngực Hình 9. Giải phẫu bề mặt và các vùng cấp máu mạch máu của ngực và bụng. (1) Nhánh đòn thân cùng vai ngực, (2) nhánh cùng vai thân cùng vai ngực, (3) nhánh delta thân cùng vai ngực, (4) các nhánh xuyên vú trong, (5) nhánh ngực thân cùng vai ngực, (6) thượng vị trên, (7) các nhánh xuyên gian sườn nhánh xuyên, (8) thượng vị dưới sâu, (8′) thượng vị dưới nông (phủ trên vùng cấp máu của DIEP) (9), (10) mũ chậu sâu, (11) mũ chậu nông."
-          },
-          {
-            "type": "paragraph",
-            "text": "của cơ. Ở phía ngoài, cơ nhận các nhánh xuyên (perforators) từ các mạch gian sườn ngực và một số nhánh từ động mạch ngực ngoài (lateral thoracic artery)."
+            "text": "Ngực Hình 9. Giải phẫu bề mặt và các vùng cấp máu mạch máu của ngực và bụng. (1) Nhánh đòn thân cùng vai ngực, (2) nhánh cùng vai thân cùng vai ngực, (3) nhánh delta thân cùng vai ngực, (4) các nhánh xuyên vú trong, (5) nhánh ngực thân cùng vai ngực, (6) thượng vị trên, (7) các nhánh xuyên gian sườn nhánh xuyên, (8) thượng vị dưới sâu, (8′) thượng vị dưới nông (phủ trên vùng cấp máu của DIEP) (9), (10) mũ chậu sâu, (11) mũ chậu nông của cơ. Ở phía ngoài, cơ nhận các nhánh xuyên (perforators) từ các mạch gian sườn ngực và một số nhánh từ động mạch ngực ngoài (lateral thoracic artery)."
           },
           {
             "type": "paragraph",
@@ -5698,11 +5590,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Cơ răng trước (serratus anterior) nằm bên dưới và phía ngoài cơ ngực lớn ở mặt trước ngoài của lồng ngực. Cơ có nguyên ủy trên các xương sườn 1–9 và bám tận vào mặt trước bờ trong xương vai. Chức năng của cơ là kéo ra trước và xoay lên trên xương vai, giữ xương vai áp sát thành ngực. Chi phối thần kinh thông qua thần kinh ngực dài (long thoracic nerve) chạy nông trên bề mặt cơ dọc theo đường đi của nó. Cơ răng trước có nguồn cấp máu kép cho các bó cơ trên và dưới từ hệ thống ngực ngoài Hình 9. Mạc nông (xanh lục) và cân sâu (xám) của thành ngực và tuyến vú."
-          },
-          {
-            "type": "paragraph",
-            "text": "và ngực lưng, xếp cơ này vào loại III theo Mathes và Nahai. Các cơ gian sườn (intercostal muscles) bao gồm cơ gian sườn ngoài, cơ gian sườn trong và cơ gian sườn trong cùng là các cơ xếp lớp nằm giữa mỗi xương sườn. Chúng xếp lớp sao cho các sợi của từng lớp chạy theo hướng ngược nhau giúp giãn nở và ép xẹp các xương sườn trong quá trình hô hấp. Các bó mạch thần kinh cấp máu cho những cơ này chạy ở bờ dưới của xương sườn giữa cơ gian sườn trong và cơ gian sườn trong cùng."
+            "text": "Cơ răng trước (serratus anterior) nằm bên dưới và phía ngoài cơ ngực lớn ở mặt trước ngoài của lồng ngực. Cơ có nguyên ủy trên các xương sườn 1–9 và bám tận vào mặt trước bờ trong xương vai. Chức năng của cơ là kéo ra trước và xoay lên trên xương vai, giữ xương vai áp sát thành ngực. Chi phối thần kinh thông qua thần kinh ngực dài (long thoracic nerve) chạy nông trên bề mặt cơ dọc theo đường đi của nó. Cơ răng trước có nguồn cấp máu kép cho các bó cơ trên và dưới từ hệ thống ngực ngoài Hình 9. Mạc nông (xanh lục) và cân sâu (xám) của thành ngực và tuyến vú và ngực lưng, xếp cơ này vào loại III theo Mathes và Nahai. Các cơ gian sườn (intercostal muscles) bao gồm cơ gian sườn ngoài, cơ gian sườn trong và cơ gian sườn trong cùng là các cơ xếp lớp nằm giữa mỗi xương sườn. Chúng xếp lớp sao cho các sợi của từng lớp chạy theo hướng ngược nhau giúp giãn nở và ép xẹp các xương sườn trong quá trình hô hấp. Các bó mạch thần kinh cấp máu cho những cơ này chạy ở bờ dưới của xương sườn giữa cơ gian sườn trong và cơ gian sườn trong cùng."
           },
           {
             "type": "paragraph",
@@ -5710,11 +5598,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Nhánh ngực Nhánh đòn Động mạch ngang cổ Động mạch trên vai Thân cùng vai ngực Nhánh cùng vai Ngực trên Cơ nhị đầu Nhánh delta ĐM Gân cơ ngực bé Động mạch dưới vai ĐM ngực lưng Cơ dưới vai Động mạch ngực ngoài Cơ tròn lớn Cơ lưng rộng Nhánh cơ răng Cơ ngực bé Động mạch vú trong Động mạch thượng vị trên Động mạch nách Đ. 1 Cơ ngang bụng Đoạn 2 Cơ chéo trong Đoạn 3 Cơ thẳng bụng Cơ chéo ngoài Hình 9. Hệ cơ nông và sâu của ngực và bụng trên cho thấy các mối liên quan mạch máu."
-          },
-          {
-            "type": "paragraph",
-            "text": "của khoang lồng ngực. Các nhánh xuyên xuất phát tại mỗi khoang gian sườn 2–6 và đi ở phía trên bờ xương sườn. Những nhánh xuyên này sau đó đi qua cơ ngực lớn tại nguyên ủy xương ức của nó và cấp máu cho thành ngực trước cùng nhu mô tuyến vú phía trong. Thông thường, nhánh xuyên từ khoang gian sườn 2 hoặc 3 lớn hơn các nhánh khác và được gọi là nhánh xuyên chính (principal perforator)."
+            "text": "Nhánh ngực Nhánh đòn Động mạch ngang cổ Động mạch trên vai Thân cùng vai ngực Nhánh cùng vai Ngực trên Cơ nhị đầu Nhánh delta ĐM Gân cơ ngực bé Động mạch dưới vai ĐM ngực lưng Cơ dưới vai Động mạch ngực ngoài Cơ tròn lớn Cơ lưng rộng Nhánh cơ răng Cơ ngực bé Động mạch vú trong Động mạch thượng vị trên Động mạch nách Đ. 1 Cơ ngang bụng Đoạn 2 Cơ chéo trong Đoạn 3 Cơ thẳng bụng Cơ chéo ngoài Hình 9. Hệ cơ nông và sâu của ngực và bụng trên cho thấy các mối liên quan mạch máu của khoang lồng ngực. Các nhánh xuyên xuất phát tại mỗi khoang gian sườn 2–6 và đi ở phía trên bờ xương sườn. Những nhánh xuyên này sau đó đi qua cơ ngực lớn tại nguyên ủy xương ức của nó và cấp máu cho thành ngực trước cùng nhu mô tuyến vú phía trong. Thông thường, nhánh xuyên từ khoang gian sườn 2 hoặc 3 lớn hơn các nhánh khác và được gọi là nhánh xuyên chính (principal perforator)."
           },
           {
             "type": "paragraph",
@@ -5765,11 +5649,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Cân sâu của thành bụng gồm cân cơ dẹt xếp thành cặp. Nơi hội tụ của lớp cân này ở phía ngoài cơ thẳng bụng hai bên được gọi là đường bán nguyệt (linea semilunaris). Phía trong các đường này, cơ thẳng bụng được bao bọc bởi bao cơ thẳng bụng (rectus sheath) (Hình 9.8A). Bao trước cơ thẳng bụng Mạc Scarpa (xanh lục) Hình 9. (A) Bao cơ thẳng bụng phía trên đường cung cho thấy các lớp cân cơ (B) Bao cơ thẳng bụng phía dưới đường cung, cho thấy mạc ngang là lớp sau duy nhất nằm giữa cơ thẳng bụng và phúc mạc."
-          },
-          {
-            "type": "paragraph",
-            "text": "được cấu tạo bởi cân của cơ chéo bụng ngoài (external oblique muscle) và lá trước cân của cơ chéo bụng trong (internal oblique muscle). Bao sau cơ thẳng bụng (posterior rectus sheath) được tạo thành từ lá sau cân cơ chéo bụng trong và cân của cơ ngang bụng (transversus abdominis muscle). Tại đường giữa, bao trước cơ thẳng bụng hòa với bao sau cơ thẳng bụng tạo thành đường trắng giữa (linea alba), kéo dài từ mỏm mũi kiếm đến khớp mu. Phía trên bờ sườn, thành sau của bao cơ thẳng bụng bị khuyết do cơ ngang bụng đi vào mặt trong các sụn sườn còn cơ chéo bụng trong bám vào bờ sườn. Ở điểm giữa rốn và xương mu là đường cung (arcuate line). Đây là bờ dưới nhất của bao sau cơ thẳng bụng. Phía dưới đường này, cân cơ ngang bụng và lá sau cân cơ chéo bụng trong đi ra trước để nhập vào mạc trước cơ thẳng bụng, do đó không còn bao sau cơ thẳng bụng rõ rệt nữa (Hình 9.8B). Chỉ còn lớp mạc ngang (transversalis fascia) rất mỏng phủ trên phúc mạc thành ngăn cách cơ thẳng bụng với khoang phúc mạc. Tại đây, giữa mặt dưới của cơ thẳng bụng và mạc ngang có một lớp mô mỡ bao bọc động mạch thượng vị dưới sâu (deep inferior epigastric artery) và các tĩnh mạch tùy hành (venae comitantes) của nó."
+            "text": "Cân sâu của thành bụng gồm cân cơ dẹt xếp thành cặp. Nơi hội tụ của lớp cân này ở phía ngoài cơ thẳng bụng hai bên được gọi là đường bán nguyệt (linea semilunaris). Phía trong các đường này, cơ thẳng bụng được bao bọc bởi bao cơ thẳng bụng (rectus sheath) (Hình 9.8A). Bao trước cơ thẳng bụng Mạc Scarpa (xanh lục) Hình 9. (A) Bao cơ thẳng bụng phía trên đường cung cho thấy các lớp cân cơ (B) Bao cơ thẳng bụng phía dưới đường cung, cho thấy mạc ngang là lớp sau duy nhất nằm giữa cơ thẳng bụng và phúc mạc được cấu tạo bởi cân của cơ chéo bụng ngoài (external oblique muscle) và lá trước cân của cơ chéo bụng trong (internal oblique muscle). Bao sau cơ thẳng bụng (posterior rectus sheath) được tạo thành từ lá sau cân cơ chéo bụng trong và cân của cơ ngang bụng (transversus abdominis muscle). Tại đường giữa, bao trước cơ thẳng bụng hòa với bao sau cơ thẳng bụng tạo thành đường trắng giữa (linea alba), kéo dài từ mỏm mũi kiếm đến khớp mu. Phía trên bờ sườn, thành sau của bao cơ thẳng bụng bị khuyết do cơ ngang bụng đi vào mặt trong các sụn sườn còn cơ chéo bụng trong bám vào bờ sườn. Ở điểm giữa rốn và xương mu là đường cung (arcuate line). Đây là bờ dưới nhất của bao sau cơ thẳng bụng. Phía dưới đường này, cân cơ ngang bụng và lá sau cân cơ chéo bụng trong đi ra trước để nhập vào mạc trước cơ thẳng bụng, do đó không còn bao sau cơ thẳng bụng rõ rệt nữa (Hình 9.8B). Chỉ còn lớp mạc ngang (transversalis fascia) rất mỏng phủ trên phúc mạc thành ngăn cách cơ thẳng bụng với khoang phúc mạc. Tại đây, giữa mặt dưới của cơ thẳng bụng và mạc ngang có một lớp mô mỡ bao bọc động mạch thượng vị dưới sâu (deep inferior epigastric artery) và các tĩnh mạch tùy hành (venae comitantes) của nó."
           },
           {
             "type": "paragraph",
@@ -5789,11 +5669,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Giải phẫu mạch máu Năm 1979, Huger đã mô tả sự cấp máu cho da vùng bụng và học thuyết này được củng cố bởi các nghiên cứu giải phẫu của Taylor. Vùng I của Huger nằm ở phía trong và Động mạch vú trong Các động mạch gian sườn Động mạch thượng vị trên Cơ hoành Cơ thẳng bụng Cơ chéo bụng trong Cơ ngang bụng Cơ chéo bụng ngoài Mạc ngang Động mạch thượng vị dưới nông Hình 9. Các lớp cơ nông và sâu cho thấy giải phẫu mạch máu từ các nhánh chậu và đùi. (a) Các nhánh xuyên hàng ngoài từ DIEA, (b) các nhánh xuyên hàng trong từ DIEA."
-          },
-          {
-            "type": "paragraph",
-            "text": "được cấp máu bởi các nhánh xuyên từ hệ thượng vị sâu. Vùng II bao gồm vùng bụng dưới ngoài được cấp máu bởi hệ chậu ngoài gồm động mạch thượng vị dưới nông (superficial inferior epigastric artery) và các động mạch mũ chậu nông, mũ chậu sâu. Vùng III nằm ở phía ngoài, được cấp máu bởi các động mạch gian sườn và dưới sườn. Ba vùng này có mạng lưới cung nối và mạch nối nghẽn (choke vessels) phong phú."
+            "text": "Giải phẫu mạch máu Năm 1979, Huger đã mô tả sự cấp máu cho da vùng bụng và học thuyết này được củng cố bởi các nghiên cứu giải phẫu của Taylor. Vùng I của Huger nằm ở phía trong và Động mạch vú trong Các động mạch gian sườn Động mạch thượng vị trên Cơ hoành Cơ thẳng bụng Cơ chéo bụng trong Cơ ngang bụng Cơ chéo bụng ngoài Mạc ngang Động mạch thượng vị dưới nông Hình 9. Các lớp cơ nông và sâu cho thấy giải phẫu mạch máu từ các nhánh chậu và đùi. (a) Các nhánh xuyên hàng ngoài từ DIEA, (b) các nhánh xuyên hàng trong từ DIEA được cấp máu bởi các nhánh xuyên từ hệ thượng vị sâu. Vùng II bao gồm vùng bụng dưới ngoài được cấp máu bởi hệ chậu ngoài gồm động mạch thượng vị dưới nông (superficial inferior epigastric artery) và các động mạch mũ chậu nông, mũ chậu sâu. Vùng III nằm ở phía ngoài, được cấp máu bởi các động mạch gian sườn và dưới sườn. Ba vùng này có mạng lưới cung nối và mạch nối nghẽn (choke vessels) phong phú."
           },
           {
             "type": "paragraph",
@@ -5801,7 +5677,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "thông với động mạch thượng vị trên (superior epigastric artery), vốn là đoạn tiếp nối của động mạch ngực trong ở lồng ngực. Động mạch mũ chậu sâu (DCIA) xuất phát từ động mạch chậu ngoài gần nguyên ủy của DIEA. DCIA chạy dọc theo cơ chậu, tách ra một nhánh lên lớn cách gai chậu trước trên (ASIS) 1 cm về phía trong. Sau đó động mạch xuyên qua mạc ngang và chạy dọc theo mép trong của mào chậu, ngay phía ngoài đường bám của cơ chậu vào mạc ngang. Dọc theo mặt trong mào chậu có nhiều nhánh màng xương. Khi tiến về vùng hông, nhánh ngang của DCIA tạo các vòng nối với động mạch thắt lưng và động mạch chậuthắt lưng. Các nhánh xuyên nông của DCIA cấp máu cho một vùng da hình bầu dục dọc theo mào chậu (Hình 9.10). Hai tĩnh mạch tùy hành chạy song song với DCIA dọc theo đường đi và đổ vào tĩnh mạch chậu ngoài thành một thân chung."
+            "text": "Thông với động mạch thượng vị trên (superior epigastric artery), vốn là đoạn tiếp nối của động mạch ngực trong ở lồng ngực. Động mạch mũ chậu sâu (DCIA) xuất phát từ động mạch chậu ngoài gần nguyên ủy của DIEA. DCIA chạy dọc theo cơ chậu, tách ra một nhánh lên lớn cách gai chậu trước trên (ASIS) 1 cm về phía trong. Sau đó động mạch xuyên qua mạc ngang và chạy dọc theo mép trong của mào chậu, ngay phía ngoài đường bám của cơ chậu vào mạc ngang. Dọc theo mặt trong mào chậu có nhiều nhánh màng xương. Khi tiến về vùng hông, nhánh ngang của DCIA tạo các vòng nối với động mạch thắt lưng và động mạch chậuthắt lưng. Các nhánh xuyên nông của DCIA cấp máu cho một vùng da hình bầu dục dọc theo mào chậu (Hình 9.10). Hai tĩnh mạch tùy hành chạy song song với DCIA dọc theo đường đi và đổ vào tĩnh mạch chậu ngoài thành một thân chung."
           },
           {
             "type": "paragraph",
@@ -5884,7 +5760,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "muscle. Type I, single vascular pedicle; type II, dominant pedicle(s) plus minor pedicles; type III, two dominant pedicles; type IV, segmental pedicles; type V, dominant pedicle plus secondary segmental pedicles., thần kinh sinh dục đùi (genitofemoral nerve) và nhánh đáy chậu của thần kinh bì đùi sau (femoral cutaneous nerve of the thigh). Thần kinh đáy chậu nông (superficial perineal nerve), một nhánh của thần kinh thẹn (pudendal nerve) chi phối hai phần ba sau của môi lớn/bé và nhánh tận của thần kinh thẹn trở thành thần kinh mu âm vật."
+            "text": "Muscle. Type I, single vascular pedicle; type II, dominant pedicle(s) plus minor pedicles; type III, two dominant pedicles; type IV, segmental pedicles; type V, dominant pedicle plus secondary segmental pedicles., thần kinh sinh dục đùi (genitofemoral nerve) và nhánh đáy chậu của thần kinh bì đùi sau (femoral cutaneous nerve of the thigh). Thần kinh đáy chậu nông (superficial perineal nerve), một nhánh của thần kinh thẹn (pudendal nerve) chi phối hai phần ba sau của môi lớn/bé và nhánh tận của thần kinh thẹn trở thành thần kinh mu âm vật."
           },
           {
             "type": "paragraph",
@@ -5995,7 +5871,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "vươn tới đường giữa của ngực trước hoặc ngực sau. Tuy nhiên, phổ biến hơn, cơ được sử dụng để che phủ trong lồng ngực, một lần nữa đòi hỏi phải cắt bỏ xương sườn. Có thể lấy vạt xươngcơda (osteomyocutaneous flap) bằng cách bảo tồn các kết nối cơ với các xương sườn bên dưới. Biến chứng tại vùng cho vạt liên quan đến tình trạng xương bả vai nhô cánh (winging of the scapula) và có thể tránh được nếu lấy cơ theo từng phân đoạn và bảo tồn năm hoặc sáu múi cơ trên cùng (Hình 10.7)."
+            "text": "Vươn tới đường giữa của ngực trước hoặc ngực sau. Tuy nhiên, phổ biến hơn, cơ được sử dụng để che phủ trong lồng ngực, một lần nữa đòi hỏi phải cắt bỏ xương sườn. Có thể lấy vạt xươngcơda (osteomyocutaneous flap) bằng cách bảo tồn các kết nối cơ với các xương sườn bên dưới. Biến chứng tại vùng cho vạt liên quan đến tình trạng xương bả vai nhô cánh (winging of the scapula) và có thể tránh được nếu lấy cơ theo từng phân đoạn và bảo tồn năm hoặc sáu múi cơ trên cùng (Hình 10.7)."
           },
           {
             "type": "paragraph",
@@ -6007,7 +5883,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "ngay cả khi đã lấy động mạch ngực trong (IMA) trước đó dựa vào cuống mạch phụ là động mạch gian sườn thứ 8. Có thể lấy cơ kèm đảo da phủ bên trên và thông thường khuyết hổng da tạo ra có thể đóng trực tiếp. Khi lấy kèm cân phủ bên trên, có nguy cơ thoát vị thành bụng sau đó, và đôi khi cần gia cố thành bụng bằng lưới (mesh). Cũng cần thận trọng ở những bệnh nhân có đường rạch bụng trước đó vì các nhánh xuyên da hoặc nguồn cấp máu (blood supply) trong cơ có thể đã bị tổn thương trước đó (Hình 10.8)."
+            "text": "Ngay cả khi đã lấy động mạch ngực trong (IMA) trước đó dựa vào cuống mạch phụ là động mạch gian sườn thứ 8. Có thể lấy cơ kèm đảo da phủ bên trên và thông thường khuyết hổng da tạo ra có thể đóng trực tiếp. Khi lấy kèm cân phủ bên trên, có nguy cơ thoát vị thành bụng sau đó, và đôi khi cần gia cố thành bụng bằng lưới (mesh). Cũng cần thận trọng ở những bệnh nhân có đường rạch bụng trước đó vì các nhánh xuyên da hoặc nguồn cấp máu (blood supply) trong cơ có thể đã bị tổn thương trước đó (Hình 10.8)."
           },
           {
             "type": "paragraph",
@@ -6058,7 +5934,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "tái tạo thành ngực đáng kể. Hơn một nửa các tổn thương thành ngực ác tính là bệnh di căn (metastatic disease) với ung thư vú (breast cancer) và ung thư phổi là phổ biến nhất."
+            "text": "Tái tạo thành ngực đáng kể. Hơn một nửa các tổn thương thành ngực ác tính là bệnh di căn (metastatic disease) với ung thư vú (breast cancer) và ung thư phổi là phổ biến nhất."
           },
           {
             "type": "subheading",
@@ -6141,15 +6017,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "da, nếu cần, có thể được sử dụng để đóng vết thương xương ức hoặc vị trí cho vạt."
+            "text": "Da, nếu cần, có thể được sử dụng để đóng vết thương xương ức hoặc vị trí cho vạt."
           },
           {
             "type": "paragraph",
-            "text": "Kết quả Tầm quan trọng của tái tạo được nhấn mạnh khi đánh giá dữ liệu theo dõi về chất lượng cuộc sống. Khi được khảo sát, có tới một nửa số bệnh nhân trải qua cắt lọc xương ức và tái tạo bằng vạt cơ than phiền về tình trạng đau ngực và vai dai dẳng. Trong số các bệnh nhân, 43% than phiền về tình trạng mất vững xương ức. Điều này được cho là do kích thích các dây thần kinh gian sườn Hình 10. Cắt lọc triệt để đòi hỏi loại bỏ mô hoại tử và dị vật."
-          },
-          {
-            "type": "paragraph",
-            "text": "khi các bờ xương ức còn lại áp sát vào nhau. Mặc dù chưa được đề cập chính thức trong y văn, nhưng theo ghi nhận thực tế của các tác giả, việc khôi phục liền xương ức đạt được thông qua cố định vững chắc giúp giảm cơn đau liên quan đến mất vững."
+            "text": "Kết quả Tầm quan trọng của tái tạo được nhấn mạnh khi đánh giá dữ liệu theo dõi về chất lượng cuộc sống. Khi được khảo sát, có tới một nửa số bệnh nhân trải qua cắt lọc xương ức và tái tạo bằng vạt cơ than phiền về tình trạng đau ngực và vai dai dẳng. Trong số các bệnh nhân, 43% than phiền về tình trạng mất vững xương ức. Điều này được cho là do kích thích các dây thần kinh gian sườn Hình 10. Cắt lọc triệt để đòi hỏi loại bỏ mô hoại tử và dị vật khi các bờ xương ức còn lại áp sát vào nhau. Mặc dù chưa được đề cập chính thức trong y văn, nhưng theo ghi nhận thực tế của các tác giả, việc khôi phục liền xương ức đạt được thông qua cố định vững chắc giúp giảm cơn đau liên quan đến mất vững."
           },
           {
             "type": "paragraph",
@@ -6212,7 +6084,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "kéo dài nhiều tháng đến nhiều năm sau phơi nhiễm, đặc biệt ở các mô có tốc độ thay thế tế bào chậm như xương. Mặc dù cơ chế còn chưa được hiểu rõ, tia xạ dẫn đến tăng sản xuất cytokine, lắng đọng collagen và tạo sẹo trong các mô bị ảnh hưởng cũng như tổn thương mạch máu gây thiếu oxy tương đối (Hình 10.20). Mức độ nặng của hoại tử do tia xạ liên quan đến nhiều yếu tố bao gồm tổng liều, liều mỗi phân liều, tần suất chiếu và việc có phối hợp với hóa trị hay không. Liều mỗi phân liều nhỏ hơn dường như được dung nạp tốt hơn."
+            "text": "Kéo dài nhiều tháng đến nhiều năm sau phơi nhiễm, đặc biệt ở các mô có tốc độ thay thế tế bào chậm như xương. Mặc dù cơ chế còn chưa được hiểu rõ, tia xạ dẫn đến tăng sản xuất cytokine, lắng đọng collagen và tạo sẹo trong các mô bị ảnh hưởng cũng như tổn thương mạch máu gây thiếu oxy tương đối (Hình 10.20). Mức độ nặng của hoại tử do tia xạ liên quan đến nhiều yếu tố bao gồm tổng liều, liều mỗi phân liều, tần suất chiếu và việc có phối hợp với hóa trị hay không. Liều mỗi phân liều nhỏ hơn dường như được dung nạp tốt hơn."
           },
           {
             "type": "paragraph",
@@ -6268,7 +6140,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "chết có gây ra vấn đề không? Bệnh nhân có từng được xạ trị vì di căn tủy sống kèm theo tình trạng mô mềm xơ cứng và phù nề liên quan không?"
+            "text": "Chết có gây ra vấn đề không? Bệnh nhân có từng được xạ trị vì di căn tủy sống kèm theo tình trạng mô mềm xơ cứng và phù nề liên quan không?"
           },
           {
             "type": "paragraph",
@@ -6363,7 +6235,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "bắt đầu bám dính vào mô tại chỗ nhờ quá trình nối mạch (inosculation)."
+            "text": "Bắt đầu bám dính vào mô tại chỗ nhờ quá trình nối mạch (inosculation)."
           },
           {
             "type": "paragraph",
@@ -6387,7 +6259,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "đốt sống (spina bifida), cũng như điều trị giả thoát vị màng não tủy (pseudomeningocele). Tình trạng rách màng cứng ngoài ý muốn cũng xảy ra trong các thủ thuật cắt cung sau. Rò dịch não tủy áp lực thấp và sự tích tụ dịch liên tục đẩy mô mềm ra xa vị trí rò, qua đó ngăn cản mô mềm xẹp lấp khoang trống. Dịch não tủy trong các trường hợp mới sau mổ cũng có thể bị nhiễm trùng và tồn tại kèm theo vết thương phẫu thuật vùng lưng. Điều trị bệnh nhân rò dịch não tủy sẽ được bàn luận ở phần sau của chương này."
+            "text": "Đốt sống (spina bifida), cũng như điều trị giả thoát vị màng não tủy (pseudomeningocele). Tình trạng rách màng cứng ngoài ý muốn cũng xảy ra trong các thủ thuật cắt cung sau. Rò dịch não tủy áp lực thấp và sự tích tụ dịch liên tục đẩy mô mềm ra xa vị trí rò, qua đó ngăn cản mô mềm xẹp lấp khoang trống. Dịch não tủy trong các trường hợp mới sau mổ cũng có thể bị nhiễm trùng và tồn tại kèm theo vết thương phẫu thuật vùng lưng. Điều trị bệnh nhân rò dịch não tủy sẽ được bàn luận ở phần sau của chương này."
           },
           {
             "type": "paragraph",
@@ -6399,7 +6271,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "mô sẹo. Trong phẫu thuật tái tạo, phẫu thuật viên không bao giờ nên trông cậy vào sẹo như một yếu tố thuận lợi cho lành thương. Sẹo cũ càng được cắt bỏ triệt để và thay thế bằng mô mềm mới không sẹo bao nhiêu thì kết quả tái tạo càng tốt bấy nhiêu. Cuối cùng, việc tái tạo cần tuân theo nguyên tắc đạt hiệu quả “tối đa với tổn thương tối thiểu”. Cần lựa chọn cho bệnh nhân thủ thuật có tỷ lệ thành công cao nhất và tỷ lệ biến chứng thấp nhất."
+            "text": "Mô sẹo. Trong phẫu thuật tái tạo, phẫu thuật viên không bao giờ nên trông cậy vào sẹo như một yếu tố thuận lợi cho lành thương. Sẹo cũ càng được cắt bỏ triệt để và thay thế bằng mô mềm mới không sẹo bao nhiêu thì kết quả tái tạo càng tốt bấy nhiêu. Cuối cùng, việc tái tạo cần tuân theo nguyên tắc đạt hiệu quả “tối đa với tổn thương tối thiểu”. Cần lựa chọn cho bệnh nhân thủ thuật có tỷ lệ thành công cao nhất và tỷ lệ biến chứng thấp nhất."
           },
           {
             "type": "paragraph",
@@ -6407,11 +6279,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Chăm sóc vết thương tại chỗ thường đủ đối với các vấn đề vết thương nông nằm phía trên cơ dựng sống. Sau khi phần sâu của vết thương được đánh giá không còn mủ hay tụ dịch, có thể đặt băng hút áp lực âm (subatmospheric dressing), thường mang lại diễn tiến sau phẫu thuật (postoperative course) thuận lợi. Biện pháp này tỏ ra hiệu quả ở bệnh nhân béo phì có lớp mô dưới da dày. Có thể thực hiện đóng vết thương thì đầu trì hoãn (delayed primary closure) sau khi vết thương đã lên mô hạt, nhưng tỷ lệ thất bại ở bệnh nhân nặng cân — nơi các cử động cơ thể bình thường kéo căng lên đường khâu — là rất đáng kể. Băng hút áp lực âm được báo cáo là giúp mô mềm che phủ Mô hoại tử Nhánh xuyên da Cơ dài lưng Chậu sườn Nhánh xuyên ngoài Cơ gai Nhánh xuyên trong Dụng cụ cố định lộ ra Hình 11. Thiết diện cắt ngang vùng cột sống thắt lưng. Các vạt da được bóc tách để bộc lộ cân ngựcthắt lưng và tiếp cận vùng cuống ngoài đi vào các cơ dựng sống. Cân ngựcthắt lưng được rạch để cho phép di chuyển các cơ vào phía trong."
-          },
-          {
-            "type": "paragraph",
-            "text": "được các vùng nhỏ lộ dụng cụ cố định, nhưng theo kinh nghiệm của tôi thì không như vậy."
+            "text": "Chăm sóc vết thương tại chỗ thường đủ đối với các vấn đề vết thương nông nằm phía trên cơ dựng sống. Sau khi phần sâu của vết thương được đánh giá không còn mủ hay tụ dịch, có thể đặt băng hút áp lực âm (subatmospheric dressing), thường mang lại diễn tiến sau phẫu thuật (postoperative course) thuận lợi. Biện pháp này tỏ ra hiệu quả ở bệnh nhân béo phì có lớp mô dưới da dày. Có thể thực hiện đóng vết thương thì đầu trì hoãn (delayed primary closure) sau khi vết thương đã lên mô hạt, nhưng tỷ lệ thất bại ở bệnh nhân nặng cân — nơi các cử động cơ thể bình thường kéo căng lên đường khâu — là rất đáng kể. Băng hút áp lực âm được báo cáo là giúp mô mềm che phủ Mô hoại tử Nhánh xuyên da Cơ dài lưng Chậu sườn Nhánh xuyên ngoài Cơ gai Nhánh xuyên trong Dụng cụ cố định lộ ra Hình 11. Thiết diện cắt ngang vùng cột sống thắt lưng. Các vạt da được bóc tách để bộc lộ cân ngựcthắt lưng và tiếp cận vùng cuống ngoài đi vào các cơ dựng sống. Cân ngựcthắt lưng được rạch để cho phép di chuyển các cơ vào phía trong được các vùng nhỏ lộ dụng cụ cố định, nhưng theo kinh nghiệm của tôi thì không như vậy."
           }
         ]
       },
@@ -6430,11 +6298,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "giảm nguy cơ thiếu máu nuôi bờ da và hạn chế khoang tụ dịch (seroma) tiềm ẩn về sau, không nên bóc tách dưới da quá mức. Mạc ngựcthắt lưng (thoracolumbar fascia) được rạch tương tự như khi tạo bất kỳ vạt hai cuống chuẩn nào nhằm di động cơ dựng sống (erector spinae) và/hoặc phần da phủ bên trên về đường giữa. Khi phẫu tích ban đầu nằm nông trên mạc và mạc vẫn dính vào cơ, điều này tạo thuận lợi cho việc đóng vết mổ sau đó, và việc giải phóng mạc là yếu tố then chốt giúp cơ di động. Đôi khi mạc vẫn dính vào da trong quá trình bóc tách nâng vạt ban đầu. Trong trường hợp này, việc di động cơ rất dễ dàng, nhưng da lại khó khâu đóng ở đường giữa hơn. Do đó, rạch dọc theo chiều dài mạc cho phép da dịch chuyển vào trong và tạo phần dư phục vụ cắt lọc làm sạch vết thương và khâu đóng lại. Phẫu tích đến bước này khá dễ dàng và ít chảy máu, nhưng mới chỉ di động được khoảng 30% biên độ tiềm năng của cơ. Để di động hoàn toàn cơ, cần phẫu tích dọc theo mặt sâu của cơ dựng sống (Hình 11.9). Một lần nữa, dùng banh kéo tạo sức căng lên mô, dùng dao đốt điện phẫu tích các chỗ bám sâu và phía trong của cơ dựng sống sẽ giúp di động Hình 11. Sau đó tiến hành phẫu tích để giải phóng các chỗ bám phía trong và mặt sâu của cơ dựng sống vào cột sống và các mỏm ngang."
+            "text": "Giảm nguy cơ thiếu máu nuôi bờ da và hạn chế khoang tụ dịch (seroma) tiềm ẩn về sau, không nên bóc tách dưới da quá mức. Mạc ngựcthắt lưng (thoracolumbar fascia) được rạch tương tự như khi tạo bất kỳ vạt hai cuống chuẩn nào nhằm di động cơ dựng sống (erector spinae) và/hoặc phần da phủ bên trên về đường giữa. Khi phẫu tích ban đầu nằm nông trên mạc và mạc vẫn dính vào cơ, điều này tạo thuận lợi cho việc đóng vết mổ sau đó, và việc giải phóng mạc là yếu tố then chốt giúp cơ di động. Đôi khi mạc vẫn dính vào da trong quá trình bóc tách nâng vạt ban đầu. Trong trường hợp này, việc di động cơ rất dễ dàng, nhưng da lại khó khâu đóng ở đường giữa hơn. Do đó, rạch dọc theo chiều dài mạc cho phép da dịch chuyển vào trong và tạo phần dư phục vụ cắt lọc làm sạch vết thương và khâu đóng lại. Phẫu tích đến bước này khá dễ dàng và ít chảy máu, nhưng mới chỉ di động được khoảng 30% biên độ tiềm năng của cơ. Để di động hoàn toàn cơ, cần phẫu tích dọc theo mặt sâu của cơ dựng sống (Hình 11.9). Một lần nữa, dùng banh kéo tạo sức căng lên mô, dùng dao đốt điện phẫu tích các chỗ bám sâu và phía trong của cơ dựng sống sẽ giúp di động Hình 11. Sau đó tiến hành phẫu tích để giải phóng các chỗ bám phía trong và mặt sâu của cơ dựng sống vào cột sống và các mỏm ngang."
           },
           {
             "type": "paragraph",
-            "text": "cơ và tách nó khỏi mặt ngoài của các mỏm ngang cột sống. Thao tác này tất yếu sẽ cắt qua hàng mạch máu phía trong đi vào các cơ cạnh sống (paraspinous muscles), nhưng việc phẫu tích trước đó để xác định các mạch máu phía ngoài đi vào cơ sẽ đủ để bảo tồn tưới máu. Một kỹ thuật là đặt các ngón tay của bàn tay không thuận vào rãnh ngoài tại vị trí các nhánh xuyên ngoài (lateral perforators) trong khi bóc tách tù nâng mặt trong của cơ bằng ngón cái và ngón trỏ. Nâng mặt trong của cơ là phương pháp hiệu quả giúp các cơ cạnh sống “mở bung” như đàn accordion để trượt tiến về đường giữa (Hình 11. và 11.11). Cơ thay đổi hình dạng từ khối cơ tròn sang dạng elip hơn. Trượt tiến cơ là quá trình khác hẳn so với việc chỉ giải phóng mạc ngựcthắt lưng và “cuộn” mặt lưng của cơ về phía đường giữa."
+            "text": "Cơ và tách nó khỏi mặt ngoài của các mỏm ngang cột sống. Thao tác này tất yếu sẽ cắt qua hàng mạch máu phía trong đi vào các cơ cạnh sống (paraspinous muscles), nhưng việc phẫu tích trước đó để xác định các mạch máu phía ngoài đi vào cơ sẽ đủ để bảo tồn tưới máu. Một kỹ thuật là đặt các ngón tay của bàn tay không thuận vào rãnh ngoài tại vị trí các nhánh xuyên ngoài (lateral perforators) trong khi bóc tách tù nâng mặt trong của cơ bằng ngón cái và ngón trỏ. Nâng mặt trong của cơ là phương pháp hiệu quả giúp các cơ cạnh sống “mở bung” như đàn accordion để trượt tiến về đường giữa (Hình 11. và 11.11). Cơ thay đổi hình dạng từ khối cơ tròn sang dạng elip hơn. Trượt tiến cơ là quá trình khác hẳn so với việc chỉ giải phóng mạc ngựcthắt lưng và “cuộn” mặt lưng của cơ về phía đường giữa."
           },
           {
             "type": "paragraph",
@@ -6442,7 +6310,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "mô dư nào đều có thể được khâu xếp lớp (imbricated) để giúp gấp nếp mô mềm vào các khe giữa những thanh dụng cụ kết hợp xương đặt dọc (Hình 11.13). Ống dẫn lưu được đặt cả ở lớp sâu và lớp nông của đường khâu đóng cơ dựng sống, và lưu lại cho đến khi dịch dẫn lưu tối thiểu. Khi khâu đóng cơ dựng sống đạt chất lượng tốt, không cần thêm vạt cơ phủ thứ hai dùng cơ thang (trapezius) hoặc cơ lưng rộng (latissimus)."
+            "text": "Mô dư nào đều có thể được khâu xếp lớp (imbricated) để giúp gấp nếp mô mềm vào các khe giữa những thanh dụng cụ kết hợp xương đặt dọc (Hình 11.13). Ống dẫn lưu được đặt cả ở lớp sâu và lớp nông của đường khâu đóng cơ dựng sống, và lưu lại cho đến khi dịch dẫn lưu tối thiểu. Khi khâu đóng cơ dựng sống đạt chất lượng tốt, không cần thêm vạt cơ phủ thứ hai dùng cơ thang (trapezius) hoặc cơ lưng rộng (latissimus)."
           },
           {
             "type": "paragraph",
@@ -6470,7 +6338,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "đường nách giữa. Cơ lưng rộng được nâng lên và đảo da được dịch chuyển vào trong, thay vì xoay 90°. Vạt này có thể được nâng lại và dịch chuyển lần thứ hai nếu cần."
+            "text": "Đường nách giữa. Cơ lưng rộng được nâng lên và đảo da được dịch chuyển vào trong, thay vì xoay 90°. Vạt này có thể được nâng lại và dịch chuyển lần thứ hai nếu cần."
           },
           {
             "type": "paragraph",
@@ -6514,11 +6382,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Cần có sự phối hợp chặt chẽ giữa kíp phẫu thuật cột sống và kíp phẫu thuật tạo hình. Thông thường, phẫu thuật đặt dụng cụ cố định cột sống lối sau để làm vững đã được thực hiện trước khi vạt mạc nối lớn Vạt mạc nối lớn được đưa ra sau góc gan đại tràng Động mạch vị mạc nối phải Các nhánh vị đã cắt Động mạch vị mạc nối trái đã cắt Mạc nối lớn Hình 11. (A–C) Sơ đồ vạt mạc nối lớn có cuống để che phủ cột sống."
-          },
-          {
-            "type": "paragraph",
-            "text": "được thu nhận. Khoang bụng được mở qua đường rạch đường giữa trên rốn, đường Kocher, hoặc đường cạnh giữa phải. Sau khi vào khoang phúc mạc và xác định mạc nối lớn, quá trình bóc tách bắt đầu bằng cách giải phóng mạc nối lớn và đại tràng ngang sao cho có thể nhấc chúng ra khỏi khoang bụng. Kéo căng nhẹ các mô sẽ giúp bộc lộ mặt phẳng hợp nhất giữa mạc nối lớn và mạc treo đại tràng ngang (transverse mesocolon). Có thể bóc tách mạc nối lớn khỏi chỗ bám vào đại tràng ngang bằng tối thiểu thao tác bóc tách sắc; bóc tách tù là đủ. Nếu thực hiện đúng mặt phẳng, quá trình bóc tách sẽ vô mạch và không cần thắt mạch máu. Điều tối quan trọng là không nhầm lẫn nguồn cấp máu của đại tràng ngang với mạch máu của mạc nối lớn. Việc lấy nhầm các mạch đại tràng giữa (middle colic vessels) vào vạt có khả năng gây thiếu máu nuôi đại tràng. Nếu thực hiện đúng, toàn bộ đại tràng từ góc gan đến góc lách có thể được giải phóng tách khỏi mạc nối lớn và dạ dày. Cần chú ý tỉ mỉ khi kéo căng phía bên trái của mạc nối lớn. Các dải dính vào lách có thể gây chảy máu từ bao lách, và trong trường hợp xấu nhất phải cắt lách."
+            "text": "Cần có sự phối hợp chặt chẽ giữa kíp phẫu thuật cột sống và kíp phẫu thuật tạo hình. Thông thường, phẫu thuật đặt dụng cụ cố định cột sống lối sau để làm vững đã được thực hiện trước khi vạt mạc nối lớn Vạt mạc nối lớn được đưa ra sau góc gan đại tràng Động mạch vị mạc nối phải Các nhánh vị đã cắt Động mạch vị mạc nối trái đã cắt Mạc nối lớn Hình 11. (A–C) Sơ đồ vạt mạc nối lớn có cuống để che phủ cột sống được thu nhận. Khoang bụng được mở qua đường rạch đường giữa trên rốn, đường Kocher, hoặc đường cạnh giữa phải. Sau khi vào khoang phúc mạc và xác định mạc nối lớn, quá trình bóc tách bắt đầu bằng cách giải phóng mạc nối lớn và đại tràng ngang sao cho có thể nhấc chúng ra khỏi khoang bụng. Kéo căng nhẹ các mô sẽ giúp bộc lộ mặt phẳng hợp nhất giữa mạc nối lớn và mạc treo đại tràng ngang (transverse mesocolon). Có thể bóc tách mạc nối lớn khỏi chỗ bám vào đại tràng ngang bằng tối thiểu thao tác bóc tách sắc; bóc tách tù là đủ. Nếu thực hiện đúng mặt phẳng, quá trình bóc tách sẽ vô mạch và không cần thắt mạch máu. Điều tối quan trọng là không nhầm lẫn nguồn cấp máu của đại tràng ngang với mạch máu của mạc nối lớn. Việc lấy nhầm các mạch đại tràng giữa (middle colic vessels) vào vạt có khả năng gây thiếu máu nuôi đại tràng. Nếu thực hiện đúng, toàn bộ đại tràng từ góc gan đến góc lách có thể được giải phóng tách khỏi mạc nối lớn và dạ dày. Cần chú ý tỉ mỉ khi kéo căng phía bên trái của mạc nối lớn. Các dải dính vào lách có thể gây chảy máu từ bao lách, và trong trường hợp xấu nhất phải cắt lách."
           },
           {
             "type": "paragraph",
@@ -6545,7 +6409,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "hữu ích ở vùng chậuthắt lưng và vùng vai. Tuy nhiên, các lực tác động lên mô mềm vùng lưng khi di chuyển ra vào giường và khi thay đổi tư thế sẽ khiến bản chất mảnh mai của vạt xuyên khó được bảo vệ. Ngoài ra, các kỹ thuật sắp xếp lại da này sẽ phù hợp hơn với các vết thương phẳng ở vùng bên, thay vì các vết thương ba chiều tiềm tàng ở đường giữa cột sống."
+            "text": "Hữu ích ở vùng chậuthắt lưng và vùng vai. Tuy nhiên, các lực tác động lên mô mềm vùng lưng khi di chuyển ra vào giường và khi thay đổi tư thế sẽ khiến bản chất mảnh mai của vạt xuyên khó được bảo vệ. Ngoài ra, các kỹ thuật sắp xếp lại da này sẽ phù hợp hơn với các vết thương phẳng ở vùng bên, thay vì các vết thương ba chiều tiềm tàng ở đường giữa cột sống."
           },
           {
             "type": "paragraph",
@@ -6561,11 +6425,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Giãn mô Giãn mô (tissue expansion) có thể là lựa chọn ưu tiên hơn các giải pháp khác để tái tạo mô mềm vùng lưng trong một số trường hợp nhất định. Những tình huống này thường gặp ở bệnh nhi hơn người lớn, và bao gồm việc đóng vết thương sau cắt bỏ nơvi bẩm sinh khổng lồ (giant congenital nevi). Hiếm gặp hơn, các khuyết hổng mô mềm ở trẻ em trước phẫu thuật cột sống có thể phù hợp để giãn mô có kế hoạch từ trước. Chỉ định của giãn mô là mô tại chỗ bị sẹo, các cơ bị đẩy lệch sang bên và nhu cầu đặt dụng cụ cố định cột sống (Hình 11.20)."
-          },
-          {
-            "type": "paragraph",
-            "text": "nên được đặt ngay sát vùng cần che phủ, và trục dài của túi giãn mô (tissue expander) nên được định hướng theo chiều trên–dưới để cho phép trượt mô đã giãn vào đường giữa với ít đường rạch giải phóng (backcut) và vạt chuyển vị (transposition flaps) nhất. Đường rạch đặt túi nên song song với trục của túi giãn mô nhằm giảm nguy cơ lộ túi ghép qua vết sẹo mới tạo này. Cổng bơm nên được đặt trên các ụ xương để dễ sờ thấy."
+            "text": "Giãn mô Giãn mô (tissue expansion) có thể là lựa chọn ưu tiên hơn các giải pháp khác để tái tạo mô mềm vùng lưng trong một số trường hợp nhất định. Những tình huống này thường gặp ở bệnh nhi hơn người lớn, và bao gồm việc đóng vết thương sau cắt bỏ nơvi bẩm sinh khổng lồ (giant congenital nevi). Hiếm gặp hơn, các khuyết hổng mô mềm ở trẻ em trước phẫu thuật cột sống có thể phù hợp để giãn mô có kế hoạch từ trước. Chỉ định của giãn mô là mô tại chỗ bị sẹo, các cơ bị đẩy lệch sang bên và nhu cầu đặt dụng cụ cố định cột sống (Hình 11.20) nên được đặt ngay sát vùng cần che phủ, và trục dài của túi giãn mô (tissue expander) nên được định hướng theo chiều trên–dưới để cho phép trượt mô đã giãn vào đường giữa với ít đường rạch giải phóng (backcut) và vạt chuyển vị (transposition flaps) nhất. Đường rạch đặt túi nên song song với trục của túi giãn mô nhằm giảm nguy cơ lộ túi ghép qua vết sẹo mới tạo này. Cổng bơm nên được đặt trên các ụ xương để dễ sờ thấy."
           },
           {
             "type": "paragraph",
@@ -6573,7 +6433,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "ngay cả khi cách đường giữa 6 cm. Những trường hợp này được xử trí tốt nhất bằng vạt tự do (free flaps), đặc biệt khi khuyết hổng dài hơn 12 cm, không thể dùng vạt chuyển vị cơ lưng rộng (latissimus dorsi) hoặc cơ thang (trapezius) (và khi không thể dùng vạt mạc nối lớn [omental flap]). Khó khăn khi che phủ cột sống bằng vạt tự do là tìm mạch nhận phù hợp. Các lựa chọn bao gồm cuống động mạch mông trên (superior gluteal artery) và các mạch gian sườn. Một mảnh ghép tĩnh mạch hiển lớn (long saphenous vein graft) nối với động mạch đùi chung (common femoral artery) có thể cung cấp cả dòng vào và dòng ra khi chia đôi cho khuyết hổng thân dưới, còn mảnh ghép tĩnh mạch đầu (cephalic vein) dài khâu vào động mạch cảnh ngoài có thể cấp dòng vào cho vạt thân trên. Vạt cơ lưng rộng có thể được lấy ở tư thế nằm sấp với việc sát khuẩn và trải săng đúng cách (Hình 11.21)."
+            "text": "Ngay cả khi cách đường giữa 6 cm. Những trường hợp này được xử trí tốt nhất bằng vạt tự do (free flaps), đặc biệt khi khuyết hổng dài hơn 12 cm, không thể dùng vạt chuyển vị cơ lưng rộng (latissimus dorsi) hoặc cơ thang (trapezius) (và khi không thể dùng vạt mạc nối lớn [omental flap]). Khó khăn khi che phủ cột sống bằng vạt tự do là tìm mạch nhận phù hợp. Các lựa chọn bao gồm cuống động mạch mông trên (superior gluteal artery) và các mạch gian sườn. Một mảnh ghép tĩnh mạch hiển lớn (long saphenous vein graft) nối với động mạch đùi chung (common femoral artery) có thể cung cấp cả dòng vào và dòng ra khi chia đôi cho khuyết hổng thân dưới, còn mảnh ghép tĩnh mạch đầu (cephalic vein) dài khâu vào động mạch cảnh ngoài có thể cấp dòng vào cho vạt thân trên. Vạt cơ lưng rộng có thể được lấy ở tư thế nằm sấp với việc sát khuẩn và trải săng đúng cách (Hình 11.21)."
           },
           {
             "type": "paragraph",
@@ -6636,7 +6496,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "thường cần đến vạt cơ dựng sống (erector spinae flaps) hoặc vạt cơ lưng rộng (latissimus flaps) để hỗ trợ đóng kín."
+            "text": "Thường cần đến vạt cơ dựng sống (erector spinae flaps) hoặc vạt cơ lưng rộng (latissimus flaps) để hỗ trợ đóng kín."
           },
           {
             "type": "paragraph",
@@ -6680,7 +6540,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "mọi bó cơ, vì cơ sẽ cản trở việc lật cuống mạch về phía đường giữa. Những bệnh nhân có vết thương dài hơn lan tới vùng thắt lưng giữa có thể cần huy động thêm các cơ dựng sống (erector spinae) về phía đường giữa."
+            "text": "Mọi bó cơ, vì cơ sẽ cản trở việc lật cuống mạch về phía đường giữa. Những bệnh nhân có vết thương dài hơn lan tới vùng thắt lưng giữa có thể cần huy động thêm các cơ dựng sống (erector spinae) về phía đường giữa."
           },
           {
             "type": "paragraph",
@@ -6692,7 +6552,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "cần được tái tạo bằng miếng vá nhân tạo (prosthetic patch), và miếng vá này sau đó cần được che phủ bằng mô mềm. Tuy nhiên, khi khuyết xương sườn nằm dưới xương bả vai, xương bả vai sẽ đóng vai trò bảo vệ và che khuất mọi khuyết hổng, do đó có thể dung nạp được việc cắt bỏ nhiều xương sườn hơn."
+            "text": "Cần được tái tạo bằng miếng vá nhân tạo (prosthetic patch), và miếng vá này sau đó cần được che phủ bằng mô mềm. Tuy nhiên, khi khuyết xương sườn nằm dưới xương bả vai, xương bả vai sẽ đóng vai trò bảo vệ và che khuất mọi khuyết hổng, do đó có thể dung nạp được việc cắt bỏ nhiều xương sườn hơn."
           },
           {
             "type": "paragraph",
@@ -6763,7 +6623,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "tủy sống khỏi các chỗ bám này thường cho phép tủy sống trượt lên phía đầu. Đây là thủ thuật tương tự với những gì đã được báo cáo ở trẻ nhũ nhi. Các thủ thuật này có tỷ lệ lành thương hậu phẫu đáng lo ngại. Những bệnh nhân này thường có một khối “u mỡ cột sống” lớn phủ lên vùng cột sống thắt lưngcùng, và mô này khó xử lý do tương đối ít mạch máu (Hình 11.30). Các bệnh nhân khác có sẹo ngang dày từ trước do các thủ thuật được thực hiện ở tuổi nhũ nhi. Việc làm mỏng mô trước phẫu thuật có thể khó khăn nếu có kèm túi giả thoát vị màng não (pseudomeningocele)."
+            "text": "Tủy sống khỏi các chỗ bám này thường cho phép tủy sống trượt lên phía đầu. Đây là thủ thuật tương tự với những gì đã được báo cáo ở trẻ nhũ nhi. Các thủ thuật này có tỷ lệ lành thương hậu phẫu đáng lo ngại. Những bệnh nhân này thường có một khối “u mỡ cột sống” lớn phủ lên vùng cột sống thắt lưngcùng, và mô này khó xử lý do tương đối ít mạch máu (Hình 11.30). Các bệnh nhân khác có sẹo ngang dày từ trước do các thủ thuật được thực hiện ở tuổi nhũ nhi. Việc làm mỏng mô trước phẫu thuật có thể khó khăn nếu có kèm túi giả thoát vị màng não (pseudomeningocele)."
           },
           {
             "type": "paragraph",
@@ -6787,7 +6647,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "trở lại tư thế thẳng đứng. Chụp cắt lớp vi tính (CT) hậu phẫu và thăm khám triệu chứng đau đầu mạn tính đều là các phương tiện theo dõi rò dịch não tủy tái phát. Về lâu dài, áp lực CSF có lẽ quan trọng hơn chất lượng tái tạo mô mềm đối với tình trạng tái phát túi giả thoát vị màng não (pseudomeningocele)."
+            "text": "Trở lại tư thế thẳng đứng. Chụp cắt lớp vi tính (CT) hậu phẫu và thăm khám triệu chứng đau đầu mạn tính đều là các phương tiện theo dõi rò dịch não tủy tái phát. Về lâu dài, áp lực CSF có lẽ quan trọng hơn chất lượng tái tạo mô mềm đối với tình trạng tái phát túi giả thoát vị màng não (pseudomeningocele)."
           },
           {
             "type": "paragraph",
@@ -6945,7 +6805,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "cai thuốc lá, giảm cân nếu có chỉ định và phục hồi dinh dưỡng. Các kỹ thuật tự thân là lựa chọn lý tưởng trong tái tạo, sử dụng cơ và cân – áp dụng kỹ thuật tách thành phần (separation of components) và mảnh ghép cân đùi (fascia lata). Lưới nhân tạo và vật liệu sinh học nhân tạo có thể được sử dụng bổ sung cùng với hoặc thay thế cho vạt đối với các trường hợp khó điều trị. Các kỹ thuật nâng cao có thể bao gồm túi giãn mô, phương pháp nội soi ổ bụng, vạt tự do và thậm chí ghép thành bụng. Xử trí hậu phẫu bắt đầu tại khoa hồi sức tích cực (ICU) và tiếp tục đến giai đoạn phục hồi chức năng hậu phẫu."
+            "text": "Cai thuốc lá, giảm cân nếu có chỉ định và phục hồi dinh dưỡng. Các kỹ thuật tự thân là lựa chọn lý tưởng trong tái tạo, sử dụng cơ và cân – áp dụng kỹ thuật tách thành phần (separation of components) và mảnh ghép cân đùi (fascia lata). Lưới nhân tạo và vật liệu sinh học nhân tạo có thể được sử dụng bổ sung cùng với hoặc thay thế cho vạt đối với các trường hợp khó điều trị. Các kỹ thuật nâng cao có thể bao gồm túi giãn mô, phương pháp nội soi ổ bụng, vạt tự do và thậm chí ghép thành bụng. Xử trí hậu phẫu bắt đầu tại khoa hồi sức tích cực (ICU) và tiếp tục đến giai đoạn phục hồi chức năng hậu phẫu."
           },
           {
             "type": "paragraph",
@@ -6961,7 +6821,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "kỹ thuật tái tạo thành bụng, cũng như sự phối hợp đa chuyên khoa giữa bác sĩ ngoại tổng quát, ngoại đại trực tràng, ngoại chấn thương, ngoại xâm lấn tối thiểu và bác sĩ Phẫu thuật Tạo hình."
+            "text": "Kỹ thuật tái tạo thành bụng, cũng như sự phối hợp đa chuyên khoa giữa bác sĩ ngoại tổng quát, ngoại đại trực tràng, ngoại chấn thương, ngoại xâm lấn tối thiểu và bác sĩ Phẫu thuật Tạo hình."
           },
           {
             "type": "paragraph",
@@ -6993,7 +6853,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "báo cáo tỷ lệ tái phát 63% so với 32% nếu sử dụng kỹ thuật khâu trực tiếp (primary suture) so với lưới nhân tạo (prosthetic mesh). Mặc dù tỷ lệ tái phát đã giảm, các tỷ lệ này vẫn cao ở mức không thể chấp nhận được."
+            "text": "Báo cáo tỷ lệ tái phát 63% so với 32% nếu sử dụng kỹ thuật khâu trực tiếp (primary suture) so với lưới nhân tạo (prosthetic mesh). Mặc dù tỷ lệ tái phát đã giảm, các tỷ lệ này vẫn cao ở mức không thể chấp nhận được."
           },
           {
             "type": "paragraph",
@@ -7087,7 +6947,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "sửa chữa, phải tiến hành phẫu thuật mở bụng thám sát khẩn cấp. Việc phục hồi dứt điểm có thể được thực hiện hoặc không tại thời điểm đó dựa trên các yếu tố của bệnh nhân, bệnh đồng mắc, cũng như mức độ nhiễm bẩn và tình trạng vết thương."
+            "text": "Sửa chữa, phải tiến hành phẫu thuật mở bụng thám sát khẩn cấp. Việc phục hồi dứt điểm có thể được thực hiện hoặc không tại thời điểm đó dựa trên các yếu tố của bệnh nhân, bệnh đồng mắc, cũng như mức độ nhiễm bẩn và tình trạng vết thương."
           },
           {
             "type": "paragraph",
@@ -7095,7 +6955,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "phúc mạc. Việc tái lập lại dung tích đã mất này là thách thức và mục tiêu của phẫu thuật viên thoát vị."
+            "text": "Phúc mạc. Việc tái lập lại dung tích đã mất này là thách thức và mục tiêu của phẫu thuật viên thoát vị."
           },
           {
             "type": "paragraph",
@@ -7139,7 +6999,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "buổi lập kế hoạch cùng bác sĩ nội tiết, bác sĩ chăm sóc ban đầu hoặc phẫu thuật viên. Quá trình này bao gồm kiểm tra và bù đắp nồng độ sắt cùng các vitamin tan trong dầu, gồm retinol (vitamin A), vitamin D và quan trọng nhất là vitamin K. Mặc dù cobalamin (vitamin B12) tan trong nước, sự thay đổi sinh lý dạ dày (gastric physiology) ở đa số các thủ thuật phẫu thuật béo phì và nối tắt dạ dày (gastric bypass) có thể dẫn đến nguy cơ thiếu hụt cobalamin, do đó cần đánh giá và bù đắp riêng nồng độ chất này nếu có chỉ định."
+            "text": "Buổi lập kế hoạch cùng bác sĩ nội tiết, bác sĩ chăm sóc ban đầu hoặc phẫu thuật viên. Quá trình này bao gồm kiểm tra và bù đắp nồng độ sắt cùng các vitamin tan trong dầu, gồm retinol (vitamin A), vitamin D và quan trọng nhất là vitamin K. Mặc dù cobalamin (vitamin B12) tan trong nước, sự thay đổi sinh lý dạ dày (gastric physiology) ở đa số các thủ thuật phẫu thuật béo phì và nối tắt dạ dày (gastric bypass) có thể dẫn đến nguy cơ thiếu hụt cobalamin, do đó cần đánh giá và bù đắp riêng nồng độ chất này nếu có chỉ định."
           },
           {
             "type": "paragraph",
@@ -7187,7 +7047,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "tình trạng nhiễm trùng (infection) hoặc cư trú vi khuẩn hiện có. Đặc biệt, những bệnh nhân có tiền sử (history) nhập viện nhiều lần có thể là người mang tụ cầu vàng kháng methicillin (Staphyloccocus aureus MRSA), và cần được tầm soát bằng tăm bông lấy mẫu tại hốc mũi, nách và vùng bẹn. Họ có thể được khử khuẩn trước phẫu thuật (surgery) bằng các chế phẩm chlorhexidine, vốn có hoạt tính kháng khuẩn khi tiếp xúc đối với S. aureus, MRSA và vi khuẩn Gram âm."
+            "text": "Tình trạng nhiễm trùng (infection) hoặc cư trú vi khuẩn hiện có. Đặc biệt, những bệnh nhân có tiền sử (history) nhập viện nhiều lần có thể là người mang tụ cầu vàng kháng methicillin (Staphyloccocus aureus MRSA), và cần được tầm soát bằng tăm bông lấy mẫu tại hốc mũi, nách và vùng bẹn. Họ có thể được khử khuẩn trước phẫu thuật (surgery) bằng các chế phẩm chlorhexidine, vốn có hoạt tính kháng khuẩn khi tiếp xúc đối với S. aureus, MRSA và vi khuẩn Gram âm."
           },
           {
             "type": "paragraph",
@@ -7282,7 +7142,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "đủ. Dữ liệu tiến cứu đã chứng minh rằng tỷ lệ tái phát thoát vị cao hơn khi tách thành phần không được gia cố so với khi có gia cố. Sự gia cố này có thể thực hiện bằng kỹ thuật đặt trên cân hoặc đặt dưới cân, đóng vai trò như một “đai nịt bụng bên trong”, giúp giảm tải cho cơ bằng cách chia sẻ lực căng trên một cấu trúc nhiều lớp."
+            "text": "Đủ. Dữ liệu tiến cứu đã chứng minh rằng tỷ lệ tái phát thoát vị cao hơn khi tách thành phần không được gia cố so với khi có gia cố. Sự gia cố này có thể thực hiện bằng kỹ thuật đặt trên cân hoặc đặt dưới cân, đóng vai trò như một “đai nịt bụng bên trong”, giúp giảm tải cho cơ bằng cách chia sẻ lực căng trên một cấu trúc nhiều lớp."
           },
           {
             "type": "paragraph",
@@ -7337,7 +7197,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "xử trí phần da thừa hay túi thoát vị. Kỹ thuật này không tạo ra thành bụng có phân bố thần kinh với sức căng động (dynamic tension). Các kỹ thuật tinh vi đã ra đời sử dụng đường tiếp cận nội soi ổ bụng cho tách thành phần (component separation) nhằm giải quyết những nhược điểm này."
+            "text": "Xử trí phần da thừa hay túi thoát vị. Kỹ thuật này không tạo ra thành bụng có phân bố thần kinh với sức căng động (dynamic tension). Các kỹ thuật tinh vi đã ra đời sử dụng đường tiếp cận nội soi ổ bụng cho tách thành phần (component separation) nhằm giải quyết những nhược điểm này."
           },
           {
             "type": "paragraph",
@@ -7413,7 +7273,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "ngày càng rộng rãi các vật liệu sinh học như AlloDerm và Strattice đã thay thế việc dùng mảnh ghép cân và tăng cường khâu đóng cân thì đầu, cũng như thay thế lưới tổng hợp trong nhiều trường hợp. Các phác đồ khác cũng đã được đề xuất trong y văn."
+            "text": "Ngày càng rộng rãi các vật liệu sinh học như AlloDerm và Strattice đã thay thế việc dùng mảnh ghép cân và tăng cường khâu đóng cân thì đầu, cũng như thay thế lưới tổng hợp trong nhiều trường hợp. Các phác đồ khác cũng đã được đề xuất trong y văn."
           },
           {
             "type": "paragraph",
@@ -7520,7 +7380,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "phục hồi. Ngay cả khi sử dụng chỉ tự tiêu (absorbable sutures), nếu dây thần kinh bị tổn thương, các phương thức không phẫu thuật như xoa bóp, giải mẫn cảm, siêu âm, xung điện từ và châm cứu vào các điểm kích hoạt cân cơ (myofascial trigger points) có thể mang lại lợi ích. Điều trị bước một (first line) đối với đau thần kinh (neuropathic pain) là sử dụng các thuốc ổn định tế bào thần kinh như thuốc chống trầm cảm ba vòng (tricyclic antidepressants), thuốc chống co giật, corticosteroid, capsaicin, thuốc kháng viêm không steroid (nonsteroidal antiinflammatory drugs) và thuốc giảm đau gây nghiện nhóm opioid. Nếu cơn đau có thể khu trú tại một vị trí kích hoạt cụ thể chẳng hạn thông qua dấu hiệu Tinel dương tính, u thần kinh gây đau có thể được phong bế bằng thuốc tê tại chỗ để xem có giảm đau hay không, và nếu có, có thể phẫu thuật cắt bỏ. Một cơ chế được giả định cho tổn thương thần kinh là khi thực hiện đặt lưới dưới cân (underlay); các mũi khâu chữ U xuyên toàn bộ bề dày được đặt từ cân cơ xuống lưới đặt dưới và quay ngược lên lại. Những mũi khâu này có thể vô tình chèn ép các dây thần kinh vận động và/hoặc dây thần kinh cảm giác (sensory nerves) của thành bụng (abdominal wall). Đau có thể xuất phát từ các dây thần kinh gian sườn theo đoạn, thần kinh chậubẹn, thần kinh chậuhạ vị hoặc thần kinh sinh dục."
+            "text": "Phục hồi. Ngay cả khi sử dụng chỉ tự tiêu (absorbable sutures), nếu dây thần kinh bị tổn thương, các phương thức không phẫu thuật như xoa bóp, giải mẫn cảm, siêu âm, xung điện từ và châm cứu vào các điểm kích hoạt cân cơ (myofascial trigger points) có thể mang lại lợi ích. Điều trị bước một (first line) đối với đau thần kinh (neuropathic pain) là sử dụng các thuốc ổn định tế bào thần kinh như thuốc chống trầm cảm ba vòng (tricyclic antidepressants), thuốc chống co giật, corticosteroid, capsaicin, thuốc kháng viêm không steroid (nonsteroidal antiinflammatory drugs) và thuốc giảm đau gây nghiện nhóm opioid. Nếu cơn đau có thể khu trú tại một vị trí kích hoạt cụ thể chẳng hạn thông qua dấu hiệu Tinel dương tính, u thần kinh gây đau có thể được phong bế bằng thuốc tê tại chỗ để xem có giảm đau hay không, và nếu có, có thể phẫu thuật cắt bỏ. Một cơ chế được giả định cho tổn thương thần kinh là khi thực hiện đặt lưới dưới cân (underlay); các mũi khâu chữ U xuyên toàn bộ bề dày được đặt từ cân cơ xuống lưới đặt dưới và quay ngược lên lại. Những mũi khâu này có thể vô tình chèn ép các dây thần kinh vận động và/hoặc dây thần kinh cảm giác (sensory nerves) của thành bụng (abdominal wall). Đau có thể xuất phát từ các dây thần kinh gian sườn theo đoạn, thần kinh chậubẹn, thần kinh chậuhạ vị hoặc thần kinh sinh dục."
           },
           {
             "type": "paragraph",
@@ -7761,11 +7621,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Bên ngoài, một gò trung bì có rãnh giữa phát triển theo hướng đầuđuôi so với màng nhớp, gọi là củ sinh dục trung tính. Khi trung mô đường giữa hợp nhất dần về phía đuôi từ rốn, các mầm sinh dục hợp nhất tạo thành gờ sinh dục."
-          },
-          {
-            "type": "paragraph",
-            "text": "gây biệt hóa các ống sinh tinh (seminiferous tubules). Ngày nay, nhiều gen được mô tả có vai trò trong sự phát triển tuyến sinh dục nam, chẳng hạn như SRY, SOX9, AMH, SF1, DHH, ATRX và DMRT."
+            "text": "Bên ngoài, một gò trung bì có rãnh giữa phát triển theo hướng đầuđuôi so với màng nhớp, gọi là củ sinh dục trung tính. Khi trung mô đường giữa hợp nhất dần về phía đuôi từ rốn, các mầm sinh dục hợp nhất tạo thành gờ sinh dục gây biệt hóa các ống sinh tinh (seminiferous tubules). Ngày nay, nhiều gen được mô tả có vai trò trong sự phát triển tuyến sinh dục nam, chẳng hạn như SRY, SOX9, AMH, SF1, DHH, ATRX và DMRT."
           },
           {
             "type": "paragraph",
@@ -7785,7 +7641,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "bìu đều có lớp da che phủ dư thừa với nguồn cấp máu riêng biệt và hệ thống cân nông nâng đỡ bên dưới."
+            "text": "Bìu đều có lớp da che phủ dư thừa với nguồn cấp máu riêng biệt và hệ thống cân nông nâng đỡ bên dưới."
           },
           {
             "type": "paragraph",
@@ -7845,7 +7701,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "mạc dartos để dẫn lưu máu cho da thân dương vật. Trong khoảng 70% các nghiên cứu giải phẫu, tĩnh mạch lưng nông đổ vào tĩnh mạch hiển trái (left saphenous vein). Các biến thể mạch máu khác bao gồm nối vào tĩnh mạch hiển phải (10%), tĩnh mạch đùi trái (7%) và tĩnh mạch thượng vị dưới (3%); trong 10% trường hợp, tĩnh mạch lưng sâu chạy dưới dạng hệ thống kép và đổ vào tĩnh mạch hiển cả hai bên. Các tĩnh mạch bàng hệ này thường có khẩu kính khác nhau và đường đi bất đối xứng (Hình 13.6)."
+            "text": "Mạc dartos để dẫn lưu máu cho da thân dương vật. Trong khoảng 70% các nghiên cứu giải phẫu, tĩnh mạch lưng nông đổ vào tĩnh mạch hiển trái (left saphenous vein). Các biến thể mạch máu khác bao gồm nối vào tĩnh mạch hiển phải (10%), tĩnh mạch đùi trái (7%) và tĩnh mạch thượng vị dưới (3%); trong 10% trường hợp, tĩnh mạch lưng sâu chạy dưới dạng hệ thống kép và đổ vào tĩnh mạch hiển cả hai bên. Các tĩnh mạch bàng hệ này thường có khẩu kính khác nhau và đường đi bất đối xứng (Hình 13.6)."
           },
           {
             "type": "paragraph",
@@ -7900,7 +7756,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "xương mu dưới theo đó bị xoay ra ngoài. Khiếm khuyết này tạo ra niệu đạo và cổ bàng quang rộng và ngắn. Nó cũng tạo ra một dương vật hình thành không hoàn chỉnh, còn thô sơ và theo định nghĩa là một âm hành (phallus). Theo Mitchell và Bägli, bất thường này bản chất là một thoát vị thành bụng thai nhi và có thể tái tạo trong phòng thí nghiệm ở gà – loài có ổ nhớp tồn tại dai dẳng – bằng cách gây ra một tai biến mạch máu khu trú (J. Sumfest, trao đổi cá nhân 2002)."
+            "text": "Xương mu dưới theo đó bị xoay ra ngoài. Khiếm khuyết này tạo ra niệu đạo và cổ bàng quang rộng và ngắn. Nó cũng tạo ra một dương vật hình thành không hoàn chỉnh, còn thô sơ và theo định nghĩa là một âm hành (phallus). Theo Mitchell và Bägli, bất thường này bản chất là một thoát vị thành bụng thai nhi và có thể tái tạo trong phòng thí nghiệm ở gà – loài có ổ nhớp tồn tại dai dẳng – bằng cách gây ra một tai biến mạch máu khu trú (J. Sumfest, trao đổi cá nhân 2002)."
           },
           {
             "type": "paragraph",
@@ -7920,7 +7776,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "đã được cải thiện đáng kể, phương pháp phẫu thuật lý tưởng vẫn còn gây tranh cãi: đóng thì sơ sinh so với đóng trì hoãn và sửa chữa một thì so với nhiều thì. Chiều dài dương vật chủ yếu phụ thuộc vào sự phát triển trước sinh và đa số các bệnh nhân này cuối cùng có dương vật nhỏ và kém phát triển, bất chấp những nỗ lực tốt nhất của phẫu thuật viên điều trị. Khi bước qua giai đoạn sau dậy thì, nhiều nam thanh niên trong số này sẽ hưởng lợi từ các thủ thuật kéo dài bổ sung hoặc thậm chí tái tạo dương vật hoàn toàn. Ở một số bệnh nhân; việc chỉnh sửa các sẹo mất thẩm mỹ và giải phóng thêm các vật hang chưa được giải phóng đủ có thể giúp tăng chiều dài (Hình 13.8)."
+            "text": "Đã được cải thiện đáng kể, phương pháp phẫu thuật lý tưởng vẫn còn gây tranh cãi: đóng thì sơ sinh so với đóng trì hoãn và sửa chữa một thì so với nhiều thì. Chiều dài dương vật chủ yếu phụ thuộc vào sự phát triển trước sinh và đa số các bệnh nhân này cuối cùng có dương vật nhỏ và kém phát triển, bất chấp những nỗ lực tốt nhất của phẫu thuật viên điều trị. Khi bước qua giai đoạn sau dậy thì, nhiều nam thanh niên trong số này sẽ hưởng lợi từ các thủ thuật kéo dài bổ sung hoặc thậm chí tái tạo dương vật hoàn toàn. Ở một số bệnh nhân; việc chỉnh sửa các sẹo mất thẩm mỹ và giải phóng thêm các vật hang chưa được giải phóng đủ có thể giúp tăng chiều dài (Hình 13.8)."
           },
           {
             "type": "paragraph",
@@ -7960,7 +7816,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "tử cung, lộn ổ nhớp (cloacal exstrophy), dương vật nhỏ (micropenis) và các dị tật sinh dục khác có nhiễm sắc thể và tuyến sinh dục bình thường. Tất cả các tình trạng này cuối cùng đều cần tái tạo cơ quan sinh dục; tuy nhiên do tỷ lệ mắc thấp, bệnh nhân nên được điều trị tại các trung tâm chuyên sâu có nhiều kinh nghiệm trong lĩnh vực này."
+            "text": "Tử cung, lộn ổ nhớp (cloacal exstrophy), dương vật nhỏ (micropenis) và các dị tật sinh dục khác có nhiễm sắc thể và tuyến sinh dục bình thường. Tất cả các tình trạng này cuối cùng đều cần tái tạo cơ quan sinh dục; tuy nhiên do tỷ lệ mắc thấp, bệnh nhân nên được điều trị tại các trung tâm chuyên sâu có nhiều kinh nghiệm trong lĩnh vực này."
           },
           {
             "type": "paragraph",
@@ -7976,7 +7832,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "chiều dài và chức năng để giao hợp thành công. Điều này hàm ý bệnh nhân phải qua tuổi dậy thì và có hoạt động tình dục. Các tình trạng thiếu hụt dương vật gồm: bất sản dương vật (aphallia hoặc penile agenesis), dương vật nhỏ vô căn (idiopathic micropenis) (chiều dài dương vật khi kéo giãn ở trẻ sơ sinh nam đủ tháng <2. cm), 46XY DSD và lộn bàng quang. Phẫu thuật tái tạo ở những bệnh nhân đa phần còn trẻ này là cần thiết do tác động nặng nề đến tâm lý và chức năng tình dục."
+            "text": "Chiều dài và chức năng để giao hợp thành công. Điều này hàm ý bệnh nhân phải qua tuổi dậy thì và có hoạt động tình dục. Các tình trạng thiếu hụt dương vật gồm: bất sản dương vật (aphallia hoặc penile agenesis), dương vật nhỏ vô căn (idiopathic micropenis) (chiều dài dương vật khi kéo giãn ở trẻ sơ sinh nam đủ tháng <2. cm), 46XY DSD và lộn bàng quang. Phẫu thuật tái tạo ở những bệnh nhân đa phần còn trẻ này là cần thiết do tác động nặng nề đến tâm lý và chức năng tình dục."
           }
         ]
       },
@@ -8319,11 +8175,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Tái tạo cơ quan sinh dục nam ở người chuyển giới nữ sang nam (D) Xoay hai vạt môi lớn 180° ra trước. (E,F) Đóng da và kết quả cuối cùng. Hình 13. Tạo hình dương vật nhỏ từ âm vật. (A) Kết quả ngay sau mổ và (B) kết quả muộn sau mổ."
-          },
-          {
-            "type": "paragraph",
-            "text": "của thủ thuật này cũng bao gồm tắc nghẽn niệu đạo và/hoặc rò niệu đạo."
+            "text": "Tái tạo cơ quan sinh dục nam ở người chuyển giới nữ sang nam (D) Xoay hai vạt môi lớn 180° ra trước. (E,F) Đóng da và kết quả cuối cùng. Hình 13. Tạo hình dương vật nhỏ từ âm vật. (A) Kết quả ngay sau mổ và (B) kết quả muộn sau mổ của thủ thuật này cũng bao gồm tắc nghẽn niệu đạo và/hoặc rò niệu đạo."
           },
           {
             "type": "paragraph",
@@ -8446,11 +8298,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Không mất chức năng và sẹo tối thiểu ở vùng cho vạt Nhược điểm lớn của vạt cẳng tay quay luôn là sẹo vùng cho vạt kém thẩm mỹ trên cẳng tay (Hình 13.26). Selvaggi và cs. đã thực hiện một nghiên cứu theo dõi lâu dài80 Hình 13. Kết quả muộn của vùng cho vạt ở cẳng tay."
-          },
-          {
-            "type": "paragraph",
-            "text": "trên 125 ca tạo hình dương vật bằng vạt cẳng tay quay để đánh giá mức độ mất chức năng và suy giảm thẩm mỹ sau khi lấy một vạt cẳng tay lớn như vậy. Người ta từng dự kiến bệnh suất vùng cho vạt sẽ tăng lên, nhưng các biến chứng sớm và muộn không khác biệt so với tỷ lệ được báo cáo trong y văn đối với các vạt nhỏ hơn dùng trong tái tạo đầu và cổ. Không ghi nhận vấn đề lớn hoặc lâu dài nào (như hạn chế chức năng, tổn thương thần kinh, đau mạn tính/ phù hoặc không dung nạp lạnh). Cuối cùng, về kết quả thẩm mỹ của vùng cho vạt, họ nhận thấy bệnh nhân rất chấp nhận sẹo vùng cho vạt, xem đó là sự đánh đổi xứng đáng để tạo hình dương vật."
+            "text": "Không mất chức năng và sẹo tối thiểu ở vùng cho vạt Nhược điểm lớn của vạt cẳng tay quay luôn là sẹo vùng cho vạt kém thẩm mỹ trên cẳng tay (Hình 13.26). Selvaggi và cs. đã thực hiện một nghiên cứu theo dõi lâu dài80 Hình 13. Kết quả muộn của vùng cho vạt ở cẳng tay trên 125 ca tạo hình dương vật bằng vạt cẳng tay quay để đánh giá mức độ mất chức năng và suy giảm thẩm mỹ sau khi lấy một vạt cẳng tay lớn như vậy. Người ta từng dự kiến bệnh suất vùng cho vạt sẽ tăng lên, nhưng các biến chứng sớm và muộn không khác biệt so với tỷ lệ được báo cáo trong y văn đối với các vạt nhỏ hơn dùng trong tái tạo đầu và cổ. Không ghi nhận vấn đề lớn hoặc lâu dài nào (như hạn chế chức năng, tổn thương thần kinh, đau mạn tính/ phù hoặc không dung nạp lạnh). Cuối cùng, về kết quả thẩm mỹ của vùng cho vạt, họ nhận thấy bệnh nhân rất chấp nhận sẹo vùng cho vạt, xem đó là sự đánh đổi xứng đáng để tạo hình dương vật."
           },
           {
             "type": "paragraph",
@@ -8466,11 +8314,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Hình 13. (A,B) Tái tạo bìu nhìn nghiêng bằng hai vạt chuyển vị trước và sau khi đặt bộ phận giả. Hình 13. (A,B) Sau khi đặt thể hang nhân tạo."
-          },
-          {
-            "type": "paragraph",
-            "text": "nhưng không có kết quả lâu dài tốt nào được mô tả. Thể hang nhân tạo cứng và bán cứng dường như có tỷ lệ thủng cao và do đó không bao giờ được sử dụng cho bệnh nhân của chúng tôi. Hoebeke và cs., trong loạt ca lớn nhất từ trước đến nay về thể hang nhân tạo (erection prostheses) sau tái tạo dương vật, chỉ sử dụng các hệ thống thủy lực (hydraulic systems) vốn dùng cho nam giới liệt dương. Một nghiên cứu theo dõi lâu dài gần đây cho thấy tỷ lệ phải tháo bỏ (explantation rate) là 44% ở 130 bệnh nhân, chủ yếu do đặt sai vị trí, hỏng kỹ thuật hoặc nhiễm trùng. Tuy vậy, hơn 80% bệnh nhân vẫn có thể giao hợp bình thường có thâm nhập. Trong một nghiên cứu khác, người ta chứng minh rằng bệnh nhân có đặt thể hang nhân tạo đạt được kỳ vọng tình dục tốt hơn so với nhóm không đặt thể hang nhân tạo (Hình 13.28)."
+            "text": "Hình 13. (A,B) Tái tạo bìu nhìn nghiêng bằng hai vạt chuyển vị trước và sau khi đặt bộ phận giả. Hình 13. (A,B) Sau khi đặt thể hang nhân tạo nhưng không có kết quả lâu dài tốt nào được mô tả. Thể hang nhân tạo cứng và bán cứng dường như có tỷ lệ thủng cao và do đó không bao giờ được sử dụng cho bệnh nhân của chúng tôi. Hoebeke và cs., trong loạt ca lớn nhất từ trước đến nay về thể hang nhân tạo (erection prostheses) sau tái tạo dương vật, chỉ sử dụng các hệ thống thủy lực (hydraulic systems) vốn dùng cho nam giới liệt dương. Một nghiên cứu theo dõi lâu dài gần đây cho thấy tỷ lệ phải tháo bỏ (explantation rate) là 44% ở 130 bệnh nhân, chủ yếu do đặt sai vị trí, hỏng kỹ thuật hoặc nhiễm trùng. Tuy vậy, hơn 80% bệnh nhân vẫn có thể giao hợp bình thường có thâm nhập. Trong một nghiên cứu khác, người ta chứng minh rằng bệnh nhân có đặt thể hang nhân tạo đạt được kỳ vọng tình dục tốt hơn so với nhóm không đặt thể hang nhân tạo (Hình 13.28)."
           },
           {
             "type": "paragraph",
@@ -8616,11 +8460,7 @@ window.BOOK_CHAPTERS = [
         "blocks": [
           {
             "type": "paragraph",
-            "text": "(A) Loại I: khuyết bán phần; (B) loại II: khuyết toàn chu vi. A, trước; P, sau."
-          },
-          {
-            "type": "paragraph",
-            "text": "trong mổ. Ngoài ra, việc mời sớm bác sĩ tâm thần và chuyên gia trị liệu tình dục có thể cần thiết."
+            "text": "(A) Loại I: khuyết bán phần; (B) loại II: khuyết toàn chu vi. A, trước; P, sau trong mổ. Ngoài ra, việc mời sớm bác sĩ tâm thần và chuyên gia trị liệu tình dục có thể cần thiết."
           },
           {
             "type": "paragraph",
@@ -8664,7 +8504,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "phẫu thuật viên cũng cần tham gia lập kế hoạch đường rạch. Nếu dự kiến dùng cơ thẳng bụng (rectus abdominis) phải để tái tạo, hãy đề nghị phẫu thuật viên đại trực tràng không rạch da bụng vòng quanh bên trái rốn, vì điều này sẽ gây tổn thương mạch máu nuôi rốn khi lấy vạt cơ thẳng bụng."
+            "text": "Phẫu thuật viên cũng cần tham gia lập kế hoạch đường rạch. Nếu dự kiến dùng cơ thẳng bụng (rectus abdominis) phải để tái tạo, hãy đề nghị phẫu thuật viên đại trực tràng không rạch da bụng vòng quanh bên trái rốn, vì điều này sẽ gây tổn thương mạch máu nuôi rốn khi lấy vạt cơ thẳng bụng."
           },
           {
             "type": "paragraph",
@@ -8692,7 +8532,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "đảo da ngang dễ thao tác hơn và để lại cuống mạch hơi dài hơn so với vạt VRAM). Chiều rộng vạt 12–15 cm sẽ tạo ra tân âm đạo (neovagina) có đường kính 4 cm. Sau khi cuộn thành ống, vạt được khâu vào mỏm cụt âm đạo còn lại từ phía trên (Hình 14.8). Đại tràng sigma hoặc hỗng tràng cũng có thể được sử dụng để tái tạo khuyết hổng loại IIA ở những bệnh nhân không thể dùng vạt cơ thẳng bụng. Đối với vạt đại tràng sigma, một đoạn đại tràng được tách biệt và giữ cuống trên một nhánh của động mạch mạc treo tràng dưới (inferior mesenteric artery). Đối với vạt hỗng tràng, một đoạn hỗng tràng dài 15 cm được tách biệt và giữ cuống trên nhánh thứ tư của động mạch mạc treo tràng trên, cách dây chằng Treitz khoảng 30 cm về phía xa. Đối với cả hai loại vạt này, đầu trên của ruột được bấm khâu kín và đầu dưới được khâu vào mỏm cụt âm đạo. Tiết dịch quá mức và mùi khó chịu, đặc biệt đối với đại tràng sigma, vẫn là những than phiền thường gặp của bệnh nhân, làm hạn chế tính hữu ích của các kỹ thuật này."
+            "text": "Đảo da ngang dễ thao tác hơn và để lại cuống mạch hơi dài hơn so với vạt VRAM). Chiều rộng vạt 12–15 cm sẽ tạo ra tân âm đạo (neovagina) có đường kính 4 cm. Sau khi cuộn thành ống, vạt được khâu vào mỏm cụt âm đạo còn lại từ phía trên (Hình 14.8). Đại tràng sigma hoặc hỗng tràng cũng có thể được sử dụng để tái tạo khuyết hổng loại IIA ở những bệnh nhân không thể dùng vạt cơ thẳng bụng. Đối với vạt đại tràng sigma, một đoạn đại tràng được tách biệt và giữ cuống trên một nhánh của động mạch mạc treo tràng dưới (inferior mesenteric artery). Đối với vạt hỗng tràng, một đoạn hỗng tràng dài 15 cm được tách biệt và giữ cuống trên nhánh thứ tư của động mạch mạc treo tràng trên, cách dây chằng Treitz khoảng 30 cm về phía xa. Đối với cả hai loại vạt này, đầu trên của ruột được bấm khâu kín và đầu dưới được khâu vào mỏm cụt âm đạo. Tiết dịch quá mức và mùi khó chịu, đặc biệt đối với đại tràng sigma, vẫn là những than phiền thường gặp của bệnh nhân, làm hạn chế tính hữu ích của các kỹ thuật này."
           },
           {
             "type": "paragraph",
@@ -8759,11 +8599,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Việc xử trí phẫu thuật cơ quan sinh dục ở trẻ mắc DSD do cha mẹ quyết định, và khi phù hợp, có sự tham gia của bệnh nhân."
-          },
-          {
-            "type": "paragraph",
-            "text": "và nhiễm trùng, đồng thời mang lại chức năng tình dục và sinh sản tốt ở tuổi trưởng thành. Mặc dù vẫn còn tranh cãi về thời điểm phẫu thuật cơ quan sinh dục ở bé gái mắc CAH, phẫu thuật thường được cân nhắc trong các trường hợp nam hóa nặng và khi cần thiết sẽ kết hợp với sửa chữa xoang niệu dục chung (common urogenital sinus). Phẫu thuật phải dựa trên giải phẫu nhằm bảo tồn chức năng cương và chi phối thần kinh của âm vật. Trong khi hướng dẫn của Viện Hàn lâm Nhi khoa Hoa Kỳ khuyến cáo tạo hình cơ quan sinh dục (genitoplasty) trong khoảng từ 2 đến 6 tháng tuổi, người ta nhận thấy tạo hình âm đạo chỉnh sửa (revision vaginoplasty) sẽ được thực hiện vào tuổi dậy thì. Đối với trẻ sơ sinh nam mắc lỗ tiểu đóng thấp (hypospadias), các kỹ thuật chuẩn để sửa chữa tật cong dương vật (chordee) và tái tạo niệu đạo được áp dụng. Ở những bệnh nhân cần tạo hình dương vật (phalloplasty), mức độ lớn và tính phức tạp của thủ thuật phải được thảo luận, đặc biệt nếu việc chỉ định giới tính phụ thuộc vào phẫu thuật này. Ở những người mắc loạn sinh tuyến sinh dục 46,XY được nuôi dưỡng như nữ giới, tinh hoàn hoặc các mảnh vật liệu nhiễm sắc thể Y cần được cắt bỏ để ngăn ngừa bệnh lý ác tính tại tinh hoàn. Cắt bỏ tuyến sinh dục (gonadectomy) thường được khuyến cáo sớm sau khi chẩn đoán để bắt đầu liệu pháp thay thế estrogen khi có nhu cầu. Ở những người mắc loạn sinh tuyến sinh dục và có tinh hoàn trong bìu, khuyến cáo hiện tại là thực hiện sinh thiết tinh hoàn ở tuổi dậy thì để đánh giá nguy cơ ác tính. Ở nữ giới mắc DSD tuyến sinh dục hỗn hợp và có mô buồng trứng còn chức năng, việc tách sớm và cắt bỏ thành phần tinh hoàn được khuyến cáo nhằm cố gắng bảo tồn khả năng sinh sản. DSD có thể được xử trí sao cho trẻ trưởng thành thành những cá nhân hòa nhập tốt với khả năng biểu hiện tình dục và, trong một số trường hợp chọn lọc, có khả năng sinh sản."
+            "text": "Việc xử trí phẫu thuật cơ quan sinh dục ở trẻ mắc DSD do cha mẹ quyết định, và khi phù hợp, có sự tham gia của bệnh nhân và nhiễm trùng, đồng thời mang lại chức năng tình dục và sinh sản tốt ở tuổi trưởng thành. Mặc dù vẫn còn tranh cãi về thời điểm phẫu thuật cơ quan sinh dục ở bé gái mắc CAH, phẫu thuật thường được cân nhắc trong các trường hợp nam hóa nặng và khi cần thiết sẽ kết hợp với sửa chữa xoang niệu dục chung (common urogenital sinus). Phẫu thuật phải dựa trên giải phẫu nhằm bảo tồn chức năng cương và chi phối thần kinh của âm vật. Trong khi hướng dẫn của Viện Hàn lâm Nhi khoa Hoa Kỳ khuyến cáo tạo hình cơ quan sinh dục (genitoplasty) trong khoảng từ 2 đến 6 tháng tuổi, người ta nhận thấy tạo hình âm đạo chỉnh sửa (revision vaginoplasty) sẽ được thực hiện vào tuổi dậy thì. Đối với trẻ sơ sinh nam mắc lỗ tiểu đóng thấp (hypospadias), các kỹ thuật chuẩn để sửa chữa tật cong dương vật (chordee) và tái tạo niệu đạo được áp dụng. Ở những bệnh nhân cần tạo hình dương vật (phalloplasty), mức độ lớn và tính phức tạp của thủ thuật phải được thảo luận, đặc biệt nếu việc chỉ định giới tính phụ thuộc vào phẫu thuật này. Ở những người mắc loạn sinh tuyến sinh dục 46,XY được nuôi dưỡng như nữ giới, tinh hoàn hoặc các mảnh vật liệu nhiễm sắc thể Y cần được cắt bỏ để ngăn ngừa bệnh lý ác tính tại tinh hoàn. Cắt bỏ tuyến sinh dục (gonadectomy) thường được khuyến cáo sớm sau khi chẩn đoán để bắt đầu liệu pháp thay thế estrogen khi có nhu cầu. Ở những người mắc loạn sinh tuyến sinh dục và có tinh hoàn trong bìu, khuyến cáo hiện tại là thực hiện sinh thiết tinh hoàn ở tuổi dậy thì để đánh giá nguy cơ ác tính. Ở nữ giới mắc DSD tuyến sinh dục hỗn hợp và có mô buồng trứng còn chức năng, việc tách sớm và cắt bỏ thành phần tinh hoàn được khuyến cáo nhằm cố gắng bảo tồn khả năng sinh sản. DSD có thể được xử trí sao cho trẻ trưởng thành thành những cá nhân hòa nhập tốt với khả năng biểu hiện tình dục và, trong một số trường hợp chọn lọc, có khả năng sinh sản."
           },
           {
             "type": "paragraph",
@@ -8835,11 +8671,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Lựa chọn bệnh nhân Trước khi thực hiện phẫu thuật chuyển đổi giới tính, phẫu thuật viên phải chắc chắn rằng chẩn đoán bức bối giới (gender dysphoria) đã được thiết lập. Mặc dù chẩn đoán thường do nhà khoa học hành vi thực hiện, phẫu thuật viên phải tin chắc rằng chẩn đoán đó là chính xác. Như Tiến sĩ J.J. Hage (1995:18)11 đã lưu ý, “phẫu thuật viên vẫn phải chịu trách nhiệm về bất kỳ chẩn đoán nào làm cơ sở để mình thực hiện can thiệp phẫu thuật.” Sự trao đổi trực tiếp giữa phẫu thuật viên với bác sĩ tâm thần và/ hoặc nhà tâm lý học vừa được khuyến khích vừa được khuyến nghị. Điều này giúp cung cấp thông tin cho phẫu thuật viên và hỗ trợ hiểu rõ các nhu cầu riêng biệt của từng bệnh nhân, đồng thời giúp ngăn ngừa khả năng làm giả thư giới thiệu. Phẫu thuật viên phải sẵn sàng trao đổi trực tiếp với các nhân viên y tế khác khi có thắc mắc hoặc lo ngại về tính phù hợp của bệnh nhân đối với phẫu thuật. Tuy nhiên, sự trao đổi này không nên chỉ giới hạn ở giai đoạn đánh giá. Trách nhiệm của phẫu thuật viên là thông báo các phát hiện phẫu thuật liên quan cũng như hướng dẫn sau mổ cho các thành viên có liên quan trong đội ngũ chăm sóc y tế."
-          },
-          {
-            "type": "paragraph",
-            "text": "các yếu tố nguy cơ (risk factors) tâm lý xã hội trước mổ có thể làm tăng nguy cơ biến chứng sau mổ (postoperative complications). Phẫu thuật viên có trách nhiệm chủ động tìm hiểu các yếu tố nguy cơ tiềm ẩn này trước khi tiến hành phẫu thuật. Trong một nghiên cứu khảo sát các tiêu chuẩn và chính sách của 19 phòng khám giới tính tại châu Âu và Bắc Mỹ (North America), mức độ nhất quán cao về các chính sách và tiêu chuẩn phê duyệt phẫu thuật chuyển đổi giới tính đã được ghi nhận."
+            "text": "Lựa chọn bệnh nhân Trước khi thực hiện phẫu thuật chuyển đổi giới tính, phẫu thuật viên phải chắc chắn rằng chẩn đoán bức bối giới (gender dysphoria) đã được thiết lập. Mặc dù chẩn đoán thường do nhà khoa học hành vi thực hiện, phẫu thuật viên phải tin chắc rằng chẩn đoán đó là chính xác. Như Tiến sĩ J.J. Hage (1995:18)11 đã lưu ý, “phẫu thuật viên vẫn phải chịu trách nhiệm về bất kỳ chẩn đoán nào làm cơ sở để mình thực hiện can thiệp phẫu thuật.” Sự trao đổi trực tiếp giữa phẫu thuật viên với bác sĩ tâm thần và/ hoặc nhà tâm lý học vừa được khuyến khích vừa được khuyến nghị. Điều này giúp cung cấp thông tin cho phẫu thuật viên và hỗ trợ hiểu rõ các nhu cầu riêng biệt của từng bệnh nhân, đồng thời giúp ngăn ngừa khả năng làm giả thư giới thiệu. Phẫu thuật viên phải sẵn sàng trao đổi trực tiếp với các nhân viên y tế khác khi có thắc mắc hoặc lo ngại về tính phù hợp của bệnh nhân đối với phẫu thuật. Tuy nhiên, sự trao đổi này không nên chỉ giới hạn ở giai đoạn đánh giá. Trách nhiệm của phẫu thuật viên là thông báo các phát hiện phẫu thuật liên quan cũng như hướng dẫn sau mổ cho các thành viên có liên quan trong đội ngũ chăm sóc y tế các yếu tố nguy cơ (risk factors) tâm lý xã hội trước mổ có thể làm tăng nguy cơ biến chứng sau mổ (postoperative complications). Phẫu thuật viên có trách nhiệm chủ động tìm hiểu các yếu tố nguy cơ tiềm ẩn này trước khi tiến hành phẫu thuật. Trong một nghiên cứu khảo sát các tiêu chuẩn và chính sách của 19 phòng khám giới tính tại châu Âu và Bắc Mỹ (North America), mức độ nhất quán cao về các chính sách và tiêu chuẩn phê duyệt phẫu thuật chuyển đổi giới tính đã được ghi nhận."
           },
           {
             "type": "paragraph",
@@ -8878,11 +8710,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Khi bác sĩ phẫu thuật xác nhận rằng chẩn đoán đã được thiết lập, phác đồ hormone đã được bắt đầu và tuân thủ, và bệnh nhân đã hoàn thành tốt giai đoạn hai hoặc thử nghiệm cuộc sống thực (real life test), điều trị phẫu thuật (surgical therapy) sẽ được cân nhắc. Bệnh nhân sẽ được hội chẩn phẫu thuật trước mổ."
-          },
-          {
-            "type": "paragraph",
-            "text": "được mô tả, các nguy cơ và lợi ích tiềm tàng của phẫu thuật được xem xét, và các câu hỏi của bệnh nhân được giải đáp. Quan trọng không kém là việc thảo luận về kỳ vọng của bệnh nhân cũng như những hạn chế của phẫu thuật. Trong một nghiên cứu theo dõi trên 55 bệnh nhân vọng của người chuyển giới được đáp ứng ở mức độ cảm xúc và xã hội, nhưng ít hơn ở mức độ thể chất và tình dục. Điều này xảy ra mặc dù có sự cải thiện được ghi nhận về đời sống tình dục và khoái cảm tình dục sau phẫu thuật chuyển giới. Dựa trên những phát hiện này, người ta khuyến cáo nên thảo luận về kỳ vọng tình dục trước khi phẫu thuật. Sau khi quyết định tiến hành phẫu thuật, văn bản đồng thuận sau khi được giải thích đầy đủ (informed consent) phải được lưu trong hồ sơ bệnh án."
+            "text": "Khi bác sĩ phẫu thuật xác nhận rằng chẩn đoán đã được thiết lập, phác đồ hormone đã được bắt đầu và tuân thủ, và bệnh nhân đã hoàn thành tốt giai đoạn hai hoặc thử nghiệm cuộc sống thực (real life test), điều trị phẫu thuật (surgical therapy) sẽ được cân nhắc. Bệnh nhân sẽ được hội chẩn phẫu thuật trước mổ được mô tả, các nguy cơ và lợi ích tiềm tàng của phẫu thuật được xem xét, và các câu hỏi của bệnh nhân được giải đáp. Quan trọng không kém là việc thảo luận về kỳ vọng của bệnh nhân cũng như những hạn chế của phẫu thuật. Trong một nghiên cứu theo dõi trên 55 bệnh nhân vọng của người chuyển giới được đáp ứng ở mức độ cảm xúc và xã hội, nhưng ít hơn ở mức độ thể chất và tình dục. Điều này xảy ra mặc dù có sự cải thiện được ghi nhận về đời sống tình dục và khoái cảm tình dục sau phẫu thuật chuyển giới. Dựa trên những phát hiện này, người ta khuyến cáo nên thảo luận về kỳ vọng tình dục trước khi phẫu thuật. Sau khi quyết định tiến hành phẫu thuật, văn bản đồng thuận sau khi được giải thích đầy đủ (informed consent) phải được lưu trong hồ sơ bệnh án."
           },
           {
             "type": "paragraph",
@@ -8914,7 +8742,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "vạt da dương vật có cuống mạch phía trước. Tuy nhiên, chuyển vị ruột, thường dành cho các ca sửa lại, lại là điều trị phẫu thuật tuyến đầu tại một số trung tâm. Ưu điểm của chuyển vị ruột là tạo ra âm đạo dài 12–15 cm được cấp máu tốt với lớp niêm mạc ẩm. Điều này có thể làm giảm nhu cầu nong âm đạo sau mổ cũng như nhu cầu bôi trơn khi giao hợp. Tuy nhiên, nhược điểm của chuyển vị ruột bao gồm phải thực hiện một cuộc mổ trong ổ bụng có nối ruột và nguy cơ tiết dịch tân âm đạo quá mức kèm dịch tiết có mùi hôi."
+            "text": "Vạt da dương vật có cuống mạch phía trước. Tuy nhiên, chuyển vị ruột, thường dành cho các ca sửa lại, lại là điều trị phẫu thuật tuyến đầu tại một số trung tâm. Ưu điểm của chuyển vị ruột là tạo ra âm đạo dài 12–15 cm được cấp máu tốt với lớp niêm mạc ẩm. Điều này có thể làm giảm nhu cầu nong âm đạo sau mổ cũng như nhu cầu bôi trơn khi giao hợp. Tuy nhiên, nhược điểm của chuyển vị ruột bao gồm phải thực hiện một cuộc mổ trong ổ bụng có nối ruột và nguy cơ tiết dịch tân âm đạo quá mức kèm dịch tiết có mùi hôi."
           },
           {
             "type": "paragraph",
@@ -8954,7 +8782,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "đạo. Nếu không cắt bỏ mô cương dư thừa, mô này có thể bị cương tụ máu khi hưng phấn tình dục và cản trở lối vào khoang âm đạo. Âm vật tân tạo sau đó được tạo hình từ phần lưng quy đầu dương vật và bóc tách trên bó mạch thần kinh lưng (Hình 15.10, 15.11A). Việc bóc tách tĩnh mạch lưng cùng cặp động mạch và thần kinh lưng được thực hiện ở lớp sâu dưới mạc Buck dọc theo thể hang. Việc bóc tách cuống mạch (pedicle) thần kinh mạch máu được thực hiện đến khớp mu, bộc lộ chỗ chia nhánh của thể hang bên dưới. Thể hang được cắt bỏ tại xương mu, để lại một mỏm ngắn thể hang ở mỗi bên. Phần thể hang giữ lại sẽ được khâu lại với nhau để tạo thành nền, nơi âm vật tân tạo sẽ được đính vào (S."
+            "text": "Đạo. Nếu không cắt bỏ mô cương dư thừa, mô này có thể bị cương tụ máu khi hưng phấn tình dục và cản trở lối vào khoang âm đạo. Âm vật tân tạo sau đó được tạo hình từ phần lưng quy đầu dương vật và bóc tách trên bó mạch thần kinh lưng (Hình 15.10, 15.11A). Việc bóc tách tĩnh mạch lưng cùng cặp động mạch và thần kinh lưng được thực hiện ở lớp sâu dưới mạc Buck dọc theo thể hang. Việc bóc tách cuống mạch (pedicle) thần kinh mạch máu được thực hiện đến khớp mu, bộc lộ chỗ chia nhánh của thể hang bên dưới. Thể hang được cắt bỏ tại xương mu, để lại một mỏm ngắn thể hang ở mỗi bên. Phần thể hang giữ lại sẽ được khâu lại với nhau để tạo thành nền, nơi âm vật tân tạo sẽ được đính vào (S."
           },
           {
             "type": "paragraph",
@@ -8962,7 +8790,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "rốn (Hình 15.11B). Điều này tạo thuận lợi cho việc đặt vạt dương vật vào vị trí trong âm đạo. Tùy thuộc vào chiều dài của vạt dương vật, có thể cần ghép da (skin graft) để tăng chiều sâu âm đạo. Các mảnh ghép này có thể được lấy dưới dạng mảnh ghép da toàn bộ độ dày (fullthickness graft) từ phần bìu không sử dụng, nếp bẹn hoặc bụng dưới. Ngoài ra, có thể lấy mảnh ghép da mỏng (splitthickness graft) từ vùng gò mu hoặc bụng dưới. Vạt bìu-tầng sinh môn (scrotalperineal flap) được khâu vào vạt dương vật trên một ống nong silastic (silastic stent) và đẩy vào vị trí trong âm đạo. Một đường rạch hình chữ “Y” được thực hiện trên vạt dương vật để tạo lỗ niệu đạo. Niệu đạo dương vật được rút ngắn và rạch ở mặt bụng. Điều này tạo ra một vạt niệu đạo mà quy đầu dương vật sẽ được đặt xuyên qua, qua đó tạo nên môi bé và cung cấp bao quy đầu cho tân âm vật (Hình 15.11C). Sau đó, da bìu được cắt gọt để tạo hình môi lớn, và các đường rạch được đóng theo từng lớp bằng chỉ tự tiêu. Các ống dẫn lưu được đặt ở hai bên khoang âm đạo (Hình 15.11D)."
+            "text": "Rốn (Hình 15.11B). Điều này tạo thuận lợi cho việc đặt vạt dương vật vào vị trí trong âm đạo. Tùy thuộc vào chiều dài của vạt dương vật, có thể cần ghép da (skin graft) để tăng chiều sâu âm đạo. Các mảnh ghép này có thể được lấy dưới dạng mảnh ghép da toàn bộ độ dày (fullthickness graft) từ phần bìu không sử dụng, nếp bẹn hoặc bụng dưới. Ngoài ra, có thể lấy mảnh ghép da mỏng (splitthickness graft) từ vùng gò mu hoặc bụng dưới. Vạt bìu-tầng sinh môn (scrotalperineal flap) được khâu vào vạt dương vật trên một ống nong silastic (silastic stent) và đẩy vào vị trí trong âm đạo. Một đường rạch hình chữ “Y” được thực hiện trên vạt dương vật để tạo lỗ niệu đạo. Niệu đạo dương vật được rút ngắn và rạch ở mặt bụng. Điều này tạo ra một vạt niệu đạo mà quy đầu dương vật sẽ được đặt xuyên qua, qua đó tạo nên môi bé và cung cấp bao quy đầu cho tân âm vật (Hình 15.11C). Sau đó, da bìu được cắt gọt để tạo hình môi lớn, và các đường rạch được đóng theo từng lớp bằng chỉ tự tiêu. Các ống dẫn lưu được đặt ở hai bên khoang âm đạo (Hình 15.11D)."
           },
           {
             "type": "paragraph",
@@ -9009,7 +8837,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "tân âm đạo bằng một lớp chỉ tự tiêu. Để ngăn ngừa co rút cửa âm đạo, nhiều tạo hình chữ z (zplasty) được sử dụng khi ghép đoạn ruột đầu xa vào da tầng sinh môn (Hình 15.15). Ngoài ra, mạc treo của đoạn đại tràng sigma đã tách dòng được khâu nhẹ nhàng vào khung chậu để phòng ngừa xoắn cuống mạch. Miệng nối đại tràng tậntận khâu tay được thực hiện để tái lập lưu thông ruột, và mỏm đầu xa của tân âm đạo được tách biệt khỏi miệng nối đạitrực tràng nhằm giảm nguy cơ hình thành đường rò. Kháng sinh đường tĩnh mạch được duy trì trong 24 giờ sau mổ."
+            "text": "Tân âm đạo bằng một lớp chỉ tự tiêu. Để ngăn ngừa co rút cửa âm đạo, nhiều tạo hình chữ z (zplasty) được sử dụng khi ghép đoạn ruột đầu xa vào da tầng sinh môn (Hình 15.15). Ngoài ra, mạc treo của đoạn đại tràng sigma đã tách dòng được khâu nhẹ nhàng vào khung chậu để phòng ngừa xoắn cuống mạch. Miệng nối đại tràng tậntận khâu tay được thực hiện để tái lập lưu thông ruột, và mỏm đầu xa của tân âm đạo được tách biệt khỏi miệng nối đạitrực tràng nhằm giảm nguy cơ hình thành đường rò. Kháng sinh đường tĩnh mạch được duy trì trong 24 giờ sau mổ."
           },
           {
             "type": "paragraph",
@@ -9033,7 +8861,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "phẫu thuật. Khám bằng mỏ vịt (speculum) và khám tuyến tiền liệt hằng năm cũng được khuyến cáo."
+            "text": "Phẫu thuật. Khám bằng mỏ vịt (speculum) và khám tuyến tiền liệt hằng năm cũng được khuyến cáo."
           },
           {
             "type": "paragraph",
@@ -9089,7 +8917,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "dây chằng giápnắp thanh môn (thyroepiglottic ligament). Việc bóc tách dừng lại tại điểm này để không làm tổn thương dây thanh âm hoặc làm mất vững nắp thanh môn. Cắt gọt sụn giáp được thực hiện giữa khuyết giáp trên ở đường giữa và củ giáp trên ở phía trênngoài. Màng sụn được khâu khép lại và vết mổ được đóng theo từng lớp. Phẫu thuật giọng nói, được thiết kế để nâng cao tần số giọng nói, có thể được yêu cầu sau khi tập luyện giọng (voice therapy). Can thiệp hormone thường không làm thay đổi cao độ giọng nói, và điều này có thể là một dấu ấn nam tính còn sót lại. Do đó, nhiều kỹ thuật khác nhau nhằm làm ngắn dây thanh âm, tăng độ căng dây thanh âm hoặc giảm khối lượng phần rung động của dây thanh âm có thể được thực hiện."
+            "text": "Dây chằng giápnắp thanh môn (thyroepiglottic ligament). Việc bóc tách dừng lại tại điểm này để không làm tổn thương dây thanh âm hoặc làm mất vững nắp thanh môn. Cắt gọt sụn giáp được thực hiện giữa khuyết giáp trên ở đường giữa và củ giáp trên ở phía trênngoài. Màng sụn được khâu khép lại và vết mổ được đóng theo từng lớp. Phẫu thuật giọng nói, được thiết kế để nâng cao tần số giọng nói, có thể được yêu cầu sau khi tập luyện giọng (voice therapy). Can thiệp hormone thường không làm thay đổi cao độ giọng nói, và điều này có thể là một dấu ấn nam tính còn sót lại. Do đó, nhiều kỹ thuật khác nhau nhằm làm ngắn dây thanh âm, tăng độ căng dây thanh âm hoặc giảm khối lượng phần rung động của dây thanh âm có thể được thực hiện."
           }
         ]
       },
@@ -9140,11 +8968,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Dịch tễ học Chỉ riêng trong y văn tiếng Anh đã có hơn 400 bài báo về tần suất và tỷ lệ lưu hành (incidence and prevalence) của loét do tì đè trong 5 năm qua. Các nghiên cứu này không chỉ khảo sát tỷ lệ lưu hành và tỷ lệ mắc mới của loét do tì đè trên nhiều cơ sở chăm sóc y tế – cụ thể là chăm sóc cấp tính chung, chăm sóc dài hạn và chăm sóc tại nhà – mà còn ở các quần thể và phân nhóm đặc thù như người cao tuổi, bệnh nhân gãy xương hông, trẻ sơ sinh và trẻ nhỏ, cũng như bệnh nhân giai đoạn cuối. Do sự khác biệt giữa các quần thể này và biến thiên đáng kể giữa từng cơ sở, việc xác định chính xác tỷ lệ mắc mới và tỷ lệ lưu hành là rất khó khăn."
-          },
-          {
-            "type": "paragraph",
-            "text": "do tì đè trong 1 ngày tại 356 cơ sở chăm sóc cấp tính với 42 817 bệnh nhân. Tỷ lệ lưu hành loét do tì đè chung là 14,8%; vết loét mắc phải tại cơ sở sát Tỷ lệ lưu hành Loét do tì đè Quốc tế (International Pressure Ulcer Prevalence Survey IPUPS) và ghi nhận tỷ lệ lưu hành chung và tỷ lệ loét mắc phải tại cơ sở lần lượt là 12,3% và 5%. Tỷ lệ lưu hành chung cao nhất tại các cơ sở chăm sóc cấp tính dài hạn (22%), trong khi tỷ lệ mắc phải tại cơ sở cao nhất ở các đơn vị hồi sức tích cực (ICU) người lớn, dao động từ 8,8% ở đơn vị chăm sóc tim mạch chung đến 12,1% ở ICU nội khoa. Tổng cộng 3,3% bệnh nhân ICU phát triển vết loét nặng, trong khi 10% có liên quan đến thiết bị y tế."
+            "text": "Dịch tễ học Chỉ riêng trong y văn tiếng Anh đã có hơn 400 bài báo về tần suất và tỷ lệ lưu hành (incidence and prevalence) của loét do tì đè trong 5 năm qua. Các nghiên cứu này không chỉ khảo sát tỷ lệ lưu hành và tỷ lệ mắc mới của loét do tì đè trên nhiều cơ sở chăm sóc y tế – cụ thể là chăm sóc cấp tính chung, chăm sóc dài hạn và chăm sóc tại nhà – mà còn ở các quần thể và phân nhóm đặc thù như người cao tuổi, bệnh nhân gãy xương hông, trẻ sơ sinh và trẻ nhỏ, cũng như bệnh nhân giai đoạn cuối. Do sự khác biệt giữa các quần thể này và biến thiên đáng kể giữa từng cơ sở, việc xác định chính xác tỷ lệ mắc mới và tỷ lệ lưu hành là rất khó khăn do tì đè trong 1 ngày tại 356 cơ sở chăm sóc cấp tính với 42 817 bệnh nhân. Tỷ lệ lưu hành loét do tì đè chung là 14,8%; vết loét mắc phải tại cơ sở sát Tỷ lệ lưu hành Loét do tì đè Quốc tế (International Pressure Ulcer Prevalence Survey IPUPS) và ghi nhận tỷ lệ lưu hành chung và tỷ lệ loét mắc phải tại cơ sở lần lượt là 12,3% và 5%. Tỷ lệ lưu hành chung cao nhất tại các cơ sở chăm sóc cấp tính dài hạn (22%), trong khi tỷ lệ mắc phải tại cơ sở cao nhất ở các đơn vị hồi sức tích cực (ICU) người lớn, dao động từ 8,8% ở đơn vị chăm sóc tim mạch chung đến 12,1% ở ICU nội khoa. Tổng cộng 3,3% bệnh nhân ICU phát triển vết loét nặng, trong khi 10% có liên quan đến thiết bị y tế."
           }
         ]
       },
@@ -9191,7 +9015,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "kéo căng chặt qua các cấu trúc sâu hơn. Các mạch máu bên dưới khi đó bị kéo giãn, gập góc và có thể bị tổn thương bởi lực căng này. Đặc biệt, mô dưới da thiếu độ bền kéo (tensile strength) và rất dễ bị tổn thương bởi ứng suất cắt (shear stress). Dinsdale34 ghi nhận rằng việc cộng thêm các lực cắt làm giảm đáng kể lượng áp lực cần thiết để gây loét trên mô hình lợn, kết luận rằng “một lực cắt gây thảm họa hơn một lực thẳng đứng.” thấy việc thêm vào một thành phần lực cắt nhỏ làm giảm mạnh mức áp lực cần thiết để gây thiếu máu cục bộ nghiêm trọng (critical ischemia) vùng cùng cụt."
+            "text": "Kéo căng chặt qua các cấu trúc sâu hơn. Các mạch máu bên dưới khi đó bị kéo giãn, gập góc và có thể bị tổn thương bởi lực căng này. Đặc biệt, mô dưới da thiếu độ bền kéo (tensile strength) và rất dễ bị tổn thương bởi ứng suất cắt (shear stress). Dinsdale34 ghi nhận rằng việc cộng thêm các lực cắt làm giảm đáng kể lượng áp lực cần thiết để gây loét trên mô hình lợn, kết luận rằng “một lực cắt gây thảm họa hơn một lực thẳng đứng.” thấy việc thêm vào một thành phần lực cắt nhỏ làm giảm mạnh mức áp lực cần thiết để gây thiếu máu cục bộ nghiêm trọng (critical ischemia) vùng cùng cụt."
           },
           {
             "type": "paragraph",
@@ -9223,11 +9047,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Bên cạnh các vấn đề rõ ràng về bất động và giảm cảm giác, tình trạng không tự chủ, co cứng cơ (spasticity) và các vấn đề tâm lý xã hội (psychosocial issues) là những vấn đề thường gặp ở nhóm bệnh nhân này."
-          },
-          {
-            "type": "paragraph",
-            "text": "một di chứng thường gặp nhưng không phải tất yếu của SCI, là vấn đề đặc thù ở nhóm bệnh nhân SCI, ảnh hưởng đến 65–78% bệnh nhân sau chấn thương 1 năm. Co cứng cơ được đặc trưng bởi tăng phản xạ (hyperreflexia), giật rung cơ (clonus) và tăng trương lực cơ (muscle tone). Mặc dù không được đưa vào hầu hết các thang điểm đánh giá nguy cơ loét tỳ đè, tình trạng này gây ảnh hưởng do làm tăng trực tiếp ứng suất cơ học và thay đổi phân bố trọng lượng, cũng như gây khó khăn cho việc đặt tư thế bệnh nhân (patient positioning), kiểm tra da và vệ sinh."
+            "text": "Bên cạnh các vấn đề rõ ràng về bất động và giảm cảm giác, tình trạng không tự chủ, co cứng cơ (spasticity) và các vấn đề tâm lý xã hội (psychosocial issues) là những vấn đề thường gặp ở nhóm bệnh nhân này một di chứng thường gặp nhưng không phải tất yếu của SCI, là vấn đề đặc thù ở nhóm bệnh nhân SCI, ảnh hưởng đến 65–78% bệnh nhân sau chấn thương 1 năm. Co cứng cơ được đặc trưng bởi tăng phản xạ (hyperreflexia), giật rung cơ (clonus) và tăng trương lực cơ (muscle tone). Mặc dù không được đưa vào hầu hết các thang điểm đánh giá nguy cơ loét tỳ đè, tình trạng này gây ảnh hưởng do làm tăng trực tiếp ứng suất cơ học và thay đổi phân bố trọng lượng, cũng như gây khó khăn cho việc đặt tư thế bệnh nhân (patient positioning), kiểm tra da và vệ sinh."
           },
           {
             "type": "paragraph",
@@ -9267,7 +9087,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "nghiệm thường quy trong chẩn đoán viêm tủy xương bằng cách theo dõi 61 bệnh nhân loét do tì đè, trong đó 52 bệnh nhân cuối cùng có chẩn đoán mô bệnh học (histopathologic diagnosis) xác nhận viêm tủy xương từ bệnh phẩm phẫu thuật. Thử nghiệm tiến cứu này khảo sát số lượng bạch cầu (white blood cell), tốc độ máu lắng, Xquang thường quy, xạ hình xương technetium99m, chụp cắt lớp vi tính (computed tomography CT) và sinh thiết xương bằng kim Jamshidi."
+            "text": "Nghiệm thường quy trong chẩn đoán viêm tủy xương bằng cách theo dõi 61 bệnh nhân loét do tì đè, trong đó 52 bệnh nhân cuối cùng có chẩn đoán mô bệnh học (histopathologic diagnosis) xác nhận viêm tủy xương từ bệnh phẩm phẫu thuật. Thử nghiệm tiến cứu này khảo sát số lượng bạch cầu (white blood cell), tốc độ máu lắng, Xquang thường quy, xạ hình xương technetium99m, chụp cắt lớp vi tính (computed tomography CT) và sinh thiết xương bằng kim Jamshidi."
           }
         ]
       },
@@ -9278,7 +9098,7 @@ window.BOOK_CHAPTERS = [
         "blocks": [
           {
             "type": "paragraph",
-            "text": "ít xâm lấn nhất trong bộ xét nghiệm tiền phẫu bao gồm sự kết hợp giữa số lượng bạch cầu (white blood cell), tốc độ máu lắng (ESR) và Xquang hai tư thế. Chỉ cần một xét nghiệm dương tính là đủ để đưa ra chẩn đoán. Độ nhạy là 89% và độ đặc hiệu là 88% khi sử dụng phác đồ này. Xạ hình xương và chụp cắt lớp vi tính (CT) tốn kém và không nhạy lắm. Sinh thiết xương bằng kim (needle bone biopsy) có độ nhạy 73% và độ đặc hiệu 96%."
+            "text": "Ít xâm lấn nhất trong bộ xét nghiệm tiền phẫu bao gồm sự kết hợp giữa số lượng bạch cầu (white blood cell), tốc độ máu lắng (ESR) và Xquang hai tư thế. Chỉ cần một xét nghiệm dương tính là đủ để đưa ra chẩn đoán. Độ nhạy là 89% và độ đặc hiệu là 88% khi sử dụng phác đồ này. Xạ hình xương và chụp cắt lớp vi tính (CT) tốn kém và không nhạy lắm. Sinh thiết xương bằng kim (needle bone biopsy) có độ nhạy 73% và độ đặc hiệu 96%."
           },
           {
             "type": "paragraph",
@@ -9290,7 +9110,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "lệ biến chứng liên quan đến viêm tủy xương cao – chủ yếu gồm áp xe sâu và các đường rò xoang (sinus tracts) – là hệ quả của việc không thể chẩn đoán chính xác viêm tủy xương trước mổ. Nhóm của họ đã chuyển sang quy trình hai thì, thực hiện cắt lọc vết thương và sinh thiết lõi xương bằng kim Jamshidi ở lần mổ đầu tiên (Hình 16.6). Nếu kết quả sinh thiết dương tính, việc đóng vết thương được trì hoãn trong 6 tuần trong khi điều trị viêm tủy xương bằng kháng sinh; nếu âm tính, vết thương được đóng bằng vạt cơ da (musculocutaneous flap)."
+            "text": "Lệ biến chứng liên quan đến viêm tủy xương cao – chủ yếu gồm áp xe sâu và các đường rò xoang (sinus tracts) – là hệ quả của việc không thể chẩn đoán chính xác viêm tủy xương trước mổ. Nhóm của họ đã chuyển sang quy trình hai thì, thực hiện cắt lọc vết thương và sinh thiết lõi xương bằng kim Jamshidi ở lần mổ đầu tiên (Hình 16.6). Nếu kết quả sinh thiết dương tính, việc đóng vết thương được trì hoãn trong 6 tuần trong khi điều trị viêm tủy xương bằng kháng sinh; nếu âm tính, vết thương được đóng bằng vạt cơ da (musculocutaneous flap)."
           },
           {
             "type": "paragraph",
@@ -9298,7 +9118,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "a b c Điều trị Hình 16. (A) Kim sinh thiết xương Jamshidi, ống thông (cannula) và nắp vặn (a), đầu thuôn nhọn (b), nòng kim nhọn để đẩy ống thông qua mô mềm (c), và que thăm để đẩy mẫu bệnh phẩm ra khỏi ống thông (d). (B) Khi nòng kim được khóa cố định, ống thông được đẩy qua mô mềm cho đến khi chạm xương. Hình lồng là ảnh cận cảnh cho thấy nòng kim tì vào vỏ xương. (C) Rút nòng kim ra và xuyên ống thông qua vỏ xương. Rút ống thông ra, lặp lại quy trình với việc đổi hướng dụng cụ để lấy nhiều mẫu lõi. (D) Sau đó que thăm được đưa theo hướng tiêm lùi kim vào đầu ống thông để đẩy mẫu bệnh phẩm qua phần đáy (hình lồng). (In lại với sự cho phép của Powers BE, LaRue SM, Withrow SJ, et al. Jamshidi needle biopsy for diagnosis of bone lesions in small animals. J Am Vet Med Assoc 1988;193:206–207.) cần một vạt (flap) để tái tạo bề mặt vết thương và/hoặc lấp đầy khoảng chết (dead space) còn lại sau cắt lọc làm sạch vết thương (debridement). Nhìn chung, loét tỳ đè (pressure sores) giai đoạn I và II có thể điều trị bảo tồn không phẫu thuật, trong khi loét giai đoạn III và IV cần tạo hình vạt. Bệnh nhân nghi ngờ tổn thương mô sâu (deeptissue injury) và loét không thể phân độ (unstageable ulcers) nên được cắt lọc làm sạch vết thương cho đến khi phân độ rõ ràng. Dù cắt lọc phẫu thuật là tiêu chuẩn vàng, các phương pháp khác vẫn có thể được sử dụng khi phù hợp."
+            "text": "A b c Điều trị Hình 16. (A) Kim sinh thiết xương Jamshidi, ống thông (cannula) và nắp vặn (a), đầu thuôn nhọn (b), nòng kim nhọn để đẩy ống thông qua mô mềm (c), và que thăm để đẩy mẫu bệnh phẩm ra khỏi ống thông (d). (B) Khi nòng kim được khóa cố định, ống thông được đẩy qua mô mềm cho đến khi chạm xương. Hình lồng là ảnh cận cảnh cho thấy nòng kim tì vào vỏ xương. (C) Rút nòng kim ra và xuyên ống thông qua vỏ xương. Rút ống thông ra, lặp lại quy trình với việc đổi hướng dụng cụ để lấy nhiều mẫu lõi. (D) Sau đó que thăm được đưa theo hướng tiêm lùi kim vào đầu ống thông để đẩy mẫu bệnh phẩm qua phần đáy (hình lồng). (In lại với sự cho phép của Powers BE, LaRue SM, Withrow SJ, et al. Jamshidi needle biopsy for diagnosis of bone lesions in small animals. J Am Vet Med Assoc 1988;193:206–207.) cần một vạt (flap) để tái tạo bề mặt vết thương và/hoặc lấp đầy khoảng chết (dead space) còn lại sau cắt lọc làm sạch vết thương (debridement). Nhìn chung, loét tỳ đè (pressure sores) giai đoạn I và II có thể điều trị bảo tồn không phẫu thuật, trong khi loét giai đoạn III và IV cần tạo hình vạt. Bệnh nhân nghi ngờ tổn thương mô sâu (deeptissue injury) và loét không thể phân độ (unstageable ulcers) nên được cắt lọc làm sạch vết thương cho đến khi phân độ rõ ràng. Dù cắt lọc phẫu thuật là tiêu chuẩn vàng, các phương pháp khác vẫn có thể được sử dụng khi phù hợp."
           },
           {
             "type": "paragraph",
@@ -9374,7 +9194,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "bữa ăn. Ăn tổng cộng bốn phần protein (thịt, chế phẩm sữa) mỗi ngày. Thỉnh thoảng từ chối bữa ăn nhưng thường dùng thực phẩm bổ sung khi được cung cấp Thỉnh thoảng ăn giữa các bữa. Không cần bổ sung thêm hoặc Đang nuôi qua ống thông hoặc phác đồ TPN có thể đáp ứng phần lớn nhu cầu dinh dưỡng 3. Không có vấn đề rõ ràng Tự xoay trở trên giường/ghế độc lập và có đủ sức cơ để nhấc hoàn toàn cơ thể khi di chuyển. Duy trì tư thế tốt trên giường hoặc ghế Tổng điểm tã hoặc băng vệ sinh kết hợp với chăm sóc da tỉ mỉ là một lựa chọn hợp lý khi so sánh với các nguy cơ liên quan đến việc đặt ống thông tiểu kéo dài."
+            "text": "Bữa ăn. Ăn tổng cộng bốn phần protein (thịt, chế phẩm sữa) mỗi ngày. Thỉnh thoảng từ chối bữa ăn nhưng thường dùng thực phẩm bổ sung khi được cung cấp Thỉnh thoảng ăn giữa các bữa. Không cần bổ sung thêm hoặc Đang nuôi qua ống thông hoặc phác đồ TPN có thể đáp ứng phần lớn nhu cầu dinh dưỡng 3. Không có vấn đề rõ ràng Tự xoay trở trên giường/ghế độc lập và có đủ sức cơ để nhấc hoàn toàn cơ thể khi di chuyển. Duy trì tư thế tốt trên giường hoặc ghế Tổng điểm tã hoặc băng vệ sinh kết hợp với chăm sóc da tỉ mỉ là một lựa chọn hợp lý khi so sánh với các nguy cơ liên quan đến việc đặt ống thông tiểu kéo dài."
           },
           {
             "type": "paragraph",
@@ -9382,11 +9202,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Tuy nhiên, có thể áp dụng nhiều biện pháp nhằm giảm tác động của đại tiện không tự chủ. Tình trạng dễ dẫn đến đại tiện không tự chủ phổ biến nhất có thể là ứ phân (fecal impaction), thường gặp ở người lớn tuổi và có thể gây đại tiện không tự chủ do tràn đầy (overflow incontinence). Các biện pháp bảo tồn bao gồm thay đổi chế độ ăn và nhiều thuốc giảm nhu động ruột như clonidine, cholestyramine, loperamide, codeine, diphenoxylate và atropine. Tiêu chảy có thể do nhiễm trùng, cần được loại trừ và điều trị trước khi dùng thuốc cầm tiêu chảy. Nếu quản lý nội khoa không hiệu quả, có thể cân nhắc phẫu thuật, từ tạo hình cơ thắt đến mở hậu môn nhân tạo chủ động khi các lựa chọn khác thất bại."
-          },
-          {
-            "type": "paragraph",
-            "text": "và gia đình thường ngần ngại thực hiện mở hậu môn nhân tạo, có bằng chứng cho thấy chất lượng cuộc sống chung được cải thiện ở những bệnh nhân đại tiện không tự chủ nặng."
+            "text": "Tuy nhiên, có thể áp dụng nhiều biện pháp nhằm giảm tác động của đại tiện không tự chủ. Tình trạng dễ dẫn đến đại tiện không tự chủ phổ biến nhất có thể là ứ phân (fecal impaction), thường gặp ở người lớn tuổi và có thể gây đại tiện không tự chủ do tràn đầy (overflow incontinence). Các biện pháp bảo tồn bao gồm thay đổi chế độ ăn và nhiều thuốc giảm nhu động ruột như clonidine, cholestyramine, loperamide, codeine, diphenoxylate và atropine. Tiêu chảy có thể do nhiễm trùng, cần được loại trừ và điều trị trước khi dùng thuốc cầm tiêu chảy. Nếu quản lý nội khoa không hiệu quả, có thể cân nhắc phẫu thuật, từ tạo hình cơ thắt đến mở hậu môn nhân tạo chủ động khi các lựa chọn khác thất bại và gia đình thường ngần ngại thực hiện mở hậu môn nhân tạo, có bằng chứng cho thấy chất lượng cuộc sống chung được cải thiện ở những bệnh nhân đại tiện không tự chủ nặng."
           }
         ]
       },
@@ -9417,7 +9233,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "áp lực dưới người bệnh, tránh áp lực kéo dài lên một điểm giải phẫu duy nhất149 (Hình 16.7) Hai loại thiết bị CLP đặc biệt đáng lưu ý vì thường được dùng trong phòng ngừa và điều trị loét tỳ đè. Giường thoát khí thấp (low air loss LAL) nâng đỡ người bệnh trên các khoang chứa khí có luồng khí ấm lưu thông bên trong (Hình 16.8). Luồng khí tuần hoàn vừa giúp cân bằng áp lực tác dụng lên người bệnh vừa giữ da khô ráo. Khi sử dụng đúng cách, bề mặt LAL tạo áp lực dưới 25 mmHg lên mọi vùng cơ thể. Giường đệm hạt lưu hóa bằng khí (air-fluidized AF) thổi khí ấm tuần hoàn qua các hạt gốm mịn, tạo nên bề mặt nâng đỡ đặc biệt, đồng thời có tác dụng làm khô tương tự giường LAL (Hình 16.9). Khi dùng đúng cách, các giường này tạo áp lực dưới 20 mmHg lên người bệnh, nhưng đắt tiền, nặng và cồng kềnh."
+            "text": "Áp lực dưới người bệnh, tránh áp lực kéo dài lên một điểm giải phẫu duy nhất149 (Hình 16.7) Hai loại thiết bị CLP đặc biệt đáng lưu ý vì thường được dùng trong phòng ngừa và điều trị loét tỳ đè. Giường thoát khí thấp (low air loss LAL) nâng đỡ người bệnh trên các khoang chứa khí có luồng khí ấm lưu thông bên trong (Hình 16.8). Luồng khí tuần hoàn vừa giúp cân bằng áp lực tác dụng lên người bệnh vừa giữ da khô ráo. Khi sử dụng đúng cách, bề mặt LAL tạo áp lực dưới 25 mmHg lên mọi vùng cơ thể. Giường đệm hạt lưu hóa bằng khí (air-fluidized AF) thổi khí ấm tuần hoàn qua các hạt gốm mịn, tạo nên bề mặt nâng đỡ đặc biệt, đồng thời có tác dụng làm khô tương tự giường LAL (Hình 16.9). Khi dùng đúng cách, các giường này tạo áp lực dưới 20 mmHg lên người bệnh, nhưng đắt tiền, nặng và cồng kềnh."
           },
           {
             "type": "paragraph",
@@ -9425,7 +9241,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "cắt xương ngồi (ischiectomy) trong giai đoạn 10 năm. Mặc dù kết quả “tốt” đạt 81%, vẫn có tỷ lệ biến chứng 16% và tỷ lệ xuất hiện vết loét vùng ụ ngồi đối bên là 28%. Sau đó, các tác giả khuyến cáo cắt xương ngồi đối bên mang tính dự phòng."
+            "text": "Cắt xương ngồi (ischiectomy) trong giai đoạn 10 năm. Mặc dù kết quả “tốt” đạt 81%, vẫn có tỷ lệ biến chứng 16% và tỷ lệ xuất hiện vết loét vùng ụ ngồi đối bên là 28%. Sau đó, các tác giả khuyến cáo cắt xương ngồi đối bên mang tính dự phòng."
           },
           {
             "type": "paragraph",
@@ -9453,7 +9269,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "đẩy vạt cânda (fasciocutaneous flap) phủ lên trên vạt cơda (musculocutaneous flap) trước đó, có thể tạo thêm chiều dài mà không xâm phạm vùng giải phẫu hay thiết kế vạt khác. Nếu một vạt cụ thể đã từng được đẩy lại hoặc mô có chất lượng kém do loét tái phát hay sẹo hóa, nên sử dụng một vùng giải phẫu mới, tốt nhất là chưa từng can thiệp, để xử trí vết thương. Ví dụ, trong khi các vạt từ vùng đùi thường được dùng để xử trí vết loét vùng ụ ngồi, một vạt mông có cuống phía trên có thể giúp che phủ nếu vùng đùi sau không còn là lựa chọn khả thi."
+            "text": "Đẩy vạt cânda (fasciocutaneous flap) phủ lên trên vạt cơda (musculocutaneous flap) trước đó, có thể tạo thêm chiều dài mà không xâm phạm vùng giải phẫu hay thiết kế vạt khác. Nếu một vạt cụ thể đã từng được đẩy lại hoặc mô có chất lượng kém do loét tái phát hay sẹo hóa, nên sử dụng một vùng giải phẫu mới, tốt nhất là chưa từng can thiệp, để xử trí vết thương. Ví dụ, trong khi các vạt từ vùng đùi thường được dùng để xử trí vết loét vùng ụ ngồi, một vạt mông có cuống phía trên có thể giúp che phủ nếu vùng đùi sau không còn là lựa chọn khả thi."
           },
           {
             "type": "paragraph",
@@ -9544,7 +9360,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "phẫu thuật cắt bỏ được thực hiện. Tư vấn trước mổ rất quan trọng nhằm định hướng kỳ vọng của bệnh nhân, phác thảo mức độ phẫu thuật có thể xảy ra và chuẩn bị cho những bất lợi sau mổ. Những trường hợp như vậy có thể liên quan đến các khuyết hổng vùng thẹn ngoài rộng hơn (Hình 17.2, 17.3) hoặc các cấu trúc sâu hơn (Hình 17.4). Trong trường hợp cần cắt bỏ âm đạo, cần thảo luận về lựa chọn giữa tái tạo âm đạo với tái tạo tầng sinh môn đơn thuần, kèm theo trao đổi kỹ lưỡng về chức năng tình dục (sexual function). Chi tiết thêm và cách xử trí tái tạo âm đạo được trình bày sâu trong Chương 14."
+            "text": "Phẫu thuật cắt bỏ được thực hiện. Tư vấn trước mổ rất quan trọng nhằm định hướng kỳ vọng của bệnh nhân, phác thảo mức độ phẫu thuật có thể xảy ra và chuẩn bị cho những bất lợi sau mổ. Những trường hợp như vậy có thể liên quan đến các khuyết hổng vùng thẹn ngoài rộng hơn (Hình 17.2, 17.3) hoặc các cấu trúc sâu hơn (Hình 17.4). Trong trường hợp cần cắt bỏ âm đạo, cần thảo luận về lựa chọn giữa tái tạo âm đạo với tái tạo tầng sinh môn đơn thuần, kèm theo trao đổi kỹ lưỡng về chức năng tình dục (sexual function). Chi tiết thêm và cách xử trí tái tạo âm đạo được trình bày sâu trong Chương 14."
           },
           {
             "type": "paragraph",
@@ -9552,7 +9368,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "bệnh nhân này cho ghép da. Nếu vết thương không bắt đầu quá trình lành lại dù đã tối ưu hóa lành thương, một phương pháp phức tạp hơn và chuyển mô có thể là cần thiết."
+            "text": "Bệnh nhân này cho ghép da. Nếu vết thương không bắt đầu quá trình lành lại dù đã tối ưu hóa lành thương, một phương pháp phức tạp hơn và chuyển mô có thể là cần thiết."
           },
           {
             "type": "paragraph",
@@ -9564,7 +9380,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "đồng thời mở rộng phạm vi tiếp cận. Các khuyết hổng thành bụng (abdominal wall) có từ trước có thể khiến một số phẫu thuật viên hướng tới các lựa chọn vạt da thay thế. Tuy nhiên, Butler đã cho thấy không có sự gia tăng tần suất mắc các vấn đề thành bụng sau khi lấy vạt bụng. Hiếm khi phẫu thuật cắt bỏ vùng tầng sinh môn có thể được thực hiện mà không cần mở bụng (laparotomy) và điều này có thể dẫn đến việc ưu tiên sử dụng lựa chọn vạt không thuộc vùng bụng."
+            "text": "Đồng thời mở rộng phạm vi tiếp cận. Các khuyết hổng thành bụng (abdominal wall) có từ trước có thể khiến một số phẫu thuật viên hướng tới các lựa chọn vạt da thay thế. Tuy nhiên, Butler đã cho thấy không có sự gia tăng tần suất mắc các vấn đề thành bụng sau khi lấy vạt bụng. Hiếm khi phẫu thuật cắt bỏ vùng tầng sinh môn có thể được thực hiện mà không cần mở bụng (laparotomy) và điều này có thể dẫn đến việc ưu tiên sử dụng lựa chọn vạt không thuộc vùng bụng."
           },
           {
             "type": "paragraph",
@@ -9615,7 +9431,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "cũng có thể được đẩy trượt theo kiểu VY, vạt xoay (rotational) hoặc thiết kế hình đá đỉnh vòm (keystone design) để che phủ bề mặt (Hình 17.6, 17.7). Một số tác giả đã mô tả việc giãn mô (tissue expansion) kết hợp với các vạt vùng để tăng lượng mô dưới da che phủ sẵn có, ví dụ trong trường hợp thiếu da che phủ bìu. Ngay cả các vạt nhánh xuyên (perforatorbased flaps) cũng đã được mô tả trong bối cảnh này bằng cách sử dụng bó mạch mũ đùi trong25 và các nhánh xuyên của động mạch đùi sâu."
+            "text": "Cũng có thể được đẩy trượt theo kiểu VY, vạt xoay (rotational) hoặc thiết kế hình đá đỉnh vòm (keystone design) để che phủ bề mặt (Hình 17.6, 17.7). Một số tác giả đã mô tả việc giãn mô (tissue expansion) kết hợp với các vạt vùng để tăng lượng mô dưới da che phủ sẵn có, ví dụ trong trường hợp thiếu da che phủ bìu. Ngay cả các vạt nhánh xuyên (perforatorbased flaps) cũng đã được mô tả trong bối cảnh này bằng cách sử dụng bó mạch mũ đùi trong25 và các nhánh xuyên của động mạch đùi sâu."
           },
           {
             "type": "paragraph",
@@ -9627,11 +9443,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Hình 17. Thiết kế vạt cơda thẳng bụng ngang (TRAM) để tái tạo tầng sinh môn và vùng chậu."
-          },
-          {
-            "type": "paragraph",
-            "text": "các mạch xuyên do đảo da (skin paddle) nằm dọc theo chiều dài cơ thẳng bụng (rectus abdominis); tuy nhiên, cung xoay (arc of rotation) của vạt bị giới hạn bởi chính khối cơ, và độ dày của cơ có thể gây khó khăn khi đặt vạt vào khuyết hổng, đặc biệt ở khung chậu nam hẹp. Đảo da ngang cũng đã được mô tả rộng rãi cho tái tạo tầng sinh môn và mang lại tính thẩm mỹ rất tốt cho vùng cho vạt. Lee và cộng sự đã đạt được thành công với thiết kế chéo cho vạt cơ thẳng bụng, ghi nhận cung xoay dài, thuận lợi và đảo da mỏng, tin cậy. Ngoài ra, các nghiên cứu tiêm chất cản quang trên tử thi cho thấy dòng máu chảy theo hướng chếch ra ngoài và lên trên từ các mạch xuyên quanh rốn (periumbilical perforators). Sau khi đánh dấu các mạch xuyên quanh rốn bằng Doppler, đảo da được thiết kế với trục hướng về mỏm xương bả vai cùng bên, kết thúc tại đường nách trước. Có thể thu được vạt kích thước lên đến 12 × 27 cm với thiết kế này."
+            "text": "Hình 17. Thiết kế vạt cơda thẳng bụng ngang (TRAM) để tái tạo tầng sinh môn và vùng chậu các mạch xuyên do đảo da (skin paddle) nằm dọc theo chiều dài cơ thẳng bụng (rectus abdominis); tuy nhiên, cung xoay (arc of rotation) của vạt bị giới hạn bởi chính khối cơ, và độ dày của cơ có thể gây khó khăn khi đặt vạt vào khuyết hổng, đặc biệt ở khung chậu nam hẹp. Đảo da ngang cũng đã được mô tả rộng rãi cho tái tạo tầng sinh môn và mang lại tính thẩm mỹ rất tốt cho vùng cho vạt. Lee và cộng sự đã đạt được thành công với thiết kế chéo cho vạt cơ thẳng bụng, ghi nhận cung xoay dài, thuận lợi và đảo da mỏng, tin cậy. Ngoài ra, các nghiên cứu tiêm chất cản quang trên tử thi cho thấy dòng máu chảy theo hướng chếch ra ngoài và lên trên từ các mạch xuyên quanh rốn (periumbilical perforators). Sau khi đánh dấu các mạch xuyên quanh rốn bằng Doppler, đảo da được thiết kế với trục hướng về mỏm xương bả vai cùng bên, kết thúc tại đường nách trước. Có thể thu được vạt kích thước lên đến 12 × 27 cm với thiết kế này."
           },
           {
             "type": "paragraph",
@@ -9667,7 +9479,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "thông nối với cuống mạch chính từ hệ đùi sâu ở đầu gần. Tĩnh mạch hiển lớn (greater saphenous vein) được cắt ở đầu gần và đầu xa và được bảo tồn trong khối vạt như một đường dẫn lưu tĩnh mạch bổ sung. Vạt được bóc tách cô lập ngược về cuống mạch xuất phát từ bó mạch mũ đùi trong, thường ở vị trí cách xương mu 7–10 cm về phía xa (xem Hình 14.9F). Các nhánh đi lên vào cơ khép được cắt để tăng thêm chiều dài cuống. Nguyên ủy cơ được bộc lộ và tách khỏi xương mu để cho phép xoay vạt 180° vào tầng sinh môn. Để giảm nguy cơ sa trễ vạt (flap ptosis), vạt được khâu treo lên cao bên trong khuyết hổng tầng sinh môn, hoặc vào trong khung chậu nếu có thể. Khâu đóng theo từng lớp trên ống dẫn lưu hoàn tất việc đặt vạt (Hình Vạt trước ngoài đùi Vạt đùi trước ngoài (anterolateral thigh flap) được Song và cộng sự mô tả lần đầu vào năm 1984. Kể từ đó, vạt đã trở thành một công cụ giá trị trong kho vũ khí của phẫu thuật viên tạo hình, với ứng dụng (uses) rộng rãi trong tái tạo đầu cổ, thân mình và chi dưới."
+            "text": "Thông nối với cuống mạch chính từ hệ đùi sâu ở đầu gần. Tĩnh mạch hiển lớn (greater saphenous vein) được cắt ở đầu gần và đầu xa và được bảo tồn trong khối vạt như một đường dẫn lưu tĩnh mạch bổ sung. Vạt được bóc tách cô lập ngược về cuống mạch xuất phát từ bó mạch mũ đùi trong, thường ở vị trí cách xương mu 7–10 cm về phía xa (xem Hình 14.9F). Các nhánh đi lên vào cơ khép được cắt để tăng thêm chiều dài cuống. Nguyên ủy cơ được bộc lộ và tách khỏi xương mu để cho phép xoay vạt 180° vào tầng sinh môn. Để giảm nguy cơ sa trễ vạt (flap ptosis), vạt được khâu treo lên cao bên trong khuyết hổng tầng sinh môn, hoặc vào trong khung chậu nếu có thể. Khâu đóng theo từng lớp trên ống dẫn lưu hoàn tất việc đặt vạt (Hình Vạt trước ngoài đùi Vạt đùi trước ngoài (anterolateral thigh flap) được Song và cộng sự mô tả lần đầu vào năm 1984. Kể từ đó, vạt đã trở thành một công cụ giá trị trong kho vũ khí của phẫu thuật viên tạo hình, với ứng dụng (uses) rộng rãi trong tái tạo đầu cổ, thân mình và chi dưới."
           },
           {
             "type": "paragraph",
@@ -9675,7 +9487,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "tái tạo sau thất bại vạt cơ thon vào năm 2000. Kinh nghiệm ngày càng tăng với vạt này trong tái tạo tầng sinh môn đã khẳng định tính hữu ích của nó đối với các khuyết hổng vùng chậu phức tạp. Vạt cung cấp một vạt tại vùng có thể mang lại các đảo da lớn, tin cậy và cả phần cơ dưới dạng cơ rộng ngoài (vastus lateralis)."
+            "text": "Tái tạo sau thất bại vạt cơ thon vào năm 2000. Kinh nghiệm ngày càng tăng với vạt này trong tái tạo tầng sinh môn đã khẳng định tính hữu ích của nó đối với các khuyết hổng vùng chậu phức tạp. Vạt cung cấp một vạt tại vùng có thể mang lại các đảo da lớn, tin cậy và cả phần cơ dưới dạng cơ rộng ngoài (vastus lateralis)."
           },
           {
             "type": "paragraph",
@@ -9715,7 +9527,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "ngay phía ngoài môi lớn (labia majora). Các vạt này dựa trên các động mạch môi sau (posterior labial arteries), truy nguyên từ các động mạch tầng sinh môn vốn xuất phát từ bó mạch thẹn trong (internal pudendal vessels). Một vạt hình sừng kích thước lên đến 15 × 6 cm được thiết kế ở phía ngoài môi lớn, và được lấy bao gồm cả cân sâu (deep fascia) và bao ngoài cơ khép nhằm bảo tồn cấp máu (blood supply) cho trung bì (dermis). Mô tả ban đầu cắt đứt trung bì tại nền của thiết kế vạt và luồn đường hầm đưa vạt vào khuyết hổng. Nhằm tối đa hóa tưới máu trong những hoàn cảnh bất lợi nhất, Woods sau đó đã mô tả một cải tiến để tránh cắt đứt da tại nền vạt. Thiết kế này bổ sung một đường rạch ở nền sau của môi lớn nhằm tránh cắt đứt hoàn toàn tuần hoàn trung bì nuôi vạt. Phần môi lớn được giải phóng cho phép dịch chuyển ra trước và các vạt được chuyển vị 70° qua đường rạch giải phóng vào khuyết hổng (Hình 17.18; xem Hình 14.4)."
+            "text": "Ngay phía ngoài môi lớn (labia majora). Các vạt này dựa trên các động mạch môi sau (posterior labial arteries), truy nguyên từ các động mạch tầng sinh môn vốn xuất phát từ bó mạch thẹn trong (internal pudendal vessels). Một vạt hình sừng kích thước lên đến 15 × 6 cm được thiết kế ở phía ngoài môi lớn, và được lấy bao gồm cả cân sâu (deep fascia) và bao ngoài cơ khép nhằm bảo tồn cấp máu (blood supply) cho trung bì (dermis). Mô tả ban đầu cắt đứt trung bì tại nền của thiết kế vạt và luồn đường hầm đưa vạt vào khuyết hổng. Nhằm tối đa hóa tưới máu trong những hoàn cảnh bất lợi nhất, Woods sau đó đã mô tả một cải tiến để tránh cắt đứt da tại nền vạt. Thiết kế này bổ sung một đường rạch ở nền sau của môi lớn nhằm tránh cắt đứt hoàn toàn tuần hoàn trung bì nuôi vạt. Phần môi lớn được giải phóng cho phép dịch chuyển ra trước và các vạt được chuyển vị 70° qua đường rạch giải phóng vào khuyết hổng (Hình 17.18; xem Hình 14.4)."
           }
         ]
       },
@@ -9902,7 +9714,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "mỗi năm. Gánh nặng của tổn thương bỏng chủ yếu đè nặng lên người nghèo trên thế giới; 95% các trường hợp bỏng liên quan đến lửa xảy ra ở các quốc gia có thu nhập thấp và trung bình, nơi các chương trình phòng ngừa gần như không tồn tại và việc đốt lửa hở để nấu ăn, thắp sáng hoặc sưởi ấm diễn ra phổ biến. Tỷ lệ tử vong trung bình vào khoảng 3 ca tử vong do cháy trên 100 000 dân và 1 ca tử vong do cháy trên 100 vụ cháy. Tuy nhiên, mức trung bình này che khuất sự chênh lệch hơn 100 lần về tỷ lệ tử vong giữa các quốc gia."
+            "text": "Mỗi năm. Gánh nặng của tổn thương bỏng chủ yếu đè nặng lên người nghèo trên thế giới; 95% các trường hợp bỏng liên quan đến lửa xảy ra ở các quốc gia có thu nhập thấp và trung bình, nơi các chương trình phòng ngừa gần như không tồn tại và việc đốt lửa hở để nấu ăn, thắp sáng hoặc sưởi ấm diễn ra phổ biến. Tỷ lệ tử vong trung bình vào khoảng 3 ca tử vong do cháy trên 100 000 dân và 1 ca tử vong do cháy trên 100 vụ cháy. Tuy nhiên, mức trung bình này che khuất sự chênh lệch hơn 100 lần về tỷ lệ tử vong giữa các quốc gia."
           },
           {
             "type": "paragraph",
@@ -9942,7 +9754,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "khó điều trị ở chỗ tổn thương có xu hướng là bỏng trung bì sâu hoặc bỏng toàn bộ bề dày."
+            "text": "Khó điều trị ở chỗ tổn thương có xu hướng là bỏng trung bì sâu hoặc bỏng toàn bộ bề dày."
           },
           {
             "type": "paragraph",
@@ -9982,7 +9794,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "cần được lấy bỏ và hắc ín kết mạc nên được lấy bỏ bởi bác sĩ nhãn khoa."
+            "text": "Cần được lấy bỏ và hắc ín kết mạc nên được lấy bỏ bởi bác sĩ nhãn khoa."
           },
           {
             "type": "paragraph",
@@ -9998,11 +9810,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Xương có điện trở cao nhất đối với dòng điện, tạo ra lượng nhiệt lớn nhất với cùng một cường độ dòng điện, phù hợp với hiệu ứng Joule (Joule effect). Do hiện tượng này, tổn thương đa cơ quan Bảng 18. Tác động sinh lý của các dòng điện khác nhau Tác động dòng điện (mA) Cảm giác tê rần/nhận biết Dòng điện ngưỡng buông Co cứng cơ vân Liệt cơ hô hấp Rung thất Hình 18. Các vết thương bỏng điện."
-          },
-          {
-            "type": "paragraph",
-            "text": "có thể xảy ra trong các trường hợp bỏng điện nặng. Tổn thương đa cơ quan này (ví dụ: tim, thận, thần kinh, mắt) phải được phát hiện, kiểm soát và điều trị kịp thời. Ngoài ra, cần lưu ý rằng tổn thương do điện cao thế giống với hội chứng vùi lấp (crush syndrome) và đòi hỏi phải giải áp thích hợp. Do đó, mức độ tổn thương mô rộng hơn so với những gì nhận thấy khi thăm khám ban đầu do tình trạng hoại tử mô tiến triển và tiếp diễn. Trong tổn thương điện cao thế, nạn nhân thường không tiếp tục nắm giữ vật dẫn điện. Thường thì những bệnh nhân này bị hất văng khỏi mạch điện, dẫn đến các chấn thương cơ học (ví dụ: đa chấn thương chỉnh hình, chấn thương sọ não). Vì những chấn thương phối hợp này, các bệnh nhân này phải được xem là bệnh nhân đa chấn thương."
+            "text": "Xương có điện trở cao nhất đối với dòng điện, tạo ra lượng nhiệt lớn nhất với cùng một cường độ dòng điện, phù hợp với hiệu ứng Joule (Joule effect). Do hiện tượng này, tổn thương đa cơ quan Bảng 18. Tác động sinh lý của các dòng điện khác nhau Tác động dòng điện (mA) Cảm giác tê rần/nhận biết Dòng điện ngưỡng buông Co cứng cơ vân Liệt cơ hô hấp Rung thất Hình 18. Các vết thương bỏng điện có thể xảy ra trong các trường hợp bỏng điện nặng. Tổn thương đa cơ quan này (ví dụ: tim, thận, thần kinh, mắt) phải được phát hiện, kiểm soát và điều trị kịp thời. Ngoài ra, cần lưu ý rằng tổn thương do điện cao thế giống với hội chứng vùi lấp (crush syndrome) và đòi hỏi phải giải áp thích hợp. Do đó, mức độ tổn thương mô rộng hơn so với những gì nhận thấy khi thăm khám ban đầu do tình trạng hoại tử mô tiến triển và tiếp diễn. Trong tổn thương điện cao thế, nạn nhân thường không tiếp tục nắm giữ vật dẫn điện. Thường thì những bệnh nhân này bị hất văng khỏi mạch điện, dẫn đến các chấn thương cơ học (ví dụ: đa chấn thương chỉnh hình, chấn thương sọ não). Vì những chấn thương phối hợp này, các bệnh nhân này phải được xem là bệnh nhân đa chấn thương."
           },
           {
             "type": "paragraph",
@@ -10029,7 +9837,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "thành một phác đồ cắt lọc sớm ban đầu, giải áp thích hợp bao gồm rạch giải áp cân (fasciotomy), cắt lọc sửa chữa tích cực nhưng thận trọng và che phủ da sớm, thường là che phủ phức hợp, nhằm mục đích bảo tồn các cấu trúc sinh tồn. Cần thực hiện cắt lọc nhiều lần theo đợt đối với các vết thương, bao gồm cơ nông và cơ sâu, nhưng thần kinh, gân, khớp và xương ngay cả khi bị biến tính vẫn có thể được bảo tồn vì chúng có thể tái tạo một phần nếu được che phủ bằng da có mạch máu nuôi."
+            "text": "Thành một phác đồ cắt lọc sớm ban đầu, giải áp thích hợp bao gồm rạch giải áp cân (fasciotomy), cắt lọc sửa chữa tích cực nhưng thận trọng và che phủ da sớm, thường là che phủ phức hợp, nhằm mục đích bảo tồn các cấu trúc sinh tồn. Cần thực hiện cắt lọc nhiều lần theo đợt đối với các vết thương, bao gồm cơ nông và cơ sâu, nhưng thần kinh, gân, khớp và xương ngay cả khi bị biến tính vẫn có thể được bảo tồn vì chúng có thể tái tạo một phần nếu được che phủ bằng da có mạch máu nuôi."
           },
           {
             "type": "paragraph",
@@ -10262,7 +10070,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "dịch cho các tổn thương rộng (Hình 18.12). Khoảng ngày thứ 4, lớp biểu mô bị tổn thương bong ra khỏi lớp thượng bì mới lành bên dưới, một quá trình thường thấy sau bỏng nắng. Đến ngày thứ 7, quá trình lành thương hoàn tất nhờ sự tái tạo từ các tế bào sừng (keratinocytes) không bị tổn thương trong các phần phụ của da (skin adnexae). Cần hướng dẫn bệnh nhân các biện pháp giảm nhẹ triệu chứng, ví dụ: tắm bồn hoặc tắm vòi sen nước mát; bôi chất làm mềm da tại chỗ; chườm lạnh; dùng thuốc giảm đau thông thường (như paracetamol hoặc ibuprofen); duy trì đủ nước để phòng kiệt sức do nóng hoặc say nắng."
+            "text": "Dịch cho các tổn thương rộng (Hình 18.12). Khoảng ngày thứ 4, lớp biểu mô bị tổn thương bong ra khỏi lớp thượng bì mới lành bên dưới, một quá trình thường thấy sau bỏng nắng. Đến ngày thứ 7, quá trình lành thương hoàn tất nhờ sự tái tạo từ các tế bào sừng (keratinocytes) không bị tổn thương trong các phần phụ của da (skin adnexae). Cần hướng dẫn bệnh nhân các biện pháp giảm nhẹ triệu chứng, ví dụ: tắm bồn hoặc tắm vòi sen nước mát; bôi chất làm mềm da tại chỗ; chườm lạnh; dùng thuốc giảm đau thông thường (như paracetamol hoặc ibuprofen); duy trì đủ nước để phòng kiệt sức do nóng hoặc say nắng."
           },
           {
             "type": "paragraph",
@@ -10286,7 +10094,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "về việc xử trí bọng nước, nhưng có bằng chứng yếu từ một nghiên cứu đối chứng cho thấy giữ nguyên bọng nước giúp ít vết bỏng bị quần cư vi khuẩn (colonized) hơn ở ngày thứ 10, so với chọc hút hoặc cắt nóc bọng nước (15% so với 73% so với 78%)."
+            "text": "Về việc xử trí bọng nước, nhưng có bằng chứng yếu từ một nghiên cứu đối chứng cho thấy giữ nguyên bọng nước giúp ít vết bỏng bị quần cư vi khuẩn (colonized) hơn ở ngày thứ 10, so với chọc hút hoặc cắt nóc bọng nước (15% so với 73% so với 78%)."
           },
           {
             "type": "paragraph",
@@ -10310,15 +10118,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "ấm, ẩm và không bị nhiễm trùng. Nếu ngăn ngừa được nhiễm trùng và để quá trình tự lành diễn ra, các vết bỏng này sẽ lành trong 3–9 tuần. Bỏng một phần bề dày sâu cần hơn 3 tuần để lành thường tạo sẹo phì đại, hay dẫn đến suy giảm chức năng ngay cả khi có vật lý trị liệu, và chỉ tạo được lớp biểu mô che phủ mỏng manh trong nhiều tuần hoặc nhiều tháng."
+            "text": "Ấm, ẩm và không bị nhiễm trùng. Nếu ngăn ngừa được nhiễm trùng và để quá trình tự lành diễn ra, các vết bỏng này sẽ lành trong 3–9 tuần. Bỏng một phần bề dày sâu cần hơn 3 tuần để lành thường tạo sẹo phì đại, hay dẫn đến suy giảm chức năng ngay cả khi có vật lý trị liệu, và chỉ tạo được lớp biểu mô che phủ mỏng manh trong nhiều tuần hoặc nhiều tháng."
           },
           {
             "type": "paragraph",
-            "text": "Tổn thương toàn bộ bề dày Bỏng toàn bộ bề dày hay bỏng độ III tổn thương toàn bộ các lớp của thượng bì và trung bì và có thể phá hủy các cấu trúc dưới da (Hình 18.15). Chúng có màu trắng hoặc cháy đen (Hình 18.16). Các vết bỏng này thường mất cảm giác do các đầu mút thần kinh bị phá hủy, nhưng vùng xung quanh lại rất đau. Tất cả các yếu tố tái tạo đã bị phá hủy trong Hình 18. Bỏng nước sôi toàn bộ bề dày ở bàn tay."
-          },
-          {
-            "type": "paragraph",
-            "text": "những tổn thương này, và quá trình lành thương chỉ diễn ra từ bờ vết thương kèm theo sự co rút đáng kể. Bỏng toàn bộ bề dày tổn thương tất cả các lớp của trung bì và thường làm tổn thương cả mô mỡ dưới da bên dưới. Vảy hoại tử bỏng là lớp trung bì còn nguyên cấu trúc nhưng đã chết và biến tính. Qua nhiều ngày hoặc nhiều tuần nếu để tại chỗ, vảy hoại tử sẽ tách khỏi mô sống bên dưới, để lại một nền mô hạt (granulation tissue) hở, chưa lành. Nếu không phẫu thuật, chúng chỉ có thể lành bằng cách co kéo vết thương cùng với biểu mô hóa từ rìa vết thương. Một số vết bỏng toàn bộ bề dày không chỉ tổn thương mọi lớp của da mà còn ảnh hưởng các cấu trúc sâu hơn như cơ, gân, dây chằng và xương. Do đó, tất cả các tổn thương như vậy cần được cắt lọc và ghép da trừ khi chúng có đường kính <1 cm ở vùng không ảnh hưởng đến chức năng (Hình 18.12)."
+            "text": "Tổn thương toàn bộ bề dày Bỏng toàn bộ bề dày hay bỏng độ III tổn thương toàn bộ các lớp của thượng bì và trung bì và có thể phá hủy các cấu trúc dưới da (Hình 18.15). Chúng có màu trắng hoặc cháy đen (Hình 18.16). Các vết bỏng này thường mất cảm giác do các đầu mút thần kinh bị phá hủy, nhưng vùng xung quanh lại rất đau. Tất cả các yếu tố tái tạo đã bị phá hủy trong Hình 18. Bỏng nước sôi toàn bộ bề dày ở bàn tay những tổn thương này, và quá trình lành thương chỉ diễn ra từ bờ vết thương kèm theo sự co rút đáng kể. Bỏng toàn bộ bề dày tổn thương tất cả các lớp của trung bì và thường làm tổn thương cả mô mỡ dưới da bên dưới. Vảy hoại tử bỏng là lớp trung bì còn nguyên cấu trúc nhưng đã chết và biến tính. Qua nhiều ngày hoặc nhiều tuần nếu để tại chỗ, vảy hoại tử sẽ tách khỏi mô sống bên dưới, để lại một nền mô hạt (granulation tissue) hở, chưa lành. Nếu không phẫu thuật, chúng chỉ có thể lành bằng cách co kéo vết thương cùng với biểu mô hóa từ rìa vết thương. Một số vết bỏng toàn bộ bề dày không chỉ tổn thương mọi lớp của da mà còn ảnh hưởng các cấu trúc sâu hơn như cơ, gân, dây chằng và xương. Do đó, tất cả các tổn thương như vậy cần được cắt lọc và ghép da trừ khi chúng có đường kính <1 cm ở vùng không ảnh hưởng đến chức năng (Hình 18.12)."
           },
           {
             "type": "paragraph",
@@ -10330,7 +10134,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "tỷ lệ cơ thể ở trẻ nhũ nhi và trẻ em (Hình 18.9, 18.10). Đối với tất cả bệnh nhân, sơ đồ bỏng và ảnh chụp vết bỏng phải được lưu vào hồ sơ bệnh án và cập nhật nếu vết bỏng lan rộng."
+            "text": "Tỷ lệ cơ thể ở trẻ nhũ nhi và trẻ em (Hình 18.9, 18.10). Đối với tất cả bệnh nhân, sơ đồ bỏng và ảnh chụp vết bỏng phải được lưu vào hồ sơ bệnh án và cập nhật nếu vết bỏng lan rộng."
           },
           {
             "type": "paragraph",
@@ -10373,7 +10177,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "lượng hemoglobin sẵn có cho quá trình vận chuyển oxy có thể gây nguy hiểm."
+            "text": "Lượng hemoglobin sẵn có cho quá trình vận chuyển oxy có thể gây nguy hiểm."
           },
           {
             "type": "paragraph",
@@ -10453,7 +10257,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "đã mô tả trong các nghiên cứu đoạt giải Nobel vào thập niên 1940, da hiến tạng trải qua phản ứng thải ghép lần đầu (firstset rejection) sau ghép 1–2 tuần. Tình trạng ức chế miễn dịch ở bệnh nhân bỏng nặng có thể làm chậm phần nào quá trình thải ghép, nhưng cuối cùng mảnh ghép vẫn bị thâm nhiễm dày đặc tế bào viêm, còn thượng bì (epidermis) chết và bong tróc khỏi cơ thể bệnh nhân. Mất thượng bì đòi hỏi phải thay bằng một loạt mảnh ghép hiến tạng khác, hoặc hy vọng bệnh nhân đã sẵn sàng được che phủ bằng mô tự thân vĩnh viễn. Nguy cơ lây truyền bệnh từ người hiến sang bệnh nhân bỏng vẫn là mối lo ngại trên lý thuyết. Đáng chú ý, qua nhiều năm các bác sĩ phẫu thuật bỏng đều quan sát thấy trung bì (dermis) của mảnh ghép hiến tạng thường vẫn gắn vào nền vết thương và cuối cùng hòa nhập vào vết thương."
+            "text": "Đã mô tả trong các nghiên cứu đoạt giải Nobel vào thập niên 1940, da hiến tạng trải qua phản ứng thải ghép lần đầu (firstset rejection) sau ghép 1–2 tuần. Tình trạng ức chế miễn dịch ở bệnh nhân bỏng nặng có thể làm chậm phần nào quá trình thải ghép, nhưng cuối cùng mảnh ghép vẫn bị thâm nhiễm dày đặc tế bào viêm, còn thượng bì (epidermis) chết và bong tróc khỏi cơ thể bệnh nhân. Mất thượng bì đòi hỏi phải thay bằng một loạt mảnh ghép hiến tạng khác, hoặc hy vọng bệnh nhân đã sẵn sàng được che phủ bằng mô tự thân vĩnh viễn. Nguy cơ lây truyền bệnh từ người hiến sang bệnh nhân bỏng vẫn là mối lo ngại trên lý thuyết. Đáng chú ý, qua nhiều năm các bác sĩ phẫu thuật bỏng đều quan sát thấy trung bì (dermis) của mảnh ghép hiến tạng thường vẫn gắn vào nền vết thương và cuối cùng hòa nhập vào vết thương."
           },
           {
             "type": "paragraph",
@@ -10469,7 +10273,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "mảnh ghép thượng bì tự thân nuôi cấy (cultured epidermal autograft CEA) được đặt trực tiếp lên nền vết thương đã cắt lọc sạch. Mảnh ghép sống tốt và vết thương khép miệng nhanh hơn nhiều so với khi không điều trị. Dù có nhiều ưu điểm, CEA không giải quyết được mọi vấn đề vết thương ở bệnh nhân bỏng nặng. Khác với da xẻ mỏng, mô biểu mô nuôi cấy không chứa mô nền trung bì. Thông thường, CEA được đặt lên các vết bỏng toàn bộ bề dày (fullthickness burns) đã cắt lọc vốn không còn thành phần trung bì. Vì trung bì tạo nên tính đàn hồi của da, vết thương đã lành nhưng thiếu trung bì sẽ ít co giãn và bị cứng. Khi được che phủ bằng CEA, các vùng quanh khớp và trên cơ, như vùng mặt, có biên độ vận động hạn chế và chức năng kém. Trung bì cũng là nền tảng để hình thành màng đáy (basement membrane) giữa thượng bì và trung bì. CEA đặt trực tiếp lên cơ hoặc mô dưới da chỉ hình thành màng đáy một cách chậm chạp, trong một số trường hợp kéo dài suốt 6 tháng. Màng đáy đảm nhiệm chức năng gắn kết quan trọng, và thượng bì thiếu màng đáy hoàn chỉnh rất dễ phồng rộp và trượt rách. Vết thương đã lành thường dễ bị hở trở lại sau khi ghép CEA."
+            "text": "Mảnh ghép thượng bì tự thân nuôi cấy (cultured epidermal autograft CEA) được đặt trực tiếp lên nền vết thương đã cắt lọc sạch. Mảnh ghép sống tốt và vết thương khép miệng nhanh hơn nhiều so với khi không điều trị. Dù có nhiều ưu điểm, CEA không giải quyết được mọi vấn đề vết thương ở bệnh nhân bỏng nặng. Khác với da xẻ mỏng, mô biểu mô nuôi cấy không chứa mô nền trung bì. Thông thường, CEA được đặt lên các vết bỏng toàn bộ bề dày (fullthickness burns) đã cắt lọc vốn không còn thành phần trung bì. Vì trung bì tạo nên tính đàn hồi của da, vết thương đã lành nhưng thiếu trung bì sẽ ít co giãn và bị cứng. Khi được che phủ bằng CEA, các vùng quanh khớp và trên cơ, như vùng mặt, có biên độ vận động hạn chế và chức năng kém. Trung bì cũng là nền tảng để hình thành màng đáy (basement membrane) giữa thượng bì và trung bì. CEA đặt trực tiếp lên cơ hoặc mô dưới da chỉ hình thành màng đáy một cách chậm chạp, trong một số trường hợp kéo dài suốt 6 tháng. Màng đáy đảm nhiệm chức năng gắn kết quan trọng, và thượng bì thiếu màng đáy hoàn chỉnh rất dễ phồng rộp và trượt rách. Vết thương đã lành thường dễ bị hở trở lại sau khi ghép CEA."
           },
           {
             "type": "paragraph",
@@ -10708,7 +10512,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "vật liệu ngoại lai trở thành ổ nhiễm trùng tương tự như vảy hoại tử bỏng. Các vật liệu này không có hoạt tính kháng khuẩn và do đó không nên đặt lên vết thương bị nhiễm bẩn. Hầu hết các loại băng gạc sinh học tổng hợp mới phát triển chủ yếu được sử dụng ở các nước phát triển vì đa số các sản phẩm này cực kỳ đắt đỏ."
+            "text": "Vật liệu ngoại lai trở thành ổ nhiễm trùng tương tự như vảy hoại tử bỏng. Các vật liệu này không có hoạt tính kháng khuẩn và do đó không nên đặt lên vết thương bị nhiễm bẩn. Hầu hết các loại băng gạc sinh học tổng hợp mới phát triển chủ yếu được sử dụng ở các nước phát triển vì đa số các sản phẩm này cực kỳ đắt đỏ."
           },
           {
             "type": "paragraph",
@@ -10728,11 +10532,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Do kích thích đau dữ dội và khả năng mất một lượng máu lớn khi cắt lọc, các thủ thuật này thường được thực hiện trong phòng mổ. Mục tiêu chính của điều trị ngoại khoa đối với bệnh nhân bỏng sâu là cắt lọc vết bỏng và đặt lớp che phủ da vĩnh viễn ổn định. Nhiều nghiên cứu đã chứng minh rằng việc loại bỏ sớm mô chết và các biện pháp tích cực nhằm tái lập hàng rào biểu mô làm giảm nhiễm trùng vết thương và tỷ lệ tử vong. Mô chết tiếp tục kích thích đáp ứng viêm, đóng vai trò là môi trường phát triển cho các tác nhân gây bệnh, Hình 18. Dụng cụ cắt tiếp tuyến. Dao Silver; dao Humby cải tiến kiểu Watson và máy bào da chạy khí nén."
-          },
-          {
-            "type": "paragraph",
-            "text": "và làm chậm quá trình lành thương. Ngay cả sau khi loại bỏ mô chết, các tác nhân gây bệnh vẫn khu trú trên vết thương và xâm nhập vào dòng máu của bệnh nhân để gieo rắc đến các vị trí xa. Vết thương hở rò rỉ protein và dịch, đồng thời tiếp tục gây đau. Tất cả các yếu tố này góp phần vào tình trạng tăng động và tăng chuyển hóa của bệnh nhân. Để đạt được cắt lọc sớm và che phủ vĩnh viễn ổn định cho vết thương, phẫu thuật viên phải vượt qua hai trở ngại chính: sang chấn thể chất cực độ của quá trình cắt lọc và nguồn da thay thế hạn chế để che phủ vĩnh viễn các vết bỏng diện tích lớn."
+            "text": "Do kích thích đau dữ dội và khả năng mất một lượng máu lớn khi cắt lọc, các thủ thuật này thường được thực hiện trong phòng mổ. Mục tiêu chính của điều trị ngoại khoa đối với bệnh nhân bỏng sâu là cắt lọc vết bỏng và đặt lớp che phủ da vĩnh viễn ổn định. Nhiều nghiên cứu đã chứng minh rằng việc loại bỏ sớm mô chết và các biện pháp tích cực nhằm tái lập hàng rào biểu mô làm giảm nhiễm trùng vết thương và tỷ lệ tử vong. Mô chết tiếp tục kích thích đáp ứng viêm, đóng vai trò là môi trường phát triển cho các tác nhân gây bệnh, Hình 18. Dụng cụ cắt tiếp tuyến. Dao Silver; dao Humby cải tiến kiểu Watson và máy bào da chạy khí nén và làm chậm quá trình lành thương. Ngay cả sau khi loại bỏ mô chết, các tác nhân gây bệnh vẫn khu trú trên vết thương và xâm nhập vào dòng máu của bệnh nhân để gieo rắc đến các vị trí xa. Vết thương hở rò rỉ protein và dịch, đồng thời tiếp tục gây đau. Tất cả các yếu tố này góp phần vào tình trạng tăng động và tăng chuyển hóa của bệnh nhân. Để đạt được cắt lọc sớm và che phủ vĩnh viễn ổn định cho vết thương, phẫu thuật viên phải vượt qua hai trở ngại chính: sang chấn thể chất cực độ của quá trình cắt lọc và nguồn da thay thế hạn chế để che phủ vĩnh viễn các vết bỏng diện tích lớn."
           },
           {
             "type": "paragraph",
@@ -10772,7 +10572,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "ưu tiên sử dụng để cải thiện kết quả thẩm mỹ và chức năng (Hình 18.24, 18.25). Tuy nhiên, nếu vùng cho khan hiếm hoặc nền vết thương có khả năng chảy máu nhiều (chẳng hạn do cắt bỏ muộn), mảnh ghép sẽ được đục lỗ bằng máy tạo lưới (mesher) để có thể giãn rộng (Hình 18.26–18.28). Dù cách này cải thiện độ 'bám sống' của mảnh ghép khi nền vết thương đang chảy máu sau cắt tiếp tuyến (tangential excision), hình thái lưới sẽ tồn tại vĩnh viễn và mất thẩm mỹ (Hình 18.29). Mảnh ghép nguyên tấm không tạo lưới được dùng cho bàn tay, vùng mặt và trên mọi vị trí dự kiến đặt đường truyền tĩnh mạch trung tâm cũng như mở khí quản để che phủ nhanh. Khi vùng cho da xẻ đôi chưa bị bỏng rất thiếu hụt, có hai giải pháp khả thi: 1."
+            "text": "Ưu tiên sử dụng để cải thiện kết quả thẩm mỹ và chức năng (Hình 18.24, 18.25). Tuy nhiên, nếu vùng cho khan hiếm hoặc nền vết thương có khả năng chảy máu nhiều (chẳng hạn do cắt bỏ muộn), mảnh ghép sẽ được đục lỗ bằng máy tạo lưới (mesher) để có thể giãn rộng (Hình 18.26–18.28). Dù cách này cải thiện độ 'bám sống' của mảnh ghép khi nền vết thương đang chảy máu sau cắt tiếp tuyến (tangential excision), hình thái lưới sẽ tồn tại vĩnh viễn và mất thẩm mỹ (Hình 18.29). Mảnh ghép nguyên tấm không tạo lưới được dùng cho bàn tay, vùng mặt và trên mọi vị trí dự kiến đặt đường truyền tĩnh mạch trung tâm cũng như mở khí quản để che phủ nhanh. Khi vùng cho da xẻ đôi chưa bị bỏng rất thiếu hụt, có hai giải pháp khả thi: 1."
           },
           {
             "type": "paragraph",
@@ -10803,7 +10603,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "mảnh ghép da, dù ít chảy máu hơn so với cắt lọc tiếp tuyến (tangential debridement) vùng bỏng, vẫn gây mất máu đáng kể. Trong khoảng thời gian giữa lần cắt bỏ và phẫu thuật ghép da, các vết thương được che phủ bằng băng sinh học (biologic dressing) (da lợn hoặc da tử thi) hoặc băng vết thương tại chỗ. Nếu bệnh nhân cần nhiều lần cắt lọc để loại bỏ toàn bộ mô bỏng, có thể xen kẽ các lần cắt lọc với các lần ghép da nhằm che phủ từng bước cho mỗi vùng đã cắt lọc trước khi chuyển sang vùng bỏng tiếp theo."
+            "text": "Mảnh ghép da, dù ít chảy máu hơn so với cắt lọc tiếp tuyến (tangential debridement) vùng bỏng, vẫn gây mất máu đáng kể. Trong khoảng thời gian giữa lần cắt bỏ và phẫu thuật ghép da, các vết thương được che phủ bằng băng sinh học (biologic dressing) (da lợn hoặc da tử thi) hoặc băng vết thương tại chỗ. Nếu bệnh nhân cần nhiều lần cắt lọc để loại bỏ toàn bộ mô bỏng, có thể xen kẽ các lần cắt lọc với các lần ghép da nhằm che phủ từng bước cho mỗi vùng đã cắt lọc trước khi chuyển sang vùng bỏng tiếp theo."
           },
           {
             "type": "paragraph",
@@ -10823,7 +10623,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "nhiễm trùng vết bỏng. Một phương pháp thay thế là dành các lần phẫu thuật sớm để cắt lọc vết bỏng và che phủ bằng băng sinh học (biologic dressing). Khi toàn bộ vết thương đã được cắt lọc, tiến hành ghép da. Phương pháp này giúp loại bỏ nhanh nhất toàn bộ mô hoại tử. Với các vết bỏng trên 50% tổng diện tích bề mặt cơ thể (TBSA), vùng cho sẽ không đủ; việc xen kẽ cắt lọc với ghép da tạo thời gian để vùng cho tái biểu mô hóa trước khi lấy ghép lại."
+            "text": "Nhiễm trùng vết bỏng. Một phương pháp thay thế là dành các lần phẫu thuật sớm để cắt lọc vết bỏng và che phủ bằng băng sinh học (biologic dressing). Khi toàn bộ vết thương đã được cắt lọc, tiến hành ghép da. Phương pháp này giúp loại bỏ nhanh nhất toàn bộ mô hoại tử. Với các vết bỏng trên 50% tổng diện tích bề mặt cơ thể (TBSA), vùng cho sẽ không đủ; việc xen kẽ cắt lọc với ghép da tạo thời gian để vùng cho tái biểu mô hóa trước khi lấy ghép lại."
           },
           {
             "type": "paragraph",
@@ -10831,11 +10631,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Cần áp dụng một phác đồ hợp lý khi ghép da cho bệnh nhân bỏng diện tích bề mặt lớn. Quan trọng nhất đối với sự sống còn của bệnh nhân là giảm diện tích tổn thương; do đó, nếu không có hạn chế khác, vùng bỏng lớn nhất nên được cắt bỏ và ghép trước, chẳng hạn như thân mình, tiếp đến là chi dưới, rồi đến chi trên. Tuy nhiên, bỏng ở bàn tay, cổ và mặt cần được cân nhắc đặc biệt. Để phòng ngừa suy giảm chức năng quá mức tại các vị trí này sau khi vết bỏng đã lành, các vùng này Hình 18. Các vạt xoay trục tại chỗ che phủ gân Achilles bị lộ sau bỏng xi măng."
-          },
-          {
-            "type": "paragraph",
-            "text": "nên được ghép sớm thay vì trì hoãn. Ở bỏng toàn bộ bề dày (fullthickness burns) tại bàn tay, cổ và mặt, việc chậm trễ ghép da có thể dẫn đến sẹo quá mức và hạn chế chức năng khó khắc phục. Tình trạng sẹo có thể khiến việc phục hồi chức năng cho bệnh nhân trở nên rất nan giải. Vì vậy, bỏng sâu ở các vùng này nên được ghép sớm hoặc đóng kín bằng vạt để tạo mô lành mạnh (healthy tissue) (Hình 18.31–18.33) nhằm có thể bắt đầu sớm tập tầm vận động và xử trí sẹo phì đại (hypertrophic scar)."
+            "text": "Cần áp dụng một phác đồ hợp lý khi ghép da cho bệnh nhân bỏng diện tích bề mặt lớn. Quan trọng nhất đối với sự sống còn của bệnh nhân là giảm diện tích tổn thương; do đó, nếu không có hạn chế khác, vùng bỏng lớn nhất nên được cắt bỏ và ghép trước, chẳng hạn như thân mình, tiếp đến là chi dưới, rồi đến chi trên. Tuy nhiên, bỏng ở bàn tay, cổ và mặt cần được cân nhắc đặc biệt. Để phòng ngừa suy giảm chức năng quá mức tại các vị trí này sau khi vết bỏng đã lành, các vùng này Hình 18. Các vạt xoay trục tại chỗ che phủ gân Achilles bị lộ sau bỏng xi măng nên được ghép sớm thay vì trì hoãn. Ở bỏng toàn bộ bề dày (fullthickness burns) tại bàn tay, cổ và mặt, việc chậm trễ ghép da có thể dẫn đến sẹo quá mức và hạn chế chức năng khó khắc phục. Tình trạng sẹo có thể khiến việc phục hồi chức năng cho bệnh nhân trở nên rất nan giải. Vì vậy, bỏng sâu ở các vùng này nên được ghép sớm hoặc đóng kín bằng vạt để tạo mô lành mạnh (healthy tissue) (Hình 18.31–18.33) nhằm có thể bắt đầu sớm tập tầm vận động và xử trí sẹo phì đại (hypertrophic scar)."
           },
           {
             "type": "paragraph",
@@ -10843,11 +10639,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Bỏng độ dày một phần sâu (deep partial thickness burns) khó có khả năng lành trong vòng 3 tuần."
-          },
-          {
-            "type": "paragraph",
-            "text": "từ 33% lên 78% nếu quá trình lành thương bị chậm từ 3–6 tuần. Do đó, các tổn thương này cũng nên được cắt lọc và ghép da trong vòng 5–10 ngày đầu."
+            "text": "Bỏng độ dày một phần sâu (deep partial thickness burns) khó có khả năng lành trong vòng 3 tuần từ 33% lên 78% nếu quá trình lành thương bị chậm từ 3–6 tuần. Do đó, các tổn thương này cũng nên được cắt lọc và ghép da trong vòng 5–10 ngày đầu."
           },
           {
             "type": "paragraph",
@@ -10867,7 +10659,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "testosterone) tiêu thụ lượng lớn năng lượng trong quá trình lành thương do số lượng lớn tế bào viêm cũng như sự sản xuất collagen và chất nền bởi nguyên bào sợi (fibroblasts). Bỏng nặng gây ra các biến đổi chuyển hóa (metabolic alterations) sâu sắc, bao gồm tăng mất nitơ, suy dinh dưỡng và tăng chuyển hóa (hypermetabolism)."
+            "text": "Testosterone) tiêu thụ lượng lớn năng lượng trong quá trình lành thương do số lượng lớn tế bào viêm cũng như sự sản xuất collagen và chất nền bởi nguyên bào sợi (fibroblasts). Bỏng nặng gây ra các biến đổi chuyển hóa (metabolic alterations) sâu sắc, bao gồm tăng mất nitơ, suy dinh dưỡng và tăng chuyển hóa (hypermetabolism)."
           },
           {
             "type": "paragraph",
@@ -10891,11 +10683,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "phế quản, và trong bỏng nặng có thể xảy ra hội chứng suy hô hấp cấp ở người lớn."
+            "text": "Phế quản, và trong bỏng nặng có thể xảy ra hội chứng suy hô hấp cấp ở người lớn."
           },
           {
             "type": "paragraph",
-            "text": "gấp ba lần mức ban đầu. Điều này, kết hợp giảm tưới máu tạng, đòi hỏi nuôi ăn đường tiêu hóa sớm và tích cực để giảm dị hóa và duy trì toàn vẹn ruột."
+            "text": "Gấp ba lần mức ban đầu. Điều này, kết hợp giảm tưới máu tạng, đòi hỏi nuôi ăn đường tiêu hóa sớm và tích cực để giảm dị hóa và duy trì toàn vẹn ruột."
           }
         ]
       },
@@ -10906,7 +10698,7 @@ window.BOOK_CHAPTERS = [
         "blocks": [
           {
             "type": "paragraph",
-            "text": "đáp ứng miễn dịch, ảnh hưởng cả con đường qua trung gian tế bào và dịch thể."
+            "text": "Đáp ứng miễn dịch, ảnh hưởng cả con đường qua trung gian tế bào và dịch thể."
           },
           {
             "type": "paragraph",
@@ -10958,7 +10750,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "chấn thương nhiệt nhằm tăng tích tụ khối lượng cơ thể nạc (lean body mass), phục hồi cân nặng và đẩy nhanh quá trình lành thương (wound healing). Trong các nghiên cứu lâm sàng, oxandrolone 10 mg đường uống 2 lần mỗi ngày giúp cải thiện lành thương, phục hồi khối lượng cơ thể nạc và tăng nhanh cân nặng. Trong giai đoạn phục hồi chức năng, liệu pháp oxandrolone kết hợp dinh dưỡng đầy đủ và tập luyện giúp cải thiện khối lượng cơ thể nạc, tăng sức cơ và phục hồi cân nặng. Bệnh nhân bỏng dùng oxandrolone lấy lại cân nặng và khối lượng nạc nhanh gấp 2 đến 3 lần so với chỉ dinh dưỡng đơn thuần."
+            "text": "Chấn thương nhiệt nhằm tăng tích tụ khối lượng cơ thể nạc (lean body mass), phục hồi cân nặng và đẩy nhanh quá trình lành thương (wound healing). Trong các nghiên cứu lâm sàng, oxandrolone 10 mg đường uống 2 lần mỗi ngày giúp cải thiện lành thương, phục hồi khối lượng cơ thể nạc và tăng nhanh cân nặng. Trong giai đoạn phục hồi chức năng, liệu pháp oxandrolone kết hợp dinh dưỡng đầy đủ và tập luyện giúp cải thiện khối lượng cơ thể nạc, tăng sức cơ và phục hồi cân nặng. Bệnh nhân bỏng dùng oxandrolone lấy lại cân nặng và khối lượng nạc nhanh gấp 2 đến 3 lần so với chỉ dinh dưỡng đơn thuần."
           },
           {
             "type": "paragraph",
@@ -10978,7 +10770,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "hay vận động sớm vùng tổn thương. Gần đây, vận động sớm được ủng hộ mạnh mẽ nhưng cần nhận biết các giai đoạn lành thương để cân bằng giữa nghỉ ngơi và tập luyện. Một nghiên cứu đã chứng minh rằng bắt đầu vật lý trị liệu bỏng đúng cách vào ngày thứ 1 đối với vùng không ghép da và ngày thứ 3 đối với vùng ghép da giúp tỷ lệ co rút do bỏng chỉ còn 6%. Ngoài ra, kết quả nghiên cứu này chỉ ra các yếu tố sau có thể giúp giảm biến chứng ở bệnh nhân bỏng: 1. Chú ý tư thế khớp trong giai đoạn bất động sau ghép da 2. Giảm thời gian bất động sau ghép da 3. Tăng tần suất điều trị vật lý trị liệu mỗi ngày và điều chỉnh mục tiêu vật lý trị liệu theo nhu cầu bệnh nhân 4. Chú trọng đặc biệt một số vùng như vai, cổ, ngón tay và mặt."
+            "text": "Hay vận động sớm vùng tổn thương. Gần đây, vận động sớm được ủng hộ mạnh mẽ nhưng cần nhận biết các giai đoạn lành thương để cân bằng giữa nghỉ ngơi và tập luyện. Một nghiên cứu đã chứng minh rằng bắt đầu vật lý trị liệu bỏng đúng cách vào ngày thứ 1 đối với vùng không ghép da và ngày thứ 3 đối với vùng ghép da giúp tỷ lệ co rút do bỏng chỉ còn 6%. Ngoài ra, kết quả nghiên cứu này chỉ ra các yếu tố sau có thể giúp giảm biến chứng ở bệnh nhân bỏng: 1. Chú ý tư thế khớp trong giai đoạn bất động sau ghép da 2. Giảm thời gian bất động sau ghép da 3. Tăng tần suất điều trị vật lý trị liệu mỗi ngày và điều chỉnh mục tiêu vật lý trị liệu theo nhu cầu bệnh nhân 4. Chú trọng đặc biệt một số vùng như vai, cổ, ngón tay và mặt."
           },
           {
             "type": "paragraph",
@@ -10994,7 +10786,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "duy trì sức cơ, tầm vận động khớp và các hoạt động sinh hoạt hàng ngày (activities of daily living) (Hình 18.35)."
+            "text": "Duy trì sức cơ, tầm vận động khớp và các hoạt động sinh hoạt hàng ngày (activities of daily living) (Hình 18.35)."
           },
           {
             "type": "paragraph",
@@ -11006,11 +10798,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Trong giai đoạn hồi phục sau chấn thương bỏng, liệu pháp phục hồi chức năng thậm chí còn quan trọng hơn, thường chiếm phần lớn thời gian điều trị của bệnh nhân. Những hạn chế trong hoạt động sinh hoạt hàng ngày, việc tăng cường sức cơ và khối lượng cơ, thậm chí kết quả thẩm mỹ của sẹo bỏng đều chịu ảnh hưởng từ các chuyên viên trị liệu. Họ cung cấp quần áo áp lực, nẹp nhiệt dẻo, bó bột nối tiếp, miếng đệm silicone, Hình 18. Liệu pháp silicone và quần áo áp lực trong phục hồi chức năng bỏng."
-          },
-          {
-            "type": "paragraph",
-            "text": "và mặt nạ nhựa để giảm sẹo phì đại (hypertrophic scars) và co rút khớp. Cần có phục hồi chức năng chuyên sâu sau lành thương cho cả người lớn và trẻ em, đặc biệt khi ngày càng có thể cứu sống và làm lành các vết bỏng chiếm tỷ lệ diện tích cơ thể lớn hơn nhiều. Các câu lạc bộ trẻ em bị bỏng đóng góp lớn trong việc hỗ trợ xây dựng sự tự tin sau khi xuất viện, nên trẻ em hiện có điều kiện thuận lợi hơn người lớn; tuy nhiên vẫn cần phục hồi chức năng chuyên sâu tại các trung tâm phục hồi chấn thương nặng độc lập với các trung tâm bỏng."
+            "text": "Trong giai đoạn hồi phục sau chấn thương bỏng, liệu pháp phục hồi chức năng thậm chí còn quan trọng hơn, thường chiếm phần lớn thời gian điều trị của bệnh nhân. Những hạn chế trong hoạt động sinh hoạt hàng ngày, việc tăng cường sức cơ và khối lượng cơ, thậm chí kết quả thẩm mỹ của sẹo bỏng đều chịu ảnh hưởng từ các chuyên viên trị liệu. Họ cung cấp quần áo áp lực, nẹp nhiệt dẻo, bó bột nối tiếp, miếng đệm silicone, Hình 18. Liệu pháp silicone và quần áo áp lực trong phục hồi chức năng bỏng và mặt nạ nhựa để giảm sẹo phì đại (hypertrophic scars) và co rút khớp. Cần có phục hồi chức năng chuyên sâu sau lành thương cho cả người lớn và trẻ em, đặc biệt khi ngày càng có thể cứu sống và làm lành các vết bỏng chiếm tỷ lệ diện tích cơ thể lớn hơn nhiều. Các câu lạc bộ trẻ em bị bỏng đóng góp lớn trong việc hỗ trợ xây dựng sự tự tin sau khi xuất viện, nên trẻ em hiện có điều kiện thuận lợi hơn người lớn; tuy nhiên vẫn cần phục hồi chức năng chuyên sâu tại các trung tâm phục hồi chấn thương nặng độc lập với các trung tâm bỏng."
           },
           {
             "type": "paragraph",
@@ -11065,19 +10853,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Biến chứng (Khung 18.16) Mất mảnh ghép da Mất mảnh ghép da (loss of skin graft) là biến chứng phẫu thuật thường gặp nhất, gây ra bởi tụ máu, nhiễm trùng và lực trượt mảnh ghép (graft shear). Cần khuyến khích thăm khám sớm mảnh ghép kèm lấy bỏ mọi khối tụ máu bên dưới. Sau ngày thứ 3, sự tăng sinh mao mạch đã xảy ra và sẽ bị gián đoạn nếu mảnh ghép di lệch. Nếu thăm khám thấy mảnh ghép da bị nhiễm trùng đại thể, có thể tiến hành cấy vi sinh định lượng và bắt đầu liệu pháp kháng sinh tại chỗ phù hợp. Điều rất quan trọng là phải cố định cẩn thận mảnh ghép da bằng gối ép (bolsters) hoặc nẹp để ngăn ngừa lực trượt mảnh ghép."
+            "text": "Biến chứng (Khung 18.16) Mất mảnh ghép da Mất mảnh ghép da (loss of skin graft) là biến chứng phẫu thuật thường gặp nhất, gây ra bởi tụ máu, nhiễm trùng và lực trượt mảnh ghép (graft shear). Cần khuyến khích thăm khám sớm mảnh ghép kèm lấy bỏ mọi khối tụ máu bên dưới. Sau ngày thứ 3, sự tăng sinh mao mạch đã xảy ra và sẽ bị gián đoạn nếu mảnh ghép di lệch. Nếu thăm khám thấy mảnh ghép da bị nhiễm trùng đại thể, có thể tiến hành cấy vi sinh định lượng và bắt đầu liệu pháp kháng sinh tại chỗ phù hợp. Điều rất quan trọng là phải cố định cẩn thận mảnh ghép da bằng gối ép (bolsters) hoặc nẹp để ngăn ngừa lực trượt mảnh ghép hoặc nếu người bệnh bị sốt (Hình 18.37). Cần lấy tăm bông phết vết bỏng gửi xét nghiệm vi sinh. Điều trị có thể đòi hỏi cắt bỏ rộng toàn bộ mô nhiễm trùng và dùng kháng sinh. Nên bắt đầu liệu pháp kháng sinh theo kinh nghiệm sau khi hội chẩn với đội ngũ vi sinh và sau đó điều chỉnh liệu pháp kháng sinh theo kết quả phết vết thương. Lựa chọn kháng sinh khuyến cáo được định hướng theo căn nguyên nhiễm trùng có khả năng nhất và cũng cần cân nhắc mô hình kháng kháng sinh tại địa phương."
           },
           {
             "type": "paragraph",
-            "text": "hoặc nếu người bệnh bị sốt (Hình 18.37). Cần lấy tăm bông phết vết bỏng gửi xét nghiệm vi sinh. Điều trị có thể đòi hỏi cắt bỏ rộng toàn bộ mô nhiễm trùng và dùng kháng sinh. Nên bắt đầu liệu pháp kháng sinh theo kinh nghiệm sau khi hội chẩn với đội ngũ vi sinh và sau đó điều chỉnh liệu pháp kháng sinh theo kết quả phết vết thương. Lựa chọn kháng sinh khuyến cáo được định hướng theo căn nguyên nhiễm trùng có khả năng nhất và cũng cần cân nhắc mô hình kháng kháng sinh tại địa phương."
-          },
-          {
-            "type": "paragraph",
-            "text": "Suy thượng thận Suy thượng thận tuyệt đối (absolute adrenal insufficiency) xảy ra ở tới 36% bệnh nhân bỏng nặng, nhưng không có mối liên quan giữa đáp ứng với kích thích corticotropin và sống còn. Bệnh nhân bỏng >30% TBSA có cortisol cao hơn nhưng có thể kháng Cảm giác quay nhánh TK trụ TK quay TM đầu Thần kinh mác chung Thần kinh mác chung Mạch chày sau Tĩnh mạch hiển bé TK bắp chân Hình 18. Các đường rạch giải áp vảy hoại tử và giải phẫu liên quan."
-          },
-          {
-            "type": "paragraph",
-            "text": "với sự gia tăng cortisol huyết thanh khi đáp ứng với kích thích. Ý nghĩa lâm sàng của phát hiện này vẫn chưa được xác lập."
+            "text": "Suy thượng thận Suy thượng thận tuyệt đối (absolute adrenal insufficiency) xảy ra ở tới 36% bệnh nhân bỏng nặng, nhưng không có mối liên quan giữa đáp ứng với kích thích corticotropin và sống còn. Bệnh nhân bỏng >30% TBSA có cortisol cao hơn nhưng có thể kháng Cảm giác quay nhánh TK trụ TK quay TM đầu Thần kinh mác chung Thần kinh mác chung Mạch chày sau Tĩnh mạch hiển bé TK bắp chân Hình 18. Các đường rạch giải áp vảy hoại tử và giải phẫu liên quan với sự gia tăng cortisol huyết thanh khi đáp ứng với kích thích. Ý nghĩa lâm sàng của phát hiện này vẫn chưa được xác lập."
           },
           {
             "type": "paragraph",
@@ -11101,11 +10881,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Hình 18. Đường rạch giải áp vảy hoại tử ở chi dưới theo đường giữa trục (midaxial line) giữa mặt gấp và mặt duỗi."
-          },
-          {
-            "type": "paragraph",
-            "text": "bao gồm bụng căng, giảm độ giãn nở phổi, tăng CO2 máu (hypercapnia) và thiểu niệu (oliguria). Theo dõi lượng nước tiểu không đủ nhạy hay đặc hiệu để chẩn đoán hội chứng chèn ép khoang bụng. Cần theo dõi sát và điều trị tích cực để tránh biến chứng gây tử vong này. Thể tích nội mạch phù hợp, tư thế cơ thể thích hợp, kiểm soát đau, an thần, giảm áp qua sonde dạ dày nếu phù hợp, giãn cơ bằng thuốc nếu cần và rạch giải áp vảy hoại tử thân mình đều là các biện pháp can thiệp nhằm tăng độ giãn nở thành bụng và giảm áp lực ổ bụng. Cần khởi động theo dõi áp lực bàng quang như một phần của phác đồ hồi sức dịch bỏng ở mọi bệnh nhân bỏng 30% TBSA. Bệnh nhân nhận >250 mL/kg dịch tinh thể (crystalloid) trong 24 giờ đầu có thể cần giảm áp ổ bụng. Giảm áp ổ bụng qua da (percutaneous abdominal decompression) là thủ thuật xâm lấn tối thiểu nên được thực hiện trước khi phải dùng đến Hình 18. (A) Rạch giải áp vảy hoại tử quanh ổ mắt. (B) Rạch giải áp vảy hoại tử vùng thái dương và quanh ổ mắt."
+            "text": "Hình 18. Đường rạch giải áp vảy hoại tử ở chi dưới theo đường giữa trục (midaxial line) giữa mặt gấp và mặt duỗi bao gồm bụng căng, giảm độ giãn nở phổi, tăng CO2 máu (hypercapnia) và thiểu niệu (oliguria). Theo dõi lượng nước tiểu không đủ nhạy hay đặc hiệu để chẩn đoán hội chứng chèn ép khoang bụng. Cần theo dõi sát và điều trị tích cực để tránh biến chứng gây tử vong này. Thể tích nội mạch phù hợp, tư thế cơ thể thích hợp, kiểm soát đau, an thần, giảm áp qua sonde dạ dày nếu phù hợp, giãn cơ bằng thuốc nếu cần và rạch giải áp vảy hoại tử thân mình đều là các biện pháp can thiệp nhằm tăng độ giãn nở thành bụng và giảm áp lực ổ bụng. Cần khởi động theo dõi áp lực bàng quang như một phần của phác đồ hồi sức dịch bỏng ở mọi bệnh nhân bỏng 30% TBSA. Bệnh nhân nhận >250 mL/kg dịch tinh thể (crystalloid) trong 24 giờ đầu có thể cần giảm áp ổ bụng. Giảm áp ổ bụng qua da (percutaneous abdominal decompression) là thủ thuật xâm lấn tối thiểu nên được thực hiện trước khi phải dùng đến Hình 18. (A) Rạch giải áp vảy hoại tử quanh ổ mắt. (B) Rạch giải áp vảy hoại tử vùng thái dương và quanh ổ mắt."
           },
           {
             "type": "paragraph",
@@ -11117,7 +10893,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "mở bụng. Nếu các biện pháp ít xâm lấn hơn thất bại, cần thực hiện mở bụng giải áp (decompressive laparotomy) (Hình 18.47) ở những bệnh nhân bị hội chứng chèn ép khoang bụng kháng trị với các liệu pháp khác và tỷ lệ tử vong được báo cáo đối với mở bụng giải áp lên tới 100%. Huyết khối tĩnh mạch sâu Tỷ lệ mắc huyết khối tĩnh mạch sâu dao động từ 1% đến 23% ở bệnh nhân bỏng và khuyến cáo dự phòng huyết khối tĩnh mạch sâu bằng thuốc."
+            "text": "Mở bụng. Nếu các biện pháp ít xâm lấn hơn thất bại, cần thực hiện mở bụng giải áp (decompressive laparotomy) (Hình 18.47) ở những bệnh nhân bị hội chứng chèn ép khoang bụng kháng trị với các liệu pháp khác và tỷ lệ tử vong được báo cáo đối với mở bụng giải áp lên tới 100%. Huyết khối tĩnh mạch sâu Tỷ lệ mắc huyết khối tĩnh mạch sâu dao động từ 1% đến 23% ở bệnh nhân bỏng và khuyến cáo dự phòng huyết khối tĩnh mạch sâu bằng thuốc."
           },
           {
             "type": "paragraph",
@@ -11152,7 +10928,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "xạ trị (radiation therapy) và/hoặc tiêm corticosteroid. Các nỗ lực phòng ngừa cốt hóa lạc chỗ ở bệnh nhân bỏng tập trung vào việc đóng kín vết thương sớm, vận động sớm, tập tầm vận động thụ động và chủ động nhẹ nhàng, cùng điều trị bằng thuốc với salicylate, warfarin và/hoặc biphosphate."
+            "text": "Xạ trị (radiation therapy) và/hoặc tiêm corticosteroid. Các nỗ lực phòng ngừa cốt hóa lạc chỗ ở bệnh nhân bỏng tập trung vào việc đóng kín vết thương sớm, vận động sớm, tập tầm vận động thụ động và chủ động nhẹ nhàng, cùng điều trị bằng thuốc với salicylate, warfarin và/hoặc biphosphate."
           },
           {
             "type": "paragraph",
@@ -11192,7 +10968,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "vết thương bởi nhân viên được đào tạo là rất quan trọng ngay cả sau khi đã đặt mảnh ghép da vĩnh viễn. Cấy dịch vết thương, đặc biệt là đánh giá định lượng, và sinh thiết để khảo sát mô học giúp xác nhận chẩn đoán và định hướng điều trị. Cắt lọc kịp thời mô nhiễm trùng và hoại tử, điều trị tại chỗ phù hợp và liệu pháp kháng sinh toàn thân là tối quan trọng đối với sự sống còn của bệnh nhân. Rất chú trọng vào việc cách ly và bảo vệ bệnh nhân bỏng khỏi các tác nhân gây bệnh từ môi trường. Nên đặt những bệnh nhân này trong khu cách ly bảo vệ để hạn chế tiếp xúc với các tác nhân gây bệnh tại bệnh viện, chẳng hạn như vi sinh vật đa kháng thuốc (multidrugresistant organisms). Bất chấp các biện pháp phòng ngừa này, hầu hết bệnh nhân tổn thương nặng đều trải qua một hoặc vài đợt nhiễm trùng trong quá trình điều trị. Da và ruột của bệnh nhân chứa sẵn tác nhân gây bệnh, và chưa có liệu pháp nào có thể loại bỏ lâu dài các nguồn nhiễm trùng này. Điều trị tốt nhất là củng cố hệ miễn dịch và tái lập chức năng hàng rào của ruột và da."
+            "text": "Vết thương bởi nhân viên được đào tạo là rất quan trọng ngay cả sau khi đã đặt mảnh ghép da vĩnh viễn. Cấy dịch vết thương, đặc biệt là đánh giá định lượng, và sinh thiết để khảo sát mô học giúp xác nhận chẩn đoán và định hướng điều trị. Cắt lọc kịp thời mô nhiễm trùng và hoại tử, điều trị tại chỗ phù hợp và liệu pháp kháng sinh toàn thân là tối quan trọng đối với sự sống còn của bệnh nhân. Rất chú trọng vào việc cách ly và bảo vệ bệnh nhân bỏng khỏi các tác nhân gây bệnh từ môi trường. Nên đặt những bệnh nhân này trong khu cách ly bảo vệ để hạn chế tiếp xúc với các tác nhân gây bệnh tại bệnh viện, chẳng hạn như vi sinh vật đa kháng thuốc (multidrugresistant organisms). Bất chấp các biện pháp phòng ngừa này, hầu hết bệnh nhân tổn thương nặng đều trải qua một hoặc vài đợt nhiễm trùng trong quá trình điều trị. Da và ruột của bệnh nhân chứa sẵn tác nhân gây bệnh, và chưa có liệu pháp nào có thể loại bỏ lâu dài các nguồn nhiễm trùng này. Điều trị tốt nhất là củng cố hệ miễn dịch và tái lập chức năng hàng rào của ruột và da."
           },
           {
             "type": "paragraph",
@@ -11534,7 +11310,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "thiếu hụt mạch máu (bàn tay đông cứng) hoặc các khiếm khuyết thần kinh. Rạch giải áp mô hoại tử bỏng có thể được thực hiện bằng dao điện hoặc dao mổ thường, đảm bảo giải phóng hoàn toàn các cơ (Hình 19.4B, 19.5) Khi xử trí chi trên, cần đặc biệt chú ý đến dòng máu qua tĩnh mạch đầu và tĩnh mạch nền cũng như nhánh nông của thần kinh quay ở mức cổ tay. Trong những trường hợp nặng nhất, có thể cần phải giải áp hoàn toàn ống cổ tay (carpal tunnel) (Hình 19.1, 19.2) Rạch giải áp mô hoại tử bỏng ở chi dưới phải được thực hiện tránh thần kinh chày trước, tĩnh mạch và thần kinh hiển trong, thần kinh chày sau, thần kinh mác và thần kinh hiển ngoài (Hình 19.3, 19.4, 19.6)."
+            "text": "Thiếu hụt mạch máu (bàn tay đông cứng) hoặc các khiếm khuyết thần kinh. Rạch giải áp mô hoại tử bỏng có thể được thực hiện bằng dao điện hoặc dao mổ thường, đảm bảo giải phóng hoàn toàn các cơ (Hình 19.4B, 19.5) Khi xử trí chi trên, cần đặc biệt chú ý đến dòng máu qua tĩnh mạch đầu và tĩnh mạch nền cũng như nhánh nông của thần kinh quay ở mức cổ tay. Trong những trường hợp nặng nhất, có thể cần phải giải áp hoàn toàn ống cổ tay (carpal tunnel) (Hình 19.1, 19.2) Rạch giải áp mô hoại tử bỏng ở chi dưới phải được thực hiện tránh thần kinh chày trước, tĩnh mạch và thần kinh hiển trong, thần kinh chày sau, thần kinh mác và thần kinh hiển ngoài (Hình 19.3, 19.4, 19.6)."
           },
           {
             "type": "paragraph",
@@ -11565,7 +11341,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "kế hoạch phẫu thuật phù hợp nhất. Cố định các ổ gãy xương tiếp giáp với vùng bỏng sâu nên được thực hiện sớm, tốt nhất trong vòng 48 giờ đầu sau tai nạn, trước khi tình trạng nhiễm khuẩn (bacterial colonization) cản trở can thiệp chỉnh hình. Y văn thường xuyên ghi nhận rằng việc cố định sớm ở bệnh nhân bỏng làm giảm đáng kể sự khởi phát các biến chứng liên quan đến can thiệp chỉnh hình, qua đó giảm nguy cơ biến chứng nhiễm trùng."
+            "text": "Kế hoạch phẫu thuật phù hợp nhất. Cố định các ổ gãy xương tiếp giáp với vùng bỏng sâu nên được thực hiện sớm, tốt nhất trong vòng 48 giờ đầu sau tai nạn, trước khi tình trạng nhiễm khuẩn (bacterial colonization) cản trở can thiệp chỉnh hình. Y văn thường xuyên ghi nhận rằng việc cố định sớm ở bệnh nhân bỏng làm giảm đáng kể sự khởi phát các biến chứng liên quan đến can thiệp chỉnh hình, qua đó giảm nguy cơ biến chứng nhiễm trùng."
           },
           {
             "type": "paragraph",
@@ -11914,7 +11690,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "bụng cơ. Đối với cổ chân, cả ở phía trước và phía sau, các vạt phải được thiết kế bao gồm cả bao gân (paratenon) cùng toàn bộ mạng lưới mạch máu của nó. Các vạt được chuẩn bị như vậy có sức bền và sức sống cao hơn ở những vùng trọng yếu như vừa mô tả. Thủ thuật này, nếu được lập kế hoạch tốt, có thể thực hiện dưới gây tê tại chỗ hoặc gây tê vùng (locoregional anaesthesia)."
+            "text": "Bụng cơ. Đối với cổ chân, cả ở phía trước và phía sau, các vạt phải được thiết kế bao gồm cả bao gân (paratenon) cùng toàn bộ mạng lưới mạch máu của nó. Các vạt được chuẩn bị như vậy có sức bền và sức sống cao hơn ở những vùng trọng yếu như vừa mô tả. Thủ thuật này, nếu được lập kế hoạch tốt, có thể thực hiện dưới gây tê tại chỗ hoặc gây tê vùng (locoregional anaesthesia)."
           },
           {
             "type": "paragraph",
@@ -11970,7 +11746,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "khuyến cáo nên cân nhắc thận trọng giải pháp phẫu thuật này. Các vạt cânda vùng cánh tay ngoài, được cấp máu bởi các nhánh của động mạch bên quay (radial collateral artery) và đôi khi được sử dụng dưới dạng “vạt đảo” (island flap), có độ linh hoạt tốt và là giải pháp đáng tin cậy để tái tạo vùng ngoài và vùng sau khuỷu tay."
+            "text": "Khuyến cáo nên cân nhắc thận trọng giải pháp phẫu thuật này. Các vạt cânda vùng cánh tay ngoài, được cấp máu bởi các nhánh của động mạch bên quay (radial collateral artery) và đôi khi được sử dụng dưới dạng “vạt đảo” (island flap), có độ linh hoạt tốt và là giải pháp đáng tin cậy để tái tạo vùng ngoài và vùng sau khuỷu tay."
           },
           {
             "type": "paragraph",
@@ -11986,11 +11762,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Hình 19. (A) Co kéo vùng nách nặng. (B) Giải phóng vùng nách và tái tạo bằng các vạt tại chỗ tại vùng."
-          },
-          {
-            "type": "paragraph",
-            "text": "của một phần ba dưới cẳng chân ít phù hợp để xoay vạt và có thể dùng để che phủ các khuyết hổng da kế cận. Vạt cơ da duỗi ngón cái dài, cũng như vạt cơ duỗi các ngón chân dài, có thể dùng để che phủ các khuyết hổng ngay trên mắt cá trong, trong khi các vạt cơ mác ngắn hữu ích cho vùng ngay trên mắt cá ngoài."
+            "text": "Hình 19. (A) Co kéo vùng nách nặng. (B) Giải phóng vùng nách và tái tạo bằng các vạt tại chỗ tại vùng của một phần ba dưới cẳng chân ít phù hợp để xoay vạt và có thể dùng để che phủ các khuyết hổng da kế cận. Vạt cơ da duỗi ngón cái dài, cũng như vạt cơ duỗi các ngón chân dài, có thể dùng để che phủ các khuyết hổng ngay trên mắt cá trong, trong khi các vạt cơ mác ngắn hữu ích cho vùng ngay trên mắt cá ngoài."
           },
           {
             "type": "paragraph",
@@ -12057,7 +11829,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "rằng các dây thần kinh bị tổn thương thường gặp nhất là thần kinh trụ và thần kinh giữa do vị trí nằm nông."
+            "text": "Rằng các dây thần kinh bị tổn thương thường gặp nhất là thần kinh trụ và thần kinh giữa do vị trí nằm nông."
           },
           {
             "type": "paragraph",
@@ -12156,7 +11928,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "xảy ra, dẫn đến mất cảm giác bảo vệ. Sự mất phản xạ săn mồi (hunting response) và mất cảm giác bảo vệ kết hợp với nhiệt độ môi trường dưới điểm đóng băng sẽ dẫn đến làm lạnh mô tiến triển và sau đó là đông cứng mô với sự hình thành tinh thể băng ở –2°C. Giai đoạn đóng băng Tổn thương mô và chết tế bào không chỉ xảy ra trong quá trình làm lạnh/đóng băng mà còn trong quá trình làm ấm lại/tái tưới máu (rewarming/reperfusion). Trong giai đoạn làm lạnh, tình trạng co mạch (vasoconstriction) kéo dài dẫn đến thiếu máu cục bộ tế bào (cell ischemia), kích hoạt chuỗi phản ứng viêm và khởi phát giải phóng một nhóm cytokine, bao gồm prostaglandin, bradykinin, thromboxane, và histamine. Các tế bào viêm như bạch cầu26 và tiểu cầu27 cũng được huy động. Chết tế bào trong giai đoạn đóng băng được cho là do mất nước tế bào (cellular dehydration). Làm lạnh chậm khiến dịch ngoại bào đóng băng trước. Khi nước trong khoang ngoại bào đóng băng và tạo thành tinh thể băng, nồng độ nước ở khoang ngoại bào giảm xuống và khoang ngoại bào trở nên ưu trương hơn so với khoang nội bào. Kết quả là nước bị kéo ra khỏi tế bào theo gradient thẩm thấu, dẫn đến mất nước tế bào. Tình trạng này làm biến đổi thành phần protein và lipid của màng tế bào, khiến chúng kém ổn định hơn. Độ pH tế bào cũng giảm, gây gián đoạn hoạt động của các enzyme. Nếu quá trình đóng băng tiếp tục, tinh thể băng sẽ hình thành bên trong tế bào và màng tế bào, phá vỡ tính toàn vẹn của màng và gây chết tế bào. Làm đông nhanh (được định nghĩa là mức giảm nhiệt độ mô >10°C mỗi phút) ít gây hại hơn làm đông chậm, vì làm đông nhanh cho phép tinh thể băng hình thành gần như đồng thời ở cả khoang ngoại bào và nội bào, do đó tạo ra gradient thẩm thấu tối thiểu và sự dịch chuyển dịch tối thiểu. Hơn nữa, các loại tế bào khác nhau có sức đề kháng khác nhau đối với tổn thương do lạnh."
+            "text": "Xảy ra, dẫn đến mất cảm giác bảo vệ. Sự mất phản xạ săn mồi (hunting response) và mất cảm giác bảo vệ kết hợp với nhiệt độ môi trường dưới điểm đóng băng sẽ dẫn đến làm lạnh mô tiến triển và sau đó là đông cứng mô với sự hình thành tinh thể băng ở –2°C. Giai đoạn đóng băng Tổn thương mô và chết tế bào không chỉ xảy ra trong quá trình làm lạnh/đóng băng mà còn trong quá trình làm ấm lại/tái tưới máu (rewarming/reperfusion). Trong giai đoạn làm lạnh, tình trạng co mạch (vasoconstriction) kéo dài dẫn đến thiếu máu cục bộ tế bào (cell ischemia), kích hoạt chuỗi phản ứng viêm và khởi phát giải phóng một nhóm cytokine, bao gồm prostaglandin, bradykinin, thromboxane, và histamine. Các tế bào viêm như bạch cầu26 và tiểu cầu27 cũng được huy động. Chết tế bào trong giai đoạn đóng băng được cho là do mất nước tế bào (cellular dehydration). Làm lạnh chậm khiến dịch ngoại bào đóng băng trước. Khi nước trong khoang ngoại bào đóng băng và tạo thành tinh thể băng, nồng độ nước ở khoang ngoại bào giảm xuống và khoang ngoại bào trở nên ưu trương hơn so với khoang nội bào. Kết quả là nước bị kéo ra khỏi tế bào theo gradient thẩm thấu, dẫn đến mất nước tế bào. Tình trạng này làm biến đổi thành phần protein và lipid của màng tế bào, khiến chúng kém ổn định hơn. Độ pH tế bào cũng giảm, gây gián đoạn hoạt động của các enzyme. Nếu quá trình đóng băng tiếp tục, tinh thể băng sẽ hình thành bên trong tế bào và màng tế bào, phá vỡ tính toàn vẹn của màng và gây chết tế bào. Làm đông nhanh (được định nghĩa là mức giảm nhiệt độ mô >10°C mỗi phút) ít gây hại hơn làm đông chậm, vì làm đông nhanh cho phép tinh thể băng hình thành gần như đồng thời ở cả khoang ngoại bào và nội bào, do đó tạo ra gradient thẩm thấu tối thiểu và sự dịch chuyển dịch tối thiểu. Hơn nữa, các loại tế bào khác nhau có sức đề kháng khác nhau đối với tổn thương do lạnh."
           },
           {
             "type": "paragraph",
@@ -12240,7 +12012,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "hiệu quả của can thiệp phẫu thuật sớm khi so sánh với theo dõi ban đầu rồi cắt cụt sửa lại ở tuần thứ 4–6."
+            "text": "Hiệu quả của can thiệp phẫu thuật sớm khi so sánh với theo dõi ban đầu rồi cắt cụt sửa lại ở tuần thứ 4–6."
           },
           {
             "type": "paragraph",
@@ -12252,7 +12024,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "tế bào sụn dễ bị tổn thương trong tăng trưởng thể chất sụn tiếp hợp (growth plate) dạng sụn dẫn đến ngắn ngón hoặc phát triển bất đối xứng của ngón gây biến dạng gập góc. Bằng chứng Xquang về đóng sụn tiếp hợp sớm có thể chưa rõ ràng cho đến 6–12 tháng sau khi tiếp xúc lạnh (cold exposure). Các biến chứng (complications) dài hạn liên quan đến tổn thương khớp và mô mềm có thể dẫn đến co kéo (contracture) khớp và dính khớp tự phát."
+            "text": "Tế bào sụn dễ bị tổn thương trong tăng trưởng thể chất sụn tiếp hợp (growth plate) dạng sụn dẫn đến ngắn ngón hoặc phát triển bất đối xứng của ngón gây biến dạng gập góc. Bằng chứng Xquang về đóng sụn tiếp hợp sớm có thể chưa rõ ràng cho đến 6–12 tháng sau khi tiếp xúc lạnh (cold exposure). Các biến chứng (complications) dài hạn liên quan đến tổn thương khớp và mô mềm có thể dẫn đến co kéo (contracture) khớp và dính khớp tự phát."
           },
           {
             "type": "paragraph",
@@ -12422,7 +12194,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "hiệu quả hơn việc rửa bằng nước. Không nên lãng phí thời gian tìm kiếm chất giải độc đặc hiệu mà làm chậm trễ việc bắt đầu rửa ngay bằng nhiều nước. Có thể tìm chất giải độc đặc hiệu trong hoặc sau khi rửa. Các ngoại lệ đối với phác đồ rửa nước rất hiếm gặp, bao gồm phơi nhiễm với natri, kali và liti nguyên tố. Cho nước tiếp xúc với các nguyên tố này sẽ gây bốc cháy và dẫn đến tổn thương nhiệt bổ sung. Có thể dùng dầu khoáng phủ lên vùng tổn thương trước, sau đó rửa bằng nước để loại bỏ các hạt hóa chất găm trong da."
+            "text": "Hiệu quả hơn việc rửa bằng nước. Không nên lãng phí thời gian tìm kiếm chất giải độc đặc hiệu mà làm chậm trễ việc bắt đầu rửa ngay bằng nhiều nước. Có thể tìm chất giải độc đặc hiệu trong hoặc sau khi rửa. Các ngoại lệ đối với phác đồ rửa nước rất hiếm gặp, bao gồm phơi nhiễm với natri, kali và liti nguyên tố. Cho nước tiếp xúc với các nguyên tố này sẽ gây bốc cháy và dẫn đến tổn thương nhiệt bổ sung. Có thể dùng dầu khoáng phủ lên vùng tổn thương trước, sau đó rửa bằng nước để loại bỏ các hạt hóa chất găm trong da."
           },
           {
             "type": "paragraph",
@@ -12540,7 +12312,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "thoát mạch. Điều này có thể giải thích tại sao các vết loét (ulcer) do doxorubicin có xu hướng lan rộng theo thời gian. Chẩn đoán/biểu hiện của bệnh nhân Các vị trí tổn thương thường gặp là mu bàn tay và hố trước khuỷu (antecubital fossa), nơi các tĩnh mạch nằm nông và dễ đặt kim luồn. Các triệu chứng và dấu hiệu tại vùng thoát mạch thường xuất hiện ngay lập tức và nổi bật nhất là đau, sưng nề và hồng ban (erythema). Những biểu hiện này có thể bị nhầm lẫn với cái gọi là phản ứng bùng phát (flare reaction), xảy ra ở ~3% bệnh nhân dùng thuốc hóa trị. Phản ứng bùng phát đặc trưng bởi ngứa (pruritus) và dải hồng ban dọc theo đường đi của tĩnh mạch ngoại biên đang truyền, nhưng chỉ thoáng qua và thường tự hết trong vòng 30–90 phút. Khác với thoát mạch, phản ứng bùng phát thường không kèm theo đau hoặc sưng nề."
+            "text": "Thoát mạch. Điều này có thể giải thích tại sao các vết loét (ulcer) do doxorubicin có xu hướng lan rộng theo thời gian. Chẩn đoán/biểu hiện của bệnh nhân Các vị trí tổn thương thường gặp là mu bàn tay và hố trước khuỷu (antecubital fossa), nơi các tĩnh mạch nằm nông và dễ đặt kim luồn. Các triệu chứng và dấu hiệu tại vùng thoát mạch thường xuất hiện ngay lập tức và nổi bật nhất là đau, sưng nề và hồng ban (erythema). Những biểu hiện này có thể bị nhầm lẫn với cái gọi là phản ứng bùng phát (flare reaction), xảy ra ở ~3% bệnh nhân dùng thuốc hóa trị. Phản ứng bùng phát đặc trưng bởi ngứa (pruritus) và dải hồng ban dọc theo đường đi của tĩnh mạch ngoại biên đang truyền, nhưng chỉ thoáng qua và thường tự hết trong vòng 30–90 phút. Khác với thoát mạch, phản ứng bùng phát thường không kèm theo đau hoặc sưng nề."
           },
           {
             "type": "paragraph",
@@ -12548,7 +12320,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "nguy cơ cao (high risk) gây loét, vẫn còn nhiều tranh cãi về phương pháp xử trí (management) tối ưu đối với thoát mạch lượng nhỏ đến trung bình. Một số tác giả ủng hộ theo dõi bảo tồn trong khi những người khác khuyến cáo can thiệp sớm như rửa bằng nước muối sinh lý (saline flushout) hoặc hút mỡ (liposuction). Những người ủng hộ theo dõi bảo tồn lập luận rằng trong đa số trường hợp, loét không xảy ra và do đó không cần can thiệp trừ khi xuất hiện loét."
+            "text": "Nguy cơ cao (high risk) gây loét, vẫn còn nhiều tranh cãi về phương pháp xử trí (management) tối ưu đối với thoát mạch lượng nhỏ đến trung bình. Một số tác giả ủng hộ theo dõi bảo tồn trong khi những người khác khuyến cáo can thiệp sớm như rửa bằng nước muối sinh lý (saline flushout) hoặc hút mỡ (liposuction). Những người ủng hộ theo dõi bảo tồn lập luận rằng trong đa số trường hợp, loét không xảy ra và do đó không cần can thiệp trừ khi xuất hiện loét."
           },
           {
             "type": "paragraph",
@@ -12905,7 +12677,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "tương ứng sát nhất với cách gọi thông thường là bỏng độ hai và độ ba."
+            "text": "Tương ứng sát nhất với cách gọi thông thường là bỏng độ hai và độ ba."
           },
           {
             "type": "paragraph",
@@ -12961,11 +12733,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "(G) Khuôn Duplicast. (H) Gia cố thạch cao. (I) Xốp. (J) Đặt ghép tự thân. (K) Bóng và elastomer. (L) Bóng và xốp."
-          },
-          {
-            "type": "paragraph",
-            "text": "các vụ nổ) và tổn thương quanh ổ mắt do bỏng dao động từ 8% đến hàng loạt cơ chế bảo vệ bao gồm các cử động phản xạ che chắn của đầu và tay, và quan trọng hơn là phản xạ chớp mắt. Cần lưu ý rằng một trong những dị vật thường bị bỏ sót nhất là kính áp tròng. Tất cả các trường hợp bỏng vùng mặt đều phải được khám mắt khi nhập viện, tốt nhất là do bác sĩ nhãn khoa thực hiện."
+            "text": "(G) Khuôn Duplicast. (H) Gia cố thạch cao. (I) Xốp. (J) Đặt ghép tự thân. (K) Bóng và elastomer. (L) Bóng và xốp các vụ nổ) và tổn thương quanh ổ mắt do bỏng dao động từ 8% đến hàng loạt cơ chế bảo vệ bao gồm các cử động phản xạ che chắn của đầu và tay, và quan trọng hơn là phản xạ chớp mắt. Cần lưu ý rằng một trong những dị vật thường bị bỏ sót nhất là kính áp tròng. Tất cả các trường hợp bỏng vùng mặt đều phải được khám mắt khi nhập viện, tốt nhất là do bác sĩ nhãn khoa thực hiện."
           },
           {
             "type": "paragraph",
@@ -13048,11 +12816,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Cần xây dựng kế hoạch tổng thể cho phẫu thuật tái tạo Sau khi các vấn đề đã được phân tích, cần xây dựng một kế hoạch tổng thể cho phẫu thuật tái tạo và phục hồi chức năng. Điều này không chỉ cực kỳ hữu ích cho phẫu thuật viên trong việc lập kế hoạch Hình 21. Tầm quan trọng của việc chờ trưởng thành của sẹo. (A) Sẹo bỏng phì đại vùng mặt 4 tháng sau chấn thương. (B) Cùng sẹo đó 16 tháng sau chấn thương."
-          },
-          {
-            "type": "paragraph",
-            "text": "các ca phẫu thuật và lựa chọn vùng cho cần sử dụng, mà còn giúp bệnh nhân hiểu rõ quy trình cần thiết, điều chỉnh kỳ vọng và mang lại hy vọng rằng thực sự có một kết quả tích cực trong tương lai. Phục hồi chức năng thường được ưu tiên trước tái tạo thẩm mỹ Điều này đặc biệt quan trọng đối với các chức năng bảo vệ như bảo vệ mắt nhờ mí mắt và độ kín miệng. Lý tưởng nhất là ở một mức độ nào đó, cả hai mục tiêu đều đạt được đồng thời."
+            "text": "Cần xây dựng kế hoạch tổng thể cho phẫu thuật tái tạo Sau khi các vấn đề đã được phân tích, cần xây dựng một kế hoạch tổng thể cho phẫu thuật tái tạo và phục hồi chức năng. Điều này không chỉ cực kỳ hữu ích cho phẫu thuật viên trong việc lập kế hoạch Hình 21. Tầm quan trọng của việc chờ trưởng thành của sẹo. (A) Sẹo bỏng phì đại vùng mặt 4 tháng sau chấn thương. (B) Cùng sẹo đó 16 tháng sau chấn thương các ca phẫu thuật và lựa chọn vùng cho cần sử dụng, mà còn giúp bệnh nhân hiểu rõ quy trình cần thiết, điều chỉnh kỳ vọng và mang lại hy vọng rằng thực sự có một kết quả tích cực trong tương lai. Phục hồi chức năng thường được ưu tiên trước tái tạo thẩm mỹ Điều này đặc biệt quan trọng đối với các chức năng bảo vệ như bảo vệ mắt nhờ mí mắt và độ kín miệng. Lý tưởng nhất là ở một mức độ nào đó, cả hai mục tiêu đều đạt được đồng thời."
           },
           {
             "type": "paragraph",
@@ -13207,7 +12971,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "ngày giúp có thời gian cầm máu. Hơn nữa, y văn cho thấy các yếu tố tăng trưởng (growth factor) từ bề mặt trung bì của mảnh ghép đồng loại kích thích tân sinh mạch (neovascularization) và về cơ bản khởi phát quá trình sống ghép. Khi tháo bỏ mảnh ghép đồng loại sau giai đoạn trì hoãn, mảnh ghép da toàn bộ độ dày tái lập mạch máu nhanh hơn với nguy cơ tụ máu và mất mảnh ghép thấp hơn nhiều. Băng ép tỉ mỉ là yếu tố thiết yếu để ngăn ngừa tụ máu và giảm phù nề mảnh ghép, qua đó tối ưu hóa khả năng sống ghép. Nó cũng giữ mảnh ghép trải rộng ở kích thước tối đa. Băng gạc nén bolus buộc chỉ truyền thống được thực hiện bằng cách đặt nhiều mũi chỉ lụa ‘buộc tháo’ quanh mảnh ghép với độ bám rộng vào bờ da xung quanh. Một cuộn bolus bông thấm dầu khoáng (mineral oil) được bọc trong gạc kháng khuẩn không dính đặt lên vết thương, và các sợi chỉ lụa được buộc qua cuộn bolus với lực ép vừa phải. Nền vết thương càng mềm thì có thể dùng lực ép càng lớn. Việc băng ép lên mảnh ghép da nằm trên cấu trúc xương như vùng trán phải hết sức thận trọng để không vượt quá áp lực đóng mao mạch. Băng gạc nén bolus thường được giữ nguyên trong 7–8 ngày, trong thời gian đó người bệnh được dùng kháng sinh dự phòng (prophylactic antibiotics)."
+            "text": "Ngày giúp có thời gian cầm máu. Hơn nữa, y văn cho thấy các yếu tố tăng trưởng (growth factor) từ bề mặt trung bì của mảnh ghép đồng loại kích thích tân sinh mạch (neovascularization) và về cơ bản khởi phát quá trình sống ghép. Khi tháo bỏ mảnh ghép đồng loại sau giai đoạn trì hoãn, mảnh ghép da toàn bộ độ dày tái lập mạch máu nhanh hơn với nguy cơ tụ máu và mất mảnh ghép thấp hơn nhiều. Băng ép tỉ mỉ là yếu tố thiết yếu để ngăn ngừa tụ máu và giảm phù nề mảnh ghép, qua đó tối ưu hóa khả năng sống ghép. Nó cũng giữ mảnh ghép trải rộng ở kích thước tối đa. Băng gạc nén bolus buộc chỉ truyền thống được thực hiện bằng cách đặt nhiều mũi chỉ lụa ‘buộc tháo’ quanh mảnh ghép với độ bám rộng vào bờ da xung quanh. Một cuộn bolus bông thấm dầu khoáng (mineral oil) được bọc trong gạc kháng khuẩn không dính đặt lên vết thương, và các sợi chỉ lụa được buộc qua cuộn bolus với lực ép vừa phải. Nền vết thương càng mềm thì có thể dùng lực ép càng lớn. Việc băng ép lên mảnh ghép da nằm trên cấu trúc xương như vùng trán phải hết sức thận trọng để không vượt quá áp lực đóng mao mạch. Băng gạc nén bolus thường được giữ nguyên trong 7–8 ngày, trong thời gian đó người bệnh được dùng kháng sinh dự phòng (prophylactic antibiotics)."
           },
           {
             "type": "paragraph",
@@ -13306,7 +13070,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "đỉnh vạt tạo hình chữ Z và song song với hệ cấp máu trung bì là tối ưu. Mũi khâu tại chính đỉnh vạt có thể là một mũi khâu dọc đơn giản vì nó không cắt đứt tuần hoàn mạch của vạt. Tạo hình chữ Z bất đối xứng đặc biệt được chỉ định cho gờ co kéo chạy dọc theo ranh giới giữa da bình thường và sẹo bỏng."
+            "text": "Đỉnh vạt tạo hình chữ Z và song song với hệ cấp máu trung bì là tối ưu. Mũi khâu tại chính đỉnh vạt có thể là một mũi khâu dọc đơn giản vì nó không cắt đứt tuần hoàn mạch của vạt. Tạo hình chữ Z bất đối xứng đặc biệt được chỉ định cho gờ co kéo chạy dọc theo ranh giới giữa da bình thường và sẹo bỏng."
           },
           {
             "type": "paragraph",
@@ -13385,7 +13149,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "thành công, nó cung cấp một chất thay thế da hoạt động giống như mảnh ghép da toàn phần (fullthickness skin graft) về mặt giảm co rút và cải thiện chất lượng da so với chỉ ghép da mỏng (split-thickness skin graft). Tuy nhiên, cực kỳ hiếm khi đạt được kết quả có thể mô phỏng đặc tính của mảnh ghép da toàn phần tự nhiên về màu sắc và kết cấu. Vì lý do này, mảnh ghép phức hợp (composite graft) sử dụng chất thay thế trung bì phát huy hiệu quả tốt nhất trong tái tạo chức năng. Chúng thường được sử dụng nhất ở vùng mặt, đầu và cổ để giải phóng co rút vùng cổ."
+            "text": "Thành công, nó cung cấp một chất thay thế da hoạt động giống như mảnh ghép da toàn phần (fullthickness skin graft) về mặt giảm co rút và cải thiện chất lượng da so với chỉ ghép da mỏng (split-thickness skin graft). Tuy nhiên, cực kỳ hiếm khi đạt được kết quả có thể mô phỏng đặc tính của mảnh ghép da toàn phần tự nhiên về màu sắc và kết cấu. Vì lý do này, mảnh ghép phức hợp (composite graft) sử dụng chất thay thế trung bì phát huy hiệu quả tốt nhất trong tái tạo chức năng. Chúng thường được sử dụng nhất ở vùng mặt, đầu và cổ để giải phóng co rút vùng cổ."
           },
           {
             "type": "paragraph",
@@ -13397,11 +13161,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Các kỹ thuật này bao gồm: trị liệu bằng laser, tiêm steroid, mỹ phẩm che khuyết điểm, cấy tóc và cấy mỡ, và bộ phận giả vùng mặt. Trị liệu bằng laser Hiện nay, hình thức trị liệu bằng laser được chấp nhận rộng rãi nhất cho sẹo bỏng mặt là trị liệu bằng laser nhuộm xung (pulsed dye laser). ‘Nhuộm xung’ đơn giản là thuật ngữ dùng để mô tả một loại laser đặc biệt phát ra một chùm ánh sáng đơn sắc có bước sóng 585 nm. Nó hiệu quả nhất đối với các vết sẹo đỏ, chưa trưởng thành vì tần số này Hình 21. Trị liệu bằng laser nhuộm xung (PDL) để giảm thiểu hồng ban của sẹo tái tạo sau khi cắt bỏ đơn thuần sẹo phì đại và tạo hình vạt đẩy."
-          },
-          {
-            "type": "paragraph",
-            "text": "được hấp thụ tốt bởi hemoglobin đỏ trong hồng cầu (red blood cells). Người ta cho rằng năng lượng từ ánh sáng laser nhuộm xung được hemoglobin hấp thụ, và nhiệt lượng sinh ra làm tổn thương vô số mạch máu (blood vessels) trong các vết sẹo chưa trưởng thành. Nó có xu hướng làm cho các vết sẹo đỏ, chưa trưởng thành bớt đỏ hơn và cũng khiến chúng trưởng thành nhanh hơn về mặt giảm kích thước, độ cứng và giảm ngứa. Phương pháp này đã được chấp nhận rộng rãi như một liệu pháp điều trị cho cả sẹo bỏng phì đại chưa trưởng thành và như một biện pháp hỗ trợ để ngăn ngừa hoặc làm giảm nhanh hồng ban (erythema) ở các vết sẹo phẫu thuật mới (Hình 21.14)."
+            "text": "Các kỹ thuật này bao gồm: trị liệu bằng laser, tiêm steroid, mỹ phẩm che khuyết điểm, cấy tóc và cấy mỡ, và bộ phận giả vùng mặt. Trị liệu bằng laser Hiện nay, hình thức trị liệu bằng laser được chấp nhận rộng rãi nhất cho sẹo bỏng mặt là trị liệu bằng laser nhuộm xung (pulsed dye laser). ‘Nhuộm xung’ đơn giản là thuật ngữ dùng để mô tả một loại laser đặc biệt phát ra một chùm ánh sáng đơn sắc có bước sóng 585 nm. Nó hiệu quả nhất đối với các vết sẹo đỏ, chưa trưởng thành vì tần số này Hình 21. Trị liệu bằng laser nhuộm xung (PDL) để giảm thiểu hồng ban của sẹo tái tạo sau khi cắt bỏ đơn thuần sẹo phì đại và tạo hình vạt đẩy được hấp thụ tốt bởi hemoglobin đỏ trong hồng cầu (red blood cells). Người ta cho rằng năng lượng từ ánh sáng laser nhuộm xung được hemoglobin hấp thụ, và nhiệt lượng sinh ra làm tổn thương vô số mạch máu (blood vessels) trong các vết sẹo chưa trưởng thành. Nó có xu hướng làm cho các vết sẹo đỏ, chưa trưởng thành bớt đỏ hơn và cũng khiến chúng trưởng thành nhanh hơn về mặt giảm kích thước, độ cứng và giảm ngứa. Phương pháp này đã được chấp nhận rộng rãi như một liệu pháp điều trị cho cả sẹo bỏng phì đại chưa trưởng thành và như một biện pháp hỗ trợ để ngăn ngừa hoặc làm giảm nhanh hồng ban (erythema) ở các vết sẹo phẫu thuật mới (Hình 21.14)."
           },
           {
             "type": "paragraph",
@@ -13500,7 +13260,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "cơ vòng mắt phải được tách xuống đến vách hốc mắt (orbital septum). Việc tách cơ vòng mắt khi chỉ cần giải phóng mức độ nhẹ đến trung bình thường sẽ tạo ra một rãnh ngang bất thường ở mi mắt. Tuy nhiên, khi cần giải phóng rộng hơn, mảnh ghép da lớn hơn sau khi sống thường mang lại vẻ ngoài rất tự nhiên. Sau khi mảnh ghép da được tạo hình theo mẫu của vết thương giải phóng, mảnh ghép được khâu cố định tại chỗ bằng nhiều mũi chỉ lụa 4–0 và buộc qua băng gạc nén bolus. Băng gạc nén bolus được tháo sớm nhất sau 5 ngày, nhưng tốt hơn là sau 1 tuần nếu có thể."
+            "text": "Cơ vòng mắt phải được tách xuống đến vách hốc mắt (orbital septum). Việc tách cơ vòng mắt khi chỉ cần giải phóng mức độ nhẹ đến trung bình thường sẽ tạo ra một rãnh ngang bất thường ở mi mắt. Tuy nhiên, khi cần giải phóng rộng hơn, mảnh ghép da lớn hơn sau khi sống thường mang lại vẻ ngoài rất tự nhiên. Sau khi mảnh ghép da được tạo hình theo mẫu của vết thương giải phóng, mảnh ghép được khâu cố định tại chỗ bằng nhiều mũi chỉ lụa 4–0 và buộc qua băng gạc nén bolus. Băng gạc nén bolus được tháo sớm nhất sau 5 ngày, nhưng tốt hơn là sau 1 tuần nếu có thể."
           },
           {
             "type": "paragraph",
@@ -13555,7 +13315,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "kỹ thuật được sử dụng để chỉnh sửa nhỏ ở mũi cực kỳ hữu ích khi Một kỹ thuật rất hữu ích thường được sử dụng để tái tạo mũi, cho cả các biến dạng tương đối nhỏ và các biến dạng lớn, là vạt lật xuống vùng mũi (nasal turndown flap). Biến dạng mũi do bỏng phổ biến nhất là mất cân xứng bờ cánh mũi (alar margins) do co rút sẹo bỏng ở một hoặc cả hai bờ cánh mũi. Khi một bên mũi bình thường, phẫu thuật viên buộc phải thực hiện giải phóng một bên cánh mũi bị co rút. Lý tưởng nhất là đạt được sự cân xứng tối ưu khi giải phóng cả hai cánh mũi. Một đường rạch cong lý tưởng theo đường trên của tiểu đơn vị cánh mũi được đánh dấu và tiêm tê tại chỗ có chứa epinephrine. Sau đó rạch xuống đến bình diện màng sụn của các sụn mũi. Tiếp theo, vạt lật xuống được bóc tách về phía bờ đuôi của cánh mũi bị sẹo, nơi đóng vai trò bản lề cho vạt lật xuống. Quá trình này được thực hiện cho đến khi có thể lật vạt xuống để bộc lộ mặt dưới của vạt. Mặt dưới của vạt và vị trí cho vạt sau đó được ghép bằng một mảnh ghép da dày toàn phần (full-thickness skin graft) duy nhất. Cánh mũi được tái tạo thường dài hơn bình thường, nhưng sự kết hợp giữa co rút và một phần hoại tử ở mép da mới phía dưới sẽ đưa cánh mũi trở về bình thường với chiều dài và đường nét tương đồng đáng ngạc nhiên so với cánh mũi bình thường."
+            "text": "Kỹ thuật được sử dụng để chỉnh sửa nhỏ ở mũi cực kỳ hữu ích khi Một kỹ thuật rất hữu ích thường được sử dụng để tái tạo mũi, cho cả các biến dạng tương đối nhỏ và các biến dạng lớn, là vạt lật xuống vùng mũi (nasal turndown flap). Biến dạng mũi do bỏng phổ biến nhất là mất cân xứng bờ cánh mũi (alar margins) do co rút sẹo bỏng ở một hoặc cả hai bờ cánh mũi. Khi một bên mũi bình thường, phẫu thuật viên buộc phải thực hiện giải phóng một bên cánh mũi bị co rút. Lý tưởng nhất là đạt được sự cân xứng tối ưu khi giải phóng cả hai cánh mũi. Một đường rạch cong lý tưởng theo đường trên của tiểu đơn vị cánh mũi được đánh dấu và tiêm tê tại chỗ có chứa epinephrine. Sau đó rạch xuống đến bình diện màng sụn của các sụn mũi. Tiếp theo, vạt lật xuống được bóc tách về phía bờ đuôi của cánh mũi bị sẹo, nơi đóng vai trò bản lề cho vạt lật xuống. Quá trình này được thực hiện cho đến khi có thể lật vạt xuống để bộc lộ mặt dưới của vạt. Mặt dưới của vạt và vị trí cho vạt sau đó được ghép bằng một mảnh ghép da dày toàn phần (full-thickness skin graft) duy nhất. Cánh mũi được tái tạo thường dài hơn bình thường, nhưng sự kết hợp giữa co rút và một phần hoại tử ở mép da mới phía dưới sẽ đưa cánh mũi trở về bình thường với chiều dài và đường nét tương đồng đáng ngạc nhiên so với cánh mũi bình thường."
           },
           {
             "type": "paragraph",
@@ -13615,11 +13375,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Cắt bỏ sẹo khi có chỉ định. (B) Đường giải phóng được mở rộng vượt quá khóe miệng. Cơ vòng miệng được trải phẳng ra, tạo độ lõm cho môi trên. (C) Khâu cố định mảnh ghép da vào vị trí."
-          },
-          {
-            "type": "paragraph",
-            "text": "bằng các kỹ thuật giúp giảm thiểu sẹo phẫu thuật tạo thành. Các kỹ thuật này rất đa dạng và được mô tả chi tiết hơn ở các tài liệu khác. Các nguyên tắc cơ bản rất quan trọng, đặc biệt liên quan đến đường căng da nghỉ (resting skin tension lines). Cả sẹo bỏng và sẹo đường rạch chạy ngược với đường căng da nghỉ trên má thường sẽ trở thành sẹo phì đại (hypertrophic). Hơn nữa, nếu sẹo bỏng tương đối nhỏ, thường có đủ da tại chỗ để sử dụng làm vạt thay thế sẹo."
+            "text": "Cắt bỏ sẹo khi có chỉ định. (B) Đường giải phóng được mở rộng vượt quá khóe miệng. Cơ vòng miệng được trải phẳng ra, tạo độ lõm cho môi trên. (C) Khâu cố định mảnh ghép da vào vị trí bằng các kỹ thuật giúp giảm thiểu sẹo phẫu thuật tạo thành. Các kỹ thuật này rất đa dạng và được mô tả chi tiết hơn ở các tài liệu khác. Các nguyên tắc cơ bản rất quan trọng, đặc biệt liên quan đến đường căng da nghỉ (resting skin tension lines). Cả sẹo bỏng và sẹo đường rạch chạy ngược với đường căng da nghỉ trên má thường sẽ trở thành sẹo phì đại (hypertrophic). Hơn nữa, nếu sẹo bỏng tương đối nhỏ, thường có đủ da tại chỗ để sử dụng làm vạt thay thế sẹo."
           },
           {
             "type": "paragraph",
@@ -13805,7 +13561,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "phẫu thuật. Điều này nhấn mạnh tầm quan trọng của việc tối ưu hóa các yếu tố trên trong suốt quá trình điều trị tổn thương bỏng mặt. Luôn bảo đảm rằng bệnh nhân có kỳ vọng thực tế và thể hiện sự quan tâm chân thành đến bệnh nhân như một cá thể với những nhu cầu riêng biệt là điều vô cùng quan trọng."
+            "text": "Phẫu thuật. Điều này nhấn mạnh tầm quan trọng của việc tối ưu hóa các yếu tố trên trong suốt quá trình điều trị tổn thương bỏng mặt. Luôn bảo đảm rằng bệnh nhân có kỳ vọng thực tế và thể hiện sự quan tâm chân thành đến bệnh nhân như một cá thể với những nhu cầu riêng biệt là điều vô cùng quan trọng."
           },
           {
             "type": "paragraph",
@@ -13888,7 +13644,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "tham gia vào quá trình ra quyết định phẫu thuật. Kết quả thuận lợi đòi hỏi trẻ phải hợp tác với các kế hoạch hậu phẫu, do đó trong trường hợp trẻ ở độ tuổi đi học và thanh thiếu niên, chúng tôi nỗ lực đảm bảo bản thân bệnh nhân mong muốn thực hiện thủ thuật chứ không chỉ là mong muốn của cha mẹ. Sự hợp tác của trẻ trong việc mang nẹp, mặc áo áp lực và thực hiện vật lý trị liệu đóng vai trò quyết định đối với thành công của các thủ thuật tái tạo, và nếu trẻ không muốn phẫu thuật, nguy cơ cao sẽ dẫn đến tuân thủ điều trị hậu phẫu kém."
+            "text": "Tham gia vào quá trình ra quyết định phẫu thuật. Kết quả thuận lợi đòi hỏi trẻ phải hợp tác với các kế hoạch hậu phẫu, do đó trong trường hợp trẻ ở độ tuổi đi học và thanh thiếu niên, chúng tôi nỗ lực đảm bảo bản thân bệnh nhân mong muốn thực hiện thủ thuật chứ không chỉ là mong muốn của cha mẹ. Sự hợp tác của trẻ trong việc mang nẹp, mặc áo áp lực và thực hiện vật lý trị liệu đóng vai trò quyết định đối với thành công của các thủ thuật tái tạo, và nếu trẻ không muốn phẫu thuật, nguy cơ cao sẽ dẫn đến tuân thủ điều trị hậu phẫu kém."
           },
           {
             "type": "paragraph",
@@ -13908,7 +13664,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "ít co rút hơn ghép da mỏng do có nhiều trung bì hơn). Co kéo (contractures) xảy ra khi sự co rút diễn ra trên một khớp di động và dẫn đến suy giảm chức năng; đây là di chứng bất lợi của quá trình co rút tự nhiên và thường đòi hỏi phải phẫu thuật chỉnh sửa. Co kéo có thể liên quan đến da cũng như các mô bên dưới như cơ và gân. Các trường hợp co kéo hạn chế có thể được khắc phục bằng tập tầm vận động (range of motion) tích cực và bất động bằng nẹp. Tuy nhiên, các trường hợp co kéo nặng hơn sẽ cần giải phóng co kéo và ghép da hoặc che phủ bằng vạt da sau đó. Ngay cả sau khi giải phóng co kéo, bệnh nhân phải nhận thức được rằng cần tập tầm vận động tích cực trong thời gian dài cũng như sử dụng nẹp để phòng ngừa tái phát co kéo."
+            "text": "Ít co rút hơn ghép da mỏng do có nhiều trung bì hơn). Co kéo (contractures) xảy ra khi sự co rút diễn ra trên một khớp di động và dẫn đến suy giảm chức năng; đây là di chứng bất lợi của quá trình co rút tự nhiên và thường đòi hỏi phải phẫu thuật chỉnh sửa. Co kéo có thể liên quan đến da cũng như các mô bên dưới như cơ và gân. Các trường hợp co kéo hạn chế có thể được khắc phục bằng tập tầm vận động (range of motion) tích cực và bất động bằng nẹp. Tuy nhiên, các trường hợp co kéo nặng hơn sẽ cần giải phóng co kéo và ghép da hoặc che phủ bằng vạt da sau đó. Ngay cả sau khi giải phóng co kéo, bệnh nhân phải nhận thức được rằng cần tập tầm vận động tích cực trong thời gian dài cũng như sử dụng nẹp để phòng ngừa tái phát co kéo."
           },
           {
             "type": "paragraph",
@@ -13928,7 +13684,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "cũng khả thi đối với các vùng rộng hơn như mặt và cổ. Điều quan trọng là phải đánh giá đầy đủ các vị trí cho da hiện có tại phòng khám ngoại trú trước khi phẫu thuật, để phẫu thuật viên nắm được nguồn mô khả dụng và bệnh nhân biết mảnh ghép da sẽ được lấy từ đâu. Tôi thường hỏi ý kiến bệnh nhân về việc lựa chọn vị trí cho nếu có nhiều phương án. Cũng cần phân bổ hợp lý các vị trí cho dựa trên nhu cầu của các thủ thuật tiềm năng khác. Ví dụ, chúng tôi sẽ để dành da đầu nếu dự kiến cần ghép cho các vùng rộng trên mặt."
+            "text": "Cũng khả thi đối với các vùng rộng hơn như mặt và cổ. Điều quan trọng là phải đánh giá đầy đủ các vị trí cho da hiện có tại phòng khám ngoại trú trước khi phẫu thuật, để phẫu thuật viên nắm được nguồn mô khả dụng và bệnh nhân biết mảnh ghép da sẽ được lấy từ đâu. Tôi thường hỏi ý kiến bệnh nhân về việc lựa chọn vị trí cho nếu có nhiều phương án. Cũng cần phân bổ hợp lý các vị trí cho dựa trên nhu cầu của các thủ thuật tiềm năng khác. Ví dụ, chúng tôi sẽ để dành da đầu nếu dự kiến cần ghép cho các vùng rộng trên mặt."
           },
           {
             "type": "paragraph",
@@ -13948,7 +13704,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "sử dụng tạo hình YV (YV plasty) vì kỹ thuật này chỉ đòi hỏi bóc tách dưới vạt da (flap) tối thiểu để đạt được mức độ đẩy trượt mong muốn. Các vạt khác Vạt trục mạch (axial flap), vạt cân (fascial flap) và vạt cơ (muscle flap) (cả dạng có cuống và tự do) đều có thể được sử dụng để đóng vết thương. Các vạt cân như vạt cẳng tay quay (radial forearm flap) rất hữu ích trong việc tạo lớp che phủ mỏng, mềm dẻo sau khi giải phóng co kéo hoặc để lót các cấu trúc vùng mặt như mũi. Vạt cơ đặc biệt hữu ích cho những vùng có biến dạng đường nét đáng kể cần mô mềm dày. Vạt cơ cũng hữu ích trong tái tạo vú (như mô tả dưới đây) và để che phủ các khớp bị lộ mạn tính."
+            "text": "Sử dụng tạo hình YV (YV plasty) vì kỹ thuật này chỉ đòi hỏi bóc tách dưới vạt da (flap) tối thiểu để đạt được mức độ đẩy trượt mong muốn. Các vạt khác Vạt trục mạch (axial flap), vạt cân (fascial flap) và vạt cơ (muscle flap) (cả dạng có cuống và tự do) đều có thể được sử dụng để đóng vết thương. Các vạt cân như vạt cẳng tay quay (radial forearm flap) rất hữu ích trong việc tạo lớp che phủ mỏng, mềm dẻo sau khi giải phóng co kéo hoặc để lót các cấu trúc vùng mặt như mũi. Vạt cơ đặc biệt hữu ích cho những vùng có biến dạng đường nét đáng kể cần mô mềm dày. Vạt cơ cũng hữu ích trong tái tạo vú (như mô tả dưới đây) và để che phủ các khớp bị lộ mạn tính."
           },
           {
             "type": "paragraph",
@@ -13968,11 +13724,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Khuyết hổng vùng mặt Phẫu thuật bỏng cấp tính và tái tạo vùng mặt có lẽ là khía cạnh thách thức nhất trong chăm sóc bỏng. Kết quả của bỏng mặt gắn liền mật thiết với ngoại hình và lòng tự trọng Hình 22. (A) Phụ nữ trẻ bị rụng tóc do bỏng, (B) được điều trị bằng hai túi giãn mô. Sau khi tháo túi giãn mô, vùng da đầu mang tóc được đẩy trượt ra sau và sang bên để thu hẹp diện tích rụng tóc (C), giúp tóc có thể che phủ hoàn toàn vết sẹo."
-          },
-          {
-            "type": "paragraph",
-            "text": "và đồng thời có thể là vấn đề khó khắc phục hoàn toàn nhất. Các biến dạng thường gặp nhất do bỏng mặt được mô tả dưới đây cùng với những phương pháp xử trí phổ biến và hiệu quả nhất."
+            "text": "Khuyết hổng vùng mặt Phẫu thuật bỏng cấp tính và tái tạo vùng mặt có lẽ là khía cạnh thách thức nhất trong chăm sóc bỏng. Kết quả của bỏng mặt gắn liền mật thiết với ngoại hình và lòng tự trọng Hình 22. (A) Phụ nữ trẻ bị rụng tóc do bỏng, (B) được điều trị bằng hai túi giãn mô. Sau khi tháo túi giãn mô, vùng da đầu mang tóc được đẩy trượt ra sau và sang bên để thu hẹp diện tích rụng tóc (C), giúp tóc có thể che phủ hoàn toàn vết sẹo và đồng thời có thể là vấn đề khó khắc phục hoàn toàn nhất. Các biến dạng thường gặp nhất do bỏng mặt được mô tả dưới đây cùng với những phương pháp xử trí phổ biến và hiệu quả nhất."
           }
         ]
       },
@@ -14027,15 +13779,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "vùng xương chũm hoặc thiếu độ nhô của tai, có thể tách chỗ dính và đặt mảnh ghép da toàn phần (full thickness skin graft) để nâng vành tai và đạt được góc tối ưu so với da đầu. Cần có gạc chèn ép (bolster) để cố định mảnh ghép và chúng tôi thường cho bệnh nhân đeo một khối silicon thiết kế riêng phủ lên mảnh ghép trong vài tháng nhằm ngăn tai bị mất độ nhô đã tạo được khi phẫu thuật. Các trường hợp biến dạng tai rộng có thể thách thức hơn. Có thể sử dụng mảnh ghép sụn để tái tạo gờ luân (helix), nhưng thường thiếu mô mềm che phủ đầy đủ do vùng da lân cận, bao gồm cả vùng thái dương đỉnh, cũng có thể bị sẹo. Việc sử dụng sụn tự thân hoặc vật liệu cấy ghép Medpor để tái tạo toàn bộ khung tai cũng có thể gặp khó khăn và không khả thi vì lý do tương tự, tức là thiếu mô mềm che phủ đầy đủ. Do đó, trong các trường hợp biến dạng tai rộng, cần cân nhắc sử dụng tai giả bán phần hoặc toàn phần."
+            "text": "Vùng xương chũm hoặc thiếu độ nhô của tai, có thể tách chỗ dính và đặt mảnh ghép da toàn phần (full thickness skin graft) để nâng vành tai và đạt được góc tối ưu so với da đầu. Cần có gạc chèn ép (bolster) để cố định mảnh ghép và chúng tôi thường cho bệnh nhân đeo một khối silicon thiết kế riêng phủ lên mảnh ghép trong vài tháng nhằm ngăn tai bị mất độ nhô đã tạo được khi phẫu thuật. Các trường hợp biến dạng tai rộng có thể thách thức hơn. Có thể sử dụng mảnh ghép sụn để tái tạo gờ luân (helix), nhưng thường thiếu mô mềm che phủ đầy đủ do vùng da lân cận, bao gồm cả vùng thái dương đỉnh, cũng có thể bị sẹo. Việc sử dụng sụn tự thân hoặc vật liệu cấy ghép Medpor để tái tạo toàn bộ khung tai cũng có thể gặp khó khăn và không khả thi vì lý do tương tự, tức là thiếu mô mềm che phủ đầy đủ. Do đó, trong các trường hợp biến dạng tai rộng, cần cân nhắc sử dụng tai giả bán phần hoặc toàn phần."
           },
           {
             "type": "paragraph",
-            "text": "Các vùng mặt khác Các khuyết hổng ở má có thể đa dạng từ những mảng nhỏ sẹo phì đại (hypertrophic scar) đến những vùng sẹo lớn có thể bao trùm toàn bộ đơn vị thẩm mỹ vùng má. Hiếm khi một vùng đã ghép da thành công trên má phát triển sẹo phì đại, tuy nhiên có thể xuất hiện các vùng sẹo nhỏ tại nơi mảnh ghép bị mất hoặc tại ranh giới tiếp giáp với một mảnh ghép khác hay vùng không ghép da. Những vùng nhỏ này có thể được điều trị bằng cắt bỏ và khâu đóng thì đầu, nhưng các mảng sẹo phì đại lớn hơn sẽ đòi hỏi cắt bỏ và ghép da hoặc giãn mô (tissue expansion) vùng da lành lân cận. Trước khi cắt bỏ các vùng sẹo lớn, cần tư vấn cho bệnh nhân rằng có thể cần sử dụng băng ép áp lực (pressure garments)/mặt nạ ép mặt trong thời gian dài để giảm thiểu nguy cơ tái phát sẹo phì đại. Spence đưa ra một cách tiếp cận hữu ích để tái tạo toàn bộ khuôn mặt, bao gồm cả vùng má. Ông đã đạt được nhiều thành công khi sử dụng túi giãn mô (tissue expanders) ở vùng vai/ xương bả vai và dùng phần mô này để tái tạo bề mặt các vùng rộng lớn trên khuôn mặt."
-          },
-          {
-            "type": "paragraph",
-            "text": "và gây biến dạng nặng nề. Phẫu thuật tái tạo cổ gồm hai thành phần riêng biệt: giải phóng sẹo và đóng vết thương. Giải phóng sẹo đầy đủ là yếu tố thiết yếu để ngăn ngừa co kéo tái phát. Để tạo điều kiện giải phóng hoàn toàn, bệnh nhân được đặt trên bàn mổ ở tư thế ưỡn cổ quá mức, thường bằng cách kê một cuộn khăn hoặc khối xốp dưới lưng. Chúng tôi tạo một miếng chêm xốp giúp đặt cổ ở tư thế ưỡn quá mức tối ưu, sau đó đặt miếng chêm này lên giường bệnh nhân sau mổ để đảm bảo duy trì tư thế ưỡn quá mức mong muốn trong tuần đầu tiên sau phẫu thuật. Giải phóng hoàn toàn đòi hỏi phải cắt tách mô sẹo, có thể xuyên qua lớp cơ bám da cổ (platysma). Trong những trường hợp cơ bám da cổ không bị tổn thương, chúng tôi vẫn cắt tách để phá vỡ các kết nối giữa cổ và mặt (cơ bám da cổ liên tục lên vùng mặt tạo thành hệ thống cân cơ nông (SMAS)). Khi đã giải phóng hoàn toàn, cần lựa chọn mô thích hợp để đóng vết thương. Nhiều phương pháp xử trí co kéo vùng cổ đã được mô tả, bao gồm sử dụng mảnh ghép, các chất thay thế da (skin substitutes) và chuyển mô tự do. Lựa chọn ưu tiên của chúng tôi là sử dụng chất thay thế da Integra (Integra LifeSciences, Plainsboro, NJ) kết hợp với mảnh ghép da xẻ đôi dày (thick split thickness graft) (nếu có vùng lấy da khả dụng). Kỹ thuật này đòi hỏi phẫu thuật hai thì: thì đầu để đặt Integra, sau đó đưa bệnh nhân trở lại phòng mổ sau 2–3 tuần để ghép da tự thân khi Integra đã được tái tạo mạch máu đầy đủ. Đã có nhiều công trình trong y văn ủng hộ việc sử dụng chuyển mô tự do để giảm thiểu tái phát co kéo. Tuy nhiên, các vạt này thường cồng kềnh và thay vì phục hồi đường nét tự nhiên của cổ, chúng lại làm mờ góc cổ cằm (cervical mental angle). Ở những bệnh nhân có co kéo vùng cổ nặng kèm theo co kéo môi dưới, chúng tôi sẽ xử trí co kéo cổ trước, và sau khi lành mới tiến hành tái tạo môi. Do sẹo vùng cổ thường liên tục với sẹo môi, việc điều trị vùng cổ thường sẽ làm thay đổi (thậm chí giảm nhẹ) mức độ can thiệp cần thiết cho môi."
+            "text": "Các vùng mặt khác Các khuyết hổng ở má có thể đa dạng từ những mảng nhỏ sẹo phì đại (hypertrophic scar) đến những vùng sẹo lớn có thể bao trùm toàn bộ đơn vị thẩm mỹ vùng má. Hiếm khi một vùng đã ghép da thành công trên má phát triển sẹo phì đại, tuy nhiên có thể xuất hiện các vùng sẹo nhỏ tại nơi mảnh ghép bị mất hoặc tại ranh giới tiếp giáp với một mảnh ghép khác hay vùng không ghép da. Những vùng nhỏ này có thể được điều trị bằng cắt bỏ và khâu đóng thì đầu, nhưng các mảng sẹo phì đại lớn hơn sẽ đòi hỏi cắt bỏ và ghép da hoặc giãn mô (tissue expansion) vùng da lành lân cận. Trước khi cắt bỏ các vùng sẹo lớn, cần tư vấn cho bệnh nhân rằng có thể cần sử dụng băng ép áp lực (pressure garments)/mặt nạ ép mặt trong thời gian dài để giảm thiểu nguy cơ tái phát sẹo phì đại. Spence đưa ra một cách tiếp cận hữu ích để tái tạo toàn bộ khuôn mặt, bao gồm cả vùng má. Ông đã đạt được nhiều thành công khi sử dụng túi giãn mô (tissue expanders) ở vùng vai/ xương bả vai và dùng phần mô này để tái tạo bề mặt các vùng rộng lớn trên khuôn mặt và gây biến dạng nặng nề. Phẫu thuật tái tạo cổ gồm hai thành phần riêng biệt: giải phóng sẹo và đóng vết thương. Giải phóng sẹo đầy đủ là yếu tố thiết yếu để ngăn ngừa co kéo tái phát. Để tạo điều kiện giải phóng hoàn toàn, bệnh nhân được đặt trên bàn mổ ở tư thế ưỡn cổ quá mức, thường bằng cách kê một cuộn khăn hoặc khối xốp dưới lưng. Chúng tôi tạo một miếng chêm xốp giúp đặt cổ ở tư thế ưỡn quá mức tối ưu, sau đó đặt miếng chêm này lên giường bệnh nhân sau mổ để đảm bảo duy trì tư thế ưỡn quá mức mong muốn trong tuần đầu tiên sau phẫu thuật. Giải phóng hoàn toàn đòi hỏi phải cắt tách mô sẹo, có thể xuyên qua lớp cơ bám da cổ (platysma). Trong những trường hợp cơ bám da cổ không bị tổn thương, chúng tôi vẫn cắt tách để phá vỡ các kết nối giữa cổ và mặt (cơ bám da cổ liên tục lên vùng mặt tạo thành hệ thống cân cơ nông (SMAS)). Khi đã giải phóng hoàn toàn, cần lựa chọn mô thích hợp để đóng vết thương. Nhiều phương pháp xử trí co kéo vùng cổ đã được mô tả, bao gồm sử dụng mảnh ghép, các chất thay thế da (skin substitutes) và chuyển mô tự do. Lựa chọn ưu tiên của chúng tôi là sử dụng chất thay thế da Integra (Integra LifeSciences, Plainsboro, NJ) kết hợp với mảnh ghép da xẻ đôi dày (thick split thickness graft) (nếu có vùng lấy da khả dụng). Kỹ thuật này đòi hỏi phẫu thuật hai thì: thì đầu để đặt Integra, sau đó đưa bệnh nhân trở lại phòng mổ sau 2–3 tuần để ghép da tự thân khi Integra đã được tái tạo mạch máu đầy đủ. Đã có nhiều công trình trong y văn ủng hộ việc sử dụng chuyển mô tự do để giảm thiểu tái phát co kéo. Tuy nhiên, các vạt này thường cồng kềnh và thay vì phục hồi đường nét tự nhiên của cổ, chúng lại làm mờ góc cổ cằm (cervical mental angle). Ở những bệnh nhân có co kéo vùng cổ nặng kèm theo co kéo môi dưới, chúng tôi sẽ xử trí co kéo cổ trước, và sau khi lành mới tiến hành tái tạo môi. Do sẹo vùng cổ thường liên tục với sẹo môi, việc điều trị vùng cổ thường sẽ làm thay đổi (thậm chí giảm nhẹ) mức độ can thiệp cần thiết cho môi."
           },
           {
             "type": "paragraph",
@@ -14071,7 +13819,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "chấn thương chi trên và có thể gây suy giảm chức năng đáng kể. Cốt hóa lạc chỗ (HO) hình thành do sự tạo xương lá bất thường quanh khớp khuỷu và có liên quan đến thời gian kéo dài trước khi che phủ vết thương vùng khuỷu. Nhiều tác nhân dược lý đã được sử dụng để điều trị HO nhưng cho kết quả không đồng nhất. Phẫu thuật chỉnh sửa thường là cần thiết và có thể đòi hỏi bóc tách rộng khớp khuỷu, bao gồm giải phóng ống trụ (cubital tunnel release)."
+            "text": "Chấn thương chi trên và có thể gây suy giảm chức năng đáng kể. Cốt hóa lạc chỗ (HO) hình thành do sự tạo xương lá bất thường quanh khớp khuỷu và có liên quan đến thời gian kéo dài trước khi che phủ vết thương vùng khuỷu. Nhiều tác nhân dược lý đã được sử dụng để điều trị HO nhưng cho kết quả không đồng nhất. Phẫu thuật chỉnh sửa thường là cần thiết và có thể đòi hỏi bóc tách rộng khớp khuỷu, bao gồm giải phóng ống trụ (cubital tunnel release)."
           },
           {
             "type": "paragraph",
@@ -14300,7 +14048,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "ly thượng bì bọng nước và Các bác sĩ phẫu thuật tạo hình thường gặp nhiều bệnh lý da khác ngoài các bệnh lý ung thư và chấn thương mà cần chăm sóc vết thương phức tạp và trên diện rộng. Các nhân viên y tế khác thường sẽ chẩn đoán những bệnh này, và bác sĩ phẫu thuật tạo hình được hội chẩn để giải quyết các vấn đề chăm sóc vết thương tiếp theo. Kiến thức về các rối loạn bong vảy (exfoliative disorders) rất hữu ích vì chúng thường được điều trị cùng với các tổn thương do nhiệt hoặc là một phần của phương pháp tiếp cận đa chuyên khoa trong chăm sóc vết thương. Mặc dù chương này không bao quát toàn bộ các rối loạn bong vảy da liễu, nó sẽ thảo luận về một số bệnh lý chọn lọc mà các bác sĩ phẫu thuật tạo hình có nhiều khả năng gặp phải, với trọng tâm là các phương pháp điều trị ngoại khoa."
+            "text": "Ly thượng bì bọng nước và Các bác sĩ phẫu thuật tạo hình thường gặp nhiều bệnh lý da khác ngoài các bệnh lý ung thư và chấn thương mà cần chăm sóc vết thương phức tạp và trên diện rộng. Các nhân viên y tế khác thường sẽ chẩn đoán những bệnh này, và bác sĩ phẫu thuật tạo hình được hội chẩn để giải quyết các vấn đề chăm sóc vết thương tiếp theo. Kiến thức về các rối loạn bong vảy (exfoliative disorders) rất hữu ích vì chúng thường được điều trị cùng với các tổn thương do nhiệt hoặc là một phần của phương pháp tiếp cận đa chuyên khoa trong chăm sóc vết thương. Mặc dù chương này không bao quát toàn bộ các rối loạn bong vảy da liễu, nó sẽ thảo luận về một số bệnh lý chọn lọc mà các bác sĩ phẫu thuật tạo hình có nhiều khả năng gặp phải, với trọng tâm là các phương pháp điều trị ngoại khoa."
           },
           {
             "type": "paragraph",
@@ -14372,7 +14120,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "ở giai đoạn này và bao gồm tình trạng nổi bọng nước, lột mảng và vết trợt (erosion) trên bề mặt niêm mạc (Hình 23.4). Môi và hầu họng thường bị tổn thương nhất, tiếp theo là kết mạc, niêm mạc sinh dục và niêm mạc hậu môn trực tràng. Tình trạng bong tróc niêm mạc cũng có thể ảnh hưởng đến thực quản, phần còn lại của đường tiêu hóa (gastrointestinal tract) và bề mặt khí phế quản."
+            "text": "Ở giai đoạn này và bao gồm tình trạng nổi bọng nước, lột mảng và vết trợt (erosion) trên bề mặt niêm mạc (Hình 23.4). Môi và hầu họng thường bị tổn thương nhất, tiếp theo là kết mạc, niêm mạc sinh dục và niêm mạc hậu môn trực tràng. Tình trạng bong tróc niêm mạc cũng có thể ảnh hưởng đến thực quản, phần còn lại của đường tiêu hóa (gastrointestinal tract) và bề mặt khí phế quản."
           },
           {
             "type": "paragraph",
@@ -14407,7 +14155,7 @@ window.BOOK_CHAPTERS = [
         "blocks": [
           {
             "type": "paragraph",
-            "text": "bệnh nhân mắc hội chứng bỏng da do tụ cầu. Hội chứng bỏng da do tụ cầu thường xảy ra ở trẻ em, không bao giờ có tổn thương hình bia bắn và ít khi có tổn thương vùng hầu họng. Sinh thiết giúp dễ dàng phân biệt sự tách lớp trong thượng bì tại lớp hạt ở hội chứng bỏng da do tụ cầu với sự tách lớp trung bì–thượng bì ở TEN."
+            "text": "Bệnh nhân mắc hội chứng bỏng da do tụ cầu. Hội chứng bỏng da do tụ cầu thường xảy ra ở trẻ em, không bao giờ có tổn thương hình bia bắn và ít khi có tổn thương vùng hầu họng. Sinh thiết giúp dễ dàng phân biệt sự tách lớp trong thượng bì tại lớp hạt ở hội chứng bỏng da do tụ cầu với sự tách lớp trung bì–thượng bì ở TEN."
           },
           {
             "type": "paragraph",
@@ -14577,7 +14325,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "phân nhóm nào gây ra đều có thể biến chứng nhiễm trùng, nhiễm khuẩn huyết và tử vong. Các thể nặng của ly thượng bì bọng nước làm tăng nguy cơ tử vong trong giai đoạn nhũ nhi. Bệnh nhân ly thượng bì bọng nước thể nối có nguy cơ cao nhất trong giai đoạn nhũ nhi, với tỷ lệ tử vong ước tính 87% trong năm đầu đời, và đã được chăm sóc tại các đơn vị bỏng do diện tích bề mặt cơ thể bị tổn thương lớn."
+            "text": "Phân nhóm nào gây ra đều có thể biến chứng nhiễm trùng, nhiễm khuẩn huyết và tử vong. Các thể nặng của ly thượng bì bọng nước làm tăng nguy cơ tử vong trong giai đoạn nhũ nhi. Bệnh nhân ly thượng bì bọng nước thể nối có nguy cơ cao nhất trong giai đoạn nhũ nhi, với tỷ lệ tử vong ước tính 87% trong năm đầu đời, và đã được chăm sóc tại các đơn vị bỏng do diện tích bề mặt cơ thể bị tổn thương lớn."
           },
           {
             "type": "paragraph",
@@ -14585,7 +14333,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "co kéo và biến dạng (Hình 23.8). Đây là thời điểm các bác sĩ phẫu thuật tạo hình thường tham gia để giúp duy trì hoặc cải thiện chức năng bàn tay và bàn chân, đặc biệt là các ngón tay và ngón chân. Sẹo ở miệng và thực quản do chấn thương nhẹ trong sinh hoạt hằng ngày cũng dẫn đến khó ăn và khó nuốt do co kéo và các vòng thắt hẹp. Suy dinh dưỡng nặng thường xảy ra do không thể ăn thức ăn đặc (Hình Quá trình lành thương tất nhiên bị chậm lại, và các vùng vết thương hở lâu ngày có thể bị vi khuẩn cư trú và nhiễm trùng thứ phát."
+            "text": "Co kéo và biến dạng (Hình 23.8). Đây là thời điểm các bác sĩ phẫu thuật tạo hình thường tham gia để giúp duy trì hoặc cải thiện chức năng bàn tay và bàn chân, đặc biệt là các ngón tay và ngón chân. Sẹo ở miệng và thực quản do chấn thương nhẹ trong sinh hoạt hằng ngày cũng dẫn đến khó ăn và khó nuốt do co kéo và các vòng thắt hẹp. Suy dinh dưỡng nặng thường xảy ra do không thể ăn thức ăn đặc (Hình Quá trình lành thương tất nhiên bị chậm lại, và các vùng vết thương hở lâu ngày có thể bị vi khuẩn cư trú và nhiễm trùng thứ phát."
           },
           {
             "type": "paragraph",
@@ -14620,7 +14368,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "glycoprotein laminin 332. Bệnh nhân mắc các thể gây tử vong của ly thượng bì bọng nước thể nối có tổn thương đặc trưng quanh miệng, mắt và lỗ mũi, thường kèm theo mô hạt phì đại đáng kể."
+            "text": "Glycoprotein laminin 332. Bệnh nhân mắc các thể gây tử vong của ly thượng bì bọng nước thể nối có tổn thương đặc trưng quanh miệng, mắt và lỗ mũi, thường kèm theo mô hạt phì đại đáng kể."
           },
           {
             "type": "paragraph",
@@ -14644,7 +14392,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "bệnh ly thượng bì bọng nước thể loạn dưỡng di truyền lặn nặng sống sót đến thời thơ ấu có nguy cơ đáng kể phát triển ung thư biểu mô tế bào vảy tiến triển nhanh tại các vùng trợt loét mạn tính (Hình 23.13)."
+            "text": "Bệnh ly thượng bì bọng nước thể loạn dưỡng di truyền lặn nặng sống sót đến thời thơ ấu có nguy cơ đáng kể phát triển ung thư biểu mô tế bào vảy tiến triển nhanh tại các vùng trợt loét mạn tính (Hình 23.13)."
           },
           {
             "type": "paragraph",

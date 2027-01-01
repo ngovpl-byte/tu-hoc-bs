@@ -11,7 +11,7 @@ window.BOOK_CHAPTERS = [
         "blocks": [
           {
             "type": "paragraph",
-            "text": "vii Khi TS. BS. Rubina Alves trao đổi với tôi về ý tưởng thực hiện một cuốn sách mới, ban đầu tôi có chút hoài nghi về sự cần thiết của nó; tuy nhiên, sau khi nghe những đề xuất và lập luận của cô ấy, tôi nhận ra thực sự cần có một cuốn sách như vậy. Hiện chưa có sổ tay thực hành nào về các kỹ thuật chuyên sâu về tóc, vì thế cuốn sách này ra đời với mục đích hỗ trợ quý đồng nghiệp trong thực hành hằng ngày khi tiếp cận những bệnh nhân mắc các bệnh lý tóc. Chúng tôi đã cố gắng xây dựng tài liệu rõ ràng, súc tích và giữ cho các kỹ thuật đơn giản nhất có thể để đạt tính thực tiễn cao nhất."
+            "text": "Vii Khi TS. BS. Rubina Alves trao đổi với tôi về ý tưởng thực hiện một cuốn sách mới, ban đầu tôi có chút hoài nghi về sự cần thiết của nó; tuy nhiên, sau khi nghe những đề xuất và lập luận của cô ấy, tôi nhận ra thực sự cần có một cuốn sách như vậy. Hiện chưa có sổ tay thực hành nào về các kỹ thuật chuyên sâu về tóc, vì thế cuốn sách này ra đời với mục đích hỗ trợ quý đồng nghiệp trong thực hành hằng ngày khi tiếp cận những bệnh nhân mắc các bệnh lý tóc. Chúng tôi đã cố gắng xây dựng tài liệu rõ ràng, súc tích và giữ cho các kỹ thuật đơn giản nhất có thể để đạt tính thực tiễn cao nhất."
           },
           {
             "type": "paragraph",
@@ -676,7 +676,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "and solutions. Clin Cosmet Investig Dermatol. 2019:12 691–698."
+            "text": "And solutions. Clin Cosmet Investig Dermatol. 2019:12 691–698."
           },
           {
             "type": "paragraph",
@@ -1717,7 +1717,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "hair and scalp diseases. Dermatol Clin 2013;31: 695–708, x."
+            "text": "Hair and scalp diseases. Dermatol Clin 2013;31: 695–708, x."
           }
         ]
       },
@@ -1758,7 +1758,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "sợi tóc thấy trong viêm nang lông gây trụi tóc (folliculitis decalvans). Một đặc điểm thú vị đặc trưng của LPP là vảy có thể ôm lấy nang tóc tạo thành các cấu trúc hình ống, được gọi là bao chân tóc (hair casts)."
+            "text": "Sợi tóc thấy trong viêm nang lông gây trụi tóc (folliculitis decalvans). Một đặc điểm thú vị đặc trưng của LPP là vảy có thể ôm lấy nang tóc tạo thành các cấu trúc hình ống, được gọi là bao chân tóc (hair casts)."
           },
           {
             "type": "paragraph",
@@ -2091,7 +2091,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "jaad.2019.12.023. Online ahead of print."
+            "text": "Jaad.2019.12.023. Online ahead of print."
           }
         ]
       },
@@ -2136,7 +2136,7 @@ window.BOOK_CHAPTERS = [
         "blocks": [
           {
             "type": "paragraph",
-            "text": "trong rụng tóc nội tiết tố nam (androgenetic alopecia, AGA), mức độ giảm tỷ lệ tóc trưởng thành:tóc tơ (terminal:vellus ratio) — tỷ lệ tóc trưởng thành:tóc tơ 2,5:1 có thể gợi ý hướng xử trí khác trong AGA so với tỷ lệ 0,7:1)"
+            "text": "Trong rụng tóc nội tiết tố nam (androgenetic alopecia, AGA), mức độ giảm tỷ lệ tóc trưởng thành:tóc tơ (terminal:vellus ratio) — tỷ lệ tóc trưởng thành:tóc tơ 2,5:1 có thể gợi ý hướng xử trí khác trong AGA so với tỷ lệ 0,7:1)"
           },
           {
             "type": "image",
@@ -2341,7 +2341,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "trong rụng tóc có sẹo nguyên phát dựa trên việc collagen người có khả năng truyền ánh sáng theo một mặt phẳng nhất định (lưỡng chiết birefringence)."
+            "text": "Trong rụng tóc có sẹo nguyên phát dựa trên việc collagen người có khả năng truyền ánh sáng theo một mặt phẳng nhất định (lưỡng chiết birefringence)."
           },
           {
             "type": "paragraph",
@@ -2409,7 +2409,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "use in the diagnosis of alopecia. Adv Dermatol. 1994;9:127–157; discussion 158."
+            "text": "Use in the diagnosis of alopecia. Adv Dermatol. 1994;9:127–157; discussion 158."
           },
           {
             "type": "paragraph",
@@ -2963,7 +2963,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "độ sâu tổn thương da, vốn liên quan đến số lượt đi máy quá mức, mật độ (số lượng tổn thương nhiệt vi điểm trên một đơn vị diện tích), độ rộng xung (pulse duration) và mật độ năng lượng (fluence) được sử dụng."
+            "text": "Độ sâu tổn thương da, vốn liên quan đến số lượt đi máy quá mức, mật độ (số lượng tổn thương nhiệt vi điểm trên một đơn vị diện tích), độ rộng xung (pulse duration) và mật độ năng lượng (fluence) được sử dụng."
           },
           {
             "type": "paragraph",
@@ -3084,7 +3084,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "review. Lasers Med Sci. 2016 Feb 31(2):363–371."
+            "text": "Review. Lasers Med Sci. 2016 Feb 31(2):363–371."
           },
           {
             "type": "paragraph",
@@ -3120,11 +3120,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "through upregulating Wnt 10b and beta-catenin expression in C57BL/6 mice. Int J Clin Exp Med. Laser và các công nghệ mới trong bệnh lý tóc tional CO2 laser therapy and hair growth factors. Lasers Med Sci. 2017;32:1711–1718."
+            "text": "Through upregulating Wnt 10b and beta-catenin expression in C57BL/6 mice. Int J Clin Exp Med. Laser và các công nghệ mới trong bệnh lý tóc tional CO2 laser therapy and hair growth factors. Lasers Med Sci. 2017;32:1711–1718."
           },
           {
             "type": "paragraph",
-            "text": "loss. Expert Opin Drug Deliv. 2020 Mar 17(3):287–295."
+            "text": "Loss. Expert Opin Drug Deliv. 2020 Mar 17(3):287–295."
           },
           {
             "type": "paragraph",
@@ -3304,20 +3304,20 @@ window.BOOK_CHAPTERS = [
             "text": "Kỹ thuật trong Đánh giá và Xử trí các Bệnh lý Tóc a. Cầm con lăn kim nhẹ nhàng như cầm bút."
           },
           {
-            "type": "paragraph",
-            "text": "b. Rẽ ngôi tóc bằng đầu sau của thiết bị lăn kim."
+            "type": "bullet",
+            "text": "Rẽ ngôi tóc bằng đầu sau của thiết bị lăn kim."
           },
           {
-            "type": "paragraph",
-            "text": "c. Đặt các ngón tay tạo thành hình chữ “v” để giữ phần tóc đã rẽ ngôi cố định."
+            "type": "bullet",
+            "text": "Đặt các ngón tay tạo thành hình chữ “v” để giữ phần tóc đã rẽ ngôi cố định."
           },
           {
-            "type": "paragraph",
-            "text": "d. Lăn thiết bị 15–20 lần trên da đầu theo chiều dọc như minh họa."
+            "type": "bullet",
+            "text": "Lăn thiết bị 15–20 lần trên da đầu theo chiều dọc như minh họa."
           },
           {
-            "type": "paragraph",
-            "text": "e. Lăn thiết bị 15–20 lần trên da đầu theo chiều ngang như minh họa."
+            "type": "bullet",
+            "text": "Lăn thiết bị 15–20 lần trên da đầu theo chiều ngang như minh họa."
           },
           {
             "type": "paragraph",
@@ -3418,7 +3418,7 @@ window.BOOK_CHAPTERS = [
         "blocks": [
           {
             "type": "paragraph",
-            "text": "thiện cao hơn và có ý nghĩa thống kê ở cả số lượng tóc (P = 0,01) và độ dày sợi tóc (P = 0,02)."
+            "text": "Thiện cao hơn và có ý nghĩa thống kê ở cả số lượng tóc (P = 0,01) và độ dày sợi tóc (P = 0,02)."
           },
           {
             "type": "paragraph",
@@ -3438,7 +3438,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "oxidil topical solution for the treatment of Chinese male androgenetic alopecia. J Cosmet Laser Ther. Vi kim 11A Các điều trị đường uống mới nổi: Thuốc ức chế JAK đường uống điều trị rụng tóc từng mảng Jared Marc John và Rodney Sinclair Giới thiệu Rụng tóc từng mảng (alopecia areata, AA) là một bệnh tự miễn (autoimmune disease) mạn tính gây rụng tóc, có thể dẫn đến biến dạng ngoại hình đáng kể và tác động bất lợi đến sức khỏe tinh thần của người bệnh, đôi khi không phụ thuộc vào mức độ nặng khách quan. Do đó, điều trị kịp thời đóng vai trò thiết yếu trong việc ngăn chặn tiến triển bệnh và đảo ngược tình trạng rụng tóc. Hiện tại chưa có phương pháp điều trị nào mang lại đáp ứng ổn định, lâu dài hoặc lui bệnh vĩnh viễn, và chưa có thuốc nào được Cục Quản lý Thực phẩm và Dược phẩm Hoa Kỳ (Food and Drug Administration, FDA) phê duyệt. Các chiến lược xử trí (management strategies) hiện hành thường chưa đạt kết quả mong muốn, cho thấy hiệu quả thay đổi và có thể gây ra tác dụng phụ (side effects) đáng kể. Cơ chế bệnh sinh của AA Hai thập kỷ nghiên cứu thực nghiệm sử dụng các mô hình động vật mắc AA và các nghiên cứu liên kết toàn bộ bộ gen (genome-wide association studies) ở cả chuột và người đã làm sáng tỏ các cơ chế then chốt trong cơ chế bệnh sinh (pathogenesis) của AA. Sự phá vỡ đặc quyền miễn dịch (immune privilege) tại các nang lông (hair follicles) giai đoạn anagen dẫn đến sự tấn công của các tế bào T (T cells) CD8+ mang thụ thể NK D (NKG2D)+, gây ngừng tăng trưởng chu kỳ sợi tóc (hair cycle) (Hình 11A.1)."
+            "text": "Oxidil topical solution for the treatment of Chinese male androgenetic alopecia. J Cosmet Laser Ther. Vi kim 11A Các điều trị đường uống mới nổi: Thuốc ức chế JAK đường uống điều trị rụng tóc từng mảng Jared Marc John và Rodney Sinclair Giới thiệu Rụng tóc từng mảng (alopecia areata, AA) là một bệnh tự miễn (autoimmune disease) mạn tính gây rụng tóc, có thể dẫn đến biến dạng ngoại hình đáng kể và tác động bất lợi đến sức khỏe tinh thần của người bệnh, đôi khi không phụ thuộc vào mức độ nặng khách quan. Do đó, điều trị kịp thời đóng vai trò thiết yếu trong việc ngăn chặn tiến triển bệnh và đảo ngược tình trạng rụng tóc. Hiện tại chưa có phương pháp điều trị nào mang lại đáp ứng ổn định, lâu dài hoặc lui bệnh vĩnh viễn, và chưa có thuốc nào được Cục Quản lý Thực phẩm và Dược phẩm Hoa Kỳ (Food and Drug Administration, FDA) phê duyệt. Các chiến lược xử trí (management strategies) hiện hành thường chưa đạt kết quả mong muốn, cho thấy hiệu quả thay đổi và có thể gây ra tác dụng phụ (side effects) đáng kể. Cơ chế bệnh sinh của AA Hai thập kỷ nghiên cứu thực nghiệm sử dụng các mô hình động vật mắc AA và các nghiên cứu liên kết toàn bộ bộ gen (genome-wide association studies) ở cả chuột và người đã làm sáng tỏ các cơ chế then chốt trong cơ chế bệnh sinh (pathogenesis) của AA. Sự phá vỡ đặc quyền miễn dịch (immune privilege) tại các nang lông (hair follicles) giai đoạn anagen dẫn đến sự tấn công của các tế bào T (T cells) CD8+ mang thụ thể NK D (NKG2D)+, gây ngừng tăng trưởng chu kỳ sợi tóc (hair cycle) (Hình 11A.1)."
           },
           {
             "type": "paragraph",
@@ -3543,19 +3543,19 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "điều trị rụng tóc từng mảng ở thanh thiếu niên. Boletin medico del Hospital Infantil de Mexico."
+            "text": "Điều trị rụng tóc từng mảng ở thanh thiếu niên. Boletin medico del Hospital Infantil de Mexico."
           },
           {
             "type": "paragraph",
-            "text": "toàn thể và viêm khớp vảy nến, nhưng không cải thiện vảy nến mảng bằng tofacitinib ở phụ nữ trẻ."
+            "text": "Toàn thể và viêm khớp vảy nến, nhưng không cải thiện vảy nến mảng bằng tofacitinib ở phụ nữ trẻ."
           },
           {
             "type": "paragraph",
-            "text": "điều trị rụng tóc toàn thể bằng tofacitinib ở thanh thiếu niên và người lớn. J Cutan Med Surg một ca bệnh và tổng quan y văn ngắn. Dermatol Online J. 2017;23(7)."
+            "text": "Điều trị rụng tóc toàn thể bằng tofacitinib ở thanh thiếu niên và người lớn. J Cutan Med Surg một ca bệnh và tổng quan y văn ngắn. Dermatol Online J. 2017;23(7)."
           },
           {
             "type": "paragraph",
-            "text": "rụng tóc toàn thể bằng liệu pháp chống thấp khớp mới tofacitinib: Loạt ca bệnh. Rheumatol Ther."
+            "text": "Rụng tóc toàn thể bằng liệu pháp chống thấp khớp mới tofacitinib: Loạt ca bệnh. Rheumatol Ther."
           },
           {
             "type": "paragraph",
@@ -3984,7 +3984,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "đánh giá Số Điều trị bệnh nhân Hiệu quả phác đồ D.dịch NC (1–2 mức trên cải thiện"
+            "text": "Đánh giá Số Điều trị bệnh nhân Hiệu quả phác đồ D.dịch NC (1–2 mức trên cải thiện"
           },
           {
             "type": "bullet",
@@ -4142,11 +4142,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "after antihair loss mesotherapy. JEADV. 2018;(32):e164–e207."
+            "text": "After antihair loss mesotherapy. JEADV. 2018;(32):e164–e207."
           },
           {
             "type": "paragraph",
-            "text": "treatment of female pattern hair loss: photographic, morphometric and ultrustructural evaluation. J Eur Liệu pháp tiêm vi điểm cũng làm tăng biểu hiện các gen collagen và elastin trong ống nghiệm (in vitro). Chưa có nghiên cứu nào về tình trạng rụng tóc, tuy nhiên tác dụng này cũng có thể có lợi để hỗ trợ sự phát triển tốt hơn của tóc."
+            "text": "Treatment of female pattern hair loss: photographic, morphometric and ultrustructural evaluation. J Eur Liệu pháp tiêm vi điểm cũng làm tăng biểu hiện các gen collagen và elastin trong ống nghiệm (in vitro). Chưa có nghiên cứu nào về tình trạng rụng tóc, tuy nhiên tác dụng này cũng có thể có lợi để hỗ trợ sự phát triển tốt hơn của tóc."
           },
           {
             "type": "paragraph",
@@ -4227,7 +4227,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "thực hành lâm sàng của tác giả chính, ban đầu, hai đợt tiêm PRP hàng tháng được thực hiện để đánh giá xem bệnh nhân có đáp ứng hay không đáp ứng. Các phép đo thông số tóc định lượng (quantitative trichometric measurements) bằng máy Folliscope (Lead M, Seoul, Hàn Quốc) được sử dụng để đánh giá đáp ứng. Chúng tôi định nghĩa đáp ứng tích cực là sự gia tăng ít nhất 10 sợi/cm2, một con số được chọn dựa trên kinh nghiệm lâm sàng sâu rộng của tác giả chính trong điều trị rụng tóc (alopecia). Chúng tôi đang nỗ lực chuẩn hóa phác đồ điều trị PRP, tuy nhiên cần nhiều nghiên cứu hơn để xác định rõ hơn lịch trình điều trị tối ưu mang lại kết quả sự phát triển của tóc (hair growth) tốt nhất."
+            "text": "Thực hành lâm sàng của tác giả chính, ban đầu, hai đợt tiêm PRP hàng tháng được thực hiện để đánh giá xem bệnh nhân có đáp ứng hay không đáp ứng. Các phép đo thông số tóc định lượng (quantitative trichometric measurements) bằng máy Folliscope (Lead M, Seoul, Hàn Quốc) được sử dụng để đánh giá đáp ứng. Chúng tôi định nghĩa đáp ứng tích cực là sự gia tăng ít nhất 10 sợi/cm2, một con số được chọn dựa trên kinh nghiệm lâm sàng sâu rộng của tác giả chính trong điều trị rụng tóc (alopecia). Chúng tôi đang nỗ lực chuẩn hóa phác đồ điều trị PRP, tuy nhiên cần nhiều nghiên cứu hơn để xác định rõ hơn lịch trình điều trị tối ưu mang lại kết quả sự phát triển của tóc (hair growth) tốt nhất."
           },
           {
             "type": "paragraph",
@@ -4263,7 +4263,7 @@ window.BOOK_CHAPTERS = [
         "blocks": [
           {
             "type": "paragraph",
-            "text": "lưu ý rằng ở cả hai trường hợp liên quan đến các tác dụng có hại (adverse effects) nghiêm trọng hơn này, PRP không được tiêm vào da đầu mà tiêm vào vùng mặt, đặc biệt là vùng gian mày (glabellar region), và vùng cổ. Tuy nhiên, bác sĩ cần thận trọng tránh tạp chất trong PRP vì có thể gây cục máu đông và thiếu máu cục bộ (ischemia)."
+            "text": "Lưu ý rằng ở cả hai trường hợp liên quan đến các tác dụng có hại (adverse effects) nghiêm trọng hơn này, PRP không được tiêm vào da đầu mà tiêm vào vùng mặt, đặc biệt là vùng gian mày (glabellar region), và vùng cổ. Tuy nhiên, bác sĩ cần thận trọng tránh tạp chất trong PRP vì có thể gây cục máu đông và thiếu máu cục bộ (ischemia)."
           },
           {
             "type": "paragraph",
@@ -4635,7 +4635,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "hair extensions. BMJ Case Rep. 2020 Jan 26;13(1)."
+            "text": "Hair extensions. BMJ Case Rep. 2020 Jan 26;13(1)."
           },
           {
             "type": "paragraph",
@@ -4748,7 +4748,7 @@ window.BOOK_CHAPTERS = [
         "blocks": [
           {
             "type": "paragraph",
-            "text": "trạng sức khỏe tâm thần. Dù cần thêm nhiều nghiên cứu, tập thể dục có thể là một trong những phương pháp được cân nhắc để đối phó với nỗi đau khổ do bệnh gây ra. Hơn nữa, Eskeland et al. đã chứng minh lợi ích đáng kể của việc sử dụng thuốc chống trầm cảm ở bệnh nhân mắc AA kèm các rối loạn tâm thần (psychiatric disorders), và giới thiệu chúng như một công cụ tiềm năng cho các bác sĩ da liễu điều trị bệnh nhân AA có bệnh lý tâm thần đồng mắc. Họ giả thuyết rằng thuốc chống trầm cảm có thể mang lại lợi ích cho bệnh nhân AA có chẩn đoán tâm thần đồng mắc thông qua tác dụng kháng viêm."
+            "text": "Trạng sức khỏe tâm thần. Dù cần thêm nhiều nghiên cứu, tập thể dục có thể là một trong những phương pháp được cân nhắc để đối phó với nỗi đau khổ do bệnh gây ra. Hơn nữa, Eskeland et al. đã chứng minh lợi ích đáng kể của việc sử dụng thuốc chống trầm cảm ở bệnh nhân mắc AA kèm các rối loạn tâm thần (psychiatric disorders), và giới thiệu chúng như một công cụ tiềm năng cho các bác sĩ da liễu điều trị bệnh nhân AA có bệnh lý tâm thần đồng mắc. Họ giả thuyết rằng thuốc chống trầm cảm có thể mang lại lợi ích cho bệnh nhân AA có chẩn đoán tâm thần đồng mắc thông qua tác dụng kháng viêm."
           },
           {
             "type": "paragraph",
@@ -5541,7 +5541,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "không lộ lớp thượng bì (epidermis) (thượng bì mảnh ghép nên nằm cao hơn da xung quanh 0.5–1 mm)."
+            "text": "Không lộ lớp thượng bì (epidermis) (thượng bì mảnh ghép nên nằm cao hơn da xung quanh 0.5–1 mm)."
           },
           {
             "type": "paragraph",
@@ -5589,7 +5589,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "kém, nghĩa là sự tương thích kém giữa các đơn vị nang và vị trí nhận. Tình trạng tóc mọc kém thường không phải do phối hợp nhóm sai sót, mà thường liên quan đến tình trạng cụ thể của bệnh nhân. Cuối cùng, một đường chân tóc (hairline) bất quy tắc gồm các đơn vị nang đơn sợi đẹp (nghĩa là sẽ trông tự nhiên) có thể được kiểm tra bằng soi da đầu."
+            "text": "Kém, nghĩa là sự tương thích kém giữa các đơn vị nang và vị trí nhận. Tình trạng tóc mọc kém thường không phải do phối hợp nhóm sai sót, mà thường liên quan đến tình trạng cụ thể của bệnh nhân. Cuối cùng, một đường chân tóc (hairline) bất quy tắc gồm các đơn vị nang đơn sợi đẹp (nghĩa là sẽ trông tự nhiên) có thể được kiểm tra bằng soi da đầu."
           },
           {
             "type": "paragraph",
@@ -5736,7 +5736,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "chuyên gia đây là một xét nghiệm bắt buộc. Mặc dù có nhiều thiết bị soi da (dermoscopy) trên thị trường, chúng có thể được phân loại (classification) thành hai nhóm chính: thiết bị độc lập (cầm tay) (có hoặc không kết nối với điện thoại di động) và thiết bị kết nối với trạm hình ảnh (Hình 18.2). Cả hai loại thiết bị đều hữu ích. Thiết bị cầm tay thường linh hoạt hơn trong chẩn đoán (diagnosis), dù có thể không tích hợp phần mềm lưu trữ ảnh để theo dõi bệnh nhân về sau. Ngược lại, thiết bị kết nối với trạm hình ảnh có ưu điểm là hỗ trợ phân loại và đối chiếu hình ảnh sau này."
+            "text": "Chuyên gia đây là một xét nghiệm bắt buộc. Mặc dù có nhiều thiết bị soi da (dermoscopy) trên thị trường, chúng có thể được phân loại (classification) thành hai nhóm chính: thiết bị độc lập (cầm tay) (có hoặc không kết nối với điện thoại di động) và thiết bị kết nối với trạm hình ảnh (Hình 18.2). Cả hai loại thiết bị đều hữu ích. Thiết bị cầm tay thường linh hoạt hơn trong chẩn đoán (diagnosis), dù có thể không tích hợp phần mềm lưu trữ ảnh để theo dõi bệnh nhân về sau. Ngược lại, thiết bị kết nối với trạm hình ảnh có ưu điểm là hỗ trợ phân loại và đối chiếu hình ảnh sau này."
           },
           {
             "type": "image",
@@ -5787,7 +5787,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "dutasteride hoặc minoxidil) phải được bào chế trong tá dược phù hợp để đảm bảo độ ổn định khi sử dụng. Thường dùng bơm tiêm luer-lock 1 mL gắn với kim 30 G 0.30 × 4 mm (Hình 18.3). Có thể chỉ định tiêm thuốc tê tại chỗ trước một số thủ thuật như tiêm vi điểm (mesotherapy). Việc chuẩn bị sẵn các thuốc tê nhóm amide như mepivacaine và lidocaine để gây tê vùng can thiệp rất hữu ích. Cả lidocaine và mepivacaine đều là những thuốc tê tuyệt vời nhờ tác dụng nhanh và tính an toàn. Chúng tôi thường tiêm bằng bơm tiêm và kim có thông số tương tự các thuốc đã nêu trên."
+            "text": "Dutasteride hoặc minoxidil) phải được bào chế trong tá dược phù hợp để đảm bảo độ ổn định khi sử dụng. Thường dùng bơm tiêm luer-lock 1 mL gắn với kim 30 G 0.30 × 4 mm (Hình 18.3). Có thể chỉ định tiêm thuốc tê tại chỗ trước một số thủ thuật như tiêm vi điểm (mesotherapy). Việc chuẩn bị sẵn các thuốc tê nhóm amide như mepivacaine và lidocaine để gây tê vùng can thiệp rất hữu ích. Cả lidocaine và mepivacaine đều là những thuốc tê tuyệt vời nhờ tác dụng nhanh và tính an toàn. Chúng tôi thường tiêm bằng bơm tiêm và kim có thông số tương tự các thuốc đã nêu trên."
           },
           {
             "type": "paragraph",
@@ -6226,7 +6226,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "trước điều trị; B, D, F: sau điều trị (9 tháng)."
+            "text": "Trước điều trị; B, D, F: sau điều trị (9 tháng)."
           },
           {
             "type": "image",
@@ -6402,7 +6402,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "kim."
+            "text": "Kim."
           },
           {
             "type": "bullet",
@@ -6425,7 +6425,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "viêm mô tế bào bóc tách da đầu (DC), 17–19lâm sàng, 18 biểu hiện lâm sàng, 17–18 định nghĩa, 17 thăm khám, 18 điều trị, 19 soi da đầu, 18Thuốc sinh học, 10; xem thêm thuốc cụ thể Sinh thiết các thành phần phụ, 183–184 tổn thương hoạt động, 17 dưới hướng dẫn soi da, 55 vùng rìa dát mảng, 13 bệnh da mụn mủ trợt loét da đầu (EPDS), 19–20 bấm lỗ, 64 biểu hiện lâm sàng, 19, 19 định nghĩa, 19 ca nặng, 19 điều trị, 20da đầu, 5–7, 10, 12, 16, 185, xem thêm Sinh thiết da đầu da nông, 37 Chấm đen, 8–10, 36, 45, 46, 47–48, 53, 54, 54, 57, viêm nang lông gây trụi tóc (FD), 17 lâm sàng, 18 biểu hiện lâm sàng, 17–18 thăm khám, 17 điều trị, 17 soi da đầu, 18Chất tẩy màu, 141, 141 Chất làm dày và tạo độ phồng, 139 Ghép xương, 2 Tóc gãy, 8, 15, 32, 45, 46, 47, 47, 49, 54, 54, 59, 59 rụng tóc xơ hóa vùng trán (FFA), 13–14 Tăng sắc tố nâu quanh nang, 44 cấp tính, 13 Tóc bọt khí, 30, 38, 143–144, 144 biểu hiện lâm sàng, 13 thăm khám, 14 điều trị, 14 dày sừng nang lông gai gây trụi tóc (KFSD), 16 biểu hiện lâm sàng, 16, 16 định nghĩa, 16 thăm khám, 16 điều trị, 16Tính số lượng mảnh ghép, vùng nhận, 163 Máy ảnh, xem Máy ảnh compact; Máy ảnh mirrorless; Máy ảnh phản xạ ống kính đơn (SLR) Cửa sổ mao mạch, 33 lichen phẳng nang lông (LPP), 12–13 Trị liệu bằng laser CapillusPlus, 83 lâm sàng, 12 biểu hiện lâm sàng, 13 thăm khám, 12 điều trị, 13 soi da đầu, 12Trị liệu bằng laser CapillusPRO, 83 Trị liệu bằng laser CapillusUltra, 83 Chăm sóc sau điều trị, mesotherapy, 121 Pha catagen/telogen, 18; xem thêm Pha anagen Chất hoạt động bề mặt cation, 139 liên quan tế bào lympho, 12–17 Người da trắng, 4, 33, 64, 159, 164 rụng tóc có sẹo ly tâm vùng trung tâm (CCCA), 15–16 lupus ban đỏ dạng đĩa (DLE), 14–15 rụng tóc xơ hóa vùng trán (FFA), 13–14 dày sừng nang lông gai gây trụi tóc CCCA, xem Rụng tóc có sẹo ly tâm vùng trung tâm Trung tâm kiểm soát và phòng ngừa dịch bệnh (CDC), 116 Rụng tóc có sẹo ly tâm vùng trung tâm (CCCA), 15–16 biểu hiện lâm sàng, 15, 15 định nghĩa, 15 lichen phẳng nang lông (LPP), 12–13 thăm khám, 15–16 thâm nhiễm viêm hỗn hợp, 19–20 điều trị, 16 bệnh da mụn mủ trợt loét da đầu soi da đầu, 55–57, 57 Ly tâm, 2, 129–130, 188, 188 liên quan bạch cầu trung tính, 17–19 viêm mô tế bào bóc tách da đầu (DC), 17–19 viêm nang lông gây trụi tóc (FD), 17Rụng tóc do hóa trị, 8, 152; xem thêm Rụng tóc Rụng tóc kiểu có sẹo (CPHL), 12 Rụng tóc khu trú, 32; xem thêm Rụng tóc Clarithromycin, 108, 109 Clindamycin, 17, 19 Lâm sàng, viêm mô tế bào bóc tách da đầu (DC), 18 Lâm sàng, viêm nang lông gây trụi tóc (FD), 18 Lâm sàng, lichen phẳng nang lông (LPP), 12 Lâm sàng, tật nhổ tóc, 11 Biểu hiện lâm sàng TE mạn tính, 7 Rụng tóc có sẹo, 190; xem thêm Rụng tóc Bệnh lý tóc có sẹo, 11–12; xem thêm Bệnh lý tóc rụng tóc có sẹo ly tâm vùng trung tâm (CCCA), 15–16 biểu hiện lâm sàng, 16, 16 định nghĩa, 15 thăm khám, 15–16 điều trị, 16 lupus ban đỏ dạng đĩa (DLE), 14–15 rụng tóc từng mảng (AA), 9 rụng tóc anagen, 8 rụng tóc nội tiết tố nam (AGA), 4 rụng tóc có sẹo ly tâm vùng trung tâm (CCCA), 15, 15 lupus ban đỏ dạng đĩa (DLE), 14, 14 biểu hiện lâm sàng, 14, 14 định nghĩa, 14 thăm khám, 14–15 điều trị, 15 202 Index Clomipramine, 10 Cohen, P. R., 89 Cytochrome c oxidase (CCO), 81 Cytochrome p450, 109 D Dapsone, 16 dibutyl ester 73–74 viêm mô tế bào bóc tách da đầu (DC), 17–18, 18bệnh da mụn mủ trợt loét da đầu (EPDS), 19, 19 DAA, xem Rụng tóc từng mảng lan tỏaviêm nang lông gây trụi tóc (FD), 17 rụng tóc xơ hóa vùng trán (FFA), 13 Huyết khối tĩnh mạch sâu (DVT), 160 Trầm cảm, 3, 16, 53, 150–153; xem thêm Lo âu DermaPen®, 94, 95 Dermaroller®, 94, 95 Con lăn kim, 2, 96, 100, 100, 101, 157 Sinh thiết dưới hướng dẫn soi da, 55; xem thêm Sinh thiết Soi da dày sừng nang lông gai gây trụi tóc (KFSD), 16, 16 lichen phẳng nang lông (LPP), 13 hội chứng tóc anagen lỏng lẻo (LAHS), 11 rụng tóc thể telogen (TE), 7 tật nhổ tóc, 10 Dấu hiệu lâm sàng qua dụng cụ, 33–34 cửa sổ mao mạch, 33 kỹ thuật số, 182chụp ảnh kỹ thuật số, 33 tóc, 3, 34nghiệm pháp Rebora, 33 tổn thương sắc tố, 1 soi da video và, 27máy đo bã nhờn, 34 đo sự sản xuất bã nhờn, 34 Máy tính để bàn, 180, 181 Thiết bịnghiệm pháp gội đầu, 33 liệu pháp laser mức độ thấp (LLLT), 80, 83 lăn kim/vi kim, 94–96, 95Laser CO2 (CO2 10.600 nm), 88–89 Hỗn hợp (vitamin, chống oxy hóa, hyaluronic acid), 126 DHT, xem Dihydrotestosterone Dhurat, R., 93, 101 Chẩn đoán; xem thêm Điều trịTóc xoắn, 48, 47–48 Laser lạnh, 80 chính xác, 63Phẫu thuật phối hợp, thu hoạch nang tóc, 166 rụng tóc từng mảng, 197 ung thư vú, 152 bệnh tâm thần đi kèm, 152 soi da, 140 chẩn đoán phân biệt, 7, 10, 12, 32–33, 55, 66–67 rụng tóc xơ hóa vùng trán, 191 hướng dẫn, 9 Máy ảnh nhỏ gọn, 182, 182 Biến chứng laser bóc tách, 89 dược mỹ phẩm, 146 phát hiện, 175–176 laser vi điểm, 84 phẫu thuật cấy tóc, 175–176, 175–176 thiết bị cầm tay, 181 theo mô bệnh học và miễn dịch huỳnh quang trực tiếp, 14 PCOS, 156tái tạo bề mặt bằng laser, 86 chăm sóc hậu phẫu, 169 liệu pháp SADBE, 76 rụng tóc có sẹo, 186 rụng tóc thể telogen, 6–7 soi da đầu, 5, 17, 41, 49, 185 tật nhổ tóc, 10, 153liệu pháp PRP da đầu, 131 Phương pháp ước tính mật độ tóc có máy tính hỗ trợ, 27 Dầu xả, 139 Bất thường thân tóc bẩm sinh, 25 Dẫn xuất dibutyl squarate, xem Axit squaricThiểu sản tóc bẩm sinh, 25 Viêm da tiếp xúc, xem Viêm da tiếp xúc dị ứng Các mức độ khác nhau ở nữ, AGA, 5 Các mức độ khác nhau ở nam, AGA, 5 Chẩn đoán phân biệt, 7, 10, 12, 32–33, 53, 55, 66–67; Liệu pháp miễn dịch tiếp xúc, 71–78 Liệu pháp tiếp xúc, 2, 77 Chống chỉ định xem thêm Chẩn đoántuyệt đối, 109 Rụng tóc lan tỏa, 26, 32 Rụng tóc từng mảng lan tỏa (DAA), 9, 9 Tăng sừng nang lông lan tỏa, 16 Soi da kỹ thuật số, 182; xem thêm Soi da Chụp ảnh kỹ thuật số, 33 Biểu đồ tóc kỹ thuật số, 88 Dihydrotestosterone (DHT), 4, 121, 123 Dinitrochlorobenzene, 73 Diphenciprone, 2 Diphenylcyclopropenone (DPCP), 10, 71, 73–75, phẫu thuật cấy tóc, 159–160 huyết tương giàu tiểu cầu (PRP), 133–134 Tranh cãi, rụng tóc từng mảng (AA), 77–78 Corticosteroid, 196–198, 197 thay thế, 82 rụng tóc tự miễn, 183 hydroxychloroquine và, 13 tiêm nội tổn thương, 3, 10, 13 đường uống, 19 hiệu lực mạnh, 13 steroid toàn thân, 13 Miễn dịch huỳnh quang trực tiếp, 14 Lupus ban đỏ dạng đĩa (DLE), 14–15, 63bôi tại chỗ, 10, 16, 20, 72, 77 Dược mỹ phẩm, 137, 146, 147; xem thêm Mỹ phẩm tóc tuổi, 14CPHL, xem Rụng tóc kiểu sẹo biểu hiện lâm sàng, 14, 14 định nghĩa, 14Thiết kế vùng đỉnh, vùng nhận, 164 Khiếm khuyết lớp biểu bì, 39 thăm khám, 14–15 chấm đỏ nang lông, 55 203Index Dithtranol, 76–77 Docetaxel, 8 Doxorubicin, 8 Drucker 642 VFD Plus, 130 Dutasteride, 2–3, 99, 121–126, 122 Dyphenciprone, 184 E Efalizumab, 10 Elcin, G., 88 El-Komy, M., 117 Epirubicin, 8 Etanercept, 10 Eumelanin, 31 F Faghihi, H., 81"
+            "text": "Viêm mô tế bào bóc tách da đầu (DC), 17–19lâm sàng, 18 biểu hiện lâm sàng, 17–18 định nghĩa, 17 thăm khám, 18 điều trị, 19 soi da đầu, 18Thuốc sinh học, 10; xem thêm thuốc cụ thể Sinh thiết các thành phần phụ, 183–184 tổn thương hoạt động, 17 dưới hướng dẫn soi da, 55 vùng rìa dát mảng, 13 bệnh da mụn mủ trợt loét da đầu (EPDS), 19–20 bấm lỗ, 64 biểu hiện lâm sàng, 19, 19 định nghĩa, 19 ca nặng, 19 điều trị, 20da đầu, 5–7, 10, 12, 16, 185, xem thêm Sinh thiết da đầu da nông, 37 Chấm đen, 8–10, 36, 45, 46, 47–48, 53, 54, 54, 57, viêm nang lông gây trụi tóc (FD), 17 lâm sàng, 18 biểu hiện lâm sàng, 17–18 thăm khám, 17 điều trị, 17 soi da đầu, 18Chất tẩy màu, 141, 141 Chất làm dày và tạo độ phồng, 139 Ghép xương, 2 Tóc gãy, 8, 15, 32, 45, 46, 47, 47, 49, 54, 54, 59, 59 rụng tóc xơ hóa vùng trán (FFA), 13–14 Tăng sắc tố nâu quanh nang, 44 cấp tính, 13 Tóc bọt khí, 30, 38, 143–144, 144 biểu hiện lâm sàng, 13 thăm khám, 14 điều trị, 14 dày sừng nang lông gai gây trụi tóc (KFSD), 16 biểu hiện lâm sàng, 16, 16 định nghĩa, 16 thăm khám, 16 điều trị, 16Tính số lượng mảnh ghép, vùng nhận, 163 Máy ảnh, xem Máy ảnh compact; Máy ảnh mirrorless; Máy ảnh phản xạ ống kính đơn (SLR) Cửa sổ mao mạch, 33 lichen phẳng nang lông (LPP), 12–13 Trị liệu bằng laser CapillusPlus, 83 lâm sàng, 12 biểu hiện lâm sàng, 13 thăm khám, 12 điều trị, 13 soi da đầu, 12Trị liệu bằng laser CapillusPRO, 83 Trị liệu bằng laser CapillusUltra, 83 Chăm sóc sau điều trị, mesotherapy, 121 Pha catagen/telogen, 18; xem thêm Pha anagen Chất hoạt động bề mặt cation, 139 liên quan tế bào lympho, 12–17 Người da trắng, 4, 33, 64, 159, 164 rụng tóc có sẹo ly tâm vùng trung tâm (CCCA), 15–16 lupus ban đỏ dạng đĩa (DLE), 14–15 rụng tóc xơ hóa vùng trán (FFA), 13–14 dày sừng nang lông gai gây trụi tóc CCCA, xem Rụng tóc có sẹo ly tâm vùng trung tâm Trung tâm kiểm soát và phòng ngừa dịch bệnh (CDC), 116 Rụng tóc có sẹo ly tâm vùng trung tâm (CCCA), 15–16 biểu hiện lâm sàng, 15, 15 định nghĩa, 15 lichen phẳng nang lông (LPP), 12–13 thăm khám, 15–16 thâm nhiễm viêm hỗn hợp, 19–20 điều trị, 16 bệnh da mụn mủ trợt loét da đầu soi da đầu, 55–57, 57 Ly tâm, 2, 129–130, 188, 188 liên quan bạch cầu trung tính, 17–19 viêm mô tế bào bóc tách da đầu (DC), 17–19 viêm nang lông gây trụi tóc (FD), 17Rụng tóc do hóa trị, 8, 152; xem thêm Rụng tóc Rụng tóc kiểu có sẹo (CPHL), 12 Rụng tóc khu trú, 32; xem thêm Rụng tóc Clarithromycin, 108, 109 Clindamycin, 17, 19 Lâm sàng, viêm mô tế bào bóc tách da đầu (DC), 18 Lâm sàng, viêm nang lông gây trụi tóc (FD), 18 Lâm sàng, lichen phẳng nang lông (LPP), 12 Lâm sàng, tật nhổ tóc, 11 Biểu hiện lâm sàng TE mạn tính, 7 Rụng tóc có sẹo, 190; xem thêm Rụng tóc Bệnh lý tóc có sẹo, 11–12; xem thêm Bệnh lý tóc rụng tóc có sẹo ly tâm vùng trung tâm (CCCA), 15–16 biểu hiện lâm sàng, 16, 16 định nghĩa, 15 thăm khám, 15–16 điều trị, 16 lupus ban đỏ dạng đĩa (DLE), 14–15 rụng tóc từng mảng (AA), 9 rụng tóc anagen, 8 rụng tóc nội tiết tố nam (AGA), 4 rụng tóc có sẹo ly tâm vùng trung tâm (CCCA), 15, 15 lupus ban đỏ dạng đĩa (DLE), 14, 14 biểu hiện lâm sàng, 14, 14 định nghĩa, 14 thăm khám, 14–15 điều trị, 15 202 Index Clomipramine, 10 Cohen, P. R., 89 Cytochrome c oxidase (CCO), 81 Cytochrome p450, 109 D Dapsone, 16 dibutyl ester 73–74 viêm mô tế bào bóc tách da đầu (DC), 17–18, 18bệnh da mụn mủ trợt loét da đầu (EPDS), 19, 19 DAA, xem Rụng tóc từng mảng lan tỏaviêm nang lông gây trụi tóc (FD), 17 rụng tóc xơ hóa vùng trán (FFA), 13 Huyết khối tĩnh mạch sâu (DVT), 160 Trầm cảm, 3, 16, 53, 150–153; xem thêm Lo âu DermaPen®, 94, 95 Dermaroller®, 94, 95 Con lăn kim, 2, 96, 100, 100, 101, 157 Sinh thiết dưới hướng dẫn soi da, 55; xem thêm Sinh thiết Soi da dày sừng nang lông gai gây trụi tóc (KFSD), 16, 16 lichen phẳng nang lông (LPP), 13 hội chứng tóc anagen lỏng lẻo (LAHS), 11 rụng tóc thể telogen (TE), 7 tật nhổ tóc, 10 Dấu hiệu lâm sàng qua dụng cụ, 33–34 cửa sổ mao mạch, 33 kỹ thuật số, 182chụp ảnh kỹ thuật số, 33 tóc, 3, 34nghiệm pháp Rebora, 33 tổn thương sắc tố, 1 soi da video và, 27máy đo bã nhờn, 34 đo sự sản xuất bã nhờn, 34 Máy tính để bàn, 180, 181 Thiết bịnghiệm pháp gội đầu, 33 liệu pháp laser mức độ thấp (LLLT), 80, 83 lăn kim/vi kim, 94–96, 95Laser CO2 (CO2 10.600 nm), 88–89 Hỗn hợp (vitamin, chống oxy hóa, hyaluronic acid), 126 DHT, xem Dihydrotestosterone Dhurat, R., 93, 101 Chẩn đoán; xem thêm Điều trịTóc xoắn, 48, 47–48 Laser lạnh, 80 chính xác, 63Phẫu thuật phối hợp, thu hoạch nang tóc, 166 rụng tóc từng mảng, 197 ung thư vú, 152 bệnh tâm thần đi kèm, 152 soi da, 140 chẩn đoán phân biệt, 7, 10, 12, 32–33, 55, 66–67 rụng tóc xơ hóa vùng trán, 191 hướng dẫn, 9 Máy ảnh nhỏ gọn, 182, 182 Biến chứng laser bóc tách, 89 dược mỹ phẩm, 146 phát hiện, 175–176 laser vi điểm, 84 phẫu thuật cấy tóc, 175–176, 175–176 thiết bị cầm tay, 181 theo mô bệnh học và miễn dịch huỳnh quang trực tiếp, 14 PCOS, 156tái tạo bề mặt bằng laser, 86 chăm sóc hậu phẫu, 169 liệu pháp SADBE, 76 rụng tóc có sẹo, 186 rụng tóc thể telogen, 6–7 soi da đầu, 5, 17, 41, 49, 185 tật nhổ tóc, 10, 153liệu pháp PRP da đầu, 131 Phương pháp ước tính mật độ tóc có máy tính hỗ trợ, 27 Dầu xả, 139 Bất thường thân tóc bẩm sinh, 25 Dẫn xuất dibutyl squarate, xem Axit squaricThiểu sản tóc bẩm sinh, 25 Viêm da tiếp xúc, xem Viêm da tiếp xúc dị ứng Các mức độ khác nhau ở nữ, AGA, 5 Các mức độ khác nhau ở nam, AGA, 5 Chẩn đoán phân biệt, 7, 10, 12, 32–33, 53, 55, 66–67; Liệu pháp miễn dịch tiếp xúc, 71–78 Liệu pháp tiếp xúc, 2, 77 Chống chỉ định xem thêm Chẩn đoántuyệt đối, 109 Rụng tóc lan tỏa, 26, 32 Rụng tóc từng mảng lan tỏa (DAA), 9, 9 Tăng sừng nang lông lan tỏa, 16 Soi da kỹ thuật số, 182; xem thêm Soi da Chụp ảnh kỹ thuật số, 33 Biểu đồ tóc kỹ thuật số, 88 Dihydrotestosterone (DHT), 4, 121, 123 Dinitrochlorobenzene, 73 Diphenciprone, 2 Diphenylcyclopropenone (DPCP), 10, 71, 73–75, phẫu thuật cấy tóc, 159–160 huyết tương giàu tiểu cầu (PRP), 133–134 Tranh cãi, rụng tóc từng mảng (AA), 77–78 Corticosteroid, 196–198, 197 thay thế, 82 rụng tóc tự miễn, 183 hydroxychloroquine và, 13 tiêm nội tổn thương, 3, 10, 13 đường uống, 19 hiệu lực mạnh, 13 steroid toàn thân, 13 Miễn dịch huỳnh quang trực tiếp, 14 Lupus ban đỏ dạng đĩa (DLE), 14–15, 63bôi tại chỗ, 10, 16, 20, 72, 77 Dược mỹ phẩm, 137, 146, 147; xem thêm Mỹ phẩm tóc tuổi, 14CPHL, xem Rụng tóc kiểu sẹo biểu hiện lâm sàng, 14, 14 định nghĩa, 14Thiết kế vùng đỉnh, vùng nhận, 164 Khiếm khuyết lớp biểu bì, 39 thăm khám, 14–15 chấm đỏ nang lông, 55 203Index Dithtranol, 76–77 Docetaxel, 8 Doxorubicin, 8 Drucker 642 VFD Plus, 130 Dutasteride, 2–3, 99, 121–126, 122 Dyphenciprone, 184 E Efalizumab, 10 Elcin, G., 88 El-Komy, M., 117 Epirubicin, 8 Etanercept, 10 Eumelanin, 31 F Faghihi, H., 81"
           },
           {
             "type": "subheading",
@@ -6433,7 +6433,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "điều trị, 15soi da đầu, 55, 56 Viêm mô tế bào bóc tách da đầu (DC), 17–19, 30 Người châu Âu, 32 khe nứt, 59 Đánh giá sinh thiết da đầu, 65–68, 67–69; lâm sàng, 18 xem thêm Sinh thiết da đầu biểu hiện lâm sàng, 17–18 EVG, xem Nhuộm Elastic Van Gieson định nghĩa, 17 Y học dựa trên bằng chứng, 9 Thăm khám thăm khám, 18 tổn thương dạng nốt, 59 rụng tóc từng mảng (AA), 9 rụng tóc anagen, 8 rụng tóc nội tiết tố nam (AGA), 5–6 rụng tóc có sẹo ly tâm vùng trung tâm (CCCA), 15–16 lupus ban đỏ dạng đĩa (DLE), 14–15 viêm mô tế bào bóc tách da đầu (DC), 18 viêm nang lông gây trụi tóc (FD), 17 rụng tóc xơ hóa vùng trán (FFA), 14 dày sừng nang lông gai gây trụi tóc (KFSD), 16 lichen phẳng nang lông (LPP), 13 hội chứng tóc anagen lỏng lẻo (LAHS), 11 bảng, 183 điều trị, 19 soi da đầu, 18 Viêm mô tế bào bóc tách da đầu (DCS), 58–59, 59, 67–68, 68 Vùng cho, 162–163, 174–175 tính toán nguồn tóc cho, 162–163 chọn kỹ thuật vùng cho, 163 viêm, 175 vùng cho an toàn, 162 soi da đầu, 173 rụng tóc thể telogen (TE), 7 tóc học, 30 tật nhổ tóc, 10, 41DPCP, xem Diphenylcyclopropenone Hệ thống dẫn thuốc, 97–99 Tóc dấu chấm than, 45, 46, 47, 48, 59 Ý kiến chuyên gia Tiêm thấm thuốc, 183, 183 Soi da đầu khô, 28; xem thêm Soi da đầu minoxidil đường uống, 114 điều trị đường uống, 109 hiệu quả, 124, 125 Hiện tượng tác động bên ngoài, 39 Khuôn ngoại bào (ECM), 94, 126, 130 Lông màytiêm vi điểm với, 193, 194 chuẩn bị sản phẩm, 122 tác dụng phụ, 124, 126 mất hoàn toàn, 13 bệnh, 146 kỹ thuật, 122 khả năng dung nạp, 123 rụng tóc, 9 phác đồ điều trị, 123, 124 lấy nang tóc, 168 thiểu sản lông, 156 nhổ quá mức, 157 soi da đầu, 54, 54 tật nhổ tóc, 10 Loạn sản, các dạng trên biểu đồ tóc, 40 Tóc loạn dưỡng, 36, 36, 40, 47, 52, 54, 177 ECM, xem Khuôn ngoại bào FAGA, xem Rụng tóc nội tiết tố nam ở nữ EGF, xem Yếu tố tăng trưởng biểu mô Nhuộm Elastic Van Gieson (EVG), 65 FCO2, xem Carbon dioxide vi điểm FD, xem Viêm nang lông gây trụi tóc Trường điện từ (EMF), 97 Rụng tóc nội tiết tố nam ở nữ (FAGA), 33 Thang đo sinclair cho rụng tóc kiểu nữ (FPHL), 112 Fernandes, D., 93EMF, xem Trường điện từ Chất làm mềm da/hợp chất dầu, 139 FFA, xem Rụng tóc xơ hóa vùng trán FGF, xem Yếu tố tăng trưởng nguyên bào sợiCăng thẳng cảm xúc, 3, 144 EPDS, xem Bệnh da mụn mủ trợt loét Yếu tố tăng trưởng nguyên bào sợi (FGF), 8 Rụng tóc xơ hóa, 173, 173 Rụng tóc xơ hóa theo sự phân bố kiểuvùng da đầu Hiển vi phát quang bề mặt, 27 Yếu tố tăng trưởng biểu mô (EGF), 129 Xơ hóa, 57 Laser Erbium:YAG (Er:YAG 2940 nm), 88 trung bì, 88 Bệnh da mụn mủ trợt loét da đầu (EPDS), 19–20 lỗ nang lông, 58 viêm và, 66 không hồi phục, 12 dạng phiến, 14, 16 dạng lớp, 66biểu hiện lâm sàng, 19, 19 định nghĩa, 19 ca nặng, 19 điều trị, 20 204 Index Finasteride, 1, 6, 112, 122, 157, 161 173–174 165–166, 168–169, 172 (FRM), 89, 90, 101 174, 190, 191 Fusidic acid, 17 G Goren, A., 97 H lăn kim/vi kim, 97 Gerstel, M. S., 93 Yếu tố dinh dưỡng thần kinh từ tế bào đệm (GDNF), 129 Hệ thống chụp ảnh toàn cảnh, 26–27 “Gậy golf,” 41 quanh nang tóc, 16, 44, 54, 62 thay thế nang tóc, 11 Dải xơ, 6 Tìm tình trạng sẹo không thấy bằng mắt, 175–176, Mảnh ghép góc, 167 Tóc ngọn lửa, 48, 47–48 mật độ, 167 Dấu hiệu nếp gấp, 32 độ sâu, 167 Vi xuất huyết nang tóc, 48 hướng, 167 xử lý và bảo quản, 167–169 cấy ghép, 168 định hướng, 167 tạo mảnh ghép, 166–167 vùng nhận, 167 vị trí, 168 Mụn mủ nang tóc, 17 Chấm đỏ nang tóc, 56 Đơn vị nang tóc (FU), 156, 160, 172 Chiết cụm nang tóc (FUE), 3, 160–164, 161, 163, Cấy đơn vị nang tóc (FUT), 172 Viêm nang lông gây trụi tóc (FD), 17, 68, 69, 160, 174 kích thước, 167 giai đoạn viêm cấp, 58 Hội chứng Graham-Little-Piccardi-Lassueur, 12 lâm sàng, 18 biểu hiện lâm sàng, 17–18 thăm khám, 17 giai đoạn xơ hóa, 58 Liệu pháp đảo ngược thói quen (HRT), 10 Tóc; xem thêm các loại cụ thểxuất huyết quanh nang tóc, 57 điều trị, 17 bất thường, 142–144, xem thêm Bệnh lý tóc chăm sóc, 137soi da đầu, 18 đặc điểm, 36, 159 cắt ngắn, 182soi da đầu, 57–58, 57–58 Tóc đang hình thành, 8 FPHL, xem Rụng tóc kiểu nữ màu sắc, 31–32 Carbon dioxide phân đoạn (FCO2), 196 mật độ, 32, 55, 85, 174 thăm khám, 31 nối tóc, 144, 144 sợi làm dày tóc, 145, 145–146 nang tóc, 7Laser erbium glass phân đoạn (1550 nm), 85–87, 86–87 Lăn kim sóng cao tần phân đoạn Rụng tóc xơ hóa vùng trán (FFA), 13–14, 82, 156, chất kích thích mọc tóc, 6 quan sát, 31–32 thắt nút, 142cấp tính, 13 biểu hiện lâm sàng, 13 ảnh lâm sàng, 24 rụng tóc, xem Hói đầu các pha, 36thăm khám, 14 tiền sử bệnh, 30 bột phủ tóc, 47 soi da đầu toàn cảnh, 54 phục hồi tóc, 158 không đồng nhất đường kính thân tóc, 44, 44 kích thích, 96, 101 duỗi tóc, 141–142 tạo kiểu, 137 tư thế bệnh nhân, 25–26 sinh thiết da đầu, 63 điều trị, 14 soi da đầu, 53–54, 53–54 sợi lông tơ, 53 độ dày, 174 uốn tóc, 141 Đường chân tóc trán-thái dương, 13 FUE, xem Chiết cụm nang tóc Mỹ phẩm cho tóc, 2, 137–147 Yếu tố cơ bản của tóc học, 180–181; chất tẩy tóc, 141, 141 tóc bọt khí, 143–144, 144 dầu xả, 139 nối tóc, 144, 144 sợi làm dày tóc, 145, 145 thắt nút tóc, 142 duỗi tóc, 141–142 bết rối tóc, 143, 143 thuốc nhuộm vĩnh viễn, 140, 140 uốn tóc vĩnh viễn, 141 sản phẩm tạo màu, 145 thuốc nhuộm bán vĩnh viễn, 139 dầu gội, 137–138 thuốc nhuộm tạm thời, 139 xem thêm Tóc học máy tính, 180, 181 chụp ảnh, 182, 181 soi da đầu, 180–181 FUT, xem Cấy đơn vị nang tóc GDNF, xem Yếu tố dinh dưỡng thần kinh từ tế bào đệm Thăm khám tổng quát, nghiệm pháp kéo tóc, 31 Tư vấn di truyền, 16 205Index"
+            "text": "Điều trị, 15soi da đầu, 55, 56 Viêm mô tế bào bóc tách da đầu (DC), 17–19, 30 Người châu Âu, 32 khe nứt, 59 Đánh giá sinh thiết da đầu, 65–68, 67–69; lâm sàng, 18 xem thêm Sinh thiết da đầu biểu hiện lâm sàng, 17–18 EVG, xem Nhuộm Elastic Van Gieson định nghĩa, 17 Y học dựa trên bằng chứng, 9 Thăm khám thăm khám, 18 tổn thương dạng nốt, 59 rụng tóc từng mảng (AA), 9 rụng tóc anagen, 8 rụng tóc nội tiết tố nam (AGA), 5–6 rụng tóc có sẹo ly tâm vùng trung tâm (CCCA), 15–16 lupus ban đỏ dạng đĩa (DLE), 14–15 viêm mô tế bào bóc tách da đầu (DC), 18 viêm nang lông gây trụi tóc (FD), 17 rụng tóc xơ hóa vùng trán (FFA), 14 dày sừng nang lông gai gây trụi tóc (KFSD), 16 lichen phẳng nang lông (LPP), 13 hội chứng tóc anagen lỏng lẻo (LAHS), 11 bảng, 183 điều trị, 19 soi da đầu, 18 Viêm mô tế bào bóc tách da đầu (DCS), 58–59, 59, 67–68, 68 Vùng cho, 162–163, 174–175 tính toán nguồn tóc cho, 162–163 chọn kỹ thuật vùng cho, 163 viêm, 175 vùng cho an toàn, 162 soi da đầu, 173 rụng tóc thể telogen (TE), 7 tóc học, 30 tật nhổ tóc, 10, 41DPCP, xem Diphenylcyclopropenone Hệ thống dẫn thuốc, 97–99 Tóc dấu chấm than, 45, 46, 47, 48, 59 Ý kiến chuyên gia Tiêm thấm thuốc, 183, 183 Soi da đầu khô, 28; xem thêm Soi da đầu minoxidil đường uống, 114 điều trị đường uống, 109 hiệu quả, 124, 125 Hiện tượng tác động bên ngoài, 39 Khuôn ngoại bào (ECM), 94, 126, 130 Lông màytiêm vi điểm với, 193, 194 chuẩn bị sản phẩm, 122 tác dụng phụ, 124, 126 mất hoàn toàn, 13 bệnh, 146 kỹ thuật, 122 khả năng dung nạp, 123 rụng tóc, 9 phác đồ điều trị, 123, 124 lấy nang tóc, 168 thiểu sản lông, 156 nhổ quá mức, 157 soi da đầu, 54, 54 tật nhổ tóc, 10 Loạn sản, các dạng trên biểu đồ tóc, 40 Tóc loạn dưỡng, 36, 36, 40, 47, 52, 54, 177 ECM, xem Khuôn ngoại bào FAGA, xem Rụng tóc nội tiết tố nam ở nữ EGF, xem Yếu tố tăng trưởng biểu mô Nhuộm Elastic Van Gieson (EVG), 65 FCO2, xem Carbon dioxide vi điểm FD, xem Viêm nang lông gây trụi tóc Trường điện từ (EMF), 97 Rụng tóc nội tiết tố nam ở nữ (FAGA), 33 Thang đo sinclair cho rụng tóc kiểu nữ (FPHL), 112 Fernandes, D., 93EMF, xem Trường điện từ Chất làm mềm da/hợp chất dầu, 139 FFA, xem Rụng tóc xơ hóa vùng trán FGF, xem Yếu tố tăng trưởng nguyên bào sợiCăng thẳng cảm xúc, 3, 144 EPDS, xem Bệnh da mụn mủ trợt loét Yếu tố tăng trưởng nguyên bào sợi (FGF), 8 Rụng tóc xơ hóa, 173, 173 Rụng tóc xơ hóa theo sự phân bố kiểuvùng da đầu Hiển vi phát quang bề mặt, 27 Yếu tố tăng trưởng biểu mô (EGF), 129 Xơ hóa, 57 Laser Erbium:YAG (Er:YAG 2940 nm), 88 trung bì, 88 Bệnh da mụn mủ trợt loét da đầu (EPDS), 19–20 lỗ nang lông, 58 viêm và, 66 không hồi phục, 12 dạng phiến, 14, 16 dạng lớp, 66biểu hiện lâm sàng, 19, 19 định nghĩa, 19 ca nặng, 19 điều trị, 20 204 Index Finasteride, 1, 6, 112, 122, 157, 161 173–174 165–166, 168–169, 172 (FRM), 89, 90, 101 174, 190, 191 Fusidic acid, 17 G Goren, A., 97 H lăn kim/vi kim, 97 Gerstel, M. S., 93 Yếu tố dinh dưỡng thần kinh từ tế bào đệm (GDNF), 129 Hệ thống chụp ảnh toàn cảnh, 26–27 “Gậy golf,” 41 quanh nang tóc, 16, 44, 54, 62 thay thế nang tóc, 11 Dải xơ, 6 Tìm tình trạng sẹo không thấy bằng mắt, 175–176, Mảnh ghép góc, 167 Tóc ngọn lửa, 48, 47–48 mật độ, 167 Dấu hiệu nếp gấp, 32 độ sâu, 167 Vi xuất huyết nang tóc, 48 hướng, 167 xử lý và bảo quản, 167–169 cấy ghép, 168 định hướng, 167 tạo mảnh ghép, 166–167 vùng nhận, 167 vị trí, 168 Mụn mủ nang tóc, 17 Chấm đỏ nang tóc, 56 Đơn vị nang tóc (FU), 156, 160, 172 Chiết cụm nang tóc (FUE), 3, 160–164, 161, 163, Cấy đơn vị nang tóc (FUT), 172 Viêm nang lông gây trụi tóc (FD), 17, 68, 69, 160, 174 kích thước, 167 giai đoạn viêm cấp, 58 Hội chứng Graham-Little-Piccardi-Lassueur, 12 lâm sàng, 18 biểu hiện lâm sàng, 17–18 thăm khám, 17 giai đoạn xơ hóa, 58 Liệu pháp đảo ngược thói quen (HRT), 10 Tóc; xem thêm các loại cụ thểxuất huyết quanh nang tóc, 57 điều trị, 17 bất thường, 142–144, xem thêm Bệnh lý tóc chăm sóc, 137soi da đầu, 18 đặc điểm, 36, 159 cắt ngắn, 182soi da đầu, 57–58, 57–58 Tóc đang hình thành, 8 FPHL, xem Rụng tóc kiểu nữ màu sắc, 31–32 Carbon dioxide phân đoạn (FCO2), 196 mật độ, 32, 55, 85, 174 thăm khám, 31 nối tóc, 144, 144 sợi làm dày tóc, 145, 145–146 nang tóc, 7Laser erbium glass phân đoạn (1550 nm), 85–87, 86–87 Lăn kim sóng cao tần phân đoạn Rụng tóc xơ hóa vùng trán (FFA), 13–14, 82, 156, chất kích thích mọc tóc, 6 quan sát, 31–32 thắt nút, 142cấp tính, 13 biểu hiện lâm sàng, 13 ảnh lâm sàng, 24 rụng tóc, xem Hói đầu các pha, 36thăm khám, 14 tiền sử bệnh, 30 bột phủ tóc, 47 soi da đầu toàn cảnh, 54 phục hồi tóc, 158 không đồng nhất đường kính thân tóc, 44, 44 kích thích, 96, 101 duỗi tóc, 141–142 tạo kiểu, 137 tư thế bệnh nhân, 25–26 sinh thiết da đầu, 63 điều trị, 14 soi da đầu, 53–54, 53–54 sợi lông tơ, 53 độ dày, 174 uốn tóc, 141 Đường chân tóc trán-thái dương, 13 FUE, xem Chiết cụm nang tóc Mỹ phẩm cho tóc, 2, 137–147 Yếu tố cơ bản của tóc học, 180–181; chất tẩy tóc, 141, 141 tóc bọt khí, 143–144, 144 dầu xả, 139 nối tóc, 144, 144 sợi làm dày tóc, 145, 145 thắt nút tóc, 142 duỗi tóc, 141–142 bết rối tóc, 143, 143 thuốc nhuộm vĩnh viễn, 140, 140 uốn tóc vĩnh viễn, 141 sản phẩm tạo màu, 145 thuốc nhuộm bán vĩnh viễn, 139 dầu gội, 137–138 thuốc nhuộm tạm thời, 139 xem thêm Tóc học máy tính, 180, 181 chụp ảnh, 182, 181 soi da đầu, 180–181 FUT, xem Cấy đơn vị nang tóc GDNF, xem Yếu tố dinh dưỡng thần kinh từ tế bào đệm Thăm khám tổng quát, nghiệm pháp kéo tóc, 31 Tư vấn di truyền, 16 205Index"
           },
           {
             "type": "subheading",
@@ -6475,7 +6475,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "dấu hiệu nếp gấp, 32 Ngứa da đầu, 13 dấu hiệu Jaquet, 32 Độ nhão mô da đầu, 162 dấu hiệu nghiệm pháp kéo tóc, 33 Vi sắc tố da đầu (SMP), 146; xem thêm dấu hiệu Saboureaud, 33 Phun sắc tố da đầu Hội chứng SAHA, 31 Dị cảm da đầu, 7 Mô bệnh học da đầu, 1 Phẫu thuật da đầu, 159 Da đầu có vảy, 63dấu hiệu, 33 rụng tóc thể telogen (TE), 7 soi da đầu, 34 Kính hiển vi điện tử quét, 183 Rụng tóc có sẹo, 4, 52, 65, 66, 117, 161, 186Sinh thiết bấm, 63–65; xem thêm Sinh thiết điều trị tiêm vi điểm, 120 sinh thiết da đầu, 63, 63 điều trị, 82 Chất lượng cuộc sống, 3, 137, 151 Viêm da tiết bã, 12 Máy đo bã nhờn, 34 Đo sự sản xuất bã nhờn, 34 Mặc cảm bản thân, 3 Lòng tự trọng, 3 Khác biệt chủng tộc, 159 Hội chứng Rapunzel, 144 Phương pháp bán xâm lấn, xem Trichogram Thuốc nhuộm bán vĩnh viễn, 140 Quá trình mẫn cảm, 73– 74, 74 Chất gây mẫn cảm, 73–77Nghiệm pháp Rebora, 33 Vùng nhận, 163–165 gây tê, 165 tính số lượng mảnh ghép, 163 thiết kế vùng đỉnh đầu, 164 thiết kế đường chân tóc, 164, 164 chuẩn bị trước phẫu thuật, 164 gây tê phồng, 165 Dùng thuốc tuần tự, 73 Ca nặng, bệnh da mụn mủ trợt loét da đầuLiệu pháp ánh sáng đỏ, 80 Tái biểu mô hóa, 20 Tủ lạnh, 183 Thang điểm mức độ rụng tóc (SALT), 9, 107 Gội đầu, 137–138 Dầu gội, 137–139 Shetty, V. H., 142Mũ laser RegrowMD, 83 Tóc có khoanh vòng, 38 Tác dụng phụ; xem thêm Tác dụng có hại/biến cố dutasteride, 124, 126 tiêm vi điểm, 119, 121 minoxidil, 125–126 Phân loại Sinclair, 32 Thang điểm Sinclair, 5 Máy ảnh phản xạ ống kính đơn (SLR), 182, 182 Teo da, 12dấu hiệu Saboureaud, 33 SADBE, xem Squaric acid dibutyl ester Kỹ thuật chẩn đoán hình ảnh da, 27 Sẹo da, 4 Độ an toàn, liệu pháp laser mức độ thấp (LLLT), 80–84 Hội chứng SAHA, 31 Mạng xã hội, 2 Quan sát mẫu, trichogram, 36 Trêu chọc xã hội, 3 Lấy mẫu và chuẩn bị, trichogram, 35–36, 35 Laser mềm, 80 Bệnh sarcoid, 11 Phân phối dung dịch, 120 Sousa, V., 197 Đầu ngọn giáo, 40 Squaric acid dibutyl ester (SADBE), 10, 75– 76 Staphylococcus, 69 Staphylococcus aureus, 17 Thiết bị định vị lập thể, 27 Máy duỗi tóc, 142 Kỹ thuật lấy vạt da (strip FUT), 162–163, 167 Kỹ thuật dải da, thu hoạch, 166 Tình trạng không sẹo cận lâm sàng dễ bị Thang điểm Savin, 5 Sinh thiết da đầu, 1, 5–7, 12, 16, 62–69, 185 kỹ thuật bổ trợ, 65–68, 68–69 ứng dụng, 62–63 đánh giá, 64–67, 66 rụng tóc xơ hóa vùng trán (FFA), 63 rụng tóc không sẹo, 63, 63 lấy mẫu, 62–63, 63 xử lý sinh thiết lát cắt ngang, 64–65, 64 khuyến cáo, 63 rụng tóc thể effluvium, 173 rụng tóc có sẹo, 63, 64 Sunetics International, 82 Super Lizer™, 83 Sự tự tin của phẫu thuật viên trong phẫu thuật cấy tóc, 180giá trị, 62 Độ đàn hồi da đầu, 162 211Index T dutasteride, 121–122 FUE, 165–166 minoxidil, 125 Theradome PRO LH80, 83 96–97 Tofacitinib, 106 dutasteride, 126 minoxidil, 126 Lập kế hoạch phẫu thuật cấy tóc, 161–162 viêm mô tế bào bóc tách da đầu (DC), 17 dutasteride, 122–125, 124 bệnh da mụn mủ trợt loét da đầu (EPDS), 20 viêm nang lông gây trụi tóc (FD), 17 rụng tóc xơ hóa vùng trán (FFA), 14 dày sừng nang lông gai gây trụi tóc (KFSD), 17 lichen phẳng nang lông (LPP), 12–13 hội chứng tóc anagen lỏng lẻo (LAHS), 11 minoxidil, 125 minoxidil đường uống, 115 huyết tương giàu tiểu cầu (PRP), 132– 133, 134 rụng tóc có sẹo, 81 rụng tóc thể telogen (TE), 7–8 tật nhổ tóc, 11 Hình ảnh phô mai Thụy Sĩ, 144 Thuốc ức chế miễn dịch toàn thân, 10 Bàn, thăm khám, 183 Sợi tóc thuôn nhọn, 45, 46 Lời khuyên kỹ thuật chụp ảnh, 24 Kỹ thuật, 130–132 thêm chất phụ gia, 130–131 ly tâm, 130 phẫu thuật cấy tóc, 161–162, 161 Triamcinolone, 101 Triamcinolone acetonide, 198, 199 Búi tóc dạ dày, 10 Đau da đầu, 7, 13 Biểu đồ tóc, 1, 34– 42; xem thêm Nghiệm pháp kéo tóc tiêm vi điểm, 120–123, 121 huyết tương giàu tiểu cầu (PRP), 130–132 kỹ thuật dải, 166 Giãn mao mạch, 19 mô hình rụng tóc, 41–42 Rụng tóc thể telogen (TE), 4, 6–8, 32–33, 66, 69, 185, 189 rụng tóc từng mảng, 41 rụng tóc anagen, 41 rụng tóc nội tiết tố nam, 41, 41 vảy nến, 42 lông mu, 42 rụng tóc thể telogen, 41 tật nhổ tóc, 41 cấp tính, 7 biểu hiện lâm sàng, 7 định nghĩa, 6 thăm khám, 7 tiền sử bệnh, 30–31 điều trị tiêm vi điểm, 120 rụng tóc không sẹo, 49, 49 định nghĩa, 34 các dạng trên biểu đồ tóc, 36 quan sát đầu gần, 36–39, 36, 37, 38–39 quan sát đầu xa, 39–40, 39 các dạng rụng tóc, 36 quan sát mẫu, 35 lấy mẫu và chuẩn bị, 34–35, 35–36 tâm thần học tóc, 152 điều trị, 7–8 biểu đồ tóc, 40–41 soi da đầu, 47 tóc mọc lại thẳng đứng, 49 Tư vấn chuyên khoa tóc, 180–184 Sợi tóc telogen, 6, 14 thành phần phụ trợ, 183–184 Giai đoạn telogen, 36, 37 sinh thiết, 184 tiêm thấm thuốc, 183, 183–184 dyphenciprone, 184 bàn khám, 183 cấy tóc, 184 kính hiển vi, 183 thiết bị khác, 184 huyết tương giàu tiểu cầu (PRP), 184 tủ lạnh, 183 Chân tóc telogen, 5 Thuốc nhuộm tạm thời, 139–141 Vùng có lông trưởng thành, 6, 43 Chất làm dày và tạo độ phồng, 139 Laser Thulium (1927 nm), 86 Nấm da đầu, 32 Giai đoạn tái tạo mô, lăn kim/vi kim, thành phần cơ bản, 181–183 máy tính để bàn, 181, 182 chụp ảnh, 181–182, 183 soi da đầu, 181, 183Khả năng dung nạp tiền sử bệnh, 180 yêu cầu, 181, 181 Corticosteroid bôi tại chỗ, 10, 17, 20, 73, 77 Toàn đầu, rụng tóc từng mảng (AA), 9 Thăm khám chuyên khoa tóc, 30 Nhuyễn tóc kèm trụ sắc tố, 66 Thắt nút tóc, 38, 142 Tật ăn tóc, 10 Xăm vi điểm da đầu, 146, 146 Chẻ ngọn tóc, 48, 142 Nứt tóc lồng que, 37 Nứt tóc dạng nốt, 38, 142–142, 143 Soi da đầu, viêm mô tế bào bóc tách da đầu (DC), 17 Soi da đầu, viêm nang lông gây trụi tóc (FD), 17 Soi da đầu, lichen phẳng nang lông (LPP), 12 Rụng tóc do lực kéo, 32, 144 Điện thế xuyên biểu mô (TEPs), 97 Yếu tố tăng trưởng chuyển dạng beta (TGFβ), 98, 129 Điều trị rụng tóc từng mảng (AA), 2, 10 rụng tóc anagen, 8 rụng tóc nội tiết tố nam (AGA), 6, 27, 84 hói đầu, 2 rụng tóc có sẹo ly tâm vùng trung tâm (CCCA), 16 lupus ban đỏ dạng đĩa (DLE), 15 212 Index 55–57, 56 54, 55 174–175, 174 Triple M, 31 U 80, 104–105, 112, 117, 129 V"
+            "text": "Dấu hiệu nếp gấp, 32 Ngứa da đầu, 13 dấu hiệu Jaquet, 32 Độ nhão mô da đầu, 162 dấu hiệu nghiệm pháp kéo tóc, 33 Vi sắc tố da đầu (SMP), 146; xem thêm dấu hiệu Saboureaud, 33 Phun sắc tố da đầu Hội chứng SAHA, 31 Dị cảm da đầu, 7 Mô bệnh học da đầu, 1 Phẫu thuật da đầu, 159 Da đầu có vảy, 63dấu hiệu, 33 rụng tóc thể telogen (TE), 7 soi da đầu, 34 Kính hiển vi điện tử quét, 183 Rụng tóc có sẹo, 4, 52, 65, 66, 117, 161, 186Sinh thiết bấm, 63–65; xem thêm Sinh thiết điều trị tiêm vi điểm, 120 sinh thiết da đầu, 63, 63 điều trị, 82 Chất lượng cuộc sống, 3, 137, 151 Viêm da tiết bã, 12 Máy đo bã nhờn, 34 Đo sự sản xuất bã nhờn, 34 Mặc cảm bản thân, 3 Lòng tự trọng, 3 Khác biệt chủng tộc, 159 Hội chứng Rapunzel, 144 Phương pháp bán xâm lấn, xem Trichogram Thuốc nhuộm bán vĩnh viễn, 140 Quá trình mẫn cảm, 73– 74, 74 Chất gây mẫn cảm, 73–77Nghiệm pháp Rebora, 33 Vùng nhận, 163–165 gây tê, 165 tính số lượng mảnh ghép, 163 thiết kế vùng đỉnh đầu, 164 thiết kế đường chân tóc, 164, 164 chuẩn bị trước phẫu thuật, 164 gây tê phồng, 165 Dùng thuốc tuần tự, 73 Ca nặng, bệnh da mụn mủ trợt loét da đầuLiệu pháp ánh sáng đỏ, 80 Tái biểu mô hóa, 20 Tủ lạnh, 183 Thang điểm mức độ rụng tóc (SALT), 9, 107 Gội đầu, 137–138 Dầu gội, 137–139 Shetty, V. H., 142Mũ laser RegrowMD, 83 Tóc có khoanh vòng, 38 Tác dụng phụ; xem thêm Tác dụng có hại/biến cố dutasteride, 124, 126 tiêm vi điểm, 119, 121 minoxidil, 125–126 Phân loại Sinclair, 32 Thang điểm Sinclair, 5 Máy ảnh phản xạ ống kính đơn (SLR), 182, 182 Teo da, 12dấu hiệu Saboureaud, 33 SADBE, xem Squaric acid dibutyl ester Kỹ thuật chẩn đoán hình ảnh da, 27 Sẹo da, 4 Độ an toàn, liệu pháp laser mức độ thấp (LLLT), 80–84 Hội chứng SAHA, 31 Mạng xã hội, 2 Quan sát mẫu, trichogram, 36 Trêu chọc xã hội, 3 Lấy mẫu và chuẩn bị, trichogram, 35–36, 35 Laser mềm, 80 Bệnh sarcoid, 11 Phân phối dung dịch, 120 Sousa, V., 197 Đầu ngọn giáo, 40 Squaric acid dibutyl ester (SADBE), 10, 75– 76 Staphylococcus, 69 Staphylococcus aureus, 17 Thiết bị định vị lập thể, 27 Máy duỗi tóc, 142 Kỹ thuật lấy vạt da (strip FUT), 162–163, 167 Kỹ thuật dải da, thu hoạch, 166 Tình trạng không sẹo cận lâm sàng dễ bị Thang điểm Savin, 5 Sinh thiết da đầu, 1, 5–7, 12, 16, 62–69, 185 kỹ thuật bổ trợ, 65–68, 68–69 ứng dụng, 62–63 đánh giá, 64–67, 66 rụng tóc xơ hóa vùng trán (FFA), 63 rụng tóc không sẹo, 63, 63 lấy mẫu, 62–63, 63 xử lý sinh thiết lát cắt ngang, 64–65, 64 khuyến cáo, 63 rụng tóc thể effluvium, 173 rụng tóc có sẹo, 63, 64 Sunetics International, 82 Super Lizer™, 83 Sự tự tin của phẫu thuật viên trong phẫu thuật cấy tóc, 180giá trị, 62 Độ đàn hồi da đầu, 162 211Index T dutasteride, 121–122 FUE, 165–166 minoxidil, 125 Theradome PRO LH80, 83 96–97 Tofacitinib, 106 dutasteride, 126 minoxidil, 126 Lập kế hoạch phẫu thuật cấy tóc, 161–162 viêm mô tế bào bóc tách da đầu (DC), 17 dutasteride, 122–125, 124 bệnh da mụn mủ trợt loét da đầu (EPDS), 20 viêm nang lông gây trụi tóc (FD), 17 rụng tóc xơ hóa vùng trán (FFA), 14 dày sừng nang lông gai gây trụi tóc (KFSD), 17 lichen phẳng nang lông (LPP), 12–13 hội chứng tóc anagen lỏng lẻo (LAHS), 11 minoxidil, 125 minoxidil đường uống, 115 huyết tương giàu tiểu cầu (PRP), 132– 133, 134 rụng tóc có sẹo, 81 rụng tóc thể telogen (TE), 7–8 tật nhổ tóc, 11 Hình ảnh phô mai Thụy Sĩ, 144 Thuốc ức chế miễn dịch toàn thân, 10 Bàn, thăm khám, 183 Sợi tóc thuôn nhọn, 45, 46 Lời khuyên kỹ thuật chụp ảnh, 24 Kỹ thuật, 130–132 thêm chất phụ gia, 130–131 ly tâm, 130 phẫu thuật cấy tóc, 161–162, 161 Triamcinolone, 101 Triamcinolone acetonide, 198, 199 Búi tóc dạ dày, 10 Đau da đầu, 7, 13 Biểu đồ tóc, 1, 34– 42; xem thêm Nghiệm pháp kéo tóc tiêm vi điểm, 120–123, 121 huyết tương giàu tiểu cầu (PRP), 130–132 kỹ thuật dải, 166 Giãn mao mạch, 19 mô hình rụng tóc, 41–42 Rụng tóc thể telogen (TE), 4, 6–8, 32–33, 66, 69, 185, 189 rụng tóc từng mảng, 41 rụng tóc anagen, 41 rụng tóc nội tiết tố nam, 41, 41 vảy nến, 42 lông mu, 42 rụng tóc thể telogen, 41 tật nhổ tóc, 41 cấp tính, 7 biểu hiện lâm sàng, 7 định nghĩa, 6 thăm khám, 7 tiền sử bệnh, 30–31 điều trị tiêm vi điểm, 120 rụng tóc không sẹo, 49, 49 định nghĩa, 34 các dạng trên biểu đồ tóc, 36 quan sát đầu gần, 36–39, 36, 37, 38–39 quan sát đầu xa, 39–40, 39 các dạng rụng tóc, 36 quan sát mẫu, 35 lấy mẫu và chuẩn bị, 34–35, 35–36 tâm thần học tóc, 152 điều trị, 7–8 biểu đồ tóc, 40–41 soi da đầu, 47 tóc mọc lại thẳng đứng, 49 Tư vấn chuyên khoa tóc, 180–184 Sợi tóc telogen, 6, 14 thành phần phụ trợ, 183–184 Giai đoạn telogen, 36, 37 sinh thiết, 184 tiêm thấm thuốc, 183, 183–184 dyphenciprone, 184 bàn khám, 183 cấy tóc, 184 kính hiển vi, 183 thiết bị khác, 184 huyết tương giàu tiểu cầu (PRP), 184 tủ lạnh, 183 Chân tóc telogen, 5 Thuốc nhuộm tạm thời, 139–141 Vùng có lông trưởng thành, 6, 43 Chất làm dày và tạo độ phồng, 139 Laser Thulium (1927 nm), 86 Nấm da đầu, 32 Giai đoạn tái tạo mô, lăn kim/vi kim, thành phần cơ bản, 181–183 máy tính để bàn, 181, 182 chụp ảnh, 181–182, 183 soi da đầu, 181, 183Khả năng dung nạp tiền sử bệnh, 180 yêu cầu, 181, 181 Corticosteroid bôi tại chỗ, 10, 17, 20, 73, 77 Toàn đầu, rụng tóc từng mảng (AA), 9 Thăm khám chuyên khoa tóc, 30 Nhuyễn tóc kèm trụ sắc tố, 66 Thắt nút tóc, 38, 142 Tật ăn tóc, 10 Xăm vi điểm da đầu, 146, 146 Chẻ ngọn tóc, 48, 142 Nứt tóc lồng que, 37 Nứt tóc dạng nốt, 38, 142–142, 143 Soi da đầu, viêm mô tế bào bóc tách da đầu (DC), 17 Soi da đầu, viêm nang lông gây trụi tóc (FD), 17 Soi da đầu, lichen phẳng nang lông (LPP), 12 Rụng tóc do lực kéo, 32, 144 Điện thế xuyên biểu mô (TEPs), 97 Yếu tố tăng trưởng chuyển dạng beta (TGFβ), 98, 129 Điều trị rụng tóc từng mảng (AA), 2, 10 rụng tóc anagen, 8 rụng tóc nội tiết tố nam (AGA), 6, 27, 84 hói đầu, 2 rụng tóc có sẹo ly tâm vùng trung tâm (CCCA), 16 lupus ban đỏ dạng đĩa (DLE), 15 212 Index 55–57, 56 54, 55 174–175, 174 Triple M, 31 U 80, 104–105, 112, 117, 129 V"
           },
           {
             "type": "subheading",
