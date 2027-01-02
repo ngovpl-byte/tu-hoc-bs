@@ -1,0 +1,1811 @@
+[
+  {
+    "file": "fig_001.jpg",
+    "chapter": "1",
+    "sectionId": "1.1",
+    "figureCode": "Hình 2",
+    "caption": "Hình 2. Hình ảnh miệng mở với lưỡi nâng lên.",
+    "width": 491,
+    "height": 536
+  },
+  {
+    "file": "fig_002.jpg",
+    "chapter": "1",
+    "sectionId": "1.1",
+    "figureCode": "Hình 3",
+    "caption": "Hình 3. Mặt cắt ngang qua sàn miệng.",
+    "width": 479,
+    "height": 483
+  },
+  {
+    "file": "fig_003.jpg",
+    "chapter": "1",
+    "sectionId": "1.1",
+    "figureCode": "Hình tr.24",
+    "caption": "Hình minh họa trang 24 — Giải Phẫu Học cho Bác Sĩ Gây Mê (Harold Ellis & Andrew Lawson)",
+    "width": 400,
+    "height": 391
+  },
+  {
+    "file": "fig_004.jpg",
+    "chapter": "1",
+    "sectionId": "1.1",
+    "figureCode": "Hình tr.25",
+    "caption": "Hình minh họa trang 25 — Giải Phẫu Học cho Bác Sĩ Gây Mê (Harold Ellis & Andrew Lawson)",
+    "width": 702,
+    "height": 471
+  },
+  {
+    "file": "fig_005.jpg",
+    "chapter": "1",
+    "sectionId": "1.1",
+    "figureCode": "Hình tr.26",
+    "caption": "Hình minh họa trang 26 — Giải Phẫu Học cho Bác Sĩ Gây Mê (Harold Ellis & Andrew Lawson)",
+    "width": 438,
+    "height": 416
+  },
+  {
+    "file": "fig_006.jpg",
+    "chapter": "1",
+    "sectionId": "1.1",
+    "figureCode": "Hình 7",
+    "caption": "Hình 7. Thành bên của khoang mũi phải; các xương xoang mũi đã được cắt bỏ một phần.",
+    "width": 693,
+    "height": 382
+  },
+  {
+    "file": "fig_007.jpg",
+    "chapter": "1",
+    "sectionId": "1.1",
+    "figureCode": "Hình tr.28",
+    "caption": "Hình minh họa trang 28 — Giải Phẫu Học cho Bác Sĩ Gây Mê (Harold Ellis & Andrew Lawson)",
+    "width": 544,
+    "height": 526
+  },
+  {
+    "file": "fig_008.jpg",
+    "chapter": "1",
+    "sectionId": "1.2",
+    "figureCode": "Hình tr.29",
+    "caption": "Hình minh họa trang 29 — Giải Phẫu Học cho Bác Sĩ Gây Mê (Harold Ellis & Andrew Lawson)",
+    "width": 439,
+    "height": 479
+  },
+  {
+    "file": "fig_009.jpg",
+    "chapter": "1",
+    "sectionId": "1.2",
+    "figureCode": "Hình tr.30",
+    "caption": "Hình minh họa trang 30 — Giải Phẫu Học cho Bác Sĩ Gây Mê (Harold Ellis & Andrew Lawson)",
+    "width": 473,
+    "height": 458
+  },
+  {
+    "file": "fig_010.jpg",
+    "chapter": "1",
+    "sectionId": "1.3",
+    "figureCode": "Hình 12",
+    "caption": "Hình 12A: Mặt cắt dọc qua đầu và cổ để thể hiện các phân khu của hầu họng.",
+    "width": 581,
+    "height": 440
+  },
+  {
+    "file": "fig_011.jpg",
+    "chapter": "1",
+    "sectionId": "1.3",
+    "figureCode": "Hình 13",
+    "caption": "Hình 13. Họng: thành sau đã được cắt bỏ và nhìn từ phía sau là phần bên trong. Ở phía bên trái, các cơ vòm miệng đã được bộc lộ.",
+    "width": 593,
+    "height": 478
+  },
+  {
+    "file": "fig_012.jpg",
+    "chapter": "1",
+    "sectionId": "1.3",
+    "figureCode": "Hình tr.35",
+    "caption": "Hình minh họa trang 35 — Giải Phẫu Học cho Bác Sĩ Gây Mê (Harold Ellis & Andrew Lawson)",
+    "width": 614,
+    "height": 502
+  },
+  {
+    "file": "fig_013.jpg",
+    "chapter": "1",
+    "sectionId": "1.4",
+    "figureCode": "Hình tr.37",
+    "caption": "Hình minh họa trang 37 — Giải Phẫu Học cho Bác Sĩ Gây Mê (Harold Ellis & Andrew Lawson)",
+    "width": 599,
+    "height": 472
+  },
+  {
+    "file": "fig_014.jpg",
+    "chapter": "1",
+    "sectionId": "1.4",
+    "figureCode": "Hình tr.38",
+    "caption": "Hình minh họa trang 38 — Giải Phẫu Học cho Bác Sĩ Gây Mê (Harold Ellis & Andrew Lawson)",
+    "width": 614,
+    "height": 364
+  },
+  {
+    "file": "fig_016.jpg",
+    "chapter": "1",
+    "sectionId": "1.5",
+    "figureCode": "Hình tr.43",
+    "caption": "Hình minh họa trang 43 — Giải Phẫu Học cho Bác Sĩ Gây Mê (Harold Ellis & Andrew Lawson)",
+    "width": 614,
+    "height": 442
+  },
+  {
+    "file": "fig_017.jpg",
+    "chapter": "1",
+    "sectionId": "1.5",
+    "figureCode": "Hình 21",
+    "caption": "Hình 21. Thanh quản được mổ xẻ từ phía sau, với sụn nhẫn được chia đôi, để lộ dây thanh âm thật và giả cùng với xoang thanh quản ở giữa.",
+    "width": 545,
+    "height": 399
+  },
+  {
+    "file": "fig_018.jpg",
+    "chapter": "1",
+    "sectionId": "1.5",
+    "figureCode": "Hình 22",
+    "caption": "Hình 22. Sụn và dây chằng của thanh quản nhìn từ phía sau.",
+    "width": 431,
+    "height": 420
+  },
+  {
+    "file": "fig_019.jpg",
+    "chapter": "1",
+    "sectionId": "1.5",
+    "figureCode": "Hình tr.45",
+    "caption": "Hình minh họa trang 45 — Giải Phẫu Học cho Bác Sĩ Gây Mê (Harold Ellis & Andrew Lawson)",
+    "width": 393,
+    "height": 596
+  },
+  {
+    "file": "fig_020.jpg",
+    "chapter": "1",
+    "sectionId": "1.5",
+    "figureCode": "Hình tr.46",
+    "caption": "Hình minh họa trang 46 — Giải Phẫu Học cho Bác Sĩ Gây Mê (Harold Ellis & Andrew Lawson)",
+    "width": 412,
+    "height": 550
+  },
+  {
+    "file": "fig_021.jpg",
+    "chapter": "1",
+    "sectionId": "1.6",
+    "figureCode": "Hình tr.48",
+    "caption": "Hình minh họa trang 48 — Giải Phẫu Học cho Bác Sĩ Gây Mê (Harold Ellis & Andrew Lawson)",
+    "width": 591,
+    "height": 317
+  },
+  {
+    "file": "fig_022.jpg",
+    "chapter": "1",
+    "sectionId": "1.6",
+    "figureCode": "Hình 27",
+    "caption": "Hình 27. Mở khí quản: (a) Đường rạch được đặt ở giữa sụn nhẫn và hõm trên xương ức. (b) Lớp màng bao phủ các cơ trước khí quản được bộc lộ. (c) Eo tuyến giáp được làm sạch. Eo này phải được chia cắt bằng kẹp động mạch hoặc dịch chuyển xuống dưới.",
+    "width": 537,
+    "height": 536
+  },
+  {
+    "file": "fig_023.jpg",
+    "chapter": "1",
+    "sectionId": "1.6",
+    "figureCode": "Hình tr.52",
+    "caption": "Hình minh họa trang 52 — Giải Phẫu Học cho Bác Sĩ Gây Mê (Harold Ellis & Andrew Lawson)",
+    "width": 426,
+    "height": 467
+  },
+  {
+    "file": "fig_024.jpg",
+    "chapter": "1",
+    "sectionId": "1.7",
+    "figureCode": "Hình tr.54",
+    "caption": "Hình minh họa trang 54 — Giải Phẫu Học cho Bác Sĩ Gây Mê (Harold Ellis & Andrew Lawson)",
+    "width": 342,
+    "height": 453
+  },
+  {
+    "file": "fig_025.jpg",
+    "chapter": "1",
+    "sectionId": "1.7",
+    "figureCode": "Hình tr.56",
+    "caption": "Hình minh họa trang 56 — Giải Phẫu Học cho Bác Sĩ Gây Mê (Harold Ellis & Andrew Lawson)",
+    "width": 582,
+    "height": 327
+  },
+  {
+    "file": "fig_026.jpg",
+    "chapter": "1",
+    "sectionId": "1.8",
+    "figureCode": "Hình tr.57",
+    "caption": "Hình minh họa trang 57 — Giải Phẫu Học cho Bác Sĩ Gây Mê (Harold Ellis & Andrew Lawson)",
+    "width": 1004,
+    "height": 287
+  },
+  {
+    "file": "fig_027.jpg",
+    "chapter": "1",
+    "sectionId": "1.8",
+    "figureCode": "Hình 33",
+    "caption": "Hình 33(a) Vị trí của ống soi thanh quản ở bệnh nhân bình thường. (b) Vấn đề do cằm lùi và xương hàm dưới kém phát triển gây ra.",
+    "width": 462,
+    "height": 796
+  },
+  {
+    "file": "fig_028.jpg",
+    "chapter": "1",
+    "sectionId": "1.8",
+    "figureCode": "Hình tr.59",
+    "caption": "Hình minh họa trang 59 — Giải Phẫu Học cho Bác Sĩ Gây Mê (Harold Ellis & Andrew Lawson)",
+    "width": 272,
+    "height": 624
+  },
+  {
+    "file": "fig_029.jpg",
+    "chapter": "1",
+    "sectionId": "1.8",
+    "figureCode": "Hình 34",
+    "caption": "Hình 34. Hệ thống phân loại nội soi thanh quản Cormack và Lehane. Cấp độ 1: tất cả các cấu trúc đều nhìn thấy được. Cấp độ 2: chỉ nhìn thấy phần sau của thanh môn. Cấp độ 3: chỉ nhìn thấy nắp thanh quản. Cấp độ 4: không nhìn thấy cấu trúc nào.",
+    "width": 272,
+    "height": 171
+  },
+  {
+    "file": "fig_030.jpg",
+    "chapter": "1",
+    "sectionId": "1.8",
+    "figureCode": "Hình 35",
+    "caption": "Hình 35. Hệ thống chấm điểm Mallampati. (Theo Mallampati 1985.)",
+    "width": 575,
+    "height": 203
+  },
+  {
+    "file": "fig_031.jpg",
+    "chapter": "1",
+    "sectionId": "1.8",
+    "figureCode": "Hình tr.61",
+    "caption": "Hình minh họa trang 61 — Giải Phẫu Học cho Bác Sĩ Gây Mê (Harold Ellis & Andrew Lawson)",
+    "width": 614,
+    "height": 505
+  },
+  {
+    "file": "fig_032.jpg",
+    "chapter": "1",
+    "sectionId": "1.8",
+    "figureCode": "Hình tr.63",
+    "caption": "Hình minh họa trang 63 — Giải Phẫu Học cho Bác Sĩ Gây Mê (Harold Ellis & Andrew Lawson)",
+    "width": 324,
+    "height": 396
+  },
+  {
+    "file": "fig_033.jpg",
+    "chapter": "1",
+    "sectionId": "1.9",
+    "figureCode": "Hình 40",
+    "caption": "Hình 40. Ống nội khí quản hai nòng bên trái và bên phải. Lưu ý lỗ thông ở khu vực vòng bít phía xa trên ống bên phải.",
+    "width": 302,
+    "height": 508
+  },
+  {
+    "file": "fig_034.jpg",
+    "chapter": "1",
+    "sectionId": "1.10",
+    "figureCode": "Hình tr.68",
+    "caption": "Hình minh họa trang 68 — Giải Phẫu Học cho Bác Sĩ Gây Mê (Harold Ellis & Andrew Lawson)",
+    "width": 447,
+    "height": 482
+  },
+  {
+    "file": "fig_035.jpg",
+    "chapter": "1",
+    "sectionId": "1.10",
+    "figureCode": "Hình tr.68",
+    "caption": "Hình minh họa trang 68 — Giải Phẫu Học cho Bác Sĩ Gây Mê (Harold Ellis & Andrew Lawson)",
+    "width": 543,
+    "height": 277
+  },
+  {
+    "file": "fig_036.jpg",
+    "chapter": "1",
+    "sectionId": "1.10",
+    "figureCode": "Hình 45",
+    "caption": "Hình 45. Cấu tạo của khoang gian sườn.",
+    "width": 523,
+    "height": 467
+  },
+  {
+    "file": "fig_037.jpg",
+    "chapter": "1",
+    "sectionId": "1.10",
+    "figureCode": "Hình tr.70",
+    "caption": "Hình minh họa trang 70 — Giải Phẫu Học cho Bác Sĩ Gây Mê (Harold Ellis & Andrew Lawson)",
+    "width": 681,
+    "height": 752
+  },
+  {
+    "file": "fig_038.jpg",
+    "chapter": "1",
+    "sectionId": "1.10",
+    "figureCode": "Hình tr.73",
+    "caption": "Hình minh họa trang 73 — Giải Phẫu Học cho Bác Sĩ Gây Mê (Harold Ellis & Andrew Lawson)",
+    "width": 418,
+    "height": 655
+  },
+  {
+    "file": "fig_039.jpg",
+    "chapter": "1",
+    "sectionId": "1.11",
+    "figureCode": "Hình 48",
+    "caption": "Hình 48. Kỹ thuật gây tê liên sườn.",
+    "width": 604,
+    "height": 260
+  },
+  {
+    "file": "fig_040.jpg",
+    "chapter": "1",
+    "sectionId": "1.11",
+    "figureCode": "Hình tr.76",
+    "caption": "Hình minh họa trang 76 — Giải Phẫu Học cho Bác Sĩ Gây Mê (Harold Ellis & Andrew Lawson)",
+    "width": 614,
+    "height": 448
+  },
+  {
+    "file": "fig_041.jpg",
+    "chapter": "1",
+    "sectionId": "1.11",
+    "figureCode": "Hình 52",
+    "caption": "Hình 52",
+    "width": 439,
+    "height": 405
+  },
+  {
+    "file": "fig_042.jpg",
+    "chapter": "1",
+    "sectionId": "1.11",
+    "figureCode": "Hình tr.77",
+    "caption": "Hình minh họa trang 77 — Giải Phẫu Học cho Bác Sĩ Gây Mê (Harold Ellis & Andrew Lawson)",
+    "width": 528,
+    "height": 627
+  },
+  {
+    "file": "fig_043.jpg",
+    "chapter": "1",
+    "sectionId": "1.11",
+    "figureCode": "Hình tr.78",
+    "caption": "Hình minh họa trang 78 — Giải Phẫu Học cho Bác Sĩ Gây Mê (Harold Ellis & Andrew Lawson)",
+    "width": 514,
+    "height": 594
+  },
+  {
+    "file": "fig_044.jpg",
+    "chapter": "1",
+    "sectionId": "1.12",
+    "figureCode": "Hình tr.82",
+    "caption": "Hình minh họa trang 82 — Giải Phẫu Học cho Bác Sĩ Gây Mê (Harold Ellis & Andrew Lawson)",
+    "width": 614,
+    "height": 476
+  },
+  {
+    "file": "fig_045.jpg",
+    "chapter": "1",
+    "sectionId": "1.12",
+    "figureCode": "Hình 58",
+    "caption": "Hình 58. Các phân thùy của phổi trái. Chú thích số thứ tự được trình bày trong Hình 56.",
+    "width": 608,
+    "height": 398
+  },
+  {
+    "file": "fig_046.jpg",
+    "chapter": "1",
+    "sectionId": "1.12",
+    "figureCode": "Hình tr.83",
+    "caption": "Hình minh họa trang 83 — Giải Phẫu Học cho Bác Sĩ Gây Mê (Harold Ellis & Andrew Lawson)",
+    "width": 599,
+    "height": 376
+  },
+  {
+    "file": "fig_047.jpg",
+    "chapter": "1",
+    "sectionId": "1.13",
+    "figureCode": "Hình tr.87",
+    "caption": "Hình minh họa trang 87 — Giải Phẫu Học cho Bác Sĩ Gây Mê (Harold Ellis & Andrew Lawson)",
+    "width": 363,
+    "height": 601
+  },
+  {
+    "file": "fig_048.jpg",
+    "chapter": "1",
+    "sectionId": "1.13",
+    "figureCode": "Hình tr.90",
+    "caption": "Hình minh họa trang 90 — Giải Phẫu Học cho Bác Sĩ Gây Mê (Harold Ellis & Andrew Lawson)",
+    "width": 156,
+    "height": 341
+  },
+  {
+    "file": "fig_049.jpg",
+    "chapter": "1",
+    "sectionId": "1.13",
+    "figureCode": "Hình tr.92",
+    "caption": "Hình minh họa trang 92 — Giải Phẫu Học cho Bác Sĩ Gây Mê (Harold Ellis & Andrew Lawson)",
+    "width": 579,
+    "height": 599
+  },
+  {
+    "file": "fig_050.jpg",
+    "chapter": "1",
+    "sectionId": "1.14",
+    "figureCode": "Hình tr.95",
+    "caption": "Hình minh họa trang 95 — Giải Phẫu Học cho Bác Sĩ Gây Mê (Harold Ellis & Andrew Lawson)",
+    "width": 614,
+    "height": 411
+  },
+  {
+    "file": "fig_051.jpg",
+    "chapter": "1",
+    "sectionId": "1.14",
+    "figureCode": "Hình tr.95",
+    "caption": "Hình minh họa trang 95 — Giải Phẫu Học cho Bác Sĩ Gây Mê (Harold Ellis & Andrew Lawson)",
+    "width": 390,
+    "height": 747
+  },
+  {
+    "file": "fig_052.jpg",
+    "chapter": "2",
+    "sectionId": "2.1",
+    "figureCode": "Hình tr.100",
+    "caption": "Hình minh họa trang 100 — Giải Phẫu Học cho Bác Sĩ Gây Mê (Harold Ellis & Andrew Lawson)",
+    "width": 611,
+    "height": 450
+  },
+  {
+    "file": "fig_053.jpg",
+    "chapter": "2",
+    "sectionId": "2.1",
+    "figureCode": "Hình 66",
+    "caption": "Hình 66. Các xoang ngang và xiên của màng ngoài tim. Tim đã được lấy ra khỏi...",
+    "width": 407,
+    "height": 390
+  },
+  {
+    "file": "fig_054.jpg",
+    "chapter": "2",
+    "sectionId": "2.1",
+    "figureCode": "Hình tr.101",
+    "caption": "Hình minh họa trang 101 — Giải Phẫu Học cho Bác Sĩ Gây Mê (Harold Ellis & Andrew Lawson)",
+    "width": 351,
+    "height": 442
+  },
+  {
+    "file": "fig_055.jpg",
+    "chapter": "2",
+    "sectionId": "2.1",
+    "figureCode": "Hình tr.101",
+    "caption": "Hình minh họa trang 101 — Giải Phẫu Học cho Bác Sĩ Gây Mê (Harold Ellis & Andrew Lawson)",
+    "width": 344,
+    "height": 435
+  },
+  {
+    "file": "fig_056.jpg",
+    "chapter": "2",
+    "sectionId": "2.1",
+    "figureCode": "Hình tr.102",
+    "caption": "Hình minh họa trang 102 — Giải Phẫu Học cho Bác Sĩ Gây Mê (Harold Ellis & Andrew Lawson)",
+    "width": 680,
+    "height": 594
+  },
+  {
+    "file": "fig_057.jpg",
+    "chapter": "2",
+    "sectionId": "2.1",
+    "figureCode": "Hình tr.104",
+    "caption": "Hình minh họa trang 104 — Giải Phẫu Học cho Bác Sĩ Gây Mê (Harold Ellis & Andrew Lawson)",
+    "width": 689,
+    "height": 550
+  },
+  {
+    "file": "fig_058.jpg",
+    "chapter": "2",
+    "sectionId": "2.2",
+    "figureCode": "Hình tr.105",
+    "caption": "Hình minh họa trang 105 — Giải Phẫu Học cho Bác Sĩ Gây Mê (Harold Ellis & Andrew Lawson)",
+    "width": 480,
+    "height": 693
+  },
+  {
+    "file": "fig_059.jpg",
+    "chapter": "2",
+    "sectionId": "2.2",
+    "figureCode": "Hình 72",
+    "caption": "Hình 72(a) Hình ảnh màu của tim được tạo ra bởi điện tâm đồ qua thực quản. Ao, động mạch chủ; LV, tâm thất trái; RV, tâm thất phải. (b) Hình ảnh ba chiều của tim với đầu dò siêu âm tim qua thực quản đặt tại chỗ.⃝CHeartworks. Được sao chép với sự cho phép của Inventive Medical Ltd",
+    "width": 480,
+    "height": 354
+  },
+  {
+    "file": "fig_060.jpg",
+    "chapter": "2",
+    "sectionId": "2.2",
+    "figureCode": "Hình 73",
+    "caption": "Hình 73. Ảnh chụp X-quang ngực tư thế trước sau cho thấy ống thông động mạch phổi đang được đặt đúng vị trí.",
+    "width": 509,
+    "height": 669
+  },
+  {
+    "file": "fig_061.jpg",
+    "chapter": "2",
+    "sectionId": "2.2",
+    "figureCode": "Hình 75",
+    "caption": "Hình 75. Hệ thống dẫn lưu tĩnh mạch của tim.",
+    "width": 587,
+    "height": 364
+  },
+  {
+    "file": "fig_062.jpg",
+    "chapter": "2",
+    "sectionId": "2.2",
+    "figureCode": "Hình tr.108",
+    "caption": "Hình minh họa trang 108 — Giải Phẫu Học cho Bác Sĩ Gây Mê (Harold Ellis & Andrew Lawson)",
+    "width": 587,
+    "height": 305
+  },
+  {
+    "file": "fig_063.jpg",
+    "chapter": "2",
+    "sectionId": "2.2",
+    "figureCode": "Hình tr.109",
+    "caption": "Hình minh họa trang 109 — Giải Phẫu Học cho Bác Sĩ Gây Mê (Harold Ellis & Andrew Lawson)",
+    "width": 335,
+    "height": 407
+  },
+  {
+    "file": "fig_065.jpg",
+    "chapter": "2",
+    "sectionId": "2.3",
+    "figureCode": "Hình tr.111",
+    "caption": "Hình minh họa trang 111 — Giải Phẫu Học cho Bác Sĩ Gây Mê (Harold Ellis & Andrew Lawson)",
+    "width": 606,
+    "height": 361
+  },
+  {
+    "file": "fig_066.jpg",
+    "chapter": "2",
+    "sectionId": "2.3",
+    "figureCode": "Hình tr.112",
+    "caption": "Hình minh họa trang 112 — Giải Phẫu Học cho Bác Sĩ Gây Mê (Harold Ellis & Andrew Lawson)",
+    "width": 554,
+    "height": 571
+  },
+  {
+    "file": "fig_067.jpg",
+    "chapter": "2",
+    "sectionId": "2.3",
+    "figureCode": "Hình tr.113",
+    "caption": "Hình minh họa trang 113 — Giải Phẫu Học cho Bác Sĩ Gây Mê (Harold Ellis & Andrew Lawson)",
+    "width": 761,
+    "height": 633
+  },
+  {
+    "file": "fig_068.jpg",
+    "chapter": "2",
+    "sectionId": "2.3",
+    "figureCode": "Hình tr.115",
+    "caption": "Hình minh họa trang 115 — Giải Phẫu Học cho Bác Sĩ Gây Mê (Harold Ellis & Andrew Lawson)",
+    "width": 356,
+    "height": 458
+  },
+  {
+    "file": "fig_069.jpg",
+    "chapter": "2",
+    "sectionId": "2.4",
+    "figureCode": "Hình tr.116",
+    "caption": "Hình minh họa trang 116 — Giải Phẫu Học cho Bác Sĩ Gây Mê (Harold Ellis & Andrew Lawson)",
+    "width": 605,
+    "height": 395
+  },
+  {
+    "file": "fig_070.jpg",
+    "chapter": "2",
+    "sectionId": "2.4",
+    "figureCode": "Hình tr.117",
+    "caption": "Hình minh họa trang 117 — Giải Phẫu Học cho Bác Sĩ Gây Mê (Harold Ellis & Andrew Lawson)",
+    "width": 700,
+    "height": 559
+  },
+  {
+    "file": "fig_071.jpg",
+    "chapter": "2",
+    "sectionId": "2.4",
+    "figureCode": "Hình tr.118",
+    "caption": "Hình minh họa trang 118 — Giải Phẫu Học cho Bác Sĩ Gây Mê (Harold Ellis & Andrew Lawson)",
+    "width": 597,
+    "height": 378
+  },
+  {
+    "file": "fig_072.jpg",
+    "chapter": "2",
+    "sectionId": "2.4",
+    "figureCode": "Hình 85",
+    "caption": "Hình 85. Các tĩnh mạch chính của cổ và các nhánh của chúng.",
+    "width": 729,
+    "height": 454
+  },
+  {
+    "file": "fig_073.jpg",
+    "chapter": "2",
+    "sectionId": "2.5",
+    "figureCode": "Hình tr.120",
+    "caption": "Hình minh họa trang 120 — Giải Phẫu Học cho Bác Sĩ Gây Mê (Harold Ellis & Andrew Lawson)",
+    "width": 412,
+    "height": 302
+  },
+  {
+    "file": "fig_074.jpg",
+    "chapter": "2",
+    "sectionId": "2.5",
+    "figureCode": "Hình tr.121",
+    "caption": "Hình minh họa trang 121 — Giải Phẫu Học cho Bác Sĩ Gây Mê (Harold Ellis & Andrew Lawson)",
+    "width": 556,
+    "height": 367
+  },
+  {
+    "file": "fig_075.jpg",
+    "chapter": "2",
+    "sectionId": "2.5",
+    "figureCode": "Hình 88",
+    "caption": "Hình 88. Vị trí đặt ống thông tĩnh mạch vùng cổ: 1, tĩnh mạch cảnh trong trên; 2, tĩnh mạch cảnh trong dưới; 3, tĩnh mạch dưới đòn.",
+    "width": 580,
+    "height": 591
+  },
+  {
+    "file": "fig_076.jpg",
+    "chapter": "3",
+    "sectionId": "3.1",
+    "figureCode": "Hình tr.128",
+    "caption": "Hình minh họa trang 128 — Giải Phẫu Học cho Bác Sĩ Gây Mê (Harold Ellis & Andrew Lawson)",
+    "width": 735,
+    "height": 737
+  },
+  {
+    "file": "fig_077.jpg",
+    "chapter": "3",
+    "sectionId": "3.1",
+    "figureCode": "Hình tr.129",
+    "caption": "Hình minh họa trang 129 — Giải Phẫu Học cho Bác Sĩ Gây Mê (Harold Ellis & Andrew Lawson)",
+    "width": 552,
+    "height": 668
+  },
+  {
+    "file": "fig_078.jpg",
+    "chapter": "3",
+    "sectionId": "3.1",
+    "figureCode": "Hình tr.130",
+    "caption": "Hình minh họa trang 130 — Giải Phẫu Học cho Bác Sĩ Gây Mê (Harold Ellis & Andrew Lawson)",
+    "width": 594,
+    "height": 648
+  },
+  {
+    "file": "fig_079.jpg",
+    "chapter": "3",
+    "sectionId": "3.1",
+    "figureCode": "Hình tr.130",
+    "caption": "Hình minh họa trang 130 — Giải Phẫu Học cho Bác Sĩ Gây Mê (Harold Ellis & Andrew Lawson)",
+    "width": 690,
+    "height": 349
+  },
+  {
+    "file": "fig_080.jpg",
+    "chapter": "3",
+    "sectionId": "3.1",
+    "figureCode": "Hình tr.131",
+    "caption": "Hình minh họa trang 131 — Giải Phẫu Học cho Bác Sĩ Gây Mê (Harold Ellis & Andrew Lawson)",
+    "width": 407,
+    "height": 703
+  },
+  {
+    "file": "fig_081.jpg",
+    "chapter": "3",
+    "sectionId": "3.1",
+    "figureCode": "Hình tr.133",
+    "caption": "Hình minh họa trang 133 — Giải Phẫu Học cho Bác Sĩ Gây Mê (Harold Ellis & Andrew Lawson)",
+    "width": 357,
+    "height": 755
+  },
+  {
+    "file": "fig_082.jpg",
+    "chapter": "3",
+    "sectionId": "3.1",
+    "figureCode": "Hình tr.134",
+    "caption": "Hình minh họa trang 134 — Giải Phẫu Học cho Bác Sĩ Gây Mê (Harold Ellis & Andrew Lawson)",
+    "width": 516,
+    "height": 787
+  },
+  {
+    "file": "fig_083.jpg",
+    "chapter": "3",
+    "sectionId": "3.2",
+    "figureCode": "Hình 97",
+    "caption": "Hình 97. Khe liên đốt sống thắt lưng; đặc điểm giải phẫu này cho phép thực hiện chọc dò tủy sống. Các đường gạch chéo thể hiện vị trí của các gai đốt sống L2 và L4 ở tư thế duỗi thẳng.",
+    "width": 423,
+    "height": 375
+  },
+  {
+    "file": "fig_084.jpg",
+    "chapter": "3",
+    "sectionId": "3.2",
+    "figureCode": "Hình tr.135",
+    "caption": "Hình minh họa trang 135 — Giải Phẫu Học cho Bác Sĩ Gây Mê (Harold Ellis & Andrew Lawson)",
+    "width": 308,
+    "height": 413
+  },
+  {
+    "file": "fig_085.jpg",
+    "chapter": "3",
+    "sectionId": "3.2",
+    "figureCode": "Hình 98",
+    "caption": "Hình 98(a) Hình ảnh sàng lọc trước sau của kim tiêm để phong bế nhánh giữa khớp liên mấu. (b) Hình ảnh sàng lọc bên của các khối phong bế nhánh giữa khớp liên mấu (xem trang tiếp theo).",
+    "width": 417,
+    "height": 438
+  },
+  {
+    "file": "fig_086.jpg",
+    "chapter": "3",
+    "sectionId": "3.2",
+    "figureCode": "Hình 98",
+    "caption": "Hình 98 (Tiếp theo)",
+    "width": 417,
+    "height": 438
+  },
+  {
+    "file": "fig_087.jpg",
+    "chapter": "3",
+    "sectionId": "3.2",
+    "figureCode": "Hình 99",
+    "caption": "Hình 99A: Đường nối hai mào chậu (đường gian mào chậu) là một mốc tốt để xác định đốt sống thắt lưng thứ 4.",
+    "width": 450,
+    "height": 333
+  },
+  {
+    "file": "fig_088.jpg",
+    "chapter": "3",
+    "sectionId": "3.2",
+    "figureCode": "Hình tr.137",
+    "caption": "Hình minh họa trang 137 — Giải Phẫu Học cho Bác Sĩ Gây Mê (Harold Ellis & Andrew Lawson)",
+    "width": 541,
+    "height": 456
+  },
+  {
+    "file": "fig_089.jpg",
+    "chapter": "3",
+    "sectionId": "3.2",
+    "figureCode": "Hình 101",
+    "caption": "Hình 101. Phương pháp tiếp cận bên để chọc dò tủy sống.",
+    "width": 427,
+    "height": 468
+  },
+  {
+    "file": "fig_090.jpg",
+    "chapter": "3",
+    "sectionId": "3.2",
+    "figureCode": "Hình tr.139",
+    "caption": "Hình minh họa trang 139 — Giải Phẫu Học cho Bác Sĩ Gây Mê (Harold Ellis & Andrew Lawson)",
+    "width": 482,
+    "height": 1100
+  },
+  {
+    "file": "fig_091.jpg",
+    "chapter": "3",
+    "sectionId": "3.3",
+    "figureCode": "Hình 103",
+    "caption": "Hình 103. Các dấu hiệu trên bề mặt của các lỗ xương cùng phía sau.",
+    "width": 495,
+    "height": 420
+  },
+  {
+    "file": "fig_092.jpg",
+    "chapter": "3",
+    "sectionId": "3.4",
+    "figureCode": "Hình 104",
+    "caption": "Hình 104. Các mỏm xương cùng giới hạn khe hở xương cùng.",
+    "width": 385,
+    "height": 266
+  },
+  {
+    "file": "fig_093.jpg",
+    "chapter": "3",
+    "sectionId": "3.4",
+    "figureCode": "Hình tr.142",
+    "caption": "Hình minh họa trang 142 — Giải Phẫu Học cho Bác Sĩ Gây Mê (Harold Ellis & Andrew Lawson)",
+    "width": 598,
+    "height": 371
+  },
+  {
+    "file": "fig_094.jpg",
+    "chapter": "3",
+    "sectionId": "3.4",
+    "figureCode": "Hình tr.144",
+    "caption": "Hình minh họa trang 144 — Giải Phẫu Học cho Bác Sĩ Gây Mê (Harold Ellis & Andrew Lawson)",
+    "width": 687,
+    "height": 451
+  },
+  {
+    "file": "fig_096.jpg",
+    "chapter": "3",
+    "sectionId": "3.4",
+    "figureCode": "Hình tr.145",
+    "caption": "Hình minh họa trang 145 — Giải Phẫu Học cho Bác Sĩ Gây Mê (Harold Ellis & Andrew Lawson)",
+    "width": 444,
+    "height": 381
+  },
+  {
+    "file": "fig_097.jpg",
+    "chapter": "3",
+    "sectionId": "3.4",
+    "figureCode": "Hình tr.147",
+    "caption": "Hình minh họa trang 147 — Giải Phẫu Học cho Bác Sĩ Gây Mê (Harold Ellis & Andrew Lawson)",
+    "width": 670,
+    "height": 553
+  },
+  {
+    "file": "fig_098.jpg",
+    "chapter": "3",
+    "sectionId": "3.5",
+    "figureCode": "Hình tr.149",
+    "caption": "Hình minh họa trang 149 — Giải Phẫu Học cho Bác Sĩ Gây Mê (Harold Ellis & Andrew Lawson)",
+    "width": 469,
+    "height": 235
+  },
+  {
+    "file": "fig_099.jpg",
+    "chapter": "3",
+    "sectionId": "3.5",
+    "figureCode": "Hình tr.152",
+    "caption": "Hình minh họa trang 152 — Giải Phẫu Học cho Bác Sĩ Gây Mê (Harold Ellis & Andrew Lawson)",
+    "width": 434,
+    "height": 501
+  },
+  {
+    "file": "fig_101.jpg",
+    "chapter": "3",
+    "sectionId": "3.6",
+    "figureCode": "Hình 116",
+    "caption": "Hình 116. Phạm vi biến thiên về vị trí kết thúc của tủy sống ở người trưởng thành.",
+    "width": 289,
+    "height": 569
+  },
+  {
+    "file": "fig_102.jpg",
+    "chapter": "3",
+    "sectionId": "3.6",
+    "figureCode": "Hình 117",
+    "caption": "Hình 117. Tủy sống cắt ngang từ đoạn ngực. Hình nhỏ: (a) mặt cắt từ tủy sống cổ; (b) mặt cắt từ tủy sống thắt lưng.",
+    "width": 405,
+    "height": 593
+  },
+  {
+    "file": "fig_103.jpg",
+    "chapter": "3",
+    "sectionId": "3.6",
+    "figureCode": "Hình tr.157",
+    "caption": "Hình minh họa trang 157 — Giải Phẫu Học cho Bác Sĩ Gây Mê (Harold Ellis & Andrew Lawson)",
+    "width": 496,
+    "height": 481
+  },
+  {
+    "file": "fig_104.jpg",
+    "chapter": "3",
+    "sectionId": "3.7",
+    "figureCode": "Hình tr.163",
+    "caption": "Hình minh họa trang 163 — Giải Phẫu Học cho Bác Sĩ Gây Mê (Harold Ellis & Andrew Lawson)",
+    "width": 543,
+    "height": 1026
+  },
+  {
+    "file": "fig_105.jpg",
+    "chapter": "4",
+    "sectionId": "4.1",
+    "figureCode": "Hình tr.168",
+    "caption": "Hình minh họa trang 168 — Giải Phẫu Học cho Bác Sĩ Gây Mê (Harold Ellis & Andrew Lawson)",
+    "width": 464,
+    "height": 690
+  },
+  {
+    "file": "fig_106.jpg",
+    "chapter": "4",
+    "sectionId": "4.2",
+    "figureCode": "Hình tr.170",
+    "caption": "Hình minh họa trang 170 — Giải Phẫu Học cho Bác Sĩ Gây Mê (Harold Ellis & Andrew Lawson)",
+    "width": 531,
+    "height": 1100
+  },
+  {
+    "file": "fig_107.jpg",
+    "chapter": "4",
+    "sectionId": "4.2",
+    "figureCode": "Hình tr.171",
+    "caption": "Hình minh họa trang 171 — Giải Phẫu Học cho Bác Sĩ Gây Mê (Harold Ellis & Andrew Lawson)",
+    "width": 709,
+    "height": 552
+  },
+  {
+    "file": "fig_108.jpg",
+    "chapter": "4",
+    "sectionId": "4.2",
+    "figureCode": "Hình tr.173",
+    "caption": "Hình minh họa trang 173 — Giải Phẫu Học cho Bác Sĩ Gây Mê (Harold Ellis & Andrew Lawson)",
+    "width": 516,
+    "height": 951
+  },
+  {
+    "file": "fig_109.jpg",
+    "chapter": "4",
+    "sectionId": "4.3",
+    "figureCode": "Hình tr.174",
+    "caption": "Hình minh họa trang 174 — Giải Phẫu Học cho Bác Sĩ Gây Mê (Harold Ellis & Andrew Lawson)",
+    "width": 405,
+    "height": 501
+  },
+  {
+    "file": "fig_110.jpg",
+    "chapter": "4",
+    "sectionId": "4.3",
+    "figureCode": "Hình tr.176",
+    "caption": "Hình minh họa trang 176 — Giải Phẫu Học cho Bác Sĩ Gây Mê (Harold Ellis & Andrew Lawson)",
+    "width": 531,
+    "height": 651
+  },
+  {
+    "file": "fig_111.jpg",
+    "chapter": "4",
+    "sectionId": "4.4",
+    "figureCode": "Hình tr.178",
+    "caption": "Hình minh họa trang 178 — Giải Phẫu Học cho Bác Sĩ Gây Mê (Harold Ellis & Andrew Lawson)",
+    "width": 555,
+    "height": 417
+  },
+  {
+    "file": "fig_112.jpg",
+    "chapter": "4",
+    "sectionId": "4.4",
+    "figureCode": "Hình tr.178",
+    "caption": "Hình minh họa trang 178 — Giải Phẫu Học cho Bác Sĩ Gây Mê (Harold Ellis & Andrew Lawson)",
+    "width": 548,
+    "height": 404
+  },
+  {
+    "file": "fig_113.jpg",
+    "chapter": "4",
+    "sectionId": "4.4",
+    "figureCode": "Hình tr.179",
+    "caption": "Hình minh họa trang 179 — Giải Phẫu Học cho Bác Sĩ Gây Mê (Harold Ellis & Andrew Lawson)",
+    "width": 470,
+    "height": 499
+  },
+  {
+    "file": "fig_114.jpg",
+    "chapter": "4",
+    "sectionId": "4.5",
+    "figureCode": "Hình 131",
+    "caption": "Hình 131. Giải phẫu học của phương pháp phong bế hạch sao. Các ngón tay kéo cơ ức đòn chéo và động mạch cảnh chung ra sau.",
+    "width": 459,
+    "height": 355
+  },
+  {
+    "file": "fig_115.jpg",
+    "chapter": "4",
+    "sectionId": "4.5",
+    "figureCode": "Hình 132",
+    "caption": "Hình 132. Sơ đồ quá trình sụp mí và giảm phân do tắc nghẽn hạch sao bên trái gây ra.",
+    "width": 168,
+    "height": 267
+  },
+  {
+    "file": "fig_116.jpg",
+    "chapter": "4",
+    "sectionId": "4.5",
+    "figureCode": "Hình tr.182",
+    "caption": "Hình minh họa trang 182 — Giải Phẫu Học cho Bác Sĩ Gây Mê (Harold Ellis & Andrew Lawson)",
+    "width": 647,
+    "height": 618
+  },
+  {
+    "file": "fig_117.jpg",
+    "chapter": "4",
+    "sectionId": "4.5",
+    "figureCode": "Hình tr.184",
+    "caption": "Hình minh họa trang 184 — Giải Phẫu Học cho Bác Sĩ Gây Mê (Harold Ellis & Andrew Lawson)",
+    "width": 773,
+    "height": 379
+  },
+  {
+    "file": "fig_118.jpg",
+    "chapter": "4",
+    "sectionId": "4.5",
+    "figureCode": "Hình 136",
+    "caption": "Hình 136",
+    "width": 594,
+    "height": 647
+  },
+  {
+    "file": "fig_119.jpg",
+    "chapter": "4",
+    "sectionId": "4.5",
+    "figureCode": "Hình tr.185",
+    "caption": "Hình minh họa trang 185 — Giải Phẫu Học cho Bác Sĩ Gây Mê (Harold Ellis & Andrew Lawson)",
+    "width": 462,
+    "height": 467
+  },
+  {
+    "file": "fig_120.jpg",
+    "chapter": "4",
+    "sectionId": "4.6",
+    "figureCode": "Hình tr.188",
+    "caption": "Hình minh họa trang 188 — Giải Phẫu Học cho Bác Sĩ Gây Mê (Harold Ellis & Andrew Lawson)",
+    "width": 774,
+    "height": 340
+  },
+  {
+    "file": "fig_121.jpg",
+    "chapter": "4",
+    "sectionId": "4.6",
+    "figureCode": "Hình 137",
+    "caption": "Hình 137. Giải phẫu cánh tay trên để thấy rõ đường đi của các dây thần kinh chính.",
+    "width": 772,
+    "height": 683
+  },
+  {
+    "file": "fig_122.jpg",
+    "chapter": "4",
+    "sectionId": "4.6",
+    "figureCode": "Hình 138",
+    "caption": "Hình 138. Gây tê đám rối thần kinh cánh tay vùng gian cơ thang. Vị trí kim tiêm thể hiện phương pháp truyền thống; mũi tên chỉ góc nghiêng về phía đuôi kim, thường được khuyến cáo sử dụng.",
+    "width": 486,
+    "height": 339
+  },
+  {
+    "file": "fig_123.jpg",
+    "chapter": "4",
+    "sectionId": "4.6",
+    "figureCode": "Hình 139",
+    "caption": "Hình 139. Gây tê quanh mạch máu dưới đòn.",
+    "width": 413,
+    "height": 485
+  },
+  {
+    "file": "fig_124.jpg",
+    "chapter": "4",
+    "sectionId": "4.6",
+    "figureCode": "Hình 140",
+    "caption": "Hình 140. Gây tê đám rối thần kinh cánh tay vùng nách.",
+    "width": 581,
+    "height": 510
+  },
+  {
+    "file": "fig_125.jpg",
+    "chapter": "4",
+    "sectionId": "4.7",
+    "figureCode": "Hình tr.195",
+    "caption": "Hình minh họa trang 195 — Giải Phẫu Học cho Bác Sĩ Gây Mê (Harold Ellis & Andrew Lawson)",
+    "width": 214,
+    "height": 756
+  },
+  {
+    "file": "fig_126.jpg",
+    "chapter": "4",
+    "sectionId": "4.7",
+    "figureCode": "Hình tr.197",
+    "caption": "Hình minh họa trang 197 — Giải Phẫu Học cho Bác Sĩ Gây Mê (Harold Ellis & Andrew Lawson)",
+    "width": 380,
+    "height": 682
+  },
+  {
+    "file": "fig_127.jpg",
+    "chapter": "4",
+    "sectionId": "4.7",
+    "figureCode": "Hình tr.198",
+    "caption": "Hình minh họa trang 198 — Giải Phẫu Học cho Bác Sĩ Gây Mê (Harold Ellis & Andrew Lawson)",
+    "width": 468,
+    "height": 363
+  },
+  {
+    "file": "fig_128.jpg",
+    "chapter": "4",
+    "sectionId": "4.8",
+    "figureCode": "Hình tr.200",
+    "caption": "Hình minh họa trang 200 — Giải Phẫu Học cho Bác Sĩ Gây Mê (Harold Ellis & Andrew Lawson)",
+    "width": 388,
+    "height": 828
+  },
+  {
+    "file": "fig_129.jpg",
+    "chapter": "4",
+    "sectionId": "4.8",
+    "figureCode": "Hình tr.201",
+    "caption": "Hình minh họa trang 201 — Giải Phẫu Học cho Bác Sĩ Gây Mê (Harold Ellis & Andrew Lawson)",
+    "width": 310,
+    "height": 595
+  },
+  {
+    "file": "fig_130.jpg",
+    "chapter": "4",
+    "sectionId": "4.8",
+    "figureCode": "Hình tr.203",
+    "caption": "Hình minh họa trang 203 — Giải Phẫu Học cho Bác Sĩ Gây Mê (Harold Ellis & Andrew Lawson)",
+    "width": 683,
+    "height": 557
+  },
+  {
+    "file": "fig_131.jpg",
+    "chapter": "4",
+    "sectionId": "4.9",
+    "figureCode": "Hình tr.207",
+    "caption": "Hình minh họa trang 207 — Giải Phẫu Học cho Bác Sĩ Gây Mê (Harold Ellis & Andrew Lawson)",
+    "width": 410,
+    "height": 426
+  },
+  {
+    "file": "fig_132.jpg",
+    "chapter": "4",
+    "sectionId": "4.9",
+    "figureCode": "Hình tr.209",
+    "caption": "Hình minh họa trang 209 — Giải Phẫu Học cho Bác Sĩ Gây Mê (Harold Ellis & Andrew Lawson)",
+    "width": 516,
+    "height": 464
+  },
+  {
+    "file": "fig_133.jpg",
+    "chapter": "4",
+    "sectionId": "4.10",
+    "figureCode": "Hình tr.211",
+    "caption": "Hình minh họa trang 211 — Giải Phẫu Học cho Bác Sĩ Gây Mê (Harold Ellis & Andrew Lawson)",
+    "width": 259,
+    "height": 457
+  },
+  {
+    "file": "fig_134.jpg",
+    "chapter": "4",
+    "sectionId": "4.10",
+    "figureCode": "Hình tr.212",
+    "caption": "Hình minh họa trang 212 — Giải Phẫu Học cho Bác Sĩ Gây Mê (Harold Ellis & Andrew Lawson)",
+    "width": 574,
+    "height": 852
+  },
+  {
+    "file": "fig_135.jpg",
+    "chapter": "4",
+    "sectionId": "4.10",
+    "figureCode": "Hình tr.214",
+    "caption": "Hình minh họa trang 214 — Giải Phẫu Học cho Bác Sĩ Gây Mê (Harold Ellis & Andrew Lawson)",
+    "width": 423,
+    "height": 1001
+  },
+  {
+    "file": "fig_136.jpg",
+    "chapter": "4",
+    "sectionId": "4.10",
+    "figureCode": "Hình tr.215",
+    "caption": "Hình minh họa trang 215 — Giải Phẫu Học cho Bác Sĩ Gây Mê (Harold Ellis & Andrew Lawson)",
+    "width": 436,
+    "height": 1100
+  },
+  {
+    "file": "fig_137.jpg",
+    "chapter": "4",
+    "sectionId": "4.12",
+    "figureCode": "Hình 156",
+    "caption": "Hình 156. Gây tê thần kinh bịt.",
+    "width": 448,
+    "height": 371
+  },
+  {
+    "file": "fig_138.jpg",
+    "chapter": "4",
+    "sectionId": "4.12",
+    "figureCode": "Hình tr.220",
+    "caption": "Hình minh họa trang 220 — Giải Phẫu Học cho Bác Sĩ Gây Mê (Harold Ellis & Andrew Lawson)",
+    "width": 684,
+    "height": 545
+  },
+  {
+    "file": "fig_139.jpg",
+    "chapter": "4",
+    "sectionId": "4.12",
+    "figureCode": "Hình tr.221",
+    "caption": "Hình minh họa trang 221 — Giải Phẫu Học cho Bác Sĩ Gây Mê (Harold Ellis & Andrew Lawson)",
+    "width": 720,
+    "height": 820
+  },
+  {
+    "file": "fig_140.jpg",
+    "chapter": "4",
+    "sectionId": "4.12",
+    "figureCode": "Hình tr.224",
+    "caption": "Hình minh họa trang 224 — Giải Phẫu Học cho Bác Sĩ Gây Mê (Harold Ellis & Andrew Lawson)",
+    "width": 611,
+    "height": 592
+  },
+  {
+    "file": "fig_141.jpg",
+    "chapter": "4",
+    "sectionId": "4.13",
+    "figureCode": "Hình tr.225",
+    "caption": "Hình minh họa trang 225 — Giải Phẫu Học cho Bác Sĩ Gây Mê (Harold Ellis & Andrew Lawson)",
+    "width": 356,
+    "height": 576
+  },
+  {
+    "file": "fig_142.jpg",
+    "chapter": "4",
+    "sectionId": "4.13",
+    "figureCode": "Hình tr.226",
+    "caption": "Hình minh họa trang 226 — Giải Phẫu Học cho Bác Sĩ Gây Mê (Harold Ellis & Andrew Lawson)",
+    "width": 432,
+    "height": 454
+  },
+  {
+    "file": "fig_143.jpg",
+    "chapter": "4",
+    "sectionId": "4.13",
+    "figureCode": "Hình tr.228",
+    "caption": "Hình minh họa trang 228 — Giải Phẫu Học cho Bác Sĩ Gây Mê (Harold Ellis & Andrew Lawson)",
+    "width": 427,
+    "height": 383
+  },
+  {
+    "file": "fig_144.jpg",
+    "chapter": "4",
+    "sectionId": "4.13",
+    "figureCode": "Hình 164",
+    "caption": "Hình 164. Mối quan hệ của dây thần kinh chày khi nó đi qua phía sau mắt cá trong.",
+    "width": 611,
+    "height": 392
+  },
+  {
+    "file": "fig_145.jpg",
+    "chapter": "4",
+    "sectionId": "4.13",
+    "figureCode": "Hình tr.230",
+    "caption": "Hình minh họa trang 230 — Giải Phẫu Học cho Bác Sĩ Gây Mê (Harold Ellis & Andrew Lawson)",
+    "width": 607,
+    "height": 781
+  },
+  {
+    "file": "fig_146.jpg",
+    "chapter": "4",
+    "sectionId": "4.14",
+    "figureCode": "Hình tr.232",
+    "caption": "Hình minh họa trang 232 — Giải Phẫu Học cho Bác Sĩ Gây Mê (Harold Ellis & Andrew Lawson)",
+    "width": 307,
+    "height": 611
+  },
+  {
+    "file": "fig_147.jpg",
+    "chapter": "4",
+    "sectionId": "4.15",
+    "figureCode": "Hình tr.234",
+    "caption": "Hình minh họa trang 234 — Giải Phẫu Học cho Bác Sĩ Gây Mê (Harold Ellis & Andrew Lawson)",
+    "width": 367,
+    "height": 1002
+  },
+  {
+    "file": "fig_148.jpg",
+    "chapter": "4",
+    "sectionId": "4.16",
+    "figureCode": "Hình tr.236",
+    "caption": "Hình minh họa trang 236 — Giải Phẫu Học cho Bác Sĩ Gây Mê (Harold Ellis & Andrew Lawson)",
+    "width": 401,
+    "height": 560
+  },
+  {
+    "file": "fig_149.jpg",
+    "chapter": "4",
+    "sectionId": "4.16",
+    "figureCode": "Hình tr.238",
+    "caption": "Hình minh họa trang 238 — Giải Phẫu Học cho Bác Sĩ Gây Mê (Harold Ellis & Andrew Lawson)",
+    "width": 752,
+    "height": 560
+  },
+  {
+    "file": "fig_150.jpg",
+    "chapter": "4",
+    "sectionId": "4.16",
+    "figureCode": "Hình tr.238",
+    "caption": "Hình minh họa trang 238 — Giải Phẫu Học cho Bác Sĩ Gây Mê (Harold Ellis & Andrew Lawson)",
+    "width": 539,
+    "height": 259
+  },
+  {
+    "file": "fig_151.jpg",
+    "chapter": "5",
+    "sectionId": "5.1",
+    "figureCode": "Hình tr.248",
+    "caption": "Hình minh họa trang 248 — Giải Phẫu Học cho Bác Sĩ Gây Mê (Harold Ellis & Andrew Lawson)",
+    "width": 494,
+    "height": 617
+  },
+  {
+    "file": "fig_152.jpg",
+    "chapter": "5",
+    "sectionId": "5.2",
+    "figureCode": "Hình tr.249",
+    "caption": "Hình minh họa trang 249 — Giải Phẫu Học cho Bác Sĩ Gây Mê (Harold Ellis & Andrew Lawson)",
+    "width": 606,
+    "height": 674
+  },
+  {
+    "file": "fig_153.jpg",
+    "chapter": "5",
+    "sectionId": "5.2",
+    "figureCode": "Hình 173",
+    "caption": "Hình 173",
+    "width": 483,
+    "height": 714
+  },
+  {
+    "file": "fig_154.jpg",
+    "chapter": "5",
+    "sectionId": "5.2",
+    "figureCode": "Hình tr.252",
+    "caption": "Hình minh họa trang 252 — Giải Phẫu Học cho Bác Sĩ Gây Mê (Harold Ellis & Andrew Lawson)",
+    "width": 518,
+    "height": 560
+  },
+  {
+    "file": "fig_155.jpg",
+    "chapter": "5",
+    "sectionId": "5.3",
+    "figureCode": "Hình tr.253",
+    "caption": "Hình minh họa trang 253 — Giải Phẫu Học cho Bác Sĩ Gây Mê (Harold Ellis & Andrew Lawson)",
+    "width": 511,
+    "height": 359
+  },
+  {
+    "file": "fig_156.jpg",
+    "chapter": "5",
+    "sectionId": "5.3",
+    "figureCode": "Hình 175",
+    "caption": "Hình 175. Ảnh chụp X-quang cột sống thắt lưng nghiêng cho thấy thuốc cản quang được tiêm trong quá trình phong bế thần kinh giao cảm thắt lưng.",
+    "width": 410,
+    "height": 405
+  },
+  {
+    "file": "fig_157.jpg",
+    "chapter": "5",
+    "sectionId": "5.3",
+    "figureCode": "Hình tr.255",
+    "caption": "Hình minh họa trang 255 — Giải Phẫu Học cho Bác Sĩ Gây Mê (Harold Ellis & Andrew Lawson)",
+    "width": 606,
+    "height": 590
+  },
+  {
+    "file": "fig_158.jpg",
+    "chapter": "5",
+    "sectionId": "5.4",
+    "figureCode": "Hình tr.258",
+    "caption": "Hình minh họa trang 258 — Giải Phẫu Học cho Bác Sĩ Gây Mê (Harold Ellis & Andrew Lawson)",
+    "width": 448,
+    "height": 626
+  },
+  {
+    "file": "fig_159.jpg",
+    "chapter": "6",
+    "sectionId": "6.1",
+    "figureCode": "Hình tr.264",
+    "caption": "Hình minh họa trang 264 — Giải Phẫu Học cho Bác Sĩ Gây Mê (Harold Ellis & Andrew Lawson)",
+    "width": 698,
+    "height": 536
+  },
+  {
+    "file": "fig_160.jpg",
+    "chapter": "6",
+    "sectionId": "6.1",
+    "figureCode": "Hình tr.265",
+    "caption": "Hình minh họa trang 265 — Giải Phẫu Học cho Bác Sĩ Gây Mê (Harold Ellis & Andrew Lawson)",
+    "width": 692,
+    "height": 818
+  },
+  {
+    "file": "fig_161.jpg",
+    "chapter": "6",
+    "sectionId": "6.1",
+    "figureCode": "Hình tr.266",
+    "caption": "Hình minh họa trang 266 — Giải Phẫu Học cho Bác Sĩ Gây Mê (Harold Ellis & Andrew Lawson)",
+    "width": 474,
+    "height": 761
+  },
+  {
+    "file": "fig_162.jpg",
+    "chapter": "6",
+    "sectionId": "6.1",
+    "figureCode": "Hình tr.267",
+    "caption": "Hình minh họa trang 267 — Giải Phẫu Học cho Bác Sĩ Gây Mê (Harold Ellis & Andrew Lawson)",
+    "width": 605,
+    "height": 382
+  },
+  {
+    "file": "fig_163.jpg",
+    "chapter": "6",
+    "sectionId": "6.1",
+    "figureCode": "Hình 184",
+    "caption": "Hình 184. Sơ đồ đường dẫn quang học.",
+    "width": 611,
+    "height": 349
+  },
+  {
+    "file": "fig_164.jpg",
+    "chapter": "6",
+    "sectionId": "6.1",
+    "figureCode": "Hình tr.270",
+    "caption": "Hình minh họa trang 270 — Giải Phẫu Học cho Bác Sĩ Gây Mê (Harold Ellis & Andrew Lawson)",
+    "width": 655,
+    "height": 467
+  },
+  {
+    "file": "fig_165.jpg",
+    "chapter": "6",
+    "sectionId": "6.1",
+    "figureCode": "Hình tr.270",
+    "caption": "Hình minh họa trang 270 — Giải Phẫu Học cho Bác Sĩ Gây Mê (Harold Ellis & Andrew Lawson)",
+    "width": 596,
+    "height": 218
+  },
+  {
+    "file": "fig_166.jpg",
+    "chapter": "6",
+    "sectionId": "6.2",
+    "figureCode": "Hình tr.271",
+    "caption": "Hình minh họa trang 271 — Giải Phẫu Học cho Bác Sĩ Gây Mê (Harold Ellis & Andrew Lawson)",
+    "width": 669,
+    "height": 470
+  },
+  {
+    "file": "fig_167.jpg",
+    "chapter": "6",
+    "sectionId": "6.2",
+    "figureCode": "Hình tr.273",
+    "caption": "Hình minh họa trang 273 — Giải Phẫu Học cho Bác Sĩ Gây Mê (Harold Ellis & Andrew Lawson)",
+    "width": 687,
+    "height": 480
+  },
+  {
+    "file": "fig_168.jpg",
+    "chapter": "6",
+    "sectionId": "6.2",
+    "figureCode": "Hình tr.273",
+    "caption": "Hình minh họa trang 273 — Giải Phẫu Học cho Bác Sĩ Gây Mê (Harold Ellis & Andrew Lawson)",
+    "width": 567,
+    "height": 551
+  },
+  {
+    "file": "fig_169.jpg",
+    "chapter": "6",
+    "sectionId": "6.2",
+    "figureCode": "Hình tr.274",
+    "caption": "Hình minh họa trang 274 — Giải Phẫu Học cho Bác Sĩ Gây Mê (Harold Ellis & Andrew Lawson)",
+    "width": 322,
+    "height": 361
+  },
+  {
+    "file": "fig_170.jpg",
+    "chapter": "6",
+    "sectionId": "6.3",
+    "figureCode": "Hình 191",
+    "caption": "Hình 191. Hình ảnh chụp X-quang sàng lọc của một cây kim đi qua lỗ bầu dục để gây tê dây thần kinh sinh ba.",
+    "width": 504,
+    "height": 500
+  },
+  {
+    "file": "fig_171.jpg",
+    "chapter": "6",
+    "sectionId": "6.3",
+    "figureCode": "Hình tr.277",
+    "caption": "Hình minh họa trang 277 — Giải Phẫu Học cho Bác Sĩ Gây Mê (Harold Ellis & Andrew Lawson)",
+    "width": 642,
+    "height": 778
+  },
+  {
+    "file": "fig_172.jpg",
+    "chapter": "6",
+    "sectionId": "6.3",
+    "figureCode": "Hình tr.278",
+    "caption": "Hình minh họa trang 278 — Giải Phẫu Học cho Bác Sĩ Gây Mê (Harold Ellis & Andrew Lawson)",
+    "width": 441,
+    "height": 555
+  },
+  {
+    "file": "fig_173.jpg",
+    "chapter": "6",
+    "sectionId": "6.3",
+    "figureCode": "Hình tr.280",
+    "caption": "Hình minh họa trang 280 — Giải Phẫu Học cho Bác Sĩ Gây Mê (Harold Ellis & Andrew Lawson)",
+    "width": 543,
+    "height": 530
+  },
+  {
+    "file": "fig_174.jpg",
+    "chapter": "6",
+    "sectionId": "6.4",
+    "figureCode": "Hình tr.280",
+    "caption": "Hình minh họa trang 280 — Giải Phẫu Học cho Bác Sĩ Gây Mê (Harold Ellis & Andrew Lawson)",
+    "width": 574,
+    "height": 463
+  },
+  {
+    "file": "fig_175.jpg",
+    "chapter": "6",
+    "sectionId": "6.4",
+    "figureCode": "Hình 196",
+    "caption": "Hình 196. Các nhánh của hệ thần kinh hàm trên liên quan đến hạch cánh khẩu cái trên thành bên của mũi và vòm miệng.",
+    "width": 537,
+    "height": 457
+  },
+  {
+    "file": "fig_176.jpg",
+    "chapter": "6",
+    "sectionId": "6.4",
+    "figureCode": "Hình tr.281",
+    "caption": "Hình minh họa trang 281 — Giải Phẫu Học cho Bác Sĩ Gây Mê (Harold Ellis & Andrew Lawson)",
+    "width": 545,
+    "height": 574
+  },
+  {
+    "file": "fig_177.jpg",
+    "chapter": "6",
+    "sectionId": "6.4",
+    "figureCode": "Hình tr.283",
+    "caption": "Hình minh họa trang 283 — Giải Phẫu Học cho Bác Sĩ Gây Mê (Harold Ellis & Andrew Lawson)",
+    "width": 325,
+    "height": 319
+  },
+  {
+    "file": "fig_178.jpg",
+    "chapter": "6",
+    "sectionId": "6.6",
+    "figureCode": "Hình 199",
+    "caption": "Hình 199. Giải phẫu vùng gây tê thần kinh hàm trên.",
+    "width": 361,
+    "height": 393
+  },
+  {
+    "file": "fig_179.jpg",
+    "chapter": "6",
+    "sectionId": "6.6",
+    "figureCode": "Hình tr.286",
+    "caption": "Hình minh họa trang 286 — Giải Phẫu Học cho Bác Sĩ Gây Mê (Harold Ellis & Andrew Lawson)",
+    "width": 522,
+    "height": 489
+  },
+  {
+    "file": "fig_180.jpg",
+    "chapter": "6",
+    "sectionId": "6.6",
+    "figureCode": "Hình tr.287",
+    "caption": "Hình minh họa trang 287 — Giải Phẫu Học cho Bác Sĩ Gây Mê (Harold Ellis & Andrew Lawson)",
+    "width": 461,
+    "height": 389
+  },
+  {
+    "file": "fig_182.jpg",
+    "chapter": "6",
+    "sectionId": "6.6",
+    "figureCode": "Hình 202",
+    "caption": "Hình 202. Sự phân bố của dây thần kinh răng dưới.",
+    "width": 479,
+    "height": 315
+  },
+  {
+    "file": "fig_183.jpg",
+    "chapter": "6",
+    "sectionId": "6.7",
+    "figureCode": "Hình 203",
+    "caption": "Hình 203. Giải phẫu vùng gây tê thần kinh hàm dưới.",
+    "width": 332,
+    "height": 359
+  },
+  {
+    "file": "fig_184.jpg",
+    "chapter": "6",
+    "sectionId": "6.7",
+    "figureCode": "Hình tr.290",
+    "caption": "Hình minh họa trang 290 — Giải Phẫu Học cho Bác Sĩ Gây Mê (Harold Ellis & Andrew Lawson)",
+    "width": 701,
+    "height": 455
+  },
+  {
+    "file": "fig_185.jpg",
+    "chapter": "6",
+    "sectionId": "6.8",
+    "figureCode": "Hình tr.293",
+    "caption": "Hình minh họa trang 293 — Giải Phẫu Học cho Bác Sĩ Gây Mê (Harold Ellis & Andrew Lawson)",
+    "width": 674,
+    "height": 485
+  },
+  {
+    "file": "fig_186.jpg",
+    "chapter": "6",
+    "sectionId": "6.8",
+    "figureCode": "Hình tr.295",
+    "caption": "Hình minh họa trang 295 — Giải Phẫu Học cho Bác Sĩ Gây Mê (Harold Ellis & Andrew Lawson)",
+    "width": 702,
+    "height": 362
+  },
+  {
+    "file": "fig_187.jpg",
+    "chapter": "6",
+    "sectionId": "6.8",
+    "figureCode": "Hình tr.296",
+    "caption": "Hình minh họa trang 296 — Giải Phẫu Học cho Bác Sĩ Gây Mê (Harold Ellis & Andrew Lawson)",
+    "width": 409,
+    "height": 415
+  },
+  {
+    "file": "fig_188.jpg",
+    "chapter": "6",
+    "sectionId": "6.8",
+    "figureCode": "Hình tr.297",
+    "caption": "Hình minh họa trang 297 — Giải Phẫu Học cho Bác Sĩ Gây Mê (Harold Ellis & Andrew Lawson)",
+    "width": 627,
+    "height": 370
+  },
+  {
+    "file": "fig_189.jpg",
+    "chapter": "6",
+    "sectionId": "6.9",
+    "figureCode": "Hình tr.298",
+    "caption": "Hình minh họa trang 298 — Giải Phẫu Học cho Bác Sĩ Gây Mê (Harold Ellis & Andrew Lawson)",
+    "width": 645,
+    "height": 787
+  },
+  {
+    "file": "fig_190.jpg",
+    "chapter": "6",
+    "sectionId": "6.9",
+    "figureCode": "Hình tr.300",
+    "caption": "Hình minh họa trang 300 — Giải Phẫu Học cho Bác Sĩ Gây Mê (Harold Ellis & Andrew Lawson)",
+    "width": 620,
+    "height": 627
+  },
+  {
+    "file": "fig_191.jpg",
+    "chapter": "6",
+    "sectionId": "6.10",
+    "figureCode": "Hình tr.302",
+    "caption": "Hình minh họa trang 302 — Giải Phẫu Học cho Bác Sĩ Gây Mê (Harold Ellis & Andrew Lawson)",
+    "width": 694,
+    "height": 437
+  },
+  {
+    "file": "fig_192.jpg",
+    "chapter": "6",
+    "sectionId": "6.10",
+    "figureCode": "Hình tr.304",
+    "caption": "Hình minh họa trang 304 — Giải Phẫu Học cho Bác Sĩ Gây Mê (Harold Ellis & Andrew Lawson)",
+    "width": 724,
+    "height": 494
+  },
+  {
+    "file": "fig_193.jpg",
+    "chapter": "6",
+    "sectionId": "6.10",
+    "figureCode": "Hình tr.305",
+    "caption": "Hình minh họa trang 305 — Giải Phẫu Học cho Bác Sĩ Gây Mê (Harold Ellis & Andrew Lawson)",
+    "width": 594,
+    "height": 318
+  },
+  {
+    "file": "fig_194.jpg",
+    "chapter": "6",
+    "sectionId": "6.11",
+    "figureCode": "Hình tr.309",
+    "caption": "Hình minh họa trang 309 — Giải Phẫu Học cho Bác Sĩ Gây Mê (Harold Ellis & Andrew Lawson)",
+    "width": 642,
+    "height": 522
+  },
+  {
+    "file": "fig_195.jpg",
+    "chapter": "7",
+    "sectionId": "7.1",
+    "figureCode": "Hình tr.314",
+    "caption": "Hình minh họa trang 314 — Giải Phẫu Học cho Bác Sĩ Gây Mê (Harold Ellis & Andrew Lawson)",
+    "width": 258,
+    "height": 332
+  },
+  {
+    "file": "fig_196.jpg",
+    "chapter": "7",
+    "sectionId": "7.1",
+    "figureCode": "Hình tr.314",
+    "caption": "Hình minh họa trang 314 — Giải Phẫu Học cho Bác Sĩ Gây Mê (Harold Ellis & Andrew Lawson)",
+    "width": 611,
+    "height": 403
+  },
+  {
+    "file": "fig_197.jpg",
+    "chapter": "7",
+    "sectionId": "7.1",
+    "figureCode": "Hình tr.317",
+    "caption": "Hình minh họa trang 317 — Giải Phẫu Học cho Bác Sĩ Gây Mê (Harold Ellis & Andrew Lawson)",
+    "width": 680,
+    "height": 583
+  },
+  {
+    "file": "fig_198.jpg",
+    "chapter": "7",
+    "sectionId": "7.1",
+    "figureCode": "Hình tr.317",
+    "caption": "Hình minh họa trang 317 — Giải Phẫu Học cho Bác Sĩ Gây Mê (Harold Ellis & Andrew Lawson)",
+    "width": 590,
+    "height": 487
+  },
+  {
+    "file": "fig_199.jpg",
+    "chapter": "7",
+    "sectionId": "7.1",
+    "figureCode": "Hình tr.318",
+    "caption": "Hình minh họa trang 318 — Giải Phẫu Học cho Bác Sĩ Gây Mê (Harold Ellis & Andrew Lawson)",
+    "width": 707,
+    "height": 430
+  },
+  {
+    "file": "fig_200.jpg",
+    "chapter": "7",
+    "sectionId": "7.3",
+    "figureCode": "Hình tr.325",
+    "caption": "Hình minh họa trang 325 — Giải Phẫu Học cho Bác Sĩ Gây Mê (Harold Ellis & Andrew Lawson)",
+    "width": 639,
+    "height": 390
+  },
+  {
+    "file": "fig_201.jpg",
+    "chapter": "7",
+    "sectionId": "7.3",
+    "figureCode": "Hình tr.325",
+    "caption": "Hình minh họa trang 325 — Giải Phẫu Học cho Bác Sĩ Gây Mê (Harold Ellis & Andrew Lawson)",
+    "width": 631,
+    "height": 242
+  },
+  {
+    "file": "fig_202.jpg",
+    "chapter": "7",
+    "sectionId": "7.4",
+    "figureCode": "Hình tr.332",
+    "caption": "Hình minh họa trang 332 — Giải Phẫu Học cho Bác Sĩ Gây Mê (Harold Ellis & Andrew Lawson)",
+    "width": 311,
+    "height": 377
+  },
+  {
+    "file": "fig_203.jpg",
+    "chapter": "7",
+    "sectionId": "7.4",
+    "figureCode": "Hình tr.334",
+    "caption": "Hình minh họa trang 334 — Giải Phẫu Học cho Bác Sĩ Gây Mê (Harold Ellis & Andrew Lawson)",
+    "width": 699,
+    "height": 606
+  },
+  {
+    "file": "fig_204.jpg",
+    "chapter": "7",
+    "sectionId": "7.4",
+    "figureCode": "Hình tr.335",
+    "caption": "Hình minh họa trang 335 — Giải Phẫu Học cho Bác Sĩ Gây Mê (Harold Ellis & Andrew Lawson)",
+    "width": 696,
+    "height": 515
+  },
+  {
+    "file": "fig_205.jpg",
+    "chapter": "7",
+    "sectionId": "7.4",
+    "figureCode": "Hình tr.336",
+    "caption": "Hình minh họa trang 336 — Giải Phẫu Học cho Bác Sĩ Gây Mê (Harold Ellis & Andrew Lawson)",
+    "width": 665,
+    "height": 660
+  },
+  {
+    "file": "fig_206.jpg",
+    "chapter": "8",
+    "sectionId": "8.1",
+    "figureCode": "Hình tr.345",
+    "caption": "Hình minh họa trang 345 — Giải Phẫu Học cho Bác Sĩ Gây Mê (Harold Ellis & Andrew Lawson)",
+    "width": 518,
+    "height": 445
+  }
+]

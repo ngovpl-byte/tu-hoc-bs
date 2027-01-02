@@ -1,0 +1,614 @@
+[
+  {
+    "file": "fig_001.jpg",
+    "chapter": "2",
+    "sectionId": "2.8",
+    "figureCode": "Hình tr.40",
+    "caption": "Hình minh họa trang 40 — Ôn Tập Hồi Sức Tích Cực Qua Ca Lâm Sàng (Case-Based Review in Critical Care Medicine)",
+    "width": 802,
+    "height": 1100
+  },
+  {
+    "file": "fig_002.jpg",
+    "chapter": "3",
+    "sectionId": "3.2",
+    "figureCode": "Hình tr.48",
+    "caption": "Hình minh họa trang 48 — Ôn Tập Hồi Sức Tích Cực Qua Ca Lâm Sàng (Case-Based Review in Critical Care Medicine)",
+    "width": 915,
+    "height": 318
+  },
+  {
+    "file": "fig_003.jpg",
+    "chapter": "3",
+    "sectionId": "3.2",
+    "figureCode": "Hình tr.48",
+    "caption": "Hình minh họa trang 48 — Ôn Tập Hồi Sức Tích Cực Qua Ca Lâm Sàng (Case-Based Review in Critical Care Medicine)",
+    "width": 888,
+    "height": 525
+  },
+  {
+    "file": "fig_004.jpg",
+    "chapter": "3",
+    "sectionId": "3.4",
+    "figureCode": "Hình tr.51",
+    "caption": "Hình minh họa trang 51 — Ôn Tập Hồi Sức Tích Cực Qua Ca Lâm Sàng (Case-Based Review in Critical Care Medicine)",
+    "width": 1029,
+    "height": 516
+  },
+  {
+    "file": "fig_005.jpg",
+    "chapter": "3",
+    "sectionId": "3.4",
+    "figureCode": "Hình tr.53",
+    "caption": "Hình minh họa trang 53 — Ôn Tập Hồi Sức Tích Cực Qua Ca Lâm Sàng (Case-Based Review in Critical Care Medicine)",
+    "width": 822,
+    "height": 422
+  },
+  {
+    "file": "fig_006.jpg",
+    "chapter": "4",
+    "sectionId": "4.1",
+    "figureCode": "Hình tr.61",
+    "caption": "Hình minh họa trang 61 — Ôn Tập Hồi Sức Tích Cực Qua Ca Lâm Sàng (Case-Based Review in Critical Care Medicine)",
+    "width": 801,
+    "height": 357
+  },
+  {
+    "file": "fig_007.jpg",
+    "chapter": "4",
+    "sectionId": "4.3",
+    "figureCode": "Hình tr.67",
+    "caption": "Hình minh họa trang 67 — Ôn Tập Hồi Sức Tích Cực Qua Ca Lâm Sàng (Case-Based Review in Critical Care Medicine)",
+    "width": 773,
+    "height": 411
+  },
+  {
+    "file": "fig_008.jpg",
+    "chapter": "4",
+    "sectionId": "4.4",
+    "figureCode": "Hình tr.68",
+    "caption": "Hình minh họa trang 68 — Ôn Tập Hồi Sức Tích Cực Qua Ca Lâm Sàng (Case-Based Review in Critical Care Medicine)",
+    "width": 903,
+    "height": 525
+  },
+  {
+    "file": "fig_009.jpg",
+    "chapter": "4",
+    "sectionId": "4.6",
+    "figureCode": "Hình 1",
+    "caption": "Hình 1: Phát hiện PEEP tự động từ đồ thị máy thở.",
+    "width": 518,
+    "height": 310
+  },
+  {
+    "file": "fig_010.jpg",
+    "chapter": "5",
+    "sectionId": "5.2",
+    "figureCode": "Hình tr.83",
+    "caption": "Hình minh họa trang 83 — Ôn Tập Hồi Sức Tích Cực Qua Ca Lâm Sàng (Case-Based Review in Critical Care Medicine)",
+    "width": 813,
+    "height": 591
+  },
+  {
+    "file": "fig_011.jpg",
+    "chapter": "5",
+    "sectionId": "5.3",
+    "figureCode": "Hình tr.84",
+    "caption": "Hình minh họa trang 84 — Ôn Tập Hồi Sức Tích Cực Qua Ca Lâm Sàng (Case-Based Review in Critical Care Medicine)",
+    "width": 517,
+    "height": 519
+  },
+  {
+    "file": "fig_012.jpg",
+    "chapter": "6",
+    "sectionId": "6.2",
+    "figureCode": "Hình tr.91",
+    "caption": "Hình minh họa trang 91 — Ôn Tập Hồi Sức Tích Cực Qua Ca Lâm Sàng (Case-Based Review in Critical Care Medicine)",
+    "width": 515,
+    "height": 381
+  },
+  {
+    "file": "fig_013.jpg",
+    "chapter": "6",
+    "sectionId": "6.2",
+    "figureCode": "Hình tr.92",
+    "caption": "Hình minh họa trang 92 — Ôn Tập Hồi Sức Tích Cực Qua Ca Lâm Sàng (Case-Based Review in Critical Care Medicine)",
+    "width": 852,
+    "height": 536
+  },
+  {
+    "file": "fig_014.jpg",
+    "chapter": "6",
+    "sectionId": "6.2",
+    "figureCode": "Hình tr.93",
+    "caption": "Hình minh họa trang 93 — Ôn Tập Hồi Sức Tích Cực Qua Ca Lâm Sàng (Case-Based Review in Critical Care Medicine)",
+    "width": 922,
+    "height": 358
+  },
+  {
+    "file": "fig_015.jpg",
+    "chapter": "7",
+    "sectionId": "7.2",
+    "figureCode": "Hình 1",
+    "caption": "Hình 1A đến D: Các phát hiện có thể có khi siêu âm phổi. (A) Thông khí bình thường với sự trượt bình thường, (Ai) Chế độ B với hình ảnh đường A và (Aii) Chế độ M cho thấy dấu hiệu bờ biển; (B) Chế độ M cho thấy mạch phổi cho thấy sự thiếu thông khí; (C) Đường B cho thấy hội chứng",
+    "width": 1057,
+    "height": 637
+  },
+  {
+    "file": "fig_016.jpg",
+    "chapter": "7",
+    "sectionId": "7.6",
+    "figureCode": "Hình tr.113",
+    "caption": "Hình minh họa trang 113 — Ôn Tập Hồi Sức Tích Cực Qua Ca Lâm Sàng (Case-Based Review in Critical Care Medicine)",
+    "width": 517,
+    "height": 383
+  },
+  {
+    "file": "fig_017.jpg",
+    "chapter": "7",
+    "sectionId": "7.6",
+    "figureCode": "Hình 3",
+    "caption": "Hình 3: Dạng sóng vô hướng theo thời gian của áp suất thể hiện chỉ số ứng suất.",
+    "width": 503,
+    "height": 371
+  },
+  {
+    "file": "fig_018.jpg",
+    "chapter": "7",
+    "sectionId": "7.7",
+    "figureCode": "Hình 4",
+    "caption": "Hình 4A và B: Đường cong áp suất-thời gian với các thao tác huy động phế nang: (A) Bơm căng liên tục với CPAP 40 cmH2O trong 40 giây; (B) Huy động phế nang từng bước bằng cách giảm dần PEEP, giữ áp suất đẩy không đổi để đạt được PEEP tối ưu. (PEEP: áp suất dương cuối thì thở ra)",
+    "width": 953,
+    "height": 691
+  },
+  {
+    "file": "fig_019.jpg",
+    "chapter": "9",
+    "sectionId": "9.1",
+    "figureCode": "Hình tr.137",
+    "caption": "Hình minh họa trang 137 — Ôn Tập Hồi Sức Tích Cực Qua Ca Lâm Sàng (Case-Based Review in Critical Care Medicine)",
+    "width": 537,
+    "height": 264
+  },
+  {
+    "file": "fig_020.jpg",
+    "chapter": "9",
+    "sectionId": "9.1",
+    "figureCode": "Hình tr.138",
+    "caption": "Hình minh họa trang 138 — Ôn Tập Hồi Sức Tích Cực Qua Ca Lâm Sàng (Case-Based Review in Critical Care Medicine)",
+    "width": 739,
+    "height": 590
+  },
+  {
+    "file": "fig_021.jpg",
+    "chapter": "9",
+    "sectionId": "9.2",
+    "figureCode": "Hình tr.142",
+    "caption": "Hình minh họa trang 142 — Ôn Tập Hồi Sức Tích Cực Qua Ca Lâm Sàng (Case-Based Review in Critical Care Medicine)",
+    "width": 811,
+    "height": 550
+  },
+  {
+    "file": "fig_022.jpg",
+    "chapter": "9",
+    "sectionId": "9.3",
+    "figureCode": "Hình tr.143",
+    "caption": "Hình minh họa trang 143 — Ôn Tập Hồi Sức Tích Cực Qua Ca Lâm Sàng (Case-Based Review in Critical Care Medicine)",
+    "width": 520,
+    "height": 333
+  },
+  {
+    "file": "fig_023.jpg",
+    "chapter": "9",
+    "sectionId": "9.3",
+    "figureCode": "Hình tr.145",
+    "caption": "Hình minh họa trang 145 — Ôn Tập Hồi Sức Tích Cực Qua Ca Lâm Sàng (Case-Based Review in Critical Care Medicine)",
+    "width": 693,
+    "height": 695
+  },
+  {
+    "file": "fig_024.jpg",
+    "chapter": "9",
+    "sectionId": "9.4",
+    "figureCode": "Hình tr.148",
+    "caption": "Hình minh họa trang 148 — Ôn Tập Hồi Sức Tích Cực Qua Ca Lâm Sàng (Case-Based Review in Critical Care Medicine)",
+    "width": 964,
+    "height": 655
+  },
+  {
+    "file": "fig_025.jpg",
+    "chapter": "9",
+    "sectionId": "9.4",
+    "figureCode": "Hình tr.149",
+    "caption": "Hình minh họa trang 149 — Ôn Tập Hồi Sức Tích Cực Qua Ca Lâm Sàng (Case-Based Review in Critical Care Medicine)",
+    "width": 1100,
+    "height": 751
+  },
+  {
+    "file": "fig_026.jpg",
+    "chapter": "9",
+    "sectionId": "9.4",
+    "figureCode": "Hình tr.150",
+    "caption": "Hình minh họa trang 150 — Ôn Tập Hồi Sức Tích Cực Qua Ca Lâm Sàng (Case-Based Review in Critical Care Medicine)",
+    "width": 504,
+    "height": 486
+  },
+  {
+    "file": "fig_028.jpg",
+    "chapter": "12",
+    "sectionId": "12.1",
+    "figureCode": "Hình 1",
+    "caption": "Hình 1: Đường cong Langfitt — đường cong với áp suất nội sọ (ICP) trên trục Y và thể tích nội sọ trên trục X. Khi thể tích trong hộp sọ tăng lên, khoang này trở nên đàn hồi và áp suất tăng chậm, tuy nhiên tại một thời điểm quan trọng, áp suất tăng nhanh khi thể tích tăng.",
+    "width": 518,
+    "height": 383
+  },
+  {
+    "file": "fig_029.jpg",
+    "chapter": "12",
+    "sectionId": "12.2",
+    "figureCode": "Hình 2",
+    "caption": "Hình 2: Tự điều chỉnh lưu lượng máu não.",
+    "width": 517,
+    "height": 383
+  },
+  {
+    "file": "fig_030.jpg",
+    "chapter": "12",
+    "sectionId": "12.2",
+    "figureCode": "Hình 3",
+    "caption": "Hình 3: Đường biểu diễn áp lực nội sọ (ICP) bình thường (10 mm Hg).",
+    "width": 517,
+    "height": 383
+  },
+  {
+    "file": "fig_031.jpg",
+    "chapter": "12",
+    "sectionId": "12.4",
+    "figureCode": "Hình 4",
+    "caption": "Hình 4: Các chiến lược kiểm soát áp lực nội sọ. (CPP: áp lực tưới máu não; EEG: điện não đồ; EVD: dẫn lưu dịch não thất ngoài; ICP: áp lực nội sọ; MAP: huyết áp động mạch trung bình; PaCO2: áp suất riêng phần của carbon dioxide trong động mạch)",
+    "width": 1100,
+    "height": 762
+  },
+  {
+    "file": "fig_032.jpg",
+    "chapter": "12",
+    "sectionId": "12.4",
+    "figureCode": "Hình tr.183",
+    "caption": "Hình minh họa trang 183 — Ôn Tập Hồi Sức Tích Cực Qua Ca Lâm Sàng (Case-Based Review in Critical Care Medicine)",
+    "width": 886,
+    "height": 715
+  },
+  {
+    "file": "fig_033.jpg",
+    "chapter": "13",
+    "sectionId": "13.2",
+    "figureCode": "Hình tr.195",
+    "caption": "Hình minh họa trang 195 — Ôn Tập Hồi Sức Tích Cực Qua Ca Lâm Sàng (Case-Based Review in Critical Care Medicine)",
+    "width": 1100,
+    "height": 309
+  },
+  {
+    "file": "fig_034.jpg",
+    "chapter": "13",
+    "sectionId": "13.3",
+    "figureCode": "Hình 2",
+    "caption": "Hình 2: Nhồi máu vùng động mạch não giữa bên phải kèm biến đổi xuất huyết. (AH: xuất huyết trước, PF: hố sau)",
+    "width": 521,
+    "height": 375
+  },
+  {
+    "file": "fig_035.jpg",
+    "chapter": "13",
+    "sectionId": "13.3",
+    "figureCode": "Hình 3",
+    "caption": "Hình 3: Chụp mạch máu bằng chụp cắt lớp vi tính (CT) với huyết khối trong",
+    "width": 524,
+    "height": 417
+  },
+  {
+    "file": "fig_036.jpg",
+    "chapter": "13",
+    "sectionId": "13.3",
+    "figureCode": "Hình 4",
+    "caption": "Hình 4: Trường hợp ung thư vú đang điều trị hóa trị tân bổ trợ (NACT). Khởi phát cấp tính liệt nửa người, chụp cắt lớp vi tính (CT) não cho thấy dấu hiệu động mạch não giữa (MCA)/dấu hiệu rãnh Sylvian (mũi tên).",
+    "width": 523,
+    "height": 372
+  },
+  {
+    "file": "fig_037.jpg",
+    "chapter": "14",
+    "sectionId": "14.1",
+    "figureCode": "Hình tr.208",
+    "caption": "Hình minh họa trang 208 — Ôn Tập Hồi Sức Tích Cực Qua Ca Lâm Sàng (Case-Based Review in Critical Care Medicine)",
+    "width": 529,
+    "height": 376
+  },
+  {
+    "file": "fig_038.jpg",
+    "chapter": "14",
+    "sectionId": "14.2",
+    "figureCode": "Hình tr.212",
+    "caption": "Hình minh họa trang 212 — Ôn Tập Hồi Sức Tích Cực Qua Ca Lâm Sàng (Case-Based Review in Critical Care Medicine)",
+    "width": 965,
+    "height": 757
+  },
+  {
+    "file": "fig_039.jpg",
+    "chapter": "14",
+    "sectionId": "14.2",
+    "figureCode": "Hình tr.213",
+    "caption": "Hình minh họa trang 213 — Ôn Tập Hồi Sức Tích Cực Qua Ca Lâm Sàng (Case-Based Review in Critical Care Medicine)",
+    "width": 980,
+    "height": 480
+  },
+  {
+    "file": "fig_040.jpg",
+    "chapter": "16",
+    "sectionId": "16.1",
+    "figureCode": "Hình tr.224",
+    "caption": "Hình minh họa trang 224 — Ôn Tập Hồi Sức Tích Cực Qua Ca Lâm Sàng (Case-Based Review in Critical Care Medicine)",
+    "width": 511,
+    "height": 341
+  },
+  {
+    "file": "fig_041.jpg",
+    "chapter": "16",
+    "sectionId": "16.3",
+    "figureCode": "Hình 1",
+    "caption": "Hình 1: Học thuyết Monro–Kellie. (CSF: dịch não tủy;",
+    "width": 514,
+    "height": 334
+  },
+  {
+    "file": "fig_042.jpg",
+    "chapter": "16",
+    "sectionId": "16.4",
+    "figureCode": "Hình 2",
+    "caption": "Hình 2: Dạng sóng áp lực nội sọ (ICP) liên quan đến mạch đập động mạch.",
+    "width": 517,
+    "height": 383
+  },
+  {
+    "file": "fig_043.jpg",
+    "chapter": "16",
+    "sectionId": "16.4",
+    "figureCode": "Hình 3",
+    "caption": "Hình 3: Biến thiên áp lực nội sọ (ICP) theo nhịp thở.",
+    "width": 519,
+    "height": 381
+  },
+  {
+    "file": "fig_044.jpg",
+    "chapter": "16",
+    "sectionId": "16.5",
+    "figureCode": "Hình tr.230",
+    "caption": "Hình minh họa trang 230 — Ôn Tập Hồi Sức Tích Cực Qua Ca Lâm Sàng (Case-Based Review in Critical Care Medicine)",
+    "width": 1020,
+    "height": 766
+  },
+  {
+    "file": "fig_045.jpg",
+    "chapter": "17",
+    "sectionId": "17.3",
+    "figureCode": "Hình tr.239",
+    "caption": "Hình minh họa trang 239 — Ôn Tập Hồi Sức Tích Cực Qua Ca Lâm Sàng (Case-Based Review in Critical Care Medicine)",
+    "width": 814,
+    "height": 309
+  },
+  {
+    "file": "fig_046.jpg",
+    "chapter": "17",
+    "sectionId": "17.4",
+    "figureCode": "Hình tr.241",
+    "caption": "Hình minh họa trang 241 — Ôn Tập Hồi Sức Tích Cực Qua Ca Lâm Sàng (Case-Based Review in Critical Care Medicine)",
+    "width": 922,
+    "height": 530
+  },
+  {
+    "file": "fig_047.jpg",
+    "chapter": "18",
+    "sectionId": "18.1",
+    "figureCode": "Hình tr.254",
+    "caption": "Hình minh họa trang 254 — Ôn Tập Hồi Sức Tích Cực Qua Ca Lâm Sàng (Case-Based Review in Critical Care Medicine)",
+    "width": 475,
+    "height": 240
+  },
+  {
+    "file": "fig_048.jpg",
+    "chapter": "18",
+    "sectionId": "18.6",
+    "figureCode": "Hình tr.260",
+    "caption": "Hình minh họa trang 260 — Ôn Tập Hồi Sức Tích Cực Qua Ca Lâm Sàng (Case-Based Review in Critical Care Medicine)",
+    "width": 503,
+    "height": 314
+  },
+  {
+    "file": "fig_049.jpg",
+    "chapter": "21",
+    "sectionId": "21.1",
+    "figureCode": "Hình 1",
+    "caption": "Hình 1: Tốc độ giảm nồng độ natri quan trọng hơn nồng độ tuyệt đối. (ECF: dịch ngoại bào; ODS: hội chứng mất myelin do thẩm thấu)",
+    "width": 1100,
+    "height": 423
+  },
+  {
+    "file": "fig_050.jpg",
+    "chapter": "21",
+    "sectionId": "21.2",
+    "figureCode": "Hình 2",
+    "caption": "Hình 2: Đặc điểm lâm sàng ở các mức độ natri khác nhau.",
+    "width": 521,
+    "height": 288
+  },
+  {
+    "file": "fig_051.jpg",
+    "chapter": "21",
+    "sectionId": "21.3",
+    "figureCode": "Hình 3",
+    "caption": "Hình 3: Sinh lý bệnh của hạ natri máu: Hạ natri máu có thể do thừa nước tự do hoặc thiếu natri. (ANP: peptide lợi niệu tâm nhĩ; AVP: arginine vasopressin; CLD: bệnh gan mãn tính; CSW: hội chứng mất muối não; PCV: thể tích hồng cầu; SIADH: hội chứng tiết hormone chống bài niệu khô",
+    "width": 1100,
+    "height": 429
+  },
+  {
+    "file": "fig_052.jpg",
+    "chapter": "21",
+    "sectionId": "21.5",
+    "figureCode": "Hình tr.278",
+    "caption": "Hình minh họa trang 278 — Ôn Tập Hồi Sức Tích Cực Qua Ca Lâm Sàng (Case-Based Review in Critical Care Medicine)",
+    "width": 752,
+    "height": 1100
+  },
+  {
+    "file": "fig_053.jpg",
+    "chapter": "21",
+    "sectionId": "21.6",
+    "figureCode": "Hình tr.280",
+    "caption": "Hình minh họa trang 280 — Ôn Tập Hồi Sức Tích Cực Qua Ca Lâm Sàng (Case-Based Review in Critical Care Medicine)",
+    "width": 765,
+    "height": 323
+  },
+  {
+    "file": "fig_054.jpg",
+    "chapter": "21",
+    "sectionId": "21.7",
+    "figureCode": "Hình tr.282",
+    "caption": "Hình minh họa trang 282 — Ôn Tập Hồi Sức Tích Cực Qua Ca Lâm Sàng (Case-Based Review in Critical Care Medicine)",
+    "width": 765,
+    "height": 260
+  },
+  {
+    "file": "fig_055.jpg",
+    "chapter": "23",
+    "sectionId": "23.5",
+    "figureCode": "Hình tr.300",
+    "caption": "Hình minh họa trang 300 — Ôn Tập Hồi Sức Tích Cực Qua Ca Lâm Sàng (Case-Based Review in Critical Care Medicine)",
+    "width": 507,
+    "height": 393
+  },
+  {
+    "file": "fig_056.jpg",
+    "chapter": "26",
+    "sectionId": "26.3",
+    "figureCode": "Hình tr.319",
+    "caption": "Hình minh họa trang 319 — Ôn Tập Hồi Sức Tích Cực Qua Ca Lâm Sàng (Case-Based Review in Critical Care Medicine)",
+    "width": 534,
+    "height": 405
+  },
+  {
+    "file": "fig_057.jpg",
+    "chapter": "26",
+    "sectionId": "26.3",
+    "figureCode": "Hình 2",
+    "caption": "Hình 2: Ống Minnesota.",
+    "width": 531,
+    "height": 246
+  },
+  {
+    "file": "fig_058.jpg",
+    "chapter": "26",
+    "sectionId": "26.4",
+    "figureCode": "Hình tr.323",
+    "caption": "Hình minh họa trang 323 — Ôn Tập Hồi Sức Tích Cực Qua Ca Lâm Sàng (Case-Based Review in Critical Care Medicine)",
+    "width": 915,
+    "height": 614
+  },
+  {
+    "file": "fig_059.jpg",
+    "chapter": "27",
+    "sectionId": "27.2",
+    "figureCode": "Hình tr.331",
+    "caption": "Hình minh họa trang 331 — Ôn Tập Hồi Sức Tích Cực Qua Ca Lâm Sàng (Case-Based Review in Critical Care Medicine)",
+    "width": 517,
+    "height": 496
+  },
+  {
+    "file": "fig_060.jpg",
+    "chapter": "27",
+    "sectionId": "27.4",
+    "figureCode": "Hình tr.336",
+    "caption": "Hình minh họa trang 336 — Ôn Tập Hồi Sức Tích Cực Qua Ca Lâm Sàng (Case-Based Review in Critical Care Medicine)",
+    "width": 897,
+    "height": 613
+  },
+  {
+    "file": "fig_061.jpg",
+    "chapter": "27",
+    "sectionId": "27.6",
+    "figureCode": "Hình tr.338",
+    "caption": "Hình minh họa trang 338 — Ôn Tập Hồi Sức Tích Cực Qua Ca Lâm Sàng (Case-Based Review in Critical Care Medicine)",
+    "width": 905,
+    "height": 511
+  },
+  {
+    "file": "fig_062.jpg",
+    "chapter": "27",
+    "sectionId": "27.10",
+    "figureCode": "Hình tr.342",
+    "caption": "Hình minh họa trang 342 — Ôn Tập Hồi Sức Tích Cực Qua Ca Lâm Sàng (Case-Based Review in Critical Care Medicine)",
+    "width": 462,
+    "height": 205
+  },
+  {
+    "file": "fig_063.jpg",
+    "chapter": "27",
+    "sectionId": "27.10",
+    "figureCode": "Hình 2",
+    "caption": "Hình 2: Các hội chứng tủy sống.",
+    "width": 540,
+    "height": 351
+  },
+  {
+    "file": "fig_064.jpg",
+    "chapter": "27",
+    "sectionId": "27.10",
+    "figureCode": "Hình tr.343",
+    "caption": "Hình minh họa trang 343 — Ôn Tập Hồi Sức Tích Cực Qua Ca Lâm Sàng (Case-Based Review in Critical Care Medicine)",
+    "width": 1084,
+    "height": 534
+  },
+  {
+    "file": "fig_065.jpg",
+    "chapter": "30",
+    "sectionId": "30.3",
+    "figureCode": "Hình tr.365",
+    "caption": "Hình minh họa trang 365 — Ôn Tập Hồi Sức Tích Cực Qua Ca Lâm Sàng (Case-Based Review in Critical Care Medicine)",
+    "width": 743,
+    "height": 539
+  },
+  {
+    "file": "fig_066.jpg",
+    "chapter": "31",
+    "sectionId": "31.2",
+    "figureCode": "Hình tr.375",
+    "caption": "Hình minh họa trang 375 — Ôn Tập Hồi Sức Tích Cực Qua Ca Lâm Sàng (Case-Based Review in Critical Care Medicine)",
+    "width": 1100,
+    "height": 591
+  },
+  {
+    "file": "fig_067.jpg",
+    "chapter": "31",
+    "sectionId": "31.3",
+    "figureCode": "Hình 2",
+    "caption": "Hình 2: Tóm tắt quản lý DKA: Tổng quan ngắn gọn và đơn giản. (BG: đường huyết; DKA: nhiễm toan ceton do đái tháo đường; HCO3: bicarbonate; Id: nhận dạng; K: kali; Mx: quản lý; Na: natri; PO4: phosphat; ppt: kết tủa; S/C: dưới da; S/U: huyết thanh/nước tiểu)",
+    "width": 1060,
+    "height": 425
+  },
+  {
+    "file": "fig_068.jpg",
+    "chapter": "32",
+    "sectionId": "32.1",
+    "figureCode": "Hình tr.387",
+    "caption": "Hình minh họa trang 387 — Ôn Tập Hồi Sức Tích Cực Qua Ca Lâm Sàng (Case-Based Review in Critical Care Medicine)",
+    "width": 693,
+    "height": 441
+  },
+  {
+    "file": "fig_069.jpg",
+    "chapter": "33",
+    "sectionId": "33.1",
+    "figureCode": "Hình tr.395",
+    "caption": "Hình minh họa trang 395 — Ôn Tập Hồi Sức Tích Cực Qua Ca Lâm Sàng (Case-Based Review in Critical Care Medicine)",
+    "width": 513,
+    "height": 880
+  }
+]
