@@ -1,0 +1,920 @@
+[
+  {
+    "file": "fig_001.jpg",
+    "width": 863,
+    "height": 555,
+    "chapter": "1",
+    "figureCode": "Hình tr.30",
+    "caption": "Hình I-1-1. Những thay đổi trong hệ hô hấp",
+    "source": "Tài liệu dịch tiếng Việt — Kaplan USMLE Step 2 CK: Sản Phụ khoa (Lecture Notes 2019)."
+  },
+  {
+    "file": "fig_002.jpg",
+    "width": 817,
+    "height": 624,
+    "chapter": "1",
+    "figureCode": "Hình tr.36",
+    "caption": "Hình I-1-2. Hình chiếu mặt cắt dọc của vú",
+    "source": "Tài liệu dịch tiếng Việt — Kaplan USMLE Step 2 CK: Sản Phụ khoa (Lecture Notes 2019)."
+  },
+  {
+    "file": "fig_003.jpg",
+    "width": 923,
+    "height": 406,
+    "chapter": "1",
+    "figureCode": "Hình tr.47",
+    "caption": "Hình I-1-3. Chức năng tinh hoàn",
+    "source": "Tài liệu dịch tiếng Việt — Kaplan USMLE Step 2 CK: Sản Phụ khoa (Lecture Notes 2019)."
+  },
+  {
+    "file": "fig_004.jpg",
+    "width": 911,
+    "height": 450,
+    "chapter": "2",
+    "figureCode": "Hình tr.55",
+    "caption": "Hình I-1-4. Thuật ngữ về tỷ lệ tử vong chu sinh",
+    "source": "Tài liệu dịch tiếng Việt — Kaplan USMLE Step 2 CK: Sản Phụ khoa (Lecture Notes 2019)."
+  },
+  {
+    "file": "fig_005.jpg",
+    "width": 607,
+    "height": 503,
+    "chapter": "2",
+    "figureCode": "Hình tr.65",
+    "caption": "Hình I-1-5. Tỷ lệ sinh và tỷ lệ mắc hội chứng Down so với yếu tố di truyền của mẹ.",
+    "source": "Tài liệu dịch tiếng Việt — Kaplan USMLE Step 2 CK: Sản Phụ khoa (Lecture Notes 2019)."
+  },
+  {
+    "file": "fig_006.jpg",
+    "width": 931,
+    "height": 615,
+    "chapter": "2",
+    "figureCode": "Hình tr.71",
+    "caption": "Hình I-1-6. Di truyền học Mendel",
+    "source": "Tài liệu dịch tiếng Việt — Kaplan USMLE Step 2 CK: Sản Phụ khoa (Lecture Notes 2019)."
+  },
+  {
+    "file": "fig_007.jpg",
+    "width": 773,
+    "height": 230,
+    "chapter": "2",
+    "figureCode": "Hình tr.72",
+    "caption": "Hình minh họa trang 72 — Kaplan USMLE Step 2 CK: Sản Phụ khoa (Lecture Notes 2019)",
+    "source": "Tài liệu dịch tiếng Việt — Kaplan USMLE Step 2 CK: Sản Phụ khoa (Lecture Notes 2019)."
+  },
+  {
+    "file": "fig_008.jpg",
+    "width": 355,
+    "height": 344,
+    "chapter": "2",
+    "figureCode": "Hình tr.72",
+    "caption": "Hình I-1-7. Tính toán nguy cơ liên kết X (Bệnh máu khó đông)",
+    "source": "Tài liệu dịch tiếng Việt — Kaplan USMLE Step 2 CK: Sản Phụ khoa (Lecture Notes 2019)."
+  },
+  {
+    "file": "fig_009.jpg",
+    "width": 925,
+    "height": 546,
+    "chapter": "2",
+    "figureCode": "Hình tr.72",
+    "caption": "Hình I-1-8. Các mô hình truyền bệnh trong gia đình",
+    "source": "Tài liệu dịch tiếng Việt — Kaplan USMLE Step 2 CK: Sản Phụ khoa (Lecture Notes 2019)."
+  },
+  {
+    "file": "fig_010.jpg",
+    "width": 907,
+    "height": 581,
+    "chapter": "2",
+    "figureCode": "Hình tr.85",
+    "caption": "Hình I-2-1. Cách tiếp cận tình trạng chảy máu sớm trong thai kỳ",
+    "source": "Tài liệu dịch tiếng Việt — Kaplan USMLE Step 2 CK: Sản Phụ khoa (Lecture Notes 2019)."
+  },
+  {
+    "file": "fig_011.jpg",
+    "width": 907,
+    "height": 666,
+    "chapter": "2",
+    "figureCode": "Hình tr.88",
+    "caption": "Hình I-2-2. Cách tiếp cận trường hợp thai chết lưu",
+    "source": "Tài liệu dịch tiếng Việt — Kaplan USMLE Step 2 CK: Sản Phụ khoa (Lecture Notes 2019)."
+  },
+  {
+    "file": "fig_012.jpg",
+    "width": 697,
+    "height": 641,
+    "chapter": "2",
+    "figureCode": "Hình tr.94",
+    "caption": "Hình I-2-3. Cách tiếp cận thai ngoài tử cung",
+    "source": "Tài liệu dịch tiếng Việt — Kaplan USMLE Step 2 CK: Sản Phụ khoa (Lecture Notes 2019)."
+  },
+  {
+    "file": "fig_013.jpg",
+    "width": 907,
+    "height": 706,
+    "chapter": "2",
+    "figureCode": "Hình tr.97",
+    "caption": "Hình I-3-1. Siêu âm sản khoa ba tháng đầu cho thấy hình ảnh đầu mông thai nhi.",
+    "source": "Tài liệu dịch tiếng Việt — Kaplan USMLE Step 2 CK: Sản Phụ khoa (Lecture Notes 2019)."
+  },
+  {
+    "file": "fig_014.jpg",
+    "width": 907,
+    "height": 684,
+    "chapter": "2",
+    "figureCode": "Hình tr.98",
+    "caption": "Hình I-3-2. Hình ảnh siêu âm sản khoa quý thứ hai và quý thứ ba cho thấy",
+    "source": "Tài liệu dịch tiếng Việt — Kaplan USMLE Step 2 CK: Sản Phụ khoa (Lecture Notes 2019)."
+  },
+  {
+    "file": "fig_015.jpg",
+    "width": 907,
+    "height": 684,
+    "chapter": "2",
+    "figureCode": "Hình tr.99",
+    "caption": "Hình I-3-3. Hình ảnh siêu âm sản khoa quý thứ hai và quý thứ ba cho thấy",
+    "source": "Tài liệu dịch tiếng Việt — Kaplan USMLE Step 2 CK: Sản Phụ khoa (Lecture Notes 2019)."
+  },
+  {
+    "file": "fig_016.jpg",
+    "width": 907,
+    "height": 684,
+    "chapter": "2",
+    "figureCode": "Hình tr.100",
+    "caption": "Hình 1-3-4. Hình ảnh siêu âm sản khoa quý 2 và quý 3 cho thấy...",
+    "source": "Tài liệu dịch tiếng Việt — Kaplan USMLE Step 2 CK: Sản Phụ khoa (Lecture Notes 2019)."
+  },
+  {
+    "file": "fig_017.jpg",
+    "width": 817,
+    "height": 632,
+    "chapter": "3",
+    "figureCode": "Hình tr.107",
+    "caption": "Hình I-3-5. Lấy mẫu gai nhau thai",
+    "source": "Tài liệu dịch tiếng Việt — Kaplan USMLE Step 2 CK: Sản Phụ khoa (Lecture Notes 2019)."
+  },
+  {
+    "file": "fig_018.jpg",
+    "width": 913,
+    "height": 648,
+    "chapter": "3",
+    "figureCode": "Hình tr.108",
+    "caption": "Hình I-3-6.Chọc ối",
+    "source": "Tài liệu dịch tiếng Việt — Kaplan USMLE Step 2 CK: Sản Phụ khoa (Lecture Notes 2019)."
+  },
+  {
+    "file": "fig_019.jpg",
+    "width": 817,
+    "height": 704,
+    "chapter": "3",
+    "figureCode": "Hình tr.117",
+    "caption": "Hình I-4-1. Các biến thể trong chu kỳ kinh nguyệt",
+    "source": "Tài liệu dịch tiếng Việt — Kaplan USMLE Step 2 CK: Sản Phụ khoa (Lecture Notes 2019)."
+  },
+  {
+    "file": "fig_020.jpg",
+    "width": 917,
+    "height": 996,
+    "chapter": "3",
+    "figureCode": "Hình tr.119",
+    "caption": "Hình I-4-2. Ảnh hưởng của độ dài chu kỳ đến ngày đến hạn được tính toán.",
+    "source": "Tài liệu dịch tiếng Việt — Kaplan USMLE Step 2 CK: Sản Phụ khoa (Lecture Notes 2019)."
+  },
+  {
+    "file": "fig_021.jpg",
+    "width": 919,
+    "height": 380,
+    "chapter": "4",
+    "figureCode": "Hình tr.142",
+    "caption": "Hình I-5-1. Điểm giữa của MSAFP",
+    "source": "Tài liệu dịch tiếng Việt — Kaplan USMLE Step 2 CK: Sản Phụ khoa (Lecture Notes 2019)."
+  },
+  {
+    "file": "fig_022.jpg",
+    "width": 923,
+    "height": 695,
+    "chapter": "4",
+    "figureCode": "Hình tr.143",
+    "caption": "Hình I-5-2. Theo dõi tình trạng MS-AFP cao",
+    "source": "Tài liệu dịch tiếng Việt — Kaplan USMLE Step 2 CK: Sản Phụ khoa (Lecture Notes 2019)."
+  },
+  {
+    "file": "fig_023.jpg",
+    "width": 907,
+    "height": 563,
+    "chapter": "4",
+    "figureCode": "Hình tr.155",
+    "caption": "HìnhI-6-1.Nhau thai đột ngột",
+    "source": "Tài liệu dịch tiếng Việt — Kaplan USMLE Step 2 CK: Sản Phụ khoa (Lecture Notes 2019)."
+  },
+  {
+    "file": "fig_024.jpg",
+    "width": 907,
+    "height": 344,
+    "chapter": "4",
+    "figureCode": "Hình tr.159",
+    "caption": "Hình I-6-2. Nhau thai tiền đạo",
+    "source": "Tài liệu dịch tiếng Việt — Kaplan USMLE Step 2 CK: Sản Phụ khoa (Lecture Notes 2019)."
+  },
+  {
+    "file": "fig_025.jpg",
+    "width": 907,
+    "height": 825,
+    "chapter": "4",
+    "figureCode": "Hình tr.163",
+    "caption": "Hình I-6-3. Nhau thai bám chặt",
+    "source": "Tài liệu dịch tiếng Việt — Kaplan USMLE Step 2 CK: Sản Phụ khoa (Lecture Notes 2019)."
+  },
+  {
+    "file": "fig_026.jpg",
+    "width": 661,
+    "height": 1100,
+    "chapter": "4",
+    "figureCode": "Hình tr.165",
+    "caption": "Hình I-6-4. Mạch máu tiền đạo",
+    "source": "Tài liệu dịch tiếng Việt — Kaplan USMLE Step 2 CK: Sản Phụ khoa (Lecture Notes 2019)."
+  },
+  {
+    "file": "fig_027.jpg",
+    "width": 894,
+    "height": 525,
+    "chapter": "4",
+    "figureCode": "Hình tr.170",
+    "caption": "Hình 1-7-1. Tỷ lệ dương tính huyết thanh IgG ở phụ nữ mang thai",
+    "source": "Tài liệu dịch tiếng Việt — Kaplan USMLE Step 2 CK: Sản Phụ khoa (Lecture Notes 2019)."
+  },
+  {
+    "file": "fig_028.jpg",
+    "width": 870,
+    "height": 659,
+    "chapter": "5",
+    "figureCode": "Hình tr.199",
+    "caption": "Hình I-7-2. Bệnh giang mai ở mẹ",
+    "source": "Tài liệu dịch tiếng Việt — Kaplan USMLE Step 2 CK: Sản Phụ khoa (Lecture Notes 2019)."
+  },
+  {
+    "file": "fig_029.jpg",
+    "width": 907,
+    "height": 965,
+    "chapter": "5",
+    "figureCode": "Hình tr.212",
+    "caption": "Hình I-8-1. Đa thai",
+    "source": "Tài liệu dịch tiếng Việt — Kaplan USMLE Step 2 CK: Sản Phụ khoa (Lecture Notes 2019)."
+  },
+  {
+    "file": "fig_030.jpg",
+    "width": 934,
+    "height": 731,
+    "chapter": "5",
+    "figureCode": "Hình tr.214",
+    "caption": "Hình I-8-2. Thai đôi một màng đệm, hai màng ối",
+    "source": "Tài liệu dịch tiếng Việt — Kaplan USMLE Step 2 CK: Sản Phụ khoa (Lecture Notes 2019)."
+  },
+  {
+    "file": "fig_031.jpg",
+    "width": 907,
+    "height": 500,
+    "chapter": "5",
+    "figureCode": "Hình tr.224",
+    "caption": "Hình I-8-3. Các yếu tố nguy cơ và biện pháp can thiệp để ngăn ngừa sinh non",
+    "source": "Tài liệu dịch tiếng Việt — Kaplan USMLE Step 2 CK: Sản Phụ khoa (Lecture Notes 2019)."
+  },
+  {
+    "file": "fig_032.jpg",
+    "width": 907,
+    "height": 749,
+    "chapter": "6",
+    "figureCode": "Hình tr.234",
+    "caption": "Hình I-8-4. Chẩn đoán và quản lý sinh non",
+    "source": "Tài liệu dịch tiếng Việt — Kaplan USMLE Step 2 CK: Sản Phụ khoa (Lecture Notes 2019)."
+  },
+  {
+    "file": "fig_033.jpg",
+    "width": 929,
+    "height": 731,
+    "chapter": "6",
+    "figureCode": "Hình tr.237",
+    "caption": "Hình I-8-5. Mẫu hình lá dương xỉ của dịch ối",
+    "source": "Tài liệu dịch tiếng Việt — Kaplan USMLE Step 2 CK: Sản Phụ khoa (Lecture Notes 2019)."
+  },
+  {
+    "file": "fig_034.jpg",
+    "width": 907,
+    "height": 666,
+    "chapter": "6",
+    "figureCode": "Hình tr.239",
+    "caption": "Hình I-8-6. Chẩn đoán và xử lý vỡ sớm",
+    "source": "Tài liệu dịch tiếng Việt — Kaplan USMLE Step 2 CK: Sản Phụ khoa (Lecture Notes 2019)."
+  },
+  {
+    "file": "fig_035.jpg",
+    "width": 907,
+    "height": 372,
+    "chapter": "6",
+    "figureCode": "Hình tr.241",
+    "caption": "Hình I-8-7. Bốn loại thai kỳ đủ tháng",
+    "source": "Tài liệu dịch tiếng Việt — Kaplan USMLE Step 2 CK: Sản Phụ khoa (Lecture Notes 2019)."
+  },
+  {
+    "file": "fig_036.jpg",
+    "width": 907,
+    "height": 534,
+    "chapter": "6",
+    "figureCode": "Hình tr.244",
+    "caption": "Hình 1-8-8. Chẩn đoán và quản lý thai quá ngày dự sinh",
+    "source": "Tài liệu dịch tiếng Việt — Kaplan USMLE Step 2 CK: Sản Phụ khoa (Lecture Notes 2019)."
+  },
+  {
+    "file": "fig_037.jpg",
+    "width": 907,
+    "height": 879,
+    "chapter": "8",
+    "figureCode": "Hình tr.345",
+    "caption": "Hình I-12-1. Biểu đồ theo dõi tim thai điện tử (EFM) trước sinh.",
+    "source": "Tài liệu dịch tiếng Việt — Kaplan USMLE Step 2 CK: Sản Phụ khoa (Lecture Notes 2019)."
+  },
+  {
+    "file": "fig_038.jpg",
+    "width": 763,
+    "height": 453,
+    "chapter": "8",
+    "figureCode": "Hình tr.348",
+    "caption": "Hình I-12-2. Thử nghiệm căng thẳng co bóp",
+    "source": "Tài liệu dịch tiếng Việt — Kaplan USMLE Step 2 CK: Sản Phụ khoa (Lecture Notes 2019)."
+  },
+  {
+    "file": "fig_039.jpg",
+    "width": 919,
+    "height": 570,
+    "chapter": "8",
+    "figureCode": "Hình tr.349",
+    "caption": "Hình I-12-3. Các dạng sóng Doppler của UA",
+    "source": "Tài liệu dịch tiếng Việt — Kaplan USMLE Step 2 CK: Sản Phụ khoa (Lecture Notes 2019)."
+  },
+  {
+    "file": "fig_040.jpg",
+    "width": 911,
+    "height": 728,
+    "chapter": "8",
+    "figureCode": "Hình tr.350",
+    "caption": "Hình I-12-4. Lưu lượng tâm trương UA bình thường",
+    "source": "Tài liệu dịch tiếng Việt — Kaplan USMLE Step 2 CK: Sản Phụ khoa (Lecture Notes 2019)."
+  },
+  {
+    "file": "fig_041.jpg",
+    "width": 913,
+    "height": 722,
+    "chapter": "8",
+    "figureCode": "Hình tr.351",
+    "caption": "Hình I-12-5. Không có dòng chảy tâm trương UA",
+    "source": "Tài liệu dịch tiếng Việt — Kaplan USMLE Step 2 CK: Sản Phụ khoa (Lecture Notes 2019)."
+  },
+  {
+    "file": "fig_042.jpg",
+    "width": 912,
+    "height": 732,
+    "chapter": "8",
+    "figureCode": "Hình tr.352",
+    "caption": "Hình I-12-6. Dòng chảy tâm trương động mạch rốn đảo ngược",
+    "source": "Tài liệu dịch tiếng Việt — Kaplan USMLE Step 2 CK: Sản Phụ khoa (Lecture Notes 2019)."
+  },
+  {
+    "file": "fig_043.jpg",
+    "width": 467,
+    "height": 705,
+    "chapter": "8",
+    "figureCode": "Hình tr.356",
+    "caption": "Hình I-13-1. Tư thế nằm dọc của thai nhi",
+    "source": "Tài liệu dịch tiếng Việt — Kaplan USMLE Step 2 CK: Sản Phụ khoa (Lecture Notes 2019)."
+  },
+  {
+    "file": "fig_044.jpg",
+    "width": 523,
+    "height": 666,
+    "chapter": "8",
+    "figureCode": "Hình tr.357",
+    "caption": "Hình I-13-2. Tư thế nằm ngang của thai nhi",
+    "source": "Tài liệu dịch tiếng Việt — Kaplan USMLE Step 2 CK: Sản Phụ khoa (Lecture Notes 2019)."
+  },
+  {
+    "file": "fig_045.jpg",
+    "width": 487,
+    "height": 632,
+    "chapter": "8",
+    "figureCode": "Hình tr.359",
+    "caption": "Hình I-13-3. Frank Breech",
+    "source": "Tài liệu dịch tiếng Việt — Kaplan USMLE Step 2 CK: Sản Phụ khoa (Lecture Notes 2019)."
+  },
+  {
+    "file": "fig_046.jpg",
+    "width": 527,
+    "height": 653,
+    "chapter": "8",
+    "figureCode": "Hình tr.360",
+    "caption": "Hình I-13-4. Khóa hoàn toàn",
+    "source": "Tài liệu dịch tiếng Việt — Kaplan USMLE Step 2 CK: Sản Phụ khoa (Lecture Notes 2019)."
+  },
+  {
+    "file": "fig_047.jpg",
+    "width": 521,
+    "height": 672,
+    "chapter": "8",
+    "figureCode": "Hình tr.361",
+    "caption": "Hình I-13-5. Khóa chân",
+    "source": "Tài liệu dịch tiếng Việt — Kaplan USMLE Step 2 CK: Sản Phụ khoa (Lecture Notes 2019)."
+  },
+  {
+    "file": "fig_048.jpg",
+    "width": 931,
+    "height": 490,
+    "chapter": "8",
+    "figureCode": "Hình tr.362",
+    "caption": "Hình I-13-6. Các địa danh và vị trí",
+    "source": "Tài liệu dịch tiếng Việt — Kaplan USMLE Step 2 CK: Sản Phụ khoa (Lecture Notes 2019)."
+  },
+  {
+    "file": "fig_049.jpg",
+    "width": 697,
+    "height": 543,
+    "chapter": "8",
+    "figureCode": "Hình tr.364",
+    "caption": "Hình I-13-7. Vị trí hạ đầu thai nhi.",
+    "source": "Tài liệu dịch tiếng Việt — Kaplan USMLE Step 2 CK: Sản Phụ khoa (Lecture Notes 2019)."
+  },
+  {
+    "file": "fig_050.jpg",
+    "width": 907,
+    "height": 438,
+    "chapter": "8",
+    "figureCode": "Hình tr.373",
+    "caption": "Hình I-14-1. Đường cong lực lượng lao động cũ so với đường cong lực lượng lao động mới",
+    "source": "Tài liệu dịch tiếng Việt — Kaplan USMLE Step 2 CK: Sản Phụ khoa (Lecture Notes 2019)."
+  },
+  {
+    "file": "fig_051.jpg",
+    "width": 907,
+    "height": 617,
+    "chapter": "8",
+    "figureCode": "Hình tr.403",
+    "caption": "Hình I-15-1. Các lựa chọn gây tê/gây mê trong quá trình chuyển dạ",
+    "source": "Tài liệu dịch tiếng Việt — Kaplan USMLE Step 2 CK: Sản Phụ khoa (Lecture Notes 2019)."
+  },
+  {
+    "file": "fig_052.jpg",
+    "width": 707,
+    "height": 460,
+    "chapter": "8",
+    "figureCode": "Hình tr.410",
+    "caption": "Hình I-16-1. Máy theo dõi nhịp tim thai điện tử",
+    "source": "Tài liệu dịch tiếng Việt — Kaplan USMLE Step 2 CK: Sản Phụ khoa (Lecture Notes 2019)."
+  },
+  {
+    "file": "fig_053.jpg",
+    "width": 715,
+    "height": 444,
+    "chapter": "8",
+    "figureCode": "Hình tr.411",
+    "caption": "Hình I-16-2. Máy theo dõi nhịp tim thai nhi bên trong",
+    "source": "Tài liệu dịch tiếng Việt — Kaplan USMLE Step 2 CK: Sản Phụ khoa (Lecture Notes 2019)."
+  },
+  {
+    "file": "fig_054.jpg",
+    "width": 857,
+    "height": 681,
+    "chapter": "8",
+    "figureCode": "Hình tr.413",
+    "caption": "Hình I-16-3. Biến thiên cơ bản của nhịp tim thai nhi",
+    "source": "Tài liệu dịch tiếng Việt — Kaplan USMLE Step 2 CK: Sản Phụ khoa (Lecture Notes 2019)."
+  },
+  {
+    "file": "fig_055.jpg",
+    "width": 857,
+    "height": 450,
+    "chapter": "9",
+    "figureCode": "Hình tr.418",
+    "caption": "Hình I-16-4. Mẫu nhịp tim thai hình sin",
+    "source": "Tài liệu dịch tiếng Việt — Kaplan USMLE Step 2 CK: Sản Phụ khoa (Lecture Notes 2019)."
+  },
+  {
+    "file": "fig_056.jpg",
+    "width": 907,
+    "height": 681,
+    "chapter": "9",
+    "figureCode": "Hình tr.421",
+    "caption": "Hình I-16-5. Phân loại các kiểu nhịp tim thai nhi",
+    "source": "Tài liệu dịch tiếng Việt — Kaplan USMLE Step 2 CK: Sản Phụ khoa (Lecture Notes 2019)."
+  },
+  {
+    "file": "fig_057.jpg",
+    "width": 911,
+    "height": 1065,
+    "chapter": "9",
+    "figureCode": "Hình tr.422",
+    "caption": "Hình I-16-6. Nhịp tim thai giảm trên máy theo dõi điện tử thai nhi.",
+    "source": "Tài liệu dịch tiếng Việt — Kaplan USMLE Step 2 CK: Sản Phụ khoa (Lecture Notes 2019)."
+  },
+  {
+    "file": "fig_058.jpg",
+    "width": 397,
+    "height": 434,
+    "chapter": "9",
+    "figureCode": "Hình tr.438",
+    "caption": "Hình I-17-1. Đường rạch ngang đoạn dưới",
+    "source": "Tài liệu dịch tiếng Việt — Kaplan USMLE Step 2 CK: Sản Phụ khoa (Lecture Notes 2019)."
+  },
+  {
+    "file": "fig_059.jpg",
+    "width": 337,
+    "height": 377,
+    "chapter": "9",
+    "figureCode": "Hình tr.438",
+    "caption": "Hình I-17-2. Đường rạch tử cung cổ điển",
+    "source": "Tài liệu dịch tiếng Việt — Kaplan USMLE Step 2 CK: Sản Phụ khoa (Lecture Notes 2019)."
+  },
+  {
+    "file": "fig_060.jpg",
+    "width": 913,
+    "height": 435,
+    "chapter": "9",
+    "figureCode": "Hình tr.480",
+    "caption": "Hình II-1-1. Sự phát triển của vùng T",
+    "source": "Tài liệu dịch tiếng Việt — Kaplan USMLE Step 2 CK: Sản Phụ khoa (Lecture Notes 2019)."
+  },
+  {
+    "file": "fig_061.jpg",
+    "width": 919,
+    "height": 588,
+    "chapter": "9",
+    "figureCode": "Hình tr.481",
+    "caption": "Hình II-1-2. Lấy mẫu tế bào trong quá trình làm xét nghiệm Pap smear.",
+    "source": "Tài liệu dịch tiếng Việt — Kaplan USMLE Step 2 CK: Sản Phụ khoa (Lecture Notes 2019)."
+  },
+  {
+    "file": "fig_062.jpg",
+    "width": 691,
+    "height": 531,
+    "chapter": "9",
+    "figureCode": "Hình tr.482",
+    "caption": "Hình II-1-3. Soi cổ tử cung",
+    "source": "Tài liệu dịch tiếng Việt — Kaplan USMLE Step 2 CK: Sản Phụ khoa (Lecture Notes 2019)."
+  },
+  {
+    "file": "fig_063.jpg",
+    "width": 691,
+    "height": 639,
+    "chapter": "9",
+    "figureCode": "Hình tr.485",
+    "caption": "Hình II-1-4. Sinh thiết hình nón bằng dao lạnh",
+    "source": "Tài liệu dịch tiếng Việt — Kaplan USMLE Step 2 CK: Sản Phụ khoa (Lecture Notes 2019)."
+  },
+  {
+    "file": "fig_064.jpg",
+    "width": 691,
+    "height": 456,
+    "chapter": "10",
+    "figureCode": "Hình tr.489",
+    "caption": "Hình II-1-5. Nội soi tử cung",
+    "source": "Tài liệu dịch tiếng Việt — Kaplan USMLE Step 2 CK: Sản Phụ khoa (Lecture Notes 2019)."
+  },
+  {
+    "file": "fig_065.jpg",
+    "width": 607,
+    "height": 457,
+    "chapter": "10",
+    "figureCode": "Hình tr.491",
+    "caption": "Hình II-1-6. HSG bình thường",
+    "source": "Tài liệu dịch tiếng Việt — Kaplan USMLE Step 2 CK: Sản Phụ khoa (Lecture Notes 2019)."
+  },
+  {
+    "file": "fig_066.jpg",
+    "width": 917,
+    "height": 843,
+    "chapter": "10",
+    "figureCode": "Hình tr.494",
+    "caption": "Hình II-1-7. Sinh thiết nội mạc tử cung",
+    "source": "Tài liệu dịch tiếng Việt — Kaplan USMLE Step 2 CK: Sản Phụ khoa (Lecture Notes 2019)."
+  },
+  {
+    "file": "fig_067.jpg",
+    "width": 691,
+    "height": 595,
+    "chapter": "10",
+    "figureCode": "Hình tr.495",
+    "caption": "Hình II-1-8. Sinh thiết âm hộ",
+    "source": "Tài liệu dịch tiếng Việt — Kaplan USMLE Step 2 CK: Sản Phụ khoa (Lecture Notes 2019)."
+  },
+  {
+    "file": "fig_068.jpg",
+    "width": 913,
+    "height": 846,
+    "chapter": "10",
+    "figureCode": "Hình tr.501",
+    "caption": "Hình II-2-1. Sa tử cung",
+    "source": "Tài liệu dịch tiếng Việt — Kaplan USMLE Step 2 CK: Sản Phụ khoa (Lecture Notes 2019)."
+  },
+  {
+    "file": "fig_069.jpg",
+    "width": 935,
+    "height": 402,
+    "chapter": "10",
+    "figureCode": "Hình tr.504",
+    "caption": "Hình II-2-2. Khả năng kiểm soát tiểu tiện và đi tiểu",
+    "source": "Tài liệu dịch tiếng Việt — Kaplan USMLE Step 2 CK: Sản Phụ khoa (Lecture Notes 2019)."
+  },
+  {
+    "file": "fig_070.jpg",
+    "width": 907,
+    "height": 641,
+    "chapter": "10",
+    "figureCode": "Hình tr.520",
+    "caption": "Hình II-3-1. Tế bào gợi ý trên tiêu bản ướt",
+    "source": "Tài liệu dịch tiếng Việt — Kaplan USMLE Step 2 CK: Sản Phụ khoa (Lecture Notes 2019)."
+  },
+  {
+    "file": "fig_071.jpg",
+    "width": 647,
+    "height": 470,
+    "chapter": "10",
+    "figureCode": "Hình tr.520",
+    "caption": "Hình II-3-2. Sự thay đổi hệ vi khuẩn âm đạo do viêm âm đạo do vi khuẩn (BV)",
+    "source": "Tài liệu dịch tiếng Việt — Kaplan USMLE Step 2 CK: Sản Phụ khoa (Lecture Notes 2019)."
+  },
+  {
+    "file": "fig_072.jpg",
+    "width": 907,
+    "height": 813,
+    "chapter": "10",
+    "figureCode": "Hình tr.525",
+    "caption": "Hình II-3-3. Dịch tiết âm đạo",
+    "source": "Tài liệu dịch tiếng Việt — Kaplan USMLE Step 2 CK: Sản Phụ khoa (Lecture Notes 2019)."
+  },
+  {
+    "file": "fig_073.jpg",
+    "width": 817,
+    "height": 477,
+    "chapter": "10",
+    "figureCode": "Hình tr.528",
+    "caption": "Hình II-3-4. Sử dụng ống thông Word",
+    "source": "Tài liệu dịch tiếng Việt — Kaplan USMLE Step 2 CK: Sản Phụ khoa (Lecture Notes 2019)."
+  },
+  {
+    "file": "fig_074.jpg",
+    "width": 467,
+    "height": 691,
+    "chapter": "10",
+    "figureCode": "Hình tr.528",
+    "caption": "Hình II-3-5. Sự tạo túi",
+    "source": "Tài liệu dịch tiếng Việt — Kaplan USMLE Step 2 CK: Sản Phụ khoa (Lecture Notes 2019)."
+  },
+  {
+    "file": "fig_075.jpg",
+    "width": 739,
+    "height": 633,
+    "chapter": "10",
+    "figureCode": "Hình tr.536",
+    "caption": "Hình II-4-1. Polyp cổ tử cung",
+    "source": "Tài liệu dịch tiếng Việt — Kaplan USMLE Step 2 CK: Sản Phụ khoa (Lecture Notes 2019)."
+  },
+  {
+    "file": "fig_076.jpg",
+    "width": 877,
+    "height": 291,
+    "chapter": "10",
+    "figureCode": "Hình tr.540",
+    "caption": "Hình II-4-2. Diễn biến tự nhiên của loạn sản cổ tử cung: Phản ứng với HPV",
+    "source": "Tài liệu dịch tiếng Việt — Kaplan USMLE Step 2 CK: Sản Phụ khoa (Lecture Notes 2019)."
+  },
+  {
+    "file": "fig_077.jpg",
+    "width": 695,
+    "height": 609,
+    "chapter": "10",
+    "figureCode": "Hình tr.542",
+    "caption": "Hình II-4-3. Phân loại loạn sản cổ tử cung",
+    "source": "Tài liệu dịch tiếng Việt — Kaplan USMLE Step 2 CK: Sản Phụ khoa (Lecture Notes 2019)."
+  },
+  {
+    "file": "fig_078.jpg",
+    "width": 929,
+    "height": 695,
+    "chapter": "10",
+    "figureCode": "Hình tr.543",
+    "caption": "Hình II-4-4. Hình ảnh mô học của loạn sản cổ tử cung với",
+    "source": "Tài liệu dịch tiếng Việt — Kaplan USMLE Step 2 CK: Sản Phụ khoa (Lecture Notes 2019)."
+  },
+  {
+    "file": "fig_079.jpg",
+    "width": 919,
+    "height": 497,
+    "chapter": "10",
+    "figureCode": "Hình tr.545",
+    "caption": "Hình II-4-5. Các lựa chọn chẩn đoán cho kết quả xét nghiệm Pap bất thường (2013)",
+    "source": "Tài liệu dịch tiếng Việt — Kaplan USMLE Step 2 CK: Sản Phụ khoa (Lecture Notes 2019)."
+  },
+  {
+    "file": "fig_080.jpg",
+    "width": 817,
+    "height": 398,
+    "chapter": "10",
+    "figureCode": "Hình tr.545",
+    "caption": "Hình II-4-6. Loạn sản cổ tử cung: Soi cổ tử cung đạt yêu cầu",
+    "source": "Tài liệu dịch tiếng Việt — Kaplan USMLE Step 2 CK: Sản Phụ khoa (Lecture Notes 2019)."
+  },
+  {
+    "file": "fig_081.jpg",
+    "width": 847,
+    "height": 401,
+    "chapter": "10",
+    "figureCode": "Hình tr.546",
+    "caption": "Hình II-4-7. Loạn sản cổ tử cung: Soi cổ tử cung không đạt yêu cầu",
+    "source": "Tài liệu dịch tiếng Việt — Kaplan USMLE Step 2 CK: Sản Phụ khoa (Lecture Notes 2019)."
+  },
+  {
+    "file": "fig_082.jpg",
+    "width": 883,
+    "height": 621,
+    "chapter": "11",
+    "figureCode": "Hình tr.547",
+    "caption": "Hình II-4-8. Loạn sản cổ tử cung: Quản lý theo mô học",
+    "source": "Tài liệu dịch tiếng Việt — Kaplan USMLE Step 2 CK: Sản Phụ khoa (Lecture Notes 2019)."
+  },
+  {
+    "file": "fig_083.jpg",
+    "width": 847,
+    "height": 770,
+    "chapter": "11",
+    "figureCode": "Hình tr.561",
+    "caption": "Hình II-4-9. U cơ trơn dưới niêm mạc",
+    "source": "Tài liệu dịch tiếng Việt — Kaplan USMLE Step 2 CK: Sản Phụ khoa (Lecture Notes 2019)."
+  },
+  {
+    "file": "fig_084.jpg",
+    "width": 907,
+    "height": 687,
+    "chapter": "11",
+    "figureCode": "Hình tr.563",
+    "caption": "Hình II-4-10. Siêu âm dung dịch muối cho thấy một khối u trong khoang.",
+    "source": "Tài liệu dịch tiếng Việt — Kaplan USMLE Step 2 CK: Sản Phụ khoa (Lecture Notes 2019)."
+  },
+  {
+    "file": "fig_085.jpg",
+    "width": 817,
+    "height": 561,
+    "chapter": "11",
+    "figureCode": "Hình tr.569",
+    "caption": "Hình II-4-11. Siêu âm cho thấy nội mạc tử cung bình thường.",
+    "source": "Tài liệu dịch tiếng Việt — Kaplan USMLE Step 2 CK: Sản Phụ khoa (Lecture Notes 2019)."
+  },
+  {
+    "file": "fig_086.jpg",
+    "width": 793,
+    "height": 546,
+    "chapter": "11",
+    "figureCode": "Hình tr.571",
+    "caption": "Hình II-4-12. Quản lý chứng tăng sản nội mạc tử cung",
+    "source": "Tài liệu dịch tiếng Việt — Kaplan USMLE Step 2 CK: Sản Phụ khoa (Lecture Notes 2019)."
+  },
+  {
+    "file": "fig_087.jpg",
+    "width": 911,
+    "height": 695,
+    "chapter": "11",
+    "figureCode": "Hình tr.576",
+    "caption": "Hình II-5-1. Hình ảnh siêu âm của một nang chức năng.",
+    "source": "Tài liệu dịch tiếng Việt — Kaplan USMLE Step 2 CK: Sản Phụ khoa (Lecture Notes 2019)."
+  },
+  {
+    "file": "fig_088.jpg",
+    "width": 907,
+    "height": 708,
+    "chapter": "11",
+    "figureCode": "Hình tr.588",
+    "caption": "Hình II-1-2. Khối u vùng chậu trước mãn kinh",
+    "source": "Tài liệu dịch tiếng Việt — Kaplan USMLE Step 2 CK: Sản Phụ khoa (Lecture Notes 2019)."
+  },
+  {
+    "file": "fig_089.jpg",
+    "width": 689,
+    "height": 605,
+    "chapter": "11",
+    "figureCode": "Hình tr.597",
+    "caption": "Hình II-5-3. Ung thư buồng trứng",
+    "source": "Tài liệu dịch tiếng Việt — Kaplan USMLE Step 2 CK: Sản Phụ khoa (Lecture Notes 2019)."
+  },
+  {
+    "file": "fig_090.jpg",
+    "width": 703,
+    "height": 615,
+    "chapter": "12",
+    "figureCode": "Hình tr.637",
+    "caption": "Hình II-8-1. Bệnh viêm vùng chậu",
+    "source": "Tài liệu dịch tiếng Việt — Kaplan USMLE Step 2 CK: Sản Phụ khoa (Lecture Notes 2019)."
+  },
+  {
+    "file": "fig_091.jpg",
+    "width": 667,
+    "height": 310,
+    "chapter": "12",
+    "figureCode": "Hình tr.654",
+    "caption": "Hình II-9-1 Biện pháp tránh thai",
+    "source": "Tài liệu dịch tiếng Việt — Kaplan USMLE Step 2 CK: Sản Phụ khoa (Lecture Notes 2019)."
+  },
+  {
+    "file": "fig_092.jpg",
+    "width": 847,
+    "height": 519,
+    "chapter": "13",
+    "figureCode": "Hình tr.681",
+    "caption": "Hình II-10-1. Mô hình phi tuyến tính về phản ứng tình dục của nữ giới",
+    "source": "Tài liệu dịch tiếng Việt — Kaplan USMLE Step 2 CK: Sản Phụ khoa (Lecture Notes 2019)."
+  },
+  {
+    "file": "fig_093.jpg",
+    "width": 747,
+    "height": 1100,
+    "chapter": "13",
+    "figureCode": "Hình tr.695",
+    "caption": "Hình II-11-1. Chu kỳ kinh nguyệt: Tuyến yên, buồng trứng và nội mạc tử cung",
+    "source": "Tài liệu dịch tiếng Việt — Kaplan USMLE Step 2 CK: Sản Phụ khoa (Lecture Notes 2019)."
+  },
+  {
+    "file": "fig_094.jpg",
+    "width": 889,
+    "height": 368,
+    "chapter": "13",
+    "figureCode": "Hình tr.725",
+    "caption": "Hình II-12-1. Tổng quan về tuổi dậy thì",
+    "source": "Tài liệu dịch tiếng Việt — Kaplan USMLE Step 2 CK: Sản Phụ khoa (Lecture Notes 2019)."
+  },
+  {
+    "file": "fig_095.jpg",
+    "width": 698,
+    "height": 232,
+    "chapter": "14",
+    "figureCode": "Hình tr.731",
+    "caption": "Hình II-12-2. Chẩn đoán hội chứng tiền kinh nguyệt dựa trên triệu chứng.",
+    "source": "Tài liệu dịch tiếng Việt — Kaplan USMLE Step 2 CK: Sản Phụ khoa (Lecture Notes 2019)."
+  },
+  {
+    "file": "fig_096.jpg",
+    "width": 698,
+    "height": 573,
+    "chapter": "14",
+    "figureCode": "Hình tr.732",
+    "caption": "Hình II-12-3. Chẩn đoán hội chứng tiền kinh nguyệt theo thời điểm",
+    "source": "Tài liệu dịch tiếng Việt — Kaplan USMLE Step 2 CK: Sản Phụ khoa (Lecture Notes 2019)."
+  },
+  {
+    "file": "fig_097.jpg",
+    "width": 607,
+    "height": 566,
+    "chapter": "14",
+    "figureCode": "Hình tr.733",
+    "caption": "Hình II-12-4. Triệu chứng hội chứng tiền kinh nguyệt",
+    "source": "Tài liệu dịch tiếng Việt — Kaplan USMLE Step 2 CK: Sản Phụ khoa (Lecture Notes 2019)."
+  },
+  {
+    "file": "fig_098.jpg",
+    "width": 637,
+    "height": 455,
+    "chapter": "14",
+    "figureCode": "Hình tr.735",
+    "caption": "Hình II-12-5. Điều trị PMS",
+    "source": "Tài liệu dịch tiếng Việt — Kaplan USMLE Step 2 CK: Sản Phụ khoa (Lecture Notes 2019)."
+  },
+  {
+    "file": "fig_099.jpg",
+    "width": 593,
+    "height": 638,
+    "chapter": "14",
+    "figureCode": "Hình tr.742",
+    "caption": "Hình II-12-6. Chức năng tuyến thượng thận bình thường",
+    "source": "Tài liệu dịch tiếng Việt — Kaplan USMLE Step 2 CK: Sản Phụ khoa (Lecture Notes 2019)."
+  },
+  {
+    "file": "fig_100.jpg",
+    "width": 593,
+    "height": 639,
+    "chapter": "14",
+    "figureCode": "Hình tr.743",
+    "caption": "Hình II-12-7. Tăng sản tuyến thượng thận",
+    "source": "Tài liệu dịch tiếng Việt — Kaplan USMLE Step 2 CK: Sản Phụ khoa (Lecture Notes 2019)."
+  },
+  {
+    "file": "fig_101.jpg",
+    "width": 499,
+    "height": 310,
+    "chapter": "14",
+    "figureCode": "Hình tr.747",
+    "caption": "Hình II-12-8. Hội chứng buồng trứng đa nang",
+    "source": "Tài liệu dịch tiếng Việt — Kaplan USMLE Step 2 CK: Sản Phụ khoa (Lecture Notes 2019)."
+  },
+  {
+    "file": "fig_102.jpg",
+    "width": 907,
+    "height": 920,
+    "chapter": "14",
+    "figureCode": "Hình tr.773",
+    "caption": "Hình II-13-1. Ngực",
+    "source": "Tài liệu dịch tiếng Việt — Kaplan USMLE Step 2 CK: Sản Phụ khoa (Lecture Notes 2019)."
+  }
+]
