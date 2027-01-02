@@ -167,14 +167,7 @@ window.BOOK_CHAPTERS = [
             "type": "callout",
             "style": "info",
             "text": "Bảo tồn trục xoay và độ căng màng gian cốt là nguyên tắc tối thượng khi nắn chỉnh gãy thân xương cẳng tay hoặc tái tạo mất vững khớp quay – trụ dưới."
-          }
-        ]
-      },
-      {
-        "id": "u1_s2",
-        "code": "1.2",
-        "title": "khớp của xương quay nghiêng theo nhiều mặt phẳng",
-        "blocks": [
+          },
           {
             "type": "paragraph",
             "text": "Hình 1.8 Khi vòm thích ứng có dạng bán nguyệt, các ngón tay hội tụ thành hình nón trên tâm giải phẫu của bàn tay – khớp bàn đốt ngón ngón giữa. Mặt trước (gan tay) X.quay Trụ Mỏm trâm trụMỏm trâm quay NguyệtThuyền Củ xương thuyền Tháp Xương đậuThang MócCủ xương thang Móc của xương móc Hình thang Cả Các xương bàn tay Hình 1.9 Hình ảnh mặt gan tay và mặt mu tay của các xương cổ tay."
@@ -272,7 +265,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Các tấm gan tay của khớp bànngón là nơi bám của các dây chằng gian đốt bàn (intermetacarpal ligament), giúp hạn chế sự tách rời hay xòe rộng của các chỏm xương đốt bàn. Tấm gan tay cố định vào phần bao khớp xuất phát từ đốt ngón gần, do đó tấm này di chuyển cùng đốt ngón gần khi gấp và duỗi. Các tấm gan tay Khung 1.4 Điểm lâm sàng: dây chằng hãm Dây chằng hãm thực chất là cấu trúc bất thường chỉ xuất hiện sau khi xơ hóa khớp liên đốt gần. Các gờ bên phía gan tay của đốt ngón gần được gọi là “đường lắp ráp”, là nơi hợp nhất của bao gân gấp với dây chằng Cleland và dây chằng Grayson. Bình thường không có sự liên kết giữa tấm gan tay và các đường này. Tuy nhiên, ở khớp liên đốt gần bị co rút gấp, tình trạng xơ hóa xảy ra và hình thành các “dây chằng” hãm chắc từ tấm gan tay, ngăn cản duỗi hết khớp của khớp liên đốt gần và khớp liên đốt xa cũng là những cấu trúc chắc chắn, có thể hóa sẹo trong các trường hợp gãy/trật khớp và cuối cùng dẫn đến co rút gấp khớp (Khung 1.4). Ngón cái Ngón cái chiếm vị trí ngoài cùng về phía quay trong cung ngang của bàn tay. Trụ xương tạo nên nền tảng cấu trúc của ngón cái gồm hai đốt ngón, xương đốt bàn và xương thang (trapezium). Công thức của ngón cái khác với các ngón còn lại do chỉ có hai đốt ngón được định danh thay vì ba. Tuy nhiên, xét về mặt chức năng, xương đốt bàn ngón cái có thể ví như một đốt ngón gần và xương thang như một xương đốt bàn bị rút ngắn đáng kể. Điều này gợi ý rằng ngón cái là một ngón bị lùi lại bởi một xương đốt bàn ngắn (xương thang) với đốt ngón gần dính ngón lỏng lẻo (syndactylized) vào xương đốt bàn thứ hai."
+            "text": "Các tấm gan tay của khớp bànngón là nơi bám của các dây chằng gian đốt bàn (intermetacarpal ligament), giúp hạn chế sự tách rời hay xòe rộng của các chỏm xương đốt bàn. Tấm gan tay cố định vào phần bao khớp xuất phát từ đốt ngón gần, do đó tấm này di chuyển cùng đốt ngón gần khi gấp và duỗi. Các tấm gan tay Khung 1.4 Điểm lâm sàng: dây chằng hãm Dây chằng hãm thực chất là cấu trúc bất thường chỉ xuất hiện sau khi xơ hóa khớp liên đốt gần. Các gờ bên phía gan tay của đốt ngón gần được gọi là “đường lắp ráp”, là nơi hợp nhất của bao gân gấp với dây chằng Cleland và dây chằng Grayson. Bình thường không có sự liên kết giữa tấm gan tay và các đường này. Tuy nhiên, ở khớp liên đốt gần bị co rút gấp, tình trạng xơ hóa xảy ra và hình thành các “dây chằng” hãm chắc từ tấm gan tay, ngăn cản duỗi hết khớp của khớp liên đốt gần và khớp liên đốt xa cũng là những cấu trúc chắc chắn, có thể hóa sẹo trong các trường hợp gãy/trật khớp và cuối cùng dẫn đến co rút gấp khớp (Khung 1.4). Ngón cái Ngón cái chiếm vị trí ngoài cùng về phía quay trong cung ngang của bàn tay. Trụ xương tạo nên nền tảng cấu trúc của ngón cái gồm hai đốt ngón, xương đốt bàn và xương thang (trapezium)."
+          },
+          {
+            "type": "paragraph",
+            "text": "Công thức của ngón cái khác với các ngón còn lại do chỉ có hai đốt ngón được định danh thay vì ba. Tuy nhiên, xét về mặt chức năng, xương đốt bàn ngón cái có thể ví như một đốt ngón gần và xương thang như một xương đốt bàn bị rút ngắn đáng kể. Điều này gợi ý rằng ngón cái là một ngón bị lùi lại bởi một xương đốt bàn ngắn (xương thang) với đốt ngón gần dính ngón lỏng lẻo (syndactylized) vào xương đốt bàn thứ hai."
           },
           {
             "type": "paragraph",
@@ -293,8 +290,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u1_s3",
-        "code": "1.3",
+        "id": "u1_s2",
+        "code": "1.2",
         "title": "Như đã nêu trên, bao khớp có độ chùng lớn, cho phép biên độ vận",
         "blocks": [
           {
@@ -419,8 +416,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u1_s4",
-        "code": "1.4",
+        "id": "u1_s3",
+        "code": "1.3",
         "title": "Tĩnh mạch giữa cẳng tay Cơ sấp tròn Động mạch quay và nhánh nông",
         "blocks": [
           {
@@ -546,8 +543,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u1_s5",
-        "code": "1.5",
+        "id": "u1_s4",
+        "code": "1.4",
         "title": "Vùng 5 kéo dài từ bờ gần của dây chằng ngang cổ tay đến các chỗ nối",
         "blocks": [
           {
@@ -668,8 +665,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u1_s6",
-        "code": "1.6",
+        "id": "u1_s5",
+        "code": "1.5",
         "title": "Cấp máu Nhìn từ phía trước Cơ delta Cơ quạcánh tay Đầu ngắn (đã",
         "blocks": [
           {
@@ -778,8 +775,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u1_s7",
-        "code": "1.7",
+        "id": "u1_s6",
+        "code": "1.6",
         "title": "Đây là ống Guyon, tách biệt hoàn toàn với ống cổ tay nơi thần kinh",
         "blocks": [
           {
@@ -2425,14 +2422,7 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "Khái niệm vững tương đối (relative stability) rất quan trọng khi điều trị gãy thân xương (diaphyseal fractures) nhiều mảnh mà nắn chỉnh giải phẫu được xem là bất khả thi hoặc trong các trường hợp chọn nắn kín. Với vững tương đối, trọng tâm chính là đạt thẳng trục giải phẫu của các mặt khớp lân cận trên mặt phẳng đứng ngang, đứng dọc và trục. Một số Hình 5.1 Vị trí đục xương được ép. Lưu ý sự di cư của các tế bào xương qua đường gãy, một ví dụ về liền xương tiếp xúc (H&E: độ phóng đại ×100)."
-          }
-        ]
-      },
-      {
-        "id": "u2_s14",
-        "code": "2.14",
-        "title": "vi chuyển động xảy ra tại ổ gãy và thực tế có lợi cho kiểu liền",
-        "blocks": [
+          },
           {
             "type": "paragraph",
             "text": "Vi chuyển động xảy ra tại ổ gãy và thực tế có lợi cho kiểu liền xương này (liền xương thứ phát). Tuy nhiên, độ vững phải đủ để duy trì thẳng trục. Trái với liền xương nguyên phát nhờ vững tuyệt đối, liền xương thứ phát diễn ra qua các giai đoạn sụn trung gian và quan sát thấy can xương (fracture callus). Vững tương đối thường đạt được bằng cố định ngoài, nẹp bắc cầu hoặc cố định nội tủy."
@@ -2544,14 +2534,7 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "Đặt nẹp bắc cầu Đặt nẹp bắc cầu (Bridge plating) (Hình 5.12) là phương pháp tạo độ vững tương đối (relative stability) hữu ích để cố định gãy thân xương nhiều mảnh khi không thể phục hồi giải phẫu hoặc việc đó đòi hỏi Hình 5.9 (A,B) Gãy eo xương thuyền được cố định bằng vít bước ren thay đổi giúp đạt được lực ép giữa các mảnh gãy và độ vững tuyệt đối."
-          }
-        ]
-      },
-      {
-        "id": "u2_s15",
-        "code": "2.15",
-        "title": "bóc tách rộng để thực hiện",
-        "blocks": [
+          },
           {
             "type": "paragraph",
             "text": "Bóc tách rộng để thực hiện. Lý tưởng nhất là không mở ổ gãy với kỹ thuật này nhằm tránh chấn thương phẫu thuật không cần thiết cho mô mềm xung quanh và bảo tồn nguồn máu nuôi các mảnh gãy vụn. Cách sử dụng rất tương đồng với khung cố định ngoài (external fixator). Mục tiêu chính là phục hồi tổng thể trục thẳng hàng của mặt khớp đầu gần và đầu xa. Liền xương diễn ra gián tiếp qua hình thành can xương (callus formation). Ngoài ra, nếu nhận thấy không đủ xương để liền, có thể kết hợp kỹ thuật này với ghép xương nhằm kích thích liền xương."
@@ -2770,7 +2753,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Hình 6.5 (A) Chấn thương dập nát đầu ngón tay kèm rách da xung quanh. (B) Sau khi khâu da, quan sát thấy một vùng vỏ xương. (C) Lấy mảnh ghép mầm móng vô sinh xẻ đôi từ vùng lân cận trên ngón tay hoặc ngón chân. Dùng lưỡi dao mổ cắt cưa qua lại để lấy một mảnh giường móng nhỏ, hơi cong sau khi đã tháo bản móng. Luôn phải nhìn thấy đường trắng của cạnh sắc lưỡi dao để mảnh ghép không bị lấy quá dày gây biến dạng hậu quả. (D) Mảnh giường móng đã lấy. (E) Nếu cần mảnh ghép giường móng lớn hơn, có thể lấy từ gần ra xa; dùng đầu lưỡi dao để bóc tách lớp giường móng xẻ đôi. (F) Ngón chân cái sau khi lấy mảnh ghép giường móng xẻ đôi. (G) Mảnh ghép giường móng xẻ đôi được khâu vào vị trí trên màng xương mà không tác động vào vỏ xương. (H) Một năm sau, cho thấy móng mọc lại tốt và bám dính tốt bằng mảnh ghép giường móng vô sinh xẻ đôi (splitthickness) từ chính ngón đó hoặc từ ngón chân. Trong các tổn thương mầm móng sinh sản, Johnson22 khuyến cáo rạch giải phóng ở các nếp bên móng kèm trượt vạt trung tâm hai bên của mầm móng sinh sản, nhưng kinh nghiệm của các tác giả với kỹ thuật này cho kết quả đáng thất vọng ở các biến dạng do chấn thương. Thay thế mầm móng sinh sản bằng mầm móng vô sinh sẽ không thành công vì mảnh ghép mầm móng vô sinh không sản sinh ra bản móng. Mảnh ghép mầm móng sinh sản xẻ đôi cũng không tạo ra sự phát triển móng cứng."
+            "text": "Hình 6.5 (A) Chấn thương dập nát đầu ngón tay kèm rách da xung quanh. (B) Sau khi khâu da, quan sát thấy một vùng vỏ xương. (C) Lấy mảnh ghép mầm móng vô sinh xẻ đôi từ vùng lân cận trên ngón tay hoặc ngón chân. Dùng lưỡi dao mổ cắt cưa qua lại để lấy một mảnh giường móng nhỏ, hơi cong sau khi đã tháo bản móng. Luôn phải nhìn thấy đường trắng của cạnh sắc lưỡi dao để mảnh ghép không bị lấy quá dày gây biến dạng hậu quả. (D) Mảnh giường móng đã lấy. (E) Nếu cần mảnh ghép giường móng lớn hơn, có thể lấy từ gần ra xa; dùng đầu lưỡi dao để bóc tách lớp giường móng xẻ đôi. (F) Ngón chân cái sau khi lấy mảnh ghép giường móng xẻ đôi. (G) Mảnh ghép giường móng xẻ đôi được khâu vào vị trí trên màng xương mà không tác động vào vỏ xương. (H) Một năm sau, cho thấy móng mọc lại tốt và bám dính tốt bằng mảnh ghép giường móng vô sinh xẻ đôi (splitthickness) từ chính ngón đó hoặc từ ngón chân. Trong các tổn thương mầm móng sinh sản, Johnson22 khuyến cáo rạch giải phóng ở các nếp bên móng kèm trượt vạt trung tâm hai bên của mầm móng sinh sản, nhưng kinh nghiệm của các tác giả với kỹ thuật này cho kết quả đáng thất vọng ở các biến dạng do chấn thương."
+          },
+          {
+            "type": "paragraph",
+            "text": "Thay thế mầm móng sinh sản bằng mầm móng vô sinh sẽ không thành công vì mảnh ghép mầm móng vô sinh không sản sinh ra bản móng. Mảnh ghép mầm móng sinh sản xẻ đôi cũng không tạo ra sự phát triển móng cứng."
           },
           {
             "type": "paragraph",
@@ -3088,7 +3075,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Giới thiệu Gãy các xương đốt ngón và xương đốt bàn là loại gãy xương phổ biến nhất ở chi trên và được báo cáo chiếm 10% tổng số ca gãy xương. Chẩn đoán và điều trị thích hợp có thể giảm thiểu biến dạng và tối đa hóa chức năng. Mặc dù nhiều trường hợp gãy xương này có thể điều trị bảo tồn, việc theo dõi đúng cách là yếu tố then chốt để đạt kết quả tốt. Những chấn thương này có thể dẫn đến thời gian nghỉ làm và gián đoạn sinh hoạt, đồng thời có thể gặp biến chứng cứng khớp và yếu cơ. Mục tiêu của bác sĩ điều trị phải là giảm thiểu biến dạng và tối đa hóa chức năng. Chỉ định phẫu thuật phụ thuộc vào nhiều yếu tố, bao gồm độ vững, vị trí, hình thái, cấu trúc ổ gãy và các tổn thương phối hợp, nhưng cuối cùng được lựa chọn khi kết quả dự kiến tốt hơn so với xử trí bảo tồn. Mục tiêu điều trị gãy xương ở bàn tay là nắn chỉnh và làm vững ổ gãy, duy trì kết quả nắn và bắt đầu phục hồi chức năng để khôi phục vận động. Bác sĩ điều trị phải cân nhắc nghề nghiệp và sở thích hoạt động của bệnh nhân bị chấn thương, vì điều này có thể ảnh hưởng đến phương pháp điều trị. Giải phẫu Các xương đốt bàn và đốt ngón gần, đốt ngón giữa về mặt giải phẫu được chia thành chỏm, cổ, thân và nền. Đốt ngón xa được chia thành búp đầu ngón (tuft), thân và nền. Các khớp cổ tay–đốt bàn (CMC) của ngón trỏ và ngón giữa ít di động, trong khi ngón nhẫn và ngón út có một số biên độ vận động cho phép cầm nắm và nắm chặt. Các khớp bàn–ngón (MCP) được giữ vững bởi tấm gan tay và các dây chằng bên: các dây chằng bên chính dày hơn và chạy giữa chỏm xương đốt bàn và nền đốt ngón giữa, trong khi các dây chằng bên phụ mỏng hơn và có hướng thẳng đứng hơn, chạy từ chỏm xương đốt bàn đến tấm gan tay."
+            "text": "Giới thiệu Gãy các xương đốt ngón và xương đốt bàn là loại gãy xương phổ biến nhất ở chi trên và được báo cáo chiếm 10% tổng số ca gãy xương. Chẩn đoán và điều trị thích hợp có thể giảm thiểu biến dạng và tối đa hóa chức năng. Mặc dù nhiều trường hợp gãy xương này có thể điều trị bảo tồn, việc theo dõi đúng cách là yếu tố then chốt để đạt kết quả tốt. Những chấn thương này có thể dẫn đến thời gian nghỉ làm và gián đoạn sinh hoạt, đồng thời có thể gặp biến chứng cứng khớp và yếu cơ. Mục tiêu của bác sĩ điều trị phải là giảm thiểu biến dạng và tối đa hóa chức năng. Chỉ định phẫu thuật phụ thuộc vào nhiều yếu tố, bao gồm độ vững, vị trí, hình thái, cấu trúc ổ gãy và các tổn thương phối hợp, nhưng cuối cùng được lựa chọn khi kết quả dự kiến tốt hơn so với xử trí bảo tồn. Mục tiêu điều trị gãy xương ở bàn tay là nắn chỉnh và làm vững ổ gãy, duy trì kết quả nắn và bắt đầu phục hồi chức năng để khôi phục vận động. Bác sĩ điều trị phải cân nhắc nghề nghiệp và sở thích hoạt động của bệnh nhân bị chấn thương, vì điều này có thể ảnh hưởng đến phương pháp điều trị. Giải phẫu Các xương đốt bàn và đốt ngón gần, đốt ngón giữa về mặt giải phẫu được chia thành chỏm, cổ, thân và nền."
+          },
+          {
+            "type": "paragraph",
+            "text": "Đốt ngón xa được chia thành búp đầu ngón (tuft), thân và nền. Các khớp cổ tay–đốt bàn (CMC) của ngón trỏ và ngón giữa ít di động, trong khi ngón nhẫn và ngón út có một số biên độ vận động cho phép cầm nắm và nắm chặt. Các khớp bàn–ngón (MCP) được giữ vững bởi tấm gan tay và các dây chằng bên: các dây chằng bên chính dày hơn và chạy giữa chỏm xương đốt bàn và nền đốt ngón giữa, trong khi các dây chằng bên phụ mỏng hơn và có hướng thẳng đứng hơn, chạy từ chỏm xương đốt bàn đến tấm gan tay."
           },
           {
             "type": "paragraph",
@@ -3928,7 +3919,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Khớp giả xương thuyền không phải là tình trạng hiếm gặp vì gãy xương thuyền có thể bị bỏ sót trong lần thăm khám (examination) ban đầu. Nhiều người bị khớp giả xương thuyền là thanh niên năng động tham gia các hoạt động thể thao và tình trạng gãy xương của họ bị chẩn đoán nhầm là bong gân, hoặc không Hình 8.12 (A) Gãy xương thuyền được điều trị bằng nắn mở và kết hợp xương bên trong sử dụng vít. (B) Đường rạch được thực hiện ở phía trụ so với củ Lister, (C) hai kim Kwire được xuyên vào xương thuyền, (D) và một vít được đặt vào xương. (E) Kết quả nắn chỉnh ổ gãy sau cùng cho thấy vị trí đặt vít được chẩn đoán chút nào. Trong nhiều tình huống như vậy, xương thuyền tạo thành biến dạng gù lưng (humpback deformity) trong đó ổ gãy bị xẹp lún. Đây là một thách thức phẫu thuật rất khó khăn vì ổ gãy phải được mở ra và cần ghép một mảnh xương cấu trúc từ mào chậu (iliac crest) hoặc từ đầu xa xương quay (distal radius) để khôi phục chiều cao của xương thuyền. Nếu can lệch (malunion) nằm ở eo xương thuyền, có thể thực hiện đục xương chỉnh trục (osteotomy) và lấy mảnh ghép xương vỏ từ mào chậu để chèn vào lấp đầy ổ gãy và khôi phục hình dạng hạt điều đặc trưng của xương thuyền. Tuy nhiên, nếu vị trí khớp giả nằm gần hơn, người ta rất quan tâm đến việc thực hiện ghép xương có cuống mạch (vascularized bone graft) để tăng lưu lượng máu đến xương thuyền. Mảnh ghép xương này có thể được lấy từ mảnh ghép xương có cuống mạch tiêm lùi kim ở đầu xa xương quay hoặc mảnh ghép xương tự do từ lồi cầu trong xương đùi (medial femoral condyle) (Hình 8.13)."
+            "text": "Khớp giả xương thuyền không phải là tình trạng hiếm gặp vì gãy xương thuyền có thể bị bỏ sót trong lần thăm khám (examination) ban đầu. Nhiều người bị khớp giả xương thuyền là thanh niên năng động tham gia các hoạt động thể thao và tình trạng gãy xương của họ bị chẩn đoán nhầm là bong gân, hoặc không Hình 8.12 (A) Gãy xương thuyền được điều trị bằng nắn mở và kết hợp xương bên trong sử dụng vít. (B) Đường rạch được thực hiện ở phía trụ so với củ Lister, (C) hai kim Kwire được xuyên vào xương thuyền, (D) và một vít được đặt vào xương. (E) Kết quả nắn chỉnh ổ gãy sau cùng cho thấy vị trí đặt vít được chẩn đoán chút nào. Trong nhiều tình huống như vậy, xương thuyền tạo thành biến dạng gù lưng (humpback deformity) trong đó ổ gãy bị xẹp lún. Đây là một thách thức phẫu thuật rất khó khăn vì ổ gãy phải được mở ra và cần ghép một mảnh xương cấu trúc từ mào chậu (iliac crest) hoặc từ đầu xa xương quay (distal radius) để khôi phục chiều cao của xương thuyền. Nếu can lệch (malunion) nằm ở eo xương thuyền, có thể thực hiện đục xương chỉnh trục (osteotomy) và lấy mảnh ghép xương vỏ từ mào chậu để chèn vào lấp đầy ổ gãy và khôi phục hình dạng hạt điều đặc trưng của xương thuyền."
+          },
+          {
+            "type": "paragraph",
+            "text": "Tuy nhiên, nếu vị trí khớp giả nằm gần hơn, người ta rất quan tâm đến việc thực hiện ghép xương có cuống mạch (vascularized bone graft) để tăng lưu lượng máu đến xương thuyền. Mảnh ghép xương này có thể được lấy từ mảnh ghép xương có cuống mạch tiêm lùi kim ở đầu xa xương quay hoặc mảnh ghép xương tự do từ lồi cầu trong xương đùi (medial femoral condyle) (Hình 8.13)."
           },
           {
             "type": "paragraph",
@@ -4394,14 +4389,7 @@ window.BOOK_CHAPTERS = [
           {
             "type": "bullet",
             "text": "Có sẵn phẫu thuật viên kinh nghiệm Khâu thì đầu trì hoãn sau khi kiểm soát nhiễm trùng, giảm phù nề và có phẫu thuật viên kinh nghiệm Khâu muộn gặp khó khăn, có thể cần giải phóng sức căng cơ Chấn thương Ngày 0 3 tuần 1 tháng Khâu thì đầu Khâu thì đầu trì hoãn <1 ng Lý tưởng trong 2–3 tuần, có thể 1 tháng hoặc hơn Hình 9.11 Lưu đồ ra quyết định khâu gân gấp thì đầu và khâu thì đầu trì hoãn."
-          }
-        ]
-      },
-      {
-        "id": "u3_s15",
-        "code": "3.15",
-        "title": "không nên được khâu bởi phẫu thuật viên thiếu kinh nghiệm",
-        "blocks": [
+          },
           {
             "type": "paragraph",
             "text": "Không nên được khâu bởi phẫu thuật viên thiếu kinh nghiệm. Thay vào đó, có thể trì hoãn việc khâu gân cho đến khi có phẫu thuật viên kinh nghiệm. Khoảng thời gian trì hoãn chủ đích ưa thích của tôi là 4–7 ngày, khi nguy cơ nhiễm trùng có thể được xử trí thỏa đáng và tình trạng phù nề đã giảm đáng kể. Trì hoãn khâu nối quá 3–4 tuần có thể gây co rút tĩnh cơ (myostatic shortening) của đơn vị cơ – gân; đối với những trường hợp muộn này, kéo dài gân trong các cơ ở cẳng tay có thể giúp giảm sức căng (Hình 9.11). Đứt lại các gân gấp đã khâu sau phẫu thuật có thể được khâu lại nếu sự cố xảy ra trong vòng vài tuần cho đến một tháng sau mổ; ghép gân thì hai có thể là lựa chọn duy nhất cho các trường hợp đứt lại khi có co rút rõ rệt đầu gân hoặc xơ sẹo lan rộng ở gân FDS còn nguyên vẹn khi gân FDP bị đứt."
@@ -4549,8 +4537,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u3_s16",
-        "code": "3.16",
+        "id": "u3_s15",
+        "code": "3.15",
         "title": "Qua nhiều năm, việc giải phóng các ròng rọc (pulleys) được thực",
         "blocks": [
           {
@@ -4668,8 +4656,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u3_s17",
-        "code": "3.17",
+        "id": "u3_s16",
+        "code": "3.16",
         "title": "Không khuyến khích gấp chủ động hết biên độ, trừ khi có thể thực",
         "blocks": [
           {
@@ -4847,14 +4835,7 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "Sự cần thiết của việc ghép gân hoặc tái tạo gân vẫn còn gây tranh cãi khi gân gấp nông hoạt động hoàn toàn bình thường, nhưng gân FDP bị đứt và chưa được khâu nối trực tiếp trong vòng 3–4 tuần sau chấn thương.261– 267 Có nguy cơ mất chức năng nếu mảnh ghép gân gấp sâu thất bại. Tuy nhiên, những phẫu thuật như vậy vẫn đáng để mạo hiểm trong những trường hợp được chọn lọc, chẳng hạn như ở người trẻ tuổi có Mối nối đầu gần Mối nối đầu xa gân với gân gân với xương Hình 9.42 Đường rạch da và phương pháp ghép gân tự do để tái tạo chức năng gấp ngón tay. Bảo tồn tối đa các ròng rọc vòng có thể. (A) Các mối nối gân được đặt bên ngoài vùng bao gân gấp. Để tạo mối nối đầu gần của mảnh ghép với đầu của gân gấp ngón tay, kỹ thuật khâu đan Pulvertaft thường được sử dụng (minh họa chi tiết ở hình B). Mối nối được đặt ở lòng bàn tay hoặc phần xa cẳng tay. Mảnh ghép được luồn đan vào gân gấp ngón tay qua các lỗ trên gân được tạo bằng dao mổ (B, i–iii)."
-          }
-        ]
-      },
-      {
-        "id": "u3_s18",
-        "code": "3.18",
-        "title": "nhu cầu hợp lý về gấp chủ động khớp liên đốt xa (DIP joint)",
-        "blocks": [
+          },
           {
             "type": "paragraph",
             "text": "Hình 9.43 Một trường hợp ghép gân tự do với mối nối đan Pulvertaft giữa mảnh ghép và gân gấp ngón tay ở gan bàn tay. (A) Mảnh ghép được đan vào gân gấp ngón tay. (B và C) Hai mũi khâu được thêm vào mỗi bên của mảnh ghép và gân gấp ngón tay. (D) Hoàn tất khâu nối gân kiểu đan."
@@ -4990,8 +4971,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u3_s19",
-        "code": "3.19",
+        "id": "u3_s17",
+        "code": "3.17",
         "title": "Giới thiệu Tổn thương gân duỗi thường bị đánh giá thấp do dễ tiếp",
         "blocks": [
           {
@@ -5101,14 +5082,7 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "Kleinert và Verdan đã đề xuất một hệ thống phân loại tổn thương bộ máy gân duỗi thành tám vùng dựa theo mức độ tổn thương. Doyle đã bổ sung vùng thứ chín bằng cách chia cẳng tay thành cẳng tay xa (vùng 8) và cẳng tay gần (vùng 9). Phân loại này được trình bày trong Hình 10.6."
-          }
-        ]
-      },
-      {
-        "id": "u3_s20",
-        "code": "3.20",
-        "title": "phẫu thuật và các phác đồ điều trị là bắt buộc",
-        "blocks": [
+          },
           {
             "type": "paragraph",
             "text": "Hình 10.6 Các vùng tổn thương gân duỗi. Khung 10.1 Mẹo lâm sàng Luôn khai thác bệnh sử trọng tâm, gồm cơ chế chấn thương chính xác. Dự kiến tổn thương xương kèm theo trong chấn thương đè ép. Cần lưu ý kết quả dài hạn và trao đổi với bệnh nhân khi lập kế hoạch điều trị."
@@ -5231,8 +5205,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u3_s21",
-        "code": "3.21",
+        "id": "u3_s18",
+        "code": "3.18",
         "title": "Tổn thương do người cắn Một cơ chế thường gặp của tổn thương gân",
         "blocks": [
           {
@@ -5346,8 +5320,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u3_s22",
-        "code": "3.22",
+        "id": "u3_s19",
+        "code": "3.19",
         "title": "Các phẫu thuật thứ phát tình trạng duỗi quá mức khớp liên đốt gần",
         "blocks": [
           {
@@ -5461,8 +5435,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u3_s23",
-        "code": "3.23",
+        "id": "u3_s20",
+        "code": "3.20",
         "title": "Giới thiệu Phục hồi sự sống luôn là một giấc mơ",
         "blocks": [
           {
@@ -5660,8 +5634,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u3_s24",
-        "code": "3.24",
+        "id": "u3_s21",
+        "code": "3.21",
         "title": "Cố định vững chắc (rigid fixation) ổ gãy xương có thể giảm đau, cho",
         "blocks": [
           {
@@ -5775,14 +5749,7 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "Điều trị/kỹ thuật phẫu thuật Mảnh ghép mạch (cùng ngón) Ghép TM Ghép TM ĐM quay Hình 11.9 Nếu không thể thực hiện khâu nối thì đầu, khoảng khuyết có thể được bắc cầu bằng mảnh ghép tĩnh mạch đảo chiều hoặc chuyển vị từ động mạch ngón riêng bên cạnh."
-          }
-        ]
-      },
-      {
-        "id": "u3_s25",
-        "code": "3.25",
-        "title": "tốt hơn ở nhóm ghép ngón chân so với nhóm trồng lại ngón cái; cảm",
-        "blocks": [
+          },
           {
             "type": "paragraph",
             "text": "Hình 11.10 (A) Đứt rời bốn ngón tay ở một bệnh nhân nam 26 tuổi hút thuốc lá. (B) Phim Xquang cho thấy vị trí đứt rời ở phía xa chỗ bám gân gấp các ngón nông. (C) Phim Xquang các ngón tay đứt rời. (D) Ngay sau phẫu thuật, sau trồng lại bốn ngón tay. Các mảnh ghép da nhỏ được lấy để che phủ các tĩnh mạch mặt lưng. (E) Phim Xquang cho thấy cố định vững chắc bằng kỹ thuật buộc chỉ thép trong xương 9090. (F) Sáu tháng sau phẫu thuật. Ngón út trồng lại bị hoại tử mất dù đã nỗ lực cứu vãn. (G) Chức năng bàn tay đạt kết quả xuất sắc dù tầm vận động tại các khớp liên đốt ngón xa rất hạn chế."
@@ -5894,8 +5861,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u3_s26",
-        "code": "3.26",
+        "id": "u3_s22",
+        "code": "3.22",
         "title": "Kỹ thuật này sau đó đã được sử dụng cho nhiều phần chi đứt rời khác",
         "blocks": [
           {
@@ -6013,8 +5980,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u3_s27",
-        "code": "3.27",
+        "id": "u3_s23",
+        "code": "3.23",
         "title": "Trẻ em bị chấn thương nặng là một thách thức đặc biệt đối với phẫu",
         "blocks": [
           {
@@ -6200,8 +6167,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u3_s28",
-        "code": "3.28",
+        "id": "u3_s24",
+        "code": "3.24",
         "title": "Gãy thân xương bàn tay được cố định bằng đinh Kirschner (Kirschner",
         "blocks": [
           {
@@ -6319,8 +6286,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u3_s29",
-        "code": "3.29",
+        "id": "u3_s25",
+        "code": "3.25",
         "title": "Chấn thương da và mô mềm diện rộng cùng các tổn thương phức hợp",
         "blocks": [
           {
@@ -6441,8 +6408,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u3_s30",
-        "code": "3.30",
+        "id": "u3_s26",
+        "code": "3.26",
         "title": "Tái tạo sớm (một thì) Phương pháp này đòi hỏi phải cắt lọc làm sạch",
         "blocks": [
           {
@@ -6560,8 +6527,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u3_s31",
-        "code": "3.31",
+        "id": "u3_s27",
+        "code": "3.27",
         "title": "Mặc dù một số vết thương có thể được che phủ thỏa đáng bằng vạt từ",
         "blocks": [
           {
@@ -6679,8 +6646,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u3_s32",
-        "code": "3.32",
+        "id": "u3_s28",
+        "code": "3.28",
         "title": "Cơ gấp cổ tay quay Cơ gan tay dài TM đầu Cơ gấp các ngón nông Thần",
         "blocks": [
           {
@@ -6794,8 +6761,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u3_s33",
-        "code": "3.33",
+        "id": "u3_s29",
+        "code": "3.29",
         "title": "Phẫu tích này khá tỉ mỉ vì các nhánh của thần kinh ngực dài (long",
         "blocks": [
           {
@@ -6864,7 +6831,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "2007;60:816–827. Bài báo này của một phẫu thuật viên bàn tay và vi phẫu nổi tiếng người châu Âu là một tổng quan xuất sắc về xử trí chấn thương bàn tay nặng theo quan điểm tận dụng tối đa những gì còn lại. Giáo sư del Pinal ủng hộ nguyên tắc đặt mục tiêu đạt được một bàn tay “chấp nhận được” làm kết quả trong chấn thương nặng. 13. Godina M. Early microsurgical reconstruction of Bài báo này từ một bài giảng khóa huấn luyện của AAOS mang đến cái nhìn tổng quan rất có hệ thống và chặt chẽ về chủ đề này dưới góc độ chỉnh hình hoặc chuyển cơ vi phẫu có phân bố thần kinh (innervated microvascular muscle transfer). Mặc dù nhiều trường hợp mất cơ có thể được tái tạo đầy đủ bằng chuyển gân tiêu chuẩn, những bệnh nhân mất khối lượng cơ đáng kể (như bệnh nhân co rút thiếu máu cục bộ Volkmann) có thể hưởng lợi từ việc tái tạo chức năng bằng chuyển cơ vi phẫu. Các cơ có thể sử dụng cho kỹ thuật này bao gồm cơ thon (gracilis), cơ lưng rộng (latissimus dorsi) và cơ thẳng đùi (rectus femoris). Cơ lưng rộng có thể được sử dụng ở cẳng tay như một vạt chuyển chức năng tự do, nhưng không phải lựa chọn lý tưởng. Cơ này phù hợp hơn để thay thế động tác gấp khuỷu khi mất chức năng cơ nhị đầu. Trong trường hợp này, chuyển vạt có cuống (pedicle transfer) là hoàn toàn đủ."
+            "text": "2007;60:816–827. Bài báo này của một phẫu thuật viên bàn tay và vi phẫu nổi tiếng người châu Âu là một tổng quan xuất sắc về xử trí chấn thương bàn tay nặng theo quan điểm tận dụng tối đa những gì còn lại. Giáo sư del Pinal ủng hộ nguyên tắc đặt mục tiêu đạt được một bàn tay “chấp nhận được” làm kết quả trong chấn thương nặng. 13. Godina M. Early microsurgical reconstruction of Bài báo này từ một bài giảng khóa huấn luyện của AAOS mang đến cái nhìn tổng quan rất có hệ thống và chặt chẽ về chủ đề này dưới góc độ chỉnh hình hoặc chuyển cơ vi phẫu có phân bố thần kinh (innervated microvascular muscle transfer). Mặc dù nhiều trường hợp mất cơ có thể được tái tạo đầy đủ bằng chuyển gân tiêu chuẩn, những bệnh nhân mất khối lượng cơ đáng kể (như bệnh nhân co rút thiếu máu cục bộ Volkmann) có thể hưởng lợi từ việc tái tạo chức năng bằng chuyển cơ vi phẫu. Các cơ có thể sử dụng cho kỹ thuật này bao gồm cơ thon (gracilis), cơ lưng rộng (latissimus dorsi) và cơ thẳng đùi (rectus femoris). Cơ lưng rộng có thể được sử dụng ở cẳng tay như một vạt chuyển chức năng tự do, nhưng không phải lựa chọn lý tưởng. Cơ này phù hợp hơn để thay thế động tác gấp khuỷu khi mất chức năng cơ nhị đầu."
+          },
+          {
+            "type": "paragraph",
+            "text": "Trong trường hợp này, chuyển vạt có cuống (pedicle transfer) là hoàn toàn đủ."
           },
           {
             "type": "paragraph",
@@ -6905,8 +6876,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u3_s34",
-        "code": "3.34",
+        "id": "u3_s30",
+        "code": "3.30",
         "title": "Mất 1/3 gần ngón cái được điều trị tốt nhất bằng tạo hình vi phẫu",
         "blocks": [
           {
@@ -6919,7 +6890,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Góc nhìn lịch sử Góc nhìn lịch sử Littler đã tổng quan sâu rộng lịch sử tạo hình (reconstruction) ngón cái, một lĩnh vực mà ông có nhiều đóng góp lớn. Nicoladoni đã giới thiệu hai kỹ thuật, cụ thể là tạo hình xươngmô mềm và chuyển ngón chân theo phương pháp vạt có cuống. Guermonprez là một trong những người đầu tiên chuyển ngón cái hóa một ngón tay, một kỹ thuật sau này được hoàn thiện nhờ nguyên lý vạt đảo (island flap), được ghi nhận cho Littler và Gosset. Một ngón cái di động và có cảm giác đã Ghi chú của tác giả: hai người bạn và người thầy của chúng tôi là BS. Guy Foucher và BS. Allen Bishop đã biên soạn chương này cho ấn bản trước. Để tri ân công trình xuất sắc của họ, chúng tôi giữ nguyên phần tóm tắt lịch sử tạo hình ngón cái của họ tại đây được tạo ra, nhưng phải đánh đổi bằng việc hy sinh một ngón tay. Matev khởi xướng kỹ thuật kéo dài tăng tiến qua căng giãn, duy trì cảm giác tốt và cải thiện chiều dài. Một bước tiến lớn là sự ra đời của các kỹ thuật vi phẫu, dẫn đến chuyển ngón chân tự do vi phẫu lên bàn tay. Ban đầu các ca chuyển ngón chân cái và ngón chân thứ hai được mô tả, tiếp theo là các kỹ thuật tinh chỉnh cho phép phẫu thuật viên cải thiện hình thể của ngón cái tạo hình đồng thời giảm thiểu bệnh lý vùng cho (donor site)."
+            "text": "Góc nhìn lịch sử Góc nhìn lịch sử Littler đã tổng quan sâu rộng lịch sử tạo hình (reconstruction) ngón cái, một lĩnh vực mà ông có nhiều đóng góp lớn. Nicoladoni đã giới thiệu hai kỹ thuật, cụ thể là tạo hình xươngmô mềm và chuyển ngón chân theo phương pháp vạt có cuống. Guermonprez là một trong những người đầu tiên chuyển ngón cái hóa một ngón tay, một kỹ thuật sau này được hoàn thiện nhờ nguyên lý vạt đảo (island flap), được ghi nhận cho Littler và Gosset. Một ngón cái di động và có cảm giác đã Ghi chú của tác giả: hai người bạn và người thầy của chúng tôi là BS. Guy Foucher và BS. Allen Bishop đã biên soạn chương này cho ấn bản trước. Để tri ân công trình xuất sắc của họ, chúng tôi giữ nguyên phần tóm tắt lịch sử tạo hình ngón cái của họ tại đây được tạo ra, nhưng phải đánh đổi bằng việc hy sinh một ngón tay. Matev khởi xướng kỹ thuật kéo dài tăng tiến qua căng giãn, duy trì cảm giác tốt và cải thiện chiều dài. Một bước tiến lớn là sự ra đời của các kỹ thuật vi phẫu, dẫn đến chuyển ngón chân tự do vi phẫu lên bàn tay."
+          },
+          {
+            "type": "paragraph",
+            "text": "Ban đầu các ca chuyển ngón chân cái và ngón chân thứ hai được mô tả, tiếp theo là các kỹ thuật tinh chỉnh cho phép phẫu thuật viên cải thiện hình thể của ngón cái tạo hình đồng thời giảm thiểu bệnh lý vùng cho (donor site)."
           },
           {
             "type": "paragraph",
@@ -7016,8 +6991,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u3_s35",
-        "code": "3.35",
+        "id": "u3_s31",
+        "code": "3.31",
         "title": "Có thể tách thần kinh ngón chung dọc theo các bó sợi để giúp vạt di",
         "blocks": [
           {
@@ -7131,8 +7106,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u3_s36",
-        "code": "3.36",
+        "id": "u3_s32",
+        "code": "3.32",
         "title": "Kết hợp xương bên trong (internal fixation) được ưu tiên vì không",
         "blocks": [
           {
@@ -7153,7 +7128,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Ngoài các kỹ thuật vi phẫu, tạo hình ngón cái bằng ngón trỏ (indexfinger pollicization) là kỹ thuật khả thi duy nhất khác cho tạo hình ngón cái một phần ba gần (Hình 13.23 và 13.24). Tính hữu ích của thủ thuật này ở trẻ em bị thiểu sản hoặc bất sản ngón cái là không thể bàn cãi. Việc áp dụng ở người lớn cũng khá tin cậy, mặc dù người lớn có thể khó thích nghi với vị trí ngón mới hơn trẻ em. Trong mô tả của Brunelli và Brunelli về tạo hình ngón cái bằng ngón trỏ ở người lớn, nhóm tác giả này nhấn mạnh một trong những khác biệt chính giữa trẻ em và người lớn: ở trẻ em, các cơ mô cái và cơ khép ngón cái (adductor pollicis) Hình 13.24 Tạo hình ngón cái bằng ngón trỏ từ Hình 13.23 cho thấy khả năng đối chiếu tốt của ngón được tạo hình và lực kẹp đầu ngón tốt bị thiếu hoàn toàn, trong khi ở người lớn có thể còn ít nhất một phần tàn dư. Điều này làm thay đổi nhẹ cách xử trí cơ gian cốt gan tay (palmar interosseous) của ngón trỏ (trở thành cơ khép ngón cái) và cơ gian cốt mu tay (dorsal interosseous) (trở thành các cơ mô cái). Ở trẻ em, các cơ này được chuyển cùng với ngón trỏ, trong khi ở người lớn, bản thân các cơ này được loại bỏ và gân của chúng được khâu vào phần tàn dư của cơ mô cái và cơ khép."
+            "text": "Ngoài các kỹ thuật vi phẫu, tạo hình ngón cái bằng ngón trỏ (indexfinger pollicization) là kỹ thuật khả thi duy nhất khác cho tạo hình ngón cái một phần ba gần (Hình 13.23 và 13.24). Tính hữu ích của thủ thuật này ở trẻ em bị thiểu sản hoặc bất sản ngón cái là không thể bàn cãi. Việc áp dụng ở người lớn cũng khá tin cậy, mặc dù người lớn có thể khó thích nghi với vị trí ngón mới hơn trẻ em. Trong mô tả của Brunelli và Brunelli về tạo hình ngón cái bằng ngón trỏ ở người lớn, nhóm tác giả này nhấn mạnh một trong những khác biệt chính giữa trẻ em và người lớn: ở trẻ em, các cơ mô cái và cơ khép ngón cái (adductor pollicis) Hình 13.24 Tạo hình ngón cái bằng ngón trỏ từ Hình 13.23 cho thấy khả năng đối chiếu tốt của ngón được tạo hình và lực kẹp đầu ngón tốt bị thiếu hoàn toàn, trong khi ở người lớn có thể còn ít nhất một phần tàn dư. Điều này làm thay đổi nhẹ cách xử trí cơ gian cốt gan tay (palmar interosseous) của ngón trỏ (trở thành cơ khép ngón cái) và cơ gian cốt mu tay (dorsal interosseous) (trở thành các cơ mô cái)."
+          },
+          {
+            "type": "paragraph",
+            "text": "Ở trẻ em, các cơ này được chuyển cùng với ngón trỏ, trong khi ở người lớn, bản thân các cơ này được loại bỏ và gân của chúng được khâu vào phần tàn dư của cơ mô cái và cơ khép."
           },
           {
             "type": "paragraph",
@@ -7246,8 +7225,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u3_s37",
-        "code": "3.37",
+        "id": "u3_s33",
+        "code": "3.33",
         "title": "Tuy vậy, ở một số nhóm bệnh nhân chọn lọc, đặc biệt những người có",
         "blocks": [
           {
@@ -7361,8 +7340,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u3_s38",
-        "code": "3.38",
+        "id": "u3_s34",
+        "code": "3.34",
         "title": "Nguyên tắc chung trong phẫu tích mạch máu Phẫu tích cuống mạch",
         "blocks": [
           {
@@ -7488,8 +7467,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u3_s39",
-        "code": "3.39",
+        "id": "u3_s35",
+        "code": "3.35",
         "title": "Vạt thần kinh cảm giác kẽ ngón thứ nhất Đây là một vạt hữu ích nhờ",
         "blocks": [
           {
@@ -7573,7 +7552,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Tầm vận động Về tầm vận động (range of motion), sau tạo hình (reconstruction) ngón cái bằng ngón chân cái, có thể đạt được tầm vận động trung bình lần lượt là 25° tại khớp bànngón (metacarpophalangeal joint) và 29° tại khớp liên đốt ngón (interphalangeal joint). Kỹ thuật gọt nhỏ ngón chân cái (trimmed greattoe technique) thường dẫn đến giảm tầm vận động dự kiến khoảng 18° tại khớp liên đốt ngón, mặc dù điều này dường như không ảnh hưởng đến động tác kẹp búpvớibúp (pulptopulp pinch). Trong chuyển ngón chân tạo hình ngón dài, tổng tầm vận động trung bình thường đạt 50–60° đối với khớp liên đốt ngón gần và khớp liên đốt ngón xa. Nếu khớp bànngón chân được chuyển để tạo hình khớp bànngón tay, tầm vận động kỳ vọng đạt trung bình 50°, hoặc 52° nếu thực hiện tạo hình khớp phức hợp thông qua tháo khớp bànngón chân khi lấy vạt. Đánh giá sức mạnh Nhìn chung, sức nắm và sức kẹp sau tạo hình ngón cái được báo cáo đạt trung bình trên 75–80% so với ngón cái bên đối diện, thậm chí trong nhiều trường hợp còn vượt trội hơn bên lành. Đánh giá sức mạnh độc lập trong tạo hình ngón dài khó đo lường hơn và thường phụ thuộc vào chức năng nguyên vẹn của ngón cái để tạo thế kẹp ba chấu (tripod pinch) hoặc kẹp búpvớibúp vững chắc."
+            "text": "Tầm vận động Về tầm vận động (range of motion), sau tạo hình (reconstruction) ngón cái bằng ngón chân cái, có thể đạt được tầm vận động trung bình lần lượt là 25° tại khớp bànngón (metacarpophalangeal joint) và 29° tại khớp liên đốt ngón (interphalangeal joint). Kỹ thuật gọt nhỏ ngón chân cái (trimmed greattoe technique) thường dẫn đến giảm tầm vận động dự kiến khoảng 18° tại khớp liên đốt ngón, mặc dù điều này dường như không ảnh hưởng đến động tác kẹp búpvớibúp (pulptopulp pinch). Trong chuyển ngón chân tạo hình ngón dài, tổng tầm vận động trung bình thường đạt 50–60° đối với khớp liên đốt ngón gần và khớp liên đốt ngón xa. Nếu khớp bànngón chân được chuyển để tạo hình khớp bànngón tay, tầm vận động kỳ vọng đạt trung bình 50°, hoặc 52° nếu thực hiện tạo hình khớp phức hợp thông qua tháo khớp bànngón chân khi lấy vạt. Đánh giá sức mạnh Nhìn chung, sức nắm và sức kẹp sau tạo hình ngón cái được báo cáo đạt trung bình trên 75–80% so với ngón cái bên đối diện, thậm chí trong nhiều trường hợp còn vượt trội hơn bên lành."
+          },
+          {
+            "type": "paragraph",
+            "text": "Đánh giá sức mạnh độc lập trong tạo hình ngón dài khó đo lường hơn và thường phụ thuộc vào chức năng nguyên vẹn của ngón cái để tạo thế kẹp ba chấu (tripod pinch) hoặc kẹp búpvớibúp vững chắc."
           },
           {
             "type": "paragraph",
@@ -7614,8 +7597,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u3_s40",
-        "code": "3.40",
+        "id": "u3_s36",
+        "code": "3.36",
         "title": "Chụp cộng hưởng từ (MRI) đã trở thành “tiêu chuẩn vàng” để đánh giá",
         "blocks": [
           {
@@ -7733,8 +7716,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u3_s41",
-        "code": "3.41",
+        "id": "u3_s37",
+        "code": "3.37",
         "title": "Điều trị nang vùi thượng bì bao gồm cắt bỏ trọn vẹn theo rìa cả",
         "blocks": [
           {
@@ -7852,8 +7835,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u3_s42",
-        "code": "3.42",
+        "id": "u3_s38",
+        "code": "3.38",
         "title": "Nang hoạt dịch cũng được tìm thấy ở mạc giữ gân phía gan (10– 20%)",
         "blocks": [
           {
@@ -7971,8 +7954,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u3_s43",
-        "code": "3.43",
+        "id": "u3_s39",
+        "code": "3.39",
         "title": "Điều trị có thể là theo dõi, trị liệu bằng laser, chất gây xơ hóa",
         "blocks": [
           {
@@ -8090,8 +8073,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u3_s44",
-        "code": "3.44",
+        "id": "u3_s40",
+        "code": "3.40",
         "title": "Trên Xquang, sự hiện diện của các tổn thương tiêu xương kèm phá hủy",
         "blocks": [
           {
@@ -8293,8 +8276,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u3_s45",
-        "code": "3.45",
+        "id": "u3_s41",
+        "code": "3.41",
         "title": "Các hướng dẫn này được mô tả theo thực thể bệnh cụ thể, cơ chế chấn",
         "blocks": [
           {
@@ -8412,8 +8395,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u3_s46",
-        "code": "3.46",
+        "id": "u3_s42",
+        "code": "3.42",
         "title": "Đặc điểm phân biệt điển hình của loại nhiễm trùng này là mất độ lõm",
         "blocks": [
           {
@@ -8591,8 +8574,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u3_s47",
-        "code": "3.47",
+        "id": "u3_s43",
+        "code": "3.43",
         "title": "Các nhiễm trùng được phân loại thành thể da (dạng sùi), thể dưới da",
         "blocks": [
           {
@@ -8716,7 +8699,7 @@ window.BOOK_CHAPTERS = [
     "meta": "Ch.4 · Dải xơ bệnh lý, bó mạch thần kinh xoắn, collagenase và cắt cân chọn lọc",
     "sections": [
       {
-        "id": "u3_s48",
+        "id": "u4_s1",
         "code": "4.1",
         "title": "Góc nhìn lịch sử",
         "blocks": [
@@ -8763,7 +8746,7 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u4_s1",
+        "id": "u4_s2",
         "code": "4.2",
         "title": "Dây chằng Cleland DC Grayson Lá cân bên ngón tayBó mạch thần kinh",
         "blocks": [
@@ -8777,7 +8760,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Các nghiên cứu mô bệnh học đã đặt nền móng cho hiểu biết ban đầu của giới khoa học về bệnh Dupuytren. Những nghiên cứu đầu tiên không chỉ chứng minh sự tổn thương của cân gan tay (palmar aponeurosis) mà còn cho thấy tình trạng mất mô mỡ, thưa thớt tuyến mồ hôi và tăng sinh mạch máu trong vùng gan tay bị bệnh. Về mặt mô học, mô bệnh đặc trưng bởi các ổ cục nguyên bào sợi cơ (myofibroblasts) được bao quanh bởi collagen đặc. Phân tích phân tử (molecular analysis) cho thấy sự chiếm ưu thế của collagen týp III, vốn thường không gặp ở cân gan tay trưởng thành, cùng với nồng độ prostaglandin tăng cao cũng như Hình 17.3 Giải phẫu cân bình thường của kẽ ngón thứ nhất. 1, Dây chằng mép xa (dây chằng Grapow). 2, Dây chằng mép gần một số phân týp của yếu tố tăng trưởng chuyển dạngβ (TGFβ). Phân tích vi mảng DNA (DNA microarray analysis) so sánh cân gan tay bệnh lý và đối chứng đã phát hiện hàng loạt thay đổi biểu hiện gen (gene expression), bao gồm cả tăng và giảm điều hòa biểu hiện. Trong đó có các gen từng được liên hệ với cơ chế bệnh sinh của bệnh Dupuytren, gồm fibronectin, tenascin C, TGFβ, collagen III, IV và VI, cũng như các gen mới như đồng đẳng B của gen gây ung thư sarcoma xơ cơ cân (MafB). Dù mối liên hệ phức tạp giữa các kiểu biểu hiện gen này vẫn cần nghiên cứu thêm trong tương lai, kiến thức này đã gợi mở các đích điều trị lâm sàng tiềm năng cho can thiệp dược lý nhằm làm ngừng tiến triển hoặc dự phòng bệnh Dupuytren."
+            "text": "Các nghiên cứu mô bệnh học đã đặt nền móng cho hiểu biết ban đầu của giới khoa học về bệnh Dupuytren. Những nghiên cứu đầu tiên không chỉ chứng minh sự tổn thương của cân gan tay (palmar aponeurosis) mà còn cho thấy tình trạng mất mô mỡ, thưa thớt tuyến mồ hôi và tăng sinh mạch máu trong vùng gan tay bị bệnh. Về mặt mô học, mô bệnh đặc trưng bởi các ổ cục nguyên bào sợi cơ (myofibroblasts) được bao quanh bởi collagen đặc. Phân tích phân tử (molecular analysis) cho thấy sự chiếm ưu thế của collagen týp III, vốn thường không gặp ở cân gan tay trưởng thành, cùng với nồng độ prostaglandin tăng cao cũng như Hình 17.3 Giải phẫu cân bình thường của kẽ ngón thứ nhất. 1, Dây chằng mép xa (dây chằng Grapow). 2, Dây chằng mép gần một số phân týp của yếu tố tăng trưởng chuyển dạngβ (TGFβ). Phân tích vi mảng DNA (DNA microarray analysis) so sánh cân gan tay bệnh lý và đối chứng đã phát hiện hàng loạt thay đổi biểu hiện gen (gene expression), bao gồm cả tăng và giảm điều hòa biểu hiện."
+          },
+          {
+            "type": "paragraph",
+            "text": "Trong đó có các gen từng được liên hệ với cơ chế bệnh sinh của bệnh Dupuytren, gồm fibronectin, tenascin C, TGFβ, collagen III, IV và VI, cũng như các gen mới như đồng đẳng B của gen gây ung thư sarcoma xơ cơ cân (MafB). Dù mối liên hệ phức tạp giữa các kiểu biểu hiện gen này vẫn cần nghiên cứu thêm trong tương lai, kiến thức này đã gợi mở các đích điều trị lâm sàng tiềm năng cho can thiệp dược lý nhằm làm ngừng tiến triển hoặc dự phòng bệnh Dupuytren."
           },
           {
             "type": "paragraph",
@@ -8890,7 +8877,7 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u4_s2",
+        "id": "u4_s3",
         "code": "4.3",
         "title": "Tư thế này có tác dụng bảo vệ đối với tầm vận động khớp",
         "blocks": [
@@ -9005,7 +8992,7 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u4_s3",
+        "id": "u4_s4",
         "code": "4.4",
         "title": "Tại vùng chuyển tiếp ngón – gan bàn tay, nhiều thành phần giải phẫu",
         "blocks": [
@@ -9124,7 +9111,7 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u4_s4",
+        "id": "u4_s5",
         "code": "4.5",
         "title": "Các nghiên cứu sinh hóa đã chứng minh sự gia tăng hoạt động enzym",
         "blocks": [
@@ -9250,7 +9237,7 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u4_s5",
+        "id": "u4_s6",
         "code": "4.6",
         "title": "Millender và cộng sự đã chia các chấn thương nghề nghiệp mạn tính",
         "blocks": [
@@ -9352,7 +9339,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Tư thế này cho phép tôi đặt tay lên cổ tay bệnh nhân và hướng kim hơi chếch từ gần ra xa. Tôi đâm kim qua da và xác định vị trí đầu kim trong gân bằng cách gấp duỗi thụ động nhẹ nhàng ngón tay bằng tay trái. Ấn nhẹ lên bơm tiêm, kim được rút từ từ Vị trí rạch ròng rọc Ròng rọc A1 Hình 18.2 Ngón tay bật. Vị trí ròng rọc A1 và đường rạch dự kiến ở phía quay của ròng rọc cho đến khi lực cản khi tiêm giảm xuống. Khi đó đầu kim nằm giữa gân và bao gân hoặc nhiều khả năng là nằm trực tiếp trên bề mặt hệ thống ròng rọc. Sau đó bơm toàn bộ 0.5 cc thuốc. Điều trị ngoại khoa được thực hiện dưới gây tê tại chỗ. Ròng rọc A1 được giải phóng dưới quan sát trực tiếp và kiểm tra vận động không hạn chế của ngón tay ngay tại phòng mổ. Giải phóng ngón tay bật qua da (percutaneous release) đã được báo cáo trong y văn và có thể thực hiện tại phòng khám với chi phí thấp hơn phẫu thuật truyền thống. Một thử nghiệm ngẫu nhiên ghi nhận tỷ lệ thành công cao ở cả hai nhóm điều trị mà không có biến chứng nghiêm trọng. Tương tự nhiều phẫu thuật khác, lựa chọn quy trình phẫu thuật phụ thuộc vào quá trình đào tạo, kinh nghiệm của phẫu thuật viên và nguyện vọng của bệnh nhân sau khi đã được giải thích đầy đủ. Cần lưu ý khoảng cách gần của các thần kinh ngón tay với ròng rọc A1 ở ngón trỏ và ngón cái."
+            "text": "Tư thế này cho phép tôi đặt tay lên cổ tay bệnh nhân và hướng kim hơi chếch từ gần ra xa. Tôi đâm kim qua da và xác định vị trí đầu kim trong gân bằng cách gấp duỗi thụ động nhẹ nhàng ngón tay bằng tay trái. Ấn nhẹ lên bơm tiêm, kim được rút từ từ Vị trí rạch ròng rọc Ròng rọc A1 Hình 18.2 Ngón tay bật. Vị trí ròng rọc A1 và đường rạch dự kiến ở phía quay của ròng rọc cho đến khi lực cản khi tiêm giảm xuống. Khi đó đầu kim nằm giữa gân và bao gân hoặc nhiều khả năng là nằm trực tiếp trên bề mặt hệ thống ròng rọc. Sau đó bơm toàn bộ 0.5 cc thuốc. Điều trị ngoại khoa được thực hiện dưới gây tê tại chỗ. Ròng rọc A1 được giải phóng dưới quan sát trực tiếp và kiểm tra vận động không hạn chế của ngón tay ngay tại phòng mổ. Giải phóng ngón tay bật qua da (percutaneous release) đã được báo cáo trong y văn và có thể thực hiện tại phòng khám với chi phí thấp hơn phẫu thuật truyền thống. Một thử nghiệm ngẫu nhiên ghi nhận tỷ lệ thành công cao ở cả hai nhóm điều trị mà không có biến chứng nghiêm trọng. Tương tự nhiều phẫu thuật khác, lựa chọn quy trình phẫu thuật phụ thuộc vào quá trình đào tạo, kinh nghiệm của phẫu thuật viên và nguyện vọng của bệnh nhân sau khi đã được giải thích đầy đủ."
+          },
+          {
+            "type": "paragraph",
+            "text": "Cần lưu ý khoảng cách gần của các thần kinh ngón tay với ròng rọc A1 ở ngón trỏ và ngón cái."
           },
           {
             "type": "paragraph",
@@ -9365,7 +9356,7 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u4_s6",
+        "id": "u4_s7",
         "code": "4.7",
         "title": "Mặc dù có một số ý kiến phản đối việc xây dựng bảng điểm dựa trên",
         "blocks": [
@@ -9658,7 +9649,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Hình 19.17 Biến dạng cổ thiên nga điển hình ở tất cả các ngón tay, với gấp khớp MCP, quá duỗi khớp liên đốt gần và gấp khớp liên đốt xa. của gân gấp sâu các ngón (FDP) do quá duỗi khớp liên đốt gần (PIP). Bệnh lý tại khớp bànngón (MCP) cũng có thể khởi phát sự hình thành biến dạng cổ thiên nga (swanneck deformity). Tư thế gấp khớp bànngón gây lực kéo quá mức qua cơ chế duỗi. Các cơ nội tại cũng co cứng theo thời gian, qua đó làm quá duỗi khớp liên đốt gần khi cố duỗi khớp bànngón. Các dải bên cũng di chuyển về phía mu, góp phần tạo nên biến dạng. Hậu quả Hình 19.18 Biến dạng khuy áo ở ngón nhẫn và ngón út bên phải, và ngón út bên trái. Ngón nhẫn bên trái cho thấy biến dạng khuy áo rất sớm gây suy giảm chức năng nặng nề nhất của biến dạng cổ thiên nga là mất khả năng gấp tại các khớp liên đốt gần, dẫn đến không thể gấp các ngón tay để kẹp và cầm nắm. Biến dạng khuy áo (boutonniere deformity) thường ít gây suy giảm chức năng hơn biến dạng cổ thiên nga, vì động tác kẹp và cầm nắm thường được bảo tồn. Khác với biến dạng cổ thiên nga, biến dạng khuy áo luôn bắt đầu bằng bệnh lý tại khớp liên đốt gần (Hình 19.20). Tổn thương ban đầu là tình trạng căng giãn, xói mòn và đứt điểm bám của dải trung tâm (central slip) vào nền đốt giữa. Sự mỏng yếu của bao khớp mu, dây chằng hãm ngang và dây chằng tam giác (triangular ligament) cho phép các dải bên bán trật về phía gan tay so với trục xoay của khớp, trở thành cấu trúc gấp khớp liên đốt gần. Vị trí ở phía gan tay của các dải bên khiến chúng càng trở thành cấu trúc duỗi khớp liên đốt xa (DIP) hiệu quả hơn, dẫn đến quá duỗi khớp liên đốt xa thứ phát."
+            "text": "Hình 19.17 Biến dạng cổ thiên nga điển hình ở tất cả các ngón tay, với gấp khớp MCP, quá duỗi khớp liên đốt gần và gấp khớp liên đốt xa. của gân gấp sâu các ngón (FDP) do quá duỗi khớp liên đốt gần (PIP). Bệnh lý tại khớp bànngón (MCP) cũng có thể khởi phát sự hình thành biến dạng cổ thiên nga (swanneck deformity). Tư thế gấp khớp bànngón gây lực kéo quá mức qua cơ chế duỗi. Các cơ nội tại cũng co cứng theo thời gian, qua đó làm quá duỗi khớp liên đốt gần khi cố duỗi khớp bànngón. Các dải bên cũng di chuyển về phía mu, góp phần tạo nên biến dạng. Hậu quả Hình 19.18 Biến dạng khuy áo ở ngón nhẫn và ngón út bên phải, và ngón út bên trái. Ngón nhẫn bên trái cho thấy biến dạng khuy áo rất sớm gây suy giảm chức năng nặng nề nhất của biến dạng cổ thiên nga là mất khả năng gấp tại các khớp liên đốt gần, dẫn đến không thể gấp các ngón tay để kẹp và cầm nắm. Biến dạng khuy áo (boutonniere deformity) thường ít gây suy giảm chức năng hơn biến dạng cổ thiên nga, vì động tác kẹp và cầm nắm thường được bảo tồn. Khác với biến dạng cổ thiên nga, biến dạng khuy áo luôn bắt đầu bằng bệnh lý tại khớp liên đốt gần (Hình 19.20)."
+          },
+          {
+            "type": "paragraph",
+            "text": "Tổn thương ban đầu là tình trạng căng giãn, xói mòn và đứt điểm bám của dải trung tâm (central slip) vào nền đốt giữa. Sự mỏng yếu của bao khớp mu, dây chằng hãm ngang và dây chằng tam giác (triangular ligament) cho phép các dải bên bán trật về phía gan tay so với trục xoay của khớp, trở thành cấu trúc gấp khớp liên đốt gần. Vị trí ở phía gan tay của các dải bên khiến chúng càng trở thành cấu trúc duỗi khớp liên đốt xa (DIP) hiệu quả hơn, dẫn đến quá duỗi khớp liên đốt xa thứ phát."
           },
           {
             "type": "paragraph",
@@ -10256,7 +10251,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Điều này cho phép khớp liên đốt gập vào. Rạch một đường ngang nhỏ ở phần xa của bao khớp bànngón, ngay phía xa khớp bànngón. Sau đó đặt khớp bànngón ở tư thế duỗi hoàn toàn và luồn đầu gần gân EPL qua đường rạch trên bao khớp. Tiếp theo, gập gân ngược về phía gần và khâu vào chính nó dưới sức căng. Trượt gân EPB về phía xa và khâu vào nền đốt gần cùng gân EPL kế cận. Xuyên đinh cố định khớp bàn ngón ở tư thế duỗi trong 6 tuần. Bắt đầu vận động khớp liên đốt ngay sau phẫu thuật, nhưng khớp liên đốt được nẹp ở tư thế duỗi giữa các buổi tập để phòng ngừa sự phát triển của tình trạng trễ duỗi (extension lag). Đinh Kwire khớp bànngón được rút Hình 19.60 Chỉnh sửa biến dạng khuy áo. Phần dải trung tâm dư thừa được cắt bỏ và khâu đóng, đồng thời các dải bên bán trật về phía gan tay được di động về phía mu tay và khâu vào dải trung tâm. Cần thận trọng để không tạo ra biến dạng cổ thiên nga sau 6 tuần, ngừng đeo nẹp và bắt đầu tập vận động. Trong các biến dạng khuy áo nặng hơn, khớp bànngón và khớp liên đốt có thể bị cứng cố định hoặc thoái hóa. Điều trị phụ thuộc vào tình trạng của hai khớp này. Nếu khớp liên đốt bị cứng cố định ở tư thế duỗi nhưng các mặt khớp vẫn còn nguyên vẹn, thực hiện giải phóng khớp kèm giải phóng gân EPL. Nếu khớp liên đốt bị thoái hóa, thực hiện hàn khớp. Khớp bànngón bị cứng cố định hoặc thoái hóa được điều trị bằng hàn khớp nếu còn bảo tồn được vận động tại khớp liên đốt. Nếu cần hàn khớp liên đốt, khớp bànngón nên được điều trị bằng tạo hình khớp bằng silicone (silicone arthroplasty) và tái tạo gân duỗi."
+            "text": "Điều này cho phép khớp liên đốt gập vào. Rạch một đường ngang nhỏ ở phần xa của bao khớp bànngón, ngay phía xa khớp bànngón. Sau đó đặt khớp bànngón ở tư thế duỗi hoàn toàn và luồn đầu gần gân EPL qua đường rạch trên bao khớp. Tiếp theo, gập gân ngược về phía gần và khâu vào chính nó dưới sức căng. Trượt gân EPB về phía xa và khâu vào nền đốt gần cùng gân EPL kế cận. Xuyên đinh cố định khớp bàn ngón ở tư thế duỗi trong 6 tuần. Bắt đầu vận động khớp liên đốt ngay sau phẫu thuật, nhưng khớp liên đốt được nẹp ở tư thế duỗi giữa các buổi tập để phòng ngừa sự phát triển của tình trạng trễ duỗi (extension lag). Đinh Kwire khớp bànngón được rút Hình 19.60 Chỉnh sửa biến dạng khuy áo. Phần dải trung tâm dư thừa được cắt bỏ và khâu đóng, đồng thời các dải bên bán trật về phía gan tay được di động về phía mu tay và khâu vào dải trung tâm. Cần thận trọng để không tạo ra biến dạng cổ thiên nga sau 6 tuần, ngừng đeo nẹp và bắt đầu tập vận động. Trong các biến dạng khuy áo nặng hơn, khớp bànngón và khớp liên đốt có thể bị cứng cố định hoặc thoái hóa. Điều trị phụ thuộc vào tình trạng của hai khớp này."
+          },
+          {
+            "type": "paragraph",
+            "text": "Nếu khớp liên đốt bị cứng cố định ở tư thế duỗi nhưng các mặt khớp vẫn còn nguyên vẹn, thực hiện giải phóng khớp kèm giải phóng gân EPL. Nếu khớp liên đốt bị thoái hóa, thực hiện hàn khớp. Khớp bànngón bị cứng cố định hoặc thoái hóa được điều trị bằng hàn khớp nếu còn bảo tồn được vận động tại khớp liên đốt. Nếu cần hàn khớp liên đốt, khớp bànngón nên được điều trị bằng tạo hình khớp bằng silicone (silicone arthroplasty) và tái tạo gân duỗi."
           },
           {
             "type": "paragraph",
@@ -11107,7 +11106,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Hàn khớp MCP Các kỹ thuật tạo hình khớp bằng mảnh ghép hiện nay đã khiến hàn khớp MCP (MCP arthrodesis) trở thành lựa chọn cuối cùng trong điều trị thoái hóa khớp (OA) MCP. Hàn khớp MCP có thể gây hạn chế chức năng rất nhiều, đặc biệt nếu các khớp khác của ngón tay đã hạn chế vận động do OA. Có thể cân nhắc hàn khớp bất cứ khi nào không thể tạo hình khớp do mô mềm nâng đỡ không đủ hoặc tổn thương đáng kể trữ lượng xương của xương bàn tay hay đốt gần. Nhìn chung, 25º – Ngón trỏ 30º – Ngón giữa 35º – Ngón áp út 40º – Ngón út Hình 20.14 Có thể đạt được hàn khớp MCP bằng nhiều kỹ thuật khác nhau. Các đường cắt vát ở nền đốt gần và chỏm xương bàn tay giúp tối đa hóa diện tích tiếp xúc và tạo góc hàn khớp phù hợp. Góc hàn khớp MCP tăng dần khi đi từ ngón trỏ đến ngón út. Góc hàn khớp MCP khuyến cáo là gấp 25° đối với ngón trỏ, 30° đối với ngón giữa, gấp 35° đối với ngón áp út và gấp 40° đối với ngón út các khớp MCP nên được hàn ở tư thế gấp tăng dần, bắt đầu từ gấp 25° cho ngón trỏ và cộng thêm 5° gấp cho mỗi ngón tiếp theo khi tiến về phía trụ (Hình 20.14). Khi chuẩn bị hàn khớp, tiếp xúc xương xốp với xương xốp tốt là yếu tố thiết yếu và có thể đạt được theo cấu hình “chỏmổ” (ballinsocket) hoặc mặt phẳng. Có nhiều kỹ thuật hàn khớp MCP. Chốt xương khuỷu nội tủy138 và chốt nhân tạo139 đã được mô tả. Tỷ lệ liền xương 97–99% được báo cáo với cố định bằng đinh Kirschner bắt chéo. Ngược lại, khâu chỉ thép trong xương có tỷ lệ không liền xương 9%142 và tỷ lệ không liền xương 8% được báo cáo với hàn khớp bằng vít AO. Hàn khớp bằng nẹp vít nhỏ (miniplates) được báo cáo đạt tỷ lệ liền xương 96% (Hình 20.15). Ngoài ra, hàn khớp bằng néo ép (tension band arthrodesis) là một phương pháp cố định khác với tỷ lệ liền xương chấp nhận được. Dây néo ép có thể chuyển đổi lực kéo tách của gân gấp qua vị trí hàn khớp thành lực nén ở phía mu, giúp làm vững khối hàn khớp."
+            "text": "Hàn khớp MCP Các kỹ thuật tạo hình khớp bằng mảnh ghép hiện nay đã khiến hàn khớp MCP (MCP arthrodesis) trở thành lựa chọn cuối cùng trong điều trị thoái hóa khớp (OA) MCP. Hàn khớp MCP có thể gây hạn chế chức năng rất nhiều, đặc biệt nếu các khớp khác của ngón tay đã hạn chế vận động do OA. Có thể cân nhắc hàn khớp bất cứ khi nào không thể tạo hình khớp do mô mềm nâng đỡ không đủ hoặc tổn thương đáng kể trữ lượng xương của xương bàn tay hay đốt gần. Nhìn chung, 25º – Ngón trỏ 30º – Ngón giữa 35º – Ngón áp út 40º – Ngón út Hình 20.14 Có thể đạt được hàn khớp MCP bằng nhiều kỹ thuật khác nhau. Các đường cắt vát ở nền đốt gần và chỏm xương bàn tay giúp tối đa hóa diện tích tiếp xúc và tạo góc hàn khớp phù hợp. Góc hàn khớp MCP tăng dần khi đi từ ngón trỏ đến ngón út. Góc hàn khớp MCP khuyến cáo là gấp 25° đối với ngón trỏ, 30° đối với ngón giữa, gấp 35° đối với ngón áp út và gấp 40° đối với ngón út các khớp MCP nên được hàn ở tư thế gấp tăng dần, bắt đầu từ gấp 25° cho ngón trỏ và cộng thêm 5° gấp cho mỗi ngón tiếp theo khi tiến về phía trụ (Hình 20.14)."
+          },
+          {
+            "type": "paragraph",
+            "text": "Khi chuẩn bị hàn khớp, tiếp xúc xương xốp với xương xốp tốt là yếu tố thiết yếu và có thể đạt được theo cấu hình “chỏmổ” (ballinsocket) hoặc mặt phẳng. Có nhiều kỹ thuật hàn khớp MCP. Chốt xương khuỷu nội tủy138 và chốt nhân tạo139 đã được mô tả. Tỷ lệ liền xương 97–99% được báo cáo với cố định bằng đinh Kirschner bắt chéo. Ngược lại, khâu chỉ thép trong xương có tỷ lệ không liền xương 9%142 và tỷ lệ không liền xương 8% được báo cáo với hàn khớp bằng vít AO. Hàn khớp bằng nẹp vít nhỏ (miniplates) được báo cáo đạt tỷ lệ liền xương 96% (Hình 20.15). Ngoài ra, hàn khớp bằng néo ép (tension band arthrodesis) là một phương pháp cố định khác với tỷ lệ liền xương chấp nhận được. Dây néo ép có thể chuyển đổi lực kéo tách của gân gấp qua vị trí hàn khớp thành lực nén ở phía mu, giúp làm vững khối hàn khớp."
           },
           {
             "type": "paragraph",
@@ -11316,7 +11319,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Thủ thuật này ban đầu được mô tả để điều trị bệnh giai đoạn muộn; tuy nhiên các báo cáo sau đó đã khẳng định hiệu quả của thủ thuật ở giai đoạn sớm. Nhiều tác giả xem đây là lựa chọn hàng đầu cho bệnh giai đoạn sớm khi mới chỉ có nhuyễn sụn (chondromalacia) sớm. Sự hiện diện của thoái hóa khớp thuyềnthangthê (STT OA) là chống chỉ định cho thủ thuật này. Kỹ thuật này được báo cáo giúp làm chậm tiến triển bệnh trên Xquang ở tới 94% bệnh nhân nữ sau 15 năm theo dõi. Kết quả này rất khả quan khi so với tỷ lệ hiện mắc trên Xquang là 17% của bệnh giai đoạn IIIIV ở phụ nữ sau mãn kinh trong dân số chung. Mặc dù thủ thuật chỉ loại bỏ hoàn toàn cơn đau dài hạn ở 29% bệnh nhân, những bệnh nhân còn đau dai dẳng thường chỉ đau nhẹ và nhìn chung hài lòng với thủ thuật. Kỹ thuật này dường như kém hiệu quả hơn ở nam giới và những bệnh nhân liên quan đến yêu cầu bồi thường tai nạn lao động. Kỹ thuật thực hiện thủ thuật Eaton–Littler Để bộc lộ đủ khớp cổ taybàn tay ngón cái cho phẫu thuật tái tạo dây chằng gan tay thường cần đường rạch Wagner cải biên (modified Wagner incision), là đường rạch dọc song song với trục dọc của xương bàn ngón cái tại ranh giới giữa vùng da gan tay nhẵn không lông và da mu tay có lông (Hình 20.18). Phải xác định và bảo vệ nhánh cảm giác mu tay của thần kinh quay và các nhánh của thần kinh bì cẳng tay ngoài đi ngang qua phẫu trường."
+            "text": "Thủ thuật này ban đầu được mô tả để điều trị bệnh giai đoạn muộn; tuy nhiên các báo cáo sau đó đã khẳng định hiệu quả của thủ thuật ở giai đoạn sớm. Nhiều tác giả xem đây là lựa chọn hàng đầu cho bệnh giai đoạn sớm khi mới chỉ có nhuyễn sụn (chondromalacia) sớm. Sự hiện diện của thoái hóa khớp thuyềnthangthê (STT OA) là chống chỉ định cho thủ thuật này. Kỹ thuật này được báo cáo giúp làm chậm tiến triển bệnh trên Xquang ở tới 94% bệnh nhân nữ sau 15 năm theo dõi. Kết quả này rất khả quan khi so với tỷ lệ hiện mắc trên Xquang là 17% của bệnh giai đoạn IIIIV ở phụ nữ sau mãn kinh trong dân số chung. Mặc dù thủ thuật chỉ loại bỏ hoàn toàn cơn đau dài hạn ở 29% bệnh nhân, những bệnh nhân còn đau dai dẳng thường chỉ đau nhẹ và nhìn chung hài lòng với thủ thuật. Kỹ thuật này dường như kém hiệu quả hơn ở nam giới và những bệnh nhân liên quan đến yêu cầu bồi thường tai nạn lao động."
+          },
+          {
+            "type": "paragraph",
+            "text": "Kỹ thuật thực hiện thủ thuật Eaton–Littler Để bộc lộ đủ khớp cổ taybàn tay ngón cái cho phẫu thuật tái tạo dây chằng gan tay thường cần đường rạch Wagner cải biên (modified Wagner incision), là đường rạch dọc song song với trục dọc của xương bàn ngón cái tại ranh giới giữa vùng da gan tay nhẵn không lông và da mu tay có lông (Hình 20.18). Phải xác định và bảo vệ nhánh cảm giác mu tay của thần kinh quay và các nhánh của thần kinh bì cẳng tay ngoài đi ngang qua phẫu trường."
           },
           {
             "type": "paragraph",
@@ -12973,7 +12980,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Sự lan rộng cơn đau và tăng nhạy cảm đến các vùng vượt ra ngoài mô bị tổn thương cũng được giải thích bởi các cơ chế nhạy cảm hóa trung ương, trong đó một neuron bị nhạy cảm hóa trung ương có thể tạo ra cơn đau ngoài phạm vi phân bố của kích thích ngoại biên ban đầu bằng cách tăng tính hưng phấn của các synapse với nhiều neuron trung ương khác. Cuối cùng, sự nhạy cảm hóa không phù hợp ở cả các sợi hướng tâm ngoại biên và trung ương dẫn đến tăng cảm giác đau (hyperpathia) và loạn cảm đau (allodynia) vốn đặc trưng cho cơn đau trong CRPS. Biểu hiện của bệnh nhân Dịch tễ học CRPS xảy ra với tỷ lệ mắc mới (incidence) ước tính là 26.2 trên 100 000 ngườinăm, với khoảng dao động đã công bố là 5.46–26.2 trên 100 000 ngườinăm. Các ước tính đã công bố cho thấy CRPS I chiếm 97% số ca trong dân số chung, trong khi CRPS II phổ biến hơn ở một số phân nhóm dân số nhất định như quân nhân do vết thương hỏa khí và mảnh đạn. Tuy nhiên, kinh nghiệm trong y văn ngoại khoa gợi ý rằng CRPS II có thể bị chẩn đoán thiếu hoặc thường xuyên bị chẩn đoán nhầm thành CRPS I. Hội chứng có thể xảy ra ở bất kỳ nhóm tuổi nào, mặc dù tỷ lệ hiện mắc (prevalence) đỉnh dường như ở tuổi trung niên, gợi ý rằng nhiều trường hợp thực chất tự hồi phục và không tiến triển thành dạng mạn tính gây tàn tật. Nữ giới mắc bệnh nhiều gấp ít nhất ba lần nam giới, vì những lý do chưa rõ."
+            "text": "Sự lan rộng cơn đau và tăng nhạy cảm đến các vùng vượt ra ngoài mô bị tổn thương cũng được giải thích bởi các cơ chế nhạy cảm hóa trung ương, trong đó một neuron bị nhạy cảm hóa trung ương có thể tạo ra cơn đau ngoài phạm vi phân bố của kích thích ngoại biên ban đầu bằng cách tăng tính hưng phấn của các synapse với nhiều neuron trung ương khác. Cuối cùng, sự nhạy cảm hóa không phù hợp ở cả các sợi hướng tâm ngoại biên và trung ương dẫn đến tăng cảm giác đau (hyperpathia) và loạn cảm đau (allodynia) vốn đặc trưng cho cơn đau trong CRPS. Biểu hiện của bệnh nhân Dịch tễ học CRPS xảy ra với tỷ lệ mắc mới (incidence) ước tính là 26.2 trên 100 000 ngườinăm, với khoảng dao động đã công bố là 5.46–26.2 trên 100 000 ngườinăm. Các ước tính đã công bố cho thấy CRPS I chiếm 97% số ca trong dân số chung, trong khi CRPS II phổ biến hơn ở một số phân nhóm dân số nhất định như quân nhân do vết thương hỏa khí và mảnh đạn. Tuy nhiên, kinh nghiệm trong y văn ngoại khoa gợi ý rằng CRPS II có thể bị chẩn đoán thiếu hoặc thường xuyên bị chẩn đoán nhầm thành CRPS I."
+          },
+          {
+            "type": "paragraph",
+            "text": "Hội chứng có thể xảy ra ở bất kỳ nhóm tuổi nào, mặc dù tỷ lệ hiện mắc (prevalence) đỉnh dường như ở tuổi trung niên, gợi ý rằng nhiều trường hợp thực chất tự hồi phục và không tiến triển thành dạng mạn tính gây tàn tật. Nữ giới mắc bệnh nhiều gấp ít nhất ba lần nam giới, vì những lý do chưa rõ."
           },
           {
             "type": "paragraph",
@@ -13009,7 +13020,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Khám thực thể cần được thực hiện đồng thời với khai thác bệnh sử để tăng cường khả năng xác định tổn thương thần kinh. Khám thực thể bắt đầu bằng việc tìm kiếm các sẹo bên ngoài hoặc dấu hiệu chấn thương tại vùng đau. Cần ghi nhận sự hiện diện của bất kỳ đặc điểm viêm, rối loạn thần kinh tự chủ (dysautonomic) hoặc teo mô điển hình nào của CRPS (Hình 23.6 và 23.7). Vị trí cơn đau của người bệnh như mô tả trong bệnh sử sau đó cần được lập bản đồ lên bề mặt cơ thể, và vùng này cần Hình 23.6 Hội chứng đau vùng phức tạp “cấp tính, viêm” được người khám xem xét kỹ lưỡng để tìm mối tương quan với các vùng phân bố dây thần kinh ngoại biên cụ thể. Khi phân bố cơn đau không khớp với một vùng phân bố dây thần kinh ngoại biên đã biết, có thể nhiều vùng chi phối thần kinh chồng lấp đang liên quan, hoặc sự lan rộng cơn đau theo vùng qua nhạy cảm hóa đã xảy ra. Khi vùng đau đã được làm rõ khi khám thực thể, cần kiểm tra dấu hiệu Tinel (Tinel’s sign) ở các dây thần kinh trong vùng đó bằng cách gõ lên bất kỳ điểm chèn ép giải phẫu đã biết, sẹo rõ rệt hoặc vị trí nghi ngờ có u dây thần kinh gây đau. Sự hiện diện của dấu hiệu Tinel dương tính (cảm giác tê châm chích lan về phía xa từ vị trí gõ) giúp khu trú các u dây thần kinh da, và báo hiệu khả năng đáp ứng cao hơn với phẫu thuật đối với các tổn thương chèn ép thần kinh, có lẽ nhờ chỉ ra sự hiện diện của các neuron còn sống sót ở phía xa điểm tổn thương."
+            "text": "Khám thực thể cần được thực hiện đồng thời với khai thác bệnh sử để tăng cường khả năng xác định tổn thương thần kinh. Khám thực thể bắt đầu bằng việc tìm kiếm các sẹo bên ngoài hoặc dấu hiệu chấn thương tại vùng đau. Cần ghi nhận sự hiện diện của bất kỳ đặc điểm viêm, rối loạn thần kinh tự chủ (dysautonomic) hoặc teo mô điển hình nào của CRPS (Hình 23.6 và 23.7). Vị trí cơn đau của người bệnh như mô tả trong bệnh sử sau đó cần được lập bản đồ lên bề mặt cơ thể, và vùng này cần Hình 23.6 Hội chứng đau vùng phức tạp “cấp tính, viêm” được người khám xem xét kỹ lưỡng để tìm mối tương quan với các vùng phân bố dây thần kinh ngoại biên cụ thể. Khi phân bố cơn đau không khớp với một vùng phân bố dây thần kinh ngoại biên đã biết, có thể nhiều vùng chi phối thần kinh chồng lấp đang liên quan, hoặc sự lan rộng cơn đau theo vùng qua nhạy cảm hóa đã xảy ra. Khi vùng đau đã được làm rõ khi khám thực thể, cần kiểm tra dấu hiệu Tinel (Tinel’s sign) ở các dây thần kinh trong vùng đó bằng cách gõ lên bất kỳ điểm chèn ép giải phẫu đã biết, sẹo rõ rệt hoặc vị trí nghi ngờ có u dây thần kinh gây đau."
+          },
+          {
+            "type": "paragraph",
+            "text": "Sự hiện diện của dấu hiệu Tinel dương tính (cảm giác tê châm chích lan về phía xa từ vị trí gõ) giúp khu trú các u dây thần kinh da, và báo hiệu khả năng đáp ứng cao hơn với phẫu thuật đối với các tổn thương chèn ép thần kinh, có lẽ nhờ chỉ ra sự hiện diện của các neuron còn sống sót ở phía xa điểm tổn thương."
           },
           {
             "type": "paragraph",
@@ -14103,7 +14118,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Chính trong giai đoạn tạo cơ thứ cấp hay tạo cơ thai nhi (fetal myogenesis) này, quá trình hình thành bản vận động (motor endplate) diễn ra và sự dẫn truyền thần kinh – cơ bắt đầu, tiếp tục biệt hóa cơ đang hình thành thành các loại sợi cơ chậm và nhanh. Chi phối thần kinh Sự mọc ra của các dây thần kinh vào nụ chi diễn ra sau quá trình di cư của cơ (Hình 25.10) và bao gồm cả tế bào thần kinh vận động lẫn cảm giác. Các tế bào thần kinh vận động được định hướng sớm trong quá trình phát triển tủy sống (spinal cord) nhờ tiếp xúc với Shh, ban đầu từ dây sống và sau đó từ tấm sàn của ống thần kinh đang phát triển. Các tế bào thần kinh vận động bắt đầu biểu hiện một tổ hợp các yếu tố phiên mã (transcription factors) (ví dụ: Hb9/Mnx1, Lhx3/4) thúc đẩy sự di cư của tế bào thần kinh vận động vào các cột riêng biệt trong tủy sống và dẫn hướng sợi trục của chúng đến các nhóm cơ cụ thể. Trong các trường chi (được quy định bởi Hox6 ở chi trước và Hox10 ở chi sau), một yếu tố phụ trợ của Hox là FoxP1 được biểu hiện, hỗ trợ giải mã mật mã đặc hiệu Hox tiếp theo trong chi để định hướng sợi trục chính xác. Khi các sợi trục của tế bào thần kinh vận động đi vào chi, những sợi biểu hiện Lim1 (Lhx1) sẽ phóng chiếu vào khoang lưng biểu hiện Lmx1b của chi để nhắm tới các nhóm cơ duỗi ở mặt lưng."
+            "text": "Chính trong giai đoạn tạo cơ thứ cấp hay tạo cơ thai nhi (fetal myogenesis) này, quá trình hình thành bản vận động (motor endplate) diễn ra và sự dẫn truyền thần kinh – cơ bắt đầu, tiếp tục biệt hóa cơ đang hình thành thành các loại sợi cơ chậm và nhanh. Chi phối thần kinh Sự mọc ra của các dây thần kinh vào nụ chi diễn ra sau quá trình di cư của cơ (Hình 25.10) và bao gồm cả tế bào thần kinh vận động lẫn cảm giác. Các tế bào thần kinh vận động được định hướng sớm trong quá trình phát triển tủy sống (spinal cord) nhờ tiếp xúc với Shh, ban đầu từ dây sống và sau đó từ tấm sàn của ống thần kinh đang phát triển. Các tế bào thần kinh vận động bắt đầu biểu hiện một tổ hợp các yếu tố phiên mã (transcription factors) (ví dụ: Hb9/Mnx1, Lhx3/4) thúc đẩy sự di cư của tế bào thần kinh vận động vào các cột riêng biệt trong tủy sống và dẫn hướng sợi trục của chúng đến các nhóm cơ cụ thể. Trong các trường chi (được quy định bởi Hox6 ở chi trước và Hox10 ở chi sau), một yếu tố phụ trợ của Hox là FoxP1 được biểu hiện, hỗ trợ giải mã mật mã đặc hiệu Hox tiếp theo trong chi để định hướng sợi trục chính xác."
+          },
+          {
+            "type": "paragraph",
+            "text": "Khi các sợi trục của tế bào thần kinh vận động đi vào chi, những sợi biểu hiện Lim1 (Lhx1) sẽ phóng chiếu vào khoang lưng biểu hiện Lmx1b của chi để nhắm tới các nhóm cơ duỗi ở mặt lưng."
           },
           {
             "type": "paragraph",
@@ -14314,7 +14333,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Cầu nối xương ở nền đốt xa trong típ 1 có thể chưa thấy rõ trên phim Xquang ban đầu cho đến khi quá trình cốt hóa cầu nối sụn diễn ra. Trong đa số trường hợp, cần chụp lại Xquang ngay trước khi can thiệp phẫu thuật vì hình thái xương có thể đã thay đổi. Việc trang bị tại phòng khám các phim Xquang bàn tay mẫu và biểu đồ chi tiết thời điểm xuất hiện các trung tâm cốt hóa và đóng sụn tăng trưởng là rất hữu ích (Hình 25.24). Phương pháp của Greulich và Pyle106 cùng phương pháp của Tanner và cs. là Hình 25.23 Sự thay đổi khả năng chịu lực qua hai chi trên trong 5 tháng đầu đời. (Vẽ lại theo Erhardt RP. Developmental hand dysfunction: theory, assessment, and treatment, 2nd edn những phương pháp được sử dụng phổ biến nhất để đánh giá độ trưởng thành xương. Ở phương pháp đầu, phim Xquang của bệnh nhân được đối chiếu với hình ảnh chuẩn theo độ tuổi trong tập bản đồ (atlas). Cần thận trọng phân biệt giữa tuổi thực và độ trưởng thành xương. Phương pháp Tanner và Whitehouse phức tạp hơn, dựa trên tốc độ phát triển của 19 xương riêng lẻ. Cả hai phương pháp đều gặp hạn chế do sự khác biệt giữa các chủng tộc. Tiến trình cốt hóa ở trẻ em châu Âu chậm hơn so với trẻ em châu Phi và Bắc Mỹ. Dinh dưỡng kém làm chậm quá trình trưởng thành xương."
+            "text": "Cầu nối xương ở nền đốt xa trong típ 1 có thể chưa thấy rõ trên phim Xquang ban đầu cho đến khi quá trình cốt hóa cầu nối sụn diễn ra. Trong đa số trường hợp, cần chụp lại Xquang ngay trước khi can thiệp phẫu thuật vì hình thái xương có thể đã thay đổi. Việc trang bị tại phòng khám các phim Xquang bàn tay mẫu và biểu đồ chi tiết thời điểm xuất hiện các trung tâm cốt hóa và đóng sụn tăng trưởng là rất hữu ích (Hình 25.24). Phương pháp của Greulich và Pyle106 cùng phương pháp của Tanner và cs. là Hình 25.23 Sự thay đổi khả năng chịu lực qua hai chi trên trong 5 tháng đầu đời. (Vẽ lại theo Erhardt RP. Developmental hand dysfunction: theory, assessment, and treatment, 2nd edn những phương pháp được sử dụng phổ biến nhất để đánh giá độ trưởng thành xương. Ở phương pháp đầu, phim Xquang của bệnh nhân được đối chiếu với hình ảnh chuẩn theo độ tuổi trong tập bản đồ (atlas). Cần thận trọng phân biệt giữa tuổi thực và độ trưởng thành xương. Phương pháp Tanner và Whitehouse phức tạp hơn, dựa trên tốc độ phát triển của 19 xương riêng lẻ. Cả hai phương pháp đều gặp hạn chế do sự khác biệt giữa các chủng tộc. Tiến trình cốt hóa ở trẻ em châu Âu chậm hơn so với trẻ em châu Phi và Bắc Mỹ."
+          },
+          {
+            "type": "paragraph",
+            "text": "Dinh dưỡng kém làm chậm quá trình trưởng thành xương."
           },
           {
             "type": "paragraph",
@@ -15154,7 +15177,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Trước khi phân loại và xử trí ngón cái thiếu hụt, phẫu thuật viên thận trọng phải đánh giá: (1) kích thước; (2) vị trí; (3) mối liên quan với các ngón khác của bàn tay; (4) các thành phần xương; (5) tính toàn vẹn và độ vững của khớp; (6) các đơn vị cơgân nội tại và ngoại lai; (7) độ sâu và độ rộng của kẽ ngón một; (8) các dị tật phối hợp ở bàn tay và các vị trí khác, và (9) các hệ quả chức năng đối với trẻ. Ngón cái nên được coi là thiểu sản khi có sự thiếu hụt ở bất kỳ một hoặc tất cả các cấu trúc góp phần tạo nên ngón cái “bình thường”. Trước đây, mọi định nghĩa chỉ giới hạn ở hình ảnh Xquang đơn thuần; tuy nhiên, hiện nay, chúng ta hiểu rằng các thiếu hụt mô mềm cũng góp phần vào chẩn đoán tổng thể. Trong 3 tháng đầu đời, ngón cái ở tư thế khép và gấp trong lòng bàn tay và chủ yếu đóng vai trò như một vật ngậm nướu. Tuy nhiên, đến 9 tháng tuổi, tia thứ nhất này đạt được tính độc lập và độ linh hoạt khỏi lòng bàn tay, và ở 1 năm tuổi, nó đã trở thành một phần thiết yếu của bàn tay. Ở bàn tay bình thường, sức mạnh và độ linh hoạt cần thiết cho nhiều chức năng kẹp và cầm nắm khác nhau phát triển nhanh chóng, và vào thời điểm trẻ biết đi, ngón cái được sử dụng một cách sáng tạo và độc lập để thao tác với môi trường xung quanh."
+            "text": "Trước khi phân loại và xử trí ngón cái thiếu hụt, phẫu thuật viên thận trọng phải đánh giá: (1) kích thước; (2) vị trí; (3) mối liên quan với các ngón khác của bàn tay; (4) các thành phần xương; (5) tính toàn vẹn và độ vững của khớp; (6) các đơn vị cơgân nội tại và ngoại lai; (7) độ sâu và độ rộng của kẽ ngón một; (8) các dị tật phối hợp ở bàn tay và các vị trí khác, và (9) các hệ quả chức năng đối với trẻ. Ngón cái nên được coi là thiểu sản khi có sự thiếu hụt ở bất kỳ một hoặc tất cả các cấu trúc góp phần tạo nên ngón cái “bình thường”. Trước đây, mọi định nghĩa chỉ giới hạn ở hình ảnh Xquang đơn thuần; tuy nhiên, hiện nay, chúng ta hiểu rằng các thiếu hụt mô mềm cũng góp phần vào chẩn đoán tổng thể. Trong 3 tháng đầu đời, ngón cái ở tư thế khép và gấp trong lòng bàn tay và chủ yếu đóng vai trò như một vật ngậm nướu. Tuy nhiên, đến 9 tháng tuổi, tia thứ nhất này đạt được tính độc lập và độ linh hoạt khỏi lòng bàn tay, và ở 1 năm tuổi, nó đã trở thành một phần thiết yếu của bàn tay."
+          },
+          {
+            "type": "paragraph",
+            "text": "Ở bàn tay bình thường, sức mạnh và độ linh hoạt cần thiết cho nhiều chức năng kẹp và cầm nắm khác nhau phát triển nhanh chóng, và vào thời điểm trẻ biết đi, ngón cái được sử dụng một cách sáng tạo và độc lập để thao tác với môi trường xung quanh."
           },
           {
             "type": "paragraph",
@@ -16085,7 +16112,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Hội chứng Apert (acrocephalosyndactyly) đặc trưng bởi tình trạng dính khớp sọ sớm kèm dính đầu ngón phức tạp ở cả hai bàn tay và bàn chân. Các đặc điểm thường gặp ở cả hai bàn tay trong hội chứng Apert là: ngón cái ngắn–vẹo (brachyclinodactyly), dính ngón phức tạp ở ngón trỏ/ngón giữa/ngón nhẫn, dính khớp đốt ngón ngắn (symbrachyphalangism) và dính ngón đơn giản ở kẽ ngón thứ tư. Có thể nhận diện ba dạng dị tật bàn tay khác nhau: bàn tay phẳng hình “cái xẻng” (týp I), bàn tay khum co rút hình “bao tay” (týp II) và bàn tay hợp khối hình “nụ hồng” (týp III). Trình tự phẫu thuật chỉnh hình hội chứng Apert là tách ngón cái và ngón trỏ hoặc làm sâu kẽ ngón thứ nhất và tách ngón 4 và 5, tiếp theo là tách các ngón còn lại và chỉnh vẹo ngón cái. Nếu có hợp nhất xương bàn 4–5 thì có thể tách rời. Dính khớp liên đốt (symphalangism) là sự hợp nhất xương theo chiều dọc của các khớp ngón tay và/hoặc khớp ngón chân. Trong dính khớp liên đốt di truyền, chủ yếu gặp PIPJ và nhân đôi Trong hợp nhất xương bàn tay, độ cong đầu xương, sự chênh lệch chiều dài giữa hai xương bàn tay liên quan và hình dạng của xương sẽ định hướng lựa chọn điều trị. Điều trị ngoại khoa trong hợp nhất xương bàn tay nhằm mục đích chức năng và thẩm mỹ. Cần theo dõi định kỳ cho đến khi trưởng thành về mặt xương vì có thể xảy ra gập góc, chênh lệch chiều dài và xoay trục trong quá trình phát triển. Hợp nhất xương quay– trụ bẩm sinh (congenital radioulnar synostosis) ít phổ biến hơn thể sau chấn thương. Trong đa số trường hợp hợp nhất xương quay– trụ, một phần ba trên bị ảnh hưởng, với tỷ lệ bị cả hai bên là 60%. Tình trạng này thường gặp trong các rối loạn sọ mặt–bàn tay. Điều trị được khuyến cáo ở những bệnh nhân có tư thế sấp cố định trên 60° và than phiền khó khăn trong sinh hoạt hằng ngày."
+            "text": "Hội chứng Apert (acrocephalosyndactyly) đặc trưng bởi tình trạng dính khớp sọ sớm kèm dính đầu ngón phức tạp ở cả hai bàn tay và bàn chân. Các đặc điểm thường gặp ở cả hai bàn tay trong hội chứng Apert là: ngón cái ngắn–vẹo (brachyclinodactyly), dính ngón phức tạp ở ngón trỏ/ngón giữa/ngón nhẫn, dính khớp đốt ngón ngắn (symbrachyphalangism) và dính ngón đơn giản ở kẽ ngón thứ tư. Có thể nhận diện ba dạng dị tật bàn tay khác nhau: bàn tay phẳng hình “cái xẻng” (týp I), bàn tay khum co rút hình “bao tay” (týp II) và bàn tay hợp khối hình “nụ hồng” (týp III). Trình tự phẫu thuật chỉnh hình hội chứng Apert là tách ngón cái và ngón trỏ hoặc làm sâu kẽ ngón thứ nhất và tách ngón 4 và 5, tiếp theo là tách các ngón còn lại và chỉnh vẹo ngón cái. Nếu có hợp nhất xương bàn 4–5 thì có thể tách rời. Dính khớp liên đốt (symphalangism) là sự hợp nhất xương theo chiều dọc của các khớp ngón tay và/hoặc khớp ngón chân. Trong dính khớp liên đốt di truyền, chủ yếu gặp PIPJ và nhân đôi Trong hợp nhất xương bàn tay, độ cong đầu xương, sự chênh lệch chiều dài giữa hai xương bàn tay liên quan và hình dạng của xương sẽ định hướng lựa chọn điều trị."
+          },
+          {
+            "type": "paragraph",
+            "text": "Điều trị ngoại khoa trong hợp nhất xương bàn tay nhằm mục đích chức năng và thẩm mỹ. Cần theo dõi định kỳ cho đến khi trưởng thành về mặt xương vì có thể xảy ra gập góc, chênh lệch chiều dài và xoay trục trong quá trình phát triển. Hợp nhất xương quay– trụ bẩm sinh (congenital radioulnar synostosis) ít phổ biến hơn thể sau chấn thương. Trong đa số trường hợp hợp nhất xương quay– trụ, một phần ba trên bị ảnh hưởng, với tỷ lệ bị cả hai bên là 60%. Tình trạng này thường gặp trong các rối loạn sọ mặt–bàn tay. Điều trị được khuyến cáo ở những bệnh nhân có tư thế sấp cố định trên 60° và than phiền khó khăn trong sinh hoạt hằng ngày."
           },
           {
             "type": "paragraph",
@@ -17364,14 +17395,7 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "A B C D E Risser V: Khoa học cơ bản/quá trình bệnh lý được gọi là pha tăng tốc, tiếp theo là pha giảm tốc kéo dài cho đến khi trưởng thành xương. Các dấu ấn Xquang hiện dùng để đánh giá tuổi xương đều dựa trên sự xuất hiện của các trung tâm cốt hóa ở các đoạn xương cụ thể vào những thời điểm nhất định. Một số phương pháp đánh giá tuổi dựa trên phim Xquang thẳng bàn tay và cổ tay trái. Các phương pháp khác sử dụng phim Xquang khuỷu tay trái. Bộ xương trục cũng có thể dùng để xác định tuổi xương: dấu hiệu Risser39 dựa trên sự xuất hiện của mấu xương cánh chậu trái ở khung chậu. Tuy nhiên, các phim Xquang khác cũng có thể dùng để đánh giá tuổi xương. Các phương pháp đánh giá khác nhau trở nên hữu ích ở các độ tuổi khác nhau. Tập bản đồ Greulich và Pyle34 có lẽ là X. cánh Trụ M."
-          }
-        ]
-      },
-      {
-        "id": "u8_s33",
-        "code": "8.33",
-        "title": "khuỷu Hình 30",
-        "blocks": [
+          },
           {
             "type": "paragraph",
             "text": "Khuỷu Hình 30.2 Sự trưởng thành của mỏm khuỷu theo Dimeglio et al., với những thay đổi đáng kể xảy ra mỗi 6 tháng. (A) hai trung tâm cốt hóa (nữ 11 tuổi; nam 13 tuổi); (B) hình bán nguyệt (nữ 11,5 tuổi; nam 13,5 tuổi); (C) hình chữ nhật (nữ 12 tuổi; nam 14 tuổi); (D) bắt đầu hợp nhất (nữ 12,5 tuổi; nam 14,5 tuổi); và (E) hợp nhất hoàn toàn (nữ 13 tuổi; nam 15 tuổi)."
@@ -17487,8 +17511,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u8_s34",
-        "code": "8.34",
+        "id": "u8_s33",
+        "code": "8.33",
         "title": "Cần xác định mức độ lan rộng và vị trí của cầu xương, tuổi xương",
         "blocks": [
           {
@@ -17606,8 +17630,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u8_s35",
-        "code": "8.35",
+        "id": "u8_s34",
+        "code": "8.34",
         "title": "Cấp máu của sụn tiếp hợp đầu gần xương mác Trong 30 năm qua, giải",
         "blocks": [
           {
@@ -17725,8 +17749,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u8_s36",
-        "code": "8.36",
+        "id": "u8_s35",
+        "code": "8.35",
         "title": "Theo kinh nghiệm của chúng tôi, chúng tôi đã ghi nhận tình trạng",
         "blocks": [
           {
@@ -17831,7 +17855,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "• Bất thường mạch máu ở chi trên Bảng 31.3 Bất thường mạch máu và các tình trạng tăng sinh quá mức U mạch máu Khám thực thể Siêu âm Xquang Chụp mạch máu Sinh thiết Khám thực thể Siêu âm + xươngXquang Chụp mạch máu Sinh thiết MRI, chụp cộng hưởng từ; MRA, chụp mạch cộng hưởng từ; MRV, chụp tĩnh mạch cộng hưởng từ; CT, chụp cắt lớp vi tính; CM, dị dạng mao mạch; VM, dị dạng tĩnh mạch; LM, dị dạng bạch mạch; AVM, dị dạng động tĩnh mạch những nghiên cứu trên trẻ đang lớn thường vô giá trong việc cho thấy mức độ tổn thương thực sự ở chi. Cần giải thích cặn kẽ mọi biến chứng tiềm ẩn cho bệnh nhân và/hoặc cha mẹ. 2. Phẫu thuật viên nên hình dung trước trong đầu phạm vi của vùng cắt bỏ và tuân thủ đúng phạm vi đó. Việc sử dụng garô hơi (pneumatic tourniquet) và dồn máu (exsanguination) hoàn toàn là cần thiết để quan sát rõ các cấu trúc bình thường và bất thường, bất kể kích thước của dị tật. Một khi phẫu trường bị nhuốm máu, việc nhận diện các dây thần kinh, ++ sỏi tĩnh mạch xương Hỗn hợp + xương + xương gân, các cơ nội tại và những cấu trúc khác trở nên khó khăn hơn. 3. Vị trí đặt đường rạch rất quan trọng – đặc biệt ở trẻ em. Đường rạch giữa trục bên (midaxial incision) ở vị trí cao trên ngón tay được ưu tiên, vì có thể dùng lại và được giấu kín."
+            "text": "• Bất thường mạch máu ở chi trên Bảng 31.3 Bất thường mạch máu và các tình trạng tăng sinh quá mức U mạch máu Khám thực thể Siêu âm Xquang Chụp mạch máu Sinh thiết Khám thực thể Siêu âm + xươngXquang Chụp mạch máu Sinh thiết MRI, chụp cộng hưởng từ; MRA, chụp mạch cộng hưởng từ; MRV, chụp tĩnh mạch cộng hưởng từ; CT, chụp cắt lớp vi tính; CM, dị dạng mao mạch; VM, dị dạng tĩnh mạch; LM, dị dạng bạch mạch; AVM, dị dạng động tĩnh mạch những nghiên cứu trên trẻ đang lớn thường vô giá trong việc cho thấy mức độ tổn thương thực sự ở chi. Cần giải thích cặn kẽ mọi biến chứng tiềm ẩn cho bệnh nhân và/hoặc cha mẹ. 2. Phẫu thuật viên nên hình dung trước trong đầu phạm vi của vùng cắt bỏ và tuân thủ đúng phạm vi đó. Việc sử dụng garô hơi (pneumatic tourniquet) và dồn máu (exsanguination) hoàn toàn là cần thiết để quan sát rõ các cấu trúc bình thường và bất thường, bất kể kích thước của dị tật. Một khi phẫu trường bị nhuốm máu, việc nhận diện các dây thần kinh, ++ sỏi tĩnh mạch xương Hỗn hợp + xương + xương gân, các cơ nội tại và những cấu trúc khác trở nên khó khăn hơn. 3. Vị trí đặt đường rạch rất quan trọng – đặc biệt ở trẻ em."
+          },
+          {
+            "type": "paragraph",
+            "text": "Đường rạch giữa trục bên (midaxial incision) ở vị trí cao trên ngón tay được ưu tiên, vì có thể dùng lại và được giấu kín."
           },
           {
             "type": "paragraph",
@@ -17840,8 +17868,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u8_s37",
-        "code": "8.37",
+        "id": "u8_s36",
+        "code": "8.36",
         "title": "Tránh mu bàn tay hoặc mu ngón tay 6",
         "blocks": [
           {
@@ -17951,14 +17979,7 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "• Bất thường mạch máu ở chi trên Hình 31.3 U mạch máu bẩm sinh (CH) (A) Loét da lan rộng có thể xảy ra trong giai đoạn tăng sinh và thoái triển. CH cần chăm sóc vết thương tại chỗ. (B) Một NICH cho thấy giãn mao mạch thô, các nốt cứng được bao quanh bởi quầng ngoại vi. (C) Một RICH cho thấy tình trạng to lên điển hình và giãn mao mạch thô trong giai đoạn nhũ nhi. (D) Nhiều năm sau khi không điều trị."
-          }
-        ]
-      },
-      {
-        "id": "u8_s38",
-        "code": "8.38",
-        "title": "hệ bạch huyết và hệ tĩnh mạch có chung nguồn gốc, các dị dạng mạch",
-        "blocks": [
+          },
           {
             "type": "paragraph",
             "text": "Hệ bạch huyết và hệ tĩnh mạch có chung nguồn gốc, các dị dạng mạch máu bạch huyết – tĩnh mạch phối hợp (lymphaticovenous malformations LVM) thường xảy ra. LM được đặc trưng bởi kích thước của các kênh dị dạng: vi nang (microcystic), đại nang (macrocystic) hoặc phối hợp. Phần lớn các tổn thương bạch huyết được ghi nhận lúc sinh hoặc trong hai năm đầu đời. Các tổn thương đại nang lớn có thể hơi ép xẹp được và những tổn thương có kênh nhỏ hơn có mật độ dai chắc như cao su, một đặc điểm phân biệt đặc trưng. Chúng không xẹp đi khi nâng chi lên cao quá đầu. Da phủ bên trên có thể bình thường, có sắc ánh xanh hoặc chứa các mụn nước trong hay màu hồng. Tổn thương lớp bì thường nằm phủ lên một tổn thương bạch huyết lớn và vùng da này có thể dày lên, biểu hiện co kéo bề mặt da rất giống dấu hiệu da “peau d’orange” (sần vỏ cam) gặp trong phù bạch huyết (lymphedema)."
@@ -18074,8 +18095,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u8_s39",
-        "code": "8.39",
+        "id": "u8_s37",
+        "code": "8.37",
         "title": "Các dấu hiệu nổi bật là giảm fibrinogen và tăng D dimer; thời gian",
         "blocks": [
           {
@@ -18193,8 +18214,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u8_s40",
-        "code": "8.40",
+        "id": "u8_s38",
+        "code": "8.38",
         "title": "Dị dạng mạch máu Hình 31",
         "blocks": [
           {
@@ -18312,8 +18333,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u8_s41",
-        "code": "8.41",
+        "id": "u8_s39",
+        "code": "8.39",
         "title": "Ở 10% số chi này có thể xuất hiện thiểu sản",
         "blocks": [
           {
@@ -18359,7 +18380,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "C5–6 tạo thành thân trên của đám rối cánh tay, C7 tạo thành thân giữa và C8–T1 tạo thành thân dưới. Các thân này chia thành các ngành trước và ngành sau, trong đó bó ngoài và bó trong được hình thành từ ngành trước còn các ngành sau tạo thành bó sau, bó này chủ yếu chi phối các cơ duỗi ở chi trên. Ngược lại, bó ngoài và bó trong chi phối các cơ gấp ở chi. Thần kinh cơ bì (musculocutaneous nerve) xuất phát từ bó ngoài. Thần kinh giữa (median nerve) được tạo thành từ sự hợp nhất của bó ngoài và bó trong, trong khi thần kinh trụ (ulnar nerve) tách ra từ bó trong cùng với Hạch rễ lưng Nhánh nguyên phát sau Tủy sốngnhánh Màng cứng Nhánh chính trước nhánh Màng cứng Màng mềm Màng nhện Hạch rễ lưng TK sống Hình 32.1 Các rễ thần kinh trước và sau, xuất phát từ các rễ nhỏ bám vào tủy sống các dây thần kinh bì trong cánh tay và cẳng tay. Thần kinh quay (radial nerve) và thần kinh nách (axillary nerve) xuất phát từ bó sau. Có một kiểu phân bố chi phối cảm giác và vận động theo khoanh đoạn (Hình 32.2). Giải phẫu của đám rối và các thân dây thần kinh có thể thay đổi đáng kể tùy từng người. Các biến thể được thấy ở cẳng tay, nơi có thể gặp thông nối (anastomosis) “Martin Gruber” ở tới 15% trường hợp, đặc biệt giữa thần kinh gian cốt trước (anterior interosseous nerve) và thần kinh trụ."
+            "text": "C5–6 tạo thành thân trên của đám rối cánh tay, C7 tạo thành thân giữa và C8–T1 tạo thành thân dưới. Các thân này chia thành các ngành trước và ngành sau, trong đó bó ngoài và bó trong được hình thành từ ngành trước còn các ngành sau tạo thành bó sau, bó này chủ yếu chi phối các cơ duỗi ở chi trên. Ngược lại, bó ngoài và bó trong chi phối các cơ gấp ở chi. Thần kinh cơ bì (musculocutaneous nerve) xuất phát từ bó ngoài. Thần kinh giữa (median nerve) được tạo thành từ sự hợp nhất của bó ngoài và bó trong, trong khi thần kinh trụ (ulnar nerve) tách ra từ bó trong cùng với Hạch rễ lưng Nhánh nguyên phát sau Tủy sốngnhánh Màng cứng Nhánh chính trước nhánh Màng cứng Màng mềm Màng nhện Hạch rễ lưng TK sống Hình 32.1 Các rễ thần kinh trước và sau, xuất phát từ các rễ nhỏ bám vào tủy sống các dây thần kinh bì trong cánh tay và cẳng tay. Thần kinh quay (radial nerve) và thần kinh nách (axillary nerve) xuất phát từ bó sau. Có một kiểu phân bố chi phối cảm giác và vận động theo khoanh đoạn (Hình 32.2). Giải phẫu của đám rối và các thân dây thần kinh có thể thay đổi đáng kể tùy từng người."
+          },
+          {
+            "type": "paragraph",
+            "text": "Các biến thể được thấy ở cẳng tay, nơi có thể gặp thông nối (anastomosis) “Martin Gruber” ở tới 15% trường hợp, đặc biệt giữa thần kinh gian cốt trước (anterior interosseous nerve) và thần kinh trụ."
           },
           {
             "type": "paragraph",
@@ -18828,7 +18853,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Thao tác nhẹ nhàng có ý nghĩa rất quan trọng và phải tuân thủ cùng các nguyên tắc như khi xử lý mọi dây thần kinh. Trong quá trình lấy mảnh ghép, cần hết sức lưu ý giữ ẩm mảnh ghép trong gạc tẩm nước muối sinh lý. Các mảnh ghép được cắt sắc gọn đúng chiều dài Bảng 32.3 Các thần kinh thường dùng làm mảnh ghép tự thân Dây thần kinh cho Chiều dài (cm) Thiếu hụt cảm giác TK bắp chân Mặt sau cẳng chân và bờ ngoài bàn chân Thần kinh bì cẳng tay trong Mặt trong cẳng tay Thần kinh bì cẳng tay ngoài Mặt ngoài cẳng tay Nhánh cảm giác nông thần kinh quay Mu tay phía quay *Trên khuỷu. †Dưới khuỷu và cắt bỏ vài milimét bao ngoài dây thần kinh (epineurium) thừa ở hai đầu mảnh ghép. Khâu nối và cố định Mảnh ghép thần kinh nên được đảo ngược khi đặt vào để giảm nguy cơ sợi trục tái sinh đi lạc qua các nhánh đã cắt bỏ này. Tùy kích thước thân dây thần kinh, có thể khâu toàn bộ dây thần kinh hoặc từng bó sợi thần kinh (fascicles) riêng lẻ bằng chỉ nylon 9/0 hoặc 10/0, nếu có thể thì kết hợp keo fibrin (fibrin glue) hỗ trợ. Sử dụng đủ số bó sợi thần kinh để bắc cầu chỗ khuyết, tốt nhất là một dây ghép cho mỗi nhóm bó sợi bị đứt (Hình 32.16C và 32.21). Không nên khâu nối quá chặt vì dễ làm dập nát đầu mút thần kinh. Có thể xen keo fibrin để gia cố và giảm nguy cơ tách rời giữa mảnh ghép và đầu mút thần kinh. Keo fibrin cũng giúp khớp nối tức thì tốt hơn giữa mảnh ghép và đầu dây thần kinh. Số mũi khâu nên giới hạn ở một hoặc hai mũi."
+            "text": "Thao tác nhẹ nhàng có ý nghĩa rất quan trọng và phải tuân thủ cùng các nguyên tắc như khi xử lý mọi dây thần kinh. Trong quá trình lấy mảnh ghép, cần hết sức lưu ý giữ ẩm mảnh ghép trong gạc tẩm nước muối sinh lý. Các mảnh ghép được cắt sắc gọn đúng chiều dài Bảng 32.3 Các thần kinh thường dùng làm mảnh ghép tự thân Dây thần kinh cho Chiều dài (cm) Thiếu hụt cảm giác TK bắp chân Mặt sau cẳng chân và bờ ngoài bàn chân Thần kinh bì cẳng tay trong Mặt trong cẳng tay Thần kinh bì cẳng tay ngoài Mặt ngoài cẳng tay Nhánh cảm giác nông thần kinh quay Mu tay phía quay *Trên khuỷu. †Dưới khuỷu và cắt bỏ vài milimét bao ngoài dây thần kinh (epineurium) thừa ở hai đầu mảnh ghép. Khâu nối và cố định Mảnh ghép thần kinh nên được đảo ngược khi đặt vào để giảm nguy cơ sợi trục tái sinh đi lạc qua các nhánh đã cắt bỏ này. Tùy kích thước thân dây thần kinh, có thể khâu toàn bộ dây thần kinh hoặc từng bó sợi thần kinh (fascicles) riêng lẻ bằng chỉ nylon 9/0 hoặc 10/0, nếu có thể thì kết hợp keo fibrin (fibrin glue) hỗ trợ. Sử dụng đủ số bó sợi thần kinh để bắc cầu chỗ khuyết, tốt nhất là một dây ghép cho mỗi nhóm bó sợi bị đứt (Hình 32.16C và 32.21)."
+          },
+          {
+            "type": "paragraph",
+            "text": "Không nên khâu nối quá chặt vì dễ làm dập nát đầu mút thần kinh. Có thể xen keo fibrin để gia cố và giảm nguy cơ tách rời giữa mảnh ghép và đầu mút thần kinh. Keo fibrin cũng giúp khớp nối tức thì tốt hơn giữa mảnh ghép và đầu dây thần kinh. Số mũi khâu nên giới hạn ở một hoặc hai mũi."
           },
           {
             "type": "paragraph",
@@ -18922,7 +18951,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Ống silicone đã được sử dụng trong một nghiên cứu lâm sàng ngẫu nhiên tiến cứu so sánh giữa khâu nối bằng ống dẫn và khâu nối thần kinh vi phẫu trong tổn thương thần kinh giữa và thần kinh trụ (ulnar nerve). Kết quả không cho thấy sự khác biệt có ý nghĩa về kết cục giữa hai phương pháp, ngoại trừ việc giảm tình trạng không dung nạp lạnh (cold intolerance) ở nhóm dùng ống dẫn tại thời điểm theo dõi 5 năm. Các tác giả kết luận rằng khâu nối bằng ống dẫn có thể được ưu tiên hơn trong tương lai khi sẵn có Nhánh cảm giác nông của thần kinh quay Hình 32.30 Nhánh cảm giác nông của thần kinh quay các vật liệu tự tiêu sinh học phù hợp. Tuy nhiên, việc sử dụng ống silicone không phải là một lựa chọn thay thế khi có khuyết đoạn thần kinh (nerve defect). Ống dẫn tự tiêu sinh học Sự quan tâm ngày càng hướng về việc sử dụng các vật liệu tự tiêu sinh học (biodegradable materials) làm ống dẫn. Lý tưởng nhất, vật liệu chế tạo ống phải có tính tương thích sinh học cao và cho phép phân hủy thành các sản phẩm cuối không độc hại. Chúng cần ổn định về mặt cơ học, nhưng vẫn mềm dẻo và xốp để đảm bảo cung cấp dưỡng chất và tạo ra vi môi trường (microenvironment) cho phép hình thành mô chức năng. Các vật liệu gốc polymer, như collagen, polymer polyglycolic acid, polymer polylactidecaprolactone và các vật liệu sẵn có khác, mang lại mức độ linh hoạt cao về tính chất hóa học và vật lý, đồng thời có sẵn trên thị trường."
+            "text": "Ống silicone đã được sử dụng trong một nghiên cứu lâm sàng ngẫu nhiên tiến cứu so sánh giữa khâu nối bằng ống dẫn và khâu nối thần kinh vi phẫu trong tổn thương thần kinh giữa và thần kinh trụ (ulnar nerve). Kết quả không cho thấy sự khác biệt có ý nghĩa về kết cục giữa hai phương pháp, ngoại trừ việc giảm tình trạng không dung nạp lạnh (cold intolerance) ở nhóm dùng ống dẫn tại thời điểm theo dõi 5 năm. Các tác giả kết luận rằng khâu nối bằng ống dẫn có thể được ưu tiên hơn trong tương lai khi sẵn có Nhánh cảm giác nông của thần kinh quay Hình 32.30 Nhánh cảm giác nông của thần kinh quay các vật liệu tự tiêu sinh học phù hợp. Tuy nhiên, việc sử dụng ống silicone không phải là một lựa chọn thay thế khi có khuyết đoạn thần kinh (nerve defect). Ống dẫn tự tiêu sinh học Sự quan tâm ngày càng hướng về việc sử dụng các vật liệu tự tiêu sinh học (biodegradable materials) làm ống dẫn. Lý tưởng nhất, vật liệu chế tạo ống phải có tính tương thích sinh học cao và cho phép phân hủy thành các sản phẩm cuối không độc hại. Chúng cần ổn định về mặt cơ học, nhưng vẫn mềm dẻo và xốp để đảm bảo cung cấp dưỡng chất và tạo ra vi môi trường (microenvironment) cho phép hình thành mô chức năng."
+          },
+          {
+            "type": "paragraph",
+            "text": "Các vật liệu gốc polymer, như collagen, polymer polyglycolic acid, polymer polylactidecaprolactone và các vật liệu sẵn có khác, mang lại mức độ linh hoạt cao về tính chất hóa học và vật lý, đồng thời có sẵn trên thị trường."
           },
           {
             "type": "paragraph",
@@ -19002,7 +19035,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "M0 M1 M2 M3 M4 M5 S0 S1 S1+ S2 S2+ S3 S3+ S4 Bảng 32.4 Thang điểm Highet từ năm 1954, do Hội đồng Nghiên cứu Y khoa Anh (MRC) áp dụng Độ vận động Mức độ phục hồi Không hồi phục Co cơ cảm nhận được ở các cơ gần Co cơ cảm nhận được ở các cơ gần và cơ xa Co cơ chống được trọng lực Co cơ chống được lực cản Phục hồi hoàn toàn tất cả các cơ Độ cảm giác Mức độ phục hồi Không hồi phục Phục hồi cảm giác sâu ở da Phục hồi cảm giác đau nông và cảm giác da Phục hồi cảm giác đau nông và một phần xúc giác Phục hồi S2 kèm tăng nhạy cảm Phục hồi cảm giác đau và xúc giác không kèm tăng nhạy cảm Phục hồi S3 kèm định vị và một phần phân biệt hai điểm Phục hồi hoàn toàn với phân biệt hai điểm bình thường Nhiều phiên bản sửa đổi của thang điểm Hội đồng Nghiên cứu Y khoa Anh (BMRC) về phục hồi thần kinh đã được mô tả, trong đó bản sửa đổi của Dellon et al có lẽ được sử dụng nhiều nhất. Chức năng cảm giác được đánh giá dựa trên cách người bệnh mô tả các mức độ phục hồi (Bảng 32.1). Các nhà phê bình cho rằng thang điểm BMRC dựa trên những nhận định chủ quan mà không có nỗ lực chuẩn hóa các phương pháp đánh giá xác định, điều này gây khó khăn cho việc so sánh các nhóm bệnh nhân khác nhau cũng như kết quả từ các người quan sát khác nhau."
+            "text": "M0 M1 M2 M3 M4 M5 S0 S1 S1+ S2 S2+ S3 S3+ S4 Bảng 32.4 Thang điểm Highet từ năm 1954, do Hội đồng Nghiên cứu Y khoa Anh (MRC) áp dụng Độ vận động Mức độ phục hồi Không hồi phục Co cơ cảm nhận được ở các cơ gần Co cơ cảm nhận được ở các cơ gần và cơ xa Co cơ chống được trọng lực Co cơ chống được lực cản Phục hồi hoàn toàn tất cả các cơ Độ cảm giác Mức độ phục hồi Không hồi phục Phục hồi cảm giác sâu ở da Phục hồi cảm giác đau nông và cảm giác da Phục hồi cảm giác đau nông và một phần xúc giác Phục hồi S2 kèm tăng nhạy cảm Phục hồi cảm giác đau và xúc giác không kèm tăng nhạy cảm Phục hồi S3 kèm định vị và một phần phân biệt hai điểm Phục hồi hoàn toàn với phân biệt hai điểm bình thường Nhiều phiên bản sửa đổi của thang điểm Hội đồng Nghiên cứu Y khoa Anh (BMRC) về phục hồi thần kinh đã được mô tả, trong đó bản sửa đổi của Dellon et al có lẽ được sử dụng nhiều nhất. Chức năng cảm giác được đánh giá dựa trên cách người bệnh mô tả các mức độ phục hồi (Bảng 32.1)."
+          },
+          {
+            "type": "paragraph",
+            "text": "Các nhà phê bình cho rằng thang điểm BMRC dựa trên những nhận định chủ quan mà không có nỗ lực chuẩn hóa các phương pháp đánh giá xác định, điều này gây khó khăn cho việc so sánh các nhóm bệnh nhân khác nhau cũng như kết quả từ các người quan sát khác nhau."
           },
           {
             "type": "paragraph",
@@ -19065,7 +19102,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Khác Tê bì, yếu cơ và đau bất thường có hoặc không kèm đổi màu da sau khi tiếp xúc với kích thích đau từ nhẹ đến nặng có thể gây nhiều vấn đề sau tổn thương thần kinh ngoại biên. Thực tế, không dung nạp lạnh được nhiều tác giả coi là triệu chứng gây tàn tật nhất sau khâu nối dây thần kinh hoặc các chấn thương khác ở chi trên.,139– 141 Cơ chế đằng sau tình trạng tăng nhạy cảm với lạnh vẫn chưa được biết rõ, nhưng sự hiện diện của nó có mối tương quan nghịch với sự phục hồi cảm giác. Ngoài ra, các yếu tố dự báo liên quan đến không dung nạp lạnh là tổn thương phối hợp các mạch máu lớn, chấn thương đụng dập, đau sớm sau phẫu thuật, và mức vị trí tổn thương thần kinh. Trong một nghiên cứu của Ruijs et al trên 107 bệnh nhân bị tổn thương thần kinh giữa hoặc thần kinh trụ, hoặc phối hợp cả hai, tê bì được báo cáo là triệu chứng thường gặp nhất (80%). Các triệu chứng khác gồm cứng khớp (77%), yếu cơ (72%), đau (63%), thay đổi màu da (50%) và sưng nề (33%). Phần lớn bệnh nhân (59%) được đánh giá là có tình trạng không dung nạp lạnh bất thường. Trong nhóm này, tỷ lệ lớn hơn (70%) bị tổn thương phối hợp thần kinh trụ và thần kinh giữa, trong khi tổn thương dây thần kinh đơn độc ít phổ biến hơn (thần kinh giữa 57% và thần kinh trụ 56%). Mặc dù không có sự khác biệt về phục hồi cảm giác giữa nữ và nam, không dung nạp lạnh phổ biến hơn ở nữ giới so với nam giới."
+            "text": "Khác Tê bì, yếu cơ và đau bất thường có hoặc không kèm đổi màu da sau khi tiếp xúc với kích thích đau từ nhẹ đến nặng có thể gây nhiều vấn đề sau tổn thương thần kinh ngoại biên. Thực tế, không dung nạp lạnh được nhiều tác giả coi là triệu chứng gây tàn tật nhất sau khâu nối dây thần kinh hoặc các chấn thương khác ở chi trên.,139– 141 Cơ chế đằng sau tình trạng tăng nhạy cảm với lạnh vẫn chưa được biết rõ, nhưng sự hiện diện của nó có mối tương quan nghịch với sự phục hồi cảm giác. Ngoài ra, các yếu tố dự báo liên quan đến không dung nạp lạnh là tổn thương phối hợp các mạch máu lớn, chấn thương đụng dập, đau sớm sau phẫu thuật, và mức vị trí tổn thương thần kinh. Trong một nghiên cứu của Ruijs et al trên 107 bệnh nhân bị tổn thương thần kinh giữa hoặc thần kinh trụ, hoặc phối hợp cả hai, tê bì được báo cáo là triệu chứng thường gặp nhất (80%). Các triệu chứng khác gồm cứng khớp (77%), yếu cơ (72%), đau (63%), thay đổi màu da (50%) và sưng nề (33%). Phần lớn bệnh nhân (59%) được đánh giá là có tình trạng không dung nạp lạnh bất thường."
+          },
+          {
+            "type": "paragraph",
+            "text": "Trong nhóm này, tỷ lệ lớn hơn (70%) bị tổn thương phối hợp thần kinh trụ và thần kinh giữa, trong khi tổn thương dây thần kinh đơn độc ít phổ biến hơn (thần kinh giữa 57% và thần kinh trụ 56%). Mặc dù không có sự khác biệt về phục hồi cảm giác giữa nữ và nam, không dung nạp lạnh phổ biến hơn ở nữ giới so với nam giới."
           },
           {
             "type": "paragraph",
@@ -19152,7 +19193,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Các báo cáo về chuyển thần kinh tậnbên (endtoside transfer) đã xuất hiện từ cuối những năm 1800 và hồi sinh trở lại vào thập niên 1990.10 Tuy nhiên, vẫn có tranh cãi về mức độ thành công của kỹ thuật chuyển này, và sự phục hồi cảm giác thường ấn tượng hơn phục hồi vận động. Hiện tượng mọc chồi sợi trục trong nối tậnbên (endtoside coaptation), qua đó loại bỏ nhu cầu về mỏm cụt thần kinh đầu gần, giúp chuyển thần kinh trở thành một lựa chọn cho các tổn thương thần kinh đầu gần và đã được chứng minh rõ trong y văn. Trong khi các dây thần kinh cảm giác có thể tự mọc chồi (mọc chồi bên [collateral sprouting]), thì cần phải có tổn thương đứt sợi trục (axonotmetic injury) ở dây thần kinh cho để xảy ra tái tạo nơron vận động (mọc chồi tái tạo [regenerative sprouting]) qua vị trí khâu nối tậnbên (Hình 33.2). Cần mở bao ngoài dây thần kinh (epineurotomy) ở dây thần kinh cho, và việc cắt một phần sợi trục (partial axotomy) sẽ tạo ra sự mọc chồi tái tạo đáng kể hơn vào dây thần kinh nhận, dù có nguy cơ làm suy giảm đo lường được chức năng của dây thần kinh cho. Chuyển thần kinh tậnbên đảo ngược (reverse endtoside nerve transfer) bao gồm việc cắt ngang hoàn toàn dây thần kinh cho, sau đó nối vào mặt bên của dây thần kinh nhận còn nguyên vẹn."
+            "text": "Các báo cáo về chuyển thần kinh tậnbên (endtoside transfer) đã xuất hiện từ cuối những năm 1800 và hồi sinh trở lại vào thập niên 1990.10 Tuy nhiên, vẫn có tranh cãi về mức độ thành công của kỹ thuật chuyển này, và sự phục hồi cảm giác thường ấn tượng hơn phục hồi vận động. Hiện tượng mọc chồi sợi trục trong nối tậnbên (endtoside coaptation), qua đó loại bỏ nhu cầu về mỏm cụt thần kinh đầu gần, giúp chuyển thần kinh trở thành một lựa chọn cho các tổn thương thần kinh đầu gần và đã được chứng minh rõ trong y văn. Trong khi các dây thần kinh cảm giác có thể tự mọc chồi (mọc chồi bên [collateral sprouting]), thì cần phải có tổn thương đứt sợi trục (axonotmetic injury) ở dây thần kinh cho để xảy ra tái tạo nơron vận động (mọc chồi tái tạo [regenerative sprouting]) qua vị trí khâu nối tậnbên (Hình 33.2). Cần mở bao ngoài dây thần kinh (epineurotomy) ở dây thần kinh cho, và việc cắt một phần sợi trục (partial axotomy) sẽ tạo ra sự mọc chồi tái tạo đáng kể hơn vào dây thần kinh nhận, dù có nguy cơ làm suy giảm đo lường được chức năng của dây thần kinh cho."
+          },
+          {
+            "type": "paragraph",
+            "text": "Chuyển thần kinh tậnbên đảo ngược (reverse endtoside nerve transfer) bao gồm việc cắt ngang hoàn toàn dây thần kinh cho, sau đó nối vào mặt bên của dây thần kinh nhận còn nguyên vẹn."
           },
           {
             "type": "paragraph",
@@ -19685,14 +19730,7 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "A B • Chuyển thần kinh TK giữa TK trụ Nhánh gan tay thần kinh giữa Nhánh bì mu tay thần kinh trụ Bó sợi kẽ ngón 3Nhánh vận động mô cái của TK giữa Nhánh gan tay của thần kinh trụ Nhánh nông (cảm giác) của thần kinh trụ Nhánh sâu (vận động) TK trụ Kẽ ngón 1 Hình 33.22 Chuyển thần kinh cảm giác để phục hồi khiếm khuyết thần kinh trụ. Sơ đồ bộ ba chuyển thần kinh dùng để phục hồi cảm giác thần kinh trụ. (A) Thần kinh giữa còn chức năng màu vàng và thần kinh trụ mất chức năng màu đỏ. (B) Bộ ba chuyển thần kinh để phục hồi cảm giác. (Khung phóng đại) Hình phóng đại các chuyển thần kinh minh họa bó sợi kẽ ngón 3 (cho) nối tậntận với nhánh cảm giác thần kinh trụ (nhận), đầu xa nhánh bì mu tay của thần kinh trụ (nhận) nối tậnbên vào phía cảm giác của thần kinh giữa còn nguyên vẹn (cho), và đầu xa nhánh kẽ ngón 3 nối tậnbên vào nhánh cảm giác thần kinh giữa để phục hồi mất cảm giác nơi cho."
-          }
-        ]
-      },
-      {
-        "id": "u9_s11",
-        "code": "9.11",
-        "title": "các chuyển thần kinh này đều được thực hiện qua đường rạch cong ở",
-        "blocks": [
+          },
           {
             "type": "paragraph",
             "text": "Các chuyển thần kinh này đều được thực hiện qua đường rạch cong ở mặt gan đầu xa cẳng tay và đi kèm giải phóng ống cổ tay (carpal tunnel release) mổ mở. Chuyển nhánh TK giữa sang TK trụ (cảm giác) Các khiếm khuyết cảm giác liên quan đến tổn thương thần kinh trụ (ulnar nerve) bao gồm tê bì phía trụ của bàn tay, gồm ngón út và nửa trụ của ngón nhẫn. Ngoài ra, nếu chỗ tách của DCU nằm ở phía xa so với mức tổn thương, sẽ có tê bì ở phía trụ đầu xa cẳng tay và cổ tay. Có thể dùng chuyển thần kinh kẽ ngón 3 (giữa) sang nhánh ngón út thần kinh trụ để phục hồi cảm giác bờ trụ bàn tay. Ngoài ra, có thể phục hồi cảm giác thần kinh trụ bằng bộ ba chuyển thần kinh từ thần kinh giữa (median nerve) (Hình 33.22). Bó sợi kẽ ngón 3 của thần kinh giữa được bóc tách và chuyển tậntận vào thành phần cảm giác chính của thần kinh trụ."
@@ -19707,7 +19745,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "A B Chăm sóc hậu phẫu TK giữa TK trụ Nhánh gan tay thần kinh giữa Nhánh bì mu tay thần kinh trụ Nhánh vận động mô cái thần kinh giữa Nhánh gan tay của thần kinh trụ Nhánh nông (cảm giác) của thần kinh trụ Nhánh sâu (vận động) TK trụ Kẽ ngón 1 Hình 33.24 Chuyển thần kinh cảm giác để phục hồi khiếm khuyết C5/C6. Sơ đồ chuyển thần kinh cảm giác nhằm phục hồi cảm giác kẽ ngón 1 sau tổn thương rễ C5/C6 của đám rối cánh tay. (A) Các thần kinh mất chức năng được thể hiện bằng màu đỏ và các thần kinh còn chức năng có màu vàng. (B) Thần kinh trụ và thần kinh giữa được dùng để phục hồi cảm giác kẽ ngón 1 và bờ quay ngón cái. (Hình phóng đại) Hình ảnh phóng đại kỹ thuật chuyển thần kinh minh họa nối tậntận thần kinh kẽ ngón 3 (cho) vào thần kinh kẽ ngón 1 (nhận). Đầu xa thần kinh kẽ ngón 3 sau đó được nối tậnbên với phần cảm giác của thần kinh trụ để phục hồi cảm giác cho kẽ ngón 3 bên cho có thể được sử dụng để tái tạo khiếm khuyết này (Hình 33.24). Thần kinh kẽ ngón 3 được phẫu tích tách khỏi thần kinh giữa (median nerve), cắt ngang và nối tậntận (endtoend) vào mặt quay của thần kinh giữa để phục hồi cảm giác ngón cái và kẽ ngón 1. Đầu xa của nhánh kẽ ngón 3 đã cắt được nối tậnbên (endtoside) vào thần kinh trụ (ulnar nerve) nhằm phục hồi cảm giác bảo vệ tại vùng cho. Kỹ thuật này chuyển hiệu quả cảm giác nguyên vẹn xuất phát từ rễ C7 và C8 sang mức C5 và C6 ở vị trí sát cơ quan đích."
+            "text": "A B Chăm sóc hậu phẫu TK giữa TK trụ Nhánh gan tay thần kinh giữa Nhánh bì mu tay thần kinh trụ Nhánh vận động mô cái thần kinh giữa Nhánh gan tay của thần kinh trụ Nhánh nông (cảm giác) của thần kinh trụ Nhánh sâu (vận động) TK trụ Kẽ ngón 1 Hình 33.24 Chuyển thần kinh cảm giác để phục hồi khiếm khuyết C5/C6. Sơ đồ chuyển thần kinh cảm giác nhằm phục hồi cảm giác kẽ ngón 1 sau tổn thương rễ C5/C6 của đám rối cánh tay. (A) Các thần kinh mất chức năng được thể hiện bằng màu đỏ và các thần kinh còn chức năng có màu vàng. (B) Thần kinh trụ và thần kinh giữa được dùng để phục hồi cảm giác kẽ ngón 1 và bờ quay ngón cái. (Hình phóng đại) Hình ảnh phóng đại kỹ thuật chuyển thần kinh minh họa nối tậntận thần kinh kẽ ngón 3 (cho) vào thần kinh kẽ ngón 1 (nhận). Đầu xa thần kinh kẽ ngón 3 sau đó được nối tậnbên với phần cảm giác của thần kinh trụ để phục hồi cảm giác cho kẽ ngón 3 bên cho có thể được sử dụng để tái tạo khiếm khuyết này (Hình 33.24). Thần kinh kẽ ngón 3 được phẫu tích tách khỏi thần kinh giữa (median nerve), cắt ngang và nối tậntận (endtoend) vào mặt quay của thần kinh giữa để phục hồi cảm giác ngón cái và kẽ ngón 1."
+          },
+          {
+            "type": "paragraph",
+            "text": "Đầu xa của nhánh kẽ ngón 3 đã cắt được nối tậnbên (endtoside) vào thần kinh trụ (ulnar nerve) nhằm phục hồi cảm giác bảo vệ tại vùng cho. Kỹ thuật này chuyển hiệu quả cảm giác nguyên vẹn xuất phát từ rễ C7 và C8 sang mức C5 và C6 ở vị trí sát cơ quan đích."
           },
           {
             "type": "paragraph",
@@ -19767,7 +19809,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Chức năng vai được cải thiện tốt nhất nhờ tái phân bố thần kinh cho cả thần kinh trên vai (suprascapular nerve) và thần kinh nách, điều này được khẳng định trong một phân tích gộp lớn gồm 1088 ca chuyển thần kinh. Trong một nghiên cứu gần đây của Garg et al., việc sử dụng chuyển thần kinh kép (dual nerve transfer) để phục hồi chức năng vai và khuỷu ở tổn thương mức C5/C6 cho kết quả vượt trội so với ghép thần kinh truyền thống. Trong một loạt ca lâm sàng gồm 7 bệnh nhân được chuyển thần kinh từ cơ tam đầu sang thần kinh nách, tất cả bệnh nhân đều phục hồi chức năng cơ delta đạt MRC độ 4/5, 6/7 bệnh nhân phục hồi xoay ngoài vai đạt MRC độ 4/5, và bệnh nhân còn lại đạt MRC độ 3/5.34 Kỹ thuật chuyển thần kinh bó kép đã được đánh giá qua theo dõi lâu dài (longterm followup) trong nhiều nghiên cứu, và tất cả bệnh nhân đều được ghi nhận đạt chức năng tối thiểu MRC độ 4/5 mà không có khiếm khuyết đáng kể tại vùng cho. Tái phân bố thần kinh được ghi nhận ở thời điểm trung bình 5.5 tháng sau mổ. Trong kỹ thuật chuyển thần kinh ngực trong sang thần kinh cơ bì (musculocutaneous nerve) có ghép cầu nối thần kinh bì cẳng tay ngoài, 3 trong 4 bệnh nhân đạt gập khuỷu MRC độ 4/5 và bệnh nhân còn lại đạt MRC độ 3/5."
+            "text": "Chức năng vai được cải thiện tốt nhất nhờ tái phân bố thần kinh cho cả thần kinh trên vai (suprascapular nerve) và thần kinh nách, điều này được khẳng định trong một phân tích gộp lớn gồm 1088 ca chuyển thần kinh. Trong một nghiên cứu gần đây của Garg et al., việc sử dụng chuyển thần kinh kép (dual nerve transfer) để phục hồi chức năng vai và khuỷu ở tổn thương mức C5/C6 cho kết quả vượt trội so với ghép thần kinh truyền thống. Trong một loạt ca lâm sàng gồm 7 bệnh nhân được chuyển thần kinh từ cơ tam đầu sang thần kinh nách, tất cả bệnh nhân đều phục hồi chức năng cơ delta đạt MRC độ 4/5, 6/7 bệnh nhân phục hồi xoay ngoài vai đạt MRC độ 4/5, và bệnh nhân còn lại đạt MRC độ 3/5.34 Kỹ thuật chuyển thần kinh bó kép đã được đánh giá qua theo dõi lâu dài (longterm followup) trong nhiều nghiên cứu, và tất cả bệnh nhân đều được ghi nhận đạt chức năng tối thiểu MRC độ 4/5 mà không có khiếm khuyết đáng kể tại vùng cho. Tái phân bố thần kinh được ghi nhận ở thời điểm trung bình 5.5 tháng sau mổ."
+          },
+          {
+            "type": "paragraph",
+            "text": "Trong kỹ thuật chuyển thần kinh ngực trong sang thần kinh cơ bì (musculocutaneous nerve) có ghép cầu nối thần kinh bì cẳng tay ngoài, 3 trong 4 bệnh nhân đạt gập khuỷu MRC độ 4/5 và bệnh nhân còn lại đạt MRC độ 3/5."
           },
           {
             "type": "paragraph",
@@ -20054,14 +20100,7 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "Liệt thần kinh giữa đoạn thấp qua lòng bàn tay và đan vào gân cơ dạng ngón cái ngắn (APB) dưới độ căng tối đa với cổ tay ở tư thế trung tính và ngón cái dạng gan tay tối đa. Sau đó, độ căng của chuyển gân được kiểm tra bằng hiệu ứng tenodesis của cổ tay. Gấp cổ tay phải cho phép ngón cái khép thụ động. Nếu duỗi cổ tay gây gấp hoặc duỗi quá mức ngón cái tại khớp bàn ngón tay (metacarpophalangeal), điều này cho thấy gân chuyển đã được đính quá xa về phía gan tay hoặc quá xa về phía mu tay và cần được điều chỉnh tương ứng. Ngón cái được bất động ở tư thế dạng hoàn toàn với cổ tay hơi gấp gan tay trong 4 tuần, sau thời gian đó bắt đầu các động tác dạng và đối chiếu chủ động cùng với nẹp bảo vệ thêm 3–4 tuần. Nhược điểm tiềm tàng duy nhất của kỹ thuật chuyển gân này là gân cơ duỗi riêng ngón trỏ (EIP) chỉ vừa đủ dài để vươn tới gân APB. Kết quả sau mổ rất dễ dự đoán (Hình 34.13)."
-          }
-        ]
-      },
-      {
-        "id": "u10_s3",
-        "code": "10.3",
-        "title": "phương pháp Bunnell chuyển gân gấp Chuyển gân gấp nông Điều trị/kỹ",
-        "blocks": [
+          },
           {
             "type": "paragraph",
             "text": "Phương pháp Bunnell chuyển gân gấp Chuyển gân gấp nông Điều trị/kỹ thuật phẫu thuật Trong kỹ thuật chuyển gân gấp các ngón nông (FDS) được Bunnell mô tả ban đầu, gân gấp nông ngón nhẫn được bộc lộ qua một đường rạch ngang nhỏ ngay đoạn xa của nếp gấp gan tay xa (Hình 34.14)."
@@ -20180,14 +20219,7 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "Do các cơ gian cốt là những cơ gấp chính của khớp MCP, động tác duỗi các đốt gần tại khớp MCP do các gân duỗi ngoại lai thực hiện không còn lực đối kháng và tình trạng duỗi quá mức khớp MCP xảy ra đến mức độ mà bản gan tay (volar plate) cho phép. Vì các gân duỗi ngoại lai tập trung lực duỗi vào khớp MCP và các cơ gian cốt không thể chủ động duỗi tại khớp PIP và DIP, sức căng gia tăng trong các gân gấp khi khớp MCP bắt đầu duỗi quá mức sẽ không bị đối kháng tại khớp PIP và DIP. Do đó, tình trạng này dẫn đến bàn tay vuốt điển hình với biểu hiện duỗi quá mức tại khớp MCP và gấp đối ứng tại khớp PIP và DIP (dấu hiệu Duchenne) (Hình 34.23). Sự mất cân bằng giữa các gân duỗi ngoại lai và gân gấp dẫn đến gấp ngón tay không đồng bộ và lực nắm yếu."
-          }
-        ]
-      },
-      {
-        "id": "u10_s4",
-        "code": "10.4",
-        "title": "khớp PIP có thể được duỗi bởi các gân duỗi ngoại lai với điều kiện",
-        "blocks": [
+          },
           {
             "type": "paragraph",
             "text": "Hình 34.23 Tư thế điển hình của bàn tay “vuốt” trụ đặc trưng bởi tình trạng duỗi quá mức khớp MCP và gấp đối ứng các khớp PIP và DIP."
@@ -20230,7 +20262,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Omer55 mô tả kỹ thuật tạo vạt cuống đầu xa từ bản gan tay bằng cách rạch hai đường song song ở mặt trong và mặt ngoài của bản gan tay rồi cắt bỏ các tam giác Burow ở đầu xa để kéo bản gan tay về phía gần. Bản gan tay được neo vào cổ xương đốt bàn tay bằng chỉ thép xuyên qua lỗ khoan hoặc dùng neo xương (Hình 34.25). Tình trạng tái phát biến dạng ngón tay vuốt đã được ghi nhận trong các nghiên cứu theo dõi dài hạn. Parkes58 đã mô tả một hiệu ứng gân (tenodesis) hiệu quả vừa để ngăn duỗi quá mức tại các khớp MCP vừa tạo ra duỗi tại R.rọc A2 Dây chằng gian đốt bàn tay ngang sâu Giải phóng A1 Bản gan tay MCP Hình 34.25 Kỹ thuật tạo hình bao khớp Zancolli cải tiến theo Omer: (A) Giải phóng ròng rọc A1. (B) Tạo vạt cuống đầu xa trên bản gan tay. (C) Vạt cuống đầu xa của bản gan tay được đẩy về phía gần và cố định vào cổ xương đốt bàn tay các khớp liên đốt bằng cách sử dụng các mảnh ghép gân khâu vào dây chằng ngang cổ tay và luồn về phía gan tay so với các dây chằng gian đốt bàn tay ngang sâu (dây chằng gian bản gan tay) để bám vào dải bên phía quay của từng ngón tay. Omer55 đã cải tiến hiệu ứng gân Parkes bằng cách gắn một mảnh ghép gân vào dải bên phía trụ của ngón nhẫn, vòng qua dây chằng gian đốt bàn tay ngang sâu và khâu vào dải bên phía quay của ngón út, cùng với mảnh ghép gân thứ hai đi từ dải bên phía trụ ngón trỏ vòng qua dây chằng gian đốt bàn tay ngang sâu tới dải bên phía quay ngón giữa."
+            "text": "Omer55 mô tả kỹ thuật tạo vạt cuống đầu xa từ bản gan tay bằng cách rạch hai đường song song ở mặt trong và mặt ngoài của bản gan tay rồi cắt bỏ các tam giác Burow ở đầu xa để kéo bản gan tay về phía gần. Bản gan tay được neo vào cổ xương đốt bàn tay bằng chỉ thép xuyên qua lỗ khoan hoặc dùng neo xương (Hình 34.25). Tình trạng tái phát biến dạng ngón tay vuốt đã được ghi nhận trong các nghiên cứu theo dõi dài hạn. Parkes58 đã mô tả một hiệu ứng gân (tenodesis) hiệu quả vừa để ngăn duỗi quá mức tại các khớp MCP vừa tạo ra duỗi tại R.rọc A2 Dây chằng gian đốt bàn tay ngang sâu Giải phóng A1 Bản gan tay MCP Hình 34.25 Kỹ thuật tạo hình bao khớp Zancolli cải tiến theo Omer: (A) Giải phóng ròng rọc A1. (B) Tạo vạt cuống đầu xa trên bản gan tay. (C) Vạt cuống đầu xa của bản gan tay được đẩy về phía gần và cố định vào cổ xương đốt bàn tay các khớp liên đốt bằng cách sử dụng các mảnh ghép gân khâu vào dây chằng ngang cổ tay và luồn về phía gan tay so với các dây chằng gian đốt bàn tay ngang sâu (dây chằng gian bản gan tay) để bám vào dải bên phía quay của từng ngón tay."
+          },
+          {
+            "type": "paragraph",
+            "text": "Omer55 đã cải tiến hiệu ứng gân Parkes bằng cách gắn một mảnh ghép gân vào dải bên phía trụ của ngón nhẫn, vòng qua dây chằng gian đốt bàn tay ngang sâu và khâu vào dải bên phía quay của ngón út, cùng với mảnh ghép gân thứ hai đi từ dải bên phía trụ ngón trỏ vòng qua dây chằng gian đốt bàn tay ngang sâu tới dải bên phía quay ngón giữa."
           },
           {
             "type": "paragraph",
@@ -20265,7 +20301,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Liệt thần kinh trụ thấp tách dọc gân thành hai dải, luồn từng dải gân gấp nông xuống các ống cơ giun (lumbrical canals) và đính vào các dải bên quay (radial lateral bands) của các ngón tay (Hình 34.28). Nếu nghiệm pháp Bouvier xác nhận các gân duỗi ngoại lai có thể duỗi hoàn toàn ở khớp liên đốt gần (PIP) và khớp liên đốt xa (DIP) Bám vào dải bên quay (ngón nhẫn) Gân gấp các ngón nông ngón giữa tách 2 dải Bám vào ròng rọc A2 (ngón út) Hình 34.28 (A,B) Chuyển gân gấp các ngón nông (FDS) ngón giữa vào dải bên quay ngón nhẫn hoặc ròng rọc A2 ngón út khi các khớp bànđốt (MCP) gấp, có thể cân nhắc các vị trí bám tận thay thế của kỹ thuật chuyển gân Stiles–Bunnell cải biên vào các ròng rọc hoặc đốt gần nhằm phòng ngừa nguy cơ phát sinh biến dạng quá duỗi thứ phát tại khớp PIP. Zancolli ban đầu mô tả việc cắt các gân gấp các ngón nông (FDS) ngón nhẫn và ngón út ở phía xa ròng rọc A1 giữa ròng rọc A1 và A2 qua đường rạch nếp gấp gan tay xa. Mỗi gân được rút khỏi bao gân gấp giữa ròng rọc A1 và A2, vòng quanh ròng rọc A1 và khâu ngược lại vào chính nó. Kỹ thuật này được gọi là thủ thuật “Lasso” (Hình 34.27C, 34.28A). Ở bệnh nhân liệt thần kinh trụ cao, không thể sử dụng gân gấp nông ngón nhẫn và ngón út, do đó gân gấp nông ngón giữa được tách thành hai dải và mỗi dải được luồn dưới ròng rọc A1 của ngón nhẫn và ngón út rồi khâu vào chính nó (Hình 34.28)."
+            "text": "Liệt thần kinh trụ thấp tách dọc gân thành hai dải, luồn từng dải gân gấp nông xuống các ống cơ giun (lumbrical canals) và đính vào các dải bên quay (radial lateral bands) của các ngón tay (Hình 34.28). Nếu nghiệm pháp Bouvier xác nhận các gân duỗi ngoại lai có thể duỗi hoàn toàn ở khớp liên đốt gần (PIP) và khớp liên đốt xa (DIP) Bám vào dải bên quay (ngón nhẫn) Gân gấp các ngón nông ngón giữa tách 2 dải Bám vào ròng rọc A2 (ngón út) Hình 34.28 (A,B) Chuyển gân gấp các ngón nông (FDS) ngón giữa vào dải bên quay ngón nhẫn hoặc ròng rọc A2 ngón út khi các khớp bànđốt (MCP) gấp, có thể cân nhắc các vị trí bám tận thay thế của kỹ thuật chuyển gân Stiles–Bunnell cải biên vào các ròng rọc hoặc đốt gần nhằm phòng ngừa nguy cơ phát sinh biến dạng quá duỗi thứ phát tại khớp PIP. Zancolli ban đầu mô tả việc cắt các gân gấp các ngón nông (FDS) ngón nhẫn và ngón út ở phía xa ròng rọc A1 giữa ròng rọc A1 và A2 qua đường rạch nếp gấp gan tay xa. Mỗi gân được rút khỏi bao gân gấp giữa ròng rọc A1 và A2, vòng quanh ròng rọc A1 và khâu ngược lại vào chính nó. Kỹ thuật này được gọi là thủ thuật “Lasso” (Hình 34.27C, 34.28A)."
+          },
+          {
+            "type": "paragraph",
+            "text": "Ở bệnh nhân liệt thần kinh trụ cao, không thể sử dụng gân gấp nông ngón nhẫn và ngón út, do đó gân gấp nông ngón giữa được tách thành hai dải và mỗi dải được luồn dưới ròng rọc A1 của ngón nhẫn và ngón út rồi khâu vào chính nó (Hình 34.28)."
           },
           {
             "type": "paragraph",
@@ -20298,14 +20338,7 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "ECRL được nối dài bằng hai dải gân, luồn qua khoang gian xương bàn tay thứ ba và thứ tư, xuống các ống cơ giun, phía gan so với dây chằng gian xương bàn tay ngang sâu (deep transverse intermetacarpal ligaments) và đính vào lỗ khoan ở mặt quay 1/3 giữa các đốt gần. Cổ tay được bất động ở tư thế duỗi bốn mươi độ và các khớp MCP gấp 70° trong bốn tuần. Chuyển gân này Bám bên quay các ngón giữa, nhẫn và út Gian xương bàn tay ngang sâu dây chằng Mảnh ghép gân gan tay, gân gan chân hoặc cân đùi Cơ duỗi cổ tay quay ngắn Hình 34.29 Chuyển gân Brand EE4T sử dụng ECRB nối dài bằng ba mảnh ghép gân vào ba ngón phía trụ."
-          }
-        ]
-      },
-      {
-        "id": "u10_s5",
-        "code": "10.5",
-        "title": "chỉ tạo động tác gấp khớp MCP, nhưng là kỹ thuật chuyển gân thay",
-        "blocks": [
+          },
           {
             "type": "paragraph",
             "text": "Chỉ tạo động tác gấp khớp MCP, nhưng là kỹ thuật chuyển gân thay thế cho liệt phối hợp thần kinh giữa cao–thần kinh trụ cao khi không thể dùng chuyển gân FDS Stiles–Bunnell cải biên. Riordan21 mô tả một kỹ thuật chuyển gân tương tự sử dụng cơ gấp cổ tay quay (FCR) chuyển ra mặt mu vòng quanh bờ quay cẳng tay và nối dài bằng mảnh ghép gân luồn từ mu sang gan qua các khoang gian xương bàn tay, phía gan dây chằng gian xương bàn tay ngang sâu và đính vào các dải bên quay. Chuyển gân này có lợi kép nếu có kèm co rút gấp cổ tay."
@@ -20413,14 +20446,7 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "Những bệnh nhân cần động tác nghiêng trụ và gấp cổ tay mạnh đôi khi cần cân nhắc chuyển gân cơ gấp cổ tay quay (FCR) sang FCU. Kết quả Có rất ít báo cáo chứng minh hiệu quả tương đối của các kỹ thuật chuyển gân khác nhau nhằm phục hồi đồng bộ động tác gấp khớp bànngón (MP) và duỗi khớp liên đốt (IP) các ngón tay cũng như động tác kẹp ngón cáingón trỏ. Hastings và Davidson84 đã so sánh bốn kỹ thuật: chuyển gân “thòng lọng” Zancolli, Stiles–Bunnell, Brand và Riordan, và Fowler để sửa biến dạng vuốt ở 12 bệnh nhân liệt thần kinh trụ cao, 14 bệnh nhân liệt thấp và 3 bệnh nhân liệt hỗn hợp caothấp. Kết quả thành công được ghi nhận ở đa số trường hợp. Phần lớn thất bại xảy ra ở ngón út và các phẫu thuật chuyển gân sử dụng gân gấp nông được thấy là làm yếu bàn tay thêm."
-          }
-        ]
-      },
-      {
-        "id": "u10_s6",
-        "code": "10.6",
-        "title": "bám vào gân cơ gian cốt chung",
-        "blocks": [
+          },
           {
             "type": "paragraph",
             "text": "Bám vào gân cơ gian cốt chung. Quá duỗi khớp liên đốt gần (PIP) xảy ra ở 6,25% trường hợp khi dùng điểm bám gân cơ gian cốt chung trong chuyển gân EF4T, so với tần suất mắc 13,75% khi chuyển gân EF4T bám vào dải bên. Do đó, sử dụng điểm bám gân cơ gian cốt chung ít có nguy cơ sửa quá mức gây biến dạng quá duỗi khớp PIP hơn. Một ưu điểm khác khi dùng cơ duỗi cổ tay quay dài (ECRL) làm cơ động lực là phục hồi được cung gan tay."
@@ -20543,8 +20569,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u10_s7",
-        "code": "10.7",
+        "id": "u10_s3",
+        "code": "10.3",
         "title": "Chuyển cơ tự do lên chi trên được sử dụng để tái tạo các khiếm",
         "blocks": [
           {
@@ -20725,8 +20751,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u10_s8",
-        "code": "10.8",
+        "id": "u10_s4",
+        "code": "10.4",
         "title": "Nếu cần, có thể thực hiện bóc tách nội thần kinh (intraneural",
         "blocks": [
           {
@@ -20847,8 +20873,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u10_s9",
-        "code": "10.9",
+        "id": "u10_s5",
+        "code": "10.5",
         "title": "Các kỹ thuật chuyển cơ cũng đã được mô tả cho động tác duỗi khuỷu",
         "blocks": [
           {
@@ -21176,7 +21202,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Video • Tổn thương đám rối cánh tay: Người lớn và trẻ em Bảng 36.5 Bài tập kích hoạt khuyến cáo cho các loại chuyển thần kinh Thần kinh cho Bài tập kích hoạt Thần kinh gian sườn Tập hiếu khí (chạy, đi bộ, leo dốc) gây hít thở sâu Thần kinh hoành Bài tập hiếu khí Thần kinh XI Nâng vai hoặc đưa vai ra sau có kháng lực, hoặc dạng vai ngang có kháng lực Thần kinh XII Bài tập đẩy lưỡi lên vòm miệng Bài tập khép vai hoặc nắm tay bên chi lành Một phần Un hoặc Mn Bài tập nắm bàn tay IC: gian sườn; Ph: hoành; XI: phụ sống; XII: hạ thiệt; CC7: C7 đối bên; Un: thần kinh trụ; Mn: thần kinh giữa hoặc mở bao bó sợi thần kinh tái tạo cả vận động và cảm giác. Tác giả chưa từng dùng kỹ thuật này cho BPI. Bài tập kích hoạt hoặc tạo động lực (Induction or motivation exercise) là bài tập cơ quan trọng đối với bệnh nhân chuyển thần kinh. Chức năng ban đầu của thần kinh cho phải được tập luyện để kích hoạt vận động ở các cơ đích mới được tái chi phối bởi phẫu thuật chuyển thần kinh. Ví dụ, bệnh nhân đã được chuyển thần kinh gian sườn phải tăng nhịp thở sâu để kích hoạt vận động ở các cơ đích. Bài tập kích hoạt được bắt đầu khi sờ thấy cử động của các cơ được tái chi phối (M1). Hoạt động này tương tự như một máy kích thích điện bên trong. Các loại chuyển thần kinh khác nhau có bài tập kích hoạt khác nhau (Bảng 36.5)."
+            "text": "Video • Tổn thương đám rối cánh tay: Người lớn và trẻ em Bảng 36.5 Bài tập kích hoạt khuyến cáo cho các loại chuyển thần kinh Thần kinh cho Bài tập kích hoạt Thần kinh gian sườn Tập hiếu khí (chạy, đi bộ, leo dốc) gây hít thở sâu Thần kinh hoành Bài tập hiếu khí Thần kinh XI Nâng vai hoặc đưa vai ra sau có kháng lực, hoặc dạng vai ngang có kháng lực Thần kinh XII Bài tập đẩy lưỡi lên vòm miệng Bài tập khép vai hoặc nắm tay bên chi lành Một phần Un hoặc Mn Bài tập nắm bàn tay IC: gian sườn; Ph: hoành; XI: phụ sống; XII: hạ thiệt; CC7: C7 đối bên; Un: thần kinh trụ; Mn: thần kinh giữa hoặc mở bao bó sợi thần kinh tái tạo cả vận động và cảm giác. Tác giả chưa từng dùng kỹ thuật này cho BPI. Bài tập kích hoạt hoặc tạo động lực (Induction or motivation exercise) là bài tập cơ quan trọng đối với bệnh nhân chuyển thần kinh. Chức năng ban đầu của thần kinh cho phải được tập luyện để kích hoạt vận động ở các cơ đích mới được tái chi phối bởi phẫu thuật chuyển thần kinh. Ví dụ, bệnh nhân đã được chuyển thần kinh gian sườn phải tăng nhịp thở sâu để kích hoạt vận động ở các cơ đích. Bài tập kích hoạt được bắt đầu khi sờ thấy cử động của các cơ được tái chi phối (M1)."
+          },
+          {
+            "type": "paragraph",
+            "text": "Hoạt động này tương tự như một máy kích thích điện bên trong. Các loại chuyển thần kinh khác nhau có bài tập kích hoạt khác nhau (Bảng 36.5)."
           },
           {
             "type": "paragraph",
@@ -21516,7 +21546,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "C5 XI-SS C7 C6-ng- AD C8 T3–5 ICN-MCn C6-ng-C8 (C7-ng-C7) T1 C6-ng-AD C7-ng-C7; C8-ng-C8 XI-SS T3–5ICN- MCN C8-ng-C8 XI-SS C5-ng-C6 C6-ng-C8 XI-SS T3–5ICN- MCN XI-SS T3–5ICN- MCN (C7-ng-C7) C5–7 XI-SS T3–5ICN- MCN C6–8 XI-SS T3–5ICN- MCN T3–5ICN- MCN C6–T1 T3–4 ICN- MCN T3–5ICN- MCN CC7Tng-C8 Tổn thương đám rối cánh tay trẻ em (liệt đám rối cánh tay sản khoa) Bảng 36.11 Chiến lược tái tạo thần kinh cho tổn thương đứt kèm nhổ rễ Nhổ rễ thần kinh Chiến lược tái tạo thần kinh Cho vai Cho khuỷu Cho bàn tay Một C6ng (chủ yếu) AD và (ít hơn) PD C5ngSS và PD C5, C6 (ít hơn)C7 C5ngSS và PD C5ngSS và PD Hai C5 và C6 C6 và C7 C7 và C8 C6ngC8 (hoặc giữa) C8 và T1(8) Ba C5ngTK giữa C7, C8 và T1 C6ngSS và PD C5ngTK giữa Bốn C5ngSS và PD T5–7ICN TK giữa C5ngSS và PD XI, dây thần kinh phụ gai sống; ng, ghép thần kinh; SS, thần kinh trên vai; MCN, thần kinh cơ bì; PD, ngành sau; AD, ngành trước thân trên sau đó chuyển về khoa nội trú thông thường thêm 2 ngày. Tổng thời gian nằm viện khoảng 1 tuần. Nẹp cổ được giữ nguyên trong 4 tuần. Theo dõi định kỳ (tháng đầu sau phẫu thuật và sau đó mỗi 4 tháng) được thực hiện tối thiểu 4 năm. Kích thích điện cơ tại nhà (2 lần mỗi ngày, mỗi lần 15–20 phút) được bắt đầu 4 tuần sau phẫu thuật và thực hiện trong khoảng 1 năm hoặc đến khi chức năng cơ đạt mức M2."
+            "text": "C5 XI-SS C7 C6-ng- AD C8 T3–5 ICN-MCn C6-ng-C8 (C7-ng-C7) T1 C6-ng-AD C7-ng-C7; C8-ng-C8 XI-SS T3–5ICN- MCN C8-ng-C8 XI-SS C5-ng-C6 C6-ng-C8 XI-SS T3–5ICN- MCN XI-SS T3–5ICN- MCN (C7-ng-C7) C5–7 XI-SS T3–5ICN- MCN C6–8 XI-SS T3–5ICN- MCN T3–5ICN- MCN C6–T1 T3–4 ICN- MCN T3–5ICN- MCN CC7Tng-C8 Tổn thương đám rối cánh tay trẻ em (liệt đám rối cánh tay sản khoa) Bảng 36.11 Chiến lược tái tạo thần kinh cho tổn thương đứt kèm nhổ rễ Nhổ rễ thần kinh Chiến lược tái tạo thần kinh Cho vai Cho khuỷu Cho bàn tay Một C6ng (chủ yếu) AD và (ít hơn) PD C5ngSS và PD C5, C6 (ít hơn)C7 C5ngSS và PD C5ngSS và PD Hai C5 và C6 C6 và C7 C7 và C8 C6ngC8 (hoặc giữa) C8 và T1(8) Ba C5ngTK giữa C7, C8 và T1 C6ngSS và PD C5ngTK giữa Bốn C5ngSS và PD T5–7ICN TK giữa C5ngSS và PD XI, dây thần kinh phụ gai sống; ng, ghép thần kinh; SS, thần kinh trên vai; MCN, thần kinh cơ bì; PD, ngành sau; AD, ngành trước thân trên sau đó chuyển về khoa nội trú thông thường thêm 2 ngày. Tổng thời gian nằm viện khoảng 1 tuần. Nẹp cổ được giữ nguyên trong 4 tuần. Theo dõi định kỳ (tháng đầu sau phẫu thuật và sau đó mỗi 4 tháng) được thực hiện tối thiểu 4 năm."
+          },
+          {
+            "type": "paragraph",
+            "text": "Kích thích điện cơ tại nhà (2 lần mỗi ngày, mỗi lần 15–20 phút) được bắt đầu 4 tuần sau phẫu thuật và thực hiện trong khoảng 1 năm hoặc đến khi chức năng cơ đạt mức M2."
           },
           {
             "type": "paragraph",
@@ -22448,14 +22482,7 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "Trong những năm 1950, corticosteroid và chiếu xạ (irradiation) đã được sử dụng để ức chế miễn dịch (immunosuppression). Trong những năm 1960, các thuốc chống chuyển hóa (antimetabolites) 6 mercaptopurine và dẫn xuất của nó là azathioprine đã được đưa vào sử dụng, cùng với các tác nhân như globulin kháng tế bào lympho (antilymphocyte globulin). Các thuốc này được dùng đơn độc41,42 hoặc phối hợp với corticosteroid. Thời gian sống còn của mảnh ghép được cải thiện nhưng vẫn còn ảm đạm vì các thuốc này tác động không chọn lọc và đi kèm với các tác dụng có hại (adverse effects) nặng nề đặc hiệu trên cơ quan và toàn thân."
-          }
-        ]
-      },
-      {
-        "id": "u11_s12",
-        "code": "11.12",
-        "title": "hiến là một người lao động đã tử vong do nôn ra máu (hematemesis)",
-        "blocks": [
+          },
           {
             "type": "paragraph",
             "text": "Hiến là một người lao động đã tử vong do nôn ra máu (hematemesis) (kèm xuất huyết dạ dày) vài giờ trước đó. Người nhận được dùng heparin, dextran và kháng sinh phổ rộng sau phẫu thuật và được duy trì bằng phác đồ phối hợp prednisone và 6mercaptopurine. 6 mercaptopurine được thay thế 24 h sau đó bằng azathioprine. Các thuốc này có thể được xem là thô sơ theo tiêu chuẩn ngày nay, và các dấu hiệu thải ghép dị loại cấp (acute allograft rejection) xuất hiện sau hai tuần rưỡi. Bệnh nhân sau đó được chuyển đến Bệnh viện Peter Bent Brigham ở Boston, nơi ở tuần thứ 3, tình trạng thải ghép rầm rộ xảy ra và cẳng tay phải được cắt cụt lại ở vị trí trên cổ tay 4 cm. Đáng tiếc, tình trạng hoại tử (necrosis) tiến triển nặng đã ngăn cản mọi đánh giá mô bệnh học (histopathologic evaluation) đối với mảnh ghép. Nỗ lực táo bạo và tiên phong này trong ghép tay (hand transplantation) đã đặt nền móng cho những thành công sau này."
@@ -22482,7 +22509,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Hơn nữa, nhiều phẫu thuật viên bàn tay cho rằng các vấn đề miễn dịch học, đạo đức115,116 và tâm lý117 liên quan đến ghép bàn tay cần được giải quyết. Cơ sở lý luận để tiến hành các thử nghiệm lâm sàng (clinical trials) ghép bàn tay bằng liệu pháp ức chế miễn dịch hiện đại dựa trên tiến bộ khoa học ở nhiều phương diện: (1) sự sẵn có của các thuốc ức chế miễn dịch (immunosuppressive drugs) mới có hiệu quả cao hơn và hồ sơ nguy cơ thấp hơn; (2) cải thiện dự phòng và điều trị (treatment) các nhiễm nấm hoặc nhiễm virus (viral infections) cơ hội (như Pneumocystis carinii và Cytomegalovirus); 3) cải thiện các liệu pháp điều trị bệnh ác tính sau ghép (như rituximab cho rối loạn tăng sinh lympho sau ghép [posttransplant lymphoproliferative disorder], PTLD); (4) chuyên môn tốt hơn về liều lượng thuốc và tinh chỉnh các phác đồ phối hợp thuốc ức chế miễn dịch dựa trên nhiều năm kinh nghiệm ghép tạng đặc (solid organ transplantation), và quan trọng nhất là (5) tất cả các mô thành phần riêng lẻ của bàn tay, bao gồm da (skin), cơ, gân, mạch máu, thần kinh, xương và khớp, đều đã được ghép thành công trên người trước kỷ nguyên ghép bàn tay hiện đại. Niên biểu ghép đồng loại chi trên lâm sàng Vào tháng 9 năm 1991, hội nghị đầu tiên về ghép đồng loại mô phức hợp (composite tissue allotransplantation) được tổ chức tại Washington, DC nhằm “xác định tính khả thi lâm sàng của việc ghép chi ở bệnh nhân mất chi” và “hướng đi mà nghiên cứu ghép chi định hướng lâm sàng cần hướng tới.” Vào tháng 11 năm 1997, Hội nghị chuyên đề Quốc tế lần thứ 1 về Ghép đồng loại mô phức hợp được triệu tập tại Louisville, Kentucky để thảo luận về “các rào cản khoa học, lâm sàng và đạo đức cản trở việc thực hiện ca ghép bàn tay người đầu tiên.” Các chuyên gia quốc tế tại cuộc họp dự đoán ghép đồng loại chi sẽ không còn xa để “trở thành hiện thực lâm sàng.” Trong vòng 22 tháng sau đó; 34 năm kể từ ca ghép bàn tay đầu tiên, các phẫu thuật viên tại Lyon, Pháp đã thực hiện ca ghép bàn tay một bên thứ hai trên thế giới vào tháng 9 năm 1998.106,107,122,123 Vào tháng 1 năm 1999, ca ghép bàn tay một bên đầu tiên tại Hoa Kỳ được thực hiện tại Louisville, Kentucky. Sau những nỗ lực này, trong 12 năm qua, bảy trung tâm ở châu Âu, năm trung tâm ở Trung Quốc và năm trung tâm ở Hoa Kỳ đã thực hiện hơn 70 ca ghép đồng loại chi trên (upper extremity allotransplantations)."
+            "text": "Hơn nữa, nhiều phẫu thuật viên bàn tay cho rằng các vấn đề miễn dịch học, đạo đức115,116 và tâm lý117 liên quan đến ghép bàn tay cần được giải quyết. Cơ sở lý luận để tiến hành các thử nghiệm lâm sàng (clinical trials) ghép bàn tay bằng liệu pháp ức chế miễn dịch hiện đại dựa trên tiến bộ khoa học ở nhiều phương diện: (1) sự sẵn có của các thuốc ức chế miễn dịch (immunosuppressive drugs) mới có hiệu quả cao hơn và hồ sơ nguy cơ thấp hơn; (2) cải thiện dự phòng và điều trị (treatment) các nhiễm nấm hoặc nhiễm virus (viral infections) cơ hội (như Pneumocystis carinii và Cytomegalovirus); 3) cải thiện các liệu pháp điều trị bệnh ác tính sau ghép (như rituximab cho rối loạn tăng sinh lympho sau ghép [posttransplant lymphoproliferative disorder], PTLD); (4) chuyên môn tốt hơn về liều lượng thuốc và tinh chỉnh các phác đồ phối hợp thuốc ức chế miễn dịch dựa trên nhiều năm kinh nghiệm ghép tạng đặc (solid organ transplantation), và quan trọng nhất là (5) tất cả các mô thành phần riêng lẻ của bàn tay, bao gồm da (skin), cơ, gân, mạch máu, thần kinh, xương và khớp, đều đã được ghép thành công trên người trước kỷ nguyên ghép bàn tay hiện đại."
+          },
+          {
+            "type": "paragraph",
+            "text": "Niên biểu ghép đồng loại chi trên lâm sàng Vào tháng 9 năm 1991, hội nghị đầu tiên về ghép đồng loại mô phức hợp (composite tissue allotransplantation) được tổ chức tại Washington, DC nhằm “xác định tính khả thi lâm sàng của việc ghép chi ở bệnh nhân mất chi” và “hướng đi mà nghiên cứu ghép chi định hướng lâm sàng cần hướng tới.” Vào tháng 11 năm 1997, Hội nghị chuyên đề Quốc tế lần thứ 1 về Ghép đồng loại mô phức hợp được triệu tập tại Louisville, Kentucky để thảo luận về “các rào cản khoa học, lâm sàng và đạo đức cản trở việc thực hiện ca ghép bàn tay người đầu tiên.” Các chuyên gia quốc tế tại cuộc họp dự đoán ghép đồng loại chi sẽ không còn xa để “trở thành hiện thực lâm sàng.” Trong vòng 22 tháng sau đó; 34 năm kể từ ca ghép bàn tay đầu tiên, các phẫu thuật viên tại Lyon, Pháp đã thực hiện ca ghép bàn tay một bên thứ hai trên thế giới vào tháng 9 năm 1998.106,107,122,123 Vào tháng 1 năm 1999, ca ghép bàn tay một bên đầu tiên tại Hoa Kỳ được thực hiện tại Louisville, Kentucky. Sau những nỗ lực này, trong 12 năm qua, bảy trung tâm ở châu Âu, năm trung tâm ở Trung Quốc và năm trung tâm ở Hoa Kỳ đã thực hiện hơn 70 ca ghép đồng loại chi trên (upper extremity allotransplantations)."
           },
           {
             "type": "paragraph",
@@ -22578,8 +22609,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u11_s13",
-        "code": "11.13",
+        "id": "u11_s12",
+        "code": "11.12",
         "title": "Các nghiệm pháp định tính và định lượng chức năng bàn tay và chi",
         "blocks": [
           {
@@ -22697,8 +22728,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u11_s14",
-        "code": "11.14",
+        "id": "u11_s13",
+        "code": "11.13",
         "title": "Campath 1H được sử dụng làm thuốc dẫn nhập (induction agent) trong",
         "blocks": [
           {
@@ -22756,11 +22787,19 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Trong một nghiên cứu gần đây, độ tin cậy nội người đo (intrarater reliability) cao được ghi nhận ở nhiều kỹ thuật đánh giá tầm vận động cổ tay, trong đó tiếp cận mặt mu – mặt gan tay cho thấy độ tin cậy liên người đo (interrater reliability) cao nhất. Ellis và Bruton nhận thấy các phép đo gấp ngón tay tổng hợp có độ tin cậy tương đương đo góc thủ công giữa những người đo, với đo góc thủ công cho thấy độ tin cậy nội người đo tăng lên khi đo khớp liên đốt gần (proximal interphalangeal joint). Thử cơ bằng tay (manual muscle testing) được sử dụng để đánh giá riêng biệt sức mạnh của từng cơ và thường được phân độ bằng phân loại độ 0–5 của Hội đồng Nghiên cứu Y khoa (MRC). Trong một tổng quan, Cuthbert và Goodheart báo cáo có bằng chứng tốt ủng hộ việc sử dụng thử cơ bằng tay cho bệnh nhân rối loạn chức năng thần kinhcơxương. Suy giảm cảm giác thường được đánh giá nhất bằng sợi đơn (monofilament) để kiểm tra ngưỡng cảm giác (video 2) và/hoặc phân biệt hai điểm (twopoint discrimination) để đánh giá mật độ phân bố thần kinh. Khi sử dụng các kỹ thuật chuẩn hóa, giá trị và độ tin cậy tốt đã được chứng minh đối với các loại công cụ đánh giá này. Nghiệm pháp Ten Test được giới thiệu như một đánh giá nhanh cảm giác sờ nông và đã được chứng minh là một thước đo có giá trị khi so sánh với kiểm tra bằng sợi đơn. Đánh giá lâm sàng (clinical evaluation) cũng có thể bao gồm kiểm tra lực nắm (grip strength) và lực kẹp (pinch strength). Một lực kế cầm tay đã hiệu chuẩn được sử dụng để đo lực nắm ở tư thế chuẩn gồm khép khớp ổ chảo – cánh tay, gấp khuỷu và xoay cẳng tay ở tư thế trung tính. Một lần thử duy nhất được xác định là có độ tin cậy tương đương với giá trị tốt nhất hoặc trung bình của ba lần thử và ít gây khó chịu cho bệnh nhân hơn. Ảnh hưởng của kích thước và độ mở bàn tay cũng được xác định là các yếu tố cần cân nhắc khi lựa chọn vị trí tay cầm. Các đồng hồ đo đã hiệu chuẩn cũng được sử dụng để đo cả lực kẹp bên và kẹp đầu ngón."
+            "text": "Trong một nghiên cứu gần đây, độ tin cậy nội người đo (intrarater reliability) cao được ghi nhận ở nhiều kỹ thuật đánh giá tầm vận động cổ tay, trong đó tiếp cận mặt mu – mặt gan tay cho thấy độ tin cậy liên người đo (interrater reliability) cao nhất. Ellis và Bruton nhận thấy các phép đo gấp ngón tay tổng hợp có độ tin cậy tương đương đo góc thủ công giữa những người đo, với đo góc thủ công cho thấy độ tin cậy nội người đo tăng lên khi đo khớp liên đốt gần (proximal interphalangeal joint). Thử cơ bằng tay (manual muscle testing) được sử dụng để đánh giá riêng biệt sức mạnh của từng cơ và thường được phân độ bằng phân loại độ 0–5 của Hội đồng Nghiên cứu Y khoa (MRC). Trong một tổng quan, Cuthbert và Goodheart báo cáo có bằng chứng tốt ủng hộ việc sử dụng thử cơ bằng tay cho bệnh nhân rối loạn chức năng thần kinhcơxương. Suy giảm cảm giác thường được đánh giá nhất bằng sợi đơn (monofilament) để kiểm tra ngưỡng cảm giác (video 2) và/hoặc phân biệt hai điểm (twopoint discrimination) để đánh giá mật độ phân bố thần kinh. Khi sử dụng các kỹ thuật chuẩn hóa, giá trị và độ tin cậy tốt đã được chứng minh đối với các loại công cụ đánh giá này."
           },
           {
             "type": "paragraph",
-            "text": "Một sự thay đổi mô hình (paradigm shift) hướng tới việc tăng cường tích hợp dữ liệu định tính và dữ liệu do bệnh nhân tự báo cáo vào đánh giá kết quả được khuyến khích mạnh mẽ như một phương tiện đánh giá mức độ tham gia. Các công cụ đánh giá lâm sàng, chẳng hạn như tầm vận động, vốn đánh giá các khiếm khuyết thể chất, đã cho thấy giá trị kém và độ nhạy với sự thay đổi (responsiveness) hạn chế so với các thước đo bệnh nhân tự báo cáo. Nghiên cứu cũng chỉ ra mối liên hệ yếu giữa nhận thức của bệnh nhân về chất lượng cuộc sống liên quan đến sức khỏe và đánh giá từ nhân viên y tế. Nhận thức của bệnh nhân về khả năng của bản thân được cho là có giá trị hơn các đánh giá chức năng. Ngoài ra, đánh giá của bệnh nhân về tầm quan trọng của sự thay đổi tình trạng sức khỏe đáng ưu tiên hơn so với đánh giá được diễn giải bởi chuyên gia y tế. Mặc dù có nhiều công cụ và sự ủng hộ trong y văn, việc tích hợp các thước đo kết quả tự báo cáo vẫn chưa nhất quán trong thực hành lâm sàng. Bộ câu hỏi Khuyết tật Cánh tay, Vai và Bàn tay (DASH), một trong những thước đo kết quả tự báo cáo được công nhận rộng rãi nhất cho chi trên, được công bố là nỗ lực chung của Viện Hàn lâm Phẫu thuật Chỉnh hình Hoa Kỳ và Viện Nghiên cứu Lao động và Sức khỏe. DASH được tạo ra như một công cụ cho phép so sánh các tình trạng bệnh lý trên toàn bộ chi trên trong khi xem nó như một đơn vị chức năng duy nhất. Quá trình phát triển kỹ lưỡng công cụ này, bao gồm tổng quan y văn sâu rộng cũng như cân nhắc từng câu hỏi và cách quy kết, đã khiến nó trở thành một công cụ phổ biến trong nghiên cứu và thực hành lâm sàng về chi trên."
+            "text": "Nghiệm pháp Ten Test được giới thiệu như một đánh giá nhanh cảm giác sờ nông và đã được chứng minh là một thước đo có giá trị khi so sánh với kiểm tra bằng sợi đơn. Đánh giá lâm sàng (clinical evaluation) cũng có thể bao gồm kiểm tra lực nắm (grip strength) và lực kẹp (pinch strength). Một lực kế cầm tay đã hiệu chuẩn được sử dụng để đo lực nắm ở tư thế chuẩn gồm khép khớp ổ chảo – cánh tay, gấp khuỷu và xoay cẳng tay ở tư thế trung tính. Một lần thử duy nhất được xác định là có độ tin cậy tương đương với giá trị tốt nhất hoặc trung bình của ba lần thử và ít gây khó chịu cho bệnh nhân hơn. Ảnh hưởng của kích thước và độ mở bàn tay cũng được xác định là các yếu tố cần cân nhắc khi lựa chọn vị trí tay cầm. Các đồng hồ đo đã hiệu chuẩn cũng được sử dụng để đo cả lực kẹp bên và kẹp đầu ngón."
+          },
+          {
+            "type": "paragraph",
+            "text": "Một sự thay đổi mô hình (paradigm shift) hướng tới việc tăng cường tích hợp dữ liệu định tính và dữ liệu do bệnh nhân tự báo cáo vào đánh giá kết quả được khuyến khích mạnh mẽ như một phương tiện đánh giá mức độ tham gia. Các công cụ đánh giá lâm sàng, chẳng hạn như tầm vận động, vốn đánh giá các khiếm khuyết thể chất, đã cho thấy giá trị kém và độ nhạy với sự thay đổi (responsiveness) hạn chế so với các thước đo bệnh nhân tự báo cáo. Nghiên cứu cũng chỉ ra mối liên hệ yếu giữa nhận thức của bệnh nhân về chất lượng cuộc sống liên quan đến sức khỏe và đánh giá từ nhân viên y tế. Nhận thức của bệnh nhân về khả năng của bản thân được cho là có giá trị hơn các đánh giá chức năng. Ngoài ra, đánh giá của bệnh nhân về tầm quan trọng của sự thay đổi tình trạng sức khỏe đáng ưu tiên hơn so với đánh giá được diễn giải bởi chuyên gia y tế. Mặc dù có nhiều công cụ và sự ủng hộ trong y văn, việc tích hợp các thước đo kết quả tự báo cáo vẫn chưa nhất quán trong thực hành lâm sàng."
+          },
+          {
+            "type": "paragraph",
+            "text": "Bộ câu hỏi Khuyết tật Cánh tay, Vai và Bàn tay (DASH), một trong những thước đo kết quả tự báo cáo được công nhận rộng rãi nhất cho chi trên, được công bố là nỗ lực chung của Viện Hàn lâm Phẫu thuật Chỉnh hình Hoa Kỳ và Viện Nghiên cứu Lao động và Sức khỏe. DASH được tạo ra như một công cụ cho phép so sánh các tình trạng bệnh lý trên toàn bộ chi trên trong khi xem nó như một đơn vị chức năng duy nhất. Quá trình phát triển kỹ lưỡng công cụ này, bao gồm tổng quan y văn sâu rộng cũng như cân nhắc từng câu hỏi và cách quy kết, đã khiến nó trở thành một công cụ phổ biến trong nghiên cứu và thực hành lâm sàng về chi trên."
           },
           {
             "type": "paragraph",

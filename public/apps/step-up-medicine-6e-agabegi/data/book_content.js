@@ -697,7 +697,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Thuốc chẹn beta (cụ thể là metoprolol succinate, carvedilol và bisoprolol đã được chứng minh là làm giảm tỷ lệ tử vong): Đã được chứng minh là Thông tin nhanh Digoxin từng được sử dụng thường xuyên để điều trị suy tim phân suất tống máu giảm (HFrEF), nhưng chưa được chứng minh là cải thiện tỷ lệ tử vong. Thuốc hoạt động như một chất tăng co bóp cơ tim, có thể giúp giảm triệu chứng trong thời gian ngắn. Cần theo dõi nồng độ thuốc trong huyết thanh định kỳ. Các dấu hiệu ngộ độc digoxin bao gồm: rối loạn tiêu hóa (buồn nôn, nôn mửa, chán ăn), rối loạn tim mạch (ngoại tâm thu, blốc nhĩ thất), rối loạn thần kinh trung ương (rối loạn thị giác, lú lẫn) gây giãn tĩnh mạch và động mạch, làm giảm tiền tải và hậu tải, từ đó làm giảm huyết áp. Thuốc ức chế men chuyển ACE làm giảm tỷ lệ tử vong (Nghiên cứu Hợp tác Bắc Scandinavia về Sống sót với Enalapril [CONSENSUS] và Nghiên cứu về Rối loạn Chức năng Tâm thất Trái [SOLVD]), kéo dài thời gian sống và làm giảm các triệu chứng ở bệnh suy tim tâm thu giảm nhẹ, vừa và nặng. Theo dõi huyết áp, kali và creatinine làm giảm tỷ lệ tử vong ở bệnh nhân suy tim tâm thu giảm (HFrEF). Được báo cáo là cải thiện các triệu chứng suy tim; có thể làm chậm sự tiến triển của suy tim bằng cách làm chậm quá trình tái cấu trúc mô. Giảm nhịp tim dẫn đến giảm tiêu thụ oxy. Thuốc chẹn beta có tác dụng chống loạn nhịp tim, chống thiếu máu cục bộ và chống đau thắt ngực."
+            "text": "Thuốc chẹn beta (cụ thể là metoprolol succinate, carvedilol và bisoprolol đã được chứng minh là làm giảm tỷ lệ tử vong): Đã được chứng minh là Thông tin nhanh Digoxin từng được sử dụng thường xuyên để điều trị suy tim phân suất tống máu giảm (HFrEF), nhưng chưa được chứng minh là cải thiện tỷ lệ tử vong. Thuốc hoạt động như một chất tăng co bóp cơ tim, có thể giúp giảm triệu chứng trong thời gian ngắn. Cần theo dõi nồng độ thuốc trong huyết thanh định kỳ. Các dấu hiệu ngộ độc digoxin bao gồm: rối loạn tiêu hóa (buồn nôn, nôn mửa, chán ăn), rối loạn tim mạch (ngoại tâm thu, blốc nhĩ thất), rối loạn thần kinh trung ương (rối loạn thị giác, lú lẫn) gây giãn tĩnh mạch và động mạch, làm giảm tiền tải và hậu tải, từ đó làm giảm huyết áp. Thuốc ức chế men chuyển ACE làm giảm tỷ lệ tử vong (Nghiên cứu Hợp tác Bắc Scandinavia về Sống sót với Enalapril [CONSENSUS] và Nghiên cứu về Rối loạn Chức năng Tâm thất Trái [SOLVD]), kéo dài thời gian sống và làm giảm các triệu chứng ở bệnh suy tim tâm thu giảm nhẹ, vừa và nặng. Theo dõi huyết áp, kali và creatinine làm giảm tỷ lệ tử vong ở bệnh nhân suy tim tâm thu giảm (HFrEF)."
+          },
+          {
+            "type": "paragraph",
+            "text": "Được báo cáo là cải thiện các triệu chứng suy tim; có thể làm chậm sự tiến triển của suy tim bằng cách làm chậm quá trình tái cấu trúc mô. Giảm nhịp tim dẫn đến giảm tiêu thụ oxy. Thuốc chẹn beta có tác dụng chống loạn nhịp tim, chống thiếu máu cục bộ và chống đau thắt ngực."
           },
           {
             "type": "paragraph",
@@ -5751,7 +5755,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Lồng ngực đi qua khe thực quản (sao cho chỗ nối thực quản-dạ dày nằm phía trên cơ hoành). Đây là một phát hiện phổ biến và lành tính, thường liên quan đến bệnh trào ngược dạ dày thực quản (GERD). 2. Thoát vị hoành cạnh thực quản (loại 2 đến 4) chiếm chưa đến 5% các trường hợp. Trong thoát vị loại 2, dạ dày thoát vị vào lồng ngực qua lỗ thực quản, nhưng chỗ nối thực quản-dạ dày thì không; nó vẫn nằm dưới cơ hoành. Thoát vị loại 3 có các yếu tố của thoát vị loại 1 và loại 2, và cả đáy vị lẫn chỗ nối thực quản-dạ dày đều thoát vị qua lỗ thực quản. Thoát vị loại 4 bao gồm các cơ quan khác ngoài dạ dày trong túi thoát vị. Thông tin nhanh B. Đặc điểm lâm sàng 1. Phần lớn Thoát vị cạnh thực quản có xu hướng to dần theo thời gian, và toàn bộ dạ dày cuối cùng có thể di chuyển vào lồng ngực. Thoát vị loại 3 (kết hợp giữa loại 1 và loại 2) được điều trị như thoát vị loại 2 (bằng phẫu thuật) các trường hợp không có triệu chứng và được phát hiện tình cờ. 2. Các triệu chứng có thể bao gồm ợ nóng, đau ngực và khó nuốt. 3. Các biến chứng của thoát vị hoành trượt bao gồm trào ngược dạ dày thực quản (thường gặp nhất), viêm thực quản do trào ngược (có nguy cơ mắc bệnh thực quản Barrett/ung thư) và hít sặc. 4. Các biến chứng của thoát vị cạnh thực quản có thể đe dọa đến tính mạng và bao gồm tắc nghẽn, xuất huyết, kẹt và nghẹt. Thông tin nhanh Nếu bệnh nhân mắc GERD đồng thời bị thoát vị hoành, thoát vị thường làm trầm trọng thêm các triệu chứng của GERD."
+            "text": "Lồng ngực đi qua khe thực quản (sao cho chỗ nối thực quản-dạ dày nằm phía trên cơ hoành). Đây là một phát hiện phổ biến và lành tính, thường liên quan đến bệnh trào ngược dạ dày thực quản (GERD). 2. Thoát vị hoành cạnh thực quản (loại 2 đến 4) chiếm chưa đến 5% các trường hợp. Trong thoát vị loại 2, dạ dày thoát vị vào lồng ngực qua lỗ thực quản, nhưng chỗ nối thực quản-dạ dày thì không; nó vẫn nằm dưới cơ hoành. Thoát vị loại 3 có các yếu tố của thoát vị loại 1 và loại 2, và cả đáy vị lẫn chỗ nối thực quản-dạ dày đều thoát vị qua lỗ thực quản. Thoát vị loại 4 bao gồm các cơ quan khác ngoài dạ dày trong túi thoát vị. Thông tin nhanh B. Đặc điểm lâm sàng 1. Phần lớn Thoát vị cạnh thực quản có xu hướng to dần theo thời gian, và toàn bộ dạ dày cuối cùng có thể di chuyển vào lồng ngực. Thoát vị loại 3 (kết hợp giữa loại 1 và loại 2) được điều trị như thoát vị loại 2 (bằng phẫu thuật) các trường hợp không có triệu chứng và được phát hiện tình cờ. 2. Các triệu chứng có thể bao gồm ợ nóng, đau ngực và khó nuốt. 3."
+          },
+          {
+            "type": "paragraph",
+            "text": "Các biến chứng của thoát vị hoành trượt bao gồm trào ngược dạ dày thực quản (thường gặp nhất), viêm thực quản do trào ngược (có nguy cơ mắc bệnh thực quản Barrett/ung thư) và hít sặc. 4. Các biến chứng của thoát vị cạnh thực quản có thể đe dọa đến tính mạng và bao gồm tắc nghẽn, xuất huyết, kẹt và nghẹt. Thông tin nhanh Nếu bệnh nhân mắc GERD đồng thời bị thoát vị hoành, thoát vị thường làm trầm trọng thêm các triệu chứng của GERD."
           },
           {
             "type": "paragraph",
@@ -7119,7 +7127,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Hình ảnh chụp xạ hình tuyến giáp bằng 123I cho thấy một khối u “lạnh” lớn (mũi tên). Hình 22-1.) 3. Chụp xạ hình tuyến giáp (iốt phóng xạ) (Hình 4-7) a. Chụp xạ hình tuyến giáp đóng vai trò bổ sung. Nó được thực hiện nếu kết quả sinh thiết FNA không xác định. Nó cũng được thực hiện ở những bệnh nhân có TSH thấp, vì những bệnh nhân này có nhiều khả năng có u tuyến giáp hoạt động quá mức. b. Phương pháp này cung cấp hình ảnh đồ họa về sự phân bố iốt phóng xạ trong tuyến giáp — hữu ích trong việc xác định xem các khối u tuyến giáp có tích lũy iốt phóng xạ giảm (“lạnh”) hay tăng (“nóng”) so với mô cận u bình thường hay không được phân loại là “lạnh” (hoạt động kém), “nóng” (hoạt động quá mức) hoặc không xác định (thường là không hoạt động). c. Do chi phí, phương pháp này chỉ nên được áp dụng cho những bệnh nhân có kết quả sinh thiết FNA gợi ý u tân sinh hoặc những người có TSH bị ức chế (vì u tuyến giáp hoạt động quá mức có nguy cơ ác tính thấp nên không cần FNA). Khi các tổn thương như vậy \"lạnh\" trên hình ảnh siêu âm, phẫu thuật cắt bỏ một phần tuyến giáp được khuyến cáo. 4. Siêu âm tuyến giáp a. Phân biệt được khối u đặc và khối u nang; hầu hết các khối u ung thư đều là khối u đặc. b. Có thể xác định các khối u có đường kính từ 1 đến 3 mm. c."
+            "text": "Hình ảnh chụp xạ hình tuyến giáp bằng 123I cho thấy một khối u “lạnh” lớn (mũi tên). Hình 22-1.) 3. Chụp xạ hình tuyến giáp (iốt phóng xạ) (Hình 4-7) a. Chụp xạ hình tuyến giáp đóng vai trò bổ sung. Nó được thực hiện nếu kết quả sinh thiết FNA không xác định. Nó cũng được thực hiện ở những bệnh nhân có TSH thấp, vì những bệnh nhân này có nhiều khả năng có u tuyến giáp hoạt động quá mức. b. Phương pháp này cung cấp hình ảnh đồ họa về sự phân bố iốt phóng xạ trong tuyến giáp — hữu ích trong việc xác định xem các khối u tuyến giáp có tích lũy iốt phóng xạ giảm (“lạnh”) hay tăng (“nóng”) so với mô cận u bình thường hay không được phân loại là “lạnh” (hoạt động kém), “nóng” (hoạt động quá mức) hoặc không xác định (thường là không hoạt động). c. Do chi phí, phương pháp này chỉ nên được áp dụng cho những bệnh nhân có kết quả sinh thiết FNA gợi ý u tân sinh hoặc những người có TSH bị ức chế (vì u tuyến giáp hoạt động quá mức có nguy cơ ác tính thấp nên không cần FNA). Khi các tổn thương như vậy \"lạnh\" trên hình ảnh siêu âm, phẫu thuật cắt bỏ một phần tuyến giáp được khuyến cáo. 4. Siêu âm tuyến giáp a."
+          },
+          {
+            "type": "paragraph",
+            "text": "Phân biệt được khối u đặc và khối u nang; hầu hết các khối u ung thư đều là khối u đặc. b. Có thể xác định các khối u có đường kính từ 1 đến 3 mm. c."
           },
           {
             "type": "paragraph",
@@ -10855,14 +10867,7 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "Amoniac tạo thành kết hợp với magiê và phosphat để tạo thành sỏi struvite, có thể ảnh hưởng đến toàn bộ hệ thống ống góp thận. d. Sỏi cystine Chiếm 1% các loại sỏi tiết niệu Yếu tố di truyền - bệnh cystin niệu (di truyền lặn trên nhiễm sắc thể thường), thường gặp ở trẻ em Tinh thể hình lục giác khó quan sát 5. Diễn biến lâm sàng a. Nếu sỏi có kích thước >1 cm, khả năng tự đào thải là rất thấp. Sỏi <0,5 cm Thông thường, lượng cm sẽ tự đào thải ra ngoài. b. Tái phát là hiện tượng phổ biến. Có đến 50% bệnh nhân bị tái phát."
-          }
-        ]
-      },
-      {
-        "id": "u7_s11",
-        "code": "7.11",
-        "title": "trong vòng 10 năm kể từ khi có viên sỏi đầu tiên",
-        "blocks": [
+          },
           {
             "type": "paragraph",
             "text": "Trong vòng 10 năm kể từ khi có viên sỏi đầu tiên. Thông tin nhanh Biểu hiện điển hình của sỏi thận Khởi phát đột ngột cơn đau quặn bụng vùng hông lan xuống háng. Xét nghiệm nước tiểu cho thấy có máu trong nước tiểu. B. Đặc điểm lâm sàng 1. Cơn đau quặn thận — đề cập đến cơn đau liên quan đến việc sỏi thận di chuyển vào niệu quản, kèm theo tắc nghẽn và co thắt niệu quản. a. Mô tả cơn đau — bắt đầu đột ngột và nhanh chóng trở nên dữ dội (bệnh nhân không thể ngồi yên — thường quằn quại trong cơn đau dữ dội)."
@@ -10978,8 +10983,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u7_s12",
-        "code": "7.12",
+        "id": "u7_s11",
+        "code": "7.11",
         "title": "Bệnh lý Thận và Hệ Tiết niệu Sinh dục: Lời Khuyên Lâm Sàng 7-8",
         "blocks": [
           {
@@ -11103,8 +11108,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u7_s13",
-        "code": "7.13",
+        "id": "u7_s12",
+        "code": "7.12",
         "title": "Điều trị (tùy thuộc vào giai đoạn của bệnh) 1",
         "blocks": [
           {
@@ -13532,7 +13537,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u10_s1",
         "code": "10.1",
-        "title": "aureus (2% đến 10%) 2",
+        "title": "Bệnh Truyền nhiễm — Mục 1",
         "blocks": [
           {
             "type": "paragraph",
@@ -14281,14 +14286,7 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "Tiểu khó - thường biểu hiện bằng cảm giác nóng rát khi đi tiểu 2. Tiểu nhiều lần 3. Tiểu gấp 4. Đau vùng hạ vị 5. Đôi khi có tiểu ra máu 6. Trong viêm bàng quang đơn giản cấp tính, sốt và các triệu chứng toàn thân khác là đặc trưng là không có Thông tin nhanh Nhiễm khuẩn niệu không triệu chứng D. Chẩn đoán 1. Xét nghiệm Để chẩn đoán nhiễm khuẩn niệu không triệu chứng, cần phải có hai kết quả nuôi cấy dương tính liên tiếp (≥105 CFU/mL). Chỉ điều trị nhiễm khuẩn niệu không triệu chứng ở phụ nữ mang thai hoặc trước khi phẫu thuật tiết niệu."
-          }
-        ]
-      },
-      {
-        "id": "u10_s8",
-        "code": "10.8",
-        "title": "nước tiểu bằng que thử a",
-        "blocks": [
+          },
           {
             "type": "paragraph",
             "text": "Nước tiểu bằng que thử a. Xét nghiệm esterase bạch cầu trong nước tiểu dương tính — sự hiện diện của esterase bạch cầu phản ánh tình trạng có mủ trong nước tiểu reflects pyuria b. Xét nghiệm nitrit dương tính cho thấy sự hiện diện của vi khuẩn (gram âm) - xét nghiệm nitrit nhạy và đặc hiệu trong việc phát hiện Enterobacteriaceae và các vi khuẩn sản sinh nitrit khác. Tuy nhiên, xét nghiệm này thiếu độ nhạy đối với các sinh vật khác, vì vậy kết quả âm tính cần được diễn giải một cách thận trọng. c. Kết hợp hai xét nghiệm trên cho độ nhạy 85% và độ đặc hiệu 75%. specificity of 75% Thông tin nhanh Trong xét nghiệm nước tiểu, kết quả quan trọng nhất là số lượng bạch cầu."
@@ -14392,14 +14390,7 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "3. Đối với viêm thận bể thận tái phát a. Điều trị bằng thuốc kháng sinh. Sử dụng cấy nước tiểu để định hướng điều trị. b. Đánh giá các bất thường hoặc tắc nghẽn đường tiết niệu tiềm ẩn, chẳng hạn như bàng quang thần kinh Viêm tuyến tiền liệt A. Đặc điểm chung 1. Viêm tuyến tiền liệt cấp tính do vi khuẩn a. Ít phổ biến hơn viêm tuyến tiền liệt mạn tính do vi khuẩn b. Thường gặp hơn ở nam giới trẻ tuổi c. Sinh lý bệnh Nhiễm trùng lan hoặc thiết bị đặt trong cơ thể (ví dụ: ống thông niệu đạo). Hãy cân nhắc tham khảo ý kiến bác sĩ chuyên khoa tiết niệu hoặc phụ khoa."
-          }
-        ]
-      },
-      {
-        "id": "u10_s9",
-        "code": "10.9",
-        "title": "lên từ niệu đạo và trào ngược nước tiểu nhiễm khuẩn Có thể xảy ra",
-        "blocks": [
+          },
           {
             "type": "paragraph",
             "text": "Lên từ niệu đạo và trào ngược nước tiểu nhiễm khuẩn Có thể xảy ra sau khi đặt ống thông tiểu Các nguyên nhân khác—lây lan trực tiếp hoặc qua đường bạch huyết từ trực tràng Lây lan qua đường máu (hiếm gặp) d. Vi khuẩn Gram âm chiếm ưu thế (ví dụ: E. coli, Klebsiella, Proteus, Pseudomonas, Enterobacter và Serratia spp.). Nếu phân lập được Staphylococcus, cần đánh giá xem có nhiễm trùng tụ cầu nội mạch hay không Thông tin nhanh Viêm tuyến tiền liệt cấp tính so với viêm tuyến tiền liệt mãn tính Viêm tuyến tiền liệt cấp tính là một bệnh lý nghiêm trọng hơn viêm tuyến tiền liệt mãn tính và cần được điều trị khẩn cấp. Viêm tuyến tiền liệt cấp tính dễ nhận biết hơn về mặt lâm sàng (sốt, tuyến tiền liệt rất đau), trong khi viêm tuyến tiền liệt mãn tính khó chẩn đoán hơn vì tuyến tiền liệt có thể không đau và các triệu chứng rất khác nhau."
@@ -14507,8 +14498,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u10_s10",
-        "code": "10.10",
+        "id": "u10_s8",
+        "code": "10.8",
         "title": "Bệnh Truyền nhiễm: Lời Khuyên Lâm Sàng 10-4",
         "blocks": [
           {
@@ -14630,8 +14621,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u10_s11",
-        "code": "10.11",
+        "id": "u10_s9",
+        "code": "10.9",
         "title": "Các nốt sẩn không đau, nổi lên, màu nâu đen hoặc tím (thường gặp ở",
         "blocks": [
           {
@@ -14693,8 +14684,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u10_s12",
-        "code": "10.12",
+        "id": "u10_s10",
+        "code": "10.10",
         "title": "Chẩn đoán 1",
         "blocks": [
           {
@@ -14759,7 +14750,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Xét nghiệm huỳnh quang trực tiếp và ELISA. D. Điều trị 1. Hiện chưa có phương pháp chữa khỏi hoàn toàn cả hai loại virus herpes simplex. Điều trị bằng thuốc kháng virus giúp giảm triệu chứng và rút ngắn thời gian xuất hiện triệu chứng (xem bên dưới), nhưng không loại bỏ được virus tiềm ẩn. 2. Bệnh niêm mạc da a. Điều trị bằng acyclovir đường uống trong 7 đến 10 ngày. b. Valacyclovir và famciclovir có sinh khả dụng đường uống tốt hơn. c. Có thể dùng acyclovir đường uống để dự phòng cho bệnh nhân bị nhiễm trùng thường xuyên sự tái phát. d. Foscarnet có thể được dùng cho bệnh kháng thuốc ở bệnh nhân suy giảm miễn dịch. bệnh nhân. 3. Nhiễm HSV lan rộng cần nhập viện. Điều trị bằng đường tiêm. acyclovir. Thông tin nhanh Giang mai giai đoạn đầu được đặc trưng bởi một vết loét cứng (vết loét cứng, không đau, có đáy sạch). bệnh giang mai A. Đặc điểm chung 1. Bệnh do xoắn khuẩn Treponema pallidum gây ra và lây truyền qua đường... Tiếp xúc tình dục trực tiếp với các tổn thương nhiễm trùng. Sự lây truyền cũng có thể xảy ra qua nhau thai. 2. Đây là một bệnh toàn thân với bốn giai đoạn (xem bên dưới). Giai đoạn muộn có thể được ngăn ngừa bằng cách điều trị sớm. Thông tin nhanh Các biểu hiện thường gặp nhất của bệnh giang mai bao gồm:"
+            "text": "Xét nghiệm huỳnh quang trực tiếp và ELISA. D. Điều trị 1. Hiện chưa có phương pháp chữa khỏi hoàn toàn cả hai loại virus herpes simplex. Điều trị bằng thuốc kháng virus giúp giảm triệu chứng và rút ngắn thời gian xuất hiện triệu chứng (xem bên dưới), nhưng không loại bỏ được virus tiềm ẩn. 2. Bệnh niêm mạc da a. Điều trị bằng acyclovir đường uống trong 7 đến 10 ngày. b. Valacyclovir và famciclovir có sinh khả dụng đường uống tốt hơn. c. Có thể dùng acyclovir đường uống để dự phòng cho bệnh nhân bị nhiễm trùng thường xuyên sự tái phát. d. Foscarnet có thể được dùng cho bệnh kháng thuốc ở bệnh nhân suy giảm miễn dịch. bệnh nhân. 3. Nhiễm HSV lan rộng cần nhập viện. Điều trị bằng đường tiêm. acyclovir. Thông tin nhanh Giang mai giai đoạn đầu được đặc trưng bởi một vết loét cứng (vết loét cứng, không đau, có đáy sạch). bệnh giang mai A. Đặc điểm chung 1. Bệnh do xoắn khuẩn Treponema pallidum gây ra và lây truyền qua đường... Tiếp xúc tình dục trực tiếp với các tổn thương nhiễm trùng. Sự lây truyền cũng có thể xảy ra qua nhau thai. 2. Đây là một bệnh toàn thân với bốn giai đoạn (xem bên dưới). Giai đoạn muộn có thể được ngăn ngừa bằng cách điều trị sớm."
+          },
+          {
+            "type": "paragraph",
+            "text": "Thông tin nhanh Các biểu hiện thường gặp nhất của bệnh giang mai bao gồm:"
           },
           {
             "type": "paragraph",
@@ -14848,8 +14843,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u10_s13",
-        "code": "10.13",
+        "id": "u10_s11",
+        "code": "10.11",
         "title": "Bệnh Truyền nhiễm: Lời Khuyên Lâm Sàng 10-5",
         "blocks": [
           {
@@ -14991,8 +14986,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u10_s14",
-        "code": "10.14",
+        "id": "u10_s12",
+        "code": "10.12",
         "title": "Bệnh Truyền nhiễm: Lời Khuyên Lâm Sàng 10-6",
         "blocks": [
           {
@@ -15120,8 +15115,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u10_s15",
-        "code": "10.15",
+        "id": "u10_s13",
+        "code": "10.13",
         "title": "Bài Học Lâm Sàng 10-7",
         "blocks": [
           {
@@ -15243,8 +15238,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u10_s16",
-        "code": "10.16",
+        "id": "u10_s14",
+        "code": "10.14",
         "title": "Đối với vết cắn của động vật hoang dã (ví dụ",
         "blocks": [
           {
@@ -15402,8 +15397,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u10_s17",
-        "code": "10.17",
+        "id": "u10_s15",
+        "code": "10.15",
         "title": "Đặc điểm lâm sàng 1",
         "blocks": [
           {
@@ -15467,8 +15462,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u10_s18",
-        "code": "10.18",
+        "id": "u10_s16",
+        "code": "10.16",
         "title": "Bệnh Truyền nhiễm: Lời Khuyên Lâm Sàng 10-8",
         "blocks": [
           {
@@ -15590,8 +15585,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u10_s19",
-        "code": "10.19",
+        "id": "u10_s17",
+        "code": "10.17",
         "title": "Nghỉ ngơi, uống nhiều nước b",
         "blocks": [
           {
@@ -20080,7 +20075,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "A. Thủ thuật Valsalva B. Adenosine C. Metoprolol D. Digoxin E. Chuyển nhịp tim 43. Một phụ nữ 38 tuổi đến phòng khám với triệu chứng đau ở cổ tay, mắt cá chân và đầu gối cả hai bên. Cô cho biết khoảng 1 năm trước, cô bắt đầu cảm thấy tê và cứng khớp vào buổi sáng ở bàn tay, chủ yếu là khi trời lạnh. Tình trạng cứng khớp này dần lan sang cổ tay, đầu gối và mắt cá chân, ít ảnh hưởng đến vai hơn. Tình trạng cứng khớp và đau nhức nặng hơn vào buổi sáng nhưng giảm dần trong ngày. Các triệu chứng ngày càng trở nặng. Có những ngày cô không thể ra khỏi nhà vì đau. Cô không có tiền sử phát ban hoặc nhạy cảm với ánh sáng. Cô thường cảm thấy mệt mỏi và “kiệt sức”. Tiền sử bệnh lý đáng chú ý là tăng huyết áp, và bà đang dùng thuốc hydrochlorothiazide để điều trị. Khi khám, các khớp bàn tay và cổ tay của bà bị sưng và đau, tương tự như khớp gối và mắt cá chân hai bên. Kết quả khám tổng quát của bệnh nhân không có gì bất thường. Xét nghiệm cho thấy chức năng gan và thận bình thường. Công thức máu bình thường. Tốc độ lắng máu (ESR) 65 mm/giờ. Kháng thể kháng collagen (CCP) dương tính. Kháng thể kháng nhân (ANA) âm tính. Chụp X-quang bàn tay cho thấy tổn thương ăn mòn ở khớp ngón tay (MCP). Biện pháp can thiệp quan trọng nhất đối với bệnh nhân này để kiểm soát bệnh là gì?"
+            "text": "A. Thủ thuật Valsalva B. Adenosine C. Metoprolol D. Digoxin E. Chuyển nhịp tim 43. Một phụ nữ 38 tuổi đến phòng khám với triệu chứng đau ở cổ tay, mắt cá chân và đầu gối cả hai bên. Cô cho biết khoảng 1 năm trước, cô bắt đầu cảm thấy tê và cứng khớp vào buổi sáng ở bàn tay, chủ yếu là khi trời lạnh. Tình trạng cứng khớp này dần lan sang cổ tay, đầu gối và mắt cá chân, ít ảnh hưởng đến vai hơn. Tình trạng cứng khớp và đau nhức nặng hơn vào buổi sáng nhưng giảm dần trong ngày. Các triệu chứng ngày càng trở nặng. Có những ngày cô không thể ra khỏi nhà vì đau. Cô không có tiền sử phát ban hoặc nhạy cảm với ánh sáng. Cô thường cảm thấy mệt mỏi và “kiệt sức”. Tiền sử bệnh lý đáng chú ý là tăng huyết áp, và bà đang dùng thuốc hydrochlorothiazide để điều trị. Khi khám, các khớp bàn tay và cổ tay của bà bị sưng và đau, tương tự như khớp gối và mắt cá chân hai bên. Kết quả khám tổng quát của bệnh nhân không có gì bất thường. Xét nghiệm cho thấy chức năng gan và thận bình thường. Công thức máu bình thường. Tốc độ lắng máu (ESR) 65 mm/giờ. Kháng thể kháng collagen (CCP) dương tính. Kháng thể kháng nhân (ANA) âm tính. Chụp X-quang bàn tay cho thấy tổn thương ăn mòn ở khớp ngón tay (MCP)."
+          },
+          {
+            "type": "paragraph",
+            "text": "Biện pháp can thiệp quan trọng nhất đối với bệnh nhân này để kiểm soát bệnh là gì?"
           },
           {
             "type": "paragraph",

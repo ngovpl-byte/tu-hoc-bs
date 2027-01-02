@@ -8,7 +8,7 @@ window.BOOK_CHAPTERS = [
     "meta": "Phân vùng giải phẫu · Vô cảm vùng · Xử trí tụ máu loa tai & vết thương mặt",
     "sections": [
       {
-        "id": "1.1",
+        "id": "u1_s1",
         "code": "1.1",
         "title": "Nguyên tắc cấp cứu và đánh giá tổn thương mô mềm vùng mặt",
         "blocks": [
@@ -54,7 +54,7 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "1.2",
+        "id": "u1_s2",
         "code": "1.2",
         "title": "Kỹ thuật gây tê vùng mặt và xử trí vết thương đặc biệt",
         "blocks": [
@@ -118,7 +118,7 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "1.3",
+        "id": "u1_s3",
         "code": "1.3",
         "title": "Tụ máu loa tai và phòng ngừa biến dạng tai súp lơ",
         "blocks": [
@@ -164,7 +164,7 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "1.4",
+        "id": "u1_s4",
         "code": "1.4",
         "title": "Chuyên sâu: Giải phẫu đầu cổ, phôi học & chấn thương mô mềm",
         "blocks": [
@@ -243,7 +243,7 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "1.5",
+        "id": "u1_s5",
         "code": "1.5",
         "title": "Ở vùng ngay phía trên cung gò má, khoang",
         "blocks": [
@@ -318,7 +318,7 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "1.6",
+        "id": "u1_s6",
         "code": "1.6",
         "title": "Ở vùng tầng giữa mặt, các dây chằng giữ được phân chia",
         "blocks": [
@@ -393,7 +393,7 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "1.7",
+        "id": "u1_s7",
         "code": "1.7",
         "title": "Dây thần kinh mặt",
         "blocks": [
@@ -460,7 +460,7 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "1.8",
+        "id": "u1_s8",
         "code": "1.8",
         "title": "Cân trên sọ là một cấu trúc động, được điều khiển bởi",
         "blocks": [
@@ -527,7 +527,7 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "1.9",
+        "id": "u1_s9",
         "code": "1.9",
         "title": "Các cơ vùng giữa mặt",
         "blocks": [
@@ -622,7 +622,7 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "1.10",
+        "id": "u1_s10",
         "code": "1.10",
         "title": "Phân nhánh hàm trên đóng góp ba nhánh vào nguồn cung cấp cảm",
         "blocks": [
@@ -713,7 +713,7 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "1.11",
+        "id": "u1_s11",
         "code": "1.11",
         "title": "Các dây chằng khóe mắt trong và ngoài có tầm quan trọng đáng",
         "blocks": [
@@ -816,7 +816,7 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "1.12",
+        "id": "u1_s12",
         "code": "1.12",
         "title": "Chẩn đoán và biểu hiện bệnh nhân",
         "blocks": [
@@ -911,7 +911,7 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "1.13",
+        "id": "u1_s13",
         "code": "1.13",
         "title": "Phim Xquang quy ước",
         "blocks": [
@@ -1002,7 +1002,7 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "1.14",
+        "id": "u1_s14",
         "code": "1.14",
         "title": "Phương pháp: Vén môi dưới bằng ngón cái và ngón trỏ của tay",
         "blocks": [
@@ -1085,7 +1085,7 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "1.15",
+        "id": "u1_s15",
         "code": "1.15",
         "title": "Rửa và cắt lọc vết thương",
         "blocks": [
@@ -1172,7 +1172,7 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "1.16",
+        "id": "u1_s16",
         "code": "1.16",
         "title": "Tổn thương lóc mô",
         "blocks": [
@@ -1243,7 +1243,7 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "1.17",
+        "id": "u1_s17",
         "code": "1.17",
         "title": "Việc phục hồi da đầu sẽ phụ thuộc vào bản chất của chấn",
         "blocks": [
@@ -1314,7 +1314,7 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "1.18",
+        "id": "u1_s18",
         "code": "1.18",
         "title": "Điều trị và các kỹ thuật phẫu thuật",
         "blocks": [
@@ -1397,7 +1397,7 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "1.19",
+        "id": "u1_s19",
         "code": "1.19",
         "title": "Giải phẫu",
         "blocks": [
@@ -1488,7 +1488,7 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "1.20",
+        "id": "u1_s20",
         "code": "1.20",
         "title": "Trong một số trường hợp, một chùm mạch của động mạch thái",
         "blocks": [
@@ -1567,7 +1567,7 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "1.21",
+        "id": "u1_s21",
         "code": "1.21",
         "title": "Cấp máu vùng má và chấn thương tuyến mang tai",
         "blocks": [
@@ -1642,7 +1642,7 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "1.22",
+        "id": "u1_s22",
         "code": "1.22",
         "title": "Phục hồi niêm mạc miệng",
         "blocks": [
@@ -1719,7 +1719,7 @@ window.BOOK_CHAPTERS = [
     "meta": "Nguyên tắc kết xương · Phức hợp gò má-ổ mắt · Đường rạch vành đai",
     "sections": [
       {
-        "id": "2.1",
+        "id": "u2_s1",
         "code": "2.1",
         "title": "Phân loại gãy xương tầng mặt giữa và phức hợp gò má",
         "blocks": [
@@ -1760,7 +1760,7 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "2.2",
+        "id": "u2_s2",
         "code": "2.2",
         "title": "Tái tạo sàn ổ mắt và tiếp cận gãy xương trán – sọ",
         "blocks": [
@@ -1808,7 +1808,7 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "2.3",
+        "id": "u2_s3",
         "code": "2.3",
         "title": "Nguyên tắc cố định xương hàm dưới và phục hồi khớp cắn",
         "blocks": [
@@ -1868,7 +1868,7 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "2.4",
+        "id": "u2_s4",
         "code": "2.4",
         "title": "Chuyên sâu: Chấn thương gãy xương hàm mặt (người lớn & trẻ em)",
         "blocks": [
@@ -1939,7 +1939,7 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "2.5",
+        "id": "u2_s5",
         "code": "2.5",
         "title": "Gãy xương tầng mặt trên 51",
         "blocks": [
@@ -2030,7 +2030,7 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "2.6",
+        "id": "u2_s6",
         "code": "2.6",
         "title": "Gãy xương ổ mắt",
         "blocks": [
@@ -2109,7 +2109,7 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "2.7",
+        "id": "u2_s7",
         "code": "2.7",
         "title": "Gãy bung sàn ổ mắt",
         "blocks": [
@@ -2192,7 +2192,7 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "2.8",
+        "id": "u2_s8",
         "code": "2.8",
         "title": "Phục hồi tính liên tục của sàn ổ mắt",
         "blocks": [
@@ -2283,7 +2283,7 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "2.9",
+        "id": "u2_s9",
         "code": "2.9",
         "title": "Kazanjian và Converse78 cùng Murray và các cộng sự79 đã khẳng",
         "blocks": [
@@ -2362,7 +2362,7 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "2.10",
+        "id": "u2_s10",
         "code": "2.10",
         "title": "Gãy xương tầng giữa mặt",
         "blocks": [
@@ -2441,7 +2441,7 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "2.11",
+        "id": "u2_s11",
         "code": "2.11",
         "title": "Phân loại gãy xương mũi  sàng  ổ mắt",
         "blocks": [
@@ -2504,7 +2504,7 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "2.12",
+        "id": "u2_s12",
         "code": "2.12",
         "title": "Gắn lại khóe mắt",
         "blocks": [
@@ -2579,7 +2579,7 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "2.13",
+        "id": "u2_s13",
         "code": "2.13",
         "title": "Song thị thường thoáng qua trong các gãy xương gò má không biến",
         "blocks": [
@@ -2662,7 +2662,7 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "2.14",
+        "id": "u2_s14",
         "code": "2.14",
         "title": "Nắn chỉnh kín",
         "blocks": [
@@ -2737,7 +2737,7 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "2.15",
+        "id": "u2_s15",
         "code": "2.15",
         "title": "Phân loại gãy xương gò má",
         "blocks": [
@@ -2800,7 +2800,7 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "2.16",
+        "id": "u2_s16",
         "code": "2.16",
         "title": "Chảy máu vào trong xoang hàm trên thường chỉ kéo dài trong thời",
         "blocks": [
@@ -2879,7 +2879,7 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "2.17",
+        "id": "u2_s17",
         "code": "2.17",
         "title": "Thao tác bằng ngón tay",
         "blocks": [
@@ -2958,7 +2958,7 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "2.18",
+        "id": "u2_s18",
         "code": "2.18",
         "title": "Trong trường hợp gãy tầng Le Fort II đơn thuần, trước tiên bệnh",
         "blocks": [
@@ -3041,7 +3041,7 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "2.19",
+        "id": "u2_s19",
         "code": "2.19",
         "title": "Tổn thương ống lệ mũi",
         "blocks": [
@@ -3120,7 +3120,7 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "2.20",
+        "id": "u2_s20",
         "code": "2.20",
         "title": "Cơ ảnh hưởng vận động hàm dưới",
         "blocks": [
@@ -3203,7 +3203,7 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "2.21",
+        "id": "u2_s21",
         "code": "2.21",
         "title": "Điều trị gãy xương loại II",
         "blocks": [
@@ -3310,7 +3310,7 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "2.22",
+        "id": "u2_s22",
         "code": "2.22",
         "title": "Hệ thống Champy hoặc nẹp nhỏ",
         "blocks": [
@@ -3393,7 +3393,7 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "2.23",
+        "id": "u2_s23",
         "code": "2.23",
         "title": "Gãy xương hàm dưới mất răng",
         "blocks": [
@@ -3468,7 +3468,7 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "2.24",
+        "id": "u2_s24",
         "code": "2.24",
         "title": "Ở mỗi phân vùng của khuôn mặt, kích thước quan trọng cần xem",
         "blocks": [
@@ -3555,7 +3555,7 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "2.25",
+        "id": "u2_s25",
         "code": "2.25",
         "title": "Hình 3.3 Khám trong miệng cho thấy gãy xương, vết rách",
         "blocks": [
@@ -3634,7 +3634,7 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "2.26",
+        "id": "u2_s26",
         "code": "2.26",
         "title": "Góc nhìn lịch sử",
         "blocks": [
@@ -3737,7 +3737,7 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "2.27",
+        "id": "u2_s27",
         "code": "2.27",
         "title": "Gãy nền sọ/gãy xương sọ",
         "blocks": [
@@ -3816,7 +3816,7 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "2.28",
+        "id": "u2_s28",
         "code": "2.28",
         "title": "Khoa học cơ bản và quá trình bệnh lý",
         "blocks": [
@@ -3891,7 +3891,7 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "2.29",
+        "id": "u2_s29",
         "code": "2.29",
         "title": "Lùi xương hàm trên nghiêm trọng có thể gây tắc nghẽn đường thở",
         "blocks": [
@@ -3970,7 +3970,7 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "2.30",
+        "id": "u2_s30",
         "code": "2.30",
         "title": "Trong các trường hợp cấu trúc xương hàm trên bị hẹp theo chiều",
         "blocks": [
@@ -4049,7 +4049,7 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "2.31",
+        "id": "u2_s31",
         "code": "2.31",
         "title": "Các đường cắt xương ổ mắt",
         "blocks": [
@@ -4140,7 +4140,7 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "2.32",
+        "id": "u2_s32",
         "code": "2.32",
         "title": "Những bệnh nhân từng trải qua phẫu thuật tiến trán trước đây",
         "blocks": [
@@ -4219,7 +4219,7 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "2.33",
+        "id": "u2_s33",
         "code": "2.33",
         "title": "Chảy máu hậu phẫu thứ phát sau các đường cắt xương khác nhau",
         "blocks": [
@@ -4294,7 +4294,7 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "2.34",
+        "id": "u2_s34",
         "code": "2.34",
         "title": "Chỉnh sửa khóe mắt",
         "blocks": [
@@ -4387,7 +4387,7 @@ window.BOOK_CHAPTERS = [
     "meta": "Phân tích khớp cắn · Cắt xương Le Fort I · Đưa hai hàm ra trước",
     "sections": [
       {
-        "id": "3.1",
+        "id": "u3_s1",
         "code": "3.1",
         "title": "Đánh giá bất hài hòa xương hàm và cắn hở phía trước",
         "blocks": [
@@ -4423,7 +4423,7 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "3.2",
+        "id": "u3_s2",
         "code": "3.2",
         "title": "Phẫu thuật đưa hai hàm ra trước điều trị ngưng thở khi ngủ",
         "blocks": [
@@ -4461,7 +4461,7 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "3.3",
+        "id": "u3_s3",
         "code": "3.3",
         "title": "Rối loạn khớp thái dương hàm và quản lý hậu phẫu",
         "blocks": [
@@ -4490,7 +4490,7 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "3.4",
+        "id": "u3_s4",
         "code": "3.4",
         "title": "Chuyên sâu: Khớp thái dương hàm, ngưng thở khi ngủ & chỉnh hình xương hàm",
         "blocks": [
@@ -4565,7 +4565,7 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "3.5",
+        "id": "u3_s5",
         "code": "3.5",
         "title": "Rối loạn chức năng khớp thái dương hàm",
         "blocks": [
@@ -4640,14 +4640,7 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "Bước đầu tiên trong chẩn đoán hình ảnh cho bệnh nhân bị đau và rối loạn chức năng khớp thái dương hàm là phim chụp quy ước, bao gồm phim toàn cảnh. Phương thức tiếp theo nên là CBCT của khớp ở tư thế há và ngậm miệng hoặc chụp MRI, tập trung vào mô mềm và đĩa khớp."
-          }
-        ]
-      },
-      {
-        "id": "3.6",
-        "code": "3.6",
-        "title": "Rối loạn chức năng khớp thái dương hàm — Phần 2",
-        "blocks": [
+          },
           {
             "type": "paragraph",
             "text": "Giai đoạn sớm của rối loạn nội khớp được bắt đầu bằng điều trị nội khoa và khớp cắn. Nếu bệnh nhân thất bại với điều trị không xâm lấn, hoặc đến khám ở giai đoạn thoái hóa khớp tiến triển, can thiệp phẫu thuật sẽ được chỉ định. Loại điều trị phẫu thuật được định hướng vào nguyên nhân tiềm ẩn của rối loạn khớp."
@@ -4711,8 +4704,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "3.7",
-        "code": "3.7",
+        "id": "u3_s6",
+        "code": "3.6",
         "title": "Mảnh ghép sụn sườn đã được sử dụng trong điều trị ở nhóm",
         "blocks": [
           {
@@ -4778,8 +4771,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "3.8",
-        "code": "3.8",
+        "id": "u3_s7",
+        "code": "3.7",
         "title": "Ngưng thở khi ngủ do tắc nghẽn",
         "blocks": [
           {
@@ -4857,8 +4850,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "3.9",
-        "code": "3.9",
+        "id": "u3_s8",
+        "code": "3.8",
         "title": "Xương hàm trên được tiếp cận trước tiên và một đường rạch",
         "blocks": [
           {
@@ -4936,8 +4929,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "3.10",
-        "code": "3.10",
+        "id": "u3_s9",
+        "code": "3.9",
         "title": "Việc điều chỉnh",
         "blocks": [
           {
@@ -5055,8 +5048,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "3.11",
-        "code": "3.11",
+        "id": "u3_s10",
+        "code": "3.10",
         "title": "Lựa chọn bệnh nhân",
         "blocks": [
           {
@@ -5122,8 +5115,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "3.12",
-        "code": "3.12",
+        "id": "u3_s11",
+        "code": "3.11",
         "title": "Phẫu thuật mẫu hàm",
         "blocks": [
           {
@@ -5201,8 +5194,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "3.13",
-        "code": "3.13",
+        "id": "u3_s12",
+        "code": "3.12",
         "title": "Một số nguyên tắc có ứng dụng rộng rãi trong phẫu thuật xương",
         "blocks": [
           {
@@ -5280,8 +5273,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "3.14",
-        "code": "3.14",
+        "id": "u3_s13",
+        "code": "3.13",
         "title": "Cuối cùng, nếu cần mở rộng đồng thời xương hàm trên, xương hàm",
         "blocks": [
           {
@@ -5359,8 +5352,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "3.15",
-        "code": "3.15",
+        "id": "u3_s14",
+        "code": "3.14",
         "title": "Di chuyển xương hàm trên và xương hàm dưới trong cùng một",
         "blocks": [
           {
@@ -5426,8 +5419,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "3.16",
-        "code": "3.16",
+        "id": "u3_s15",
+        "code": "3.15",
         "title": "Tạo xương kéo giãn",
         "blocks": [
           {
@@ -5529,8 +5522,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "3.17",
-        "code": "3.17",
+        "id": "u3_s16",
+        "code": "3.16",
         "title": "Tóm lại, có vẻ như trong khi phẫu thuật chỉnh hình xương hàm",
         "blocks": [
           {
@@ -5600,8 +5593,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "3.18",
-        "code": "3.18",
+        "id": "u3_s17",
+        "code": "3.17",
         "title": "Chấn thương dễ gây gãy xương ở người lớn thường không",
         "blocks": [
           {
@@ -5695,8 +5688,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "3.19",
-        "code": "3.19",
+        "id": "u3_s18",
+        "code": "3.18",
         "title": "Chẩn đoán và biểu hiện",
         "blocks": [
           {
@@ -5766,8 +5759,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "3.20",
-        "code": "3.20",
+        "id": "u3_s19",
+        "code": "3.19",
         "title": "Gãy răng – xương ổ răng và gãy sọ mặt ở trẻ em",
         "blocks": [
           {
@@ -5843,7 +5836,7 @@ window.BOOK_CHAPTERS = [
     "meta": "Giải phẫu năm lớp da đầu · Loạn sản xơ nền sọ · Vạt che phủ khuyết hổng",
     "sections": [
       {
-        "id": "4.1",
+        "id": "u4_s1",
         "code": "4.1",
         "title": "Nguyên tắc tái tạo da đầu và trán theo độ sâu khuyết hổng",
         "blocks": [
@@ -5877,7 +5870,7 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "4.2",
+        "id": "u4_s2",
         "code": "4.2",
         "title": "Bệnh lý loạn sản xơ và tái tạo nền sọ trước",
         "blocks": [
@@ -5910,7 +5903,7 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "4.3",
+        "id": "u4_s3",
         "code": "4.3",
         "title": "Cách ly khoang sọ và phòng ngừa rò dịch não tủy",
         "blocks": [
@@ -5934,7 +5927,7 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "4.4",
+        "id": "u4_s4",
         "code": "4.4",
         "title": "Chuyên sâu: Tái tạo da đầu, trán, tầng giữa mặt & vạt vùng mặt",
         "blocks": [
@@ -6013,7 +6006,7 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "4.5",
+        "id": "u4_s5",
         "code": "4.5",
         "title": "Cốt mạc Nhánh trán",
         "blocks": [
@@ -6092,7 +6085,7 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "4.6",
+        "id": "u4_s6",
         "code": "4.6",
         "title": "Bất sản da bẩm sinh vùng da đầu",
         "blocks": [
@@ -6159,7 +6152,7 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "4.7",
+        "id": "u4_s7",
         "code": "4.7",
         "title": "Nơvi loạn sản",
         "blocks": [
@@ -6254,7 +6247,7 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "4.8",
+        "id": "u4_s8",
         "code": "4.8",
         "title": "Nang thượng bì",
         "blocks": [
@@ -6333,7 +6326,7 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "4.9",
+        "id": "u4_s9",
         "code": "4.9",
         "title": "Các rối loạn của da đầu và trán",
         "blocks": [
@@ -6408,7 +6401,7 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "4.10",
+        "id": "u4_s10",
         "code": "4.10",
         "title": "Chẩn đoán/biểu hiện của bệnh nhân",
         "blocks": [
@@ -6483,7 +6476,7 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "4.11",
+        "id": "u4_s11",
         "code": "4.11",
         "title": "Những vết thương được đóng theo cách này có tần suất mắc rụng",
         "blocks": [
@@ -6582,7 +6575,7 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "4.12",
+        "id": "u4_s12",
         "code": "4.12",
         "title": "Các vạt vùng",
         "blocks": [
@@ -6681,7 +6674,7 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "4.13",
+        "id": "u4_s13",
         "code": "4.13",
         "title": "Trồng lại da đầu",
         "blocks": [
@@ -6788,7 +6781,7 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "4.14",
+        "id": "u4_s14",
         "code": "4.14",
         "title": "Nếu biến dạng lớn hơn, phẫu thuật chỉnh sửa nên được trì hoãn",
         "blocks": [
@@ -6895,7 +6888,7 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "4.15",
+        "id": "u4_s15",
         "code": "4.15",
         "title": "Lớp niêm mạc lót",
         "blocks": [
@@ -6966,7 +6959,7 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "4.16",
+        "id": "u4_s16",
         "code": "4.16",
         "title": "Diện tích lớn Thể",
         "blocks": [
@@ -7065,7 +7058,7 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "4.17",
+        "id": "u4_s17",
         "code": "4.17",
         "title": "Kết luận",
         "blocks": [
@@ -7140,7 +7133,7 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "4.18",
+        "id": "u4_s18",
         "code": "4.18",
         "title": "Những cân nhắc về giải phẫu và chức năng",
         "blocks": [
@@ -7211,7 +7204,7 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "4.19",
+        "id": "u4_s19",
         "code": "4.19",
         "title": "Vạt cánh quạt dùng cho khuyết hổng nửa môi hoặc toàn bộ môi",
         "blocks": [
@@ -7298,14 +7291,7 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "Phương pháp này giúp giãn da an toàn, hiệu quả và tương đối thoải mái, đặc biệt ở trẻ em. Kỹ thuật này đặc biệt hữu ích khi cần một lượng da lớn (Hình 18.4). Vạt nhánh xuyên ở mặt Ngoài việc sử dụng vạt tự do nhánh xuyên (perforator free flaps) để tái tạo các khuyết hổng lớn ở vùng đầu cổ, các vạt nhánh xuyên tại chỗ đã bổ sung vào các lựa chọn tái tạo của chúng ta, đặc biệt ở vùng quanh miệng. Nếu đưa đầu dò Doppler dọc theo đường đi của động mạch mặt, người ta có thể nhận thấy các âm thanh tăng dần dọc theo đường đi của động mạch. Đây là các nhánh xuyên cấp máu cho da, xuất phát từ động mạch mặt và chạy thẳng đứng lên trên về phía da. Các vạt có thể được thiết kế dựa trên những nhánh xuyên này và dùng để tái tạo các khuyết hổng nhỏ. Kỹ thuật này được mô tả trong video đi kèm chương này."
-          }
-        ]
-      },
-      {
-        "id": "4.20",
-        "code": "4.20",
-        "title": "Kết luận — Phần 2",
-        "blocks": [
+          },
           {
             "type": "paragraph",
             "text": "Gây chít hẹp. Việc sử dụng Doppler để kiểm tra động mạch tạo nên một mạng lưới an toàn quan trọng. Một loại vạt mới hơn cực kỳ hữu ích trong tái tạo vùng mặt dưới và môi là vạt dưới cằm (submental flap). Vạt này dựa trên nhánh dưới cằm của động mạch mặt, cung cấp các nhánh xuyên cho vùng da bên trên. Các nhánh xuyên này chạy dọc theo bụng trước cơ hai thân, vốn có thể được lấy cùng với vạt. Vạt này mang lại sự tương đồng xuất sắc về màu sắc và cấu trúc bề mặt cho vùng mặt dưới, với ưu điểm bổ sung là vùng cho (donor site) được giấu dưới cằm nơi bệnh nhân không nhìn thấy."
@@ -7405,8 +7391,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "4.21",
-        "code": "4.21",
+        "id": "u4_s20",
+        "code": "4.20",
         "title": "Điều trị và kỹ thuật phẫu thuật",
         "blocks": [
           {
@@ -7500,8 +7486,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "4.22",
-        "code": "4.22",
+        "id": "u4_s21",
+        "code": "4.21",
         "title": "Ca lâm sàng 1",
         "blocks": [
           {
@@ -7595,8 +7581,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "4.23",
-        "code": "4.23",
+        "id": "u4_s22",
+        "code": "4.22",
         "title": "Ở thì hai, cánh mũi trái khuyết thiếu được tái tạo bằng",
         "blocks": [
           {
@@ -7670,8 +7656,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "4.24",
-        "code": "4.24",
+        "id": "u4_s23",
+        "code": "4.23",
         "title": "Bài báo chứng minh tính linh hoạt của vạt FAMM đặc biệt",
         "blocks": [
           {
@@ -7757,8 +7743,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "4.25",
-        "code": "4.25",
+        "id": "u4_s24",
+        "code": "4.24",
         "title": "Chẩn đoán và biểu hiện bệnh nhân",
         "blocks": [
           {
@@ -7824,8 +7810,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "4.26",
-        "code": "4.26",
+        "id": "u4_s25",
+        "code": "4.25",
         "title": "Mảnh ghép được rửa bằng nước muối chứa heparin và vận chuyển",
         "blocks": [
           {
@@ -7899,8 +7885,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "4.27",
-        "code": "4.27",
+        "id": "u4_s26",
+        "code": "4.26",
         "title": "Trước khi cho vào thùng đá, nên thăm khám các nhánh của động",
         "blocks": [
           {
@@ -7982,8 +7968,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "4.28",
-        "code": "4.28",
+        "id": "u4_s27",
+        "code": "4.27",
         "title": "Tái khám",
         "blocks": [
           {
@@ -8063,7 +8049,7 @@ window.BOOK_CHAPTERS = [
     "meta": "Nguyên tắc đơn vị thẩm mỹ · Ba lớp mũi · Vạt trán & vạt rãnh mũi má",
     "sections": [
       {
-        "id": "5.1",
+        "id": "u5_s1",
         "code": "5.1",
         "title": "Nguyên tắc phân chia đơn vị thẩm mỹ vùng mũi",
         "blocks": [
@@ -8092,7 +8078,7 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "5.2",
+        "id": "u5_s2",
         "code": "5.2",
         "title": "Vạt trán cạnh giữa và tái tạo ba lớp phức tạp",
         "blocks": [
@@ -8125,7 +8111,7 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "5.3",
+        "id": "u5_s3",
         "code": "5.3",
         "title": "Chỉnh sửa biến dạng thứ phát và bảo toàn thông khí mũi",
         "blocks": [
@@ -8149,7 +8135,7 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "5.4",
+        "id": "u5_s4",
         "code": "5.4",
         "title": "Chuyên sâu: Tái tạo mũi thẩm mỹ theo đơn vị giải phẫu",
         "blocks": [
@@ -8212,7 +8198,7 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "5.5",
+        "id": "u5_s5",
         "code": "5.5",
         "title": "Lập kế hoạch thẩm mỹ",
         "blocks": [
@@ -8303,14 +8289,7 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "Phương pháp tiếp cận theo đơn vị giúp phẫu thuật viên khái niệm hóa mục tiêu, xác định các yêu cầu tái tạo, cân nhắc các lựa chọn và đánh giá sự thành công của kết quả. Các mục tiêu, ưu tiên, các thì mổ, vật liệu và phương pháp chuyển mô sẽ rõ ràng hơn khi luôn ghi nhớ trạng thái bình thường lý tưởng trong tâm trí (Hình 6.1 và Bảng 6.1)."
-          }
-        ]
-      },
-      {
-        "id": "5.6",
-        "code": "5.6",
-        "title": "Vào nửa sau thế kỷ 20, GonzalezUlloa et al.29 đã chia khuôn mặt",
-        "blocks": [
+          },
           {
             "type": "paragraph",
             "text": "Thành các vùng dựa trên độ dày của da. Millard30 hình dung các mốc giải phẫu chính trên mặt như các “đơn vị” và khuyến nghị thay thế toàn bộ chúng bằng mô “tương đồng”, có màu sắc và kết cấu tương tự, để tránh kiểu tái tạo dạng dát mảng."
@@ -8390,8 +8369,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "5.7",
-        "code": "5.7",
+        "id": "u5_s6",
+        "code": "5.6",
         "title": "Lấy bên lành đối diện hoặc mẫu lý tưởng làm chuẩn",
         "blocks": [
           {
@@ -8469,8 +8448,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "5.8",
-        "code": "5.8",
+        "id": "u5_s7",
+        "code": "5.7",
         "title": "Cân nhắc một phẫu thuật sơ bộ",
         "blocks": [
           {
@@ -8556,8 +8535,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "5.9",
-        "code": "5.9",
+        "id": "u5_s8",
+        "code": "5.8",
         "title": "Các vùng chất lượng da mũi",
         "blocks": [
           {
@@ -8643,8 +8622,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "5.10",
-        "code": "5.10",
+        "id": "u5_s9",
+        "code": "5.9",
         "title": "Kỹ thuật ghép da",
         "blocks": [
           {
@@ -8718,8 +8697,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "5.11",
-        "code": "5.11",
+        "id": "u5_s10",
+        "code": "5.10",
         "title": "Vạt hai thùy hình học",
         "blocks": [
           {
@@ -8785,8 +8764,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "5.12",
-        "code": "5.12",
+        "id": "u5_s11",
+        "code": "5.11",
         "title": "Mũi khâu cố định này giúp trượt tiến vạt má, đóng khuyết hổng",
         "blocks": [
           {
@@ -8868,8 +8847,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "5.13",
-        "code": "5.13",
+        "id": "u5_s12",
+        "code": "5.12",
         "title": "Mặc dù một",
         "blocks": [
           {
@@ -8939,8 +8918,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "5.14",
-        "code": "5.14",
+        "id": "u5_s13",
+        "code": "5.13",
         "title": "Điều trị/kỹ thuật phẫu thuật và chăm sóc hậu phẫu",
         "blocks": [
           {
@@ -9018,8 +8997,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "5.15",
-        "code": "5.15",
+        "id": "u5_s14",
+        "code": "5.14",
         "title": "Giai đoạn 1",
         "blocks": [
           {
@@ -9105,8 +9084,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "5.16",
-        "code": "5.16",
+        "id": "u5_s15",
+        "code": "5.15",
         "title": "Sẹo trong vùng trán",
         "blocks": [
           {
@@ -9131,7 +9110,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Tái tạo mũi thẩm mỹ Sống mũi Thành bên Thành bên Nẹp cánh mũi Nẹp cánh mũi Trụ chống trụ mũi Đỉnh Hình 6. Nâng đỡ phân đơn vị. Cả lớp da che phủ và lớp lót của mũi tái tạo đều phải được nâng đỡ, tạo hình và chống đỡ lại sự co rút vết thương, lực căng và trọng lực. Lớp cấu trúc nâng đỡ ở giữa của mũi phải được thay thế. Mặc dù không có sụn trong cánh mũi, bờ lỗ mũi vẫn phải được nâng đỡ trong quá trình phục hồi. Nếu bị thiếu hụt, các mảnh ghép xương hoặc sụn cho sống mũi, đỉnh mũi, cánh mũi, trụ mũi và thành bên được thiết kế theo hình dạng và kích thước bình thường. Khi được đặt dưới lớp da mỏng mềm mại bên ngoài, chúng sẽ tái tạo trực quan đường nét bề mặt bình thường, đồng thời nâng đỡ và duy trì vị trí lỗ mũi, hình dạng và đường thở nếu khả năng tưới máu của vạt còn nghi ngờ và cần phẫu thuật sơ bộ vì các lý do khác (chuẩn bị trước lớp lót, trì hoãn vạt bản lề lật [hingeover flap]). Tuy nhiên, trừ khi cần thiết, nên tránh việc trì hoãn. Việc này làm tăng thêm các giai đoạn phẫu thuật, chi phí và kéo dài toàn bộ quá trình tái tạo. Có thể khó xác định chính xác các yêu cầu của khuyết hổng cho đến khi sửa chữa triệt để. Một khi đã rạch để trì hoãn, kích thước và đường nét của vạt trì hoãn không thể thay đổi được."
+            "text": "Tái tạo mũi thẩm mỹ Sống mũi Thành bên Thành bên Nẹp cánh mũi Nẹp cánh mũi Trụ chống trụ mũi Đỉnh Hình 6. Nâng đỡ phân đơn vị. Cả lớp da che phủ và lớp lót của mũi tái tạo đều phải được nâng đỡ, tạo hình và chống đỡ lại sự co rút vết thương, lực căng và trọng lực. Lớp cấu trúc nâng đỡ ở giữa của mũi phải được thay thế. Mặc dù không có sụn trong cánh mũi, bờ lỗ mũi vẫn phải được nâng đỡ trong quá trình phục hồi. Nếu bị thiếu hụt, các mảnh ghép xương hoặc sụn cho sống mũi, đỉnh mũi, cánh mũi, trụ mũi và thành bên được thiết kế theo hình dạng và kích thước bình thường. Khi được đặt dưới lớp da mỏng mềm mại bên ngoài, chúng sẽ tái tạo trực quan đường nét bề mặt bình thường, đồng thời nâng đỡ và duy trì vị trí lỗ mũi, hình dạng và đường thở nếu khả năng tưới máu của vạt còn nghi ngờ và cần phẫu thuật sơ bộ vì các lý do khác (chuẩn bị trước lớp lót, trì hoãn vạt bản lề lật [hingeover flap]). Tuy nhiên, trừ khi cần thiết, nên tránh việc trì hoãn. Việc này làm tăng thêm các giai đoạn phẫu thuật, chi phí và kéo dài toàn bộ quá trình tái tạo. Có thể khó xác định chính xác các yêu cầu của khuyết hổng cho đến khi sửa chữa triệt để."
+          },
+          {
+            "type": "paragraph",
+            "text": "Một khi đã rạch để trì hoãn, kích thước và đường nét của vạt trì hoãn không thể thay đổi được."
           },
           {
             "type": "paragraph",
@@ -9208,8 +9191,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "5.17",
-        "code": "5.17",
+        "id": "u5_s16",
+        "code": "5.16",
         "title": "Thay thế cấu trúc nâng đỡ mô cứng",
         "blocks": [
           {
@@ -9287,8 +9270,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "5.18",
-        "code": "5.18",
+        "id": "u5_s17",
+        "code": "5.17",
         "title": "Lớp lót có thể được thay thế bằng: 1. mảnh ghép da",
         "blocks": [
           {
@@ -9362,8 +9345,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "5.19",
-        "code": "5.19",
+        "id": "u5_s18",
+        "code": "5.18",
         "title": "Chỉ định của vạt lót bản lề lật",
         "blocks": [
           {
@@ -9433,8 +9416,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "5.20",
-        "code": "5.20",
+        "id": "u5_s19",
+        "code": "5.19",
         "title": "Biểu mô lát tầng trong mũi và màng sụnniêm mạc mũi được tưới",
         "blocks": [
           {
@@ -9512,8 +9495,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "5.21",
-        "code": "5.21",
+        "id": "u5_s20",
+        "code": "5.20",
         "title": "Mất lớp lót một bên",
         "blocks": [
           {
@@ -9587,8 +9570,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "5.22",
-        "code": "5.22",
+        "id": "u5_s21",
+        "code": "5.21",
         "title": "Nếu khiếm khuyết giới hạn ở vòm trên hoặc vòm giữa, vạt phức",
         "blocks": [
           {
@@ -9674,8 +9657,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "5.23",
-        "code": "5.23",
+        "id": "u5_s22",
+        "code": "5.22",
         "title": "Gần đây hơn, Burget và Menick22 đã luồn một mảnh ghép sụn bên",
         "blocks": [
           {
@@ -9745,8 +9728,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "5.24",
-        "code": "5.24",
+        "id": "u5_s23",
+        "code": "5.23",
         "title": "Nguyên tắc tái tạo mũi bằng vạt tự do",
         "blocks": [
           {
@@ -9828,8 +9811,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "5.25",
-        "code": "5.25",
+        "id": "u5_s24",
+        "code": "5.24",
         "title": "Tổn thương cuống mạch trong lúc bóc tách hoặc gập góc cuống khi",
         "blocks": [
           {
@@ -9911,8 +9894,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "5.26",
-        "code": "5.26",
+        "id": "u5_s25",
+        "code": "5.25",
         "title": "Phẫu thuật 3",
         "blocks": [
           {
@@ -9990,8 +9973,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "5.27",
-        "code": "5.27",
+        "id": "u5_s26",
+        "code": "5.26",
         "title": "Các phẫu thuật thứ phát",
         "blocks": [
           {
@@ -10085,8 +10068,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "5.28",
-        "code": "5.28",
+        "id": "u5_s27",
+        "code": "5.27",
         "title": "Thiết kế vạt trán mở rộng cho lớp lót cánh mũi",
         "blocks": [
           {
@@ -10166,7 +10149,7 @@ window.BOOK_CHAPTERS = [
     "meta": "Tạo hình tai nhỏ bẩm sinh · Chế tác khung sụn sườn · Phẫu thuật hai thì",
     "sections": [
       {
-        "id": "6.1",
+        "id": "u6_s1",
         "code": "6.1",
         "title": "Lập kế hoạch và thời điểm tái tạo tai nhỏ bẩm sinh",
         "blocks": [
@@ -10195,7 +10178,7 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "6.2",
+        "id": "u6_s2",
         "code": "6.2",
         "title": "Chế tác khung sụn sườn và kỹ thuật đặt khung",
         "blocks": [
@@ -10233,7 +10216,7 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "6.3",
+        "id": "u6_s3",
         "code": "6.3",
         "title": "Thì nâng tai và tạo rãnh sau tai",
         "blocks": [
@@ -10269,7 +10252,7 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "6.4",
+        "id": "u6_s4",
         "code": "6.4",
         "title": "Chuyên sâu: Tái tạo vành tai & khuyết hổng tai ngoài",
         "blocks": [
@@ -10348,7 +10331,7 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "6.5",
+        "id": "u6_s5",
         "code": "6.5",
         "title": "McKenzie và Craig55 cùng Poswillo56 đưa ra giả thuyết rằng",
         "blocks": [
@@ -10427,7 +10410,7 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "6.6",
+        "id": "u6_s6",
         "code": "6.6",
         "title": "Phân chia giai đoạn tạo hình vành tai",
         "blocks": [
@@ -10510,7 +10493,7 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "6.7",
+        "id": "u6_s7",
         "code": "6.7",
         "title": "Nếu phẫu thuật xương được thực hiện trước, bắt buộc các vết",
         "blocks": [
@@ -10601,7 +10584,7 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "6.8",
+        "id": "u6_s8",
         "code": "6.8",
         "title": "Thông thường, nhiễm trùng sớm biểu hiện không phải bằng đau",
         "blocks": [
@@ -10692,7 +10675,7 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "6.9",
+        "id": "u6_s9",
         "code": "6.9",
         "title": "HÌNH 7.17 CHỈ CÓ TRỰC TUYẾN",
         "blocks": [
@@ -10787,7 +10770,7 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "6.10",
+        "id": "u6_s10",
         "code": "6.10",
         "title": "Do kỹ thuật Nagata tạo phức hợp gờ đối luân bằng cách buộc",
         "blocks": [
@@ -10878,7 +10861,7 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "6.11",
+        "id": "u6_s11",
         "code": "6.11",
         "title": "Hình 7.26 Tai",
         "blocks": [
@@ -10965,7 +10948,7 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "6.12",
+        "id": "u6_s12",
         "code": "6.12",
         "title": "Trồng lại mô vành tai còn dính",
         "blocks": [
@@ -11040,7 +11023,7 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "6.13",
+        "id": "u6_s13",
         "code": "6.13",
         "title": "Hẹp ống tai ngoài",
         "blocks": [
@@ -11139,7 +11122,7 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "6.14",
+        "id": "u6_s14",
         "code": "6.14",
         "title": "Mất một phần vành tai",
         "blocks": [
@@ -11230,7 +11213,7 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "6.15",
+        "id": "u6_s15",
         "code": "6.15",
         "title": "Khuyết hổng một phần ba giữa vành tai",
         "blocks": [
@@ -11321,7 +11304,7 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "6.16",
+        "id": "u6_s16",
         "code": "6.16",
         "title": "Ba ca khuyết hổng một phần gờ luân được tái tạo bằng kỹ",
         "blocks": [
@@ -11400,7 +11383,7 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "6.17",
+        "id": "u6_s17",
         "code": "6.17",
         "title": "Che phủ mô mềm",
         "blocks": [
@@ -11475,7 +11458,7 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "6.18",
+        "id": "u6_s18",
         "code": "6.18",
         "title": "Chấn thương vùng mũi – sàng",
         "blocks": [
@@ -11556,7 +11539,7 @@ window.BOOK_CHAPTERS = [
     "meta": "Phục hồi cơ vòng miệng · Tái tạo lưỡi · Vạt xương mác tự do",
     "sections": [
       {
-        "id": "7.1",
+        "id": "u7_s1",
         "code": "7.1",
         "title": "Nguyên tắc tái tạo khuyết hổng môi và phòng ngừa hẹp miệng",
         "blocks": [
@@ -11589,7 +11572,7 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "7.2",
+        "id": "u7_s2",
         "code": "7.2",
         "title": "Tái tạo lưỡi và khoang miệng bảo tồn nuốt – phát âm",
         "blocks": [
@@ -11625,7 +11608,7 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "7.3",
+        "id": "u7_s3",
         "code": "7.3",
         "title": "Tái tạo xương hàm dưới bằng vạt xương mác tự do",
         "blocks": [
@@ -11656,7 +11639,7 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "7.4",
+        "id": "u7_s4",
         "code": "7.4",
         "title": "Chuyên sâu: Tái tạo má, môi, khoang miệng, lưỡi & xương hàm dưới",
         "blocks": [
@@ -11739,7 +11722,7 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "7.5",
+        "id": "u7_s5",
         "code": "7.5",
         "title": "Tái tạo môi theo từng loại khuyết hổng",
         "blocks": [
@@ -11822,7 +11805,7 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "7.6",
+        "id": "u7_s6",
         "code": "7.6",
         "title": "Vạt Estlander trên thực tế là một vạt Abbé được đưa vòng qua",
         "blocks": [
@@ -11893,13 +11876,17 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "7.7",
+        "id": "u7_s7",
         "code": "7.7",
         "title": "Kroll38 ủng hộ việc tái tạo các khuyết hổng lớn",
         "blocks": [
           {
             "type": "paragraph",
-            "text": "Áp dụng kỹ thuật này, Kroll ghi nhận rằng việc chuyển phần mô dư thừa của môi trên đã cải thiện diện mạo và thể tích của môi dưới, đặc biệt là ở gần đường giữa. Ngược lại, Williams và các cộng sự21,22 đã tái tạo các khuyết hổng này bằng cách thực hiện đồng thời vạt trượt má BernardBurow cải tiến kết hợp với vạt xuyên môi có cuống ở phía trong (Abbé). Trái ngược với kỹ thuật của Kroll, họ cho rằng tật miệng nhỏ ít phát triển hơn và hướng của nút cơ khóe miệng (modiolus) không bị xáo trộn. Kỹ thuật của Kroll được mô tả cho các khuyết hổng môi dưới, trong khi phương pháp của Williams et al. có thể được sử dụng cho cả các khuyết hổng ở trên và dưới của môi và má. Có thể thực hiện nối vi phẫu thần kinh giữa thần kinh bì cẳng tay ngoài và đầu cắt của dây thần kinh cằm để tái phân bố thần kinh cảm giác. Có thể sử dụng vạt mặt dưới lưỡi để tạo lại bờ môi đỏ, mặc dù cần phải thực hiện thủ thuật thứ hai. Sau khi tái tạo bằng vạt, xăm y tế cũng có thể được sử dụng để tạo môi đỏ với kết quả thẩm mỹ chấp nhận được. Dù thường được dùng nhất cho môi dưới, vạt cẳng tay quay cũng đã được sử dụng để tái tạo toàn bộ môi trên. Khả năng khép kín miệng (oral competence) và tính thẩm mỹ được tối ưu hóa bằng cách đặt gân cơ gan tay dài dưới độ căng thích hợp. Quặm môi có thể phát triển nếu gân cơ gan tay dài được đặt quá căng (dạng dây cung), và lộn môi có thể phát triển nếu lực căng đặt lên gân không đủ."
+            "text": "Áp dụng kỹ thuật này, Kroll ghi nhận rằng việc chuyển phần mô dư thừa của môi trên đã cải thiện diện mạo và thể tích của môi dưới, đặc biệt là ở gần đường giữa. Ngược lại, Williams và các cộng sự21,22 đã tái tạo các khuyết hổng này bằng cách thực hiện đồng thời vạt trượt má BernardBurow cải tiến kết hợp với vạt xuyên môi có cuống ở phía trong (Abbé). Trái ngược với kỹ thuật của Kroll, họ cho rằng tật miệng nhỏ ít phát triển hơn và hướng của nút cơ khóe miệng (modiolus) không bị xáo trộn. Kỹ thuật của Kroll được mô tả cho các khuyết hổng môi dưới, trong khi phương pháp của Williams et al. có thể được sử dụng cho cả các khuyết hổng ở trên và dưới của môi và má. Có thể thực hiện nối vi phẫu thần kinh giữa thần kinh bì cẳng tay ngoài và đầu cắt của dây thần kinh cằm để tái phân bố thần kinh cảm giác. Có thể sử dụng vạt mặt dưới lưỡi để tạo lại bờ môi đỏ, mặc dù cần phải thực hiện thủ thuật thứ hai. Sau khi tái tạo bằng vạt, xăm y tế cũng có thể được sử dụng để tạo môi đỏ với kết quả thẩm mỹ chấp nhận được. Dù thường được dùng nhất cho môi dưới, vạt cẳng tay quay cũng đã được sử dụng để tái tạo toàn bộ môi trên."
+          },
+          {
+            "type": "paragraph",
+            "text": "Khả năng khép kín miệng (oral competence) và tính thẩm mỹ được tối ưu hóa bằng cách đặt gân cơ gan tay dài dưới độ căng thích hợp. Quặm môi có thể phát triển nếu gân cơ gan tay dài được đặt quá căng (dạng dây cung), và lộn môi có thể phát triển nếu lực căng đặt lên gân không đủ."
           },
           {
             "type": "paragraph",
@@ -11968,7 +11955,7 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "7.8",
+        "id": "u7_s8",
         "code": "7.8",
         "title": "Kích thước khuyết hổng rõ ràng là rất quan trọng. Tuy nhiên, tuổi",
         "blocks": [
@@ -12051,7 +12038,7 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "7.9",
+        "id": "u7_s9",
         "code": "7.9",
         "title": "Các vạt khác",
         "blocks": [
@@ -12154,7 +12141,7 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "7.10",
+        "id": "u7_s10",
         "code": "7.10",
         "title": "Ở một nhóm bệnh nhân được chọn lọc, cấy ghép tích hợp xương",
         "blocks": [
@@ -12237,7 +12224,7 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "7.11",
+        "id": "u7_s11",
         "code": "7.11",
         "title": "Lựa chọn bệnh nhân và ra quyết định",
         "blocks": [
@@ -12320,7 +12307,7 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "7.12",
+        "id": "u7_s12",
         "code": "7.12",
         "title": "Bảng 12.1 tóm tắt các đặc điểm của từng loại",
         "blocks": [
@@ -12391,7 +12378,7 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "7.13",
+        "id": "u7_s13",
         "code": "7.13",
         "title": "Vạt dưới cằm",
         "blocks": [
@@ -12490,7 +12477,7 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "7.14",
+        "id": "u7_s14",
         "code": "7.14",
         "title": "Vạt cẳng tay trụ",
         "blocks": [
@@ -12573,7 +12560,7 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "7.15",
+        "id": "u7_s15",
         "code": "7.15",
         "title": "Các nhánh xuyên cơ da của vạt TAP bắt nguồn từ nhánh trong",
         "blocks": [
@@ -12680,7 +12667,7 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "7.16",
+        "id": "u7_s16",
         "code": "7.16",
         "title": "Thước giấy được dùng làm mẫu đo cắt tỉa để xác định chiều dài, góc",
         "blocks": [
@@ -12767,7 +12754,7 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "7.17",
+        "id": "u7_s17",
         "code": "7.17",
         "title": "Các đường cắt xương",
         "blocks": [
@@ -12854,7 +12841,7 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "7.18",
+        "id": "u7_s18",
         "code": "7.18",
         "title": "Bệnh nhân được tập phục hồi chức năng há miệng nhẹ nhàng và",
         "blocks": [
@@ -12921,7 +12908,7 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "7.19",
+        "id": "u7_s19",
         "code": "7.19",
         "title": "Lời cảm ơn",
         "blocks": [
@@ -13016,7 +13003,7 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "7.20",
+        "id": "u7_s20",
         "code": "7.20",
         "title": "Khoa học cơ bản/giải phẫu",
         "blocks": [
@@ -13095,7 +13082,7 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "7.21",
+        "id": "u7_s21",
         "code": "7.21",
         "title": "Lựa chọn vạt",
         "blocks": [
@@ -13182,7 +13169,7 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "7.23",
+        "id": "u7_s22",
         "code": "7.22",
         "title": "Tái tạo bằng vạt cẳng tay quay",
         "blocks": [
@@ -13259,7 +13246,7 @@ window.BOOK_CHAPTERS = [
     "meta": "Phân nhánh dây VII · Hai lớp cơ biểu cảm · Bảo vệ giác mạc & tái tạo nụ cười",
     "sections": [
       {
-        "id": "8.1",
+        "id": "u8_s1",
         "code": "8.1",
         "title": "Giải phẫu dây thần kinh mặt và phân tầng cơ biểu cảm",
         "blocks": [
@@ -13292,7 +13279,7 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "8.2",
+        "id": "u8_s2",
         "code": "8.2",
         "title": "Nguyên tắc lựa chọn chiến lược tái tạo theo thời gian liệt",
         "blocks": [
@@ -13347,7 +13334,7 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "8.3",
+        "id": "u8_s3",
         "code": "8.3",
         "title": "Bảo vệ mắt và tái lập cân đối khuôn mặt",
         "blocks": [
@@ -13371,7 +13358,7 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "8.4",
+        "id": "u8_s4",
         "code": "8.4",
         "title": "Chuyên sâu: Phẫu thuật điều trị liệt mặt & phục hồi vận động biểu cảm",
         "blocks": [
@@ -13462,7 +13449,7 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "8.5",
+        "id": "u8_s5",
         "code": "8.5",
         "title": "Chẩn đoán và biểu hiện bệnh nhân",
         "blocks": [
@@ -13541,7 +13528,7 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "8.6",
+        "id": "u8_s6",
         "code": "8.6",
         "title": "Liệt mặt bẩm sinh có thể nằm trong bệnh cảnh hội chứng. Tình",
         "blocks": [
@@ -13612,7 +13599,7 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "8.7",
+        "id": "u8_s7",
         "code": "8.7",
         "title": "Lập kế hoạch, thứ tự ưu tiên và kỳ vọng",
         "blocks": [
@@ -13691,7 +13678,7 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "8.8",
+        "id": "u8_s8",
         "code": "8.8",
         "title": "Hình 11.10 Lò xo mi mắt ở mi trên bên",
         "blocks": [
@@ -13762,7 +13749,7 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "8.9",
+        "id": "u8_s9",
         "code": "8.9",
         "title": "Môi trên và má: tái tạo nụ cười",
         "blocks": [
@@ -13833,7 +13820,7 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "8.10",
+        "id": "u8_s10",
         "code": "8.10",
         "title": "Các lựa chọn kỹ thuật",
         "blocks": [
@@ -13904,7 +13891,7 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "8.11",
+        "id": "u8_s11",
         "code": "8.11",
         "title": "Bên cạnh việc sử dụng một đoạn thần kinh ngắn, một trong những",
         "blocks": [
@@ -13983,7 +13970,7 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "8.12",
+        "id": "u8_s12",
         "code": "8.12",
         "title": "Bệnh nhân mắc hội chứng Möbius là những ứng viên xuất sắc cho",
         "blocks": [
@@ -14058,7 +14045,7 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "8.13",
+        "id": "u8_s13",
         "code": "8.13",
         "title": "Tái cân bằng mô mềm",
         "blocks": [
@@ -14125,7 +14112,7 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "8.14",
+        "id": "u8_s14",
         "code": "8.14",
         "title": "Trước hết, chúng bao gồm định vị cơ không chính xác. Điều này",
         "blocks": [
@@ -14200,7 +14187,7 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "8.15",
+        "id": "u8_s15",
         "code": "8.15",
         "title": "Bên cạnh những vấn đề kỹ thuật này, các khái niệm cần phát",
         "blocks": [
@@ -14289,7 +14276,7 @@ window.BOOK_CHAPTERS = [
     "meta": "Khuyết hổng hầu thực quản · U tuyến mang tai · Phối hợp đa mô thức",
     "sections": [
       {
-        "id": "9.1",
+        "id": "u9_s1",
         "code": "9.1",
         "title": "Tái tạo khuyết hổng hạ họng và thực quản cổ",
         "blocks": [
@@ -14327,7 +14314,7 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "9.2",
+        "id": "u9_s2",
         "code": "9.2",
         "title": "Quản lý khối u tuyến nước bọt và bảo tồn dây thần kinh VII",
         "blocks": [
@@ -14360,7 +14347,7 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "9.3",
+        "id": "u9_s3",
         "code": "9.3",
         "title": "Tiếp cận đa chuyên khoa trong ung thư biểu mô đầu cổ",
         "blocks": [
@@ -14403,7 +14390,7 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "9.4",
+        "id": "u9_s4",
         "code": "9.4",
         "title": "Chuyên sâu: Tái tạo hạ hầu, thực quản, cổ & ung thư học đầu cổ",
         "blocks": [
@@ -14478,7 +14465,7 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "9.5",
+        "id": "u9_s5",
         "code": "9.5",
         "title": "Xử trí cổ đông cứng trong",
         "blocks": [
@@ -14549,7 +14536,7 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "9.6",
+        "id": "u9_s6",
         "code": "9.6",
         "title": "Tái tạo khuyết hổng đơn độc thực quản",
         "blocks": [
@@ -14624,7 +14611,7 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "9.7",
+        "id": "u9_s7",
         "code": "9.7",
         "title": "Chọc thông khí  thực",
         "blocks": [
@@ -14711,7 +14698,7 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "9.8",
+        "id": "u9_s8",
         "code": "9.8",
         "title": "Nhiễm trùng vết mổ vùng cổ",
         "blocks": [
@@ -14794,7 +14781,7 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "9.9",
+        "id": "u9_s9",
         "code": "9.9",
         "title": "Tuyến dưới hàm",
         "blocks": [
@@ -14881,7 +14868,7 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "9.10",
+        "id": "u9_s10",
         "code": "9.10",
         "title": "Các phương pháp chẩn đoán hình ảnh",
         "blocks": [
@@ -14972,7 +14959,7 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "9.11",
+        "id": "u9_s11",
         "code": "9.11",
         "title": "Sỏi tuyến nước bọt",
         "blocks": [
@@ -15051,7 +15038,7 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "9.12",
+        "id": "u9_s12",
         "code": "9.12",
         "title": "U tế bào hạt",
         "blocks": [
@@ -15138,7 +15125,7 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "9.13",
+        "id": "u9_s13",
         "code": "9.13",
         "title": "Dị sản tuyến nước bọt hoại tử",
         "blocks": [
@@ -15217,7 +15204,7 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "9.14",
+        "id": "u9_s14",
         "code": "9.14",
         "title": "Ung thư biểu mô tuyến",
         "blocks": [
@@ -15300,7 +15287,7 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "9.15",
+        "id": "u9_s15",
         "code": "9.15",
         "title": "Giới thiệu",
         "blocks": [
@@ -15395,7 +15382,7 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "9.16",
+        "id": "u9_s16",
         "code": "9.16",
         "title": "Điều trị không phẫu thuật",
         "blocks": [
@@ -15470,7 +15457,7 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "9.17",
+        "id": "u9_s17",
         "code": "9.17",
         "title": "Thời điểm phẫu thuật",
         "blocks": [
@@ -15557,7 +15544,7 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "9.18",
+        "id": "u9_s18",
         "code": "9.18",
         "title": "Mép mảnh ghép xương được mài để đảm bảo khít phẳng, không",
         "blocks": [
@@ -15664,7 +15651,7 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "9.19",
+        "id": "u9_s19",
         "code": "9.19",
         "title": "Các phẫu thuật thứ phát",
         "blocks": [
@@ -15759,7 +15746,7 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "9.20",
+        "id": "u9_s20",
         "code": "9.20",
         "title": "Khoa học cơ bản",
         "blocks": [
@@ -15854,7 +15841,7 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "9.21",
+        "id": "u9_s21",
         "code": "9.21",
         "title": "Những kỹ thuật này cuối cùng đã được Byers và các cộng sự sửa đổi",
         "blocks": [
@@ -15925,7 +15912,7 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "9.22",
+        "id": "u9_s22",
         "code": "9.22",
         "title": "Biểu hiện của bệnh nhân",
         "blocks": [
@@ -16008,7 +15995,7 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "9.23",
+        "id": "u9_s23",
         "code": "9.23",
         "title": "Thành công trong bảo tồn thanh quản được chứng minh trong nghiên",
         "blocks": [
@@ -16083,7 +16070,7 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "9.24",
+        "id": "u9_s24",
         "code": "9.24",
         "title": "Ranh giới da/môi đỏ nên được phục hồi bằng chỉ đơn sợi không",
         "blocks": [
@@ -16178,7 +16165,7 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "9.25",
+        "id": "u9_s25",
         "code": "9.25",
         "title": "Đánh giá và lập kế hoạch",
         "blocks": [
@@ -16265,7 +16252,7 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "9.26",
+        "id": "u9_s26",
         "code": "9.26",
         "title": "Các tổn thương lớn hơn vượt qua đường giữa gây nhiều khó khăn",
         "blocks": [
@@ -16344,7 +16331,7 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "9.27",
+        "id": "u9_s27",
         "code": "9.27",
         "title": "Ung thư khoang miệng",
         "blocks": [
@@ -16415,7 +16402,7 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "9.28",
+        "id": "u9_s28",
         "code": "9.28",
         "title": "Kỹ thuật: nạo vét hạch cổ triệt căn biến đổi",
         "blocks": [
@@ -16494,7 +16481,7 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "9.29",
+        "id": "u9_s29",
         "code": "9.29",
         "title": "Hoại tử xương do xạ trị",
         "blocks": [
@@ -16569,7 +16556,7 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "9.30",
+        "id": "u9_s30",
         "code": "9.30",
         "title": "Ung thư biểu mô đường hô hấp  tiêu hóa trên",
         "blocks": [
@@ -16672,7 +16659,7 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "9.31",
+        "id": "u9_s31",
         "code": "9.31",
         "title": "Khẩu hầu được chia thành bốn vị trí có tầm quan trọng lâm",
         "blocks": [
@@ -16743,7 +16730,7 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "9.32",
+        "id": "u9_s32",
         "code": "9.32",
         "title": "Đánh giá bệnh nhân",
         "blocks": [
@@ -16822,7 +16809,7 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "9.33",
+        "id": "u9_s33",
         "code": "9.33",
         "title": "N0 Không có hạch phát hiện được trên lâm sàng N1 Một",
         "blocks": [
@@ -16897,7 +16884,7 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "9.34",
+        "id": "u9_s34",
         "code": "9.34",
         "title": "Xếp giai đoạn",
         "blocks": [
@@ -16996,7 +16983,7 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "9.35",
+        "id": "u9_s35",
         "code": "9.35",
         "title": "Các thủ thuật bảo tồn thanh quản như cắt nửa thanh quản",
         "blocks": [
@@ -17095,7 +17082,7 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "9.36",
+        "id": "u9_s36",
         "code": "9.36",
         "title": "Các triệu chứng sớm thường bao gồm tắc nghẽn đường thở qua mũi",
         "blocks": [
@@ -17190,7 +17177,7 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "9.37",
+        "id": "u9_s37",
         "code": "9.37",
         "title": "Hướng đi tương lai và kết luận",
         "blocks": [
@@ -17265,7 +17252,7 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "9.38",
+        "id": "u9_s38",
         "code": "9.38",
         "title": "Vạt hình thoi",
         "blocks": [
@@ -17352,7 +17339,7 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "9.40",
+        "id": "u9_s39",
         "code": "9.39",
         "title": "Mảnh ghép tự do",
         "blocks": [
@@ -17457,7 +17444,7 @@ window.BOOK_CHAPTERS = [
     "meta": "Điểm khởi phát ngoại vi · Phì đại cơ cau mày · Yếu tố mũi – vách ngăn",
     "sections": [
       {
-        "id": "10.1",
+        "id": "u10_s1",
         "code": "10.1",
         "title": "Cơ sở lý thuyết điểm khởi phát ngoại vi trong đau nửa đầu",
         "blocks": [
@@ -17496,7 +17483,7 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "10.2",
+        "id": "u10_s2",
         "code": "10.2",
         "title": "Giải phóng vùng trán và yếu tố tiếp xúc mũi",
         "blocks": [
@@ -17529,7 +17516,7 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "10.3",
+        "id": "u10_s3",
         "code": "10.3",
         "title": "Kỹ thuật giải phóng thần kinh chẩm lớn và theo dõi hậu phẫu",
         "blocks": [
@@ -17553,7 +17540,7 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "10.4",
+        "id": "u10_s4",
         "code": "10.4",
         "title": "Chuyên sâu: Điều trị ngoại khoa đau nửa đầu",
         "blocks": [
@@ -17616,7 +17603,7 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "10.5",
+        "id": "u10_s5",
         "code": "10.5",
         "title": "Tác dụng phụ chủ yếu của BTXA tiêm vào vùng thái dương là",
         "blocks": [
@@ -17723,7 +17710,7 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "10.6",
+        "id": "u10_s6",
         "code": "10.6",
         "title": "Biến chứng",
         "blocks": [
@@ -17794,7 +17781,7 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "10.7",
+        "id": "u10_s7",
         "code": "10.7",
         "title": "Xử trí các điểm kích hoạt thái dương và chẩm",
         "blocks": [
@@ -17815,7 +17802,7 @@ window.BOOK_CHAPTERS = [
     "meta": "Phân loại chữ Y kép · Sửa môi một/hai bên · Tạo hình vòm · Suy vòm hầu",
     "sections": [
       {
-        "id": "11.1",
+        "id": "u11_s1",
         "code": "11.1",
         "title": "Phân loại khe hở môi – vòm miệng và sửa chữa môi một bên",
         "blocks": [
@@ -17869,7 +17856,7 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "11.2",
+        "id": "u11_s2",
         "code": "11.2",
         "title": "Khe hở môi hai bên và chỉnh hình trước phẫu thuật",
         "blocks": [
@@ -17902,7 +17889,7 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "11.3",
+        "id": "u11_s3",
         "code": "11.3",
         "title": "Tạo hình vòm miệng, chỉnh nha và điều trị suy vòm hầu",
         "blocks": [
@@ -17977,7 +17964,7 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "11.4",
+        "id": "u11_s4",
         "code": "11.4",
         "title": "Chuyên sâu: Khe hở môi — vòm miệng, chỉnh nha & rối loạn vòm hầu",
         "blocks": [
@@ -18044,7 +18031,7 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "11.5",
+        "id": "u11_s5",
         "code": "11.5",
         "title": "Chẩn đoán/lựa chọn bệnh nhân",
         "blocks": [
@@ -18119,7 +18106,7 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "11.6",
+        "id": "u11_s6",
         "code": "11.6",
         "title": "Điều trị sau sửa chữa môi",
         "blocks": [
@@ -18202,7 +18189,7 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "11.7",
+        "id": "u11_s7",
         "code": "11.7",
         "title": "Điều này làm cho việc bóc tách và giải phóng các mô",
         "blocks": [
@@ -18305,7 +18292,7 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "11.8",
+        "id": "u11_s8",
         "code": "11.8",
         "title": "Các đường rạch phía trong",
         "blocks": [
@@ -18396,7 +18383,7 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "11.9",
+        "id": "u11_s9",
         "code": "11.9",
         "title": "Cơ được khép lại bằng chỉ polydioxanone 5–0. Một mũi khâu then",
         "blocks": [
@@ -18483,7 +18470,7 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "11.10",
+        "id": "u11_s10",
         "code": "11.10",
         "title": "Đường rạch",
         "blocks": [
@@ -18586,7 +18573,7 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "11.11",
+        "id": "u11_s11",
         "code": "11.11",
         "title": "Một đường rạch ngang được thực hiện bên trong nền mũi tại ranh",
         "blocks": [
@@ -18665,7 +18652,7 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "11.12",
+        "id": "u11_s12",
         "code": "11.12",
         "title": "Hình 23.43 Chăm sóc hậu phẫu bằng băng dán micropore ngang qua",
         "blocks": [
@@ -18752,7 +18739,7 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "11.13",
+        "id": "u11_s13",
         "code": "11.13",
         "title": "Lỗ mũi rộng",
         "blocks": [
@@ -18855,7 +18842,7 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "11.14",
+        "id": "u11_s14",
         "code": "11.14",
         "title": "Các nguyên tắc phẫu thuật cho việc sửa chữa mũi môi",
         "blocks": [
@@ -18930,7 +18917,7 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "11.15",
+        "id": "u11_s15",
         "code": "11.15",
         "title": "Phương pháp đầu tiên được xuất bản, phương pháp Cronin, bao",
         "blocks": [
@@ -19013,7 +19000,7 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "11.16",
+        "id": "u11_s16",
         "code": "11.16",
         "title": "Đặc điểm vốn thường phát triển nhanh này đạt 87% chiều cao của",
         "blocks": [
@@ -19088,7 +19075,7 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "11.17",
+        "id": "u11_s17",
         "code": "11.17",
         "title": "Kỹ thuật phẫu thuật",
         "blocks": [
@@ -19163,7 +19150,7 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "11.18",
+        "id": "u11_s18",
         "code": "11.18",
         "title": "Bóc tách mũi và định vị sụn",
         "blocks": [
@@ -19230,7 +19217,7 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "11.19",
+        "id": "u11_s19",
         "code": "11.19",
         "title": "Khe hở môi/vòm miệng toàn bộ hai bên dạng Binder",
         "blocks": [
@@ -19301,7 +19288,7 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "11.20",
+        "id": "u11_s20",
         "code": "11.20",
         "title": "Sửa chữa mũimôi hai bên",
         "blocks": [
@@ -19388,7 +19375,7 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "11.21",
+        "id": "u11_s21",
         "code": "11.21",
         "title": "Kỹ thuật đo ảnh",
         "blocks": [
@@ -19503,7 +19490,7 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "11.22",
+        "id": "u11_s22",
         "code": "11.22",
         "title": "Bệnh học tai",
         "blocks": [
@@ -19598,7 +19585,7 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "11.23",
+        "id": "u11_s23",
         "code": "11.23",
         "title": "Phẫu thuật tạo hình vòm ở trẻ mắc chuỗi Pierre Robin phải được",
         "blocks": [
@@ -19681,7 +19668,7 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "11.24",
+        "id": "u11_s24",
         "code": "11.24",
         "title": "Bên phải, bình Mead–Johnson, đòi hỏi phải bóp bình để tăng dòng chảy",
         "blocks": [
@@ -19756,7 +19743,7 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "11.25",
+        "id": "u11_s25",
         "code": "11.25",
         "title": "Nhiều dị tật hoặc hội chứng thường được phát hiện ở bệnh nhân",
         "blocks": [
@@ -19827,7 +19814,7 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "11.26",
+        "id": "u11_s26",
         "code": "11.26",
         "title": "Vạt xương lá mía",
         "blocks": [
@@ -19902,7 +19889,7 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "11.27",
+        "id": "u11_s27",
         "code": "11.27",
         "title": "Chảy máu không phải là hiếm sau phẫu thuật sửa chữa vòm",
         "blocks": [
@@ -19985,7 +19972,7 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "11.28",
+        "id": "u11_s28",
         "code": "11.28",
         "title": "Giới thiệu",
         "blocks": [
@@ -20092,7 +20079,7 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "11.29",
+        "id": "u11_s29",
         "code": "11.29",
         "title": "Chẩn đoán/biểu hiện của bệnh nhân",
         "blocks": [
@@ -20175,7 +20162,7 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "11.30",
+        "id": "u11_s30",
         "code": "11.30",
         "title": "Cầu miệng",
         "blocks": [
@@ -20250,7 +20237,7 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "11.31",
+        "id": "u11_s31",
         "code": "11.31",
         "title": "Đôi khi vào thời điểm ghép xương, sự phát triển quá mức không",
         "blocks": [
@@ -20321,7 +20308,7 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "11.32",
+        "id": "u11_s32",
         "code": "11.32",
         "title": "Protein sinh xương",
         "blocks": [
@@ -20400,7 +20387,7 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "11.33",
+        "id": "u11_s33",
         "code": "11.33",
         "title": "Khe hở môi một bên",
         "blocks": [
@@ -20479,7 +20466,7 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "11.34",
+        "id": "u11_s34",
         "code": "11.34",
         "title": "Cắn chéo phía sau",
         "blocks": [
@@ -20574,7 +20561,7 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "11.35",
+        "id": "u11_s35",
         "code": "11.35",
         "title": "Thời kỳ răng hỗn hợp",
         "blocks": [
@@ -20641,7 +20628,7 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "11.36",
+        "id": "u11_s36",
         "code": "11.36",
         "title": "Bộ răng vĩnh viễn",
         "blocks": [
@@ -20736,7 +20723,7 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "11.37",
+        "id": "u11_s37",
         "code": "11.37",
         "title": "Kết luận",
         "blocks": [
@@ -20819,14 +20806,7 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "Lưu ý kém phát triển xương hàm trên mức độ trung bình và góc nghiêng lõm trước điều trị cũng như các răng cối lớn thứ hai hàm trên vẫn đang mọc. Sau điều trị, xương hàm trên đã được trượt ra trước, cải thiện góc nghiêng của xương và mô mềm cũng như tương quan răng phía trước. Lưu ý sự tiếp tục mọc của các răng cối lớn thứ hai hàm trên (các mũi tên ngang) và các nẹp trụ đỡ còn lại sau khi thiết bị kéo giãn được tháo bỏ (các mũi tên dọc) sau điều trị."
-          }
-        ]
-      },
-      {
-        "id": "11.38",
-        "code": "11.38",
-        "title": "Kết luận — Phần 2",
-        "blocks": [
+          },
           {
             "type": "paragraph",
             "text": "Chương này cung cấp một bài tổng quan hữu ích về kỹ thuật kéo giãn tạo xương hàm trên trong bối cảnh dị tật khe hở vùng hàm mặt. Việc đánh giá sọ nghiêng (cephalometric evaluation) được nhấn mạnh."
@@ -20918,8 +20898,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "11.39",
-        "code": "11.39",
+        "id": "u11_s38",
+        "code": "11.38",
         "title": "Bất toàn màn hầu  hầu",
         "blocks": [
           {
@@ -21005,8 +20985,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "11.40",
-        "code": "11.40",
+        "id": "u11_s39",
+        "code": "11.39",
         "title": "KHUNG 28.1 Các thuật ngữ bệnh học lời nói phổ biến",
         "blocks": [
           {
@@ -21068,8 +21048,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "11.41",
-        "code": "11.41",
+        "id": "u11_s40",
+        "code": "11.40",
         "title": "Chẩn đoán hình ảnh",
         "blocks": [
           {
@@ -21143,8 +21123,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "11.42",
-        "code": "11.42",
+        "id": "u11_s41",
+        "code": "11.41",
         "title": "Ngoài việc đánh giá phát âm bằng cảm nhận, cần thực hiện khám",
         "blocks": [
           {
@@ -21226,14 +21206,7 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "Kỹ thuật phẫu thuật được sử dụng rộng rãi nhất hiện nay là một cải tiến từ phẫu thuật tạo hình hầu Hynes. Các đường rạch dọc được thực hiện ở phía trước cả hai trụ amidan sau, và các cơ khẩu cái hầu được bộc lộ. Các sợi cơ xếp theo chiều dọc được phẫu tích cẩn thận khỏi thành sau bên của hầu, sao cho toàn bộ cơ được bao gồm trong mỗi vạt. Các đường rạch dọc sau đó được thực hiện ở phía sau các trụ, tạo ra các vạt có chiều rộng xấp xỉ 1 cm. Ở mỗi bên, các đường rạch song song được nối với nhau bằng một đường rạch ngang ở phần thấp nhất của trụ, và các vạt được bóc tách nâng lên. Các vạt sau đó được xoay vào trong và Đệm sùi vòm sau Thành sau hầu Các vạt đan cài nhau cấy vào một đường rạch ngang nối phần cao nhất của các đường rạch vạt khẩu cái hầu phía trong."
-          }
-        ]
-      },
-      {
-        "id": "11.43",
-        "code": "11.43",
-        "title": "Riski et al.93 đã nhấn mạnh tầm quan trọng của việc lựa chọn",
-        "blocks": [
+          },
           {
             "type": "paragraph",
             "text": "Mặc dù vậy, có sự giảm đáng kể giấc ngủ sóng chậm và tăng các vi thức tỉnh vỏ não sau phẫu thuật, cho thấy sự suy giảm đường kính đường thở mũi hầu có thể làm tăng kháng trở đường thở đủ để gây phân mảnh cấu trúc giấc ngủ ngay cả khi không phát hiện thấy ngưng thở khi ngủ."
@@ -21313,8 +21286,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "11.44",
-        "code": "11.44",
+        "id": "u11_s42",
+        "code": "11.42",
         "title": "Các tác giả chứng minh tầm quan trọng của việc khâu gắn",
         "blocks": [
           {
@@ -21400,14 +21373,7 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "Phẫu thuật khe hở môi ban đầu diễn ra vài tháng sau sinh với sự áp sát và căn chỉnh cẩn thận các mốc giải phẫu cũng như cấu trúc mặt theo ba chiều không gian; tuy nhiên, khuôn mặt con người trải qua các giai đoạn phát triển nhanh từ khi sinh đến 5 tuổi và cả trong tuổi dậy thì, với sự phát triển khung xương sụn vùng mặt cuối cùng ở trẻ bình thường sẽ kết thúc khi hết tuổi dậy thì. Những thay đổi tiếp theo về kết quả thẩm mỹ do “chiều không gian thứ tư” này mang lại rất khó dự đoán. Cuối cùng, sai sót kỹ thuật hoặc lựa chọn kỹ thuật kém có thể đóng một vai trò đối với kết quả. Cùng nhau, các yếu tố này làm cho các dị tật thứ phát của khe hở môi và vòm trở thành quy luật chứ không phải là ngoại lệ (Hình 29.1, 29.2)."
-          }
-        ]
-      },
-      {
-        "id": "11.45",
-        "code": "11.45",
-        "title": "Chẩn đoán/biểu hiện của bệnh nhân — Phần 2",
-        "blocks": [
+          },
           {
             "type": "paragraph",
             "text": "Xử trí dị tật thứ phát (secondary deformity management) là một phần không thể thiếu trong điều trị dị tật khe hở môi và/hoặc vòm. Bệnh nhân khe hở môi và vòm khi được theo dõi đến tuổi vị thành niên trung bình sẽ trải qua ít nhất một lần phẫu thuật chỉnh sửa mũi và môi, với một số lượng đáng kể các cá nhân cần phải can thiệp nhiều lần. Tần suất mắc rò vòm miệng (palatal fistula) được báo cáo rất khác nhau, với các tài liệu trích dẫn dao động từ 0 đến 76%; tuy nhiên, cần thận trọng khi diễn giải dữ liệu này vì định nghĩa khác nhau và các lỗ rò không triệu chứng thường bị loại trừ. Điều thú vị là trong 5 năm qua, tỷ lệ rò vòm miệng được báo cáo đã giảm."
@@ -21495,8 +21461,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "11.46",
-        "code": "11.46",
+        "id": "u11_s43",
+        "code": "11.43",
         "title": "Củ môi giữa",
         "blocks": [
           {
@@ -21570,8 +21536,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "11.47",
-        "code": "11.47",
+        "id": "u11_s44",
+        "code": "11.44",
         "title": "Môi căng chặt",
         "blocks": [
           {
@@ -21661,8 +21627,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "11.48",
-        "code": "11.48",
+        "id": "u11_s45",
+        "code": "11.45",
         "title": "Khuyết môi đỏ/lệch",
         "blocks": [
           {
@@ -21732,8 +21698,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "11.49",
-        "code": "11.49",
+        "id": "u11_s46",
+        "code": "11.46",
         "title": "Mảnh ghép má",
         "blocks": [
           {
@@ -21835,8 +21801,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "11.50",
-        "code": "11.50",
+        "id": "u11_s47",
+        "code": "11.47",
         "title": "Giải phẫu bình thường",
         "blocks": [
           {
@@ -21926,8 +21892,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "11.51",
-        "code": "11.51",
+        "id": "u11_s48",
+        "code": "11.48",
         "title": "Thời điểm",
         "blocks": [
           {
@@ -21993,8 +21959,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "11.52",
-        "code": "11.52",
+        "id": "u11_s49",
+        "code": "11.49",
         "title": "Hình 29.24 Kỹ thuật cắt bỏ Weir được sử dụng để thu",
         "blocks": [
           {
@@ -22076,8 +22042,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "11.53",
-        "code": "11.53",
+        "id": "u11_s50",
+        "code": "11.50",
         "title": "Trụ ngoài",
         "blocks": [
           {
@@ -22159,8 +22125,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "11.54",
-        "code": "11.54",
+        "id": "u11_s51",
+        "code": "11.51",
         "title": "Lịch sử phát triển phẫu thuật cắt xương hàm dưới",
         "blocks": [
           {
@@ -22184,7 +22150,7 @@ window.BOOK_CHAPTERS = [
     "meta": "Tăng trưởng sọ mặt · Dính khớp sọ · Hội chứng mặt nhỏ · Bớt hắc tố khổng lồ",
     "sections": [
       {
-        "id": "12.1",
+        "id": "u12_s1",
         "code": "12.1",
         "title": "Quy luật tăng trưởng khung xương sọ mặt và khí hóa xoang",
         "blocks": [
@@ -22217,7 +22183,7 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "12.2",
+        "id": "u12_s2",
         "code": "12.2",
         "title": "Phôi thai học cung mang và chứng mặt nhỏ sọ mặt",
         "blocks": [
@@ -22257,7 +22223,7 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "12.3",
+        "id": "u12_s3",
         "code": "12.3",
         "title": "Quản lý bớt tế bào hắc tố bẩm sinh khổng lồ",
         "blocks": [
@@ -22295,7 +22261,7 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "12.4",
+        "id": "u12_s4",
         "code": "12.4",
         "title": "Chuyên sâu: Dị tật sọ mặt, dính khớp sọ, bớt sắc tố & nhi khoa",
         "blocks": [
@@ -22366,7 +22332,7 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "12.5",
+        "id": "u12_s5",
         "code": "12.5",
         "title": "Khiếm khuyết hình thành túi thị giác dẫn đến tật mắt nhỏ",
         "blocks": [
@@ -22445,7 +22411,7 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "12.6",
+        "id": "u12_s6",
         "code": "12.6",
         "title": "Hệ thống này cho phép “lập bản đồ” khuôn mặt thành các vùng",
         "blocks": [
@@ -22528,7 +22494,7 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "12.7",
+        "id": "u12_s7",
         "code": "12.7",
         "title": "Tăng sản sọ mặt đường giữa",
         "blocks": [
@@ -22631,7 +22597,7 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "12.8",
+        "id": "u12_s8",
         "code": "12.8",
         "title": "Tổn thương mô mềm",
         "blocks": [
@@ -22730,7 +22696,7 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "12.9",
+        "id": "u12_s9",
         "code": "12.9",
         "title": "Tổn thương xương",
         "blocks": [
@@ -22833,14 +22799,7 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "Một phần ba trong của mi trên có thể bị ảnh hưởng bởi khuyết mi. Phần trên lông mày có thể thấy rõ sự gián đoạn kéo dài lên đến đường chân tóc trán (Hình 33.15). Một dải tóc nhô hình lưỡi ở một phần ba trong của đường chân tóc trán cũng có thể được nhận thấy."
-          }
-        ]
-      },
-      {
-        "id": "12.10",
-        "code": "12.10",
-        "title": "Tổn thương xương — Phần 2",
-        "blocks": [
+          },
           {
             "type": "paragraph",
             "text": "Khe hở sọ mặt Hình 33. Khe hở số 11. Bệnh nhân có khuyết mi ở một phần ba trong của mi trên bên trái kéo dài qua một phần ba trong của lông mày. sự thông khí rộng thì tật khoảng cách hai ổ mắt xa (orbital hypertelorism) được thấy trên lâm sàng. Cấu trúc nền sọ và xương bướm, bao gồm các mỏm chân bướm, đều đối xứng và bình thường. Khe hở số 12 Khe hở số 12 là phần mở rộng lên sọ của khe hở số 2."
@@ -22920,14 +22879,7 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "Các khe hở đường giữa này của môi dưới và xương hàm dưới là phần mở rộng về phía đuôi của khe hở sọ số 14 và khe hở mặt số 0 (Hình 33.19). Các khe hở số 30 bao gồm: khe hở mỏm hàm dưới (mandibular process clefts), hội chứng mang đường giữa (midline branchiogenic syndrome), và loạn sản gian hàm dưới (intermandibular dysplasia)."
-          }
-        ]
-      },
-      {
-        "id": "12.11",
-        "code": "12.11",
-        "title": "Tổn thương mô mềm — Phần 2",
-        "blocks": [
+          },
           {
             "type": "paragraph",
             "text": "Tổn thương mô mềm của khe hở đường giữa này có thể nhẹ như một khuyết môi đỏ (vermillion) ở môi dưới. Tuy nhiên, thường thì toàn bộ môi dưới và cằm có thể bị ảnh hưởng. Phần trước của lưỡi có thể bị chẻ đôi và dính vào xương hàm dưới bị tách đôi bằng một dải xơ đặc. Dính lưỡi (ankyloglossia) và mất lưỡi hoàn toàn đã được báo cáo cùng với các khe hở xương hàm dưới đường giữa."
@@ -22999,8 +22951,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "12.12",
-        "code": "12.12",
+        "id": "u12_s10",
+        "code": "12.10",
         "title": "Điều trị",
         "blocks": [
           {
@@ -23106,8 +23058,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "12.13",
-        "code": "12.13",
+        "id": "u12_s11",
+        "code": "12.11",
         "title": "Quá trình cốt hóa đường khớp là nguyên nhân chính lần đầu tiên được",
         "blocks": [
           {
@@ -23201,8 +23153,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "12.14",
-        "code": "12.14",
+        "id": "u12_s12",
+        "code": "12.12",
         "title": "Khớp sọ bị dính Đặc điểm",
         "blocks": [
           {
@@ -23296,8 +23248,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "12.15",
-        "code": "12.15",
+        "id": "u12_s13",
+        "code": "12.13",
         "title": "Dính khớp dọc",
         "blocks": [
           {
@@ -23367,8 +23319,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "12.16",
-        "code": "12.16",
+        "id": "u12_s14",
+        "code": "12.14",
         "title": "Dính khớp lambda",
         "blocks": [
           {
@@ -23466,8 +23418,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "12.17",
-        "code": "12.17",
+        "id": "u12_s15",
+        "code": "12.15",
         "title": "Rõ ràng, kỹ thuật kéo giãn tạo xương (distraction osteogenesis) có",
         "blocks": [
           {
@@ -23529,8 +23481,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "12.18",
-        "code": "12.18",
+        "id": "u12_s16",
+        "code": "12.16",
         "title": "Chảy máu bên trong hố sọ",
         "blocks": [
           {
@@ -23624,8 +23576,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "12.19",
-        "code": "12.19",
+        "id": "u12_s17",
+        "code": "12.17",
         "title": "Dính khớp sọ không hội chứng xương đặt nông vào vùng gốc mũi bị lõm",
         "blocks": [
           {
@@ -23723,8 +23675,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "12.20",
-        "code": "12.20",
+        "id": "u12_s18",
+        "code": "12.18",
         "title": "Lỗ mũi bị thu hẹp liên quan đến dính khớp sọ dạng hội chứng tốt",
         "blocks": [
           {
@@ -23786,8 +23738,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "12.21",
-        "code": "12.21",
+        "id": "u12_s19",
+        "code": "12.19",
         "title": "Do thiếu các nghiên cứu được thiết kế tốt, các phẫu thuật viên",
         "blocks": [
           {
@@ -23796,7 +23748,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Nếu mối lo ngại về tăng áp lực nội sọ ở mức thấp, thì nhiều khả năng trẻ càng lớn tại thời điểm phẫu thuật, kết quả lâu dài sẽ càng Trong tất cả các dị tật sọ mặt bẩm sinh, điều trị dính khớp sọ dạng hội chứng có thể mang lại một số thách thức lớn nhất. Mặc dù đại đa số y văn đã công bố đều là hồi cứu và mang tính giai thoại, nhưng người ta vẫn học hỏi được nhiều điều từ quan sát. Các mục tiêu điều trị đã nêu ở trên, bao gồm bình thường hóa cả chức năng lẫn diện mạo, cần phải đạt được một cách an toàn nhất và với càng ít ca mổ càng tốt. Việc xử trí dính khớp sọ dạng hội chứng đòi hỏi một đội ngũ các chuyên gia tận tâm, và lý tưởng nhất là dành riêng cho các trung tâm vừa có sự quan tâm chuyên sâu đến các vấn đề phức tạp này, vừa có đủ chuyên môn để cung cấp dịch vụ chăm sóc an toàn và hiệu quả theo phổ bệnh, biểu hiện với tật đầu ngắn (brachycephaly) mức độ vừa phải hơn (đặc biệt khi có khớp trán hoặc khớp dọc tách đôi mang lại mức độ giải áp nhất định), tác giả sẽ trì hoãn phẫu thuật cho đến khi các khuyết hổng xương mở đã đóng lại, hoặc màng cứng bắt đầu trở nên căng. Khi mức độ biến dạng sọ tiến triển dọc theo thang đo độ nặng, tật đầu cao (turricephaly) tiến triển sẽ xuất hiện. Nếu để tiến triển vượt qua giai đoạn trung bình, chiều cao hộp sọ tăng có thể cực kỳ khó chỉnh sửa về sau, do đó biến tật đầu cao mức độ rõ rệt thành một chỉ định tương đối cho can thiệp phẫu thuật sớm hơn."
+            "text": "Nếu mối lo ngại về tăng áp lực nội sọ ở mức thấp, thì nhiều khả năng trẻ càng lớn tại thời điểm phẫu thuật, kết quả lâu dài sẽ càng Trong tất cả các dị tật sọ mặt bẩm sinh, điều trị dính khớp sọ dạng hội chứng có thể mang lại một số thách thức lớn nhất. Mặc dù đại đa số y văn đã công bố đều là hồi cứu và mang tính giai thoại, nhưng người ta vẫn học hỏi được nhiều điều từ quan sát. Các mục tiêu điều trị đã nêu ở trên, bao gồm bình thường hóa cả chức năng lẫn diện mạo, cần phải đạt được một cách an toàn nhất và với càng ít ca mổ càng tốt. Việc xử trí dính khớp sọ dạng hội chứng đòi hỏi một đội ngũ các chuyên gia tận tâm, và lý tưởng nhất là dành riêng cho các trung tâm vừa có sự quan tâm chuyên sâu đến các vấn đề phức tạp này, vừa có đủ chuyên môn để cung cấp dịch vụ chăm sóc an toàn và hiệu quả theo phổ bệnh, biểu hiện với tật đầu ngắn (brachycephaly) mức độ vừa phải hơn (đặc biệt khi có khớp trán hoặc khớp dọc tách đôi mang lại mức độ giải áp nhất định), tác giả sẽ trì hoãn phẫu thuật cho đến khi các khuyết hổng xương mở đã đóng lại, hoặc màng cứng bắt đầu trở nên căng. Khi mức độ biến dạng sọ tiến triển dọc theo thang đo độ nặng, tật đầu cao (turricephaly) tiến triển sẽ xuất hiện."
+          },
+          {
+            "type": "paragraph",
+            "text": "Nếu để tiến triển vượt qua giai đoạn trung bình, chiều cao hộp sọ tăng có thể cực kỳ khó chỉnh sửa về sau, do đó biến tật đầu cao mức độ rõ rệt thành một chỉ định tương đối cho can thiệp phẫu thuật sớm hơn."
           },
           {
             "type": "paragraph",
@@ -23845,8 +23801,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "12.22",
-        "code": "12.22",
+        "id": "u12_s20",
+        "code": "12.20",
         "title": "Cắt gọt xương thừa",
         "blocks": [
           {
@@ -23891,7 +23847,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Sự phổ biến của Le Fort III có thể do một số lý do, bao gồm: chỉ định mở rộng hố sọ trước và đưa Hình 35. Tạo hình hộp sọ vòm giữa có thể giải áp hiệu quả cho các trẻ nhũ nhi bị dính toàn bộ khớp sọ. Thủ thuật này bao gồm việc lấy bỏ và đặt lại cẩn thận các xương đỉnh bị lõm bất thường. tầng giữa mặt hiếm khi trùng khớp về mặt thời điểm; tầng giữa mặt thường đòi hỏi mức độ đưa ra trước chênh lệch (thông thường gấp hai đến ba lần mức độ đưa ra trước cần thiết cho vùng trán); và tỷ lệ biến chứng được báo cáo đối với các phẫu thuật đưa khối trán mặt ra trước cao hơn nhiều so với các phẫu thuật dưới sọ (do bắt buộc phải phá vỡ sàn trước của hố sọ trán, làm khoang nội sọ thông thương với các xoang mũi) cho phép điều chỉnh hướng kéo giãn (distraction vector) sau phẫu thuật và có tỷ lệ biến chứng thấp hơn (kỹ thuật này được báo cáo là đã dùng để cứu vãn các trường hợp thất bại của thiết bị bán vùi). Vì nhiều lý do, việc đưa khối tầng mặt giữa ra trước ở trẻ chưa trưởng thành xương cần tập trung đặt các gồ má (malar eminences) ở vị trí chỉnh sửa quá mức, và không nên Hình 35. Các gờ xương phía sau ăn sâu vào chỗ lõm màng cứng thường gặp ở bệnh nhân dính toàn bộ khớp sọ, đặc biệt là hội chứng Pfeiffer. tìm cách chuẩn hóa tương quan khớp cắn theo bất kỳ cách nào."
+            "text": "Sự phổ biến của Le Fort III có thể do một số lý do, bao gồm: chỉ định mở rộng hố sọ trước và đưa Hình 35. Tạo hình hộp sọ vòm giữa có thể giải áp hiệu quả cho các trẻ nhũ nhi bị dính toàn bộ khớp sọ. Thủ thuật này bao gồm việc lấy bỏ và đặt lại cẩn thận các xương đỉnh bị lõm bất thường. tầng giữa mặt hiếm khi trùng khớp về mặt thời điểm; tầng giữa mặt thường đòi hỏi mức độ đưa ra trước chênh lệch (thông thường gấp hai đến ba lần mức độ đưa ra trước cần thiết cho vùng trán); và tỷ lệ biến chứng được báo cáo đối với các phẫu thuật đưa khối trán mặt ra trước cao hơn nhiều so với các phẫu thuật dưới sọ (do bắt buộc phải phá vỡ sàn trước của hố sọ trán, làm khoang nội sọ thông thương với các xoang mũi) cho phép điều chỉnh hướng kéo giãn (distraction vector) sau phẫu thuật và có tỷ lệ biến chứng thấp hơn (kỹ thuật này được báo cáo là đã dùng để cứu vãn các trường hợp thất bại của thiết bị bán vùi). Vì nhiều lý do, việc đưa khối tầng mặt giữa ra trước ở trẻ chưa trưởng thành xương cần tập trung đặt các gồ má (malar eminences) ở vị trí chỉnh sửa quá mức, và không nên Hình 35."
+          },
+          {
+            "type": "paragraph",
+            "text": "Các gờ xương phía sau ăn sâu vào chỗ lõm màng cứng thường gặp ở bệnh nhân dính toàn bộ khớp sọ, đặc biệt là hội chứng Pfeiffer. tìm cách chuẩn hóa tương quan khớp cắn theo bất kỳ cách nào."
           },
           {
             "type": "paragraph",
@@ -23904,8 +23864,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "12.23",
-        "code": "12.23",
+        "id": "u12_s21",
+        "code": "12.21",
         "title": "Nồng độ hemoglobin thường giảm trong vài ngày đầu hậu phẫu",
         "blocks": [
           {
@@ -23987,8 +23947,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "12.24",
-        "code": "12.24",
+        "id": "u12_s22",
+        "code": "12.22",
         "title": "Theo dõi chỉnh nha là quan trọng trong suốt những năm tăng trưởng",
         "blocks": [
           {
@@ -24070,8 +24030,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "12.25",
-        "code": "12.25",
+        "id": "u12_s23",
+        "code": "12.23",
         "title": "Phôi thai học",
         "blocks": [
           {
@@ -24137,8 +24097,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "12.26",
-        "code": "12.26",
+        "id": "u12_s24",
+        "code": "12.24",
         "title": "Biến dạng trong CFM thường có ba đặc điểm chính là kém phát",
         "blocks": [
           {
@@ -24216,8 +24176,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "12.27",
-        "code": "12.27",
+        "id": "u12_s25",
+        "code": "12.25",
         "title": "Trong một nghiên cứu toàn diện, Caldarelli et al., sử dụng phương",
         "blocks": [
           {
@@ -24295,8 +24255,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "12.28",
-        "code": "12.28",
+        "id": "u12_s26",
+        "code": "12.26",
         "title": "Chẩn đoán/biểu hiện của bệnh nhân",
         "blocks": [
           {
@@ -24378,8 +24338,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "12.29",
-        "code": "12.29",
+        "id": "u12_s27",
+        "code": "12.27",
         "title": "Phân loại OMENS cho CFM, được mô tả bởi Vento, LaBrie và",
         "blocks": [
           {
@@ -24457,8 +24417,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "12.30",
-        "code": "12.30",
+        "id": "u12_s28",
+        "code": "12.28",
         "title": "Thăm dò giấc ngủ",
         "blocks": [
           {
@@ -24520,8 +24480,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "12.31",
-        "code": "12.31",
+        "id": "u12_s29",
+        "code": "12.29",
         "title": "Mở khí quản hoặc mở thông dạ dày",
         "blocks": [
           {
@@ -24583,8 +24543,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "12.32",
-        "code": "12.32",
+        "id": "u12_s30",
+        "code": "12.30",
         "title": "Ghép xương sườn hoặc xương chậu là phương pháp truyền thống",
         "blocks": [
           {
@@ -24658,8 +24618,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "12.33",
-        "code": "12.33",
+        "id": "u12_s31",
+        "code": "12.31",
         "title": "Cắt xương cành cao một bên so với hai bên để",
         "blocks": [
           {
@@ -24741,8 +24701,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "12.34",
-        "code": "12.34",
+        "id": "u12_s32",
+        "code": "12.32",
         "title": "Tiến trình kéo dãn được theo dõi bằng cách ghi nhận những thay",
         "blocks": [
           {
@@ -24816,8 +24776,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "12.35",
-        "code": "12.35",
+        "id": "u12_s33",
+        "code": "12.33",
         "title": "Thời kỳ trẻ nhỏ",
         "blocks": [
           {
@@ -24883,8 +24843,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "12.36",
-        "code": "12.36",
+        "id": "u12_s34",
+        "code": "12.34",
         "title": "Teo nửa mặt",
         "blocks": [
           {
@@ -24958,8 +24918,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "12.37",
-        "code": "12.37",
+        "id": "u12_s35",
+        "code": "12.35",
         "title": "Có một vài khác biệt về mô học được ghi nhận giữa ECDS/xơ",
         "blocks": [
           {
@@ -25049,8 +25009,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "12.38",
-        "code": "12.38",
+        "id": "u12_s36",
+        "code": "12.36",
         "title": "Biểu hiện ở miệng",
         "blocks": [
           {
@@ -25148,8 +25108,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "12.39",
-        "code": "12.39",
+        "id": "u12_s37",
+        "code": "12.37",
         "title": "Nếu cần tăng cường xương, một mảnh ghép sụn sườn có cuống",
         "blocks": [
           {
@@ -25223,8 +25183,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "12.40",
-        "code": "12.40",
+        "id": "u12_s38",
+        "code": "12.38",
         "title": "Làm mỏng vạt thường là một phần của quá trình chỉnh sửa cùng",
         "blocks": [
           {
@@ -25322,8 +25282,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "12.41",
-        "code": "12.41",
+        "id": "u12_s39",
+        "code": "12.39",
         "title": "Đường ráp khẩu cái",
         "blocks": [
           {
@@ -25409,8 +25369,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "12.42",
-        "code": "12.42",
+        "id": "u12_s40",
+        "code": "12.40",
         "title": "Lựa chọn bệnh nhân",
         "blocks": [
           {
@@ -25484,14 +25444,7 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "Đường nét đứt thể hiện vị trí bình thường của lưỡi. Đường nét liền mô tả vị trí có thể có của lưỡi trong chuỗi Pierre Robin."
-          }
-        ]
-      },
-      {
-        "id": "12.43",
-        "code": "12.43",
-        "title": "Điều trị — Phần 2",
-        "blocks": [
+          },
           {
             "type": "paragraph",
             "text": "Sau của lưỡi và tắc nghẽn đường thở trên. Những tác giả khác khẳng định rằng khe hở có thể có lợi và đóng vai trò như một đường thông miệng mũi cho không khí."
@@ -25567,8 +25520,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "12.44",
-        "code": "12.44",
+        "id": "u12_s41",
+        "code": "12.41",
         "title": "Ngoài ra, một mũi khâu lớn hơn được luồn vòng quanh xương hàm",
         "blocks": [
           {
@@ -25642,8 +25595,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "12.45",
-        "code": "12.45",
+        "id": "u12_s42",
+        "code": "12.42",
         "title": "Dải cân được khâu vào màng",
         "blocks": [
           {
@@ -25733,8 +25686,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "12.46",
-        "code": "12.46",
+        "id": "u12_s43",
+        "code": "12.43",
         "title": "Quá trình kéo giãn thường được bắt đầu sau giai đoạn chờ",
         "blocks": [
           {
@@ -25812,8 +25765,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "12.47",
-        "code": "12.47",
+        "id": "u12_s44",
+        "code": "12.44",
         "title": "Ngoài các nguyên nhân giải phẫu và vận động miệng dẫn đến bú",
         "blocks": [
           {
@@ -25883,8 +25836,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "12.48",
-        "code": "12.48",
+        "id": "u12_s45",
+        "code": "12.45",
         "title": "Nhiều vấn đề được thảo luận nhằm giải quyết các vấn đề chung",
         "blocks": [
           {
@@ -25962,14 +25915,7 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "Chụp cắt lớp vi tính (computed tomography) có tái tạo ba chiều hiển thị chi tiết các cấu trúc xương bị ảnh hưởng."
-          }
-        ]
-      },
-      {
-        "id": "12.49",
-        "code": "12.49",
-        "title": "Lựa chọn bệnh nhân — Phần 2",
-        "blocks": [
+          },
           {
             "type": "paragraph",
             "text": "Cần phải khám thực thể (physical exam) cẩn thận để đảm bảo đánh giá đầy đủ chức năng của khoang sau hầu. Tật hàm nhỏ đáng kể có thể gây suy hô hấp, và một số bệnh nhân cần phải mở khí quản hoặc kéo giãn xương hàm dưới từ rất sớm. Việc đánh giá thính lực và khả năng phát âm cũng rất quan trọng. Phải lấy dấu răng để lập kế hoạch cho các thủ thuật can thiệp xương hàm dưới hoặc xương hàm trên hàm dưới ở những bệnh nhân lớn tuổi hơn."
@@ -26053,8 +25999,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "12.50",
-        "code": "12.50",
+        "id": "u12_s46",
+        "code": "12.46",
         "title": "Điều trị và kỹ thuật phẫu thuật",
         "blocks": [
           {
@@ -26140,8 +26086,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "12.51",
-        "code": "12.51",
+        "id": "u12_s47",
+        "code": "12.47",
         "title": "Bớt tế bào hắc tố bẩm",
         "blocks": [
           {
@@ -26235,8 +26181,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "12.52",
-        "code": "12.52",
+        "id": "u12_s48",
+        "code": "12.48",
         "title": "Cắt bỏ một phần bề dày",
         "blocks": [
           {
@@ -26314,8 +26260,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "12.53",
-        "code": "12.53",
+        "id": "u12_s49",
+        "code": "12.49",
         "title": "Kháng sinh phổ rộng được bắt đầu ngay khi phẫu thuật và được",
         "blocks": [
           {
@@ -26381,8 +26327,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "12.54",
-        "code": "12.54",
+        "id": "u12_s50",
+        "code": "12.50",
         "title": "Thân mình",
         "blocks": [
           {
@@ -26468,8 +26414,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "12.55",
-        "code": "12.55",
+        "id": "u12_s51",
+        "code": "12.51",
         "title": "Ở các vùng không thuận lợi cho giãn mô, trong kinh nghiệm ban",
         "blocks": [
           {
@@ -26559,8 +26505,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "12.56",
-        "code": "12.56",
+        "id": "u12_s52",
+        "code": "12.52",
         "title": "Các khuyết hổng thành ngực",
         "blocks": [
           {
@@ -26626,14 +26572,7 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "Chăm sóc phối hợp đa chuyên khoa bao gồm các bác sĩ sản khoa, bác sĩ sơ sinh, bác sĩ gây mê hồi sức tích cực, phẫu thuật viên tim mạch lồng ngực và phẫu thuật viên tạo hình là điều tối quan trọng để giảm tỷ lệ tử vong ở những trẻ sơ sinh có nguy cơ cao này."
-          }
-        ]
-      },
-      {
-        "id": "12.57",
-        "code": "12.57",
-        "title": "Điều trị — Phần 3",
-        "blocks": [
+          },
           {
             "type": "paragraph",
             "text": "Dị tật ngực và thân mình ở trẻ em Hình 41. Chẩn đoán tim lạc chỗ bằng siêu âm trước sinh. Siêu âm trước sinh của thai nhi 32 tuần tuổi cho thấy quả tim nằm ngoài lồng ngực (mũi tên). được thực hiện trong vòng vài giờ đầu sau sinh và bao gồm việc che phủ tim bị lộ bằng các vạt da ngực hai bên, mảnh ghép da mỏng (splitthickness skin grafts), hoặc lưới tổng hợp hay sinh học."
@@ -26701,8 +26640,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "12.58",
-        "code": "12.58",
+        "id": "u12_s53",
+        "code": "12.53",
         "title": "Thoát vị rốn và nứt bụng",
         "blocks": [
           {
@@ -26780,8 +26719,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "12.59",
-        "code": "12.59",
+        "id": "u12_s54",
+        "code": "12.54",
         "title": "Chỉ định phẫu thuật",
         "blocks": [
           {
@@ -26851,8 +26790,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "12.60",
-        "code": "12.60",
+        "id": "u12_s55",
+        "code": "12.55",
         "title": "Vạt cơ da lưng rộng với mạc mông trên ở đường",
         "blocks": [
           {
@@ -26930,8 +26869,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "12.61",
-        "code": "12.61",
+        "id": "u12_s56",
+        "code": "12.56",
         "title": "Các khuyết hổng thân sau",
         "blocks": [
           {
@@ -27029,8 +26968,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "12.62",
-        "code": "12.62",
+        "id": "u12_s57",
+        "code": "12.57",
         "title": "Bệnh u xơ thần kinh",
         "blocks": [
           {
@@ -27092,14 +27031,7 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "Điều trị là phẫu thuật cắt bỏ. Tái phát rất hiếm gặp nếu nguồn kích thích được loại bỏ."
-          }
-        ]
-      },
-      {
-        "id": "12.63",
-        "code": "12.63",
-        "title": "Chẩn đoán/biểu hiện của bệnh nhân — Phần 2",
-        "blocks": [
+          },
           {
             "type": "paragraph",
             "text": "U xơ mạch vòm mũi họng thanh thiếu niên (juvenile nasopharyngeal angiofibromas) là các tổn thương mạch máu (vascular lesions) lành tính, xâm lấn tại chỗ, thường gặp ở nam thiếu niên trong độ tuổi từ 10 đến 17. Chúng bắt nguồn từ thành sau bên của vòm mũi họng, gần lỗ bướm khẩu cái, và biểu hiện với tình trạng nghẹt mũi và chảy máu cam. Khoảng 66% bệnh nhân biểu hiện bệnh tại chỗ và 20% có xâm lấn nội sọ. Chụp cắt lớp vi tính (CT scans) cho thấy sự mở rộng của hố chân bướm khẩu cái và vết nứt chân bướm hàm. MRI được sử dụng để xác định rõ sự xâm lấn mô mềm, trong khi chụp mạch giúp xác định nguồn cấp máu. Do bản chất giàu mạch máu của các khối u này, không nên thực hiện sinh thiết."
@@ -27183,14 +27115,7 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "Chúng cũng có thể hiện diện ở vị trí vào phía trong hơn tại vùng lông mày và vùng trên ổ mắt. Nếu chúng tiến gần đến khớp nối trán mũi, chúng cần được đánh giá như u bì trán mũi."
-          }
-        ]
-      },
-      {
-        "id": "12.64",
-        "code": "12.64",
-        "title": "Chẩn đoán/biểu hiện của bệnh nhân — Phần 3",
-        "blocks": [
+          },
           {
             "type": "paragraph",
             "text": "Các bất thường khe mang 885 bên dưới cơ vòng mi. Nếu u bì lớn và lan rộng về phía thái dương, có thể thực hiện một đường rạch ở đường chân tóc để tiếp cận. Phẫu thuật cắt bỏ có nội soi hỗ trợ không được khuyến khích ở phía ngoài vì nó có liên quan đến tổn thương dây thần kinh mặt."
@@ -27270,8 +27195,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "12.65",
-        "code": "12.65",
+        "id": "u12_s58",
+        "code": "12.58",
         "title": "Giới thiệu",
         "blocks": [
           {
@@ -27353,14 +27278,7 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "Sarcoma cơ vân nhìn chung có nguồn gốc từ các tế bào trung mô đã định hướng biệt hóa thành tế bào cơ vân. Tuy nhiên, chúng cũng được phát hiện phát sinh từ các nội tạng như tuyến tiền liệt, túi mật và bàng quang. Các khối u này tương tự như các giai đoạn khác nhau của quá trình tạo cơ trước sinh. Có ba phân type mô học: thể phôi, thể phế nang và thể đa hình. Thể phôi phổ biến hơn ở trẻ sơ sinh và trẻ nhỏ; thể phế nang phổ biến hơn ở thanh thiếu niên và người trẻ tuổi; và thể đa hình thường gặp ở người lớn tuổi. Sarcoma cơ vân được ghi nhận hiện diện trong nhiều hội chứng như Li– Fraumeni, Beckwith–Wiedemann, và một nhóm nhỏ trong hội chứng Gorlin."
-          }
-        ]
-      },
-      {
-        "id": "12.66",
-        "code": "12.66",
-        "title": "Chẩn đoán/biểu hiện của bệnh nhân — Phần 4",
-        "blocks": [
+          },
           {
             "type": "paragraph",
             "text": "Bệnh nhân thường biểu hiện nhất với các tổn thương ở vùng đầu và cổ, đường tiết niệu sinh dục và các chi. Ở vùng đầu và cổ, các biểu hiện phổ biến nhất liên quan đến hốc mắt (20–40%), vòm họng, các xoang cạnh mũi và tai giữa. Các khối u thể phôi được tìm thấy trong 80–85% trường hợp, khối u thể phế nang trong 10– 15%, và khối u thể đa hình trong 5% trường hợp. Sarcoma cơ vân thể phôi xuất hiện từ khi sinh đến 15 tuổi. Độ tuổi trung vị tại thời điểm biểu hiện của sarcoma cơ vân là 5 tuổi. Các khối u này có xu hướng biểu hiện dưới dạng các khối sùi ở kết mạc và âm đạo hoặc dưới dạng các khối gây tắc nghẽn trong đường tiết niệu sinh dục và hệ đường mật. Chúng gây lồi mắt và nhìn đôi khi xâm lấn hốc mắt và các biểu hiện thần kinh khi xâm lấn các rễ thần kinh ở vùng cạnh sống."
@@ -27440,14 +27358,7 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "Viêm hạch lao vùng cổ (tràng nhạc / scrofula) bắt đầu bằng một tình trạng nhiễm trùng phổi lan đến các hạch bạch huyết."
-          }
-        ]
-      },
-      {
-        "id": "12.67",
-        "code": "12.67",
-        "title": "Giới thiệu — Phần 2",
-        "blocks": [
+          },
           {
             "type": "paragraph",
             "text": "Khoảng 30% hạch bạch huyết được tìm thấy ở vùng đầu và cổ. Các hạch bạch huyết sau tai và chẩm dẫn lưu vùng da đầu phía sau và phần nông của vùng cổ sau trên. Các hạch trước tai và dưới ổ mắt dẫn lưu da đầu vùng thái dương, mi mắt ngoài, kết mạc và má. Các hạch này được kết nối với các hạch bạch huyết tuyến mang tai ở phần bên của tuyến mang tai (parotid gland). Các hạch dưới hàm và dưới cằm dẫn lưu răng, lợi, lưỡi và niêm mạc má. Chuỗi hạch bạch huyết cổ sâu chạy dọc theo tĩnh mạch cảnh trong, sâu dưới cơ SCM. Phần trên của chuỗi dẫn lưu lưỡi và hầu sau. Phần dưới của chuỗi dẫn lưu thanh quản, khí quản, tuyến giáp và thực quản. Các hạch cổ nông nằm nông hơn cơ SCM. Chuỗi hạch trước chạy dọc theo tĩnh mạch cảnh trong, trong khi chuỗi hạch sau hiện diện ở tam giác sau."
@@ -27519,8 +27430,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "12.68",
-        "code": "12.68",
+        "id": "u12_s59",
+        "code": "12.59",
         "title": "Tần suất mắc",
         "blocks": [
           {
@@ -27590,8 +27501,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "12.69",
-        "code": "12.69",
+        "id": "u12_s60",
+        "code": "12.60",
         "title": "Phía đuôi",
         "blocks": [
           {
@@ -27681,8 +27592,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "12.70",
-        "code": "12.70",
+        "id": "u12_s61",
+        "code": "12.61",
         "title": "Vai trò của phẫu thuật viên tạo hình",
         "blocks": [
           {

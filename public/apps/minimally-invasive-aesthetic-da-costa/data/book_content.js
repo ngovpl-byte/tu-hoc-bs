@@ -1,8 +1,9 @@
 window.BOOK_CHAPTERS = [
   {
     "id": "1",
-    "label": "Chương 1",
-    "title": "Phần II Độc tố botulinum … andropause",
+    "label": "Phần 1",
+    "shortLabel": "P.1",
+    "title": "Phần I: Tổng quan Lão hóa da & Phân loại Lột da Hóa học",
     "sections": [
       {
         "id": "u1_s1",
@@ -11,7 +12,11 @@ window.BOOK_CHAPTERS = [
         "blocks": [
           {
             "type": "paragraph",
-            "text": "Xiv. 95. 99 Fernanda Ayres de Morais e Silva Cardoso,.. 107 Bogdana Victoria Kadunc, Renan Lage,.. 113 Andrezza Facci.. 117 Erica Monteiro.. 121 Mercedes Florez White.. 127.. 135 Luciane Scattone.. 141.. 145.. 159 Vanessa Lucília Silveira Medeiros.. 165 Rossana Cantanhede Farias de Vasconcelos.. 171.. 179.. 193.. 197 Cristina Hachul Moreno, Aline Rodrigues Bragatto,.. 205 13 Lột da Jessner cho vùng ngoài mặt Sarah Wilson, Howa Yeung, và Travis W. Blalock 14 Lột da bằng dầu Phenol-Croton Carlos Gustavo Wambier, và Adilson Da Costa 15 Lột da bằng acid pyruvic cho vùng mặt và ngoài mặt và Renata Cristina Vasconcellos 16 Lột da bằng resorcin cho vùng mặt 17 Lột da bằng resorcin cho vùng ngoài mặt 18 Acid salicylic cho vùng mặt (Lột da mặt bằng acid salicylic) 19 Lột da bằng acid salicylic cho vùng ngoài mặt Vanesa Piquero, Daniela Moya, và Edgar E. La Rotta 20 Lột da bằng tretinoin cho vùng mặt 21 Lột da bằng tretinoin cho các vùng ngoài mặt Renata Indelicato Zac và Adilson Da Costa 22 Lột da bằng acid trichloroacetic cho vùng mặt và các vùng ngoài mặt Natacha Quezada Gaón và María Isabel Herane Herane 23 Lột da bằng acid thioglycolic trị quầng thâm mắt 24 Lột da bằng acid thioglycolic cho tăng sắc tố hemosiderin và tăng sắc tố sau viêm"
+            "text": "Xiv. 95. 99 Fernanda Ayres de Morais e Silva Cardoso,.. 107 Bogdana Victoria Kadunc, Renan Lage,.. 113 Andrezza Facci.. 117 Erica Monteiro.. 121 Mercedes Florez White.. 127.. 135 Luciane Scattone.. 141.. 145.. 159 Vanessa Lucília Silveira Medeiros.. 165 Rossana Cantanhede Farias de Vasconcelos.. 171.. 179.. 193.. 197 Cristina Hachul Moreno, Aline Rodrigues Bragatto,.. 205 13 Lột da Jessner cho vùng ngoài mặt Sarah Wilson, Howa Yeung, và Travis W. Blalock 14 Lột da bằng dầu Phenol-Croton Carlos Gustavo Wambier, và Adilson Da Costa 15 Lột da bằng acid pyruvic cho vùng mặt và ngoài mặt và Renata Cristina Vasconcellos 16 Lột da bằng resorcin cho vùng mặt 17 Lột da bằng resorcin cho vùng ngoài mặt 18 Acid salicylic cho vùng mặt (Lột da mặt bằng acid salicylic) 19 Lột da bằng acid salicylic cho vùng ngoài mặt Vanesa Piquero, Daniela Moya, và Edgar E."
+          },
+          {
+            "type": "paragraph",
+            "text": "La Rotta 20 Lột da bằng tretinoin cho vùng mặt 21 Lột da bằng tretinoin cho các vùng ngoài mặt Renata Indelicato Zac và Adilson Da Costa 22 Lột da bằng acid trichloroacetic cho vùng mặt và các vùng ngoài mặt Natacha Quezada Gaón và María Isabel Herane Herane 23 Lột da bằng acid thioglycolic trị quầng thâm mắt 24 Lột da bằng acid thioglycolic cho tăng sắc tố hemosiderin và tăng sắc tố sau viêm"
           },
           {
             "type": "subheading",
@@ -23,7 +28,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Doris Hexsel, Fernanda Camozzato và Carolina Siega 26 Chương mẹo: Mô bệnh học và sinh lý học của da Renata Joffe, Jose A. Plaza và Armineh Kajoian 27 Độc tố botulinum điều trị tăng tiết mồ hôi sọ mặt Marcelo M. Bellini và Adriana de Cerqueira Leite 28 Độc tố botulinum cho một phần ba trên mặt và Caroline Moreira Albrecht 29 Độc tố botulinum cho một phần ba giữa mặt Loryart Marte Grullón và Javier Ruiz Ávila xv.. 209.. 217.. 223.. 229 Ada Regina Trindade de Almeida.. 235.. 239 Eloisa Leis Ayres.. 245.. 249 Caroline Romanelli T. A. Zelenika.. 253.. 261.. 271.. 293.. 299 Maritza L. Kummerfeldt.. 305 Karina Colossi Furlan.. 313 30 Độc tố botulinum cho một phần ba dưới mặt Carlos Echevarria và Denise Durand 31 Độc tố botulinum cho vùng cổ Luciana R. Patricio Linhares và Adilson Da Costa 32 Độc tố botulinum điều trị tăng tiết mồ hôi nách Clarissa Prati và Juliano Peruzzo 33 Độc tố botulinum trị tăng tiết mồ hôi lòng bàn tay, chân và Elisa Raquel Martins da Costa Marques 34 Độc tố botulinum cho các tình trạng đặc biệt: Phẫu thuật tạo hình mũi bằng hóa chất Francisco Marcos Perez Atamoros và Alberto Avila Lozano 35 Độc tố botulinum cho các tình trạng đặc biệt: Liệu pháp trung bì vùng mặt 36 Độc tố botulinum cho các tình trạng đặc biệt: Cười hở lợi – Các điểm nâng cao và chỉ định Rosemarie Mazzuco và Beatrice Martinez Zugaib Abdalla 37 Độc tố botulinum cho các tình trạng đặc biệt: Phì đại cơ cắn 38 Độc tố botulinum cho các tình trạng đặc biệt: Điều biến cơ tạo đường nét cơ thể Roseli Andrade và Claudio Dias"
+            "text": "Doris Hexsel, Fernanda Camozzato và Carolina Siega 26 Chương mẹo: Mô bệnh học và sinh lý học của da Renata Joffe, Jose A. Plaza và Armineh Kajoian 27 Độc tố botulinum điều trị tăng tiết mồ hôi sọ mặt Marcelo M. Bellini và Adriana de Cerqueira Leite 28 Độc tố botulinum cho một phần ba trên mặt và Caroline Moreira Albrecht 29 Độc tố botulinum cho một phần ba giữa mặt Loryart Marte Grullón và Javier Ruiz Ávila xv.. 209.. 217.. 223.. 229 Ada Regina Trindade de Almeida.. 235.. 239 Eloisa Leis Ayres.. 245.. 249 Caroline Romanelli T. A. Zelenika.. 253.. 261.. 271.. 293.. 299 Maritza L. Kummerfeldt.. 305 Karina Colossi Furlan.. 313 30 Độc tố botulinum cho một phần ba dưới mặt Carlos Echevarria và Denise Durand 31 Độc tố botulinum cho vùng cổ Luciana R."
+          },
+          {
+            "type": "paragraph",
+            "text": "Patricio Linhares và Adilson Da Costa 32 Độc tố botulinum điều trị tăng tiết mồ hôi nách Clarissa Prati và Juliano Peruzzo 33 Độc tố botulinum trị tăng tiết mồ hôi lòng bàn tay, chân và Elisa Raquel Martins da Costa Marques 34 Độc tố botulinum cho các tình trạng đặc biệt: Phẫu thuật tạo hình mũi bằng hóa chất Francisco Marcos Perez Atamoros và Alberto Avila Lozano 35 Độc tố botulinum cho các tình trạng đặc biệt: Liệu pháp trung bì vùng mặt 36 Độc tố botulinum cho các tình trạng đặc biệt: Cười hở lợi – Các điểm nâng cao và chỉ định Rosemarie Mazzuco và Beatrice Martinez Zugaib Abdalla 37 Độc tố botulinum cho các tình trạng đặc biệt: Phì đại cơ cắn 38 Độc tố botulinum cho các tình trạng đặc biệt: Điều biến cơ tạo đường nét cơ thể Roseli Andrade và Claudio Dias"
           },
           {
             "type": "subheading",
@@ -31,7 +40,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "39 Giới thiệu: Chất làm đầy acid hyaluronic là gì? Nelise Hans và Thais Sakuma 40 Chương mẹo: Giải phẫu vùng mặt, cổ, bàn tay và vùng sinh dục Mirna Duarte Barros, Antonio Cardoso Pinto, Bianca Maria Liquidato và Wagner Ricardo Montor 41 Acid hyaluronic cấp ẩm trung bì Adriana de Cerqueira Leite và Marcelo M. Bellini 42 Acid hyaluronic cho vùng trán và vùng gian mày 43 Làm đầy vùng thái dương và cung mày 44 Acid hyaluronic cho vùng quanh mắt Rodrigo Amaral de Lima và Adilson Da Costa xvi.. 321 Karina Colossi Furlan.. 329.. 337.. 341.. 347 Aline Rodrigues Bragatto, Caroline Moreira Albrecht,.. 353 Luca Piovano.. 359.. 367 Nark-Kyoung Rho.. 375 Caroline Romanelli T. A. Zelenika.. 379.. 385 Shirlei Schnaider Borelli, Mariana Isis Wanczinski,.. 393 Thaísa Saddi Tannous Silvino, Ellem Tatiani de Souza.. 403 Gaurav P. Patel.. 407 Iñigo de Felipe.. 415 Tatiana Caloi.. 421.. 427 45 Acid hyaluronic cho vùng gò má và cung tiếp 46 Acid hyaluronic cho vùng trước tai Liza R. Braun, Maxim Polansky và Travis W. Blalock 47 Acid hyaluronic cho dái tai Adriana de Cerqueira Leite và Marcelo M. Bellini 48 Acid hyaluronic cho vùng mũi Carlos Echevarria và Denise Durand 49 Acid hyaluronic cho rãnh mũi má và Cristina Hachul Moreno 50 Acid hyaluronic cho vùng môi và quanh miệng với nếp nhăn mảnh và nếp nhăn 51 Chất làm đầy acid hyaluronic điều trị mất thể tích vùng thái dương Francisco de Melo và Carmelo Crisafulli 52 Acid hyaluronic cho vùng cằm 53 Acid hyaluronic cho nếp nhăn vùng cổ và Adilson Da Costa 54 Acid hyaluronic cho bàn tay Tatiana Basso Biasi và Ricardo Limongi Fernandes 55 Acid hyaluronic cho vùng sinh dục và Nátalie Schnaider Borelli"
+            "text": "39 Giới thiệu: Chất làm đầy acid hyaluronic là gì? Nelise Hans và Thais Sakuma 40 Chương mẹo: Giải phẫu vùng mặt, cổ, bàn tay và vùng sinh dục Mirna Duarte Barros, Antonio Cardoso Pinto, Bianca Maria Liquidato và Wagner Ricardo Montor 41 Acid hyaluronic cấp ẩm trung bì Adriana de Cerqueira Leite và Marcelo M. Bellini 42 Acid hyaluronic cho vùng trán và vùng gian mày 43 Làm đầy vùng thái dương và cung mày 44 Acid hyaluronic cho vùng quanh mắt Rodrigo Amaral de Lima và Adilson Da Costa xvi.. 321 Karina Colossi Furlan.. 329.. 337.. 341.. 347 Aline Rodrigues Bragatto, Caroline Moreira Albrecht,.. 353 Luca Piovano.. 359.. 367 Nark-Kyoung Rho.. 375 Caroline Romanelli T. A. Zelenika.. 379.. 385 Shirlei Schnaider Borelli, Mariana Isis Wanczinski,.. 393 Thaísa Saddi Tannous Silvino, Ellem Tatiani de Souza.. 403 Gaurav P. Patel.. 407 Iñigo de Felipe.. 415 Tatiana Caloi.. 421.. 427 45 Acid hyaluronic cho vùng gò má và cung tiếp 46 Acid hyaluronic cho vùng trước tai Liza R. Braun, Maxim Polansky và Travis W. Blalock 47 Acid hyaluronic cho dái tai Adriana de Cerqueira Leite và Marcelo M."
+          },
+          {
+            "type": "paragraph",
+            "text": "Bellini 48 Acid hyaluronic cho vùng mũi Carlos Echevarria và Denise Durand 49 Acid hyaluronic cho rãnh mũi má và Cristina Hachul Moreno 50 Acid hyaluronic cho vùng môi và quanh miệng với nếp nhăn mảnh và nếp nhăn 51 Chất làm đầy acid hyaluronic điều trị mất thể tích vùng thái dương Francisco de Melo và Carmelo Crisafulli 52 Acid hyaluronic cho vùng cằm 53 Acid hyaluronic cho nếp nhăn vùng cổ và Adilson Da Costa 54 Acid hyaluronic cho bàn tay Tatiana Basso Biasi và Ricardo Limongi Fernandes 55 Acid hyaluronic cho vùng sinh dục và Nátalie Schnaider Borelli"
           },
           {
             "type": "subheading",
@@ -47,7 +60,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "66 Giới thiệu: Chất hóa học tiêm kích thích tân tạo collagen thẩm mỹ Elisangela Samartin Pegas, Felipe Borba Calixto dos Santos, và Beatrice Martinez Zugaib Abdalla 67 Chương mẹo: Cải thiện lành thương quy trình thủ thuật thẩm mỹ và Luiza de Castro Fernandes 68 Calcium Hydroxyapatite cho vùng mặt Eliandre Costa Palermo và Alessandra Anzai 69 Calcium Hydroxylapatite cho vùng tay Tatiana Basso Biasi và Vinicius Pollo Pires 70 Calcium Hydroxyapatite cho vùng cơ thể ít gặp 71 Huyết tương giàu tiểu cầu Abraham Benzaquén-Barchillón và Eduardo de Frutos-Pachón 72 Acid poly-llactic cho vùng mặt Carla Albuquerque, Kenia Calil, và Viviane Reis 73 Acid poly-llactic cho vùng cổ Renata Indelicato Zac và Adilson Da Costa 74 Acid poly-llactic cho vùng cánh tay Daniel Dal’Asta Coimbra và Betina Stefanello 75 Acid poly-llactic cho vùng tay Francisco Marcos Perez Atamoros và Alberto Avila Lozano 76 Acid poly-llactic cho vùng mông 77 Polyacrylamide cho vùng mặt Natacha Quezada Gaón, Cristián Vera-Kellet, và Ximena Wortsman xviii.. 555 Pierre Nicolau.. 565 Natacha Quezada Gaón, Ximena Wortsman,.. 575.. 581 Gottfried Lemperle.. 589 Marcio Soares Serra.. 595 Maria da Glória Martin Sasseron, Renan Lage, Larissa Mondadori Mercadante,.. 605.. 619.. 625 D’Andrea.. 631 Joaquim José Teixeira de Mesquita Filho.. 637 Maria Teresa Pereira Soares, Dirlene Melo Palmeira Roth,.. 643 Maria Teresa Pereira Soares, Dirlene Melo Palmeira Roth,.. 649.. 659 Sergio Schrader Serpa 78 Polycaprolactone cho vùng mặt 79 Polycaprolactone cho vùng ngoài mặt và Patricia Apt 80 Polyethylene Glycol cho vùng tay và mặt Samira Yarak và Luis Henrique Barbizan de Moura 81 Tiêm vi cầu Polymethylmethacrylate ở vùng mặt 82 Polymethyl Methacrylate cho cơ thể"
+            "text": "66 Giới thiệu: Chất hóa học tiêm kích thích tân tạo collagen thẩm mỹ Elisangela Samartin Pegas, Felipe Borba Calixto dos Santos, và Beatrice Martinez Zugaib Abdalla 67 Chương mẹo: Cải thiện lành thương quy trình thủ thuật thẩm mỹ và Luiza de Castro Fernandes 68 Calcium Hydroxyapatite cho vùng mặt Eliandre Costa Palermo và Alessandra Anzai 69 Calcium Hydroxylapatite cho vùng tay Tatiana Basso Biasi và Vinicius Pollo Pires 70 Calcium Hydroxyapatite cho vùng cơ thể ít gặp 71 Huyết tương giàu tiểu cầu Abraham Benzaquén-Barchillón và Eduardo de Frutos-Pachón 72 Acid poly-llactic cho vùng mặt Carla Albuquerque, Kenia Calil, và Viviane Reis 73 Acid poly-llactic cho vùng cổ Renata Indelicato Zac và Adilson Da Costa 74 Acid poly-llactic cho vùng cánh tay Daniel Dal’Asta Coimbra và Betina Stefanello 75 Acid poly-llactic cho vùng tay Francisco Marcos Perez Atamoros và Alberto Avila Lozano 76 Acid poly-llactic cho vùng mông 77 Polyacrylamide cho vùng mặt Natacha Quezada Gaón, Cristián Vera-Kellet, và Ximena Wortsman xviii.. 555 Pierre Nicolau.. 565 Natacha Quezada Gaón, Ximena Wortsman,.. 575.. 581 Gottfried Lemperle.. 589 Marcio Soares Serra.."
+          },
+          {
+            "type": "paragraph",
+            "text": "595 Maria da Glória Martin Sasseron, Renan Lage, Larissa Mondadori Mercadante,.. 605.. 619.. 625 D’Andrea.. 631 Joaquim José Teixeira de Mesquita Filho.. 637 Maria Teresa Pereira Soares, Dirlene Melo Palmeira Roth,.. 643 Maria Teresa Pereira Soares, Dirlene Melo Palmeira Roth,.. 649.. 659 Sergio Schrader Serpa 78 Polycaprolactone cho vùng mặt 79 Polycaprolactone cho vùng ngoài mặt và Patricia Apt 80 Polyethylene Glycol cho vùng tay và mặt Samira Yarak và Luis Henrique Barbizan de Moura 81 Tiêm vi cầu Polymethylmethacrylate ở vùng mặt 82 Polymethyl Methacrylate cho cơ thể"
           },
           {
             "type": "subheading",
@@ -55,7 +72,15 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "83 Giới thiệu: Băng gạc giúp cải thiện lành thương trong quy trình thủ thuật thẩm mỹ và Luiza de Castro Fernandes 84 Chương mẹo: Dược mỹ phẩm cải thiện kết quả quy trình thủ thuật thẩm mỹ da như thế nào? Leslie Baumann và Erica Monteiro 85 Tạo hình hủy mỡ vùng cằm bằng hóa chất Valerie D. Callender và Jessica A. McCarrick 86 Lăn kim tân tạo collagen vùng mặt Gabriella Fabbrocini, Caterina Mazzella, và Mirella 87 Sẹo mụn trứng cá: Bào sẹo và phẫu thuật điện và Francine Papaiordanou 88 Sẹo mụn trứng cá: 5-Fluorouracil (Kỹ thuật MMP®) và Samir Arbache 89 Sẹo mụn trứng cá: Tiêm Bleomycin phối hợp Triamcinolone (Kỹ thuật MMP®) và Samir Arbache 90 Sẹo mụn trứng cá: CROSS (Tái tạo hóa học sẹo da) Vito Abrusci và Valentina Benzecry 91 Sẹo mụn trứng cá: Ghép trung bì xix.. 667 Bogdana Victoria Kadunc.. 673 Ada Regina Trindade de Almeida.. 677.. 683.. 689.. 693.. 699 Gabriele C. Miotto.. 705.. 711.. 719 Patricia Rittes.. 723.. 727.. 733.. 741.. 745 92 Sẹo mụn trứng cá: Mài da 93 Sẹo mụn trứng cá: Chất làm đầy acid hyaluronic và Danielle Claudino de Oliveira Costa 94 Sẹo mụn trứng cá: Lăn kim Flávio Barbosa Luz và Tadeu de Rezende Vergueiro 95 Sẹo mụn trứng cá: Nâng đáy sẹo bằng punch Caroline Silva Pereira, Beatrice Martinez Zugaib Abdalla, và Fábio Rebucci 96 Sẹo mụn trứng cá: Cắt đáy sẹo Jaime Piquero-Casals và Jaime Piquero-Martin 97 Nạo hút điều trị tăng tiết mồ hôi nách Rebeca Alvares Rodrigues Maffra de Rezende, Adilson Da Costa, và Flávio Barbosa Luz 98 Ghép mỡ tự thân 99 Tiêm nguyên bào sợi tự thân vùng mặt Leticia de Chiara Moço, Fabio Antonio Abrantes Tuche, và Ricardo de Mendonça Filho 100 Hiện tượng sần vỏ cam: Cắt đáy Camile L. Hexsel, Taciana Dal’Forno Dini, và Doris Hexsel 101 Tiêu mỡ hóa học túi mỡ dưới ổ mắt 102 Phẫu thuật tạo hình mí mắt bằng điện Daniel Dal’Asta Coimbra, Betina Stefanello, và Natalia Caballero Uribe 103 Hút mỡ vùng dưới cằm Aline Rodrigues Bragatto và Cristina Hachul Moreno 104 Rạn da: Vi mài da và mài da nông khu trú Taciana Dal’Forno Dini và Camile L. Hexsel 105 Rạn da: Tách lớp qua da Rogério Tércio Ranulfo, Marjorie Bezerra Porciúncula, và Lara Ranulfo de Mendonça 106 Phẫu thuật tạo hình mí mắt trên Aline Rodrigues Bragatto và Cristina Hachul Moreno xx.. 755.. 769 Luciana Takata Pontes, André Luiz Simião,.. 777.. 781.. 785.. 791.. 795 Index..................................................... 801"
+            "text": "83 Giới thiệu: Băng gạc giúp cải thiện lành thương trong quy trình thủ thuật thẩm mỹ và Luiza de Castro Fernandes 84 Chương mẹo: Dược mỹ phẩm cải thiện kết quả quy trình thủ thuật thẩm mỹ da như thế nào? Leslie Baumann và Erica Monteiro 85 Tạo hình hủy mỡ vùng cằm bằng hóa chất Valerie D. Callender và Jessica A. McCarrick 86 Lăn kim tân tạo collagen vùng mặt Gabriella Fabbrocini, Caterina Mazzella, và Mirella 87 Sẹo mụn trứng cá: Bào sẹo và phẫu thuật điện và Francine Papaiordanou 88 Sẹo mụn trứng cá: 5-Fluorouracil (Kỹ thuật MMP®) và Samir Arbache 89 Sẹo mụn trứng cá: Tiêm Bleomycin phối hợp Triamcinolone (Kỹ thuật MMP®) và Samir Arbache 90 Sẹo mụn trứng cá: CROSS (Tái tạo hóa học sẹo da) Vito Abrusci và Valentina Benzecry 91 Sẹo mụn trứng cá: Ghép trung bì xix.. 667 Bogdana Victoria Kadunc.. 673 Ada Regina Trindade de Almeida.. 677.. 683.. 689.. 693.. 699 Gabriele C. Miotto.. 705.. 711.. 719 Patricia Rittes.. 723.. 727.. 733.. 741.."
+          },
+          {
+            "type": "paragraph",
+            "text": "745 92 Sẹo mụn trứng cá: Mài da 93 Sẹo mụn trứng cá: Chất làm đầy acid hyaluronic và Danielle Claudino de Oliveira Costa 94 Sẹo mụn trứng cá: Lăn kim Flávio Barbosa Luz và Tadeu de Rezende Vergueiro 95 Sẹo mụn trứng cá: Nâng đáy sẹo bằng punch Caroline Silva Pereira, Beatrice Martinez Zugaib Abdalla, và Fábio Rebucci 96 Sẹo mụn trứng cá: Cắt đáy sẹo Jaime Piquero-Casals và Jaime Piquero-Martin 97 Nạo hút điều trị tăng tiết mồ hôi nách Rebeca Alvares Rodrigues Maffra de Rezende, Adilson Da Costa, và Flávio Barbosa Luz 98 Ghép mỡ tự thân 99 Tiêm nguyên bào sợi tự thân vùng mặt Leticia de Chiara Moço, Fabio Antonio Abrantes Tuche, và Ricardo de Mendonça Filho 100 Hiện tượng sần vỏ cam: Cắt đáy Camile L. Hexsel, Taciana Dal’Forno Dini, và Doris Hexsel 101 Tiêu mỡ hóa học túi mỡ dưới ổ mắt 102 Phẫu thuật tạo hình mí mắt bằng điện Daniel Dal’Asta Coimbra, Betina Stefanello, và Natalia Caballero Uribe 103 Hút mỡ vùng dưới cằm Aline Rodrigues Bragatto và Cristina Hachul Moreno 104 Rạn da: Vi mài da và mài da nông khu trú Taciana Dal’Forno Dini và Camile L."
+          },
+          {
+            "type": "paragraph",
+            "text": "Hexsel 105 Rạn da: Tách lớp qua da Rogério Tércio Ranulfo, Marjorie Bezerra Porciúncula, và Lara Ranulfo de Mendonça 106 Phẫu thuật tạo hình mí mắt trên Aline Rodrigues Bragatto và Cristina Hachul Moreno xx.. 755.. 769 Luciana Takata Pontes, André Luiz Simião,.. 777.. 781.. 785.. 791.. 795 Index..................................................... 801"
           },
           {
             "type": "subheading",
@@ -75,7 +100,67 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Ông là chuyên gia đầu ngành có tầm ảnh hưởng trong lĩnh vực da liễu, giữ vai trò thành viên hội đồng cố vấn của các công ty dược phẩm và mỹ phẩm. TS. BS. Da Costa đã có hơn 200 bài giảng trên khắp thế giới, bên cạnh vai trò nghiên cứu viên chính trong khoảng 200 thử nghiệm lâm sàng và trong ống nghiệm (in vitro). xxiii Caroline Moreira Albrecht São Paulo, SP, Brazil Các tác giả đóng góp Beatrice Martinez Zugaib Abdalla Trường Y ABC, Santo André, SP, Brazil Bác sĩ nội trú năm 2 Nội khoa tại FMABC, Santo André, SP, Brazil Vito Abrusci Phòng khám tư, Milan, Ý Carla Albuquerque Phòng khám Da liễu (Dermatology) Carla Albuquerque, São Paulo, SP, Brazil Roseli Andrade Da liễu Lâm sàng và Thẩm mỹ (Clinical and Aesthetic Dermatology), Clínica Dermatológica Dra Roseli Andrade, Santos, SP, Brazil Alessandra Anzai Bệnh viện das Clínicas thuộc Trường Y Đại học São Paulo, Khoa Da liễu, São Paulo, SP, Brazil Patricia Apt Phòng khám Las condes, Santiago del Chile, Chile Samir Arbache Khoa Da liễu, Đại học Mogi das Cruzes, Mogi das Cruzes, SP, Brazil Gabriel Aribi Khoa Da liễu Bệnh viện Ipiranga, São Paulo, SP, Brazil Khoa Da liễu thuộc Centro Universitário Lusíada, Santos, SP, Brazil Monica Aribi Khoa Da liễu Bệnh viện Ipiranga, São Paulo, SP, Brazil Merces Assumpcao-Morales Chăm sóc Ban đầu (Primary Care) Garden City, Garden City, NY, Hoa Kỳ Bệnh viện NYU-Winthrop, Garden City, NY, Hoa Kỳ Francisco Marcos Perez Atamoros Centro Dermatologico Tennyson, Thành phố Mexico, DF, Mexico Javier Ruiz Ávila Phòng khám Da liễu Dermédica, Thành phố Mexico, DF, MX Adriana Awada Phòng khám Da liễu Adriana Awada, Santo André, SP, Brazil Hội Da liễu Brazil, Rio de Janeiro, Brazil xxiv Eloisa Leis Ayres EZskin Dermatologia, Niterói, RJ, Brazil Các tác giả đóng góp Fernanda Ayres de Morais e Silva Cardoso Khoa Y, Facid Wyden, Teresina, PI, Brazil Denise Rocha Luna Barcelos Phòng khám Da liễu (Dermatology) Denise Barcelos, Rio de Janeiro, RJ, Brazil Mirna Duarte Barros Bộ môn Hình thái học (Morphology), Trường Khoa học Y khoa Santa Casa de São Paulo, São Paulo, SP, Brazil Leslie Baumann Phòng khám Da liễu Thẩm mỹ Baumann, Miami, FL, Mỹ Marcelo M. Bellini Phòng khám Da liễu Marcelo Bellini, São Paulo, SP, Brazil Abraham Benzaquén-Barchillón Clínica Benzaquén, Málaga, Tây Ban Nha Valentina Benzecry Phòng khám tư, Milan, Ý Tatiana Basso Biasi Hội Da liễu Brazil, Florianópolis, SC, Brazil Travis W. Blalock Trường Y Đại học Emory, Khoa Da liễu, Atlanta, GA, Hoa Kỳ Nátalie Schnaider Borelli Hội Da liễu Brazil, Phòng khám tư tại São Paulo, São Paulo, SP, Brazil Shirlei Schnaider Borelli Hội Da liễu Brazil, Phòng khám tư tại São Paulo, São Paulo, SP, Brazil Aline Rodrigues Bragatto Phòng khám Phẫu thuật Tạo hình (Plastic Surgery) Aline Rodrigues Bragatto, Valinhos, SP, Brazil Khoa Da liễu, Bệnh viện Đại học Santa Casa of São Paulo, São Paulo, SP, Brazil Liza R. Braun Trường Y Đại học Emory, Khoa Da liễu, Atlanta, GA, Hoa Kỳ Harold J. Brody Trường Y Đại học Emory, Atlanta, GA, Hoa Kỳ Laura Bariquelo Buratini Phòng khám Laura Bariquelo Buratini, Botucatu, SP, Brazil Natalia Caballero Uribe Khoa Da liễu, Trường Y ABC, Santo André, SP, Brazil Kenia Calil Phòng khám Da liễu Kenia Calil, Marília, SP, Brazil Valerie D. Callender Trung tâm Da liễu và Thẩm mỹ Callender, Glenn Dale, MD, Hoa Kỳ Khoa Da liễu, Bệnh viện Đại học Howard, Washington, DC, Hoa Kỳ Tatiana Caloi Phòng khám Phẫu thuật Tạo hình Tatiana Caloi, São Paulo, SP, Brazil xxv Raquel Cavalcante Clínica Adriana Vilarinho, São Paulo, SP, Brazil Elisa Raquel Martins da Costa Marques Clínica de Dermatologia do Hospital do Servidor Público Municipal de São Paulo, São Paulo, SP, Brazil Ada Regina Trindade de Almeida Clínica de Dermatologia do Hospital do Servidor Público Municipal de São Paulo, São Paulo, SP, Brazil Các tác giả đóng góp Fernanda Camozzato Trung tâm Nghiên cứu Da liễu (Dermatology) Brazil, Porto Alegre, RS, Brazil Antonio Cardoso Pinto Bộ môn Hình thái học (Morphology), Trường Khoa học Y khoa Santa Casa de São Paulo, São Paulo, SP, Brazil Gabriela Casabona Phòng khám Beauty Beyond Skin, Da liễu và Phẫu thuật Da liễu (Dermatologic Surgery), São Paulo, SP, Brazil Jaime Piquero-Casals Dermik: Clinica Dermatologica Multidisciplinar, Barcelona, Tây Ban Nha Liliam Dalla Corte Giảng viên lâm sàng Bệnh lý Móng và Lông (Nail and Hair Diseases) và Điều phối viên (Trưởng) Đơn vị Bệnh lý Móng và Lông, Khoa Da liễu, UFCSPA, Bệnh viện Santa Casa de Porto Alegre, Porto Alegre, RS, Brazil Carmelo Crisafulli Phòng khám IMG, Dubai, UAE Adilson Da Costa Instituto de Assistência Médica ao Servidor Público Estadual, Giáo sư Quốc tế Chính thức và Giảng viên hướng dẫn Chương trình Tiến sĩ và Thạc sĩ, São Paulo, SP, Brazil Maria da Glória Martin Sasseron Khoa Da liễu, Đại học Công giáo Giáo hoàng Campinas, Campinas, SP, Brazil Mariana Vale Scribel da Silva Khoa Da liễu, Bệnh viện Santa Casa, Porto Alegre, RS, Brazil Mirella D’Andrea Đơn vị Da liễu, Khoa Nội khoa Lâm sàng và Phẫu thuật (Clinical Medicine and Surgery), Đại học Federico II, Naples, Ý Daniel Dal’Asta Coimbra Phòng khám Da liễu Daniel Coimbra Les Peaux, Rio de Janeiro, RJ, Brazil Viện Da liễu Rubem David Azulay, Santa Casa of Mercy of Rio de Janeiro, Rio de Janeiro, RJ, Brazil Taciana Dal’Forno Dini Trung tâm Nghiên cứu Da liễu Brazil, Porto Alegre, RS, Brazil Đại học Công giáo Giáo hoàng Rio Grande do Sul, Porto Alegre, RS, Brazil Luiza de Castro Fernandes Bác sĩ nội trú Da liễu, Đại học Công giáo Giáo hoàng Campinas, Campinas, SP, Brazil Adriana de Cerqueira Leite Phòng khám Da liễu Adriana Leite, São Paulo, SP, Brazil Leticia de Chiara Moço Đơn vị Da liễu Thẩm mỹ (Cosmetic Dermatology), Khoa Da liễu, Đại học Bang Rio de Janeiro, Rio de Janeiro, RJ, Brazil xxvi Rodrigo Amaral de Lima Servidor Público Estadual de São Paulo, São Paulo, SP, Brazil Danielle Claudino de Oliveira Costa Clínica de Dermatologia do Hospital do Servidor Público Municipal de São Paulo, São Paulo, SP, Brazil Universidade Federal Fluminense (UFF), Niterói, RJ, Brazil Ellem Tatiani de Souza Weimann Universidade Federal de Roraima – UFRR, Boa Vista, RR, Brazil María del Pilar Del Río Navarrete Biot Clínica De Dermatológica Maria del Pilar Biot, Niterói, RJ, Brazil Denise Durand Clinica San Pablo, Lima, Peru Các tác giả đóng góp Iñigo de Felipe Clinica Dermatológica De Felipe, Barcelona, Tây Ban Nha Eduardo de Frutos-Pachón Clínica Kalos, Fundación Tejerina, Talavera, Tây Ban Nha Lissa Sabino de Matos Khoa Da liễu (Dermatology), Đại học Công giáo Giáo hoàng Campinas, Campinas, São Paulo, SP, Brazil Francisco de Melo Trung tâm Da liễu ZO, Dubai, UAE Ricardo de Mendonça Filho Viện Vi sinh học (Microbiology) Paulo de Goes, Đại học Liên bang Rio de Janeiro, Rio de Janeiro, RJ, Brazil Lara Ranulfo de Mendonça Phòng khám Da liễu Rogerio Ranulfo, Goiânia, GO, Brazil Joaquim José Teixeira de Mesquita Filho Đơn vị Phẫu thuật Da liễu (Dermatologic Surgery), Viện Rubem David Azulay, Santa Casa of Mercy of Rio de Janeiro, Rio de Janeiro, RJ, Brazil Luis Henrique Barbizan de Moura Da liễu – UNIFESP EPM, Bệnh viện São Paulo, São Paulo, SP, Brazil Tadeu de Rezende Vergueiro Khoa Da liễu, Bệnh viện Đại học Pedro Ernesto, Đại học Liên bang Fluminense, Niterói, RJ, Brazil Rebeca Alvares Rodrigues Maffra de Rezende Phòng khám Da liễu Rebeca Rezende, Rio de Janeiro, RJ, Brazil Bệnh viện Nhi Santo Antônio, San Antonio, RR, Brazil Rossana Cantanhede Farias de Vasconcelos Khoa Da liễu, Đại học Santo Amaro, São Paulo, SP, Brazil Claudio Dias Y học Thẩm mỹ Lâm sàng, Recife, PE, Brazil Felipe Borba Calixto dos Santos Khoa Da liễu tại PUC Campinas, Campinas, SP, Brazil Carlos Echevarria Phòng khám tư, Phòng khám Dermanova, Lima, Peru Gabriella Fabbrocini Đơn vị Da liễu, Khoa Nội khoa Lâm sàng và Phẫu thuật (Clinical Medicine and Surgery), Đại học Federico II, Naples, Ý xxvii Andrezza Facci Clínica Andrezza Facci de Dermatologia, Barueri, SP, Brazil Edgar E. La Rotta Centro Medico Buenaventura en Caracas, Guatire, Venezuela Các tác giả đóng góp Ricardo Limongi Fernandes Hội Da liễu Brazil, Viện Hàn lâm Da liễu Hoa Kỳ (American Academy of Dermatology), São Paulo, SP, Brazil Sergio Talarico Filho Phòng khám Da liễu (Dermatology) Talarico, São Paulo, SP, Brazil Mercedes Florez White Khoa Da liễu, Trường Y Herbert Wertheim, Đại học Quốc tế Florida, Miami, FL, Hoa Kỳ Karina Colossi Furlan Trung tâm Y tế Đại học Rush, Chicago, IL, Hoa Kỳ Natacha Quezada Gaón Khoa Da liễu, Đại học Công giáo Giáo hoàng Chile, Santiago de Chile, Chile Loryart Marte Grullón Khoa Da liễu, Clinica Union Medica del Norte, Santiago de los Caballeros, Cộng hòa Dominica Nelise Hans Phòng khám tư, Campo Grande, MS, Brazil María Isabel Herane Herane Đại học Chile, Santiago, Chile Camile L. Hexsel Trung tâm Nghiên cứu Da liễu Brazil, Porto Alegre, RS, Brazil Madison Medical Affiliates, Phẫu thuật Mohs, Glendale và Waukesha, WI, Hoa Kỳ Madison Medical Associates, Glendale, WI, Hoa Kỳ Doris Hexsel Trung tâm Nghiên cứu Da liễu Brazil, Porto Alegre, RS, Brazil Hệ thống Phòng khám Da liễu Hexsel, Porto Alegre/Rio de Janeiro, RS/RJ, Brazil Cyro Hirano Đơn vị Da liễu Thẩm mỹ, Policlínica Geral do Rio de Janeiro, Rio de Janeiro, RJ, Brazil Bruna Sabatovich Villarejo Iosifovich Đại học Liên bang Rio de Janeiro, Rio de Janeiro, RJ, Brazil Renata Joffe Inform Diagnostics, Irving, TX, Hoa Kỳ Bogdana Victoria Kadunc Khoa Da liễu, Đại học Công giáo Giáo hoàng Campinas, Campinas, SP, Brazil Armineh Kajoian Inform Diagnostics, Irving, TX, Hoa Kỳ Maria Paulina Villarejo Kede Phòng khám tư, Rio de Janeiro, RJ, Brazil Arash Kimyai-Asadi Khoa Da liễu, Trường Y Weill Cornell, Houston, TX, Hoa Kỳ Maritza L. Kummerfeldt Phòng khám Da liễu, Thành phố Guatemala, Guatemala xxviii Các tác giả đóng góp Bệnh viện Lâm sàng Barcelona, Barcelona, Tây Ban Nha Renan Lage Bộ môn Thẩm mỹ Da, Khoa Da liễu thuộc Đại học Công giáo Giáo hoàng Campinas PUC Campinas, Campinas, SP, Brazil Gottfried Lemperle Phân khoa Phẫu thuật Tạo hình, Đại học California, San Diego, La Jolla, CA, Hoa Kỳ Bianca Maria Liquidato Khoa Hình thái học, Trường Khoa học Y khoa Santa Casa de São Paulo, São Paulo, SP, Brazil Alberto Avila Lozano Centro Dermatologico Tennyson, Thành phố Mexico, DF, Mexico Flávio Barbosa Luz Đại học Liên bang Fluminense (UFF), Niterói, RJ, Brazil Jaime Piquero-Martin Bệnh viện Vargas de Caracas, Caracas, Venezuela Caterina Mazzella Đơn vị Da liễu, Khoa Nội và Phẫu thuật Lâm sàng, Đại học Federico II, Naples, Ý Rosemarie Mazzuco Phòng khám tư, Carazinho, RS, Brazil Jessica A. McCarrick Khoa Da liễu, Bệnh viện Đại học Howard, Washington, DC, Hoa Kỳ Vanessa Lucília Silveira Medeiros Khoa Y học Nhiệt đới thuộc Đại học Liên bang Pernambuco, Recife, PE, Brazil Viện Da liễu Davan, Recife, PE, Brazil Larissa Mondadori Mercadante Bác sĩ nội trú Da liễu, Đại học Công giáo Giáo hoàng Campinas, Campinas, SP, Brazil Renan Minotto Giảng viên hướng dẫn Bệnh lý Móng và Lông kiêm Điều phối viên (Trưởng) Đơn vị Bệnh lý Móng và Lông, Khoa Da liễu, UFCSPA, Bệnh viện Santa Casa de Porto Alegre, Porto Alegre, RS, Brazil Khoa Da liễu, UFCSPA, Bệnh viện Santa Casa de Porto Alegre, Porto Alegre, Rio Grande do Sul, Brazil Gabriele C. Miotto Phân khoa Phẫu thuật Tạo hình và Tái tạo, Trường Y Đại học Emory, Atlanta, GA, Hoa Kỳ Suelen Montagner Phòng khám tư, Campinas, SP, Brazil Erica Monteiro Khoa Nhân văn và Khoa học Y khoa, Đại học Liên bang São Paulo (UNIFESP), São Paulo, SP, Brazil Wagner Ricardo Montor Khoa Khoa học Sinh lý, Trường Khoa học Y khoa Santa Casa de São Paulo, São Paulo, SP, Brazil Javier Morales Nhóm Nội khoa Chuyên sâu, Greenvale, NY, Hoa Kỳ Trường Y Donald và Barbara Zucker tại Hofstra / Đại học Northwell, University, NY, Hoa Kỳ xxix Vanesa Piquero Clinica Leopoldo Aguerrevere Caracas, Caracas, Venezuela Các tác giả đóng góp Cristina Hachul Moreno Khoa Da liễu, Bệnh viện Đại học Santa Casa of São Paulo, São Paulo, SP, Brazil Cristina Hachul Moreno Phòng khám Phẫu thuật Tạo hình, São Paulo, SP, Brazil Daniela Moya Bệnh viện Đại học Caracas, Caracas, Venezuela Bệnh viện Liên văn hóa Kallvu Llank Chile, Cañete, Región del Bío Bío, Chile Pierre Nicolau Phòng khám Phẫu thuật Tạo hình Pierre Nicolau, Figueras (Girona), Tây Ban Nha Eliandre Costa Palermo Khoa Y thuộc Quỹ ABC, Chuyên ngành Da liễu, São Paulo, SP, Brazil Francine Papaiordanou Phòng khám Da liễu Francine Papaiordanou, Rio de Janeiro, RJ, Brazil Gaurav P. Patel Khoa Gây mê, Trường Y Đại học Emory, Atlanta, GA, Hoa Kỳ Luciana R. Patricio Linhares Hội Da liễu Brazil (SBD), São Paulo, SP, Brazil Caroline Silva Pereira Đại học Công giáo Giáo hoàng, São Paulo, SP, Brazil Trường Y ABC, Santo André, SP, Brazil Bệnh viện Sírio Libanês, São Paulo, SP, Brazil Elisangela Samartin Pegas Phòng khám Ngoại trú Bệnh phong, Quang trị liệu và Bệnh bọng nước tại PUC Campinas, Campinas, Brazil Juliano Peruzzo Hội Da liễu Brazil, Porto Alegre, RS, Brazil Luca Piovano Đại học Camerino, Camerino, Ý Bác sĩ Phẫu thuật Tạo hình, Rome, Ý Clinica Dermik Barcelona, Barcelona, Tây Ban Nha Vinicius Pollo Pires Hội Da liễu Brazil, Florianópolis, SC, Brazil Jose A. Plaza Inform Diagnostics, Irving, TX, Hoa Kỳ Maxim Polansky Trường Y Đại học Emory, Khoa Da liễu, Atlanta, GA, Hoa Kỳ Luciana Takata Pontes Khoa Da liễu/Da liễu Phẫu thuật, Hospital De Clínicas – Unicamp – Đại học Bang Campinas, Campinas, SP, Brazil Marjorie Bezerra Porciúncula Phòng khám Da liễu Rogerio Ranulfo, Goiânia, GO, Brazil xxx Patricia Rittes Clinica Dermatológica Patricia Rittes, São Paulo, SP, Brazil Luciane Scattone Clínica Dermatológica Dra Luciane Scattone, São Paulo, SP, Brazil Sergio Schrader Serpa Clínica Dermatológica Sergio Serpa, Rio de Janeiro, RJ, Brazil Renata Marques Sitler Clínica Adriana Vilarinho, São Paulo, SP, Brazil Các tác giả đóng góp Clarissa Prati Hội Da liễu Brazil, Porto Alegre, RS, Brazil Rogério Tércio Ranulfo Phòng khám Da liễu Rogerio Ranulfo, Goiânia, GO, Brazil Fábio Rebucci Trường Y ABC, Santo André, SP, Brazil Viviane Reis Phòng khám Da liễu Viviane Reis, Bauru, SP, Brazil Flávio Rezende Hội Phẫu thuật Tạo hình Brazil (SBCP), Hội Phẫu thuật Tạo hình Thẩm mỹ Quốc tế (ISAPS), Rio de Janeiro, RJ, Brazil Nark-Kyoung Rho Trung tâm Phẫu thuật Thẩm mỹ & Laser Thẩm mỹ Leaders, Seoul, Hàn Quốc Dirlene Melo Palmeira Roth Khoa Da liễu, Đại học Mogi das Cruzes, Mogi das Cruzes, SP, Brazil Paola Rosalba Russo Modena, Ý Thais Sakuma Phòng khám tư, Campo Grande, MS, Brazil Maria Helena Lesqueves Sandoval Khoa Da liễu, Đơn vị Da liễu Thẩm mỹ, Bệnh viện Cassiano Antonio Moraes, Vitória, ES, Brazil Marcio Soares Serra Phòng khám Da liễu Marcio Serra, Rio de Janeiro, RJ, Brazil Carolina Siega Trung tâm Nghiên cứu Da liễu Brazil, Porto Alegre, RS, Brazil Thaísa Saddi Tannous Silvino Đại học Liên bang Mato Grosso do Sul – UFMS, Campo Grande, MS, Brazil André Luiz Simião Khoa Da liễu, Hospital E Maternidade Celso Pierro – Puccamp, Campinas, SP, Brazil Maria Teresa Pereira Soares Phòng khám Da liễu Maria Teresa Pereira Soares, São Sebastião do Paraíso, MG, Brazil Betina Stefanello Phòng khám Da liễu Les Peaux, Rio de Janeiro, RJ, Brazil Viện Da liễu Rubem David Azulay, Santa Casa of Mercy of Rio de Janeiro, Rio de Janeiro, RJ, Brazil Fabio Antonio Abrantes Tuche Bệnh viện Pedro Ernesto, Đại học Bang Rio de Janeiro, Rio de Janeiro, RJ, Brazil xxxi Adriana Vilarinho Clínica Adriana Vilarinho, São Paulo, SP, Brazil Các tác giả đóng góp Gerhard Van Niekerk Phòng khám Thẩm mỹ Y khoa, Somerset West, Nam Phi Cidia Vasconcellos Khoa Da liễu của Bệnh viện Ipiranga, São Paulo, SP, Brazil Khoa Da liễu của Đại học São Paulo, São Paulo, SP, Brazil Renata Cristina Vasconcellos Khoa Da liễu, Đại học Công giáo Giáo hoàng Campinas, Campinas, SP, Brazil Cristián Vera-Kellet Khoa Da liễu, Đại học Công giáo Giáo hoàng Chile, Santiago de Chile, Chile Rodrigo Vettorato Khoa Da liễu, Bệnh viện Santa Casa, Porto Alegre, RS, Brazil Aline Vieira Hội Da liễu Brazil, Đại học Liên bang Rio de Janeiro (UFRJ), Rio de Janeiro, RJ, Brazil Carlos G. Wambier Trường Y Đại học Yale, New Haven, CT, Hoa Kỳ Carlos Gustavo Wambier Khoa Da liễu, Trường Y Đại học Yale, New Haven, CT, Hoa Kỳ Khoa Y, Đại học Bang Ponta Grossa, Ponta Grossa, PR, Brazil Mariana Isis Wanczinski Hiệp hội Da liễu Brazil, Phòng khám tư tại São Paulo, São Paulo, SP, Brazil Sarah Wilson Trường Y Đại học Emory, Khoa Da liễu, Atlanta, GA, Hoa Kỳ Ximena Wortsman Khoa Da liễu, Đại học Chile, Santiago del Chile, Chile Samira Yarak Khoa Da liễu – UNIFESP EPM, Bệnh viện São Paulo, São Paulo, SP, Brazil Howa Yeung Trường Y Đại học Emory, Khoa Da liễu, Atlanta, GA, Hoa Kỳ Renata Indelicato Zac Khoa Da liễu, Bệnh viện Quân y Minas Gerais, Belo Horizonte, MG, Brazil Caroline Romanelli T. A. Zelenika Đại học Công giáo Giáo hoàng Campinas, São Paulo, SP, Brazil Phần ILột da 1.1 1.2 Unna Fox Monash Urkov Max Jessner, 1950s Combes et al. Brown et al. Ayres Litton Resnik et al. Stegman Monheit Griffin et al. Hetter Cucé et al. Dainichi et al. Safoury et al. Giới thiệu: Phân loại các phương pháp lột da Carlos G. Wambier và Harold J. Brody Lịch sử/Bối cảnh Sự hiểu biết và nghiên cứu y khoa đã tiếp nối các công thức dân gian cổ xưa và truyền thống dùng để mài mòn hoặc làm mịn da, như sữa chua, nước chanh, giấm, và thậm chí cả các công thức hóa học với phenol và dầu croton. Một số phương pháp lột da được thực hiện dựa trên kinh nghiệm, chẳng hạn lột da bằng acid retinoic (retinoic acid peel), còn gọi là lột da bằng tretinoin (tretinoin peel), được áp dụng rộng rãi khắp Brazil nhưng còn thiếu các nghiên cứu sâu hơn về lợi ích đối với mụn trứng cá, trẻ hóa da và vùng tiền ung thư (field of cancerization). Hiệp hội Lột da Quốc tế (International Peeling Society) hằng năm đều nỗ lực thiết lập các chủ đề nghiên cứu mở về lột da hóa học (chemical peels) tại sự kiện tiền hội nghị của Viện Hàn lâm Da liễu Hoa Kỳ. Những đóng góp khoa học chính được tóm tắt trong Bảng 1.1. Kết quả mô học Đối với lột da nông (superficial peels), chẳng hạn dung dịch Jessner (14% acid lactic, 14% acid salicylic và 14% resorcinol trong ethanol), còn gọi là Combes’ C. G. Wambier (*) Trường Y Đại học Yale, New Haven, CT, Hoa Kỳ H. J. Brody Trường Y Đại học Emory, Atlanta, GA, Hoa Kỳ Bảng 1.1 Các tiến bộ mang tính bước ngoặt trong y văn, cập nhật từ Tác giả và năm Đóng góp chính Mô tả acid salicylic, resorcinol, phenol và TCA Phenol trị tàn nhang mặt Mackee và Karp Phenol trị sẹo Eller và Wolff Lưu huỳnh, resorcinol, acid salicylic, lotion phenol, CO2 Thay da acid trichloroacetic Resorcinol, acid lactic, acid salicylic, phenol, cantharidin Dung dịch Jessner Công thức phenol đệm Mô học phenol và các công thức đệm TCA trị tổn thương ánh nắng Baker và Gordon Công thức phenol–dầu croton Công thức phenol–dầu croton Thay da TCA So sánh mô học các tác nhân gây tổn thương Van Scott và Yu Các alpha-hydroxy acid Brody và Hailey Thay da trung bình, tuyết CO2 và TCA 35% Biến thể thay da trung bình, Jessner và TCA 35% Lột da acid pyruvic Coleman và Futrell Biến thể thay da trung bình, acid glycolic + TCA 35% Mô hình nồng độ dầu croton. Công thức phenol–dầu croton Thay da bằng tretinoin Acid salicylic trong polyethylene glycol Dung dịch Jessner cải tiến và TCA trong rám má 1.3 C. G. Wambier và H. J. Brody lột da, chỉ gây tổn thương thượng bì kèm bong tách lớp sừng (stratum corneum), phù nội biểu mô và xốp bào (spongiosis) ở thượng bì trên. Không có biến đổi ở trung bì. Tổn thương trung bì trên là đặc điểm chính của lột da trung bình (medium depth peels). Khi hoại tử lan đến trung bì giữa, quy trình được xếp vào loại lột da sâu. Công trình của Samuel Stegman về độ sâu mô học của tổn thương hóa học là dấu mốc cho kỹ thuật thay da hóa học (chemical peeling) khoa học và có kiểm soát hơn. Thí nghiệm so sánh giữa mài da (dermabrasion), lột da trung bình gồm acid trichloroacetic (TCA) 60% và phenol lỏng (88%), và lột da sâu với hỗn hợp phenol của Baker. Thủ thuật được thực hiện trên vùng cổ một nam giới 55 tuổi, băng kín (occluded) trong 24 giờ ở bên phải và để hở ở bên trái; sinh thiết da vào ngày thứ 3 và ngày thứ 60 sau điều trị. Các kết quả mô học được đánh giá gồm: bề dày tổn thương (khoảng cách từ màng đáy đến đáy vùng tổn thương ở trung bì), bề dày thượng bì, vùng grenz (grenz zone — dấu ấn tổn thương do ánh nắng: bắt màu nhạt vô định hình và thoái hóa sợi đàn hồi) và sự hình thành dải sẹo trung bì rõ rệt. Về lâm sàng, mài da gây giảm sắc tố (hypopigmentation) rõ rệt hơn. Bên phải được băng kín lành chậm hơn và dường như tổn thương sâu hơn một chút vào ngày thứ 3, còn thượng bì dày hơn và vẫn đang lành vào ngày thứ 60. Tại ngày 120, vùng lột da có cấu trúc mào nhú bình thường, trong khi mài da tạo ra lớp thượng bì gần như phẳng hoàn toàn. Một dải sẹo trung bì từ trung bì giữa lên thượng bì trên hình thành ở ngày 60 tại tất cả mẫu băng kín của vùng da tổn thương do ánh nắng. Dải sẹo này không xuất hiện ở vùng da đối chứng không tổn thương do ánh nắng, cũng không xuất hiện ở vùng lột da bằng phenol nguyên chất hay TCA để hở; riêng lột da bằng phenol–dầu croton tạo ra các sợi collagen dày đặc hơn rõ rệt và tăng mật độ glycosaminoglycan cả phía trên lẫn phía dưới mô sẹo này. Dù thí nghiệm tiến hành trên da cổ — nơi có mức độ thấm và lành thương khác với da mặt — đây vẫn là khởi điểm xuất sắc về phương pháp luận và cơ sở mô học cho tác động của dầu croton trong các công thức phenol. Vì chúng ta biết người lái xe thường có bên trái nhạy cảm hơn với tổn thương do ánh nắng, cuộc tranh luận về tác dụng của băng kín bằng băng dính vẫn còn bỏ ngỏ. Vật liệu hiện có"
+            "text": "Ông là chuyên gia đầu ngành có tầm ảnh hưởng trong lĩnh vực da liễu, giữ vai trò thành viên hội đồng cố vấn của các công ty dược phẩm và mỹ phẩm. TS. BS."
+          },
+          {
+            "type": "paragraph",
+            "text": "Da Costa đã có hơn 200 bài giảng trên khắp thế giới, bên cạnh vai trò nghiên cứu viên chính trong khoảng 200 thử nghiệm lâm sàng và trong ống nghiệm (in vitro). xxiii Caroline Moreira Albrecht São Paulo, SP, Brazil Các tác giả đóng góp Beatrice Martinez Zugaib Abdalla Trường Y ABC, Santo André, SP, Brazil Bác sĩ nội trú năm 2 Nội khoa tại FMABC, Santo André, SP, Brazil Vito Abrusci Phòng khám tư, Milan, Ý Carla Albuquerque Phòng khám Da liễu (Dermatology) Carla Albuquerque, São Paulo, SP, Brazil Roseli Andrade Da liễu Lâm sàng và Thẩm mỹ (Clinical and Aesthetic Dermatology), Clínica Dermatológica Dra Roseli Andrade, Santos, SP, Brazil Alessandra Anzai Bệnh viện das Clínicas thuộc Trường Y Đại học São Paulo, Khoa Da liễu, São Paulo, SP, Brazil Patricia Apt Phòng khám Las condes, Santiago del Chile, Chile Samir Arbache Khoa Da liễu, Đại học Mogi das Cruzes, Mogi das Cruzes, SP, Brazil Gabriel Aribi Khoa Da liễu Bệnh viện Ipiranga, São Paulo, SP, Brazil Khoa Da liễu thuộc Centro Universitário Lusíada, Santos, SP, Brazil Monica Aribi Khoa Da liễu Bệnh viện Ipiranga, São Paulo, SP, Brazil Merces Assumpcao-Morales Chăm sóc Ban đầu (Primary Care) Garden City, Garden City, NY, Hoa Kỳ Bệnh viện NYU-Winthrop, Garden City, NY, Hoa Kỳ Francisco Marcos Perez Atamoros Centro Dermatologico Tennyson, Thành phố Mexico, DF, Mexico Javier Ruiz Ávila Phòng khám Da liễu Dermédica, Thành phố Mexico, DF, MX Adriana Awada Phòng khám Da liễu Adriana Awada, Santo André, SP, Brazil Hội Da liễu Brazil, Rio de Janeiro, Brazil xxiv Eloisa Leis Ayres EZskin Dermatologia, Niterói, RJ, Brazil Các tác giả đóng góp Fernanda Ayres de Morais e Silva Cardoso Khoa Y, Facid Wyden, Teresina, PI, Brazil Denise Rocha Luna Barcelos Phòng khám Da liễu (Dermatology) Denise Barcelos, Rio de Janeiro, RJ, Brazil Mirna Duarte Barros Bộ môn Hình thái học (Morphology), Trường Khoa học Y khoa Santa Casa de São Paulo, São Paulo, SP, Brazil Leslie Baumann Phòng khám Da liễu Thẩm mỹ Baumann, Miami, FL, Mỹ Marcelo M."
+          },
+          {
+            "type": "paragraph",
+            "text": "Bellini Phòng khám Da liễu Marcelo Bellini, São Paulo, SP, Brazil Abraham Benzaquén-Barchillón Clínica Benzaquén, Málaga, Tây Ban Nha Valentina Benzecry Phòng khám tư, Milan, Ý Tatiana Basso Biasi Hội Da liễu Brazil, Florianópolis, SC, Brazil Travis W. Blalock Trường Y Đại học Emory, Khoa Da liễu, Atlanta, GA, Hoa Kỳ Nátalie Schnaider Borelli Hội Da liễu Brazil, Phòng khám tư tại São Paulo, São Paulo, SP, Brazil Shirlei Schnaider Borelli Hội Da liễu Brazil, Phòng khám tư tại São Paulo, São Paulo, SP, Brazil Aline Rodrigues Bragatto Phòng khám Phẫu thuật Tạo hình (Plastic Surgery) Aline Rodrigues Bragatto, Valinhos, SP, Brazil Khoa Da liễu, Bệnh viện Đại học Santa Casa of São Paulo, São Paulo, SP, Brazil Liza R. Braun Trường Y Đại học Emory, Khoa Da liễu, Atlanta, GA, Hoa Kỳ Harold J. Brody Trường Y Đại học Emory, Atlanta, GA, Hoa Kỳ Laura Bariquelo Buratini Phòng khám Laura Bariquelo Buratini, Botucatu, SP, Brazil Natalia Caballero Uribe Khoa Da liễu, Trường Y ABC, Santo André, SP, Brazil Kenia Calil Phòng khám Da liễu Kenia Calil, Marília, SP, Brazil Valerie D."
+          },
+          {
+            "type": "paragraph",
+            "text": "Callender Trung tâm Da liễu và Thẩm mỹ Callender, Glenn Dale, MD, Hoa Kỳ Khoa Da liễu, Bệnh viện Đại học Howard, Washington, DC, Hoa Kỳ Tatiana Caloi Phòng khám Phẫu thuật Tạo hình Tatiana Caloi, São Paulo, SP, Brazil xxv Raquel Cavalcante Clínica Adriana Vilarinho, São Paulo, SP, Brazil Elisa Raquel Martins da Costa Marques Clínica de Dermatologia do Hospital do Servidor Público Municipal de São Paulo, São Paulo, SP, Brazil Ada Regina Trindade de Almeida Clínica de Dermatologia do Hospital do Servidor Público Municipal de São Paulo, São Paulo, SP, Brazil Các tác giả đóng góp Fernanda Camozzato Trung tâm Nghiên cứu Da liễu (Dermatology) Brazil, Porto Alegre, RS, Brazil Antonio Cardoso Pinto Bộ môn Hình thái học (Morphology), Trường Khoa học Y khoa Santa Casa de São Paulo, São Paulo, SP, Brazil Gabriela Casabona Phòng khám Beauty Beyond Skin, Da liễu và Phẫu thuật Da liễu (Dermatologic Surgery), São Paulo, SP, Brazil Jaime Piquero-Casals Dermik: Clinica Dermatologica Multidisciplinar, Barcelona, Tây Ban Nha Liliam Dalla Corte Giảng viên lâm sàng Bệnh lý Móng và Lông (Nail and Hair Diseases) và Điều phối viên (Trưởng) Đơn vị Bệnh lý Móng và Lông, Khoa Da liễu, UFCSPA, Bệnh viện Santa Casa de Porto Alegre, Porto Alegre, RS, Brazil Carmelo Crisafulli Phòng khám IMG, Dubai, UAE Adilson Da Costa Instituto de Assistência Médica ao Servidor Público Estadual, Giáo sư Quốc tế Chính thức và Giảng viên hướng dẫn Chương trình Tiến sĩ và Thạc sĩ, São Paulo, SP, Brazil Maria da Glória Martin Sasseron Khoa Da liễu, Đại học Công giáo Giáo hoàng Campinas, Campinas, SP, Brazil Mariana Vale Scribel da Silva Khoa Da liễu, Bệnh viện Santa Casa, Porto Alegre, RS, Brazil Mirella D’Andrea Đơn vị Da liễu, Khoa Nội khoa Lâm sàng và Phẫu thuật (Clinical Medicine and Surgery), Đại học Federico II, Naples, Ý Daniel Dal’Asta Coimbra Phòng khám Da liễu Daniel Coimbra Les Peaux, Rio de Janeiro, RJ, Brazil Viện Da liễu Rubem David Azulay, Santa Casa of Mercy of Rio de Janeiro, Rio de Janeiro, RJ, Brazil Taciana Dal’Forno Dini Trung tâm Nghiên cứu Da liễu Brazil, Porto Alegre, RS, Brazil Đại học Công giáo Giáo hoàng Rio Grande do Sul, Porto Alegre, RS, Brazil Luiza de Castro Fernandes Bác sĩ nội trú Da liễu, Đại học Công giáo Giáo hoàng Campinas, Campinas, SP, Brazil Adriana de Cerqueira Leite Phòng khám Da liễu Adriana Leite, São Paulo, SP, Brazil Leticia de Chiara Moço Đơn vị Da liễu Thẩm mỹ (Cosmetic Dermatology), Khoa Da liễu, Đại học Bang Rio de Janeiro, Rio de Janeiro, RJ, Brazil xxvi Rodrigo Amaral de Lima Servidor Público Estadual de São Paulo, São Paulo, SP, Brazil Danielle Claudino de Oliveira Costa Clínica de Dermatologia do Hospital do Servidor Público Municipal de São Paulo, São Paulo, SP, Brazil Universidade Federal Fluminense (UFF), Niterói, RJ, Brazil Ellem Tatiani de Souza Weimann Universidade Federal de Roraima – UFRR, Boa Vista, RR, Brazil María del Pilar Del Río Navarrete Biot Clínica De Dermatológica Maria del Pilar Biot, Niterói, RJ, Brazil Denise Durand Clinica San Pablo, Lima, Peru Các tác giả đóng góp Iñigo de Felipe Clinica Dermatológica De Felipe, Barcelona, Tây Ban Nha Eduardo de Frutos-Pachón Clínica Kalos, Fundación Tejerina, Talavera, Tây Ban Nha Lissa Sabino de Matos Khoa Da liễu (Dermatology), Đại học Công giáo Giáo hoàng Campinas, Campinas, São Paulo, SP, Brazil Francisco de Melo Trung tâm Da liễu ZO, Dubai, UAE Ricardo de Mendonça Filho Viện Vi sinh học (Microbiology) Paulo de Goes, Đại học Liên bang Rio de Janeiro, Rio de Janeiro, RJ, Brazil Lara Ranulfo de Mendonça Phòng khám Da liễu Rogerio Ranulfo, Goiânia, GO, Brazil Joaquim José Teixeira de Mesquita Filho Đơn vị Phẫu thuật Da liễu (Dermatologic Surgery), Viện Rubem David Azulay, Santa Casa of Mercy of Rio de Janeiro, Rio de Janeiro, RJ, Brazil Luis Henrique Barbizan de Moura Da liễu – UNIFESP EPM, Bệnh viện São Paulo, São Paulo, SP, Brazil Tadeu de Rezende Vergueiro Khoa Da liễu, Bệnh viện Đại học Pedro Ernesto, Đại học Liên bang Fluminense, Niterói, RJ, Brazil Rebeca Alvares Rodrigues Maffra de Rezende Phòng khám Da liễu Rebeca Rezende, Rio de Janeiro, RJ, Brazil Bệnh viện Nhi Santo Antônio, San Antonio, RR, Brazil Rossana Cantanhede Farias de Vasconcelos Khoa Da liễu, Đại học Santo Amaro, São Paulo, SP, Brazil Claudio Dias Y học Thẩm mỹ Lâm sàng, Recife, PE, Brazil Felipe Borba Calixto dos Santos Khoa Da liễu tại PUC Campinas, Campinas, SP, Brazil Carlos Echevarria Phòng khám tư, Phòng khám Dermanova, Lima, Peru Gabriella Fabbrocini Đơn vị Da liễu, Khoa Nội khoa Lâm sàng và Phẫu thuật (Clinical Medicine and Surgery), Đại học Federico II, Naples, Ý xxvii Andrezza Facci Clínica Andrezza Facci de Dermatologia, Barueri, SP, Brazil Edgar E."
+          },
+          {
+            "type": "paragraph",
+            "text": "La Rotta Centro Medico Buenaventura en Caracas, Guatire, Venezuela Các tác giả đóng góp Ricardo Limongi Fernandes Hội Da liễu Brazil, Viện Hàn lâm Da liễu Hoa Kỳ (American Academy of Dermatology), São Paulo, SP, Brazil Sergio Talarico Filho Phòng khám Da liễu (Dermatology) Talarico, São Paulo, SP, Brazil Mercedes Florez White Khoa Da liễu, Trường Y Herbert Wertheim, Đại học Quốc tế Florida, Miami, FL, Hoa Kỳ Karina Colossi Furlan Trung tâm Y tế Đại học Rush, Chicago, IL, Hoa Kỳ Natacha Quezada Gaón Khoa Da liễu, Đại học Công giáo Giáo hoàng Chile, Santiago de Chile, Chile Loryart Marte Grullón Khoa Da liễu, Clinica Union Medica del Norte, Santiago de los Caballeros, Cộng hòa Dominica Nelise Hans Phòng khám tư, Campo Grande, MS, Brazil María Isabel Herane Herane Đại học Chile, Santiago, Chile Camile L."
+          },
+          {
+            "type": "paragraph",
+            "text": "Hexsel Trung tâm Nghiên cứu Da liễu Brazil, Porto Alegre, RS, Brazil Madison Medical Affiliates, Phẫu thuật Mohs, Glendale và Waukesha, WI, Hoa Kỳ Madison Medical Associates, Glendale, WI, Hoa Kỳ Doris Hexsel Trung tâm Nghiên cứu Da liễu Brazil, Porto Alegre, RS, Brazil Hệ thống Phòng khám Da liễu Hexsel, Porto Alegre/Rio de Janeiro, RS/RJ, Brazil Cyro Hirano Đơn vị Da liễu Thẩm mỹ, Policlínica Geral do Rio de Janeiro, Rio de Janeiro, RJ, Brazil Bruna Sabatovich Villarejo Iosifovich Đại học Liên bang Rio de Janeiro, Rio de Janeiro, RJ, Brazil Renata Joffe Inform Diagnostics, Irving, TX, Hoa Kỳ Bogdana Victoria Kadunc Khoa Da liễu, Đại học Công giáo Giáo hoàng Campinas, Campinas, SP, Brazil Armineh Kajoian Inform Diagnostics, Irving, TX, Hoa Kỳ Maria Paulina Villarejo Kede Phòng khám tư, Rio de Janeiro, RJ, Brazil Arash Kimyai-Asadi Khoa Da liễu, Trường Y Weill Cornell, Houston, TX, Hoa Kỳ Maritza L."
+          },
+          {
+            "type": "paragraph",
+            "text": "Kummerfeldt Phòng khám Da liễu, Thành phố Guatemala, Guatemala xxviii Các tác giả đóng góp Bệnh viện Lâm sàng Barcelona, Barcelona, Tây Ban Nha Renan Lage Bộ môn Thẩm mỹ Da, Khoa Da liễu thuộc Đại học Công giáo Giáo hoàng Campinas PUC Campinas, Campinas, SP, Brazil Gottfried Lemperle Phân khoa Phẫu thuật Tạo hình, Đại học California, San Diego, La Jolla, CA, Hoa Kỳ Bianca Maria Liquidato Khoa Hình thái học, Trường Khoa học Y khoa Santa Casa de São Paulo, São Paulo, SP, Brazil Alberto Avila Lozano Centro Dermatologico Tennyson, Thành phố Mexico, DF, Mexico Flávio Barbosa Luz Đại học Liên bang Fluminense (UFF), Niterói, RJ, Brazil Jaime Piquero-Martin Bệnh viện Vargas de Caracas, Caracas, Venezuela Caterina Mazzella Đơn vị Da liễu, Khoa Nội và Phẫu thuật Lâm sàng, Đại học Federico II, Naples, Ý Rosemarie Mazzuco Phòng khám tư, Carazinho, RS, Brazil Jessica A."
+          },
+          {
+            "type": "paragraph",
+            "text": "McCarrick Khoa Da liễu, Bệnh viện Đại học Howard, Washington, DC, Hoa Kỳ Vanessa Lucília Silveira Medeiros Khoa Y học Nhiệt đới thuộc Đại học Liên bang Pernambuco, Recife, PE, Brazil Viện Da liễu Davan, Recife, PE, Brazil Larissa Mondadori Mercadante Bác sĩ nội trú Da liễu, Đại học Công giáo Giáo hoàng Campinas, Campinas, SP, Brazil Renan Minotto Giảng viên hướng dẫn Bệnh lý Móng và Lông kiêm Điều phối viên (Trưởng) Đơn vị Bệnh lý Móng và Lông, Khoa Da liễu, UFCSPA, Bệnh viện Santa Casa de Porto Alegre, Porto Alegre, RS, Brazil Khoa Da liễu, UFCSPA, Bệnh viện Santa Casa de Porto Alegre, Porto Alegre, Rio Grande do Sul, Brazil Gabriele C."
+          },
+          {
+            "type": "paragraph",
+            "text": "Miotto Phân khoa Phẫu thuật Tạo hình và Tái tạo, Trường Y Đại học Emory, Atlanta, GA, Hoa Kỳ Suelen Montagner Phòng khám tư, Campinas, SP, Brazil Erica Monteiro Khoa Nhân văn và Khoa học Y khoa, Đại học Liên bang São Paulo (UNIFESP), São Paulo, SP, Brazil Wagner Ricardo Montor Khoa Khoa học Sinh lý, Trường Khoa học Y khoa Santa Casa de São Paulo, São Paulo, SP, Brazil Javier Morales Nhóm Nội khoa Chuyên sâu, Greenvale, NY, Hoa Kỳ Trường Y Donald và Barbara Zucker tại Hofstra / Đại học Northwell, University, NY, Hoa Kỳ xxix Vanesa Piquero Clinica Leopoldo Aguerrevere Caracas, Caracas, Venezuela Các tác giả đóng góp Cristina Hachul Moreno Khoa Da liễu, Bệnh viện Đại học Santa Casa of São Paulo, São Paulo, SP, Brazil Cristina Hachul Moreno Phòng khám Phẫu thuật Tạo hình, São Paulo, SP, Brazil Daniela Moya Bệnh viện Đại học Caracas, Caracas, Venezuela Bệnh viện Liên văn hóa Kallvu Llank Chile, Cañete, Región del Bío Bío, Chile Pierre Nicolau Phòng khám Phẫu thuật Tạo hình Pierre Nicolau, Figueras (Girona), Tây Ban Nha Eliandre Costa Palermo Khoa Y thuộc Quỹ ABC, Chuyên ngành Da liễu, São Paulo, SP, Brazil Francine Papaiordanou Phòng khám Da liễu Francine Papaiordanou, Rio de Janeiro, RJ, Brazil Gaurav P."
+          },
+          {
+            "type": "paragraph",
+            "text": "Patel Khoa Gây mê, Trường Y Đại học Emory, Atlanta, GA, Hoa Kỳ Luciana R. Patricio Linhares Hội Da liễu Brazil (SBD), São Paulo, SP, Brazil Caroline Silva Pereira Đại học Công giáo Giáo hoàng, São Paulo, SP, Brazil Trường Y ABC, Santo André, SP, Brazil Bệnh viện Sírio Libanês, São Paulo, SP, Brazil Elisangela Samartin Pegas Phòng khám Ngoại trú Bệnh phong, Quang trị liệu và Bệnh bọng nước tại PUC Campinas, Campinas, Brazil Juliano Peruzzo Hội Da liễu Brazil, Porto Alegre, RS, Brazil Luca Piovano Đại học Camerino, Camerino, Ý Bác sĩ Phẫu thuật Tạo hình, Rome, Ý Clinica Dermik Barcelona, Barcelona, Tây Ban Nha Vinicius Pollo Pires Hội Da liễu Brazil, Florianópolis, SC, Brazil Jose A."
+          },
+          {
+            "type": "paragraph",
+            "text": "Plaza Inform Diagnostics, Irving, TX, Hoa Kỳ Maxim Polansky Trường Y Đại học Emory, Khoa Da liễu, Atlanta, GA, Hoa Kỳ Luciana Takata Pontes Khoa Da liễu/Da liễu Phẫu thuật, Hospital De Clínicas – Unicamp – Đại học Bang Campinas, Campinas, SP, Brazil Marjorie Bezerra Porciúncula Phòng khám Da liễu Rogerio Ranulfo, Goiânia, GO, Brazil xxx Patricia Rittes Clinica Dermatológica Patricia Rittes, São Paulo, SP, Brazil Luciane Scattone Clínica Dermatológica Dra Luciane Scattone, São Paulo, SP, Brazil Sergio Schrader Serpa Clínica Dermatológica Sergio Serpa, Rio de Janeiro, RJ, Brazil Renata Marques Sitler Clínica Adriana Vilarinho, São Paulo, SP, Brazil Các tác giả đóng góp Clarissa Prati Hội Da liễu Brazil, Porto Alegre, RS, Brazil Rogério Tércio Ranulfo Phòng khám Da liễu Rogerio Ranulfo, Goiânia, GO, Brazil Fábio Rebucci Trường Y ABC, Santo André, SP, Brazil Viviane Reis Phòng khám Da liễu Viviane Reis, Bauru, SP, Brazil Flávio Rezende Hội Phẫu thuật Tạo hình Brazil (SBCP), Hội Phẫu thuật Tạo hình Thẩm mỹ Quốc tế (ISAPS), Rio de Janeiro, RJ, Brazil Nark-Kyoung Rho Trung tâm Phẫu thuật Thẩm mỹ & Laser Thẩm mỹ Leaders, Seoul, Hàn Quốc Dirlene Melo Palmeira Roth Khoa Da liễu, Đại học Mogi das Cruzes, Mogi das Cruzes, SP, Brazil Paola Rosalba Russo Modena, Ý Thais Sakuma Phòng khám tư, Campo Grande, MS, Brazil Maria Helena Lesqueves Sandoval Khoa Da liễu, Đơn vị Da liễu Thẩm mỹ, Bệnh viện Cassiano Antonio Moraes, Vitória, ES, Brazil Marcio Soares Serra Phòng khám Da liễu Marcio Serra, Rio de Janeiro, RJ, Brazil Carolina Siega Trung tâm Nghiên cứu Da liễu Brazil, Porto Alegre, RS, Brazil Thaísa Saddi Tannous Silvino Đại học Liên bang Mato Grosso do Sul – UFMS, Campo Grande, MS, Brazil André Luiz Simião Khoa Da liễu, Hospital E Maternidade Celso Pierro – Puccamp, Campinas, SP, Brazil Maria Teresa Pereira Soares Phòng khám Da liễu Maria Teresa Pereira Soares, São Sebastião do Paraíso, MG, Brazil Betina Stefanello Phòng khám Da liễu Les Peaux, Rio de Janeiro, RJ, Brazil Viện Da liễu Rubem David Azulay, Santa Casa of Mercy of Rio de Janeiro, Rio de Janeiro, RJ, Brazil Fabio Antonio Abrantes Tuche Bệnh viện Pedro Ernesto, Đại học Bang Rio de Janeiro, Rio de Janeiro, RJ, Brazil xxxi Adriana Vilarinho Clínica Adriana Vilarinho, São Paulo, SP, Brazil Các tác giả đóng góp Gerhard Van Niekerk Phòng khám Thẩm mỹ Y khoa, Somerset West, Nam Phi Cidia Vasconcellos Khoa Da liễu của Bệnh viện Ipiranga, São Paulo, SP, Brazil Khoa Da liễu của Đại học São Paulo, São Paulo, SP, Brazil Renata Cristina Vasconcellos Khoa Da liễu, Đại học Công giáo Giáo hoàng Campinas, Campinas, SP, Brazil Cristián Vera-Kellet Khoa Da liễu, Đại học Công giáo Giáo hoàng Chile, Santiago de Chile, Chile Rodrigo Vettorato Khoa Da liễu, Bệnh viện Santa Casa, Porto Alegre, RS, Brazil Aline Vieira Hội Da liễu Brazil, Đại học Liên bang Rio de Janeiro (UFRJ), Rio de Janeiro, RJ, Brazil Carlos G."
+          },
+          {
+            "type": "paragraph",
+            "text": "Wambier Trường Y Đại học Yale, New Haven, CT, Hoa Kỳ Carlos Gustavo Wambier Khoa Da liễu, Trường Y Đại học Yale, New Haven, CT, Hoa Kỳ Khoa Y, Đại học Bang Ponta Grossa, Ponta Grossa, PR, Brazil Mariana Isis Wanczinski Hiệp hội Da liễu Brazil, Phòng khám tư tại São Paulo, São Paulo, SP, Brazil Sarah Wilson Trường Y Đại học Emory, Khoa Da liễu, Atlanta, GA, Hoa Kỳ Ximena Wortsman Khoa Da liễu, Đại học Chile, Santiago del Chile, Chile Samira Yarak Khoa Da liễu – UNIFESP EPM, Bệnh viện São Paulo, São Paulo, SP, Brazil Howa Yeung Trường Y Đại học Emory, Khoa Da liễu, Atlanta, GA, Hoa Kỳ Renata Indelicato Zac Khoa Da liễu, Bệnh viện Quân y Minas Gerais, Belo Horizonte, MG, Brazil Caroline Romanelli T. A. Zelenika Đại học Công giáo Giáo hoàng Campinas, São Paulo, SP, Brazil Phần ILột da 1.1 1.2 Unna Fox Monash Urkov Max Jessner, 1950s Combes et al. Brown et al. Ayres Litton Resnik et al. Stegman Monheit Griffin et al. Hetter Cucé et al. Dainichi et al. Safoury et al. Giới thiệu: Phân loại các phương pháp lột da Carlos G. Wambier và Harold J."
+          },
+          {
+            "type": "paragraph",
+            "text": "Brody Lịch sử/Bối cảnh Sự hiểu biết và nghiên cứu y khoa đã tiếp nối các công thức dân gian cổ xưa và truyền thống dùng để mài mòn hoặc làm mịn da, như sữa chua, nước chanh, giấm, và thậm chí cả các công thức hóa học với phenol và dầu croton. Một số phương pháp lột da được thực hiện dựa trên kinh nghiệm, chẳng hạn lột da bằng acid retinoic (retinoic acid peel), còn gọi là lột da bằng tretinoin (tretinoin peel), được áp dụng rộng rãi khắp Brazil nhưng còn thiếu các nghiên cứu sâu hơn về lợi ích đối với mụn trứng cá, trẻ hóa da và vùng tiền ung thư (field of cancerization). Hiệp hội Lột da Quốc tế (International Peeling Society) hằng năm đều nỗ lực thiết lập các chủ đề nghiên cứu mở về lột da hóa học (chemical peels) tại sự kiện tiền hội nghị của Viện Hàn lâm Da liễu Hoa Kỳ. Những đóng góp khoa học chính được tóm tắt trong Bảng 1.1. Kết quả mô học Đối với lột da nông (superficial peels), chẳng hạn dung dịch Jessner (14% acid lactic, 14% acid salicylic và 14% resorcinol trong ethanol), còn gọi là Combes’ C. G. Wambier (*) Trường Y Đại học Yale, New Haven, CT, Hoa Kỳ H. J."
+          },
+          {
+            "type": "paragraph",
+            "text": "Brody Trường Y Đại học Emory, Atlanta, GA, Hoa Kỳ Bảng 1.1 Các tiến bộ mang tính bước ngoặt trong y văn, cập nhật từ Tác giả và năm Đóng góp chính Mô tả acid salicylic, resorcinol, phenol và TCA Phenol trị tàn nhang mặt Mackee và Karp Phenol trị sẹo Eller và Wolff Lưu huỳnh, resorcinol, acid salicylic, lotion phenol, CO2 Thay da acid trichloroacetic Resorcinol, acid lactic, acid salicylic, phenol, cantharidin Dung dịch Jessner Công thức phenol đệm Mô học phenol và các công thức đệm TCA trị tổn thương ánh nắng Baker và Gordon Công thức phenol–dầu croton Công thức phenol–dầu croton Thay da TCA So sánh mô học các tác nhân gây tổn thương Van Scott và Yu Các alpha-hydroxy acid Brody và Hailey Thay da trung bình, tuyết CO2 và TCA 35% Biến thể thay da trung bình, Jessner và TCA 35% Lột da acid pyruvic Coleman và Futrell Biến thể thay da trung bình, acid glycolic + TCA 35% Mô hình nồng độ dầu croton. Công thức phenol–dầu croton Thay da bằng tretinoin Acid salicylic trong polyethylene glycol Dung dịch Jessner cải tiến và TCA trong rám má 1.3 C. G. Wambier và H. J."
+          },
+          {
+            "type": "paragraph",
+            "text": "Brody lột da, chỉ gây tổn thương thượng bì kèm bong tách lớp sừng (stratum corneum), phù nội biểu mô và xốp bào (spongiosis) ở thượng bì trên. Không có biến đổi ở trung bì. Tổn thương trung bì trên là đặc điểm chính của lột da trung bình (medium depth peels). Khi hoại tử lan đến trung bì giữa, quy trình được xếp vào loại lột da sâu. Công trình của Samuel Stegman về độ sâu mô học của tổn thương hóa học là dấu mốc cho kỹ thuật thay da hóa học (chemical peeling) khoa học và có kiểm soát hơn. Thí nghiệm so sánh giữa mài da (dermabrasion), lột da trung bình gồm acid trichloroacetic (TCA) 60% và phenol lỏng (88%), và lột da sâu với hỗn hợp phenol của Baker. Thủ thuật được thực hiện trên vùng cổ một nam giới 55 tuổi, băng kín (occluded) trong 24 giờ ở bên phải và để hở ở bên trái; sinh thiết da vào ngày thứ 3 và ngày thứ 60 sau điều trị. Các kết quả mô học được đánh giá gồm: bề dày tổn thương (khoảng cách từ màng đáy đến đáy vùng tổn thương ở trung bì), bề dày thượng bì, vùng grenz (grenz zone — dấu ấn tổn thương do ánh nắng: bắt màu nhạt vô định hình và thoái hóa sợi đàn hồi) và sự hình thành dải sẹo trung bì rõ rệt. Về lâm sàng, mài da gây giảm sắc tố (hypopigmentation) rõ rệt hơn."
+          },
+          {
+            "type": "paragraph",
+            "text": "Bên phải được băng kín lành chậm hơn và dường như tổn thương sâu hơn một chút vào ngày thứ 3, còn thượng bì dày hơn và vẫn đang lành vào ngày thứ 60. Tại ngày 120, vùng lột da có cấu trúc mào nhú bình thường, trong khi mài da tạo ra lớp thượng bì gần như phẳng hoàn toàn. Một dải sẹo trung bì từ trung bì giữa lên thượng bì trên hình thành ở ngày 60 tại tất cả mẫu băng kín của vùng da tổn thương do ánh nắng. Dải sẹo này không xuất hiện ở vùng da đối chứng không tổn thương do ánh nắng, cũng không xuất hiện ở vùng lột da bằng phenol nguyên chất hay TCA để hở; riêng lột da bằng phenol–dầu croton tạo ra các sợi collagen dày đặc hơn rõ rệt và tăng mật độ glycosaminoglycan cả phía trên lẫn phía dưới mô sẹo này. Dù thí nghiệm tiến hành trên da cổ — nơi có mức độ thấm và lành thương khác với da mặt — đây vẫn là khởi điểm xuất sắc về phương pháp luận và cơ sở mô học cho tác động của dầu croton trong các công thức phenol. Vì chúng ta biết người lái xe thường có bên trái nhạy cảm hơn với tổn thương do ánh nắng, cuộc tranh luận về tác dụng của băng kín bằng băng dính vẫn còn bỏ ngỏ. Vật liệu hiện có"
           },
           {
             "type": "bullet",
@@ -99,7 +184,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Sau lột da: Bất kỳ kem dưỡng ẩm hay thuốc mỡ nào đều đủ an toàn để không gây kích ứng thêm hoặc phản ứng dị ứng da đối với lột da nông hoặc trung bình. Vaseline rất an toàn, từ lột da nông đến lột da sâu (Hình 1.1d). Với lột da sâu, vẫn còn nhiều tranh cãi liệu “băng kín bằng băng dính” (tape occlusion — ban đầu dùng băng dính Johnson & Johnson) có tạo thêm hiệu lực hay chỉ là thói quen bắt nguồn từ kỹ thuật “phenol hóa” vết thương chiến tranh trong Thế chiến I. Dù việc dán băng dính dường như làm tăng mức độ tổn thương, vẫn chưa rõ nguyên nhân là do bít kín và tăng thấm tác nhân gây tổn thương, kích ứng từ dung môi và thành phần keo, hay đơn thuần do cắt lọc cơ học và trợt ướt (maceration). Mặc dù Baker và Gordon đã công bố bài báo tuyên bố họ từ bỏ hoàn toàn 1 Giới thiệu: Phân loại lột da hóa học Hình 1.1 Dụng cụ: acetone (a), nhiều dụng cụ thoa (b), hoạt chất lột da được đựng trong cốc thủy tinh nhỏ riêng biệt cho từng hóa chất nhằm tránh nhiễm chéo (c), Vaseline (d) dán băng từ năm 1986, thay vào đó sử dụng một lớp Vaseline dày; đối với các trường hợp nếp nhăn rất sâu, họ vẫn dùng phương pháp dán băng (Brody, trao đổi cá nhân, 2017). Một số chuyên gia như Peter Rullan và Marina Landau áp dụng dán băng trong 24 giờ đầu bằng một loại băng khác là Hytape®, được cố định bằng lưới phẫu thuật, sau đó là làm sạch mô hoại tử (debridement) và đắp mặt nạ bột đông cứng trong hơn 24 giờ (thymol-iodine). Trong phác đồ này, bệnh nhân chỉ ăn uống bằng cách bóp chất lỏng và sữa lắc qua ba đến bốn chai nhựa đựng thuốc nhuộm tóc. Họ không thể nhai hoặc hút. Nếu nói chuyện, họ phải nói lí nhí hoặc viết ra. Họ không thể rửa mặt trong 7–8 ngày, là khoảng thời gian mặt nạ tự bong ra. Vệ sinh răng miệng được thực hiện bằng cách súc miệng với Periogard® (Rullan, trao đổi cá nhân, 2017). Với Vaseline, bệnh nhân được tự do ăn, uống, nhai và nói chuyện. Vệ sinh răng miệng thực hiện như bình thường bằng bàn chải đánh răng, chỉ nha khoa và nước súc miệng. Và ưu điểm chính đối với phẫu thuật viên là quan sát trực tiếp được làn da trong tuần đầu tiên theo dõi tích cực. Một trong các tác giả của chương này, GS. Wambier, và TS. Hetter đồng ý rằng nồng độ dầu croton (phân đoạn gây độc tế bào) quan trọng hơn các phác đồ chăm sóc sau lột da trong việc quyết định hiệu quả trẻ hóa."
+            "text": "Sau lột da: Bất kỳ kem dưỡng ẩm hay thuốc mỡ nào đều đủ an toàn để không gây kích ứng thêm hoặc phản ứng dị ứng da đối với lột da nông hoặc trung bình. Vaseline rất an toàn, từ lột da nông đến lột da sâu (Hình 1.1d). Với lột da sâu, vẫn còn nhiều tranh cãi liệu “băng kín bằng băng dính” (tape occlusion — ban đầu dùng băng dính Johnson & Johnson) có tạo thêm hiệu lực hay chỉ là thói quen bắt nguồn từ kỹ thuật “phenol hóa” vết thương chiến tranh trong Thế chiến I. Dù việc dán băng dính dường như làm tăng mức độ tổn thương, vẫn chưa rõ nguyên nhân là do bít kín và tăng thấm tác nhân gây tổn thương, kích ứng từ dung môi và thành phần keo, hay đơn thuần do cắt lọc cơ học và trợt ướt (maceration). Mặc dù Baker và Gordon đã công bố bài báo tuyên bố họ từ bỏ hoàn toàn 1 Giới thiệu: Phân loại lột da hóa học Hình 1.1 Dụng cụ: acetone (a), nhiều dụng cụ thoa (b), hoạt chất lột da được đựng trong cốc thủy tinh nhỏ riêng biệt cho từng hóa chất nhằm tránh nhiễm chéo (c), Vaseline (d) dán băng từ năm 1986, thay vào đó sử dụng một lớp Vaseline dày; đối với các trường hợp nếp nhăn rất sâu, họ vẫn dùng phương pháp dán băng (Brody, trao đổi cá nhân, 2017)."
+          },
+          {
+            "type": "bullet",
+            "text": "Một số chuyên gia như Peter Rullan và Marina Landau áp dụng dán băng trong 24 giờ đầu bằng một loại băng khác là Hytape®, được cố định bằng lưới phẫu thuật, sau đó là làm sạch mô hoại tử (debridement) và đắp mặt nạ bột đông cứng trong hơn 24 giờ (thymol-iodine). Trong phác đồ này, bệnh nhân chỉ ăn uống bằng cách bóp chất lỏng và sữa lắc qua ba đến bốn chai nhựa đựng thuốc nhuộm tóc. Họ không thể nhai hoặc hút. Nếu nói chuyện, họ phải nói lí nhí hoặc viết ra. Họ không thể rửa mặt trong 7–8 ngày, là khoảng thời gian mặt nạ tự bong ra. Vệ sinh răng miệng được thực hiện bằng cách súc miệng với Periogard® (Rullan, trao đổi cá nhân, 2017). Với Vaseline, bệnh nhân được tự do ăn, uống, nhai và nói chuyện. Vệ sinh răng miệng thực hiện như bình thường bằng bàn chải đánh răng, chỉ nha khoa và nước súc miệng. Và ưu điểm chính đối với phẫu thuật viên là quan sát trực tiếp được làn da trong tuần đầu tiên theo dõi tích cực. Một trong các tác giả của chương này, GS. Wambier, và TS. Hetter đồng ý rằng nồng độ dầu croton (phân đoạn gây độc tế bào) quan trọng hơn các phác đồ chăm sóc sau lột da trong việc quyết định hiệu quả trẻ hóa."
           },
           {
             "type": "paragraph",
@@ -244,7 +333,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "C. G. Wambier và H. J. Brody hóa và chuẩn bị cho lột da trung bình sau 2 tuần. Vảy bong mỏng đồng đều Hình 1.9 Lột da trung bình. Quy trình nối tiếp dung dịch Jessner cải tiến tiếp theo là acid trichloroacetic 35% để trẻ hóa, ngày thứ sáu sau thủ thuật và da có thể đau rát khi chạm vào trong 48 giờ đầu. Bệnh nhân phải được tư vấn về nguy cơ tái hoạt virus herpes và dặn không tự ý bóc vảy (scales), vì việc này có thể gây trợt da và chậm lành thương. Tác giả Wambier khuyên bệnh nhân chỉ cắt gọn những mảng vảy treo gây vướng víu bằng kéo nhỏ sạch và thoa dầu xả tóc lên mặt khi tắm sau ngày thứ tư hoặc thứ năm kể từ khi lột da để hỗ trợ loại bỏ lớp vảy dày. Hồi phục hoàn toàn dự kiến sau 10 ngày. Có thể lặp lại lột da mỗi 2 tháng nếu cần. Về phương thức lột da trung bình, lột da kiểu Brody độc đáo ở chỗ kết hợp phương thức vật lý (tuyết CO2) với TCA 35%, giúp tăng hiệu quả đối với dày sừng tiết bã (seborrheic keratoses), dày sừng ánh sáng (actinic keratoses) phì đại và sẹo mụn trứng cá (acne) nông. Wambier ưu tiên dùng MJS hơn dung dịch Jessner trong lột da nối tiếp với TCA 35% để trẻ hóa nhẹ, vì ít gây các phản ứng dị ứng (allergic reactions) hơn (do resorcinol trong dung dịch Jessner); dù chưa có dữ liệu sinh thiết được công bố về độ sâu lột da, phương pháp này dường như đạt hiệu quả tương đương lột da kiểu Monheit cho mục đích trẻ hóa nhẹ (Hình 1.9 và 1.10)."
+            "text": "C. G. Wambier và H. J. Brody hóa và chuẩn bị cho lột da trung bình sau 2 tuần. Vảy bong mỏng đồng đều Hình 1.9 Lột da trung bình. Quy trình nối tiếp dung dịch Jessner cải tiến tiếp theo là acid trichloroacetic 35% để trẻ hóa, ngày thứ sáu sau thủ thuật và da có thể đau rát khi chạm vào trong 48 giờ đầu. Bệnh nhân phải được tư vấn về nguy cơ tái hoạt virus herpes và dặn không tự ý bóc vảy (scales), vì việc này có thể gây trợt da và chậm lành thương. Tác giả Wambier khuyên bệnh nhân chỉ cắt gọn những mảng vảy treo gây vướng víu bằng kéo nhỏ sạch và thoa dầu xả tóc lên mặt khi tắm sau ngày thứ tư hoặc thứ năm kể từ khi lột da để hỗ trợ loại bỏ lớp vảy dày. Hồi phục hoàn toàn dự kiến sau 10 ngày. Có thể lặp lại lột da mỗi 2 tháng nếu cần. Về phương thức lột da trung bình, lột da kiểu Brody độc đáo ở chỗ kết hợp phương thức vật lý (tuyết CO2) với TCA 35%, giúp tăng hiệu quả đối với dày sừng tiết bã (seborrheic keratoses), dày sừng ánh sáng (actinic keratoses) phì đại và sẹo mụn trứng cá (acne) nông."
+          },
+          {
+            "type": "paragraph",
+            "text": "Wambier ưu tiên dùng MJS hơn dung dịch Jessner trong lột da nối tiếp với TCA 35% để trẻ hóa nhẹ, vì ít gây các phản ứng dị ứng (allergic reactions) hơn (do resorcinol trong dung dịch Jessner); dù chưa có dữ liệu sinh thiết được công bố về độ sâu lột da, phương pháp này dường như đạt hiệu quả tương đương lột da kiểu Monheit cho mục đích trẻ hóa nhẹ (Hình 1.9 và 1.10)."
           },
           {
             "type": "image",
@@ -373,14 +466,7 @@ window.BOOK_CHAPTERS = [
           {
             "type": "bullet",
             "text": "Co giật (convulsions): Mùi hóa chất, lo âu, quạt thông khí có đèn LED nhấp nháy có thể khiến bệnh nhân động kinh (epilepsy) dễ bị co giật. Nên chuẩn bị sẵn thuốc cấp cứu phù hợp (benzodiazepine, oxy) và môi trường thích hợp khi điều trị cho những bệnh nhân này."
-          }
-        ]
-      },
-      {
-        "id": "u1_s3",
-        "code": "1.3",
-        "title": "khí có đèn LED nhấp nháy có thể khiến bệnh nhân động kinh",
-        "blocks": [
+          },
           {
             "type": "bullet",
             "text": "Kích ứng mắt (eye irritation): Có thể xảy ra do hóa chất bay hơi, bắn vào mắt do tai nạn hoặc chảy nước mắt. Để bảo vệ mắt tối đa, luôn nên đặt sẵn chai nước muối sinh lý trong phòng, dặn bệnh nhân nhắm mắt cho đến khi kết thúc thủ thuật, giữ khô mí mắt bằng tăm bông trong suốt thủ thuật, và tránh gây mê toàn thân (general anesthesia) hoặc an thần (sedation). Quy tắc chung là không bao giờ cầm que bôi hay chai hóa chất trực tiếp phía trên mắt bệnh nhân vì tai nạn luôn có thể xảy ra. Sau lột da sâu (deep peels), nên kiểm tra kết mạc bệnh nhân để phát hiện dấu hiệu hồng ban (erythema) hoặc phù kết mạc (chemosis) và xử trí thích hợp bằng gel dưỡng ẩm, thuốc nhỏ mắt bôi trơn và vệ sinh lông mi. Khung mẹo thực hành"
@@ -437,15 +523,31 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Trong các nghiên cứu khác, quá trình giáng hóa các sản phẩm bị oxy hóa đã được làm sáng tỏ. Cơ thể có thể trung hòa ROS thông qua việc sản sinh các enzyme chống oxy hóa, như superoxide dismutase, catalase và glutathione peroxidase, nhờ hệ thống phòng thủ chống oxy hóa bẩm sinh. Chức năng này được thực hiện bởi proteasome (protease đa xúc tác), vốn có hoạt tính dường như suy giảm theo thời gian sống. Do đó, người ta quan sát thấy sự giáng hóa không hoàn toàn các protein bị oxy hóa, tăng tích tụ protein và tăng tốc rối loạn chức năng tế bào, cuối cùng dẫn đến sự lão hóa tế bào (cellular aging). Sự lão hóa tế bào Thuyết về sự lão hóa tế bào đã được chứng minh trên tế bào sừng (keratinocyte), nguyên bào sợi (fibroblast) và tế bào hắc tố (melanocyte). Có sự suy giảm tiềm năng tăng sinh của tế bào sau một số lần phân chia nhất định. Tế bào lão hóa cũng có thể sản sinh nhiều cytokine, chemokine, yếu tố tăng trưởng (growth factors), protease và metalloproteinase cơ chất (matrix metalloproteases), một hiện tượng được mô tả là kiểu hình tiết liên quan đến lão hóa (senescence associated secretory phenotype, SASP). Dấu hiệu đặc trưng của lão hóa da là sự thoái hóa collagen và các thành phần khuôn ngoại bào (extracellular matrix) khác trong mô liên kết trung bì và có thể bị kích hoạt thông qua sự tiết MMP mạn tính từ các tế bào lão hóa. Các yếu tố nội sinh Đặc điểm di truyền Nhiều nghiên cứu đã liên hệ bộ gen với quá trình lão hóa. Theo một nghiên cứu trong số đó, trong tất cả các gen được nghiên cứu, có 39 gen được điều hòa chồng lấp ở cả hai giới. Chúng có thể đóng vai trò là dấu ấn sinh học không phụ thuộc giới tính của lão hóa da nội sinh. Mặt khác, con đường tín hiệu Wnt (Wnt signaling pathway) cho thấy sự điều hòa giảm đáng kể ở da lão hóa với mức biểu hiện gen và protein giảm ở cả nam và nữ. Các nghiên cứu biểu hiện gen từ vùng da lão hóa được che nắng cho thấy sự biểu hiện khác biệt, có thể chịu trách nhiệm cho tình trạng rối loạn điều hòa con đường tín hiệu insulin và STAT3, khuôn ngoại bào (PI3, S100A2, A7, A9, SPRR2B), và chu trình tế bào (CDKs, GOS2). Cũng có bằng chứng về sự điều hòa tăng các gen tiền chết tế bào theo chương trình (proapoptotic genes), một phần do rối loạn điều hòa FOXO1. Sự biểu hiện dưới mức của các thành viên họ JUN và FOS cùng các gen khung xương tế bào (KRT2A, KRT6A và KRT16A) cũng chịu ảnh hưởng bởi lão hóa nội sinh."
+            "text": "Trong các nghiên cứu khác, quá trình giáng hóa các sản phẩm bị oxy hóa đã được làm sáng tỏ. Cơ thể có thể trung hòa ROS thông qua việc sản sinh các enzyme chống oxy hóa, như superoxide dismutase, catalase và glutathione peroxidase, nhờ hệ thống phòng thủ chống oxy hóa bẩm sinh. Chức năng này được thực hiện bởi proteasome (protease đa xúc tác), vốn có hoạt tính dường như suy giảm theo thời gian sống. Do đó, người ta quan sát thấy sự giáng hóa không hoàn toàn các protein bị oxy hóa, tăng tích tụ protein và tăng tốc rối loạn chức năng tế bào, cuối cùng dẫn đến sự lão hóa tế bào (cellular aging). Sự lão hóa tế bào Thuyết về sự lão hóa tế bào đã được chứng minh trên tế bào sừng (keratinocyte), nguyên bào sợi (fibroblast) và tế bào hắc tố (melanocyte). Có sự suy giảm tiềm năng tăng sinh của tế bào sau một số lần phân chia nhất định. Tế bào lão hóa cũng có thể sản sinh nhiều cytokine, chemokine, yếu tố tăng trưởng (growth factors), protease và metalloproteinase cơ chất (matrix metalloproteases), một hiện tượng được mô tả là kiểu hình tiết liên quan đến lão hóa (senescence associated secretory phenotype, SASP)."
           },
           {
             "type": "paragraph",
-            "text": "Một biến đổi khác quan sát thấy trong lão hóa da là sự giảm biểu hiện collagen loại I do điều hòa giảm yếu tố tăng trưởng chuyển dạng (TGF) β1 và yếu tố tăng trưởng mô liên kết (connective tissue growth factor, CTGF). Sự giảm biểu hiện collagen này thậm chí còn liên quan đến tăng hoạt tính yếu tố nhânκB (NFκB) và tăng biểu hiện metalloproteinase cơ chất (MMP)1. Một phát hiện thú vị là methyl hóa DNA (DNA methylation) đo lường tác động tích lũy của hệ thống duy trì biểu sinh, giống như một “đồng hồ lão hóa”, và có thể xác định tuổi cá thể với sai số dưới 3,6 năm. Thông tin bổ sung này có thể được dùng để giải quyết nhiều câu hỏi trong sinh học phát triển, ung thư và nghiên cứu lão hóa. Hormone sinh dục Cùng với sự lão hóa, dự trữ chức năng của hệ nội tiết bị suy giảm. Kết quả là nồng độ các hormone sinh dục giảm xuống. Ở nữ giới, các biến đổi nội tiết tố được ghi nhận rõ ràng. Phụ nữ có sự sụt giảm nhanh estrogen trong giai đoạn mãn kinh / mãn dục nam. Estrogen liên quan đến sự kích thích tăng sinh tế bào sừng, dẫn đến làm dày thượng bì, tránh tình trạng teo da. Ở trung bì, sự kích thích này tác động lên mạch máu và sự sản sinh nguyên bào sợi, qua đó bảo tồn collagen, sợi chun và glycosaminoglycan. Với sự 2.3 2.4 2.4.1 Collagen 2 Chương trọng tâm: Cơ sở của lão hóa da do ánh sáng và ứng dụng thay da hóa học suy giảm của hormone này, việc duy trì các quá trình trên sẽ bị ảnh hưởng."
+            "text": "Dấu hiệu đặc trưng của lão hóa da là sự thoái hóa collagen và các thành phần khuôn ngoại bào (extracellular matrix) khác trong mô liên kết trung bì và có thể bị kích hoạt thông qua sự tiết MMP mạn tính từ các tế bào lão hóa. Các yếu tố nội sinh Đặc điểm di truyền Nhiều nghiên cứu đã liên hệ bộ gen với quá trình lão hóa. Theo một nghiên cứu trong số đó, trong tất cả các gen được nghiên cứu, có 39 gen được điều hòa chồng lấp ở cả hai giới. Chúng có thể đóng vai trò là dấu ấn sinh học không phụ thuộc giới tính của lão hóa da nội sinh. Mặt khác, con đường tín hiệu Wnt (Wnt signaling pathway) cho thấy sự điều hòa giảm đáng kể ở da lão hóa với mức biểu hiện gen và protein giảm ở cả nam và nữ. Các nghiên cứu biểu hiện gen từ vùng da lão hóa được che nắng cho thấy sự biểu hiện khác biệt, có thể chịu trách nhiệm cho tình trạng rối loạn điều hòa con đường tín hiệu insulin và STAT3, khuôn ngoại bào (PI3, S100A2, A7, A9, SPRR2B), và chu trình tế bào (CDKs, GOS2). Cũng có bằng chứng về sự điều hòa tăng các gen tiền chết tế bào theo chương trình (proapoptotic genes), một phần do rối loạn điều hòa FOXO1."
           },
           {
             "type": "paragraph",
-            "text": "Việc mô tả đặc điểm biến đổi nội tiết tố ở nam giới là một thách thức, vì không có sự sụt giảm hormone rõ rệt như ở nữ giới. Trong quá trình lão hóa, hầu hết nam giới cho thấy sự giảm dần testosterone tuần hoàn—khoảng 1% mỗi 1 năm sau 30 tuổi. Tuy nhiên, con số này dao động đáng kể giữa các nam giới. Sự suy giảm testosterone liên quan đến lão hóa nội sinh vì nó tương tác rộng rãi với da, toàn bộ cơ thể và bản thân hành vi nam giới. Lão hóa ngoại sinh Lão hóa ngoại sinh (extrinsic aging) bắt nguồn từ việc tiếp xúc với các yếu tố môi trường (environmental factors)—yếu tố then chốt quyết định kết quả cuối cùng của quá trình. Tiếp xúc ánh nắng (sun exposure) làm tăng cường lão hóa da do bức xạ tia cực tím (ultraviolet radiation), một quá trình gọi là lão hóa da do ánh sáng (photoaging). Các yếu tố như hút thuốc lá và ô nhiễm cũng có thể dẫn đến lão hóa. Tất cả các yếu tố này đều có thể dẫn đến sinh gốc oxy phản ứng (ROS), làm giảm tổng hợp collagen và tăng thoái hóa collagen, góp phần gây lão hóa da sớm (Hình 2.2). Sinh gốc oxy phản ứng Lão hóa da sớm Hình 2.2 Ô nhiễm không khí, hút thuốc lá và tiếp xúc ánh nắng dẫn đến sinh gốc oxy phản ứng, làm giảm tổng hợp collagen và tăng thoái hóa collagen, góp phần gây lão hóa sớm Các yếu tố ngoại sinh Ô nhiễm không khí Tổ chức Y tế Thế giới (World Health Organization) định nghĩa ô nhiễm không khí (air pollution) là sự nhiễm bẩn môi trường trong nhà hoặc ngoài trời bởi bất kỳ tác nhân hóa học, vật lý hoặc sinh học nào làm thay đổi các đặc tính tự nhiên của khí quyển. Da đóng vai trò là hàng rào vật lý, hóa học và miễn dịch chống lại các yếu tố môi trường."
+            "text": "Sự biểu hiện dưới mức của các thành viên họ JUN và FOS cùng các gen khung xương tế bào (KRT2A, KRT6A và KRT16A) cũng chịu ảnh hưởng bởi lão hóa nội sinh."
+          },
+          {
+            "type": "paragraph",
+            "text": "Một biến đổi khác quan sát thấy trong lão hóa da là sự giảm biểu hiện collagen loại I do điều hòa giảm yếu tố tăng trưởng chuyển dạng (TGF) β1 và yếu tố tăng trưởng mô liên kết (connective tissue growth factor, CTGF). Sự giảm biểu hiện collagen này thậm chí còn liên quan đến tăng hoạt tính yếu tố nhânκB (NFκB) và tăng biểu hiện metalloproteinase cơ chất (MMP)1. Một phát hiện thú vị là methyl hóa DNA (DNA methylation) đo lường tác động tích lũy của hệ thống duy trì biểu sinh, giống như một “đồng hồ lão hóa”, và có thể xác định tuổi cá thể với sai số dưới 3,6 năm. Thông tin bổ sung này có thể được dùng để giải quyết nhiều câu hỏi trong sinh học phát triển, ung thư và nghiên cứu lão hóa. Hormone sinh dục Cùng với sự lão hóa, dự trữ chức năng của hệ nội tiết bị suy giảm. Kết quả là nồng độ các hormone sinh dục giảm xuống. Ở nữ giới, các biến đổi nội tiết tố được ghi nhận rõ ràng. Phụ nữ có sự sụt giảm nhanh estrogen trong giai đoạn mãn kinh / mãn dục nam. Estrogen liên quan đến sự kích thích tăng sinh tế bào sừng, dẫn đến làm dày thượng bì, tránh tình trạng teo da."
+          },
+          {
+            "type": "paragraph",
+            "text": "Ở trung bì, sự kích thích này tác động lên mạch máu và sự sản sinh nguyên bào sợi, qua đó bảo tồn collagen, sợi chun và glycosaminoglycan. Với sự 2.3 2.4 2.4.1 Collagen 2 Chương trọng tâm: Cơ sở của lão hóa da do ánh sáng và ứng dụng thay da hóa học suy giảm của hormone này, việc duy trì các quá trình trên sẽ bị ảnh hưởng."
+          },
+          {
+            "type": "paragraph",
+            "text": "Việc mô tả đặc điểm biến đổi nội tiết tố ở nam giới là một thách thức, vì không có sự sụt giảm hormone rõ rệt như ở nữ giới. Trong quá trình lão hóa, hầu hết nam giới cho thấy sự giảm dần testosterone tuần hoàn—khoảng 1% mỗi 1 năm sau 30 tuổi. Tuy nhiên, con số này dao động đáng kể giữa các nam giới. Sự suy giảm testosterone liên quan đến lão hóa nội sinh vì nó tương tác rộng rãi với da, toàn bộ cơ thể và bản thân hành vi nam giới. Lão hóa ngoại sinh Lão hóa ngoại sinh (extrinsic aging) bắt nguồn từ việc tiếp xúc với các yếu tố môi trường (environmental factors)—yếu tố then chốt quyết định kết quả cuối cùng của quá trình. Tiếp xúc ánh nắng (sun exposure) làm tăng cường lão hóa da do bức xạ tia cực tím (ultraviolet radiation), một quá trình gọi là lão hóa da do ánh sáng (photoaging). Các yếu tố như hút thuốc lá và ô nhiễm cũng có thể dẫn đến lão hóa. Tất cả các yếu tố này đều có thể dẫn đến sinh gốc oxy phản ứng (ROS), làm giảm tổng hợp collagen và tăng thoái hóa collagen, góp phần gây lão hóa da sớm (Hình 2.2)."
+          },
+          {
+            "type": "paragraph",
+            "text": "Sinh gốc oxy phản ứng Lão hóa da sớm Hình 2.2 Ô nhiễm không khí, hút thuốc lá và tiếp xúc ánh nắng dẫn đến sinh gốc oxy phản ứng, làm giảm tổng hợp collagen và tăng thoái hóa collagen, góp phần gây lão hóa sớm Các yếu tố ngoại sinh Ô nhiễm không khí Tổ chức Y tế Thế giới (World Health Organization) định nghĩa ô nhiễm không khí (air pollution) là sự nhiễm bẩn môi trường trong nhà hoặc ngoài trời bởi bất kỳ tác nhân hóa học, vật lý hoặc sinh học nào làm thay đổi các đặc tính tự nhiên của khí quyển. Da đóng vai trò là hàng rào vật lý, hóa học và miễn dịch chống lại các yếu tố môi trường."
           },
           {
             "type": "paragraph",
@@ -453,11 +555,19 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Sau khi xâm nhập vào da qua nang lông hoặc qua da, PM gây tác động có hại thông qua việc tạo ra căng thẳng oxy hóa, góp phần gây lão hóa da ngoại sinh, đặc trưng chủ yếu bởi các đốm sắc tố trên mặt và rãnh mũi má, và ít hơn bởi nếp nhăn sâu, thoái hóa sợi chun do ánh nắng (solar elastosis) và giãn mao mạch (telangiectasia). Hơn nữa, các hạt bụi có thể đóng vai trò là chất mang hóa chất hữu cơ và kim loại có khả năng định vị tại ty thể và tạo ra ROS trực tiếp trong ty thể, dẫn đến lão hóa da do tổn thương ty thể (mitochondrial damage). Hydrocarbon thơm đa vòng (polycyclic aromatic hydrocarbons, PAHs) được hấp phụ trên bề mặt bụi mịn lơ lửng trong không khí ở các khu vực đô thị và được chuyển hóa thành quinine, các hóa chất chu trình oxy hóa-khử tạo ra gốc oxy phản ứng. Chúng liên quan đến lão hóa da ngoại sinh, rối loạn sắc tố, ung thư và phát ban dạng trứng cá. Phân hủy Tổng hợp 2.4.2 2.4.3 _ _ S. Montagner và A. Da Costa Hút thuốc lá Năm 1969, người ta đã nhận thấy người hút thuốc lá trông già hơn người không hút thuốc. Sau đó, hút thuốc lá được xác định là yếu tố nguy cơ độc lập gây nếp nhăn mặt sớm ngay cả khi đã hiệu chỉnh theo mức độ tiếp xúc ánh nắng (sun exposure), tuổi (age), giới tính (sex) và sắc tố da. Mối liên quan đáp ứng theo liều giữa nếp nhăn và hút thuốc lá đã được xác định, trong đó hút thuốc lá là yếu tố đóng góp vào nếp nhăn mặt lớn hơn cả tiếp xúc ánh nắng."
+            "text": "Sau khi xâm nhập vào da qua nang lông hoặc qua da, PM gây tác động có hại thông qua việc tạo ra căng thẳng oxy hóa, góp phần gây lão hóa da ngoại sinh, đặc trưng chủ yếu bởi các đốm sắc tố trên mặt và rãnh mũi má, và ít hơn bởi nếp nhăn sâu, thoái hóa sợi chun do ánh nắng (solar elastosis) và giãn mao mạch (telangiectasia). Hơn nữa, các hạt bụi có thể đóng vai trò là chất mang hóa chất hữu cơ và kim loại có khả năng định vị tại ty thể và tạo ra ROS trực tiếp trong ty thể, dẫn đến lão hóa da do tổn thương ty thể (mitochondrial damage). Hydrocarbon thơm đa vòng (polycyclic aromatic hydrocarbons, PAHs) được hấp phụ trên bề mặt bụi mịn lơ lửng trong không khí ở các khu vực đô thị và được chuyển hóa thành quinine, các hóa chất chu trình oxy hóa-khử tạo ra gốc oxy phản ứng. Chúng liên quan đến lão hóa da ngoại sinh, rối loạn sắc tố, ung thư và phát ban dạng trứng cá. Phân hủy Tổng hợp 2.4.2 2.4.3 _ _ S. Montagner và A. Da Costa Hút thuốc lá Năm 1969, người ta đã nhận thấy người hút thuốc lá trông già hơn người không hút thuốc."
           },
           {
             "type": "paragraph",
-            "text": "Các chất oxy hóa phản ứng và gốc tự do từ khói thuốc lá gây căng thẳng oxy hóa (oxidative stress) hoặc các biến cố oxy hóa thứ phát và ức chế các cơ chế chống oxy hóa. Các thành phần của khói thuốc lá làm tăng mất nước qua thượng bì (transepidermal water loss), thoái hóa mô liên kết ở da và điều hòa tăng metalloproteinase cơ chất-1 và 3 (matrix metalloproteinases-1 and 3) vốn phân hủy collagen và sợi chun (elastic fibers), khiến da trở nên kém đàn hồi. Bức xạ tia cực tím và lão hóa da do ánh sáng Lão hóa da do ánh sáng (photoaging) là một quá trình tích lũy phụ thuộc vào mức độ tiếp xúc ánh nắng và mức độ sắc tố da. Biểu hiện lâm sàng (clinical presentation) của làn da lão hóa do nắng Bảng 2.1 Biến đổi ở da do lão hóa nội sinh và ngoại sinh Lão hóa nội sinh (theo thời gian) Nếp nhăn Mỏng Lớp sừng Không đổi Tế bào loạn sản Ít Sợi collagen Thay đổi nhẹ kích thước và tổ chức Sợi chun Tái tổ chức Nang mao mạch ↓ số lượng và mỏng đi Tế bào hắc tố B.thường Tuyến bã nhờn và tuyến mồ hôi ↓ số lượng Liên kết bìthượng bì Dẹt nhẹ Vi mạch Giảm diện tích Biến đổi lành tính Dày sừng tiết bã Biến đổi tiền ác tính Biến đổi ác tính In lại với sự cho phép từ Montagner và Costa bao gồm tình trạng da khô ráp (dryness of the skin); da vàng sạm, nhăn nheo, teo da (atrophic), sắc tố không đều (irregular pigmentation); giãn mao mạch (telangiectasias); và các tổn thương tiền ác tính. Về mặt mô học có tình trạng mỏng lớp gai (stratum spinosum), tăng độ dày lớp hạt, làm dẹt liên kết bìthượng bì và tăng số lượng tế bào hắc tố dương tính với dopa phì đại."
+            "text": "Sau đó, hút thuốc lá được xác định là yếu tố nguy cơ độc lập gây nếp nhăn mặt sớm ngay cả khi đã hiệu chỉnh theo mức độ tiếp xúc ánh nắng (sun exposure), tuổi (age), giới tính (sex) và sắc tố da. Mối liên quan đáp ứng theo liều giữa nếp nhăn và hút thuốc lá đã được xác định, trong đó hút thuốc lá là yếu tố đóng góp vào nếp nhăn mặt lớn hơn cả tiếp xúc ánh nắng."
+          },
+          {
+            "type": "paragraph",
+            "text": "Các chất oxy hóa phản ứng và gốc tự do từ khói thuốc lá gây căng thẳng oxy hóa (oxidative stress) hoặc các biến cố oxy hóa thứ phát và ức chế các cơ chế chống oxy hóa. Các thành phần của khói thuốc lá làm tăng mất nước qua thượng bì (transepidermal water loss), thoái hóa mô liên kết ở da và điều hòa tăng metalloproteinase cơ chất-1 và 3 (matrix metalloproteinases-1 and 3) vốn phân hủy collagen và sợi chun (elastic fibers), khiến da trở nên kém đàn hồi. Bức xạ tia cực tím và lão hóa da do ánh sáng Lão hóa da do ánh sáng (photoaging) là một quá trình tích lũy phụ thuộc vào mức độ tiếp xúc ánh nắng và mức độ sắc tố da."
+          },
+          {
+            "type": "paragraph",
+            "text": "Biểu hiện lâm sàng (clinical presentation) của làn da lão hóa do nắng Bảng 2.1 Biến đổi ở da do lão hóa nội sinh và ngoại sinh Lão hóa nội sinh (theo thời gian) Nếp nhăn Mỏng Lớp sừng Không đổi Tế bào loạn sản Ít Sợi collagen Thay đổi nhẹ kích thước và tổ chức Sợi chun Tái tổ chức Nang mao mạch ↓ số lượng và mỏng đi Tế bào hắc tố B.thường Tuyến bã nhờn và tuyến mồ hôi ↓ số lượng Liên kết bìthượng bì Dẹt nhẹ Vi mạch Giảm diện tích Biến đổi lành tính Dày sừng tiết bã Biến đổi tiền ác tính Biến đổi ác tính In lại với sự cho phép từ Montagner và Costa bao gồm tình trạng da khô ráp (dryness of the skin); da vàng sạm, nhăn nheo, teo da (atrophic), sắc tố không đều (irregular pigmentation); giãn mao mạch (telangiectasias); và các tổn thương tiền ác tính. Về mặt mô học có tình trạng mỏng lớp gai (stratum spinosum), tăng độ dày lớp hạt, làm dẹt liên kết bìthượng bì và tăng số lượng tế bào hắc tố dương tính với dopa phì đại."
           },
           {
             "type": "paragraph",
@@ -482,8 +592,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u1_s4",
-        "code": "1.4",
+        "id": "u1_s3",
+        "code": "1.3",
         "title": "Quá trình lão hóa da do tia UV rất phức tạp và có thể diễn ra qua",
         "blocks": [
           {
@@ -492,7 +602,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "AP-1 tăng lên sẽ làm giảm biểu hiện gen (gene expression) của collagen I và III ở trung bì trong nguyên bào sợi, làm giảm tổng hợp collagen. Bên cạnh đó, AP-1 kích thích phiên mã các gen mã hóa enzym phân hủy chất nền, chẳng hạn như các metalloprotein (MMP-1, MMP-3, MMP-9), làm thoái giáng collagen trưởng thành ở trung bì. Bức xạ không chỉ liên quan đến thoái giáng collagen (collagen degradation) mà còn góp phần làm giảm tổng hợp collagen. Phơi nhiễm tia UVA kích hoạt hai yếu tố liên quan đến lão hóa da do ánh sáng (photoaging): cảm ứng các metalloproteinase cơ chất (matrix metalloproteinases MMPs) và đột biến ty thể. Tổn thương ty thể Trên thực tế, các tổn thương DNA ty thể có khả năng được trung gian qua ROS. Ty thể chứa nhiều bản sao DNA và tạo ra ROS trong quá trình sản xuất năng lượng (adenosine triphosphate—ATP) bằng cách tiêu thụ oxy qua chuỗi hô hấp. ROS dễ dàng gây tổn thương lipid, protein và thậm chí chính mtDNA. DNA ty thể có tỷ lệ đột biến cao do thiếu hụt histone, khả năng sửa chữa cắt bỏ base (base excision repair) hạn chế và nằm gần nguồn ROS. Phơi nhiễm UVA có thể làm tăng thêm việc tạo ROS và gây ra các đột biến trên DNA ty thể, như mất đoạn 4977 bp (cặp base), đột biến thường gặp nhất ở các mô lão hóa. Dù thay đổi gen này có thể được phát hiện ở các mô không nhạy cảm với tia nắng mặt trời, các đột biến mtDNA có thể xuất hiện với tần suất cao gấp mười lần ở da lão hóa do ánh sáng so với da được che nắng. Tổn thương DNA Tổn thương DNA do ánh sáng mặt trời được xem là nguyên nhân chính dẫn đến các biến đổi di truyền gây tổn thương da và sinh ung thư, bao gồm u hắc tố ác tính (malignant melanoma). DNA, chất mang màu nội bào chính 2.4.7 2.4.8 2.5 S. Montagner và A. Da Costa hấp thụ ánh sáng cho UVB, hấp thụ các photon từ UVB. Tương tác này làm tăng sản sinh ROS và tạo ra các quang sản phẩm dạng dimer, chẳng hạn như pyrimidine, có thể liên quan đến các tổn thương da tiền ác tính. Các quang sản phẩm DNA (DNA photoproducts) do UVA tạo ra có khả năng gây đột biến cao hơn so với các quang sản phẩm do UVB tạo ra, mặc dù UVB tạo ra nhiều dimer cyclobutane pyrimidine hơn UVA."
+            "text": "AP-1 tăng lên sẽ làm giảm biểu hiện gen (gene expression) của collagen I và III ở trung bì trong nguyên bào sợi, làm giảm tổng hợp collagen. Bên cạnh đó, AP-1 kích thích phiên mã các gen mã hóa enzym phân hủy chất nền, chẳng hạn như các metalloprotein (MMP-1, MMP-3, MMP-9), làm thoái giáng collagen trưởng thành ở trung bì. Bức xạ không chỉ liên quan đến thoái giáng collagen (collagen degradation) mà còn góp phần làm giảm tổng hợp collagen. Phơi nhiễm tia UVA kích hoạt hai yếu tố liên quan đến lão hóa da do ánh sáng (photoaging): cảm ứng các metalloproteinase cơ chất (matrix metalloproteinases MMPs) và đột biến ty thể. Tổn thương ty thể Trên thực tế, các tổn thương DNA ty thể có khả năng được trung gian qua ROS. Ty thể chứa nhiều bản sao DNA và tạo ra ROS trong quá trình sản xuất năng lượng (adenosine triphosphate—ATP) bằng cách tiêu thụ oxy qua chuỗi hô hấp. ROS dễ dàng gây tổn thương lipid, protein và thậm chí chính mtDNA. DNA ty thể có tỷ lệ đột biến cao do thiếu hụt histone, khả năng sửa chữa cắt bỏ base (base excision repair) hạn chế và nằm gần nguồn ROS."
+          },
+          {
+            "type": "paragraph",
+            "text": "Phơi nhiễm UVA có thể làm tăng thêm việc tạo ROS và gây ra các đột biến trên DNA ty thể, như mất đoạn 4977 bp (cặp base), đột biến thường gặp nhất ở các mô lão hóa. Dù thay đổi gen này có thể được phát hiện ở các mô không nhạy cảm với tia nắng mặt trời, các đột biến mtDNA có thể xuất hiện với tần suất cao gấp mười lần ở da lão hóa do ánh sáng so với da được che nắng. Tổn thương DNA Tổn thương DNA do ánh sáng mặt trời được xem là nguyên nhân chính dẫn đến các biến đổi di truyền gây tổn thương da và sinh ung thư, bao gồm u hắc tố ác tính (malignant melanoma). DNA, chất mang màu nội bào chính 2.4.7 2.4.8 2.5 S. Montagner và A. Da Costa hấp thụ ánh sáng cho UVB, hấp thụ các photon từ UVB. Tương tác này làm tăng sản sinh ROS và tạo ra các quang sản phẩm dạng dimer, chẳng hạn như pyrimidine, có thể liên quan đến các tổn thương da tiền ác tính. Các quang sản phẩm DNA (DNA photoproducts) do UVA tạo ra có khả năng gây đột biến cao hơn so với các quang sản phẩm do UVB tạo ra, mặc dù UVB tạo ra nhiều dimer cyclobutane pyrimidine hơn UVA."
           },
           {
             "type": "paragraph",
@@ -500,7 +614,15 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Những sự kiện này hoạt hóa nhiều con đường tín hiệu quan trọng liên quan đến tăng trưởng tế bào, biệt hóa, sự lão hóa tế bào (cellular senescence), sửa chữa tổn thương DNA (DNA damage), thoái giáng mô liên kết và phản ứng viêm. Tiếp theo đó là sự ngừng trệ không hồi phục của chu kỳ tế bào nhằm ngăn chặn tổn thương DNA tiến triển thêm và làm tăng biểu hiện các gen liên quan đến lão hóa tế bào. Tín hiệu thụ thể Arylhydrocarbon Người ta đã biết rằng UVB cũng tạo ra các gốc ROS khởi phát tổn thương DNA trong nhân (nucleus), vì DNA là chất mang màu của UVB. Tuy nhiên, trong những năm gần đây, thụ thể arylhydrocarbon (AhR) được chứng minh là tích hợp một phần vào đáp ứng căng thẳng (stress) do UVB gắn liền với lão hóa da do ánh sáng (photoaging). Con đường độc lập với tổn thương DNA này được khởi phát bên ngoài nhân thông qua sự tụ cụm vòng và nhập bào các thụ thể yếu tố tăng trưởng gắn trên màng tế bào (cell membrane), chẳng hạn như thụ thể yếu tố tăng trưởng biểu bì (epidermal growth factor receptor EGFR). AhR được hoạt hóa trong tế bào sừng thượng bì (epidermis) người khi tiếp xúc với bức xạ UVB, tạo ra một loạt quang sản phẩm từ tryptophan tự do trong tế bào chất. Các quang sản phẩm này là phối tử của AhR và hoạt hóa thụ thể này. Quá trình này dẫn đến điều hòa các gen liên quan đến viêm, như cyclooxygenase2 (COX2), làm tăng biểu hiện của các metalloproteinase cơ chất (matrix metalloproteinases) như MMP-1 và MMP-3, cùng nhiều protease khác, tăng sinh tế bào hắc tố (melanocyte) và tổng hợp melanin. Trong bối cảnh này, đáp ứng phân tử đối với tác nhân gây hại từ ánh nắng mặt trời là rất rõ ràng. Các cơ chế này được minh họa tóm tắt trong Hình 2.3. Bức xạ hồng ngoại Chiếu xạ IRA chủ yếu được hấp thụ bởi ty thể, nơi đồng có thể đóng vai trò là chất mang màu, và làm tăng sản sinh ROS nội ty thể. ROS có thể làm tăng nồng độ canxi nội bào chất, hoạt hóa con đường tín hiệu MAP kinase và dẫn đến tăng biểu hiện MMP-1. Khoảng 600 gen đáp ứng với IRA, do đó bức xạ IRA có thể tiếp tục thúc đẩy quá trình lão hóa da ngoại sinh thông qua nhiều con đường khác. Các chức năng quan trọng của da (skin) người vốn đặc trưng cho lão hóa da do ánh sáng, như tân sinh mạch máu và sản sinh tế bào mast (mast cells), có thể được cảm ứng bởi IRA. Mặc dù IR không gây sinh khối u ở da với mức độ như UVB, nó vẫn liên quan đến sự phát triển khối u xâm lấn hơn. Kết luận Cuối cùng, nói một cách đơn giản, lão hóa bắt nguồn từ sự mất cân bằng điều hòa collagen (tăng thoái giáng và giảm tổng hợp) do lượng gốc tự do dư thừa gây ra. Việc tiếp xúc với một số yếu tố môi trường (environmental factors), chẳng hạn như bức xạ tia cực tím, hút thuốc lá và ô nhiễm không khí (air pollution), sẽ khởi phát hoặc thúc đẩy quá trình này, dẫn đến lão hóa sớm hay lão hóa ngoại sinh."
+            "text": "Những sự kiện này hoạt hóa nhiều con đường tín hiệu quan trọng liên quan đến tăng trưởng tế bào, biệt hóa, sự lão hóa tế bào (cellular senescence), sửa chữa tổn thương DNA (DNA damage), thoái giáng mô liên kết và phản ứng viêm. Tiếp theo đó là sự ngừng trệ không hồi phục của chu kỳ tế bào nhằm ngăn chặn tổn thương DNA tiến triển thêm và làm tăng biểu hiện các gen liên quan đến lão hóa tế bào. Tín hiệu thụ thể Arylhydrocarbon Người ta đã biết rằng UVB cũng tạo ra các gốc ROS khởi phát tổn thương DNA trong nhân (nucleus), vì DNA là chất mang màu của UVB. Tuy nhiên, trong những năm gần đây, thụ thể arylhydrocarbon (AhR) được chứng minh là tích hợp một phần vào đáp ứng căng thẳng (stress) do UVB gắn liền với lão hóa da do ánh sáng (photoaging). Con đường độc lập với tổn thương DNA này được khởi phát bên ngoài nhân thông qua sự tụ cụm vòng và nhập bào các thụ thể yếu tố tăng trưởng gắn trên màng tế bào (cell membrane), chẳng hạn như thụ thể yếu tố tăng trưởng biểu bì (epidermal growth factor receptor EGFR). AhR được hoạt hóa trong tế bào sừng thượng bì (epidermis) người khi tiếp xúc với bức xạ UVB, tạo ra một loạt quang sản phẩm từ tryptophan tự do trong tế bào chất."
+          },
+          {
+            "type": "paragraph",
+            "text": "Các quang sản phẩm này là phối tử của AhR và hoạt hóa thụ thể này. Quá trình này dẫn đến điều hòa các gen liên quan đến viêm, như cyclooxygenase2 (COX2), làm tăng biểu hiện của các metalloproteinase cơ chất (matrix metalloproteinases) như MMP-1 và MMP-3, cùng nhiều protease khác, tăng sinh tế bào hắc tố (melanocyte) và tổng hợp melanin. Trong bối cảnh này, đáp ứng phân tử đối với tác nhân gây hại từ ánh nắng mặt trời là rất rõ ràng. Các cơ chế này được minh họa tóm tắt trong Hình 2.3. Bức xạ hồng ngoại Chiếu xạ IRA chủ yếu được hấp thụ bởi ty thể, nơi đồng có thể đóng vai trò là chất mang màu, và làm tăng sản sinh ROS nội ty thể. ROS có thể làm tăng nồng độ canxi nội bào chất, hoạt hóa con đường tín hiệu MAP kinase và dẫn đến tăng biểu hiện MMP-1. Khoảng 600 gen đáp ứng với IRA, do đó bức xạ IRA có thể tiếp tục thúc đẩy quá trình lão hóa da ngoại sinh thông qua nhiều con đường khác. Các chức năng quan trọng của da (skin) người vốn đặc trưng cho lão hóa da do ánh sáng, như tân sinh mạch máu và sản sinh tế bào mast (mast cells), có thể được cảm ứng bởi IRA. Mặc dù IR không gây sinh khối u ở da với mức độ như UVB, nó vẫn liên quan đến sự phát triển khối u xâm lấn hơn."
+          },
+          {
+            "type": "paragraph",
+            "text": "Kết luận Cuối cùng, nói một cách đơn giản, lão hóa bắt nguồn từ sự mất cân bằng điều hòa collagen (tăng thoái giáng và giảm tổng hợp) do lượng gốc tự do dư thừa gây ra. Việc tiếp xúc với một số yếu tố môi trường (environmental factors), chẳng hạn như bức xạ tia cực tím, hút thuốc lá và ô nhiễm không khí (air pollution), sẽ khởi phát hoặc thúc đẩy quá trình này, dẫn đến lão hóa sớm hay lão hóa ngoại sinh."
           },
           {
             "type": "paragraph",
@@ -541,14 +663,7 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "280–4. of hormone therapy on skin rigidity and wrinkles."
-          }
-        ]
-      },
-      {
-        "id": "u1_s5",
-        "code": "1.5",
-        "title": "andropause",
-        "blocks": [
+          },
           {
             "type": "paragraph",
             "text": "Andropause. Geriatr Aging. 2003;6(Suppl 10):4–8."
@@ -579,8 +694,9 @@ window.BOOK_CHAPTERS = [
   },
   {
     "id": "2",
-    "label": "Chương 2",
-    "title": "Krutmann J … trị được thấm khô bằng gạc (nếu",
+    "label": "Phần 2",
+    "shortLabel": "P.2",
+    "title": "Phần I: Lột da cho Da sắc tộc & Các Phác đồ Chuyên biệt",
     "sections": [
       {
         "id": "u2_s1",
@@ -597,10 +713,6 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Pfahlberg A, Gers-Barlag H, Gefeller O, et al."
-          },
-          {
-            "type": "paragraph",
             "text": "E, Schwarz T, Schwarz A. Infrared radiation does not enhance the frequency of ultraviolet radiation induced skin tumors, but their growth behaviour in 2 Chương điểm nhấn: Cơ sở của lão hóa da do ánh sáng và sử dụng lột da hóa học Renan Lage I II III IV V VI Chương mẹo: Lột da cho da sắc tộc Được xây dựng vào năm 1976, thang phân loại Fitzpatrick (Fitzpatrick scale, FST) phân loại da thành sáu loại (I–VI). Sự phân loại này dựa trên đáp ứng của da từng cá nhân khi tiếp xúc ánh nắng và mức độ dễ rám nắng hoặc bỏng nắng khi phơi nhiễm bức xạ tia cực tím (ultraviolet radiation, UVR) (Bảng 3.1). Các loại IV, V và VI được gọi là “da sẫm màu” (skin of color) hay da sắc tộc (ethnic skin), bao gồm những người dễ rám nắng và thường không bị bỏng nắng."
           },
           {
@@ -613,7 +725,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Nguyên bào sợi (fibroblast) lớn hơn, đa nhân và có số lượng nhiều hơn ở trung bì. Các bó sợi collagen gắn kết chặt chẽ, nhỏ hơn, R. Lage (*) Bộ môn Thẩm mỹ nội khoa, Khoa Da liễu, Đại học Công giáo Giáo hoàng Campinas PUC Campinas, Campinas, SP, Brazil Bảng 3.1 Các tuýp da Fitzpatrick Loại da theo phân loại Fitzpatrick Đáp ứng với UVR Luôn bỏng nắng, không rám nắng Luôn bỏng nắng và khó rám nắng Đôi khi bỏng nhẹ, rám nắng dần Hiếm bỏng nắng, dễ rám nắng Rất hiếm bỏng nắng, dễ rám nắng Không bao giờ bỏng nắng và song song với thượng bì. Làn da có phân loại Fitzpatrick cao hơn có khả năng bảo vệ tốt hơn trước tác động của UVR nhờ chức năng của melanin và sự phân bố melanosome, điều này thể hiện qua các dấu hiệu lão hóa da do ánh sáng (photoaging) với nếp nhăn ít rõ rệt hơn, ít dày sừng ánh sáng (actinic keratoses) và tổn thương da do ánh sáng. Sắc tố là một khía cạnh khác cần cân nhắc trên da sắc tộc. Do đó, loại da này có thể xuất hiện các rối loạn sắc tố (pigmentary disorders) như tăng sắc tố sau viêm (postinflammatory hyperpigmentation — thường xảy ra như một đáp ứng với tổn thương) và rám má (melasma). Xu hướng hình thành sẹo lồi (keloid) cao hơn cũng cần được lưu ý. Cần nhấn mạnh những khác biệt chủng tộc (ethnic differences) tồn tại ngay trong nhóm bệnh nhân có loại da theo phân loại Fitzpatrick cao hơn."
+            "text": "Nguyên bào sợi (fibroblast) lớn hơn, đa nhân và có số lượng nhiều hơn ở trung bì. Các bó sợi collagen gắn kết chặt chẽ, nhỏ hơn, R. Lage (*) Bộ môn Thẩm mỹ nội khoa, Khoa Da liễu, Đại học Công giáo Giáo hoàng Campinas PUC Campinas, Campinas, SP, Brazil Bảng 3.1 Các tuýp da Fitzpatrick Loại da theo phân loại Fitzpatrick Đáp ứng với UVR Luôn bỏng nắng, không rám nắng Luôn bỏng nắng và khó rám nắng Đôi khi bỏng nhẹ, rám nắng dần Hiếm bỏng nắng, dễ rám nắng Rất hiếm bỏng nắng, dễ rám nắng Không bao giờ bỏng nắng và song song với thượng bì. Làn da có phân loại Fitzpatrick cao hơn có khả năng bảo vệ tốt hơn trước tác động của UVR nhờ chức năng của melanin và sự phân bố melanosome, điều này thể hiện qua các dấu hiệu lão hóa da do ánh sáng (photoaging) với nếp nhăn ít rõ rệt hơn, ít dày sừng ánh sáng (actinic keratoses) và tổn thương da do ánh sáng. Sắc tố là một khía cạnh khác cần cân nhắc trên da sắc tộc. Do đó, loại da này có thể xuất hiện các rối loạn sắc tố (pigmentary disorders) như tăng sắc tố sau viêm (postinflammatory hyperpigmentation — thường xảy ra như một đáp ứng với tổn thương) và rám má (melasma). Xu hướng hình thành sẹo lồi (keloid) cao hơn cũng cần được lưu ý."
+          },
+          {
+            "type": "paragraph",
+            "text": "Cần nhấn mạnh những khác biệt chủng tộc (ethnic differences) tồn tại ngay trong nhóm bệnh nhân có loại da theo phân loại Fitzpatrick cao hơn."
           }
         ]
       },
@@ -664,7 +780,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Lột da trung bình (medium-depth peels) có thể được chỉ định trong một số trường hợp da sắc tộc; tuy nhiên, lột da sâu cần được sử dụng hết sức thận trọng ở những bệnh nhân này do nguy cơ cao (high risk) gặp các tác dụng có hại (adverse effects) như rối loạn sắc tố (pigmentary disorders) và sẹo (scar). Các hoạt chất dùng cho lột da nông gồm acid glycolic, acid salicylic (salicylic acid), dung dịch Jessner và trichloroacetic acid (TCA) nồng độ 10– 30%. TCA ở nồng độ 35–50% và phenol 88% là những chất được dùng cho độ sâu trung bình. Đối với lột da sâu, công thức Baker-Gordon (hỗn hợp phenol 88%, nước máy, xà phòng lỏng và dầu croton [croton oil]) được sử dụng. Vật liệu hiện có Để chỉ định thay da hóa học, cần đánh giá hồ sơ bệnh nhân, loại da theo phân loại Fitzpatrick, nghề nghiệp, khả năng nghỉ làm và kỳ vọng của họ. Việc giải thích rõ ràng thông qua tài liệu giáo dục sức khỏe về thủ thuật sắp thực hiện, cũng như quá trình chuẩn bị da trước thủ thuật, giai đoạn bong vảy (desquamation) và kết quả thẩm mỹ có thể đạt được là vô cùng quan trọng. Cần khai thác tiền sử bệnh (medical history) chi tiết, đánh giá mức độ tiếp xúc ánh nắng (sun exposure), tiền sử bản thân nhiễm herpes simplex, xu hướng rối loạn sắc tố như tăng sắc tố sau viêm (postinflammatory hyperpigmentation), cơ địa sẹo lồi (keloid), tình trạng đang hút thuốc lá, các bệnh lý viêm (inflammatory diseases), việc sử dụng isotretinoin trong 6 tháng qua và rà soát các thuốc đang dùng."
+            "text": "Lột da trung bình (medium-depth peels) có thể được chỉ định trong một số trường hợp da sắc tộc; tuy nhiên, lột da sâu cần được sử dụng hết sức thận trọng ở những bệnh nhân này do nguy cơ cao (high risk) gặp các tác dụng có hại (adverse effects) như rối loạn sắc tố (pigmentary disorders) và sẹo (scar). Các hoạt chất dùng cho lột da nông gồm acid glycolic, acid salicylic (salicylic acid), dung dịch Jessner và trichloroacetic acid (TCA) nồng độ 10– 30%. TCA ở nồng độ 35–50% và phenol 88% là những chất được dùng cho độ sâu trung bình. Đối với lột da sâu, công thức Baker-Gordon (hỗn hợp phenol 88%, nước máy, xà phòng lỏng và dầu croton [croton oil]) được sử dụng. Vật liệu hiện có Để chỉ định thay da hóa học, cần đánh giá hồ sơ bệnh nhân, loại da theo phân loại Fitzpatrick, nghề nghiệp, khả năng nghỉ làm và kỳ vọng của họ. Việc giải thích rõ ràng thông qua tài liệu giáo dục sức khỏe về thủ thuật sắp thực hiện, cũng như quá trình chuẩn bị da trước thủ thuật, giai đoạn bong vảy (desquamation) và kết quả thẩm mỹ có thể đạt được là vô cùng quan trọng."
+          },
+          {
+            "type": "paragraph",
+            "text": "Cần khai thác tiền sử bệnh (medical history) chi tiết, đánh giá mức độ tiếp xúc ánh nắng (sun exposure), tiền sử bản thân nhiễm herpes simplex, xu hướng rối loạn sắc tố như tăng sắc tố sau viêm (postinflammatory hyperpigmentation), cơ địa sẹo lồi (keloid), tình trạng đang hút thuốc lá, các bệnh lý viêm (inflammatory diseases), việc sử dụng isotretinoin trong 6 tháng qua và rà soát các thuốc đang dùng."
           },
           {
             "type": "paragraph",
@@ -696,7 +816,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Các chỉ định của acid glycolic bao gồm mụn trứng cá (acne), rám má và tăng sắc tố sau viêm. Trong 3.4.2 3.4.3 R. Lage mụn trứng cá, acid glycolic có tác dụng diệt khuẩn, kháng viêm và cũng điều chỉnh sự sừng hóa bất thường. Đối với rám má (melasma), tế bào sừng (keratinocyte) nhiễm melanin bị loại bỏ và kích thích tái tạo da. Chỉ nên cân nhắc điều trị cho các thể thượng bì và thể hỗn hợp, vì nguy cơ biến chứng có thể tăng lên đáng kể khi điều trị các thể sâu hơn. Wang và cs. đã thực hiện một nghiên cứu trên 40 bệnh nhân châu Á bị mụn trứng cá mức độ trung bình đến nặng. Bệnh nhân được chia thành hai nhóm và điều trị bằng bốn lần thay da với acid glycolic 30 và 50%, kết hợp bôi acid glycolic 15% hàng ngày. Các tác giả ghi nhận giảm đáng kể số lượng nhân trứng cá (comedones), sẩn, mụn mủ và kích thước lỗ chân lông, đồng thời cải thiện kết cấu da, mang lại vẻ ngoài trẻ hóa hơn cho bệnh nhân. Thay da bằng acid glycolic được coi là liệu pháp hiệu quả với tác dụng phụ tối thiểu. Burns và cs. đã nghiên cứu 19 bệnh nhân có típ da IV đến VI bị tăng sắc tố sau viêm (post-inflammatory hyperpigmentation), chia ngẫu nhiên thành hai nhóm. Cả hai nhóm đều được điều trị tại chỗ bằng hydroquinone 2% kết hợp acid glycolic 10%, 2 lần mỗi ngày, cùng isotretinoin 0,05% vào buổi tối. Ở một nhóm, sáu lần thay da bằng acid glycolic (nồng độ tối đa 68%) giúp cải thiện sắc tố nhiều hơn và nhanh hơn, kèm làm sáng da. Grover và Reddu đã thực hiện nghiên cứu trên 41 bệnh nhân Ấn Độ (típ da III–V) sử dụng acid glycolic 10–30% để điều trị mụn trứng cá, rám má, tăng sắc tố sau viêm và sẹo."
+            "text": "Các chỉ định của acid glycolic bao gồm mụn trứng cá (acne), rám má và tăng sắc tố sau viêm. Trong 3.4.2 3.4.3 R. Lage mụn trứng cá, acid glycolic có tác dụng diệt khuẩn, kháng viêm và cũng điều chỉnh sự sừng hóa bất thường. Đối với rám má (melasma), tế bào sừng (keratinocyte) nhiễm melanin bị loại bỏ và kích thích tái tạo da. Chỉ nên cân nhắc điều trị cho các thể thượng bì và thể hỗn hợp, vì nguy cơ biến chứng có thể tăng lên đáng kể khi điều trị các thể sâu hơn. Wang và cs. đã thực hiện một nghiên cứu trên 40 bệnh nhân châu Á bị mụn trứng cá mức độ trung bình đến nặng. Bệnh nhân được chia thành hai nhóm và điều trị bằng bốn lần thay da với acid glycolic 30 và 50%, kết hợp bôi acid glycolic 15% hàng ngày. Các tác giả ghi nhận giảm đáng kể số lượng nhân trứng cá (comedones), sẩn, mụn mủ và kích thước lỗ chân lông, đồng thời cải thiện kết cấu da, mang lại vẻ ngoài trẻ hóa hơn cho bệnh nhân. Thay da bằng acid glycolic được coi là liệu pháp hiệu quả với tác dụng phụ tối thiểu. Burns và cs. đã nghiên cứu 19 bệnh nhân có típ da IV đến VI bị tăng sắc tố sau viêm (post-inflammatory hyperpigmentation), chia ngẫu nhiên thành hai nhóm."
+          },
+          {
+            "type": "paragraph",
+            "text": "Cả hai nhóm đều được điều trị tại chỗ bằng hydroquinone 2% kết hợp acid glycolic 10%, 2 lần mỗi ngày, cùng isotretinoin 0,05% vào buổi tối. Ở một nhóm, sáu lần thay da bằng acid glycolic (nồng độ tối đa 68%) giúp cải thiện sắc tố nhiều hơn và nhanh hơn, kèm làm sáng da. Grover và Reddu đã thực hiện nghiên cứu trên 41 bệnh nhân Ấn Độ (típ da III–V) sử dụng acid glycolic 10–30% để điều trị mụn trứng cá, rám má, tăng sắc tố sau viêm và sẹo."
           },
           {
             "type": "paragraph",
@@ -708,7 +832,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Sáu lần thay da được thực hiện bằng acid lactic nguyên chất mỗi 3 tuần. Mười hai bệnh nhân hoàn thành nghiên cứu và ghi nhận cải thiện có ý nghĩa (đo bằng chỉ số diện tích và mức độ nặng rám má – MASI), không có tác dụng có hại nào được báo cáo. Một nghiên cứu khác của cùng nhóm tác giả so sánh acid lactic với dung dịch Jessner mỗi 3 tuần ở 30 bệnh nhân rám má (típ da IV), mỗi chất được bôi lên một nửa mặt. Hai mươi bốn bệnh nhân hoàn thành nghiên cứu, chứng minh cả hai phương pháp điều trị đều có ý nghĩa thống kê và không ghi nhận phản ứng có hại. Cần các nghiên cứu tiếp theo với số lượng bệnh nhân lớn hơn để đánh giá hiệu quả của acid lactic trong điều trị rám má, đặc biệt ở bệnh nhân có da sắc tộc. Acid salicylic Acid salicylic (SA), một hoạt chất thay da nông khác, được xem là acid ortho-hydroxybenzoic thuộc họ acid beta-hydroxy (beta-hydroxy acid), có thể được pha chế trong dung dịch cồn-nước ở nồng độ 20–30%. Ở nồng độ 3–5%, chất này có tác dụng tiêu sừng. Có thể sử dụng 6–8 lần mỗi tuần. Acid salicylic ưa lipid và gây bong các lớp nông của lớp sừng (stratum corneum). Hoạt chất này hữu ích trong điều trị mụn trứng cá, tăng sắc tố sau viêm,rám má, viêm giả nang lông 3.4.4 Tretinoin 3.4.5 3.4.6 3 Chương mẹo: Lột da cho da sắc tộc vùng râu, và cải thiện tình trạng da dầu. Trong mụn trứng cá, hoạt chất này còn có tác dụng tiêu nhân mụn (comedolytic), giúp cải thiện cả tổn thương viêm và không viêm. Hiệu quả làm sáng da từ từ đã được ghi nhận khi thay da bằng acid salicylic theo chuỗi liệu trình. Chất này được xem là an toàn cho bệnh nhân có típ da sẫm màu hơn, ít nguy cơ tăng sắc tố sau viêm (post-inflammatory hyperpigmentation) khi sử dụng ở nồng độ tăng dần và khi kết hợp với hydroquinone 4%. Lee và Kim đã thực hiện nghiên cứu về thay da bằng SA trong điều trị trứng cá thông thường (acne vulgaris) ở bệnh nhân châu Á nhằm chứng minh tính an toàn và hiệu quả. Ba mươi lăm người Hàn Quốc bị mụn trứng cá vùng mặt được tuyển chọn và bôi SA 30% mỗi 2 tuần trong 12 tuần. Ở những bệnh nhân này, các tổn thương viêm và không viêm đều giảm. Các nghiên cứu khác cũng cho kết quả tương tự, chẳng hạn nghiên cứu của Ahn và Kim chứng minh tình trạng da sạch tổn thương và sáng hơn ở bệnh nhân châu Á được thay da bằng SA 30% trong 3 tháng."
+            "text": "Sáu lần thay da được thực hiện bằng acid lactic nguyên chất mỗi 3 tuần. Mười hai bệnh nhân hoàn thành nghiên cứu và ghi nhận cải thiện có ý nghĩa (đo bằng chỉ số diện tích và mức độ nặng rám má – MASI), không có tác dụng có hại nào được báo cáo. Một nghiên cứu khác của cùng nhóm tác giả so sánh acid lactic với dung dịch Jessner mỗi 3 tuần ở 30 bệnh nhân rám má (típ da IV), mỗi chất được bôi lên một nửa mặt. Hai mươi bốn bệnh nhân hoàn thành nghiên cứu, chứng minh cả hai phương pháp điều trị đều có ý nghĩa thống kê và không ghi nhận phản ứng có hại. Cần các nghiên cứu tiếp theo với số lượng bệnh nhân lớn hơn để đánh giá hiệu quả của acid lactic trong điều trị rám má, đặc biệt ở bệnh nhân có da sắc tộc. Acid salicylic Acid salicylic (SA), một hoạt chất thay da nông khác, được xem là acid ortho-hydroxybenzoic thuộc họ acid beta-hydroxy (beta-hydroxy acid), có thể được pha chế trong dung dịch cồn-nước ở nồng độ 20–30%. Ở nồng độ 3–5%, chất này có tác dụng tiêu sừng. Có thể sử dụng 6–8 lần mỗi tuần. Acid salicylic ưa lipid và gây bong các lớp nông của lớp sừng (stratum corneum)."
+          },
+          {
+            "type": "paragraph",
+            "text": "Hoạt chất này hữu ích trong điều trị mụn trứng cá, tăng sắc tố sau viêm,rám má, viêm giả nang lông 3.4.4 Tretinoin 3.4.5 3.4.6 3 Chương mẹo: Lột da cho da sắc tộc vùng râu, và cải thiện tình trạng da dầu. Trong mụn trứng cá, hoạt chất này còn có tác dụng tiêu nhân mụn (comedolytic), giúp cải thiện cả tổn thương viêm và không viêm. Hiệu quả làm sáng da từ từ đã được ghi nhận khi thay da bằng acid salicylic theo chuỗi liệu trình. Chất này được xem là an toàn cho bệnh nhân có típ da sẫm màu hơn, ít nguy cơ tăng sắc tố sau viêm (post-inflammatory hyperpigmentation) khi sử dụng ở nồng độ tăng dần và khi kết hợp với hydroquinone 4%. Lee và Kim đã thực hiện nghiên cứu về thay da bằng SA trong điều trị trứng cá thông thường (acne vulgaris) ở bệnh nhân châu Á nhằm chứng minh tính an toàn và hiệu quả. Ba mươi lăm người Hàn Quốc bị mụn trứng cá vùng mặt được tuyển chọn và bôi SA 30% mỗi 2 tuần trong 12 tuần. Ở những bệnh nhân này, các tổn thương viêm và không viêm đều giảm. Các nghiên cứu khác cũng cho kết quả tương tự, chẳng hạn nghiên cứu của Ahn và Kim chứng minh tình trạng da sạch tổn thương và sáng hơn ở bệnh nhân châu Á được thay da bằng SA 30% trong 3 tháng."
           },
           {
             "type": "paragraph",
@@ -755,7 +883,19 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Đây là một hoạt chất thay da hóa học (chemical peeling) có tính ăn mòn, thường được dùng phối hợp với các chất khác, phổ biến nhất là trong dung dịch Jessner. Nồng độ dao động từ 10 đến 70%, với chỉ định gồm mụn trứng cá, rối loạn sắc tố da (dyschromias), nếp nhăn mảnh và tăng sắc tố sau viêm (post-inflammatory hyperpigmentation). Ưu điểm là chi phí thấp và tính ổn định, còn tác dụng phụ tiềm ẩn là ngộ độc và các phản ứng dị ứng (allergic reactions). Việc sử dụng ở bệnh nhân da sắc tộc và xu hướng tăng sắc tố khiến chất này trở thành một lựa chọn khả thi. 3.4.7.3 Acid mandelic Chất này thuộc họ acid alpha-hydroxy, có độ thâm nhập chậm và an toàn như một hoạt chất thay da nông. Có thể dùng trong mụn trứng cá để điều trị các tổn thương hoạt động và sẹo, đặc biệt khi phối hợp với acid salicylic. 3.4.7.4 Acid pyruvic Acid pyruvic là một alpha-ketoacid có tác dụng tiêu sừng, kháng khuẩn, giảm tiết bã và có khả năng kích thích hình thành tân collagen và sợi chun (elastic fibers). Cơ chế tác dụng (mechanism of action) là ly giải thượng bì, thâm nhập vào da trong 1–2 phút. Độ thâm nhập có thể khó dự đoán và nếu quá nhanh có thể dẫn đến hình thành sẹo. Các chỉ định chính bao gồm mụn trứng cá, sẹo nông, lão hóa da do ánh sáng (photoaging) và rối loạn sắc tố da ở bệnh nhân có típ da sáng. Cần thêm các nghiên cứu ở bệnh nhân típ da sẫm màu để xác định hiệu quả và độ an toàn. Phối hợp acid salicylic– mandelic Công thức này gồm 20% acid salicylic và 10% acid mandelic. Đây là phối hợp hữu ích cho các loại da có típ sắc tố cao nhất, vì acid mandelic thâm nhập chậm nên lý tưởng cho da nhạy cảm, còn acid salicylic thâm nhập nhanh kèm lợi ích phòng ngừa tăng sắc tố sau viêm. Dù vẫn chưa phổ biến rộng rãi, phối hợp này có thể dùng trong mụn trứng cá (đang hoạt động và sẹo) và rối loạn sắc tố da. Sarkar và cs. đã chứng minh hiệu quả tương tự acid glycolic trong điều trị rám má ở bệnh nhân típ da IV và V, với ưu điểm dung nạp tốt hơn. Một số hợp chất mới đã được nghiên cứu làm hoạt chất thay da hóa học như acid beta lipohydroxy và “các acid trái cây amin”, cho kết quả tốt. Tuy nhiên, vẫn cần thêm các nghiên cứu tập trung vào da sắc tộc. Thay da trung bình Thay da phối hợp có thể hữu ích, ví dụ điển hình là thay da mức trung bình được thực hiện bằng 3.5 3.5.1 3 Chương mẹo: Lột da cho da sắc tộc phối hợp dung dịch Jessner và TCA, được chỉ định cho da tổn thương do ánh sáng mức độ trung bình đến nặng. Một lựa chọn phổ biến khác là dùng acid glycolic 70% với TCA 35%, có ưu điểm cải thiện đáng kể tình trạng rối loạn sắc tố da (dyschromias) và tăng sắc tố sau viêm (post-inflammatory hyperpigmentation) nhờ tác dụng của acid glycolic. Tình trạng rám má (melasma) cũng được ghi nhận cải thiện khi dùng phối hợp dung dịch Jessner và TCA 15%. 3.4.10 Thay da xung Fluor-hydroxy Thay da xung fluor-hydroxy là phối hợp giữa 5 fluorouracil và acid glycolic 70%, được sử dụng trong điều trị dày sừng ánh sáng (actinic keratoses). Phương pháp này cho kết quả thẩm mỹ tốt; tuy nhiên, cho đến nay chưa có nghiên cứu nào được thực hiện trên bệnh nhân có típ da sẫm màu. 3.4.11 Lột da sâu Lột da sâu (deep peels) tác động tới lớp bì lưới và hoạt động thông qua cơ chế đông vón protein, dẫn đến tái tạo cấu trúc lớp bì. Chúng được coi là mạnh bạo vì gây hình thành nhiều vảy tiết (crusts) dày, cần sử dụng băng gạc sau lột da và thời gian hồi phục kéo dài hàng tháng. Tuy nhiên, kết quả thẩm mỹ quan sát được rất đáng kể, với sự tái tạo da rõ rệt và giảm các nếp nhăn sâu."
+            "text": "Đây là một hoạt chất thay da hóa học (chemical peeling) có tính ăn mòn, thường được dùng phối hợp với các chất khác, phổ biến nhất là trong dung dịch Jessner. Nồng độ dao động từ 10 đến 70%, với chỉ định gồm mụn trứng cá, rối loạn sắc tố da (dyschromias), nếp nhăn mảnh và tăng sắc tố sau viêm (post-inflammatory hyperpigmentation). Ưu điểm là chi phí thấp và tính ổn định, còn tác dụng phụ tiềm ẩn là ngộ độc và các phản ứng dị ứng (allergic reactions). Việc sử dụng ở bệnh nhân da sắc tộc và xu hướng tăng sắc tố khiến chất này trở thành một lựa chọn khả thi. 3.4.7.3 Acid mandelic Chất này thuộc họ acid alpha-hydroxy, có độ thâm nhập chậm và an toàn như một hoạt chất thay da nông. Có thể dùng trong mụn trứng cá để điều trị các tổn thương hoạt động và sẹo, đặc biệt khi phối hợp với acid salicylic. 3.4.7.4 Acid pyruvic Acid pyruvic là một alpha-ketoacid có tác dụng tiêu sừng, kháng khuẩn, giảm tiết bã và có khả năng kích thích hình thành tân collagen và sợi chun (elastic fibers). Cơ chế tác dụng (mechanism of action) là ly giải thượng bì, thâm nhập vào da trong 1–2 phút. Độ thâm nhập có thể khó dự đoán và nếu quá nhanh có thể dẫn đến hình thành sẹo."
+          },
+          {
+            "type": "paragraph",
+            "text": "Các chỉ định chính bao gồm mụn trứng cá, sẹo nông, lão hóa da do ánh sáng (photoaging) và rối loạn sắc tố da ở bệnh nhân có típ da sáng. Cần thêm các nghiên cứu ở bệnh nhân típ da sẫm màu để xác định hiệu quả và độ an toàn. Phối hợp acid salicylic– mandelic Công thức này gồm 20% acid salicylic và 10% acid mandelic. Đây là phối hợp hữu ích cho các loại da có típ sắc tố cao nhất, vì acid mandelic thâm nhập chậm nên lý tưởng cho da nhạy cảm, còn acid salicylic thâm nhập nhanh kèm lợi ích phòng ngừa tăng sắc tố sau viêm. Dù vẫn chưa phổ biến rộng rãi, phối hợp này có thể dùng trong mụn trứng cá (đang hoạt động và sẹo) và rối loạn sắc tố da. Sarkar và cs. đã chứng minh hiệu quả tương tự acid glycolic trong điều trị rám má ở bệnh nhân típ da IV và V, với ưu điểm dung nạp tốt hơn. Một số hợp chất mới đã được nghiên cứu làm hoạt chất thay da hóa học như acid beta lipohydroxy và “các acid trái cây amin”, cho kết quả tốt. Tuy nhiên, vẫn cần thêm các nghiên cứu tập trung vào da sắc tộc."
+          },
+          {
+            "type": "paragraph",
+            "text": "Thay da trung bình Thay da phối hợp có thể hữu ích, ví dụ điển hình là thay da mức trung bình được thực hiện bằng 3.5 3.5.1 3 Chương mẹo: Lột da cho da sắc tộc phối hợp dung dịch Jessner và TCA, được chỉ định cho da tổn thương do ánh sáng mức độ trung bình đến nặng. Một lựa chọn phổ biến khác là dùng acid glycolic 70% với TCA 35%, có ưu điểm cải thiện đáng kể tình trạng rối loạn sắc tố da (dyschromias) và tăng sắc tố sau viêm (post-inflammatory hyperpigmentation) nhờ tác dụng của acid glycolic. Tình trạng rám má (melasma) cũng được ghi nhận cải thiện khi dùng phối hợp dung dịch Jessner và TCA 15%. 3.4.10 Thay da xung Fluor-hydroxy Thay da xung fluor-hydroxy là phối hợp giữa 5 fluorouracil và acid glycolic 70%, được sử dụng trong điều trị dày sừng ánh sáng (actinic keratoses). Phương pháp này cho kết quả thẩm mỹ tốt; tuy nhiên, cho đến nay chưa có nghiên cứu nào được thực hiện trên bệnh nhân có típ da sẫm màu. 3.4.11 Lột da sâu Lột da sâu (deep peels) tác động tới lớp bì lưới và hoạt động thông qua cơ chế đông vón protein, dẫn đến tái tạo cấu trúc lớp bì."
+          },
+          {
+            "type": "paragraph",
+            "text": "Chúng được coi là mạnh bạo vì gây hình thành nhiều vảy tiết (crusts) dày, cần sử dụng băng gạc sau lột da và thời gian hồi phục kéo dài hàng tháng. Tuy nhiên, kết quả thẩm mỹ quan sát được rất đáng kể, với sự tái tạo da rõ rệt và giảm các nếp nhăn sâu."
           },
           {
             "type": "paragraph",
@@ -783,7 +923,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Có thể nói rằng lột da bằng phenol khi được chỉ định đúng được xem là cực kỳ hiệu quả nhưng nên tránh ở bệnh nhân có phân loại quang sắc tố cao hơn do nguy cơ cao (high risk) xảy ra biến chứng. Lột da mi mắt Parada và cộng sự đã tiến hành một nghiên cứu thí điểm về lột da mi mắt (blepharopeeling) ở mi trên sử dụng công thức Baker-Gordon. Để thực hiện, họ chỉ bôi dung dịch vào vùng có da thừa. Tám 3.6 a b c d e f R. Lage Bảng 3.2 Các chỉ định chính cho da sắc tộcMô bệnh học Hoạt chất chỉ định chính Mụn trứng cá Acid salicylic 20–30% Acid glycolic 30–50% Tăng sắc tố sau viêm Toàn mặt: Acid salicylic 20–30% Acid glycolic 30–50% Lột điểm: TCA 25% Dung dịch Jessner Acid salicylic 20–30% Rám má (thượng bì hoặc hỗn hợp) Acid salicylic 30% Acid glycolic 50–70% Sẹo mụn trứng cá Acid glycolic 70% TCA 25% Viêm giả nang lông râu Acid salicylic 30% Hình 3.1 Bệnh nhân có phân loại quang sắc tố V—rám má. (a–c) Hình ảnh trước khi lột da bằng dung dịch Jessner (hai lớp). (d–f) Ngày thứ 22 sau lột da bệnh nhân (phân loại quang sắc tố I–III) đã được điều trị. Các tác giả này kết luận rằng thủ thuật này hiệu quả và an toàn, với kết quả thẩm mỹ tốt; tuy nhiên, chưa có nghiên cứu nào ở bệnh nhân có phân loại quang sắc tố cao hơn. Bảng 3.2 trình bày các hoạt chất chính được chỉ định ở da sắc tộc (ethnic skin) cho các loại bệnh lý (pathology) khác nhau. Trước và Sau (Hình 3.1, 3.2 và 3.3)"
+            "text": "Có thể nói rằng lột da bằng phenol khi được chỉ định đúng được xem là cực kỳ hiệu quả nhưng nên tránh ở bệnh nhân có phân loại quang sắc tố cao hơn do nguy cơ cao (high risk) xảy ra biến chứng. Lột da mi mắt Parada và cộng sự đã tiến hành một nghiên cứu thí điểm về lột da mi mắt (blepharopeeling) ở mi trên sử dụng công thức Baker-Gordon. Để thực hiện, họ chỉ bôi dung dịch vào vùng có da thừa. Tám 3.6 a b c d e f R. Lage Bảng 3.2 Các chỉ định chính cho da sắc tộcMô bệnh học Hoạt chất chỉ định chính Mụn trứng cá Acid salicylic 20–30% Acid glycolic 30–50% Tăng sắc tố sau viêm Toàn mặt: Acid salicylic 20–30% Acid glycolic 30–50% Lột điểm: TCA 25% Dung dịch Jessner Acid salicylic 20–30% Rám má (thượng bì hoặc hỗn hợp) Acid salicylic 30% Acid glycolic 50–70% Sẹo mụn trứng cá Acid glycolic 70% TCA 25% Viêm giả nang lông râu Acid salicylic 30% Hình 3.1 Bệnh nhân có phân loại quang sắc tố V—rám má. (a–c) Hình ảnh trước khi lột da bằng dung dịch Jessner (hai lớp). (d–f) Ngày thứ 22 sau lột da bệnh nhân (phân loại quang sắc tố I–III) đã được điều trị."
+          },
+          {
+            "type": "paragraph",
+            "text": "Các tác giả này kết luận rằng thủ thuật này hiệu quả và an toàn, với kết quả thẩm mỹ tốt; tuy nhiên, chưa có nghiên cứu nào ở bệnh nhân có phân loại quang sắc tố cao hơn. Bảng 3.2 trình bày các hoạt chất chính được chỉ định ở da sắc tộc (ethnic skin) cho các loại bệnh lý (pathology) khác nhau. Trước và Sau (Hình 3.1, 3.2 và 3.3)"
           },
           {
             "type": "image",
@@ -928,17 +1072,6 @@ window.BOOK_CHAPTERS = [
           {
             "type": "bullet",
             "text": "Acid salicylic (salicylic acid): acid beta hydroxy (beta-hydroxy acid), chỉ định cho mụn trứng cá, tăng sắc tố sau viêm, rám má, viêm giả nang lông vùng râu và cải thiện da dầu."
-          }
-        ]
-      },
-      {
-        "id": "u2_s4",
-        "code": "2.4",
-        "title": "in skin structure and function",
-        "blocks": [
-          {
-            "type": "paragraph",
-            "text": "In skin structure and function? Int J Cosmet Sci."
           },
           {
             "type": "paragraph",
@@ -1035,14 +1168,7 @@ window.BOOK_CHAPTERS = [
           {
             "type": "bullet",
             "text": "Giấy đồng thuận sau tư vấn và hướng dẫn bằng văn bản: – Hướng dẫn chi tiết về thủ thuật sẽ được thực hiện, bao gồm mô tả diễn tiến và hình thái của vùng điều trị mà bệnh nhân sẽ trải qua cùng toàn bộ quy trình chăm sóc cần tuân thủ. Dầu croton – Giấy đồng thuận (informed consent) phải được ký sau khi giải thích đầy đủ về thủ thuật, các sự cố có thể xảy ra, nguy cơ, biến chứng tiềm ẩn và kết quả kỳ vọng. – Điều hết sức quan trọng là người thân và những người sống cùng bệnh nhân cũng cần được chuẩn bị tâm lý để hỗ trợ quá trình hồi phục cũng như giúp đỡ bệnh nhân và bác sĩ."
-          }
-        ]
-      },
-      {
-        "id": "u2_s5",
-        "code": "2.5",
-        "title": "văn bản: – Hướng dẫn chi tiết về thủ thuật sẽ được thực hiện, bao",
-        "blocks": [
+          },
           {
             "type": "bullet",
             "text": "Chuẩn bị da: – Khi thực hiện thay da hóa học ở các vùng giới hạn/khu trú, chẳng hạn như lột da mi mắt, việc chuẩn bị da không bắt buộc như khi thực hiện toàn mặt nhưng vẫn có thể áp dụng. – Bao gồm việc sử dụng trước đó trong 3–4 tuần trước khi thay da các sản phẩm thường được khuyến cáo trong phác đồ trẻ hóa tại nhà, như retinoic acid, glycolic acid, vitamin C, kojic acid, v.v. Điều này giúp hoạt chất hóa học thẩm thấu đồng đều hơn và giảm nguy cơ tăng sắc tố sau viêm nhờ sử dụng các chất làm sáng da."
@@ -1262,8 +1388,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u2_s6",
-        "code": "2.6",
+        "id": "u2_s4",
+        "code": "2.4",
         "title": "Sẹo thường đáp ứng tốt với điều trị tại chỗ bằng corticosteroid và",
         "blocks": [
           {
@@ -1449,14 +1575,7 @@ window.BOOK_CHAPTERS = [
           {
             "type": "bullet",
             "text": "Trung hòa GA bằng nước máy hoặc dung dịch sodium carbonate 10%."
-          }
-        ]
-      },
-      {
-        "id": "u2_s7",
-        "code": "2.7",
-        "title": "sodium carbonate 10% [4]",
-        "blocks": [
+          },
           {
             "type": "bullet",
             "text": "Sau khi trung hòa GA, thấm khô da hoàn toàn trước khi thoa TCA."
@@ -1668,14 +1787,7 @@ window.BOOK_CHAPTERS = [
           {
             "type": "bullet",
             "text": "Biến chứng trong thủ thuật đáng lo ngại nhất là tai nạn ở mắt (ocular accidents), và để phòng tránh, cần tuân thủ một số quy tắc an toàn. Đặt bệnh nhân ngồi ở tư thế thoải mái với mắt nhắm kín."
-          }
-        ]
-      },
-      {
-        "id": "u2_s8",
-        "code": "2.8",
-        "title": "nạn ở mắt (ocular accidents), và để phòng tránh, cần tuân thủ một",
-        "blocks": [
+          },
           {
             "type": "paragraph",
             "text": "Giữ lọ đựng chất thay da ở bên cạnh bệnh nhân để tránh làm rơi vô ý. Luôn chuẩn bị sẵn dung dịch rửa mắt phù hợp phòng trường hợp mắt tiếp xúc ngoài ý muốn với hóa chất. Cụ thể, nước muối sinh lý (saline) được dùng để pha loãng TCA và bicarbonate hoặc nước để trung hòa GA."
@@ -1797,14 +1909,7 @@ window.BOOK_CHAPTERS = [
           {
             "type": "bullet",
             "text": "Điểm kết thúc: phẫu thuật viên chờ đạt điểm kết thúc. Với typ da cao hơn, trên"
-          }
-        ]
-      },
-      {
-        "id": "u2_s9",
-        "code": "2.9",
-        "title": "trị được thấm khô bằng gạc (nếu vẫn còn ướt) và sau đó được trợ thủ",
-        "blocks": [
+          },
           {
             "type": "paragraph",
             "text": "Hình 6.3 Quan sát điểm kết thúc ở phút thứ 2. Các tổn thương dày sừng ánh sáng xuất hiện đóng sương trắng sớm, điều này là bình thường; điểm kết thúc mong muốn của bệnh nhân này ở buổi đầu tiên là hồng ban, kèm đóng sương trắng lấm tấm trên các dát sạm sắc tố ở tay và đóng sương trắng dày hơn trên các dày sừng ánh sáng Fitzpatrick III, do nguy cơ tăng sắc tố sau viêm, ở buổi đầu, điểm kết thúc là hồng ban. Với typ da thấp hơn, điểm kết thúc là đóng sương trắng lấm tấm. Thường đạt hồng ban sau 2 phút thoa TCA, đóng sương trắng bắt đầu sau 3 phút. Khi dung dịch khô, chờ ít nhất 3 phút trước khi thoa lớp TCA tiếp theo, luôn ít thấm đẫm hơn lần đầu (Hình 6.3 và 6.4)."
@@ -1965,7 +2070,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Hướng dẫn mọi bệnh nhân lột da cơ thể về kỳ vọng thực tế và kiên nhẫn. Erica Monteiro 7.1 7.1.1 7.1.2 7.2 7.2.1 7.2.2 E. Monteiro (*) Department of Humanities and Medical Sciences, Federal University of São Paulo (UNIFESP), São Paulo, SP, Brazil Lột da xung Fluor-Hydroxy cho vùng mặt Vật liệu Thuốc thử – Các tác nhân lột da được dán nhãn đúng quy cách với nhiều nồng độ khác nhau: dung dịch Jessner hoặc gel acid glycolic (GA) 70% và nhũ tương propylene glycol chứa 5-fluorouracil (5-FU) 5%. – Cồn và/hoặc acetone để làm sạch và tẩy dầu da. – Bơm tiêm chứa đầy nước muối sinh lý (normal saline) để rửa mắt trong trường hợp vô tình bị bắn vào. – Dung dịch trung hòa: chỉ dùng cho lột da bằng acid glycolic. Thiết bị (Hình 7.1) – Cốc thủy tinh hoặc cốc đong để rót tác nhân cần dùng. – Băng đô hoặc mũ trùm đầu cho bệnh nhân. – Găng tay. – Tăm bông hoặc que gòn. – Miếng gạc bông 2″ × 2″. Phương pháp và kỹ thuật Lựa chọn bệnh nhân Thành công của một thủ thuật lột da hóa học (chemical peel) phụ thuộc vào việc lựa chọn bệnh nhân cẩn thận và cá thể hóa điều trị. Nam hoặc nữ có các tổn thương hình bia bắn (target lesions) dày sừng ánh sáng tăng sừng mức độ trung bình/nặng đủ điều kiện để điều trị. Kỹ thuật sử dụng lột da acid glycolic (Lột da xung Fluor hydroxy tiêu chuẩn cho vùng mặt) – Trước tiên, da của bệnh nhân được làm sạch (bằng bông thấm ethanol 70% và/hoặc acetone)."
+            "text": "Hướng dẫn mọi bệnh nhân lột da cơ thể về kỳ vọng thực tế và kiên nhẫn. Erica Monteiro 7.1 7.1.1 7.1.2 7.2 7.2.1 7.2.2 E. Monteiro (*) Department of Humanities and Medical Sciences, Federal University of São Paulo (UNIFESP), São Paulo, SP, Brazil Lột da xung Fluor-Hydroxy cho vùng mặt Vật liệu Thuốc thử – Các tác nhân lột da được dán nhãn đúng quy cách với nhiều nồng độ khác nhau: dung dịch Jessner hoặc gel acid glycolic (GA) 70% và nhũ tương propylene glycol chứa 5-fluorouracil (5-FU) 5%. – Cồn và/hoặc acetone để làm sạch và tẩy dầu da. – Bơm tiêm chứa đầy nước muối sinh lý (normal saline) để rửa mắt trong trường hợp vô tình bị bắn vào. – Dung dịch trung hòa: chỉ dùng cho lột da bằng acid glycolic. Thiết bị (Hình 7.1) – Cốc thủy tinh hoặc cốc đong để rót tác nhân cần dùng. – Băng đô hoặc mũ trùm đầu cho bệnh nhân. – Găng tay. – Tăm bông hoặc que gòn. – Miếng gạc bông 2″ × 2″. Phương pháp và kỹ thuật Lựa chọn bệnh nhân Thành công của một thủ thuật lột da hóa học (chemical peel) phụ thuộc vào việc lựa chọn bệnh nhân cẩn thận và cá thể hóa điều trị. Nam hoặc nữ có các tổn thương hình bia bắn (target lesions) dày sừng ánh sáng tăng sừng mức độ trung bình/nặng đủ điều kiện để điều trị."
+          },
+          {
+            "type": "bullet",
+            "text": "Kỹ thuật sử dụng lột da acid glycolic (Lột da xung Fluor hydroxy tiêu chuẩn cho vùng mặt) – Trước tiên, da của bệnh nhân được làm sạch (bằng bông thấm ethanol 70% và/hoặc acetone)."
           },
           {
             "type": "paragraph",
@@ -2003,13 +2112,14 @@ window.BOOK_CHAPTERS = [
   },
   {
     "id": "3",
-    "label": "Chương 3",
-    "title": "các làn da tiết bã nhờn và tăng sừng … nóng rát, đặc biệt ở (Hình 15",
+    "label": "Phần 3",
+    "shortLabel": "P.3",
+    "title": "Phần I: Lột da Acid Glycolic, Dung dịch Jessner & Acid Pyruvic",
     "sections": [
       {
         "id": "u3_s1",
         "code": "3.1",
-        "title": "các làn da tiết bã nhờn và tăng sừng",
+        "title": "Lột da Acid Glycolic, Dung dịch Jessner & — Mục 1",
         "blocks": [
           {
             "type": "paragraph",
@@ -2017,7 +2127,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Bảng 7.1 Khuyến cáo trước và sau lột da xung fluor-hydroxya Yếu tố cân nhắc Lợi ích/khuyến cáo Chuẩn bị da trước lột Giảm thời gian lành thương, giúp thấm đều, phát hiện không dung nạp với bất kỳ tác nhân nào, tăng cường tuân thủ điều trị của bệnh nhân và giảm nguy cơ biến chứng Nhiễm trùng Kiểm soát mọi nhiễm trùng hoặc bệnh da đang hoạt động. Ở bệnh nhân có tiền sử herpes simplex được chỉ định lột da trung bình và lột da sâu, khuyến cáo điều trị kháng virus bằng acyclovir hoặc famciclovir, bắt đầu 2 ngày trước thủ thuật và tiếp tục 7–10 ngày cho đến khi tái biểu mô hóa hoàn toàn Lão hóa da do ánh sáng Retinoid tại chỗ, acid alpha hydroxy Tăng sắc tố sau viêm Retinoid thoa tại chỗ, hydroquinone, acid alpha hydroxy, vitamin C Chống nắng Kem chống nắng phổ rộng và quần áo che chắn Dưỡng ẩm Lành thương nhanh Tretinoin 0.025%, acid glycolic 6–12%, 5-FU Duy trì (các tác nhân thường dùng trong duy trì sau thủ thuật) aTretinoin được biết giúp giảm thời gian lành thương sau tái tạo bề mặt da. Việc lựa chọn tác nhân chuẩn bị da phụ thuộc vào ưu tiên của từng bác sĩ và nhu cầu cá thể hóa của bệnh nhân – Luôn cần chụp ảnh tiêu chuẩn và lấy đồng thuận sau khi được giải thích đầy đủ (informed consent) trước thủ thuật đối với mọi loại lột da. – Nhìn chung, không cần ngừng sử dụng bất kỳ thuốc nào của bệnh nhân, bao gồm thuốc chống đông máu, aspirin, thuốc kháng viêm không steroid hoặc thuốc hạ huyết áp. – Theo kinh nghiệm của chúng tôi với lột da nông, hút thuốc lá không gây tác dụng bất lợi nào lên quá trình lành thương sau lột da cũng như mức độ hiệu quả. Trước (ít nhất 2–4 tuần trước thủ thuật) Sau thủ thuật (rất lâu sau tái biểu mô hóa hoàn toàn) Sau (tức thì) (sau tái biểu mô hóa) (sau tái biểu mô hóa) 7.4 7.5 7.5.1 E. Monteiro Trước và sau điều trị: Minh họa (Hình 7.3) Hình 7.3 Trước và sau lột da xung fluor-hydroxy, ba buổi, mỗi 2 tuần Tác dụng phụ, Biến chứng và Xử trí"
+            "text": "Bảng 7.1 Khuyến cáo trước và sau lột da xung fluor-hydroxya Yếu tố cân nhắc Lợi ích/khuyến cáo Chuẩn bị da trước lột Giảm thời gian lành thương, giúp thấm đều, phát hiện không dung nạp với bất kỳ tác nhân nào, tăng cường tuân thủ điều trị của bệnh nhân và giảm nguy cơ biến chứng Nhiễm trùng Kiểm soát mọi nhiễm trùng hoặc bệnh da đang hoạt động. Ở bệnh nhân có tiền sử herpes simplex được chỉ định lột da trung bình và lột da sâu, khuyến cáo điều trị kháng virus bằng acyclovir hoặc famciclovir, bắt đầu 2 ngày trước thủ thuật và tiếp tục 7–10 ngày cho đến khi tái biểu mô hóa hoàn toàn Lão hóa da do ánh sáng Retinoid tại chỗ, acid alpha hydroxy Tăng sắc tố sau viêm Retinoid thoa tại chỗ, hydroquinone, acid alpha hydroxy, vitamin C Chống nắng Kem chống nắng phổ rộng và quần áo che chắn Dưỡng ẩm Lành thương nhanh Tretinoin 0.025%, acid glycolic 6–12%, 5-FU Duy trì (các tác nhân thường dùng trong duy trì sau thủ thuật) aTretinoin được biết giúp giảm thời gian lành thương sau tái tạo bề mặt da."
+          },
+          {
+            "type": "paragraph",
+            "text": "Việc lựa chọn tác nhân chuẩn bị da phụ thuộc vào ưu tiên của từng bác sĩ và nhu cầu cá thể hóa của bệnh nhân – Luôn cần chụp ảnh tiêu chuẩn và lấy đồng thuận sau khi được giải thích đầy đủ (informed consent) trước thủ thuật đối với mọi loại lột da. – Nhìn chung, không cần ngừng sử dụng bất kỳ thuốc nào của bệnh nhân, bao gồm thuốc chống đông máu, aspirin, thuốc kháng viêm không steroid hoặc thuốc hạ huyết áp. – Theo kinh nghiệm của chúng tôi với lột da nông, hút thuốc lá không gây tác dụng bất lợi nào lên quá trình lành thương sau lột da cũng như mức độ hiệu quả. Trước (ít nhất 2–4 tuần trước thủ thuật) Sau thủ thuật (rất lâu sau tái biểu mô hóa hoàn toàn) Sau (tức thì) (sau tái biểu mô hóa) (sau tái biểu mô hóa) 7.4 7.5 7.5.1 E. Monteiro Trước và sau điều trị: Minh họa (Hình 7.3) Hình 7.3 Trước và sau lột da xung fluor-hydroxy, ba buổi, mỗi 2 tuần Tác dụng phụ, Biến chứng và Xử trí"
           },
           {
             "type": "bullet",
@@ -2059,10 +2173,6 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Cial peel for multiple actinic keratoses. Int J Dermatol."
-          },
-          {
-            "type": "paragraph",
             "text": "Esp Dermatol Cosm. 2010;67:5–18. 7 Lột da xung Fluor-Hydroxy cho vùng mặt Mẹo thực hành"
           },
           {
@@ -2087,7 +2197,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Lột da xung fluor-hydroxy áp dụng theo phác đồ liều xung không chỉ mang lại cải thiện thẩm mỹ mà quan trọng hơn là có tác dụng điều trị loại bỏ các tổn thương dày sừng ánh sáng (AKs) tiền ác tính. 8.1 8.2 M. P. V. Kede (*) Private Clinic, Rio de Janeiro, RJ, Brazil B. S. V. Iosifovich Federal University of Rio de Janeiro, Rio de Janeiro, RJ, Brazil Lột da xung fluor-hydroxy cho vùng ngoài mặt Maria Paulina Villarejo Kede và Bruna Sabatovich Villarejo Iosifovich Vật liệu Dung dịch 5-FU 5% trong propylene glycol được dùng cùng với dung dịch Jessner (acid salicylic 14 g, resorcin 14 g, lactic acid 14 g, ethanol vừa đủ). Acid salicylic nhạy cảm với ánh sáng, còn lactic acid hút ẩm từ không khí, do đó dung dịch này nhạy cảm với ánh sáng và không khí. Cơ chế tác dụng dựa trên đặc tính tiêu sừng (keratolytic) của acid salicylic và resorcinol cùng tác dụng ly giải thượng bì (epidermolysis) của lactic acid. Độ thấm sâu phụ thuộc vào số lớp bôi và có thể đạt mức lột da trung bình. Dung dịch gây bỏng rát và có thể rửa sạch bằng nước hoặc không. Có thể thực hiện trên mặt và vùng ngoài mặt, nhưng do nguy cơ ngộ độc salicylat (salicylism), cần đánh giá diện tích vùng điều trị. Có thể bôi đều bằng gạc hoặc bông. Bôi lại lớp mới sau 3 hoặc 4 phút. Rửa sạch tinh thể acid salicylic bằng nước. gel glycolic acid 70% (nồng độ cao nhất của glycolic acid là 70% và các dung dịch được pha chế với nước hoặc hỗn hợp nước, cồn và propylene glycol) được sử dụng. Đây là một alpha hydroxy acid có trong mía hoặc tổng hợp từ formaldehyde. Chất này có độ thấm sâu thay đổi và có thể thấm sâu hơn ở những vùng nhạy cảm, nên ít được khuyến cáo cho lột da trung bình, sâu và phối hợp. Độ thấm sâu phụ thuộc vào độ pH, số lớp bôi và thời gian lưu thuốc. Có thể bôi nhanh và đều bằng gạc hoặc ngón tay đeo găng. Người thực hiện phải ở lại trong phòng, theo dõi sự xuất hiện của hồng ban (erythema) — là điểm dừng lâm sàng — và tiến hành trung hòa. Trung hòa là bắt buộc và có thể thực hiện bằng dung dịch natri hydrocarbonat 10%. Phương pháp và kỹ thuật Tác giả ưu tiên phối hợp 5-FU với dung dịch Jessner hơn là glycolic acid. Đây là kỹ thuật lột da nông phối hợp, trong đó dung dịch 5-FU 5% trong propylene glycol được bôi sau dung dịch Jessner. Bôi đều một lớp dung dịch Jessner bằng gạc hoặc bông. Bôi lại lớp mới sau 3 hoặc 4 phút. Rửa sạch tinh thể acid salicylic bằng nước."
+            "text": "Lột da xung fluor-hydroxy áp dụng theo phác đồ liều xung không chỉ mang lại cải thiện thẩm mỹ mà quan trọng hơn là có tác dụng điều trị loại bỏ các tổn thương dày sừng ánh sáng (AKs) tiền ác tính. 8.1 8.2 M. P. V. Kede (*) Private Clinic, Rio de Janeiro, RJ, Brazil B. S. V. Iosifovich Federal University of Rio de Janeiro, Rio de Janeiro, RJ, Brazil Lột da xung fluor-hydroxy cho vùng ngoài mặt Maria Paulina Villarejo Kede và Bruna Sabatovich Villarejo Iosifovich Vật liệu Dung dịch 5-FU 5% trong propylene glycol được dùng cùng với dung dịch Jessner (acid salicylic 14 g, resorcin 14 g, lactic acid 14 g, ethanol vừa đủ). Acid salicylic nhạy cảm với ánh sáng, còn lactic acid hút ẩm từ không khí, do đó dung dịch này nhạy cảm với ánh sáng và không khí. Cơ chế tác dụng dựa trên đặc tính tiêu sừng (keratolytic) của acid salicylic và resorcinol cùng tác dụng ly giải thượng bì (epidermolysis) của lactic acid. Độ thấm sâu phụ thuộc vào số lớp bôi và có thể đạt mức lột da trung bình. Dung dịch gây bỏng rát và có thể rửa sạch bằng nước hoặc không. Có thể thực hiện trên mặt và vùng ngoài mặt, nhưng do nguy cơ ngộ độc salicylat (salicylism), cần đánh giá diện tích vùng điều trị."
+          },
+          {
+            "type": "bullet",
+            "text": "Có thể bôi đều bằng gạc hoặc bông. Bôi lại lớp mới sau 3 hoặc 4 phút. Rửa sạch tinh thể acid salicylic bằng nước. gel glycolic acid 70% (nồng độ cao nhất của glycolic acid là 70% và các dung dịch được pha chế với nước hoặc hỗn hợp nước, cồn và propylene glycol) được sử dụng. Đây là một alpha hydroxy acid có trong mía hoặc tổng hợp từ formaldehyde. Chất này có độ thấm sâu thay đổi và có thể thấm sâu hơn ở những vùng nhạy cảm, nên ít được khuyến cáo cho lột da trung bình, sâu và phối hợp. Độ thấm sâu phụ thuộc vào độ pH, số lớp bôi và thời gian lưu thuốc. Có thể bôi nhanh và đều bằng gạc hoặc ngón tay đeo găng. Người thực hiện phải ở lại trong phòng, theo dõi sự xuất hiện của hồng ban (erythema) — là điểm dừng lâm sàng — và tiến hành trung hòa. Trung hòa là bắt buộc và có thể thực hiện bằng dung dịch natri hydrocarbonat 10%. Phương pháp và kỹ thuật Tác giả ưu tiên phối hợp 5-FU với dung dịch Jessner hơn là glycolic acid. Đây là kỹ thuật lột da nông phối hợp, trong đó dung dịch 5-FU 5% trong propylene glycol được bôi sau dung dịch Jessner. Bôi đều một lớp dung dịch Jessner bằng gạc hoặc bông. Bôi lại lớp mới sau 3 hoặc 4 phút. Rửa sạch tinh thể acid salicylic bằng nước."
           },
           {
             "type": "paragraph",
@@ -2095,7 +2209,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Liệu trình gồm tám xung, khoảng cách giữa các buổi có thể là hàng tuần, hai tuần một lần hoặc hàng tháng tùy khả năng dung nạp của bệnh nhân. Đây là kỹ thuật lột da hiệu quả, 8.3 M. P. V. Kede và B. S. V. Iosifovich chi phí thấp và dung nạp tốt để điều trị dày sừng ánh sáng (actinic keratoses) trên mặt và vùng ngoài mặt. Khi điều trị các vùng cơ thể rộng, cần giãn cách xen kẽ giữa các buổi để giảm thiểu nguy cơ biến chứng nhiễm độc tùy theo hoạt chất sử dụng. Điều trị lý tưởng cho đến khi tổn thương mờ trắng hoàn toàn. Các tổn thương phì đại nên được xử trí bằng các thủ thuật khác trước hoặc xen kẽ giữa các buổi. Cần loại trừ ung thư biểu mô tế bào vảy (squamous cell carcinoma). Chỉ định chính là điều trị lão hóa da do ánh sáng mức độ trung bình đến nặng kèm nhiều tổn thương dày sừng ánh sáng và các tình trạng liên quan. Katz đã mô tả kỹ thuật lột da xung fluor-hydroxy để điều trị nhiều Hình 8.1 and 8.2 Bôi ba lớp dung dịch và sau 5 phút, bôi một lớp dung dịch 5-FU ở vùng cổ và ngực trên Hình 8.3 and 8.4 Bong da sau 4 ngày thực hiện lột da phối hợp dung dịch Jessner và 5-FU tổn thương dày sừng ánh sáng như một kỹ thuật lột da nông phối hợp, trong đó dung dịch 5-FU 5% trong propylene glycol được bôi sau dung dịch Jessner, và so sánh với việc dùng đơn độc dung dịch Jessner trong tám xung hàng tuần. Hiệu quả được đánh giá bằng cách đếm số tổn thương và chụp ảnh. Tại thời điểm theo dõi 6 tháng, sự khác biệt có ý nghĩa thống kê, và kỹ thuật lột da phối hợp mang lại [?]. Theo dõi tại phòng khám (Hình 8.1, 8.2, 8.3 và 8.4)"
+            "text": "Liệu trình gồm tám xung, khoảng cách giữa các buổi có thể là hàng tuần, hai tuần một lần hoặc hàng tháng tùy khả năng dung nạp của bệnh nhân. Đây là kỹ thuật lột da hiệu quả, 8.3 M. P. V. Kede và B. S. V. Iosifovich chi phí thấp và dung nạp tốt để điều trị dày sừng ánh sáng (actinic keratoses) trên mặt và vùng ngoài mặt. Khi điều trị các vùng cơ thể rộng, cần giãn cách xen kẽ giữa các buổi để giảm thiểu nguy cơ biến chứng nhiễm độc tùy theo hoạt chất sử dụng. Điều trị lý tưởng cho đến khi tổn thương mờ trắng hoàn toàn. Các tổn thương phì đại nên được xử trí bằng các thủ thuật khác trước hoặc xen kẽ giữa các buổi. Cần loại trừ ung thư biểu mô tế bào vảy (squamous cell carcinoma). Chỉ định chính là điều trị lão hóa da do ánh sáng mức độ trung bình đến nặng kèm nhiều tổn thương dày sừng ánh sáng và các tình trạng liên quan."
+          },
+          {
+            "type": "paragraph",
+            "text": "Katz đã mô tả kỹ thuật lột da xung fluor-hydroxy để điều trị nhiều Hình 8.1 and 8.2 Bôi ba lớp dung dịch và sau 5 phút, bôi một lớp dung dịch 5-FU ở vùng cổ và ngực trên Hình 8.3 and 8.4 Bong da sau 4 ngày thực hiện lột da phối hợp dung dịch Jessner và 5-FU tổn thương dày sừng ánh sáng như một kỹ thuật lột da nông phối hợp, trong đó dung dịch 5-FU 5% trong propylene glycol được bôi sau dung dịch Jessner, và so sánh với việc dùng đơn độc dung dịch Jessner trong tám xung hàng tuần. Hiệu quả được đánh giá bằng cách đếm số tổn thương và chụp ảnh. Tại thời điểm theo dõi 6 tháng, sự khác biệt có ý nghĩa thống kê, và kỹ thuật lột da phối hợp mang lại [?]. Theo dõi tại phòng khám (Hình 8.1, 8.2, 8.3 và 8.4)"
           },
           {
             "type": "image",
@@ -2352,14 +2470,7 @@ window.BOOK_CHAPTERS = [
           {
             "type": "bullet",
             "text": "Dung dịch thay da có sẵn dưới dạng acid tự do, trung hòa, đệm (buffered) hoặc GA ester hóa. GA đệm hoặc trung hòa một phần an toàn hơn và được khuyến cáo dùng hơn so với GA tự do."
-          }
-        ]
-      },
-      {
-        "id": "u3_s2",
-        "code": "3.2",
-        "title": "hòa, đệm (buffered) hoặc GA ester hóa",
-        "blocks": [
+          },
           {
             "type": "bullet",
             "text": "Thay da GA có các nồng độ dao động từ 20% đến"
@@ -2509,14 +2620,7 @@ window.BOOK_CHAPTERS = [
           {
             "type": "bullet",
             "text": "GA ưa nước (hydrophilic). Do đó, việc khử dầu trên da rất quan trọng để đảm bảo lột da đều."
-          }
-        ]
-      },
-      {
-        "id": "u3_s3",
-        "code": "3.3",
-        "title": "trên da rất quan trọng để đảm bảo lột da đều",
-        "blocks": [
+          },
           {
             "type": "bullet",
             "text": "Khử dầu (“defat”) trên da bằng cồn isopropyl hoặc acetone. Nếu dùng acetone, thử trên một vùng nhỏ và đánh giá khả năng kích ứng. Nên tránh dùng acetone ở bệnh nhân bị kích ứng"
@@ -2656,14 +2760,7 @@ window.BOOK_CHAPTERS = [
           {
             "type": "bullet",
             "text": "Tạo sẹo—Cân nhắc dùng gel silicone hàng ngày và steroid bôi tại chỗ hoặc tiêm trong thương tổn."
-          }
-        ]
-      },
-      {
-        "id": "u3_s4",
-        "code": "3.4",
-        "title": "steroid bôi tại chỗ hoặc tiêm trong thương tổn [7]",
-        "blocks": [
+          },
           {
             "type": "bullet",
             "text": "Hồng ban kéo dài—Hồng ban kéo dài"
@@ -2797,10 +2894,6 @@ window.BOOK_CHAPTERS = [
             "text": "Bắt buộc phải lấy bản đồng thuận sau khi được giải thích đầy đủ (informed consent) của bệnh nhân và chụp ảnh lưu hồ sơ (photographic documentation)."
           },
           {
-            "type": "bullet",
-            "text": "Khác với thoa vùng mặt, nơi các vùng đơn vị thẩm mỹ (aesthetic unit) tưởng tượng được chia ra và thường thoa GA theo hướng ly tâm, việc thoa trên cơ thể được thực hiện ngẫu nhiên vì toàn bộ vùng da đều được phủ hoạt chất và tránh thoa chồng lớp ngoài ý muốn. 11.3 C. S. Pereira et al."
-          },
-          {
             "type": "paragraph",
             "text": "Hình 11.1 Vật liệu sử dụng cho lột da bằng glycolic acid ở các vùng ngoài mặt"
           },
@@ -2811,14 +2904,7 @@ window.BOOK_CHAPTERS = [
           {
             "type": "bullet",
             "text": "Thoa GA bằng cọ hoặc gạc, nhanh và đều, sau khi làm sạch da bằng cồn."
-          }
-        ]
-      },
-      {
-        "id": "u3_s5",
-        "code": "3.5",
-        "title": "khi làm sạch da bằng cồn",
-        "blocks": [
+          },
           {
             "type": "bullet",
             "text": "Cần quan sát da liên tục và nghiêm ngặt để phòng ngừa ly giải thượng bì (epidermolysis) mạnh và bỏng thứ phát. Sự xuất hiện màu trắng xám biểu hiện ly giải thượng bì và hiện tượng đóng băng trắng (frosting) biểu hiện tổn thương trung bì (Hình 11.2)."
@@ -3044,10 +3130,6 @@ window.BOOK_CHAPTERS = [
             "text": "Ngưng các phương pháp điều trị tại chỗ 24–48 giờ trước khi tiến hành lột da."
           },
           {
-            "type": "paragraph",
-            "text": "V. Piquero et al. Hình 12.1 Vật liệu cho lột da hóa học"
-          },
-          {
             "type": "bullet",
             "text": "Khoảng cách giữa các lần lột da là từ 15 ngày đến 1 tháng."
           },
@@ -3058,14 +3140,7 @@ window.BOOK_CHAPTERS = [
           {
             "type": "bullet",
             "text": "Không thực hiện khi đang nhiễm herpes hoạt động và thận trọng nếu mới nhiễm herpes gần đây."
-          }
-        ]
-      },
-      {
-        "id": "u3_s6",
-        "code": "3.6",
-        "title": "và thận trọng nếu mới nhiễm herpes gần đây",
-        "blocks": [
+          },
           {
             "type": "bullet",
             "text": "Tránh lột da này trên da rám nắng hoặc phơi nắng trong 15 ngày trước đó."
@@ -3231,20 +3306,9 @@ window.BOOK_CHAPTERS = [
             "source": "Tài liệu dịch tiếng Việt — Thủ thuật Thẩm mỹ Xâm lấn Tối thiểu (Adilson Da Costa)."
           },
           {
-            "type": "paragraph",
-            "text": "V. Piquero et al. 12.2.3 Chăm sóc sau lột da."
-          },
-          {
             "type": "bullet",
             "text": "Chỉ định uống bốn ly nước trong ngày đầu tiên để tránh ngộ độc salicylate."
-          }
-        ]
-      },
-      {
-        "id": "u3_s7",
-        "code": "3.7",
-        "title": "để tránh ngộ độc salicylate",
-        "blocks": [
+          },
           {
             "type": "bullet",
             "text": "Tránh trang điểm trong 6 giờ; chỉ có thể dùng phấn phủ dạng bột trơ."
@@ -3383,10 +3447,6 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "12.4 V. Piquero et al."
-          },
-          {
-            "type": "paragraph",
             "text": "Trước:"
           },
           {
@@ -3420,14 +3480,7 @@ window.BOOK_CHAPTERS = [
           {
             "type": "bullet",
             "text": "Nguy cơ tăng sắc tố ở bệnh nhân thường xuyên tiếp xúc ánh nắng (sun exposure)."
-          }
-        ]
-      },
-      {
-        "id": "u3_s8",
-        "code": "3.8",
-        "title": "resorcinol và salicylate có thể gây ra",
-        "blocks": [
+          },
           {
             "type": "paragraph",
             "text": "Sau:"
@@ -3583,10 +3636,6 @@ window.BOOK_CHAPTERS = [
             "text": "TCA versus 20% TCA peel alone for the treatment https://doi.org/10.4103/0974-2077.155082."
           },
           {
-            "type": "paragraph",
-            "text": "V. Piquero et al."
-          },
-          {
             "type": "bullet",
             "text": "Làm mát bằng quạt giúp giảm cảm giác nóng rát hoặc đau và rất cần thiết trong quá trình thoa.• Giúp các hoạt chất khác như acid trichloroacetic và các chất lột da khác thẩm thấu tốt hơn, do đó được phối hợp với acid glycolic, acid retinoic, acid mandelic, acid citric, acid lactic, acid pyruvic, v.v. 13.1 13.2 Lột da bằng dung dịch Jessner cho vùng ngoài mặt Sarah Wilson, Howa Yeung, và Travis W. Blalock Vật liệu"
           },
@@ -3597,14 +3646,7 @@ window.BOOK_CHAPTERS = [
           {
             "type": "bullet",
             "text": "Dung dịch Jessner (Jessner’s solution)—gồm acid salicylic (salicylic acid) 14 g, lactic acid 85% 14 g và resorcinol 14 g trong 100 cc nền ethanol 95%. – Acid salicylic nhạy cảm với ánh sáng; do đó, JS cần được bảo quản trong lọ tối màu."
-          }
-        ]
-      },
-      {
-        "id": "u3_s9",
-        "code": "3.9",
-        "title": "salicylic (salicylic acid) 14 g, lactic acid 85% 14 g và resorcinol",
-        "blocks": [
+          },
           {
             "type": "bullet",
             "text": "Có thể sử dụng các dụng cụ bôi như cọ lông chồn"
@@ -3631,7 +3673,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Dày sừng ánh sáng (Actinic keratoses) có thể được điều trị bằng phương pháp phối hợp: – Đơn trị liệu bằng lột da hóa học JS không thường hiệu quả với dày sừng ánh sáng. – Liệu pháp phối hợp với lột hóa học JS sau đó bôi 5-fluorouracil (5-FU) tại chỗ có thể làm tăng độ sâu thấm của 5-FU, giúp tăng tiềm năng hiệu quả. Một tác giả đã báo cáo theo kinh nghiệm lâm sàng tỷ lệ sạch tổn thương dày sừng ánh sáng trên 80% và cải thiện toàn diện làn da tổn thương do ánh nắng (photodamaged skin) khi dùng phối hợp JS và 5-FU này. Một phác đồ phối hợp tương tự điều trị dày sừng ánh sáng bằng glycolic acid đã được mô tả là lột xung fluor-hydroxy (fluor hydroxy pulse peel) với 91% tổn thương dày sừng ánh sáng sạch sau 6 tháng theo dõi. 13.3 13.4 a b c S. Wilson et al. – Ở bệnh nhân tổn thương nặng do nắng và nhiều dày sừng ánh sáng (actinic keratoses), có thể cân nhắc lột bằng trichloroacetic acid 35% sau khi dùng JS ở các vùng như cánh tay hoặc cẳng chân. Tuy nhiên, cần hết sức thận trọng và phải có sự đồng thuận sau khi được giải thích đầy đủ (informed consent) phù hợp vì lột da hóa học (chemical peel) độ sâu trung bình ở các vùng ngoài mặt có nguy cơ rối loạn sắc tố và sẹo cao hơn do khả năng lành thương kém hơn. 13.2.2 Quy trình Thực hiện Từng bước"
+            "text": "Dày sừng ánh sáng (Actinic keratoses) có thể được điều trị bằng phương pháp phối hợp: – Đơn trị liệu bằng lột da hóa học JS không thường hiệu quả với dày sừng ánh sáng. – Liệu pháp phối hợp với lột hóa học JS sau đó bôi 5-fluorouracil (5-FU) tại chỗ có thể làm tăng độ sâu thấm của 5-FU, giúp tăng tiềm năng hiệu quả. Một tác giả đã báo cáo theo kinh nghiệm lâm sàng tỷ lệ sạch tổn thương dày sừng ánh sáng trên 80% và cải thiện toàn diện làn da tổn thương do ánh nắng (photodamaged skin) khi dùng phối hợp JS và 5-FU này. Một phác đồ phối hợp tương tự điều trị dày sừng ánh sáng bằng glycolic acid đã được mô tả là lột xung fluor-hydroxy (fluor hydroxy pulse peel) với 91% tổn thương dày sừng ánh sáng sạch sau 6 tháng theo dõi. 13.3 13.4 a b c S. Wilson et al. – Ở bệnh nhân tổn thương nặng do nắng và nhiều dày sừng ánh sáng (actinic keratoses), có thể cân nhắc lột bằng trichloroacetic acid 35% sau khi dùng JS ở các vùng như cánh tay hoặc cẳng chân."
+          },
+          {
+            "type": "bullet",
+            "text": "Tuy nhiên, cần hết sức thận trọng và phải có sự đồng thuận sau khi được giải thích đầy đủ (informed consent) phù hợp vì lột da hóa học (chemical peel) độ sâu trung bình ở các vùng ngoài mặt có nguy cơ rối loạn sắc tố và sẹo cao hơn do khả năng lành thương kém hơn. 13.2.2 Quy trình Thực hiện Từng bước"
           },
           {
             "type": "bullet",
@@ -3726,14 +3772,7 @@ window.BOOK_CHAPTERS = [
           {
             "type": "bullet",
             "text": "Tác dụng phụ hiếm của acid salicylic gồm ngộ độc salicylate (xanh xao, mệt mỏi, ù tai, buồn nôn, nôn, choáng váng, thở nhanh sâu, rối loạn thần kinh khác) ở nồng độ cao, diện rộng. Nên uống nhiều nước trong 12 giờ đầu sau lột JS để hỗ trợ thải acid salicylic."
-          }
-        ]
-      },
-      {
-        "id": "u3_s10",
-        "code": "3.10",
-        "title": "độc salicylate (xanh xao, mệt mỏi, ù tai, buồn nôn, nôn, choáng",
-        "blocks": [
+          },
           {
             "type": "bullet",
             "text": "Do lột da Jessner gồm nhiều thành phần, hiệu quả hoặc thành phần có thể hơi khác tùy nhà sản xuất. Mẹo lâm sàng"
@@ -3807,10 +3846,6 @@ window.BOOK_CHAPTERS = [
             "caption": "Hình 14.2 Dung dịch lột da mới pha, chứa 1,6% dầu croton và 35% phenol. Khi để yên vài phút, dung dịch tách thành hai pha: pha trên ít phenol hơn và pha dưới nhiều phenol hơn. Phải khuấy đều trước mỗi lần thoa để đảm",
             "chapter": "3",
             "source": "Tài liệu dịch tiếng Việt — Thủ thuật Thẩm mỹ Xâm lấn Tối thiểu (Adilson Da Costa)."
-          },
-          {
-            "type": "paragraph",
-            "text": "F. A. de Morais e Silva Cardoso et al."
           },
           {
             "type": "paragraph",
@@ -3905,10 +3940,6 @@ window.BOOK_CHAPTERS = [
             "source": "Tài liệu dịch tiếng Việt — Thủ thuật Thẩm mỹ Xâm lấn Tối thiểu (Adilson Da Costa)."
           },
           {
-            "type": "paragraph",
-            "text": "14.3 F. A. de Morais e Silva Cardoso et al. Theo dõi lâm sàng"
-          },
-          {
             "type": "bullet",
             "text": "Phù nề nhiều kéo dài trong 72 giờ. Mụn nước, bóng nước và rỉ dịch có thể xuất hiện trong 48 giờ đầu. Dịch tiết (exudate) dạng mủ có thể xuất hiện sau 48–72 giờ. Vảy tiết (crust) thường tự bong vào ngày thứ 8. Khuyến cáo cắt lọc nhẹ nhàng và lấy bỏ vảy tiết nếu có tụ dịch hoặc đau khu trú. Có thể bắt đầu điều trị kháng sinh đường toàn thân kết hợp tại chỗ (topical combination) nếu quan sát thấy bất kỳ dấu hiệu nhiễm trùng nào, như mùi hôi, mủ, tăng hồng ban (erythema), phù nề hoặc đau."
           },
@@ -3931,14 +3962,7 @@ window.BOOK_CHAPTERS = [
           {
             "type": "bullet",
             "text": "Ngày 2–4: Cho phép rửa mặt bằng dầu gội trẻ em hoặc sữa rửa mặt dịu nhẹ không gây kích ứng (Cetaphil hoặc tương tự), và đổi gạc nước muối sinh lý sang dung dịch acid boric 3% hoặc giấm pha loãng (1 thìa tráng miệng giấm trong 250 mL nước lọc lạnh)."
-          }
-        ]
-      },
-      {
-        "id": "u3_s11",
-        "code": "3.11",
-        "title": "ứng (Cetaphil hoặc tương tự), và đổi gạc nước muối sinh lý sang",
-        "blocks": [
+          },
           {
             "type": "bullet",
             "text": "Ngày 3–8: Đánh giá kỹ nhu cầu dùng kháng sinh, với silver sulfadiazine 1% thoa tại chỗ và Cefaclor 750 mg đường toàn thân 2 lần/ngày, kèm theo dõi thân nhiệt và mạch tại nhà nếu cần (Hình 14.6 và 14.7)."
@@ -3990,10 +4014,6 @@ window.BOOK_CHAPTERS = [
             "caption": "Hình 14.7 Lột da hóa học sâu. Phenol 35% với dầu croton 1,6% toàn mặt và 0,4% vùng cổ. Phù nề nhẹ kèm dịch tiết mủ vào ngày thứ ba sau thủ thuật. Gạc đắp được đổi sang dung dịch acid boric 3% và bệnh nhân được hướng dẫn",
             "chapter": "3",
             "source": "Tài liệu dịch tiếng Việt — Thủ thuật Thẩm mỹ Xâm lấn Tối thiểu (Adilson Da Costa)."
-          },
-          {
-            "type": "paragraph",
-            "text": "14.5 F. A. de Morais e Silva Cardoso et al. Tác dụng phụ, Biến chứng và Xử trí"
           },
           {
             "type": "bullet",
@@ -4095,17 +4115,6 @@ window.BOOK_CHAPTERS = [
             "type": "bullet",
             "text": "Sau 10 phút hoặc khi hồng ban xuất hiện, rửa sạch toàn bộ khuôn mặt tại bồn rửa với thật nhiều nước."
           },
-          {
-            "type": "bullet",
-            "text": "Ngay sau thủ thuật, có thể thoa kem làm mềm da mặt (emollient). ab c de f B. V. Kadunc et al."
-          }
-        ]
-      },
-      {
-        "id": "u3_s12",
-        "code": "3.12",
-        "title": "nóng rát, đặc biệt ở (Hình 15",
-        "blocks": [
           {
             "type": "paragraph",
             "text": "Hình 15.1 Các vật liệu sử dụng. (a) Acetone. (b) Gạc. (c) Acid pyruvic 50–80% trong dung dịch cồn-nước. (d) Tăm bông. (e) Dung dịch natri hydrocarbonat 8,4%. (f) Nước Hình 15.2 Làm sạch da bằng acetone Hình 15.3 Thoa acid pyruvic bằng gạc"
@@ -4334,8 +4343,9 @@ window.BOOK_CHAPTERS = [
   },
   {
     "id": "4",
-    "label": "Chương 4",
-    "title": "Chương 16: Lột da bằng resorcin cho vùng mặt … Thủ thuật Thẩm mỹ Xâm lấn Tối",
+    "label": "Phần 4",
+    "shortLabel": "P.4",
+    "title": "Phần I: Lột da Resorcinol, Salicylic, Tretinoin & TCA",
     "sections": [
       {
         "id": "u4_s1",
@@ -4842,7 +4852,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Thoa dung dịch hoặc gel acid salicylic bằng miếng bọt biển hình nêm hoặc gạc “thô ráp”. (Tác giả bắt đầu với nồng độ 20% để đánh giá phản ứng da của bệnh nhân.) Thao tác thoa cần đều khắp toàn bộ khuôn mặt và vùng cổ trên, bắt đầu từ trán rồi đến vùng gò má, cằm, môi trên, mũi và mi dưới. Toàn bộ quá trình thoa phải hoàn tất trong vòng 30 giây. Tại thời điểm này, bệnh nhân sẽ có cảm giác châm chích và nóng rát, tăng dần trong 2 phút tiếp theo, đạt đỉnh ở phút thứ 3, rồi giảm nhanh về mức nền trong vòng 5 phút sau khi thoa; đây được xem là điểm kết thúc của quá trình lột da. Có thể giảm cảm giác nóng rát và châm chích bằng quạt cầm tay di động. Khi dung môi cồn-nước bay hơi, trên bề mặt da mặt sẽ đọng lại lớp kết tủa trắng của acid salicylic do sự kết tinh của acid salicylic, được gọi là hiện tượng phủ sương acid salicylic (salicylic acid frost) (Hình 18.3). Không nên nhầm lẫn hiện tượng này với hiện tượng phủ sương (frost) thực sự hay làm trắng da do đông tụ protein. Hoạt chất thấm rất ít sau khi dung môi đã bay hơi hoàn toàn. Lúc này, không còn cảm giác nóng rát hay châm chích vì hoạt chất gây tê nông (superficial anesthesia) đối với xúc giác nhẹ. Ở bệnh nhân bị mụn trứng cá, đây là thời điểm thích hợp để lấy nhân mụn nhằm tận dụng tác dụng gây tê nông tạm thời."
+            "text": "Thoa dung dịch hoặc gel acid salicylic bằng miếng bọt biển hình nêm hoặc gạc “thô ráp”. (Tác giả bắt đầu với nồng độ 20% để đánh giá phản ứng da của bệnh nhân.) Thao tác thoa cần đều khắp toàn bộ khuôn mặt và vùng cổ trên, bắt đầu từ trán rồi đến vùng gò má, cằm, môi trên, mũi và mi dưới. Toàn bộ quá trình thoa phải hoàn tất trong vòng 30 giây. Tại thời điểm này, bệnh nhân sẽ có cảm giác châm chích và nóng rát, tăng dần trong 2 phút tiếp theo, đạt đỉnh ở phút thứ 3, rồi giảm nhanh về mức nền trong vòng 5 phút sau khi thoa; đây được xem là điểm kết thúc của quá trình lột da. Có thể giảm cảm giác nóng rát và châm chích bằng quạt cầm tay di động. Khi dung môi cồn-nước bay hơi, trên bề mặt da mặt sẽ đọng lại lớp kết tủa trắng của acid salicylic do sự kết tinh của acid salicylic, được gọi là hiện tượng phủ sương acid salicylic (salicylic acid frost) (Hình 18.3). Không nên nhầm lẫn hiện tượng này với hiện tượng phủ sương (frost) thực sự hay làm trắng da do đông tụ protein. Hoạt chất thấm rất ít sau khi dung môi đã bay hơi hoàn toàn. Lúc này, không còn cảm giác nóng rát hay châm chích vì hoạt chất gây tê nông (superficial anesthesia) đối với xúc giác nhẹ."
+          },
+          {
+            "type": "bullet",
+            "text": "Ở bệnh nhân bị mụn trứng cá, đây là thời điểm thích hợp để lấy nhân mụn nhằm tận dụng tác dụng gây tê nông tạm thời."
           },
           {
             "type": "bullet",
@@ -5039,10 +5053,6 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Để chuẩn bị da (skin), cần cân nhắc vùng điều trị và tổn thương cần xử trí. V. Piquero et al. Hình 19.1 Vật liệu"
-          },
-          {
-            "type": "bullet",
             "text": "Trong trường hợp mụn trứng cá (acne) ở lưng và ngực, khuyến cáo thoa trước (2–6 tuần) retinoid thoa tại chỗ (topical retinoids) hoặc benzoyl peroxide."
           },
           {
@@ -5172,14 +5182,7 @@ window.BOOK_CHAPTERS = [
           {
             "type": "bullet",
             "text": "Dùng nước hoa hồng hoặc nước khoáng để làm dịu triệu chứng."
-          }
-        ]
-      },
-      {
-        "id": "u4_s5",
-        "code": "4.5",
-        "title": "dịu triệu chứng",
-        "blocks": [
+          },
           {
             "type": "bullet",
             "text": "Phương pháp lột da này không cần trung hòa và tạo ra lớp kết tủa của acid salicylic trên da, hình thành hiện tượng phủ sương (frost) màu trắng đục."
@@ -5237,10 +5240,6 @@ window.BOOK_CHAPTERS = [
             "caption": "Hình minh họa: dịu triệu chứng (tr. 146)",
             "chapter": "4",
             "source": "Tài liệu dịch tiếng Việt — Thủ thuật Thẩm mỹ Xâm lấn Tối thiểu (Adilson Da Costa)."
-          },
-          {
-            "type": "paragraph",
-            "text": "19.3 V. Piquero et al. Theo dõi lâm sàng (Hình 19.6, 19.7, 19.8 và 19.9)"
           },
           {
             "type": "bullet",
@@ -5379,10 +5378,6 @@ window.BOOK_CHAPTERS = [
             "source": "Tài liệu dịch tiếng Việt — Thủ thuật Thẩm mỹ Xâm lấn Tối thiểu (Adilson Da Costa)."
           },
           {
-            "type": "paragraph",
-            "text": "19.5 V. Piquero et al. Tác dụng phụ, Biến chứng và Xử trí"
-          },
-          {
             "type": "bullet",
             "text": "Lột da bằng acid salicylic khá an toàn, hiếm khi gây tác dụng có hại (adverse effects) và ít phức tạp. Nếu có biến chứng thì thường nhẹ và thoáng qua."
           },
@@ -5401,14 +5396,7 @@ window.BOOK_CHAPTERS = [
           {
             "type": "bullet",
             "text": "Sử dụng kem dưỡng ẩm để làm mềm vùng da đang bong vảy."
-          }
-        ]
-      },
-      {
-        "id": "u4_s6",
-        "code": "4.6",
-        "title": "bong vảy",
-        "blocks": [
+          },
           {
             "type": "bullet",
             "text": "Trường hợp bong vảy và kích ứng quá mức trong giai đoạn sau lột da, có thể điều trị bằng steroid bôi tại chỗ (Hình 19.15)."
@@ -5527,7 +5515,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Phương pháp lột da này có thể phối hợp với các chất khác, chẳng hạn thực hiện lột da toàn vùng bằng acid glycolic rồi bôi acid salicylic khu trú lên các nhân mụn hoặc tổn thương viêm. Hoặc có thể bôi acid salicylic lên toàn bộ vùng điều trị rồi bôi tiếp acid retinoic 5% băng kín với màng bọc nhựa trong 6 giờ. Luciane Scattone 20.1 20.2 L. Scattone (*) Clínica Dermatológica Dra Luciane Scattone, São Paulo, SP, Brazil Lột da bằng Tretinoin cho vùng mặt Vật liệu Dung dịch lột da được pha chế từ bột acid retinoic (RA) hòa tan trong dung dịch ether, cồn và propylene glycol đến nồng độ mong muốn (dao động từ 1% đến 12%). Có thể thêm chất tạo màu sáng hoặc tối để che màu vàng của sản phẩm (Hình 20.1 và 20.2). Phương pháp và kỹ thuật Ngay cả khi đây là phương pháp lột da nông (superficial peeling), giúp bong lớp thượng bì (epidermis) từ lớp hạt (granular layer) đến lớp đáy (basal layer) (0,45 mm), chúng ta vẫn cần tuân thủ các tiêu chí chỉ định cho lột da bằng RA. Bác sĩ lâm sàng phải đánh giá kỹ bệnh nhân, phân tích đặc điểm tâm lý, kiểm tra tính toàn vẹn của hàng rào trung bì, đồng thời cân nhắc tình trạng lão hóa da do ánh sáng (photoaging), tuổi, giới tính (ở nữ giới mức độ thấm cao hơn do da mỏng hơn), biểu hiện lâm sàng (clinical presentation), độ dày da, loại da theo phân loại Fitzpatrick (người loại I có độ thấm sâu hơn các loại khác), cũng như việc bệnh nhân có thể đi làm khi da đang bong vảy hay không, v.v.. Khi mong muốn sản phẩm thấm nhiều hơn, nhanh hơn và đồng đều hơn, bệnh nhân nên chuẩn bị da bằng cách bôi các acid nhẹ hơn 10 ngày trước buổi lột da."
+            "text": "Phương pháp lột da này có thể phối hợp với các chất khác, chẳng hạn thực hiện lột da toàn vùng bằng acid glycolic rồi bôi acid salicylic khu trú lên các nhân mụn hoặc tổn thương viêm. Hoặc có thể bôi acid salicylic lên toàn bộ vùng điều trị rồi bôi tiếp acid retinoic 5% băng kín với màng bọc nhựa trong 6 giờ. Luciane Scattone 20.1 20.2 L. Scattone (*) Clínica Dermatológica Dra Luciane Scattone, São Paulo, SP, Brazil Lột da bằng Tretinoin cho vùng mặt Vật liệu Dung dịch lột da được pha chế từ bột acid retinoic (RA) hòa tan trong dung dịch ether, cồn và propylene glycol đến nồng độ mong muốn (dao động từ 1% đến 12%). Có thể thêm chất tạo màu sáng hoặc tối để che màu vàng của sản phẩm (Hình 20.1 và 20.2). Phương pháp và kỹ thuật Ngay cả khi đây là phương pháp lột da nông (superficial peeling), giúp bong lớp thượng bì (epidermis) từ lớp hạt (granular layer) đến lớp đáy (basal layer) (0,45 mm), chúng ta vẫn cần tuân thủ các tiêu chí chỉ định cho lột da bằng RA."
+          },
+          {
+            "type": "bullet",
+            "text": "Bác sĩ lâm sàng phải đánh giá kỹ bệnh nhân, phân tích đặc điểm tâm lý, kiểm tra tính toàn vẹn của hàng rào trung bì, đồng thời cân nhắc tình trạng lão hóa da do ánh sáng (photoaging), tuổi, giới tính (ở nữ giới mức độ thấm cao hơn do da mỏng hơn), biểu hiện lâm sàng (clinical presentation), độ dày da, loại da theo phân loại Fitzpatrick (người loại I có độ thấm sâu hơn các loại khác), cũng như việc bệnh nhân có thể đi làm khi da đang bong vảy hay không, v.v.. Khi mong muốn sản phẩm thấm nhiều hơn, nhanh hơn và đồng đều hơn, bệnh nhân nên chuẩn bị da bằng cách bôi các acid nhẹ hơn 10 ngày trước buổi lột da."
           },
           {
             "type": "image",
@@ -5560,8 +5552,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u4_s7",
-        "code": "4.7",
+        "id": "u4_s5",
+        "code": "4.5",
         "title": "Chương 20: Lột da bằng tretinoin cho vùng mặt",
         "blocks": [
           {
@@ -5853,14 +5845,7 @@ window.BOOK_CHAPTERS = [
           {
             "type": "bullet",
             "text": "Kết quả tối ưu thấy rõ sau một liệu trình 3–6 lần lột da hóa học (chemical peel), tùy thuộc vào mức độ nặng của tình trạng điều trị và phân loại loại da (skin type). Trước và sau điều trị Hình 21.5 (trước) và 21.6 (sau). Hình 21.5 Trước Hình 21.6 Sau Tác dụng phụ, biến chứng và xử trí"
-          }
-        ]
-      },
-      {
-        "id": "u4_s8",
-        "code": "4.8",
-        "title": "hóa học (chemical peel), tùy thuộc vào mức độ nặng của tình trạng",
-        "blocks": [
+          },
           {
             "type": "bullet",
             "text": "Ngứa (pruritus), nóng rát và kích ứng có thể phòng tránh bằng cách dùng kem dưỡng ẩm trước trên nền da khô, nhạy cảm và điều trị bằng lotion calamine."
@@ -6058,14 +6043,7 @@ window.BOOK_CHAPTERS = [
           {
             "type": "bullet",
             "text": "Rót axit trichloroacetic vào dụng cụ chứa, thấm đẫm gạc hoặc tăm bông vào axit nhưng không để axit nhỏ giọt."
-          }
-        ]
-      },
-      {
-        "id": "u4_s9",
-        "code": "4.9",
-        "title": "không để axit nhỏ giọt",
-        "blocks": [
+          },
           {
             "type": "bullet",
             "text": "Việc sử dụng TCA để lột da bằng hóa chất (chemical peels) vùng ngoài mặt được báo cáo chủ yếu ở hai dạng tá dược: dung dịch nước và hồ tan trong nước."
@@ -6483,14 +6461,7 @@ window.BOOK_CHAPTERS = [
             "caption": "Hình 22.17 Trước (a)",
             "chapter": "4",
             "source": "Tài liệu dịch tiếng Việt — Thủ thuật Thẩm mỹ Xâm lấn Tối thiểu (Adilson Da Costa)."
-          }
-        ]
-      },
-      {
-        "id": "u4_s10",
-        "code": "4.10",
-        "title": "ab ab ab ab N",
-        "blocks": [
+          },
           {
             "type": "paragraph",
             "text": "Ab ab ab ab N. Quezada Gaón và M. I. Herane Herane điều trị. (b) Bốn tuần sau một buổi lột da TCA 20% ở mu bàn tay trên bệnh nhân có tổn thương do ánh sáng điều trị. (b) Bốn tuần sau một buổi lột điểm CROSS TCA 30% điều trị dày sừng bàn tay và sau (b) ba buổi áp dụng kỹ thuật lột điểm CROSS TCA 90% ở vùng dái tai và sau (b) ba buổi áp dụng kỹ thuật lột điểm CROSS TCA 90% ở vùng dái tai. (Ảnh chụp khi kéo căng)"
@@ -6988,8 +6959,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u4_s11",
-        "code": "4.11",
+        "id": "u4_s6",
+        "code": "4.6",
         "title": "Chương 23: Lột da bằng acid thioglycolic trị quầng thâm mắt",
         "blocks": [
           {
@@ -7281,9 +7252,9 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u4_s12",
-        "code": "4.12",
-        "title": "Chương 16: Lột da bằng resorcin cho vùng mặt … Thủ thuật Thẩm mỹ Xâm lấn Tối",
+        "id": "u4_s7",
+        "code": "4.7",
+        "title": "Lột da Resorcinol, Salicylic, Tretinoin & TCA — Mục 7",
         "blocks": [
           {
             "type": "bullet",
@@ -7317,13 +7288,14 @@ window.BOOK_CHAPTERS = [
   },
   {
     "id": "5",
-    "label": "Chương 5",
-    "title": "thêm 3 phút … basic mechanisms of action",
+    "label": "Phần 5",
+    "shortLabel": "P.5",
+    "title": "Phần II: Độc tố Botulinum & Giải phẫu Tầng Mặt Trên/Giữa",
     "sections": [
       {
         "id": "u5_s1",
         "code": "5.1",
-        "title": "thêm 3 phút",
+        "title": "Độc tố Botulinum & Giải phẫu Tầng Mặt Trên/Giữa — Mục 1",
         "blocks": [
           {
             "type": "bullet",
@@ -7519,11 +7491,23 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Carruthers và Carruthers báo cáo lần đầu việc dùng BoNT-A trong thẩm mỹ năm 1992, rồi nghiên cứu sâu rộng và mở rộng chỉ định thẩm mỹ. Cải thiện nếp nhăn vùng mặt trên quanh vị trí tiêm trị co thắt nửa mặt và co thắt mi đã giúp phát triển kỹ thuật trị nếp nhăn gian mày. Khoảng 10 năm sau, điều trị thẩm mỹ nếp nhăn động gian mày bằng onabotulinumtoxin A được FDA Hoa Kỳ và các cơ quan y tế nhiều nước phê duyệt. Đây là một trong những đóng góp quan trọng nhất trong tiếp cận khuôn mặt lão hóa gần đây. Các typ độc tố botulinum Clostridium botulinum là trực khuẩn kỵ khí, Gram dương, sinh nha bào, sinh ngoại độc tố gồm tám typ huyết thanh: A, B, C, D, E, F, G, H. Tuy nhiên, typ H mới được mô tả là độc tố khảm do bị trung hòa bởi kháng độc tố sẵn có, còn gọi BoNT-FA. Độc tố thần kinh botulinum là protein 150 kDa gồm chuỗi nặng (HC—100 kDa) và chuỗi nhẹ (LC—50 kDa). Mọi typ BoNT có chung cấu trúc vùng. Chuỗi nặng D. Hexsel và cs. gồm hai vùng chức năng: vùng gắn thụ thể (receptor binding domain) và vùng chuyển vị (translocation domain). Chuỗi nhẹ (light chain) là một metalloprotease kẽm có khả năng cắt các vị trí đặc hiệu của phức hợp SNARE, ức chế giải phóng acetylcholine tại các dây thần kinh cholinergic. BoNT typ A, C và E cắt protein liên kết synaptosome (SNAP-25), trong khi BoNT typ B, D, F, G và H (hoặc FA) cắt protein màng liên kết túi (VAMP), còn gọi là synaptobrevin II. BoNT typ C còn cắt cả syntaxin. Sự ức chế giải phóng acetylcholine có tính chất hồi phục, và khi còn hoạt tính, nó tạo ra phổ tác dụng khác nhau từ giãn cơ đến liệt cơ, tùy thuộc vào các phân typ và liều lượng sử dụng."
+            "text": "Carruthers và Carruthers báo cáo lần đầu việc dùng BoNT-A trong thẩm mỹ năm 1992, rồi nghiên cứu sâu rộng và mở rộng chỉ định thẩm mỹ. Cải thiện nếp nhăn vùng mặt trên quanh vị trí tiêm trị co thắt nửa mặt và co thắt mi đã giúp phát triển kỹ thuật trị nếp nhăn gian mày. Khoảng 10 năm sau, điều trị thẩm mỹ nếp nhăn động gian mày bằng onabotulinumtoxin A được FDA Hoa Kỳ và các cơ quan y tế nhiều nước phê duyệt. Đây là một trong những đóng góp quan trọng nhất trong tiếp cận khuôn mặt lão hóa gần đây. Các typ độc tố botulinum Clostridium botulinum là trực khuẩn kỵ khí, Gram dương, sinh nha bào, sinh ngoại độc tố gồm tám typ huyết thanh: A, B, C, D, E, F, G, H. Tuy nhiên, typ H mới được mô tả là độc tố khảm do bị trung hòa bởi kháng độc tố sẵn có, còn gọi BoNT-FA. Độc tố thần kinh botulinum là protein 150 kDa gồm chuỗi nặng (HC—100 kDa) và chuỗi nhẹ (LC—50 kDa). Mọi typ BoNT có chung cấu trúc vùng. Chuỗi nặng D. Hexsel và cs. gồm hai vùng chức năng: vùng gắn thụ thể (receptor binding domain) và vùng chuyển vị (translocation domain)."
           },
           {
             "type": "paragraph",
-            "text": "Ngoài ra, các nghiên cứu cho thấy tác dụng của độc tố botulinum type A (BoNT-A) không chỉ giúp cắt nguồn chi phối thần kinh hóa học (chemical denervation) của cơ mà còn điều biến thần kinh tại tuyến mồ hôi, dẫn đến giảm hoặc ngừng tiết mồ hôi ở các vùng điều trị. Các tác động khác (other effects) của BoNT đã được nghiên cứu và thảo luận, như điều biến thần kinh tại tuyến bã (sebaceous glands), điều hòa mạch máu, điều hòa trạng thái tâm trạng và điều hòa mức độ biểu hiện của các gen liên quan đến sự phát triển xâm lấn ở nguyên bào sợi sẹo lồi (keloid). Tuy nhiên, cho đến nay vẫn chưa có lời giải thích dứt khoát nào về cơ chế tác dụng cho từng chỉ định này. Hiện nay, các typ huyết thanh A và B đã được phê duyệt sử dụng trên người, nhưng chỉ có typ huyết thanh A được phê duyệt cho mục đích thẩm mỹ. BoNT typ huyết thanh E đang được thử nghiệm ở pha II tại Hoa Kỳ. 25.2.1 Các chế phẩm thương mại Hiện có nhiều dạng bào chế khác nhau của độc tố botulinum type A trên toàn thế giới, nhưng chúng không giống nhau và không thể thay thế lẫn nhau. Các chế phẩm thương mại của độc tố botulinum type A được phê duyệt cho chỉ định thẩm mỹ gồm onabotulinumtoxin A (ONA; Botox®, Allergan Inc., Hoa Kỳ); abobotulinumtoxin A (ABO; Dysport®, Ipsen, Pháp; Azzalure® tại châu Âu); và incobotulinumtoxin A (INCO; Merz Pharmaceuticals, Frankfurt, Đức; tên Bocouture® tại châu Âu) (Hình 25.1). Hình 25.1 Các chế phẩm thương mại của độc tố botulinum type A được dùng nhiều nhất trong lĩnh vực thẩm mỹ Onabotulinumtoxin A là phức hợp đồng nhất 900kDa gồm độc tố botulinum type A (BoNT-A) và các protein không độc, được tinh chế qua quá trình kết tủa bằng ethanol và kết tinh. Abobotulinumtoxin A là phức hợp không đồng nhất 500–900kDa gồm độc tố thần kinh và protein được tinh chế qua quy trình trao đổi ion. Còn INCO là dung dịch đồng nhất chứa BoNT-A 150 kDa, được tinh chế qua trao đổi ion và rửa giải theo pH, không chứa các protein tạo phức hợp. Liều độc tố botulinum type A (BoNT-A) được đo bằng đơn vị hoạt tính sinh học (U), được kiểm chứng trên mô hình động vật. Đơn vị của các sản phẩm khác nhau không tương đương nhau, nhưng có thể thiết lập liều tỷ lệ giữa các sản phẩm để đạt kết quả tương tự. Mức tương đương liều lên đến 1:2.5 U giữa ONA hoặc INCO với ABO được phần lớn các bác sĩ giàu kinh nghiệm áp dụng khi sử dụng các sản phẩm khác nhau, như được y văn chứng minh. Cũng có thể tiêm ONA và ABO với mức tương đương liều 1:2 U, vì cho vùng tác dụng lên cơ và giảm tiết mồ hôi tương tự nhau. Phần lớn các nhà nghiên cứu ủng hộ mức tương đương liều giữa ONA và INCO khoảng 1:1. Sự khuếch tán hay vùng tác dụng lên cơ và giảm tiết mồ hôi được xem là hiệu ứng phụ thuộc liều hơn là liên quan đến đặc tính nội tại của từng sản phẩm. Khi sử dụng mức tương đương liều phù hợp, tất cả các sản phẩm nêu trên đều có thể tạo ra kết quả tương tự về thời gian duy trì cũng như vùng tác dụng lên cơ và giảm tiết mồ hôi."
+            "text": "Chuỗi nhẹ (light chain) là một metalloprotease kẽm có khả năng cắt các vị trí đặc hiệu của phức hợp SNARE, ức chế giải phóng acetylcholine tại các dây thần kinh cholinergic. BoNT typ A, C và E cắt protein liên kết synaptosome (SNAP-25), trong khi BoNT typ B, D, F, G và H (hoặc FA) cắt protein màng liên kết túi (VAMP), còn gọi là synaptobrevin II. BoNT typ C còn cắt cả syntaxin. Sự ức chế giải phóng acetylcholine có tính chất hồi phục, và khi còn hoạt tính, nó tạo ra phổ tác dụng khác nhau từ giãn cơ đến liệt cơ, tùy thuộc vào các phân typ và liều lượng sử dụng."
+          },
+          {
+            "type": "paragraph",
+            "text": "Ngoài ra, các nghiên cứu cho thấy tác dụng của độc tố botulinum type A (BoNT-A) không chỉ giúp cắt nguồn chi phối thần kinh hóa học (chemical denervation) của cơ mà còn điều biến thần kinh tại tuyến mồ hôi, dẫn đến giảm hoặc ngừng tiết mồ hôi ở các vùng điều trị. Các tác động khác (other effects) của BoNT đã được nghiên cứu và thảo luận, như điều biến thần kinh tại tuyến bã (sebaceous glands), điều hòa mạch máu, điều hòa trạng thái tâm trạng và điều hòa mức độ biểu hiện của các gen liên quan đến sự phát triển xâm lấn ở nguyên bào sợi sẹo lồi (keloid). Tuy nhiên, cho đến nay vẫn chưa có lời giải thích dứt khoát nào về cơ chế tác dụng cho từng chỉ định này. Hiện nay, các typ huyết thanh A và B đã được phê duyệt sử dụng trên người, nhưng chỉ có typ huyết thanh A được phê duyệt cho mục đích thẩm mỹ. BoNT typ huyết thanh E đang được thử nghiệm ở pha II tại Hoa Kỳ. 25.2.1 Các chế phẩm thương mại Hiện có nhiều dạng bào chế khác nhau của độc tố botulinum type A trên toàn thế giới, nhưng chúng không giống nhau và không thể thay thế lẫn nhau."
+          },
+          {
+            "type": "paragraph",
+            "text": "Các chế phẩm thương mại của độc tố botulinum type A được phê duyệt cho chỉ định thẩm mỹ gồm onabotulinumtoxin A (ONA; Botox®, Allergan Inc., Hoa Kỳ); abobotulinumtoxin A (ABO; Dysport®, Ipsen, Pháp; Azzalure® tại châu Âu); và incobotulinumtoxin A (INCO; Merz Pharmaceuticals, Frankfurt, Đức; tên Bocouture® tại châu Âu) (Hình 25.1). Hình 25.1 Các chế phẩm thương mại của độc tố botulinum type A được dùng nhiều nhất trong lĩnh vực thẩm mỹ Onabotulinumtoxin A là phức hợp đồng nhất 900kDa gồm độc tố botulinum type A (BoNT-A) và các protein không độc, được tinh chế qua quá trình kết tủa bằng ethanol và kết tinh. Abobotulinumtoxin A là phức hợp không đồng nhất 500–900kDa gồm độc tố thần kinh và protein được tinh chế qua quy trình trao đổi ion. Còn INCO là dung dịch đồng nhất chứa BoNT-A 150 kDa, được tinh chế qua trao đổi ion và rửa giải theo pH, không chứa các protein tạo phức hợp. Liều độc tố botulinum type A (BoNT-A) được đo bằng đơn vị hoạt tính sinh học (U), được kiểm chứng trên mô hình động vật. Đơn vị của các sản phẩm khác nhau không tương đương nhau, nhưng có thể thiết lập liều tỷ lệ giữa các sản phẩm để đạt kết quả tương tự."
+          },
+          {
+            "type": "paragraph",
+            "text": "Mức tương đương liều lên đến 1:2.5 U giữa ONA hoặc INCO với ABO được phần lớn các bác sĩ giàu kinh nghiệm áp dụng khi sử dụng các sản phẩm khác nhau, như được y văn chứng minh. Cũng có thể tiêm ONA và ABO với mức tương đương liều 1:2 U, vì cho vùng tác dụng lên cơ và giảm tiết mồ hôi tương tự nhau. Phần lớn các nhà nghiên cứu ủng hộ mức tương đương liều giữa ONA và INCO khoảng 1:1. Sự khuếch tán hay vùng tác dụng lên cơ và giảm tiết mồ hôi được xem là hiệu ứng phụ thuộc liều hơn là liên quan đến đặc tính nội tại của từng sản phẩm. Khi sử dụng mức tương đương liều phù hợp, tất cả các sản phẩm nêu trên đều có thể tạo ra kết quả tương tự về thời gian duy trì cũng như vùng tác dụng lên cơ và giảm tiết mồ hôi."
           },
           {
             "type": "image",
@@ -7537,7 +7521,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "25.3 ab ab ab ab 25 Giới thiệu: Độc tố botulinum là gì? Trước và sau điều trị Kết quả thành công phụ thuộc chủ yếu vào kiến thức về giải phẫu vùng mặt, kỹ năng của bác sĩ cũng như liều lượng và kỹ thuật phù hợp. Quá trình lão hóa ở tầng giữa và tầng dưới mặt liên quan nhiều hơn đến sự thay đổi thể tích, tình trạng chảy xệ nhiều hơn, teo mỡ và da, cùng độ nhão mô, trong khi các nếp nhăn động chiếm ưu thế ở tầng trên mặt (Hình 25.2 và 25.3). Ngoài ra, cần cân nhắc đặc điểm giới tính, chủng tộc cũng như mong muốn của bệnh nhân để đạt kết quả tối ưu. Hình 25.2 (a) Nếp nhăn vùng gian mày trước điều trị và (b) 2 tuần sau điều trị. Các cơ vùng gian mày khỏe hơn có thể cần liều cao Hình 25.3 (a) Nếp nhăn trán trên trước điều trị và (b) 2 tuần sau điều trị. Phác đồ điều trị được cá thể hóa theo đặc điểm và nhu cầu của từng bệnh nhân Hình 25.4 (a) Cười lệch nhẹ trước và (b) 2 tuần sau điều trị bằng độc tố botulinum type A (BoNT-A). Bên phải được điều trị bằng 2.5 U ABO tiêm tại một điểm duy nhất cách cánh mũi 1 cm về phía ngoài Hình 25.5 (a) Bệnh nhân 34 tuổi ở trạng thái nghỉ trước điều trị và (b) cùng bệnh nhân đó 2 tuần sau điều trị cho thấy sự tái định vị cung mày. Điều trị các cơ vùng gian mày giúp nâng đuôi cung mày Hiện nay, xu hướng trẻ hóa bằng độc tố botulinum type A (BoNT-A) bao gồm việc sử dụng liều thấp hơn và các kỹ thuật nhằm mang lại kết quả tự nhiên (Hình 25.4 và 25.5), tránh làm liệt hoàn toàn các cơ mặt. Các chỉ định được nêu trong Bảng 25.1."
+            "text": "25.3 ab ab ab ab 25 Giới thiệu: Độc tố botulinum là gì? Trước và sau điều trị Kết quả thành công phụ thuộc chủ yếu vào kiến thức về giải phẫu vùng mặt, kỹ năng của bác sĩ cũng như liều lượng và kỹ thuật phù hợp. Quá trình lão hóa ở tầng giữa và tầng dưới mặt liên quan nhiều hơn đến sự thay đổi thể tích, tình trạng chảy xệ nhiều hơn, teo mỡ và da, cùng độ nhão mô, trong khi các nếp nhăn động chiếm ưu thế ở tầng trên mặt (Hình 25.2 và 25.3). Ngoài ra, cần cân nhắc đặc điểm giới tính, chủng tộc cũng như mong muốn của bệnh nhân để đạt kết quả tối ưu. Hình 25.2 (a) Nếp nhăn vùng gian mày trước điều trị và (b) 2 tuần sau điều trị. Các cơ vùng gian mày khỏe hơn có thể cần liều cao Hình 25.3 (a) Nếp nhăn trán trên trước điều trị và (b) 2 tuần sau điều trị. Phác đồ điều trị được cá thể hóa theo đặc điểm và nhu cầu của từng bệnh nhân Hình 25.4 (a) Cười lệch nhẹ trước và (b) 2 tuần sau điều trị bằng độc tố botulinum type A (BoNT-A). Bên phải được điều trị bằng 2.5 U ABO tiêm tại một điểm duy nhất cách cánh mũi 1 cm về phía ngoài Hình 25.5 (a) Bệnh nhân 34 tuổi ở trạng thái nghỉ trước điều trị và (b) cùng bệnh nhân đó 2 tuần sau điều trị cho thấy sự tái định vị cung mày."
+          },
+          {
+            "type": "paragraph",
+            "text": "Điều trị các cơ vùng gian mày giúp nâng đuôi cung mày Hiện nay, xu hướng trẻ hóa bằng độc tố botulinum type A (BoNT-A) bao gồm việc sử dụng liều thấp hơn và các kỹ thuật nhằm mang lại kết quả tự nhiên (Hình 25.4 và 25.5), tránh làm liệt hoàn toàn các cơ mặt. Các chỉ định được nêu trong Bảng 25.1."
           },
           {
             "type": "paragraph",
@@ -7641,7 +7629,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Nhìn chung, chúng xuất hiện trong vài ngày đầu sau tiêm và thường thoáng qua. Vì phần lớn các nghiên cứu đánh giá hiệu quả thẩm mỹ của BoNT A ở tầng trên mặt, các tác dụng phụ được báo cáo nhiều nhất liên quan đến tầng trên mặt như đau đầu, rối loạn ở mắt, mi mắt Hình 25.6 Hồng ban và phù nề có thể xuất hiện tại vị trí tiêm. Các biểu hiện này thoáng qua và tự hết trong vài giờ bị sụp và nặng mi mắt. Phần lớn tác dụng phụ có thể phòng tránh bằng cách sử dụng liều lượng đồng thuận và các điểm tiêm được mô tả trong y văn, đồng thời cân nhắc giải phẫu của bệnh nhân và kết quả mong muốn. Tác dụng phụ có thể được chia thành nhóm thẩm mỹ và không liên quan thẩm mỹ. Trong khi các tác dụng phụ không liên quan thẩm mỹ có thể do kỹ thuật, thao tác tiêm hoặc sản phẩm, thì các tác dụng phụ thẩm mỹ phần lớn liên quan đến kỹ thuật. Tác dụng phụ thẩm mỹ liên quan đến vẻ ngoài thiếu tự nhiên, vị trí giải phẫu không mong muốn của một cấu trúc trên mặt hoặc các cử động bất đối xứng, ngoài ý muốn. 25.4.1 Tác dụng phụ không liên quan thẩm mỹ Như dự kiến đối với bất kỳ thủ thuật tiêm nào, có thể gặp đau, khó chịu, nóng rát, hồng ban, phù nề, ngứa và bầm tím (Hình 25.6). Có thể sử dụng thuốc gây tê tại chỗ bề mặt, kim cỡ nhỏ, hệ thống làm mát và chườm lạnh để giảm thiểu đau và bầm tím. Các tác dụng phụ này nằm trong dự kiến và tự hết sau vài ngày. Tụ máu (hematoma) và mảng bầm máu (Hình 25.7) cũng có thể xảy ra sau bất kỳ thủ thuật tiêm nào. Có thể phòng ngừa bằng cách tiêm nông hơn và kiểm soát bằng cách ép giữ vùng điều trị vài phút khi chạm phải mạch máu. Tránh sử dụng các thuốc ức chế kết tập tiểu cầu ít nhất 7 ngày trước điều trị giúp ngăn ngừa hình thành tụ máu và mảng bầm máu."
+            "text": "Nhìn chung, chúng xuất hiện trong vài ngày đầu sau tiêm và thường thoáng qua. Vì phần lớn các nghiên cứu đánh giá hiệu quả thẩm mỹ của BoNT A ở tầng trên mặt, các tác dụng phụ được báo cáo nhiều nhất liên quan đến tầng trên mặt như đau đầu, rối loạn ở mắt, mi mắt Hình 25.6 Hồng ban và phù nề có thể xuất hiện tại vị trí tiêm. Các biểu hiện này thoáng qua và tự hết trong vài giờ bị sụp và nặng mi mắt. Phần lớn tác dụng phụ có thể phòng tránh bằng cách sử dụng liều lượng đồng thuận và các điểm tiêm được mô tả trong y văn, đồng thời cân nhắc giải phẫu của bệnh nhân và kết quả mong muốn. Tác dụng phụ có thể được chia thành nhóm thẩm mỹ và không liên quan thẩm mỹ. Trong khi các tác dụng phụ không liên quan thẩm mỹ có thể do kỹ thuật, thao tác tiêm hoặc sản phẩm, thì các tác dụng phụ thẩm mỹ phần lớn liên quan đến kỹ thuật. Tác dụng phụ thẩm mỹ liên quan đến vẻ ngoài thiếu tự nhiên, vị trí giải phẫu không mong muốn của một cấu trúc trên mặt hoặc các cử động bất đối xứng, ngoài ý muốn. 25.4.1 Tác dụng phụ không liên quan thẩm mỹ Như dự kiến đối với bất kỳ thủ thuật tiêm nào, có thể gặp đau, khó chịu, nóng rát, hồng ban, phù nề, ngứa và bầm tím (Hình 25.6)."
+          },
+          {
+            "type": "paragraph",
+            "text": "Có thể sử dụng thuốc gây tê tại chỗ bề mặt, kim cỡ nhỏ, hệ thống làm mát và chườm lạnh để giảm thiểu đau và bầm tím. Các tác dụng phụ này nằm trong dự kiến và tự hết sau vài ngày. Tụ máu (hematoma) và mảng bầm máu (Hình 25.7) cũng có thể xảy ra sau bất kỳ thủ thuật tiêm nào. Có thể phòng ngừa bằng cách tiêm nông hơn và kiểm soát bằng cách ép giữ vùng điều trị vài phút khi chạm phải mạch máu. Tránh sử dụng các thuốc ức chế kết tập tiểu cầu ít nhất 7 ngày trước điều trị giúp ngăn ngừa hình thành tụ máu và mảng bầm máu."
           },
           {
             "type": "paragraph",
@@ -7819,7 +7811,11 @@ window.BOOK_CHAPTERS = [
         "blocks": [
           {
             "type": "paragraph",
-            "text": "Thượng bì là lớp tái tạo liên tục và sinh ra các cấu trúc phụ thuộc như đơn vị nang lông tuyến bã (pilosebaceous apparatus), móng và tuyến mồ hôi. Các tế bào đáy của thượng bì trải qua chu kỳ tăng sinh theo hướng thẳng đứng giúp tái tạo lớp thượng bì ngoài. Tế bào sừng Khoảng 85% tế bào ở thượng bì là tế bào sừng có nguồn gốc ngoại bì, tức các tế bào sản xuất keratin. Quá trình biệt hóa diễn ra khi tế bào di cư từ lớp đáy lên bề mặt da gọi là sự sừng hóa (keratinization). Quá trình này kéo dài khoảng 14 ngày, trong đó tế bào sừng thượng bì chuyển từ tế bào đáy chưa biệt hóa thành tế bào sừng hóa biệt hóa hoàn toàn. Tế bào sừng trải qua pha tổng hợp trước rồi đến pha thoái biến. Ở pha tổng hợp, tế bào tích lũy nguồn keratin bào tương, một sợi trung gian dạng sợi sắp xếp theo cấu trúc xoắn alpha đóng vai trò là một phần khung xương tế bào (cytoskeleton). Các bó sợi keratin này hội tụ và tận cùng tại màng bào tương (plasma membrane), tạo thành các tấm gắn kết gian bào gọi là thể liên kết (desmosomes). Trong pha thoái biến của quá trình sừng hóa, các bào quan bị mất đi, thành phần tế bào cô đặc lại thành hỗn hợp các sợi và vỏ tế bào vô định hình, và cuối cùng tế bào được gọi là tế bào sừng hóa hay tế bào sừng trưởng thành (corneocyte). Quá trình trưởng thành dẫn đến chết tế bào (cell death) này được gọi là biệt hóa tận cùng (terminal differentiation)."
+            "text": "Thượng bì là lớp tái tạo liên tục và sinh ra các cấu trúc phụ thuộc như đơn vị nang lông tuyến bã (pilosebaceous apparatus), móng và tuyến mồ hôi. Các tế bào đáy của thượng bì trải qua chu kỳ tăng sinh theo hướng thẳng đứng giúp tái tạo lớp thượng bì ngoài. Tế bào sừng Khoảng 85% tế bào ở thượng bì là tế bào sừng có nguồn gốc ngoại bì, tức các tế bào sản xuất keratin. Quá trình biệt hóa diễn ra khi tế bào di cư từ lớp đáy lên bề mặt da gọi là sự sừng hóa (keratinization). Quá trình này kéo dài khoảng 14 ngày, trong đó tế bào sừng thượng bì chuyển từ tế bào đáy chưa biệt hóa thành tế bào sừng hóa biệt hóa hoàn toàn. Tế bào sừng trải qua pha tổng hợp trước rồi đến pha thoái biến. Ở pha tổng hợp, tế bào tích lũy nguồn keratin bào tương, một sợi trung gian dạng sợi sắp xếp theo cấu trúc xoắn alpha đóng vai trò là một phần khung xương tế bào (cytoskeleton). Các bó sợi keratin này hội tụ và tận cùng tại màng bào tương (plasma membrane), tạo thành các tấm gắn kết gian bào gọi là thể liên kết (desmosomes)."
+          },
+          {
+            "type": "paragraph",
+            "text": "Trong pha thoái biến của quá trình sừng hóa, các bào quan bị mất đi, thành phần tế bào cô đặc lại thành hỗn hợp các sợi và vỏ tế bào vô định hình, và cuối cùng tế bào được gọi là tế bào sừng hóa hay tế bào sừng trưởng thành (corneocyte). Quá trình trưởng thành dẫn đến chết tế bào (cell death) này được gọi là biệt hóa tận cùng (terminal differentiation)."
           },
           {
             "type": "paragraph",
@@ -7831,7 +7827,23 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Tế bào gốc Tế bào chưa biệt hóa có khả năng phân chia không giới hạn Tế bào khuếch đại chuyển tiếp Tế bào có khả năng gián phân hạn chế trước khi đi vào biệt hóa tận cùng Tế bào đã định hướng Tế bào mất khả năng phân chia không hồi phục và tiến triển theo con đường sừng hóa Sự di cư của một tế bào đáy từ lớp đáy lên lớp sừng (cornified layer) ở người mất ít nhất 14 ngày, và quá trình đi qua lớp sừng ra lớp ngoài cùng của thượng bì cần thêm 14 ngày nữa. 26.2.2 Lớp tế bào vảy Lớp tế bào vảy hay lớp gai (stratum spinosum) nằm trên lớp tế bào đáy và thường dày 5–10 hàng tế bào. Các tế bào sừng nằm ngay trên lớp đáy có hình đa diện và nhân (nucleus) tròn, trong khi các tế bào ở các lớp gai trên nhìn chung có kích thước lớn hơn, trở nên dẹt hơn khi bị đẩy về phía bề mặt da và chứa các hạt phiến (lamellar granules). Các hạt này là bào quan có màng bao bọc chứa glycoprotein, glycolipid, phospholipid, sterol tự do, và một số enzym thủy phân acid gồm lipase, protease, phosphatase acid và glycosidase. Mặc dù các hạt phiến hoạt động chủ yếu ở tế bào tại ranh giới giữa lớp hạt (granular layer) và lớp sừng, chúng cũng hoạt động ở tế bào lớp gai trên để đưa tiền chất lipid của lớp sừng (stratum corneum) vào khoảng gian bào. Khoảng gian bào giữa các tế bào gai được nối bởi nhiều thể liên kết, giúp tạo kết nối cơ học giữa các tế bào thượng bì và chống lại các lực tác động vật lý. Hình dáng giống gai của nhiều thể liên kết dọc bờ tế bào là nguồn gốc tên gọi lớp gai. Liên kết khe (gap junctions) là một dạng kết nối khác giữa các tế bào thượng bì. Các liên kết này cho phép giao tiếp sinh lý qua tín hiệu hóa học, đóng vai trò thiết yếu trong điều hòa chuyển hóa, tăng trưởng và biệt hóa tế bào. 26.2.3 Lớp hạt Lớp hạt, hay lớp hạt (stratum granulosum), cấu tạo từ các tế bào dẹt chứa nhiều hạt keratohyalin (keratohyalin granules) trong bào tương. Các tế bào này chịu trách nhiệm tổng hợp tiếp và biến đổi các protein tham gia vào quá trình sừng hóa. Độ dày của lớp hạt thay đổi tỷ lệ thuận với độ dày lớp tế bào sừng phủ bên trên. Ví dụ, dưới vùng lớp sừng mỏng, lớp hạt có thể chỉ dày 1–3 hàng tế bào, trong khi dưới lòng bàn tay và lòng bàn chân, lớp hạt có thể dày gấp mười lần các vùng nói trên. Các hạt keratohyalin bắt màu kiềm đậm, có hình dáng và kích thước không đều, và cần thiết cho việc tạo thành cả chất nền gian sợi (giữ các sợi keratin với nhau) lẫn lớp lót trong của tế bào sừng hóa. Các enzym lysosome hiện diện ở nồng độ cao trong lớp hạt vì đây là vùng sinh sừng (keratogenous zone) của thượng bì. 26.3 26 Chương gợi ý: Mô học và Sinh lý học của Da 26.2.4 Lớp sừng Lớp sừng (cornified layer) gồm các tế bào sừng trưởng thành (corneocytes) là lớp nông nhất của thượng bì (epidermis). Lớp này bảo vệ cơ học cho phần thượng bì bên dưới và đóng vai trò hàng rào ngăn mất nước cũng như sự xâm nhập của ngoại vật. Các tế bào sừng trưởng thành, giàu protein và ít lipid, được bao quanh bởi chất nền lipid ngoại bào liên tục. Các tế bào sừng hóa lớn, dẹt, hình đa diện này đã mất nhân (nucleus) trong quá trình biệt hóa tận cùng và về mặt kỹ thuật được coi là tế bào chết. Đặc tính vật lý và sinh hóa của tế bào ở lớp sừng thay đổi tùy theo vị trí nhằm thúc đẩy sự bong vảy (desquamation) khi tế bào di chuyển ra ngoài. Ví dụ, tế bào ở các lớp giữa có khả năng giữ nước cao hơn nhiều so với lớp sâu do nồng độ cao acid amin (amino acids) tự do trong bào tương của tế bào lớp giữa. Các tế bào lớp sâu cũng xếp chặt hơn và có nhiều kết nối gian bào hơn các lớp nông. Thể liên kết (desmosomes) bị phân giải bởi enzym tiêu protein khi tế bào tiến ra ngoài, góp phần làm bong các tế bào sừng trưởng thành trong quá trình bong vảy. Hình 26.1 Mô học thượng bì và trung bì bình thường (da cánh tay). (H&E 4x) Tế bào hắc tố Có nguồn gốc từ mào thần kinh (neural crest), tế bào hắc tố (melanocyte) là tế bào hình sao tổng hợp sắc tố khu trú chủ yếu ở lớp đáy (basal layer) và bóng tóc (hair bulb) trên da. Tế bào hắc tố tiếp xúc với tế bào sừng (keratinocytes) nhưng không tạo liên kết tế bào. Chức năng của tế bào hắc tố là sản xuất sắc tố melanin và vận chuyển sang tế bào sừng. Tỷ lệ tế bào hắc tố trên tế bào đáy là 1:4–1:9 và thay đổi tùy vị trí giải phẫu trên cơ thể. Melanin có màu từ vàng đến nâu hoặc đen và quyết định sự đa dạng màu da trong cùng một chủng tộc và giữa các chủng tộc. Melanin được tạo ra trong bào quan tròn có màng bao bọc gọi là melanosome. Melanin được cho là bảo vệ các tế bào đáy thượng bì đang hoạt động gián phân khỏi tác hại của ánh sáng tử ngoại (ultraviolet light). Tăng tiếp xúc với ánh sáng tử ngoại kích thích tăng tạo hắc tố (melanogenesis) và tăng tương ứng số lượng melanosome, vốn được vận chuyển qua các tua nhánh của tế bào hắc tố và truyền sang tế bào sừng. Đáp ứng này gây sạm da, làm tăng khả năng hấp thụ ánh sáng của tế bào và qua đó bảo vệ thông tin di truyền trong nhân khỏi bức xạ có hại (Hình 26.1 và 26.2)."
+            "text": "Tế bào gốc Tế bào chưa biệt hóa có khả năng phân chia không giới hạn Tế bào khuếch đại chuyển tiếp Tế bào có khả năng gián phân hạn chế trước khi đi vào biệt hóa tận cùng Tế bào đã định hướng Tế bào mất khả năng phân chia không hồi phục và tiến triển theo con đường sừng hóa Sự di cư của một tế bào đáy từ lớp đáy lên lớp sừng (cornified layer) ở người mất ít nhất 14 ngày, và quá trình đi qua lớp sừng ra lớp ngoài cùng của thượng bì cần thêm 14 ngày nữa. 26.2.2 Lớp tế bào vảy Lớp tế bào vảy hay lớp gai (stratum spinosum) nằm trên lớp tế bào đáy và thường dày 5–10 hàng tế bào. Các tế bào sừng nằm ngay trên lớp đáy có hình đa diện và nhân (nucleus) tròn, trong khi các tế bào ở các lớp gai trên nhìn chung có kích thước lớn hơn, trở nên dẹt hơn khi bị đẩy về phía bề mặt da và chứa các hạt phiến (lamellar granules). Các hạt này là bào quan có màng bao bọc chứa glycoprotein, glycolipid, phospholipid, sterol tự do, và một số enzym thủy phân acid gồm lipase, protease, phosphatase acid và glycosidase."
+          },
+          {
+            "type": "paragraph",
+            "text": "Mặc dù các hạt phiến hoạt động chủ yếu ở tế bào tại ranh giới giữa lớp hạt (granular layer) và lớp sừng, chúng cũng hoạt động ở tế bào lớp gai trên để đưa tiền chất lipid của lớp sừng (stratum corneum) vào khoảng gian bào. Khoảng gian bào giữa các tế bào gai được nối bởi nhiều thể liên kết, giúp tạo kết nối cơ học giữa các tế bào thượng bì và chống lại các lực tác động vật lý. Hình dáng giống gai của nhiều thể liên kết dọc bờ tế bào là nguồn gốc tên gọi lớp gai. Liên kết khe (gap junctions) là một dạng kết nối khác giữa các tế bào thượng bì. Các liên kết này cho phép giao tiếp sinh lý qua tín hiệu hóa học, đóng vai trò thiết yếu trong điều hòa chuyển hóa, tăng trưởng và biệt hóa tế bào. 26.2.3 Lớp hạt Lớp hạt, hay lớp hạt (stratum granulosum), cấu tạo từ các tế bào dẹt chứa nhiều hạt keratohyalin (keratohyalin granules) trong bào tương. Các tế bào này chịu trách nhiệm tổng hợp tiếp và biến đổi các protein tham gia vào quá trình sừng hóa. Độ dày của lớp hạt thay đổi tỷ lệ thuận với độ dày lớp tế bào sừng phủ bên trên."
+          },
+          {
+            "type": "paragraph",
+            "text": "Ví dụ, dưới vùng lớp sừng mỏng, lớp hạt có thể chỉ dày 1–3 hàng tế bào, trong khi dưới lòng bàn tay và lòng bàn chân, lớp hạt có thể dày gấp mười lần các vùng nói trên. Các hạt keratohyalin bắt màu kiềm đậm, có hình dáng và kích thước không đều, và cần thiết cho việc tạo thành cả chất nền gian sợi (giữ các sợi keratin với nhau) lẫn lớp lót trong của tế bào sừng hóa. Các enzym lysosome hiện diện ở nồng độ cao trong lớp hạt vì đây là vùng sinh sừng (keratogenous zone) của thượng bì. 26.3 26 Chương gợi ý: Mô học và Sinh lý học của Da 26.2.4 Lớp sừng Lớp sừng (cornified layer) gồm các tế bào sừng trưởng thành (corneocytes) là lớp nông nhất của thượng bì (epidermis). Lớp này bảo vệ cơ học cho phần thượng bì bên dưới và đóng vai trò hàng rào ngăn mất nước cũng như sự xâm nhập của ngoại vật. Các tế bào sừng trưởng thành, giàu protein và ít lipid, được bao quanh bởi chất nền lipid ngoại bào liên tục. Các tế bào sừng hóa lớn, dẹt, hình đa diện này đã mất nhân (nucleus) trong quá trình biệt hóa tận cùng và về mặt kỹ thuật được coi là tế bào chết. Đặc tính vật lý và sinh hóa của tế bào ở lớp sừng thay đổi tùy theo vị trí nhằm thúc đẩy sự bong vảy (desquamation) khi tế bào di chuyển ra ngoài."
+          },
+          {
+            "type": "paragraph",
+            "text": "Ví dụ, tế bào ở các lớp giữa có khả năng giữ nước cao hơn nhiều so với lớp sâu do nồng độ cao acid amin (amino acids) tự do trong bào tương của tế bào lớp giữa. Các tế bào lớp sâu cũng xếp chặt hơn và có nhiều kết nối gian bào hơn các lớp nông. Thể liên kết (desmosomes) bị phân giải bởi enzym tiêu protein khi tế bào tiến ra ngoài, góp phần làm bong các tế bào sừng trưởng thành trong quá trình bong vảy. Hình 26.1 Mô học thượng bì và trung bì bình thường (da cánh tay). (H&E 4x) Tế bào hắc tố Có nguồn gốc từ mào thần kinh (neural crest), tế bào hắc tố (melanocyte) là tế bào hình sao tổng hợp sắc tố khu trú chủ yếu ở lớp đáy (basal layer) và bóng tóc (hair bulb) trên da. Tế bào hắc tố tiếp xúc với tế bào sừng (keratinocytes) nhưng không tạo liên kết tế bào. Chức năng của tế bào hắc tố là sản xuất sắc tố melanin và vận chuyển sang tế bào sừng. Tỷ lệ tế bào hắc tố trên tế bào đáy là 1:4–1:9 và thay đổi tùy vị trí giải phẫu trên cơ thể. Melanin có màu từ vàng đến nâu hoặc đen và quyết định sự đa dạng màu da trong cùng một chủng tộc và giữa các chủng tộc. Melanin được tạo ra trong bào quan tròn có màng bao bọc gọi là melanosome."
+          },
+          {
+            "type": "paragraph",
+            "text": "Melanin được cho là bảo vệ các tế bào đáy thượng bì đang hoạt động gián phân khỏi tác hại của ánh sáng tử ngoại (ultraviolet light). Tăng tiếp xúc với ánh sáng tử ngoại kích thích tăng tạo hắc tố (melanogenesis) và tăng tương ứng số lượng melanosome, vốn được vận chuyển qua các tua nhánh của tế bào hắc tố và truyền sang tế bào sừng. Đáp ứng này gây sạm da, làm tăng khả năng hấp thụ ánh sáng của tế bào và qua đó bảo vệ thông tin di truyền trong nhân khỏi bức xạ có hại (Hình 26.1 và 26.2)."
           },
           {
             "type": "image",
@@ -7845,7 +7857,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "26.4 26.5 26.6 10x) R. Joffe et al. Hình 26.2 Mô học da đầu chi cho thấy dày lớp sừng (tăng sừng) và dày lớp hạt (tăng hạt). (H&E Tế bào Langerhans Tế bào Langerhans (Langerhans cells) là tế bào trình diện kháng nguyên trong thượng bì (epidermis) tham gia nhiều phản ứng miễn dịch qua trung gian tế bào T. Có nguồn gốc từ tủy xương (bone marrow), các tế bào này phân bố ở lớp gai và lớp hạt (granular layer) với số lượng ít hơn ở lớp đáy (basal layer). Chúng cũng hiện diện ở các biểu mô vảy khác ngoài thượng bì, gồm khoang miệng, thực quản và âm đạo, cũng như ở các cơ quan lympho và trung bì (dermis) bình thường. Tế bào Langerhans đặc trưng bởi các tua nhánh vươn giữa các tế bào sừng (keratinocytes) từ lớp hạt đến vùng tiếp giáp bì thượng bì (dermal-epidermal junction). Các tế bào này không tạo liên kết tế bào với tế bào lân cận do không có thể liên kết (desmosomes) và sợi trương lực (tonofilaments). Tế bào Langerhans nhận diện và xử lý kháng nguyên hòa tan trong mô thượng bì, tham gia phản ứng quá mẫn muộn và phản ứng ghép da đồng loài. Ngoài vai trò trung gian đáp ứng tế bào T, tế bào Langerhans dường như còn tham gia vào quá trình trưởng thành tế bào lympho T ngoài tuyến ức và biệt hóa trong thượng bì. Tế bào Merkel Tế bào Merkel (Merkel cells) là các thụ thể cơ học typ I thích nghi chậm, hình bầu dục, nằm ở lớp đáy thượng bì, biểu mô nang lông và niêm mạc (mucous membranes). Nguồn gốc chính xác của chúng vẫn chưa rõ; tuy nhiên, chúng dường như là một tế bào sừng (keratinocyte) biến đổi mang đặc tính thần kinh nội tiết. Chúng hiện diện ở những vùng nhạy cảm xúc giác cao như ngón tay chân, lòng bàn tay, môi, khẩu cái cứng, nếp gấp móng gần và mu bàn chân. Tế bào Merkel được chứng minh tăng số lượng ở da tổn thương do ánh nắng. Ngoài chức năng thụ thể cơ học, tế bào Merkel có thể đóng vai trò chính trong cảm ứng các đám rối thần kinh dưới thượng bì và quanh nang lông. Vùng tiếp giáp bì thượng bì Ranh giới giữa thượng bì và trung bì được tạo bởi vùng màng đáy (basement membrane zone) có tính thấm. Vùng này gồm chất nền glycoprotein chứa collagen, reticulin và các sợi chun (elastic fibers) mảnh, bắt màu rõ trên nhuộm acid periodic-Schiff (PAS). Vùng màng đáy tiếp tục"
+            "text": "26.4 26.5 26.6 10x) R. Joffe et al. Hình 26.2 Mô học da đầu chi cho thấy dày lớp sừng (tăng sừng) và dày lớp hạt (tăng hạt). (H&E Tế bào Langerhans Tế bào Langerhans (Langerhans cells) là tế bào trình diện kháng nguyên trong thượng bì (epidermis) tham gia nhiều phản ứng miễn dịch qua trung gian tế bào T. Có nguồn gốc từ tủy xương (bone marrow), các tế bào này phân bố ở lớp gai và lớp hạt (granular layer) với số lượng ít hơn ở lớp đáy (basal layer). Chúng cũng hiện diện ở các biểu mô vảy khác ngoài thượng bì, gồm khoang miệng, thực quản và âm đạo, cũng như ở các cơ quan lympho và trung bì (dermis) bình thường. Tế bào Langerhans đặc trưng bởi các tua nhánh vươn giữa các tế bào sừng (keratinocytes) từ lớp hạt đến vùng tiếp giáp bì thượng bì (dermal-epidermal junction). Các tế bào này không tạo liên kết tế bào với tế bào lân cận do không có thể liên kết (desmosomes) và sợi trương lực (tonofilaments). Tế bào Langerhans nhận diện và xử lý kháng nguyên hòa tan trong mô thượng bì, tham gia phản ứng quá mẫn muộn và phản ứng ghép da đồng loài."
+          },
+          {
+            "type": "paragraph",
+            "text": "Ngoài vai trò trung gian đáp ứng tế bào T, tế bào Langerhans dường như còn tham gia vào quá trình trưởng thành tế bào lympho T ngoài tuyến ức và biệt hóa trong thượng bì. Tế bào Merkel Tế bào Merkel (Merkel cells) là các thụ thể cơ học typ I thích nghi chậm, hình bầu dục, nằm ở lớp đáy thượng bì, biểu mô nang lông và niêm mạc (mucous membranes). Nguồn gốc chính xác của chúng vẫn chưa rõ; tuy nhiên, chúng dường như là một tế bào sừng (keratinocyte) biến đổi mang đặc tính thần kinh nội tiết. Chúng hiện diện ở những vùng nhạy cảm xúc giác cao như ngón tay chân, lòng bàn tay, môi, khẩu cái cứng, nếp gấp móng gần và mu bàn chân. Tế bào Merkel được chứng minh tăng số lượng ở da tổn thương do ánh nắng. Ngoài chức năng thụ thể cơ học, tế bào Merkel có thể đóng vai trò chính trong cảm ứng các đám rối thần kinh dưới thượng bì và quanh nang lông. Vùng tiếp giáp bì thượng bì Ranh giới giữa thượng bì và trung bì được tạo bởi vùng màng đáy (basement membrane zone) có tính thấm. Vùng này gồm chất nền glycoprotein chứa collagen, reticulin và các sợi chun (elastic fibers) mảnh, bắt màu rõ trên nhuộm acid periodic-Schiff (PAS). Vùng màng đáy tiếp tục"
           },
           {
             "type": "image",
@@ -7859,7 +7875,15 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "26.7 26 Chương gợi ý: Mô học và Sinh lý học của Da bao quanh toàn bộ các phần phụ thượng bì. Lớp này cho phép trao đổi tế bào và dịch, đồng thời gắn kết hai lớp với nhau. Lớp này được chia thành bốn vùng: Khung xương tế bào Bán thể liên kết và màng bào tương của tế bào sừng đáy tạo nên bờ trên của ranh giới Lá sáng Lớp do tế bào đáy thượng bì tổng hợp, chủ yếu gồm collagen typ IV cùng sợi neo và vi sợi trung bì Lá đặc Lớp nằm dưới lá sáng và trên trung bì nhú Vùng dưới lá đặc Nằm ngay dưới lá đặc và gồm phần trên cùng của trung bì nhú Các thành phần cấu trúc của bốn vùng này chịu trách nhiệm gắn kết thượng bì (epidermis) với trung bì (dermis). Vùng tiếp giáp bì thượng bì (dermal-epidermal junction) không chỉ đóng vai trò nâng đỡ cho thượng bì mà còn thiết lập tính phân cực và hướng phát triển của tế bào, định hướng sắp xếp khung xương tế bào (cytoskeleton) ở tế bào đáy, cung cấp tín hiệu phát triển và hoạt động như hàng rào bán thấm giữa các lớp. Nang lông Nang lông (hair follicles) phân bố trên mọi bề mặt cơ thể trừ lòng bàn tay và lòng bàn chân. Dù vai trò quan trọng nhất của lông tóc là bảo vệ cơ thể khỏi các yếu tố môi trường và phân tán sản phẩm của tuyến mồ hôi, lông tóc còn đóng vai trò tâm lý xã hội nổi bật trong các tương tác xã hội. Sự khác biệt về kích thước, hình dạng, số lượng và phân bố nang lông trên cơ thể phụ thuộc vào vị trí giải phẫu, chủng tộc và giới tính. Các sợi tóc pha anagen (anagen) nằm sâu được ghi nhận ở da đầu của cả hai giới cũng như vùng râu ở nam giới. Ở các vùng như tứ chi và thân mình, nang lông nằm nông hơn với mật độ lông thưa hơn. Ngoài ra, còn có sự khác biệt về tốc độ mọc và đáp ứng với các kích thích như hormone sinh dục (sex hormones). Ví dụ, lông mày và lông mi không chịu kích thích của hormone sinh dục, trong khi trong tuổi dậy thì, lông ở nách, mặt và vùng mu chịu ảnh hưởng rất mạnh của các hormone này. Số lượng nang lông được xác định trong giai đoạn phát triển bào thai, cũng như kiểu hình và sự phân bố của chúng. Trong quá trình tạo phôi (embryogenesis), các tế bào ưa kiềm (basophilic cells) của thượng bì (epidermis), nằm trong lớp đáy (basal layer), trải qua quá trình cảm ứng để phát triển thành nang lông trưởng thành. Sự phân bố thể sắc tố (melanosome) quyết định màu tóc của mỗi cá thể. Các thể sắc tố này nằm bên trong bóng tóc (hair bulb). Người gốc Phi có các thể sắc tố lớn hơn, còn người da trắng có các thể sắc tố nhỏ hơn. Khi tuổi tác tăng lên, lượng thể sắc tố này giảm hoặc mất đi, dẫn đến bạc tóc."
+            "text": "26.7 26 Chương gợi ý: Mô học và Sinh lý học của Da bao quanh toàn bộ các phần phụ thượng bì. Lớp này cho phép trao đổi tế bào và dịch, đồng thời gắn kết hai lớp với nhau. Lớp này được chia thành bốn vùng: Khung xương tế bào Bán thể liên kết và màng bào tương của tế bào sừng đáy tạo nên bờ trên của ranh giới Lá sáng Lớp do tế bào đáy thượng bì tổng hợp, chủ yếu gồm collagen typ IV cùng sợi neo và vi sợi trung bì Lá đặc Lớp nằm dưới lá sáng và trên trung bì nhú Vùng dưới lá đặc Nằm ngay dưới lá đặc và gồm phần trên cùng của trung bì nhú Các thành phần cấu trúc của bốn vùng này chịu trách nhiệm gắn kết thượng bì (epidermis) với trung bì (dermis). Vùng tiếp giáp bì thượng bì (dermal-epidermal junction) không chỉ đóng vai trò nâng đỡ cho thượng bì mà còn thiết lập tính phân cực và hướng phát triển của tế bào, định hướng sắp xếp khung xương tế bào (cytoskeleton) ở tế bào đáy, cung cấp tín hiệu phát triển và hoạt động như hàng rào bán thấm giữa các lớp. Nang lông Nang lông (hair follicles) phân bố trên mọi bề mặt cơ thể trừ lòng bàn tay và lòng bàn chân."
+          },
+          {
+            "type": "paragraph",
+            "text": "Dù vai trò quan trọng nhất của lông tóc là bảo vệ cơ thể khỏi các yếu tố môi trường và phân tán sản phẩm của tuyến mồ hôi, lông tóc còn đóng vai trò tâm lý xã hội nổi bật trong các tương tác xã hội. Sự khác biệt về kích thước, hình dạng, số lượng và phân bố nang lông trên cơ thể phụ thuộc vào vị trí giải phẫu, chủng tộc và giới tính. Các sợi tóc pha anagen (anagen) nằm sâu được ghi nhận ở da đầu của cả hai giới cũng như vùng râu ở nam giới. Ở các vùng như tứ chi và thân mình, nang lông nằm nông hơn với mật độ lông thưa hơn. Ngoài ra, còn có sự khác biệt về tốc độ mọc và đáp ứng với các kích thích như hormone sinh dục (sex hormones). Ví dụ, lông mày và lông mi không chịu kích thích của hormone sinh dục, trong khi trong tuổi dậy thì, lông ở nách, mặt và vùng mu chịu ảnh hưởng rất mạnh của các hormone này. Số lượng nang lông được xác định trong giai đoạn phát triển bào thai, cũng như kiểu hình và sự phân bố của chúng. Trong quá trình tạo phôi (embryogenesis), các tế bào ưa kiềm (basophilic cells) của thượng bì (epidermis), nằm trong lớp đáy (basal layer), trải qua quá trình cảm ứng để phát triển thành nang lông trưởng thành."
+          },
+          {
+            "type": "paragraph",
+            "text": "Sự phân bố thể sắc tố (melanosome) quyết định màu tóc của mỗi cá thể. Các thể sắc tố này nằm bên trong bóng tóc (hair bulb). Người gốc Phi có các thể sắc tố lớn hơn, còn người da trắng có các thể sắc tố nhỏ hơn. Khi tuổi tác tăng lên, lượng thể sắc tố này giảm hoặc mất đi, dẫn đến bạc tóc."
           },
           {
             "type": "paragraph",
@@ -7958,10 +7982,6 @@ window.BOOK_CHAPTERS = [
             "source": "Tài liệu dịch tiếng Việt — Thủ thuật Thẩm mỹ Xâm lấn Tối thiểu (Adilson Da Costa)."
           },
           {
-            "type": "paragraph",
-            "text": "40x) R. Joffe et al. Tuyến apocrine, tương tự tuyến eccrine, gồm ba phần và luôn kết nối với cấu trúc nang lông:"
-          },
-          {
             "type": "bullet",
             "text": "Ống trong thượng bì/trong nang lông đi thẳng chứ không xoắn ốc như ống tiết mồ hôi thượng bì (acrosyringium) và đổ vào phễu nang lông phía trên ống tuyến bã (sebaceous duct)."
           },
@@ -7999,7 +8019,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Dây thần kinh cảm giác (sensory nerves) chiếm đa số các dây thần kinh chi phối da. Sự phân bố thụ thể thay đổi theo vùng và mang tính đặc hiệu với mật độ cao ở da nhẵn không có lông (glabrous skin) như môi sinh dục, quầng vú và quy đầu dương vật. Các thụ thể/đầu tận cảm giác ở da có thể được phân thành hai loại: thụ thể dạng tiểu thể và thụ thể tự do. Các thụ thể dạng tiểu thể được chia nhỏ thành loại có vỏ bọc (nằm ở trung bì) và không có vỏ bọc (nằm ở thượng bì). Tiểu thể Meissner chịu trách nhiệm về xúc giác và cảm giác, nằm gần đỉnh các nhú bì (dermal papillae) và tập trung đặc biệt ở trung bì đầu ngón tay, đầu ngón chân cũng như dọc theo bề mặt lòng bàn tay và gan bàn chân, Hình 26.7 Thần kinh ngoại biên ở da có hình tròn đến bầu dục. Bao ngoài dây thần kinh bao quanh các sợi trục thần kinh. (H&E, 40X) tương ứng. Các tiểu thể này gồm nhiều lớp tế bào dạng lá dẹt, vốn là các tế bào Schwann biến đổi phân nhánh các đầu tận sợi trục xuất phát từ dây thần kinh có myelin. Tiểu thể Pacini, tham gia vào cảm giác áp lực sâu và rung, là thụ thể áp lực có vỏ bọc lớn nhất trong cơ thể và nằm sâu trong lớp lưới và mỡ dưới da ở lòng bàn tay, gan bàn chân và cơ quan sinh dục. Chúng là các cấu trúc hình bầu dục có kích thước 1–2 mm. Tiểu thể Pacini có cấu trúc dạng lá đồng tâm trên mặt cắt ngang, được chi phối bởi một sợi trục có myelin và được bao quanh bởi các tế bào Schwann biến đổi. Dưới kính hiển vi quang học, không thể phân biệt các sợi cảm giác với các sợi tự chủ. Các dây thần kinh trung bì có dạng cấu trúc hình tròn đến bầu dục với hình thái lượn sóng. Các cấu trúc này gồm sợi trục, tế bào Schwann và tế bào bao ngoài dây thần kinh (perineurial cells). Tế bào Schwann có thể được bộc lộ bằng S100; sợi trục dương tính với neuron specific enolase (NSE), peripherin và neurofilament; còn tế bào bao ngoài dây thần kinh dương tính với kháng nguyên màng biểu mô (epithelial membrane antigen EMA). Các dây thần kinh lớn hơn ở mô dưới da có bao ngoài dây thần kinh (perineurium) và mô nội thần kinh (endoneurium); tuy nhiên, các nhánh thần kinh nhỏ ở trung bì nông thiếu các lớp này. Kích thước nhỏ của các sợi thần kinh này giúp phân biệt chúng với các bó cơ trơn (smooth muscle), vốn có kích thước lớn hơn (Hình 26.7)."
+            "text": "Dây thần kinh cảm giác (sensory nerves) chiếm đa số các dây thần kinh chi phối da. Sự phân bố thụ thể thay đổi theo vùng và mang tính đặc hiệu với mật độ cao ở da nhẵn không có lông (glabrous skin) như môi sinh dục, quầng vú và quy đầu dương vật. Các thụ thể/đầu tận cảm giác ở da có thể được phân thành hai loại: thụ thể dạng tiểu thể và thụ thể tự do. Các thụ thể dạng tiểu thể được chia nhỏ thành loại có vỏ bọc (nằm ở trung bì) và không có vỏ bọc (nằm ở thượng bì). Tiểu thể Meissner chịu trách nhiệm về xúc giác và cảm giác, nằm gần đỉnh các nhú bì (dermal papillae) và tập trung đặc biệt ở trung bì đầu ngón tay, đầu ngón chân cũng như dọc theo bề mặt lòng bàn tay và gan bàn chân, Hình 26.7 Thần kinh ngoại biên ở da có hình tròn đến bầu dục. Bao ngoài dây thần kinh bao quanh các sợi trục thần kinh. (H&E, 40X) tương ứng. Các tiểu thể này gồm nhiều lớp tế bào dạng lá dẹt, vốn là các tế bào Schwann biến đổi phân nhánh các đầu tận sợi trục xuất phát từ dây thần kinh có myelin. Tiểu thể Pacini, tham gia vào cảm giác áp lực sâu và rung, là thụ thể áp lực có vỏ bọc lớn nhất trong cơ thể và nằm sâu trong lớp lưới và mỡ dưới da ở lòng bàn tay, gan bàn chân và cơ quan sinh dục."
+          },
+          {
+            "type": "paragraph",
+            "text": "Chúng là các cấu trúc hình bầu dục có kích thước 1–2 mm. Tiểu thể Pacini có cấu trúc dạng lá đồng tâm trên mặt cắt ngang, được chi phối bởi một sợi trục có myelin và được bao quanh bởi các tế bào Schwann biến đổi. Dưới kính hiển vi quang học, không thể phân biệt các sợi cảm giác với các sợi tự chủ. Các dây thần kinh trung bì có dạng cấu trúc hình tròn đến bầu dục với hình thái lượn sóng. Các cấu trúc này gồm sợi trục, tế bào Schwann và tế bào bao ngoài dây thần kinh (perineurial cells). Tế bào Schwann có thể được bộc lộ bằng S100; sợi trục dương tính với neuron specific enolase (NSE), peripherin và neurofilament; còn tế bào bao ngoài dây thần kinh dương tính với kháng nguyên màng biểu mô (epithelial membrane antigen EMA). Các dây thần kinh lớn hơn ở mô dưới da có bao ngoài dây thần kinh (perineurium) và mô nội thần kinh (endoneurium); tuy nhiên, các nhánh thần kinh nhỏ ở trung bì nông thiếu các lớp này. Kích thước nhỏ của các sợi thần kinh này giúp phân biệt chúng với các bó cơ trơn (smooth muscle), vốn có kích thước lớn hơn (Hình 26.7)."
           },
           {
             "type": "image",
@@ -8082,10 +8106,6 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "190 R. Joffe et al."
-          },
-          {
-            "type": "paragraph",
             "text": "Bất thường thấy trong các thể khác nhau của hội chứng Ehlers-Danlos (Ehlers-Danlos syndrome). Có tới 50% da thai nhi được cấu tạo từ collagen typ III."
           },
           {
@@ -8143,10 +8163,6 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "26 Chương gợi ý: Mô học và Sinh lý học của Da Hình 26.11 Mỡ dưới da cho thấy cấu trúc tiểu thùy bình thường. Các tế bào mỡ có kích thước lớn và hiện lên như những tế bào rỗng có hình thái nhẫn dấu. (H&E, 10X) normal subcutaneous fat, necrosis of adipocytes, and classification of the panniculitides. Dermatol Clin."
-          },
-          {
-            "type": "paragraph",
-            "text": "Definition of terms and diagnostic strategy. Am J R. Joffe et al. 27.1 27.2 Độc tố botulinum điều trị tăng tiết mồ hôi vùng sọ mặt Marcelo M. Bellini và Adriana de Cerqueira Leite Vật liệu (Hình 27.1)"
           },
           {
             "type": "bullet",
@@ -8535,10 +8551,6 @@ window.BOOK_CHAPTERS = [
             "source": "Tài liệu dịch tiếng Việt — Thủ thuật Thẩm mỹ Xâm lấn Tối thiểu (Adilson Da Costa)."
           },
           {
-            "type": "paragraph",
-            "text": "28.3 C. H. Moreno et al. Theo dõi lâm sàng:"
-          },
-          {
             "type": "bullet",
             "text": "Nếp nhăn ngang trán—cơ trán (frontalis muscle) –"
           },
@@ -8582,7 +8594,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "(frontalis muscle). – Cơ mảnh khảnh có nguyên ủy từ xương mũi và sụn mũi, bám tận vào da vùng gian mày (glabella). – Cơ mảnh khảnh, phối hợp với cơ cau mày, kéo phần da phía trong cung mày xuống dưới về phía gốc mũi, tạo nên các nếp nhăn ngang sâu trên da. – Cơ cau mày kéo vùng phía trong vào giữa và xuống dưới, tạo nên các nếp nhăn dọc phía trên gốc mũi. – Nếp nhăn gian mày (glabellar lines) ở nam giới rõ nét hơn, đòi hỏi liều tiêm lớn hơn để đạt được hiệu quả mong muốn. – Phác đồ điều trị: ⚬Cơ mảnh khảnh: ở phía trong tại gốc mũi, với một đến hai điểm tiêm phía trên đường giữa, như xác định một hình chữ “x” tại vị trí co cơ mạnh nhất, có thể tiêm thêm tại hai điểm bổ sung phía trên và phía dưới chữ “x” trung tâm này, tùy thuộc vào lực co của cơ. ⚬Cơ cau mày: một mũi tiêm vào phần trong của cơ này, đi theo hướng sợi cơ, cho phép tiêm ở các điểm phía ngoài tùy thuộc vào kết quả khám thực thể (physical examination), dựa trên hình thái tạo thành khi cơ này co lại, được mô tả dưới dạng hình chữ “u”, “v”, “omega”, “omega ngược” và “mũi tên hội tụ”. – Đồng thuận chuyên môn khuyến cáo tiêm vào bụng cơ cau mày, cách bờ trên ổ mắt 1 cm, với liều tiêm 3–10 đơn vị độc tố. – Đối với việc xác định các điểm tiêm bổ sung, cần dựa vào kiểu co của các cơ này. – Đồng thuận chuyên môn khuyến cáo tiêm trong cơ vào cơ mảnh khảnh, tiêm 3–5 đơn vị độc tố. – Điều trị vùng gian mày, xét trên cơ mảnh khảnh và cơ cau mày, dao động từ 12–40 đơn vị, trung bình 20 đơn vị cho vùng này (Hình 28.7 và 28.8). Hình 28.7 Các điểm tiêm cơ cau mày Hình 28.8 Các điểm tiêm cơ mảnh khảnh"
+            "text": "(frontalis muscle). – Cơ mảnh khảnh có nguyên ủy từ xương mũi và sụn mũi, bám tận vào da vùng gian mày (glabella). – Cơ mảnh khảnh, phối hợp với cơ cau mày, kéo phần da phía trong cung mày xuống dưới về phía gốc mũi, tạo nên các nếp nhăn ngang sâu trên da. – Cơ cau mày kéo vùng phía trong vào giữa và xuống dưới, tạo nên các nếp nhăn dọc phía trên gốc mũi. – Nếp nhăn gian mày (glabellar lines) ở nam giới rõ nét hơn, đòi hỏi liều tiêm lớn hơn để đạt được hiệu quả mong muốn. – Phác đồ điều trị: ⚬Cơ mảnh khảnh: ở phía trong tại gốc mũi, với một đến hai điểm tiêm phía trên đường giữa, như xác định một hình chữ “x” tại vị trí co cơ mạnh nhất, có thể tiêm thêm tại hai điểm bổ sung phía trên và phía dưới chữ “x” trung tâm này, tùy thuộc vào lực co của cơ. ⚬Cơ cau mày: một mũi tiêm vào phần trong của cơ này, đi theo hướng sợi cơ, cho phép tiêm ở các điểm phía ngoài tùy thuộc vào kết quả khám thực thể (physical examination), dựa trên hình thái tạo thành khi cơ này co lại, được mô tả dưới dạng hình chữ “u”, “v”, “omega”, “omega ngược” và “mũi tên hội tụ”. – Đồng thuận chuyên môn khuyến cáo tiêm vào bụng cơ cau mày, cách bờ trên ổ mắt 1 cm, với liều tiêm 3–10 đơn vị độc tố. – Đối với việc xác định các điểm tiêm bổ sung, cần dựa vào kiểu co của các cơ này. – Đồng thuận chuyên môn khuyến cáo tiêm trong cơ vào cơ mảnh khảnh, tiêm 3–5 đơn vị độc tố. – Điều trị vùng gian mày, xét trên cơ mảnh khảnh và cơ cau mày, dao động từ 12–40 đơn vị, trung bình 20 đơn vị cho vùng này (Hình 28.7 và 28.8)."
+          },
+          {
+            "type": "paragraph",
+            "text": "Hình 28.7 Các điểm tiêm cơ cau mày Hình 28.8 Các điểm tiêm cơ mảnh khảnh"
           },
           {
             "type": "image",
@@ -8603,10 +8619,6 @@ window.BOOK_CHAPTERS = [
             "caption": "Hình 28.7: Các điểm tiêm cơ cau mày Hình 28.8 Các điểm tiêm cơ mảnh khảnh",
             "chapter": "5",
             "source": "Tài liệu dịch tiếng Việt — Thủ thuật Thẩm mỹ Xâm lấn Tối thiểu (Adilson Da Costa)."
-          },
-          {
-            "type": "paragraph",
-            "text": "28.4 C. H. Moreno et al."
           },
           {
             "type": "paragraph",
@@ -8711,14 +8723,7 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "Toxins:background history. Clin J Pain."
-          }
-        ]
-      },
-      {
-        "id": "u5_s7",
-        "code": "5.7",
-        "title": "basic mechanisms of action",
-        "blocks": [
+          },
           {
             "type": "paragraph",
             "text": "Basic mechanisms of action. Pain Pract. 2004;4(Suppl 1):S19–26."
@@ -8813,13 +8818,14 @@ window.BOOK_CHAPTERS = [
   },
   {
     "id": "6",
-    "label": "Chương 6",
-    "title": "độ lộ nướu, cách cánh mũi 5 mm về phía bên … 24 mg/ml Hylacross 27G Juvéderm",
+    "label": "Phần 6",
+    "shortLabel": "P.6",
+    "title": "Phần II: Độc tố Botulinum Tầng Dưới, Cổ & Tăng tiết Mồ hôi",
     "sections": [
       {
         "id": "u6_s1",
         "code": "6.1",
-        "title": "độ lộ nướu, cách cánh mũi 5 mm về phía bên và phía dưới",
+        "title": "Độc tố Botulinum Tầng Dưới, Cổ & Tăng tiết — Mục 1",
         "blocks": [
           {
             "type": "paragraph",
@@ -9080,14 +9086,7 @@ window.BOOK_CHAPTERS = [
             "caption": "Hình 30.7 Các điểm tiêm gợi ý cho cơ cằm tăng hoạt.",
             "chapter": "6",
             "source": "Tài liệu dịch tiếng Việt — Thủ thuật Thẩm mỹ Xâm lấn Tối thiểu (Adilson Da Costa)."
-          }
-        ]
-      },
-      {
-        "id": "u6_s2",
-        "code": "6.2",
-        "title": "cơ cằm (Hình 30",
-        "blocks": [
+          },
           {
             "type": "paragraph",
             "text": "30.3 C. Echevarria và D. Durand Hai kỹ thuật tiêm: đỉnh cơ cằm (đen) và/hoặc hai điểm song song (xanh lá) 30.2.4 Cơ cằm tăng hoạt"
@@ -9359,14 +9358,7 @@ window.BOOK_CHAPTERS = [
           {
             "type": "bullet",
             "text": "Đôi khi cần tiêm dặm (touch-up) để điều trị thêm các dải cơ bám da cổ (platysma bands) chưa nổi rõ ở lần khám đầu, nhưng sau khi điều trị các dải khỏe nhất, chúng trở nên hoạt động mạnh hơn (Hình 31.5)."
-          }
-        ]
-      },
-      {
-        "id": "u6_s3",
-        "code": "6.3",
-        "title": "điều trị các dải khỏe nhất, chúng trở nên hoạt động mạnh hơn (Hình",
-        "blocks": [
+          },
           {
             "type": "bullet",
             "text": "Hiệu quả điều trị nhìn chung kéo dài đến 6 tháng. Trước và sau điều trị (Hình 31.6, 31.7, 31.8, 31.9 và 31.10) Hình 31.6 Trước (a) và sau điều trị (b) cho thấy cải thiện đường viền hàm dưới và các dải cơ bám da cổ Hình 31.5 Bệnh nhân trước điều trị (a) và sau điều trị cho thấy tăng hoạt các dải cơ vốn không rõ cho đến khi làm mất phân bố thần kinh các dải bên (b)"
@@ -9674,14 +9666,7 @@ window.BOOK_CHAPTERS = [
           {
             "type": "bullet",
             "text": "Hiệu quả giảm tiết mồ hôi sẽ nhận thấy sau 2–4 ngày. Hình 32.4 Tiêm độc tố botulinum A trong da Hình 32.5 Hiệu quả giảm tiết mồ hôi của điều trị độc tố botulinum A vùng nách thể hiện qua nghiệm pháp Minor"
-          }
-        ]
-      },
-      {
-        "id": "u6_s4",
-        "code": "6.4",
-        "title": "bộ sau 4–17 tháng [3]",
-        "blocks": [
+          },
           {
             "type": "bullet",
             "text": "Tái khám bệnh nhân sau 3 tuần và nếu cần, tiêm bổ sung theo hướng dẫn của nghiệm pháp"
@@ -9953,14 +9938,7 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "33.5 botulinum toxin therapy for palmar hyperhidrosis:"
-          }
-        ]
-      },
-      {
-        "id": "u6_s5",
-        "code": "6.5",
-        "title": "injection of botulinum toxin type A for the treatment 2007;33:S88–91",
-        "blocks": [
+          },
           {
             "type": "paragraph",
             "text": "Treatment of palmar and plantar hyperhidrosis."
@@ -10094,14 +10072,7 @@ window.BOOK_CHAPTERS = [
           {
             "type": "bullet",
             "text": "Khi thực hiện tiêm vị trí này, phải cẩn thận để độc tố không khuếch tán vào phần cánh mũi của cơ nâng môi trên vì có thể gây yếu cơ này và cuối cùng gây sụp mi (ptosis). 34.2.2 Nâng đầu mũi"
-          }
-        ]
-      },
-      {
-        "id": "u6_s6",
-        "code": "6.6",
-        "title": "này và cuối cùng gây sụp mi (ptosis)",
-        "blocks": [
+          },
           {
             "type": "bullet",
             "text": "Cơ hạ vách mũi cùng với phần cánh của cơ mũi chịu trách nhiệm mở rộng lỗ mũi và kéo hạ đầu mũi."
@@ -10209,14 +10180,7 @@ window.BOOK_CHAPTERS = [
           {
             "type": "bullet",
             "text": "Yêu cầu bệnh nhân hít sâu và tiêm độc tố botulinum vào cả hai dải cơ."
-          }
-        ]
-      },
-      {
-        "id": "u6_s7",
-        "code": "6.7",
-        "title": "botulinum vào cả hai dải cơ",
-        "blocks": [
+          },
           {
             "type": "bullet",
             "text": "Tiêm 2–4 U ona/inco hoặc 4–8 U (abo)"
@@ -10480,14 +10444,7 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "1a Edição ed. Rio de Janeiro: Guanabara Koogan; 2016."
-          }
-        ]
-      },
-      {
-        "id": "u6_s8",
-        "code": "6.8",
-        "title": "of botulinum toxin: the limit and the potentiality",
-        "blocks": [
+          },
           {
             "type": "paragraph",
             "text": "Of botulinum toxin: the limit and the potentiality. J C. Cosmetic microdroplet botulinum toxin a forehead lift: a new treatment paradigm. Ophthal Plast 35 Độc tố Botulinum cho các tình trạng đặc biệt: Mesotherapy vùng mặt Tác dụng phụ, biến chứng và xử trí"
@@ -10594,7 +10551,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Liều lượng và vị trí tiêm phụ thuộc vào từng loại cười hở lợi (GS) và được mô tả dưới đây (Hình 36.1)—để dễ theo dõi, chỉ đề cập liều của abobotulinumtoxin (Dysport®): – Cười hở lợi trước: tiêm bắp 2,5 đến 5 U BT ở mỗi bên rãnh mũi má (nasogenian sulcus), tại điểm cách cánh mũi 1 cm ra ngoài và xuống dưới, chủ yếu nhằm mục tiêu giãn cơ LLSAN. – Cười hở lợi sau: tiêm tại hai điểm ở mỗi bên vùng gò má (malar region), theo hướng ra ngoài lên trên (trùng với đường đi của cơ gò má lớn (zygomaticus major) và cơ gò má bé (minor)). Điểm tiêm trong da thứ nhất nằm ở rãnh mũi má, vùng co cơ mạnh nhất khi cười và điểm còn lại cách điểm thứ nhất 2 cm ra ngoài, cũng tiêm trong da, ngang mức bình tai (tragus). Mỗi điểm tiêm 2,5 U, tổng cộng 5 U mỗi bên nụ cười. – Cười hở lợi hỗn hợp: tiêm BT tại tất cả các điểm nêu trên, với liều giảm tại điểm gần cánh mũi, để tránh sụp môi trên (ptosis of the upper lip) quá mức. – Cười hở lợi bất đối xứng: kỹ thuật tương tự cười hở lợi hỗn hợp ở bên lộ nướu nhiều nhất. Ở bên đối diện, BT cũng được tiêm với 36.3 R. Mazzuco và B. M. Z. Abdalla Hình 36.1 Liều tiêm và các điểm tiêm BT: cười hở lợi trước (đỏ), cười hở lợi sau (đen) và hỗn hợp (đỏ và đen) Hình 36.2 Liều lượng và các điểm tiêm BT để điều chỉnh cười hở lợi bất đối xứng liều giảm hoặc số điểm ít hơn nhằm tránh mất cân xứng ngược (reverse asymmetry). (Hình 36.2) minh họa các điểm tiêm được chỉ định cho các trường hợp này."
+            "text": "Liều lượng và vị trí tiêm phụ thuộc vào từng loại cười hở lợi (GS) và được mô tả dưới đây (Hình 36.1)—để dễ theo dõi, chỉ đề cập liều của abobotulinumtoxin (Dysport®): – Cười hở lợi trước: tiêm bắp 2,5 đến 5 U BT ở mỗi bên rãnh mũi má (nasogenian sulcus), tại điểm cách cánh mũi 1 cm ra ngoài và xuống dưới, chủ yếu nhằm mục tiêu giãn cơ LLSAN. – Cười hở lợi sau: tiêm tại hai điểm ở mỗi bên vùng gò má (malar region), theo hướng ra ngoài lên trên (trùng với đường đi của cơ gò má lớn (zygomaticus major) và cơ gò má bé (minor)). Điểm tiêm trong da thứ nhất nằm ở rãnh mũi má, vùng co cơ mạnh nhất khi cười và điểm còn lại cách điểm thứ nhất 2 cm ra ngoài, cũng tiêm trong da, ngang mức bình tai (tragus). Mỗi điểm tiêm 2,5 U, tổng cộng 5 U mỗi bên nụ cười. – Cười hở lợi hỗn hợp: tiêm BT tại tất cả các điểm nêu trên, với liều giảm tại điểm gần cánh mũi, để tránh sụp môi trên (ptosis of the upper lip) quá mức. – Cười hở lợi bất đối xứng: kỹ thuật tương tự cười hở lợi hỗn hợp ở bên lộ nướu nhiều nhất. Ở bên đối diện, BT cũng được tiêm với 36.3 R. Mazzuco và B. M. Z."
+          },
+          {
+            "type": "bullet",
+            "text": "Abdalla Hình 36.1 Liều tiêm và các điểm tiêm BT: cười hở lợi trước (đỏ), cười hở lợi sau (đen) và hỗn hợp (đỏ và đen) Hình 36.2 Liều lượng và các điểm tiêm BT để điều chỉnh cười hở lợi bất đối xứng liều giảm hoặc số điểm ít hơn nhằm tránh mất cân xứng ngược (reverse asymmetry). (Hình 36.2) minh họa các điểm tiêm được chỉ định cho các trường hợp này."
           },
           {
             "type": "paragraph",
@@ -10677,14 +10638,7 @@ window.BOOK_CHAPTERS = [
           {
             "type": "bullet",
             "text": "Pha loãng 100 IU độc tố botulinum týp A (botulinum toxin type A) với 1.0 mL dung dịch nước muối 0,9%"
-          }
-        ]
-      },
-      {
-        "id": "u6_s9",
-        "code": "6.9",
-        "title": "toxin type A) với 1",
-        "blocks": [
+          },
           {
             "type": "bullet",
             "text": "Bút mực không vĩnh viễn"
@@ -10940,8 +10894,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u6_s10",
-        "code": "6.10",
+        "id": "u6_s2",
+        "code": "6.2",
         "title": "Phì Đại Nhẹ",
         "blocks": [
           {
@@ -11168,7 +11122,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "A. Da Costa (ed.), Minimally Invasive Aesthetic Procedures, 39.1 abc Giới thiệu: Chất làm đầy acid hyaluronic là gì? Nelise Hans và Thais Sakuma Lịch sử: Bối cảnh Các nghiên cứu đầu tiên về làm đầy bắt đầu từ năm 1893 khi Neuber sử dụng mỡ tự thân (autologous fat) để làm đầy một biến dạng ở mặt. Vào thập niên 1980, các chất làm đầy có nguồn gốc collagen động vật ra đời (Zyplast® và Zyderm®; Allergan, trước đây là Inamed); tháng 3 năm 2003 là loại từ collagen người (Cosmoderm®, Cosmoplast®, Evolence®); và vào tháng 12 năm đó là HA ổn định, Hình 39.1 (a) Khi hòa tan trong nước, hyaluronic acid (HA) hoạt động như một chất lỏng, có tính tương thích sinh học tuyệt vời nhưng đặc tính cơ học kém. (b) Biến đổi các phân tử HA bằng liên kết chéo giúp cải thiện đặc tính cơ học nhờ tạo ra các gel có cấu trúc vững chắc hơn và N. Hans ꞏ T. Sakuma (*) Phòng khám tư, Campo Grande, MS, Brazil không có nguồn gốc động vật (NASHA) (Restylane®, Q-Med, Uppsala, Thụy Điển). Kể từ đó, đã có thêm nhiều nhãn hiệu HA khác trên thị trường, cũng được sản xuất thông qua quá trình lên men sinh học (bio-fermentation) Streptococcus sp. Đây là một bước tiến lớn vì chúng có ưu điểm là độ bền lâu hơn, có thể sử dụng ngay mà không cần xét nghiệm dị ứng (allergy testing) trước, và khả năng bù đắp thể tích có thể dự đoán trước (Hình 39.1 và 39.2) có khả năng kháng phân hủy. (c) Quá trình biến đổi không nhất thiết liên kết chéo HA với các phân tử HA khác, dẫn đến hình thành nhánh liên kết treo. Những cấu trúc như vậy thường tạo ra các gel mềm hơn. (Kablik et al.)"
+            "text": "A. Da Costa (ed.), Minimally Invasive Aesthetic Procedures, 39.1 abc Giới thiệu: Chất làm đầy acid hyaluronic là gì? Nelise Hans và Thais Sakuma Lịch sử: Bối cảnh Các nghiên cứu đầu tiên về làm đầy bắt đầu từ năm 1893 khi Neuber sử dụng mỡ tự thân (autologous fat) để làm đầy một biến dạng ở mặt. Vào thập niên 1980, các chất làm đầy có nguồn gốc collagen động vật ra đời (Zyplast® và Zyderm®; Allergan, trước đây là Inamed); tháng 3 năm 2003 là loại từ collagen người (Cosmoderm®, Cosmoplast®, Evolence®); và vào tháng 12 năm đó là HA ổn định, Hình 39.1 (a) Khi hòa tan trong nước, hyaluronic acid (HA) hoạt động như một chất lỏng, có tính tương thích sinh học tuyệt vời nhưng đặc tính cơ học kém. (b) Biến đổi các phân tử HA bằng liên kết chéo giúp cải thiện đặc tính cơ học nhờ tạo ra các gel có cấu trúc vững chắc hơn và N. Hans ꞏ T. Sakuma (*) Phòng khám tư, Campo Grande, MS, Brazil không có nguồn gốc động vật (NASHA) (Restylane®, Q-Med, Uppsala, Thụy Điển). Kể từ đó, đã có thêm nhiều nhãn hiệu HA khác trên thị trường, cũng được sản xuất thông qua quá trình lên men sinh học (bio-fermentation) Streptococcus sp."
+          },
+          {
+            "type": "paragraph",
+            "text": "Đây là một bước tiến lớn vì chúng có ưu điểm là độ bền lâu hơn, có thể sử dụng ngay mà không cần xét nghiệm dị ứng (allergy testing) trước, và khả năng bù đắp thể tích có thể dự đoán trước (Hình 39.1 và 39.2) có khả năng kháng phân hủy. (c) Quá trình biến đổi không nhất thiết liên kết chéo HA với các phân tử HA khác, dẫn đến hình thành nhánh liên kết treo. Những cấu trúc như vậy thường tạo ra các gel mềm hơn. (Kablik et al.)"
           },
           {
             "type": "image",
@@ -11182,7 +11140,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "39.2 abc N. Hans và T. Sakuma học (kéo giãn) do tiêm acid hyaluronic ổn định không có nguồn gốc động vật (NASHA) nhằm kích thích tạo collagen ở da người. Da bình thường gồm lớp thượng bì bên ngoài cấu tạo chủ yếu từ tế bào sừng (KCs), và lớp trung bì bên dưới chứa chủ yếu các protein khuôn ngoại bào, được tổng hợp bởi nguyên bào sợi (FBs). (a) NASHA tập trung ưu tiên tại các vùng chứa nhiều sợi collagen bị phân mảnh hơn, Đặc tính vật lý và hóa học Sự kết hợp của các đặc tính vật lý và hóa học khác nhau quyết định các đặc điểm cuối cùng của sản phẩm. 39.2.1 Trọng lượng phân tử và Nồng độ Trọng lượng phân tử (molecular weight) của HA tỷ lệ thuận với số lần lặp lại của disaccharide gồm D-glucuronic acid và N-acetyl-Dglucosamine. Các HA dùng trong sản xuất chất làm đầy dao động từ 500 đến 6000 kDa. Nồng độ (concentration) tương ứng với tổng lượng HA được đo bằng mg/mL. Tổng nồng độ HA bao gồm phần gel HA không hòa tan cộng với HA tự do hòa tan. Một số sản phẩm có HA tự do làm thành phần hòa tan và lỏng của gel để giúp việc bơm đẩy chất làm đầy qua kim nhỏ dễ dàng hơn. Mặc dù không phải tất cả nhà sản xuất đều bổ sung HA lỏng vào chất làm đầy của họ, một thành phần lỏng luôn hiện diện và nhìn chung được tạo ra trong quá trình sản xuất. Các chất lỏng hòa tan này dễ dàng được chuyển hóa và không đóng góp vào thời gian duy trì cũng như hiệu quả của vì những vùng này có thể dễ dung nạp hơn. (b) Điều này dẫn đến kéo giãn các sợi collagen hiện có (đường cong), được cảm nhận bởi các nguyên bào sợi lân cận thông qua các thụ thể bề mặt tế bào như integrin. Đáp lại, các nguyên bào sợi trở nên kéo giãn về mặt hình thái (b) và được hoạt hóa để sản xuất các thành phần khuôn ngoại bào (c), bao gồm các sợi collagen mới nguyên vẹn (đường màu đỏ). (Wang et al.) sản phẩm. Chỉ có HA liên kết mạng (reticulated HA) mới kháng được sự phân hủy bởi enzym và sự phân hủy do các gốc tự do (free radicals). 39.2.2 Liên kết mạng Ở trạng thái tự nhiên, HA có thời gian bán hủy (half life) từ 1 đến 2 ngày. Chất này bị phân hủy bởi enzym hyaluronidase và bởi các gốc tự do, được chuyển hóa tại gan thành nước và khí carbonic."
+            "text": "39.2 abc N. Hans và T. Sakuma học (kéo giãn) do tiêm acid hyaluronic ổn định không có nguồn gốc động vật (NASHA) nhằm kích thích tạo collagen ở da người. Da bình thường gồm lớp thượng bì bên ngoài cấu tạo chủ yếu từ tế bào sừng (KCs), và lớp trung bì bên dưới chứa chủ yếu các protein khuôn ngoại bào, được tổng hợp bởi nguyên bào sợi (FBs). (a) NASHA tập trung ưu tiên tại các vùng chứa nhiều sợi collagen bị phân mảnh hơn, Đặc tính vật lý và hóa học Sự kết hợp của các đặc tính vật lý và hóa học khác nhau quyết định các đặc điểm cuối cùng của sản phẩm. 39.2.1 Trọng lượng phân tử và Nồng độ Trọng lượng phân tử (molecular weight) của HA tỷ lệ thuận với số lần lặp lại của disaccharide gồm D-glucuronic acid và N-acetyl-Dglucosamine. Các HA dùng trong sản xuất chất làm đầy dao động từ 500 đến 6000 kDa. Nồng độ (concentration) tương ứng với tổng lượng HA được đo bằng mg/mL. Tổng nồng độ HA bao gồm phần gel HA không hòa tan cộng với HA tự do hòa tan. Một số sản phẩm có HA tự do làm thành phần hòa tan và lỏng của gel để giúp việc bơm đẩy chất làm đầy qua kim nhỏ dễ dàng hơn."
+          },
+          {
+            "type": "paragraph",
+            "text": "Mặc dù không phải tất cả nhà sản xuất đều bổ sung HA lỏng vào chất làm đầy của họ, một thành phần lỏng luôn hiện diện và nhìn chung được tạo ra trong quá trình sản xuất. Các chất lỏng hòa tan này dễ dàng được chuyển hóa và không đóng góp vào thời gian duy trì cũng như hiệu quả của vì những vùng này có thể dễ dung nạp hơn. (b) Điều này dẫn đến kéo giãn các sợi collagen hiện có (đường cong), được cảm nhận bởi các nguyên bào sợi lân cận thông qua các thụ thể bề mặt tế bào như integrin. Đáp lại, các nguyên bào sợi trở nên kéo giãn về mặt hình thái (b) và được hoạt hóa để sản xuất các thành phần khuôn ngoại bào (c), bao gồm các sợi collagen mới nguyên vẹn (đường màu đỏ). (Wang et al.) sản phẩm. Chỉ có HA liên kết mạng (reticulated HA) mới kháng được sự phân hủy bởi enzym và sự phân hủy do các gốc tự do (free radicals). 39.2.2 Liên kết mạng Ở trạng thái tự nhiên, HA có thời gian bán hủy (half life) từ 1 đến 2 ngày. Chất này bị phân hủy bởi enzym hyaluronidase và bởi các gốc tự do, được chuyển hóa tại gan thành nước và khí carbonic."
           },
           {
             "type": "paragraph",
@@ -11208,7 +11170,15 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Giảm lượng liên kết mạng thực sự và tăng lượng giả liên kết mạng. Quy trình sản xuất HA ổn định không có nguồn gốc động vật (Restylane®) và Hylacross (Juvedèrm) bắt đầu bằng việc tạo liên kết mạng cho các đoạn nhỏ hơn (khoảng 200 đến 300 KDa), trong khi quy trình sản xuất loại có cấu trúc nền đa mật độ kết dính (cohesive polydensified matrix) bắt đầu bằng việc tạo liên kết mạng cho các đoạn lớn hơn (khoảng 800 kDa). Bên cạnh đó, loại sau có liên kết mạng không đồng nhất, đạt được sau lần tạo liên kết mạng thứ hai và bổ sung thêm HA. Điều này tạo ra hai kiểu mật độ trong sản phẩm, mặc dù nó vẫn là dạng đơn pha (monophasic). Các vùng có liên kết mạng cao hơn sẽ vững chắc hơn và giúp sản phẩm bền lâu, trong khi các vùng có ít liên kết mạng hơn giúp sản phẩm dễ uốn nắn hơn. 39.2.3 Độ nhớt đàn hồi Lưu biến học (rheology) là một nhánh của vật lý học nghiên cứu cách vật chất (ví dụ: HA) phản ứng với các lực tác dụng. Một số đặc tính vật lý của HA được mô tả bằng các thuật ngữ lưu biến học. Mô đun đàn hồi (G’) là phép đo định lượng độ cứng của gel dưới một lực tác dụng. Chỉ số G’ của gel càng lớn thì gel càng ít bị biến dạng dưới áp lực, ví dụ khi chất làm đầy được bơm qua kim hoặc cannula, hoặc sau khi tiêm, khi chịu sự vận động của các cơ mặt và lớp da phủ bên trên. Các sản phẩm có G’ cao được mô tả là có khả năng nâng đỡ mô rất tốt. Ví dụ, cao su lưu hóa là một vật liệu đàn hồi, biến dạng và trở lại ngay hình dạng ban đầu sau khi loại bỏ lực tác động. Mô đun nhớt (G”) là thước đo sự mất khả năng phục hồi hình dạng ban đầu của gel sau khi ngừng lực tác dụng, tức là khả năng tiêu tán năng lượng của gel khi có lực cắt tác động lên nó. Để chất làm đầy phát huy hiệu quả, nó cần có tính nhớt đàn hồi (viscoelastic). Nó phải biến dạng đủ để có thể tiêm dưới áp lực cao và tạo hình ban đầu, nhưng phải đủ đàn hồi để chống lại các lực gây biến dạng hiện diện trong mô. Một chất làm đầy chỉ thuần túy đàn hồi (G’) sẽ không thể tiêm qua kim được, vì nó đòi hỏi một lực ấn pít tông lớn hơn nhiều, khiến việc tiêm trở nên bất khả thi. Nhưng một chất làm đầy chỉ thuần túy nhớt sẽ bị biến dạng ngay khi có bất kỳ lực nào tác động, và không thể duy trì hình dạng mong muốn của người thực hiện trong thời gian dài. 39.2.4 Độ trương nước Khuynh hướng giữ nước của một loại gel phụ thuộc vào quy trình được sử dụng để ngậm nước cho nó. Các gel đã ngậm nước hoàn toàn, hay ở trạng thái cân bằng, sẽ không giữ thêm nước sau khi được cấy vào mô. Khả năng này cũng phụ thuộc vào nồng độ HA, mật độ liên kết mạng và quy trình ngậm nước của gel. 39.2.5 Kích thước hạt và lực bơm đẩy Gel HA liên kết mạng phải được cấu tạo từ các hạt có kích thước có thể tiêm qua kim có đường kính phù hợp. Lực bơm đẩy (extrusion force) có thể được giảm bằng cách thu nhỏ kích thước hạt. Phân loại: Các loại Hiện nay, trên thị trường có ba loại chất làm đầy:"
+            "text": "Giảm lượng liên kết mạng thực sự và tăng lượng giả liên kết mạng. Quy trình sản xuất HA ổn định không có nguồn gốc động vật (Restylane®) và Hylacross (Juvedèrm) bắt đầu bằng việc tạo liên kết mạng cho các đoạn nhỏ hơn (khoảng 200 đến 300 KDa), trong khi quy trình sản xuất loại có cấu trúc nền đa mật độ kết dính (cohesive polydensified matrix) bắt đầu bằng việc tạo liên kết mạng cho các đoạn lớn hơn (khoảng 800 kDa). Bên cạnh đó, loại sau có liên kết mạng không đồng nhất, đạt được sau lần tạo liên kết mạng thứ hai và bổ sung thêm HA. Điều này tạo ra hai kiểu mật độ trong sản phẩm, mặc dù nó vẫn là dạng đơn pha (monophasic). Các vùng có liên kết mạng cao hơn sẽ vững chắc hơn và giúp sản phẩm bền lâu, trong khi các vùng có ít liên kết mạng hơn giúp sản phẩm dễ uốn nắn hơn. 39.2.3 Độ nhớt đàn hồi Lưu biến học (rheology) là một nhánh của vật lý học nghiên cứu cách vật chất (ví dụ: HA) phản ứng với các lực tác dụng. Một số đặc tính vật lý của HA được mô tả bằng các thuật ngữ lưu biến học. Mô đun đàn hồi (G’) là phép đo định lượng độ cứng của gel dưới một lực tác dụng."
+          },
+          {
+            "type": "paragraph",
+            "text": "Chỉ số G’ của gel càng lớn thì gel càng ít bị biến dạng dưới áp lực, ví dụ khi chất làm đầy được bơm qua kim hoặc cannula, hoặc sau khi tiêm, khi chịu sự vận động của các cơ mặt và lớp da phủ bên trên. Các sản phẩm có G’ cao được mô tả là có khả năng nâng đỡ mô rất tốt. Ví dụ, cao su lưu hóa là một vật liệu đàn hồi, biến dạng và trở lại ngay hình dạng ban đầu sau khi loại bỏ lực tác động. Mô đun nhớt (G”) là thước đo sự mất khả năng phục hồi hình dạng ban đầu của gel sau khi ngừng lực tác dụng, tức là khả năng tiêu tán năng lượng của gel khi có lực cắt tác động lên nó. Để chất làm đầy phát huy hiệu quả, nó cần có tính nhớt đàn hồi (viscoelastic). Nó phải biến dạng đủ để có thể tiêm dưới áp lực cao và tạo hình ban đầu, nhưng phải đủ đàn hồi để chống lại các lực gây biến dạng hiện diện trong mô. Một chất làm đầy chỉ thuần túy đàn hồi (G’) sẽ không thể tiêm qua kim được, vì nó đòi hỏi một lực ấn pít tông lớn hơn nhiều, khiến việc tiêm trở nên bất khả thi. Nhưng một chất làm đầy chỉ thuần túy nhớt sẽ bị biến dạng ngay khi có bất kỳ lực nào tác động, và không thể duy trì hình dạng mong muốn của người thực hiện trong thời gian dài."
+          },
+          {
+            "type": "paragraph",
+            "text": "39.2.4 Độ trương nước Khuynh hướng giữ nước của một loại gel phụ thuộc vào quy trình được sử dụng để ngậm nước cho nó. Các gel đã ngậm nước hoàn toàn, hay ở trạng thái cân bằng, sẽ không giữ thêm nước sau khi được cấy vào mô. Khả năng này cũng phụ thuộc vào nồng độ HA, mật độ liên kết mạng và quy trình ngậm nước của gel. 39.2.5 Kích thước hạt và lực bơm đẩy Gel HA liên kết mạng phải được cấu tạo từ các hạt có kích thước có thể tiêm qua kim có đường kính phù hợp. Lực bơm đẩy (extrusion force) có thể được giảm bằng cách thu nhỏ kích thước hạt. Phân loại: Các loại Hiện nay, trên thị trường có ba loại chất làm đầy:"
           },
           {
             "type": "bullet",
@@ -11232,13 +11202,21 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Mỗi loại tạo ra các đặc điểm cụ thể và những khác biệt quan trọng cần được cân nhắc, vì chúng có thể ảnh hưởng đến kết quả điều trị. Sự kết hợp của các đặc tính đã mô tả ở trên cho phép sản xuất các loại hyaluronic acid với thời gian tồn tại, mức độ nhớt và độ vững chắc riêng biệt. Do đó, mỗi loại sẽ được chỉ định cho một vùng giải phẫu cụ thể của khuôn mặt, lớp tiêm thích hợp và mức độ làm đầy thể tích (volumizing action) khác nhau. Các HA đơn pha đa mật độ có độ đàn hồi (G’) và độ nhớt (G”) thấp hơn. Điều này thể hiện qua các đặc tính như dễ uốn nắn và khả năng lan tỏa dễ dàng, đồng thời tương quan với kiểu tích hợp mô đồng nhất sau khi cấy trong da. Tuy nhiên, các loại ổn định không có nguồn gốc động vật (NASHA) có độ đàn hồi (G’) và độ nhớt (G”) cao hơn và tương quan với kiểu tích hợp mô dạng bolus. Loại đơn pha đơn mật độ có độ đàn hồi và độ nhớt ở mức trung bình. Tác dụng sinh học Wang et al. đã tiêm hyaluronic acid và chất dẫn (dung dịch natri clorid đẳng trương) vào vùng cẳng tay lão hóa do ánh sáng của 11 người tình nguyện và thực hiện sinh thiết tại chỗ sau 4 và 13 tuần. So với mẫu đối chứng, các nguyên bào sợi da được cấy hyaluronic acid cho thấy hình thái bị kéo giãn cơ học và kiểu hình sinh tổng hợp (biosynthetic phenotype), với sự phong phú của lưới nội chất hạt (rough endoplasmic reticulum), biểu thị mức độ tổng hợp protein cao và bề mặt tiếp xúc với các sợi collagen cũng lớn hơn. Kết luận rằng việc tiêm HA liên kết mạng vào trung bì kích thích sản sinh collagen týp I, với giả thuyết cơ chế kích thích này được khởi phát bởi sự kéo giãn cơ học của trung bì. Vật liệu hiện có Một số chất làm đầy nêu ở bảng dưới đây. Bảng 39.1 Tác dụng phụ, Biến chứng và Cách Xử trí/Quản lý Như với mọi thủ thuật tiêm, các biến chứng (complications) có thể xảy ra, như phản ứng tại vị trí tiêm (hồng ban (erythema), phù (edema), đau/ đau khi ấn, bầm tím, ngứa), nhiễm trùng (infection), màng sinh học (biofilm), quá mẫn (hypersensitivity), hoại tử mô tại chỗ (local tissue necrosis) do tắc mạch (vascular occlusion), sẹo dai dẳng, rối loạn sắc tố dai dẳng, u hạt dị vật (foreign body granuloma), cục u, bất đối xứng, bất thường đường nét gồ ghề (contour irregularities) do kỹ thuật (technique) và lỗi đặt vị trí. Sau khi có chẩn đoán (diagnosis) chính xác, phác đồ điều trị được thiết lập, có thể bao gồm kháng sinh (antibiotics), corticoid đường uống và hyaluronidase. Kết luận Việc lựa chọn chất làm đầy (filler) lý tưởng phải cân nhắc thời gian duy trì, mặt phẳng ứng dụng, mặt phẳng giải phẫu tiêm, tác dụng phụ (side effects), mức độ dễ tiêm, nhu cầu xét nghiệm dị ứng (allergy testing) trước đó và hiệu quả chi phí cho cả bác sĩ và bệnh nhân. HA Allergan – Brazil Juvéderm ULTRA XCa 24 mg/ml Hylacross 30G1/2″ Juvéderm ULTRA PLUS XCa 24 mg/ml Hylacross 27G1/2″ Juvéderm"
+            "text": "Mỗi loại tạo ra các đặc điểm cụ thể và những khác biệt quan trọng cần được cân nhắc, vì chúng có thể ảnh hưởng đến kết quả điều trị. Sự kết hợp của các đặc tính đã mô tả ở trên cho phép sản xuất các loại hyaluronic acid với thời gian tồn tại, mức độ nhớt và độ vững chắc riêng biệt. Do đó, mỗi loại sẽ được chỉ định cho một vùng giải phẫu cụ thể của khuôn mặt, lớp tiêm thích hợp và mức độ làm đầy thể tích (volumizing action) khác nhau. Các HA đơn pha đa mật độ có độ đàn hồi (G’) và độ nhớt (G”) thấp hơn. Điều này thể hiện qua các đặc tính như dễ uốn nắn và khả năng lan tỏa dễ dàng, đồng thời tương quan với kiểu tích hợp mô đồng nhất sau khi cấy trong da. Tuy nhiên, các loại ổn định không có nguồn gốc động vật (NASHA) có độ đàn hồi (G’) và độ nhớt (G”) cao hơn và tương quan với kiểu tích hợp mô dạng bolus. Loại đơn pha đơn mật độ có độ đàn hồi và độ nhớt ở mức trung bình. Tác dụng sinh học Wang et al. đã tiêm hyaluronic acid và chất dẫn (dung dịch natri clorid đẳng trương) vào vùng cẳng tay lão hóa do ánh sáng của 11 người tình nguyện và thực hiện sinh thiết tại chỗ sau 4 và 13 tuần."
+          },
+          {
+            "type": "paragraph",
+            "text": "So với mẫu đối chứng, các nguyên bào sợi da được cấy hyaluronic acid cho thấy hình thái bị kéo giãn cơ học và kiểu hình sinh tổng hợp (biosynthetic phenotype), với sự phong phú của lưới nội chất hạt (rough endoplasmic reticulum), biểu thị mức độ tổng hợp protein cao và bề mặt tiếp xúc với các sợi collagen cũng lớn hơn. Kết luận rằng việc tiêm HA liên kết mạng vào trung bì kích thích sản sinh collagen týp I, với giả thuyết cơ chế kích thích này được khởi phát bởi sự kéo giãn cơ học của trung bì. Vật liệu hiện có Một số chất làm đầy nêu ở bảng dưới đây. Bảng 39.1 Tác dụng phụ, Biến chứng và Cách Xử trí/Quản lý Như với mọi thủ thuật tiêm, các biến chứng (complications) có thể xảy ra, như phản ứng tại vị trí tiêm (hồng ban (erythema), phù (edema), đau/ đau khi ấn, bầm tím, ngứa), nhiễm trùng (infection), màng sinh học (biofilm), quá mẫn (hypersensitivity), hoại tử mô tại chỗ (local tissue necrosis) do tắc mạch (vascular occlusion), sẹo dai dẳng, rối loạn sắc tố dai dẳng, u hạt dị vật (foreign body granuloma), cục u, bất đối xứng, bất thường đường nét gồ ghề (contour irregularities) do kỹ thuật (technique) và lỗi đặt vị trí."
+          },
+          {
+            "type": "paragraph",
+            "text": "Sau khi có chẩn đoán (diagnosis) chính xác, phác đồ điều trị được thiết lập, có thể bao gồm kháng sinh (antibiotics), corticoid đường uống và hyaluronidase. Kết luận Việc lựa chọn chất làm đầy (filler) lý tưởng phải cân nhắc thời gian duy trì, mặt phẳng ứng dụng, mặt phẳng giải phẫu tiêm, tác dụng phụ (side effects), mức độ dễ tiêm, nhu cầu xét nghiệm dị ứng (allergy testing) trước đó và hiệu quả chi phí cho cả bác sĩ và bệnh nhân. HA Allergan – Brazil Juvéderm ULTRA XCa 24 mg/ml Hylacross 30G1/2″ Juvéderm ULTRA PLUS XCa 24 mg/ml Hylacross 27G1/2″ Juvéderm"
           }
         ]
       },
       {
-        "id": "u6_s11",
-        "code": "6.11",
+        "id": "u6_s3",
+        "code": "6.3",
         "title": "24 mg/ml Hylacross 27G Juvéderm ULTRA XCb 24 mg/ml Hylacross 30G",
         "blocks": [
           {
@@ -11251,7 +11229,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "24 mg/ml Hylacross 27G Juvéderm ULTRA XCb 24 mg/ml Hylacross 30G Juvéderm ULTRA PLUS XCb 24 mg/ml Hylacross 27G Juvéderm VOLBELLA XCb 15 mg/ml 30G Juvéderm VOLLURE XCb 17.5 mg/ml 30G1/2″ Juvéderm VOLUMA XCb 20 mg/ml 25G1″ 39 Giới thiệu: Chất làm đầy acid hyaluronic là gì? Cỡ kim Sửa vừa-nặng Sửa vừa-nặng Sửa vừa-nặng Sửa vừa-nặng Sửa mặt vừa nhăn vừa/môi nhăn-rãnh/môi nhăn-rãnh/môi Bù khối mặt Sửa nông Sửa mặt nặng đầy, tạo nét đầy, tạo nét nhăn, rãnh nhăn, rãnh nhăn/môi nhăn/môi Cấp ẩm da làm đầy làm đầy làm đầy Chỉ định dưới da/và vùng môi Giữa-sâu/ Giữa-sâu/ Giữa-sâu Giữa-sâu Bìbiểu bì Nông-giữa bì nông Bì sâu/môi Giữa/môi trên xương Bì sâu, vùng nối & Vùng tiêm bì/môi môi đơn mật độ đơn mật độ đơn mật độ đơn mật độ đơn mật độ đơn mật độ đơn mật độ đơn mật độ đơn mật độ Đơn pha Đơn pha Đơn pha Đơn pha Đơn pha Đơn pha Đơn pha Đơn pha Đơn pha Loại gel Bảng 39.1 Đặc điểm, CĐ filler HA CN Vycross CN Vycross CN Vycross K.nối chéo Nối chéo công nghệ công nghệ công nghệ công nghệ công nghệ công nghệ nồng độ Filler da Allergan–Mỹ (tiếp) 27G1/2″ / Sửa vừa-nặng Sửa vừa-nặng Đầy/sửa môi Bù khối mặt – nhăn, rãnh nhăn, rãnh làm đầy má nhăn miệng Môi, quanh dưới da/và Giữa-sâu Giữa-sâu trên xương Bì sâu, đơn mật độ đơn mật độ đơn mật độ đơn mật độ Đơn pha Đơn pha Đơn pha Đơn pha CN Vycross CN Vycross CN Vycross công nghệ Galderma – Brazil Restylanea 20 mg/ml 29GTW Restylane Perlane (Restylane Lyft)a 20 mg/ml 29GTW Emervel Touch (Restylane Fynesse) 20 mg/ml 30G1/2″ Emervel Classic (Restylane Refyne)a 20 mg/ml 30G1/2″"
+            "text": "24 mg/ml Hylacross 27G Juvéderm ULTRA XCb 24 mg/ml Hylacross 30G Juvéderm ULTRA PLUS XCb 24 mg/ml Hylacross 27G Juvéderm VOLBELLA XCb 15 mg/ml 30G Juvéderm VOLLURE XCb 17.5 mg/ml 30G1/2″ Juvéderm VOLUMA XCb 20 mg/ml 25G1″ 39 Giới thiệu: Chất làm đầy acid hyaluronic là gì?"
+          },
+          {
+            "type": "paragraph",
+            "text": "Cỡ kim Sửa vừa-nặng Sửa vừa-nặng Sửa vừa-nặng Sửa vừa-nặng Sửa mặt vừa nhăn vừa/môi nhăn-rãnh/môi nhăn-rãnh/môi Bù khối mặt Sửa nông Sửa mặt nặng đầy, tạo nét đầy, tạo nét nhăn, rãnh nhăn, rãnh nhăn/môi nhăn/môi Cấp ẩm da làm đầy làm đầy làm đầy Chỉ định dưới da/và vùng môi Giữa-sâu/ Giữa-sâu/ Giữa-sâu Giữa-sâu Bìbiểu bì Nông-giữa bì nông Bì sâu/môi Giữa/môi trên xương Bì sâu, vùng nối & Vùng tiêm bì/môi môi đơn mật độ đơn mật độ đơn mật độ đơn mật độ đơn mật độ đơn mật độ đơn mật độ đơn mật độ đơn mật độ Đơn pha Đơn pha Đơn pha Đơn pha Đơn pha Đơn pha Đơn pha Đơn pha Đơn pha Loại gel Bảng 39.1 Đặc điểm, CĐ filler HA CN Vycross CN Vycross CN Vycross K.nối chéo Nối chéo công nghệ công nghệ công nghệ công nghệ công nghệ công nghệ nồng độ Filler da Allergan–Mỹ (tiếp) 27G1/2″ / Sửa vừa-nặng Sửa vừa-nặng Đầy/sửa môi Bù khối mặt – nhăn, rãnh nhăn, rãnh làm đầy má nhăn miệng Môi, quanh dưới da/và Giữa-sâu Giữa-sâu trên xương Bì sâu, đơn mật độ đơn mật độ đơn mật độ đơn mật độ Đơn pha Đơn pha Đơn pha Đơn pha CN Vycross CN Vycross CN Vycross công nghệ Galderma – Brazil Restylanea 20 mg/ml 29GTW Restylane Perlane (Restylane Lyft)a 20 mg/ml 29GTW Emervel Touch (Restylane Fynesse) 20 mg/ml 30G1/2″ Emervel Classic (Restylane Refyne)a 20 mg/ml 30G1/2″"
           }
         ]
       }
@@ -11259,13 +11241,14 @@ window.BOOK_CHAPTERS = [
   },
   {
     "id": "7",
-    "label": "Chương 7",
-    "title": "phần xương trán. Các xương tạo nên khối xương … uronic acid dermal fillers",
+    "label": "Phần 7",
+    "shortLabel": "P.7",
+    "title": "Phần III: Chất làm đầy Acid Hyaluronic & Giải phẫu Ứng dụng",
     "sections": [
       {
         "id": "u7_s1",
         "code": "7.1",
-        "title": "phần xương trán. Các xương tạo nên khối xương",
+        "title": "CN OBT",
         "blocks": [
           {
             "type": "paragraph",
@@ -11277,7 +11260,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Nối chéo công nghệ nồng độ Filler da Galderma–Mỹ Restylane Bảng 39.1 (tt) 29GTW1/2″ hay 30G1/2″ hay Chỉnh vừa–nặng Chỉnh vừa–nặng Đầy/sửa môi nhăn rãnh/má nhăn rãnh/môi đàn hồi da nhăn môi làm đầy làm đầy Giữa-sâu/ hạ bì nông )/quanh môi Môi (hạ niêm Bì sâu đến môi NASHA 2pha NASHA 2pha NASHA 2pha Restylane Refynea 20 mg/ml 30G Restylane Defynea 20 mg/ml 27G Merz – Brazil Belotero Softa 20 mg/ml 30G1/2″ Belotero Balancea 22.5 mg/ml 27–30G Belotero Intensea 25.5 mg/ml 27G1/2″ Belotero Volumea 26 mg/ml 30G1/2″ Merz – USA Belotero Balance 22.5 mg/ml 27–30G Cristália – Brazil Stylage S 16 mg/g 30G1/2″ Stylage M 20 mg/g 30G1/2″ Stylage L 24 mg/g 27G1/2″ Stylage XL 26 mg/g 23G1/4″ Stylage HYDRO 14 mg/g 30G1/8″ Teosyal First Lines 20 mg/ml 30G1/2″ 39 Giới thiệu: Chất làm đầy acid hyaluronic là gì? 27G1/2″ / 27G1/2″ / & rãnh/nét/môi Nhăn mặt nặng Chỉnh vừa–nặng Chỉnh vừa–nặng Chỉnh vừa–nặng nhăn/phục hồi Bù khối mặt – Vùng mặt vừa Vùng mặt vừa nhăn sâu, rãnh độn má/cằm Sửa mặt nặng Sửa mặt nặng nhăn rãnh nhăn rãnh Trị nhăn Trị nhăn nhăn rãnh nhăn rãnh nhăn rãnh làm đầy dưới da/và Giữa-sâu Giữa-sâu Giữa-sâu Giữa-sâu Giữa-sâu Nông-giữa Bì nông Bì sâu hay trên xương Bì sâu, Bì giữa Bì giữa hạ bì nông đa mật độ đa mật độ đa mật độ đa mật độ đa mật độ Đơn pha Đơn pha Đơn pha Đơn pha Đơn pha Đơn pha Đơn pha Đơn pha Đơn pha 2 pha 2 pha"
+            "text": "Nối chéo công nghệ nồng độ Filler da Galderma–Mỹ Restylane Bảng 39.1 (tt) 29GTW1/2″ hay 30G1/2″ hay Chỉnh vừa–nặng Chỉnh vừa–nặng Đầy/sửa môi nhăn rãnh/má nhăn rãnh/môi đàn hồi da nhăn môi làm đầy làm đầy Giữa-sâu/ hạ bì nông )/quanh môi Môi (hạ niêm Bì sâu đến môi NASHA 2pha NASHA 2pha NASHA 2pha Restylane Refynea 20 mg/ml 30G Restylane Defynea 20 mg/ml 27G Merz – Brazil Belotero Softa 20 mg/ml 30G1/2″ Belotero Balancea 22.5 mg/ml 27–30G Belotero Intensea 25.5 mg/ml 27G1/2″ Belotero Volumea 26 mg/ml 30G1/2″ Merz – USA Belotero Balance 22.5 mg/ml 27–30G Cristália – Brazil Stylage S 16 mg/g 30G1/2″ Stylage M 20 mg/g 30G1/2″ Stylage L 24 mg/g 27G1/2″ Stylage XL 26 mg/g 23G1/4″ Stylage HYDRO 14 mg/g 30G1/8″ Teosyal First Lines 20 mg/ml 30G1/2″ 39 Giới thiệu: Chất làm đầy acid hyaluronic là gì?"
+          },
+          {
+            "type": "paragraph",
+            "text": "27G1/2″ / 27G1/2″ / & rãnh/nét/môi Nhăn mặt nặng Chỉnh vừa–nặng Chỉnh vừa–nặng Chỉnh vừa–nặng nhăn/phục hồi Bù khối mặt – Vùng mặt vừa Vùng mặt vừa nhăn sâu, rãnh độn má/cằm Sửa mặt nặng Sửa mặt nặng nhăn rãnh nhăn rãnh Trị nhăn Trị nhăn nhăn rãnh nhăn rãnh nhăn rãnh làm đầy dưới da/và Giữa-sâu Giữa-sâu Giữa-sâu Giữa-sâu Giữa-sâu Nông-giữa Bì nông Bì sâu hay trên xương Bì sâu, Bì giữa Bì giữa hạ bì nông đa mật độ đa mật độ đa mật độ đa mật độ đa mật độ Đơn pha Đơn pha Đơn pha Đơn pha Đơn pha Đơn pha Đơn pha Đơn pha Đơn pha 2 pha 2 pha"
           },
           {
             "type": "subheading",
@@ -11289,7 +11276,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Đan xen Đan xen Đan xen Đan xen dạng mạng dạng mạng dạng mạng dạng mạng dạng IPN dạng IPN dạng IPN (tiếp) Trị nhăn & Tiêm bì nhăn nông đầy mặt Bì nông Bì nông Đơn pha Đơn pha Hyaluronic K.nối chéo axit(RHA) dạng IPN Teosyal Global Action 25 mg/ml 30G1/2″ Teosyal Touch Up 25 mg/ml 30G1/2″ Teosyal Deep Lines 25 mg/ml 27G1/2″ Teosyal Ultra Deep 25 mg/ml 25G1″ Teosyal Kiss 25 mg/ml 27G1/2″ Teosyal Ultimate 22 mg/ml 23G1″ Teosyal Meso 15 mg/ml 30G1/2″ InnovaPharma – Brazil Rennova Lift 23 mg/ml 27G1/2″ Rennova Fill 23 mg/ml 27G1/2″ aLidocaine 0.3% bW/W lidocaine 0.3% HA N. Hans và T. Sakuma Cỡ kim Nhăn nặng & rãnh/bù đầy mặt/ nét mặt/trị độn má/nét cằm,mũi,mu Bù khối mặt – Đầy,viền môi Vùng mặt vừa Vùng mặt vừa Trị nông đến Bù mô mặt/ Sửa mặt nặng vừa ở mặt nhăn/môi nét mặt nhăn rãnh nhăn rãnh Cấp ẩm nhăn sâu làm đầy Chỉ định tay bì–q.miệng dưới da/và Hạ bì hay lớp)/g-sâu Môi (hạ niêm Bì nông Bì sâu hay trên xương trên xương Bì sâu, Vùng tiêm Bì sâu Bì giữa Bì giữa Bì giữa hạ bì Đơn pha Đơn pha Đơn pha Đơn pha Đơn pha Đơn pha Đơn pha Đơn pha Đơn pha Loại gel Hyaluronic Hyaluronic Hyaluronic Hyaluronic Hyaluronic Hyaluronic Hyaluronic Nối chéo axit(RHA) axit(RHA) axit(RHA) axit(RHA) axit(RHA) axit(RHA) axit(RHA) công nghệ"
+            "text": "Đan xen Đan xen Đan xen Đan xen dạng mạng dạng mạng dạng mạng dạng mạng dạng IPN dạng IPN dạng IPN (tiếp) Trị nhăn & Tiêm bì nhăn nông đầy mặt Bì nông Bì nông Đơn pha Đơn pha Hyaluronic K.nối chéo axit(RHA) dạng IPN Teosyal Global Action 25 mg/ml 30G1/2″ Teosyal Touch Up 25 mg/ml 30G1/2″ Teosyal Deep Lines 25 mg/ml 27G1/2″ Teosyal Ultra Deep 25 mg/ml 25G1″ Teosyal Kiss 25 mg/ml 27G1/2″ Teosyal Ultimate 22 mg/ml 23G1″ Teosyal Meso 15 mg/ml 30G1/2″ InnovaPharma – Brazil Rennova Lift 23 mg/ml 27G1/2″ Rennova Fill 23 mg/ml 27G1/2″ aLidocaine 0.3% bW/W lidocaine 0.3% HA N. Hans và T."
+          },
+          {
+            "type": "paragraph",
+            "text": "Sakuma Cỡ kim Nhăn nặng & rãnh/bù đầy mặt/ nét mặt/trị độn má/nét cằm,mũi,mu Bù khối mặt – Đầy,viền môi Vùng mặt vừa Vùng mặt vừa Trị nông đến Bù mô mặt/ Sửa mặt nặng vừa ở mặt nhăn/môi nét mặt nhăn rãnh nhăn rãnh Cấp ẩm nhăn sâu làm đầy Chỉ định tay bì–q.miệng dưới da/và Hạ bì hay lớp)/g-sâu Môi (hạ niêm Bì nông Bì sâu hay trên xương trên xương Bì sâu, Vùng tiêm Bì sâu Bì giữa Bì giữa Bì giữa hạ bì Đơn pha Đơn pha Đơn pha Đơn pha Đơn pha Đơn pha Đơn pha Đơn pha Đơn pha Loại gel Hyaluronic Hyaluronic Hyaluronic Hyaluronic Hyaluronic Hyaluronic Hyaluronic Nối chéo axit(RHA) axit(RHA) axit(RHA) axit(RHA) axit(RHA) axit(RHA) axit(RHA) công nghệ"
           },
           {
             "type": "subheading",
@@ -11313,11 +11304,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "M. D. Barros et al."
+            "text": "Hình 40.1 Các cơ biểu cảm mặt. 1. Cơ trán; 2. Cơ vòng mắt; 3. Cơ nâng môi trên; 4. Cơ gò má nhỏ; 5. Cơ gò má lớn; 6. Cơ mút; 7. Cơ vòng miệng; 8. Cơ hạ góc miệng; 9. Cơ hạ môi dưới; 10. Cơ cằm; 11. Cơ bám da cổ; 12. Cơ nâng môi trên cánh mũi Nằm sâu dưới khối mỡ má (adipose body of the cheek), cơ mút (buccinator) có nguyên ủy từ đường đan chân bướm hàm (pterygomandibular raphe), xương hàm trên và xương hàm dưới, bám tận vào môi trên và môi dưới. Các sợi trung gian của cơ bắt chéo ra ngoài tới góc miệng, cùng với sự bắt chéo các sợi của cơ nâng góc miệng (levator anguli oris) và cơ hạ góc miệng (depressor anguli oris). Chức năng của cơ mút là giữ cho má áp sát mặt tiền đình của răng, điều này rất cần thiết cho việc nhai thức ăn, hỗ trợ lưỡi giữ thức ăn nằm giữa các răng để nghiền nát trong pha chuẩn bị ở miệng của động tác nuốt (Hình 40.1). Cơ vòng miệng (orbicularis oris) gồm phần sâu, được tạo thành từ các sợi của cơ mút và các bó cơ răng cửa bám vào vách mũi và xương hàm trên; các sợi chéo trung gian đi xuyên qua bề dày của môi, từ da đến niêm mạc; và phần nông."
           },
           {
             "type": "paragraph",
-            "text": "Hình 40.1 Các cơ biểu cảm mặt. 1. Cơ trán; 2. Cơ vòng mắt; 3. Cơ nâng môi trên; 4. Cơ gò má nhỏ; 5. Cơ gò má lớn; 6. Cơ mút; 7. Cơ vòng miệng; 8. Cơ hạ góc miệng; 9. Cơ hạ môi dưới; 10. Cơ cằm; 11. Cơ bám da cổ; 12. Cơ nâng môi trên cánh mũi Nằm sâu dưới khối mỡ má (adipose body of the cheek), cơ mút (buccinator) có nguyên ủy từ đường đan chân bướm hàm (pterygomandibular raphe), xương hàm trên và xương hàm dưới, bám tận vào môi trên và môi dưới. Các sợi trung gian của cơ bắt chéo ra ngoài tới góc miệng, cùng với sự bắt chéo các sợi của cơ nâng góc miệng (levator anguli oris) và cơ hạ góc miệng (depressor anguli oris). Chức năng của cơ mút là giữ cho má áp sát mặt tiền đình của răng, điều này rất cần thiết cho việc nhai thức ăn, hỗ trợ lưỡi giữ thức ăn nằm giữa các răng để nghiền nát trong pha chuẩn bị ở miệng của động tác nuốt (Hình 40.1). Cơ vòng miệng (orbicularis oris) gồm phần sâu, được tạo thành từ các sợi của cơ mút và các bó cơ răng cửa bám vào vách mũi và xương hàm trên; các sợi chéo trung gian đi xuyên qua bề dày của môi, từ da đến niêm mạc; và phần nông. Các cơ gò má lớn và nhỏ (major and minor zygomatic), cơ nâng môi trên (levator labii superioris) và cơ nâng môi trên cánh mũi (levator labii superioris alaeque nasi) có nguyên ủy ở phía dưới bờ ổ mắt, theo đường ngang từ xương gò má đến mỏm trán của xương hàm trên. Các sợi của chúng bám tận vào góc miệng và môi trên, vào trong tới cánh mũi (nasal ala) và các đầu tận cùng tạo nên phần nông của cơ vòng miệng. Tương tự, cơ hạ góc miệng và cơ hạ môi dưới (depressor labii inferioris) liên quan đến môi dưới (Hình 40.1). Cơ cười (risorius) có nguyên ủy ở mạc tuyến mang tai (fascia parotidea) và bám tận vào góc miệng. Cơ cằm (mentalis) có nguyên ủy ở xương hàm dưới và bám tận vào da vùng cằm."
+            "text": "Các cơ gò má lớn và nhỏ (major and minor zygomatic), cơ nâng môi trên (levator labii superioris) và cơ nâng môi trên cánh mũi (levator labii superioris alaeque nasi) có nguyên ủy ở phía dưới bờ ổ mắt, theo đường ngang từ xương gò má đến mỏm trán của xương hàm trên. Các sợi của chúng bám tận vào góc miệng và môi trên, vào trong tới cánh mũi (nasal ala) và các đầu tận cùng tạo nên phần nông của cơ vòng miệng. Tương tự, cơ hạ góc miệng và cơ hạ môi dưới (depressor labii inferioris) liên quan đến môi dưới (Hình 40.1). Cơ cười (risorius) có nguyên ủy ở mạc tuyến mang tai (fascia parotidea) và bám tận vào góc miệng. Cơ cằm (mentalis) có nguyên ủy ở xương hàm dưới và bám tận vào da vùng cằm."
           },
           {
             "type": "paragraph",
@@ -11413,7 +11404,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Tam giác cổ trước (anterior triangle) có các giới hạn—phía trước là đường giữa cổ, phía sau là bờ trước cơ ức đòn chũm và phía trên là bờ dưới xương hàm dưới. Vùng này cũng chia nhỏ thành các tam giác nhỏ hơn. Tam giác dưới lưỡi (sublingual triangle) được giới hạn bởi bụng trước cơ nhị thân (digastric muscle), xương móng và mặt phẳng giữa rồi hợp nhất với tam giác dưới lưỡi bên đối diện. Thành phần bên trong là các hạch bạch huyết dưới cằm (submental lymph nodes). Tam giác dưới hàm (submandibular triangle) được giới hạn bởi bụng trước và bụng sau cơ nhị thân và bờ dưới xương hàm dưới. Tam giác này chứa tuyến dưới hàm và một phần ống tuyến, các hạch bạch huyết dưới hàm và dây thần kinh hạ thiệt (XII). Tam giác cảnh (carotid triangle) được giới hạn bởi bụng trên cơ vai móng, bụng sau cơ nhị thân và bờ trước cơ ức đòn chũm. Thành phần chính là bao cảnh (carotid sheath), bao bọc động mạch cảnh chung (common carotid artery), tĩnh mạch cảnh trong và dây thần kinh phế vị (vagus nerve). Tam giác cơ (muscular triangle) được giới hạn bởi bụng trên cơ vai móng, bờ trước cơ ức đòn chũm và mặt phẳng giữa. Tam giác này hợp nhất với tam giác cơ bên đối diện và chứa các cơ dưới móng (Hình 40.3). Các tạng cổ, bao gồm tuyến giáp và tuyến cận giáp (parathyroid glands), thanh quản, hầu, khí quản và thực quản, nằm sâu hơn các tam giác đã mô tả nhưng nhô vào vùng tam giác cơ. Các thủ thuật qua da tiếp cận những cấu trúc này, chẳng hạn như chọc hút bằng kim nhỏ (fine-needle aspiration), sẽ đi tới tuyến giáp qua các bình diện của tam giác cơ thuộc vùng cổ trước."
+            "text": "Tam giác cổ trước (anterior triangle) có các giới hạn—phía trước là đường giữa cổ, phía sau là bờ trước cơ ức đòn chũm và phía trên là bờ dưới xương hàm dưới. Vùng này cũng chia nhỏ thành các tam giác nhỏ hơn. Tam giác dưới lưỡi (sublingual triangle) được giới hạn bởi bụng trước cơ nhị thân (digastric muscle), xương móng và mặt phẳng giữa rồi hợp nhất với tam giác dưới lưỡi bên đối diện. Thành phần bên trong là các hạch bạch huyết dưới cằm (submental lymph nodes). Tam giác dưới hàm (submandibular triangle) được giới hạn bởi bụng trước và bụng sau cơ nhị thân và bờ dưới xương hàm dưới. Tam giác này chứa tuyến dưới hàm và một phần ống tuyến, các hạch bạch huyết dưới hàm và dây thần kinh hạ thiệt (XII). Tam giác cảnh (carotid triangle) được giới hạn bởi bụng trên cơ vai móng, bụng sau cơ nhị thân và bờ trước cơ ức đòn chũm. Thành phần chính là bao cảnh (carotid sheath), bao bọc động mạch cảnh chung (common carotid artery), tĩnh mạch cảnh trong và dây thần kinh phế vị (vagus nerve). Tam giác cơ (muscular triangle) được giới hạn bởi bụng trên cơ vai móng, bờ trước cơ ức đòn chũm và mặt phẳng giữa. Tam giác này hợp nhất với tam giác cơ bên đối diện và chứa các cơ dưới móng (Hình 40.3)."
+          },
+          {
+            "type": "paragraph",
+            "text": "Các tạng cổ, bao gồm tuyến giáp và tuyến cận giáp (parathyroid glands), thanh quản, hầu, khí quản và thực quản, nằm sâu hơn các tam giác đã mô tả nhưng nhô vào vùng tam giác cơ. Các thủ thuật qua da tiếp cận những cấu trúc này, chẳng hạn như chọc hút bằng kim nhỏ (fine-needle aspiration), sẽ đi tới tuyến giáp qua các bình diện của tam giác cơ thuộc vùng cổ trước."
           },
           {
             "type": "paragraph",
@@ -11426,10 +11421,6 @@ window.BOOK_CHAPTERS = [
         "code": "7.2",
         "title": "Bàn tay nằm ở phía xa so với cẳng tay, được cấu tạo quanh các xương",
         "blocks": [
-          {
-            "type": "paragraph",
-            "text": "Bàn tay nằm ở phía xa so với cẳng tay, được cấu tạo quanh các xương cổ tay (carpus), xương bàn tay (metacarpus) và các đốt ngón tay (phalanges), có năm phần mở rộng ở đầu xa là các ngón tay, theo thứ tự từ ngoài vào trong gọi là ngón cái (pollex), ngón trỏ (digitus ab M. D. Barros et al."
-          },
           {
             "type": "image",
             "file": "img_409.jpg",
@@ -11510,23 +11501,35 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "278 M. D. Barros et al."
-          },
-          {
-            "type": "paragraph",
             "text": "Lực căng đàn hồi. Vô số các đường nông và sâu, cùng với lỗ chân lông, tạo cho mỗi vùng cơ thể một địa hình bề mặt đặc trưng. Giống như các rãnh và gờ sâu hơn trên lòng bàn tay, các đường da hầu hết được hình thành từ trước khi sinh. Những chi tiết tinh vi của từng vùng bề mặt cơ thể đặc trưng riêng cho từng cá thể như dấu vân tay. Gan bàn tay và lòng bàn chân được khắc bởi các gờ và rãnh xen kẽ rõ rệt, hợp lại tạo thành vân da (dermatoglyphics). Các gờ đi theo những hướng biến đổi, nhưng sự sắp xếp của chúng ở những vùng nhất định lại tuân theo một cấu trúc nhất quán. Dù thoạt nhìn có vẻ liên tục, các gờ này có nhiều đoạn ngắt quãng và bất thường, phân nhánh và thay đổi chiều dài. Mỗi vùng bề mặt nhỏ đều có chi tiết gờ không trùng lặp ở bất kỳ đâu trên cùng một cá thể hay ở bất kỳ cá thể nào khác, ngay cả ở cặp song sinh cùng trứng."
           },
           {
             "type": "paragraph",
-            "text": "Da bàn tay chứa nhiều tuyến mồ hôi ngoại tiết (eccrine sweat glands) giúp giữ ẩm cho da và hỗ trợ điều hòa thân nhiệt thông qua quá trình thải nhiệt bay hơi. Các tuyến mồ hôi ở gan bàn tay và lòng bàn chân phát triển vào khoảng 3½ tháng tuổi thai, trong khi các tuyến ở vùng da có lông là cơ quan da cuối cùng hình thành, xuất hiện vào tháng thứ 5–5½ khi tất cả các cấu trúc khác đã hoàn thiện. Sự tách biệt về thời điểm này có thể phản ánh sự khác biệt cơ bản trong lịch sử tiến hóa của hai loại tuyến. Các tuyến ở gan bàn tay và lòng bàn chân, xuất hiện trước và có mặt ở tất cả các loài động vật có vú trừ loài có móng guốc, có thể là cơ quan cổ xưa hơn; còn các tuyến ở vùng da có lông, đáp ứng với kích thích nhiệt, có thể là cơ quan xuất hiện muộn hơn. Móng phát triển từ mầm móng (matrix) ở đáy gốc móng. Trong giai đoạn đầu của quá trình di chuyển, các tế bào mầm móng nhân lên và tiến ra trước, tổng hợp keratin bên dưới nếp da (biểu bì trên móng eponychium) ở gốc móng. Khi lộ ra bề mặt, móng đã hình thành hoàn chỉnh. Bản móng (nail plate) dường như trượt trên giường móng (nail bed), nhưng thực chất gắn chặt vào đó; toàn bộ mô gồm giường móng và bản móng nhiều khả năng di chuyển ra trước như một khối thống nhất (Hình 40.4b). Giường móng thường được gọi là mầm móng vô sinh (sterile matrix) vì nó đóng góp rất ít hoặc không đóng góp gì vào bản móng. Tuy nhiên, dưới một số tình trạng bệnh lý nhất định, nó đảm nhiệm hoạt động sừng hóa dẫn đến bản móng dày lên hoặc biến dạng ở nhiều mức độ khác nhau. Mặc dù kém hiệu quả hơn vuốt trong việc đào bới hay cào xé, móng dẹt vẫn là một sự thích nghi tuyệt vời góp phần lớn vào sự phát triển các kỹ năng thao tác khéo léo. Móng không chỉ bảo vệ đầu ngón tay mà còn tạo độ vững chắc và khả năng nhặt hoặc tiếp xúc với các vật thể nhỏ."
+            "text": "Da bàn tay chứa nhiều tuyến mồ hôi ngoại tiết (eccrine sweat glands) giúp giữ ẩm cho da và hỗ trợ điều hòa thân nhiệt thông qua quá trình thải nhiệt bay hơi. Các tuyến mồ hôi ở gan bàn tay và lòng bàn chân phát triển vào khoảng 3½ tháng tuổi thai, trong khi các tuyến ở vùng da có lông là cơ quan da cuối cùng hình thành, xuất hiện vào tháng thứ 5–5½ khi tất cả các cấu trúc khác đã hoàn thiện. Sự tách biệt về thời điểm này có thể phản ánh sự khác biệt cơ bản trong lịch sử tiến hóa của hai loại tuyến. Các tuyến ở gan bàn tay và lòng bàn chân, xuất hiện trước và có mặt ở tất cả các loài động vật có vú trừ loài có móng guốc, có thể là cơ quan cổ xưa hơn; còn các tuyến ở vùng da có lông, đáp ứng với kích thích nhiệt, có thể là cơ quan xuất hiện muộn hơn. Móng phát triển từ mầm móng (matrix) ở đáy gốc móng. Trong giai đoạn đầu của quá trình di chuyển, các tế bào mầm móng nhân lên và tiến ra trước, tổng hợp keratin bên dưới nếp da (biểu bì trên móng eponychium) ở gốc móng. Khi lộ ra bề mặt, móng đã hình thành hoàn chỉnh."
           },
           {
             "type": "paragraph",
-            "text": "Các xương bàn tay có thể sờ thấy qua da, ngoại trừ xương nguyệt (semilunar) và xương thê (trapezoid) của cổ tay (carpus). Mỏm trâm trụ (styloid process of the ulna) dễ sờ thấy hơn khi bàn tay ở tư thế ngửa (supine position), tức là lòng bàn tay hướng ra trước, trong khi mỏm trâm quay (styloid process of the radius) dễ sờ thấy ở bờ ngoài cổ tay khi ngón cái dạng ra. Xương đậu (pisiform bone) được xem là một xương vừng trong dây chằng (sesamoid bone), dễ sờ thấy ở mặt gan tay phía trong cổ tay, tương tự như móc của xương móc (hamulus hoặc hook of the hamate bone) khi ấn sâu vùng gan tay ở phía trong. Các xương đốt bàn tay (metacarpal bones) và xương đốt ngón tay (phalanges) có thể sờ thấy ở mặt lưng bàn tay; các chỏm xương này tạo nên “khớp đốt bàn-ngón” (“knuckles”), trong đó ngón thứ ba nhô rõ nhất (Hình 40.4b). Các cơ tham gia vận động khớp cổ tay và bàn tay có thể nằm ở cẳng tay, hoặc thân cơ nằm tại gan tay hay mu bàn tay, được gọi là các cơ ngắn hay cơ nội tại của bàn tay (intrinsic muscles of the hand). Các cơ cẳng tay được chia thành ba nhóm: các cơ tác động lên vận động của bàn tay thuộc nhóm thứ hai, bám tận vào xương đốt bàn tay và làm cử động khối xương cổ tay; các cơ thuộc nhóm thứ ba bám tận vào xương đốt ngón tay và giúp cử động các ngón tay. Chúng cũng có thể được chia thành nhóm cơ gấp (flexors), liên quan đến mặt gan tay và nằm ở khoang trước (anterior compartment), và nhóm cơ duỗi (extensors), liên quan đến mặt lưng bàn tay và nằm ở khoang sau (posterior compartment) của cẳng tay. Ở cả cơ gấp và cơ duỗi, có thể phân biệt các cơ thuộc nhóm sâu (deep group) và nhóm nông (superficial group), ngăn cách nhau bởi các vách xơ (fibrous septa). 40.3.1.1 40.3.1.2 ab 40 Chương gợi ý: Giải phẫu vùng mặt, cổ, bàn tay và sinh dục 40.3.1 Các cơ Mặt mu tay Ở vùng cổ tay, mạc giữ gân duỗi (extensor retinaculum) chứa gân các cơ duỗi cổ tay trụ (extensor carpi ulnaris), cơ duỗi ngón út (extensor digiti minimi), cơ duỗi các ngón (extensor digitorum), cơ duỗi ngón cái dài (extensor pollicis longus), cơ duỗi cổ tay quay ngắn (extensor carpi radialis brevis), cơ duỗi cổ tay quay dài (extensor carpi radialis longus), cơ duỗi ngón cái ngắn (extensor pollicis brevis) và cơ dạng ngón cái dài (abductor pollicis longus), xếp theo thứ tự từ bờ trụ sang bờ quay."
+            "text": "Bản móng (nail plate) dường như trượt trên giường móng (nail bed), nhưng thực chất gắn chặt vào đó; toàn bộ mô gồm giường móng và bản móng nhiều khả năng di chuyển ra trước như một khối thống nhất (Hình 40.4b). Giường móng thường được gọi là mầm móng vô sinh (sterile matrix) vì nó đóng góp rất ít hoặc không đóng góp gì vào bản móng. Tuy nhiên, dưới một số tình trạng bệnh lý nhất định, nó đảm nhiệm hoạt động sừng hóa dẫn đến bản móng dày lên hoặc biến dạng ở nhiều mức độ khác nhau. Mặc dù kém hiệu quả hơn vuốt trong việc đào bới hay cào xé, móng dẹt vẫn là một sự thích nghi tuyệt vời góp phần lớn vào sự phát triển các kỹ năng thao tác khéo léo. Móng không chỉ bảo vệ đầu ngón tay mà còn tạo độ vững chắc và khả năng nhặt hoặc tiếp xúc với các vật thể nhỏ."
           },
           {
             "type": "paragraph",
-            "text": "Các cơ duỗi cổ tay trụ, duỗi cổ tay quay ngắn và duỗi cổ tay quay dài bám tận vào các xương đốt bàn tay (metacarpal bones), trong khi cơ duỗi các ngón và cơ duỗi ngón út bám vào nền các đốt ngón giữa (intermediate phalanges), tạo thành trẽ gân duỗi mu ngón (dorsal digital expansion) trên đốt ngón gần (proximal phalanx), qua đó tiếp tục đến bám tận ở đốt ngón xa (distal phalanx). Cơ dạng ngón cái dài bám vào xương đốt bàn tay I, cơ duỗi ngón cái ngắn bám vào nền đốt ngón gần và cơ duỗi ngón cái dài bám vào đốt ngón xa (Hình 40.6a). Hình 40.6 (a) Các gân nông của cơ vùng mu bàn tay: 1. Cơ duỗi cổ tay quay dài; 2. Cơ duỗi ngón cái ngắn; 3. Cơ duỗi cổ tay quay dài; 4. Cơ duỗi cổ tay quay ngắn; 5. Cơ duỗi ngón cái dài 6. Cơ duỗi các ngón; 7. Cơ duỗi ngón út; 8. Cơ duỗi cổ tay trụ. (b) Thần kinh: 1. Nhánh nông thần kinh quay; 2. Các nhánh mu ngón của nhánh nông thần kinh quay; 3. Nhánh mu tay của thần kinh trụ; 4. Các nhánh mu ngón của nhánh mu tay thần kinh trụ Mặt gan tay Ở vùng cổ tay, mạc giữ gân gấp (flexor retinaculum) chứa gân các cơ gấp các ngón nông (flexor digitorum superficialis), cơ gấp các ngón sâu (flexor digitorum profundus), cơ gấp ngón cái dài (flexor pollicis longus) và cơ gấp cổ tay quay (flexor carpi radialis), xếp theo thứ tự từ bờ trụ sang bờ quay."
+            "text": "Các xương bàn tay có thể sờ thấy qua da, ngoại trừ xương nguyệt (semilunar) và xương thê (trapezoid) của cổ tay (carpus). Mỏm trâm trụ (styloid process of the ulna) dễ sờ thấy hơn khi bàn tay ở tư thế ngửa (supine position), tức là lòng bàn tay hướng ra trước, trong khi mỏm trâm quay (styloid process of the radius) dễ sờ thấy ở bờ ngoài cổ tay khi ngón cái dạng ra. Xương đậu (pisiform bone) được xem là một xương vừng trong dây chằng (sesamoid bone), dễ sờ thấy ở mặt gan tay phía trong cổ tay, tương tự như móc của xương móc (hamulus hoặc hook of the hamate bone) khi ấn sâu vùng gan tay ở phía trong. Các xương đốt bàn tay (metacarpal bones) và xương đốt ngón tay (phalanges) có thể sờ thấy ở mặt lưng bàn tay; các chỏm xương này tạo nên “khớp đốt bàn-ngón” (“knuckles”), trong đó ngón thứ ba nhô rõ nhất (Hình 40.4b). Các cơ tham gia vận động khớp cổ tay và bàn tay có thể nằm ở cẳng tay, hoặc thân cơ nằm tại gan tay hay mu bàn tay, được gọi là các cơ ngắn hay cơ nội tại của bàn tay (intrinsic muscles of the hand)."
+          },
+          {
+            "type": "paragraph",
+            "text": "Các cơ cẳng tay được chia thành ba nhóm: các cơ tác động lên vận động của bàn tay thuộc nhóm thứ hai, bám tận vào xương đốt bàn tay và làm cử động khối xương cổ tay; các cơ thuộc nhóm thứ ba bám tận vào xương đốt ngón tay và giúp cử động các ngón tay. Chúng cũng có thể được chia thành nhóm cơ gấp (flexors), liên quan đến mặt gan tay và nằm ở khoang trước (anterior compartment), và nhóm cơ duỗi (extensors), liên quan đến mặt lưng bàn tay và nằm ở khoang sau (posterior compartment) của cẳng tay. Ở cả cơ gấp và cơ duỗi, có thể phân biệt các cơ thuộc nhóm sâu (deep group) và nhóm nông (superficial group), ngăn cách nhau bởi các vách xơ (fibrous septa)."
+          },
+          {
+            "type": "paragraph",
+            "text": "40.3.1.1 40.3.1.2 ab 40 Chương gợi ý: Giải phẫu vùng mặt, cổ, bàn tay và sinh dục 40.3.1 Các cơ Mặt mu tay Ở vùng cổ tay, mạc giữ gân duỗi (extensor retinaculum) chứa gân các cơ duỗi cổ tay trụ (extensor carpi ulnaris), cơ duỗi ngón út (extensor digiti minimi), cơ duỗi các ngón (extensor digitorum), cơ duỗi ngón cái dài (extensor pollicis longus), cơ duỗi cổ tay quay ngắn (extensor carpi radialis brevis), cơ duỗi cổ tay quay dài (extensor carpi radialis longus), cơ duỗi ngón cái ngắn (extensor pollicis brevis) và cơ dạng ngón cái dài (abductor pollicis longus), xếp theo thứ tự từ bờ trụ sang bờ quay."
+          },
+          {
+            "type": "paragraph",
+            "text": "Các cơ duỗi cổ tay trụ, duỗi cổ tay quay ngắn và duỗi cổ tay quay dài bám tận vào các xương đốt bàn tay (metacarpal bones), trong khi cơ duỗi các ngón và cơ duỗi ngón út bám vào nền các đốt ngón giữa (intermediate phalanges), tạo thành trẽ gân duỗi mu ngón (dorsal digital expansion) trên đốt ngón gần (proximal phalanx), qua đó tiếp tục đến bám tận ở đốt ngón xa (distal phalanx). Cơ dạng ngón cái dài bám vào xương đốt bàn tay I, cơ duỗi ngón cái ngắn bám vào nền đốt ngón gần và cơ duỗi ngón cái dài bám vào đốt ngón xa (Hình 40.6a). Hình 40.6 (a) Các gân nông của cơ vùng mu bàn tay: 1. Cơ duỗi cổ tay quay dài; 2. Cơ duỗi ngón cái ngắn; 3. Cơ duỗi cổ tay quay dài; 4. Cơ duỗi cổ tay quay ngắn; 5. Cơ duỗi ngón cái dài 6. Cơ duỗi các ngón; 7. Cơ duỗi ngón út; 8. Cơ duỗi cổ tay trụ. (b) Thần kinh: 1. Nhánh nông thần kinh quay; 2. Các nhánh mu ngón của nhánh nông thần kinh quay; 3. Nhánh mu tay của thần kinh trụ; 4."
+          },
+          {
+            "type": "paragraph",
+            "text": "Các nhánh mu ngón của nhánh mu tay thần kinh trụ Mặt gan tay Ở vùng cổ tay, mạc giữ gân gấp (flexor retinaculum) chứa gân các cơ gấp các ngón nông (flexor digitorum superficialis), cơ gấp các ngón sâu (flexor digitorum profundus), cơ gấp ngón cái dài (flexor pollicis longus) và cơ gấp cổ tay quay (flexor carpi radialis), xếp theo thứ tự từ bờ trụ sang bờ quay."
           },
           {
             "type": "paragraph",
@@ -11544,10 +11547,6 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "40.3.1.3 40.3.1.4 M. D. Barros et al."
-          },
-          {
-            "type": "paragraph",
             "text": "Các cơ nội tại của bàn tayCác cơ ngắn, được gọi là các cơ nội tại của bàn tay (intrinsic muscles of the hand), phân bố ở gan bàn tay tại phần quay tạo nên mô cái (thenar eminence) và tại phần trụ tạo nên mô út (hypothenar eminence)."
           },
           {
@@ -11560,7 +11559,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Cùng nhau, các cơ gian cốt mu tay, cơ gian cốt gan tay và các cơ giun phối hợp thực hiện động tác gấp các khớp bànđốt ngón tay (metacarpophalangeal joints) và duỗi các khớp liên đốt ngón tay (interphalangeal joints). Mạc và các bao gân Cẳng tay được bao phủ bởi một lớp mạc (fascia) bám chắc vào mặt sau xương trụ. Ở đầu mu tay, mạc cẳng tay được tăng cường bởi các bó sợi ngang, tạo thành mạc giữ các cơ duỗi (extensor retinaculum). Ở bàn tay, lớp mạc này liên tiếp với các bao xơ của ngón tay, bám chặt vào các chỗ nối gân, đồng thời cố định vào bờ ngoài và bờ trong của các xương đốt bàn tay. Các bao gân mu cổ tay nằm trong các khoang được tạo bởi mạc giữ các cơ duỗi và các vách chạy xuống dưới để bám vào các mào của xương quay và xương trụ. Các bao này tạo thành các khoang gân bao bọc bao hoạt dịch (synovial sheaths) cho gân các cơ: (1) cơ dạng ngón cái dài và cơ duỗi ngón cái ngắn; (2) cơ duỗi cổ tay quay dài và ngắn; (3) cơ duỗi ngón cái dài; (4) cơ duỗi các ngón và cơ duỗi ngón trỏ (extensor indicis); (5) cơ duỗi ngón út ngắn; và (6) cơ duỗi cổ tay trụ. Trong mô dưới da (subcutaneous) vùng mu bàn tay có ba lá mô mỡliên kết thưa (fatty-areolar laminae) riêng biệt, mỗi lá được ngăn cách bởi một lớp mạc. Các tĩnh mạch mu tay và các dây thần kinh cảm giác (sensory nerves) nằm ở lớp giữa, trong khi các gân duỗi nằm ở tầng sâu nhất. Lá nông nhất không chứa cấu trúc giải phẫu quan trọng nào (Hình 40.5)."
+            "text": "Cùng nhau, các cơ gian cốt mu tay, cơ gian cốt gan tay và các cơ giun phối hợp thực hiện động tác gấp các khớp bànđốt ngón tay (metacarpophalangeal joints) và duỗi các khớp liên đốt ngón tay (interphalangeal joints). Mạc và các bao gân Cẳng tay được bao phủ bởi một lớp mạc (fascia) bám chắc vào mặt sau xương trụ. Ở đầu mu tay, mạc cẳng tay được tăng cường bởi các bó sợi ngang, tạo thành mạc giữ các cơ duỗi (extensor retinaculum). Ở bàn tay, lớp mạc này liên tiếp với các bao xơ của ngón tay, bám chặt vào các chỗ nối gân, đồng thời cố định vào bờ ngoài và bờ trong của các xương đốt bàn tay. Các bao gân mu cổ tay nằm trong các khoang được tạo bởi mạc giữ các cơ duỗi và các vách chạy xuống dưới để bám vào các mào của xương quay và xương trụ. Các bao này tạo thành các khoang gân bao bọc bao hoạt dịch (synovial sheaths) cho gân các cơ: (1) cơ dạng ngón cái dài và cơ duỗi ngón cái ngắn; (2) cơ duỗi cổ tay quay dài và ngắn; (3) cơ duỗi ngón cái dài; (4) cơ duỗi các ngón và cơ duỗi ngón trỏ (extensor indicis); (5) cơ duỗi ngón út ngắn; và (6) cơ duỗi cổ tay trụ."
+          },
+          {
+            "type": "paragraph",
+            "text": "Trong mô dưới da (subcutaneous) vùng mu bàn tay có ba lá mô mỡliên kết thưa (fatty-areolar laminae) riêng biệt, mỗi lá được ngăn cách bởi một lớp mạc. Các tĩnh mạch mu tay và các dây thần kinh cảm giác (sensory nerves) nằm ở lớp giữa, trong khi các gân duỗi nằm ở tầng sâu nhất. Lá nông nhất không chứa cấu trúc giải phẫu quan trọng nào (Hình 40.5)."
           },
           {
             "type": "paragraph",
@@ -11593,7 +11596,19 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Tại nền các ngón tay, các sợi ngang tỏa ra từ các bó dọc của cân gan tay tạo thành dây chằng ngang nông bàn tay (superficial transverse ligament of the metacarpus), giúp giữ các bó dọc đúng vị trí. Các bao xơ của ngón tay gồm các sợi ngang tạo thành dây chằng hình nhẫn (annular ligament), chia thành các dải trên khớp bànđốt ngón và khớp gian đốt ngón, cùng các sợi bắt chéo tạo thành dây chằng bắt chéo (cruciate ligament). Các bao xơ ngón tay bao bọc năm bao hoạt dịch. Cấp máu Nguồn cấp máu cho các cấu trúc của bàn tay được cung cấp bởi các nhánh của động mạch trụ (ulnar artery) và động mạch quay (radial artery), xuất phát từ động mạch cánh tay (brachial artery), đối diện chỏm xương quay ở phần dưới hố khuỷu. Do bàn tay có độ linh hoạt cao khi cầm, mang hoặc nắm giữ vật thể, việc cấp máu cho các cấu trúc này được thực hiện qua nhiều nhánh thông nối (anastomose), bảo đảm tưới máu cho mọi phần ở bất kỳ tư thế nào. Vị trí nông của mạng lưới động mạch ngay dưới da (skin) giúp tăng khả năng thải nhiệt qua mồ hôi, đồng thời cũng có thể làm giảm lưu lượng máu tới mặt mu tay, mặt gan tay và đặc biệt là các đầu ngón tay khi nhiệt độ xuống thấp để tránh mất nhiệt. Có thể bắt mạch động mạch trụ ở phía ngoài gân cơ gấp cổ tay trụ, phía trước chỏm xương trụ. Các nhánh của động mạch trụ cấp máu cho thần kinh trụ (ulnar nerve), thần kinh giữa và bao chung các cơ gấp, đi vào bàn tay ở phía trước mạc giữ này, giữa xương đậu và xương móc, qua ống trụ (kênh Guyon) (Hình 40.7 và 40.8). Ở cẳng tay, động mạch trụ tách ra động mạch gian cốt chung (common interosseous artery) ngắn phân nhánh thành động mạch gian cốt sau và động mạch gian cốt trước, với các nhánh tận tham gia cấp máu cho vùng cổ tay cùng nhánh gan cổ tay của động mạch trụ. Ở phía ngoài thần kinh trụ, động mạch trụ chia thành nhánh gan tay nông và nhánh gan tay sâu. Động mạch quay nằm trên cơ cánh tay quay (brachioradialis) ở cẳng tay kéo dài đến mặt trước đầu xa xương quay, chỉ được che phủ bởi da và mạc, là vị trí lý tưởng để bắt mạch quay. Động mạch vòng qua bờ ngoài cổ tay và tách ra các nhánh gan cổ tay và mu cổ tay, hoàn thiện mạng nối quanh khớp cổ tay cùng các nhánh cổ tay của động mạch gian cốt trước, động mạch gian cốt sau và động mạch trụ, tạo nên cung gan cổ tay (palmar carpal arch) và cung mu cổ tay (dorsal carpal arch) đảm nhiệm cấp máu cho các cấu trúc vùng cổ tay. Dù động mạch quay là nguồn cấp máu chính cho mu bàn tay, nhiều nhánh xuyên giữa các cung cổ tay vẫn tạo sự thông nối giữa các nhánh gan tay và mu tay. Ở bàn tay, động mạch trụ tách ra một nhánh gan tay sâu rồi uốn cong ra ngoài và đi sâu dưới cân gan tay, bên dưới gân các cơ gấp dài, bắt ngang qua gan bàn tay và thông nối với nhánh gan tay nông của động mạch quay, tạo thành cung gan tay nông (superficial palmar arch). Có nhiều biến thể giải phẫu trong sự hình thành cung gan tay nông, điều này rất quan trọng khi cần thực hiện các đường tiếp cận phẫu thuật ở bàn tay. Ở gan bàn tay, động mạch quay đi giữa các đầu của cơ khép ngón cái theo hướng vào trong, nơi nó thông nối với nhánh sâu của động mạch trụ, tạo thành cung gan tay sâu (deep palmar arch) (Hình 40.8). Để cấp máu cho các ngón tay, cung mu cổ tay tách ra sáu động mạch mu đốt bàn tay (dorsal metacarpal arteries), hướng đến mặt trong và mặt ngoài của các ngón hai đến năm cũng như mặt trong của ngón cái. Các động mạch gan đốt bàn tay (palmar metacarpal arteries) xuất phát từ cung gan tay sâu, cung này cũng cho ra động mạch quay ngón trỏ và động mạch chính ngón cái. 40.3.1.6 a b M. D. Barros et al. Hình 40.8 Hình nhìn mặt gan tay. (a) 1. Động mạch trụ; 2. Động mạch quay; 3. Nhánh gan tay nông của động mạch quay; 4. Nhánh sâu của động mạch quay; 5. Nhánh sâu của động mạch trụ; 6. Cung gan tay nông; 7. Cung gan tay sâu; 8. Các động mạch gan ngón chung; 9. Các động mạch gan đốt bàn tay; 10. Các động mạch gan ngón riêng; (b) a. Nhánh nông của thần kinh trụ; b. Các nhánh ngón của nhánh nông thần kinh trụ; c. Các nhánh gan ngón của thần kinh giữa Các động mạch mu đốt bàn tay (dorsal metacarpal arteries) tách ra các động mạch ngón riêng, cấp máu cho các cấu trúc liên quan đến mặt mu của đốt ngón giữa và đốt ngón xa (distal phalanges) ở các ngón hai đến năm."
+            "text": "Tại nền các ngón tay, các sợi ngang tỏa ra từ các bó dọc của cân gan tay tạo thành dây chằng ngang nông bàn tay (superficial transverse ligament of the metacarpus), giúp giữ các bó dọc đúng vị trí. Các bao xơ của ngón tay gồm các sợi ngang tạo thành dây chằng hình nhẫn (annular ligament), chia thành các dải trên khớp bànđốt ngón và khớp gian đốt ngón, cùng các sợi bắt chéo tạo thành dây chằng bắt chéo (cruciate ligament). Các bao xơ ngón tay bao bọc năm bao hoạt dịch. Cấp máu Nguồn cấp máu cho các cấu trúc của bàn tay được cung cấp bởi các nhánh của động mạch trụ (ulnar artery) và động mạch quay (radial artery), xuất phát từ động mạch cánh tay (brachial artery), đối diện chỏm xương quay ở phần dưới hố khuỷu. Do bàn tay có độ linh hoạt cao khi cầm, mang hoặc nắm giữ vật thể, việc cấp máu cho các cấu trúc này được thực hiện qua nhiều nhánh thông nối (anastomose), bảo đảm tưới máu cho mọi phần ở bất kỳ tư thế nào. Vị trí nông của mạng lưới động mạch ngay dưới da (skin) giúp tăng khả năng thải nhiệt qua mồ hôi, đồng thời cũng có thể làm giảm lưu lượng máu tới mặt mu tay, mặt gan tay và đặc biệt là các đầu ngón tay khi nhiệt độ xuống thấp để tránh mất nhiệt."
+          },
+          {
+            "type": "paragraph",
+            "text": "Có thể bắt mạch động mạch trụ ở phía ngoài gân cơ gấp cổ tay trụ, phía trước chỏm xương trụ. Các nhánh của động mạch trụ cấp máu cho thần kinh trụ (ulnar nerve), thần kinh giữa và bao chung các cơ gấp, đi vào bàn tay ở phía trước mạc giữ này, giữa xương đậu và xương móc, qua ống trụ (kênh Guyon) (Hình 40.7 và 40.8). Ở cẳng tay, động mạch trụ tách ra động mạch gian cốt chung (common interosseous artery) ngắn phân nhánh thành động mạch gian cốt sau và động mạch gian cốt trước, với các nhánh tận tham gia cấp máu cho vùng cổ tay cùng nhánh gan cổ tay của động mạch trụ. Ở phía ngoài thần kinh trụ, động mạch trụ chia thành nhánh gan tay nông và nhánh gan tay sâu. Động mạch quay nằm trên cơ cánh tay quay (brachioradialis) ở cẳng tay kéo dài đến mặt trước đầu xa xương quay, chỉ được che phủ bởi da và mạc, là vị trí lý tưởng để bắt mạch quay. Động mạch vòng qua bờ ngoài cổ tay và tách ra các nhánh gan cổ tay và mu cổ tay, hoàn thiện mạng nối quanh khớp cổ tay cùng các nhánh cổ tay của động mạch gian cốt trước, động mạch gian cốt sau và động mạch trụ, tạo nên cung gan cổ tay (palmar carpal arch) và cung mu cổ tay (dorsal carpal arch) đảm nhiệm cấp máu cho các cấu trúc vùng cổ tay."
+          },
+          {
+            "type": "paragraph",
+            "text": "Dù động mạch quay là nguồn cấp máu chính cho mu bàn tay, nhiều nhánh xuyên giữa các cung cổ tay vẫn tạo sự thông nối giữa các nhánh gan tay và mu tay. Ở bàn tay, động mạch trụ tách ra một nhánh gan tay sâu rồi uốn cong ra ngoài và đi sâu dưới cân gan tay, bên dưới gân các cơ gấp dài, bắt ngang qua gan bàn tay và thông nối với nhánh gan tay nông của động mạch quay, tạo thành cung gan tay nông (superficial palmar arch). Có nhiều biến thể giải phẫu trong sự hình thành cung gan tay nông, điều này rất quan trọng khi cần thực hiện các đường tiếp cận phẫu thuật ở bàn tay. Ở gan bàn tay, động mạch quay đi giữa các đầu của cơ khép ngón cái theo hướng vào trong, nơi nó thông nối với nhánh sâu của động mạch trụ, tạo thành cung gan tay sâu (deep palmar arch) (Hình 40.8). Để cấp máu cho các ngón tay, cung mu cổ tay tách ra sáu động mạch mu đốt bàn tay (dorsal metacarpal arteries), hướng đến mặt trong và mặt ngoài của các ngón hai đến năm cũng như mặt trong của ngón cái. Các động mạch gan đốt bàn tay (palmar metacarpal arteries) xuất phát từ cung gan tay sâu, cung này cũng cho ra động mạch quay ngón trỏ và động mạch chính ngón cái. 40.3.1.6 a b M. D. Barros et al."
+          },
+          {
+            "type": "paragraph",
+            "text": "Hình 40.8 Hình nhìn mặt gan tay. (a) 1. Động mạch trụ; 2. Động mạch quay; 3. Nhánh gan tay nông của động mạch quay; 4. Nhánh sâu của động mạch quay; 5. Nhánh sâu của động mạch trụ; 6. Cung gan tay nông; 7. Cung gan tay sâu; 8. Các động mạch gan ngón chung; 9. Các động mạch gan đốt bàn tay; 10. Các động mạch gan ngón riêng; (b) a. Nhánh nông của thần kinh trụ; b. Các nhánh ngón của nhánh nông thần kinh trụ; c. Các nhánh gan ngón của thần kinh giữa Các động mạch mu đốt bàn tay (dorsal metacarpal arteries) tách ra các động mạch ngón riêng, cấp máu cho các cấu trúc liên quan đến mặt mu của đốt ngón giữa và đốt ngón xa (distal phalanges) ở các ngón hai đến năm."
           },
           {
             "type": "paragraph",
@@ -11631,15 +11646,35 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Thần kinh trụ đi vào cổ tay qua ống trụ (ulnar tunnel), ở phía trong xương đậu và phía ngoài động mạch trụ, được mạc giữ gân gấp (flexor retinaculum) che phủ, tại đây nó tách ra nhánh bì gan tay (palmar cutaneous branch) chạy nông theo mạc giữ và cân gan tay (Hình 40.7 và 40.8b). Khoảng 5 cm trước khi mạc giữ lộ ra, nhánh mu tay của thần kinh trụ đi sâu vào cơ gấp cổ tay trụ (flexor carpi ulnaris muscle), xuyên qua cân cơ, rồi ở mặt trong của mu tay chia thành hai hoặc ba thần kinh mu ngón tay (dorsal digital nerves) (Hình 40.6b). Giữa xương đậu và xương móc, thần kinh trụ chia thành nhánh nông và nhánh sâu. Trong khi nhánh nông chỉ tách ra các nhánh bì, nhánh sâu chi phối các cơ mô út (hypothenar eminence muscles), hai cơ giun trong (medial lumbrical muscles), tất cả các cơ gian cốt (interosseous muscles), đầu sâu của cơ gấp ngón cái ngắn (flexor pollicis brevis muscle), cùng các khớp quay-cổ tay, cổ tay-bàn tay và gian đốt bàn tay. Thần kinh giữa đi vào bàn tay qua ống cổ tay (carpal tunnel), dưới mạc giữ các cơ gấp, chi phối trực tiếp hoặc qua nhánh quặt ngược (recurrent branch) các cơ mô cái (thenar eminence), các cơ giun ngoài cho ngón thứ 2 và thứ 3, cơ đối chiếu ngón cái (opponens pollicis muscle) và đầu của cơ gấp ngón cái ngắn. Nó tách ra ba nhánh gan ngón tay và một nhánh ngoài chi phối cơ giun thứ 1. Thần kinh quay chi phối cảm giác cho bàn tay qua nhánh nông, xuất phát ở hố trụ của cẳng tay và lộ ra ở cổ tay về phía ngoài xương quay, xuyên qua cân cơ (Hình 40.4b). Chi phối cảm giác của gan tay do các nhánh ngón tay của nhánh nông thần kinh trụ đảm nhiệm, từ mặt trong gan tay đến một đường chạy qua phía trong ngón nhẫn (Hình 40.4a). Mặt ngoài ngón nhẫn và toàn bộ phần da còn lại phủ gan tay cùng các ngón thứ ba, thứ hai và ngón cái do thần kinh giữa chi phối (Hình 40.6b). Sự hiện diện của một nhánh nối cảm giác (sensitive anastomosis) được xác định bởi sự kết nối giữa các nhánh của thần kinh trụ và thần kinh giữa ở gan tay là rất phổ biến. Chi phối cảm giác của mu tay do nhánh mu tay của thần kinh trụ đảm nhiệm, từ bờ trụ đến mặt ngoài ngón giữa. Nhánh này chi phối vùng da phủ toàn bộ ngón út, toàn bộ mặt trong ngón nhẫn và mặt ngoài của cùng ngón này đến tận đầu xa đốt gần (proximal phalanx). Vùng da phủ đốt giữa và đốt xa của ngón thứ hai, thứ ba và phía ngoài ngón thứ tư do các nhánh mu tay của thần kinh gan ngón tay và các nhánh của thần kinh giữa chi phối. Phần còn lại do các nhánh mu ngón tay của nhánh nông thần kinh quay chi phối (Hình 40.4b, 40.5b và 40.6b). Sự phân chia vùng chi phối thần kinh giữa các nhánh của thần kinh quay và thần kinh trụ có thể có một phần chồng lấn nhỏ và các sơ đồ phân bố hơi khác so với mô tả trên. Ở gan tay, các dây thần kinh nằm phía sau (sâu hơn) các động mạch, một 40.4 M. D. Barros et al."
+            "text": "Thần kinh trụ đi vào cổ tay qua ống trụ (ulnar tunnel), ở phía trong xương đậu và phía ngoài động mạch trụ, được mạc giữ gân gấp (flexor retinaculum) che phủ, tại đây nó tách ra nhánh bì gan tay (palmar cutaneous branch) chạy nông theo mạc giữ và cân gan tay (Hình 40.7 và 40.8b). Khoảng 5 cm trước khi mạc giữ lộ ra, nhánh mu tay của thần kinh trụ đi sâu vào cơ gấp cổ tay trụ (flexor carpi ulnaris muscle), xuyên qua cân cơ, rồi ở mặt trong của mu tay chia thành hai hoặc ba thần kinh mu ngón tay (dorsal digital nerves) (Hình 40.6b). Giữa xương đậu và xương móc, thần kinh trụ chia thành nhánh nông và nhánh sâu. Trong khi nhánh nông chỉ tách ra các nhánh bì, nhánh sâu chi phối các cơ mô út (hypothenar eminence muscles), hai cơ giun trong (medial lumbrical muscles), tất cả các cơ gian cốt (interosseous muscles), đầu sâu của cơ gấp ngón cái ngắn (flexor pollicis brevis muscle), cùng các khớp quay-cổ tay, cổ tay-bàn tay và gian đốt bàn tay."
           },
           {
             "type": "paragraph",
-            "text": "Vị trí thay đổi ở các ngón tay, nơi các động mạch lại nằm phía sau các dây thần kinh (Hình 40.8b). Vùng sinh dục 40.4.1 Khung chậu và Đáy chậu Khung chậu (pelvis) có dạng hình chêm tạo bởi xương cùng (sacrum) và xương cụt (coccyx) ép giữa hai xương chậu. Về cơ bản, đây là một vòm xương vững chắc nâng đỡ trọng lượng cơ thể và truyền lực từ nền xương cùng tới hố ổ cối (acetabular fossae) và chỏm xương đùi hoặc ụ ngồi (ischial tuberosities) tương ứng ở tư thế đứng hoặc ngồi. Hai cánh rộng của xương cánh chậu (ilia) tạo thành thành của chậu lớn (greater pelvis) hay chậu giả, tức toàn bộ phần dưới của ổ bụng. Khoang chậu (pelvic cavity) nằm trong chậu nhỏ (true pelvis), tức phần dưới của khung chậu xương, bao gồm phần còn lại của xương cánh chậu, xương ngồi (ischium) và xương mu (pubis) ở mỗi bên xương cùng và xương cụt. Dây chằng cùngụ ngồi (sacrotuberal ligament), một dải rộng dày ở cả hai đầu, bám vào xương cánh chậu giữa các gai chậu sau ở mặt sau và bên của phần dưới xương cùng và xương cụt, từ đó chạy tới mặt trong của ụ ngồi và tiếp tục như một mỏm hình liềm dọc theo ngành xương ngồi. Dây chằng cùng-gai (sacrospinal ligament), có hình tam giác, tỏa từ gai ngồi tới bờ xương cùng và xương cụt, nằm phía trước dây chằng cùngụ ngồi và phía sau cơ cụt (coccygeal muscle). Các dây chằng này biến các khuyết ngồi thành lỗ ngồi lớn (greater sciatic foramen) và lỗ ngồi nhỏ (lesser sciatic foramen), ngăn cách bởi gai ngồi và dây chằng cùng-gai. Lỗ ngồi lớn gần như được lấp đầy bởi cơ hình lê (piriformis muscle); qua khe trên có các dây thần kinh và mạch mông trên đi qua, còn qua khe dưới có thần kinh tọa (sciatic nerve), các dây thần kinh và mạch mông dưới, thần kinh bì đùi sau và thần kinh chi phối cơ vuông đùi chạy qua. Các dây thần kinh và mạch thẹn trong cùng thần kinh bịt trong đi ra qua lỗ ngồi lớn, bắt chéo mặt mông của gai ngồi và đi vào lỗ ngồi nhỏ, phía trên gân cơ bịt trong. Lỗ dưới của khoang chậu được đóng kín bởi hoành chậu (pelvic diaphragm), chủ yếu gồm cơ nâng hậu môn (levator ani muscle) và các cân bao của nó. Trong khoang chậu, các cơ hình lê nằm ở phía sau-ngoài, đóng kín các lỗ ngồi lớn, còn các cơ bịt trong nằm ở phía trước-ngoài, đóng kín các lỗ bịt nhưng không thuộc về hoành chậu."
+            "text": "Thần kinh giữa đi vào bàn tay qua ống cổ tay (carpal tunnel), dưới mạc giữ các cơ gấp, chi phối trực tiếp hoặc qua nhánh quặt ngược (recurrent branch) các cơ mô cái (thenar eminence), các cơ giun ngoài cho ngón thứ 2 và thứ 3, cơ đối chiếu ngón cái (opponens pollicis muscle) và đầu của cơ gấp ngón cái ngắn. Nó tách ra ba nhánh gan ngón tay và một nhánh ngoài chi phối cơ giun thứ 1. Thần kinh quay chi phối cảm giác cho bàn tay qua nhánh nông, xuất phát ở hố trụ của cẳng tay và lộ ra ở cổ tay về phía ngoài xương quay, xuyên qua cân cơ (Hình 40.4b). Chi phối cảm giác của gan tay do các nhánh ngón tay của nhánh nông thần kinh trụ đảm nhiệm, từ mặt trong gan tay đến một đường chạy qua phía trong ngón nhẫn (Hình 40.4a). Mặt ngoài ngón nhẫn và toàn bộ phần da còn lại phủ gan tay cùng các ngón thứ ba, thứ hai và ngón cái do thần kinh giữa chi phối (Hình 40.6b). Sự hiện diện của một nhánh nối cảm giác (sensitive anastomosis) được xác định bởi sự kết nối giữa các nhánh của thần kinh trụ và thần kinh giữa ở gan tay là rất phổ biến. Chi phối cảm giác của mu tay do nhánh mu tay của thần kinh trụ đảm nhiệm, từ bờ trụ đến mặt ngoài ngón giữa."
           },
           {
             "type": "paragraph",
-            "text": "Các cơ cụt (cơ ngồi-cụt) kéo dài từ mặt trong gai ngồi và dây chằng cùng-gai tới xương cùng và xương cụt, tạo thành phần sau của hoành chậu (chiếm 10% tổng thể). Phần lớn hoành chậu gồm hai phần sau và trước của cơ nâng hậu môn, lần lượt gọi là cơ chậu-cụt (iliococcygeus muscle) và cơ mu-cụt (pubococcygeus muscle). Cơ mu-cụt lại được chia thành các phần muâm đạo (ở khung chậu nữ), mu-trực tràng và mu-cụt. Hoành chậu là một thành phần quan trọng của hệ thống nâng đỡ cơ quan sinh dục trong (internal genitalia) ở nữ. Đặc biệt, cơ mu-cụt cùng bó cân của nó đóng vai trò quan trọng trong việc nâng đỡ các tạng chậu, vì các sợi cơ xếp thành hình chữ U quanh niệu đạo, âm đạo, tử cung và trực tràng, đóng vai trò nâng đỡ khi áp lực trong ổ bụng tăng lên. Sàn chậu co đồng bộ với các cơ của thành trước-ngoài bụng, giữ cổ bàng quang ở vị trí trong chậu. Cân trên của hoành chậu, tức cân chậu (pelvic fascia), là phần nối tiếp của mạc ngang (cân bụng) của thành bụng, trải rộng trên sàn chậu. Phía trên cân chậu là cân nội chậu (endopelvic fascia), còn gọi là mô liên kết dưới phúc mạc (subperitoneal connective tissue), giàu mô mỡ, lấp đầy các khoang giữa các cơ quan vùng chậu. Cân nội chậu liên tiếp với mô liên kết nằm giữa cân chậu và phúc mạc, và tại một số vị trí dày lên tạo thành các dây chằng, cùng nhau cấu thành hệ thống treo của cơ quan sinh dục trong ở nữ, cũng như bàng quang và niệu đạo. a b 40 Chương gợi ý: Giải phẫu vùng mặt, cổ, bàn tay và sinh dục Phía dưới hoành chậu, ở phần trước, là hoành niệu-dục (urogenital diaphragm), cấu trúc này cũng nâng đỡ các cơ quan trong chậu tại nơi cơ nâng hậu môn tương đối thiếu hụt. Hoành niệu dục gồm cơ ngang đáy chậu sâu (deep transverse muscle of the perineum) và cơ thắt niệu đạo ngoài (external sphincter muscle of the urethra) cùng hai lá cân trên và dưới, trong đó lá dưới gọi là màng đáy chậu (perineal membrane). Các cơ đáy chậu khác gồm cơ hành-xốp (bulbospongiosus), cơ ngồi-hang (ischiocavernosus) và cơ ngang đáy chậu nông nằm trong khoang đáy chậu nông bên dưới hoành niệu-dục. Hoành niệu-dục đóng kín khoảng giữa bờ trong của các ngành ngồi-mu, qua đó tăng cường nâng đỡ các tạng chậu như đã đề cập (Hình 40.9). Đáy chậu (perineum) là khoang nhô ra ở vùng cơ quan sinh dục ngoài, có hình thoi nằm giữa khớp mu, các ngành ngồi-mu, hai ụ ngồi, các dây chằng cùngụ ngồi và xương cụt. Nó nằm bên dưới hoành chậu, giới hạn phía trên bởi cân dưới của hoành chậu và phía dưới bởi Hình 40.9 Đáy chậu. (a) Nữ; (b) Nam. Cơ— (tam giác)▲ 1. Cơ ngồi hang; 2. Cơ hành-xốp; 3. Cơ ngang đáy chậu nông; 4. Cơ nâng hậu môn; 5. Cơ mông lớn; 6. Cơ thắt hậu môn ngoài; 7. Thể đáy chậu. Động mạch (a) – 1. Động mạch thẹn; 2. Động mạch trực tràng dưới; 3."
+            "text": "Nhánh này chi phối vùng da phủ toàn bộ ngón út, toàn bộ mặt trong ngón nhẫn và mặt ngoài của cùng ngón này đến tận đầu xa đốt gần (proximal phalanx). Vùng da phủ đốt giữa và đốt xa của ngón thứ hai, thứ ba và phía ngoài ngón thứ tư do các nhánh mu tay của thần kinh gan ngón tay và các nhánh của thần kinh giữa chi phối. Phần còn lại do các nhánh mu ngón tay của nhánh nông thần kinh quay chi phối (Hình 40.4b, 40.5b và 40.6b). Sự phân chia vùng chi phối thần kinh giữa các nhánh của thần kinh quay và thần kinh trụ có thể có một phần chồng lấn nhỏ và các sơ đồ phân bố hơi khác so với mô tả trên. Ở gan tay, các dây thần kinh nằm phía sau (sâu hơn) các động mạch, một 40.4 M. D. Barros et al."
+          },
+          {
+            "type": "paragraph",
+            "text": "Vị trí thay đổi ở các ngón tay, nơi các động mạch lại nằm phía sau các dây thần kinh (Hình 40.8b). Vùng sinh dục 40.4.1 Khung chậu và Đáy chậu Khung chậu (pelvis) có dạng hình chêm tạo bởi xương cùng (sacrum) và xương cụt (coccyx) ép giữa hai xương chậu. Về cơ bản, đây là một vòm xương vững chắc nâng đỡ trọng lượng cơ thể và truyền lực từ nền xương cùng tới hố ổ cối (acetabular fossae) và chỏm xương đùi hoặc ụ ngồi (ischial tuberosities) tương ứng ở tư thế đứng hoặc ngồi. Hai cánh rộng của xương cánh chậu (ilia) tạo thành thành của chậu lớn (greater pelvis) hay chậu giả, tức toàn bộ phần dưới của ổ bụng. Khoang chậu (pelvic cavity) nằm trong chậu nhỏ (true pelvis), tức phần dưới của khung chậu xương, bao gồm phần còn lại của xương cánh chậu, xương ngồi (ischium) và xương mu (pubis) ở mỗi bên xương cùng và xương cụt. Dây chằng cùngụ ngồi (sacrotuberal ligament), một dải rộng dày ở cả hai đầu, bám vào xương cánh chậu giữa các gai chậu sau ở mặt sau và bên của phần dưới xương cùng và xương cụt, từ đó chạy tới mặt trong của ụ ngồi và tiếp tục như một mỏm hình liềm dọc theo ngành xương ngồi."
+          },
+          {
+            "type": "paragraph",
+            "text": "Dây chằng cùng-gai (sacrospinal ligament), có hình tam giác, tỏa từ gai ngồi tới bờ xương cùng và xương cụt, nằm phía trước dây chằng cùngụ ngồi và phía sau cơ cụt (coccygeal muscle). Các dây chằng này biến các khuyết ngồi thành lỗ ngồi lớn (greater sciatic foramen) và lỗ ngồi nhỏ (lesser sciatic foramen), ngăn cách bởi gai ngồi và dây chằng cùng-gai. Lỗ ngồi lớn gần như được lấp đầy bởi cơ hình lê (piriformis muscle); qua khe trên có các dây thần kinh và mạch mông trên đi qua, còn qua khe dưới có thần kinh tọa (sciatic nerve), các dây thần kinh và mạch mông dưới, thần kinh bì đùi sau và thần kinh chi phối cơ vuông đùi chạy qua. Các dây thần kinh và mạch thẹn trong cùng thần kinh bịt trong đi ra qua lỗ ngồi lớn, bắt chéo mặt mông của gai ngồi và đi vào lỗ ngồi nhỏ, phía trên gân cơ bịt trong. Lỗ dưới của khoang chậu được đóng kín bởi hoành chậu (pelvic diaphragm), chủ yếu gồm cơ nâng hậu môn (levator ani muscle) và các cân bao của nó. Trong khoang chậu, các cơ hình lê nằm ở phía sau-ngoài, đóng kín các lỗ ngồi lớn, còn các cơ bịt trong nằm ở phía trước-ngoài, đóng kín các lỗ bịt nhưng không thuộc về hoành chậu."
+          },
+          {
+            "type": "paragraph",
+            "text": "Các cơ cụt (cơ ngồi-cụt) kéo dài từ mặt trong gai ngồi và dây chằng cùng-gai tới xương cùng và xương cụt, tạo thành phần sau của hoành chậu (chiếm 10% tổng thể). Phần lớn hoành chậu gồm hai phần sau và trước của cơ nâng hậu môn, lần lượt gọi là cơ chậu-cụt (iliococcygeus muscle) và cơ mu-cụt (pubococcygeus muscle). Cơ mu-cụt lại được chia thành các phần muâm đạo (ở khung chậu nữ), mu-trực tràng và mu-cụt. Hoành chậu là một thành phần quan trọng của hệ thống nâng đỡ cơ quan sinh dục trong (internal genitalia) ở nữ. Đặc biệt, cơ mu-cụt cùng bó cân của nó đóng vai trò quan trọng trong việc nâng đỡ các tạng chậu, vì các sợi cơ xếp thành hình chữ U quanh niệu đạo, âm đạo, tử cung và trực tràng, đóng vai trò nâng đỡ khi áp lực trong ổ bụng tăng lên. Sàn chậu co đồng bộ với các cơ của thành trước-ngoài bụng, giữ cổ bàng quang ở vị trí trong chậu. Cân trên của hoành chậu, tức cân chậu (pelvic fascia), là phần nối tiếp của mạc ngang (cân bụng) của thành bụng, trải rộng trên sàn chậu. Phía trên cân chậu là cân nội chậu (endopelvic fascia), còn gọi là mô liên kết dưới phúc mạc (subperitoneal connective tissue), giàu mô mỡ, lấp đầy các khoang giữa các cơ quan vùng chậu."
+          },
+          {
+            "type": "paragraph",
+            "text": "Cân nội chậu liên tiếp với mô liên kết nằm giữa cân chậu và phúc mạc, và tại một số vị trí dày lên tạo thành các dây chằng, cùng nhau cấu thành hệ thống treo của cơ quan sinh dục trong ở nữ, cũng như bàng quang và niệu đạo. a b 40 Chương gợi ý: Giải phẫu vùng mặt, cổ, bàn tay và sinh dục Phía dưới hoành chậu, ở phần trước, là hoành niệu-dục (urogenital diaphragm), cấu trúc này cũng nâng đỡ các cơ quan trong chậu tại nơi cơ nâng hậu môn tương đối thiếu hụt. Hoành niệu dục gồm cơ ngang đáy chậu sâu (deep transverse muscle of the perineum) và cơ thắt niệu đạo ngoài (external sphincter muscle of the urethra) cùng hai lá cân trên và dưới, trong đó lá dưới gọi là màng đáy chậu (perineal membrane). Các cơ đáy chậu khác gồm cơ hành-xốp (bulbospongiosus), cơ ngồi-hang (ischiocavernosus) và cơ ngang đáy chậu nông nằm trong khoang đáy chậu nông bên dưới hoành niệu-dục. Hoành niệu-dục đóng kín khoảng giữa bờ trong của các ngành ngồi-mu, qua đó tăng cường nâng đỡ các tạng chậu như đã đề cập (Hình 40.9). Đáy chậu (perineum) là khoang nhô ra ở vùng cơ quan sinh dục ngoài, có hình thoi nằm giữa khớp mu, các ngành ngồi-mu, hai ụ ngồi, các dây chằng cùngụ ngồi và xương cụt."
+          },
+          {
+            "type": "paragraph",
+            "text": "Nó nằm bên dưới hoành chậu, giới hạn phía trên bởi cân dưới của hoành chậu và phía dưới bởi Hình 40.9 Đáy chậu. (a) Nữ; (b) Nam. Cơ— (tam giác)▲ 1. Cơ ngồi hang; 2. Cơ hành-xốp; 3. Cơ ngang đáy chậu nông; 4. Cơ nâng hậu môn; 5. Cơ mông lớn; 6. Cơ thắt hậu môn ngoài; 7. Thể đáy chậu. Động mạch (a) – 1. Động mạch thẹn; 2. Động mạch trực tràng dưới; 3."
           },
           {
             "type": "paragraph",
@@ -11661,7 +11696,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Môi bé giới hạn một khoang gọi là tiền đình âm đạo, nơi lỗ âm đạo (ostium of the vagina) và lỗ niệu đạo ngoài (outer ostium of the urethra) đổ vào. Các tuyến niệu đạo (urethral glands), mỗi bên một tuyến, đổ vào nếp da giữa niệu đạo và môi bé. Nằm phía sau niệu đạo là lỗ âm đạo, được bao quanh bởi di tích màng trinh (hymen), cấu trúc vốn đóng kín lỗ này và thường bị rách trong lần giao hợp đầu tiên. Các ống của tuyến tiền đình lớn (major vestibular glands), mỗi bên một ống, đổ vào nếp da giữa màng trinh và môi bé. Mỗi môi bé chia đôi ở phía trước thành nếp trong và nếp ngoài. Các nếp trong chập lại ở đường giữa tạo thành hãm âm vật (fringe of the clitoris). Các nếp ngoài lớn hơn cũng hợp lại ở đường giữa tạo thành mũ âm vật (hood of the clitoris), che phủ quy đầu (glans) và một phần thân âm vật. Môi lớn hợp lại ở phía trước tạo thành gò mu (mons pubis), che phủ phần dưới khớp mu (pubic symphysis). Hai đầu sau của môi lớn tách nhau bởi một chỗ lõm gọi là mép môi sau (posterior commissure of the labia), nằm tại vị trí của thể đáy chậu (perineal body). Thể đáy chậu là một khối xơ cơ không đều, nằm ở nơi giao nhau giữa tam giác niệu-sinh dục và tam giác hậu môn—điểm trung tâm của đáy chậu (perineum). Cấu trúc này chứa cơ vân (skeletal muscle), cơ trơn (smooth muscle), cùng các sợi collagen và sợi chun (elastic fibers)."
+            "text": "Môi bé giới hạn một khoang gọi là tiền đình âm đạo, nơi lỗ âm đạo (ostium of the vagina) và lỗ niệu đạo ngoài (outer ostium of the urethra) đổ vào. Các tuyến niệu đạo (urethral glands), mỗi bên một tuyến, đổ vào nếp da giữa niệu đạo và môi bé. Nằm phía sau niệu đạo là lỗ âm đạo, được bao quanh bởi di tích màng trinh (hymen), cấu trúc vốn đóng kín lỗ này và thường bị rách trong lần giao hợp đầu tiên. Các ống của tuyến tiền đình lớn (major vestibular glands), mỗi bên một ống, đổ vào nếp da giữa màng trinh và môi bé. Mỗi môi bé chia đôi ở phía trước thành nếp trong và nếp ngoài. Các nếp trong chập lại ở đường giữa tạo thành hãm âm vật (fringe of the clitoris). Các nếp ngoài lớn hơn cũng hợp lại ở đường giữa tạo thành mũ âm vật (hood of the clitoris), che phủ quy đầu (glans) và một phần thân âm vật. Môi lớn hợp lại ở phía trước tạo thành gò mu (mons pubis), che phủ phần dưới khớp mu (pubic symphysis). Hai đầu sau của môi lớn tách nhau bởi một chỗ lõm gọi là mép môi sau (posterior commissure of the labia), nằm tại vị trí của thể đáy chậu (perineal body)."
+          },
+          {
+            "type": "paragraph",
+            "text": "Thể đáy chậu là một khối xơ cơ không đều, nằm ở nơi giao nhau giữa tam giác niệu-sinh dục và tam giác hậu môn—điểm trung tâm của đáy chậu (perineum). Cấu trúc này chứa cơ vân (skeletal muscle), cơ trơn (smooth muscle), cùng các sợi collagen và sợi chun (elastic fibers)."
           },
           {
             "type": "paragraph",
@@ -11694,14 +11733,7 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "Chi phối thần kinh tự chủ của âm đạo xuất phát từ hai đám rối riêng biệt. Các sợi giao cảm bắt nguồn từ cột trung gian-bên (intermediolateral column) nằm giữa đốt ngực thứ 11 và đốt thắt lưng thứ 2, đi đến đám rối hạ vị dưới (đám rối chậu) sau khi tiếp hợp tại hạch mạc treo tràng dưới (inferior mesenteric ganglion) hoặc các hạch phụ. Các neuron tiền hạch phó giao cảm nằm ở cột trung gian-bên của các đốt thứ hai, thứ ba và thứ tư thuộc tủy cùng (sacral medulla). Sợi trục của chúng tạo nên các dây thần kinh tạng chậu (pelvic splanchnic nerves), tiếp hợp tại các hạch nằm gần hoặc bên trong âm đạo. Các sợi giao cảm và phó giao cảm xuất phát từ đám rối chậu và đi theo dây chằng tử cung-cùng và dây chằng cổ tử cung bên dọc theo các mạch máu tới hai phần ba gần của âm đạo và âm vật. Các nghiên cứu hóa mô miễn dịch đã cho thấy sự hiện diện phong phú của các sợi thần kinh ở"
-          }
-        ]
-      },
-      {
-        "id": "u7_s4",
-        "code": "7.4",
-        "title": "phần xa của âm đạo so với phần gần. Vùng có mật",
-        "blocks": [
+          },
           {
             "type": "subheading",
             "text": "phần xa của âm đạo so với phần gần. Vùng có mật"
@@ -11720,7 +11752,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Thụ thể cảm giác, đặc biệt là tiểu thể Pacini (Pacini’s corpuscles), giúp tiếp nhận cảm giác sâu và cảm giác rung. Tiểu thể Pacini cũng liên hệ mật thiết với các bó mạch thần kinh và các nhánh của chúng bao quanh thân âm vật. 40.4.3 Giải phẫu nam giới Ở nam giới, tam giác niệu-sinh dục (urogenital triangle) chứa gốc dương vật, tinh hoàn (testes) và các cấu trúc liên quan. Mặc dù tinh hoàn di chuyển từ ổ bụng xuống bìu (scrotum), chúng được thăm khám cùng với cơ quan sinh dục ngoài. Bìu, cơ quan tương đồng với môi lớn (labia majora) ở nữ giới, là một túi gồm da, mạc và các cơ vùng sinh dục chứa tinh hoàn, mào tinh hoàn (epididymis) và các thành phần của thừng tinh (spermatic funiculus). Bìu được chia thành hai ngăn độc lập bởi đường đan giữa (median raphe). Da bìu mỏng, sẫm màu và thường xếp nếp, chứa nhiều tuyến mồ hôi và tuyến bã (sebaceous glands) tạo chất tiết có mùi, cùng một số lông thô có thể thấy rõ nang lông qua lớp da mỏng. Dưới da bìu là các lớp từ nông đến sâu: (1) mạc dartos (dartos fascia), cấu tạo từ các sợi cơ trơn (smooth muscle), cơ dartos và mạc cơ liên tiếp với mạc đáy chậu nông và mạc nông (superficial fascia) thành bụng; (2) mạc tinh ngoài (external spermatic fascia), bắt nguồn từ cân cơ chéo bụng ngoài (external oblique muscle); (3) mạc cơ bìu (cremasteric fascia), bắt nguồn từ cơ chéo bụng trong (internal oblique muscle); (4) mạc tinh trong (internal spermatic fascia), bắt nguồn từ mạc ngang; và (5) tinh mạc (vaginal tunica), bắt nguồn từ phúc mạc, chia thành hai lá là lá thành và lá tạng. Nguồn cấp máu cho bìu đến từ (a) các nhánh bìu sau của động mạch đáy chậu, nhánh của động mạch thẹn (internal pudendal artery); (b) các nhánh bìu trước của động mạch thẹn ngoài sâu, nhánh của động mạch đùi; và (c) động mạch cơ bìu, nhánh của động mạch thượng vị dưới xuất phát từ động mạch chậu ngoài (Hình 40.9). Các tĩnh mạch bìu đi kèm các động mạch. Các mạch bạch huyết của bìu đổ về hạch bạch huyết bẹn nông (superficial inguinal lymph nodes)."
+            "text": "Thụ thể cảm giác, đặc biệt là tiểu thể Pacini (Pacini’s corpuscles), giúp tiếp nhận cảm giác sâu và cảm giác rung. Tiểu thể Pacini cũng liên hệ mật thiết với các bó mạch thần kinh và các nhánh của chúng bao quanh thân âm vật. 40.4.3 Giải phẫu nam giới Ở nam giới, tam giác niệu-sinh dục (urogenital triangle) chứa gốc dương vật, tinh hoàn (testes) và các cấu trúc liên quan. Mặc dù tinh hoàn di chuyển từ ổ bụng xuống bìu (scrotum), chúng được thăm khám cùng với cơ quan sinh dục ngoài. Bìu, cơ quan tương đồng với môi lớn (labia majora) ở nữ giới, là một túi gồm da, mạc và các cơ vùng sinh dục chứa tinh hoàn, mào tinh hoàn (epididymis) và các thành phần của thừng tinh (spermatic funiculus). Bìu được chia thành hai ngăn độc lập bởi đường đan giữa (median raphe). Da bìu mỏng, sẫm màu và thường xếp nếp, chứa nhiều tuyến mồ hôi và tuyến bã (sebaceous glands) tạo chất tiết có mùi, cùng một số lông thô có thể thấy rõ nang lông qua lớp da mỏng."
+          },
+          {
+            "type": "paragraph",
+            "text": "Dưới da bìu là các lớp từ nông đến sâu: (1) mạc dartos (dartos fascia), cấu tạo từ các sợi cơ trơn (smooth muscle), cơ dartos và mạc cơ liên tiếp với mạc đáy chậu nông và mạc nông (superficial fascia) thành bụng; (2) mạc tinh ngoài (external spermatic fascia), bắt nguồn từ cân cơ chéo bụng ngoài (external oblique muscle); (3) mạc cơ bìu (cremasteric fascia), bắt nguồn từ cơ chéo bụng trong (internal oblique muscle); (4) mạc tinh trong (internal spermatic fascia), bắt nguồn từ mạc ngang; và (5) tinh mạc (vaginal tunica), bắt nguồn từ phúc mạc, chia thành hai lá là lá thành và lá tạng. Nguồn cấp máu cho bìu đến từ (a) các nhánh bìu sau của động mạch đáy chậu, nhánh của động mạch thẹn (internal pudendal artery); (b) các nhánh bìu trước của động mạch thẹn ngoài sâu, nhánh của động mạch đùi; và (c) động mạch cơ bìu, nhánh của động mạch thượng vị dưới xuất phát từ động mạch chậu ngoài (Hình 40.9). Các tĩnh mạch bìu đi kèm các động mạch. Các mạch bạch huyết của bìu đổ về hạch bạch huyết bẹn nông (superficial inguinal lymph nodes)."
           },
           {
             "type": "paragraph",
@@ -11732,7 +11768,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Bao trắng dày lên ở vùng sau của tinh hoàn tạo thành trung thất tinh hoàn (mediastinum of the testicle), nơi các mạch máu đi qua vỏ bao của cơ quan này. Các vách tỏa ra từ trung thất hướng về mặt trong của bao trắng tạo thành 200–300 tiểu thùy, mỗi tiểu thùy chứa một hoặc nhiều ống sinh tinh xoắn (convoluted seminiferous tubules). Mỗi ống có hình chữ U với tổng chiều dài 1 m. Các tế bào kẽ (tế bào Leydig) nằm trong mô liên kết bao quanh các ống này và sản xuất testosterone. Về phía đỉnh các tiểu thùy, các ống trở nên thẳng (ống sinh tinh thẳng) và đi về trung thất tinh hoàn để tạo thành mạng lưới ống thông nối nhau được lót bởi biểu mô lát đơn, gọi là lưới tinh hoàn (rete testis). Từ mạng lưới này xuất phát 12–20 ống xuất (efferent ducts) đi tới đầu mào tinh hoàn (epididymis), đổ vào một ống mào tinh duy nhất dài khoảng 3–6 m, cuộn xoắn cao độ, được bao bọc bởi một bao xơ dày dần về phía đuôi mào tinh hoàn, duỗi thẳng và tiếp nối thành ống dẫn tinh (vas deferens). Tinh hoàn do ba động mạch cấp máu: động mạch tinh hoàn tách từ động mạch chủ; động mạch ống dẫn tinh từ động mạch chậu trong; và động mạch cơ bìu từ động mạch thượng vị dưới (nhánh động mạch chậu ngoài). Tinh hoàn dẫn lưu bởi 40 Chương gợi ý: Giải phẫu vùng mặt, cổ, bàn tay và sinh dục đám rối tĩnh mạch hình dây leo (pampiniform plexus), một mạng lưới gồm nhiều tĩnh mạch nhỏ, tại vùng lỗ bẹn sâu sẽ tạo thành tĩnh mạch tinh hoàn. Tĩnh mạch tinh hoàn trái đổ vào tĩnh mạch thận trái, còn tĩnh mạch tinh hoàn phải đổ vào tĩnh mạch chủ dưới (inferior vena cava). Các tĩnh mạch tinh hoàn có van dọc theo suốt chiều dài."
+            "text": "Bao trắng dày lên ở vùng sau của tinh hoàn tạo thành trung thất tinh hoàn (mediastinum of the testicle), nơi các mạch máu đi qua vỏ bao của cơ quan này. Các vách tỏa ra từ trung thất hướng về mặt trong của bao trắng tạo thành 200–300 tiểu thùy, mỗi tiểu thùy chứa một hoặc nhiều ống sinh tinh xoắn (convoluted seminiferous tubules). Mỗi ống có hình chữ U với tổng chiều dài 1 m. Các tế bào kẽ (tế bào Leydig) nằm trong mô liên kết bao quanh các ống này và sản xuất testosterone. Về phía đỉnh các tiểu thùy, các ống trở nên thẳng (ống sinh tinh thẳng) và đi về trung thất tinh hoàn để tạo thành mạng lưới ống thông nối nhau được lót bởi biểu mô lát đơn, gọi là lưới tinh hoàn (rete testis). Từ mạng lưới này xuất phát 12–20 ống xuất (efferent ducts) đi tới đầu mào tinh hoàn (epididymis), đổ vào một ống mào tinh duy nhất dài khoảng 3–6 m, cuộn xoắn cao độ, được bao bọc bởi một bao xơ dày dần về phía đuôi mào tinh hoàn, duỗi thẳng và tiếp nối thành ống dẫn tinh (vas deferens). Tinh hoàn do ba động mạch cấp máu: động mạch tinh hoàn tách từ động mạch chủ; động mạch ống dẫn tinh từ động mạch chậu trong; và động mạch cơ bìu từ động mạch thượng vị dưới (nhánh động mạch chậu ngoài)."
+          },
+          {
+            "type": "paragraph",
+            "text": "Tinh hoàn dẫn lưu bởi 40 Chương gợi ý: Giải phẫu vùng mặt, cổ, bàn tay và sinh dục đám rối tĩnh mạch hình dây leo (pampiniform plexus), một mạng lưới gồm nhiều tĩnh mạch nhỏ, tại vùng lỗ bẹn sâu sẽ tạo thành tĩnh mạch tinh hoàn. Tĩnh mạch tinh hoàn trái đổ vào tĩnh mạch thận trái, còn tĩnh mạch tinh hoàn phải đổ vào tĩnh mạch chủ dưới (inferior vena cava). Các tĩnh mạch tinh hoàn có van dọc theo suốt chiều dài."
           },
           {
             "type": "paragraph",
@@ -11752,7 +11792,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Ống phóng tinh (ejaculatory duct), là phần tiếp nối của bóng ống dẫn tinh, sau khi nhận ống tiết của tuyến túi tinh và xuyên qua thành sau tuyến tiền liệt, tận cùng ở niệu đạo tuyến tiền liệt qua các lỗ nhỏ nằm ở phần trước của ụ núi (seminal colliculus/verumontanum), ở phía ngoài lỗ túi bầu dục tuyến tiền liệt (prostatic utricle). Dương vật là cơ quan được bao phủ bởi da (skin) và chứa ba thể cương: vật xốp (spongious body), một thể nằm giữa chứa niệu đạo bên trong, và hai vật hang (cavernous bodies), là cấu trúc cương chính của dương vật. Da dương vật mỏng và gắn lỏng lẻo với mô liên kết bên dưới, ngoại trừ ở quy đầu. Da quy đầu mỏng hơn và bám chặt, không có mô mỡ dưới da. Da dương vật gần quy đầu có nhiều tuyến bã (sebaceous glands) Gốc dương vật gồm một đầu trung tâm giãn rộng là hành dương vật xuất phát từ vật xốp, và hai phần bên là hai trụ dương vật (của vật hang). Hành dương vật nằm giữa hai trụ, gắn vào mặt dưới của hoành niệu dục, tiếp nối với vật xốp và được bao quanh bởi các cơ hành xốp (bulbospongious muscles). Các trụ dương vật là những dải thuôn dài, bám chặt vào phần dưới của xương ngồi và xương mu, và được bao phủ bởi các cơ ngồi hang (ischiocavernous muscles) (Hình 40.9)."
+            "text": "Ống phóng tinh (ejaculatory duct), là phần tiếp nối của bóng ống dẫn tinh, sau khi nhận ống tiết của tuyến túi tinh và xuyên qua thành sau tuyến tiền liệt, tận cùng ở niệu đạo tuyến tiền liệt qua các lỗ nhỏ nằm ở phần trước của ụ núi (seminal colliculus/verumontanum), ở phía ngoài lỗ túi bầu dục tuyến tiền liệt (prostatic utricle). Dương vật là cơ quan được bao phủ bởi da (skin) và chứa ba thể cương: vật xốp (spongious body), một thể nằm giữa chứa niệu đạo bên trong, và hai vật hang (cavernous bodies), là cấu trúc cương chính của dương vật. Da dương vật mỏng và gắn lỏng lẻo với mô liên kết bên dưới, ngoại trừ ở quy đầu. Da quy đầu mỏng hơn và bám chặt, không có mô mỡ dưới da. Da dương vật gần quy đầu có nhiều tuyến bã (sebaceous glands) Gốc dương vật gồm một đầu trung tâm giãn rộng là hành dương vật xuất phát từ vật xốp, và hai phần bên là hai trụ dương vật (của vật hang). Hành dương vật nằm giữa hai trụ, gắn vào mặt dưới của hoành niệu dục, tiếp nối với vật xốp và được bao quanh bởi các cơ hành xốp (bulbospongious muscles)."
+          },
+          {
+            "type": "paragraph",
+            "text": "Các trụ dương vật là những dải thuôn dài, bám chặt vào phần dưới của xương ngồi và xương mu, và được bao phủ bởi các cơ ngồi hang (ischiocavernous muscles) (Hình 40.9)."
           },
           {
             "type": "paragraph",
@@ -11793,16 +11837,12 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "695–7."
-          },
-          {
-            "type": "paragraph",
-            "text": "18. O’connel HE, Hutson JM, Anderson CR, et al."
           }
         ]
       },
       {
-        "id": "u7_s5",
-        "code": "7.5",
+        "id": "u7_s4",
+        "code": "7.4",
         "title": "Anatomical relationship between urethra and clitoris",
         "blocks": [
           {
@@ -11824,10 +11864,6 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "The detrusor muscle and urethra. Urol Clin N Am. org/10.1097/01.ju.0000173639.38898.cd."
-          },
-          {
-            "type": "paragraph",
-            "text": "M. D. Barros et al."
           },
           {
             "type": "paragraph",
@@ -11938,14 +11974,7 @@ window.BOOK_CHAPTERS = [
             "caption": "Hình 41.3 Kỹ thuật tiêm hyaluronic acid vào trung bì vùng mặt",
             "chapter": "7",
             "source": "Tài liệu dịch tiếng Việt — Thủ thuật Thẩm mỹ Xâm lấn Tối thiểu (Adilson Da Costa)."
-          }
-        ]
-      },
-      {
-        "id": "u7_s6",
-        "code": "7.6",
-        "title": "uronic acid dermal fillers",
-        "blocks": [
+          },
           {
             "type": "paragraph",
             "text": "A. de Cerqueira Leite và M. M. Bellini đánh dấu"
@@ -12062,8 +12091,9 @@ window.BOOK_CHAPTERS = [
   },
   {
     "id": "8",
-    "label": "Chương 8",
-    "title": "Chương 42: Acid hyaluronic cho vùng trán và … phục nhanh chóng",
+    "label": "Phần 8",
+    "shortLabel": "P.8",
+    "title": "Phần III: Tiêm Acid Hyaluronic Trán, Thái dương, Gò má & Mũi",
     "sections": [
       {
         "id": "u8_s1",
@@ -12211,14 +12241,7 @@ window.BOOK_CHAPTERS = [
           {
             "type": "bullet",
             "text": "Hiện tượng trắng da sẽ tự hết trong vòng vài phút sau khi tiêm acid hyaluronic."
-          }
-        ]
-      },
-      {
-        "id": "u8_s2",
-        "code": "8.2",
-        "title": "phút sau khi tiêm acid hyaluronic",
-        "blocks": [
+          },
           {
             "type": "bullet",
             "text": "Kim đầu tù (blunt cannula) với các độ dài khác nhau được sử dụng cho các mũi tiêm sâu hơn, tùy theo vùng, theo kỹ thuật tiêm lùi kim."
@@ -12430,14 +12453,7 @@ window.BOOK_CHAPTERS = [
           {
             "type": "bullet",
             "text": "Nhiễm trùng (infection) sớm hoặc muộn là một biến chứng khác của việc tiêm chất làm đầy (filler) không đúng cách và phải luôn được cân nhắc."
-          }
-        ]
-      },
-      {
-        "id": "u8_s3",
-        "code": "8.3",
-        "title": "chứng khác của việc tiêm chất làm đầy (filler) không đúng cách và",
-        "blocks": [
+          },
           {
             "type": "bullet",
             "text": "Nhiễm trùng nông có thể biểu hiện dưới dạng các nốt cục (nodule) xuất hiện sớm và gây đau."
@@ -12567,14 +12583,7 @@ window.BOOK_CHAPTERS = [
           {
             "type": "bullet",
             "text": "Việc xử trí hoại tử (necrosis) phải được điều trị bằng các phương pháp thông thường."
-          }
-        ]
-      },
-      {
-        "id": "u8_s4",
-        "code": "8.4",
-        "title": "các phương pháp thông thường",
-        "blocks": [
+          },
           {
             "type": "bullet",
             "text": "Nhìn mờ và mù lòa đã được báo cáo do tắc động mạch (arterial occlusion) khi tiêm acid hyaluronic vào vùng đó. Cần tiêm hyaluronidase để giảm áp lực lên thành mạch và phải phối hợp điều trị cùng bác sĩ nhãn khoa. Mẹo thực hành"
@@ -12720,14 +12729,7 @@ window.BOOK_CHAPTERS = [
             "caption": "Hình 43.1: Vị trí tiêm để làm đầy vùng thái dương",
             "chapter": "8",
             "source": "Tài liệu dịch tiếng Việt — Thủ thuật Thẩm mỹ Xâm lấn Tối thiểu (Adilson Da Costa)."
-          }
-        ]
-      },
-      {
-        "id": "u8_s5",
-        "code": "8.5",
-        "title": "cần điều trị ở tư thế ngồi thẳng",
-        "blocks": [
+          },
           {
             "type": "paragraph",
             "text": "43.2.2.2 43.3 43 Làm đầy vùng thái dương và cung mày Làm đầy vùng cung mày"
@@ -12933,14 +12935,7 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "Temple hollowing with Perlane injectable filler."
-          }
-        ]
-      },
-      {
-        "id": "u8_s6",
-        "code": "8.6",
-        "title": "and Alaistair Carruthers",
-        "blocks": [
+          },
           {
             "type": "paragraph",
             "text": "And Alaistair Carruthers. Soft tissue augmentation."
@@ -13312,8 +13307,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u8_s7",
-        "code": "8.7",
+        "id": "u8_s2",
+        "code": "8.2",
         "title": "Chương 45: Acid hyaluronic cho vùng gò má và cung tiếp",
         "blocks": [
           {
@@ -13485,8 +13480,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u8_s8",
-        "code": "8.8",
+        "id": "u8_s3",
+        "code": "8.3",
         "title": "IOF, Xanh lục",
         "blocks": [
           {
@@ -13716,16 +13711,12 @@ window.BOOK_CHAPTERS = [
           {
             "type": "bullet",
             "text": "Juvederm Ultra XC và Ultra Plus XC: HA liên kết chéo (cross-linked) mức độ cao ở nồng độ 24 mg/mL với 0.3% lidocaine. Dùng cho trung bì (dermis) giữa đến sâu để điều trị nếp nhăn trung bình đến nặng. Ultra XC cũng có thể dùng để làm đầy môi. Duy trì đến 18 tháng."
-          },
-          {
-            "type": "bullet",
-            "text": "Juvederm Voluma XC: độ nhớt cao với nồng độ HA 20 mg/mL và 0.3% lidocaine, sản xuất bằng công nghệ VyCross®, được cho là giúp cải thiện khả năng liên kết chéo. Perlane Restylane 46.2 lidocaine L. R. Braun et al."
           }
         ]
       },
       {
-        "id": "u8_s9",
-        "code": "8.9",
+        "id": "u8_s4",
+        "code": "8.4",
         "title": "Dùng để tiêm dưới da (subcutaneous) hoặc trên màng xương",
         "blocks": [
           {
@@ -13791,10 +13782,6 @@ window.BOOK_CHAPTERS = [
           {
             "type": "bullet",
             "text": "Làm sạch da (skin) bằng dung dịch sát khuẩn"
-          },
-          {
-            "type": "paragraph",
-            "text": "(chlorhexidine thường được dùng dù còn tranh cãi do 46 Hyaluronic Acid cho vùng trước tai Hình 46.1 Lưới tiêm làm đầy vùng gò má. (Hình từ Matarasso et al.) chống chỉ định dùng ở vùng đầu và cổ). Cồn 70% cũng phù hợp. Cần lưu ý rằng bạn đang tiêm một chất lạ vào cơ thể nên cần một trường vô khuẩn sạch sẽ."
           },
           {
             "type": "bullet",
@@ -13879,10 +13866,6 @@ window.BOOK_CHAPTERS = [
             "source": "Tài liệu dịch tiếng Việt — Thủ thuật Thẩm mỹ Xâm lấn Tối thiểu (Adilson Da Costa)."
           },
           {
-            "type": "paragraph",
-            "text": "46.5 L. R. Braun et al. Trước Hình 46.4 Bổ sung tiêm chất làm đầy HA nông trong bì để xóa các nếp gấp da nông (Ảnh: Doris Hexsel, Porto Alegre, RS, Brazil) Tác dụng phụ, biến chứng và cách xử trí"
-          },
-          {
             "type": "bullet",
             "text": "Hyaluronidase được FDA phê duyệt (Hylenex®,"
           },
@@ -13897,14 +13880,7 @@ window.BOOK_CHAPTERS = [
           {
             "type": "bullet",
             "text": "Mối lo ngại chính với Restylane là các phản ứng nhẹ tại chỗ (sưng, đỏ, đau khi ấn) và đau trong khi tiêm."
-          }
-        ]
-      },
-      {
-        "id": "u8_s10",
-        "code": "8.10",
-        "title": "tại chỗ (sưng, đỏ, đau khi ấn) và đau trong khi tiêm",
-        "blocks": [
+          },
           {
             "type": "bullet",
             "text": "Nguy cơ tắc mạch nội mạch hoặc chèn ép ngoài mạch: Sau – Nhiều mạch máu lớn chạy qua vùng này, bao gồm mạch gò mámặt và dưới ổ mắt – Một số lượng đáng kể các ca mù lòa liên quan đến chất làm đầy (filler) đã xảy ra khi ghép mỡ tự thân (autologous fat transfers)"
@@ -14076,8 +14052,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u8_s11",
-        "code": "8.11",
+        "id": "u8_s5",
+        "code": "8.5",
         "title": "Bệnh nhân có thể đeo khuyên tai sau điều trị 1 tuần",
         "blocks": [
           {
@@ -14409,8 +14385,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u8_s12",
-        "code": "8.12",
+        "id": "u8_s6",
+        "code": "8.6",
         "title": "Chương 48: Acid hyaluronic cho vùng mũi Carlos Echevarria và",
         "blocks": [
           {
@@ -14588,10 +14564,6 @@ window.BOOK_CHAPTERS = [
             "text": "49.5)."
           },
           {
-            "type": "paragraph",
-            "text": "A. R. Bragatto et al."
-          },
-          {
             "type": "bullet",
             "text": "Bệnh nhân được đặt ở tư thế nằm ngửa (supine position), đầu kê cao và tẩy trang hoàn toàn để tránh nhiễm bẩn.• Sát khuẩn da, mang găng tay và dùng dụng cụ vô khuẩn là điều bắt buộc. 49.2.2 Vật liệu"
           },
@@ -14626,8 +14598,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u8_s13",
-        "code": "8.13",
+        "id": "u8_s7",
+        "code": "8.7",
         "title": "Chương 49: Acid hyaluronic cho rãnh mũi má và Cristina Hachul",
         "blocks": [
           {
@@ -14739,10 +14711,6 @@ window.BOOK_CHAPTERS = [
             "caption": "Hình 49.4 Điểm tiêm thứ ba cách điểm thứ hai 1 cm về (tiếp theo) (tr. 348)",
             "chapter": "8",
             "source": "Tài liệu dịch tiếng Việt — Thủ thuật Thẩm mỹ Xâm lấn Tối thiểu (Adilson Da Costa)."
-          },
-          {
-            "type": "paragraph",
-            "text": "49.4 49.5 A. R. Bragatto et al. Trước và sau điều trị (Hình 49.6và 49.7) Hình 49.6 Hình ảnh trước điều trị Hình 49.7 Hình ảnh sau điều trị (ngay lập tức) Tác dụng phụ và biến chứng 49.5.1 Hồng ban và phù nề"
           },
           {
             "type": "bullet",
@@ -14865,14 +14833,7 @@ window.BOOK_CHAPTERS = [
           {
             "type": "bullet",
             "text": "Khuyến cáo: Ngừng tiêm ngay lập tức, nỗ lực tái tưới máu vùng tổn thương bằng xoa bóp mạnh, chườm túi nước nóng, cho nhai 2 viên aspirin 325 mg, bôi thuốc giãn mạch (thuốc mỡ hoặc nitroglycerin), theo dõi sinh hiệu, cân nhắc tiêm hyaluronidase dọc theo đường đi của mạch máu (cần khám da trước đó), và liên hệ bác sĩ phẫu thuật tạo hình nếu không hồi phục nhanh chóng."
-          }
-        ]
-      },
-      {
-        "id": "u8_s14",
-        "code": "8.14",
-        "title": "phục nhanh chóng",
-        "blocks": [
+          },
           {
             "type": "bullet",
             "text": "Nên cân nhắc sử dụng cannula. Mẹo thực hành"
@@ -14989,13 +14950,14 @@ window.BOOK_CHAPTERS = [
   },
   {
     "id": "9",
-    "label": "Chương 9",
-    "title": "có thể hưởng lợi từ kỹ thuật tiêm rẽ quạt … phần xa của khuôn mặt, với hai đầu",
+    "label": "Phần 9",
+    "shortLabel": "P.9",
+    "title": "Phần III–IV: HA Môi, Cằm, Cổ & Giới thiệu Căng chỉ Thẩm mỹ",
     "sections": [
       {
         "id": "u9_s1",
         "code": "9.1",
-        "title": "có thể hưởng lợi từ kỹ thuật tiêm rẽ quạt (fanning), giúp mang lại",
+        "title": "HA Môi, Cằm, Cổ & Giới thiệu Căng chỉ Thẩm mỹ — Mục 1",
         "blocks": [
           {
             "type": "bullet",
@@ -15192,14 +15154,7 @@ window.BOOK_CHAPTERS = [
           {
             "type": "bullet",
             "text": "Cần quản lý kỳ vọng của bệnh nhân để họ không mong đợi kết quả phi thực tế, và họ phải được thông báo về những hạn chế cũng như rủi ro của chất làm đầy da."
-          }
-        ]
-      },
-      {
-        "id": "u9_s2",
-        "code": "9.2",
-        "title": "nặng của tổn thương có sẵn",
-        "blocks": [
+          },
           {
             "type": "bullet",
             "text": "Cách tiếp cận đúng đắn đối với vấn đề “mã vạch” là đánh giá sơ bộ mức độ nặng của tổn thương có sẵn."
@@ -15369,8 +15324,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u9_s3",
-        "code": "9.3",
+        "id": "u9_s2",
+        "code": "9.2",
         "title": "Bệnh nhân phải giữ mặt sạch, không trang điểm, tránh để vùng điều",
         "blocks": [
           {
@@ -15568,8 +15523,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u9_s4",
-        "code": "9.4",
+        "id": "u9_s3",
+        "code": "9.3",
         "title": "Chương 52: Acid hyaluronic cho vùng cằm",
         "blocks": [
           {
@@ -15761,9 +15716,9 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u9_s5",
-        "code": "9.5",
-        "title": "52",
+        "id": "u9_s4",
+        "code": "9.4",
+        "title": "HA Môi, Cằm, Cổ & Giới thiệu Căng chỉ Thẩm mỹ — Mục 4",
         "blocks": [
           {
             "type": "paragraph",
@@ -15934,8 +15889,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u9_s6",
-        "code": "9.6",
+        "id": "u9_s5",
+        "code": "9.5",
         "title": "Tuy nhiên, nếu tình trạng này tồn tại lâu hơn dự kiến, có thể cần",
         "blocks": [
           {
@@ -16091,14 +16046,7 @@ window.BOOK_CHAPTERS = [
           {
             "type": "bullet",
             "text": "Có ba lớp mỡ ở mu bàn tay: lá nông mu tay (dorsal superficial lamina DSL), lá trung gian mu tay (dorsal intermediate lamina DIL) và lá sâu mu tay (dorsal deep lamina DDL) (Hình 54.5)."
-          }
-        ]
-      },
-      {
-        "id": "u9_s7",
-        "code": "9.7",
-        "title": "superficial lamina ­ DSL), lá trung gian mu tay (dorsal",
-        "blocks": [
+          },
           {
             "type": "bullet",
             "text": "Lớp DSL không có cấu trúc giải phẫu rõ rệt đi qua trong mặt phẳng này, nhưng gel có độ kết dính cao có thể sờ thấy được khi đặt ở các lớp nông."
@@ -16302,8 +16250,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u9_s8",
-        "code": "9.8",
+        "id": "u9_s6",
+        "code": "9.6",
         "title": "Dermatol Ther",
         "blocks": [
           {
@@ -16507,8 +16455,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u9_s9",
-        "code": "9.9",
+        "id": "u9_s7",
+        "code": "9.7",
         "title": "(erythema), sung huyết và phù (edema), các biểu hiện này thường tự",
         "blocks": [
           {
@@ -16605,7 +16553,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "55.5 55 Acid hyaluronic cho vùng sinh dục Tác dụng phụ, Biến chứng và Xử trí Nguồn cấp máu động mạch cho âm hộ xuất phát từ động mạch thẹn ngoài và động mạch thẹn trong, với các nhánh tương ứng là động mạch môi trước và động mạch môi sau. Các tĩnh mạch dẫn lưu về tĩnh mạch chậu trong. Các dây thần kinh môi trước chi phối cảm giác cho vùng trước, trong khi vùng sau do các nhánh thẹn sau chi phối. Đám rối chậu, thần kinh thẹn (pudendal nerve) và dây thần kinh lưng âm vật chi phối âm vật, còn các dây thần kinh đáy chậu chi phối hành tiền đình. Đổi màu da nhanh, hồng ban (erythema) dạng lưới và đau là những biến chứng sớm có thể xảy ra khi tiêm quá nhiều, quá nông hoặc không đồng nhất. Tiêm vào lòng mạch có thể dẫn đến tắc mạch (vascular occlusion), thuyên tắc mạch và hoại tử (necrosis) da. Trong các trường hợp này, chỉ định sử dụng hyaluronidase. Điều quan trọng cần lưu ý là mặc dù hiếm gặp, thuyên tắc phổi (pulmonary embolism) cũng đã được ghi nhận. Áp dụng kỹ thuật phù hợp, nắm vững giải phẫu tại chỗ, đồng thời tiêm chậm và nhẹ nhàng giúp giảm thiểu nguy cơ tiêm vào lòng mạch và các biến chứng liên quan. Một cách khác để tránh các tác dụng phụ (side effects) này là sử dụng kim đầu tù (cannula), và nếu thực hiện bằng kim nhọn, một lưu ý khác là luôn hút kiểm tra trước khi tiêm để xác định khả năng đâm vào mạch máu."
+            "text": "55.5 55 Acid hyaluronic cho vùng sinh dục Tác dụng phụ, Biến chứng và Xử trí Nguồn cấp máu động mạch cho âm hộ xuất phát từ động mạch thẹn ngoài và động mạch thẹn trong, với các nhánh tương ứng là động mạch môi trước và động mạch môi sau. Các tĩnh mạch dẫn lưu về tĩnh mạch chậu trong. Các dây thần kinh môi trước chi phối cảm giác cho vùng trước, trong khi vùng sau do các nhánh thẹn sau chi phối. Đám rối chậu, thần kinh thẹn (pudendal nerve) và dây thần kinh lưng âm vật chi phối âm vật, còn các dây thần kinh đáy chậu chi phối hành tiền đình. Đổi màu da nhanh, hồng ban (erythema) dạng lưới và đau là những biến chứng sớm có thể xảy ra khi tiêm quá nhiều, quá nông hoặc không đồng nhất. Tiêm vào lòng mạch có thể dẫn đến tắc mạch (vascular occlusion), thuyên tắc mạch và hoại tử (necrosis) da. Trong các trường hợp này, chỉ định sử dụng hyaluronidase. Điều quan trọng cần lưu ý là mặc dù hiếm gặp, thuyên tắc phổi (pulmonary embolism) cũng đã được ghi nhận. Áp dụng kỹ thuật phù hợp, nắm vững giải phẫu tại chỗ, đồng thời tiêm chậm và nhẹ nhàng giúp giảm thiểu nguy cơ tiêm vào lòng mạch và các biến chứng liên quan."
+          },
+          {
+            "type": "paragraph",
+            "text": "Một cách khác để tránh các tác dụng phụ (side effects) này là sử dụng kim đầu tù (cannula), và nếu thực hiện bằng kim nhọn, một lưu ý khác là luôn hút kiểm tra trước khi tiêm để xác định khả năng đâm vào mạch máu."
           },
           {
             "type": "paragraph",
@@ -16715,7 +16667,15 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Chỉ trong các thủ thuật thẩm mỹ Phần IV 56.1 56.2 Giới thiệu: Chỉ trong các thủ thuật thẩm mỹ Thaísa Saddi Tannous Silvino, Ellem Tatiani de Souza Weimann và Lissa Sabino de Matos Lịch sử/Bối cảnh Chỉ neo (anchored threads) đã được sử dụng trong y học từ lâu trong các phẫu thuật chỉnh hình để cố định gân. Tuy nhiên, việc sử dụng loại chỉ này để trẻ hóa và căng da mặt lần đầu tiên mới được mô tả vào năm 1998 bởi một bác sĩ phẫu thuật người Nga tên là BS. Mali Sulamanidze, dù phương pháp này được cấp bằng sáng chế với tên gọi Aptos (chống sa trễ Anti-Ptosis). Kỹ thuật của BS. Sulamanidze đã được cải tiến và sau đó nhiều phương pháp mới được mô tả: căng chỉ Woffles, căng chỉ ngạnh đơn hướng Isse, nâng cơ MIZ, Contour Threads và căng chỉ Silhouette. Phẫu thuật Tạo hình căng chỉ thẩm mỹ đã phát triển đáng kể trong hai thập kỷ qua, được sử dụng như một thủ thuật xâm lấn tối thiểu (minimally invasive procedure) để nâng mô sa trễ (ptotic tissue) nhằm mục đích trẻ hóa khuôn mặt. Các nghiên cứu khác sử dụng thủ thuật căng chỉ để trẻ hóa khuôn mặt đã được thực hiện bởi Keller, De T. S. T. Silvino (*) Đại học Liên bang Mato Grosso do Sul – UFMS, Campo Grande, MS, Brazil E. T. de Souza Weimann Đại học Liên bang Roraima – UFRR, Boa Vista, RR, Brazil Bệnh viện Nhi Santo Antônio, San Antonio, RR, Brazil L. S. de Matos Khoa Da liễu, Đại học Công giáo Giáo hoàng Campinas, Campinas, São Paulo, SP, Brazil Cordier, và Sasaki cùng Cohen, công bố năm 2002. Tiếp theo đó là các báo cáo của Isse và Lee năm 2005 với những kết quả rất khả quan, được xác nhận trong các công bố gần đây hơn. Các thủ thuật nâng treo bằng chỉ (suture suspension lifts) được thực hiện bằng cái gọi là chỉ ngạnh (barbed sutures), làm từ sợi chỉ vĩnh viễn có các ngạnh cắt trực tiếp trên thân chỉ tỏa ra ngoài từ tâm. Phát triển từ ý tưởng này, các sợi chỉ treo mới nhất được gọi là “chỉ silhouette” (Kolster Methods, Inc., Corona, CA, Hoa Kỳ), gồm một sợi chỉ polypropylene 3/0 không tiêu (nonabsorbable) được gắn dọc đoạn xa mười nút thắt nhỏ ngăn cách các chóp nón (cones) mềm dẻo tự tiêu làm từ polylactic acid (82%) và glycolic acid (18%). Cơ chế hình thành Các kỹ thuật nâng cơ, dù phẫu thuật hay không phẫu thuật, đều dựa trên việc đưa các mô về lại và cố định tại vị trí ban đầu. Khi so sánh với phẫu thuật căng da, phương pháp nâng đỡ bằng chỉ có một số khác biệt quan trọng đôi khi là ưu điểm và đôi khi là nhược điểm: chỉ được đặt vào với nhu cầu bóc tách mô ít hơn và đường rạch nhỏ hơn. Tuy nhiên, việc đòi hỏi ít bóc tách mô hơn dẫn đến phản ứng viêm mô thấp hơn với sự hình thành sẹo (scar) mô ít hơn, vốn là yếu tố giúp nâng đỡ mô ở vị trí mới. Do đó, khi ít gây 56.3 56.4 56.4.1 Polypropylene 56.4.1.1 T. S. T. Silvino và cs."
+            "text": "Chỉ trong các thủ thuật thẩm mỹ Phần IV 56.1 56.2 Giới thiệu: Chỉ trong các thủ thuật thẩm mỹ Thaísa Saddi Tannous Silvino, Ellem Tatiani de Souza Weimann và Lissa Sabino de Matos Lịch sử/Bối cảnh Chỉ neo (anchored threads) đã được sử dụng trong y học từ lâu trong các phẫu thuật chỉnh hình để cố định gân. Tuy nhiên, việc sử dụng loại chỉ này để trẻ hóa và căng da mặt lần đầu tiên mới được mô tả vào năm 1998 bởi một bác sĩ phẫu thuật người Nga tên là BS. Mali Sulamanidze, dù phương pháp này được cấp bằng sáng chế với tên gọi Aptos (chống sa trễ Anti-Ptosis). Kỹ thuật của BS. Sulamanidze đã được cải tiến và sau đó nhiều phương pháp mới được mô tả: căng chỉ Woffles, căng chỉ ngạnh đơn hướng Isse, nâng cơ MIZ, Contour Threads và căng chỉ Silhouette. Phẫu thuật Tạo hình căng chỉ thẩm mỹ đã phát triển đáng kể trong hai thập kỷ qua, được sử dụng như một thủ thuật xâm lấn tối thiểu (minimally invasive procedure) để nâng mô sa trễ (ptotic tissue) nhằm mục đích trẻ hóa khuôn mặt. Các nghiên cứu khác sử dụng thủ thuật căng chỉ để trẻ hóa khuôn mặt đã được thực hiện bởi Keller, De T. S. T. Silvino (*) Đại học Liên bang Mato Grosso do Sul – UFMS, Campo Grande, MS, Brazil E."
+          },
+          {
+            "type": "paragraph",
+            "text": "T. de Souza Weimann Đại học Liên bang Roraima – UFRR, Boa Vista, RR, Brazil Bệnh viện Nhi Santo Antônio, San Antonio, RR, Brazil L. S. de Matos Khoa Da liễu, Đại học Công giáo Giáo hoàng Campinas, Campinas, São Paulo, SP, Brazil Cordier, và Sasaki cùng Cohen, công bố năm 2002. Tiếp theo đó là các báo cáo của Isse và Lee năm 2005 với những kết quả rất khả quan, được xác nhận trong các công bố gần đây hơn. Các thủ thuật nâng treo bằng chỉ (suture suspension lifts) được thực hiện bằng cái gọi là chỉ ngạnh (barbed sutures), làm từ sợi chỉ vĩnh viễn có các ngạnh cắt trực tiếp trên thân chỉ tỏa ra ngoài từ tâm. Phát triển từ ý tưởng này, các sợi chỉ treo mới nhất được gọi là “chỉ silhouette” (Kolster Methods, Inc., Corona, CA, Hoa Kỳ), gồm một sợi chỉ polypropylene 3/0 không tiêu (nonabsorbable) được gắn dọc đoạn xa mười nút thắt nhỏ ngăn cách các chóp nón (cones) mềm dẻo tự tiêu làm từ polylactic acid (82%) và glycolic acid (18%). Cơ chế hình thành Các kỹ thuật nâng cơ, dù phẫu thuật hay không phẫu thuật, đều dựa trên việc đưa các mô về lại và cố định tại vị trí ban đầu."
+          },
+          {
+            "type": "paragraph",
+            "text": "Khi so sánh với phẫu thuật căng da, phương pháp nâng đỡ bằng chỉ có một số khác biệt quan trọng đôi khi là ưu điểm và đôi khi là nhược điểm: chỉ được đặt vào với nhu cầu bóc tách mô ít hơn và đường rạch nhỏ hơn. Tuy nhiên, việc đòi hỏi ít bóc tách mô hơn dẫn đến phản ứng viêm mô thấp hơn với sự hình thành sẹo (scar) mô ít hơn, vốn là yếu tố giúp nâng đỡ mô ở vị trí mới. Do đó, khi ít gây 56.3 56.4 56.4.1 Polypropylene 56.4.1.1 T. S. T. Silvino và cs."
           },
           {
             "type": "paragraph",
@@ -16743,7 +16703,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Ban đầu, các thử nghiệm đầu tiên được thực hiện với một sợi chỉ polypropylene có các ngạnh đơn hướng (unidirectional barbs) và gắn vào một kim dẫn dài. Qua một đường rạch nhỏ ở vùng thái dương, nhiều sợi chỉ được luồn vào mô dưới da (subcutaneous tissue), sau đó phần chỉ thừa được cắt bỏ và kéo nhẹ. Sợi chỉ nông nhất được khâu cố định vào cân cơ thái dương. Ở vùng dưới hàm và cổ, kỹ thuật tương tự và việc cố định được thực hiện vào màng xương (periosteum) của mỏm chũm. Năm 1998, kỹ thuật này được cải tiến và một loại chỉ khác với loại đầu tiên đã được phát 56 Giới thiệu: Chỉ trong quy trình thủ thuật thẩm mỹ Hình 56.1 Chỉ APTOS triển, không gắn liền với kim. Sợi chỉ này chứa các ngạnh hội tụ (convergent barbs) và được thiết kế để đưa vào mô dưới da (subcutaneous tissue) qua một kim dẫn (Hình 56.1). Điều này giúp không còn cần phải rạch da trước đó. Các ngạnh neo vào mô dưới da khi được kéo, hội tụ về phía trung tâm, và hoạt động như các vector ngăn chỉ di lệch qua mô, tạo ra hiệu ứng nâng. Ban đầu kỹ thuật này được dùng cho mọi vùng trên khuôn mặt, nhưng sau thời gian dài trải nghiệm và đánh giá lại kết quả, các tác giả kết luận rằng kỹ thuật này có chỉ định tốt hơn để cải thiện đường nét vùng giữa mặt và nâng vùng cằm. Để nâng cằm, các sợi chỉ được luồn song song với xương hàm dưới. Ở vùng giữa mặt, các sợi chỉ được luồn vào mô dưới da tạo thành các cung tương đối dốc, tiếp theo là căn chỉnh lực kéo ở các đoạn cuối. Kết quả tốt hơn khi áp dụng theo cách này so với phương pháp đầu tiên."
+            "text": "Ban đầu, các thử nghiệm đầu tiên được thực hiện với một sợi chỉ polypropylene có các ngạnh đơn hướng (unidirectional barbs) và gắn vào một kim dẫn dài. Qua một đường rạch nhỏ ở vùng thái dương, nhiều sợi chỉ được luồn vào mô dưới da (subcutaneous tissue), sau đó phần chỉ thừa được cắt bỏ và kéo nhẹ. Sợi chỉ nông nhất được khâu cố định vào cân cơ thái dương. Ở vùng dưới hàm và cổ, kỹ thuật tương tự và việc cố định được thực hiện vào màng xương (periosteum) của mỏm chũm. Năm 1998, kỹ thuật này được cải tiến và một loại chỉ khác với loại đầu tiên đã được phát 56 Giới thiệu: Chỉ trong quy trình thủ thuật thẩm mỹ Hình 56.1 Chỉ APTOS triển, không gắn liền với kim. Sợi chỉ này chứa các ngạnh hội tụ (convergent barbs) và được thiết kế để đưa vào mô dưới da (subcutaneous tissue) qua một kim dẫn (Hình 56.1). Điều này giúp không còn cần phải rạch da trước đó. Các ngạnh neo vào mô dưới da khi được kéo, hội tụ về phía trung tâm, và hoạt động như các vector ngăn chỉ di lệch qua mô, tạo ra hiệu ứng nâng."
+          },
+          {
+            "type": "paragraph",
+            "text": "Ban đầu kỹ thuật này được dùng cho mọi vùng trên khuôn mặt, nhưng sau thời gian dài trải nghiệm và đánh giá lại kết quả, các tác giả kết luận rằng kỹ thuật này có chỉ định tốt hơn để cải thiện đường nét vùng giữa mặt và nâng vùng cằm. Để nâng cằm, các sợi chỉ được luồn song song với xương hàm dưới. Ở vùng giữa mặt, các sợi chỉ được luồn vào mô dưới da tạo thành các cung tương đối dốc, tiếp theo là căn chỉnh lực kéo ở các đoạn cuối. Kết quả tốt hơn khi áp dụng theo cách này so với phương pháp đầu tiên."
           },
           {
             "type": "paragraph",
@@ -16774,21 +16738,22 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "56.4.1.2 56.4.1.3 56.4.1.4 56.4.1.5 T. S. T. Silvino và cs. Đối với vùng dưới hàm và cổ, trong những năm gần đây họ chỉ sử dụng phương pháp Aptos Needle® và quan sát thấy ngay cả sau 3–4 năm, da vẫn chưa trở lại hoàn toàn như trước. Trong những trường hợp chỉ bị yếu đi sau 1–3 năm, việc chỉnh sửa được thực hiện bằng cách kéo căng một trong các vùng và neo ở vị trí cao hơn. Căng chỉ Woffles Lift Kỹ thuật APTOS của BS. Sulamanidze là kỹ thuật tiên phong. Năm 2002, Woffle phát triển loại chỉ riêng của mình, với sợi polypropylene uốn thành đường cong tạo bởi các ngạnh hai hướng (bidirectional barbs) được hàn nối với nhau và bổ sung một điểm cố định ở vùng cân thái dương sâu (deep temporal fascia), tạo lực nâng lớn hơn. Kỹ thuật này ban đầu có tên là WAPTOS, nhưng sau đó đổi tên thành Woffles Lift®. Trong kỹ thuật Woffles ban đầu (Woffles Lift Version 1®), đường cong của sợi chỉ được đặt ở"
-          }
-        ]
-      },
-      {
-        "id": "u9_s10",
-        "code": "9.10",
-        "title": "phần xa của khuôn mặt, với hai đầu tự do đi ra ở",
-        "blocks": [
+          },
           {
             "type": "subheading",
             "text": "phần xa của khuôn mặt, với hai đầu tự do đi ra ở"
           },
           {
             "type": "paragraph",
-            "text": "Vùng thái dương, nơi thực hiện các nút thắt để cố định. Năm 2004, phương pháp này được thay đổi vì thỉnh thoảng gây ra các biến chứng như trồi chỉ (extrusion) và sờ thấy nút chỉ. Sau đó, Woffle đảo ngược độ cong để đặt ở phần trên của cân thái dương, với hai đầu tự do hướng ra xa, mang lại kết quả tốt hơn và tần suất mắc biến chứng thấp nhất (Woffles Lift Version 2®). Kỹ thuật Isse Năm 2004, Isse phát triển kỹ thuật sử dụng chỉ ngạnh đơn hướng (unidirectional barbs), neo ở vùng thái dương thông qua bóc tách phẫu thuật và sử dụng kết hợp với kỹ thuật căng da mặt nội soi (endoscopic face lift) mà ông đã phát triển trước đó. Sau này, loại chỉ do Isse phát triển đã được Công ty Contour Thread mua lại. Căng chỉ MIZ Lift Đây là kỹ thuật nâng đỡ bằng chỉ, được Park và cộng sự phát triển vào năm 2014. Mặc dù sử dụng khái niệm do Woffle phát triển để có điểm cố định ở vùng thái dương, kỹ thuật MIZ, giống như kỹ thuật do Isse mô tả, xâm lấn hơn do thực hiện bóc tách vùng thái dương, tách các mặt phẳng mô nông và sâu và khâu cố định chỉ bên dưới cân thái dương. Sợi chỉ được làm từ một đoạn polypropylene mềm và dễ gãy, chứa nhiều ngạnh nhỏ hơn và hai hướng với số lượng lớn hơn. Căng chỉ Micro-shuttle Lifting Kỹ thuật Micro-Shuttle (Micro-Shuttle technique) dựa trên khái niệm treo vòng (loop suspension), khác với các kỹ thuật treo một điểm (single-point suspension). Phương pháp này được chứng minh là hiệu quả và bền vững, dù thực hiện như một phần của kỹ thuật mở (open technique) hay như một thủ thuật đơn độc (stand-alone procedure). Trong treo vòng, lực tác động lên một điểm trên vòng được cân bằng bởi một lực khác ở phía đối diện. Vòng tạo ra để nâng đỡ mô càng tốt thì lực cắt (sheer force) tác động lên mỗi điểm trên vòng càng ít. Ví dụ, đối với căng vùng cổ (neck lifting), trong kỹ thuật này, các sợi chỉ nâng đỡ vùng cổ không bị móc khóa vào nhau mà chạy liên tục không ngắt quãng từ tai này sang tai kia, qua đó ngăn ngừa hiện tượng cắt xuyên mô (cheese wiring) và tạo nên một cầu nối trơn láng cho hệ thống trượt vùng cổ (sliding neck system). Nhóm bệnh nhân lớn tuổi không muốn phẫu thuật mở (open surgery) trong bất kỳ hoàn cảnh nào vẫn hài lòng ngay cả với kết quả chưa tối ưu. Điều này được thực hiện nhờ sử dụng kim hai đầu tái sử dụng (double-sided reusable needle), có hai đầu sắc nhọn cùng một lỗ kim ở giữa (centrally placed eye) phù hợp với bất kỳ vật liệu chỉ nào được chọn; việc dùng loại kim này cũng giúp giảm chi phí thủ thuật. Có thể sử dụng cả hai đầu kim; do đó, khi giữ một đầu kim ở bên trong da, có thể đưa chỉ đi trơn tru trong các mô dưới da mà không làm co kéo da."
+            "text": "Vùng thái dương, nơi thực hiện các nút thắt để cố định. Năm 2004, phương pháp này được thay đổi vì thỉnh thoảng gây ra các biến chứng như trồi chỉ (extrusion) và sờ thấy nút chỉ. Sau đó, Woffle đảo ngược độ cong để đặt ở phần trên của cân thái dương, với hai đầu tự do hướng ra xa, mang lại kết quả tốt hơn và tần suất mắc biến chứng thấp nhất (Woffles Lift Version 2®). Kỹ thuật Isse Năm 2004, Isse phát triển kỹ thuật sử dụng chỉ ngạnh đơn hướng (unidirectional barbs), neo ở vùng thái dương thông qua bóc tách phẫu thuật và sử dụng kết hợp với kỹ thuật căng da mặt nội soi (endoscopic face lift) mà ông đã phát triển trước đó. Sau này, loại chỉ do Isse phát triển đã được Công ty Contour Thread mua lại. Căng chỉ MIZ Lift Đây là kỹ thuật nâng đỡ bằng chỉ, được Park và cộng sự phát triển vào năm 2014. Mặc dù sử dụng khái niệm do Woffle phát triển để có điểm cố định ở vùng thái dương, kỹ thuật MIZ, giống như kỹ thuật do Isse mô tả, xâm lấn hơn do thực hiện bóc tách vùng thái dương, tách các mặt phẳng mô nông và sâu và khâu cố định chỉ bên dưới cân thái dương. Sợi chỉ được làm từ một đoạn polypropylene mềm và dễ gãy, chứa nhiều ngạnh nhỏ hơn và hai hướng với số lượng lớn hơn."
+          },
+          {
+            "type": "paragraph",
+            "text": "Căng chỉ Micro-shuttle Lifting Kỹ thuật Micro-Shuttle (Micro-Shuttle technique) dựa trên khái niệm treo vòng (loop suspension), khác với các kỹ thuật treo một điểm (single-point suspension). Phương pháp này được chứng minh là hiệu quả và bền vững, dù thực hiện như một phần của kỹ thuật mở (open technique) hay như một thủ thuật đơn độc (stand-alone procedure). Trong treo vòng, lực tác động lên một điểm trên vòng được cân bằng bởi một lực khác ở phía đối diện. Vòng tạo ra để nâng đỡ mô càng tốt thì lực cắt (sheer force) tác động lên mỗi điểm trên vòng càng ít. Ví dụ, đối với căng vùng cổ (neck lifting), trong kỹ thuật này, các sợi chỉ nâng đỡ vùng cổ không bị móc khóa vào nhau mà chạy liên tục không ngắt quãng từ tai này sang tai kia, qua đó ngăn ngừa hiện tượng cắt xuyên mô (cheese wiring) và tạo nên một cầu nối trơn láng cho hệ thống trượt vùng cổ (sliding neck system). Nhóm bệnh nhân lớn tuổi không muốn phẫu thuật mở (open surgery) trong bất kỳ hoàn cảnh nào vẫn hài lòng ngay cả với kết quả chưa tối ưu."
+          },
+          {
+            "type": "paragraph",
+            "text": "Điều này được thực hiện nhờ sử dụng kim hai đầu tái sử dụng (double-sided reusable needle), có hai đầu sắc nhọn cùng một lỗ kim ở giữa (centrally placed eye) phù hợp với bất kỳ vật liệu chỉ nào được chọn; việc dùng loại kim này cũng giúp giảm chi phí thủ thuật. Có thể sử dụng cả hai đầu kim; do đó, khi giữ một đầu kim ở bên trong da, có thể đưa chỉ đi trơn tru trong các mô dưới da mà không làm co kéo da."
           },
           {
             "type": "paragraph",
@@ -16808,7 +16773,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Quan trọng hơn, căng chỉ vi thoi là một thủ thuật an toàn. Tổn thương dây thần kinh mặt (facial nerve injury), hoại tử da (skin slough), tụ máu (hematoma) và tê bì sau mổ rất ít có khả năng xảy ra. Chỉ Beramendi Năm 2004, một bác sĩ người Bolivia sống tại Brazil là José Antonio Encinas Beramendi đã cải tiến loại chỉ này bằng cách bổ sung gai kép và gai ba, giúp tăng lực kéo và khả năng nâng đỡ, đồng thời bắt đầu sử dụng để điều chỉnh tình trạng lệch nửa mặt do liệt mặt muộn (delayed facial palsy). Hơn nữa, phản ứng muộn đối với các sợi chỉ này cũng cho thấy sự gia tăng tổng hợp collagen và elastin xung quanh chúng, làm tăng thêm khả năng nâng đỡ. Chỉ polypropylene bán cứng tự nâng đỡ hội tụ ba điểm 3C™ (Indermo_ System, Rio de Janeiro, Brazil) là chỉ đơn sợi (monofilament) bằng polypropylene trong suốt, không tiêu và là chỉ hai chiều, có các mấu neo dạng răng cưa hội tụ kép có khả năng cố định vào các điểm mô tĩnh. Điều này tạo ra hiệu ứng treo giúp nâng và nâng đỡ mô. Chỉ có tổng lực kéo là 12.60 mm2 và diện tích nâng đỡ là 12.60 mm2. Việc sử dụng ống thông rỗng (hollow cannula) cho phép lập kế hoạch chính xác vị trí cuối cùng của sợi chỉ, bảo đảm lực kéo theo đúng vectơ mong muốn. Cần thực hiện chỉnh sửa quá mức (overcorrection) vì mô được treo luôn có xu hướng sa nhẹ trong giai đoạn hậu phẫu. Mức độ bóc tách trên màng xương được giới hạn so với các kỹ thuật treo mặt khác, giúp giảm các biến chứng như phù nề kéo dài do bóc tách rộng ở bình diện dưới màng xương (subperiosteal plane), đồng thời ngăn ngừa tình trạng sờ thấy và khả năng trồi chỉ. Kỹ thuật này có thể thực hiện dưới gây tê tại chỗ và an thần tại cơ sở ngoại trú, giúp giảm tỷ lệ biến chứng và chi phí. Một nhược điểm của các kỹ thuật tĩnh, ngay cả khi dùng nhiều sợi chỉ và kỹ thuật nâng tròn (round-lifting), là lực kéo chỉ tác động theo hai vectơ, trong khi khuôn mặt cử động theo nhiều vectơ dựa trên hệ cơ mặt bên dưới. Các sợi chỉ polypropylene có nguy cơ nhiễm trùng và trồi chỉ. Thủ thuật này gây khó chịu tối thiểu và có thời gian lành thương sau mổ nhanh, khoảng 7 ngày."
+            "text": "Quan trọng hơn, căng chỉ vi thoi là một thủ thuật an toàn. Tổn thương dây thần kinh mặt (facial nerve injury), hoại tử da (skin slough), tụ máu (hematoma) và tê bì sau mổ rất ít có khả năng xảy ra. Chỉ Beramendi Năm 2004, một bác sĩ người Bolivia sống tại Brazil là José Antonio Encinas Beramendi đã cải tiến loại chỉ này bằng cách bổ sung gai kép và gai ba, giúp tăng lực kéo và khả năng nâng đỡ, đồng thời bắt đầu sử dụng để điều chỉnh tình trạng lệch nửa mặt do liệt mặt muộn (delayed facial palsy). Hơn nữa, phản ứng muộn đối với các sợi chỉ này cũng cho thấy sự gia tăng tổng hợp collagen và elastin xung quanh chúng, làm tăng thêm khả năng nâng đỡ. Chỉ polypropylene bán cứng tự nâng đỡ hội tụ ba điểm 3C™ (Indermo_ System, Rio de Janeiro, Brazil) là chỉ đơn sợi (monofilament) bằng polypropylene trong suốt, không tiêu và là chỉ hai chiều, có các mấu neo dạng răng cưa hội tụ kép có khả năng cố định vào các điểm mô tĩnh. Điều này tạo ra hiệu ứng treo giúp nâng và nâng đỡ mô. Chỉ có tổng lực kéo là 12.60 mm2 và diện tích nâng đỡ là 12.60 mm2."
+          },
+          {
+            "type": "paragraph",
+            "text": "Việc sử dụng ống thông rỗng (hollow cannula) cho phép lập kế hoạch chính xác vị trí cuối cùng của sợi chỉ, bảo đảm lực kéo theo đúng vectơ mong muốn. Cần thực hiện chỉnh sửa quá mức (overcorrection) vì mô được treo luôn có xu hướng sa nhẹ trong giai đoạn hậu phẫu. Mức độ bóc tách trên màng xương được giới hạn so với các kỹ thuật treo mặt khác, giúp giảm các biến chứng như phù nề kéo dài do bóc tách rộng ở bình diện dưới màng xương (subperiosteal plane), đồng thời ngăn ngừa tình trạng sờ thấy và khả năng trồi chỉ. Kỹ thuật này có thể thực hiện dưới gây tê tại chỗ và an thần tại cơ sở ngoại trú, giúp giảm tỷ lệ biến chứng và chi phí. Một nhược điểm của các kỹ thuật tĩnh, ngay cả khi dùng nhiều sợi chỉ và kỹ thuật nâng tròn (round-lifting), là lực kéo chỉ tác động theo hai vectơ, trong khi khuôn mặt cử động theo nhiều vectơ dựa trên hệ cơ mặt bên dưới. Các sợi chỉ polypropylene có nguy cơ nhiễm trùng và trồi chỉ. Thủ thuật này gây khó chịu tối thiểu và có thời gian lành thương sau mổ nhanh, khoảng 7 ngày."
           },
           {
             "type": "paragraph",
@@ -16832,17 +16801,22 @@ window.BOOK_CHAPTERS = [
   },
   {
     "id": "10",
-    "label": "Chương 10",
-    "title": "chóp nón hiện có tạo ra và được củng cố bởi … (subcutaneous tissue) (Hình 63",
+    "label": "Phần 10",
+    "shortLabel": "P.10",
+    "title": "Phần IV: Kỹ thuật Căng chỉ Vùng Mặt, Cung mày & Cổ",
     "sections": [
       {
         "id": "u10_s1",
         "code": "10.1",
-        "title": "chóp nón hiện có tạo ra và được củng cố bởi sự tân tạo collagen",
+        "title": "Kỹ thuật Căng chỉ Vùng Mặt, Cung mày & Cổ — Mục 1",
         "blocks": [
           {
             "type": "paragraph",
-            "text": "Chóp nón hiện có tạo ra và được củng cố bởi sự tân tạo collagen. Sau quá trình Hình 56.3 Chỉ Silhouette tự tiêu của các chóp nón, sức căng của mô được duy trì nhờ lượng collagen hình thành xung quanh các nút thắt trên sợi chỉ. Chỉ Silhouette Soft được cung cấp dưới dạng một bộ dụng cụ hoàn chỉnh với hai kim khâu thép thẳng dài 12 cm gắn sẵn ở mỗi đầu sợi chỉ. Các chóp nón được giữ cố định bởi sợi chỉ PGLA. Tổng cộng có 4–8 chóp nón được bố trí ở một bên của khoảng trống trung tâm trên sợi chỉ. Mỗi nhóm chóp nón hướng về phía ngược nhau và quay về phía đầu sợi chỉ, do đó có thuật ngữ chỉ hai chiều (bidirectional). Các quy cách của chỉ được trình bày trong bảng. Kỹ thuật thực hiện Trước tiên, xác định các vùng cần điều trị và các vectơ đặt chỉ. Điểm vào và điểm ra cần tuân thủ khoảng cách 6 cm đối với chỉ có 8 chóp nón, 9 cm đối với chỉ có 12 chóp nón và 11 cm đối với chỉ có 16 chóp nón. Vùng cần điều trị phải được sát khuẩn bằng chlorhexidine và sử dụng trường vô khuẩn. Gây tê bằng lidocaine 1% phối hợp epinephrine tại điểm vào và điểm ra, thực hiện nốt phồng thuốc tê (anesthetic button) 0,5 cc tại mỗi điểm. Sau khi gây tê, tạo điểm vào bằng kim 18-G và đưa chỉ Silhouette Soft vào mô dưới da. Qua điểm vào, đầu kim thứ nhất của sợi chỉ được đưa thẳng góc vào mô dưới da cho đến khi vạch đen trên kim biến mất. Sau đó, xoay ngang kim và di chuyển dọc theo mô dưới da đến điểm ra. Khi chóp nón cuối cùng được đưa vào, lực kéo sẽ dừng lại và bắt đầu đưa nửa còn lại của sợi chỉ."
+            "text": "Chóp nón hiện có tạo ra và được củng cố bởi sự tân tạo collagen. Sau quá trình Hình 56.3 Chỉ Silhouette tự tiêu của các chóp nón, sức căng của mô được duy trì nhờ lượng collagen hình thành xung quanh các nút thắt trên sợi chỉ. Chỉ Silhouette Soft được cung cấp dưới dạng một bộ dụng cụ hoàn chỉnh với hai kim khâu thép thẳng dài 12 cm gắn sẵn ở mỗi đầu sợi chỉ. Các chóp nón được giữ cố định bởi sợi chỉ PGLA. Tổng cộng có 4–8 chóp nón được bố trí ở một bên của khoảng trống trung tâm trên sợi chỉ. Mỗi nhóm chóp nón hướng về phía ngược nhau và quay về phía đầu sợi chỉ, do đó có thuật ngữ chỉ hai chiều (bidirectional). Các quy cách của chỉ được trình bày trong bảng. Kỹ thuật thực hiện Trước tiên, xác định các vùng cần điều trị và các vectơ đặt chỉ. Điểm vào và điểm ra cần tuân thủ khoảng cách 6 cm đối với chỉ có 8 chóp nón, 9 cm đối với chỉ có 12 chóp nón và 11 cm đối với chỉ có 16 chóp nón. Vùng cần điều trị phải được sát khuẩn bằng chlorhexidine và sử dụng trường vô khuẩn. Gây tê bằng lidocaine 1% phối hợp epinephrine tại điểm vào và điểm ra, thực hiện nốt phồng thuốc tê (anesthetic button) 0,5 cc tại mỗi điểm."
+          },
+          {
+            "type": "paragraph",
+            "text": "Sau khi gây tê, tạo điểm vào bằng kim 18-G và đưa chỉ Silhouette Soft vào mô dưới da. Qua điểm vào, đầu kim thứ nhất của sợi chỉ được đưa thẳng góc vào mô dưới da cho đến khi vạch đen trên kim biến mất. Sau đó, xoay ngang kim và di chuyển dọc theo mô dưới da đến điểm ra. Khi chóp nón cuối cùng được đưa vào, lực kéo sẽ dừng lại và bắt đầu đưa nửa còn lại của sợi chỉ."
           },
           {
             "type": "paragraph",
@@ -16866,7 +16840,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "– Chỉ Anchorage là loại chỉ có gai một chiều, một đầu gắn kim dẫn thẳng không sang chấn để đưa chỉ vào và đầu kia gắn kim trụ (cylindrical needle) để neo giữ. – Chỉ Needles là loại chỉ có gai hội tụ hai chiều với hai kim chuyên dụng để đưa vào lớp dưới bì nhằm làm săn chắc và treo vùng da lỏng lẻo ở cổ. Trong một nghiên cứu năm 2015, 37 bệnh nhân từ 37 đến 65 tuổi có dấu hiệu lão hóa được thực hiện thủ thuật với chỉ Happy Lift. Nghiên cứu chỉ sử dụng các loại chỉ nâng cơ, cụ thể là Free floating cho vùng gò má và hàm dưới, Double needle cho vùng cung mày và cổ, và Anchorage để nâng vùng giữa mặt (gò má – má) ở bệnh nhân trên 60 tuổi. Ở đa số bệnh nhân (89%), kết quả thu được được đánh giá là hài lòng. Tần suất mắc biến chứng thấp. 56.4.3 Chỉ Polydioxanone Chỉ Polydioxanone (PDO) dùng trong trẻ hóa da mặt có thể được phân thành ba loại khác nhau. Chỉ Mono-PDO là sợi đơn, không gai và mảnh (0,07–0,15 mm). Chỉ lò xo (spring) hoặc chỉ xoắn đôi (twin thread), được tạo từ một sợi đơn xoắn hoặc hai sợi đơn bện vào nhau, có độ bền kéo cao hơn chỉ Mono-PDO. Chỉ Cog PDO có các gai bám vào mô để tạo hiệu quả nâng cơ khi đưa vào. Tùy theo hướng của các gai, chỉ Cog PDO được phân loại thành chỉ một chiều, hai chiều hoặc đa chiều. Sợi chỉ khi luồn vào kim sẽ tạo thành hình chữ V với một nửa nằm bên trong lòng kim và nửa còn lại ở bên ngoài. Sau khi đưa kim hoặc ống thông vào, chỉ cần rút kim hoặc ống thông ra thì sợi chỉ sẽ nằm nguyên vẹn lại trong mô. Năm 2015, nghiên cứu hồi cứu hồ sơ bệnh án trong 24 tháng được thực hiện. Tổng cộng 31 56.5 T. S. T. Silvino et al."
+            "text": "– Chỉ Anchorage là loại chỉ có gai một chiều, một đầu gắn kim dẫn thẳng không sang chấn để đưa chỉ vào và đầu kia gắn kim trụ (cylindrical needle) để neo giữ. – Chỉ Needles là loại chỉ có gai hội tụ hai chiều với hai kim chuyên dụng để đưa vào lớp dưới bì nhằm làm săn chắc và treo vùng da lỏng lẻo ở cổ. Trong một nghiên cứu năm 2015, 37 bệnh nhân từ 37 đến 65 tuổi có dấu hiệu lão hóa được thực hiện thủ thuật với chỉ Happy Lift. Nghiên cứu chỉ sử dụng các loại chỉ nâng cơ, cụ thể là Free floating cho vùng gò má và hàm dưới, Double needle cho vùng cung mày và cổ, và Anchorage để nâng vùng giữa mặt (gò má – má) ở bệnh nhân trên 60 tuổi. Ở đa số bệnh nhân (89%), kết quả thu được được đánh giá là hài lòng. Tần suất mắc biến chứng thấp. 56.4.3 Chỉ Polydioxanone Chỉ Polydioxanone (PDO) dùng trong trẻ hóa da mặt có thể được phân thành ba loại khác nhau. Chỉ Mono-PDO là sợi đơn, không gai và mảnh (0,07–0,15 mm). Chỉ lò xo (spring) hoặc chỉ xoắn đôi (twin thread), được tạo từ một sợi đơn xoắn hoặc hai sợi đơn bện vào nhau, có độ bền kéo cao hơn chỉ Mono-PDO. Chỉ Cog PDO có các gai bám vào mô để tạo hiệu quả nâng cơ khi đưa vào."
+          },
+          {
+            "type": "paragraph",
+            "text": "Tùy theo hướng của các gai, chỉ Cog PDO được phân loại thành chỉ một chiều, hai chiều hoặc đa chiều. Sợi chỉ khi luồn vào kim sẽ tạo thành hình chữ V với một nửa nằm bên trong lòng kim và nửa còn lại ở bên ngoài. Sau khi đưa kim hoặc ống thông vào, chỉ cần rút kim hoặc ống thông ra thì sợi chỉ sẽ nằm nguyên vẹn lại trong mô. Năm 2015, nghiên cứu hồi cứu hồ sơ bệnh án trong 24 tháng được thực hiện. Tổng cộng 31 56.5 T. S. T. Silvino et al."
           },
           {
             "type": "paragraph",
@@ -16920,10 +16898,6 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "4. De Cordier BC, de La Torre JL, Al-Hakeem MS, et al."
-          },
-          {
-            "type": "paragraph",
             "text": "In threadlift for facial rejuvenation. Ann Plast SAP.0b013e31818c18ed."
           },
           {
@@ -16932,7 +16906,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Study on midface rejuvenation using a nonabsorb- 56 Giới thiệu: Chỉ trong quy trình thủ thuật thẩm mỹ căng da mặt thông thường, tình trạng mất cân xứng khuôn mặt có thể xảy ra sau nâng cơ bằng lưới (mesh lifting) và có thể khắc phục bằng các thủ thuật nâng cơ bổ sung. Tác dụng phụ, Biến chứng và Cách Xử trí/Quản lý Nhìn chung, tần suất mắc (incidence) biến chứng thấp và phần lớn không phải là các biến cố nghiêm trọng. Nhiều tác giả coi đây là một thủ thuật an toàn. Các biến chứng thường gặp nhất là bầm tím mức độ vừa, hồng ban (erythema) và phù nề. Tình trạng mất cân xứng khuôn mặt có thể xảy ra và kéo dài khoảng 1 đến 2 tuần, trong thời gian này không cần can thiệp điều chỉnh. Hiện tượng gợn sóng trên bề mặt da có thể xuất hiện khi luồn chỉ quá nông và tồn tại trong thời gian dài, do đó việc đưa chỉ vào đúng lớp giải phẫu rất quan trọng. Nhiễm trùng, di lệch chỉ, hình thành mô sẹo và trồi chỉ (extrusion) cũng có thể xảy ra nhưng ít gặp hơn. Kết luận Hành trình duy trì nét thanh xuân ngày càng có thêm nhiều trợ thủ đắc lực nhờ những tiến bộ của y học, đặc biệt trong lĩnh vực công cụ ứng dụng của chuyên ngành Da liễu và Phẫu thuật Tạo hình. Bệnh nhân luôn tìm kiếm phương pháp điều trị hiệu quả, mang lại đáp ứng lâu dài, thực hiện nhanh chóng và trên hết là ít lộ dấu vết. Quá trình lão hóa gây ra tình trạng sa trễ khuôn mặt, vốn trong nhiều năm được khắc phục bằng phẫu thuật vùng mặt gọi là căng da mặt (face lift). Ngày nay, để đáp ứng nhu cầu của bệnh nhân, phương pháp căng chỉ (thread lift) được sử dụng, dùng loại chỉ có gai (barbed threads) luồn dưới da để tái định vị vùng mặt cần điều trị. Thủ thuật này có thể thực hiện tại phòng khám, với đường rạch da tối thiểu và ít tác dụng phụ hơn. Thủ thuật nhanh chóng, không đau, đáp ứng được mong muốn của bệnh nhân. Mẹo thực hành"
+            "text": "Study on midface rejuvenation using a nonabsorb- 56 Giới thiệu: Chỉ trong quy trình thủ thuật thẩm mỹ căng da mặt thông thường, tình trạng mất cân xứng khuôn mặt có thể xảy ra sau nâng cơ bằng lưới (mesh lifting) và có thể khắc phục bằng các thủ thuật nâng cơ bổ sung. Tác dụng phụ, Biến chứng và Cách Xử trí/Quản lý Nhìn chung, tần suất mắc (incidence) biến chứng thấp và phần lớn không phải là các biến cố nghiêm trọng. Nhiều tác giả coi đây là một thủ thuật an toàn. Các biến chứng thường gặp nhất là bầm tím mức độ vừa, hồng ban (erythema) và phù nề. Tình trạng mất cân xứng khuôn mặt có thể xảy ra và kéo dài khoảng 1 đến 2 tuần, trong thời gian này không cần can thiệp điều chỉnh. Hiện tượng gợn sóng trên bề mặt da có thể xuất hiện khi luồn chỉ quá nông và tồn tại trong thời gian dài, do đó việc đưa chỉ vào đúng lớp giải phẫu rất quan trọng. Nhiễm trùng, di lệch chỉ, hình thành mô sẹo và trồi chỉ (extrusion) cũng có thể xảy ra nhưng ít gặp hơn. Kết luận Hành trình duy trì nét thanh xuân ngày càng có thêm nhiều trợ thủ đắc lực nhờ những tiến bộ của y học, đặc biệt trong lĩnh vực công cụ ứng dụng của chuyên ngành Da liễu và Phẫu thuật Tạo hình."
+          },
+          {
+            "type": "paragraph",
+            "text": "Bệnh nhân luôn tìm kiếm phương pháp điều trị hiệu quả, mang lại đáp ứng lâu dài, thực hiện nhanh chóng và trên hết là ít lộ dấu vết. Quá trình lão hóa gây ra tình trạng sa trễ khuôn mặt, vốn trong nhiều năm được khắc phục bằng phẫu thuật vùng mặt gọi là căng da mặt (face lift). Ngày nay, để đáp ứng nhu cầu của bệnh nhân, phương pháp căng chỉ (thread lift) được sử dụng, dùng loại chỉ có gai (barbed threads) luồn dưới da để tái định vị vùng mặt cần điều trị. Thủ thuật này có thể thực hiện tại phòng khám, với đường rạch da tối thiểu và ít tác dụng phụ hơn. Thủ thuật nhanh chóng, không đau, đáp ứng được mong muốn của bệnh nhân. Mẹo thực hành"
           },
           {
             "type": "bullet",
@@ -16967,7 +16945,11 @@ window.BOOK_CHAPTERS = [
         "blocks": [
           {
             "type": "paragraph",
-            "text": "Of polydioxanone knotless thread lifting for facial KY. Evaluation of a novel thread-lift for the improvement of nasolabial folds and cheek laxity. J Eur Acad aging: facial rejuvenation, remodeling, and facial tis- T. S. T. Silvino et al. Gaurav P. Patel 57.1 Chương mẹo thực hành: Gây tê trong các thủ thuật thẩm mỹ Như đã đề cập ở các chương khác, các thủ thuật da ít xâm lấn ngày càng trở nên phổ biến. Những thủ thuật này thường gây khó chịu, và một số bệnh nhân có thể không dung nạp được nếu không sử dụng biện pháp gây tê (anesthesia). Gây tê trong các thủ thuật này được phân loại rộng thành dạng gây tê tại chỗ bề mặt (không xâm lấn) và gây tê tiêm (xâm lấn). Dạng sau bao gồm cả an thần đường tĩnh mạch (intravenous sedation), gây tê thấm (infiltrative anesthesia), phong bế thần kinh (nerve blocks) và gây mê toàn thân (general anesthesia). Gây tê tại chỗ bề mặt/Không xâm lấn Gây tê tại chỗ bề mặt (topical anesthesia) là việc phủ lên lớp da nông một lớp thuốc gây tê tại chỗ (local anesthetic) với kỳ vọng một phần thuốc sẽ hấp thu vào da, giúp bác sĩ thực hiện thủ thuật mà không gây nhiều khó chịu hay đau đớn. Thuốc gây tê tại chỗ bề mặt (topical anesthetics) đơn giản, hiệu quả và thường dùng chế phẩm không kê đơn hoặc thuốc kê đơn nồng độ cao hơn. Về bản chất, các thuốc này là thuốc gây tê tại chỗ và hoạt động bằng cách phong bế các sợi thần kinh trung bì thông qua ức chế kênh natri phụ thuộc điện thế (voltage-gated sodium channels). Điều này ngăn dòng natri đi vào G. P. Patel (*) Khoa Gây mê Hồi sức, Trường Y Đại học Emory, Atlanta, GA, USA và không cho phép tín hiệu đau truyền từ các sợi thần kinh trung bì này đến hệ thần kinh trung ương (central nervous system). Thuốc gây tê tại chỗ bề mặt được bôi lên vùng da trần tại vị trí làm thủ thuật và phải được hấp thu qua lớp sừng (stratum corneum) để tạo ra tác dụng giảm đau và tê thực sự. Thông thường, một số thuốc này được phối hợp với epinephrine để giúp kéo dài thời gian tác dụng."
+            "text": "Of polydioxanone knotless thread lifting for facial KY. Evaluation of a novel thread-lift for the improvement of nasolabial folds and cheek laxity. J Eur Acad aging: facial rejuvenation, remodeling, and facial tis- T. S. T. Silvino et al. Gaurav P. Patel 57.1 Chương mẹo thực hành: Gây tê trong các thủ thuật thẩm mỹ Như đã đề cập ở các chương khác, các thủ thuật da ít xâm lấn ngày càng trở nên phổ biến. Những thủ thuật này thường gây khó chịu, và một số bệnh nhân có thể không dung nạp được nếu không sử dụng biện pháp gây tê (anesthesia). Gây tê trong các thủ thuật này được phân loại rộng thành dạng gây tê tại chỗ bề mặt (không xâm lấn) và gây tê tiêm (xâm lấn). Dạng sau bao gồm cả an thần đường tĩnh mạch (intravenous sedation), gây tê thấm (infiltrative anesthesia), phong bế thần kinh (nerve blocks) và gây mê toàn thân (general anesthesia). Gây tê tại chỗ bề mặt/Không xâm lấn Gây tê tại chỗ bề mặt (topical anesthesia) là việc phủ lên lớp da nông một lớp thuốc gây tê tại chỗ (local anesthetic) với kỳ vọng một phần thuốc sẽ hấp thu vào da, giúp bác sĩ thực hiện thủ thuật mà không gây nhiều khó chịu hay đau đớn."
+          },
+          {
+            "type": "paragraph",
+            "text": "Thuốc gây tê tại chỗ bề mặt (topical anesthetics) đơn giản, hiệu quả và thường dùng chế phẩm không kê đơn hoặc thuốc kê đơn nồng độ cao hơn. Về bản chất, các thuốc này là thuốc gây tê tại chỗ và hoạt động bằng cách phong bế các sợi thần kinh trung bì thông qua ức chế kênh natri phụ thuộc điện thế (voltage-gated sodium channels). Điều này ngăn dòng natri đi vào G. P. Patel (*) Khoa Gây mê Hồi sức, Trường Y Đại học Emory, Atlanta, GA, USA và không cho phép tín hiệu đau truyền từ các sợi thần kinh trung bì này đến hệ thần kinh trung ương (central nervous system). Thuốc gây tê tại chỗ bề mặt được bôi lên vùng da trần tại vị trí làm thủ thuật và phải được hấp thu qua lớp sừng (stratum corneum) để tạo ra tác dụng giảm đau và tê thực sự. Thông thường, một số thuốc này được phối hợp với epinephrine để giúp kéo dài thời gian tác dụng."
           },
           {
             "type": "paragraph",
@@ -16983,15 +16965,35 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Gây tê lạnh thường được dùng cùng thuốc gây tê tại chỗ bề mặt để tăng cường hiệu quả giảm đau và kéo dài thời gian gây tê. Một trong những hạn chế lớn nhất của phương pháp này là khả năng chịu lạnh của bệnh nhân. Một số bệnh nhân không thể chịu được mức nhiệt độ lạnh cần thiết để giảm đau đáng kể. Tất nhiên, bỏng lạnh (frostbite) và biến đổi ở da (skin changes) có thể xảy ra khi sử dụng lặp lại hoặc kéo dài. Gây tê xâm lấn Có nhiều phương pháp gây tê xâm lấn. Tất cả các phương pháp này đều cần sử dụng kim tiêm nên có thể ít được bệnh nhân và bác sĩ chấp nhận hơn, vì bệnh nhân nhiều khả năng sẽ phải dùng kim hoặc các dụng cụ khác cho chính thủ thuật phẫu thuật. Cần lưu ý rằng việc sử dụng BẤT KỲ phương pháp nào trong số này cũng nên đi kèm đặt đường truyền tĩnh mạch (IV), vì chúng rất dễ dẫn đến ngộ độc và đôi khi cần dùng thuốc đường tĩnh mạch. Vui lòng xem Bảng 57.1 để biết danh sách các thuốc gây tê tại chỗ tiềm năng và liều tối đa lý thuyết. Gây tê thấm và phong bế thần kinh Gây tê thấm (infiltrative anesthesia) đúng như tên gọi —một vùng hoặc khu vực cụ thể được tiêm thấm thuốc gây tê tại chỗ vào lớp trung bì (dermis) cho đến khi đạt mức độ gây tê/giảm đau phù hợp. Thuốc tê (dù là lidocaine hay loại khác) được tiêm thấm vào mô xung quanh vùng phẫu thuật cụ thể."
+            "text": "Gây tê lạnh thường được dùng cùng thuốc gây tê tại chỗ bề mặt để tăng cường hiệu quả giảm đau và kéo dài thời gian gây tê. Một trong những hạn chế lớn nhất của phương pháp này là khả năng chịu lạnh của bệnh nhân. Một số bệnh nhân không thể chịu được mức nhiệt độ lạnh cần thiết để giảm đau đáng kể. Tất nhiên, bỏng lạnh (frostbite) và biến đổi ở da (skin changes) có thể xảy ra khi sử dụng lặp lại hoặc kéo dài. Gây tê xâm lấn Có nhiều phương pháp gây tê xâm lấn. Tất cả các phương pháp này đều cần sử dụng kim tiêm nên có thể ít được bệnh nhân và bác sĩ chấp nhận hơn, vì bệnh nhân nhiều khả năng sẽ phải dùng kim hoặc các dụng cụ khác cho chính thủ thuật phẫu thuật. Cần lưu ý rằng việc sử dụng BẤT KỲ phương pháp nào trong số này cũng nên đi kèm đặt đường truyền tĩnh mạch (IV), vì chúng rất dễ dẫn đến ngộ độc và đôi khi cần dùng thuốc đường tĩnh mạch. Vui lòng xem Bảng 57.1 để biết danh sách các thuốc gây tê tại chỗ tiềm năng và liều tối đa lý thuyết. Gây tê thấm và phong bế thần kinh Gây tê thấm (infiltrative anesthesia) đúng như tên gọi —một vùng hoặc khu vực cụ thể được tiêm thấm thuốc gây tê tại chỗ vào lớp trung bì (dermis) cho đến khi đạt mức độ gây tê/giảm đau phù hợp."
           },
           {
             "type": "paragraph",
-            "text": "Đối với một số thủ thuật rất nhỏ, gây tê thấm tại vùng đó rất hữu ích và có thể thực hiện nhanh chóng với hiệu quả cao. Tuy nhiên, đối với một số thủ thuật, cần dùng liều thuốc rất cao để đạt mức độ gây tê phù hợp. Hơn nữa, ở một số vùng, mức liều rất cao này tiệm cận ngưỡng gây độc và phải sử dụng thận trọng hoặc thậm chí tránh dùng. Cần lưu ý rằng do thể tích thuốc gây tê tại chỗ được sử dụng, cấu trúc giải phẫu đôi khi có thể bị biến dạng và gây khó khăn cho chính thủ thuật. Một dạng gây tê liên quan đến tiêm thấm là gây tê căng phồng (tumescent anesthesia). Trong phương pháp này, một thể tích lớn thuốc gây tê tại chỗ pha loãng được tiêm thấm vào khoang mỡ dưới da (subcutaneous fat). Phương pháp này ban đầu được phát triển cho hút mỡ (liposuction) nhưng nay đã mở rộng sang một số thủ thuật khác, bao gồm tái tạo bề mặt vùng mặt và các tiểu phẫu khác. Do mô mỡ có ít đầu mút thần kinh và ít cấu trúc mạch máu hơn, có thể tiêm thấm một lượng lớn thuốc gây tê tại chỗ vào vùng này. Thuốc hấp thu toàn thân chậm hơn so với các kỹ thuật gây tê thấm khác và so với phong bế thần kinh (nerve blocks). Do đó, có thể sử dụng liều cao hơn liều tối đa lý thuyết của thuốc gây tê tại chỗ (Bảng 57.1). Phong bế thần kinh, tùy thuộc vào vị trí thủ thuật, cũng là một lựa chọn gây tê khả thi. Kỹ thuật này thường được xếp vào nhóm gây tê vùng (regional anesthesia) (trong đó một vùng cụ thể được Bảng 57.1 Các thuốc gây tê tại chỗ thường dùng và liều tối đa (không áp dụng cho gây tê căng phồng) Thuốc gây tê tại chỗ Liều tối đa (mg/kg) 4.5 (không epinephrine); 7 (có epinephrine) 4.5 (không epinephrine); 7 (có epinephrine) Thông tin trích từ Tài liệu tham khảo 57.4 Propofol Ketamine Fentanyl Midazolam Etomidate Alfentanil Remifentanil Diphenhydramine Hydromorphone/morphine 57 Chương mẹo thực hành: Gây tê trong các thủ thuật thẩm mỹ làm tê để tạo điều kiện phẫu thuật tối ưu). Phong bế thần kinh (nerve blocks) là kỹ thuật tiêm thấm thuốc gây tê tại chỗ vào hoặc gần dây thần kinh. Kỹ thuật này đã trở thành thường quy trong một số thủ thuật laser và các phương pháp phẫu thuật ít xâm lấn khác. Hầu hết các nghiên cứu cho thấy phong bế thần kinh thường có thể tạo ra sự vô cảm gần như hoàn toàn ở một vùng cụ thể với biến chứng tối thiểu. Việc đi sâu vào chi tiết từng kỹ thuật phong bế thần kinh cụ thể nằm ngoài phạm vi chương này, nhưng cần lưu ý rằng phong bế thần kinh thường mang lại một giải pháp thay thế tốt với ít biến chứng hơn so với các hình thức gây tê thấm khác."
+            "text": "Thuốc tê (dù là lidocaine hay loại khác) được tiêm thấm vào mô xung quanh vùng phẫu thuật cụ thể."
           },
           {
             "type": "paragraph",
-            "text": "Ngộ độc thuốc gây tê tại chỗ (local anesthetic toxicity) là một khả năng có thể xảy ra ở tất cả các hình thức gây tê này và phải được xem xét nghiêm túc. Các vấn đề tim mạch và thần kinh là dấu hiệu đặc trưng của dạng ngộ độc này và có tỷ lệ tử vong cao nếu các triệu chứng tim mạch không được nhận biết và xử trí phù hợp. An thần, chăm sóc gây mê có theo dõi, gây mê toàn thân Các hình thức gây tê/vô cảm xâm lấn hơn bao gồm an thần (sedation) (cả an thần tỉnh và an thần sâu) và gây mê toàn thân (general anesthesia). Cả an thần tỉnh và an thần sâu đều có thể thuộc khái niệm chăm sóc gây mê có theo dõi hay MAC (monitored anesthesia care) (trong đó bác sĩ gây mê hoặc chuyên viên gây mê trung cấp có mặt trong suốt thủ thuật và trực tiếp chăm sóc). Tại một số trung tâm, mức độ thuốc an thần tỉnh đường tĩnh mạch (conscious sedation) tối thiểu có thể do bác sĩ thực hiện thủ thuật chỉ định và được điều dưỡng hỗ trợ thủ thuật truyền qua đường tĩnh mạch hoặc cho uống. Các trung tâm khác yêu cầu phải có nhân viên chuyên khoa gây mê. Các mức độ an thần sâu hơn luôn cần có bác sĩ gây mê và/hoặc chuyên viên gây mê trung cấp (điều dưỡng gây mê được chứng nhận hoặc trợ lý bác sĩ gây mê). Thuốc an thần tỉnh đường tĩnh mạch bao gồm việc sử dụng thuốc đường uống hoặc đường tĩnh mạch để duy trì bệnh nhân ở mức độ ý thức giảm nhẹ. Bệnh nhân vẫn có khả năng tự duy trì đường thở (không cần hỗ trợ từ nhân viên y tế khác) và có thể làm theo y lệnh. Phương pháp này thường giúp bệnh nhân giảm lo âu và giảm đau. Phương pháp này có thể Bảng 57.2 Các thuốc gây mê thường dùng cho MAC hoặc gây mê toàn thân Sevoflurane/desflurane/isoflurane/nitrous oxide (thuốc mê đường hô hấp) được kết hợp với thuốc gây tê tại chỗ bề mặt hoặc gây tê thấm. Các thuốc có thể dùng cho mục đích này gồm midazolam, ativan, fentanyl hoặc các thuốc nhóm benzodiazepine đường uống. An thần tỉnh cũng có thể được nhân viên gây mê thực hiện bằng propofol, có hoặc không kết hợp với các thuốc đã nêu và nhiều thuốc khác (như ketamine, v.v.). Danh sách các thuốc có thể được nhân viên gây mê sử dụng trong MAC được nêu trong Bảng 57.2. Các mức độ an thần sâu hơn (một MAC thực thụ) hầu như luôn được thực hiện phối hợp với bác sĩ gây mê có hoặc không có mô hình nhóm chăm sóc. Thường sử dụng truyền propofol liều cao hơn kết hợp với các thuốc khác. Những bệnh nhân này không thể làm theo y lệnh nhưng vẫn phải tự thở. Bác sĩ gây mê có thể sử dụng nhiều kỹ thuật kiểm soát đường thở khác nhau để duy trì đường thở thông thoáng ở một số mức độ an thần sâu."
+            "text": "Đối với một số thủ thuật rất nhỏ, gây tê thấm tại vùng đó rất hữu ích và có thể thực hiện nhanh chóng với hiệu quả cao. Tuy nhiên, đối với một số thủ thuật, cần dùng liều thuốc rất cao để đạt mức độ gây tê phù hợp. Hơn nữa, ở một số vùng, mức liều rất cao này tiệm cận ngưỡng gây độc và phải sử dụng thận trọng hoặc thậm chí tránh dùng. Cần lưu ý rằng do thể tích thuốc gây tê tại chỗ được sử dụng, cấu trúc giải phẫu đôi khi có thể bị biến dạng và gây khó khăn cho chính thủ thuật. Một dạng gây tê liên quan đến tiêm thấm là gây tê căng phồng (tumescent anesthesia). Trong phương pháp này, một thể tích lớn thuốc gây tê tại chỗ pha loãng được tiêm thấm vào khoang mỡ dưới da (subcutaneous fat). Phương pháp này ban đầu được phát triển cho hút mỡ (liposuction) nhưng nay đã mở rộng sang một số thủ thuật khác, bao gồm tái tạo bề mặt vùng mặt và các tiểu phẫu khác. Do mô mỡ có ít đầu mút thần kinh và ít cấu trúc mạch máu hơn, có thể tiêm thấm một lượng lớn thuốc gây tê tại chỗ vào vùng này. Thuốc hấp thu toàn thân chậm hơn so với các kỹ thuật gây tê thấm khác và so với phong bế thần kinh (nerve blocks)."
+          },
+          {
+            "type": "paragraph",
+            "text": "Do đó, có thể sử dụng liều cao hơn liều tối đa lý thuyết của thuốc gây tê tại chỗ (Bảng 57.1). Phong bế thần kinh, tùy thuộc vào vị trí thủ thuật, cũng là một lựa chọn gây tê khả thi. Kỹ thuật này thường được xếp vào nhóm gây tê vùng (regional anesthesia) (trong đó một vùng cụ thể được Bảng 57.1 Các thuốc gây tê tại chỗ thường dùng và liều tối đa (không áp dụng cho gây tê căng phồng) Thuốc gây tê tại chỗ Liều tối đa (mg/kg) 4.5 (không epinephrine); 7 (có epinephrine) 4.5 (không epinephrine); 7 (có epinephrine) Thông tin trích từ Tài liệu tham khảo 57.4 Propofol Ketamine Fentanyl Midazolam Etomidate Alfentanil Remifentanil Diphenhydramine Hydromorphone/morphine 57 Chương mẹo thực hành: Gây tê trong các thủ thuật thẩm mỹ làm tê để tạo điều kiện phẫu thuật tối ưu). Phong bế thần kinh (nerve blocks) là kỹ thuật tiêm thấm thuốc gây tê tại chỗ vào hoặc gần dây thần kinh. Kỹ thuật này đã trở thành thường quy trong một số thủ thuật laser và các phương pháp phẫu thuật ít xâm lấn khác. Hầu hết các nghiên cứu cho thấy phong bế thần kinh thường có thể tạo ra sự vô cảm gần như hoàn toàn ở một vùng cụ thể với biến chứng tối thiểu."
+          },
+          {
+            "type": "paragraph",
+            "text": "Việc đi sâu vào chi tiết từng kỹ thuật phong bế thần kinh cụ thể nằm ngoài phạm vi chương này, nhưng cần lưu ý rằng phong bế thần kinh thường mang lại một giải pháp thay thế tốt với ít biến chứng hơn so với các hình thức gây tê thấm khác."
+          },
+          {
+            "type": "paragraph",
+            "text": "Ngộ độc thuốc gây tê tại chỗ (local anesthetic toxicity) là một khả năng có thể xảy ra ở tất cả các hình thức gây tê này và phải được xem xét nghiêm túc. Các vấn đề tim mạch và thần kinh là dấu hiệu đặc trưng của dạng ngộ độc này và có tỷ lệ tử vong cao nếu các triệu chứng tim mạch không được nhận biết và xử trí phù hợp. An thần, chăm sóc gây mê có theo dõi, gây mê toàn thân Các hình thức gây tê/vô cảm xâm lấn hơn bao gồm an thần (sedation) (cả an thần tỉnh và an thần sâu) và gây mê toàn thân (general anesthesia). Cả an thần tỉnh và an thần sâu đều có thể thuộc khái niệm chăm sóc gây mê có theo dõi hay MAC (monitored anesthesia care) (trong đó bác sĩ gây mê hoặc chuyên viên gây mê trung cấp có mặt trong suốt thủ thuật và trực tiếp chăm sóc). Tại một số trung tâm, mức độ thuốc an thần tỉnh đường tĩnh mạch (conscious sedation) tối thiểu có thể do bác sĩ thực hiện thủ thuật chỉ định và được điều dưỡng hỗ trợ thủ thuật truyền qua đường tĩnh mạch hoặc cho uống. Các trung tâm khác yêu cầu phải có nhân viên chuyên khoa gây mê. Các mức độ an thần sâu hơn luôn cần có bác sĩ gây mê và/hoặc chuyên viên gây mê trung cấp (điều dưỡng gây mê được chứng nhận hoặc trợ lý bác sĩ gây mê)."
+          },
+          {
+            "type": "paragraph",
+            "text": "Thuốc an thần tỉnh đường tĩnh mạch bao gồm việc sử dụng thuốc đường uống hoặc đường tĩnh mạch để duy trì bệnh nhân ở mức độ ý thức giảm nhẹ. Bệnh nhân vẫn có khả năng tự duy trì đường thở (không cần hỗ trợ từ nhân viên y tế khác) và có thể làm theo y lệnh. Phương pháp này thường giúp bệnh nhân giảm lo âu và giảm đau. Phương pháp này có thể Bảng 57.2 Các thuốc gây mê thường dùng cho MAC hoặc gây mê toàn thân Sevoflurane/desflurane/isoflurane/nitrous oxide (thuốc mê đường hô hấp) được kết hợp với thuốc gây tê tại chỗ bề mặt hoặc gây tê thấm. Các thuốc có thể dùng cho mục đích này gồm midazolam, ativan, fentanyl hoặc các thuốc nhóm benzodiazepine đường uống. An thần tỉnh cũng có thể được nhân viên gây mê thực hiện bằng propofol, có hoặc không kết hợp với các thuốc đã nêu và nhiều thuốc khác (như ketamine, v.v.). Danh sách các thuốc có thể được nhân viên gây mê sử dụng trong MAC được nêu trong Bảng 57.2. Các mức độ an thần sâu hơn (một MAC thực thụ) hầu như luôn được thực hiện phối hợp với bác sĩ gây mê có hoặc không có mô hình nhóm chăm sóc. Thường sử dụng truyền propofol liều cao hơn kết hợp với các thuốc khác. Những bệnh nhân này không thể làm theo y lệnh nhưng vẫn phải tự thở."
+          },
+          {
+            "type": "paragraph",
+            "text": "Bác sĩ gây mê có thể sử dụng nhiều kỹ thuật kiểm soát đường thở khác nhau để duy trì đường thở thông thoáng ở một số mức độ an thần sâu."
           },
           {
             "type": "paragraph",
@@ -17019,7 +17021,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Thesia. 6th ed. Philadelphia: Lippincott; 2009. G. P. Patel mê, nhưng theo quan điểm của tác giả chương này, chúng nên được sử dụng trong mọi hình thức an thần nếu nhân viên y tế cảm thấy tự tin khi diễn giải dữ liệu. Hình thức vô cảm xâm lấn nhất là gây mê toàn thân (general anesthesia). Và tất nhiên, kỹ thuật này luôn được thực hiện bởi bác sĩ gây mê và/hoặc chuyên viên gây mê. Gây mê toàn thân bao gồm khởi mê bằng một thuốc lựa chọn (thường là propofol) và kiểm soát đường thở, thường bằng ống nội khí quản (endotracheal tube) hoặc đối với một số thủ thuật thì dùng mặt nạ thanh quản (laryngeal mask airway LMA). Có những nguy cơ liên quan đến gây mê toàn thân, và bệnh nhân có các bệnh lý đi kèm cụ thể thường có nguy cơ cao hơn. Gây mê toàn thân thường được thực hiện tại bệnh viện và trung tâm phẫu thuật ngoại trú. Vì vậy, việc áp dụng đòi hỏi nhiều nguồn lực hơn. Tóm tắt Gây tê cho các thủ thuật da ít xâm lấn có điểm thú vị ở chỗ nó bao gồm hầu hết mọi hình thức vô cảm hiện có, từ gây tê tại chỗ bề mặt/gây tê lạnh, đến phong bế thần kinh (nerve blocks) và gây tê thấm (infiltrative anesthesia), đến an thần/MAC và gây mê toàn thân. Các hình thức sau đòi hỏi theo dõi và nguồn lực nhiều hơn nhưng cũng mang lại độ sâu vô cảm cao hơn so với các hình thức khác. Bất kể hình thức vô cảm nào được sử dụng, việc theo dõi bệnh nhân phù hợp và duy trì trong giới hạn liều dùng thích hợp của các thuốc được sử dụng luôn rất quan trọng. Iñigo de Felipe 58.1"
+            "text": "Thesia. 6th ed. Philadelphia: Lippincott; 2009. G. P. Patel mê, nhưng theo quan điểm của tác giả chương này, chúng nên được sử dụng trong mọi hình thức an thần nếu nhân viên y tế cảm thấy tự tin khi diễn giải dữ liệu. Hình thức vô cảm xâm lấn nhất là gây mê toàn thân (general anesthesia). Và tất nhiên, kỹ thuật này luôn được thực hiện bởi bác sĩ gây mê và/hoặc chuyên viên gây mê. Gây mê toàn thân bao gồm khởi mê bằng một thuốc lựa chọn (thường là propofol) và kiểm soát đường thở, thường bằng ống nội khí quản (endotracheal tube) hoặc đối với một số thủ thuật thì dùng mặt nạ thanh quản (laryngeal mask airway LMA). Có những nguy cơ liên quan đến gây mê toàn thân, và bệnh nhân có các bệnh lý đi kèm cụ thể thường có nguy cơ cao hơn. Gây mê toàn thân thường được thực hiện tại bệnh viện và trung tâm phẫu thuật ngoại trú. Vì vậy, việc áp dụng đòi hỏi nhiều nguồn lực hơn. Tóm tắt Gây tê cho các thủ thuật da ít xâm lấn có điểm thú vị ở chỗ nó bao gồm hầu hết mọi hình thức vô cảm hiện có, từ gây tê tại chỗ bề mặt/gây tê lạnh, đến phong bế thần kinh (nerve blocks) và gây tê thấm (infiltrative anesthesia), đến an thần/MAC và gây mê toàn thân."
+          },
+          {
+            "type": "paragraph",
+            "text": "Các hình thức sau đòi hỏi theo dõi và nguồn lực nhiều hơn nhưng cũng mang lại độ sâu vô cảm cao hơn so với các hình thức khác. Bất kể hình thức vô cảm nào được sử dụng, việc theo dõi bệnh nhân phù hợp và duy trì trong giới hạn liều dùng thích hợp của các thuốc được sử dụng luôn rất quan trọng. Iñigo de Felipe 58.1"
           },
           {
             "type": "bullet",
@@ -17132,14 +17138,7 @@ window.BOOK_CHAPTERS = [
           {
             "type": "bullet",
             "text": "“11” đề cập đến việc các sợi chỉ chạy song song với nhau."
-          }
-        ]
-      },
-      {
-        "id": "u10_s3",
-        "code": "10.3",
-        "title": "với nhau",
-        "blocks": [
+          },
           {
             "type": "bullet",
             "text": "Sử dụng nhiều sợi chỉ để nâng toàn bộ chiều dài cung mày."
@@ -17391,14 +17390,7 @@ window.BOOK_CHAPTERS = [
           {
             "type": "bullet",
             "text": "Trước thủ thuật, tránh dùng thuốc kháng viêm không steroid, vitamin E hoặc aspirin để tránh bầm tím quá mức."
-          }
-        ]
-      },
-      {
-        "id": "u10_s4",
-        "code": "10.4",
-        "title": "không steroid, vitamin E hoặc aspirin để tránh bầm tím quá mức",
-        "blocks": [
+          },
           {
             "type": "bullet",
             "text": "Có thể giúp giảm nguy cơ bầm tím: thoa kem chứa chất tạo phức sắt (iron chelators), phytonadione (vitamin K) hoặc arnica."
@@ -17548,8 +17540,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u10_s5",
-        "code": "10.5",
+        "id": "u10_s3",
+        "code": "10.3",
         "title": "Chương 59: Chỉ cho phần ba giữa mặt",
         "blocks": [
           {
@@ -17727,14 +17719,7 @@ window.BOOK_CHAPTERS = [
           {
             "type": "bullet",
             "text": "Khi luồn chỉ qua vùng có tóc/lông, cần tránh để sợi tóc lọt vào điểm vào nhằm phòng ngừa phản ứng dị vật (foreign body reaction) và nhiễm trùng tại vị trí này. Đây là nguyên nhân chính gây biểu hiện viêm ở những vùng này."
-          }
-        ]
-      },
-      {
-        "id": "u10_s6",
-        "code": "10.6",
-        "title": "biểu hiện viêm ở những vùng này",
-        "blocks": [
+          },
           {
             "type": "bullet",
             "text": "Hướng dẫn nghỉ ngơi cẩn thận trong tuần đầu tiên giúp tránh đứt chỉ sớm, bao gồm tránh xoa bóp mặt và các liệu trình thẩm mỹ. Cần ngừng các môn thể thao va chạm mạnh ít nhất 2 hoặc 3 tuần sau thủ thuật."
@@ -18062,14 +18047,7 @@ window.BOOK_CHAPTERS = [
           {
             "type": "bullet",
             "text": "Lựa chọn loại chỉ tốt nhất trên thị trường để đạt kết quả đáng tin cậy, an toàn và có tính lặp lại ở mọi bệnh nhân điều trị."
-          }
-        ]
-      },
-      {
-        "id": "u10_s7",
-        "code": "10.7",
-        "title": "có tính lặp lại ở mọi bệnh nhân điều trị",
-        "blocks": [
+          },
           {
             "type": "image",
             "file": "img_592.jpg",
@@ -18365,8 +18343,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u10_s8",
-        "code": "10.8",
+        "id": "u10_s4",
+        "code": "10.4",
         "title": "Chương 62: Chỉ cho vùng cổ Paola Rosalba Russo và Gerhard Van",
         "blocks": [
           {
@@ -18600,14 +18578,7 @@ window.BOOK_CHAPTERS = [
           {
             "type": "bullet",
             "text": "Tái định vị mô ở sợi chỉ thứ ba được thực hiện như bình thường."
-          }
-        ]
-      },
-      {
-        "id": "u10_s9",
-        "code": "10.9",
-        "title": "như bình thường",
-        "blocks": [
+          },
           {
             "type": "bullet",
             "text": "Độ dày giải phẫu của mô dưới da (subdermal tissue) vùng cổ đòi hỏi đặt chỉ đúng lớp bình diện. Cần đặc biệt thận trọng Hình 62.12 Đặt sợi chỉ thứ 3 Trước thủ thuật Hình 62.13 Trước và sau điều trị theo góc nhìn thẳng, góc ba phần tư và góc nghiêng khi đi ngang qua cơ ức đòn chũm (sternomastoid muscle). Luồn qua cân, cơ hoặc bao ngoài cơ (epimysium) sẽ gây đau khi cử động cổ. Sau khi luồn kim từ điểm vào đến điểm ra, yêu cầu bệnh nhân quay đầu chống lại lực cản sang bên đối diện. Đau khi cử động là dấu hiệu cảnh báo đặt sai lớp. Có thể rút kim và luồn lại trước khi đưa chỉ vào."
@@ -18869,14 +18840,7 @@ window.BOOK_CHAPTERS = [
           {
             "type": "bullet",
             "text": "Cần dặn bệnh nhân tránh các cử động cổ đột ngột ngay sau điều trị."
-          }
-        ]
-      },
-      {
-        "id": "u10_s10",
-        "code": "10.10",
-        "title": "đột ngột ngay sau điều trị",
-        "blocks": [
+          },
           {
             "type": "bullet",
             "text": "Khi luồn chỉ, nên sử dụng động tác đưa đầu kim hình rắn bò (lượn sóng)"
@@ -19144,8 +19108,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u10_s11",
-        "code": "10.11",
+        "id": "u10_s5",
+        "code": "10.5",
         "title": "(subcutaneous tissue) (Hình 63",
         "blocks": [
           {
@@ -19200,13 +19164,14 @@ window.BOOK_CHAPTERS = [
   },
   {
     "id": "11",
-    "label": "Chương 11",
-    "title": "trong đùi … Mặt Nghiêng Mặt Nghiêng",
+    "label": "Phần 11",
+    "shortLabel": "P.11",
+    "title": "Phần IV–V: Căng chỉ Cơ thể & Đại cương Chất kích thích CaHA",
     "sections": [
       {
         "id": "u11_s1",
         "code": "11.1",
-        "title": "trong đùi",
+        "title": "Căng chỉ Cơ thể & Đại cương Chất kích thích CaHA — Mục 1",
         "blocks": [
           {
             "type": "paragraph",
@@ -19403,14 +19368,7 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "Ab cd G. Aribi và cs."
-          }
-        ]
-      },
-      {
-        "id": "u11_s2",
-        "code": "11.2",
-        "title": "đau trong 3 ngày đầu sau thủ thuật",
-        "blocks": [
+          },
           {
             "type": "image",
             "file": "img_642.jpg",
@@ -19730,8 +19688,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u11_s3",
-        "code": "11.3",
+        "id": "u11_s2",
+        "code": "11.2",
         "title": "Chương 64: Chỉ cho vùng bụng Denise Rocha Luna Barcelos và Cyro",
         "blocks": [
           {
@@ -19906,10 +19864,6 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "A. Vilarinho et al. Tác dụng phụ, biến chứng và xử trí Các tác dụng phụ thường gặp nhất là mảng bầm máu, hồng ban và phù. Các biến chứng nhẹ như sưng, bầm tím và cảm giác chủ quan “căng tức” thường tự hết trong vòng 1–3 tuần."
-          },
-          {
-            "type": "paragraph",
             "text": "Cũng có thể xảy ra các tình trạng sau: đứt chỉ và trồi chỉ, lõm da, xuất huyết nông và đau dai dẳng. Kết quả tích cực phụ thuộc vào quá trình chọn lọc bệnh nhân (các ứng viên phù hợp) cũng như Khung mẹo nhỏ"
           },
           {
@@ -19930,22 +19884,22 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Hầu hết các biến đổi ở da như đốm sắc tố, nếp gờ và rãnh sâu có thể được giải quyết hoặc làm mờ thông qua phẫu thuật, lột da hóa học (peeling) và laser, nhưng những phương pháp này không cải thiện được tình trạng mất thể tích. Điều này đã được mô tả hơn 100 năm qua, và nhiều nỗ lực cũng đã được thực hiện nhằm phục hồi thể tích khuôn mặt bằng các chất tiêm. Năm 1893, Neuber công bố ca ghép mỡ tự thân đầu tiên điều trị sẹo lõm. Năm 1911, Frederick báo cáo ca làm đầy bằng paraffin đầu tiên. Công trình sớm nhất sử dụng các chất làm đầy phi sinh học, như paraffin và sáp dầu khoáng, có từ cuối thế kỷ XIX E. S. Pegas (*) Phòng khám Ngoại trú Bệnh phong, Quang trị liệu và Bệnh da bọng nước tại PUC Campinas, Campinas, Brazil F. B. C. dos Santos Khoa Da liễu tại PUC Campinas, Campinas, Brazil B. M. Z. Abdalla Trường Y ABC, Santo André, SP, Brazil Bác sĩ Nội trú năm 2 chuyên ngành Nội khoa tại FMABC, Santo André, SP, Brazil đến đầu thế kỷ XX. Vào thập niên 1960 và 1970, việc sử dụng silicone lỏng nổi lên và được ứng dụng rộng rãi; tuy nhiên, lo ngại chất này có thể di chuyển, tạo u hạt (granuloma) và gây biến đổi mất thẩm mỹ nghiêm trọng đã khiến thủ thuật này bị loại bỏ ở nhiều quốc gia. Năm 1977, Knaap thực hiện ứng dụng collagen bò đầu tiên, và đến năm 1981 đã có bước đột phá lớn với sản phẩm này (Zyderm, Zyplast, Inamed Corp., Santa Barbara, CA), trở thành chất làm đầy tiêm dùng cho mục đích thẩm mỹ đầu tiên được Cục Quản lý Thực phẩm và Dược phẩm Hoa Kỳ (FDA Food and Drug Administration) phê duyệt. Tính chất tạm thời của collagen bò, cùng với khả năng gây dị ứng, yêu cầu bảo quản lạnh và phải đọc hai lần test da (phản ứng quá mẫn típ I và IV), đã thúc đẩy sự phát triển các chất làm đầy mới tại châu Âu và châu Á. Hyaluronic acid (HA), một chất tổng hợp tương thích sinh học, xuất hiện vào thập niên 1990 như một vật liệu đầy hứa hẹn. Kỹ thuật làm đầy đã phát triển nhanh chóng vì dễ thực hiện và không đòi hỏi bệnh nhân phải gián đoạn sinh hoạt hằng ngày hay công việc. Các kỹ thuật kích thích tân tạo collagen (neocollagenesis) đã được tìm kiếm thông qua những chất tiêm như hyaluronic acid, calcium hydroxyapatite, glycol polyethylene, polymethylmethacrylate, ghép mỡ, nguyên bào sợi tự thân và huyết tương giàu tiểu cầu. 66.2 66.3 66.3.1 Hyaluronic Acid (HA) Polymethylmethacrylate"
+            "text": "Hầu hết các biến đổi ở da như đốm sắc tố, nếp gờ và rãnh sâu có thể được giải quyết hoặc làm mờ thông qua phẫu thuật, lột da hóa học (peeling) và laser, nhưng những phương pháp này không cải thiện được tình trạng mất thể tích. Điều này đã được mô tả hơn 100 năm qua, và nhiều nỗ lực cũng đã được thực hiện nhằm phục hồi thể tích khuôn mặt bằng các chất tiêm. Năm 1893, Neuber công bố ca ghép mỡ tự thân đầu tiên điều trị sẹo lõm. Năm 1911, Frederick báo cáo ca làm đầy bằng paraffin đầu tiên. Công trình sớm nhất sử dụng các chất làm đầy phi sinh học, như paraffin và sáp dầu khoáng, có từ cuối thế kỷ XIX E. S. Pegas (*) Phòng khám Ngoại trú Bệnh phong, Quang trị liệu và Bệnh da bọng nước tại PUC Campinas, Campinas, Brazil F. B. C. dos Santos Khoa Da liễu tại PUC Campinas, Campinas, Brazil B. M. Z. Abdalla Trường Y ABC, Santo André, SP, Brazil Bác sĩ Nội trú năm 2 chuyên ngành Nội khoa tại FMABC, Santo André, SP, Brazil đến đầu thế kỷ XX. Vào thập niên 1960 và 1970, việc sử dụng silicone lỏng nổi lên và được ứng dụng rộng rãi; tuy nhiên, lo ngại chất này có thể di chuyển, tạo u hạt (granuloma) và gây biến đổi mất thẩm mỹ nghiêm trọng đã khiến thủ thuật này bị loại bỏ ở nhiều quốc gia."
+          },
+          {
+            "type": "paragraph",
+            "text": "Năm 1977, Knaap thực hiện ứng dụng collagen bò đầu tiên, và đến năm 1981 đã có bước đột phá lớn với sản phẩm này (Zyderm, Zyplast, Inamed Corp., Santa Barbara, CA), trở thành chất làm đầy tiêm dùng cho mục đích thẩm mỹ đầu tiên được Cục Quản lý Thực phẩm và Dược phẩm Hoa Kỳ (FDA Food and Drug Administration) phê duyệt. Tính chất tạm thời của collagen bò, cùng với khả năng gây dị ứng, yêu cầu bảo quản lạnh và phải đọc hai lần test da (phản ứng quá mẫn típ I và IV), đã thúc đẩy sự phát triển các chất làm đầy mới tại châu Âu và châu Á. Hyaluronic acid (HA), một chất tổng hợp tương thích sinh học, xuất hiện vào thập niên 1990 như một vật liệu đầy hứa hẹn. Kỹ thuật làm đầy đã phát triển nhanh chóng vì dễ thực hiện và không đòi hỏi bệnh nhân phải gián đoạn sinh hoạt hằng ngày hay công việc. Các kỹ thuật kích thích tân tạo collagen (neocollagenesis) đã được tìm kiếm thông qua những chất tiêm như hyaluronic acid, calcium hydroxyapatite, glycol polyethylene, polymethylmethacrylate, ghép mỡ, nguyên bào sợi tự thân và huyết tương giàu tiểu cầu. 66.2 66.3 66.3.1 Hyaluronic Acid (HA) Polymethylmethacrylate"
           }
         ]
       },
       {
-        "id": "u11_s4",
-        "code": "11.4",
+        "id": "u11_s3",
+        "code": "11.3",
         "title": "Calcium hydroxyapatite Collagen Hyaluronic acid E",
         "blocks": [
           {
             "type": "subheading",
             "text": "(PMMA)"
-          },
-          {
-            "type": "paragraph",
-            "text": "Calcium hydroxyapatite Collagen Hyaluronic acid E. S. Pegas et al. Phân loại Có rất nhiều sản phẩm trên thị trường; với sự đa dạng đó, bác sĩ da liễu phải nắm rõ các đặc tính lý tưởng cũng như những chất an toàn và mang lại kết quả tích cực (Bảng 66.1)."
           },
           {
             "type": "paragraph",
@@ -19965,7 +19919,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Các tác giả kết luận rằng tiêm HA gây kéo giãn cơ học lớp trung bì, từ đó kích thích nguyên bào sợi trung bì sản sinh collagen. Kỹ thuật vi phẫu cắt bắt bằng laser trên các nguyên bào sợi kéo dài cho thấy biểu hiện gen tiền collagen típ I tăng gấp 12 lần và điều hòa dương tính con đường TGF-beta, vốn chịu ảnh hưởng của lực cơ học và đóng vai trò thiết yếu đối với chức năng sản sinh collagen của nguyên bào sợi. Các công trình khác đã chứng minh và đưa ra giả thuyết rằng các sợi collagen bị kéo căng khi tiêm hyaluronic acid sẽ tạo ra lực căng cơ học xung quanh nguyên bào sợi, qua đó kích thích tăng sản sinh collagen típ I và III. Sự gia tăng có ý nghĩa thống kê cũng được ghi nhận ở tiền collagen, chất ức chế mô của metalloproteinase I (TIMP-I) và biểu hiện gen của tiền collagen I và III sau tiêm 1 tháng. Tiêm HA kích thích nguyên bào sợi trung bì sản sinh collagen. Hyaluronic acid + dextranomer Hyaluronic acid + mannitol 66 Giới thiệu: Các chất hóa học dùng để tiêm tân tạo collagen thẩm mỹ Bảng 66.3 Phân loại chất làm đầy Chất làm đầy Gốc Không vĩnh viễn (phân hủy sinh học) Tự thân Không nuôi cấy Mỡ Trung bì Có nuôi cấy Nuôi cấy nguyên bào sợi tự thân Đồng loại Mảnh ghép từ tử thi Mảnh ghép trung bì vô bào Collagen chiết xuất từ nuôi cấy nguyên bào sợi mô trung bì Mảnh ghép không từ tử thi Dị loài Collagen bò Hyaluronic acid nguồn gốc động vật (mào gà) Tổng hợp Hyaluronic acid công nghệ NASHA lên men vi khuẩn (có hoặc không có lidocaine) Bán vĩnh viễn Calcium hydroxyapatite Vi hạt canxi lơ lửng trong gel nước carboxymethyl cellulose Axit L-polylactic Polymer tổng hợp Carboxymethyl cellulose + mannitol Hình 66.1 Hình ảnh bệnh nhân trước và sau khi sử dụng hyaluronic acid Đặc điểm Không sinh miễn dịch Cần vùng hiến Không sinh miễn dịch Cần vùng hiến Sinh miễn dịch Không sinh miễn dịch Không cần thử nghiệm Có tính kháng nguyên Cần thử nghiệm Chống chỉ định ở người có tiền sử dị ứng gia cầm Sinh miễn dịch thấp Không cần thử nghiệm Sinh miễn dịch thấp Không cần thử nghiệm Sinh miễn dịch thấp Không cần thử nghiệm Sinh miễn dịch thấp Không cần thử nghiệm Sinh miễn dịch thấp Không cần thử nghiệm Cần hoàn nguyên trước (trước 24 giờ)"
+            "text": "Các tác giả kết luận rằng tiêm HA gây kéo giãn cơ học lớp trung bì, từ đó kích thích nguyên bào sợi trung bì sản sinh collagen. Kỹ thuật vi phẫu cắt bắt bằng laser trên các nguyên bào sợi kéo dài cho thấy biểu hiện gen tiền collagen típ I tăng gấp 12 lần và điều hòa dương tính con đường TGF-beta, vốn chịu ảnh hưởng của lực cơ học và đóng vai trò thiết yếu đối với chức năng sản sinh collagen của nguyên bào sợi. Các công trình khác đã chứng minh và đưa ra giả thuyết rằng các sợi collagen bị kéo căng khi tiêm hyaluronic acid sẽ tạo ra lực căng cơ học xung quanh nguyên bào sợi, qua đó kích thích tăng sản sinh collagen típ I và III. Sự gia tăng có ý nghĩa thống kê cũng được ghi nhận ở tiền collagen, chất ức chế mô của metalloproteinase I (TIMP-I) và biểu hiện gen của tiền collagen I và III sau tiêm 1 tháng. Tiêm HA kích thích nguyên bào sợi trung bì sản sinh collagen."
+          },
+          {
+            "type": "paragraph",
+            "text": "Hyaluronic acid + dextranomer Hyaluronic acid + mannitol 66 Giới thiệu: Các chất hóa học dùng để tiêm tân tạo collagen thẩm mỹ Bảng 66.3 Phân loại chất làm đầy Chất làm đầy Gốc Không vĩnh viễn (phân hủy sinh học) Tự thân Không nuôi cấy Mỡ Trung bì Có nuôi cấy Nuôi cấy nguyên bào sợi tự thân Đồng loại Mảnh ghép từ tử thi Mảnh ghép trung bì vô bào Collagen chiết xuất từ nuôi cấy nguyên bào sợi mô trung bì Mảnh ghép không từ tử thi Dị loài Collagen bò Hyaluronic acid nguồn gốc động vật (mào gà) Tổng hợp Hyaluronic acid công nghệ NASHA lên men vi khuẩn (có hoặc không có lidocaine) Bán vĩnh viễn Calcium hydroxyapatite Vi hạt canxi lơ lửng trong gel nước carboxymethyl cellulose Axit L-polylactic Polymer tổng hợp Carboxymethyl cellulose + mannitol Hình 66.1 Hình ảnh bệnh nhân trước và sau khi sử dụng hyaluronic acid Đặc điểm Không sinh miễn dịch Cần vùng hiến Không sinh miễn dịch Cần vùng hiến Sinh miễn dịch Không sinh miễn dịch Không cần thử nghiệm Có tính kháng nguyên Cần thử nghiệm Chống chỉ định ở người có tiền sử dị ứng gia cầm Sinh miễn dịch thấp Không cần thử nghiệm Sinh miễn dịch thấp Không cần thử nghiệm Sinh miễn dịch thấp Không cần thử nghiệm Sinh miễn dịch thấp Không cần thử nghiệm Sinh miễn dịch thấp Không cần thử nghiệm Cần hoàn nguyên trước (trước 24 giờ)"
           },
           {
             "type": "image",
@@ -19987,11 +19945,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "E. S. Pegas et al."
+            "text": "Hình 66.2 Hình ảnh bệnh nhân trước và sau khi sử dụng hyaluronic acid Calcium hydroxyapatite là vật liệu tương thích sinh học (biocompatible), không có tính kháng nguyên (nonantigenic), tự tiêu sinh học (biodegradable) và cản quang. Ban đầu được dùng làm vật liệu cấy ghép thay thế xương, calcium hydroxyapatite là chất vốn có trong cơ thể, vì vậy hiếm khi gây phản ứng viêm miễn dịch và không cần thử nghiệm da trước. Dù có thành phần canxi, chất này không bị cứng lại sau khi tiêm, nhưng có tính cản quang (radiopaque) và có thể ảnh hưởng đến các xét nghiệm X-quang. Các vi cầu (microspheres) calcium hydroxyapatite (CaHA) chứa các hạt mềm lơ lửng trong dung dịch nước, được mang bởi gel carboxymethyl cellulose sẽ được hấp thu dần. Các vi cầu kích thích đáp ứng của mô bào (histiocyte) và nguyên bào sợi (fibroblast), đóng vai trò giá đỡ tạo mô mới quanh khối cấy ghép, dẫn đến dày trung bì. Calcium hydroxyapatite tồn tại khoảng 1 năm trước khi các hạt bị phân hủy thành canxi và phosphat rồi thải trừ qua hệ thận; tuy nhiên hiệu quả của chất làm đầy (filler) có thể kéo dài 2–5 năm. Các vi cầu calcium hydroxyapatite kích thích đáp ứng của mô bào và nguyên bào sợi, dẫn đến dày trung bì."
           },
           {
             "type": "paragraph",
-            "text": "Hình 66.2 Hình ảnh bệnh nhân trước và sau khi sử dụng hyaluronic acid Calcium hydroxyapatite là vật liệu tương thích sinh học (biocompatible), không có tính kháng nguyên (nonantigenic), tự tiêu sinh học (biodegradable) và cản quang. Ban đầu được dùng làm vật liệu cấy ghép thay thế xương, calcium hydroxyapatite là chất vốn có trong cơ thể, vì vậy hiếm khi gây phản ứng viêm miễn dịch và không cần thử nghiệm da trước. Dù có thành phần canxi, chất này không bị cứng lại sau khi tiêm, nhưng có tính cản quang (radiopaque) và có thể ảnh hưởng đến các xét nghiệm X-quang. Các vi cầu (microspheres) calcium hydroxyapatite (CaHA) chứa các hạt mềm lơ lửng trong dung dịch nước, được mang bởi gel carboxymethyl cellulose sẽ được hấp thu dần. Các vi cầu kích thích đáp ứng của mô bào (histiocyte) và nguyên bào sợi (fibroblast), đóng vai trò giá đỡ tạo mô mới quanh khối cấy ghép, dẫn đến dày trung bì. Calcium hydroxyapatite tồn tại khoảng 1 năm trước khi các hạt bị phân hủy thành canxi và phosphat rồi thải trừ qua hệ thận; tuy nhiên hiệu quả của chất làm đầy (filler) có thể kéo dài 2–5 năm. Các vi cầu calcium hydroxyapatite kích thích đáp ứng của mô bào và nguyên bào sợi, dẫn đến dày trung bì. 66.3.3 Axit L-Polylactic Axit L-polylactic là một polymer tổng hợp, tương thích sinh học và tự tiêu sinh học thuộc họ alpha hydroxy acid. Tiêm vào da tạo ra đáp ứng tức thì nhưng tạm thời, kéo dài khoảng 1 tuần. Hiệu quả muộn và tiến triển giúp tăng thể tích, trong đó các tinh thể còn lại kích thích tân tạo collagen (neocollagenesis). Đáp ứng viêm này khởi phát sự sản sinh và hình thành mô liên kết sợi quanh chất làm đầy, gây tăng sản sợi (fibroplasia) và tăng dần thể tích trung bì, quá trình này có thể mất từ 3 đến 6 tháng và kéo dài hơn 2 năm. Tiêm axit L-polylactic gây ra phản ứng kiểu dị vật (foreign body type reaction) kèm tăng dần sản sinh collagen."
+            "text": "66.3.3 Axit L-Polylactic Axit L-polylactic là một polymer tổng hợp, tương thích sinh học và tự tiêu sinh học thuộc họ alpha hydroxy acid. Tiêm vào da tạo ra đáp ứng tức thì nhưng tạm thời, kéo dài khoảng 1 tuần. Hiệu quả muộn và tiến triển giúp tăng thể tích, trong đó các tinh thể còn lại kích thích tân tạo collagen (neocollagenesis). Đáp ứng viêm này khởi phát sự sản sinh và hình thành mô liên kết sợi quanh chất làm đầy, gây tăng sản sợi (fibroplasia) và tăng dần thể tích trung bì, quá trình này có thể mất từ 3 đến 6 tháng và kéo dài hơn 2 năm. Tiêm axit L-polylactic gây ra phản ứng kiểu dị vật (foreign body type reaction) kèm tăng dần sản sinh collagen."
           },
           {
             "type": "paragraph",
@@ -20013,19 +19971,23 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Polyethylene glycol (PEG) là một polymer tổng hợp gồm nhiều đơn vị ethylene glycol, thu được từ phản ứng trùng hợp ethylene oxide, có nhiều trọng lượng phân tử khác nhau với vô số ứng dụng trong ngành dược, y học và công nghệ sinh học. Chất này được dùng trong thành phần kem mỹ phẩm, dung dịch tiêm (chất làm đầy da và chất tái tạo sụn), thuốc nhuận tràng và các hệ thống phân phối thuốc gắn protein. Liên kết chéo (crosslinking) giữa PEG với bisacrylate tạo thành PEG diacrylate, một gel tổng hợp đồng nhất, không gây độc tế bào, phân hủy chậm và tương thích sinh học được dùng rộng rãi làm chất làm đầy da. Chất này được chỉ định chủ yếu để tăng thể tích vùng mặt và rất hữu ích trong điều chỉnh nếp nhăn sâu, rãnh sâu và sẹo. PEG là một polymer lưỡng thân (amphiphilic), tức là tan được trong nước và hầu hết các dung môi hữu cơ. 66.3.6 Nguyên bào sợi tự thân Trung bì (dermis) chủ yếu gồm khuôn ngoại bào (extracellular matrix) và các nguyên bào sợi (fibroblasts), là những tế bào sản sinh sợi chun (elastic fibers) và collagen (tuýp I và III). Các dấu hiệu chính của lão hóa da là mỏng thượng bì (epidermis), giảm số lượng tế bào trung bì, đứt gãy sợi collagen, giảm collagen tuýp I và III, suy giảm số lượng nguyên bào sợi và tăng sản sợi chun."
+            "text": "Polyethylene glycol (PEG) là một polymer tổng hợp gồm nhiều đơn vị ethylene glycol, thu được từ phản ứng trùng hợp ethylene oxide, có nhiều trọng lượng phân tử khác nhau với vô số ứng dụng trong ngành dược, y học và công nghệ sinh học. Chất này được dùng trong thành phần kem mỹ phẩm, dung dịch tiêm (chất làm đầy da và chất tái tạo sụn), thuốc nhuận tràng và các hệ thống phân phối thuốc gắn protein. Liên kết chéo (crosslinking) giữa PEG với bisacrylate tạo thành PEG diacrylate, một gel tổng hợp đồng nhất, không gây độc tế bào, phân hủy chậm và tương thích sinh học được dùng rộng rãi làm chất làm đầy da. Chất này được chỉ định chủ yếu để tăng thể tích vùng mặt và rất hữu ích trong điều chỉnh nếp nhăn sâu, rãnh sâu và sẹo. PEG là một polymer lưỡng thân (amphiphilic), tức là tan được trong nước và hầu hết các dung môi hữu cơ. 66.3.6 Nguyên bào sợi tự thân Trung bì (dermis) chủ yếu gồm khuôn ngoại bào (extracellular matrix) và các nguyên bào sợi (fibroblasts), là những tế bào sản sinh sợi chun (elastic fibers) và collagen (tuýp I và III)."
           },
           {
             "type": "paragraph",
-            "text": "Trung bì quyết định sắc da, độ đàn hồi và độ săn chắc của da, với mật độ nguyên bào sợi và sợi collagen cao nhất ở phần trên. Các nghiên cứu đã chứng minh rằng tiêm nguyên bào sợi tự thân (autologous fibroblasts) để điều chỉnh khiếm khuyết trung bì giúp tăng lượng sợi collagen trong trung bì của bệnh nhân, có thể quan sát qua sự gia tăng số lượng sợi non trên vi ảnh chụp ánh sáng phân cực. 66.3.7 Ghép mỡ (Hình 66.3 và 66.4) Ghép mỡ tự thân (lipo-enxertia) là kỹ thuật phẫu thuật (surgical technique) gồm việc tiêm chính mỡ của bệnh nhân vào dưới da. Kỹ thuật nhằm cải thiện đường nét và làm đầy các rãnh, vùng lõm ở một số vùng cơ thể và khuôn mặt. Tuy nhiên, tính khó dự đoán của kết quả do khả năng tiêu ngót và mất thể tích mong muốn vẫn là yếu tố hạn chế của ghép mỡ. Mỡ được tiêm bị cơ thể hấp thu một phần trong khoảng 4–6 tháng. Nhiều nhà nghiên cứu đã cố gắng khắc phục vấn đề này bằng cách bổ sung các chất phụ gia cho mỡ như insulin, thuốc chẹn beta, nuôi cấy nguyên bào sợi và gần đây là tế bào gốc (stem cells) để cải thiện độ bám sống của mảnh ghép. 66.3.8 Huyết tương giàu tiểu cầu (PRP) Huyết tương giàu tiểu cầu (platelet-rich plasma, PRP) là huyền phù huyết tương thu được từ máu được xử lý để chứa nồng độ tiểu cầu cao hơn mức bình thường trong máu tuần hoàn. Gần đây, PRP được chú ý nhờ vai trò trong sửa chữa và trẻ hóa mô, ví dụ được dùng trong điều trị sẹo, nếp nhăn và rụng tóc. Quá trình phóng hạt tiểu cầu giải phóng các yếu tố tăng trưởng (growth factors) như yếu tố tăng trưởng có nguồn gốc từ tiểu cầu (platelet-derived growth factor), TGF-beta, yếu tố tăng trưởng nguyên bào sợi-2 (fibroblast growth factor-2), yếu tố tăng trưởng nội mô mạch máu (vascular endothelial growth factor), yếu tố tăng trưởng biểu bì (epidermal growth factor), cytokine, phân tử kết dính, integrin và protein đông máu."
+            "text": "Các dấu hiệu chính của lão hóa da là mỏng thượng bì (epidermis), giảm số lượng tế bào trung bì, đứt gãy sợi collagen, giảm collagen tuýp I và III, suy giảm số lượng nguyên bào sợi và tăng sản sợi chun."
+          },
+          {
+            "type": "paragraph",
+            "text": "Trung bì quyết định sắc da, độ đàn hồi và độ săn chắc của da, với mật độ nguyên bào sợi và sợi collagen cao nhất ở phần trên. Các nghiên cứu đã chứng minh rằng tiêm nguyên bào sợi tự thân (autologous fibroblasts) để điều chỉnh khiếm khuyết trung bì giúp tăng lượng sợi collagen trong trung bì của bệnh nhân, có thể quan sát qua sự gia tăng số lượng sợi non trên vi ảnh chụp ánh sáng phân cực. 66.3.7 Ghép mỡ (Hình 66.3 và 66.4) Ghép mỡ tự thân (lipo-enxertia) là kỹ thuật phẫu thuật (surgical technique) gồm việc tiêm chính mỡ của bệnh nhân vào dưới da. Kỹ thuật nhằm cải thiện đường nét và làm đầy các rãnh, vùng lõm ở một số vùng cơ thể và khuôn mặt. Tuy nhiên, tính khó dự đoán của kết quả do khả năng tiêu ngót và mất thể tích mong muốn vẫn là yếu tố hạn chế của ghép mỡ. Mỡ được tiêm bị cơ thể hấp thu một phần trong khoảng 4–6 tháng. Nhiều nhà nghiên cứu đã cố gắng khắc phục vấn đề này bằng cách bổ sung các chất phụ gia cho mỡ như insulin, thuốc chẹn beta, nuôi cấy nguyên bào sợi và gần đây là tế bào gốc (stem cells) để cải thiện độ bám sống của mảnh ghép."
+          },
+          {
+            "type": "paragraph",
+            "text": "66.3.8 Huyết tương giàu tiểu cầu (PRP) Huyết tương giàu tiểu cầu (platelet-rich plasma, PRP) là huyền phù huyết tương thu được từ máu được xử lý để chứa nồng độ tiểu cầu cao hơn mức bình thường trong máu tuần hoàn. Gần đây, PRP được chú ý nhờ vai trò trong sửa chữa và trẻ hóa mô, ví dụ được dùng trong điều trị sẹo, nếp nhăn và rụng tóc. Quá trình phóng hạt tiểu cầu giải phóng các yếu tố tăng trưởng (growth factors) như yếu tố tăng trưởng có nguồn gốc từ tiểu cầu (platelet-derived growth factor), TGF-beta, yếu tố tăng trưởng nguyên bào sợi-2 (fibroblast growth factor-2), yếu tố tăng trưởng nội mô mạch máu (vascular endothelial growth factor), yếu tố tăng trưởng biểu bì (epidermal growth factor), cytokine, phân tử kết dính, integrin và protein đông máu."
           },
           {
             "type": "paragraph",
             "text": "PRP đã được nghiên cứu về tác động lên tái cấu trúc khuôn ngoại bào, một quá trình đòi hỏi hoạt hóa nguyên bào sợi trung bì, vốn thiết yếu cho trẻ hóa làn da lão hóa. PRP làm tăng biểu hiện collagen tuýp I và mRNA ở nguyên bào sợi trung bì người. Một số nghiên cứu cho thấy cải thiện nếp nhăn nông, sâu và kết cấu da mặt sau khi tiêm PRP hằng tháng. PRP làm tăng biểu hiện collagen tuýp I và mRNA ở nguyên bào sợi trung bì người."
-          },
-          {
-            "type": "paragraph",
-            "text": "E. S. Pegas et al."
           },
           {
             "type": "image",
@@ -20049,7 +20011,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "66.4 66 Giới thiệu: Các chất hóa học dùng để tiêm tân tạo collagen thẩm mỹ Tác dụng phụ, Biến chứng và Xử trí Các tác dụng phụ (side effects) từ việc tiêm chất làm đầy (fillers) có thể xuất hiện sớm hoặc muộn (Bảng 66.4). Bảng 66.4 Tác dụng phụ Tác dụng phụ khởi phát sớm Xử trí Chườm đá 5–10 phút. Có thể tránh hoặc giảm thiểu phù nề bằng cách giảm số mũi tiêm trên da Thường xuất hiện tức thì ở hầu hết trường hợp. Xảy ra do viêm tại chỗ. Có thể nặng hơn khi tiêm nhiều mũi, dùng vật liệu đặc và sai kỹ thuật tiêm Hồng ban và phù nề Ép tại chỗ ngay lập tứcBầm tím/ tụ máu Xảy ra do thủng mạch máu nhỏ tại vị trí tiêm hoặc do chèn ép và vỡ mạch thứ phát Vệ sinh tại chỗ, chườm ấm, xoa bóp tại chỗ để làm tan cục nghẽn, bôi kem nitroglycerin và nếu dùng chất làm đầy HA, tiêm hyaluronidase càng sớm càng tốt. Nếu có thuyên tắc mạch, có thể dùng heparin toàn thân cho bệnh nhân Hoại tử Biến chứng hiếm gặp, do chèn ép tại chỗ (bơm quá mức hoặc viêm nặng) hoặc tiêm nhầm vào động mạch (gây thuyên tắc mạch) Nhiễm trùng Căn nguyên vi khuẩn hoặc virus Điều trị theo căn nguyên Xoa bóp tại chỗ. Trường hợp nặng chỉ định corticoid uống. Ca nặng có thể phẫu thuật lấy bỏ vật liệu. Đa số tự khỏi Nốt Gặp ở giai đoạn ngắn và trung hạn, biểu hiện là các sẩn hoặc nốt màu trắng nhạt hay đồng màu da Tác dụng phụ khởi phát muộn Xử trí Có thể tiêm hyaluronidase nếu dùng chất làm đầy HA, hoặc tiêm corticosteroid nội tổn thương, thậm chí phẫu thuật cắt bỏ u hạt U hạt Các nốt sờ thấy không đau dọc đường tiêm chất làm đầy Corticoid uống hoặc nội tổn thương Phản ứng dị ứng Phù nề và hồng ban dọc đường tiêm chất làm đầy, có thể xảy ra sau tiêm 1 đến 6 tháng Sẹo phì đại Tại vị trí đâm kim Corticoid băng ép editors. Envelhecimento Cutâneo. 2014. p. 250–255. Cutâneo. In: Kadunc B, Palermo E, Addor F, Metsavaht L, Rabello L, Mattos R, Martins S, editors. Tratado de Cirurgia Dermatológica, Cosmiatria e Laser da Sociedade Brasileira de Dermatologia; 2012."
+            "text": "66.4 66 Giới thiệu: Các chất hóa học dùng để tiêm tân tạo collagen thẩm mỹ Tác dụng phụ, Biến chứng và Xử trí Các tác dụng phụ (side effects) từ việc tiêm chất làm đầy (fillers) có thể xuất hiện sớm hoặc muộn (Bảng 66.4). Bảng 66.4 Tác dụng phụ Tác dụng phụ khởi phát sớm Xử trí Chườm đá 5–10 phút. Có thể tránh hoặc giảm thiểu phù nề bằng cách giảm số mũi tiêm trên da Thường xuất hiện tức thì ở hầu hết trường hợp. Xảy ra do viêm tại chỗ. Có thể nặng hơn khi tiêm nhiều mũi, dùng vật liệu đặc và sai kỹ thuật tiêm Hồng ban và phù nề Ép tại chỗ ngay lập tứcBầm tím/ tụ máu Xảy ra do thủng mạch máu nhỏ tại vị trí tiêm hoặc do chèn ép và vỡ mạch thứ phát Vệ sinh tại chỗ, chườm ấm, xoa bóp tại chỗ để làm tan cục nghẽn, bôi kem nitroglycerin và nếu dùng chất làm đầy HA, tiêm hyaluronidase càng sớm càng tốt. Nếu có thuyên tắc mạch, có thể dùng heparin toàn thân cho bệnh nhân Hoại tử Biến chứng hiếm gặp, do chèn ép tại chỗ (bơm quá mức hoặc viêm nặng) hoặc tiêm nhầm vào động mạch (gây thuyên tắc mạch) Nhiễm trùng Căn nguyên vi khuẩn hoặc virus Điều trị theo căn nguyên Xoa bóp tại chỗ. Trường hợp nặng chỉ định corticoid uống. Ca nặng có thể phẫu thuật lấy bỏ vật liệu."
+          },
+          {
+            "type": "paragraph",
+            "text": "Đa số tự khỏi Nốt Gặp ở giai đoạn ngắn và trung hạn, biểu hiện là các sẩn hoặc nốt màu trắng nhạt hay đồng màu da Tác dụng phụ khởi phát muộn Xử trí Có thể tiêm hyaluronidase nếu dùng chất làm đầy HA, hoặc tiêm corticosteroid nội tổn thương, thậm chí phẫu thuật cắt bỏ u hạt U hạt Các nốt sờ thấy không đau dọc đường tiêm chất làm đầy Corticoid uống hoặc nội tổn thương Phản ứng dị ứng Phù nề và hồng ban dọc đường tiêm chất làm đầy, có thể xảy ra sau tiêm 1 đến 6 tháng Sẹo phì đại Tại vị trí đâm kim Corticoid băng ép editors. Envelhecimento Cutâneo. 2014. p. 250–255. Cutâneo. In: Kadunc B, Palermo E, Addor F, Metsavaht L, Rabello L, Mattos R, Martins S, editors. Tratado de Cirurgia Dermatológica, Cosmiatria e Laser da Sociedade Brasileira de Dermatologia; 2012."
           },
           {
             "type": "bullet",
@@ -20078,13 +20044,17 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u11_s5",
-        "code": "11.5",
+        "id": "u11_s4",
+        "code": "11.4",
         "title": "Với sự xuất hiện của các loại chỉ khâu hiện đại, việc phân loại đã",
         "blocks": [
           {
             "type": "paragraph",
-            "text": "Với sự xuất hiện của các loại chỉ khâu hiện đại, việc phân loại đã bao gồm các khía cạnh khác như đặc tính vật lý và thành phần. Băng gạc vết thương (wound dressings) làm từ mật ong, sợi lanh và mỡ đã được ghi nhận trong các bản thảo Ai Cập có niên đại từ năm 3000 TCN và là những mô tả cổ xưa nhất về vật liệu che phủ dùng để tối ưu hóa quá trình lành thương. Vào thế kỷ XIX, nhiều loại băng gạc làm từ vải lanh đã được phát triển, bao gồm bông gòn do Gamgee tạo ra năm 1860. Từ đó cho đến Thế chiến thứ hai, quan niệm cho rằng môi trường khô ráo là thiết yếu để lành thương thích hợp đã được cân nhắc trong quá trình phát triển băng gạc. Năm 1945, Bloom báo cáo kết quả tốt sau khi sử dụng màng phim trong suốt ở bệnh nhân bỏng; năm 1960, Schilling cải tiến màng phim này bằng cách bổ sung khung polyvinyl, qua đó đặt nền móng cho sự phát triển các phương tiện tương lai. Năm 1962, Winter và Roove quan sát thấy tốc độ biểu mô hóa (epithelization) tăng 50% trong môi trường ẩm, được băng kín (kèm theo giảm hình thành vảy tiết (crust)) so với các tổn thương phơi trần ngoài không khí, làm thay đổi định hướng nghiên cứu về băng gạc vết thương. Năm 1982, việc thương mại hóa băng gạc hydrocolloid (hydrocolloid dressings) để điều trị các vết thương mất da bán phần bắt đầu, trong khi hydropolymer được phát triển ở thập kỷ tiếp theo."
+            "text": "Với sự xuất hiện của các loại chỉ khâu hiện đại, việc phân loại đã bao gồm các khía cạnh khác như đặc tính vật lý và thành phần. Băng gạc vết thương (wound dressings) làm từ mật ong, sợi lanh và mỡ đã được ghi nhận trong các bản thảo Ai Cập có niên đại từ năm 3000 TCN và là những mô tả cổ xưa nhất về vật liệu che phủ dùng để tối ưu hóa quá trình lành thương. Vào thế kỷ XIX, nhiều loại băng gạc làm từ vải lanh đã được phát triển, bao gồm bông gòn do Gamgee tạo ra năm 1860. Từ đó cho đến Thế chiến thứ hai, quan niệm cho rằng môi trường khô ráo là thiết yếu để lành thương thích hợp đã được cân nhắc trong quá trình phát triển băng gạc. Năm 1945, Bloom báo cáo kết quả tốt sau khi sử dụng màng phim trong suốt ở bệnh nhân bỏng; năm 1960, Schilling cải tiến màng phim này bằng cách bổ sung khung polyvinyl, qua đó đặt nền móng cho sự phát triển các phương tiện tương lai. Năm 1962, Winter và Roove quan sát thấy tốc độ biểu mô hóa (epithelization) tăng 50% trong môi trường ẩm, được băng kín (kèm theo giảm hình thành vảy tiết (crust)) so với các tổn thương phơi trần ngoài không khí, làm thay đổi định hướng nghiên cứu về băng gạc vết thương."
+          },
+          {
+            "type": "paragraph",
+            "text": "Năm 1982, việc thương mại hóa băng gạc hydrocolloid (hydrocolloid dressings) để điều trị các vết thương mất da bán phần bắt đầu, trong khi hydropolymer được phát triển ở thập kỷ tiếp theo."
           },
           {
             "type": "paragraph",
@@ -20239,8 +20209,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u11_s6",
-        "code": "11.6",
+        "id": "u11_s5",
+        "code": "11.5",
         "title": "Bên cạnh kỹ thuật, việc lựa chọn vật liệu chỉ cũng giúp tối đa hóa",
         "blocks": [
           {
@@ -20249,7 +20219,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Theo truyền thống, chỉ không tiêu được dùng để đóng lớp thượng bì, trong khi chỉ tự tiêu được dùng trong các thủ thuật trong bì. Vật liệu chỉ lý tưởng phải dễ thao tác, tạo nút thắt an toàn với lực căng cao, có độ đàn hồi nhất định để thích ứng với phù nề và co rút vết thương, và giảm thiểu nguy cơ nhiễm trùng (nhiều loại chứa triclosan, một kháng sinh tại chỗ tương thích sinh học). Chỉ có thể được sản xuất từ vật liệu tổng hợp hoặc tự nhiên, trong đó vật liệu tự nhiên phổ biến hơn: tơ tằm (silk, không tiêu) và chỉ ruột (gut, tự tiêu, cấu tạo từ protein phân hủy được). Vật liệu tự nhiên gây viêm mô nhiều hơn so với vật liệu tổng hợp, vì sản phẩm tổng hợp có xu hướng phân bố lực đều hơn trong đường khâu. Trong Da liễu, các mũi khâu được dùng nhiều nhất là mũi khâu rời đơn giản (simple interrupted) và mũi khâu vắt đơn giản (simple continuous), trong khi các loại chỉ được dùng nhiều nhất là polyglactin 910 (39.3%), nylon (26.5%), polypropylene (19.5%), polyglecaprone 25 (8.1%) và polydioxanone (Hoa Kỳ, 2012). Việc sử dụng kim không sang chấn (atraumatic needles) cũng cải thiện quá trình lành thương sau phẫu thuật, với kim tam giác là loại phổ biến nhất trong các thủ thuật da liễu. Thời điểm cắt chỉ lý tưởng phụ thuộc vào vị trí, dao động từ 5 đến 7 ngày đối với vùng mặt và từ 10 đến 14 ngày đối với da đầu, lưng, chi trên và chi dưới. Keo dán mô (tissue adhesives) là phương án thay thế cho chỉ khâu. Chất lỏng kết dính được bôi trực tiếp lên mép khuyết hổng phẫu thuật, tạo thành lớp “keo” bịt kín mép ngay lập tức, qua đó bảo vệ chống lại sự xâm nhập của vi khuẩn. Loại keo này dễ sử dụng, khô nhanh và tự bong sau 7–14 ngày, ví dụ như octyl cyanoacrylate (Dermabond), butylcyanoacrylate (LiquiBand) và N-butyl-2cyanoacrylate (GluSeal). Có một số ít báo cáo về viêm da tiếp xúc do sử dụng keo dán, nhưng nhược điểm chủ yếu liên quan đến kết quả thẩm mỹ, vì chúng không có khả năng làm lộn mép vết thương hay khép các vết thương có lực căng mép lớn, dẫn đến sẹo rộng hơn. Để giảm thiểu tác động này, có thể kết hợp với kỹ thuật khâu dưới da. Băng dính phẫu thuật cũng có thể được sử dụng trong thời gian 1 tuần sau khi bôi trước keo phẫu thuật (ví dụ: Mastisol). Không có kỹ thuật “tiêu chuẩn vàng” nào cho việc đóng vết thương. Phẫu thuật viên da liễu phải cân nhắc tất cả các yếu tố đã nêu khi lập kế hoạch các thủ thuật phục hồi nhằm tối ưu hóa sẹo về mặt thẩm mỹ."
+            "text": "Theo truyền thống, chỉ không tiêu được dùng để đóng lớp thượng bì, trong khi chỉ tự tiêu được dùng trong các thủ thuật trong bì. Vật liệu chỉ lý tưởng phải dễ thao tác, tạo nút thắt an toàn với lực căng cao, có độ đàn hồi nhất định để thích ứng với phù nề và co rút vết thương, và giảm thiểu nguy cơ nhiễm trùng (nhiều loại chứa triclosan, một kháng sinh tại chỗ tương thích sinh học). Chỉ có thể được sản xuất từ vật liệu tổng hợp hoặc tự nhiên, trong đó vật liệu tự nhiên phổ biến hơn: tơ tằm (silk, không tiêu) và chỉ ruột (gut, tự tiêu, cấu tạo từ protein phân hủy được). Vật liệu tự nhiên gây viêm mô nhiều hơn so với vật liệu tổng hợp, vì sản phẩm tổng hợp có xu hướng phân bố lực đều hơn trong đường khâu. Trong Da liễu, các mũi khâu được dùng nhiều nhất là mũi khâu rời đơn giản (simple interrupted) và mũi khâu vắt đơn giản (simple continuous), trong khi các loại chỉ được dùng nhiều nhất là polyglactin 910 (39.3%), nylon (26.5%), polypropylene (19.5%), polyglecaprone 25 (8.1%) và polydioxanone (Hoa Kỳ, 2012). Việc sử dụng kim không sang chấn (atraumatic needles) cũng cải thiện quá trình lành thương sau phẫu thuật, với kim tam giác là loại phổ biến nhất trong các thủ thuật da liễu."
+          },
+          {
+            "type": "paragraph",
+            "text": "Thời điểm cắt chỉ lý tưởng phụ thuộc vào vị trí, dao động từ 5 đến 7 ngày đối với vùng mặt và từ 10 đến 14 ngày đối với da đầu, lưng, chi trên và chi dưới. Keo dán mô (tissue adhesives) là phương án thay thế cho chỉ khâu. Chất lỏng kết dính được bôi trực tiếp lên mép khuyết hổng phẫu thuật, tạo thành lớp “keo” bịt kín mép ngay lập tức, qua đó bảo vệ chống lại sự xâm nhập của vi khuẩn. Loại keo này dễ sử dụng, khô nhanh và tự bong sau 7–14 ngày, ví dụ như octyl cyanoacrylate (Dermabond), butylcyanoacrylate (LiquiBand) và N-butyl-2cyanoacrylate (GluSeal). Có một số ít báo cáo về viêm da tiếp xúc do sử dụng keo dán, nhưng nhược điểm chủ yếu liên quan đến kết quả thẩm mỹ, vì chúng không có khả năng làm lộn mép vết thương hay khép các vết thương có lực căng mép lớn, dẫn đến sẹo rộng hơn. Để giảm thiểu tác động này, có thể kết hợp với kỹ thuật khâu dưới da. Băng dính phẫu thuật cũng có thể được sử dụng trong thời gian 1 tuần sau khi bôi trước keo phẫu thuật (ví dụ: Mastisol). Không có kỹ thuật “tiêu chuẩn vàng” nào cho việc đóng vết thương. Phẫu thuật viên da liễu phải cân nhắc tất cả các yếu tố đã nêu khi lập kế hoạch các thủ thuật phục hồi nhằm tối ưu hóa sẹo về mặt thẩm mỹ."
           },
           {
             "type": "paragraph",
@@ -20331,7 +20305,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Enzyme phân giải protein (Proteolytic enzymes): chủ yếu dùng để hỗ trợ các thủ thuật cắt lọc (debridement). Collagenase (Iruxol Mono®, Kollagenase®, Santyl®), fibrinolysin (Fibrase®) và papain được sử dụng rộng rãi. Không nên dùng trong lành thương kỳ đầu (first intention). Khuyến cáo thay băng mỗi 24 giờ. Có thể gặp phản ứng quá mẫn. Papain có thể được pha chế theo đơn; các dạng thương mại gồm dạng kết hợp với urea (Accuzyme®) và với urea và chlorophyll (Panafil® – Chlorofilium Copper Complex). Nồng độ và chỉ định thường dùng gồm 2% (có mô hạt), 4–6% (dịch tiết mủ) và 10% (mô hoại tử). Phối hợp hai enzyme phân giải protein (Elase®) – fibrinolysin và desoxyribonuclease (nguồn gốc từ bò) – được chỉ định cho vết thương tiết dịch hoặc nhiễm trùng, có hoặc không có hoại tử. Việc bôi thuốc phải thận trọng và giới hạn tối đa 3 lần mỗi ngày; cần giữ sản phẩm trên nền vết thương trong 3 giờ rồi loại bỏ; sử dụng các loại băng khác giữa các lần bôi. Silver sulfadiazine, cả ở dạng đơn chất (Dermazine®, Pratazine®) và kết hợp với cerium nitrate (Dermacerium®, Pratacerium®), là kem diệt khuẩn ưa nước được chỉ định cho bỏng và các tổn thương nhiễm trùng hoặc hoại tử. Đây là sản phẩm chi phí thấp và phải bôi sau khi làm sạch vết thương và loại bỏ mô mất sức sống; sau đó cần đắp gạc ẩm lên tổn thương. Khuyến cáo thay băng mỗi 12 giờ."
+            "text": "Enzyme phân giải protein (Proteolytic enzymes): chủ yếu dùng để hỗ trợ các thủ thuật cắt lọc (debridement). Collagenase (Iruxol Mono®, Kollagenase®, Santyl®), fibrinolysin (Fibrase®) và papain được sử dụng rộng rãi. Không nên dùng trong lành thương kỳ đầu (first intention). Khuyến cáo thay băng mỗi 24 giờ. Có thể gặp phản ứng quá mẫn. Papain có thể được pha chế theo đơn; các dạng thương mại gồm dạng kết hợp với urea (Accuzyme®) và với urea và chlorophyll (Panafil® – Chlorofilium Copper Complex). Nồng độ và chỉ định thường dùng gồm 2% (có mô hạt), 4–6% (dịch tiết mủ) và 10% (mô hoại tử). Phối hợp hai enzyme phân giải protein (Elase®) – fibrinolysin và desoxyribonuclease (nguồn gốc từ bò) – được chỉ định cho vết thương tiết dịch hoặc nhiễm trùng, có hoặc không có hoại tử. Việc bôi thuốc phải thận trọng và giới hạn tối đa 3 lần mỗi ngày; cần giữ sản phẩm trên nền vết thương trong 3 giờ rồi loại bỏ; sử dụng các loại băng khác giữa các lần bôi. Silver sulfadiazine, cả ở dạng đơn chất (Dermazine®, Pratazine®) và kết hợp với cerium nitrate (Dermacerium®, Pratacerium®), là kem diệt khuẩn ưa nước được chỉ định cho bỏng và các tổn thương nhiễm trùng hoặc hoại tử."
+          },
+          {
+            "type": "bullet",
+            "text": "Đây là sản phẩm chi phí thấp và phải bôi sau khi làm sạch vết thương và loại bỏ mô mất sức sống; sau đó cần đắp gạc ẩm lên tổn thương. Khuyến cáo thay băng mỗi 12 giờ."
           },
           {
             "type": "bullet",
@@ -20359,7 +20337,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Không nên sử dụng bừa bãi các thuốc bôi ngoài da. Các chất sát khuẩn (antiseptic) và tẩy khuẩn (degerming agent) thường dùng để vệ sinh, làm sạch vết thương và bảo vệ vùng da xung quanh nên Bảng 67.2 Lành thương – chăm sóc hậu phẫu trong các thủ thuật da liễu đơn giản Làm sạch nền vết thương Nước muối sinh lý 0.9%. Không dùng chất sát khuẩn và tẩy khuẩn bừa bãi Khâu Khái niệm “TAFT” Băng gạc và vật liệu che phủ Không đặt gạc khô trực tiếp lên tổn thương. Gạc tẩm duy trì môi trường ẩm tại chỗ và tránh làm tổn thương mô mới hình thành. Không dùng kháng sinh bừa bãi không được bôi trực tiếp lên nền vết thương. Để làm sạch, khuyến cáo xịt nước muối sinh lý 0.9% (0.9% PS). Thuốc kháng sinh tại chỗ cũng chống chỉ định vì có thể gây độc tế bào sừng (keratinocyte) ngay cả ở nồng độ phù hợp; đồng thời có thể gây kháng kháng sinh và mẫn cảm khi dùng ở nồng độ rất thấp (Bảng 67.2). Mặc dù các loại băng gạc hiện nay ngày càng đa dạng, không có sản phẩm lý tưởng nào điều trị được mọi vết thương. Kho vũ khí điều trị phong phú giúp tăng khả năng sửa chữa mô. Nhân viên y tế có trách nhiệm đưa ra lựa chọn tốt nhất và phải luôn dựa trên bằng chứng khoa học. Tác dụng phụ và Biến chứng Nhiều yếu tố có thể làm suy giảm quá trình lành thương: tưới máu kém, thiếu độ ẩm, thiếu hụt dinh dưỡng (nutritional deficiencies), dị vật, tụ máu, giảm albumin máu, bệnh đồng mắc sẵn có (như đái tháo đường), sử dụng thuốc tại chỗ hoặc toàn thân, tình trạng miễn dịch, cũng như sự phát triển của màng sinh học (biofilm) và vi sinh vật trên nền vết thương."
+            "text": "Không nên sử dụng bừa bãi các thuốc bôi ngoài da. Các chất sát khuẩn (antiseptic) và tẩy khuẩn (degerming agent) thường dùng để vệ sinh, làm sạch vết thương và bảo vệ vùng da xung quanh nên Bảng 67.2 Lành thương – chăm sóc hậu phẫu trong các thủ thuật da liễu đơn giản Làm sạch nền vết thương Nước muối sinh lý 0.9%. Không dùng chất sát khuẩn và tẩy khuẩn bừa bãi Khâu Khái niệm “TAFT” Băng gạc và vật liệu che phủ Không đặt gạc khô trực tiếp lên tổn thương. Gạc tẩm duy trì môi trường ẩm tại chỗ và tránh làm tổn thương mô mới hình thành. Không dùng kháng sinh bừa bãi không được bôi trực tiếp lên nền vết thương. Để làm sạch, khuyến cáo xịt nước muối sinh lý 0.9% (0.9% PS). Thuốc kháng sinh tại chỗ cũng chống chỉ định vì có thể gây độc tế bào sừng (keratinocyte) ngay cả ở nồng độ phù hợp; đồng thời có thể gây kháng kháng sinh và mẫn cảm khi dùng ở nồng độ rất thấp (Bảng 67.2). Mặc dù các loại băng gạc hiện nay ngày càng đa dạng, không có sản phẩm lý tưởng nào điều trị được mọi vết thương. Kho vũ khí điều trị phong phú giúp tăng khả năng sửa chữa mô. Nhân viên y tế có trách nhiệm đưa ra lựa chọn tốt nhất và phải luôn dựa trên bằng chứng khoa học."
+          },
+          {
+            "type": "paragraph",
+            "text": "Tác dụng phụ và Biến chứng Nhiều yếu tố có thể làm suy giảm quá trình lành thương: tưới máu kém, thiếu độ ẩm, thiếu hụt dinh dưỡng (nutritional deficiencies), dị vật, tụ máu, giảm albumin máu, bệnh đồng mắc sẵn có (như đái tháo đường), sử dụng thuốc tại chỗ hoặc toàn thân, tình trạng miễn dịch, cũng như sự phát triển của màng sinh học (biofilm) và vi sinh vật trên nền vết thương."
           },
           {
             "type": "paragraph",
@@ -20367,7 +20349,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Vật liệu che phủ giúp duy trì độ ẩm thích hợp sẽ tạo ra môi trường cân bằng. Vết thương phẫu thuật thường được che phủ bằng gạc để bảo vệ tổn thương và vùng da quanh tổn thương, tạo thành hàng rào vật lý. Cần thận trọng khi thay gạc để dịch tiết dư thừa và việc tháo bỏ vật liệu không tạo điều kiện cho nhiễm trùng do vi khuẩn hoặc gây tổn thương vết thương. Các biến chứng như viêm da tiếp xúc dị ứng (allergic contact dermatitis) (phản ứng quá mẫn theo cơ chế miễn dịch tế bào) có thể xảy ra do sử dụng kháng sinh tại chỗ (đặc biệt là neomycin), đồng thời làm tăng kháng kháng sinh và cản trở quá trình cắt lọc mô hoại tử. Khuyến cáo ngừng thuốc khi quan sát thấy phản ứng quá mẫn (hypersensitivity reaction). Một số loại băng, như calcium alginate và hydropolymer, không nên dùng cho vết thương khô, không tiết dịch vì chúng gây bám dính và nhũn da (maceration) vùng da lân cận. Hydrogel và hydrocolloid cũng có thể thúc đẩy tình trạng nhũn mô này. Việc sử dụng các loại băng khác cũng có thể gây phản ứng quá mẫn, đặc biệt là EFA, băng ép, màng bán thấm (semipermeable film), enzyme tiêu protein và collagen sinh học. Kết luận/Phát hiện chính Lành thương (wound healing) là một quá trình động, chịu ảnh hưởng bởi nhiều yếu tố tại chỗ và toàn thân. Nhiều kỹ thuật và vật liệu khác nhau có thể được sử dụng để đóng vết thương. Kiến thức đầy đủ giúp bác sĩ da liễu lựa chọn được sự kết hợp phù hợp nhất và tạo ra kết quả thẩm mỹ tốt nhất có thể. Nhiều lợi ích thu được từ việc sử dụng băng kín (occlusive dressing) để điều trị vết thương hậu phẫu, bao gồm giảm đau và tăng sự thuận tiện cho người bệnh vì cho phép kéo dài khoảng cách giữa các lần thay băng (so với băng thông thường), cũng như mang lại kết quả nhanh hơn và thẩm mỹ hơn. Khung lưu ý"
+            "text": "Vật liệu che phủ giúp duy trì độ ẩm thích hợp sẽ tạo ra môi trường cân bằng. Vết thương phẫu thuật thường được che phủ bằng gạc để bảo vệ tổn thương và vùng da quanh tổn thương, tạo thành hàng rào vật lý. Cần thận trọng khi thay gạc để dịch tiết dư thừa và việc tháo bỏ vật liệu không tạo điều kiện cho nhiễm trùng do vi khuẩn hoặc gây tổn thương vết thương. Các biến chứng như viêm da tiếp xúc dị ứng (allergic contact dermatitis) (phản ứng quá mẫn theo cơ chế miễn dịch tế bào) có thể xảy ra do sử dụng kháng sinh tại chỗ (đặc biệt là neomycin), đồng thời làm tăng kháng kháng sinh và cản trở quá trình cắt lọc mô hoại tử. Khuyến cáo ngừng thuốc khi quan sát thấy phản ứng quá mẫn (hypersensitivity reaction). Một số loại băng, như calcium alginate và hydropolymer, không nên dùng cho vết thương khô, không tiết dịch vì chúng gây bám dính và nhũn da (maceration) vùng da lân cận. Hydrogel và hydrocolloid cũng có thể thúc đẩy tình trạng nhũn mô này. Việc sử dụng các loại băng khác cũng có thể gây phản ứng quá mẫn, đặc biệt là EFA, băng ép, màng bán thấm (semipermeable film), enzyme tiêu protein và collagen sinh học."
+          },
+          {
+            "type": "paragraph",
+            "text": "Kết luận/Phát hiện chính Lành thương (wound healing) là một quá trình động, chịu ảnh hưởng bởi nhiều yếu tố tại chỗ và toàn thân. Nhiều kỹ thuật và vật liệu khác nhau có thể được sử dụng để đóng vết thương. Kiến thức đầy đủ giúp bác sĩ da liễu lựa chọn được sự kết hợp phù hợp nhất và tạo ra kết quả thẩm mỹ tốt nhất có thể. Nhiều lợi ích thu được từ việc sử dụng băng kín (occlusive dressing) để điều trị vết thương hậu phẫu, bao gồm giảm đau và tăng sự thuận tiện cho người bệnh vì cho phép kéo dài khoảng cách giữa các lần thay băng (so với băng thông thường), cũng như mang lại kết quả nhanh hơn và thẩm mỹ hơn. Khung lưu ý"
           },
           {
             "type": "bullet",
@@ -20388,14 +20374,7 @@ window.BOOK_CHAPTERS = [
           {
             "type": "bullet",
             "text": "Những sợi chỉ và băng gạc đầu tiên xuất hiện từ khoảng năm 3000 TCN."
-          }
-        ]
-      },
-      {
-        "id": "u11_s7",
-        "code": "11.7",
-        "title": "hiện từ khoảng năm 3000 TCN",
-        "blocks": [
+          },
           {
             "type": "bullet",
             "text": "Năm 1962, người ta chứng minh rằng tốc độ biểu mô hóa nhanh hơn 50% trong môi trường ẩm, được băng kín so với vết thương tiếp xúc với không khí."
@@ -20503,8 +20482,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u11_s8",
-        "code": "11.8",
+        "id": "u11_s6",
+        "code": "11.6",
         "title": "Sản phẩm có tính đàn hồi, khả năng chống biến dạng cao dưới áp lực",
         "blocks": [
           {
@@ -20674,9 +20653,9 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u11_s9",
-        "code": "11.9",
-        "title": "Mặt Nghiêng Mặt Nghiêng",
+        "id": "u11_s7",
+        "code": "11.7",
+        "title": "Nhìn từ trên",
         "blocks": [
           {
             "type": "subheading",
@@ -20732,13 +20711,14 @@ window.BOOK_CHAPTERS = [
   },
   {
     "id": "12",
-    "label": "Chương 12",
-    "title": "Mặt Nghiêng Nhìn Từ Trên … discussion 552–3",
+    "label": "Phần 12",
+    "shortLabel": "P.12",
+    "title": "Phần V: CaHA, Huyết tương Giàu Tiểu cầu (PRP) & PLLA Mặt",
     "sections": [
       {
         "id": "u12_s1",
         "code": "12.1",
-        "title": "Mặt Nghiêng Nhìn Từ Trên",
+        "title": "CaHA, Huyết tương Giàu Tiểu cầu (PRP) & PLLA Mặt — Mục 1",
         "blocks": [
           {
             "type": "subheading",
@@ -21127,14 +21107,7 @@ window.BOOK_CHAPTERS = [
           {
             "type": "bullet",
             "text": "Đây là tác dụng phụ được báo cáo phổ biến nhất."
-          }
-        ]
-      },
-      {
-        "id": "u12_s2",
-        "code": "12.2",
-        "title": "nhất [3]",
-        "blocks": [
+          },
           {
             "type": "bullet",
             "text": "Không nên tiêm vào niêm mạc môi, vùng quanh miệng và quanh mắt, bao gồm cả rãnh lệ. Những vùng này có vận động cơ thường xuyên và ít mỡ dưới da nên các hạt CaHA có thể kết cụm và tích tụ."
@@ -21288,14 +21261,7 @@ window.BOOK_CHAPTERS = [
             "caption": "Hình 69.2 minh họa các vật tư cần thiết cho thủ thuật",
             "chapter": "12",
             "source": "Tài liệu dịch tiếng Việt — Thủ thuật Thẩm mỹ Xâm lấn Tối thiểu (Adilson Da Costa)."
-          }
-        ]
-      },
-      {
-        "id": "u12_s3",
-        "code": "12.3",
-        "title": "chlorhexidine 2% bôi ngoài da",
-        "blocks": [
+          },
           {
             "type": "paragraph",
             "text": "– 69.2 ab 69 Calcium Hydroxylapatite cho vùng tay – Bơm tiêm Radiesse® (Merz Aesthetics) 1.5 cc. – Kim 23G để pha loãng – Bơm tiêm 5 cc để pha loãng – Đầu nối Luerlock"
@@ -21521,8 +21487,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u12_s4",
-        "code": "12.4",
+        "id": "u12_s2",
+        "code": "12.2",
         "title": "Chương 70: Calcium Hydroxyapatite cho vùng cơ thể ít gặp",
         "blocks": [
           {
@@ -21793,7 +21759,19 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "510 G. Casabona Bảng 70.1 (tiếp theo)Nổi cục Khối cục nhìn thấy sau tiêm Đôi khi do phù tại chỗ hoặc tích tụ sản phẩm Nhiễm trùng Đỏ, sốt và vùng đau Nhiễm bẩn mô dưới da khi tiêm(Hình 70.6a, b) Phản ứng dị ứng Hồng ban, phù và đôi khi ngứa Phản ứng týp 4 hoặc týp 1 Tiêm sản phẩm vào lòng mạch gây thuyên tắc và biến cố thiếu máu cục bộ Tai biến mạch máu Vùng dạng lưới tím kèm hoặc không kèm đau Biểu hiện lâm sàng Sinh lý bệnhBiến chứng/ biến cố bất lợi khởi phát muộn >15 ngày Tích tụ chất làm đầy khi dùng ở các vùng như môi và quanh mắt Nốt Nốt cứng sờ thấy có hoặc không kèm viêm Tránh kỹ thuật bolus lớn Chườm đá (nếu tích tụ sản phẩm) Tiêm nước muối sinh lý với lidocaine và xoa bóp mạnh Ciprofloxacin 500 mg mỗi 12 giờ trong 15 ngày hoặc Clarithromycin 500 mg mỗi 12 giờ trong 15 ngày Rạch dẫn lưu nếu có dấu hiệu chuyển sóng Luôn sát khuẩn cả vùng tiêm lẫn vùng xung quanh bằng chlorhexidine cồn 2% Quá mẫn (týp 4) Thuốc kháng histamine Steroid uống 1 mg/kg Phù mạch (týp 1) Epinephrine 0,3–0,5 mg tiêm bắp mỗi 5–10 phút Methylprednisolone 1–2 mg/kg tiêm tĩnh mạch mỗi 6 giờ Oxy 10 ml/phút[?] và hít chủ vận beta2 Diphenhydramine 25–50 mg/kg[?] tiêm bắp mỗi 6 giờ Tiền sử phản ứng týp 1 (sốc phản vệ) Tiền sử dị ứng với bất kỳ thành phần nào của thủ thuật Chườm ấm AAS Hyaluronidase (không phải thuốc giải nhưng có thể giúp ích khi tắc mạch) Siêu âm Doppler vùng tổn thương Lấy huyết khối nếu có thể Ciprofloxacin 500 mg mỗi 12 giờ trong 15 ngày Steroid uống 40 mg trong 3 ngày liên tiếp rồi giảm liều tùy trường hợp Dùng kim cỡ phù hợp (23G) để hút kiểm tra nếu có thực hiện Tôn trọng giải phẫu mạch máu khi tiêm Tốt nhất nên dùng cannula lớn hơn 25G; ít nguy cơ đâm vào mạch máu hơn Cách phòng tránh? Điều trị Nước muối sinh lý và xoa bóp Phẫu thuật cắt bỏ (nếu viêm) Tiêm nội tổn thương Triamcinolone 10 mg/ml và hyaluronidase 20–50 U mỗi cục (cục kháng trị) Có thể cân nhắc 5-FU Rải đều dưới da Không bao giờ tiêm bolus lớn hơn 0,2 mỗi điểm Không dùng ở vùng có vận động cơ như môi và quanh mắt Tránh tiêm trong cơ và trong da (tiếp theo) – – 70 Calcium Hydroxyapatite cho vùng cơ thể ít gặp Bảng 70.1 (tiếp theo) Có hạt chất làm đầy bao quanh bởi tế bào miễn dịch và mô xơ (chẩn đoán phân biệt cục qua sinh thiết và mô học) Đáp ứng mô không mong muốn với tăng sinh mô liên kết và tế bào phản ứng miễn dịch. U hạt* (2–3 tháng sau tiêm) Đại thực bào có thể thực bào các hạt và di chuyển sang vùng khác Di trú Có chất làm đầy ở vùng không tiêm Nhiễm bẩn mô dưới da khi tiêm Nhiễm trùng Cứng chắc, hồng ban, sốt và đôi khi chuyển sóng Lộ sản phẩm khi tiêm nông do hiện tượng tán xạ ánh sáng khả kiến Vùng trông hơi vàng (dạng ban vàng mí mắt) Thay đổi màu da (1–3 tháng) *Từ năm 2004, chỉ có 5 ca u hạt được báo cáo và xác nhận trên hơn 5 triệu ống tiêm đã phân phối (0,0005 %). Năm 2009, phân tích gộp hồi cứu các nghiên cứu từ 1985 đến 2005 cho thấy tỷ lệ u hạt ở CaHA thấp hơn so với HA hoặc poly-Llactic acid: 0,001 % CaHA, 0,04–0,4 % HA và 0,2–1 % PLLA *Trong hai nghiên cứu lớn nhất về CaHA (Radiesse®) đến nay, không ghi nhận hình thành u hạt hay nhiễm trùng nặng trong thời gian nghiên cứu lần lượt là 39 tháng và 52 tháng aMọi biến chứng khởi phát muộn được mô tả đều ở vùng mặt và bàn tay; chưa ghi nhận biến chứng ở thân mình đến thời điểm hiện tại Khung mẹo nhỏ"
+            "text": "510 G."
+          },
+          {
+            "type": "paragraph",
+            "text": "Casabona Bảng 70.1 (tiếp theo)Nổi cục Khối cục nhìn thấy sau tiêm Đôi khi do phù tại chỗ hoặc tích tụ sản phẩm Nhiễm trùng Đỏ, sốt và vùng đau Nhiễm bẩn mô dưới da khi tiêm(Hình 70.6a, b) Phản ứng dị ứng Hồng ban, phù và đôi khi ngứa Phản ứng týp 4 hoặc týp 1 Tiêm sản phẩm vào lòng mạch gây thuyên tắc và biến cố thiếu máu cục bộ Tai biến mạch máu Vùng dạng lưới tím kèm hoặc không kèm đau Biểu hiện lâm sàng Sinh lý bệnhBiến chứng/ biến cố bất lợi khởi phát muộn >15 ngày Tích tụ chất làm đầy khi dùng ở các vùng như môi và quanh mắt Nốt Nốt cứng sờ thấy có hoặc không kèm viêm Tránh kỹ thuật bolus lớn Chườm đá (nếu tích tụ sản phẩm) Tiêm nước muối sinh lý với lidocaine và xoa bóp mạnh Ciprofloxacin 500 mg mỗi 12 giờ trong 15 ngày hoặc Clarithromycin 500 mg mỗi 12 giờ trong 15 ngày Rạch dẫn lưu nếu có dấu hiệu chuyển sóng Luôn sát khuẩn cả vùng tiêm lẫn vùng xung quanh bằng chlorhexidine cồn 2% Quá mẫn (týp 4) Thuốc kháng histamine Steroid uống 1 mg/kg Phù mạch (týp 1) Epinephrine 0,3–0,5 mg tiêm bắp mỗi 5–10 phút Methylprednisolone 1–2 mg/kg tiêm tĩnh mạch mỗi 6 giờ Oxy 10 ml/phút[?] và hít chủ vận beta2 Diphenhydramine 25–50 mg/kg[?] tiêm bắp mỗi 6 giờ Tiền sử phản ứng týp 1 (sốc phản vệ) Tiền sử dị ứng với bất kỳ thành phần nào của thủ thuật Chườm ấm AAS Hyaluronidase (không phải thuốc giải nhưng có thể giúp ích khi tắc mạch) Siêu âm Doppler vùng tổn thương Lấy huyết khối nếu có thể Ciprofloxacin 500 mg mỗi 12 giờ trong 15 ngày Steroid uống 40 mg trong 3 ngày liên tiếp rồi giảm liều tùy trường hợp Dùng kim cỡ phù hợp (23G) để hút kiểm tra nếu có thực hiện Tôn trọng giải phẫu mạch máu khi tiêm Tốt nhất nên dùng cannula lớn hơn 25G; ít nguy cơ đâm vào mạch máu hơn Cách phòng tránh?"
+          },
+          {
+            "type": "paragraph",
+            "text": "Điều trị Nước muối sinh lý và xoa bóp Phẫu thuật cắt bỏ (nếu viêm) Tiêm nội tổn thương Triamcinolone 10 mg/ml và hyaluronidase 20–50 U mỗi cục (cục kháng trị) Có thể cân nhắc 5-FU Rải đều dưới da Không bao giờ tiêm bolus lớn hơn 0,2 mỗi điểm Không dùng ở vùng có vận động cơ như môi và quanh mắt Tránh tiêm trong cơ và trong da (tiếp theo) – – 70 Calcium Hydroxyapatite cho vùng cơ thể ít gặp Bảng 70.1 (tiếp theo) Có hạt chất làm đầy bao quanh bởi tế bào miễn dịch và mô xơ (chẩn đoán phân biệt cục qua sinh thiết và mô học) Đáp ứng mô không mong muốn với tăng sinh mô liên kết và tế bào phản ứng miễn dịch. U hạt* (2–3 tháng sau tiêm) Đại thực bào có thể thực bào các hạt và di chuyển sang vùng khác Di trú Có chất làm đầy ở vùng không tiêm Nhiễm bẩn mô dưới da khi tiêm Nhiễm trùng Cứng chắc, hồng ban, sốt và đôi khi chuyển sóng Lộ sản phẩm khi tiêm nông do hiện tượng tán xạ ánh sáng khả kiến Vùng trông hơi vàng (dạng ban vàng mí mắt) Thay đổi màu da (1–3 tháng) *Từ năm 2004, chỉ có 5 ca u hạt được báo cáo và xác nhận trên hơn 5 triệu ống tiêm đã phân phối (0,0005 %)."
+          },
+          {
+            "type": "paragraph",
+            "text": "Năm 2009, phân tích gộp hồi cứu các nghiên cứu từ 1985 đến 2005 cho thấy tỷ lệ u hạt ở CaHA thấp hơn so với HA hoặc poly-Llactic acid: 0,001 % CaHA, 0,04–0,4 % HA và 0,2–1 % PLLA *Trong hai nghiên cứu lớn nhất về CaHA (Radiesse®) đến nay, không ghi nhận hình thành u hạt hay nhiễm trùng nặng trong thời gian nghiên cứu lần lượt là 39 tháng và 52 tháng aMọi biến chứng khởi phát muộn được mô tả đều ở vùng mặt và bàn tay; chưa ghi nhận biến chứng ở thân mình đến thời điểm hiện tại Khung mẹo nhỏ"
           },
           {
             "type": "bullet",
@@ -21958,14 +21936,7 @@ window.BOOK_CHAPTERS = [
           {
             "type": "bullet",
             "text": "Tách phần huyết tương giàu tiểu cầu (PRP) qua kim"
-          }
-        ]
-      },
-      {
-        "id": "u12_s5",
-        "code": "12.5",
-        "title": "cầu từ mỗi ống",
-        "blocks": [
+          },
           {
             "type": "paragraph",
             "text": "21G. Thao tác với huyết tương phải được thực hiện bằng hệ thống kín (closed system) hoặc trong buồng sạch có dòng chảy tầng (laminar flow) (Hình 71.9)."
@@ -22325,8 +22296,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u12_s6",
-        "code": "12.6",
+        "id": "u12_s3",
+        "code": "12.3",
         "title": "Sculptra®)",
         "blocks": [
           {
@@ -22548,14 +22519,7 @@ window.BOOK_CHAPTERS = [
           {
             "type": "bullet",
             "text": "Bầm tím, mảng bầm máu (ecchymosis), phù nề (edema)"
-          }
-        ]
-      },
-      {
-        "id": "u12_s7",
-        "code": "12.7",
-        "title": "và một chút nhạy cảm tại chỗ là những biểu hiện dự kiến sau thủ",
-        "blocks": [
+          },
           {
             "type": "paragraph",
             "text": "Và một chút nhạy cảm tại chỗ là những biểu hiện dự kiến sau thủ thuật này và thường tự thoái lui."
@@ -22833,8 +22797,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u12_s8",
-        "code": "12.8",
+        "id": "u12_s4",
+        "code": "12.4",
         "title": "Chương 73: Acid poly-llactic cho vùng cổ Renata Indelicato Zac và",
         "blocks": [
           {
@@ -23028,14 +22992,7 @@ window.BOOK_CHAPTERS = [
           {
             "type": "bullet",
             "text": "Tiêm mỗi điểm 0.1 ml sản phẩm đã pha loãng."
-          }
-        ]
-      },
-      {
-        "id": "u12_s9",
-        "code": "12.9",
-        "title": "bảo quản ở nhiệt độ phòng, không lắc",
-        "blocks": [
+          },
           {
             "type": "image",
             "file": "img_763.jpg",
@@ -23229,14 +23186,7 @@ window.BOOK_CHAPTERS = [
           {
             "type": "bullet",
             "text": "Các tác dụng phụ được mô tả nhìn chung tự giới hạn, bao gồm đau tại vị trí tiêm, hồng ban (erythema), phù (edema) tại chỗ, bầm tím thoáng qua và sẩn hoặc nốt."
-          }
-        ]
-      },
-      {
-        "id": "u12_s10",
-        "code": "12.10",
-        "title": "thoáng qua và sẩn hoặc nốt",
-        "blocks": [
+          },
           {
             "type": "bullet",
             "text": "Tần suất mắc (incidence) nốt hoặc sẩn giảm xuống khi pha loãng sản phẩm nhiều hơn, tiêm dưới da (tránh tiêm nông), xoa bóp tại nhà sau tiêm và được thực hiện bởi nhân viên y tế đã qua đào tạo."
@@ -23309,10 +23259,6 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "N, Isaac MN, et al. ASDS guidelines of care: inject- 115–48."
-          },
-          {
-            "type": "paragraph",
             "text": "Acid of non-animal origin for rejuvenating the skin 389–93."
           },
           {
@@ -23342,14 +23288,7 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "Na região medial dos braços. Surg Cosm Dermatol."
-          }
-        ]
-      },
-      {
-        "id": "u12_s11",
-        "code": "12.11",
-        "title": "discussion 552–3",
-        "blocks": [
+          },
           {
             "type": "paragraph",
             "text": "R. Injectable poly-l-lactic acid: 3 years of aesthetic 344–9."
@@ -23488,13 +23427,14 @@ window.BOOK_CHAPTERS = [
   },
   {
     "id": "13",
-    "label": "Chương 13",
-    "title": "ngoài và xương sườn thứ tư ở phía dưới ngoài … Chương 82: Polymethyl Methacrylate",
+    "label": "Phần 13",
+    "shortLabel": "P.13",
+    "title": "Phần V: PLLA Ngoài mặt, Polyacrylamide, PCL (Ellansé) & PMMA",
     "sections": [
       {
         "id": "u13_s1",
         "code": "13.1",
-        "title": "ngoài và xương sườn thứ tư ở phía dưới ngoài",
+        "title": "PLLA Ngoài mặt, Polyacrylamide, PCL — Mục 1",
         "blocks": [
           {
             "type": "paragraph",
@@ -23637,14 +23577,7 @@ window.BOOK_CHAPTERS = [
           {
             "type": "bullet",
             "text": "Dung dịch pha rất loãng (16 ml trở lên), khoảng cách dài hơngiữa tiêm các buổi (8 tuần), và xoa bóp mạnh đều đặn trong 1 tuần trở lên đối với trường hợp trẻ hóa bàn tay."
-          }
-        ]
-      },
-      {
-        "id": "u13_s2",
-        "code": "13.2",
-        "title": "sinh lý [8]",
-        "blocks": [
+          },
           {
             "type": "bullet",
             "text": "Tần suất mắc các sẩn này dao động từ 5% đến"
@@ -23748,8 +23681,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u13_s3",
-        "code": "13.3",
+        "id": "u13_s2",
+        "code": "13.2",
         "title": "Chương 76: Acid poly-llactic cho vùng mông",
         "blocks": [
           {
@@ -24037,14 +23970,7 @@ window.BOOK_CHAPTERS = [
           {
             "type": "bullet",
             "text": "Chẩn đoán thẩm mỹ cho bệnh nhân dựa trên giải phẫu, các bình diện thẩm mỹ và tuổi."
-          }
-        ]
-      },
-      {
-        "id": "u13_s4",
-        "code": "13.4",
-        "title": "các bình diện thẩm mỹ và tuổi",
-        "blocks": [
+          },
           {
             "type": "bullet",
             "text": "Cố định kim đầu tù vào bơm tiêm polyacrylamide, đưa sản phẩm vào theo từng điểm, từng khối nhỏ hoặc tiêm lùi theo đường, dạng quạt, tùy theo nhu cầu."
@@ -24078,10 +24004,6 @@ window.BOOK_CHAPTERS = [
             "caption": "Hình 77.2 (a) Trước điều trị, (b) đánh dấu vùng theo Braz để chỉnh sửa gò má, và (c) ngay sau thủ thuật Theo dõi lâm sàng",
             "chapter": "13",
             "source": "Tài liệu dịch tiếng Việt — Thủ thuật Thẩm mỹ Xâm lấn Tối thiểu (Adilson Da Costa)."
-          },
-          {
-            "type": "paragraph",
-            "text": "77.3 ab c N. Quezada Gaón et al."
           },
           {
             "type": "bullet",
@@ -24152,10 +24074,6 @@ window.BOOK_CHAPTERS = [
             "caption": "Hình 77.3 (a) Trước điều trị, (b) đánh dấu vùng theo Mateus để nâng rãnh mũi má kết hợp chỉnh sửa gò má, và (c) (tiếp theo) (tr. 537)",
             "chapter": "13",
             "source": "Tài liệu dịch tiếng Việt — Thủ thuật Thẩm mỹ Xâm lấn Tối thiểu (Adilson Da Costa)."
-          },
-          {
-            "type": "paragraph",
-            "text": "77.4 ab ab N. Quezada Gaón et al."
           },
           {
             "type": "paragraph",
@@ -24234,10 +24152,6 @@ window.BOOK_CHAPTERS = [
             "source": "Tài liệu dịch tiếng Việt — Thủ thuật Thẩm mỹ Xâm lấn Tối thiểu (Adilson Da Costa)."
           },
           {
-            "type": "paragraph",
-            "text": "N. Quezada Gaón et al."
-          },
-          {
             "type": "bullet",
             "text": "Lưu ý rằng chỉ định tốt nhất cho loại gel này là ở bệnh nhân HIV do nguy cơ hình thành u hạt (granulomas)."
           },
@@ -24248,14 +24162,7 @@ window.BOOK_CHAPTERS = [
           {
             "type": "bullet",
             "text": "Như mọi chất làm đầy (filler), cần ghi nhớ các vùng nguy cơ về giải phẫu."
-          }
-        ]
-      },
-      {
-        "id": "u13_s5",
-        "code": "13.5",
-        "title": "vùng nguy cơ về giải phẫu",
-        "blocks": [
+          },
           {
             "type": "bullet",
             "text": "Nếu xuất hiện u hạt ở mặt, có thể dẫn lưu gel bằng kim."
@@ -24357,10 +24264,6 @@ window.BOOK_CHAPTERS = [
           {
             "type": "bullet",
             "text": "Đánh dấu các vùng và điểm tiêm bằng bút đánh dấu dễ tẩy xóa."
-          },
-          {
-            "type": "paragraph",
-            "text": "Marijnissen-Hofsté). (c, d) Các hạt PLLA cho thấy sự tăng gấp 98 lần collagen týp III (nhuộm xanh lục) ở tháng thứ 6, Hình 78.1d, so với ban đầu Hình 78.1c. (Theo Goldberg et al.)"
           },
           {
             "type": "image",
@@ -24483,8 +24386,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u13_s6",
-        "code": "13.6",
+        "id": "u13_s3",
+        "code": "13.3",
         "title": "Chương 78: Polycaprolactone cho vùng mặt",
         "blocks": [
           {
@@ -24748,8 +24651,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u13_s7",
-        "code": "13.7",
+        "id": "u13_s4",
+        "code": "13.4",
         "title": "Chương 79: Polycaprolactone cho vùng ngoài mặt và Patricia Apt",
         "blocks": [
           {
@@ -24793,10 +24696,6 @@ window.BOOK_CHAPTERS = [
             "caption": "Hình 79.2 (a) Polycaprolactone chưa trộn. (b) Hỗn hợp đồng nhất sau vài phút trộn liên tục",
             "chapter": "13",
             "source": "Tài liệu dịch tiếng Việt — Thủ thuật Thẩm mỹ Xâm lấn Tối thiểu (Adilson Da Costa)."
-          },
-          {
-            "type": "paragraph",
-            "text": "Ab N. Quezada Gaón et al."
           },
           {
             "type": "bullet",
@@ -24861,10 +24760,6 @@ window.BOOK_CHAPTERS = [
             "source": "Tài liệu dịch tiếng Việt — Thủ thuật Thẩm mỹ Xâm lấn Tối thiểu (Adilson Da Costa)."
           },
           {
-            "type": "paragraph",
-            "text": "79.3 ab N. Quezada Gaón et al."
-          },
-          {
             "type": "bullet",
             "text": "Các buổi điều trị tiếp theo cần được lên kế hoạch cách nhau 30–45 ngày."
           },
@@ -24911,10 +24806,6 @@ window.BOOK_CHAPTERS = [
             "source": "Tài liệu dịch tiếng Việt — Thủ thuật Thẩm mỹ Xâm lấn Tối thiểu (Adilson Da Costa)."
           },
           {
-            "type": "paragraph",
-            "text": "Ab ab N. Quezada Gaón et al."
-          },
-          {
             "type": "image",
             "file": "img_821.jpg",
             "width": 781,
@@ -24959,10 +24850,6 @@ window.BOOK_CHAPTERS = [
             "source": "Tài liệu dịch tiếng Việt — Thủ thuật Thẩm mỹ Xâm lấn Tối thiểu (Adilson Da Costa)."
           },
           {
-            "type": "paragraph",
-            "text": "79.5 ab N. Quezada Gaón et al. Tác dụng phụ, Biến chứng và Xử trí"
-          },
-          {
             "type": "bullet",
             "text": "Các tác dụng phụ sớm gồm đau, sưng, bỏng rát và nhiễm trùng (Hình 79.12)."
           },
@@ -24981,8 +24868,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u13_s8",
-        "code": "13.8",
+        "id": "u13_s5",
+        "code": "13.5",
         "title": "Hình 79",
         "blocks": [
           {
@@ -25113,7 +25000,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Bệnh nhân được hướng dẫn xoa bóp tay nhiều lần mỗi ngày trong 48 giờ đầu. 80.2.2 Tăng thể tích mô mềm vùng bàn tay Quá trình lão hóa bàn tay là một diễn biến phức tạp. Nhiều yếu tố góp phần gây lão hóa bàn tay, như bức xạ tia cực tím (ultraviolet radiation), thay đổi nhiệt độ và lực ma sát. Những yếu tố này gây ra rối loạn sắc tố (dyschromias), tình trạng da dư thừa S. Yarak và L. H. B. de Moura Hình 80.1 Kỹ thuật tiêm tăng thể tích mô mềm vùng mặt bằng PEG. (a) Tiêm bolus và tiêm theo đường. (b) Các điểm vào của cannula và tiêm theo kỹ thuật hình quạt độ nhão mô, và mất mô dưới da, dẫn đến lộ rõ các tĩnh mạch, xương và gân bên dưới ở mu bàn tay, cũng như sự xuất hiện của đốm sắc tố do nắng (solar melanose), dày sừng (keratoses), giãn mao mạch (telangiectasias), và cuối cùng là các khối u ác tính. Nhiều phương pháp được đề xuất để điều trị rối loạn sắc tố và thay đổi kết cấu da như đốt hóa chất (chemical cauterization), liệu pháp áp lạnh (cryotherapy), lột da bằng hóa chất (chemical peels) và tái tạo bề mặt bằng laser (laser resurfacing). Tuy nhiên, các phương pháp này không giải quyết được tình trạng mất thể tích. Phục hồi thể tích bằng chất làm đầy da (dermal fillers) hoặc mỡ đã trở thành tiêu chuẩn điều trị cho mục đích này. PEG là một lựa chọn để bù đắp thể tích mu bàn tay với những kết quả đầy hứa hẹn. Ưu điểm của PEG so với các hydrogel sinh tổng hợp khác là thời gian phân hủy chậm. Chất làm đầy lý tưởng để tăng thể tích mô mềm bàn tay phải dễ tạo hình để cung cấp đủ thể tích và bền Hình 80.2 Độ sâu tiêm khuyến cáo của chất làm đầy PEG. Lưu ý rằng sản phẩm được tiêm dưới bì vững để duy trì bất chấp cử động và áp lực lặp đi lặp lại."
+            "text": "Bệnh nhân được hướng dẫn xoa bóp tay nhiều lần mỗi ngày trong 48 giờ đầu. 80.2.2 Tăng thể tích mô mềm vùng bàn tay Quá trình lão hóa bàn tay là một diễn biến phức tạp. Nhiều yếu tố góp phần gây lão hóa bàn tay, như bức xạ tia cực tím (ultraviolet radiation), thay đổi nhiệt độ và lực ma sát. Những yếu tố này gây ra rối loạn sắc tố (dyschromias), tình trạng da dư thừa S. Yarak và L. H. B. de Moura Hình 80.1 Kỹ thuật tiêm tăng thể tích mô mềm vùng mặt bằng PEG. (a) Tiêm bolus và tiêm theo đường. (b) Các điểm vào của cannula và tiêm theo kỹ thuật hình quạt độ nhão mô, và mất mô dưới da, dẫn đến lộ rõ các tĩnh mạch, xương và gân bên dưới ở mu bàn tay, cũng như sự xuất hiện của đốm sắc tố do nắng (solar melanose), dày sừng (keratoses), giãn mao mạch (telangiectasias), và cuối cùng là các khối u ác tính. Nhiều phương pháp được đề xuất để điều trị rối loạn sắc tố và thay đổi kết cấu da như đốt hóa chất (chemical cauterization), liệu pháp áp lạnh (cryotherapy), lột da bằng hóa chất (chemical peels) và tái tạo bề mặt bằng laser (laser resurfacing). Tuy nhiên, các phương pháp này không giải quyết được tình trạng mất thể tích."
+          },
+          {
+            "type": "bullet",
+            "text": "Phục hồi thể tích bằng chất làm đầy da (dermal fillers) hoặc mỡ đã trở thành tiêu chuẩn điều trị cho mục đích này. PEG là một lựa chọn để bù đắp thể tích mu bàn tay với những kết quả đầy hứa hẹn. Ưu điểm của PEG so với các hydrogel sinh tổng hợp khác là thời gian phân hủy chậm. Chất làm đầy lý tưởng để tăng thể tích mô mềm bàn tay phải dễ tạo hình để cung cấp đủ thể tích và bền Hình 80.2 Độ sâu tiêm khuyến cáo của chất làm đầy PEG. Lưu ý rằng sản phẩm được tiêm dưới bì vững để duy trì bất chấp cử động và áp lực lặp đi lặp lại."
           },
           {
             "type": "bullet",
@@ -25142,14 +25033,7 @@ window.BOOK_CHAPTERS = [
           {
             "type": "bullet",
             "text": "Kỹ thuật dùng để tiêm PEG vào mu bàn tay là tiêm theo đường, tiêm lùi kim (retrograde linear threading)."
-          }
-        ]
-      },
-      {
-        "id": "u13_s9",
-        "code": "13.9",
-        "title": "đường, tiêm lùi kim (retrograde linear threading)",
-        "blocks": [
+          },
           {
             "type": "bullet",
             "text": "Sau khi tiêm, xoa bóp nhẹ nhàng cho đến khi sản phẩm dàn đều."
@@ -25435,8 +25319,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u13_s10",
-        "code": "13.10",
+        "id": "u13_s6",
+        "code": "13.6",
         "title": "Chương 81: Tiêm vi cầu Polymethylmethacrylate ở vùng mặt",
         "blocks": [
           {
@@ -25616,14 +25500,7 @@ window.BOOK_CHAPTERS = [
           {
             "type": "bullet",
             "text": "Khóe miệng cụp—Làm đầy theo chiều ngang viền môi dưới cách khóe miệng 10 mm sẽ giúp lật nhẹ môi và nâng khóe miệng bị chảy xệ."
-          }
-        ]
-      },
-      {
-        "id": "u13_s11",
-        "code": "13.11",
-        "title": "các sợi PMMA đan chéo ngang và dọc",
-        "blocks": [
+          },
           {
             "type": "bullet",
             "text": "Rãnh marionette—Đoạn kéo dài theo chiều dọc của khóe miệng cụp nên được làm đầy bằng các sợi PMMA đan chéo ngang và dọc."
@@ -25796,7 +25673,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "82.3 82.4 M. S. Serra lý vào mỗi điểm gây tê đã đánh dấu. Tương tự như ở vùng mặt, khoảng cách giữa các điểm gây tê phụ thuộc vào chiều dài kim sử dụng; đối với cơ thể, phần lớn dùng kim 22G. Hầu hết các vùng cơ thể được điều trị bằng dung dịch keo PMMA 30%, nhưng tùy thuộc vào chất lượng da (da mỏng hơn) và vùng nông, có thể sử dụng PMMA 10%. Điều trị bao gồm kỹ thuật tiêm lùi kim đan chéo dạng lưới (net-crossed retrograde injections) vào lớp dưới da ở tất cả các vùng. Đối với vùng mông, chúng tôi bắt đầu từ vùng quanh hậu môn ra phần ngoài hông rồi hướng về vùng xương cùng; ở các vùng cơ thể khác, chúng tôi thường bắt đầu tại vùng teo lõm nhiều nhất. Mặc dù một số bác sĩ tiêm PMMA vào trong cơ để làm đầy bắp chân và mông, hiện chưa có nghiên cứu nào về kỹ thuật này. Riêng chúng tôi nhận thấy chỉ định tốt nhất của PMMA cho các vùng rộng như mông là cải thiện hình dáng và đường nét hơn là tăng thể tích. Thuốc kháng viêm không steroid và kháng sinh, chủ yếu là azithromycin, được kê đơn sau thủ thuật trong 3–5 ngày. Sau điều trị vùng mông, bệnh nhân được khuyên tránh ngồi vào ngày làm thủ thuật và đối với mọi vùng cơ thể, bao gồm cả mông, tránh tập luyện các bài tập kháng lực trong 7 ngày sau điều trị. Theo dõi lâm sàng Các đợt điều trị mới được thực hiện cách nhau tối thiểu 90 ngày đối với các liệu trình cơ thể khác."
+            "text": "82.3 82.4 M. S. Serra lý vào mỗi điểm gây tê đã đánh dấu. Tương tự như ở vùng mặt, khoảng cách giữa các điểm gây tê phụ thuộc vào chiều dài kim sử dụng; đối với cơ thể, phần lớn dùng kim 22G. Hầu hết các vùng cơ thể được điều trị bằng dung dịch keo PMMA 30%, nhưng tùy thuộc vào chất lượng da (da mỏng hơn) và vùng nông, có thể sử dụng PMMA 10%. Điều trị bao gồm kỹ thuật tiêm lùi kim đan chéo dạng lưới (net-crossed retrograde injections) vào lớp dưới da ở tất cả các vùng. Đối với vùng mông, chúng tôi bắt đầu từ vùng quanh hậu môn ra phần ngoài hông rồi hướng về vùng xương cùng; ở các vùng cơ thể khác, chúng tôi thường bắt đầu tại vùng teo lõm nhiều nhất. Mặc dù một số bác sĩ tiêm PMMA vào trong cơ để làm đầy bắp chân và mông, hiện chưa có nghiên cứu nào về kỹ thuật này. Riêng chúng tôi nhận thấy chỉ định tốt nhất của PMMA cho các vùng rộng như mông là cải thiện hình dáng và đường nét hơn là tăng thể tích. Thuốc kháng viêm không steroid và kháng sinh, chủ yếu là azithromycin, được kê đơn sau thủ thuật trong 3–5 ngày."
+          },
+          {
+            "type": "paragraph",
+            "text": "Sau điều trị vùng mông, bệnh nhân được khuyên tránh ngồi vào ngày làm thủ thuật và đối với mọi vùng cơ thể, bao gồm cả mông, tránh tập luyện các bài tập kháng lực trong 7 ngày sau điều trị. Theo dõi lâm sàng Các đợt điều trị mới được thực hiện cách nhau tối thiểu 90 ngày đối với các liệu trình cơ thể khác."
           },
           {
             "type": "paragraph",
@@ -25845,8 +25726,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u13_s12",
-        "code": "13.12",
+        "id": "u13_s7",
+        "code": "13.7",
         "title": "Chương 82: Polymethyl Methacrylate cho cơ thể",
         "blocks": [
           {
@@ -25931,7 +25812,15 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Klein M, Zimmermann U, Duffy DM. Foreign body granuloma after all injectable dermal fillers: part 1. M. S. Serra Phẫu thuật vi thẩm mỹ và khác Phần VI 83.1 83.2 M. da Glória Martin Sasseron (*) Department of Dermatology, Pontifical Catholic University of Campinas, Campinas, SP, Brazil R. Lage Cosmiatric Department, Department of Dermatology of the Pontifical Catholic University of Campinas - PUC Campinas, Campinas, SP, Brazil L. M. Mercadante · L. de Castro Fernandes Medical Resident in Dermatology, Pontifical Catholic University of Campinas, Campinas, SP, Brazil Giới thiệu: Băng gạc giúp cải thiện lành thương trong các thủ thuật thẩm mỹ Maria da Glória Martin Sasseron, Renan Lage, Larissa Mondadori Mercadante và Luiza de Castro Fernandes Lịch sử/Tổng quan Băng gạc làm từ vải lanh, dầu và mật ong đã được người Ai Cập cổ đại biết đến từ năm 1500 trước Công nguyên, khi họ nhận thấy vết thương kín lành nhanh hơn vết thương hở. Các khái niệm về khả năng hấp thu, hàng rào bảo vệ và tác dụng kháng khuẩn vẫn được ứng dụng trong sản xuất băng gạc hiện đại. Ngược lại, việc mở rộng và dẫn lưu các vết thương cấp tính và mạn tính từng được khuyến khích vào thời Hippocrates, vì sự hiện diện của dịch tiết (exudates) hầu như luôn liên quan đến nhiễm trùng. Vào những năm 1950, khái niệm băng kín (occlusion) và giữ ẩm trở lại với các nghiên cứu của Oscar Gielje, cho thấy kết quả lành thương tốt hơn ở nửa vết loét được băng kín so với nửa để hở. Năm 1962, George Winter công bố một nghiên cứu cột mốc so sánh tác động của băng kín và không khí lên quá trình biểu mô hóa (epithelization) ở lợn, với kết quả băng kín cải thiện 30%. Năm 1972, lợi ích này cuối cùng được khẳng định qua công bố “Epidermal Wound Healing” của Rovee, mặc dù thông tin về sự tăng sinh vi khuẩn trong môi trường kín vẫn còn gây tranh cãi (nhưng đã được làm sáng tỏ vào những năm 1980). Cơ chế hình thành Lành thương là một quá trình động, gồm ba giai đoạn chính: viêm (inflammatory), tăng sinh (tăng số lượng tế bào và lắng đọng chất nền) và tái cấu trúc (remodeling). Lành thương đầy đủ diễn ra khi cả ba giai đoạn hoạt động hiệu quả. Duy trì môi trường ẩm tại chỗ là một trong những điều kiện quan trọng nhất để lành thương đạt kết quả tốt, do đó là một trong những mục tiêu chính khi sử dụng băng gạc. Nền vết thương khô làm kéo dài thời gian lành thương (do cản trở sự di chuyển của tế bào sừng keratinocytes) cũng như tăng hình thành vảy tiết (crust), bên cạnh việc gây mất nước mô (kèm chết tế bào), giảm các yếu tố tăng trưởng và tạo mạch, đồng thời làm tăng hình thành mô hoại tử. Băng gạc có khả năng duy trì độ ẩm tại chỗ và bảo vệ thích hợp sẽ đẩy nhanh và cân bằng quá trình lành thương."
+            "text": "Klein M, Zimmermann U, Duffy DM. Foreign body granuloma after all injectable dermal fillers: part 1. M. S. Serra Phẫu thuật vi thẩm mỹ và khác Phần VI 83.1 83.2 M. da Glória Martin Sasseron (*) Department of Dermatology, Pontifical Catholic University of Campinas, Campinas, SP, Brazil R. Lage Cosmiatric Department, Department of Dermatology of the Pontifical Catholic University of Campinas - PUC Campinas, Campinas, SP, Brazil L. M. Mercadante · L. de Castro Fernandes Medical Resident in Dermatology, Pontifical Catholic University of Campinas, Campinas, SP, Brazil Giới thiệu: Băng gạc giúp cải thiện lành thương trong các thủ thuật thẩm mỹ Maria da Glória Martin Sasseron, Renan Lage, Larissa Mondadori Mercadante và Luiza de Castro Fernandes Lịch sử/Tổng quan Băng gạc làm từ vải lanh, dầu và mật ong đã được người Ai Cập cổ đại biết đến từ năm 1500 trước Công nguyên, khi họ nhận thấy vết thương kín lành nhanh hơn vết thương hở. Các khái niệm về khả năng hấp thu, hàng rào bảo vệ và tác dụng kháng khuẩn vẫn được ứng dụng trong sản xuất băng gạc hiện đại."
+          },
+          {
+            "type": "paragraph",
+            "text": "Ngược lại, việc mở rộng và dẫn lưu các vết thương cấp tính và mạn tính từng được khuyến khích vào thời Hippocrates, vì sự hiện diện của dịch tiết (exudates) hầu như luôn liên quan đến nhiễm trùng. Vào những năm 1950, khái niệm băng kín (occlusion) và giữ ẩm trở lại với các nghiên cứu của Oscar Gielje, cho thấy kết quả lành thương tốt hơn ở nửa vết loét được băng kín so với nửa để hở. Năm 1962, George Winter công bố một nghiên cứu cột mốc so sánh tác động của băng kín và không khí lên quá trình biểu mô hóa (epithelization) ở lợn, với kết quả băng kín cải thiện 30%. Năm 1972, lợi ích này cuối cùng được khẳng định qua công bố “Epidermal Wound Healing” của Rovee, mặc dù thông tin về sự tăng sinh vi khuẩn trong môi trường kín vẫn còn gây tranh cãi (nhưng đã được làm sáng tỏ vào những năm 1980). Cơ chế hình thành Lành thương là một quá trình động, gồm ba giai đoạn chính: viêm (inflammatory), tăng sinh (tăng số lượng tế bào và lắng đọng chất nền) và tái cấu trúc (remodeling). Lành thương đầy đủ diễn ra khi cả ba giai đoạn hoạt động hiệu quả."
+          },
+          {
+            "type": "paragraph",
+            "text": "Duy trì môi trường ẩm tại chỗ là một trong những điều kiện quan trọng nhất để lành thương đạt kết quả tốt, do đó là một trong những mục tiêu chính khi sử dụng băng gạc. Nền vết thương khô làm kéo dài thời gian lành thương (do cản trở sự di chuyển của tế bào sừng keratinocytes) cũng như tăng hình thành vảy tiết (crust), bên cạnh việc gây mất nước mô (kèm chết tế bào), giảm các yếu tố tăng trưởng và tạo mạch, đồng thời làm tăng hình thành mô hoại tử. Băng gạc có khả năng duy trì độ ẩm tại chỗ và bảo vệ thích hợp sẽ đẩy nhanh và cân bằng quá trình lành thương."
           },
           {
             "type": "paragraph",
@@ -25951,11 +25840,19 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Ngược lại, kỹ thuật hở ít có nguy cơ gây nhiễm trùng hơn; tuy nhiên, chúng có thể bất tiện và gây đau hơn cho bệnh nhân, vì bản thân bệnh nhân phải tự chịu trách nhiệm chăm sóc băng gạc, làm tăng thời gian tái biểu mô hóa hoàn toàn. Việc chăm sóc bao gồm rửa bằng nước muối sinh lý mỗi 3 giờ trong 48 giờ đầu, sau đó thấm khô nhẹ nhàng và thoa kem làm mềm da (emollient creams) để phục hồi hàng rào bảo vệ. Tần suất thoa kem nên giảm dần theo tiến trình lành thương, và được thay thế bằng kem chống nắng dưỡng ẩm. Băng kín thường tạo ra môi trường bán kín (semiocclusive) và gồm bốn lớp chính: lớp thứ nhất tiếp xúc với nền vết thương; lớp thứ hai gồm vaseline hoặc gạc tẩm thuốc, giúp cung cấp độ ẩm cần thiết và giảm sự phát triển của vi sinh vật; lớp thứ ba hỗ trợ hấp thu dịch qua gạc; và lớp thứ tư giúp cố định bằng băng dính, mặt nạ cotton hoặc lưới phẫu thuật (Hình 83.1). Băng kín có thể được phân loại thành màng phim, xốp, gel, hydrogel, hydrocolloid, alginate và các lớp phủ đặc biệt. Chi phí và tính sẵn có có thể hạn chế việc sử dụng các vật liệu này. Các nhược điểm khác hạn chế việc dùng chúng trong vết thương sau phẫu thuật bao gồm khó thao tác, không thể quan sát nền vết thương và thiếu lực ép. 83.4 a b c d 83 Giới thiệu: Băng gạc giúp cải thiện lành thương trong các thủ thuật thẩm mỹ Hình 83.1 (a) Lột da trung bình. (b) Mài da quanh miệng. (c, d) Băng vùng quanh miệng bằng gạc tẩm thuốc Các vật liệu hiện có 83.4.1 Gạc tẩm Tên thương mại: Adaptic®, Jelonet®, Curity®, Lomatuell H®, Inadine®, Bactigras®, Xeroform® và Mesalt®."
+            "text": "Ngược lại, kỹ thuật hở ít có nguy cơ gây nhiễm trùng hơn; tuy nhiên, chúng có thể bất tiện và gây đau hơn cho bệnh nhân, vì bản thân bệnh nhân phải tự chịu trách nhiệm chăm sóc băng gạc, làm tăng thời gian tái biểu mô hóa hoàn toàn. Việc chăm sóc bao gồm rửa bằng nước muối sinh lý mỗi 3 giờ trong 48 giờ đầu, sau đó thấm khô nhẹ nhàng và thoa kem làm mềm da (emollient creams) để phục hồi hàng rào bảo vệ. Tần suất thoa kem nên giảm dần theo tiến trình lành thương, và được thay thế bằng kem chống nắng dưỡng ẩm. Băng kín thường tạo ra môi trường bán kín (semiocclusive) và gồm bốn lớp chính: lớp thứ nhất tiếp xúc với nền vết thương; lớp thứ hai gồm vaseline hoặc gạc tẩm thuốc, giúp cung cấp độ ẩm cần thiết và giảm sự phát triển của vi sinh vật; lớp thứ ba hỗ trợ hấp thu dịch qua gạc; và lớp thứ tư giúp cố định bằng băng dính, mặt nạ cotton hoặc lưới phẫu thuật (Hình 83.1). Băng kín có thể được phân loại thành màng phim, xốp, gel, hydrogel, hydrocolloid, alginate và các lớp phủ đặc biệt. Chi phí và tính sẵn có có thể hạn chế việc sử dụng các vật liệu này."
           },
           {
             "type": "paragraph",
-            "text": "Cần tránh sử dụng gạc khô tiếp xúc trực tiếp với nền vết thương (wound bed); gạc khô không duy trì đủ độ ẩm, tạo điều kiện cho vi khuẩn xâm nhập, gây bám dính và giải phóng sợi gạc (thúc đẩy phản ứng viêm và cản trở quá trình lành thương), ngoài ra còn có khả năng hấp thụ dịch tiết (exudate) kém. ưu tiên sử dụng. Các vật liệu tẩm được dùng rộng rãi, đặc biệt Không dính gạc được ab c d M. da Glória Martin Sasseron và cs là gạc cellulose acetate tẩm petrolatum. Loại gạc này không dính vào vết thương, dễ tháo bỏ và giảm đau khi thay băng, giúp giảm tổn thương tại chỗ, giảm ngâm nhũn (maceration) và không ảnh hưởng đến mô tái tạo. Gạc tẩm có thể được sử dụng sau cắt bỏ phẫu thuật, tại vùng cho hoặc vùng nhận mảnh ghép, các vết thương nông và vết thương có hình thành mô hạt (granulation tissue) (Hình 83.2). 83.4.2 Màng bán thấm Tên thương mại: Bioclusive®, Opsite Post Op®, Opsite IV3000®, Opsite Flexigrid®, Opsite Flexifix®, Polyskin II®, Tegaderm®, Askina Derm®, Suprasorb F®, Suprasorb M®, Melfilm®, Mefix® và Mepore Pro®. Màng bán thấm (semipermeable film) được cấu tạo từ polyurethane bán thấm trong suốt, có keo dính, vô khuẩn, có khả năng duy trì độ ẩm cho vết thương. Chúng tạo thành hàng rào không thấm nước và các tác nhân bên ngoài, nhưng thấm được hơi nước và Hình 83.2 (a) Trước phẫu thuật chỉnh hình dái tai. (b) Băng lớp đầu bằng gạc tẩm. (c) Băng kín bằng gạc thông thường. (d) Ngày thứ 14 sau phẫu thuật oxy. Loại màng này cũng cho phép quan sát trực tiếp vết thương, ôm sát các vùng cơ thể khác nhau và không cần thay hàng ngày. Có khả năng gây quá mẫn (hypersensitivity). Các loại băng này có thể dùng cho vết thương nông ít tiết dịch, như vết thương do laser, mài da (dermabrasion), bỏng và vết mổ ít chảy máu (Hình 83.3). Nhược điểm bao gồm khả năng thấm hút kém và khó khăn khi dán băng. 83.4.3 Hydrogel Tên thương mại: Nu-Gel®, Nu-gel®, Purilon gel®, Duoderm Gel®, Saf-Gel®, Intrasite gel®, Aquafio®, Solosite®, Curafil®, Suprasorb G gel®, Normigel® và Hypergel®. Hydrogel được tạo thành từ mạng lưới ba chiều gồm các polymer ưa nước không phân hủy và không tan trong nước. Chúng hấp thụ lượng"
+            "text": "Các nhược điểm khác hạn chế việc dùng chúng trong vết thương sau phẫu thuật bao gồm khó thao tác, không thể quan sát nền vết thương và thiếu lực ép. 83.4 a b c d 83 Giới thiệu: Băng gạc giúp cải thiện lành thương trong các thủ thuật thẩm mỹ Hình 83.1 (a) Lột da trung bình. (b) Mài da quanh miệng. (c, d) Băng vùng quanh miệng bằng gạc tẩm thuốc Các vật liệu hiện có 83.4.1 Gạc tẩm Tên thương mại: Adaptic®, Jelonet®, Curity®, Lomatuell H®, Inadine®, Bactigras®, Xeroform® và Mesalt®."
+          },
+          {
+            "type": "paragraph",
+            "text": "Cần tránh sử dụng gạc khô tiếp xúc trực tiếp với nền vết thương (wound bed); gạc khô không duy trì đủ độ ẩm, tạo điều kiện cho vi khuẩn xâm nhập, gây bám dính và giải phóng sợi gạc (thúc đẩy phản ứng viêm và cản trở quá trình lành thương), ngoài ra còn có khả năng hấp thụ dịch tiết (exudate) kém. ưu tiên sử dụng. Các vật liệu tẩm được dùng rộng rãi, đặc biệt Không dính gạc được ab c d M. da Glória Martin Sasseron và cs là gạc cellulose acetate tẩm petrolatum. Loại gạc này không dính vào vết thương, dễ tháo bỏ và giảm đau khi thay băng, giúp giảm tổn thương tại chỗ, giảm ngâm nhũn (maceration) và không ảnh hưởng đến mô tái tạo. Gạc tẩm có thể được sử dụng sau cắt bỏ phẫu thuật, tại vùng cho hoặc vùng nhận mảnh ghép, các vết thương nông và vết thương có hình thành mô hạt (granulation tissue) (Hình 83.2). 83.4.2 Màng bán thấm Tên thương mại: Bioclusive®, Opsite Post Op®, Opsite IV3000®, Opsite Flexigrid®, Opsite Flexifix®, Polyskin II®, Tegaderm®, Askina Derm®, Suprasorb F®, Suprasorb M®, Melfilm®, Mefix® và Mepore Pro®. Màng bán thấm (semipermeable film) được cấu tạo từ polyurethane bán thấm trong suốt, có keo dính, vô khuẩn, có khả năng duy trì độ ẩm cho vết thương."
+          },
+          {
+            "type": "paragraph",
+            "text": "Chúng tạo thành hàng rào không thấm nước và các tác nhân bên ngoài, nhưng thấm được hơi nước và Hình 83.2 (a) Trước phẫu thuật chỉnh hình dái tai. (b) Băng lớp đầu bằng gạc tẩm. (c) Băng kín bằng gạc thông thường. (d) Ngày thứ 14 sau phẫu thuật oxy. Loại màng này cũng cho phép quan sát trực tiếp vết thương, ôm sát các vùng cơ thể khác nhau và không cần thay hàng ngày. Có khả năng gây quá mẫn (hypersensitivity). Các loại băng này có thể dùng cho vết thương nông ít tiết dịch, như vết thương do laser, mài da (dermabrasion), bỏng và vết mổ ít chảy máu (Hình 83.3). Nhược điểm bao gồm khả năng thấm hút kém và khó khăn khi dán băng. 83.4.3 Hydrogel Tên thương mại: Nu-Gel®, Nu-gel®, Purilon gel®, Duoderm Gel®, Saf-Gel®, Intrasite gel®, Aquafio®, Solosite®, Curafil®, Suprasorb G gel®, Normigel® và Hypergel®. Hydrogel được tạo thành từ mạng lưới ba chiều gồm các polymer ưa nước không phân hủy và không tan trong nước. Chúng hấp thụ lượng"
           },
           {
             "type": "image",
@@ -25973,13 +25870,14 @@ window.BOOK_CHAPTERS = [
   },
   {
     "id": "14",
-    "label": "Chương 14",
-    "title": "lớn dịch, bán trong suốt và có dạng gel hoặc … Chương 88: Sẹo mụn trứng cá",
+    "label": "Phần 14",
+    "shortLabel": "P.14",
+    "title": "Phần VI: Băng gạc Lành thương, Dược mỹ phẩm & Hủy mỡ Hóa học",
     "sections": [
       {
         "id": "u14_s1",
         "code": "14.1",
-        "title": "lớn dịch, bán trong suốt và có dạng gel hoặc tấm (plaque)",
+        "title": "Băng gạc Lành thương, Dược mỹ phẩm & Hủy mỡ — Mục 1",
         "blocks": [
           {
             "type": "paragraph",
@@ -26156,14 +26054,7 @@ window.BOOK_CHAPTERS = [
           {
             "type": "bullet",
             "text": "Băng gạc có thể là loại cơ bản, tiên tiến hoặc kháng khuẩn; dạng hở hoặc dạng đóng."
-          }
-        ]
-      },
-      {
-        "id": "u14_s2",
-        "code": "14.2",
-        "title": "kháng khuẩn; dạng hở hoặc dạng đóng",
-        "blocks": [
+          },
           {
             "type": "bullet",
             "text": "Băng hở gồm việc làm sạch và bôi kem hoặc thuốc mỡ để phục hồi hàng rào bảo vệ da—giúp bệnh nhân tuân thủ tốt hơn và tiện lợi hơn."
@@ -26279,8 +26170,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u14_s3",
-        "code": "14.3",
+        "id": "u14_s2",
+        "code": "14.2",
         "title": "Chỉ số Loại da Baumann (BSTI) là một bộ câu hỏi đã được thẩm định",
         "blocks": [
           {
@@ -26325,11 +26216,23 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Loại da đề kháng (R) hiếm khi bị tình trạng viêm nêu dưới đây và có thể dung nạp nhiều loại sản phẩm và thủ thuật hơn. Da nhạy cảm (S) có thể được chia thành các phân nhóm đặc trưng bởi tình trạng viêm. Các loại da nhạy cảm riêng biệt như sau: mụn trứng cá (mụn mủ/nốt), trứng cá đỏ (đỏ da), nóng rát/châm chích, dị ứng. Bệnh nhân thường biểu hiện nhiều dạng da nhạy cảm cùng lúc. Ví dụ, bệnh nhân thường xuyên nổi ban khi dùng sản phẩm chăm sóc da và bị nổi mụn sẽ thuộc phân nhóm da nhạy cảm mụn trứng cá và dị ứng. Sức đề kháng của da: đề kháng (R) so với nhạy cảm (S) Thông số da này đề cập đến khuynh hướng xuất hiện các đốm sẫm màu ngoài ý muốn trên mặt hoặc ngực (ví dụ: rám má, đốm nâu ánh nắng, tàn nhang) chứ không phải dân tộc. Chẳng hạn, cả người da trắng tóc đỏ có tàn nhang lẫn người Mỹ gốc Phi bị rám má hoặc tăng sắc tố ngoài ý muốn đều được xếp vào nhóm nhiễm sắc tố (P). Sắc tố da: nhiễm sắc tố (P) so với không nhiễm sắc tố (N) Yếu tố cân nhắc Hướng dẫn bệnh nhân có da khô ráp tránh tiếp xúc tia cực tím sẽ giúp da mịn màng, đủ ẩm hơn và phòng ngừa lão hóa do ánh sáng cũng như ung thư da. Các sản phẩm chăm sóc da tại chỗ hướng tới phục hồi hàng rào da tập trung cung cấp ba thành phần chính cho lớp sừng: ceramide, acid béo và cholesterol. Do acid béo được cung cấp từ chế độ ăn, một chế độ ăn lành mạnh cũng giúp củng cố hàng rào da. Tương tự, các thuốc hạ cholesterol có thể làm rối loạn hàng rào da. Các este sáp, triglyceride và squalene trong bã nhờn giúp bảo vệ da khỏi môi trường. Lớp màng lipid trên da, hình thành từ chất béo có nguồn gốc bã nhờn, cũng giúp ngăn ngừa TEWL. Tuy nhiên, chưa có mối liên hệ nào được chứng minh giữa sự sản xuất bã nhờn thấp và tình trạng khô da. Việc phân biệt các loại da nhạy cảm rất quan trọng vì mỗi loại đòi hỏi các thành phần dược mỹ phẩm khác nhau. Bộ câu hỏi BSTI xác định phân nhóm da nhạy cảm của bệnh nhân bằng cách thêm một chữ số vào cuối bốn chữ cái. Ví dụ, bệnh nhân da dầu, nhạy cảm (mụn trứng cá), nhiễm sắc tố, dễ nhăn sẽ được ký hiệu là OSPW1, trong khi loại OSPW bị trứng cá đỏ được ký hiệu là OSPW2. Để đơn giản, các loại này cũng có thể gọi là OSPW Loại Mụn trứng cá hoặc OSPW Loại Trứng cá đỏ. Trong một số trường hợp, bệnh nhân có thể có nhiều hơn một loại nhạy cảm. Chẳng hạn, một người thuộc nhóm OSPW có cả mụn trứng cá và trứng cá đỏ sẽ được ký hiệu là OSPW12 hoặc OSPW Loại Mụn trứng cá và Trứng cá đỏ. Các loại da đề kháng (R) thường đòi hỏi sản phẩm và thủ thuật mạnh hơn để thấy kết quả rõ rệt. Khuyến nghị các công thức nhằm giảm rối loạn sắc tố vùng mặt và hạn chế tối đa tăng sắc tố sau viêm sau thủ thuật thẩm mỹ hoặc phẫu thuật (tiếp theo) L. Baumann và E. Monteiro Bảng 84.1 (tiếp theo) Bốn thông số loại da Đặc điểm Da nhăn (W) so với da săn chắc (T) Trong phần bảng câu hỏi BSTI xác định bệnh nhân thuộc phân loại loại da nhăn (W) hay săn chắc (T), các yếu tố di truyền được xem xét qua câu hỏi về tình trạng da của tổ tiên bệnh nhân."
+            "text": "Loại da đề kháng (R) hiếm khi bị tình trạng viêm nêu dưới đây và có thể dung nạp nhiều loại sản phẩm và thủ thuật hơn. Da nhạy cảm (S) có thể được chia thành các phân nhóm đặc trưng bởi tình trạng viêm. Các loại da nhạy cảm riêng biệt như sau: mụn trứng cá (mụn mủ/nốt), trứng cá đỏ (đỏ da), nóng rát/châm chích, dị ứng. Bệnh nhân thường biểu hiện nhiều dạng da nhạy cảm cùng lúc. Ví dụ, bệnh nhân thường xuyên nổi ban khi dùng sản phẩm chăm sóc da và bị nổi mụn sẽ thuộc phân nhóm da nhạy cảm mụn trứng cá và dị ứng. Sức đề kháng của da: đề kháng (R) so với nhạy cảm (S) Thông số da này đề cập đến khuynh hướng xuất hiện các đốm sẫm màu ngoài ý muốn trên mặt hoặc ngực (ví dụ: rám má, đốm nâu ánh nắng, tàn nhang) chứ không phải dân tộc. Chẳng hạn, cả người da trắng tóc đỏ có tàn nhang lẫn người Mỹ gốc Phi bị rám má hoặc tăng sắc tố ngoài ý muốn đều được xếp vào nhóm nhiễm sắc tố (P). Sắc tố da: nhiễm sắc tố (P) so với không nhiễm sắc tố (N) Yếu tố cân nhắc Hướng dẫn bệnh nhân có da khô ráp tránh tiếp xúc tia cực tím sẽ giúp da mịn màng, đủ ẩm hơn và phòng ngừa lão hóa do ánh sáng cũng như ung thư da."
           },
           {
             "type": "paragraph",
-            "text": "Bảng câu hỏi cũng hỏi về tiền sử hút thuốc lá, chế độ ăn, tiếp xúc ánh nắng hằng ngày, thói quen làm nâu da, sử dụng giường làm nâu da, phơi nhiễm ô nhiễm, sử dụng retinoid và dân tộc Yếu tố cân nhắc Điểm số W/T thu được giúp bác sĩ xác định khuynh hướng và hành vi cần điều chỉnh của bệnh nhân cũng như các điều trị phù hợp. Điểm cao hơn liên quan đến tần suất mắc lão hóa da do ánh sáng cao hơn. Có thể suy luận hợp lý rằng điểm W cao hơn cũng tương ứng với tần suất mắc ung thư da tăng lên. Dựa trên mối liên hệ đã được chứng minh rõ giữa các tác nhân ngoại sinh và tác dụng trên da quan sát được, W/T là thông số phân loại loại da duy nhất nằm trong tầm kiểm soát của cá nhân. Nói cách khác, một người có thể thay đổi hành vi để giảm nguy cơ lão hóa ngoại sinh do ánh sáng, vốn bắt nguồn từ các yếu tố bên ngoài như hút thuốc lá, lạm dụng rượu bia, dinh dưỡng kém, phơi nhiễm ô nhiễm và thói quen tiếp xúc ánh nắng. Tất nhiên, thay đổi hành vi có thể chưa đủ nếu nếp nhăn đã xuất hiện ít nhiều hoặc rõ rệt. Thực tế, da liễu có nhiều phương pháp điều trị để phòng ngừa và điều trị nếp nhăn. Nhiều sản phẩm chăm sóc da không đủ khả năng thẩm thấu sâu xuống các lớp dưới của da để đảo ngược hay điều trị nếp nhăn. Đa số kem bôi thuộc nhóm này vì không thể thấm sâu vào trung bì. Acid retinoic là phương pháp điều trị được Cục Quản lý Thực phẩm và Dược phẩm Hoa Kỳ (FDA) phê duyệt để cải thiện nếp nhăn và được bán theo đơn. Bảo vệ chống nắng rất quan trọng ở cả bốn thông số. Ví dụ, phân loại loại da khô, nhạy cảm, tăng sắc tố, nhăn (DSPW) sẽ hưởng lợi lớn từ việc bảo vệ chống nắng vì tia cực tím (UV) làm tổn thương hàng rào bảo vệ da, khiến da khô và nhạy cảm hơn, góp phần gây mụn trứng cá và làm nặng thêm rối loạn sắc tố, bên cạnh việc gây nếp nhăn"
+            "text": "Các sản phẩm chăm sóc da tại chỗ hướng tới phục hồi hàng rào da tập trung cung cấp ba thành phần chính cho lớp sừng: ceramide, acid béo và cholesterol. Do acid béo được cung cấp từ chế độ ăn, một chế độ ăn lành mạnh cũng giúp củng cố hàng rào da. Tương tự, các thuốc hạ cholesterol có thể làm rối loạn hàng rào da. Các este sáp, triglyceride và squalene trong bã nhờn giúp bảo vệ da khỏi môi trường. Lớp màng lipid trên da, hình thành từ chất béo có nguồn gốc bã nhờn, cũng giúp ngăn ngừa TEWL. Tuy nhiên, chưa có mối liên hệ nào được chứng minh giữa sự sản xuất bã nhờn thấp và tình trạng khô da. Việc phân biệt các loại da nhạy cảm rất quan trọng vì mỗi loại đòi hỏi các thành phần dược mỹ phẩm khác nhau. Bộ câu hỏi BSTI xác định phân nhóm da nhạy cảm của bệnh nhân bằng cách thêm một chữ số vào cuối bốn chữ cái. Ví dụ, bệnh nhân da dầu, nhạy cảm (mụn trứng cá), nhiễm sắc tố, dễ nhăn sẽ được ký hiệu là OSPW1, trong khi loại OSPW bị trứng cá đỏ được ký hiệu là OSPW2. Để đơn giản, các loại này cũng có thể gọi là OSPW Loại Mụn trứng cá hoặc OSPW Loại Trứng cá đỏ. Trong một số trường hợp, bệnh nhân có thể có nhiều hơn một loại nhạy cảm."
+          },
+          {
+            "type": "paragraph",
+            "text": "Chẳng hạn, một người thuộc nhóm OSPW có cả mụn trứng cá và trứng cá đỏ sẽ được ký hiệu là OSPW12 hoặc OSPW Loại Mụn trứng cá và Trứng cá đỏ. Các loại da đề kháng (R) thường đòi hỏi sản phẩm và thủ thuật mạnh hơn để thấy kết quả rõ rệt. Khuyến nghị các công thức nhằm giảm rối loạn sắc tố vùng mặt và hạn chế tối đa tăng sắc tố sau viêm sau thủ thuật thẩm mỹ hoặc phẫu thuật (tiếp theo) L. Baumann và E. Monteiro Bảng 84.1 (tiếp theo) Bốn thông số loại da Đặc điểm Da nhăn (W) so với da săn chắc (T) Trong phần bảng câu hỏi BSTI xác định bệnh nhân thuộc phân loại loại da nhăn (W) hay săn chắc (T), các yếu tố di truyền được xem xét qua câu hỏi về tình trạng da của tổ tiên bệnh nhân."
+          },
+          {
+            "type": "paragraph",
+            "text": "Bảng câu hỏi cũng hỏi về tiền sử hút thuốc lá, chế độ ăn, tiếp xúc ánh nắng hằng ngày, thói quen làm nâu da, sử dụng giường làm nâu da, phơi nhiễm ô nhiễm, sử dụng retinoid và dân tộc Yếu tố cân nhắc Điểm số W/T thu được giúp bác sĩ xác định khuynh hướng và hành vi cần điều chỉnh của bệnh nhân cũng như các điều trị phù hợp. Điểm cao hơn liên quan đến tần suất mắc lão hóa da do ánh sáng cao hơn. Có thể suy luận hợp lý rằng điểm W cao hơn cũng tương ứng với tần suất mắc ung thư da tăng lên. Dựa trên mối liên hệ đã được chứng minh rõ giữa các tác nhân ngoại sinh và tác dụng trên da quan sát được, W/T là thông số phân loại loại da duy nhất nằm trong tầm kiểm soát của cá nhân. Nói cách khác, một người có thể thay đổi hành vi để giảm nguy cơ lão hóa ngoại sinh do ánh sáng, vốn bắt nguồn từ các yếu tố bên ngoài như hút thuốc lá, lạm dụng rượu bia, dinh dưỡng kém, phơi nhiễm ô nhiễm và thói quen tiếp xúc ánh nắng. Tất nhiên, thay đổi hành vi có thể chưa đủ nếu nếp nhăn đã xuất hiện ít nhiều hoặc rõ rệt. Thực tế, da liễu có nhiều phương pháp điều trị để phòng ngừa và điều trị nếp nhăn."
+          },
+          {
+            "type": "paragraph",
+            "text": "Nhiều sản phẩm chăm sóc da không đủ khả năng thẩm thấu sâu xuống các lớp dưới của da để đảo ngược hay điều trị nếp nhăn. Đa số kem bôi thuộc nhóm này vì không thể thấm sâu vào trung bì. Acid retinoic là phương pháp điều trị được Cục Quản lý Thực phẩm và Dược phẩm Hoa Kỳ (FDA) phê duyệt để cải thiện nếp nhăn và được bán theo đơn. Bảo vệ chống nắng rất quan trọng ở cả bốn thông số. Ví dụ, phân loại loại da khô, nhạy cảm, tăng sắc tố, nhăn (DSPW) sẽ hưởng lợi lớn từ việc bảo vệ chống nắng vì tia cực tím (UV) làm tổn thương hàng rào bảo vệ da, khiến da khô và nhạy cảm hơn, góp phần gây mụn trứng cá và làm nặng thêm rối loạn sắc tố, bên cạnh việc gây nếp nhăn"
           },
           {
             "type": "subheading",
@@ -26425,7 +26328,15 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Nhỏ hơn 47–50% vào các ngày 6, 8 và 11 so với nhánh không điều trị. Hầu hết các nghiên cứu khuyến nghị phác đồ tiền điều trị tretinoin trong 2 đến 4 tuần vì phì đại thượng bì (epidermal hypertrophy) đạt đỉnh sau 7 ngày thoa tretinoin và trở về bình thường sau 14 ngày điều trị liên tục. Nhờ đó, da sẽ Bảng 84.3 Chăm sóc da tiền điều trị cho phẫu thuật Chăm sóc da, hoạt động, thành phần, thực phẩm bổ sung cần tránh Chăm sóc da, hoạt động, thành phần, thực phẩm bổ sung được phép Trước phẫu thuật (Thúc đẩy lành thương; giảm thiểu nhiễm trùng, sẹo và tăng sắc tố) Yếu tố tăng trưởngb Aspirin, ibuprofen, naproxen, cỏ St. John, vitamin E, thực phẩm bổ sung acid béo omega-3, dầu hạt lanh, nhân sâm, cá hồi, rượu—ít nhất 10 ngày trước thủ thuật Tránh hút thuốc 4 tuần trước thủ thuật Retinoid (trước 2–6 tuần) Vitamin C, acid alpha hydroxy (AHA)a Các hoạt động, thành phần và thực phẩm bổ sung được phép và cần tránh aChưa có nghiên cứu về lành thương bDù chưa có nghiên cứu đánh giá tác động thúc đẩy ung thư da, cần thận trọng Bảng 84.4 Chăm sóc da sau điều trị cho phẫu thuật Sau phẫu thuật (Thúc đẩy lành thương; giảm thiểu nhiễm trùng, sẹo và tăng sắc tố) Chăm sóc da, hoạt động, thành phần, thực phẩm bổ sung được phép Vitamin C và kẽm đường uốnga Viên nén hoặc cồn thuốc arnica đường uốngb Miếng dán gel chứa Arnica Montana và Rhododendron tomentosum (Ledum palustre) thoa tại chỗ Curcumin thoa tại chỗa Bộ ba chất chống oxy hóa trong thuốc mỡ băng kínb Defensin dạng thoa tại chỗb Kem chống nắng kẽm oxyd sau khi biểu mô hóa Các hoạt động, thành phần và thực phẩm bổ sung được phép và cần tránh aNghiên cứu lành thương trên chuột/động vật bÍt thử nghiệm hồi phục khỏi mọi tình trạng viêm da do retinoid trước phẫu thuật. Nên bắt đầu dùng adapalene 5–6 tuần trước thủ thuật vì thuốc có thời gian bán hủy dài hơn và cần thời gian khởi đầu sớm hơn. Mặc dù chưa có nghiên cứu về lành thương (wound healing), việc tiền điều trị da bằng acid ascorbic thoa tại chỗ và các acid hydroxy có thể giúp đẩy nhanh quá trình lành thương nhờ tăng tổng hợp collagen. Thành phần và hoạt động cần tránh trước phẫu thuật (Bảng 84.3) Tránh các thành phần có thể thúc đẩy sự phát triển của u da. Mặc dù chưa có nghiên cứu đánh giá tác động của yếu tố tăng trưởng (growth factors) đối với sự phát triển ung thư da, vẫn nên thận trọng. Để giảm bầm tím, bệnh nhân nên tránh aspirin, ibuprofen, naproxen, cỏ St. John, vitamin E, thực phẩm bổ sung acid béo (fatty acids) omega-3, dầu hạt lanh, nhân sâm, cá hồi và rượu. Hầu hết các bác sĩ đồng thuận rằng nên tránh các chất này trong 10 ngày trước thủ thuật."
+            "text": "Nhỏ hơn 47–50% vào các ngày 6, 8 và 11 so với nhánh không điều trị. Hầu hết các nghiên cứu khuyến nghị phác đồ tiền điều trị tretinoin trong 2 đến 4 tuần vì phì đại thượng bì (epidermal hypertrophy) đạt đỉnh sau 7 ngày thoa tretinoin và trở về bình thường sau 14 ngày điều trị liên tục. Nhờ đó, da sẽ Bảng 84.3 Chăm sóc da tiền điều trị cho phẫu thuật Chăm sóc da, hoạt động, thành phần, thực phẩm bổ sung cần tránh Chăm sóc da, hoạt động, thành phần, thực phẩm bổ sung được phép Trước phẫu thuật (Thúc đẩy lành thương; giảm thiểu nhiễm trùng, sẹo và tăng sắc tố) Yếu tố tăng trưởngb Aspirin, ibuprofen, naproxen, cỏ St."
+          },
+          {
+            "type": "paragraph",
+            "text": "John, vitamin E, thực phẩm bổ sung acid béo omega-3, dầu hạt lanh, nhân sâm, cá hồi, rượu—ít nhất 10 ngày trước thủ thuật Tránh hút thuốc 4 tuần trước thủ thuật Retinoid (trước 2–6 tuần) Vitamin C, acid alpha hydroxy (AHA)a Các hoạt động, thành phần và thực phẩm bổ sung được phép và cần tránh aChưa có nghiên cứu về lành thương bDù chưa có nghiên cứu đánh giá tác động thúc đẩy ung thư da, cần thận trọng Bảng 84.4 Chăm sóc da sau điều trị cho phẫu thuật Sau phẫu thuật (Thúc đẩy lành thương; giảm thiểu nhiễm trùng, sẹo và tăng sắc tố) Chăm sóc da, hoạt động, thành phần, thực phẩm bổ sung được phép Vitamin C và kẽm đường uốnga Viên nén hoặc cồn thuốc arnica đường uốngb Miếng dán gel chứa Arnica Montana và Rhododendron tomentosum (Ledum palustre) thoa tại chỗ Curcumin thoa tại chỗa Bộ ba chất chống oxy hóa trong thuốc mỡ băng kínb Defensin dạng thoa tại chỗb Kem chống nắng kẽm oxyd sau khi biểu mô hóa Các hoạt động, thành phần và thực phẩm bổ sung được phép và cần tránh aNghiên cứu lành thương trên chuột/động vật bÍt thử nghiệm hồi phục khỏi mọi tình trạng viêm da do retinoid trước phẫu thuật."
+          },
+          {
+            "type": "paragraph",
+            "text": "Nên bắt đầu dùng adapalene 5–6 tuần trước thủ thuật vì thuốc có thời gian bán hủy dài hơn và cần thời gian khởi đầu sớm hơn. Mặc dù chưa có nghiên cứu về lành thương (wound healing), việc tiền điều trị da bằng acid ascorbic thoa tại chỗ và các acid hydroxy có thể giúp đẩy nhanh quá trình lành thương nhờ tăng tổng hợp collagen. Thành phần và hoạt động cần tránh trước phẫu thuật (Bảng 84.3) Tránh các thành phần có thể thúc đẩy sự phát triển của u da. Mặc dù chưa có nghiên cứu đánh giá tác động của yếu tố tăng trưởng (growth factors) đối với sự phát triển ung thư da, vẫn nên thận trọng. Để giảm bầm tím, bệnh nhân nên tránh aspirin, ibuprofen, naproxen, cỏ St. John, vitamin E, thực phẩm bổ sung acid béo (fatty acids) omega-3, dầu hạt lanh, nhân sâm, cá hồi và rượu. Hầu hết các bác sĩ đồng thuận rằng nên tránh các chất này trong 10 ngày trước thủ thuật."
           },
           {
             "type": "paragraph",
@@ -26445,7 +26356,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Các sản phẩm thoa tại chỗ dùng sau phẫu thuật đóng vai trò quan trọng trong quá trình lành thương (healing). Phối hợp Arnica montana và Rhododendron tomentosum (Ledum palustre) thoa tại chỗ trong miếng dán gel đã được chứng minh giúp giảm mảng bầm máu (ecchymosis) và phù nề sau phẫu thuật mắt-mặt. Cur Chăm sóc da, hoạt động, thành phần, thực phẩm bổ sung cần tránh Aspirin, ibuprofen, naproxen, cỏ St. John, vitamin E, thực phẩm bổ sung acid béo omega-3, nhân sâm, rượu—ít nhất 10 ngày trước thủ thuậtb Tránh hút thuốc vài tuần trước thủ thuật Chăm sóc da, hoạt động, thành phần, thực phẩm bổ sung cần tránh Retinoid thoa tại chỗ sau phẫu thuật ung thư da Acid benzoic, AHA, acid ascorbic (sản phẩm có tính acid gây xót da tổn thương. Tránh cho đến khi tái biểu mô hóa hoàn toàn sau lăn kim hoặc laser bóc tách Aspirin, ibuprofen, naproxen, vitamin Hút thuốc và rượu Kem chống nắng hóa học sau lăn kim hoặc laser bóc tách. Tránh cho đến khi tái biểu mô hóa hoàn toàn Sản phẩm hữu cơ chứa tinh dầu và thành phần thực vật có thể gây viêm da tiếp xúc dị ứng Hoạt động thể lực gắng sức và nhiệt như tắm nước nóng trong 48 giờ để ngừa bầm tím cumin thoa tại chỗ giúp đẩy nhanh lành thương ở động vật. Một nghiên cứu khác cho thấy thuốc mỡ băng kín (occlusive ointment) chứa bộ ba chất chống oxy hóa giúp đẩy nhanh lành thương."
+            "text": "Các sản phẩm thoa tại chỗ dùng sau phẫu thuật đóng vai trò quan trọng trong quá trình lành thương (healing). Phối hợp Arnica montana và Rhododendron tomentosum (Ledum palustre) thoa tại chỗ trong miếng dán gel đã được chứng minh giúp giảm mảng bầm máu (ecchymosis) và phù nề sau phẫu thuật mắt-mặt. Cur Chăm sóc da, hoạt động, thành phần, thực phẩm bổ sung cần tránh Aspirin, ibuprofen, naproxen, cỏ St. John, vitamin E, thực phẩm bổ sung acid béo omega-3, nhân sâm, rượu—ít nhất 10 ngày trước thủ thuậtb Tránh hút thuốc vài tuần trước thủ thuật Chăm sóc da, hoạt động, thành phần, thực phẩm bổ sung cần tránh Retinoid thoa tại chỗ sau phẫu thuật ung thư da Acid benzoic, AHA, acid ascorbic (sản phẩm có tính acid gây xót da tổn thương. Tránh cho đến khi tái biểu mô hóa hoàn toàn sau lăn kim hoặc laser bóc tách Aspirin, ibuprofen, naproxen, vitamin Hút thuốc và rượu Kem chống nắng hóa học sau lăn kim hoặc laser bóc tách. Tránh cho đến khi tái biểu mô hóa hoàn toàn Sản phẩm hữu cơ chứa tinh dầu và thành phần thực vật có thể gây viêm da tiếp xúc dị ứng Hoạt động thể lực gắng sức và nhiệt như tắm nước nóng trong 48 giờ để ngừa bầm tím cumin thoa tại chỗ giúp đẩy nhanh lành thương ở động vật."
+          },
+          {
+            "type": "paragraph",
+            "text": "Một nghiên cứu khác cho thấy thuốc mỡ băng kín (occlusive ointment) chứa bộ ba chất chống oxy hóa giúp đẩy nhanh lành thương."
           },
           {
             "type": "paragraph",
@@ -26457,7 +26372,15 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Các sản phẩm có tính acid sẽ gây xót trên vùng da tổn thương. Vì lý do này, cần tránh acid benzoic, các acid hydroxy và acid ascorbic cho đến khi da tái biểu mô hóa hoàn toàn. Nên tránh các sản phẩm chứa chất bảo quản và hương liệu nếu có thể. Vitamin E từ viên nang bổ sung đường uống làm chậm lành thương sau phẫu thuật ung thư da và có tỷ lệ viêm da tiếp xúc (contact dermatitis) cao. Kem chống nắng hóa học dễ gây viêm da tiếp xúc dị ứng (allergic contact dermatitis) hơn và nên tránh trong 4 tuần sau phẫu thuật da. Các sản phẩm hữu cơ chứa tinh dầu và thành phần thực vật có thể làm tăng nguy cơ viêm da tiếp xúc do tiếp xúc với dị nguyên. Mặc dù chưa có nghiên cứu đánh giá tác động thúc đẩy ung thư da, việc thận trọng là cần thiết. 84.3.2 Chất tiêm (Chất làm đầy, Độc tố, và Chất giảm mỡ), Lăn kim và Laser bóc tách Chăm sóc da và thực phẩm bổ sung tiền điều trị Trước bất kỳ thủ thuật nào trong số này, bệnh nhân có thể dùng huyết thanh vitamin C chất lượng cao và retinol trong 2–4 tuần để giúp tăng sinh collagen. Thành phần và hoạt động cần tránh trước điều trị Với chất làm đầy (fillers), bầm tím có thể là mối lo ngại nhiều hơn so với các lựa chọn điều trị (treatment options) thẩm mỹ khác. Có thể áp dụng các biện pháp trước khi tiêm và lăn kim để giúp giảm khả năng và mức độ nghiêm trọng của bầm tím sau khi kết thúc thủ thuật. Tạm thời ngừng sử dụng các vitamin, thực phẩm bổ sung và thuốc có thể cản trở khả năng đông máu, trừ khi có chỉ định khác của bác sĩ. Những chất này bao gồm aspirin, ibuprofen, naproxen, cỏ St. John, vitamin E, acid béo omega-3, nhân sâm và các chất khác. Nếu cần thuốc giảm đau, hãy dùng acetaminophen thay cho thuốc kháng viêm không steroid (nonsteroidal anti-inflammatory drugs NSAIDs). Tránh uống rượu 1–2 ngày trước khi tiêm. Ngừng hút thuốc vài tuần trước và sau điều trị để tối ưu hóa quá trình lành thương tự nhiên của cơ thể. Dùng thực phẩm bổ sung arnica. Mặc dù có thể dự kiến một số tình trạng bầm tím, sưng hoặc đỏ da sau mỗi liệu trình này, việc dành thêm một chút thời gian chuẩn bị có thể giúp giảm thiểu các tác dụng phụ (side effects) thường gặp này. Luôn phải chụp ảnh chuẩn hóa và lấy đồng thuận sau khi được giải thích đầy đủ (informed consent) trước thủ thuật. Thành phần và chăm sóc da thẩm mỹ sau tiêm chất làm đầy Để giúp làm dịu các triệu chứng này và tối ưu hóa kết quả, người thực hiện nên thoa các sản phẩm làm dịu da như miếng dán arnica ngay sau tiêm và lưu lại trên da (leave on) trong 6 giờ. Nên uống thực phẩm bổ sung arnica trong 2 ngày sau thủ thuật hoặc cho đến khi hết bầm tím và sưng. Trong 24 giờ đầu sau tiêm, có thể chườm lạnh hoặc chườm túi đá để giúp giảm sưng. Bệnh nhân có thể đặt một chiếc khăn ướt vào ngăn đá trong 5–10 phút, sau đó đắp lên mặt. Ban đầu khăn sẽ cứng, nhưng sau đó ôm sát khuôn mặt rất tốt và không quá lạnh đến mức gây bỏng da. Bệnh nhân nên tránh rượu, các hoạt động thể lực gắng sức và nhiệt như tắm nước nóng 84.3.2.4 L. Baumann và E. Monteiro trong 48 giờ sau khi tiêm chất làm đầy da để phòng ngừa bầm tím. Thành phần và chăm sóc da thẩm mỹ sau lăn kim Các phản ứng dạng u hạt (granulomatous reactions) và/ hoặc mụn trứng cá (acne) có thể xuất hiện sau khi lăn kim. Điều này có thể do những sản phẩm được thoa lên da sau thủ thuật."
+            "text": "Các sản phẩm có tính acid sẽ gây xót trên vùng da tổn thương. Vì lý do này, cần tránh acid benzoic, các acid hydroxy và acid ascorbic cho đến khi da tái biểu mô hóa hoàn toàn. Nên tránh các sản phẩm chứa chất bảo quản và hương liệu nếu có thể. Vitamin E từ viên nang bổ sung đường uống làm chậm lành thương sau phẫu thuật ung thư da và có tỷ lệ viêm da tiếp xúc (contact dermatitis) cao. Kem chống nắng hóa học dễ gây viêm da tiếp xúc dị ứng (allergic contact dermatitis) hơn và nên tránh trong 4 tuần sau phẫu thuật da. Các sản phẩm hữu cơ chứa tinh dầu và thành phần thực vật có thể làm tăng nguy cơ viêm da tiếp xúc do tiếp xúc với dị nguyên. Mặc dù chưa có nghiên cứu đánh giá tác động thúc đẩy ung thư da, việc thận trọng là cần thiết. 84.3.2 Chất tiêm (Chất làm đầy, Độc tố, và Chất giảm mỡ), Lăn kim và Laser bóc tách Chăm sóc da và thực phẩm bổ sung tiền điều trị Trước bất kỳ thủ thuật nào trong số này, bệnh nhân có thể dùng huyết thanh vitamin C chất lượng cao và retinol trong 2–4 tuần để giúp tăng sinh collagen."
+          },
+          {
+            "type": "paragraph",
+            "text": "Thành phần và hoạt động cần tránh trước điều trị Với chất làm đầy (fillers), bầm tím có thể là mối lo ngại nhiều hơn so với các lựa chọn điều trị (treatment options) thẩm mỹ khác. Có thể áp dụng các biện pháp trước khi tiêm và lăn kim để giúp giảm khả năng và mức độ nghiêm trọng của bầm tím sau khi kết thúc thủ thuật. Tạm thời ngừng sử dụng các vitamin, thực phẩm bổ sung và thuốc có thể cản trở khả năng đông máu, trừ khi có chỉ định khác của bác sĩ. Những chất này bao gồm aspirin, ibuprofen, naproxen, cỏ St. John, vitamin E, acid béo omega-3, nhân sâm và các chất khác. Nếu cần thuốc giảm đau, hãy dùng acetaminophen thay cho thuốc kháng viêm không steroid (nonsteroidal anti-inflammatory drugs NSAIDs). Tránh uống rượu 1–2 ngày trước khi tiêm. Ngừng hút thuốc vài tuần trước và sau điều trị để tối ưu hóa quá trình lành thương tự nhiên của cơ thể. Dùng thực phẩm bổ sung arnica. Mặc dù có thể dự kiến một số tình trạng bầm tím, sưng hoặc đỏ da sau mỗi liệu trình này, việc dành thêm một chút thời gian chuẩn bị có thể giúp giảm thiểu các tác dụng phụ (side effects) thường gặp này."
+          },
+          {
+            "type": "paragraph",
+            "text": "Luôn phải chụp ảnh chuẩn hóa và lấy đồng thuận sau khi được giải thích đầy đủ (informed consent) trước thủ thuật. Thành phần và chăm sóc da thẩm mỹ sau tiêm chất làm đầy Để giúp làm dịu các triệu chứng này và tối ưu hóa kết quả, người thực hiện nên thoa các sản phẩm làm dịu da như miếng dán arnica ngay sau tiêm và lưu lại trên da (leave on) trong 6 giờ. Nên uống thực phẩm bổ sung arnica trong 2 ngày sau thủ thuật hoặc cho đến khi hết bầm tím và sưng. Trong 24 giờ đầu sau tiêm, có thể chườm lạnh hoặc chườm túi đá để giúp giảm sưng. Bệnh nhân có thể đặt một chiếc khăn ướt vào ngăn đá trong 5–10 phút, sau đó đắp lên mặt. Ban đầu khăn sẽ cứng, nhưng sau đó ôm sát khuôn mặt rất tốt và không quá lạnh đến mức gây bỏng da. Bệnh nhân nên tránh rượu, các hoạt động thể lực gắng sức và nhiệt như tắm nước nóng 84.3.2.4 L. Baumann và E. Monteiro trong 48 giờ sau khi tiêm chất làm đầy da để phòng ngừa bầm tím. Thành phần và chăm sóc da thẩm mỹ sau lăn kim Các phản ứng dạng u hạt (granulomatous reactions) và/ hoặc mụn trứng cá (acne) có thể xuất hiện sau khi lăn kim. Điều này có thể do những sản phẩm được thoa lên da sau thủ thuật."
           },
           {
             "type": "paragraph",
@@ -26478,8 +26401,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u14_s4",
-        "code": "14.4",
+        "id": "u14_s3",
+        "code": "14.3",
         "title": "Một nghiên cứu khác cho thấy thuốc mỡ băng kín chứa bộ ba chất",
         "blocks": [
           {
@@ -26502,7 +26425,15 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "84.3.4.1 + + + + + – + + – + + + + + + + + + Tretinoin 0.025% + – 84 Chương Mẹo: Dược mỹ phẩm có thể cải thiện kết quả thủ thuật thẩm mỹ da như thế nào? salicylic 20–30%, dung dịch Jessner 1–3 lớp, tretinoin 1–5% B. Lột da nhẹ nông: hoại tử xuyên qua toàn bộ thượng bì tới lớp đáy (basal layer). Hoạt chất sử dụng: TCA 10–30%, GA 50–70%, dung dịch Jessner 4–7 lớp C. Lột da độ sâu trung bình: hoại tử tới lớp bì lưới (reticular dermis) trên. Hoạt chất sử dụng: TCA 35–50%, GA 70% phối hợp TCA 35%, phenol 88% không băng kín, dung dịch Jessner phối hợp TCA 35%, CO2 rắn phối hợp TCA 35% Bảng 84.7 Khuyến cáo trước và sau lột da hóa học Yếu tố cân nhắc Lợi ích/khuyến cáo Chuẩn bị da trước lột Giảm thời gian lành thương, giúp thấm đều, phát hiện không dung nạp hoạt chất, tăng tuân thủ điều trị và giảm nguy cơ biến chứng Nhiễm trùng Kiểm soát nhiễm trùng hoặc bệnh da đang hoạt động. Ở bệnh nhân có tiền sử herpes simplex dự kiến lột da trung bình và sâu, khuyến cáo điều trị kháng virus bằng acyclovir hoặc famciclovir, bắt đầu 2 ngày trước thủ thuật và tiếp tục 7–10 ngày đến khi tái biểu mô hóa hoàn toàn Mụn trứng cá Benzoyl peroxide, retinoid thoa tại chỗ, adapalene kháng sinh thoa tại chỗ (phối hợp benzoyl peroxide), acid alpha hydroxy Lão hóa do ánh sáng Retinoid thoa tại chỗ, hydroquinone, acid alpha hydroxy, vitamin C Chống nắng Kem chống nắng phổ rộng và quần áo che chắn Dưỡng ẩm Phòng ngừa tăng sắc tố Hydroquinone (2–4%) đơn độc hoặc phối hợp các thuốc khác Lành thương nhanh Tretinoin 0.025%, adapalene 0.1%, acid glycolic 6–12%, acid kojic, acid azelaic, vitamin C Duy trì (các hoạt chất thường dùng để duy trì sau thủ thuật) aTretinoin được biết là giúp giảm thời gian lành thương sau tái tạo bề mặt da. Việc lựa chọn hoạt chất chuẩn bị da tùy thuộc vào ưu tiên của từng bác sĩ và nhu cầu cá thể hóa của bệnh nhân D. Lột da sâu: hoại tử tới tầng giữa lớp bì lưới. Hoạt chất: lột phenol Baker-Gordon Chuẩn bị trước lột da (Bảng 84.7) Để đạt kết quả tối ưu, việc chuẩn bị da trong những tuần trước thủ thuật là rất quan trọng. Các chế phẩm acid retinoic thoa tại chỗ dùng hàng ngày trong 3–6 tuần trước thủ thuật có thể giúp dung dịch lột thấm tốt hơn và đều hơn ở làn da tăng tiết bã nhờn và tăng sừng. Sau (dài hạn, sau tái biểu mô hóa hoàn toàn) Trước (ít nhất 2–4 tuần trước thủ thuật) Sau (tức thì) Ở bệnh nhân dễ bị tăng sắc tố sau viêm + (sau tái biểu mô hóa) + (sau tái biểu mô hóa) 84.3.4.2 84.4 L. Baumann và E. Monteiro Luôn phải chụp ảnh chuẩn và lấy đồng thuận sau khi được giải thích đầy đủ (informed consent) trước thủ thuật cho mọi loại lột da."
+            "text": "84.3.4.1 + + + + + – + + – + + + + + + + + + Tretinoin 0.025% + – 84 Chương Mẹo: Dược mỹ phẩm có thể cải thiện kết quả thủ thuật thẩm mỹ da như thế nào? salicylic 20–30%, dung dịch Jessner 1–3 lớp, tretinoin 1–5% B. Lột da nhẹ nông: hoại tử xuyên qua toàn bộ thượng bì tới lớp đáy (basal layer). Hoạt chất sử dụng: TCA 10–30%, GA 50–70%, dung dịch Jessner 4–7 lớp C. Lột da độ sâu trung bình: hoại tử tới lớp bì lưới (reticular dermis) trên. Hoạt chất sử dụng: TCA 35–50%, GA 70% phối hợp TCA 35%, phenol 88% không băng kín, dung dịch Jessner phối hợp TCA 35%, CO2 rắn phối hợp TCA 35% Bảng 84.7 Khuyến cáo trước và sau lột da hóa học Yếu tố cân nhắc Lợi ích/khuyến cáo Chuẩn bị da trước lột Giảm thời gian lành thương, giúp thấm đều, phát hiện không dung nạp hoạt chất, tăng tuân thủ điều trị và giảm nguy cơ biến chứng Nhiễm trùng Kiểm soát nhiễm trùng hoặc bệnh da đang hoạt động."
+          },
+          {
+            "type": "paragraph",
+            "text": "Ở bệnh nhân có tiền sử herpes simplex dự kiến lột da trung bình và sâu, khuyến cáo điều trị kháng virus bằng acyclovir hoặc famciclovir, bắt đầu 2 ngày trước thủ thuật và tiếp tục 7–10 ngày đến khi tái biểu mô hóa hoàn toàn Mụn trứng cá Benzoyl peroxide, retinoid thoa tại chỗ, adapalene kháng sinh thoa tại chỗ (phối hợp benzoyl peroxide), acid alpha hydroxy Lão hóa do ánh sáng Retinoid thoa tại chỗ, hydroquinone, acid alpha hydroxy, vitamin C Chống nắng Kem chống nắng phổ rộng và quần áo che chắn Dưỡng ẩm Phòng ngừa tăng sắc tố Hydroquinone (2–4%) đơn độc hoặc phối hợp các thuốc khác Lành thương nhanh Tretinoin 0.025%, adapalene 0.1%, acid glycolic 6–12%, acid kojic, acid azelaic, vitamin C Duy trì (các hoạt chất thường dùng để duy trì sau thủ thuật) aTretinoin được biết là giúp giảm thời gian lành thương sau tái tạo bề mặt da. Việc lựa chọn hoạt chất chuẩn bị da tùy thuộc vào ưu tiên của từng bác sĩ và nhu cầu cá thể hóa của bệnh nhân D. Lột da sâu: hoại tử tới tầng giữa lớp bì lưới. Hoạt chất: lột phenol Baker-Gordon Chuẩn bị trước lột da (Bảng 84.7) Để đạt kết quả tối ưu, việc chuẩn bị da trong những tuần trước thủ thuật là rất quan trọng."
+          },
+          {
+            "type": "paragraph",
+            "text": "Các chế phẩm acid retinoic thoa tại chỗ dùng hàng ngày trong 3–6 tuần trước thủ thuật có thể giúp dung dịch lột thấm tốt hơn và đều hơn ở làn da tăng tiết bã nhờn và tăng sừng. Sau (dài hạn, sau tái biểu mô hóa hoàn toàn) Trước (ít nhất 2–4 tuần trước thủ thuật) Sau (tức thì) Ở bệnh nhân dễ bị tăng sắc tố sau viêm + (sau tái biểu mô hóa) + (sau tái biểu mô hóa) 84.3.4.2 84.4 L. Baumann và E. Monteiro Luôn phải chụp ảnh chuẩn và lấy đồng thuận sau khi được giải thích đầy đủ (informed consent) trước thủ thuật cho mọi loại lột da."
           },
           {
             "type": "paragraph",
@@ -26631,8 +26562,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u14_s5",
-        "code": "14.5",
+        "id": "u14_s4",
+        "code": "14.4",
         "title": "(lidocaine hoặc lidocaine phối hợp epinephrine)",
         "blocks": [
           {
@@ -26872,14 +26803,7 @@ window.BOOK_CHAPTERS = [
           {
             "type": "bullet",
             "text": "Cân nhắc tái khám sau thủ thuật ở tuần thứ 1 để đánh giá biến chứng."
-          }
-        ]
-      },
-      {
-        "id": "u14_s6",
-        "code": "14.6",
-        "title": "để đánh giá biến chứng",
-        "blocks": [
+          },
           {
             "type": "bullet",
             "text": "Bệnh nhân có thể quay lại điều trị cách nhau 1 tháng (28 ngày), tối đa 6 lần điều trị."
@@ -27038,10 +26962,6 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "86.3 G. Fabbrocini et al."
-          },
-          {
-            "type": "paragraph",
             "text": "Axit, axit omega-hydroxy trong ít nhất 3 tuần (giai đoạn chuẩn bị) trước khi bắt đầu buổi lăn kim.• Trong mỗi buổi điều trị, bệnh nhân được chuẩn bị tương tự như một thủ thuật phẫu thuật: sát khuẩn da mặt, sau đó bôi thuốc tê tại chỗ và ủ trong 60 phút."
           },
           {
@@ -27059,14 +26979,7 @@ window.BOOK_CHAPTERS = [
           {
             "type": "bullet",
             "text": "Các đầu kim cũng phá vỡ các dải sẹo (scar) xơ cứng cũ và cho phép tái tạo mạch máu. Tân tạo mạch máu (neovascularization) và tân tạo collagen (neocollagenesis) được khởi phát nhờ sự di cư và tăng sinh của nguyên bào sợi cùng với sự lắng đọng chất nền gian bào. Hình 86.2 Minh họa trình tự các bước lăn kim"
-          }
-        ]
-      },
-      {
-        "id": "u14_s7",
-        "code": "14.7",
-        "title": "cứng cũ và cho phép tái tạo mạch máu",
-        "blocks": [
+          },
           {
             "type": "bullet",
             "text": "Chất nền fibronectin hình thành sau 5 ngày kể từ khi tổn thương, quyết định sự lắng đọng collagen dẫn đến làm săn chắc da (skin tightening) kéo dài 5–7 năm dưới dạng collagen type III."
@@ -27110,10 +27023,6 @@ window.BOOK_CHAPTERS = [
             "caption": "Hình 86.4 Trước lăn kim (a-c) và sau lăn kim (b-d) Tác dụng phụ, biến chứng và cách xử trí",
             "chapter": "14",
             "source": "Tài liệu dịch tiếng Việt — Thủ thuật Thẩm mỹ Xâm lấn Tối thiểu (Adilson Da Costa)."
-          },
-          {
-            "type": "paragraph",
-            "text": "Ab c d 86.5 G. Fabbrocini et al."
           },
           {
             "type": "bullet",
@@ -27282,8 +27191,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u14_s8",
-        "code": "14.8",
+        "id": "u14_s5",
+        "code": "14.5",
         "title": "Chương 87: Sẹo mụn trứng cá: Bào sẹo và phẫu thuật điện và",
         "blocks": [
           {
@@ -27557,18 +27466,14 @@ window.BOOK_CHAPTERS = [
             "text": "0.5% chlorhexidine."
           },
           {
-            "type": "paragraph",
-            "text": "M. T. P. Soares et al."
-          },
-          {
             "type": "bullet",
             "text": "Loại bỏ mạnh và lặp lại nhiều lần thuốc gây tê tại chỗ bề mặt (topical anesthesia) khỏi da trước khi thực hiện MMP® để tránh thuốc vô tình được đưa vào da trong quá trình làm thủ thuật."
           }
         ]
       },
       {
-        "id": "u14_s9",
-        "code": "14.9",
+        "id": "u14_s6",
+        "code": "14.6",
         "title": "Chương 88: Sẹo mụn trứng cá",
         "blocks": [
           {
@@ -27613,8 +27518,9 @@ window.BOOK_CHAPTERS = [
   },
   {
     "id": "15",
-    "label": "Chương 15",
-    "title": "Chương 88: Sẹo mụn trứng cá … Nhiều phương thức đã được đề xuất",
+    "label": "Phần 15",
+    "shortLabel": "P.15",
+    "title": "Phần VI: Điều trị Sẹo mụn & Tăng tiết Mồ hôi",
     "sections": [
       {
         "id": "u15_s1",
@@ -27730,10 +27636,6 @@ window.BOOK_CHAPTERS = [
             "source": "Tài liệu dịch tiếng Việt — Thủ thuật Thẩm mỹ Xâm lấn Tối thiểu (Adilson Da Costa)."
           },
           {
-            "type": "paragraph",
-            "text": "88.5 M. T. P. Soares et al. Hình 88.8 Trước và sau một lần điều trị Hình 88.9 Trước và sau một lần điều trị (cận cảnh) Tác dụng phụ, biến chứng và xử trí"
-          },
-          {
             "type": "bullet",
             "text": "Chưa ghi nhận tác dụng độc tính của thuốc ngay cả khi áp dụng trên nhiều tổn thương ở chi trên và chi dưới của bệnh nhân trong một lần điều trị."
           },
@@ -27782,10 +27684,6 @@ window.BOOK_CHAPTERS = [
             "caption": "Hình 88.10: Trước và sau một lần điều trị Hình 88.11 Tăng sắc tố nhẹ quanh các tổn thương",
             "chapter": "15",
             "source": "Tài liệu dịch tiếng Việt — Thủ thuật Thẩm mỹ Xâm lấn Tối thiểu (Adilson Da Costa)."
-          },
-          {
-            "type": "paragraph",
-            "text": "M. T. P. Soares et al."
           },
           {
             "type": "paragraph",
@@ -27868,10 +27766,6 @@ window.BOOK_CHAPTERS = [
             "caption": "Hình 89.2: Chi tiết đầu kim liner 7 Phương pháp và kỹ thuật",
             "chapter": "15",
             "source": "Tài liệu dịch tiếng Việt — Thủ thuật Thẩm mỹ Xâm lấn Tối thiểu (Adilson Da Costa)."
-          },
-          {
-            "type": "paragraph",
-            "text": "89.2 M. T. P. Soares et al. Hình 89.2 Chi tiết đầu kim liner 7 Phương pháp và kỹ thuật"
           },
           {
             "type": "bullet",
@@ -27958,14 +27852,7 @@ window.BOOK_CHAPTERS = [
           {
             "type": "bullet",
             "text": "Châm vào tổn thương sao cho cố gắng bao phủ toàn bộ vùng sẹo."
-          }
-        ]
-      },
-      {
-        "id": "u15_s2",
-        "code": "15.2",
-        "title": "toàn bộ vùng sẹo",
-        "blocks": [
+          },
           {
             "type": "bullet",
             "text": "Điểm kết thúc là khi xuất hiện rớm máu điểm"
@@ -28031,10 +27918,6 @@ window.BOOK_CHAPTERS = [
             "source": "Tài liệu dịch tiếng Việt — Thủ thuật Thẩm mỹ Xâm lấn Tối thiểu (Adilson Da Costa)."
           },
           {
-            "type": "paragraph",
-            "text": "M. T. P. Soares et al. Hình 89.7 Trước và sau một lần điều trị Hình 89.8 Trước và sau ba buổi điều trị"
-          },
-          {
             "type": "image",
             "file": "img_910.jpg",
             "width": 839,
@@ -28077,10 +27960,6 @@ window.BOOK_CHAPTERS = [
             "caption": "Hình 89.9: Trước và sau ba buổi điều trị Hình 89.10 Trước và sau ba buổi điều trị",
             "chapter": "15",
             "source": "Tài liệu dịch tiếng Việt — Thủ thuật Thẩm mỹ Xâm lấn Tối thiểu (Adilson Da Costa)."
-          },
-          {
-            "type": "paragraph",
-            "text": "M. T. P. Soares et al. Tác dụng phụ, biến chứng và cách xử trí"
           },
           {
             "type": "bullet",
@@ -28165,14 +28044,7 @@ window.BOOK_CHAPTERS = [
           {
             "type": "bullet",
             "text": "Chúng tôi ưu tiên dùng cọ nhỏ thay vì que gỗ. Chúng chính xác hơn và cần nhúng vào TCA ít lần hơn, nhờ đó rút ngắn thời gian điều trị."
-          }
-        ]
-      },
-      {
-        "id": "u15_s3",
-        "code": "15.3",
-        "title": "ít lần hơn, nhờ đó rút ngắn thời gian điều trị",
-        "blocks": [
+          },
           {
             "type": "bullet",
             "text": "Các cọ tròn nhỏ với hai kích cỡ khác nhau (00, 01) được dùng để chấm TCA tùy theo kích thước sẹo (Hình 90.1)."
@@ -28318,14 +28190,7 @@ window.BOOK_CHAPTERS = [
           {
             "type": "bullet",
             "text": "Không sử dụng bất kỳ loại bút đánh dấu da nào để tránh TCA bị nhuộm màu và lưu lại trên da sau khi hiện tượng đóng sương đã biến mất. 90.2.4 Mô tả quy trình"
-          }
-        ]
-      },
-      {
-        "id": "u15_s4",
-        "code": "15.4",
-        "title": "tránh TCA bị nhuộm màu và lưu lại trên da sau khi hiện tượng đóng",
-        "blocks": [
+          },
           {
             "type": "bullet",
             "text": "Đeo găng tay không vô khuẩn và kính lúp. Bệnh nhân phải đeo kính bảo vệ mắt hoặc nhắm mắt trong suốt quá trình thực hiện."
@@ -28497,8 +28362,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u15_s5",
-        "code": "15.5",
+        "id": "u15_s2",
+        "code": "15.2",
         "title": "(reepithelization) ở các sẹo lớn hoặc sâu có thể dẫn đến biến chứng",
         "blocks": [
           {
@@ -28670,14 +28535,7 @@ window.BOOK_CHAPTERS = [
           {
             "type": "bullet",
             "text": "Tăng sắc tố sau viêm được điều trị bằng bôi kem hydroquinone 4% vào buổi sáng, sau đó bôi kem chống nắng SPF 50 và trang điểm ở bệnh nhân nữ."
-          }
-        ]
-      },
-      {
-        "id": "u15_s6",
-        "code": "15.6",
-        "title": "hydroquinone 4% vào buổi sáng, sau đó bôi kem chống nắng SPF 50 và",
-        "blocks": [
+          },
           {
             "type": "image",
             "file": "img_922.jpg",
@@ -28945,14 +28803,7 @@ window.BOOK_CHAPTERS = [
           {
             "type": "bullet",
             "text": "Tiêm dung dịch gây tê lidocaine 2% có epinephrine."
-          }
-        ]
-      },
-      {
-        "id": "u15_s7",
-        "code": "15.7",
-        "title": "epinephrine",
-        "blocks": [
+          },
           {
             "type": "bullet",
             "text": "Thực hiện bóc tách đáy sẹo (subcision) bằng kim 16 hoặc 18 gauge hoặc kim Nokor®, tạo khoang (túi) để đặt mảnh ghép (Hình 91.3b)."
@@ -29205,7 +29056,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Sẹo tạo ra tại vùng cho ở mức chấp nhận được, và mô trung bì thu được đã không còn thượng bì, tránh hình thành nang ở vùng nhận. Bogdana Victoria Kadunc 92.1 92.2 5 2 Sẹo mụn trứng cá: Mài da Dụng cụ và vật liệu (Hình 92.1) 1. Phương tiện bảo hộ cho êkíp y tế, vì máu có thể phát tán dạng khí dung trong quá trình mài da 2. Dung dịch chlorhexidine 4% 3. Gây tê tại chỗ bề mặt, lidocaine 2% đơn thuần kèm epinephrine để phong bế thần kinh, và dung dịch gồm lidocaine 2% = 15 ml + natri hydrocarbonat 10% = 1.5 ml + nước muối sinh lý = 30 ml để thực hiện gây tê căng phồng (tumescent anesthesia) 4. Trichloroacetic acid (TCA) 35% Hình 92.1 Vật liệu cần thiết cho mài da hóa học: (1) Mặt nạ nhựa bảo hộ cho êkíp y tế, (2) dung dịch chlorhexidine 4%, (3) vật liệu gây tê, (4) TCA 35%, (5) thiết bị chạy điện gắn đầu khoan cầm tay, (6) mũi mài kim cương, bàn chải dây kim loại, (7) vật liệu băng vết thương B. V. Kadunc (*) Khoa Da liễu, Đại học Công giáo Giáo hoàng Campinas, Campinas, SP, Brazil 5. Thiết bị chạy điện gắn đầu khoan cầm tay (15,000– 25,000 vòng/phút) 6. Mũi mài kim cương (diamond fraises) với nhiều hình dạng, kích thước và kết cấu khác nhau và/hoặc bàn chải dây kim loại (wire brush), có tác động mạnh hơn 7. Vật liệu băng vết thương Phương pháp và kỹ thuật"
+            "text": "Sẹo tạo ra tại vùng cho ở mức chấp nhận được, và mô trung bì thu được đã không còn thượng bì, tránh hình thành nang ở vùng nhận. Bogdana Victoria Kadunc 92.1 92.2 5 2 Sẹo mụn trứng cá: Mài da Dụng cụ và vật liệu (Hình 92.1) 1. Phương tiện bảo hộ cho êkíp y tế, vì máu có thể phát tán dạng khí dung trong quá trình mài da 2. Dung dịch chlorhexidine 4% 3. Gây tê tại chỗ bề mặt, lidocaine 2% đơn thuần kèm epinephrine để phong bế thần kinh, và dung dịch gồm lidocaine 2% = 15 ml + natri hydrocarbonat 10% = 1.5 ml + nước muối sinh lý = 30 ml để thực hiện gây tê căng phồng (tumescent anesthesia) 4. Trichloroacetic acid (TCA) 35% Hình 92.1 Vật liệu cần thiết cho mài da hóa học: (1) Mặt nạ nhựa bảo hộ cho êkíp y tế, (2) dung dịch chlorhexidine 4%, (3) vật liệu gây tê, (4) TCA 35%, (5) thiết bị chạy điện gắn đầu khoan cầm tay, (6) mũi mài kim cương, bàn chải dây kim loại, (7) vật liệu băng vết thương B. V. Kadunc (*) Khoa Da liễu, Đại học Công giáo Giáo hoàng Campinas, Campinas, SP, Brazil 5. Thiết bị chạy điện gắn đầu khoan cầm tay (15,000– 25,000 vòng/phút) 6."
+          },
+          {
+            "type": "bullet",
+            "text": "Mũi mài kim cương (diamond fraises) với nhiều hình dạng, kích thước và kết cấu khác nhau và/hoặc bàn chải dây kim loại (wire brush), có tác động mạnh hơn 7. Vật liệu băng vết thương Phương pháp và kỹ thuật"
           },
           {
             "type": "bullet",
@@ -29248,8 +29103,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u15_s8",
-        "code": "15.8",
+        "id": "u15_s3",
+        "code": "15.3",
         "title": "Chương 92: Sẹo mụn trứng cá: Mài da",
         "blocks": [
           {
@@ -29587,8 +29442,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u15_s9",
-        "code": "15.9",
+        "id": "u15_s4",
+        "code": "15.4",
         "title": "Tình trạng này tự hết sau vài giờ và tối đa trong 1–2 ngày [1, 2]",
         "blocks": [
           {
@@ -29754,14 +29609,7 @@ window.BOOK_CHAPTERS = [
           {
             "type": "bullet",
             "text": "Khoảng 2–3 ml dung dịch thuốc tê chứa lidocaine 2% có hoặc không có epinephrine (thường ở độ pha loãng 1:200,000 đến 1:400,000) là đủ cho mỗi lần phong bế thần kinh."
-          }
-        ]
-      },
-      {
-        "id": "u15_s10",
-        "code": "15.10",
-        "title": "có hoặc không có epinephrine (thường ở độ pha loãng 1:200,000 đến",
-        "blocks": [
+          },
           {
             "type": "bullet",
             "text": "Trước khi lăn kim vi điểm, vùng điều trị cần được làm sạch cẩn thận bằng dung dịch nước muối sinh lý vô khuẩn hoặc các dung dịch trung tính vô khuẩn khác để tránh khả năng dẫn truyền qua da (transdermal delivery) các chất sát khuẩn và thuốc gây tê tại chỗ bề mặt đó."
@@ -29971,14 +29819,7 @@ window.BOOK_CHAPTERS = [
           {
             "type": "bullet",
             "text": "Hiệu ứng đường ray xe điện (tram-track effect) được báo cáo chủ yếu khi lăn kim qua các vùng gồ xương. Có thể tránh tình trạng này bằng cách dùng lực nhẹ hơn và kim nhỏ hơn ở những vùng này."
-          }
-        ]
-      },
-      {
-        "id": "u15_s11",
-        "code": "15.11",
-        "title": "trứng cá (acne), tái hoạt herpes và bệnh hạch bạch huyết",
-        "blocks": [
+          },
           {
             "type": "bullet",
             "text": "Các biến cố khác có thể gặp là làm nặng thêm mụn trứng cá (acne), tái hoạt herpes và bệnh hạch bạch huyết (lymphadenopathy) thoáng qua. Mẹo thực hành"
@@ -30210,14 +30051,7 @@ window.BOOK_CHAPTERS = [
           {
             "type": "bullet",
             "text": "Phương thức điều trị được trình bày bao gồm một số chỉ định (indications) cho các sẹo đặc hiệu, mang lại kết quả thẩm mỹ khả quan, bao gồm sẹo teo đáy nhọn sâu (deep-based ice-pick atrophic scars), sẹo hẹp (<3 mm) và sâu (≥3 mm)."
-          }
-        ]
-      },
-      {
-        "id": "u15_s12",
-        "code": "15.12",
-        "title": "sẹo hẹp (<3 mm) và sâu (≥3 mm) [1–3]",
-        "blocks": [
+          },
           {
             "type": "bullet",
             "text": "Thủ thuật này có nhiều ưu điểm như: kỹ thuật đơn giản, thực hiện được trên mọi loại da (phototype), áp dụng cho sẹo sâu và chỉ cần một lần thủ thuật; tuy nhiên, cũng có một số nhược điểm như chỉ điều trị được từng sẹo đã chọn."
@@ -30409,8 +30243,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u15_s13",
-        "code": "15.13",
+        "id": "u15_s5",
+        "code": "15.5",
         "title": "Nhiều phương thức đã được đề xuất để điều trị các sẹo này, bao gồm",
         "blocks": [
           {
@@ -30492,10 +30326,6 @@ window.BOOK_CHAPTERS = [
             "caption": "Hình 97.1 Dụng cụ phẫu thuật dùng cho nạo hút vùng nách Hình 97.2 Ống thông hút và các thìa nạo da liễu",
             "chapter": "15",
             "source": "Tài liệu dịch tiếng Việt — Thủ thuật Thẩm mỹ Xâm lấn Tối thiểu (Adilson Da Costa)."
-          },
-          {
-            "type": "paragraph",
-            "text": "97.2 ab c d e f R. A. R. M. de Rezende et al. Phương pháp và kỹ thuật Đối với thủ thuật ít xâm lấn này, cần tuân thủ các bước sau:"
           },
           {
             "type": "bullet",
@@ -30655,13 +30485,14 @@ window.BOOK_CHAPTERS = [
   },
   {
     "id": "16",
-    "label": "Chương 16",
-    "title": "như một thông số kết thúc thủ thuật … (Hình 106",
+    "label": "Phần 16",
+    "shortLabel": "P.16",
+    "title": "Phần VI: Ghép mỡ Vi thể, Cắt đáy Sẹo, Hút mỡ Cằm & Tạo hình Mí",
     "sections": [
       {
         "id": "u16_s1",
         "code": "16.1",
-        "title": "như một thông số kết thúc thủ thuật",
+        "title": "Ghép mỡ Vi thể, Cắt đáy Sẹo, Hút mỡ Cằm & — Mục 1",
         "blocks": [
           {
             "type": "paragraph",
@@ -31189,14 +31020,7 @@ window.BOOK_CHAPTERS = [
           {
             "type": "bullet",
             "text": "Bệnh nhân được điều trị với tối đa 10 bơm tiêm mỗi lần thực hiện."
-          }
-        ]
-      },
-      {
-        "id": "u16_s3",
-        "code": "16.3",
-        "title": "tiêm mỗi lần thực hiện",
-        "blocks": [
+          },
           {
             "type": "bullet",
             "text": "Các lần tiêm này được thực hiện mỗi 30 ngày, tổng cộng ba lần."
@@ -31526,14 +31350,7 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "C. L. Hexsel (*) Trung tâm Nghiên cứu Da liễu Brazil, Porto Alegre, RS, Brazil Madison Medical Affiliates, Phẫu thuật Mohs, Glendale,"
-          }
-        ]
-      },
-      {
-        "id": "u16_s4",
-        "code": "16.4",
-        "title": "người có tổn thương lõm (depressed lesions) rõ rệt ở các vùng bị",
-        "blocks": [
+          },
           {
             "type": "subheading",
             "text": "WI, USA"
@@ -31715,14 +31532,7 @@ window.BOOK_CHAPTERS = [
           {
             "type": "bullet",
             "text": "Khuyến cáo mặc trang phục ép (compressive clothing) cả ngày lẫn đêm trong 7 ngày và vào ban ngày trong 30 ngày để thoái lui các khối máu tụ (Hình 100.6)."
-          }
-        ]
-      },
-      {
-        "id": "u16_s5",
-        "code": "16.5",
-        "title": "khối máu tụ [1] (Hình 100",
-        "blocks": [
+          },
           {
             "type": "image",
             "file": "img_1051.jpg",
@@ -31752,10 +31562,6 @@ window.BOOK_CHAPTERS = [
             "caption": "Hình 100.6 Nên mặc trang phục băng ép cả ngày lẫn đêm trong 7 ngày và vào ban ngày trong 30 ngày để khối máu tụ tiêu biến",
             "chapter": "16",
             "source": "Tài liệu dịch tiếng Việt — Thủ thuật Thẩm mỹ Xâm lấn Tối thiểu (Adilson Da Costa)."
-          },
-          {
-            "type": "paragraph",
-            "text": "C. L. Hexsel et al."
           },
           {
             "type": "bullet",
@@ -31887,10 +31693,6 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "C. L. Hexsel et al."
-          },
-          {
-            "type": "paragraph",
             "text": "Hình 100.12 Lắng đọng sắt khu trú/nhiễm sắc tố hemosiderin gây đổi màu da vẫn còn sau thủ thuật 9 tháng. Tình trạng này dễ xảy ra hơn nếu bệnh nhân không giảm sắt trong thực phẩm hoặc thuốc, hoặc không mặc trang phục băng ép Hình 100.13 Thoát vị mỡ và gồ cao một số vùng điều trị, tồn tại 2 năm sau thủ thuật. Tình trạng này khó điều trị và cần phòng ngừa bằng cách tránh cắt toàn bộ các vách xơ ở một số vùng cũng như tránh thực hiện subcision quá nông"
           },
           {
@@ -31948,8 +31750,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u16_s6",
-        "code": "16.6",
+        "id": "u16_s3",
+        "code": "16.3",
         "title": "Chương 101: Tiêu mỡ hóa học túi mỡ dưới ổ mắt",
         "blocks": [
           {
@@ -32137,8 +31939,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u16_s7",
-        "code": "16.7",
+        "id": "u16_s4",
+        "code": "16.4",
         "title": "Hình 102",
         "blocks": [
           {
@@ -32356,8 +32158,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u16_s8",
-        "code": "16.8",
+        "id": "u16_s5",
+        "code": "16.5",
         "title": "Chương 103: Hút mỡ vùng dưới cằm Aline Rodrigues Bragatto và",
         "blocks": [
           {
@@ -32649,14 +32451,7 @@ window.BOOK_CHAPTERS = [
           {
             "type": "bullet",
             "text": "Một số hệ thống sử dụng tinh thể natri clorid và áp suất dương. Magnesi oxit và natri hydrocarbonat cũng đã được sử dụng làm chất mài mòn."
-          }
-        ]
-      },
-      {
-        "id": "u16_s9",
-        "code": "16.9",
-        "title": "suất dương",
-        "blocks": [
+          },
           {
             "type": "bullet",
             "text": "Ở các hệ thống khác, tác nhân mài mòn gồm một tay cầm có gắn các mảnh kim cương tại điểm tiếp xúc của đầu mài với da. Độ nhám của đầu mài được kiểm soát bởi kích thước các hạt kim cương tại điểm tiếp xúc. 104.1.2 Mài da khu trú nông"
@@ -32972,8 +32767,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u16_s10",
-        "code": "16.10",
+        "id": "u16_s6",
+        "code": "16.6",
         "title": "104 Rạn da: Siêu mài mòn da và Mài da khu trú nông Hình 104",
         "blocks": [
           {
@@ -33185,14 +32980,7 @@ window.BOOK_CHAPTERS = [
           {
             "type": "bullet",
             "text": "Kiểm soát cân nặng. Sự căng giãn của da ngăn cản quá trình hồi phục của các vết rạn đã điều trị."
-          }
-        ]
-      },
-      {
-        "id": "u16_s11",
-        "code": "16.11",
-        "title": "rạn đã điều trị",
-        "blocks": [
+          },
           {
             "type": "bullet",
             "text": "Phối hợp các điều trị thông thường với kem retinoic acid 0.1%, vitamin C và sữa dưỡng ẩm."
@@ -33454,8 +33242,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u16_s12",
-        "code": "16.12",
+        "id": "u16_s7",
+        "code": "16.7",
         "title": "(Hình 106",
         "blocks": [
           {
@@ -33496,18 +33284,15 @@ window.BOOK_CHAPTERS = [
   },
   {
     "id": "17",
-    "label": "Chương 17",
-    "title": "eyelid surgery complications … Trước",
+    "label": "Phần 17",
+    "shortLabel": "P.17",
+    "title": "Phần VI: Cấp cứu Lâm sàng, Cải thiện Sẹo & Liệu pháp Ánh sáng",
     "sections": [
       {
         "id": "u17_s1",
         "code": "17.1",
-        "title": "eyelid surgery complications",
+        "title": "Cấp cứu Lâm sàng, Cải thiện Sẹo & Liệu pháp — Mục 1",
         "blocks": [
-          {
-            "type": "paragraph",
-            "text": "Eyelid surgery complications. Semin Plast Surg."
-          },
           {
             "type": "paragraph",
             "text": "Segmental orbicularis excision. Ann Plast Surg."
@@ -33526,15 +33311,39 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Ở bệnh nhân chọn lọc, tạo hình mí mắt có thể thực hiện ngoại trú, chỉ cần gây tê tại chỗ, giúp hồi phục nhanh và trẻ hóa đáng kể cho bệnh nhân. Phần VIITiếp cận thẩm mỹ vùng da đầu M. Assumpcao-Morales (*) Garden City Primary Care, Garden City, NY, USA NYU- Winthrop Hospital, Garden City, NY, USA J. Morales Advanced Internal Medicine Group, Greenvale, NY, USA Donald and Barbara Zucker School of Medicine at Hofstra / Northwell University, Hempstead, NY, USA Giới thiệu: Cấp cứu lâm sàng trong các thủ thuật thẩm mỹ Merces Assumpcao-Morales và Javier Morales Dù hiếm gặp nhưng không phải là bất thường khi đối mặt với những tình huống đòi hỏi can thiệp y tế khẩn cấp trong lúc thực hiện các thủ thuật da liễu chương trình tại phòng khám. Khoa cấp cứu (emergency department) luôn được trang bị tốt nhất cho những trường hợp cấp cứu như vậy; tuy nhiên, nếu sự cố xảy ra tại phòng khám, bác sĩ cần sẵn sàng cho mọi tình huống có thể gặp để ổn định người bệnh trước khi chuyển lên tuyến trên khi cần thiết. Chương này dành riêng cho việc xử trí các tình huống cấp cứu gặp phải khi điều trị người lớn. Nếu bệnh nhân nhi khoa đang thực hiện thủ thuật da liễu gặp tình huống cấp cứu, cần rà soát và triển khai các biện pháp hồi sinh tim phổi (CPR)/hồi sức nhi khoa phù hợp. 107.1 Kế hoạch cấp cứu Phòng khám bắt buộc phải có điện thoại hoạt động tốt! Ngoài ra, thông tin liên hệ của bệnh viện địa phương và dịch vụ xe cứu thương phải có sẵn và dễ tiếp cận."
+            "text": "Ở bệnh nhân chọn lọc, tạo hình mí mắt có thể thực hiện ngoại trú, chỉ cần gây tê tại chỗ, giúp hồi phục nhanh và trẻ hóa đáng kể cho bệnh nhân. Phần VIITiếp cận thẩm mỹ vùng da đầu M. Assumpcao-Morales (*) Garden City Primary Care, Garden City, NY, USA NYU- Winthrop Hospital, Garden City, NY, USA J. Morales Advanced Internal Medicine Group, Greenvale, NY, USA Donald and Barbara Zucker School of Medicine at Hofstra / Northwell University, Hempstead, NY, USA Giới thiệu: Cấp cứu lâm sàng trong các thủ thuật thẩm mỹ Merces Assumpcao-Morales và Javier Morales Dù hiếm gặp nhưng không phải là bất thường khi đối mặt với những tình huống đòi hỏi can thiệp y tế khẩn cấp trong lúc thực hiện các thủ thuật da liễu chương trình tại phòng khám. Khoa cấp cứu (emergency department) luôn được trang bị tốt nhất cho những trường hợp cấp cứu như vậy; tuy nhiên, nếu sự cố xảy ra tại phòng khám, bác sĩ cần sẵn sàng cho mọi tình huống có thể gặp để ổn định người bệnh trước khi chuyển lên tuyến trên khi cần thiết. Chương này dành riêng cho việc xử trí các tình huống cấp cứu gặp phải khi điều trị người lớn."
+          },
+          {
+            "type": "bullet",
+            "text": "Nếu bệnh nhân nhi khoa đang thực hiện thủ thuật da liễu gặp tình huống cấp cứu, cần rà soát và triển khai các biện pháp hồi sinh tim phổi (CPR)/hồi sức nhi khoa phù hợp. 107.1 Kế hoạch cấp cứu Phòng khám bắt buộc phải có điện thoại hoạt động tốt! Ngoài ra, thông tin liên hệ của bệnh viện địa phương và dịch vụ xe cứu thương phải có sẵn và dễ tiếp cận."
           },
           {
             "type": "paragraph",
-            "text": "Nhân viên y tế và nhân viên hỗ trợ cần được chuẩn bị sẵn sàng khi đối mặt với các tình huống cấp cứu vì phản ứng của cả đội ngũ sẽ quyết định việc xử trí bệnh lý và giúp bệnh nhân hồi phục thành công. Do khả năng cần khởi động các biện pháp hồi sức, chứng chỉ CPR và hỗ trợ sự sống cơ bản (BLS) là cần thiết, đồng thời cần có người có chứng chỉ hỗ trợ sự sống tim mạch nâng cao (ACLS) sẵn sàng tại chỗ trong trường hợp cần áp dụng các biện pháp tích cực hơn. Xem Bảng 107.1 về các nguồn tài liệu tham khảo sẵn có cho đào tạo hỗ trợ sự sống cơ bản. Điều quan trọng là tất cả những người có mặt tại phòng khám tại thời điểm xảy ra cấp cứu phải có vai trò được xác định rõ theo trình độ chuyên môn. Mục tiêu cuối cùng là ổn định bệnh nhân cho đến khi nhân viên cấp cứu y tế ngoài bệnh viện (emergency medical services) đến sau khi được kích hoạt. Khi các thành viên tham gia nỗ lực hồi sức, một người phải chịu trách nhiệm ghi chép thời điểm bắt đầu các biện pháp điều trị được thực hiện. Chứng chỉ ACLS và BLS được yêu cầu gia hạn mỗi 2 năm dù y văn chưa có đủ bằng chứng khuyến cáo khoảng thời gian tái cấp chứng chỉ tối ưu. Việc tổ chức diễn tập định kỳ là hợp lý nhằm cải thiện hiệu quả lâm sàng tại phòng khám khi đối mặt với các tình huống cấp cứu."
+            "text": "Nhân viên y tế và nhân viên hỗ trợ cần được chuẩn bị sẵn sàng khi đối mặt với các tình huống cấp cứu vì phản ứng của cả đội ngũ sẽ quyết định việc xử trí bệnh lý và giúp bệnh nhân hồi phục thành công. Do khả năng cần khởi động các biện pháp hồi sức, chứng chỉ CPR và hỗ trợ sự sống cơ bản (BLS) là cần thiết, đồng thời cần có người có chứng chỉ hỗ trợ sự sống tim mạch nâng cao (ACLS) sẵn sàng tại chỗ trong trường hợp cần áp dụng các biện pháp tích cực hơn. Xem Bảng 107.1 về các nguồn tài liệu tham khảo sẵn có cho đào tạo hỗ trợ sự sống cơ bản. Điều quan trọng là tất cả những người có mặt tại phòng khám tại thời điểm xảy ra cấp cứu phải có vai trò được xác định rõ theo trình độ chuyên môn. Mục tiêu cuối cùng là ổn định bệnh nhân cho đến khi nhân viên cấp cứu y tế ngoài bệnh viện (emergency medical services) đến sau khi được kích hoạt. Khi các thành viên tham gia nỗ lực hồi sức, một người phải chịu trách nhiệm ghi chép thời điểm bắt đầu các biện pháp điều trị được thực hiện. Chứng chỉ ACLS và BLS được yêu cầu gia hạn mỗi 2 năm dù y văn chưa có đủ bằng chứng khuyến cáo khoảng thời gian tái cấp chứng chỉ tối ưu."
           },
           {
             "type": "paragraph",
-            "text": "Xe đẩy cấp cứu (crash cart) cần luôn sẵn sàng, được kiểm tra định kỳ và thay mới các vật tư khi cần thiết. Phải duy trì danh mục kiểm kê chặt chẽ cho mọi vật tư trên xe này. Vì lý do pháp lý y khoa, tất cả thành viên trong nhóm cần thành thạo việc sử dụng mọi vật tư trên xe đẩy cấp cứu, chẳng hạn Narcan 1 mg/ml Epinephrine 1:10,000 Abboject Atropine Sulfate 1 mg Abboject EpiPen EpiPen Jr. Adenosine 6 mg Lopressor 10 mg M. Assumpcao-Morales và J. Morales Bảng 107.1 Các nguồn tài liệu sẵn có phục vụ đào tạo hỗ trợ sự sống cơ bản cho nhân viên y tế. Hiệp hội Tim mạch Hoa Kỳ (http://www.heart.org/HEARTORG/) Hỗ trợ sự sống cơ bản: tầm quan trọng của CPR và khử rung tim sớm, các bước cơ bản thực hiện CPR, xử trí hóc dị vật và sử dụng AED Hỗ trợ sự sống nâng cao: nâng cao kỹ năng điều trị bệnh nhân người lớn bị ngừng tim hoặc các cấp cứu tim phổi khác Nhi khoa: đào tạo xử trí tim mạch ở trẻ sơ sinh, trẻ em và thanh thiếu niên HeartCode: khóa học trực tuyến giúp đánh giá và điều trị bệnh nhân trong môi trường y tế ảo Đột quỵ: khóa học trực tuyến giúp nhận biết, điều trị và chăm sóc liên tục cho bệnh nhân đột quỵ Sổ tay: Sổ tay Chăm sóc Tim mạch Cấp cứu là tài liệu tham khảo thiết yếu giúp nhân viên y tế đánh giá nhanh Kiểm soát đường thở: học và thực hành nhiều kỹ năng đường thở dùng trong hồi sức Sinh lý điện tâm đồ: nâng cao kỹ năng chẩn đoán ECG và điều trị bằng thuốc các cấp cứu tim mạch Học nhịp tim: khóa học trực tuyến giúp nhận biết điện tâm đồ bình thường và các rối loạn nhịp STEMI: khóa học trực tuyến tương tác giúp nâng cao kỹ năng nhận biết và đánh giá STEMI như máy khử rung tim (defibrillator) tự động ngoài lồng ngực, máy khí dung và thậm chí cách thiết lập đường truyền tĩnh mạch. Mọi cơ sở thực hiện thủ thuật có sử dụng an thần (sedation) hoặc gây mê toàn thân (general anesthesia) phải có sẵn nhân viên có khả năng thực hiện hồi sinh tim phổi (cardiopulmonary resuscitation) cũng như nhận biết và đánh giá các tình huống cấp cứu, tại đó xe đẩy cấp cứu trang bị đầy đủ là bắt buộc. Tại các phòng khám da liễu không thực hiện những thủ thuật phức tạp như vậy, việc trang bị sẵn một số vật tư này không bắt buộc; tuy nhiên, sự hiện diện của chúng có thể tạo ra khác biệt đáng kể đối với kết cục của bệnh nhân nếu xảy ra tình huống khó khăn. Danh mục đầy đủ các vật tư có thể dự trữ tại phòng khám phòng khi gặp những tình huống khó khăn như vậy được liệt kê trong Bảng 107.2. Ngoài ra, cũng nên có máy điện tâm đồ (EKG), máy đo huyết áp, ống nghe, máy đo đường huyết, máy khí dung để dùng thuốc giãn phế quản dạng khí dung, bình oxy, epinephrine 1:1000 tiêm dưới da, glucagon tiêm dưới da, lorazepam và diazepam. Các thuốc này có thể được tính liều theo cân nặng. Trong Bảng 107.2 Xe đẩy cấp cứu theo Hướng dẫn năm 2015 của Hiệp hội Tim mạch Hoa Kỳ Trang thiết bị Thuốc Canuyn đường thở (miệng và mũi) đủ cỡ Viên nén Aspirin 81 mg Kẹp McGill, cỡ lớn và nhỏ Nitroglycerin xịt hoặc viên 0.4 mg Dextrose 50% (dextrose 25% nếu điều trị nhi) Bộ King Airway – không cần đèn soi thanh quản và ống nội khí quản Bóng bóp Ambu kèm mặt nạ (người lớn và trẻ em) Dây thở oxy gọng mũi Mặt nạ oxy không thở lại (3 cỡ) Bộ thiết lập đường truyền tĩnh mạch Lọ Amiodarone 150 mg Dung dịch nước muối sinh lý (túi 1000 ml) Dây truyền tĩnh mạch Kim luồn tĩnh mạch (nhiều cỡ) Lọ Solu-Medrol 125 mg Bơm tiêm nước muối sinh lý 10 ml Lọ Benadryl 50 mg Đầu xịt mũi gắn bơm tiêm (xịt Narcan mũi) Gạc Gạc tẩm cồn Lọ Cardizem 20 mg Máy theo dõi kèm máy khử rung tim (ưu tiên) hoặc AED Lọ Pronestyl (procainamide) 1 g trong 10 ml 100 mg/ml Bảng kiểm xác nhận đầy đủ vật tư cần có trên xe những tình huống đó, sử dụng thuốc dạng bút tiêm tự động (auto-injector) như epinephrine có thể phù hợp hơn. Khuyến cáo mạnh mẽ kiểm tra hạn sử dụng của các vật tư này và loại bỏ những thứ đã hết hạn. Có thể gặp khó khăn khi thiết lập đường truyền tĩnh mạch. Vì lý do đó, cần có sẵn các thuốc có thể dùng qua đường thay thế, chẳng hạn diazepam đặt trực tràng và steroid tiêm bắp cùng nhiều thuốc khác. Các cấp cứu nội khoa thường gặp trong thủ thuật chương trình tại phòng khám đòi hỏi can thiệp y tế khẩn cấp phần lớn xoay quanh bảo vệ đường thở (airway protection), khó thở và các vấn đề tuần hoàn."
+            "text": "Việc tổ chức diễn tập định kỳ là hợp lý nhằm cải thiện hiệu quả lâm sàng tại phòng khám khi đối mặt với các tình huống cấp cứu."
+          },
+          {
+            "type": "paragraph",
+            "text": "Xe đẩy cấp cứu (crash cart) cần luôn sẵn sàng, được kiểm tra định kỳ và thay mới các vật tư khi cần thiết. Phải duy trì danh mục kiểm kê chặt chẽ cho mọi vật tư trên xe này. Vì lý do pháp lý y khoa, tất cả thành viên trong nhóm cần thành thạo việc sử dụng mọi vật tư trên xe đẩy cấp cứu, chẳng hạn Narcan 1 mg/ml Epinephrine 1:10,000 Abboject Atropine Sulfate 1 mg Abboject EpiPen EpiPen Jr. Adenosine 6 mg Lopressor 10 mg M. Assumpcao-Morales và J. Morales Bảng 107.1 Các nguồn tài liệu sẵn có phục vụ đào tạo hỗ trợ sự sống cơ bản cho nhân viên y tế."
+          },
+          {
+            "type": "paragraph",
+            "text": "Hiệp hội Tim mạch Hoa Kỳ (http://www.heart.org/HEARTORG/) Hỗ trợ sự sống cơ bản: tầm quan trọng của CPR và khử rung tim sớm, các bước cơ bản thực hiện CPR, xử trí hóc dị vật và sử dụng AED Hỗ trợ sự sống nâng cao: nâng cao kỹ năng điều trị bệnh nhân người lớn bị ngừng tim hoặc các cấp cứu tim phổi khác Nhi khoa: đào tạo xử trí tim mạch ở trẻ sơ sinh, trẻ em và thanh thiếu niên HeartCode: khóa học trực tuyến giúp đánh giá và điều trị bệnh nhân trong môi trường y tế ảo Đột quỵ: khóa học trực tuyến giúp nhận biết, điều trị và chăm sóc liên tục cho bệnh nhân đột quỵ Sổ tay: Sổ tay Chăm sóc Tim mạch Cấp cứu là tài liệu tham khảo thiết yếu giúp nhân viên y tế đánh giá nhanh Kiểm soát đường thở: học và thực hành nhiều kỹ năng đường thở dùng trong hồi sức Sinh lý điện tâm đồ: nâng cao kỹ năng chẩn đoán ECG và điều trị bằng thuốc các cấp cứu tim mạch Học nhịp tim: khóa học trực tuyến giúp nhận biết điện tâm đồ bình thường và các rối loạn nhịp STEMI: khóa học trực tuyến tương tác giúp nâng cao kỹ năng nhận biết và đánh giá STEMI như máy khử rung tim (defibrillator) tự động ngoài lồng ngực, máy khí dung và thậm chí cách thiết lập đường truyền tĩnh mạch."
+          },
+          {
+            "type": "paragraph",
+            "text": "Mọi cơ sở thực hiện thủ thuật có sử dụng an thần (sedation) hoặc gây mê toàn thân (general anesthesia) phải có sẵn nhân viên có khả năng thực hiện hồi sinh tim phổi (cardiopulmonary resuscitation) cũng như nhận biết và đánh giá các tình huống cấp cứu, tại đó xe đẩy cấp cứu trang bị đầy đủ là bắt buộc. Tại các phòng khám da liễu không thực hiện những thủ thuật phức tạp như vậy, việc trang bị sẵn một số vật tư này không bắt buộc; tuy nhiên, sự hiện diện của chúng có thể tạo ra khác biệt đáng kể đối với kết cục của bệnh nhân nếu xảy ra tình huống khó khăn. Danh mục đầy đủ các vật tư có thể dự trữ tại phòng khám phòng khi gặp những tình huống khó khăn như vậy được liệt kê trong Bảng 107.2. Ngoài ra, cũng nên có máy điện tâm đồ (EKG), máy đo huyết áp, ống nghe, máy đo đường huyết, máy khí dung để dùng thuốc giãn phế quản dạng khí dung, bình oxy, epinephrine 1:1000 tiêm dưới da, glucagon tiêm dưới da, lorazepam và diazepam. Các thuốc này có thể được tính liều theo cân nặng."
+          },
+          {
+            "type": "paragraph",
+            "text": "Trong Bảng 107.2 Xe đẩy cấp cứu theo Hướng dẫn năm 2015 của Hiệp hội Tim mạch Hoa Kỳ Trang thiết bị Thuốc Canuyn đường thở (miệng và mũi) đủ cỡ Viên nén Aspirin 81 mg Kẹp McGill, cỡ lớn và nhỏ Nitroglycerin xịt hoặc viên 0.4 mg Dextrose 50% (dextrose 25% nếu điều trị nhi) Bộ King Airway – không cần đèn soi thanh quản và ống nội khí quản Bóng bóp Ambu kèm mặt nạ (người lớn và trẻ em) Dây thở oxy gọng mũi Mặt nạ oxy không thở lại (3 cỡ) Bộ thiết lập đường truyền tĩnh mạch Lọ Amiodarone 150 mg Dung dịch nước muối sinh lý (túi 1000 ml) Dây truyền tĩnh mạch Kim luồn tĩnh mạch (nhiều cỡ) Lọ Solu-Medrol 125 mg Bơm tiêm nước muối sinh lý 10 ml Lọ Benadryl 50 mg Đầu xịt mũi gắn bơm tiêm (xịt Narcan mũi) Gạc Gạc tẩm cồn Lọ Cardizem 20 mg Máy theo dõi kèm máy khử rung tim (ưu tiên) hoặc AED Lọ Pronestyl (procainamide) 1 g trong 10 ml 100 mg/ml Bảng kiểm xác nhận đầy đủ vật tư cần có trên xe những tình huống đó, sử dụng thuốc dạng bút tiêm tự động (auto-injector) như epinephrine có thể phù hợp hơn. Khuyến cáo mạnh mẽ kiểm tra hạn sử dụng của các vật tư này và loại bỏ những thứ đã hết hạn. Có thể gặp khó khăn khi thiết lập đường truyền tĩnh mạch."
+          },
+          {
+            "type": "paragraph",
+            "text": "Vì lý do đó, cần có sẵn các thuốc có thể dùng qua đường thay thế, chẳng hạn diazepam đặt trực tràng và steroid tiêm bắp cùng nhiều thuốc khác. Các cấp cứu nội khoa thường gặp trong thủ thuật chương trình tại phòng khám đòi hỏi can thiệp y tế khẩn cấp phần lớn xoay quanh bảo vệ đường thở (airway protection), khó thở và các vấn đề tuần hoàn."
           },
           {
             "type": "paragraph",
@@ -33554,7 +33363,23 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Nếu nghi ngờ tình trạng mất bù, nên chuyển bệnh nhân trở lại bác sĩ chăm sóc ban đầu hoặc bác sĩ tim mạch để đánh giá lại và điều chỉnh thêm điều trị nội khoa. Trong tình huống cấp cứu, chẳng hạn như phù phổi (pulmonary edema) cấp, có thể dùng Lasix đường tĩnh mạch để giúp giảm triệu chứng cho đến khi EMS đến và có thể vận chuyển bệnh nhân đến cơ sở y tế tuyến chuyên khoa phù hợp. Mặc dù các nguyên nhân sinh lý của khó thở (dyspnea) đã được thảo luận, các nguyên nhân trên lều tiểu não (tâm lý) cũng cần được nhận diện như một yếu tố khởi phát tiềm tàng của tình trạng hụt hơi. Tỷ lệ hiện mắc suốt đời của lo âu và trầm cảm lần lượt là 28,8% và 16,6%. Vì cả lo âu và trầm cảm thường cùng tồn tại, các yếu tố nguy cơ (risk factors) liên quan đến cả hai bao gồm giới tính nữ, các yếu tố chu sinh và tiền sử (history) tâm thần của cha mẹ. Tất nhiên, cần loại trừ các nguyên nhân sinh lý của khó thở trước khi quy biểu hiện (presentation) khó thở là do lo âu tiềm ẩn. Đợt cấp của lo âu hoặc cơn hoảng loạn có thể gây ra các biểu hiện sinh lý bao gồm nhiễm kiềm hô hấp (respiratory alkalosis) dẫn đến hạ canxi máu giả và các rối loạn điện giải khác có thể đi kèm với biểu hiện kiềm toan này. Xử trí (management) bao gồm tìm hiểu các triệu chứng bệnh nhân đang gặp phải cũng như khuyến khích kiểm soát tần số thở (respiratory rate). Thở lại vào túi giấy đã M. Assumpcao-Morales và J. Morales được chứng minh là làm tăng nồng độ CO2 trong máu và có thể cải thiện đáng kể tình trạng nhiễm kiềm hô hấp (respiratory alkalosis) liên quan đến tăng thông khí; tuy nhiên, nên tránh thực hành này do nguy cơ giảm oxy máu. Sử dụng thuốc giải lo âu tác dụng ngắn, như lorazepam hoặc alprazolam, có thể giúp kiểm soát cơn khủng hoảng tiềm tàng. Các lựa chọn quản lý dài hạn (long-term management) bổ sung sẽ tùy thuộc vào quyết định của bác sĩ tâm thần hoặc bác sĩ chăm sóc ban đầu của bệnh nhân. 107.3 Động kinh và Co giật Nhiều bệnh nhân có thể đang mắc rối loạn co giật thuộc nhiều thể khác nhau và đang sử dụng thuốc chống co giật. Tuy nhiên, ngay cả khi rối loạn co giật đã được kiểm soát, vẫn có khả năng xảy ra cơn co giật trong quá trình phẫu thuật. Cần kiểm tra glucose ngay lập tức ở những bệnh nhân đái tháo đường đang dùng insulin hoặc thuốc kích thích tiết insulin (tác dụng ngắn hoặc tác dụng kéo dài) khi họ có biểu hiện co giật vì hạ đường huyết (hypoglycemia) có thể là nguyên nhân và có thể đảo ngược nhanh chóng. Cần xác định bất kỳ loại thuốc nào mới được bổ sung gần đây ở bệnh nhân động kinh, vì một số thuốc này có thể làm giảm ngưỡng co giật. Nếu cơn co giật khởi phát, cần thực hiện các biện pháp thích hợp bao gồm bảo vệ đường thở. Tất nhiên, tuyệt đối không đưa bất cứ vật gì vào miệng người đang co giật. Mọi dụng cụ, chẳng hạn như ống thông mũi-khí quản mềm (nasotracheal trumpets), chỉ nên được đặt sau khi cơn co giật đã ngừng. Ngoài ra, cần sử dụng oxy bổ sung và điều chỉnh liều đến mức độ bão hòa oxy thích hợp. Trong trường hợp cơn co giật kéo dài hoặc trạng thái động kinh (status epilepticus), tiêm tĩnh mạch lorazepam hoặc diazepam là biện pháp thích hợp nhằm cắt cơn. Tuy nhiên, vì đây là nhóm benzodiazepine, tình trạng ức chế hô hấp đáng kể có thể xảy ra. Cần cung cấp oxy bổ sung liên tục cho đến khi nhân viên cấp cứu y tế ngoài bệnh viện (emergency medical services) đến. Lorazepam đã trở thành thuốc được lựa chọn hàng đầu trong trạng thái động kinh nhờ khởi phát tác dụng nhanh, nguy cơ gây ức chế hô hấp thấp hơn và thời gian bán thải phù hợp. Thuốc nên được dùng với liều 1–2 mg. Đại đa số bệnh nhân sẽ đáp ứng với liều này. Đường tĩnh mạch các thuốc này có thể không sẵn có. Phân tích gộp 75 nghiên cứu đã đánh giá tính an toàn và hiệu quả của benzodiazepine đường niêm mạc má, đường xịt mũi hoặc tiêm bắp. Tuy nhiên, các đường dùng này được thực hiện nhanh hơn so với dạng đặt trực tràng và tiêm tĩnh mạch, do khâu chuẩn bị của đường tiêm tĩnh mạch và trực tràng đòi hỏi phải đặt đường truyền IV và bộc lộ vùng trực tràng. Theo phân tích gộp này, thời gian cắt cơn co giật, tỷ lệ tái phát co giật và các biến cố bất lợi (adverse events) nhìn chung tương tự nhau, trong khi các đường dùng không qua trực tràng mang lại mức độ hài lòng cao hơn cho bệnh nhân và người chăm sóc so với đường đặt trực tràng. 107.4 Phản vệ Cần thận trọng để tránh phơi nhiễm với các dị nguyên tiềm ẩn. Điều này được thực hiện thông qua khai thác bệnh sử (history) cẩn thận trước bất kỳ thủ thuật nào, hoặc có thể phát hiện ra các dị nguyên tiềm ẩn. Các phản ứng dị ứng (allergic reactions) luôn phải là mối quan tâm khi thực hiện thủ thuật tại phòng khám. Các phản ứng này có thể dao động từ nhẹ đến nặng, trong đó mức độ nặng có thể kèm theo các triệu chứng đe dọa tính mạng."
+            "text": "Nếu nghi ngờ tình trạng mất bù, nên chuyển bệnh nhân trở lại bác sĩ chăm sóc ban đầu hoặc bác sĩ tim mạch để đánh giá lại và điều chỉnh thêm điều trị nội khoa. Trong tình huống cấp cứu, chẳng hạn như phù phổi (pulmonary edema) cấp, có thể dùng Lasix đường tĩnh mạch để giúp giảm triệu chứng cho đến khi EMS đến và có thể vận chuyển bệnh nhân đến cơ sở y tế tuyến chuyên khoa phù hợp. Mặc dù các nguyên nhân sinh lý của khó thở (dyspnea) đã được thảo luận, các nguyên nhân trên lều tiểu não (tâm lý) cũng cần được nhận diện như một yếu tố khởi phát tiềm tàng của tình trạng hụt hơi. Tỷ lệ hiện mắc suốt đời của lo âu và trầm cảm lần lượt là 28,8% và 16,6%. Vì cả lo âu và trầm cảm thường cùng tồn tại, các yếu tố nguy cơ (risk factors) liên quan đến cả hai bao gồm giới tính nữ, các yếu tố chu sinh và tiền sử (history) tâm thần của cha mẹ. Tất nhiên, cần loại trừ các nguyên nhân sinh lý của khó thở trước khi quy biểu hiện (presentation) khó thở là do lo âu tiềm ẩn. Đợt cấp của lo âu hoặc cơn hoảng loạn có thể gây ra các biểu hiện sinh lý bao gồm nhiễm kiềm hô hấp (respiratory alkalosis) dẫn đến hạ canxi máu giả và các rối loạn điện giải khác có thể đi kèm với biểu hiện kiềm toan này."
+          },
+          {
+            "type": "paragraph",
+            "text": "Xử trí (management) bao gồm tìm hiểu các triệu chứng bệnh nhân đang gặp phải cũng như khuyến khích kiểm soát tần số thở (respiratory rate). Thở lại vào túi giấy đã M. Assumpcao-Morales và J. Morales được chứng minh là làm tăng nồng độ CO2 trong máu và có thể cải thiện đáng kể tình trạng nhiễm kiềm hô hấp (respiratory alkalosis) liên quan đến tăng thông khí; tuy nhiên, nên tránh thực hành này do nguy cơ giảm oxy máu. Sử dụng thuốc giải lo âu tác dụng ngắn, như lorazepam hoặc alprazolam, có thể giúp kiểm soát cơn khủng hoảng tiềm tàng. Các lựa chọn quản lý dài hạn (long-term management) bổ sung sẽ tùy thuộc vào quyết định của bác sĩ tâm thần hoặc bác sĩ chăm sóc ban đầu của bệnh nhân. 107.3 Động kinh và Co giật Nhiều bệnh nhân có thể đang mắc rối loạn co giật thuộc nhiều thể khác nhau và đang sử dụng thuốc chống co giật. Tuy nhiên, ngay cả khi rối loạn co giật đã được kiểm soát, vẫn có khả năng xảy ra cơn co giật trong quá trình phẫu thuật."
+          },
+          {
+            "type": "paragraph",
+            "text": "Cần kiểm tra glucose ngay lập tức ở những bệnh nhân đái tháo đường đang dùng insulin hoặc thuốc kích thích tiết insulin (tác dụng ngắn hoặc tác dụng kéo dài) khi họ có biểu hiện co giật vì hạ đường huyết (hypoglycemia) có thể là nguyên nhân và có thể đảo ngược nhanh chóng. Cần xác định bất kỳ loại thuốc nào mới được bổ sung gần đây ở bệnh nhân động kinh, vì một số thuốc này có thể làm giảm ngưỡng co giật. Nếu cơn co giật khởi phát, cần thực hiện các biện pháp thích hợp bao gồm bảo vệ đường thở. Tất nhiên, tuyệt đối không đưa bất cứ vật gì vào miệng người đang co giật. Mọi dụng cụ, chẳng hạn như ống thông mũi-khí quản mềm (nasotracheal trumpets), chỉ nên được đặt sau khi cơn co giật đã ngừng. Ngoài ra, cần sử dụng oxy bổ sung và điều chỉnh liều đến mức độ bão hòa oxy thích hợp. Trong trường hợp cơn co giật kéo dài hoặc trạng thái động kinh (status epilepticus), tiêm tĩnh mạch lorazepam hoặc diazepam là biện pháp thích hợp nhằm cắt cơn. Tuy nhiên, vì đây là nhóm benzodiazepine, tình trạng ức chế hô hấp đáng kể có thể xảy ra. Cần cung cấp oxy bổ sung liên tục cho đến khi nhân viên cấp cứu y tế ngoài bệnh viện (emergency medical services) đến."
+          },
+          {
+            "type": "paragraph",
+            "text": "Lorazepam đã trở thành thuốc được lựa chọn hàng đầu trong trạng thái động kinh nhờ khởi phát tác dụng nhanh, nguy cơ gây ức chế hô hấp thấp hơn và thời gian bán thải phù hợp. Thuốc nên được dùng với liều 1–2 mg. Đại đa số bệnh nhân sẽ đáp ứng với liều này. Đường tĩnh mạch các thuốc này có thể không sẵn có. Phân tích gộp 75 nghiên cứu đã đánh giá tính an toàn và hiệu quả của benzodiazepine đường niêm mạc má, đường xịt mũi hoặc tiêm bắp. Tuy nhiên, các đường dùng này được thực hiện nhanh hơn so với dạng đặt trực tràng và tiêm tĩnh mạch, do khâu chuẩn bị của đường tiêm tĩnh mạch và trực tràng đòi hỏi phải đặt đường truyền IV và bộc lộ vùng trực tràng. Theo phân tích gộp này, thời gian cắt cơn co giật, tỷ lệ tái phát co giật và các biến cố bất lợi (adverse events) nhìn chung tương tự nhau, trong khi các đường dùng không qua trực tràng mang lại mức độ hài lòng cao hơn cho bệnh nhân và người chăm sóc so với đường đặt trực tràng. 107.4 Phản vệ Cần thận trọng để tránh phơi nhiễm với các dị nguyên tiềm ẩn. Điều này được thực hiện thông qua khai thác bệnh sử (history) cẩn thận trước bất kỳ thủ thuật nào, hoặc có thể phát hiện ra các dị nguyên tiềm ẩn."
+          },
+          {
+            "type": "paragraph",
+            "text": "Các phản ứng dị ứng (allergic reactions) luôn phải là mối quan tâm khi thực hiện thủ thuật tại phòng khám. Các phản ứng này có thể dao động từ nhẹ đến nặng, trong đó mức độ nặng có thể kèm theo các triệu chứng đe dọa tính mạng."
           },
           {
             "type": "paragraph",
@@ -33562,7 +33387,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Mặc dù dị ứng với thuốc gây tê rất hiếm gặp, đã có một số báo cáo liên quan đến thuốc gây tê tại chỗ (local anesthetic). Thuốc gây tê tại chỗ nhóm ester có liên quan đến tần suất mắc (incidence) các phản ứng dị ứng cao hơn do một trong các chất chuyển hóa của chúng là acid para-aminobenzoic (PABA). Thuốc gây tê tại chỗ nhóm amide không chuyển hóa thành PABA, do đó phản ứng quá mẫn với thuốc gây tê tại chỗ nhóm amide như lidocaine rất hiếm gặp. PABA có cấu trúc tương tự methylparaben, vốn được dùng làm chất bảo quản trong một số chế phẩm thuốc gây tê 107 Giới thiệu: Cấp cứu lâm sàng trong các thủ thuật thẩm mỹ và có thể là nguyên nhân gây phản ứng dị ứng. Một số chất chống oxy hóa (antioxidant) như sulfite được thêm vào các chế phẩm thuốc tê chứa thuốc co mạch (vasoconstrictor) như epinephrine và đây cũng là một nguồn có thể gây các phản ứng dị ứng. Nếu còn nghi ngờ về khả năng xảy ra phản ứng dị ứng, thử nghiệm trên da (skin testing) có thể hữu ích. Các chế phẩm không chứa methylparaben hiện có sẵn trên thị trường và có thể được sử dụng cho những bệnh nhân dị ứng với chất bảo quản này. Nếu bệnh nhân khai báo dị ứng với các sản phẩm chứa sulfite, cần đánh giá kỹ chế phẩm thuốc tê trước khi dùng. Bệnh nhân có thể biểu hiện nổi ban da toàn thân, ngứa, kích động, cảm giác sợ hãi sắp chết, choáng váng, buồn nôn, nôn, hạ huyết áp (hypotension), khàn tiếng, thở khò khè, phù mặt và môi tiến triển nhanh đến tắc nghẽn đường thở (airway obstruction) và suy hô hấp (respiratory distress). Cần bắt đầu điều trị ngay khi nhận diện triệu chứng, với mục tiêu duy trì đường thở thông thoáng, cung cấp oxy, duy trì cung lượng tim (cardiac output) và tưới máu mô. Cần loại bỏ ngay tác nhân gây dị ứng khi đã xác định được. Khi có co thắt phế quản (bronchospasm), phù thanh quản (laryngeal edema), mày đay (urticaria) và phù mạch (angioedema), không được trì hoãn tiêm epinephrine vì nguy cơ tiến triển thành suy hô hấp và tắc nghẽn đường thở nặng hơn."
+            "text": "Mặc dù dị ứng với thuốc gây tê rất hiếm gặp, đã có một số báo cáo liên quan đến thuốc gây tê tại chỗ (local anesthetic). Thuốc gây tê tại chỗ nhóm ester có liên quan đến tần suất mắc (incidence) các phản ứng dị ứng cao hơn do một trong các chất chuyển hóa của chúng là acid para-aminobenzoic (PABA). Thuốc gây tê tại chỗ nhóm amide không chuyển hóa thành PABA, do đó phản ứng quá mẫn với thuốc gây tê tại chỗ nhóm amide như lidocaine rất hiếm gặp. PABA có cấu trúc tương tự methylparaben, vốn được dùng làm chất bảo quản trong một số chế phẩm thuốc gây tê 107 Giới thiệu: Cấp cứu lâm sàng trong các thủ thuật thẩm mỹ và có thể là nguyên nhân gây phản ứng dị ứng. Một số chất chống oxy hóa (antioxidant) như sulfite được thêm vào các chế phẩm thuốc tê chứa thuốc co mạch (vasoconstrictor) như epinephrine và đây cũng là một nguồn có thể gây các phản ứng dị ứng. Nếu còn nghi ngờ về khả năng xảy ra phản ứng dị ứng, thử nghiệm trên da (skin testing) có thể hữu ích. Các chế phẩm không chứa methylparaben hiện có sẵn trên thị trường và có thể được sử dụng cho những bệnh nhân dị ứng với chất bảo quản này."
+          },
+          {
+            "type": "paragraph",
+            "text": "Nếu bệnh nhân khai báo dị ứng với các sản phẩm chứa sulfite, cần đánh giá kỹ chế phẩm thuốc tê trước khi dùng. Bệnh nhân có thể biểu hiện nổi ban da toàn thân, ngứa, kích động, cảm giác sợ hãi sắp chết, choáng váng, buồn nôn, nôn, hạ huyết áp (hypotension), khàn tiếng, thở khò khè, phù mặt và môi tiến triển nhanh đến tắc nghẽn đường thở (airway obstruction) và suy hô hấp (respiratory distress). Cần bắt đầu điều trị ngay khi nhận diện triệu chứng, với mục tiêu duy trì đường thở thông thoáng, cung cấp oxy, duy trì cung lượng tim (cardiac output) và tưới máu mô. Cần loại bỏ ngay tác nhân gây dị ứng khi đã xác định được. Khi có co thắt phế quản (bronchospasm), phù thanh quản (laryngeal edema), mày đay (urticaria) và phù mạch (angioedema), không được trì hoãn tiêm epinephrine vì nguy cơ tiến triển thành suy hô hấp và tắc nghẽn đường thở nặng hơn."
           },
           {
             "type": "paragraph",
@@ -33570,7 +33399,15 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Trong một tổng quan hệ thống y văn của Choo K và cộng sự, các tác giả không thể đưa ra khuyến cáo ủng hộ hay phản đối việc sử dụng steroid. Thuốc kháng histamine (antihistamine) cũng nên được cân nhắc khi có mày đay, nhưng thời gian khởi phát tác dụng có thể mất 30–40 phút và không có vai trò trong xử trí suy hô hấp cấp. Dịch truyền tĩnh mạch nên được truyền qua ống thông cỡ lớn (14–16 gauge) để phòng ngừa và điều trị hạ huyết áp. Cần duy trì huyết áp tâm thu (systolic blood pressure) trên 80–100 mmHg. Nếu tình trạng giảm oxy máu (hypoxemia) kéo dài, có thể cần đặt nội khí quản (intubation). Khi đối mặt với phản ứng dị ứng mức độ trung bình đến nặng, cần gọi nhân viên cấp cứu y tế ngoài bệnh viện (emergency medical services) càng sớm càng tốt để chuyển ngay đến bệnh viện theo dõi sát. Điều này đặc biệt quan trọng vì ngay cả khi đã ổn định, các triệu chứng vẫn có thể tái phát. 107.5 Ngất Ngất (syncope) được định nghĩa là tình trạng mất ý thức thoáng qua do giảm cấp máu lên não bởi các nguyên nhân lành tính hoặc đe dọa tính mạng. Khai thác bệnh sử và khám thực thể chi tiết sẽ giúp xác định nguyên nhân, bao gồm nguyên nhân thần kinh mạch máu hoặc tim mạch, cường phế vị (vasovagal) hay hạ huyết áp tư thế (orthostatic hypotension). Tần suất mắc ngất vào khoảng 15–39% trong dân số chung và cao hơn đáng kể ở người trên 70 tuổi. Ngất và trụy mạch nằm trong số những lý do hàng đầu khiến bệnh nhân đến khoa cấp cứu (emergency department), theo khảo sát của Chương trình Chăm sóc Y tế Ngoại trú Bệnh viện Quốc gia Hoa Kỳ năm 2008. Trong một khảo sát do Hazen và cộng sự thực hiện, 34 bác sĩ da liễu đã trả lời bảng câu hỏi đánh giá tần suất mắc các cấp cứu y khoa tại phòng khám da liễu. Khảo sát ghi nhận 55 biến cố xảy ra trong tổng thời gian 565 năm-bác sĩ (1 cơn mỗi 10,3 năm). Biến cố thường gặp nhất được báo cáo là hội chứng cường phế vị (vasovagal syndrome), tiếp theo là các biến cố tim mạch. Hội chứng cường phế vị là một trong các nguyên nhân thường gặp nhất gây ngất ở người trẻ khỏe mạnh, biểu hiện bằng mất ý thức thoáng qua do giãn mạch ngoại vi, hạ huyết áp và nhịp tim chậm (bradycardia). Một số yếu tố khởi phát đã được xác định bao gồm căng thẳng cảm xúc, kích thích đau và có hại, tiếp xúc nhiệt, và ngồi hoặc đứng lâu. Bệnh nhân có thể có các triệu chứng tiền ngất (presyncopal) thứ phát do tăng trương lực phế vị như buồn nôn, nôn, vã mồ hôi, lâng lâng, choáng váng và/hoặc nhìn mờ. Ở bệnh nhân lớn tuổi, các tiền triệu kinh điển có thể không xuất hiện do rối loạn thần kinh tự chủ (dysautonomia) đi kèm. Tình trạng mất ý M. Assumpcao-Morales và J. Morales thức có thể kéo dài từ dưới 1–2 phút và sau khi hồi phục, bệnh nhân có thể cảm thấy mệt mỏi. Xử trí hội chứng cường phế vị (vasovagal syndrome) bao gồm đặt bệnh nhân nằm ngửa, kê cao chân để tăng hồi lưu tĩnh mạch (venous return). Luôn bảo đảm đường thở thông thoáng và cung cấp đủ oxy."
+            "text": "Trong một tổng quan hệ thống y văn của Choo K và cộng sự, các tác giả không thể đưa ra khuyến cáo ủng hộ hay phản đối việc sử dụng steroid. Thuốc kháng histamine (antihistamine) cũng nên được cân nhắc khi có mày đay, nhưng thời gian khởi phát tác dụng có thể mất 30–40 phút và không có vai trò trong xử trí suy hô hấp cấp. Dịch truyền tĩnh mạch nên được truyền qua ống thông cỡ lớn (14–16 gauge) để phòng ngừa và điều trị hạ huyết áp. Cần duy trì huyết áp tâm thu (systolic blood pressure) trên 80–100 mmHg. Nếu tình trạng giảm oxy máu (hypoxemia) kéo dài, có thể cần đặt nội khí quản (intubation). Khi đối mặt với phản ứng dị ứng mức độ trung bình đến nặng, cần gọi nhân viên cấp cứu y tế ngoài bệnh viện (emergency medical services) càng sớm càng tốt để chuyển ngay đến bệnh viện theo dõi sát. Điều này đặc biệt quan trọng vì ngay cả khi đã ổn định, các triệu chứng vẫn có thể tái phát. 107.5 Ngất Ngất (syncope) được định nghĩa là tình trạng mất ý thức thoáng qua do giảm cấp máu lên não bởi các nguyên nhân lành tính hoặc đe dọa tính mạng."
+          },
+          {
+            "type": "paragraph",
+            "text": "Khai thác bệnh sử và khám thực thể chi tiết sẽ giúp xác định nguyên nhân, bao gồm nguyên nhân thần kinh mạch máu hoặc tim mạch, cường phế vị (vasovagal) hay hạ huyết áp tư thế (orthostatic hypotension). Tần suất mắc ngất vào khoảng 15–39% trong dân số chung và cao hơn đáng kể ở người trên 70 tuổi. Ngất và trụy mạch nằm trong số những lý do hàng đầu khiến bệnh nhân đến khoa cấp cứu (emergency department), theo khảo sát của Chương trình Chăm sóc Y tế Ngoại trú Bệnh viện Quốc gia Hoa Kỳ năm 2008. Trong một khảo sát do Hazen và cộng sự thực hiện, 34 bác sĩ da liễu đã trả lời bảng câu hỏi đánh giá tần suất mắc các cấp cứu y khoa tại phòng khám da liễu. Khảo sát ghi nhận 55 biến cố xảy ra trong tổng thời gian 565 năm-bác sĩ (1 cơn mỗi 10,3 năm). Biến cố thường gặp nhất được báo cáo là hội chứng cường phế vị (vasovagal syndrome), tiếp theo là các biến cố tim mạch. Hội chứng cường phế vị là một trong các nguyên nhân thường gặp nhất gây ngất ở người trẻ khỏe mạnh, biểu hiện bằng mất ý thức thoáng qua do giãn mạch ngoại vi, hạ huyết áp và nhịp tim chậm (bradycardia)."
+          },
+          {
+            "type": "paragraph",
+            "text": "Một số yếu tố khởi phát đã được xác định bao gồm căng thẳng cảm xúc, kích thích đau và có hại, tiếp xúc nhiệt, và ngồi hoặc đứng lâu. Bệnh nhân có thể có các triệu chứng tiền ngất (presyncopal) thứ phát do tăng trương lực phế vị như buồn nôn, nôn, vã mồ hôi, lâng lâng, choáng váng và/hoặc nhìn mờ. Ở bệnh nhân lớn tuổi, các tiền triệu kinh điển có thể không xuất hiện do rối loạn thần kinh tự chủ (dysautonomia) đi kèm. Tình trạng mất ý M. Assumpcao-Morales và J. Morales thức có thể kéo dài từ dưới 1–2 phút và sau khi hồi phục, bệnh nhân có thể cảm thấy mệt mỏi. Xử trí hội chứng cường phế vị (vasovagal syndrome) bao gồm đặt bệnh nhân nằm ngửa, kê cao chân để tăng hồi lưu tĩnh mạch (venous return). Luôn bảo đảm đường thở thông thoáng và cung cấp đủ oxy."
           },
           {
             "type": "paragraph",
@@ -33590,7 +33427,23 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Đột quỵ là nguyên nhân gây tử vong đứng hàng thứ ba tại Hoa Kỳ, sau bệnh mạch vành và ung thư, đồng thời là nguyên nhân hàng đầu gây tổn thương não ở người trưởng thành. Đột quỵ được định nghĩa là tình trạng khiếm khuyết thần kinh đột ngột do cung cấp oxy không đủ vì gián đoạn dòng máu. 85% các trường hợp đột quỵ là thiếu máu cục bộ, phần còn lại là xuất huyết. Nguyên tắc sử dụng liệu pháp tiêu sợi huyết (fibrinolytic therapy) trong biến cố huyết khối hoặc thuyên tắc đã được chứng minh, do đó đánh giá và xử trí nhanh chóng là tối quan trọng vì liệu pháp tiêu sợi huyết cần được thực hiện trong vòng 3 giờ kể từ khi khởi phát biến cố. Sự hiện diện của các triệu chứng thần kinh khu trú (focal neurologic symptoms) có thể là manh mối lâm sàng gợi ý biến cố thần kinh trung ương. Mặc dù đau đầu, buồn nôn và/hoặc nôn có thể là biểu hiện chính của xuất huyết nội sọ, nhưng không phải lúc nào cũng xuất hiện. Vì vậy, mọi liệu pháp kháng kết tập tiểu cầu (antiplatelet therapy) hoặc tiêu huyết khối (thrombolytic therapy) chỉ nên được thực hiện tại cơ sở y tế tuyến chuyên sâu sau khi đã tiến hành các phương tiện chẩn đoán hình ảnh phù hợp. Dĩ nhiên, cần đặc biệt chú ý đến rối loạn nhịp tim trong bối cảnh biến cố thần kinh trung ương. Những biểu hiện này có thể liên quan trực tiếp đến tăng áp lực nội sọ (intracranial hypertension), chẳng hạn phản xạ Cushing (Cushing reflex) gồm tăng huyết áp rõ rệt kèm nhịp tim chậm (bradycardia). Vai trò của bác sĩ da liễu là nhanh chóng nhận diện biến cố thần kinh trung ương đang tiến triển, và điều này có thể thực hiện tin cậy bằng Thang điểm Đột quỵ Tiền viện Cincinnati (Cincinnati Prehospital Stroke Scale), dựa trên ba dấu hiệu thực thể chính gồm: xệ mặt (facial droop), yếu rũ tay (arm drift) và bất thường lời nói. Yêu cầu bệnh nhân mỉm cười hoặc nhe răng có thể giúp phát hiện tình trạng mất cân xứng khuôn mặt. Giơ thẳng hai tay khi nhắm mắt trong khoảng 10 giây sẽ thấy tay trôi lên hoặc hạ xuống nếu nghi ngờ có biến cố và được xem là bất thường. Yêu cầu bệnh nhân lặp lại một cụm từ và ghi nhận nói ngọng, dùng sai từ hoặc không thể nói được coi là bất thường đáng kể. Nhiệm vụ chính của bác sĩ da liễu là kích hoạt nhân viên cấp cứu y tế ngoài bệnh viện (emergency medical services EMS) do giới hạn thời gian dùng thuốc tiêu sợi huyết sau khi các biện pháp chẩn đoán thích hợp xác nhận loại đột quỵ. Trong thời gian chờ đợi, cần chú ý đến đường thở, hô hấp, tuần hoàn và thực hiện hồi sinh tim phổi cơ bản (basic life support) cho đến khi lực lượng cấp cứu đến tiếp nhận. 107.6 Hạ đường huyết Việc đo đường huyết mao mạch (capillary blood glucose) trong môi trường ngoại trú khá dễ dàng thông qua máy đo đường huyết chích đầu ngón tay, và một phòng khám được trang bị 107 Giới thiệu: Cấp cứu lâm sàng trong các thủ thuật thẩm mỹ tốt cần có sẵn thiết bị này. Tần suất mắc đái tháo đường đang gia tăng với tốc độ đáng báo động, không chỉ tại Hoa Kỳ mà trên toàn thế giới. Do đó, nhiều loại thuốc đã được phát triển qua các năm nhằm hạn chế tình trạng tăng cân và hạ đường huyết (hypoglycemia) liên quan đến điều trị đái tháo đường tích cực. Tuy nhiên, việc sử dụng các thuốc kích thích bài tiết insulin (secretagogue) vẫn còn khá phổ biến, chủ yếu do danh mục bảo hiểm chi trả cũng như sự hạn chế về nguồn cung các thuốc điều trị đái tháo đường khác. Các thuốc kích thích bài tiết hoạt động bằng cách thúc đẩy bài tiết insulin (insulin secretion) từ tế bào beta tuyến tụy một cách độc lập với nồng độ đường huyết. Vì vậy, sự bài tiết insulin liên tục kéo dài dẫn đến nguy cơ hạ đường huyết rất lớn. Ở những bệnh nhân đang dùng thuốc kích thích bài tiết, dù là loại tác dụng kéo dài hay nhóm glinide tác dụng ngắn hơn, việc ngưng các thuốc này ít nhất 24 giờ trước bất kỳ thủ thuật nào là phù hợp. Thế hệ thuốc uống mới nhất xuất hiện tại thời điểm xuất bản sách này bao gồm nhóm ức chế SGLT 2 qua đường niệu, hoạt động bằng cách ức chế tái hấp thu glucose qua kênh đồng vận chuyển natri-glucose (sodium glucose cotransporter) tại ống lượn gần (proximal tubule) của thận. Nguy cơ hạ đường huyết khi dùng nhóm thuốc này rất thấp, trừ khi phối hợp đồng thời với các thuốc khác như nhóm kích thích bài tiết đã nêu hoặc insulin. Tuy nhiên, một biến chứng đáng lo ngại dù hiếm gặp là nhiễm toan ceton (ketoacidosis) đã được mô tả khi sử dụng nhóm thuốc này ở những bệnh nhân trải qua căng thẳng quá mức. Người ta giả thuyết rằng tình trạng nhiễm toan ceton xảy ra chủ yếu liên quan đến sự suy giảm đáng kể nồng độ insulin nội sinh hoặc thiếu insulin (insulinopenia) trong bối cảnh tăng glucagon. Để tránh biến chứng này tiến triển, cần ngưng nhóm thuốc này 24–48 giờ trước bất kỳ thủ thuật phẫu thuật xâm lấn hoặc hoạt động thể lực cường độ cao nào."
+            "text": "Đột quỵ là nguyên nhân gây tử vong đứng hàng thứ ba tại Hoa Kỳ, sau bệnh mạch vành và ung thư, đồng thời là nguyên nhân hàng đầu gây tổn thương não ở người trưởng thành. Đột quỵ được định nghĩa là tình trạng khiếm khuyết thần kinh đột ngột do cung cấp oxy không đủ vì gián đoạn dòng máu. 85% các trường hợp đột quỵ là thiếu máu cục bộ, phần còn lại là xuất huyết. Nguyên tắc sử dụng liệu pháp tiêu sợi huyết (fibrinolytic therapy) trong biến cố huyết khối hoặc thuyên tắc đã được chứng minh, do đó đánh giá và xử trí nhanh chóng là tối quan trọng vì liệu pháp tiêu sợi huyết cần được thực hiện trong vòng 3 giờ kể từ khi khởi phát biến cố. Sự hiện diện của các triệu chứng thần kinh khu trú (focal neurologic symptoms) có thể là manh mối lâm sàng gợi ý biến cố thần kinh trung ương. Mặc dù đau đầu, buồn nôn và/hoặc nôn có thể là biểu hiện chính của xuất huyết nội sọ, nhưng không phải lúc nào cũng xuất hiện. Vì vậy, mọi liệu pháp kháng kết tập tiểu cầu (antiplatelet therapy) hoặc tiêu huyết khối (thrombolytic therapy) chỉ nên được thực hiện tại cơ sở y tế tuyến chuyên sâu sau khi đã tiến hành các phương tiện chẩn đoán hình ảnh phù hợp."
+          },
+          {
+            "type": "paragraph",
+            "text": "Dĩ nhiên, cần đặc biệt chú ý đến rối loạn nhịp tim trong bối cảnh biến cố thần kinh trung ương. Những biểu hiện này có thể liên quan trực tiếp đến tăng áp lực nội sọ (intracranial hypertension), chẳng hạn phản xạ Cushing (Cushing reflex) gồm tăng huyết áp rõ rệt kèm nhịp tim chậm (bradycardia). Vai trò của bác sĩ da liễu là nhanh chóng nhận diện biến cố thần kinh trung ương đang tiến triển, và điều này có thể thực hiện tin cậy bằng Thang điểm Đột quỵ Tiền viện Cincinnati (Cincinnati Prehospital Stroke Scale), dựa trên ba dấu hiệu thực thể chính gồm: xệ mặt (facial droop), yếu rũ tay (arm drift) và bất thường lời nói. Yêu cầu bệnh nhân mỉm cười hoặc nhe răng có thể giúp phát hiện tình trạng mất cân xứng khuôn mặt. Giơ thẳng hai tay khi nhắm mắt trong khoảng 10 giây sẽ thấy tay trôi lên hoặc hạ xuống nếu nghi ngờ có biến cố và được xem là bất thường. Yêu cầu bệnh nhân lặp lại một cụm từ và ghi nhận nói ngọng, dùng sai từ hoặc không thể nói được coi là bất thường đáng kể."
+          },
+          {
+            "type": "paragraph",
+            "text": "Nhiệm vụ chính của bác sĩ da liễu là kích hoạt nhân viên cấp cứu y tế ngoài bệnh viện (emergency medical services EMS) do giới hạn thời gian dùng thuốc tiêu sợi huyết sau khi các biện pháp chẩn đoán thích hợp xác nhận loại đột quỵ. Trong thời gian chờ đợi, cần chú ý đến đường thở, hô hấp, tuần hoàn và thực hiện hồi sinh tim phổi cơ bản (basic life support) cho đến khi lực lượng cấp cứu đến tiếp nhận. 107.6 Hạ đường huyết Việc đo đường huyết mao mạch (capillary blood glucose) trong môi trường ngoại trú khá dễ dàng thông qua máy đo đường huyết chích đầu ngón tay, và một phòng khám được trang bị 107 Giới thiệu: Cấp cứu lâm sàng trong các thủ thuật thẩm mỹ tốt cần có sẵn thiết bị này. Tần suất mắc đái tháo đường đang gia tăng với tốc độ đáng báo động, không chỉ tại Hoa Kỳ mà trên toàn thế giới. Do đó, nhiều loại thuốc đã được phát triển qua các năm nhằm hạn chế tình trạng tăng cân và hạ đường huyết (hypoglycemia) liên quan đến điều trị đái tháo đường tích cực. Tuy nhiên, việc sử dụng các thuốc kích thích bài tiết insulin (secretagogue) vẫn còn khá phổ biến, chủ yếu do danh mục bảo hiểm chi trả cũng như sự hạn chế về nguồn cung các thuốc điều trị đái tháo đường khác."
+          },
+          {
+            "type": "paragraph",
+            "text": "Các thuốc kích thích bài tiết hoạt động bằng cách thúc đẩy bài tiết insulin (insulin secretion) từ tế bào beta tuyến tụy một cách độc lập với nồng độ đường huyết. Vì vậy, sự bài tiết insulin liên tục kéo dài dẫn đến nguy cơ hạ đường huyết rất lớn. Ở những bệnh nhân đang dùng thuốc kích thích bài tiết, dù là loại tác dụng kéo dài hay nhóm glinide tác dụng ngắn hơn, việc ngưng các thuốc này ít nhất 24 giờ trước bất kỳ thủ thuật nào là phù hợp. Thế hệ thuốc uống mới nhất xuất hiện tại thời điểm xuất bản sách này bao gồm nhóm ức chế SGLT 2 qua đường niệu, hoạt động bằng cách ức chế tái hấp thu glucose qua kênh đồng vận chuyển natri-glucose (sodium glucose cotransporter) tại ống lượn gần (proximal tubule) của thận. Nguy cơ hạ đường huyết khi dùng nhóm thuốc này rất thấp, trừ khi phối hợp đồng thời với các thuốc khác như nhóm kích thích bài tiết đã nêu hoặc insulin. Tuy nhiên, một biến chứng đáng lo ngại dù hiếm gặp là nhiễm toan ceton (ketoacidosis) đã được mô tả khi sử dụng nhóm thuốc này ở những bệnh nhân trải qua căng thẳng quá mức."
+          },
+          {
+            "type": "paragraph",
+            "text": "Người ta giả thuyết rằng tình trạng nhiễm toan ceton xảy ra chủ yếu liên quan đến sự suy giảm đáng kể nồng độ insulin nội sinh hoặc thiếu insulin (insulinopenia) trong bối cảnh tăng glucagon. Để tránh biến chứng này tiến triển, cần ngưng nhóm thuốc này 24–48 giờ trước bất kỳ thủ thuật phẫu thuật xâm lấn hoặc hoạt động thể lực cường độ cao nào."
           },
           {
             "type": "paragraph",
@@ -33629,7 +33482,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Khuyến cáo chuẩn là sử dụng thuốc đường tiêm truyền để giảm 10–25% huyết áp động mạch trung bình (mean arterial pressure) trong giờ đầu nhằm đạt huyết áp mục tiêu 160/90 mmHg, sau đó đưa huyết áp về bình thường trong 8–24 giờ tiếp theo. Ngoại lệ duy nhất cho nguyên tắc này là bóc tách động mạch chủ (aortic dissection), trong đó cần hạ huyết áp nhanh bằng thuốc chẹn beta đường tiêm truyền để đạt huyết áp mục tiêu dưới 120/80 mmHg. 107.8 Đau ngực Đau ngực hoặc các triệu chứng khác phù hợp với thiếu máu cục bộ cơ tim (myocardial ischemia) là nguyên nhân phổ biến thứ hai khiến người trưởng thành đến khoa cấp cứu (emergency department). Trong số tám triệu bệnh nhân đến khoa cấp cứu với than phiền đau ngực mỗi năm, chỉ 13% được chẩn đoán mắc hội chứng vành cấp (acute coronary syndrome). Tuy nhiên, bệnh nhân có thể biểu hiện đau ngực ngay tại thời điểm đánh giá tại phòng khám, và bác sĩ cần sẵn sàng đánh giá kịp thời cũng như cân nhắc chuyển đến khoa cấp cứu nếu nghi ngờ tình trạng đe dọa tính mạng. Khuyến cáo duy trì ngưỡng chuyển viện thấp đến cơ sở cấp cứu gần nhất vì rất khó loại trừ hội chứng vành cấp hoặc các tình trạng đe dọa tính mạng khác, như bóc tách động mạch chủ, tràn khí màng phổi (pneumothorax) và thuyên tắc phổi (pulmonary embolism), nếu không có các xét nghiệm bổ sung. Đau cơ xương khớp là nguyên nhân phổ biến nhất gây đau ngực, tiếp theo là bệnh lý tiêu hóa, bệnh tim (cardiac disease) ổn định, các rối loạn tâm thần và bệnh lý phổi."
+            "text": "Khuyến cáo chuẩn là sử dụng thuốc đường tiêm truyền để giảm 10–25% huyết áp động mạch trung bình (mean arterial pressure) trong giờ đầu nhằm đạt huyết áp mục tiêu 160/90 mmHg, sau đó đưa huyết áp về bình thường trong 8–24 giờ tiếp theo. Ngoại lệ duy nhất cho nguyên tắc này là bóc tách động mạch chủ (aortic dissection), trong đó cần hạ huyết áp nhanh bằng thuốc chẹn beta đường tiêm truyền để đạt huyết áp mục tiêu dưới 120/80 mmHg. 107.8 Đau ngực Đau ngực hoặc các triệu chứng khác phù hợp với thiếu máu cục bộ cơ tim (myocardial ischemia) là nguyên nhân phổ biến thứ hai khiến người trưởng thành đến khoa cấp cứu (emergency department). Trong số tám triệu bệnh nhân đến khoa cấp cứu với than phiền đau ngực mỗi năm, chỉ 13% được chẩn đoán mắc hội chứng vành cấp (acute coronary syndrome). Tuy nhiên, bệnh nhân có thể biểu hiện đau ngực ngay tại thời điểm đánh giá tại phòng khám, và bác sĩ cần sẵn sàng đánh giá kịp thời cũng như cân nhắc chuyển đến khoa cấp cứu nếu nghi ngờ tình trạng đe dọa tính mạng."
+          },
+          {
+            "type": "paragraph",
+            "text": "Khuyến cáo duy trì ngưỡng chuyển viện thấp đến cơ sở cấp cứu gần nhất vì rất khó loại trừ hội chứng vành cấp hoặc các tình trạng đe dọa tính mạng khác, như bóc tách động mạch chủ, tràn khí màng phổi (pneumothorax) và thuyên tắc phổi (pulmonary embolism), nếu không có các xét nghiệm bổ sung. Đau cơ xương khớp là nguyên nhân phổ biến nhất gây đau ngực, tiếp theo là bệnh lý tiêu hóa, bệnh tim (cardiac disease) ổn định, các rối loạn tâm thần và bệnh lý phổi."
           },
           {
             "type": "paragraph",
@@ -33641,15 +33498,27 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Việc sử dụng các thuốc này có thể dẫn đến sự xuất hiện 107 Giới thiệu: Cấp cứu lâm sàng trong các thủ thuật thẩm mỹ của các tác dụng tại chỗ và toàn thân, trong đó có thể bao gồm rối loạn nhịp tim (cardiac arrhythmia). Một số rối loạn nhịp này có thể liên quan trực tiếp đến việc dùng quá liều thuốc gây tê tại chỗ (local anesthetics) được khuyến cáo, tiêm nhầm vào lòng mạch, hoặc các yếu tố khác như giảm độ thanh thải hay tương tác thuốc tiềm ẩn do điều trị nội khoa (medical therapy) đồng thời. Cần đặc biệt lưu ý khi sử dụng thuốc co mạch, nhất là ở bệnh nhân mắc bệnh tim mạch (cardiovascular diseases), vì các thuốc này có khả năng khởi phát nhiều loại rối loạn nhịp tim như ngoại tâm thu nhĩ (premature atrial contractions), ngoại tâm thu thất (premature ventricular contraction), nhịp nhanh trên thất (supraventricular tachyarrhythmia), rung nhĩ (atrial fibrillation), ngoài ra còn có thể khởi phát biến cố cơ tim cấp. Các thuốc co mạch như epinephrine được dùng phối hợp với thuốc gây tê tại chỗ nhằm giảm hấp thu tại chỗ, cho phép sử dụng liều thuốc tê nhỏ hơn mà vẫn đạt hiệu quả ở liều tối thiểu. Chúng cũng có thể giảm thiểu chảy máu nhờ tác dụng co mạch tại chỗ. Liều tối đa thông thường của epinephrine được giới hạn ở khoảng 0,5–1 mg. Các thủ thuật da liễu sử dụng gây tê tại chỗ (local anesthesia) phối hợp epinephrine nhìn chung khá an toàn, và quyết định theo dõi trong khi thực hiện phẫu thuật da liễu nên được cá thể hóa."
+            "text": "Việc sử dụng các thuốc này có thể dẫn đến sự xuất hiện 107 Giới thiệu: Cấp cứu lâm sàng trong các thủ thuật thẩm mỹ của các tác dụng tại chỗ và toàn thân, trong đó có thể bao gồm rối loạn nhịp tim (cardiac arrhythmia). Một số rối loạn nhịp này có thể liên quan trực tiếp đến việc dùng quá liều thuốc gây tê tại chỗ (local anesthetics) được khuyến cáo, tiêm nhầm vào lòng mạch, hoặc các yếu tố khác như giảm độ thanh thải hay tương tác thuốc tiềm ẩn do điều trị nội khoa (medical therapy) đồng thời. Cần đặc biệt lưu ý khi sử dụng thuốc co mạch, nhất là ở bệnh nhân mắc bệnh tim mạch (cardiovascular diseases), vì các thuốc này có khả năng khởi phát nhiều loại rối loạn nhịp tim như ngoại tâm thu nhĩ (premature atrial contractions), ngoại tâm thu thất (premature ventricular contraction), nhịp nhanh trên thất (supraventricular tachyarrhythmia), rung nhĩ (atrial fibrillation), ngoài ra còn có thể khởi phát biến cố cơ tim cấp. Các thuốc co mạch như epinephrine được dùng phối hợp với thuốc gây tê tại chỗ nhằm giảm hấp thu tại chỗ, cho phép sử dụng liều thuốc tê nhỏ hơn mà vẫn đạt hiệu quả ở liều tối thiểu. Chúng cũng có thể giảm thiểu chảy máu nhờ tác dụng co mạch tại chỗ."
           },
           {
             "type": "paragraph",
-            "text": "Lột da bằng hóa chất (chemical peels) mức độ sâu đã được thực hiện trong chuyên ngành da liễu để điều trị nếp nhăn từ trung bình đến nặng, rối loạn sắc tố và sẹo mụn trứng cá. Lột da toàn mặt sử dụng phenol, chất này có liên quan đến độc tính trên tim bao gồm nguy cơ cao hơn mắc rối loạn nhịp trên thất và rối loạn nhịp thất (ventricular arrhythmias). Phenol được hấp thu qua da và đường hô hấp, sau đó đi vào tuần hoàn. Thuốc được thải trừ qua thận và gan. Độc tính liên quan trực tiếp đến lượng phenol sử dụng, diện tích vùng điều trị rộng và tốc độ thải trừ. Để giảm nguy cơ độc tính trên tim, bệnh nhân cần được bù dịch đầy đủ trước, trong và sau thủ thuật. Phòng thủ thuật cần được thông khí đầy đủ để loại bỏ hơi phenol. Trong một nghiên cứu hồi cứu của Marina Landau, 1 mg propranolol đã được dùng dự phòng cho 181 bệnh nhân thực hiện lột da toàn mặt nhằm phòng ngừa rối loạn nhịp tim tiềm ẩn. Nhờ kết hợp bù dịch đường tĩnh mạch, thông khí đầy đủ và sử dụng propranolol dự phòng ở những bệnh nhân thực hiện lột da toàn mặt bằng phenol này, tần suất mắc rối loạn nhịp tim đã giảm xuống còn 6,6%. Trong số 12 bệnh nhân gặp rối loạn nhịp tim, chỉ có 8 bệnh nhân cần dùng lidocaine để kiểm soát rối loạn nhịp."
+            "text": "Liều tối đa thông thường của epinephrine được giới hạn ở khoảng 0,5–1 mg. Các thủ thuật da liễu sử dụng gây tê tại chỗ (local anesthesia) phối hợp epinephrine nhìn chung khá an toàn, và quyết định theo dõi trong khi thực hiện phẫu thuật da liễu nên được cá thể hóa."
           },
           {
             "type": "paragraph",
-            "text": "Nếu nghi ngờ rối loạn nhịp tim, cần đo điện tâm đồ (EKG) để đánh giá rối loạn nhịp tiềm ẩn. Đối với nhịp nhanh trên thất hoặc rung nhĩ đáp ứng thất nhanh, xoa xoang cảnh đôi khi có thể giúp kiểm soát tần số hoặc cắt cơn nhịp nhanh trên thất. Các lựa chọn khác bao gồm thuốc đường tĩnh mạch, như thuốc chẹn beta hoặc thuốc chẹn kênh canxi nhóm non-dihydropyridine gồm verapamil hoặc diltiazem. Tuy nhiên, cần thận trọng khi sử dụng các thuốc này vì có thể làm nặng thêm bệnh đường thở tăng phản ứng ở người dùng thuốc chẹn beta không chọn lọc hoặc gây tụt huyết áp. Sau khi ổn định, việc chuyển bệnh nhân đến tuyến chăm sóc cao hơn, như khoa cấp cứu (emergency department) địa phương, để xác định khả năng mắc hội chứng vành cấp (acute coronary syndrome) là phù hợp. Nếu gặp tình huống cấp cứu y khoa, cần gọi ngay nhân viên cấp cứu y tế ngoài bệnh viện (emergency medical services). Nếu bệnh nhân không ổn định, cần tiến hành hồi sức tim phổi (CPR). Tình huống cấp cứu thực sự hiếm gặp, và trong phần lớn các trường hợp, bệnh nhân có thể được xử trí phù hợp tại phòng khám ngoại trú bởi bác sĩ chăm sóc ban đầu hoặc bác sĩ tim mạch. 107.10 Xử trí thuốc chống đông Thuốc kháng kết tập tiểu cầu (antiplatelet agents) và thuốc chống đông (anticoagulants) ngày càng được sử dụng rộng rãi vì nhiều chỉ định khác nhau. Phần này của sách tìm hiểu một số loại thuốc này nhằm giúp giảm thiểu nguy cơ chảy máu ở những bệnh nhân trải qua tiểu phẫu tại phòng khám. 107.10.1 Điều trị kháng kết tập tiểu cầu Nhiều bệnh nhân đang dùng aspirin để dự phòng nguyên phát hoặc dự phòng thứ phát (secondary prevention) bệnh động mạch vành (coronary artery disease) và đột quỵ nhờ tác dụng làm giảm kết tập tiểu cầu (platelet aggregation) thông qua ức chế không hồi phục thrombox M. Assumpcao-Morales và J. Morales ane A2. Clopidogrel là một thuốc nhóm thienopyridine giúp ức chế kết tập tiểu cầu (platelet aggregation) bằng cách phong bế adenosinethụ thể."
+            "text": "Lột da bằng hóa chất (chemical peels) mức độ sâu đã được thực hiện trong chuyên ngành da liễu để điều trị nếp nhăn từ trung bình đến nặng, rối loạn sắc tố và sẹo mụn trứng cá. Lột da toàn mặt sử dụng phenol, chất này có liên quan đến độc tính trên tim bao gồm nguy cơ cao hơn mắc rối loạn nhịp trên thất và rối loạn nhịp thất (ventricular arrhythmias). Phenol được hấp thu qua da và đường hô hấp, sau đó đi vào tuần hoàn. Thuốc được thải trừ qua thận và gan. Độc tính liên quan trực tiếp đến lượng phenol sử dụng, diện tích vùng điều trị rộng và tốc độ thải trừ. Để giảm nguy cơ độc tính trên tim, bệnh nhân cần được bù dịch đầy đủ trước, trong và sau thủ thuật. Phòng thủ thuật cần được thông khí đầy đủ để loại bỏ hơi phenol. Trong một nghiên cứu hồi cứu của Marina Landau, 1 mg propranolol đã được dùng dự phòng cho 181 bệnh nhân thực hiện lột da toàn mặt nhằm phòng ngừa rối loạn nhịp tim tiềm ẩn. Nhờ kết hợp bù dịch đường tĩnh mạch, thông khí đầy đủ và sử dụng propranolol dự phòng ở những bệnh nhân thực hiện lột da toàn mặt bằng phenol này, tần suất mắc rối loạn nhịp tim đã giảm xuống còn 6,6%."
+          },
+          {
+            "type": "paragraph",
+            "text": "Trong số 12 bệnh nhân gặp rối loạn nhịp tim, chỉ có 8 bệnh nhân cần dùng lidocaine để kiểm soát rối loạn nhịp."
+          },
+          {
+            "type": "paragraph",
+            "text": "Nếu nghi ngờ rối loạn nhịp tim, cần đo điện tâm đồ (EKG) để đánh giá rối loạn nhịp tiềm ẩn. Đối với nhịp nhanh trên thất hoặc rung nhĩ đáp ứng thất nhanh, xoa xoang cảnh đôi khi có thể giúp kiểm soát tần số hoặc cắt cơn nhịp nhanh trên thất. Các lựa chọn khác bao gồm thuốc đường tĩnh mạch, như thuốc chẹn beta hoặc thuốc chẹn kênh canxi nhóm non-dihydropyridine gồm verapamil hoặc diltiazem. Tuy nhiên, cần thận trọng khi sử dụng các thuốc này vì có thể làm nặng thêm bệnh đường thở tăng phản ứng ở người dùng thuốc chẹn beta không chọn lọc hoặc gây tụt huyết áp. Sau khi ổn định, việc chuyển bệnh nhân đến tuyến chăm sóc cao hơn, như khoa cấp cứu (emergency department) địa phương, để xác định khả năng mắc hội chứng vành cấp (acute coronary syndrome) là phù hợp. Nếu gặp tình huống cấp cứu y khoa, cần gọi ngay nhân viên cấp cứu y tế ngoài bệnh viện (emergency medical services). Nếu bệnh nhân không ổn định, cần tiến hành hồi sức tim phổi (CPR). Tình huống cấp cứu thực sự hiếm gặp, và trong phần lớn các trường hợp, bệnh nhân có thể được xử trí phù hợp tại phòng khám ngoại trú bởi bác sĩ chăm sóc ban đầu hoặc bác sĩ tim mạch."
+          },
+          {
+            "type": "paragraph",
+            "text": "107.10 Xử trí thuốc chống đông Thuốc kháng kết tập tiểu cầu (antiplatelet agents) và thuốc chống đông (anticoagulants) ngày càng được sử dụng rộng rãi vì nhiều chỉ định khác nhau. Phần này của sách tìm hiểu một số loại thuốc này nhằm giúp giảm thiểu nguy cơ chảy máu ở những bệnh nhân trải qua tiểu phẫu tại phòng khám. 107.10.1 Điều trị kháng kết tập tiểu cầu Nhiều bệnh nhân đang dùng aspirin để dự phòng nguyên phát hoặc dự phòng thứ phát (secondary prevention) bệnh động mạch vành (coronary artery disease) và đột quỵ nhờ tác dụng làm giảm kết tập tiểu cầu (platelet aggregation) thông qua ức chế không hồi phục thrombox M. Assumpcao-Morales và J. Morales ane A2. Clopidogrel là một thuốc nhóm thienopyridine giúp ức chế kết tập tiểu cầu (platelet aggregation) bằng cách phong bế adenosinethụ thể."
           },
           {
             "type": "paragraph",
@@ -33661,11 +33530,19 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Nếu lo ngại nguy cơ chảy máu tăng cao, có thể cân nhắc ngừng aspirin hoặc clopidogrel theo thống nhất giữa bác sĩ kê đơn và phẫu thuật viên sau khi đã xem xét tiền sử bệnh (medical history) của bệnh nhân và đánh giá là an toàn. Do cơ chế tác dụng (mechanism of action) không hồi phục, cần ngừng aspirin trong suốt vòng đời của tiểu cầu, tức là 7 ngày trước khi phẫu thuật dự kiến, và ngừng clopidogrel 5 ngày trước khi phẫu thuật. 107.10.2 Thuốc chống đông Liệu pháp chống đông mạn tính đã được sử dụng nhiều năm với nhiều chỉ định khác nhau, như giảm nguy cơ đột quỵ ở bệnh nhân rung nhĩ (atrial fibrillation), thay van tim cơ học, tình trạng tăng đông, huyết khối tĩnh mạch sâu (deep venous thrombosis DVT) và thuyên tắc phổi (pulmonary embolism). Các khuyến cáo sử dụng warfarin đã được thiết lập dựa trên chỉ số INR mục tiêu. Đối với những trường hợp đã xác định tình trạng tăng đông hoặc có van cơ học, mức INR từ 2,5–3,5 là chấp nhận được, còn tất cả các trường hợp khác được điều chỉnh để đạt INR từ 2–3. Theo một nghiên cứu đã công bố, thời gian duy trì trong ngưỡng điều trị dao động từ 55% đến 64%, cho thấy cứ ba bệnh nhân dùng warfarin thì có một người bị chống đông chưa đủ hoặc quá mức. Tuy nhiên, trong những năm gần đây, đã có những thay đổi trong xử trí chống đông. Sự ra đời của nhóm thuốc chống đông đường uống thế hệ mới (NOAC) đã đơn giản hóa việc xử trí chống đông mạn tính đối với rung nhĩ không do bệnh van tim, huyết khối tĩnh mạch sâu và thuyên tắc phổi bằng cách loại bỏ các ngưỡng theo dõi cố định trong điều trị, đồng thời giảm thiểu xuất huyết tiêu hóa (gastrointestinal bleeding), với tỷ lệ đột quỵ xuất huyết hàng năm thấp hơn 51% so với Coumadin."
+            "text": "Nếu lo ngại nguy cơ chảy máu tăng cao, có thể cân nhắc ngừng aspirin hoặc clopidogrel theo thống nhất giữa bác sĩ kê đơn và phẫu thuật viên sau khi đã xem xét tiền sử bệnh (medical history) của bệnh nhân và đánh giá là an toàn. Do cơ chế tác dụng (mechanism of action) không hồi phục, cần ngừng aspirin trong suốt vòng đời của tiểu cầu, tức là 7 ngày trước khi phẫu thuật dự kiến, và ngừng clopidogrel 5 ngày trước khi phẫu thuật. 107.10.2 Thuốc chống đông Liệu pháp chống đông mạn tính đã được sử dụng nhiều năm với nhiều chỉ định khác nhau, như giảm nguy cơ đột quỵ ở bệnh nhân rung nhĩ (atrial fibrillation), thay van tim cơ học, tình trạng tăng đông, huyết khối tĩnh mạch sâu (deep venous thrombosis DVT) và thuyên tắc phổi (pulmonary embolism). Các khuyến cáo sử dụng warfarin đã được thiết lập dựa trên chỉ số INR mục tiêu. Đối với những trường hợp đã xác định tình trạng tăng đông hoặc có van cơ học, mức INR từ 2,5–3,5 là chấp nhận được, còn tất cả các trường hợp khác được điều chỉnh để đạt INR từ 2–3. Theo một nghiên cứu đã công bố, thời gian duy trì trong ngưỡng điều trị dao động từ 55% đến 64%, cho thấy cứ ba bệnh nhân dùng warfarin thì có một người bị chống đông chưa đủ hoặc quá mức."
           },
           {
             "type": "paragraph",
-            "text": "Tỷ lệ xuất huyết tiêu hóa nặng cũng thấp hơn. Tuy nhiên, tần suất mắc đột quỵ do mọi nguyên nhân và thuyên tắc hệ thống không khác biệt có ý nghĩa giữa nhóm NOAC và warfarin. Các thuốc thế hệ mới này bao gồm dabigatran, là chất ức chế trực tiếp thrombin, và rivaroxaban, edoxaban, apixaban là các chất ức chế yếu tố Xa. Tuy nhiên, cần thực hiện xử trí phù hợp đối với các thuốc này để nhìn chung giảm thiểu thủ thuật. chảy máu trong chọn lọc Nên tiếp tục dùng thuốc chống đông (anticoagulation) đối với các thủ thuật có nguy cơ chảy máu tối thiểu hoặc nguy cơ thấp. Nếu lo ngại nguy cơ chảy máu cao, có thể cân nhắc tạm ngừng thuốc chống đông theo thống nhất với bác sĩ kê đơn và phẫu thuật viên. Cũng cần bàn luận về việc điều trị bắc cầu bằng heparin trọng lượng phân tử thấp (low molecular weight heparin) ở những bệnh nhân có tình trạng tăng đông (hypercoagulability) đã biết hoặc mang van tim cơ học (mechanical heart valves) đang dùng warfarin. Ở người dùng NOAC, không khuyến cáo điều trị bắc cầu. Cách thức bắc cầu warfarin bằng heparin trọng lượng phân tử thấp nằm ngoài phạm vi bàn luận hiện tại. Warfarin thường được tạm ngừng 5–6 ngày trước thủ thuật. Khuyến cáo kiểm tra INR vào ngày trước thủ thuật, và nếu dưới 1.5 thì có thể tiến hành phẫu thuật. Nếu INR từ 1.5 đến 1.8, có thể cân nhắc dùng phytonadione (vitamin K) liều thấp."
+            "text": "Tuy nhiên, trong những năm gần đây, đã có những thay đổi trong xử trí chống đông. Sự ra đời của nhóm thuốc chống đông đường uống thế hệ mới (NOAC) đã đơn giản hóa việc xử trí chống đông mạn tính đối với rung nhĩ không do bệnh van tim, huyết khối tĩnh mạch sâu và thuyên tắc phổi bằng cách loại bỏ các ngưỡng theo dõi cố định trong điều trị, đồng thời giảm thiểu xuất huyết tiêu hóa (gastrointestinal bleeding), với tỷ lệ đột quỵ xuất huyết hàng năm thấp hơn 51% so với Coumadin."
+          },
+          {
+            "type": "paragraph",
+            "text": "Tỷ lệ xuất huyết tiêu hóa nặng cũng thấp hơn. Tuy nhiên, tần suất mắc đột quỵ do mọi nguyên nhân và thuyên tắc hệ thống không khác biệt có ý nghĩa giữa nhóm NOAC và warfarin. Các thuốc thế hệ mới này bao gồm dabigatran, là chất ức chế trực tiếp thrombin, và rivaroxaban, edoxaban, apixaban là các chất ức chế yếu tố Xa. Tuy nhiên, cần thực hiện xử trí phù hợp đối với các thuốc này để nhìn chung giảm thiểu thủ thuật. chảy máu trong chọn lọc Nên tiếp tục dùng thuốc chống đông (anticoagulation) đối với các thủ thuật có nguy cơ chảy máu tối thiểu hoặc nguy cơ thấp. Nếu lo ngại nguy cơ chảy máu cao, có thể cân nhắc tạm ngừng thuốc chống đông theo thống nhất với bác sĩ kê đơn và phẫu thuật viên. Cũng cần bàn luận về việc điều trị bắc cầu bằng heparin trọng lượng phân tử thấp (low molecular weight heparin) ở những bệnh nhân có tình trạng tăng đông (hypercoagulability) đã biết hoặc mang van tim cơ học (mechanical heart valves) đang dùng warfarin. Ở người dùng NOAC, không khuyến cáo điều trị bắc cầu. Cách thức bắc cầu warfarin bằng heparin trọng lượng phân tử thấp nằm ngoài phạm vi bàn luận hiện tại. Warfarin thường được tạm ngừng 5–6 ngày trước thủ thuật."
+          },
+          {
+            "type": "paragraph",
+            "text": "Khuyến cáo kiểm tra INR vào ngày trước thủ thuật, và nếu dưới 1.5 thì có thể tiến hành phẫu thuật. Nếu INR từ 1.5 đến 1.8, có thể cân nhắc dùng phytonadione (vitamin K) liều thấp."
           },
           {
             "type": "paragraph",
@@ -33677,7 +33554,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "107 Giới thiệu: Cấp cứu lâm sàng trong các thủ thuật thẩm mỹ 107.11 Máy tạo nhịp tim và Máy khử rung tim cấy ghép Mặc dù chúng ta thường liên hệ bệnh tim với bản chất mạch máu, các vấn đề về dẫn truyền tim vẫn tồn tại. Do đó, có thể cần sử dụng máy tạo nhịp tim (pacemaker). Các máy tạo nhịp tim này rất phức tạp và có dạng thiết bị một buồng, hai buồng và ba buồng. Chúng hoạt động để duy trì nhịp tim thích hợp. Tuy nhiên, bệnh nhân mắc bệnh cơ tim (cardiomyopathy) hoặc thậm chí bệnh động mạch vành (coronary artery disease) nặng có thể dễ bị các rối loạn nhịp tim (arrhythmia) gây tử vong, đòi hỏi phải sử dụng thiết bị máy khử rung tim (defibrillator). Dữ liệu công bố gần đây cho thấy bằng chứng cải thiện tỷ lệ sống còn ở bệnh nhân bệnh cơ tim, và máy khử rung tim cấy ghép tự động ngày càng được khuyến cáo và sử dụng rộng rãi. Các thiết bị này cung cấp nhiều chế độ khác nhau, từ hoạt động như một máy tạo nhịp hai buồng thất (biventricular pacemaker) giúp cải thiện sức co bóp bằng cách tạo ra sự tái đồng bộ (resynchronization), cho đến mục đích ban đầu là nhận diện một rối loạn nhịp tim có khả năng gây tử vong, như nhịp nhanh thất (ventricular tachycardia) hoặc rung thất (ventricular fibrillation), rồi phóng xung điện sau đó nhằm chuyển nhịp về dạng không gây tử vong."
+            "text": "107 Giới thiệu: Cấp cứu lâm sàng trong các thủ thuật thẩm mỹ 107.11 Máy tạo nhịp tim và Máy khử rung tim cấy ghép Mặc dù chúng ta thường liên hệ bệnh tim với bản chất mạch máu, các vấn đề về dẫn truyền tim vẫn tồn tại. Do đó, có thể cần sử dụng máy tạo nhịp tim (pacemaker). Các máy tạo nhịp tim này rất phức tạp và có dạng thiết bị một buồng, hai buồng và ba buồng. Chúng hoạt động để duy trì nhịp tim thích hợp. Tuy nhiên, bệnh nhân mắc bệnh cơ tim (cardiomyopathy) hoặc thậm chí bệnh động mạch vành (coronary artery disease) nặng có thể dễ bị các rối loạn nhịp tim (arrhythmia) gây tử vong, đòi hỏi phải sử dụng thiết bị máy khử rung tim (defibrillator). Dữ liệu công bố gần đây cho thấy bằng chứng cải thiện tỷ lệ sống còn ở bệnh nhân bệnh cơ tim, và máy khử rung tim cấy ghép tự động ngày càng được khuyến cáo và sử dụng rộng rãi."
+          },
+          {
+            "type": "paragraph",
+            "text": "Các thiết bị này cung cấp nhiều chế độ khác nhau, từ hoạt động như một máy tạo nhịp hai buồng thất (biventricular pacemaker) giúp cải thiện sức co bóp bằng cách tạo ra sự tái đồng bộ (resynchronization), cho đến mục đích ban đầu là nhận diện một rối loạn nhịp tim có khả năng gây tử vong, như nhịp nhanh thất (ventricular tachycardia) hoặc rung thất (ventricular fibrillation), rồi phóng xung điện sau đó nhằm chuyển nhịp về dạng không gây tử vong."
           },
           {
             "type": "paragraph",
@@ -33685,7 +33566,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Máy tạo nhịp tim, khác với máy khử rung tim ở chỗ không phóng xung để chuyển nhịp một rối loạn nhịp mà duy trì một nhịp tim cố định, ít có nguy cơ tương tác có hại với các kỹ thuật phẫu thuật điện này vì chúng không có bộ phận cảm nhận và duy trì tần số được lập trình liên tục. Máy tạo nhịp theo nhu cầu (demand pacemaker) vừa cảm nhận vừa tạo nhịp. Các máy tạo nhịp bị ức chế theo thất này sẽ phát xung khi nhịp tim tự nhiên của bệnh nhân xuống thấp hơn mức nhịp tim cài đặt sẵn của máy. Nếu xảy ra lỗi cảm nhận, nhiều máy tạo nhịp có hệ thống an toàn chuyển chức năng tạo nhịp sang chế độ tần số cố định. Đối với bệnh nhân phụ thuộc máy tạo nhịp, nên chuyển chế độ tạo nhịp theo nhu cầu sang chế độ tỷ lệ cố định hoặc chế độ không đồng bộ (asynchronous mode) để giảm nguy cơ bị ức chế do nhiễu điện từ (electromagnetic interference). Điều này có thể thực hiện bằng cách đặt một nam châm ngoài lên trên máy tạo nhịp. Đã có báo cáo về việc lập trình lại máy tạo nhịp khi đặt nam châm ngoài như vậy, và vì lý do này, khuyến cáo nên kiểm tra lập trình máy tạo nhịp (pacemaker interrogation) sau phẫu thuật. Như đã đề cập, máy khử rung tim cấy ghép tự động hoạt động bằng cách nhận diện một rối loạn nhịp tim có khả năng gây tử vong và phóng xung điện sau đó nhằm chuyển nhịp về dạng không gây tử vong. Nhiễu điện từ do phẫu thuật điện có thể bị các thiết bị này nhận diện nhầm là một rối loạn nhịp đe dọa tính mạng, dẫn đến phóng xung điện có thể gây ra đe dọa tính mạng 49]."
+            "text": "Máy tạo nhịp tim, khác với máy khử rung tim ở chỗ không phóng xung để chuyển nhịp một rối loạn nhịp mà duy trì một nhịp tim cố định, ít có nguy cơ tương tác có hại với các kỹ thuật phẫu thuật điện này vì chúng không có bộ phận cảm nhận và duy trì tần số được lập trình liên tục. Máy tạo nhịp theo nhu cầu (demand pacemaker) vừa cảm nhận vừa tạo nhịp. Các máy tạo nhịp bị ức chế theo thất này sẽ phát xung khi nhịp tim tự nhiên của bệnh nhân xuống thấp hơn mức nhịp tim cài đặt sẵn của máy. Nếu xảy ra lỗi cảm nhận, nhiều máy tạo nhịp có hệ thống an toàn chuyển chức năng tạo nhịp sang chế độ tần số cố định. Đối với bệnh nhân phụ thuộc máy tạo nhịp, nên chuyển chế độ tạo nhịp theo nhu cầu sang chế độ tỷ lệ cố định hoặc chế độ không đồng bộ (asynchronous mode) để giảm nguy cơ bị ức chế do nhiễu điện từ (electromagnetic interference). Điều này có thể thực hiện bằng cách đặt một nam châm ngoài lên trên máy tạo nhịp. Đã có báo cáo về việc lập trình lại máy tạo nhịp khi đặt nam châm ngoài như vậy, và vì lý do này, khuyến cáo nên kiểm tra lập trình máy tạo nhịp (pacemaker interrogation) sau phẫu thuật."
+          },
+          {
+            "type": "paragraph",
+            "text": "Như đã đề cập, máy khử rung tim cấy ghép tự động hoạt động bằng cách nhận diện một rối loạn nhịp tim có khả năng gây tử vong và phóng xung điện sau đó nhằm chuyển nhịp về dạng không gây tử vong. Nhiễu điện từ do phẫu thuật điện có thể bị các thiết bị này nhận diện nhầm là một rối loạn nhịp đe dọa tính mạng, dẫn đến phóng xung điện có thể gây ra đe dọa tính mạng 49]."
           },
           {
             "type": "paragraph",
@@ -33701,7 +33586,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Nhằm phòng tránh kết cục bất lợi tiềm ẩn, cần thực hiện các biện pháp phòng ngừa thích hợp để tối ưu hóa độ an toàn. Cần đặt cẩn thận bản cực nối đất (ground plate) sao cho máy tạo nhịp tim hoặc AICD không nằm trên đường đi của dòng điện giữa dụng cụ phẫu thuật điện và bản cực nối đất, đồng thời bảo đảm thiết bị điện hoạt động bình thường với tiếp địa đầy đủ. Cũng khuyến cáo sử dụng các xung năng lượng ngắn với khoảng nghỉ kéo dài để giảm thiểu nguy cơ nhiễu. Ngoài ra, nên tránh sử dụng phẫu thuật điện trong phạm vi 15 cm quanh thiết bị do nguy cơ hư hại trực tiếp. Ở những bệnh nhân có nguy cơ rối loạn nhịp tim cao, cần cân nhắc phương pháp an toàn hơn bằng cách sử dụng kẹp đốt lưỡng cực (bipolar forceps) hoặc dao đốt điện để cầm máu, nhưng đáng tiếc là phải đánh đổi bằng nguy cơ chảy máu sau mổ và tụ máu (hematoma) cao hơn. Tóm lại, do có rất nhiều loại thiết bị và phương thức khác nhau hiện nay, khuyến cáo nên hội chẩn chuyên khoa tim mạch và điện sinh lý tim trước khi tiến hành phẫu thuật chương trình có sử dụng phẫu thuật điện. Ở những bệnh nhân này, nếu được phép phẫu thuật, điều quan trọng là phải có sẵn bộ lập trình thiết bị ở gần để tắt thiết bị khi cần. Cần chuẩn bị sẵn theo dõi tim mạch liên tục và xe cấp cứu (crash cart), cũng như khả năng chuyển viện kịp thời."
+            "text": "Nhằm phòng tránh kết cục bất lợi tiềm ẩn, cần thực hiện các biện pháp phòng ngừa thích hợp để tối ưu hóa độ an toàn. Cần đặt cẩn thận bản cực nối đất (ground plate) sao cho máy tạo nhịp tim hoặc AICD không nằm trên đường đi của dòng điện giữa dụng cụ phẫu thuật điện và bản cực nối đất, đồng thời bảo đảm thiết bị điện hoạt động bình thường với tiếp địa đầy đủ. Cũng khuyến cáo sử dụng các xung năng lượng ngắn với khoảng nghỉ kéo dài để giảm thiểu nguy cơ nhiễu. Ngoài ra, nên tránh sử dụng phẫu thuật điện trong phạm vi 15 cm quanh thiết bị do nguy cơ hư hại trực tiếp. Ở những bệnh nhân có nguy cơ rối loạn nhịp tim cao, cần cân nhắc phương pháp an toàn hơn bằng cách sử dụng kẹp đốt lưỡng cực (bipolar forceps) hoặc dao đốt điện để cầm máu, nhưng đáng tiếc là phải đánh đổi bằng nguy cơ chảy máu sau mổ và tụ máu (hematoma) cao hơn. Tóm lại, do có rất nhiều loại thiết bị và phương thức khác nhau hiện nay, khuyến cáo nên hội chẩn chuyên khoa tim mạch và điện sinh lý tim trước khi tiến hành phẫu thuật chương trình có sử dụng phẫu thuật điện. Ở những bệnh nhân này, nếu được phép phẫu thuật, điều quan trọng là phải có sẵn bộ lập trình thiết bị ở gần để tắt thiết bị khi cần."
+          },
+          {
+            "type": "paragraph",
+            "text": "Cần chuẩn bị sẵn theo dõi tim mạch liên tục và xe cấp cứu (crash cart), cũng như khả năng chuyển viện kịp thời."
           },
           {
             "type": "paragraph",
@@ -33748,7 +33637,19 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Cần hạn chế tối đa việc lành thương thì hai và đặc biệt chú ý giảm sức căng dọc đường rạch. – Bệnh lý miễn dịch/nhiễm trùng Các rối loạn nhiễm trùng, tự miễn và tân sinh ảnh hưởng trực tiếp hoặc gián tiếp đến hệ miễn dịch (immune system) có thể làm suy giảm quá trình lành thương do làm thay đổi nồng độ và chức năng của cytokine, đại thực bào, bạch cầu trung tính và tế bào lympho, dẫn đến đáp ứng viêm (inflammatory response) và hoạt động thực bào kém, gây bất lợi cho việc lành thương và thanh thải vi khuẩn. – HIV và Các bệnh tự miễn Xử trí tiền phẫu ở bệnh nhân HIV, đặc biệt là bệnh nhân AIDS, bao gồm khởi trị liệu pháp kháng retrovirus (antiretroviral therapy) hoạt tính cao, giảm thiểu tải lượng virus (viral load) và tối ưu hóa số lượng CD4. Ở bệnh nhân mắc các rối loạn tự miễn (autoimmune disorders), cần lưu ý xem bệnh nhân có đang dùng corticosteroid liều cao và/hoặc các thuốc điều hòa miễn dịch khác hay không. – Rối loạn cung cấp oxy và tưới máu Các rối loạn như suy tim xung huyết (congestive heart failure), bệnh phổi tắc nghẽn mạn tính (chronic obstructive pulmonary disease), bệnh mạch máu ngoại biên (peripheral vascular disease), nhiễm khuẩn huyết (sepsis) và sốc có thể dẫn đến tưới máu da kém. Oxy rất thiết yếu cho mọi giai đoạn lành thương, và các vết thương mạn tính không lành thường bắt nguồn từ tình trạng thiếu oxy mô tại chỗ. Do đó, khi có thể, cần kiểm soát các bệnh lý nội khoa đi kèm này và tối ưu hóa tưới máu mô cũng như cung cấp oxy trước phẫu thuật. 108.2.2 Thuốc điều trị – Chất chống đông Chảy máu sau mổ và hình thành khối máu tụ phổ biến hơn ở những bệnh nhân điều trị bằng chất chống đông (anticoagulant) và thuốc kháng kết tập tiểu cầu. Khối máu tụ cấp tính tại vết thương có thể gây tách vết thương về mặt cơ học, gây thiếu máu cục bộ vết thương do áp lực mô vượt quá áp lực tưới máu mao mạch, đồng thời tạo ổ thuận lợi cho nhiễm trùng do tăng khoảng chết và cung cấp dưỡng chất cho vi khuẩn tăng sinh. Vì những lý do này, cần thận trọng giảm nguy cơ hình thành khối máu tụ, và các khối máu tụ có nguy cơ nhiễm trùng phải được dẫn lưu. Bệnh nhân cần được sàng lọc việc sử dụng chất chống đông và thuốc kháng kết tập tiểu cầu kê đơn, thực phẩm bổ sung (ví dụ: dầu cá, tỏi, coenzyme Q10, gingko biloba, vitamin tổng hợp, αtocopherol, nhân sâm) và thuốc không kê đơn (OTC) (ví dụ: aspirin và thuốc kháng viêm Cầm máu hiệu quả trong mổ cũng có thể làm giảm nguy cơ hình thành khối máu tụ. – Corticosteroid/ Thuốc kháng viêm Bất kỳ sự gián đoạn nào của quá trình viêm đều có thể ảnh hưởng đến giai đoạn lành thương sớm và dẫn đến kém lành vết thương. Khi có thể, bệnh nhân nên ngừng sử dụng corticosteroid và thuốc ức chế miễn dịch 1 tháng trước phẫu thuật và 5–14 ngày sau phẫu thuật. Sau 5 ngày, giai đoạn viêm nhường chỗ cho giai đoạn tăng sinh, khi đó việc hạn chế các thuốc này ít nghiêm trọng hơn. Nếu không thể ngừng thuốc, kỹ thuật phẫu thuật (surgical technique) tỉ mỉ càng trở nên cần thiết hơn, đặc biệt là trong việc khâu đóng lớp trung bì. – Retinoid Các retinoid toàn thân (systemic retinoids) như isotretinoin và acitretin gây teo một phần thượng bì (epidermis) và tuyến bã (sebaceous glands). Tuy nhiên, điều này cũng có thể làm giảm khả năng tăng sinh của tế bào gốc (stem cells) phục vụ cho quá trình tái biểu mô hóa (reepithelialization), làm suy giảm sự lành bề mặt trong các thủ thuật da liễu như tái tạo bề mặt bằng laser (laser resurfacing), mài da (dermabrasion) và lột da bằng hóa chất (chemical peels)."
+            "text": "Cần hạn chế tối đa việc lành thương thì hai và đặc biệt chú ý giảm sức căng dọc đường rạch. – Bệnh lý miễn dịch/nhiễm trùng Các rối loạn nhiễm trùng, tự miễn và tân sinh ảnh hưởng trực tiếp hoặc gián tiếp đến hệ miễn dịch (immune system) có thể làm suy giảm quá trình lành thương do làm thay đổi nồng độ và chức năng của cytokine, đại thực bào, bạch cầu trung tính và tế bào lympho, dẫn đến đáp ứng viêm (inflammatory response) và hoạt động thực bào kém, gây bất lợi cho việc lành thương và thanh thải vi khuẩn. – HIV và Các bệnh tự miễn Xử trí tiền phẫu ở bệnh nhân HIV, đặc biệt là bệnh nhân AIDS, bao gồm khởi trị liệu pháp kháng retrovirus (antiretroviral therapy) hoạt tính cao, giảm thiểu tải lượng virus (viral load) và tối ưu hóa số lượng CD4."
+          },
+          {
+            "type": "paragraph",
+            "text": "Ở bệnh nhân mắc các rối loạn tự miễn (autoimmune disorders), cần lưu ý xem bệnh nhân có đang dùng corticosteroid liều cao và/hoặc các thuốc điều hòa miễn dịch khác hay không. – Rối loạn cung cấp oxy và tưới máu Các rối loạn như suy tim xung huyết (congestive heart failure), bệnh phổi tắc nghẽn mạn tính (chronic obstructive pulmonary disease), bệnh mạch máu ngoại biên (peripheral vascular disease), nhiễm khuẩn huyết (sepsis) và sốc có thể dẫn đến tưới máu da kém. Oxy rất thiết yếu cho mọi giai đoạn lành thương, và các vết thương mạn tính không lành thường bắt nguồn từ tình trạng thiếu oxy mô tại chỗ. Do đó, khi có thể, cần kiểm soát các bệnh lý nội khoa đi kèm này và tối ưu hóa tưới máu mô cũng như cung cấp oxy trước phẫu thuật. 108.2.2 Thuốc điều trị – Chất chống đông Chảy máu sau mổ và hình thành khối máu tụ phổ biến hơn ở những bệnh nhân điều trị bằng chất chống đông (anticoagulant) và thuốc kháng kết tập tiểu cầu. Khối máu tụ cấp tính tại vết thương có thể gây tách vết thương về mặt cơ học, gây thiếu máu cục bộ vết thương do áp lực mô vượt quá áp lực tưới máu mao mạch, đồng thời tạo ổ thuận lợi cho nhiễm trùng do tăng khoảng chết và cung cấp dưỡng chất cho vi khuẩn tăng sinh."
+          },
+          {
+            "type": "paragraph",
+            "text": "Vì những lý do này, cần thận trọng giảm nguy cơ hình thành khối máu tụ, và các khối máu tụ có nguy cơ nhiễm trùng phải được dẫn lưu. Bệnh nhân cần được sàng lọc việc sử dụng chất chống đông và thuốc kháng kết tập tiểu cầu kê đơn, thực phẩm bổ sung (ví dụ: dầu cá, tỏi, coenzyme Q10, gingko biloba, vitamin tổng hợp, αtocopherol, nhân sâm) và thuốc không kê đơn (OTC) (ví dụ: aspirin và thuốc kháng viêm Cầm máu hiệu quả trong mổ cũng có thể làm giảm nguy cơ hình thành khối máu tụ. – Corticosteroid/ Thuốc kháng viêm Bất kỳ sự gián đoạn nào của quá trình viêm đều có thể ảnh hưởng đến giai đoạn lành thương sớm và dẫn đến kém lành vết thương. Khi có thể, bệnh nhân nên ngừng sử dụng corticosteroid và thuốc ức chế miễn dịch 1 tháng trước phẫu thuật và 5–14 ngày sau phẫu thuật. Sau 5 ngày, giai đoạn viêm nhường chỗ cho giai đoạn tăng sinh, khi đó việc hạn chế các thuốc này ít nghiêm trọng hơn. Nếu không thể ngừng thuốc, kỹ thuật phẫu thuật (surgical technique) tỉ mỉ càng trở nên cần thiết hơn, đặc biệt là trong việc khâu đóng lớp trung bì. – Retinoid Các retinoid toàn thân (systemic retinoids) như isotretinoin và acitretin gây teo một phần thượng bì (epidermis) và tuyến bã (sebaceous glands)."
+          },
+          {
+            "type": "paragraph",
+            "text": "Tuy nhiên, điều này cũng có thể làm giảm khả năng tăng sinh của tế bào gốc (stem cells) phục vụ cho quá trình tái biểu mô hóa (reepithelialization), làm suy giảm sự lành bề mặt trong các thủ thuật da liễu như tái tạo bề mặt bằng laser (laser resurfacing), mài da (dermabrasion) và lột da bằng hóa chất (chemical peels)."
           },
           {
             "type": "paragraph",
@@ -33756,7 +33657,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "108 Chương Pearl: Các phương pháp và mẹo giúp cải thiện chất lượng sẹo 108.2.3 Hút thuốc lá Hút thuốc lá đã được chứng minh làm giảm tổng hợp collagen type I và III. Nó cũng gây co mạch kèm giảm lưu lượng máu, giảm vận chuyển oxy và tăng tạo carbon monoxide. Điều này dẫn đến tỷ lệ hoại tử vạt da (flap necrosis), ly thượng bì (epidermolysis) và nhiễm trùng cao hơn, cũng như kết quả thẩm mỹ kém. Lý tưởng nhất là bệnh nhân nên ngừng hút thuốc ít nhất 3–4 tuần trước phẫu thuật chương trình và không hút lại trong giai đoạn hậu phẫu. Việc sử dụng các thuốc như varenicline và sử dụng thuốc lá điện tử có thể làm tăng khả năng cai thuốc lá (smoking cessation). 108.2.4 Ung thư Tân sinh ác tính về bản chất gây ra bởi sự tăng sinh tế bào mất điều hòa, trong khi lành thương (wound healing) là kết quả của sự tăng sinh tế bào được điều hòa và kiểm soát. Thuốc hóa trị (chemotherapeutic agents) và bức xạ ion hóa, vốn ức chế sự tăng sinh và chức năng tế bào, có thể làm suy giảm nghiêm trọng quá trình lành thương. Do đó, cần cố gắng kéo dài tối đa khoảng thời gian giữa các phương pháp điều trị này và các thủ thuật phẫu thuật. 108.2.5 Dinh dưỡng Dinh dưỡng phải đầy đủ để cung cấp hỗ trợ chuyển hóa cho quá trình lành thương. Số khối cơ thể (body mass index) cùng nồng độ prealbumin và albumin rất hữu ích trong việc xác định những bệnh nhân bị suy dinh dưỡng và có thể cần hỗ trợ dinh dưỡng. Bệnh nhân cao tuổi và bệnh nhân sống tại các cơ sở chăm sóc, cũng như những người có vấn đề về tiêu hóa và các rối loạn toàn thân gây suy nhược, có nguy cơ suy dinh dưỡng cao hơn."
+            "text": "108 Chương Pearl: Các phương pháp và mẹo giúp cải thiện chất lượng sẹo 108.2.3 Hút thuốc lá Hút thuốc lá đã được chứng minh làm giảm tổng hợp collagen type I và III. Nó cũng gây co mạch kèm giảm lưu lượng máu, giảm vận chuyển oxy và tăng tạo carbon monoxide. Điều này dẫn đến tỷ lệ hoại tử vạt da (flap necrosis), ly thượng bì (epidermolysis) và nhiễm trùng cao hơn, cũng như kết quả thẩm mỹ kém. Lý tưởng nhất là bệnh nhân nên ngừng hút thuốc ít nhất 3–4 tuần trước phẫu thuật chương trình và không hút lại trong giai đoạn hậu phẫu. Việc sử dụng các thuốc như varenicline và sử dụng thuốc lá điện tử có thể làm tăng khả năng cai thuốc lá (smoking cessation). 108.2.4 Ung thư Tân sinh ác tính về bản chất gây ra bởi sự tăng sinh tế bào mất điều hòa, trong khi lành thương (wound healing) là kết quả của sự tăng sinh tế bào được điều hòa và kiểm soát. Thuốc hóa trị (chemotherapeutic agents) và bức xạ ion hóa, vốn ức chế sự tăng sinh và chức năng tế bào, có thể làm suy giảm nghiêm trọng quá trình lành thương. Do đó, cần cố gắng kéo dài tối đa khoảng thời gian giữa các phương pháp điều trị này và các thủ thuật phẫu thuật."
+          },
+          {
+            "type": "paragraph",
+            "text": "108.2.5 Dinh dưỡng Dinh dưỡng phải đầy đủ để cung cấp hỗ trợ chuyển hóa cho quá trình lành thương. Số khối cơ thể (body mass index) cùng nồng độ prealbumin và albumin rất hữu ích trong việc xác định những bệnh nhân bị suy dinh dưỡng và có thể cần hỗ trợ dinh dưỡng. Bệnh nhân cao tuổi và bệnh nhân sống tại các cơ sở chăm sóc, cũng như những người có vấn đề về tiêu hóa và các rối loạn toàn thân gây suy nhược, có nguy cơ suy dinh dưỡng cao hơn."
           },
           {
             "type": "paragraph",
@@ -33829,14 +33734,7 @@ window.BOOK_CHAPTERS = [
           {
             "type": "bullet",
             "text": "Nếu phẫu thuật viên thao tác đúng mặt phẳng phẫu thuật, việc bóc tách dưới da sẽ diễn ra dễ dàng."
-          }
-        ]
-      },
-      {
-        "id": "u17_s4",
-        "code": "17.4",
-        "title": "thuật, việc bóc tách dưới da sẽ diễn ra dễ dàng",
-        "blocks": [
+          },
           {
             "type": "bullet",
             "text": "Mặt phẳng bóc tách dưới da đúng có đặc điểm là tách mô dễ dàng và chảy máu tối thiểu."
@@ -33915,7 +33813,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Cần cắt chỉ sớm nhất có thể để tránh để lại các vết sẹo chân rết. Mục tiêu của chỉ khâu nông là căn chỉnh chính xác trung bì nhú và thượng bì. 108.3.6 Tụ máu Cần thận trọng để giảm thiểu nguy cơ hình thành khối máu tụ (hematoma) và tụ dịch. Hình thành khối máu tụ có thể trở thành ổ nhiễm trùng, làm bung vết thương về mặt cơ học và cản trở dòng chảy mao mạch. Nếu không cần thiết về mặt y khoa, nên tạm ngưng thuốc chống đông quanh phẫu thuật. Kỹ thuật phẫu thuật cũng đóng vai trò thiết yếu trong phòng ngừa loại biến chứng này. Cần khâu đóng theo từng lớp giải phẫu để hạn chế khoảng chết và hỗ trợ cầm máu. Nếu xảy ra tụ máu, cần dẫn lưu phẫu thuật. Ống dẫn lưu phẫu thuật chưa được chứng minh là có thể phòng ngừa hoặc điều trị tụ máu, nhưng nhiều phẫu thuật viên tin rằng nếu tạo ra khoảng chết đáng kể, đặt dẫn lưu trong 24 giờ có thể có lợi. Băng ép, dù thiếu bằng chứng khoa học trong phòng ngừa hình thành tụ máu/tụ dịch, có thể hữu ích ở một số vị trí giải phẫu nhất định. Tuy nhiên, băng ép thường khó áp dụng ở vùng mặt—nơi dễ chảy máu nhất—và cần thận trọng ở các vị trí khác vì có thể gây hoại tử da nếu băng quá chặt. 108.3.7 Kháng sinh Nhiều nghiên cứu và tổng quan đã chỉ ra rằng việc sử dụng kháng sinh dự phòng (prophylactic antibiotics) chỉ nên dành cho các trường hợp sạch-nhiễm đến nhiễm. Franz và cs. khuyến cáo trong hướng dẫn của họ rằng khi vết thương được đánh giá có nguy cơ mang gánh nặng vi khuẩn đáng kể (trường hợp sạch-nhiễm hoặc nhiễm), kháng sinh dự phòng được chỉ định. Các ca sạch có gánh nặng vi khuẩn không đáng kể không hưởng lợi từ kháng sinh dự phòng trừ khi có sử dụng vật liệu ghép nhân tạo. Khi cần dùng kháng sinh dự phòng, lý tưởng nhất là bắt đầu trước phẫu thuật để đạt nồng độ huyết thanh và mô đầy đủ trước khi rạch da hoặc gây tổn thương mô. Một liều duy nhất kháng sinh phù hợp, dùng đúng thời điểm, thường mang lại hiệu quả. Ngoài ra, đặc biệt trong các thủ thuật thực hiện dưới gây mê toàn thân, cần bảo đảm thân nhiệt và oxy hóa thích hợp cho bệnh nhân trong suốt cuộc mổ và giai đoạn quanh phẫu thuật, vì thân nhiệt bình thường và không thiếu oxy giúp tăng tưới máu mô, hỗ trợ lành thương đồng thời giảm nhiễm trùng vết mổ. Available from: http://www.ncbi.nlm.nih.gov/ pubmed/20517064."
+            "text": "Cần cắt chỉ sớm nhất có thể để tránh để lại các vết sẹo chân rết. Mục tiêu của chỉ khâu nông là căn chỉnh chính xác trung bì nhú và thượng bì. 108.3.6 Tụ máu Cần thận trọng để giảm thiểu nguy cơ hình thành khối máu tụ (hematoma) và tụ dịch. Hình thành khối máu tụ có thể trở thành ổ nhiễm trùng, làm bung vết thương về mặt cơ học và cản trở dòng chảy mao mạch. Nếu không cần thiết về mặt y khoa, nên tạm ngưng thuốc chống đông quanh phẫu thuật. Kỹ thuật phẫu thuật cũng đóng vai trò thiết yếu trong phòng ngừa loại biến chứng này. Cần khâu đóng theo từng lớp giải phẫu để hạn chế khoảng chết và hỗ trợ cầm máu. Nếu xảy ra tụ máu, cần dẫn lưu phẫu thuật. Ống dẫn lưu phẫu thuật chưa được chứng minh là có thể phòng ngừa hoặc điều trị tụ máu, nhưng nhiều phẫu thuật viên tin rằng nếu tạo ra khoảng chết đáng kể, đặt dẫn lưu trong 24 giờ có thể có lợi. Băng ép, dù thiếu bằng chứng khoa học trong phòng ngừa hình thành tụ máu/tụ dịch, có thể hữu ích ở một số vị trí giải phẫu nhất định. Tuy nhiên, băng ép thường khó áp dụng ở vùng mặt—nơi dễ chảy máu nhất—và cần thận trọng ở các vị trí khác vì có thể gây hoại tử da nếu băng quá chặt."
+          },
+          {
+            "type": "bullet",
+            "text": "108.3.7 Kháng sinh Nhiều nghiên cứu và tổng quan đã chỉ ra rằng việc sử dụng kháng sinh dự phòng (prophylactic antibiotics) chỉ nên dành cho các trường hợp sạch-nhiễm đến nhiễm. Franz và cs. khuyến cáo trong hướng dẫn của họ rằng khi vết thương được đánh giá có nguy cơ mang gánh nặng vi khuẩn đáng kể (trường hợp sạch-nhiễm hoặc nhiễm), kháng sinh dự phòng được chỉ định. Các ca sạch có gánh nặng vi khuẩn không đáng kể không hưởng lợi từ kháng sinh dự phòng trừ khi có sử dụng vật liệu ghép nhân tạo. Khi cần dùng kháng sinh dự phòng, lý tưởng nhất là bắt đầu trước phẫu thuật để đạt nồng độ huyết thanh và mô đầy đủ trước khi rạch da hoặc gây tổn thương mô. Một liều duy nhất kháng sinh phù hợp, dùng đúng thời điểm, thường mang lại hiệu quả. Ngoài ra, đặc biệt trong các thủ thuật thực hiện dưới gây mê toàn thân, cần bảo đảm thân nhiệt và oxy hóa thích hợp cho bệnh nhân trong suốt cuộc mổ và giai đoạn quanh phẫu thuật, vì thân nhiệt bình thường và không thiếu oxy giúp tăng tưới máu mô, hỗ trợ lành thương đồng thời giảm nhiễm trùng vết mổ. Available from: http://www.ncbi.nlm.nih.gov/ pubmed/20517064."
           },
           {
             "type": "paragraph",
@@ -33927,7 +33829,15 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Kháng sinh bôi tại chỗ thường được dùng để hỗ trợ lành thượng bì, nhưng một số nghiên cứu cho thấy thuốc mỡ nền petrolatum mang lại hiệu quả lành thương tương đương thuốc mỡ kháng sinh sơ cứu. Hơn nữa, tỷ lệ nhạy cảm với neomycin và các thành phần khác trong các sản phẩm bôi này khá cao, nên thường tốt nhất là tránh sử dụng. – Tiếp xúc ánh nắng Mặc dù một số nghiên cứu trên động vật gợi ý rằng chiếu tia cực tím B liều cao lên vết thương mới có thể giảm nguy cơ hình thành sẹo phì đại, người ta thường tin rằng phòng ngừa tiếp xúc ánh nắng sẽ hạn chế mức độ lộ rõ của sẹo và rối loạn sắc tố. Bệnh nhân thường được khuyến cáo sử dụng kem chống nắng phổ rộng (cực tím A và B) trong ít nhất 1 năm sau phẫu thuật. – Lành vết thương mạn tính Nhận diện sớm và can thiệp kịp thời để phát hiện tình trạng lành thương bất thường là yếu tố thiết yếu giúp quá trình lành thương diễn ra nhanh hơn. Pha viêm kéo dài thường xảy ra thứ phát sau tải lượng vi khuẩn cao, sang chấn hoặc dị vật tồn lưu và làm tăng nguy cơ hình thành sẹo. – Sản phẩm không kê đơn Có rất nhiều sản phẩm không kê đơn tự quảng cáo là được bác sĩ, dược sĩ, bác sĩ da liễu và phẫu thuật viên “khuyên dùng” để phòng ngừa sẹo. Morganroth và cs. đã công bố một bài tổng quan khảo sát các chế phẩm không kê đơn (OTC) phổ biến tìm thấy qua tìm kiếm trực tuyến. Họ báo cáo rằng silicone, αtocopherol và chiết xuất hành tây là các thành phần phổ biến nhất; dù có bằng chứng yếu cho thấy băng gel silicone có thể cải thiện hình thái sẹo sau phẫu thuật, các bằng chứng đã công bố không ủng hộ việc sử dụng hầu hết các sản phẩm trị sẹo sau phẫu thuật. Tuy nhiên, nhiều sản phẩm chứa đa thành phần và rất ít thử nghiệm lâm sàng ngẫu nhiên đánh giá hiệu quả của các phối hợp thành phần có trong từng sản phẩm cụ thể. 108.5 Kết luận Giảm thiểu hình thành sẹo phẫu thuật đạt được nhờ chú trọng đúng mức đến nhiều yếu tố ở giai đoạn tiền phẫu, trong mổ và hậu phẫu. Ở giai đoạn tiền phẫu, mục tiêu là điều trị tối đa các bệnh lý đi kèm đặc hiệu của bệnh nhân và hạn chế sử dụng các thuốc có thể ảnh hưởng bất lợi đến quá trình lành thương. Trong mổ, trọng tâm là sử dụng hợp lý kháng sinh dự phòng khi có chỉ định, đồng thời chú trọng kỹ thuật phẫu thuật tỉ mỉ giúp loại bỏ hoặc giảm thiểu sức căng bề mặt. Ở giai đoạn hậu phẫu, cần chăm sóc để tối ưu hóa môi trường lành thương bằng cách giữ ẩm tốt cho vết thương và can thiệp sớm trong xử trí các vết thương nguy cơ cao. Việc cung cấp cho bệnh nhân các khuyến cáo dựa trên bằng chứng về vô số sản phẩm không kê đơn cũng rất quan trọng."
+            "text": "Kháng sinh bôi tại chỗ thường được dùng để hỗ trợ lành thượng bì, nhưng một số nghiên cứu cho thấy thuốc mỡ nền petrolatum mang lại hiệu quả lành thương tương đương thuốc mỡ kháng sinh sơ cứu. Hơn nữa, tỷ lệ nhạy cảm với neomycin và các thành phần khác trong các sản phẩm bôi này khá cao, nên thường tốt nhất là tránh sử dụng. – Tiếp xúc ánh nắng Mặc dù một số nghiên cứu trên động vật gợi ý rằng chiếu tia cực tím B liều cao lên vết thương mới có thể giảm nguy cơ hình thành sẹo phì đại, người ta thường tin rằng phòng ngừa tiếp xúc ánh nắng sẽ hạn chế mức độ lộ rõ của sẹo và rối loạn sắc tố. Bệnh nhân thường được khuyến cáo sử dụng kem chống nắng phổ rộng (cực tím A và B) trong ít nhất 1 năm sau phẫu thuật. – Lành vết thương mạn tính Nhận diện sớm và can thiệp kịp thời để phát hiện tình trạng lành thương bất thường là yếu tố thiết yếu giúp quá trình lành thương diễn ra nhanh hơn. Pha viêm kéo dài thường xảy ra thứ phát sau tải lượng vi khuẩn cao, sang chấn hoặc dị vật tồn lưu và làm tăng nguy cơ hình thành sẹo. – Sản phẩm không kê đơn Có rất nhiều sản phẩm không kê đơn tự quảng cáo là được bác sĩ, dược sĩ, bác sĩ da liễu và phẫu thuật viên “khuyên dùng” để phòng ngừa sẹo."
+          },
+          {
+            "type": "paragraph",
+            "text": "Morganroth và cs. đã công bố một bài tổng quan khảo sát các chế phẩm không kê đơn (OTC) phổ biến tìm thấy qua tìm kiếm trực tuyến. Họ báo cáo rằng silicone, αtocopherol và chiết xuất hành tây là các thành phần phổ biến nhất; dù có bằng chứng yếu cho thấy băng gel silicone có thể cải thiện hình thái sẹo sau phẫu thuật, các bằng chứng đã công bố không ủng hộ việc sử dụng hầu hết các sản phẩm trị sẹo sau phẫu thuật. Tuy nhiên, nhiều sản phẩm chứa đa thành phần và rất ít thử nghiệm lâm sàng ngẫu nhiên đánh giá hiệu quả của các phối hợp thành phần có trong từng sản phẩm cụ thể. 108.5 Kết luận Giảm thiểu hình thành sẹo phẫu thuật đạt được nhờ chú trọng đúng mức đến nhiều yếu tố ở giai đoạn tiền phẫu, trong mổ và hậu phẫu. Ở giai đoạn tiền phẫu, mục tiêu là điều trị tối đa các bệnh lý đi kèm đặc hiệu của bệnh nhân và hạn chế sử dụng các thuốc có thể ảnh hưởng bất lợi đến quá trình lành thương. Trong mổ, trọng tâm là sử dụng hợp lý kháng sinh dự phòng khi có chỉ định, đồng thời chú trọng kỹ thuật phẫu thuật tỉ mỉ giúp loại bỏ hoặc giảm thiểu sức căng bề mặt."
+          },
+          {
+            "type": "paragraph",
+            "text": "Ở giai đoạn hậu phẫu, cần chăm sóc để tối ưu hóa môi trường lành thương bằng cách giữ ẩm tốt cho vết thương và can thiệp sớm trong xử trí các vết thương nguy cơ cao. Việc cung cấp cho bệnh nhân các khuyến cáo dựa trên bằng chứng về vô số sản phẩm không kê đơn cũng rất quan trọng."
           },
           {
             "type": "paragraph",
@@ -33956,8 +33866,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u17_s5",
-        "code": "17.5",
+        "id": "u17_s4",
+        "code": "17.4",
         "title": "Trước",
         "blocks": [
           {
@@ -34064,7 +33974,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "R. Minotto (*) ꞏ L. Damiani Khoa Da liễu, UFCSPA, Bệnh viện Santa Casa de Porto Alegre, Porto Alegre, Rio Grande do Sul, Brazil 110.2 Phương pháp và kỹ thuật (I) Vệ sinh da đầu. (II) Quang trị liệu với việc áp dụng một số chu kỳ nhất định trong khoảng thời gian quy định tùy theo từng máy. Ví dụ: (a) Trong hệ thống chăm sóc tại nhà, tóc của bệnh nhân được gội sạch, thoa dung dịch chống rụng tóc, sấy khô và điều trị bằng TOPHAT655 (bộ iGrow). Bệnh nhân được điều trị tại nhà cách ngày trong 16 tuần (60 lần điều trị, 67.3 J/cm2 cường độ bức xạ/25 phút mỗi lần điều trị). (b) Trong hệ thống Venus, thực hiện tại phòng khám, bệnh nhân được yêu cầu đến với mái tóc đã gội sạch để thực hiện liệu trình 5 chu kỳ đèn LED hổ phách trong 5 phút đồng thời với laser hồng ngoại ở chế độ quét tại vùng bị rụng tóc. Ở bước điều trị cuối cùng, sử dụng dầu gội làm sạch sâu. Về thông số quang trị liệu được sử dụng, mỗi phút chiếu sáng tương ứng với 6 J trên hệ thống Venus. 110.3 Theo dõi lâm sàng Mỗi máy đều có các phác đồ định sẵn về số buổi điều trị lý tưởng cần thực hiện và khoảng cách giữa các buổi. ba ba R. Minotto và L. Damiani 110.4 Trước và sau điều trị (Hình 110.1, 110.2 và 110.3) Trước Hình 110.1 Rụng tóc nội tiết tố nam. Kết quả sau bốn buổi LLLT bằng thiết bị LED, cách nhau 15 ngày Trước Hình 110.2 Một trường hợp rụng tóc từng mảng (AA). Trước và sau năm buổi. Sử dụng LLLT bằng thiết bị LED với khoảng cách 15 ngày giữa các buổi Sau Sau"
+            "text": "R. Minotto (*) ꞏ L. Damiani Khoa Da liễu, UFCSPA, Bệnh viện Santa Casa de Porto Alegre, Porto Alegre, Rio Grande do Sul, Brazil 110.2 Phương pháp và kỹ thuật (I) Vệ sinh da đầu. (II) Quang trị liệu với việc áp dụng một số chu kỳ nhất định trong khoảng thời gian quy định tùy theo từng máy. Ví dụ: (a) Trong hệ thống chăm sóc tại nhà, tóc của bệnh nhân được gội sạch, thoa dung dịch chống rụng tóc, sấy khô và điều trị bằng TOPHAT655 (bộ iGrow). Bệnh nhân được điều trị tại nhà cách ngày trong 16 tuần (60 lần điều trị, 67.3 J/cm2 cường độ bức xạ/25 phút mỗi lần điều trị). (b) Trong hệ thống Venus, thực hiện tại phòng khám, bệnh nhân được yêu cầu đến với mái tóc đã gội sạch để thực hiện liệu trình 5 chu kỳ đèn LED hổ phách trong 5 phút đồng thời với laser hồng ngoại ở chế độ quét tại vùng bị rụng tóc. Ở bước điều trị cuối cùng, sử dụng dầu gội làm sạch sâu. Về thông số quang trị liệu được sử dụng, mỗi phút chiếu sáng tương ứng với 6 J trên hệ thống Venus. 110.3 Theo dõi lâm sàng Mỗi máy đều có các phác đồ định sẵn về số buổi điều trị lý tưởng cần thực hiện và khoảng cách giữa các buổi. ba ba R. Minotto và L."
+          },
+          {
+            "type": "paragraph",
+            "text": "Damiani 110.4 Trước và sau điều trị (Hình 110.1, 110.2 và 110.3) Trước Hình 110.1 Rụng tóc nội tiết tố nam. Kết quả sau bốn buổi LLLT bằng thiết bị LED, cách nhau 15 ngày Trước Hình 110.2 Một trường hợp rụng tóc từng mảng (AA). Trước và sau năm buổi. Sử dụng LLLT bằng thiết bị LED với khoảng cách 15 ngày giữa các buổi Sau Sau"
           },
           {
             "type": "image",
@@ -34102,8 +34016,9 @@ window.BOOK_CHAPTERS = [
   },
   {
     "id": "18",
-    "label": "Chương 18",
-    "title": "Kim MN, Song KY, Park WS … Aesth Plast Surg",
+    "label": "Phần 18",
+    "shortLabel": "P.18",
+    "title": "Phần VII: Tiếp cận Thẩm mỹ Vùng Da đầu",
     "sections": [
       {
         "id": "u18_s1",
@@ -34600,17 +34515,6 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "Ouflaging scalp alopecia and scars in Korean patients."
-          }
-        ]
-      },
-      {
-        "id": "u18_s3",
-        "code": "18.3",
-        "title": "Aesth Plast Surg",
-        "blocks": [
-          {
-            "type": "paragraph",
-            "text": "Aesth Plast Surg. 2014;38:199–204. 113 Phun xăm thẩm mỹ da đầu Hình 113.10 Kết quả đảo ngược sắc tố: kỹ thuật dùng để làm sáng màu sắc tố sẫm Hộp Mẹo lâm sàng"
           },
           {
             "type": "bullet",

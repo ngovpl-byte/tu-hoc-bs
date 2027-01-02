@@ -1,36 +1,40 @@
 window.BOOK_META = {
   "badge": "Samy Azer · Nội khoa",
   "appTitle": "Ca Lâm sàng Nội khoa (Samy Azer) — Hệ Thống Tự Học",
-  "bookCitation": "Clinical Cases in Internal Medicine (Samy Azer).",
+  "bookCitation": "Clinical Cases in Internal Medicine (Samy Azer). 7 Phần – 50 Ca lâm sàng Nội khoa.",
   "pptxFooter": "Các Trường hợp Lâm sàng trong Nội khoa (Samy Azer)",
   "storageKey": "clinical_cases_internal_medicine_azer_v1",
   "exportFilename": "tien_do_clinical_cases_azer.json",
-  "unitLabelPlural": "7 Phần/Chương",
+  "unitLabelPlural": "7 Phần · 50 Ca lâm sàng",
   "disclaimerBanner": "",
   "quickTopics": [
     {
-      "label": "Phần 1: Phần 1: Hệ thống Tiêu hóa & ",
+      "label": "Tiêu hóa & Gan mật (P.1)",
       "ch": "1"
     },
     {
-      "label": "Phần 2: Phần 2: Hệ thống Tim mạch & ",
+      "label": "Tim mạch & Hô hấp (P.2)",
       "ch": "2"
     },
     {
-      "label": "Phần 3: Phần 3: Hệ thống Thần kinh",
+      "label": "Thần kinh (P.3)",
       "ch": "3"
     },
     {
-      "label": "Phần 4: Phần 4: Hệ thống Nội tiết",
+      "label": "Thấp khớp & Miễn dịch (P.4)",
       "ch": "4"
     },
     {
-      "label": "Phần 5: Phần 5: Hệ thống Huyết học &",
+      "label": "Nội tiết (P.5)",
       "ch": "5"
     },
     {
-      "label": "Phần 6: Phần 6: Hệ thống Cơ xương kh",
+      "label": "Huyết học (P.6)",
       "ch": "6"
+    },
+    {
+      "label": "Thận & Tiết niệu (P.7)",
+      "ch": "7"
     }
   ]
 };

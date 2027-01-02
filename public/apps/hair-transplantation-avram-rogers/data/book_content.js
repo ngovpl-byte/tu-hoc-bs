@@ -228,7 +228,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Phẫu thuật cấy tóc tiêm trực tiếp vào mô dưới da của vùng cho để cầm máu, gây tê và tạo độ căng phồng nhằm giúp làm thẳng các nang tóc. Bảng 1.2 cung cấp mô tả về các loại gây tê khác nhau được sử dụng. Kẹp phẫu tích nang tóc, đĩa petri, que đè lưỡi và năm lưỡi dao cạo được đặt trên nửa tờ Steri-wrap và được kỹ thuật viên dùng để cắt mảnh ghép (Hình 1.5). Que đè lưỡi được gập theo chiều dọc và dùng làm thớt cắt, với mặt lồi hướng lên trên. Nhiều lưỡi dao cạo được đặt ở mỗi bàn cắt vì chúng có thể nhanh cùn tùy thuộc vào mô. Bệnh nhân có tiền sử đã từng cấy tóc trước đó, dẫn đến mô sẹo, có thể có mô đặc biệt khó chia tách. Trước khi bệnh nhân vào phòng, bàn mổ được phủ một lớp giấy sạch. Chúng tôi trang bị gối đỡ đầu công thái học để bệnh nhân nằm sấp trong quá trình lấy nang tóc. Lược, băng keo giấy và kẹp tóc được chuẩn bị sẵn để đánh dấu BẢNG 1.7. Dụng cụ khác Vật dụng Mục đích Bình xịt chứa Giữ da đầu sạch và 75% nước muối, 25% H2O2 ẩm khi cấy mảnh ghép Thuốc mỡ kháng sinh Gạc Telfa Bôi lên gạc Telfa Che phủ vùng cho và vùng nhận sau phẫu thuật Gạc Kerlix Quấn quanh da đầu sau phẫu thuật Khăn trùm đầu hoặc mũ Che phủ băng gạc sau phẫu thuật vị trí phẫu thuật vùng cho (Hình 1.6). Có sẵn thước đo để đo vùng cho dự kiến, cũng như tông đơ điện để cắt tỉa nhẹ nhàng trước khi rạch lấy. Như minh họa ở Hình 1.7, chúng tôi cắt ngắn tóc còn độ dài 2–3 mm. Các vật dụng khác cần thiết cho thủ thuật được liệt kê trong Bảng 1.7. Nhiều dụng cụ được đề cập trong chương này có sẵn trên internet hoặc qua các nhà cung cấp, như A to Z Surgical/George Tiemann Instruments và Ellis Instruments. Minoxidil"
+            "text": "Phẫu thuật cấy tóc tiêm trực tiếp vào mô dưới da của vùng cho để cầm máu, gây tê và tạo độ căng phồng nhằm giúp làm thẳng các nang tóc. Bảng 1.2 cung cấp mô tả về các loại gây tê khác nhau được sử dụng. Kẹp phẫu tích nang tóc, đĩa petri, que đè lưỡi và năm lưỡi dao cạo được đặt trên nửa tờ Steri-wrap và được kỹ thuật viên dùng để cắt mảnh ghép (Hình 1.5). Que đè lưỡi được gập theo chiều dọc và dùng làm thớt cắt, với mặt lồi hướng lên trên. Nhiều lưỡi dao cạo được đặt ở mỗi bàn cắt vì chúng có thể nhanh cùn tùy thuộc vào mô. Bệnh nhân có tiền sử đã từng cấy tóc trước đó, dẫn đến mô sẹo, có thể có mô đặc biệt khó chia tách. Trước khi bệnh nhân vào phòng, bàn mổ được phủ một lớp giấy sạch. Chúng tôi trang bị gối đỡ đầu công thái học để bệnh nhân nằm sấp trong quá trình lấy nang tóc. Lược, băng keo giấy và kẹp tóc được chuẩn bị sẵn để đánh dấu BẢNG 1.7. Dụng cụ khác Vật dụng Mục đích Bình xịt chứa Giữ da đầu sạch và 75% nước muối, 25% H2O2 ẩm khi cấy mảnh ghép Thuốc mỡ kháng sinh Gạc Telfa Bôi lên gạc Telfa Che phủ vùng cho và vùng nhận sau phẫu thuật Gạc Kerlix Quấn quanh da đầu sau phẫu thuật Khăn trùm đầu hoặc mũ Che phủ băng gạc sau phẫu thuật vị trí phẫu thuật vùng cho (Hình 1.6)."
+          },
+          {
+            "type": "paragraph",
+            "text": "Có sẵn thước đo để đo vùng cho dự kiến, cũng như tông đơ điện để cắt tỉa nhẹ nhàng trước khi rạch lấy. Như minh họa ở Hình 1.7, chúng tôi cắt ngắn tóc còn độ dài 2–3 mm. Các vật dụng khác cần thiết cho thủ thuật được liệt kê trong Bảng 1.7. Nhiều dụng cụ được đề cập trong chương này có sẵn trên internet hoặc qua các nhà cung cấp, như A to Z Surgical/George Tiemann Instruments và Ellis Instruments. Minoxidil"
           }
         ]
       }
@@ -278,7 +282,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Minoxidil bôi tại chỗ có hiệu quả trong cả rụng tóc kiểu nam và nữ. Cơ chế tác dụng chính xác trong việc thúc đẩy sự phát triển của tóc vẫn chưa rõ. Các nghiên cứu đã chứng minh tính ưu việt của minoxidil so với các tá dược khác ở cả nam và nữ. Bệnh nhân được điều trị đã ghi nhận sự gia tăng cả về số lượng lẫn trọng lượng tóc. Chế phẩm 5% cũng đã được chứng minh là vượt trội hơn chế phẩm 2% ở nam. Thử nghiệm ngẫu nhiên minoxidil 5% và 2% ở nữ giới, bệnh nhân cảm nhận lợi ích lớn hơn từ chế phẩm 5%. Tuy nhiên, các nhà nghiên cứu không phát hiện sự khác biệt có ý nghĩa giữa Phẫu thuật cấy tóc HÌNH 2.1. Dạng bọt Rogaine. Minoxidil bôi tại chỗ dạng này dễ dùng hơn dạng dung dịch và có thể tăng tuân thủ điều trị. hai chế phẩm. Ngoài ra, chế phẩm 5% dẫn đến tần suất mắc tác dụng phụ cao hơn, bao gồm rậm lông tóc ngoài ý muốn ở nữ giới. Bên cạnh vai trò trong quản lý nội khoa rụng tóc kiểu hình, minoxidil đóng vai trò là điều trị bổ trợ hữu ích ở bệnh nhân phẫu thuật. Các nghiên cứu nhỏ, cũng như quan sát từ các bác sĩ phẫu thuật phục hồi tóc giàu kinh nghiệm, đã dẫn đến việc dùng minoxidil trong giai đoạn trước và sau phẫu thuật. Thuốc có thể giúp giảm rụng tóc sau cấy và đẩy nhanh sự phát triển của các nang tóc được cấy."
+            "text": "Minoxidil bôi tại chỗ có hiệu quả trong cả rụng tóc kiểu nam và nữ. Cơ chế tác dụng chính xác trong việc thúc đẩy sự phát triển của tóc vẫn chưa rõ. Các nghiên cứu đã chứng minh tính ưu việt của minoxidil so với các tá dược khác ở cả nam và nữ. Bệnh nhân được điều trị đã ghi nhận sự gia tăng cả về số lượng lẫn trọng lượng tóc. Chế phẩm 5% cũng đã được chứng minh là vượt trội hơn chế phẩm 2% ở nam. Thử nghiệm ngẫu nhiên minoxidil 5% và 2% ở nữ giới, bệnh nhân cảm nhận lợi ích lớn hơn từ chế phẩm 5%. Tuy nhiên, các nhà nghiên cứu không phát hiện sự khác biệt có ý nghĩa giữa Phẫu thuật cấy tóc HÌNH 2.1. Dạng bọt Rogaine. Minoxidil bôi tại chỗ dạng này dễ dùng hơn dạng dung dịch và có thể tăng tuân thủ điều trị. hai chế phẩm. Ngoài ra, chế phẩm 5% dẫn đến tần suất mắc tác dụng phụ cao hơn, bao gồm rậm lông tóc ngoài ý muốn ở nữ giới. Bên cạnh vai trò trong quản lý nội khoa rụng tóc kiểu hình, minoxidil đóng vai trò là điều trị bổ trợ hữu ích ở bệnh nhân phẫu thuật. Các nghiên cứu nhỏ, cũng như quan sát từ các bác sĩ phẫu thuật phục hồi tóc giàu kinh nghiệm, đã dẫn đến việc dùng minoxidil trong giai đoạn trước và sau phẫu thuật."
+          },
+          {
+            "type": "paragraph",
+            "text": "Thuốc có thể giúp giảm rụng tóc sau cấy và đẩy nhanh sự phát triển của các nang tóc được cấy."
           },
           {
             "type": "paragraph",
@@ -620,7 +628,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Dựa trên vùng cho, không phải tất cả bệnh nhân đều là ứng viên phù hợp cho phẫu thuật cấy tóc. Trước khi tiến hành bất kỳ thủ thuật cấy tóc nào, mọi phẫu thuật viên cần đánh giá đường kính thân tóc và mật độ tóc của vùng cho. Đường kính sợi tóc giúp chúng ta ước lượng mức độ teo nhỏ nang tóc và sẽ ảnh hưởng trực tiếp đến kết quả cấy ghép. Những người có thân tóc đường kính lớn (trên 80 micron) là những ứng viên xuất sắc; ngược lại, bệnh nhân có tóc mảnh, mềm mượt (<50 micron) không thể kỳ vọng độ dày đáng kể. Nếu chúng ta cấy cùng một số lượng mảnh ghép đơn vị nang ở hai bệnh nhân có đường kính tóc khác nhau, bệnh nhân có đường kính thân tóc lớn hơn luôn đạt được độ che phủ dày hơn so với bệnh nhân tóc mảnh, thưa. Những bệnh nhân tóc mảnh này có thể bị tóc ‘‘nhìn xuyên thấu’’, ngay cả khi mật độ vùng nhận đạt 30 đơn vị nang (follicular units) trên cm2. Ngoài ra, phát hiện sớm tình trạng teo nhỏ nang tóc ở vùng cho là dấu hiệu cảnh báo rằng vùng cho có thể không ổn định. Điều quan trọng là cần trao đổi vấn đề này với bệnh nhân ngay khi tư vấn để tránh những kỳ vọng phi thực tế. Một đặc điểm khác cần đánh giá ở vùng cho là mật độ. Cần phân biệt giữa mật độ đơn vị nang (FU) (số đơn vị nang trên cm2) và mật độ tóc (số sợi tóc trên cm2). Mật độ FU trung bình ở vùng cho da đầu chẩm của người da trắng dao động từ 70 đến 100 FU/ cm2, và mật độ tóc trung bình khoảng 260 ± 30 sợi tóc/cm2 (theo quy tắc chung, mật độ tóc gấp 2, lần mật độ FU). Phẫu thuật viên cho rằng bệnh nhân cần mật độ tối thiểu 40 FU/cm2 ở vùng cho để được xem là ứng viên cho phẫu thuật cấy tóc. Tuy nhiên, quan trọng hơn mật độ đơn vị nang là sự phân bố các cụm tóc tự nhiên trong mỗi FU (thành phần đơn vị nang) vì yếu tố này quyết định mật độ tóc của bệnh nhân. Ví dụ, một bệnh nhân có số lượng lớn mảnh ghép ba và bốn sợi sẽ có mái tóc cấy dày hơn so với người có cùng mật độ FU nhưng chủ yếu là các đơn vị nang một và hai sợi. Chúng ta phải tính đến việc có sự khác biệt đáng kể về số lượng FU giữa các nhóm chủng tộc. Nhìn chung, người châu Á và da đen có mật độ vùng cho thấp hơn người da trắng. Các nghiên cứu mật độ cho thấy phần lớn đơn vị nang ở da đầu vùng cho của người da trắng chứa hai và ba nang tóc. Có nhiều loại dụng cụ khác nhau để đo mật độ tóc vùng cho. Năm 1993, Rassman đã giới thiệu một dụng cụ cầm tay nhỏ gọi là ‘‘Hair Densitometer,’’"
+            "text": "Dựa trên vùng cho, không phải tất cả bệnh nhân đều là ứng viên phù hợp cho phẫu thuật cấy tóc. Trước khi tiến hành bất kỳ thủ thuật cấy tóc nào, mọi phẫu thuật viên cần đánh giá đường kính thân tóc và mật độ tóc của vùng cho. Đường kính sợi tóc giúp chúng ta ước lượng mức độ teo nhỏ nang tóc và sẽ ảnh hưởng trực tiếp đến kết quả cấy ghép. Những người có thân tóc đường kính lớn (trên 80 micron) là những ứng viên xuất sắc; ngược lại, bệnh nhân có tóc mảnh, mềm mượt (<50 micron) không thể kỳ vọng độ dày đáng kể. Nếu chúng ta cấy cùng một số lượng mảnh ghép đơn vị nang ở hai bệnh nhân có đường kính tóc khác nhau, bệnh nhân có đường kính thân tóc lớn hơn luôn đạt được độ che phủ dày hơn so với bệnh nhân tóc mảnh, thưa. Những bệnh nhân tóc mảnh này có thể bị tóc ‘‘nhìn xuyên thấu’’, ngay cả khi mật độ vùng nhận đạt 30 đơn vị nang (follicular units) trên cm2. Ngoài ra, phát hiện sớm tình trạng teo nhỏ nang tóc ở vùng cho là dấu hiệu cảnh báo rằng vùng cho có thể không ổn định. Điều quan trọng là cần trao đổi vấn đề này với bệnh nhân ngay khi tư vấn để tránh những kỳ vọng phi thực tế. Một đặc điểm khác cần đánh giá ở vùng cho là mật độ."
+          },
+          {
+            "type": "paragraph",
+            "text": "Cần phân biệt giữa mật độ đơn vị nang (FU) (số đơn vị nang trên cm2) và mật độ tóc (số sợi tóc trên cm2). Mật độ FU trung bình ở vùng cho da đầu chẩm của người da trắng dao động từ 70 đến 100 FU/ cm2, và mật độ tóc trung bình khoảng 260 ± 30 sợi tóc/cm2 (theo quy tắc chung, mật độ tóc gấp 2, lần mật độ FU). Phẫu thuật viên cho rằng bệnh nhân cần mật độ tối thiểu 40 FU/cm2 ở vùng cho để được xem là ứng viên cho phẫu thuật cấy tóc. Tuy nhiên, quan trọng hơn mật độ đơn vị nang là sự phân bố các cụm tóc tự nhiên trong mỗi FU (thành phần đơn vị nang) vì yếu tố này quyết định mật độ tóc của bệnh nhân. Ví dụ, một bệnh nhân có số lượng lớn mảnh ghép ba và bốn sợi sẽ có mái tóc cấy dày hơn so với người có cùng mật độ FU nhưng chủ yếu là các đơn vị nang một và hai sợi. Chúng ta phải tính đến việc có sự khác biệt đáng kể về số lượng FU giữa các nhóm chủng tộc. Nhìn chung, người châu Á và da đen có mật độ vùng cho thấp hơn người da trắng. Các nghiên cứu mật độ cho thấy phần lớn đơn vị nang ở da đầu vùng cho của người da trắng chứa hai và ba nang tóc. Có nhiều loại dụng cụ khác nhau để đo mật độ tóc vùng cho. Năm 1993, Rassman đã giới thiệu một dụng cụ cầm tay nhỏ gọi là ‘‘Hair Densitometer,’’"
           },
           {
             "type": "image",
@@ -735,7 +747,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Đa số phẫu thuật viên thích lấy một dải da vùng cho hình elip đơn độc từ da đầu vùng chẩm với bề rộng từ 8 đến 12 mm. Thu hoạch bằng một lưỡi dao thường thực hiện với lưỡi dao số 10 (lưỡi #10 Persona plus ). Như đã đề cập trước đó, mỗi trường hợp phải được cá thể hóa dựa trên độ nhão mô vùng cho, mật độ mô vùng cho và các sẹo trước đó. Từ lớp thượng bì đến đáy nang lông, mô thường kéo dài đến độ sâu 4–6 mm. Vài năm trước, da thường được cắt xuyên qua bằng dao mổ tới độ sâu 6–7 mm. Tuy nhiên, một tiến bộ đáng kể trong vài năm gần đây là khái niệm ‘‘bóc tách căng vùng cho,’’ do BS. Pathomvanich và BS. Stough đề xuất. Khái niệm này gồm việc rạch nông các bờ của dải da, chỉ sâu 1–2 mm. Sau đó, hai móc da được đặt vào các bờ của đường rạch để tạo ra một véc-tơ lực căng hướng ra xa vết thương (tức là vuông góc với đường rạch vết thương). Phẫu thuật viên sau đó có thể ấn nhẹ và ‘‘tách’’ các nang lông với rất ít cắt mô. Dao mổ được dùng để đẩy các nang lông tách nhau ra. Kết quả là chúng ta kéo giãn mô giữa các đơn vị nang và bóc tách qua các cấu trúc chịu lực căng tối thiểu này (Hình 3.3). Nhờ kỹ thuật bóc tách căng này, việc cắt ngang nang lông ở các bờ đường rạch được giảm đáng kể. Ngoài ra, các phẫu thuật viên khác dùng kẹp cầm máu để tách mô cơ học hoặc một dụng cụ mới phát triển gần đây, gọi là ‘‘Haber Spreader,’’ sử dụng cùng nguyên lý tách mô. HÌNH 3.3. Bóc tách căng vùng cho. Bờ dải da được rạch nông trước bằng dao mổ, sau đó người phụ kéo lên trên và ra ngoài bằng móc da."
+            "text": "Đa số phẫu thuật viên thích lấy một dải da vùng cho hình elip đơn độc từ da đầu vùng chẩm với bề rộng từ 8 đến 12 mm. Thu hoạch bằng một lưỡi dao thường thực hiện với lưỡi dao số 10 (lưỡi #10 Persona plus ). Như đã đề cập trước đó, mỗi trường hợp phải được cá thể hóa dựa trên độ nhão mô vùng cho, mật độ mô vùng cho và các sẹo trước đó. Từ lớp thượng bì đến đáy nang lông, mô thường kéo dài đến độ sâu 4–6 mm. Vài năm trước, da thường được cắt xuyên qua bằng dao mổ tới độ sâu 6–7 mm. Tuy nhiên, một tiến bộ đáng kể trong vài năm gần đây là khái niệm ‘‘bóc tách căng vùng cho,’’ do BS. Pathomvanich và BS. Stough đề xuất. Khái niệm này gồm việc rạch nông các bờ của dải da, chỉ sâu 1–2 mm. Sau đó, hai móc da được đặt vào các bờ của đường rạch để tạo ra một véc-tơ lực căng hướng ra xa vết thương (tức là vuông góc với đường rạch vết thương). Phẫu thuật viên sau đó có thể ấn nhẹ và ‘‘tách’’ các nang lông với rất ít cắt mô. Dao mổ được dùng để đẩy các nang lông tách nhau ra. Kết quả là chúng ta kéo giãn mô giữa các đơn vị nang và bóc tách qua các cấu trúc chịu lực căng tối thiểu này (Hình 3.3). Nhờ kỹ thuật bóc tách căng này, việc cắt ngang nang lông ở các bờ đường rạch được giảm đáng kể."
+          },
+          {
+            "type": "paragraph",
+            "text": "Ngoài ra, các phẫu thuật viên khác dùng kẹp cầm máu để tách mô cơ học hoặc một dụng cụ mới phát triển gần đây, gọi là ‘‘Haber Spreader,’’ sử dụng cùng nguyên lý tách mô. HÌNH 3.3. Bóc tách căng vùng cho. Bờ dải da được rạch nông trước bằng dao mổ, sau đó người phụ kéo lên trên và ra ngoài bằng móc da."
           },
           {
             "type": "paragraph",
@@ -1047,14 +1063,7 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "Một số bệnh nhân không đồng ý cạo rộng, nên nhiều dải da đầu rộng 3 đến 5 mm (chuẩn bị vi dải) được cạo xen kẽ với dải rộng 3–5 mm để tóc dài đủ che phủ các vùng đã cạo (Hình 4.4C). Phương pháp cạo"
-          }
-        ]
-      },
-      {
-        "id": "u4_s2",
-        "code": "4.2",
-        "title": "vùng cho này tốn nhiều thời gian hơn và tập trung việc lấy ghép vào",
-        "blocks": [
+          },
           {
             "type": "paragraph",
             "text": "Hình 4.4. (A) Cạo rộng vùng cho giúp quan sát tốt. (B) Cạo toàn bộ, nếu được bệnh nhân đồng ý, giúp quan sát tốt hơn nữa. (C) Bệnh nhân có thể ưu tiên cạo một phần chỉ ở những vùng cần lấy mảnh ghép."
@@ -1170,8 +1179,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u4_s3",
-        "code": "4.3",
+        "id": "u4_s2",
+        "code": "4.2",
         "title": "Thu Hoạch Mảnh Ghép",
         "blocks": [
           {
@@ -1234,7 +1243,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Khi sử dụng punch 1 mm, số sợi tóc trung bình trên mỗi đơn vị nang tóc có thể vượt quá 2. vì các đơn vị nang có mật độ tóc cao hơn được ưu tiên lựa chọn. Khi giảm kích thước punch xuống 0. mm, số sợi tóc trung bình trên mỗi đơn vị nang tóc giảm xuống khoảng 2. sợi, tương đương với mật độ tóc của mảnh ghép thu được bằng cắt dải. Mục tiêu chung là lấy ít hơn một nửa số mảnh ghép tiềm năng tại một vùng nhất định để tránh tạo vẻ ngoài loang lổ như mối gặm. Nếu một người có mật độ cực cao với đặc tính tóc xuất sắc, có thể lấy hơn 50% lượng tóc. Mật độ lấy nang trên mỗi cm vuông ở một vùng chưa khai thác có thể thay đổi; tuy nhiên, khoảng cho punch 1 mm có thể là 8–20 mỗi cm2 tùy vào mật độ đơn vị nang tự nhiên. Việc dùng punch 0. mm thường cho phép mật độ lấy đạt 25 vị trí trở lên mỗi cm2. Cần lưu ý rằng diện tích lỗ lấy nang khi sử dụng punch 0. mm bằng 56% kích thước do punch 1 mm tạo ra; sự khác biệt này rất đáng kể. Hình 4.11 minh họa sự khác biệt giữa các vị trí lấy bằng punch 1 mm (khoanh màu xanh dương) và punch 0. mm. Cần thận trọng tránh lấy các mảnh ghép quá gần nhau. Điều này có thể làm xuất hiện một sẹo dạng đường nhỏ. Để tránh vấn đề này, phẫu thuật viên nên bố trí các mũi punch so le theo hình zíc-zắc hoặc ngẫu nhiên. Mặc dù kỹ thuật này không để lại HÌNH 4.11. Khác biệt kích thước giữa punch 1 mm (khoanh xanh) và vị trí lấy bằng punch 0. mm."
+            "text": "Khi sử dụng punch 1 mm, số sợi tóc trung bình trên mỗi đơn vị nang tóc có thể vượt quá 2. vì các đơn vị nang có mật độ tóc cao hơn được ưu tiên lựa chọn. Khi giảm kích thước punch xuống 0. mm, số sợi tóc trung bình trên mỗi đơn vị nang tóc giảm xuống khoảng 2. sợi, tương đương với mật độ tóc của mảnh ghép thu được bằng cắt dải. Mục tiêu chung là lấy ít hơn một nửa số mảnh ghép tiềm năng tại một vùng nhất định để tránh tạo vẻ ngoài loang lổ như mối gặm. Nếu một người có mật độ cực cao với đặc tính tóc xuất sắc, có thể lấy hơn 50% lượng tóc. Mật độ lấy nang trên mỗi cm vuông ở một vùng chưa khai thác có thể thay đổi; tuy nhiên, khoảng cho punch 1 mm có thể là 8–20 mỗi cm2 tùy vào mật độ đơn vị nang tự nhiên. Việc dùng punch 0. mm thường cho phép mật độ lấy đạt 25 vị trí trở lên mỗi cm2. Cần lưu ý rằng diện tích lỗ lấy nang khi sử dụng punch 0. mm bằng 56% kích thước do punch 1 mm tạo ra; sự khác biệt này rất đáng kể. Hình 4.11 minh họa sự khác biệt giữa các vị trí lấy bằng punch 1 mm (khoanh màu xanh dương) và punch 0. mm. Cần thận trọng tránh lấy các mảnh ghép quá gần nhau. Điều này có thể làm xuất hiện một sẹo dạng đường nhỏ."
+          },
+          {
+            "type": "paragraph",
+            "text": "Để tránh vấn đề này, phẫu thuật viên nên bố trí các mũi punch so le theo hình zíc-zắc hoặc ngẫu nhiên. Mặc dù kỹ thuật này không để lại HÌNH 4.11. Khác biệt kích thước giữa punch 1 mm (khoanh xanh) và vị trí lấy bằng punch 0. mm."
           },
           {
             "type": "paragraph",
@@ -1289,8 +1302,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u4_s4",
-        "code": "4.4",
+        "id": "u4_s3",
+        "code": "4.3",
         "title": "FUE là một thủ thuật tương đối mới đang dần được cả bác sĩ và bệnh",
         "blocks": [
           {
@@ -1582,7 +1595,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "1. Duy trì và gia cố vùng giữa đầu hiện có bằng các mảnh ghép khi hói tiến triển. Điều này giúp bảo tồn kiểu hình loe đã thiết kế. 2. Dựng cao gờ đỉnh bên để tạo kết nối đường chân tóc trán với TPF khi vùng giữa đầu bị mất do hói. Việc này sẽ chuyển mẫu trở lại dạng nối với TPF, nhưng đỉnh nằm phía sau và phía trong so với đỉnh giải phẫu (AA), tạo các tam giác trán-thái dương khá sâu. 3. Không duy trì vùng giữa đầu và để đường chân tóc trán chuyển thành dạng chỏm tóc trán cô lập. Nếu tạo vùng giữa đầu cùng với vùng trán, thì mẫu này là vĩnh viễn trừ khi chỉnh sửa bằng phẫu thuật. Mẫu bầu dục đôi khi có thể tạo kèm rãnh lõm. Rãnh lõm đòi hỏi đường chân tóc trán đi vào trong khi hướng ra sau để nối vùng giữa đầu. Rãnh lõm giúp tiết kiệm nguồn tóc vùng cho. Có thể dùng ở bệnh nhân muốn chải tóc ngược ra sau. Khi nối với vùng giữa đầu hiện có, rãnh lõm sau này dễ chuyển thành chỏm tóc trán cô lập. Chỏm tóc trán cô lập hình thành khi đặt mảnh ghép ở trung tâm da đầu mà không cố duy trì kết nối với tóc da đầu hiện có. Có rất nhiều kích thước và kiểu chỏm tóc tự nhiên để cân nhắc thiết kế. Chỏm tóc thường được dùng khi nguồn tóc vùng cho rất hạn chế, và bệnh nhân chỉ muốn tạo khung cho khuôn mặt (Hình 5.11). Các bước thiết kế Cách tiếp cận chung Sau khi chọn được thiết kế (cân nhắc tuổi, mong muốn của bệnh nhân và chất lượng vùng cho), đến lúc phác thảo thiết kế lên da đầu bệnh nhân. Bút xóa khô phù hợp cho mục đích này, và các nét vẽ"
+            "text": "1. Duy trì và gia cố vùng giữa đầu hiện có bằng các mảnh ghép khi hói tiến triển. Điều này giúp bảo tồn kiểu hình loe đã thiết kế. 2. Dựng cao gờ đỉnh bên để tạo kết nối đường chân tóc trán với TPF khi vùng giữa đầu bị mất do hói. Việc này sẽ chuyển mẫu trở lại dạng nối với TPF, nhưng đỉnh nằm phía sau và phía trong so với đỉnh giải phẫu (AA), tạo các tam giác trán-thái dương khá sâu. 3. Không duy trì vùng giữa đầu và để đường chân tóc trán chuyển thành dạng chỏm tóc trán cô lập. Nếu tạo vùng giữa đầu cùng với vùng trán, thì mẫu này là vĩnh viễn trừ khi chỉnh sửa bằng phẫu thuật. Mẫu bầu dục đôi khi có thể tạo kèm rãnh lõm. Rãnh lõm đòi hỏi đường chân tóc trán đi vào trong khi hướng ra sau để nối vùng giữa đầu. Rãnh lõm giúp tiết kiệm nguồn tóc vùng cho. Có thể dùng ở bệnh nhân muốn chải tóc ngược ra sau. Khi nối với vùng giữa đầu hiện có, rãnh lõm sau này dễ chuyển thành chỏm tóc trán cô lập. Chỏm tóc trán cô lập hình thành khi đặt mảnh ghép ở trung tâm da đầu mà không cố duy trì kết nối với tóc da đầu hiện có. Có rất nhiều kích thước và kiểu chỏm tóc tự nhiên để cân nhắc thiết kế."
+          },
+          {
+            "type": "paragraph",
+            "text": "Chỏm tóc thường được dùng khi nguồn tóc vùng cho rất hạn chế, và bệnh nhân chỉ muốn tạo khung cho khuôn mặt (Hình 5.11). Các bước thiết kế Cách tiếp cận chung Sau khi chọn được thiết kế (cân nhắc tuổi, mong muốn của bệnh nhân và chất lượng vùng cho), đến lúc phác thảo thiết kế lên da đầu bệnh nhân. Bút xóa khô phù hợp cho mục đích này, và các nét vẽ"
           },
           {
             "type": "image",
@@ -1647,11 +1664,23 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "2. Đỉnh. Đỉnh (hay FTJ) được thiết kế ở mọi đường chân tóc nối trán-thái dương. Có thể đặt tại đỉnh giải phẫu nhưng thông thường nằm ra sau điểm đó. Khi nhìn thẳng, đỉnh nên nằm dọc theo đường VLC hoặc ngay phía trong đường này khi dùng thiết kế bầu dục hay tam giác. Đỉnh đặt càng vào trong thì càng nên đặt lùi ra sau hơn. Cần nhớ rằng rìa TP dịch chuyển ra khi đi thẳng đứng. Nếu tạo đường chân tóc phẳng, đỉnh sẽ nằm ra ngoài và ra trước so với điểm AA, đặt hơi lên trên vách đứng. Nếu thiết kế nối vùng giữa da đầu, chỗ nối nên nằm chủ yếu phía trong so với AA. Nếu bệnh nhân còn tóc vùng giữa da đầu, chỉ cần tăng cường nhẹ vùng này. Nếu cần tạo mới vùng giữa da đầu, bờ trước của nó nên nằm xấp xỉ dọc theo đường nối bờ trước của hai bên tóc mai. 3. Các điểm bên (LP). Chúng hữu ích nhất với thiết kế kiểu bầu dục để đảm bảo phần bên ngoài của đường chân tóc không tiếp tục hạ xuống dưới. Nếu dùng thiết kế khác, chúng vẫn hữu ích để căn giữa thiết kế trên da đầu. Các LP nên được đặt dọc theo đường kẻ thẳng đứng từ một điểm cách đuôi mắt ngoài 0–1. cm ra sau. Đây là điểm thấp nhất dọc theo đường chân tóc trán khi nhìn nghiêng và thường cao 9–11cm tính từ đuôi mắt ngoài. Từ điểm LP đến đỉnh, đường chân tóc trán nên đi ngang hoặc hơi chếch lên theo phương đứng. Nên đặt các LP sau khi đã xác định đỉnh, đảm bảo chúng ngang bằng hoặc thấp hơn đỉnh. Chúng cũng hữu ích khi đặt thiết kế đối xứng trên da đầu. Các LP không dùng trong thiết kế phẳng hay tam giác vì đường chân tóc trán ở các kiểu này tiếp tục đi xuống dưới cho đến khi gặp đỉnh (Hình 5.12). Tính đến sự khác biệt về hình dạng đầu Vì phần lớn các phép đo đã nêu ở trên lường đều dựa trên các phép đo theo chiều dọc, nên có sự điều chỉnh tích hợp sẵn cho những bệnh nhân có đầu rộng hơn. Ví dụ, nếu các LP ở mức 10 cm, đầu rộng hơn sẽ tự nhiên có kiểu dáng rộng hơn và đầu hình bầu dục hẹp sẽ có kiểu dáng hẹp hơn. Tuy nhiên, vẫn cần kiểm tra kiểu dáng bằng mắt thường để đảm bảo nó cân đối và hài hòa. Thiết kế các điểm bất đối xứng vùng trán Đỉnh tóc Quyết định đưa vào các đỉnh tóc phải được đưa ra cùng nhau bởi bác sĩ phẫu thuật và bệnh nhân. Có một số lý do quan trọng để đặt các đỉnh tóc: 1) loại bỏ vẻ tròn trịa hoặc dạng ‘‘cái bát’’ của đường chân tóc cấy, 2) tái tạo các đỉnh tóc tự nhiên của bệnh nhân, 3) hạ thấp nhẹ MFP mà không tiêu tốn nhiều nang ghép, và 4) mở rộng rìa trước của đường chân tóc bằng các đỉnh bên để cải thiện diện mạo ở bệnh nhân chải tóc ngược ra sau. Tóc đỉnh chữ M trông đẹp nhất khi các sợi tóc hướng sang bên hoặc về phía một bên tai và thoát ra khỏi da ở một góc rất nhọn."
+            "text": "2. Đỉnh. Đỉnh (hay FTJ) được thiết kế ở mọi đường chân tóc nối trán-thái dương. Có thể đặt tại đỉnh giải phẫu nhưng thông thường nằm ra sau điểm đó. Khi nhìn thẳng, đỉnh nên nằm dọc theo đường VLC hoặc ngay phía trong đường này khi dùng thiết kế bầu dục hay tam giác. Đỉnh đặt càng vào trong thì càng nên đặt lùi ra sau hơn. Cần nhớ rằng rìa TP dịch chuyển ra khi đi thẳng đứng. Nếu tạo đường chân tóc phẳng, đỉnh sẽ nằm ra ngoài và ra trước so với điểm AA, đặt hơi lên trên vách đứng. Nếu thiết kế nối vùng giữa da đầu, chỗ nối nên nằm chủ yếu phía trong so với AA. Nếu bệnh nhân còn tóc vùng giữa da đầu, chỉ cần tăng cường nhẹ vùng này. Nếu cần tạo mới vùng giữa da đầu, bờ trước của nó nên nằm xấp xỉ dọc theo đường nối bờ trước của hai bên tóc mai. 3. Các điểm bên (LP). Chúng hữu ích nhất với thiết kế kiểu bầu dục để đảm bảo phần bên ngoài của đường chân tóc không tiếp tục hạ xuống dưới. Nếu dùng thiết kế khác, chúng vẫn hữu ích để căn giữa thiết kế trên da đầu. Các LP nên được đặt dọc theo đường kẻ thẳng đứng từ một điểm cách đuôi mắt ngoài 0–1. cm ra sau. Đây là điểm thấp nhất dọc theo đường chân tóc trán khi nhìn nghiêng và thường cao 9–11cm tính từ đuôi mắt ngoài."
           },
           {
             "type": "paragraph",
-            "text": "HÌNH 5.12. Các bước thiết kế đường chân tóc. Sau đây là các bước gợi ý để thiết kế đường chân tóc trán: (1) chọn kiểu dáng, (2) chọn MFP và đỉnh – thường MFP cách vùng gian mày 7–11 cm và đỉnh nằm ở phía trong và sau AA, (3) chọn các LP – LP phải và trái nên cao tương đương nhau và thấp hơn đỉnh nếu dùng thiết kế hình bầu dục. Nếu muốn, LP cũng có thể dùng với thiết kế phẳng và tam giác để giúp căn giữa kiểu dáng, (4) Cân bằng kiểu dáng trên da đầu – thực hiện bằng cách kết hợp đo đạc và quan sát trực quan, (5) thiết kế các đỉnh tóc nếu sử dụng, và (6) thiết kế vùng chuyển tiếp – hình minh họa là phương pháp ziczac (Knudsen). Vùng chuyển tiếp Tạo vùng chuyển tiếp đẹp mắt là một nghệ thuật. Có thể khó tìm và đặt đủ các sợi tóc mảnh để giữ cho đường chân tóc trông mềm mại. Một kỹ thuật là tạo một đường ziczac ngang qua đường chân tóc đã thiết kế (Knudsen), trong đó biên độ của các đường ziczac không quá 4–5 mm. Bằng cách thay đổi chiều rộng và chiều cao của các phần nhô ra một cách không đều đặn, các cụm và khoảng trống trông tự nhiên sẽ được tạo ra. Vì tóc cấy sẽ có đường kính lớn hơn các sợi tóc teo nhỏ hiện có, chúng có thể trông kém tự nhiên hơn khi đặt dọc theo đường chân tóc. Một kỹ thuật bù trừ hữu ích là tạo góc cho các sợi tóc ghép từ 30 độ trở xuống so với da. Điều này sẽ làm mềm đường chân tóc và giảm sự chú ý vào các mảnh ghép ngoại vi. Đảm bảo không cấy những sợi tóc đang trong quá trình teo nhỏ vì chúng có thể không có tuổi thọ đủ lâu. Hãy cố gắng chọn những sợi tóc mảnh có"
+            "text": "Từ điểm LP đến đỉnh, đường chân tóc trán nên đi ngang hoặc hơi chếch lên theo phương đứng. Nên đặt các LP sau khi đã xác định đỉnh, đảm bảo chúng ngang bằng hoặc thấp hơn đỉnh. Chúng cũng hữu ích khi đặt thiết kế đối xứng trên da đầu. Các LP không dùng trong thiết kế phẳng hay tam giác vì đường chân tóc trán ở các kiểu này tiếp tục đi xuống dưới cho đến khi gặp đỉnh (Hình 5.12). Tính đến sự khác biệt về hình dạng đầu Vì phần lớn các phép đo đã nêu ở trên lường đều dựa trên các phép đo theo chiều dọc, nên có sự điều chỉnh tích hợp sẵn cho những bệnh nhân có đầu rộng hơn. Ví dụ, nếu các LP ở mức 10 cm, đầu rộng hơn sẽ tự nhiên có kiểu dáng rộng hơn và đầu hình bầu dục hẹp sẽ có kiểu dáng hẹp hơn. Tuy nhiên, vẫn cần kiểm tra kiểu dáng bằng mắt thường để đảm bảo nó cân đối và hài hòa. Thiết kế các điểm bất đối xứng vùng trán Đỉnh tóc Quyết định đưa vào các đỉnh tóc phải được đưa ra cùng nhau bởi bác sĩ phẫu thuật và bệnh nhân."
+          },
+          {
+            "type": "paragraph",
+            "text": "Có một số lý do quan trọng để đặt các đỉnh tóc: 1) loại bỏ vẻ tròn trịa hoặc dạng ‘‘cái bát’’ của đường chân tóc cấy, 2) tái tạo các đỉnh tóc tự nhiên của bệnh nhân, 3) hạ thấp nhẹ MFP mà không tiêu tốn nhiều nang ghép, và 4) mở rộng rìa trước của đường chân tóc bằng các đỉnh bên để cải thiện diện mạo ở bệnh nhân chải tóc ngược ra sau. Tóc đỉnh chữ M trông đẹp nhất khi các sợi tóc hướng sang bên hoặc về phía một bên tai và thoát ra khỏi da ở một góc rất nhọn."
+          },
+          {
+            "type": "paragraph",
+            "text": "HÌNH 5.12. Các bước thiết kế đường chân tóc. Sau đây là các bước gợi ý để thiết kế đường chân tóc trán: (1) chọn kiểu dáng, (2) chọn MFP và đỉnh – thường MFP cách vùng gian mày 7–11 cm và đỉnh nằm ở phía trong và sau AA, (3) chọn các LP – LP phải và trái nên cao tương đương nhau và thấp hơn đỉnh nếu dùng thiết kế hình bầu dục. Nếu muốn, LP cũng có thể dùng với thiết kế phẳng và tam giác để giúp căn giữa kiểu dáng, (4) Cân bằng kiểu dáng trên da đầu – thực hiện bằng cách kết hợp đo đạc và quan sát trực quan, (5) thiết kế các đỉnh tóc nếu sử dụng, và (6) thiết kế vùng chuyển tiếp – hình minh họa là phương pháp ziczac (Knudsen). Vùng chuyển tiếp Tạo vùng chuyển tiếp đẹp mắt là một nghệ thuật. Có thể khó tìm và đặt đủ các sợi tóc mảnh để giữ cho đường chân tóc trông mềm mại. Một kỹ thuật là tạo một đường ziczac ngang qua đường chân tóc đã thiết kế (Knudsen), trong đó biên độ của các đường ziczac không quá 4–5 mm. Bằng cách thay đổi chiều rộng và chiều cao của các phần nhô ra một cách không đều đặn, các cụm và khoảng trống trông tự nhiên sẽ được tạo ra. Vì tóc cấy sẽ có đường kính lớn hơn các sợi tóc teo nhỏ hiện có, chúng có thể trông kém tự nhiên hơn khi đặt dọc theo đường chân tóc."
+          },
+          {
+            "type": "paragraph",
+            "text": "Một kỹ thuật bù trừ hữu ích là tạo góc cho các sợi tóc ghép từ 30 độ trở xuống so với da. Điều này sẽ làm mềm đường chân tóc và giảm sự chú ý vào các mảnh ghép ngoại vi. Đảm bảo không cấy những sợi tóc đang trong quá trình teo nhỏ vì chúng có thể không có tuổi thọ đủ lâu. Hãy cố gắng chọn những sợi tóc mảnh có"
           },
           {
             "type": "image",
@@ -1730,14 +1759,7 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "Unger W (ed.). New York: Marcel Dekker, 1995:105–158."
-          }
-        ]
-      },
-      {
-        "id": "u5_s4",
-        "code": "5.4",
-        "title": "VÙNG TRÁN — Phần 2",
-        "blocks": [
+          },
           {
             "type": "paragraph",
             "text": "12. Không dựa thiết kế cấy tóc vào giả định rằng bệnh nhân sẽ dùng các thuốc điều trị rụng tóc. Marc R. Avram, MD"
@@ -1985,7 +2007,15 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Căn nguyên và cơ chế bệnh sinh Căn nguyên của nhóm rụng tóc có sẹo nguyên phát đa dạng này hiện chưa rõ. Rụng tóc có sẹo nguyên phát đặc trưng bởi thâm nhiễm viêm ảnh hưởng đến phần trên vĩnh viễn của nang tóc gọi là phễu nang tóc (infundibulum), và bên dưới là eo nang tóc. Eo nang tóc là nơi cư trú của các tế bào gốc tóc đa năng, nằm tại vùng phình nơi cơ dựng lông bám vào bao rễ ngoài. Tế bào gốc nang lông đa năng chịu trách nhiệm tái tạo phần trên của nang lông và tuyến bã, đồng thời phục hồi thành phần chu kỳ dưới của nang lông khi bắt đầu giai đoạn anagen mới. Tổn thương Phẫu thuật cấy tóc vùng phình và tuyến bã cùng với vùng eo có thể dẫn đến chu kỳ sợi tóc không hoàn chỉnh và có thể liên quan đến viêm nang lông mạn tính và phản ứng dị vật. Người ta cho rằng rụng tóc có sẹo là hệ quả của tổn thương vùng eo, ảnh hưởng đến tế bào gốc hoặc tuyến bã. Phân loại Theo hội nghị đồng thuận về rụng tóc có sẹo tổ chức tại Đại học Duke, Bắc Carolina, vào tháng 2 năm 2001 bởi Hiệp hội Nghiên cứu Tóc Bắc Mỹ, rụng tóc có sẹo nguyên phát được phân loại thành ba nhóm chính: 1) tế bào lympho, 2) bạch cầu trung tính, và 3) hỗn hợp dựa trên bản chất của các tế bào viêm quan sát được về mặt mô học quanh các nang lông bị ảnh hưởng. Mặc dù mỗi bệnh có các đặc điểm lâm sàng và mô bệnh học đặc hiệu, biểu hiện của rụng tóc có sẹo ở một bệnh nhân có thể cho thấy các dấu hiệu và triệu chứng chồng lấp. Đặc điểm lâm sàng và chẩn đoán Rụng tóc có sẹo nguyên phát thường ảnh hưởng vùng trung tâm và vùng đỉnh da đầu trước khi tiến triển sang các vị trí khác của da đầu. Các mảng rụng tóc đơn độc có teo da và mất lỗ nang lông kèm các biến đổi viêm như hồng ban lan tỏa hoặc quanh nang lông, tăng sừng nang lông, thay đổi sắc tố, chùm tóc (tufting), mụn mủ cung cấp gợi ý cho chẩn đoán. Tuy nhiên, biến đổi viêm thấy được trên lâm sàng có thể vắng mặt ở các tổn thương bị ảnh hưởng và có thể biểu hiện về mặt mô học là thâm nhiễm viêm ở trung bì sâu và mô dưới da. Các công cụ chẩn đoán như kính lúp phóng đại 3 lần, kính soi da phóng đại 10 lần hoặc máy soi nang tóc Folliscope phóng đại 60 đến 200 lần có và không có ánh sáng phân cực có thể giúp xác định sự hiện diện hay vắng mặt của lỗ nang lông, hồng ban quanh nang lông và tăng sừng nang lông ở các vùng bị ảnh hưởng. Khám kỹ lưỡng toàn bộ da đầu, bệnh sử lâm sàng chi tiết và sinh thiết da tại tổn thương hoạt động là tối quan trọng để chẩn đoán chính xác rụng tóc có sẹo. Các triệu chứng do bệnh nhân khai báo như ngứa hoặc đau có thể giúp chỉ điểm hoạt động bệnh nhưng cũng có thể hoàn toàn vắng mặt. Sự hiện diện của các triệu chứng liên quan gián tiếp khác, như nhạy cảm ánh nắng, cũng có thể giúp hỗ trợ một chẩn đoán cụ thể (ví dụ: lupus ban đỏ dạng đĩa, DLE)."
+            "text": "Căn nguyên và cơ chế bệnh sinh Căn nguyên của nhóm rụng tóc có sẹo nguyên phát đa dạng này hiện chưa rõ. Rụng tóc có sẹo nguyên phát đặc trưng bởi thâm nhiễm viêm ảnh hưởng đến phần trên vĩnh viễn của nang tóc gọi là phễu nang tóc (infundibulum), và bên dưới là eo nang tóc. Eo nang tóc là nơi cư trú của các tế bào gốc tóc đa năng, nằm tại vùng phình nơi cơ dựng lông bám vào bao rễ ngoài. Tế bào gốc nang lông đa năng chịu trách nhiệm tái tạo phần trên của nang lông và tuyến bã, đồng thời phục hồi thành phần chu kỳ dưới của nang lông khi bắt đầu giai đoạn anagen mới. Tổn thương Phẫu thuật cấy tóc vùng phình và tuyến bã cùng với vùng eo có thể dẫn đến chu kỳ sợi tóc không hoàn chỉnh và có thể liên quan đến viêm nang lông mạn tính và phản ứng dị vật. Người ta cho rằng rụng tóc có sẹo là hệ quả của tổn thương vùng eo, ảnh hưởng đến tế bào gốc hoặc tuyến bã."
+          },
+          {
+            "type": "paragraph",
+            "text": "Phân loại Theo hội nghị đồng thuận về rụng tóc có sẹo tổ chức tại Đại học Duke, Bắc Carolina, vào tháng 2 năm 2001 bởi Hiệp hội Nghiên cứu Tóc Bắc Mỹ, rụng tóc có sẹo nguyên phát được phân loại thành ba nhóm chính: 1) tế bào lympho, 2) bạch cầu trung tính, và 3) hỗn hợp dựa trên bản chất của các tế bào viêm quan sát được về mặt mô học quanh các nang lông bị ảnh hưởng. Mặc dù mỗi bệnh có các đặc điểm lâm sàng và mô bệnh học đặc hiệu, biểu hiện của rụng tóc có sẹo ở một bệnh nhân có thể cho thấy các dấu hiệu và triệu chứng chồng lấp. Đặc điểm lâm sàng và chẩn đoán Rụng tóc có sẹo nguyên phát thường ảnh hưởng vùng trung tâm và vùng đỉnh da đầu trước khi tiến triển sang các vị trí khác của da đầu. Các mảng rụng tóc đơn độc có teo da và mất lỗ nang lông kèm các biến đổi viêm như hồng ban lan tỏa hoặc quanh nang lông, tăng sừng nang lông, thay đổi sắc tố, chùm tóc (tufting), mụn mủ cung cấp gợi ý cho chẩn đoán. Tuy nhiên, biến đổi viêm thấy được trên lâm sàng có thể vắng mặt ở các tổn thương bị ảnh hưởng và có thể biểu hiện về mặt mô học là thâm nhiễm viêm ở trung bì sâu và mô dưới da."
+          },
+          {
+            "type": "paragraph",
+            "text": "Các công cụ chẩn đoán như kính lúp phóng đại 3 lần, kính soi da phóng đại 10 lần hoặc máy soi nang tóc Folliscope phóng đại 60 đến 200 lần có và không có ánh sáng phân cực có thể giúp xác định sự hiện diện hay vắng mặt của lỗ nang lông, hồng ban quanh nang lông và tăng sừng nang lông ở các vùng bị ảnh hưởng. Khám kỹ lưỡng toàn bộ da đầu, bệnh sử lâm sàng chi tiết và sinh thiết da tại tổn thương hoạt động là tối quan trọng để chẩn đoán chính xác rụng tóc có sẹo. Các triệu chứng do bệnh nhân khai báo như ngứa hoặc đau có thể giúp chỉ điểm hoạt động bệnh nhưng cũng có thể hoàn toàn vắng mặt. Sự hiện diện của các triệu chứng liên quan gián tiếp khác, như nhạy cảm ánh nắng, cũng có thể giúp hỗ trợ một chẩn đoán cụ thể (ví dụ: lupus ban đỏ dạng đĩa, DLE)."
           },
           {
             "type": "paragraph",
@@ -2039,7 +2069,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Phẫu thuật cấy tóc chủ yếu không chỉ ở phần trên của nang lông mà còn ở các phần sâu hơn của nang lông, trong thượng bì gian nang lông (interfollicular epidermis) và quanh các mạch máu phụ cận nang. Phễu nang lông chứa đầy chất sừng xếp lớp, tương ứng với nút sừng nang lông quan sát được trên lâm sàng. DIF thường cho thấy sự lắng đọng dạng hạt tiêm theo đường IgG và C3 tại chỗ nối bì-thượng bì. Cũng có thể thấy IgM, C1q và hiếm gặp hơn là IgA. Xử trí và Điều trị Hydroxychloroquine với liều 200–400 mg mỗi ngày ở người lớn hoặc 4–6 mg/kg ở trẻ em đã cho thấy hiệu quả cao. Cần khám mắt ban đầu và tổng phân tích tế bào máu ngoại vi (complete blood count) trước khi bắt đầu điều trị. Liệu pháp bắc cầu bằng prednisone đường uống (1 mg/kg) giảm liều dần trong tám tuần điều trị đầu tiên có thể hữu ích ở bệnh nhân người lớn mắc bệnh tiến triển nhanh. Trong DLE khu trú hoặc tiến triển chậm, nên tiêm nội tổn thương triamcinolone acetonide ở nồng độ 10 mg/cc mỗi bốn đến sáu tuần, đơn độc hoặc kết hợp với liệu pháp đường uống. Tiêm nội tổn thương triamcinolone acetonide có thể dùng kèm hoặc không kèm corticosteroid bôi tại chỗ nhóm I hoặc nhóm II. Corticosteroid bôi tại chỗ đơn độc cũng đã được chứng minh là hiệu quả ở các thể DLE nhẹ hơn. Đường uống acitretin và isotretinoin cũng cho thấy một số hiệu quả. Các liệu pháp ức chế miễn dịch như mycophenolate mofetil, methotrexate hoặc azathioprine chỉ nên được cân nhắc nếu các liệu pháp trên thất bại."
+            "text": "Phẫu thuật cấy tóc chủ yếu không chỉ ở phần trên của nang lông mà còn ở các phần sâu hơn của nang lông, trong thượng bì gian nang lông (interfollicular epidermis) và quanh các mạch máu phụ cận nang. Phễu nang lông chứa đầy chất sừng xếp lớp, tương ứng với nút sừng nang lông quan sát được trên lâm sàng. DIF thường cho thấy sự lắng đọng dạng hạt tiêm theo đường IgG và C3 tại chỗ nối bì-thượng bì. Cũng có thể thấy IgM, C1q và hiếm gặp hơn là IgA. Xử trí và Điều trị Hydroxychloroquine với liều 200–400 mg mỗi ngày ở người lớn hoặc 4–6 mg/kg ở trẻ em đã cho thấy hiệu quả cao. Cần khám mắt ban đầu và tổng phân tích tế bào máu ngoại vi (complete blood count) trước khi bắt đầu điều trị. Liệu pháp bắc cầu bằng prednisone đường uống (1 mg/kg) giảm liều dần trong tám tuần điều trị đầu tiên có thể hữu ích ở bệnh nhân người lớn mắc bệnh tiến triển nhanh. Trong DLE khu trú hoặc tiến triển chậm, nên tiêm nội tổn thương triamcinolone acetonide ở nồng độ 10 mg/cc mỗi bốn đến sáu tuần, đơn độc hoặc kết hợp với liệu pháp đường uống. Tiêm nội tổn thương triamcinolone acetonide có thể dùng kèm hoặc không kèm corticosteroid bôi tại chỗ nhóm I hoặc nhóm II."
+          },
+          {
+            "type": "paragraph",
+            "text": "Corticosteroid bôi tại chỗ đơn độc cũng đã được chứng minh là hiệu quả ở các thể DLE nhẹ hơn. Đường uống acitretin và isotretinoin cũng cho thấy một số hiệu quả. Các liệu pháp ức chế miễn dịch như mycophenolate mofetil, methotrexate hoặc azathioprine chỉ nên được cân nhắc nếu các liệu pháp trên thất bại."
           },
           {
             "type": "paragraph",
@@ -2072,14 +2106,7 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "Các mảng rụng tóc của LPP thường nhỏ hơn, hình dạng không đều và liên kết với nhau, có thể tạo thành"
-          }
-        ]
-      },
-      {
-        "id": "u7_s2",
-        "code": "7.2",
-        "title": "kiểu hình lâm sàng dạng lưới so với DLE",
-        "blocks": [
+          },
           {
             "type": "paragraph",
             "text": "Kiểu hình lâm sàng dạng lưới so với DLE. Tuy nhiên, thường gặp các đặc điểm lâm sàng chồng lấp với DLE. Bệnh nhân than phiền ngứa, cảm giác nóng rát và nhạy cảm ở da đầu."
@@ -2106,7 +2133,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "LPP thường biểu hiện mất sợi chun (elastic fibers) chỉ tại vùng phần phễu nang lông (follicular infundibulum). Tuyến bã thường bị phá hủy ở giai đoạn sớm của bệnh. Khác với DLE, đám rối mạch máu không bị ảnh hưởng bởi tình trạng viêm và không có lắng đọng chất nhầy (mucin). DIF thường cho thấy các lắng đọng dạng tế bào hình cầu của IgM, và hiếm khi là IgA, IgG hoặc C3, ở trung bì (dermis) quanh phần phễu nang lông. Xử trí và Điều trị Điều trị bước đầu cho LPP thể điển hình hoạt động mức độ trung bình là tiêm nội tổn thương triamcinolone acetonide nồng độ 10 mg/cc mỗi bốn đến sáu tuần hoặc phối hợp với corticosteroid bôi tại chỗ (topical corticosteroids) nhóm I hoặc nhóm II. Tài liệu về hiệu quả của thuốc đường uống còn hạn chế. Cyclosporine, retinoid, thuốc chống sốt rét và griseofulvine, đường uống đã cho thấy tác dụng tích cực ở bệnh nhân có LPP tiến triển nhanh. Corticosteroid đường uống trong vài tuần đầu điều trị như liệu pháp bắc cầu có thể được cân nhắc ở các trường hợp rất hoạt động. Trong FFA, liều thấp hơn của triamcinolone acetonide nội tổn thương (2.5– 5 mg/cc), bôi minoxidil tại chỗ hoặc tacrolimus bôi tại chỗ có thể được cân nhắc, dù chưa có điều trị hiệu quả nào được báo cáo. Việc điều trị hội chứng Graham–Little thường tương tự như xử trí LPP thể điển hình."
+            "text": "LPP thường biểu hiện mất sợi chun (elastic fibers) chỉ tại vùng phần phễu nang lông (follicular infundibulum). Tuyến bã thường bị phá hủy ở giai đoạn sớm của bệnh. Khác với DLE, đám rối mạch máu không bị ảnh hưởng bởi tình trạng viêm và không có lắng đọng chất nhầy (mucin). DIF thường cho thấy các lắng đọng dạng tế bào hình cầu của IgM, và hiếm khi là IgA, IgG hoặc C3, ở trung bì (dermis) quanh phần phễu nang lông. Xử trí và Điều trị Điều trị bước đầu cho LPP thể điển hình hoạt động mức độ trung bình là tiêm nội tổn thương triamcinolone acetonide nồng độ 10 mg/cc mỗi bốn đến sáu tuần hoặc phối hợp với corticosteroid bôi tại chỗ (topical corticosteroids) nhóm I hoặc nhóm II. Tài liệu về hiệu quả của thuốc đường uống còn hạn chế. Cyclosporine, retinoid, thuốc chống sốt rét và griseofulvine, đường uống đã cho thấy tác dụng tích cực ở bệnh nhân có LPP tiến triển nhanh. Corticosteroid đường uống trong vài tuần đầu điều trị như liệu pháp bắc cầu có thể được cân nhắc ở các trường hợp rất hoạt động."
+          },
+          {
+            "type": "paragraph",
+            "text": "Trong FFA, liều thấp hơn của triamcinolone acetonide nội tổn thương (2.5– 5 mg/cc), bôi minoxidil tại chỗ hoặc tacrolimus bôi tại chỗ có thể được cân nhắc, dù chưa có điều trị hiệu quả nào được báo cáo. Việc điều trị hội chứng Graham–Little thường tương tự như xử trí LPP thể điển hình."
           },
           {
             "type": "paragraph",
@@ -2150,7 +2181,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "HÌNH 7.4. Bệnh nhân nữ 56 tuổi bị giả pelade của Brocq giai đoạn ngừng tiến triển điển hình A) trước phẫu thuật phục hồi tóc, B) hai năm sau lần phẫu thuật đầu tiên. Rụng tóc có sẹo ly tâm vùng trung tâm Dịch tễ học Rụng tóc có sẹo ly tâm vùng trung tâm (CCCA) được phân loại là rụng tóc có sẹo nguyên phát thâm nhiễm lympho chủ yếu ảnh hưởng đến phụ nữ da màu. Vẫn còn chưa rõ chính xác yếu tố nào sau đây góp phần hình thành bệnh nhất: xử lý hóa chất, nhiệt, lực kéo hoặc các chấn thương khác. CCCA có thể hiếm gặp ở người da trắng (đôi khi gọi là ‘‘giả pelade hình elip vùng trung tâm’’) và nam giới người Mỹ gốc Phi. Do sự tương đồng về lâm sàng và mô bệnh học, người ta còn tranh luận liệu CCCA có phải là biến thể của giả pelade của Brocq hay không. Biểu hiện lâm sàng CCCA biểu hiện bằng một dát mảng màu da gây rụng tóc có sẹo ở vùng đỉnh đầu, tiến triển dần theo hướng ly tâm ra các vùng đỉnh. Tăng sắc tố quanh nang có mặt.9lông và tình trạng đa sợi lông có thể Bệnh nhân có thể than phiền ngứa, đau khi ấn và cảm giác ‘‘kim châm’’ (Hình 7.5). Mô bệnh học Các nghiên cứu hạn chế cho thấy đặc điểm mô bệnh học của CCCA dường như tương tự PPB. Xử trí và Điều trị Corticosteroid bôi tại chỗ (Topical corticosteroids) và tetracycline cho thấy hiệu quả trong các trường hợp tiến triển hoạt động. Vì HÌNH 7.5. Bệnh nhân nữ 35 tuổi bị rụng tóc có sẹo ly tâm vùng trung tâm."
+            "text": "HÌNH 7.4. Bệnh nhân nữ 56 tuổi bị giả pelade của Brocq giai đoạn ngừng tiến triển điển hình A) trước phẫu thuật phục hồi tóc, B) hai năm sau lần phẫu thuật đầu tiên. Rụng tóc có sẹo ly tâm vùng trung tâm Dịch tễ học Rụng tóc có sẹo ly tâm vùng trung tâm (CCCA) được phân loại là rụng tóc có sẹo nguyên phát thâm nhiễm lympho chủ yếu ảnh hưởng đến phụ nữ da màu. Vẫn còn chưa rõ chính xác yếu tố nào sau đây góp phần hình thành bệnh nhất: xử lý hóa chất, nhiệt, lực kéo hoặc các chấn thương khác. CCCA có thể hiếm gặp ở người da trắng (đôi khi gọi là ‘‘giả pelade hình elip vùng trung tâm’’) và nam giới người Mỹ gốc Phi. Do sự tương đồng về lâm sàng và mô bệnh học, người ta còn tranh luận liệu CCCA có phải là biến thể của giả pelade của Brocq hay không. Biểu hiện lâm sàng CCCA biểu hiện bằng một dát mảng màu da gây rụng tóc có sẹo ở vùng đỉnh đầu, tiến triển dần theo hướng ly tâm ra các vùng đỉnh. Tăng sắc tố quanh nang có mặt.9lông và tình trạng đa sợi lông có thể Bệnh nhân có thể than phiền ngứa, đau khi ấn và cảm giác ‘‘kim châm’’ (Hình 7.5). Mô bệnh học Các nghiên cứu hạn chế cho thấy đặc điểm mô bệnh học của CCCA dường như tương tự PPB."
+          },
+          {
+            "type": "paragraph",
+            "text": "Xử trí và Điều trị Corticosteroid bôi tại chỗ (Topical corticosteroids) và tetracycline cho thấy hiệu quả trong các trường hợp tiến triển hoạt động. Vì HÌNH 7.5. Bệnh nhân nữ 35 tuổi bị rụng tóc có sẹo ly tâm vùng trung tâm."
           },
           {
             "type": "image",
@@ -2178,7 +2213,15 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Phẫu thuật cấy tóc có thể thực hiện ở giai đoạn ‘‘ngừng tiến triển’’ và có thể mang lại kết quả thẩm mỹ tốt ở bệnh nhân có tóc rất xoăn ngay cả khi mật độ tóc thấp hơn. Thoái hóa nhầy nang lông Thoái hóa nhầy nang lông (AM) có thể biểu hiện dưới dạng các dát mảng cứng chắc, giới hạn rõ, màu hồng ban hoặc màu da gây rụng tóc có sẹo hoặc không sẹo, có thể kèm rụng tóc lan tỏa và rụng lông mày. Trên lâm sàng, AM có thể bị nhầm lẫn với rụng tóc từng mảng hoặc các bệnh lý rụng tóc có sẹo khác. Sẩn nang lông tụ thành cụm, nang ở nang lông, và tăng sừng nang lông có thể hiện diện ở một số trường hợp. Đã có mô tả tổn thương ở cổ, thân mình và các chi. Tổn thương sớm của AM cho thấy lắng đọng mucin ở bao rễ ngoài và toàn bộ đơn vị nang lông-tuyến bã bị thay thế bởi các hồ mucin ở tổn thương tiến triển hơn. Theo đúng định nghĩa, AM không phải là rụng tóc có sẹo nguyên phát vì nang lông không bị thay thế bởi sẹo thực sự. AM có thể xuất hiện vô căn hoặc trong bối cảnh u lympho tế bào T ở da (cutaneous T-cell lymphoma) hoặc u sùi dạng nấm (mycosis fungoides). Tế bào không điển hình và quần thể đơn dòng tế bào lympho T có thể hiện diện ở cả thể vô căn của AM cũng như ở thể sau. Xử trí và Điều trị Cần thăm dò toàn diện để loại trừ bệnh lý ác tính tiềm ẩn như u sùi dạng nấm và hội chứng Sézary, giai đoạn tiến triển cuối của bệnh. Corticosteroid đường uống, minocycline và isotretoin đã được chứng minh là có hiệu quả. Corticosteroid bôi tại chỗ và tiêm trong tổn thương, dapsone, indomethacin và liệu pháp ánh sáng cũng đã được sử dụng với kết quả thay đổi. Cắt bỏ các tổn thương ổn định là một hướng điều trị khả thi. Phẫu thuật cấy tóc chỉ nên được cân nhắc ở những bệnh nhân không có bệnh tăng sinh lympho tiềm ẩn hoặc tế bào không điển hình và nên để dành cho các trường hợp ngoại lệ nếu không thể cắt bỏ hoặc chỉ cắt bỏ đơn thuần không đạt kết quả thẩm mỹ chấp nhận được. Dày sừng nang lông gai gây trụi tóc Dày sừng nang lông gai gây trụi tóc (KFSD) cùng với dày sừng teo da mặt (còn gọi là ulerythema oophrygenes hoặc dày sừng nang lông đỏ teo da mặt) và teo da dạng sâu gặm thuộc một nhóm không đồng nhất các rối loạn sừng hóa nang lông bẩm sinh. KFSD liên kết nhiễm sắc thể X và thường khởi phát ở tuổi vị thành niên và chủ yếu biểu hiện bằng các dát mảng rụng tóc có sẹo, tăng sừng nang lông (follicular hyperkeratosis) và hiếm khi có mụn mủ. Tổn thương lông mày và lông mi cũng có thể xuất hiện. KFSD cho thấy thâm nhiễm viêm gồm tế bào lympho và bạch cầu trung tính ở vùng phễu nang lông trong tổn thương sớm. Về sau, thâm nhiễm chủ yếu là tế bào lympho và nang lông cuối cùng bị thay thế bởi mô xơ."
+            "text": "Phẫu thuật cấy tóc có thể thực hiện ở giai đoạn ‘‘ngừng tiến triển’’ và có thể mang lại kết quả thẩm mỹ tốt ở bệnh nhân có tóc rất xoăn ngay cả khi mật độ tóc thấp hơn. Thoái hóa nhầy nang lông Thoái hóa nhầy nang lông (AM) có thể biểu hiện dưới dạng các dát mảng cứng chắc, giới hạn rõ, màu hồng ban hoặc màu da gây rụng tóc có sẹo hoặc không sẹo, có thể kèm rụng tóc lan tỏa và rụng lông mày. Trên lâm sàng, AM có thể bị nhầm lẫn với rụng tóc từng mảng hoặc các bệnh lý rụng tóc có sẹo khác. Sẩn nang lông tụ thành cụm, nang ở nang lông, và tăng sừng nang lông có thể hiện diện ở một số trường hợp. Đã có mô tả tổn thương ở cổ, thân mình và các chi. Tổn thương sớm của AM cho thấy lắng đọng mucin ở bao rễ ngoài và toàn bộ đơn vị nang lông-tuyến bã bị thay thế bởi các hồ mucin ở tổn thương tiến triển hơn. Theo đúng định nghĩa, AM không phải là rụng tóc có sẹo nguyên phát vì nang lông không bị thay thế bởi sẹo thực sự. AM có thể xuất hiện vô căn hoặc trong bối cảnh u lympho tế bào T ở da (cutaneous T-cell lymphoma) hoặc u sùi dạng nấm (mycosis fungoides). Tế bào không điển hình và quần thể đơn dòng tế bào lympho T có thể hiện diện ở cả thể vô căn của AM cũng như ở thể sau."
+          },
+          {
+            "type": "paragraph",
+            "text": "Xử trí và Điều trị Cần thăm dò toàn diện để loại trừ bệnh lý ác tính tiềm ẩn như u sùi dạng nấm và hội chứng Sézary, giai đoạn tiến triển cuối của bệnh. Corticosteroid đường uống, minocycline và isotretoin đã được chứng minh là có hiệu quả. Corticosteroid bôi tại chỗ và tiêm trong tổn thương, dapsone, indomethacin và liệu pháp ánh sáng cũng đã được sử dụng với kết quả thay đổi. Cắt bỏ các tổn thương ổn định là một hướng điều trị khả thi. Phẫu thuật cấy tóc chỉ nên được cân nhắc ở những bệnh nhân không có bệnh tăng sinh lympho tiềm ẩn hoặc tế bào không điển hình và nên để dành cho các trường hợp ngoại lệ nếu không thể cắt bỏ hoặc chỉ cắt bỏ đơn thuần không đạt kết quả thẩm mỹ chấp nhận được. Dày sừng nang lông gai gây trụi tóc Dày sừng nang lông gai gây trụi tóc (KFSD) cùng với dày sừng teo da mặt (còn gọi là ulerythema oophrygenes hoặc dày sừng nang lông đỏ teo da mặt) và teo da dạng sâu gặm thuộc một nhóm không đồng nhất các rối loạn sừng hóa nang lông bẩm sinh. KFSD liên kết nhiễm sắc thể X và thường khởi phát ở tuổi vị thành niên và chủ yếu biểu hiện bằng các dát mảng rụng tóc có sẹo, tăng sừng nang lông (follicular hyperkeratosis) và hiếm khi có mụn mủ."
+          },
+          {
+            "type": "paragraph",
+            "text": "Tổn thương lông mày và lông mi cũng có thể xuất hiện. KFSD cho thấy thâm nhiễm viêm gồm tế bào lympho và bạch cầu trung tính ở vùng phễu nang lông trong tổn thương sớm. Về sau, thâm nhiễm chủ yếu là tế bào lympho và nang lông cuối cùng bị thay thế bởi mô xơ."
           },
           {
             "type": "paragraph",
@@ -2187,8 +2230,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u7_s3",
-        "code": "7.3",
+        "id": "u7_s2",
+        "code": "7.2",
         "title": "Rụng Tóc Có Sẹo Nguyên Phát Thâm",
         "blocks": [
           {
@@ -2213,7 +2256,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Có thể có sự chồng lấp với mụn trứng cá sẹo lồi vì một số bệnh nhân mụn trứng cá sẹo lồi không chỉ phát triển tổn thương có sẹo ở vùng gáy mà còn phát triển rụng tóc có sẹo tiến triển giống như FD ở các vùng khác của da đầu. Bệnh nhân thường than phiền về cảm giác đau, ngứa và/hoặc nóng rát (Hình 7.6). Mô bệnh học Tổn thương sớm đặc trưng bởi sự kết tụ keratin trong phễu nang lông với nhiều bạch cầu trung tính trong lòng nang, cũng như thâm nhiễm bạch cầu trung tính trong và quanh nang lông (neutrophilic infiltrate). Tuyến bã bị phá hủy sớm. Ở các tổn thương tiến triển, đám thâm nhiễm có thể gồm bạch cầu trung tính, tế bào lympho (lymphocytes) và tương bào (plasma cells) lan xuống trung bì. U hạt thân tóc (hair shaft granulomas) với tế bào khổng lồ dị vật (foreign body giant cells) thường được tìm thấy. Ở tổn thương giai đoạn cuối, xơ hóa trung bì nang lông và mô kẽ (interstitial dermal fibrosis) cũng như sẹo phì đại (hypertrophic scarring) có thể được quan sát thấy. HÌNH 7.6. Bệnh nhân nữ 46 tuổi mắc viêm nang lông gây trụi tóc lan rộng lâu năm. Vùng sẹo dày lên, rìa tổn thương có chùm tóc nang lông và hồng ban quanh nang lông. Xử trí và Điều trị Khuyến cáo nuôi cấy vi khuẩn kèm thử độ nhạy kháng sinh sitivities). Việc tiệt trừ S. aureus bằng minocycline, erythromycin, cephalosporins và sulfamethoxazole–trimethoprim đã cho thấy một số hiệu quả. Tái phát thường gặp sau khi ngừng kháng sinh, trong trường hợp đó, bệnh nhân có thể phải duy trì kháng sinh liều thấp nhiều năm. Rifampin phối clindamycin đáp ứng tốt; nhưng nhiều tác dụng phụ. Acid fucidic uống đơn trị tuy nhiên, sự phối hợp này cho thấy tần suất mắc tác dụng phụ cao hơn. Axit fucidic đường uống đơn độc hoặc phối hợp với các thuốc khác cũng đã được chứng minh là có hiệu quả ở một số bệnh nhân. mupirocin, fusidic 1.5%, erythromycin 2%,, sát khuẩn."
+            "text": "Có thể có sự chồng lấp với mụn trứng cá sẹo lồi vì một số bệnh nhân mụn trứng cá sẹo lồi không chỉ phát triển tổn thương có sẹo ở vùng gáy mà còn phát triển rụng tóc có sẹo tiến triển giống như FD ở các vùng khác của da đầu. Bệnh nhân thường than phiền về cảm giác đau, ngứa và/hoặc nóng rát (Hình 7.6). Mô bệnh học Tổn thương sớm đặc trưng bởi sự kết tụ keratin trong phễu nang lông với nhiều bạch cầu trung tính trong lòng nang, cũng như thâm nhiễm bạch cầu trung tính trong và quanh nang lông (neutrophilic infiltrate). Tuyến bã bị phá hủy sớm. Ở các tổn thương tiến triển, đám thâm nhiễm có thể gồm bạch cầu trung tính, tế bào lympho (lymphocytes) và tương bào (plasma cells) lan xuống trung bì. U hạt thân tóc (hair shaft granulomas) với tế bào khổng lồ dị vật (foreign body giant cells) thường được tìm thấy. Ở tổn thương giai đoạn cuối, xơ hóa trung bì nang lông và mô kẽ (interstitial dermal fibrosis) cũng như sẹo phì đại (hypertrophic scarring) có thể được quan sát thấy. HÌNH 7.6. Bệnh nhân nữ 46 tuổi mắc viêm nang lông gây trụi tóc lan rộng lâu năm. Vùng sẹo dày lên, rìa tổn thương có chùm tóc nang lông và hồng ban quanh nang lông."
+          },
+          {
+            "type": "paragraph",
+            "text": "Xử trí và Điều trị Khuyến cáo nuôi cấy vi khuẩn kèm thử độ nhạy kháng sinh sitivities). Việc tiệt trừ S. aureus bằng minocycline, erythromycin, cephalosporins và sulfamethoxazole–trimethoprim đã cho thấy một số hiệu quả. Tái phát thường gặp sau khi ngừng kháng sinh, trong trường hợp đó, bệnh nhân có thể phải duy trì kháng sinh liều thấp nhiều năm. Rifampin phối clindamycin đáp ứng tốt; nhưng nhiều tác dụng phụ. Acid fucidic uống đơn trị tuy nhiên, sự phối hợp này cho thấy tần suất mắc tác dụng phụ cao hơn. Axit fucidic đường uống đơn độc hoặc phối hợp với các thuốc khác cũng đã được chứng minh là có hiệu quả ở một số bệnh nhân. mupirocin, fusidic 1.5%, erythromycin 2%,, sát khuẩn."
           },
           {
             "type": "paragraph",
@@ -2251,7 +2298,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Bệnh mạn, tái phát có thể gây rụng tóc sẹo, sẹo phì đại, lồi. Tiến triển mạn, tái phát có thể gây rụng tóc có sẹo, có thể xuất hiện dưới dạng sẹo phì đại hoặc sẹo lồi. Mô bệnh học Đặc điểm mô học chính là thâm nhiễm trong nang lông và thâm nhiễm bạch cầu trung tính quanh nang lông kèm tắc nghẽn nang lông ở tổn thương sớm. Ở các giai đoạn tiến triển hơn, các đường rò xoang thông nối nhau lót bởi biểu mô vảy, thủng nang lông, và áp xe quanh nang lông cũng như trung bì sâu là những dấu hiệu điển hình. Xử trí và Điều trị Điều trị đa mô thức đã được báo cáo mang lại kết quả thành công; bao gồm việc sử dụng kháng sinh toàn thân, như minocycline, tetracycline, cloxacillin, erythromycin, cephalosporin hoặc clindamycin, corticosteroid tiêm trong tổn thương (intralesional corticosteroids) và prednisolone uống. Lợi ích của kháng sinh toàn thân nhiều khả năng là do tác dụng chống viêm hơn là do tác dụng kháng khuẩn. Isotretinoin với liều 0. mg/kg/ngày đã cho thấy sự thuyên giảm kéo dài. Rạch và dẫn lưu các nốt đau, kháng trị, khâu thông túi kèm nạo thành nang, cắt bỏ toàn bộ da đầu kèm ghép da đã được báo cáo nhưng chỉ nên là ngoại lệ cho các trường hợp nặng và kháng trị. Thu gọn da đầu có thể được cân nhắc cho các vùng đã ổn định nhỏ hơn. Phẫu thuật phục hồi tóc có thể đặc biệt khó khăn do mô sẹo phì đại hoặc sẹo lồi. Một vùng thử nghiệm nhỏ có thể giúp ước tính tỷ lệ sống của mảnh ghép."
+            "text": "Bệnh mạn, tái phát có thể gây rụng tóc sẹo, sẹo phì đại, lồi. Tiến triển mạn, tái phát có thể gây rụng tóc có sẹo, có thể xuất hiện dưới dạng sẹo phì đại hoặc sẹo lồi. Mô bệnh học Đặc điểm mô học chính là thâm nhiễm trong nang lông và thâm nhiễm bạch cầu trung tính quanh nang lông kèm tắc nghẽn nang lông ở tổn thương sớm. Ở các giai đoạn tiến triển hơn, các đường rò xoang thông nối nhau lót bởi biểu mô vảy, thủng nang lông, và áp xe quanh nang lông cũng như trung bì sâu là những dấu hiệu điển hình. Xử trí và Điều trị Điều trị đa mô thức đã được báo cáo mang lại kết quả thành công; bao gồm việc sử dụng kháng sinh toàn thân, như minocycline, tetracycline, cloxacillin, erythromycin, cephalosporin hoặc clindamycin, corticosteroid tiêm trong tổn thương (intralesional corticosteroids) và prednisolone uống. Lợi ích của kháng sinh toàn thân nhiều khả năng là do tác dụng chống viêm hơn là do tác dụng kháng khuẩn. Isotretinoin với liều 0. mg/kg/ngày đã cho thấy sự thuyên giảm kéo dài. Rạch và dẫn lưu các nốt đau, kháng trị, khâu thông túi kèm nạo thành nang, cắt bỏ toàn bộ da đầu kèm ghép da đã được báo cáo nhưng chỉ nên là ngoại lệ cho các trường hợp nặng và kháng trị."
+          },
+          {
+            "type": "paragraph",
+            "text": "Thu gọn da đầu có thể được cân nhắc cho các vùng đã ổn định nhỏ hơn. Phẫu thuật phục hồi tóc có thể đặc biệt khó khăn do mô sẹo phì đại hoặc sẹo lồi. Một vùng thử nghiệm nhỏ có thể giúp ước tính tỷ lệ sống của mảnh ghép."
           },
           {
             "type": "image",
@@ -2273,7 +2324,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Tình trạng rụng tóc có sẹo nguyên phát vô căn này có thể khởi phát do chấn thương (cổ áo) hoặc nhiễm trùng (Demodex hoặc vi khuẩn). Về lâm sàng, AKN biểu hiện với các sẩn nang lông màu da, mụn mủ và mảng cũng như các tổn thương sẹo dạng sẹo lồi ở da đầu vùng chẩm. Về mô học, mụn trứng cá sẹo lồi đặc trưng bởi tình trạng viêm cấp với thâm nhiễm bạch cầu trung tính hoặc lympho bào và viêm u hạt mạn tính quanh eo nang lông và phần dưới phễu nang lông. Điều trị thường khó khăn và kéo dài. Tiêm triamcinolone acetonide trong tổn thương hàng tháng (10–40 mg/ml) đơn độc hoặc phối hợp với clindamycin 2% bôi tại chỗ hoặc kháng sinh đường uống (tetracycline) là điều trị lựa chọn đầu tay. Steroid bôi tại chỗ nhóm I hoặc II đơn độc hoặc phối hợp với kháng sinh bôi tại chỗ cho các ca AKN nhẹ cũng như liệu pháp áp lạnh và trị liệu bằng laser đã cho thấy hiệu quả nhất định. Phẫu thuật cắt bỏ các tổn thương sẹo lồi lan rộng có thể được cân nhắc nhưng nên dành riêng cho các trường hợp kháng trị, lan rộng và có triệu chứng. Không khuyến cáo phẫu thuật cấy tóc cho AKN vì bất kỳ thủ thuật phẫu thuật nào trên da đầu đều có thể làm bệnh nặng thêm và tỷ lệ sống của mảnh ghép dự kiến sẽ thấp khi cấy vào vùng sẹo phì đại. Hơn nữa, các tổn thương thường nằm ở vùng cho (Hình 7.8)."
+            "text": "Tình trạng rụng tóc có sẹo nguyên phát vô căn này có thể khởi phát do chấn thương (cổ áo) hoặc nhiễm trùng (Demodex hoặc vi khuẩn). Về lâm sàng, AKN biểu hiện với các sẩn nang lông màu da, mụn mủ và mảng cũng như các tổn thương sẹo dạng sẹo lồi ở da đầu vùng chẩm. Về mô học, mụn trứng cá sẹo lồi đặc trưng bởi tình trạng viêm cấp với thâm nhiễm bạch cầu trung tính hoặc lympho bào và viêm u hạt mạn tính quanh eo nang lông và phần dưới phễu nang lông. Điều trị thường khó khăn và kéo dài. Tiêm triamcinolone acetonide trong tổn thương hàng tháng (10–40 mg/ml) đơn độc hoặc phối hợp với clindamycin 2% bôi tại chỗ hoặc kháng sinh đường uống (tetracycline) là điều trị lựa chọn đầu tay. Steroid bôi tại chỗ nhóm I hoặc II đơn độc hoặc phối hợp với kháng sinh bôi tại chỗ cho các ca AKN nhẹ cũng như liệu pháp áp lạnh và trị liệu bằng laser đã cho thấy hiệu quả nhất định. Phẫu thuật cắt bỏ các tổn thương sẹo lồi lan rộng có thể được cân nhắc nhưng nên dành riêng cho các trường hợp kháng trị, lan rộng và có triệu chứng."
+          },
+          {
+            "type": "paragraph",
+            "text": "Không khuyến cáo phẫu thuật cấy tóc cho AKN vì bất kỳ thủ thuật phẫu thuật nào trên da đầu đều có thể làm bệnh nặng thêm và tỷ lệ sống của mảnh ghép dự kiến sẽ thấp khi cấy vào vùng sẹo phì đại. Hơn nữa, các tổn thương thường nằm ở vùng cho (Hình 7.8)."
           },
           {
             "type": "paragraph",
@@ -2312,8 +2367,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u7_s4",
-        "code": "7.4",
+        "id": "u7_s3",
+        "code": "7.3",
         "title": "Rụng Tóc Có Sẹo Thứ Phát",
         "blocks": [
           {
@@ -2360,7 +2415,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Điều trị đặc hiệu trong các tình trạng tiến triển, còn ở tổn thương giai đoạn cuối khu trú, điều trị nội khoa 4. Các bệnh da viêm Giả sẹo -Vảy nến (hiếm gặp) -Vảy phấn amiăng - Viêm động mạch thái dương -Viêm da mủ hoại thư -Bệnh ghép chống chủ Xơ cứng -Xơ cứng bì khu trú -Xơ cứng bì dải ở vùng da đầu trán và hội chứng Parry Romberg -Lichen xơ teo Bọng nước -Pemphigoid có sẹo -Porphyria cắt cụt da - Ly thượng bì bọng nước mắc phải Rụng tóc do dịch chuyển U hạt -Bệnh sarcoid -U hạt vòng -Hoại tử mỡ liên kết (bao gồm bệnh u hạt Miescher) 5. Thuốc 6. Tân sinh Rụng tóc do dịch chuyển Tiêm thấm -Rối loạn tăng sinh lympho -Bệnh tăng dưỡng bào U đặc lành tính -Nang -U mạch máu -Các khối u phần phụ -U tương bào Các khối u đặc ác tính -Sarcoma mạch máu -Sarcoma sợi bì lồi -U mô bào sợi ác tính -U hắc tố ác tính -Ung thư biểu mô tế bào vảy -Ung thư biểu mô tế bào đáy Di căn (rụng tóc do tân sinh) -U lympho đặc hiệu không còn hiệu quả và các kỹ thuật phẫu thuật phục hồi tóc trở thành phương pháp điều trị chính. Khiếm khuyết phát triển Bất sản da bẩm sinh Bất sản da bẩm sinh (ACC) là tình trạng khuyết bẩm sinh khu trú lớp thượng bì và trung bì, thường gồm cả Phẫu thuật cấy tóc mô dưới da. Đây là một dấu hiệu thực thể có thể bắt nguồn từ sự gián đoạn phát triển da trong tử cung. Sáu mươi đến tám mươi lăm phần trăm trường hợp khu trú ở da đầu, chủ yếu tại đường giữa. Hộp sọ bị ảnh hưởng ở 20–30% số ca này. Các sang thương lớn hơn, không đều có thể xâm lấn cả màng cứng và màng mềm."
+            "text": "Điều trị đặc hiệu trong các tình trạng tiến triển, còn ở tổn thương giai đoạn cuối khu trú, điều trị nội khoa 4. Các bệnh da viêm Giả sẹo -Vảy nến (hiếm gặp) -Vảy phấn amiăng - Viêm động mạch thái dương -Viêm da mủ hoại thư -Bệnh ghép chống chủ Xơ cứng -Xơ cứng bì khu trú -Xơ cứng bì dải ở vùng da đầu trán và hội chứng Parry Romberg -Lichen xơ teo Bọng nước -Pemphigoid có sẹo -Porphyria cắt cụt da - Ly thượng bì bọng nước mắc phải Rụng tóc do dịch chuyển U hạt -Bệnh sarcoid -U hạt vòng -Hoại tử mỡ liên kết (bao gồm bệnh u hạt Miescher) 5. Thuốc 6. Tân sinh Rụng tóc do dịch chuyển Tiêm thấm -Rối loạn tăng sinh lympho -Bệnh tăng dưỡng bào U đặc lành tính -Nang -U mạch máu -Các khối u phần phụ -U tương bào Các khối u đặc ác tính -Sarcoma mạch máu -Sarcoma sợi bì lồi -U mô bào sợi ác tính -U hắc tố ác tính -Ung thư biểu mô tế bào vảy -Ung thư biểu mô tế bào đáy Di căn (rụng tóc do tân sinh) -U lympho đặc hiệu không còn hiệu quả và các kỹ thuật phẫu thuật phục hồi tóc trở thành phương pháp điều trị chính. Khiếm khuyết phát triển Bất sản da bẩm sinh Bất sản da bẩm sinh (ACC) là tình trạng khuyết bẩm sinh khu trú lớp thượng bì và trung bì, thường gồm cả Phẫu thuật cấy tóc mô dưới da."
+          },
+          {
+            "type": "paragraph",
+            "text": "Đây là một dấu hiệu thực thể có thể bắt nguồn từ sự gián đoạn phát triển da trong tử cung. Sáu mươi đến tám mươi lăm phần trăm trường hợp khu trú ở da đầu, chủ yếu tại đường giữa. Hộp sọ bị ảnh hưởng ở 20–30% số ca này. Các sang thương lớn hơn, không đều có thể xâm lấn cả màng cứng và màng mềm."
           },
           {
             "type": "paragraph",
@@ -2447,8 +2506,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u7_s5",
-        "code": "7.5",
+        "id": "u7_s4",
+        "code": "7.4",
         "title": "Phẫu Thuật Phục Hồi Tóc Trong Rụng Tóc",
         "blocks": [
           {
@@ -2546,14 +2605,7 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "Tol Ther 2004; 17: 164–76."
-          }
-        ]
-      },
-      {
-        "id": "u7_s6",
-        "code": "7.6",
-        "title": "sang thương lupus ban đỏ dạng đĩa",
-        "blocks": [
+          },
           {
             "type": "paragraph",
             "text": "Trellon P, Ruiz-Maldonado R. Lupus ban đỏ dạng đĩa ở trẻ em: đặc điểm lâm sàng, mô bệnh học, theo dõi 27 ca bệnh. Pediatr Dermatol 2003; 20: 103–7. u vàng kết hợp với lupus ban đỏ dạng đĩa. J Cutan Pathol 1992; 19: 156–8. Các dấu ấn trong lupus ban đỏ ở da chỉ điểm tổn thương hệ thống. Nghiên cứu đa trung tâm 296 bệnh nhân. Acta Derm Venereol 1997; 77: 305–8."
@@ -2665,14 +2717,7 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "Mycoses 1988; Suppl 1: 81–7."
-          }
-        ]
-      },
-      {
-        "id": "u7_s7",
-        "code": "7.7",
-        "title": "RỤNG TÓC — Phần 2",
-        "blocks": [
+          },
           {
             "type": "paragraph",
             "text": "Wide coup de sabre without cutaneous excision by Surg 1999; 104: 2108–11."
@@ -2705,7 +2750,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u8_s1",
         "code": "8.1",
-        "title": "CẤY",
+        "title": "Lông mi",
         "blocks": [
           {
             "type": "paragraph",
@@ -2749,7 +2794,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Krusius, một bác sĩ người Đức, đã công bố kỹ thuật tái tạo lông mi bị mất bằng cách lấy tóc da đầu bằng punch nhỏ và cấy tóc cho vào mí mắt bằng một loại kim do ông thiết kế. Một phiên bản của kim Krusius vẫn được sử dụng ngày nay. Hiện nay vẫn còn sử dụng một phiên bản kỹ thuật được công bố bởi bác sĩ người Đức BS. P. Knapp vào năm 1917; trong phương pháp này, người ta đặt vào bờ mí mắt một mảnh ghép tự do phức hợp dạng dải lấy từ lông mày. Sasagawa đã báo cáo phương pháp đưa thân tóc vào năm 1930. Fujita mô tả tái tạo lông mày qua các phương pháp ghép sử dụng kim tiêm. Năm 1980, Marritt công bố kỹ thuật của ông để cấy từng sợi tóc đơn lẻ từ da đầu vào mí mắt nhằm tái tạo lông mi. Trong cùng năm đó, Flowers đã trình bày kỹ thuật “nhổ và khâu” để tái tạo lông mi tại Hiệp hội Phẫu thuật Tạo hình Thẩm mỹ Hoa Kỳ ở Orlando, FL, và sau đó đã được công bố trên y văn. Một phiên bản cải tiến đã được mô tả bởi Gandelman. Để sợi tóc dài nhất có thể, các nang tóc cho được tách từ dải mô cho hình elip hoặc từ mảnh lấy bằng punch tròn theo phương pháp “nhổ” từ phía dưới. Dưới độ phóng đại cao, lực kéo xuống được tác động từ ngay dưới hành nang trong khi phẫu tích sắc bén hướng lên trên được dùng để tách nang tóc khỏi các điểm bám ở lớp nông vào mô xung quanh. Một khi nang tóc được giải phóng khỏi mặt dưới của thượng bì, việc tiếp tục kéo xuống sẽ rút nang tóc cùng với sợi tóc dài gắn liền xuyên hoàn toàn qua da. Sợi tóc dài thu được (còn gắn nang) được xỏ qua kim mắt kiểu Pháp dùng để đặt nang tóc vào mí mắt bằng thao tác “khâu” một bước. Nang lông được giữ ẩm tốt trong suốt toàn bộ quá trình. Nhiều kỹ thuật lấy/cấy lông mi khác nhau đã được mô tả trong y văn. Chúng được liệt kê trong Bảng 8.1."
+            "text": "Krusius, một bác sĩ người Đức, đã công bố kỹ thuật tái tạo lông mi bị mất bằng cách lấy tóc da đầu bằng punch nhỏ và cấy tóc cho vào mí mắt bằng một loại kim do ông thiết kế. Một phiên bản của kim Krusius vẫn được sử dụng ngày nay. Hiện nay vẫn còn sử dụng một phiên bản kỹ thuật được công bố bởi bác sĩ người Đức BS. P. Knapp vào năm 1917; trong phương pháp này, người ta đặt vào bờ mí mắt một mảnh ghép tự do phức hợp dạng dải lấy từ lông mày. Sasagawa đã báo cáo phương pháp đưa thân tóc vào năm 1930. Fujita mô tả tái tạo lông mày qua các phương pháp ghép sử dụng kim tiêm. Năm 1980, Marritt công bố kỹ thuật của ông để cấy từng sợi tóc đơn lẻ từ da đầu vào mí mắt nhằm tái tạo lông mi. Trong cùng năm đó, Flowers đã trình bày kỹ thuật “nhổ và khâu” để tái tạo lông mi tại Hiệp hội Phẫu thuật Tạo hình Thẩm mỹ Hoa Kỳ ở Orlando, FL, và sau đó đã được công bố trên y văn. Một phiên bản cải tiến đã được mô tả bởi Gandelman. Để sợi tóc dài nhất có thể, các nang tóc cho được tách từ dải mô cho hình elip hoặc từ mảnh lấy bằng punch tròn theo phương pháp “nhổ” từ phía dưới."
+          },
+          {
+            "type": "paragraph",
+            "text": "Dưới độ phóng đại cao, lực kéo xuống được tác động từ ngay dưới hành nang trong khi phẫu tích sắc bén hướng lên trên được dùng để tách nang tóc khỏi các điểm bám ở lớp nông vào mô xung quanh. Một khi nang tóc được giải phóng khỏi mặt dưới của thượng bì, việc tiếp tục kéo xuống sẽ rút nang tóc cùng với sợi tóc dài gắn liền xuyên hoàn toàn qua da. Sợi tóc dài thu được (còn gắn nang) được xỏ qua kim mắt kiểu Pháp dùng để đặt nang tóc vào mí mắt bằng thao tác “khâu” một bước. Nang lông được giữ ẩm tốt trong suốt toàn bộ quá trình. Nhiều kỹ thuật lấy/cấy lông mi khác nhau đã được mô tả trong y văn. Chúng được liệt kê trong Bảng 8.1."
           },
           {
             "type": "subheading",
@@ -2888,7 +2937,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "L Phẫu thuật viên: Sử dụng kính lúp phóng đại và một kim mắt Pháp chuyên dụng nhỏ, bắt đầu thực hiện cấy ghép. Cần chú ý đảm bảo đúng hướng, vị trí và độ cong. Khuyến cáo kiểu vào kim so le, thoát kim giữa các lông mi hiện có tại bờ mí mắt. BẢNG 8.2. Chống chỉ định Chống chỉ định tuyệt đối (ứng viên không phù hợp) -Tật nhổ tóc (đang hoạt động hoặc trong vòng 1 năm) -Viêm mí mắt/bờ mí (đang hoạt động hoặc trong 1 năm) -Rối loạn chảy máu -Rối loạn mặc cảm ngoại hình -Bộ da đầu/rụng tóc toàn thể Chống chỉ định tương đối (có thể làm thủ thuật khó hơn hoặc kết quả khó dự đoán hơn) -Thuốc làm loãng máu -Tăng huyết áp -Khó lành thương -Rụng tóc từng mảng ở mí mắt -Các bệnh tự miễn ảnh hưởng đến mắt, mí mắt hoặc tuyến lệ -Chiều dài tóc da đầu <4 cm -Bất thường giải phẫu mí (2° thứ phát sau chấn thương) -Bệnh nhân hiểu kém về việc chăm sóc lông mi thường quy -Tóc vùng cho rất “xoăn tít” hoặc tóc rất thô, thẳng 1) Đưa kim vào (cách bờ mí ~6–9 mm), đi nông về phía bờ mí mắt 2) Đầu kim thoát ra tại bờ mí (Hình 8.9) 3) Tháo sợi tóc khỏi kim mắt và chuyển kim rỗng ra khỏi phẫu trường (để KTV #2 xỏ lại) 4) Kéo tóc qua theo chuyển động hướng lên/thẳng đứng, định hướng độ cong của tóc và gốc nang phù hợp 5) Gốc nang phải được đặt dưới da, ngay quá điểm vào kim. 6) Cắt tỉa tóc đến chiều dài ~2. cm 7) Lặp lại."
+            "text": "L Phẫu thuật viên: Sử dụng kính lúp phóng đại và một kim mắt Pháp chuyên dụng nhỏ, bắt đầu thực hiện cấy ghép. Cần chú ý đảm bảo đúng hướng, vị trí và độ cong. Khuyến cáo kiểu vào kim so le, thoát kim giữa các lông mi hiện có tại bờ mí mắt. BẢNG 8.2."
+          },
+          {
+            "type": "paragraph",
+            "text": "Chống chỉ định Chống chỉ định tuyệt đối (ứng viên không phù hợp) -Tật nhổ tóc (đang hoạt động hoặc trong vòng 1 năm) -Viêm mí mắt/bờ mí (đang hoạt động hoặc trong 1 năm) -Rối loạn chảy máu -Rối loạn mặc cảm ngoại hình -Bộ da đầu/rụng tóc toàn thể Chống chỉ định tương đối (có thể làm thủ thuật khó hơn hoặc kết quả khó dự đoán hơn) -Thuốc làm loãng máu -Tăng huyết áp -Khó lành thương -Rụng tóc từng mảng ở mí mắt -Các bệnh tự miễn ảnh hưởng đến mắt, mí mắt hoặc tuyến lệ -Chiều dài tóc da đầu <4 cm -Bất thường giải phẫu mí (2° thứ phát sau chấn thương) -Bệnh nhân hiểu kém về việc chăm sóc lông mi thường quy -Tóc vùng cho rất “xoăn tít” hoặc tóc rất thô, thẳng 1) Đưa kim vào (cách bờ mí ~6–9 mm), đi nông về phía bờ mí mắt 2) Đầu kim thoát ra tại bờ mí (Hình 8.9) 3) Tháo sợi tóc khỏi kim mắt và chuyển kim rỗng ra khỏi phẫu trường (để KTV #2 xỏ lại) 4) Kéo tóc qua theo chuyển động hướng lên/thẳng đứng, định hướng độ cong của tóc và gốc nang phù hợp 5) Gốc nang phải được đặt dưới da, ngay quá điểm vào kim. 6) Cắt tỉa tóc đến chiều dài ~2. cm 7) Lặp lại."
           },
           {
             "type": "paragraph",
@@ -2969,7 +3022,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "GẶP Tuyến Meibomius là các tuyến bã nằm trong sụn mi của mí trên và mí dưới. Chúng chịu trách nhiệm tiết lớp lipid của màng phim nước mắt. Bằng cách tiết chất bã lên bề mặt nhãn cầu thành một lớp màng mỏng mịn gọi là meibum, các tuyến này giúp ngăn ngừa sự bay hơi của lớp nước. Lẹo mắt: Bắt đầu vài tuần đến vài tháng sau phẫu thuật cấy lông mi, khoảng 1/5 số bệnh nhân có thể thỉnh thoảng bị chắp lẹo hay ‘‘lẹo mắt’’. Đây là nhiễm trùng cấp tính bên trong tuyến Meibomius ở bờ mí. Tình trạng viêm tại cổ tuyến và sự tích tụ chất bã sau đó tạo ra khối sưng đỏ, viêm và đau ở bờ mí. Staphylococcus aureus là vi khuẩn thường gặp nhất trong lẹo mắt. Tổn thương thường tự dẫn lưu trong vòng 5 đến 7 ngày, hoặc khi chườm nóng hay đắp ấm. Khi dẫn lưu, chất bã có dạng đặc, sệt như bã đậu. Bệnh nhân được dặn liên hệ phòng khám nếu xuất hiện lẹo và/hoặc tồn tại quá 1 tuần. Thuốc mỡ kháng sinh bôi tại chỗ như Neosporin hoặc bacitracin, và hiếm khi dùng kháng sinh uống, có ích trong các trường hợp này. Tiêm steroid nội tổn thương cũng có thể giúp vùng tổn thương mau khỏi hơn. Nang chắp: Tình trạng viêm mạn tính của tuyến Meibomius và mô xung quanh có thể tạo thành một khối cứng hoặc nang ở bờ mí. Việc điều trị hiếm khi cần dẫn lưu phẫu thuật."
+            "text": "GẶP Tuyến Meibomius là các tuyến bã nằm trong sụn mi của mí trên và mí dưới. Chúng chịu trách nhiệm tiết lớp lipid của màng phim nước mắt. Bằng cách tiết chất bã lên bề mặt nhãn cầu thành một lớp màng mỏng mịn gọi là meibum, các tuyến này giúp ngăn ngừa sự bay hơi của lớp nước. Lẹo mắt: Bắt đầu vài tuần đến vài tháng sau phẫu thuật cấy lông mi, khoảng 1/5 số bệnh nhân có thể thỉnh thoảng bị chắp lẹo hay ‘‘lẹo mắt’’. Đây là nhiễm trùng cấp tính bên trong tuyến Meibomius ở bờ mí. Tình trạng viêm tại cổ tuyến và sự tích tụ chất bã sau đó tạo ra khối sưng đỏ, viêm và đau ở bờ mí. Staphylococcus aureus là vi khuẩn thường gặp nhất trong lẹo mắt. Tổn thương thường tự dẫn lưu trong vòng 5 đến 7 ngày, hoặc khi chườm nóng hay đắp ấm. Khi dẫn lưu, chất bã có dạng đặc, sệt như bã đậu. Bệnh nhân được dặn liên hệ phòng khám nếu xuất hiện lẹo và/hoặc tồn tại quá 1 tuần. Thuốc mỡ kháng sinh bôi tại chỗ như Neosporin hoặc bacitracin, và hiếm khi dùng kháng sinh uống, có ích trong các trường hợp này. Tiêm steroid nội tổn thương cũng có thể giúp vùng tổn thương mau khỏi hơn. Nang chắp: Tình trạng viêm mạn tính của tuyến Meibomius và mô xung quanh có thể tạo thành một khối cứng hoặc nang ở bờ mí."
+          },
+          {
+            "type": "paragraph",
+            "text": "Việc điều trị hiếm khi cần dẫn lưu phẫu thuật."
           },
           {
             "type": "paragraph",
@@ -3239,7 +3296,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Tóc người chứng kiến không qua đào tạo y khoa chính quy, nhưng được đào tạo ở mức hỗ trợ sự sống cơ bản (BLS) có thể khử rung tim cho bệnh nhân càng sớm càng tốt trong hồi sức. Máy khử rung tim tự động (AED) là thiết bị hướng dẫn bằng giọng nói cho người vận hành qua quy trình dán các miếng điện cực, đọc và phân tích nhịp tim, đồng thời khuyến cáo về sự cần thiết khử rung tim cho bệnh nhân. Sau đó thiết bị nhắc người vận hành yêu cầu mọi người tham gia hồi sức tránh tiếp xúc hoàn toàn với bệnh nhân và nhấn nút sốc điện. Bác sĩ không còn cần phải duy trì kỹ năng đọc băng ghi nhịp tim nữa vì AED đã thực hiện việc đó thay cho họ. Vì có thể vận hành bởi người dân không chuyên, AED đã trở nên phổ biến tại khách sạn, sân bay, trường học, tòa án, trung tâm thương mại, bệnh viện và phòng khám bác sĩ. Vì khử rung tim sớm là một trong hai yếu tố duy nhất trong ACLS tương quan với tỷ lệ sống sót khi xuất viện, nên phẫu thuật viên phục hồi tóc tối thiểu cần có khả năng thực hiện BLS kèm khử rung tim. Biến số thứ ba thiết yếu cho sự phát triển kế hoạch ứng phó cấp cứu phù hợp cho một cơ sở phục hồi tóc là thời gian đáp ứng của lực lượng EMS. Thời gian lực lượng EMS di chuyển đến cơ sở càng lâu, bác sĩ càng cần có khả năng thực hiện xử trí chuyên sâu hơn. Hầu hết khu vực đô thị tại Hoa Kỳ có thời gian đáp ứng EMS là năm hoặc tám phút. Khi thời gian đáp ứng EMS kéo dài quá mười phút, phẫu thuật viên cấy tóc được khuyến cáo thực hiện ứng phó ở mức ACLS cho tình huống cấp cứu."
+            "text": "Tóc người chứng kiến không qua đào tạo y khoa chính quy, nhưng được đào tạo ở mức hỗ trợ sự sống cơ bản (BLS) có thể khử rung tim cho bệnh nhân càng sớm càng tốt trong hồi sức. Máy khử rung tim tự động (AED) là thiết bị hướng dẫn bằng giọng nói cho người vận hành qua quy trình dán các miếng điện cực, đọc và phân tích nhịp tim, đồng thời khuyến cáo về sự cần thiết khử rung tim cho bệnh nhân. Sau đó thiết bị nhắc người vận hành yêu cầu mọi người tham gia hồi sức tránh tiếp xúc hoàn toàn với bệnh nhân và nhấn nút sốc điện. Bác sĩ không còn cần phải duy trì kỹ năng đọc băng ghi nhịp tim nữa vì AED đã thực hiện việc đó thay cho họ. Vì có thể vận hành bởi người dân không chuyên, AED đã trở nên phổ biến tại khách sạn, sân bay, trường học, tòa án, trung tâm thương mại, bệnh viện và phòng khám bác sĩ. Vì khử rung tim sớm là một trong hai yếu tố duy nhất trong ACLS tương quan với tỷ lệ sống sót khi xuất viện, nên phẫu thuật viên phục hồi tóc tối thiểu cần có khả năng thực hiện BLS kèm khử rung tim. Biến số thứ ba thiết yếu cho sự phát triển kế hoạch ứng phó cấp cứu phù hợp cho một cơ sở phục hồi tóc là thời gian đáp ứng của lực lượng EMS."
+          },
+          {
+            "type": "paragraph",
+            "text": "Thời gian lực lượng EMS di chuyển đến cơ sở càng lâu, bác sĩ càng cần có khả năng thực hiện xử trí chuyên sâu hơn. Hầu hết khu vực đô thị tại Hoa Kỳ có thời gian đáp ứng EMS là năm hoặc tám phút. Khi thời gian đáp ứng EMS kéo dài quá mười phút, phẫu thuật viên cấy tóc được khuyến cáo thực hiện ứng phó ở mức ACLS cho tình huống cấp cứu."
           },
           {
             "type": "subheading",
@@ -3247,7 +3308,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Khía cạnh khó khăn nhất khi triển khai kế hoạch chuẩn bị sẵn sàng cấp cứu là chuẩn bị cho nhân viên xử lý tình huống cấp cứu đe dọa tính mạng. Phẫu thuật viên phục hồi tóc có trách nhiệm bảo đảm nhân viên của mình được đào tạo để ứng phó phù hợp. Hầu hết phòng khám có một bác sĩ và một số kỹ thuật viên. Thông thường, các kỹ thuật viên này rất chuyên biệt hóa, có ít kinh nghiệm cấp cứu y khoa hoặc thậm chí ít được đào tạo y khoa ngoài việc cắt và đặt mảnh ghép tóc. Mọi người, kể cả nhân viên lễ tân, đều nên được đào tạo chính quy về BLS và có thể thực hiện CPR chất lượng cao. Khi bác sĩ vắng mặt trong phòng, nhân viên phải nhận biết được các dấu hiệu sớm của vấn đề đang tiến triển để có thể báo cho bác sĩ và ứng phó phù hợp. Can thiệp sớm là thiết yếu để đạt kết cục tốt. Những biến cố cấp cứu này rất hiếm gặp trong phẫu thuật phục hồi tóc đến mức thường khó tạo động lực cho nhân viên nhận thức được tầm quan trọng của việc học tập này. Chuẩn bị nhân viên cho ứng phó cấp cứu bao hàm nhiều hơn chỉ đào tạo BLS. Đào tạo chéo là thiết yếu để khi có thêm người hỗ trợ đến, các cá nhân có thể tham gia vào quy trình hồi sức thuận lợi và hiệu quả. Bảng 9.2 liệt kê các nhiệm vụ ưu tiên được phân công cho từng cá nhân trong đội ứng phó cấp cứu."
+            "text": "Khía cạnh khó khăn nhất khi triển khai kế hoạch chuẩn bị sẵn sàng cấp cứu là chuẩn bị cho nhân viên xử lý tình huống cấp cứu đe dọa tính mạng. Phẫu thuật viên phục hồi tóc có trách nhiệm bảo đảm nhân viên của mình được đào tạo để ứng phó phù hợp. Hầu hết phòng khám có một bác sĩ và một số kỹ thuật viên. Thông thường, các kỹ thuật viên này rất chuyên biệt hóa, có ít kinh nghiệm cấp cứu y khoa hoặc thậm chí ít được đào tạo y khoa ngoài việc cắt và đặt mảnh ghép tóc. Mọi người, kể cả nhân viên lễ tân, đều nên được đào tạo chính quy về BLS và có thể thực hiện CPR chất lượng cao. Khi bác sĩ vắng mặt trong phòng, nhân viên phải nhận biết được các dấu hiệu sớm của vấn đề đang tiến triển để có thể báo cho bác sĩ và ứng phó phù hợp. Can thiệp sớm là thiết yếu để đạt kết cục tốt. Những biến cố cấp cứu này rất hiếm gặp trong phẫu thuật phục hồi tóc đến mức thường khó tạo động lực cho nhân viên nhận thức được tầm quan trọng của việc học tập này. Chuẩn bị nhân viên cho ứng phó cấp cứu bao hàm nhiều hơn chỉ đào tạo BLS. Đào tạo chéo là thiết yếu để khi có thêm người hỗ trợ đến, các cá nhân có thể tham gia vào quy trình hồi sức thuận lợi và hiệu quả."
+          },
+          {
+            "type": "paragraph",
+            "text": "Bảng 9.2 liệt kê các nhiệm vụ ưu tiên được phân công cho từng cá nhân trong đội ứng phó cấp cứu."
           },
           {
             "type": "paragraph",
@@ -3287,7 +3352,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Mô tả cách xử trí mô hiến của bệnh nhân khi phẫu thuật bị gián đoạn do cấp cứu. Ngoài việc chăm sóc bệnh nhân nguy kịch, nhân viên cũng phải biết cách bảo quản mô hiến của bệnh nhân, vì thời gian ngoài cơ thể vẫn đang tiếp tục trôi trong các tình huống cấp cứu này. Phần mô hiến còn lại được bảo vệ tốt nhất bằng cách giữ ẩm bằng dung dịch sinh lý. Thành phần của dung dịch bảo quản lý tưởng và nhiệt độ bảo quản sẽ phụ thuộc vào thời gian dự kiến mô ở ngoài cơ thể. Nhìn chung, nếu mô sẽ ở ngoài cơ thể hơn sáu đến tám giờ, nên sử dụng dung dịch bảo quản mô chuyên dụng như Hyperthermosol hoặc Custodial và làm lạnh. Nếu thời gian ngoài cơ thể dự kiến dưới sáu giờ, thì dung dịch điện giải cân bằng hoặc môi trường nuôi cấy mô (tissue culture medium) là đủ mà không cần làm lạnh. Cần cấy lại càng sớm càng tốt. Bác sĩ đảm nhận vai trò trưởng nhóm trong mọi tình huống cấp cứu. Điều này nghĩa là bác sĩ cần sẵn sàng thực hiện trách nhiệm của cả người đào tạo lẫn trưởng nhóm. Bảng 9.4 liệt kê trách nhiệm của bác sĩ/trưởng nhóm ứng cứu cấp cứu. Nhiều người thấy cách dễ nhất để bác sĩ tự chuẩn bị cho vai trò này là tham gia đào tạo ACLS của Hiệp hội Tim mạch Hoa Kỳ. BẢNG 9.4. Trách nhiệm của Bác sĩ Trưởng nhóm Tổ chức nhóm Theo dõi hiệu suất cá nhân Dự phòng thành viên thực hiện nhiệm vụ Làm gương về tác phong nhóm xuất sắc (bình tĩnh, tập trung, điềm tĩnh) Đào tạo và hướng dẫn nhóm Tạo điều kiện hiểu rõ quy trình Tập trung chăm sóc bệnh nhân toàn diện (chẩn đoán)"
+            "text": "Mô tả cách xử trí mô hiến của bệnh nhân khi phẫu thuật bị gián đoạn do cấp cứu. Ngoài việc chăm sóc bệnh nhân nguy kịch, nhân viên cũng phải biết cách bảo quản mô hiến của bệnh nhân, vì thời gian ngoài cơ thể vẫn đang tiếp tục trôi trong các tình huống cấp cứu này. Phần mô hiến còn lại được bảo vệ tốt nhất bằng cách giữ ẩm bằng dung dịch sinh lý. Thành phần của dung dịch bảo quản lý tưởng và nhiệt độ bảo quản sẽ phụ thuộc vào thời gian dự kiến mô ở ngoài cơ thể. Nhìn chung, nếu mô sẽ ở ngoài cơ thể hơn sáu đến tám giờ, nên sử dụng dung dịch bảo quản mô chuyên dụng như Hyperthermosol hoặc Custodial và làm lạnh. Nếu thời gian ngoài cơ thể dự kiến dưới sáu giờ, thì dung dịch điện giải cân bằng hoặc môi trường nuôi cấy mô (tissue culture medium) là đủ mà không cần làm lạnh. Cần cấy lại càng sớm càng tốt. Bác sĩ đảm nhận vai trò trưởng nhóm trong mọi tình huống cấp cứu. Điều này nghĩa là bác sĩ cần sẵn sàng thực hiện trách nhiệm của cả người đào tạo lẫn trưởng nhóm. Bảng 9.4 liệt kê trách nhiệm của bác sĩ/trưởng nhóm ứng cứu cấp cứu. Nhiều người thấy cách dễ nhất để bác sĩ tự chuẩn bị cho vai trò này là tham gia đào tạo ACLS của Hiệp hội Tim mạch Hoa Kỳ. BẢNG 9.4."
+          },
+          {
+            "type": "paragraph",
+            "text": "Trách nhiệm của Bác sĩ Trưởng nhóm Tổ chức nhóm Theo dõi hiệu suất cá nhân Dự phòng thành viên thực hiện nhiệm vụ Làm gương về tác phong nhóm xuất sắc (bình tĩnh, tập trung, điềm tĩnh) Đào tạo và hướng dẫn nhóm Tạo điều kiện hiểu rõ quy trình Tập trung chăm sóc bệnh nhân toàn diện (chẩn đoán)"
           }
         ]
       },
@@ -3314,7 +3383,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Việc chuẩn bị phòng khám cấy tóc cho các tình huống khẩn cấp bắt đầu ngay từ khâu thiết kế cơ sở. Diện tích phòng phải đủ rộng để bố trí không chỉ ca phẫu thuật thường quy mà cả xe cấp cứu, Nhóm Ứng cứu Khẩn cấp, nhân viên EMS và cáng sơ tán. Hành lang và cửa ra vào phải đủ rộng để cáng tiếp cận và đưa cáng có bệnh nhân thoát ra ngoài. Phòng phẫu thuật và hành lang sơ tán cần được trang bị đèn chiếu sáng khẩn cấp và BẢNG 9.5. Thành phần Hộp Sơ tán Khẩn cấp Kẹp phẫu tích đặt mô Chỉ khâu, tự tiêu và không tự tiêu Gạc 4 3 4, băng Kling, tấm lót,Kìm kẹp kim, kìm cầm máu và săng mổ Kẹp phẫu tích Adson Cốc vô khuẩn Bát vô khuẩn Băng gạc hậu phẫu, băng dính Gây tê tại chỗ Dung dịch gây phồng mô, (RL, NS, v.v.) Lưỡi dao tạo vùng nhận chọn lọc Kim tiêm và bơm tiêm và mũi khoan punch Dao mổ và lưỡi dao Ghim khâu da Bát, cốc đựng thuốc, Bút vẽ da Găng taya, mọi cỡ Mũa, khẩu tranga phẫu thuật viên, áo choànga, bao giầya Lược Kính lúp đặt nang Thuốc mỡ băng vết thương Túi nguy hại sinh học, và hộp đựng vật sắc nhọn a Số lượng và kích cỡ tùy chỉnh theo nhân sự dự kiến. nguồn điện sẽ hoạt động khi tòa nhà mất điện lưới khu vực. Nhiều tòa nhà cung cấp dịch vụ này bằng máy phát dự phòng. Đèn pha chạy pin có bộ sạc nhỏ giọt là phương án máy phát dự phòng thay thế ít tốn kém. Trong trường hợp mất điện, các thiết bị như đốt nhiệt điện, ghế phòng mổ và bàn mổ có thể không hoạt động."
+            "text": "Việc chuẩn bị phòng khám cấy tóc cho các tình huống khẩn cấp bắt đầu ngay từ khâu thiết kế cơ sở. Diện tích phòng phải đủ rộng để bố trí không chỉ ca phẫu thuật thường quy mà cả xe cấp cứu, Nhóm Ứng cứu Khẩn cấp, nhân viên EMS và cáng sơ tán. Hành lang và cửa ra vào phải đủ rộng để cáng tiếp cận và đưa cáng có bệnh nhân thoát ra ngoài. Phòng phẫu thuật và hành lang sơ tán cần được trang bị đèn chiếu sáng khẩn cấp và BẢNG 9.5. Thành phần Hộp Sơ tán Khẩn cấp Kẹp phẫu tích đặt mô Chỉ khâu, tự tiêu và không tự tiêu Gạc 4 3 4, băng Kling, tấm lót,Kìm kẹp kim, kìm cầm máu và săng mổ Kẹp phẫu tích Adson Cốc vô khuẩn Bát vô khuẩn Băng gạc hậu phẫu, băng dính Gây tê tại chỗ Dung dịch gây phồng mô, (RL, NS, v.v.) Lưỡi dao tạo vùng nhận chọn lọc Kim tiêm và bơm tiêm và mũi khoan punch Dao mổ và lưỡi dao Ghim khâu da Bát, cốc đựng thuốc, Bút vẽ da Găng taya, mọi cỡ Mũa, khẩu tranga phẫu thuật viên, áo choànga, bao giầya Lược Kính lúp đặt nang Thuốc mỡ băng vết thương Túi nguy hại sinh học, và hộp đựng vật sắc nhọn a Số lượng và kích cỡ tùy chỉnh theo nhân sự dự kiến. nguồn điện sẽ hoạt động khi tòa nhà mất điện lưới khu vực. Nhiều tòa nhà cung cấp dịch vụ này bằng máy phát dự phòng."
+          },
+          {
+            "type": "paragraph",
+            "text": "Đèn pha chạy pin có bộ sạc nhỏ giọt là phương án máy phát dự phòng thay thế ít tốn kém. Trong trường hợp mất điện, các thiết bị như đốt nhiệt điện, ghế phòng mổ và bàn mổ có thể không hoạt động."
           },
           {
             "type": "paragraph",
@@ -3326,7 +3399,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Bảng 9.6 liệt kê thiết bị tối thiểu được khuyến nghị và thuốc cho ứng phó ACLS. Do Xe Cấp cứu ít khi được sử dụng, cần kiểm tra thường xuyên để xác nhận rằng thiết bị vẫn hoạt động và dược phẩm chưa hết hạn. Việc này cần thực hiện ít nhất hàng tháng, và kết quả kiểm kê phải được lưu trong sổ theo dõi không chỉ ghi nhận chức năng hoạt động của xe mà còn cả ngày đặt hàng bổ sung cơ số, giúp xác minh tình trạng của quá trình bổ sung hàng. Thiết bị bảo quản mô hiến cần được đặt trong Xe Cấp cứu hoặc trong CombiTube Pharmaceuticals Vasopressin Lidocaine Magnesium sulfate Diltazem Phẫu thuật cấy tóc BẢNG 9.6. Danh mục Xe Cấp cứu ACLS cho Ứng phó Cấp cứu theo Chương trình Đào tạo ACLS 2007 của Hiệp hội Tim mạch Hoa Kỳ Thiết bị đường thở Miệng-hầu Mũi-hầu đường thở đường thở Mặt nạ thanh quản đường thở Ống nội khí quản Đèn soi thanh quản, que, và kẹp phẫu tích Magill đặt NKQ CO2 cuối thì thở ra Máy hút, máy theo dõi dây hút, và ống hút Yankauer Bóng Ambu – van – Bình oxy mặt nạ Máy sốc điện/ Điện cực/ ưu tiên loại Gel điện cực màn hình hoặc AED tự dính sốc/đọc Ống nghe Kim luồn tĩnh mạch Máy đo HA Dây truyền TM, vi giọt vàTM/Trong xương thiết bị nhỏ giọt thường Truyền trong xương Bộ chọc tủy xương IO kim truyền Dây garô Viên Nitroglycerin Dịch truyền TM Aspirin hoặc dạng kem bôi Thuốc vận mạch Thuốc chống loạn nhịp Epinephrine Amiodarone Atropine Adenosine Digoxin Pin dự phòng Nâng đỡ Túi nguy hại sinh học và thiết bị hộp vật sắc nhọn Kính bảo hộ mắt Găng tay Hộp Sơ tán Cấp cứu. Hộp này bao gồm các bát vô khuẩn có nắp và dung dịch bảo quản cần thiết để bảo vệ đúng cách phần mô hiến của bệnh nhân mô. Các hộp đựng cần được bố trí để làm lạnh gián tiếp hoặc cho mô [?], vì dự kiến thời gian ở ngoài cơ thể sẽ kéo dài."
+            "text": "Bảng 9.6 liệt kê thiết bị tối thiểu được khuyến nghị và thuốc cho ứng phó ACLS. Do Xe Cấp cứu ít khi được sử dụng, cần kiểm tra thường xuyên để xác nhận rằng thiết bị vẫn hoạt động và dược phẩm chưa hết hạn. Việc này cần thực hiện ít nhất hàng tháng, và kết quả kiểm kê phải được lưu trong sổ theo dõi không chỉ ghi nhận chức năng hoạt động của xe mà còn cả ngày đặt hàng bổ sung cơ số, giúp xác minh tình trạng của quá trình bổ sung hàng. Thiết bị bảo quản mô hiến cần được đặt trong Xe Cấp cứu hoặc trong CombiTube Pharmaceuticals Vasopressin Lidocaine Magnesium sulfate Diltazem Phẫu thuật cấy tóc BẢNG 9.6."
+          },
+          {
+            "type": "paragraph",
+            "text": "Danh mục Xe Cấp cứu ACLS cho Ứng phó Cấp cứu theo Chương trình Đào tạo ACLS 2007 của Hiệp hội Tim mạch Hoa Kỳ Thiết bị đường thở Miệng-hầu Mũi-hầu đường thở đường thở Mặt nạ thanh quản đường thở Ống nội khí quản Đèn soi thanh quản, que, và kẹp phẫu tích Magill đặt NKQ CO2 cuối thì thở ra Máy hút, máy theo dõi dây hút, và ống hút Yankauer Bóng Ambu – van – Bình oxy mặt nạ Máy sốc điện/ Điện cực/ ưu tiên loại Gel điện cực màn hình hoặc AED tự dính sốc/đọc Ống nghe Kim luồn tĩnh mạch Máy đo HA Dây truyền TM, vi giọt vàTM/Trong xương thiết bị nhỏ giọt thường Truyền trong xương Bộ chọc tủy xương IO kim truyền Dây garô Viên Nitroglycerin Dịch truyền TM Aspirin hoặc dạng kem bôi Thuốc vận mạch Thuốc chống loạn nhịp Epinephrine Amiodarone Atropine Adenosine Digoxin Pin dự phòng Nâng đỡ Túi nguy hại sinh học và thiết bị hộp vật sắc nhọn Kính bảo hộ mắt Găng tay Hộp Sơ tán Cấp cứu. Hộp này bao gồm các bát vô khuẩn có nắp và dung dịch bảo quản cần thiết để bảo vệ đúng cách phần mô hiến của bệnh nhân mô. Các hộp đựng cần được bố trí để làm lạnh gián tiếp hoặc cho mô [?], vì dự kiến thời gian ở ngoài cơ thể sẽ kéo dài."
           },
           {
             "type": "subheading",
@@ -3385,7 +3462,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Sau khi sốc điện, cần tiếp tục CPR với tỷ lệ ép tim/thổi ngạt là 30/2, không cần kiểm tra mạch. Giảm thiểu gián đoạn khi ép ngực. Sau hai phút (bốn chu kỳ CPR 30/2), dừng lại và lặp lại bước phân tích nhịp tim bằng AED và sốc điện lại nếu có chỉ định. Một lợi thế quan trọng khi ứng phó cùng Đội cấp cứu là bác sĩ không bị ràng buộc vào một can thiệp đơn lẻ nào. Bác sĩ có thể quan sát chẩn đoán và điều chỉnh hoạt động của đội theo nhu cầu của bệnh nhân. Cách tiếp cận có cấu trúc này cũng cho phép bác sĩ tham gia khi cần để hỗ trợ ‘‘dự phòng’’ trong các can thiệp khó khăn. Tại hầu hết các đô thị, vào thời điểm Đội cấp cứu hoàn thành hai chu kỳ sốc điện/CPR đầu tiên, lực lượng EMS sẽ có mặt tại hiện trường. Ở nhiều khu vực pháp lý, việc chuyển bệnh nhân nặng cho nhân viên y tế trình độ chuyên môn thấp hơn, nên bác sĩ có thể phải chăm sóc bệnh nhân trong quá trình chuyển đến bệnh viện. Chương này không nhằm thay thế hay nhắc lại khóa đào tạo BLS hoặc ACLS, mà nhằm khẳng định lại các bước thiết yếu và giúp chuẩn bị cho bác sĩ, nhân viên và cơ sở sẵn sàng trước tình huống cấp cứu. Đã có một số thay đổi trong hướng dẫn ACLS tính đến năm 2006, liên quan đến mức năng lượng khi khử rung tim, sử dụng thuốc và thứ tự ưu tiên thực hiện. Các phác đồ ACLS mới đã được chỉnh sửa chỉ còn ba quy trình: ngừng tuần hoàn không mạch, nhịp chậm và nhịp nhanh. Độc giả được khuyến khích xem lại các tiêu chuẩn mới nhất do Hiệp hội Tim mạch Hoa Kỳ ban hành về ACLS."
+            "text": "Sau khi sốc điện, cần tiếp tục CPR với tỷ lệ ép tim/thổi ngạt là 30/2, không cần kiểm tra mạch. Giảm thiểu gián đoạn khi ép ngực. Sau hai phút (bốn chu kỳ CPR 30/2), dừng lại và lặp lại bước phân tích nhịp tim bằng AED và sốc điện lại nếu có chỉ định. Một lợi thế quan trọng khi ứng phó cùng Đội cấp cứu là bác sĩ không bị ràng buộc vào một can thiệp đơn lẻ nào. Bác sĩ có thể quan sát chẩn đoán và điều chỉnh hoạt động của đội theo nhu cầu của bệnh nhân. Cách tiếp cận có cấu trúc này cũng cho phép bác sĩ tham gia khi cần để hỗ trợ ‘‘dự phòng’’ trong các can thiệp khó khăn. Tại hầu hết các đô thị, vào thời điểm Đội cấp cứu hoàn thành hai chu kỳ sốc điện/CPR đầu tiên, lực lượng EMS sẽ có mặt tại hiện trường. Ở nhiều khu vực pháp lý, việc chuyển bệnh nhân nặng cho nhân viên y tế trình độ chuyên môn thấp hơn, nên bác sĩ có thể phải chăm sóc bệnh nhân trong quá trình chuyển đến bệnh viện. Chương này không nhằm thay thế hay nhắc lại khóa đào tạo BLS hoặc ACLS, mà nhằm khẳng định lại các bước thiết yếu và giúp chuẩn bị cho bác sĩ, nhân viên và cơ sở sẵn sàng trước tình huống cấp cứu."
+          },
+          {
+            "type": "paragraph",
+            "text": "Đã có một số thay đổi trong hướng dẫn ACLS tính đến năm 2006, liên quan đến mức năng lượng khi khử rung tim, sử dụng thuốc và thứ tự ưu tiên thực hiện. Các phác đồ ACLS mới đã được chỉnh sửa chỉ còn ba quy trình: ngừng tuần hoàn không mạch, nhịp chậm và nhịp nhanh. Độc giả được khuyến khích xem lại các tiêu chuẩn mới nhất do Hiệp hội Tim mạch Hoa Kỳ ban hành về ACLS."
           },
           {
             "type": "subheading",
@@ -3688,11 +3769,19 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Nhiều thiết bị khác nhau có thể giúp phóng đại đơn giản vùng da và da đầu. Chúng khác nhau về độ phóng đại và thiết kế khi áp lên vùng cần khảo sát. Một bước phát triển gần đây là kỹ thuật gọi là soi da hay kính hiển vi phát sáng bề mặt (ELM). Các thiết bị kính soi da ban đầu sử dụng tấm kính phẳng áp lên da hoặc da đầu, dưới lớp dầu ngâm để khử phản xạ bề mặt do chênh lệch chiết suất giữa không khí và da1 (Hình 10.1). Chúng được tiếp thị dưới các tên thương mại như Dermogenius (Canfield Scientific, Fairfield, NJ) và Episcope (Welch Allyn, Skaneateles Falls, NY) (Hình 10.2). Một số nhược điểm của các thiết bị này là cần hấp tiệt trùng tấm kính giữa các bệnh nhân và sự bất tiện khi phải bôi dầu hoặc gel trước đó. Dễ thấy điều này đặc biệt vướng víu trên da đầu. Công ty 3Gen LLC (San Juan Capistrano, CA) đã phát triển công nghệ loại bỏ nhu cầu dùng lớp dầu hay dịch. Các sản phẩm DermLite của họ chứa tám đến ba mươi hai đi-ốt phát quang (LED) xếp thành vòng quanh một thấu kính phóng đại 10× (Hình 10.3a,b). Cùng nhau, các ánh sáng phân cực chéo này triệt tiêu mọi Phẫu thuật cấy tóc HÌNH 10.1. Sự phản xạ ánh sáng của bề mặt da làm cho việc khảo sát các cấu trúc da sâu hơn trở nên khó khăn."
+            "text": "Nhiều thiết bị khác nhau có thể giúp phóng đại đơn giản vùng da và da đầu. Chúng khác nhau về độ phóng đại và thiết kế khi áp lên vùng cần khảo sát. Một bước phát triển gần đây là kỹ thuật gọi là soi da hay kính hiển vi phát sáng bề mặt (ELM). Các thiết bị kính soi da ban đầu sử dụng tấm kính phẳng áp lên da hoặc da đầu, dưới lớp dầu ngâm để khử phản xạ bề mặt do chênh lệch chiết suất giữa không khí và da1 (Hình 10.1). Chúng được tiếp thị dưới các tên thương mại như Dermogenius (Canfield Scientific, Fairfield, NJ) và Episcope (Welch Allyn, Skaneateles Falls, NY) (Hình 10.2). Một số nhược điểm của các thiết bị này là cần hấp tiệt trùng tấm kính giữa các bệnh nhân và sự bất tiện khi phải bôi dầu hoặc gel trước đó. Dễ thấy điều này đặc biệt vướng víu trên da đầu. Công ty 3Gen LLC (San Juan Capistrano, CA) đã phát triển công nghệ loại bỏ nhu cầu dùng lớp dầu hay dịch. Các sản phẩm DermLite của họ chứa tám đến ba mươi hai đi-ốt phát quang (LED) xếp thành vòng quanh một thấu kính phóng đại 10× (Hình 10.3a,b). Cùng nhau, các ánh sáng phân cực chéo này triệt tiêu mọi Phẫu thuật cấy tóc HÌNH 10.1."
           },
           {
             "type": "paragraph",
-            "text": "HÌNH 10.2. Ví dụ về thiết bị của Welch Allyn dùng để soi da (Ảnh do Welch Allyn cung cấp) sự phản xạ do lớp sừng (stratum corneum) tạo ra. Bộ chuyển đổi DermLite II có thể được sử dụng riêng lẻ hoặc có thể gắn vào máy ảnh như Nikon Coolpix P5100 hoặc Sony DSC-W170. Việc lưu hình ảnh thành tệp kỹ thuật số giúp đánh giá chính xác mật độ tóc hoặc sử dụng hình ảnh cho mục đích khác. Nhà sản xuất cũng bán bộ năm lưới đo, có thể gắn vào máy ảnh. Vào ngày phẫu thuật, bác sĩ cấy tóc có thể dùng để chụp vùng cho (Hình 10.4). Sau đó, bác sĩ có thể dùng hình ảnh vào lúc khác hoặc cho mục đích khác ngoài lập kế hoạch phẫu thuật. Một thiết bị khác là Proscope HR (Bodelin Technologies, Lake Oswego, OR) được dùng trong y học cũng như trong nghiên cứu điều tra và pháp y. Thiết bị cầm tay, trọng lượng nhẹ này có hình dáng như một máy sấy tóc nhỏ và có thể đưa sát da đầu (Hình 10.5). Máy cũng có bộ đèn LED phân cực có thể chiếu lên vùng da đầu cần quan sát. Camera tích hợp truyền hình ảnh qua dây cáp lên màn hình máy tính thông qua phần mềm chuyên dụng đi kèm chương trình. Vì thiết bị có lỗ mở tới thấu kính và không ép dẹt sợi tóc bằng một tấm kính đơn, máy chụp được tóc ở góc mọc thẳng đứng tự nhiên (Hình 10.6)."
+            "text": "Sự phản xạ ánh sáng của bề mặt da làm cho việc khảo sát các cấu trúc da sâu hơn trở nên khó khăn."
+          },
+          {
+            "type": "paragraph",
+            "text": "HÌNH 10.2. Ví dụ về thiết bị của Welch Allyn dùng để soi da (Ảnh do Welch Allyn cung cấp) sự phản xạ do lớp sừng (stratum corneum) tạo ra. Bộ chuyển đổi DermLite II có thể được sử dụng riêng lẻ hoặc có thể gắn vào máy ảnh như Nikon Coolpix P5100 hoặc Sony DSC-W170. Việc lưu hình ảnh thành tệp kỹ thuật số giúp đánh giá chính xác mật độ tóc hoặc sử dụng hình ảnh cho mục đích khác. Nhà sản xuất cũng bán bộ năm lưới đo, có thể gắn vào máy ảnh. Vào ngày phẫu thuật, bác sĩ cấy tóc có thể dùng để chụp vùng cho (Hình 10.4). Sau đó, bác sĩ có thể dùng hình ảnh vào lúc khác hoặc cho mục đích khác ngoài lập kế hoạch phẫu thuật. Một thiết bị khác là Proscope HR (Bodelin Technologies, Lake Oswego, OR) được dùng trong y học cũng như trong nghiên cứu điều tra và pháp y. Thiết bị cầm tay, trọng lượng nhẹ này có hình dáng như một máy sấy tóc nhỏ và có thể đưa sát da đầu (Hình 10.5). Máy cũng có bộ đèn LED phân cực có thể chiếu lên vùng da đầu cần quan sát. Camera tích hợp truyền hình ảnh qua dây cáp lên màn hình máy tính thông qua phần mềm chuyên dụng đi kèm chương trình."
+          },
+          {
+            "type": "paragraph",
+            "text": "Vì thiết bị có lỗ mở tới thấu kính và không ép dẹt sợi tóc bằng một tấm kính đơn, máy chụp được tóc ở góc mọc thẳng đứng tự nhiên (Hình 10.6)."
           },
           {
             "type": "paragraph",

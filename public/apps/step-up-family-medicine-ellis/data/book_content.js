@@ -39,7 +39,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Chăm sóc toàn diện lấy bệnh nhân làm trung tâm: Một cách tiếp cận chăm sóc bệnh nhân coi bệnh nhân như một con người đa chiều (thể chất, tâm lý, tinh thần, xã hội, tuổi tác) và đặt các vấn đề của bệnh nhân vào một hoặc nhiều bối cảnh để tạo ra sự chăm sóc phù hợp với từng bệnh nhân. Tính liên tục trong chăm sóc: Tạo và quản lý mối quan hệ liên tục giữa bác sĩ và bệnh nhân từ khi còn nhỏ đến tuổi già, trong lúc khỏe mạnh và khi ốm đau, với sự nhấn mạnh đặc biệt vào gia đình. Chăm sóc toàn diện: Cung cấp một phạm vi rộng các dịch vụ chăm sóc sức khỏe ban đầu. Phối hợp chăm sóc: Tổ chức và điều phối chăm sóc sức khỏe các dịch vụ đáp ứng nhu cầu chăm sóc sức khỏe riêng biệt của từng bệnh nhân trong mọi hoàn cảnh. Tiếp cận dịch vụ chăm sóc sức khỏe: Cam kết cung cấp/thúc đẩy việc tiếp cận dịch vụ chăm sóc sức khỏe (nhận được các dịch vụ y tế khi cần thiết) cho tất cả bệnh nhân. Quản lý chăm sóc: Cung cấp dịch vụ chăm sóc sức khỏe tại phòng khám một cách hiệu quả và có trách nhiệm về mặt tài chính ở nhiều môi trường khác nhau—phòng khám ngoại trú, nhà dưỡng lão, bệnh viện và tại nhà. Chăm sóc sức khỏe dựa trên dân số: Sử dụng các hệ thống để phân tích và cung cấp các dịch vụ y tế phù hợp cho các nhóm bệnh nhân cụ thể."
+            "text": "Chăm sóc toàn diện lấy bệnh nhân làm trung tâm: Một cách tiếp cận chăm sóc bệnh nhân coi bệnh nhân như một con người đa chiều (thể chất, tâm lý, tinh thần, xã hội, tuổi tác) và đặt các vấn đề của bệnh nhân vào một hoặc nhiều bối cảnh để tạo ra sự chăm sóc phù hợp với từng bệnh nhân. Tính liên tục trong chăm sóc: Tạo và quản lý mối quan hệ liên tục giữa bác sĩ và bệnh nhân từ khi còn nhỏ đến tuổi già, trong lúc khỏe mạnh và khi ốm đau, với sự nhấn mạnh đặc biệt vào gia đình. Chăm sóc toàn diện: Cung cấp một phạm vi rộng các dịch vụ chăm sóc sức khỏe ban đầu. Phối hợp chăm sóc: Tổ chức và điều phối chăm sóc sức khỏe các dịch vụ đáp ứng nhu cầu chăm sóc sức khỏe riêng biệt của từng bệnh nhân trong mọi hoàn cảnh. Tiếp cận dịch vụ chăm sóc sức khỏe: Cam kết cung cấp/thúc đẩy việc tiếp cận dịch vụ chăm sóc sức khỏe (nhận được các dịch vụ y tế khi cần thiết) cho tất cả bệnh nhân. Quản lý chăm sóc: Cung cấp dịch vụ chăm sóc sức khỏe tại phòng khám một cách hiệu quả và có trách nhiệm về mặt tài chính ở nhiều môi trường khác nhau—phòng khám ngoại trú, nhà dưỡng lão, bệnh viện và tại nhà."
+          },
+          {
+            "type": "paragraph",
+            "text": "Chăm sóc sức khỏe dựa trên dân số: Sử dụng các hệ thống để phân tích và cung cấp các dịch vụ y tế phù hợp cho các nhóm bệnh nhân cụ thể."
           },
           {
             "type": "paragraph",
@@ -5429,14 +5433,7 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "Kết quả chụp X-quang Không gây ấn tượng hoặc thậm chí không cần có mặt."
-          }
-        ]
-      },
-      {
-        "id": "u9_s5",
-        "code": "9.5",
-        "title": "bạch cầu trong xét nghiệm công thức máu toàn phần với ưu thế bạch",
-        "blocks": [
+          },
           {
             "type": "paragraph",
             "text": "Bạch cầu trong xét nghiệm công thức máu toàn phần với ưu thế bạch cầu trung tính hoặc sự hiện diện của bạch cầu non. Nhuộm Gram và nuôi cấy đờm có thể phát hiện vi khuẩn gây bệnh. d. Cấy máu có thể phát hiện vi khuẩn gây bệnh trong khoảng 10% trường hợp. Xét nghiệm nhanh cúm hoặc nuôi cấy vi khuẩn cúm, nếu nghi ngờ; xét nghiệm kháng nguyên Legionella trong nước tiểu, nếu nghi ngờ (ví dụ như tiếp xúc với người nhiễm bệnh hoặc bệnh nặng). Thông tin nhanh Vi khuẩn không điển hình không hiện rõ trên tiêu bản nhuộm Gram do thiếu thành tế bào."
@@ -5490,8 +5487,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u9_s6",
-        "code": "9.6",
+        "id": "u9_s5",
+        "code": "9.5",
         "title": "Các Bệnh của Hệ Hô hấp: Bảng 9-2",
         "blocks": [
           {
@@ -5593,8 +5590,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u9_s7",
-        "code": "9.7",
+        "id": "u9_s6",
+        "code": "9.6",
         "title": "Bệnh phổi tắc nghẽn mãn tính A",
         "blocks": [
           {
@@ -5688,8 +5685,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u9_s8",
-        "code": "9.8",
+        "id": "u9_s7",
+        "code": "9.7",
         "title": "Các Bệnh của Hệ Hô hấp: Bảng 9-4",
         "blocks": [
           {
@@ -5815,8 +5812,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u9_s9",
-        "code": "9.9",
+        "id": "u9_s8",
+        "code": "9.8",
         "title": "Liệu pháp điều 1",
         "blocks": [
           {
@@ -5854,8 +5851,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u9_s10",
-        "code": "9.10",
+        "id": "u9_s9",
+        "code": "9.9",
         "title": "Các Bệnh của Hệ Hô hấp: Bảng 9-7",
         "blocks": [
           {
@@ -5945,8 +5942,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u9_s11",
-        "code": "9.11",
+        "id": "u9_s10",
+        "code": "9.10",
         "title": "Câu hỏi ôn tập & Đáp án",
         "blocks": [
           {
@@ -6422,14 +6419,7 @@ window.BOOK_CHAPTERS = [
           {
             "type": "bullet",
             "text": "Đau bụng, điển hình là ở vùng hạ vị bên phải. Có thể bị sốt và mệt mỏi. Các triệu chứng ngoài đường tiêu hóa xảy ra ở 15% đến 20% trường hợp (viêm mắt, viêm cột sống dính khớp, viêm khớp, loét miệng, sỏi mật, sỏi thận). Các yếu tố dinh dưỡng cần xem xét Hấp thu kém các vitamin nhóm B (đặc biệt là B12 ) và vitamin D. Sự suy giảm tính thấm do viêm có thể ii. cho phép hấp thu các chất gây dị ứng hoặc độc hại. iii. Bệnh lý đoạn cuối hồi tràng làm giảm sự tái hấp thu axit mật, ảnh hưởng đến tuần hoàn gan ruột, góp phần gây sỏi mật. Sự hấp thu oxalate tăng lên góp phần gây ra bệnh thận."
-          }
-        ]
-      },
-      {
-        "id": "u10_s6",
-        "code": "10.6",
-        "title": "đá Chậm phát triển do suy dinh dưỡng mãn tính ở trẻ nhỏ",
-        "blocks": [
+          },
           {
             "type": "paragraph",
             "text": "Đá Chậm phát triển do suy dinh dưỡng mãn tính ở trẻ nhỏ. Suy giảm chức năng miễn dịch, 70% bạch huyết của cơ thể liên quan đến ruột, mô bạch huyết liên kết với ruột. Chẩn đoán: Nội soi (nội soi đại tràng sigma/đại tràng): loét khu trú liền kề các vùng bình thường, bỏ qua các vùng bị ảnh hưởng, trực tràng thường không có tổn thương."
@@ -6493,8 +6483,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u10_s7",
-        "code": "10.7",
+        "id": "u10_s6",
+        "code": "10.6",
         "title": "Giải quyết các tác dụng phụ của thuốc kê đơn",
         "blocks": [
           {
@@ -6580,8 +6570,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u10_s8",
-        "code": "10.8",
+        "id": "u10_s7",
+        "code": "10.7",
         "title": "Bệnh gan, túi mật, tuyến tụy A",
         "blocks": [
           {
@@ -6647,8 +6637,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u10_s9",
-        "code": "10.9",
+        "id": "u10_s8",
+        "code": "10.8",
         "title": "Câu hỏi ôn tập & Đáp án",
         "blocks": [
           {
@@ -6840,14 +6830,7 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "Chẩn đoán:"
-          }
-        ]
-      },
-      {
-        "id": "u11_s2",
-        "code": "11.2",
-        "title": "của Herpes simplex",
-        "blocks": [
+          },
           {
             "type": "paragraph",
             "text": "Của Herpes simplex:"
@@ -6939,8 +6922,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u11_s3",
-        "code": "11.3",
+        "id": "u11_s2",
+        "code": "11.2",
         "title": "Rối loạn Phụ khoa và STI: Bảng 11-1",
         "blocks": [
           {
@@ -7006,8 +6989,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u11_s4",
-        "code": "11.4",
+        "id": "u11_s3",
+        "code": "11.3",
         "title": "Rối loạn Phụ khoa và STI: Bảng 11-3",
         "blocks": [
           {
@@ -7107,8 +7090,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u11_s5",
-        "code": "11.5",
+        "id": "u11_s4",
+        "code": "11.4",
         "title": "Thông thường là do bất thường nhiễm sắc thể (hội chứng Turner) hoặc",
         "blocks": [
           {
@@ -7186,8 +7169,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u11_s6",
-        "code": "11.6",
+        "id": "u11_s5",
+        "code": "11.5",
         "title": "Rối loạn Phụ khoa và STI: Bảng 11-5",
         "blocks": [
           {
@@ -7241,8 +7224,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u11_s7",
-        "code": "11.7",
+        "id": "u11_s6",
+        "code": "11.6",
         "title": "Rối loạn Phụ khoa và STI: Bảng 11-6",
         "blocks": [
           {
@@ -7336,8 +7319,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u11_s8",
-        "code": "11.8",
+        "id": "u11_s7",
+        "code": "11.7",
         "title": "Rối loạn Phụ khoa và STI: 1. 1. Bảng 11-10",
         "blocks": [
           {
@@ -7395,8 +7378,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u11_s9",
-        "code": "11.9",
+        "id": "u11_s8",
+        "code": "11.8",
         "title": "Rối loạn Phụ khoa và STI: Bảng 11-12",
         "blocks": [
           {
@@ -7747,14 +7730,7 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "Microproteinuria — lượng protein tổng cộng mất qua nước tiểu từ 150 đến 499 mg/ 24 giờ. Protein niệu lâm sàng — lượng protein toàn phần mất qua nước tiểu từ 500 đến 999 mg/24 giờ. Protein niệu nặng — lượng protein toàn phần mất qua nước tiểu từ 1.000 đến 4.500 mg/24 giờ."
-          }
-        ]
-      },
-      {
-        "id": "u12_s3",
-        "code": "12.3",
-        "title": "mg/24 giờ d",
-        "blocks": [
+          },
           {
             "type": "paragraph",
             "text": "mg/24 giờ d. Protein niệu ở mức hội chứng thận hư > 4.500 mg/24 giờ. Có thể đánh giá protein niệu bằng tỷ lệ creatinine/nước tiểu lấy mẫu ngẫu nhiên, nhưng thu thập nước tiểu trong 24 giờ cho kết quả chính xác nhất. Các yếu tố nguy cơ: tiểu đường, tăng huyết áp kéo dài, bệnh thận nội tại Tình trạng protein niệu thoáng qua thường gặp khi tập thể dục và mất nước. Đặc điểm lâm sàng Bệnh nhân bị protein niệu thường không có triệu chứng. 1. 2. Tình trạng protein niệu không gây ra bất kỳ dấu hiệu lâm sàng nào trừ khi có giảm albumin máu dẫn đến phù nề do protein niệu ở mức độ hội chứng thận hư. Chẩn đoán 1."
@@ -7838,8 +7814,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u12_s4",
-        "code": "12.4",
+        "id": "u12_s3",
+        "code": "12.3",
         "title": "Ung thư tuyến tiền liệt 1",
         "blocks": [
           {
@@ -7933,8 +7909,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u12_s5",
-        "code": "12.5",
+        "id": "u12_s4",
+        "code": "12.4",
         "title": "Câu hỏi ôn tập & Đáp án",
         "blocks": [
           {
@@ -8032,8 +8008,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u12_s6",
-        "code": "12.6",
+        "id": "u12_s5",
+        "code": "12.5",
         "title": "Phương pháp này có thể hữu ích đối với bệnh nhân bị viêm teo âm",
         "blocks": [
           {
@@ -10941,14 +10917,7 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "Huyết áp: để đánh giá tình trạng tăng huyết áp (HTN) ii. Khám mắt: để đánh giá bệnh võng mạc hàng năm. Khám chân: để đánh giá bệnh thần kinh ngoại biên hàng năm. iii. Rụng tóc ở vùng ngoại vi có thể là dấu hiệu của xơ vữa động mạch. iv."
-          }
-        ]
-      },
-      {
-        "id": "u16_s2",
-        "code": "16.2",
-        "title": "theo tiêu chí của Hiệp hội Đái tháo đường Hoa Kỳ",
-        "blocks": [
+          },
           {
             "type": "paragraph",
             "text": "Theo tiêu chí của Hiệp hội Đái tháo đường Hoa Kỳ:"
@@ -10996,8 +10965,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u16_s3",
-        "code": "16.3",
+        "id": "u16_s2",
+        "code": "16.2",
         "title": "Rối loạn Nội tiết và Chuyển hóa: Bảng 16-1",
         "blocks": [
           {
@@ -11091,8 +11060,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u16_s4",
-        "code": "16.4",
+        "id": "u16_s3",
+        "code": "16.3",
         "title": "Loãng xương A",
         "blocks": [
           {
@@ -11142,8 +11111,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u16_s5",
-        "code": "16.5",
+        "id": "u16_s4",
+        "code": "16.4",
         "title": "Rối loạn Nội tiết và Chuyển hóa: Bảng 16-2",
         "blocks": [
           {
@@ -11241,8 +11210,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u16_s6",
-        "code": "16.6",
+        "id": "u16_s5",
+        "code": "16.5",
         "title": "Rối loạn Nội tiết và Chuyển hóa: Bảng 16-3",
         "blocks": [
           {
@@ -11284,8 +11253,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u16_s7",
-        "code": "16.7",
+        "id": "u16_s6",
+        "code": "16.6",
         "title": "Rối loạn Nội tiết và Chuyển hóa: Bảng 16-4",
         "blocks": [
           {
@@ -11389,8 +11358,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u16_s8",
-        "code": "16.8",
+        "id": "u16_s7",
+        "code": "16.7",
         "title": "Câu hỏi ôn tập & Đáp án",
         "blocks": [
           {
@@ -11480,8 +11449,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u16_s9",
-        "code": "16.9",
+        "id": "u16_s8",
+        "code": "16.8",
         "title": "Đáp án",
         "blocks": [
           {
@@ -12108,7 +12077,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "AAP 4.000 IU/ngày khuyến nghị cho tất cả trẻ sơ sinh bú mẹ. Phòng ngừa bệnh còi xương Không có bằng chứng xác thực nào cho các tuyên bố khác. $1–$3 Được khuyến nghị trong trường Liều cao làm hợp kém hấp thu chất béo tăng nguy cơ chảy máu, nên tránh. Bệnh tim mạch vành Thoái hóa điểm vàng Suy giảm nhận thức degeneration Cognitive decline Yohimbe điều trị rối loạn 15–30 mg alkaloid yohimbine mỗi ngày $10– cương dương $25 rối loạn Không có bằng chứng hoặc trong giai đoạn phẫu thuật Một số nghiên cứu bằng chứng trái ngược với các tuyên bố khác cho thấy nguy cơ đột quỵ xuất huyết và ung thư tuyến tiền liệt tăng cao. Không có thử nghiệm chất Nguy hiểm nếu dùng lượng tốt liều lượng lớn hoặc trong thời gian dài. Không sử dụng cho người mắc bệnh thận, bệnh tâm thần, phụ nữ mang thai hoặc đang cho con bú. Không nên dùng kèm với Thuốc ức chế MAO, thuốc huyết áp, thuốc chống trầm cảm ba vòng, hoặc phenothiazide AAP, Học viện Nhi khoa Hoa Kỳ; ASA, axit acetylsalicylic; BP, huyết áp; BPH, phì đại tuyến tiền liệt lành tính; GI, đường tiêu hóa; G6PDD, thiếu hụt glucose-6-phosphate dehydrogenase; HTN, tăng huyết áp; IBS, hội chứng ruột kích thích; LDL, lipoprotein mật độ thấp; MAOI, chất ức chế monoamine oxidase; NCAA, Hiệp hội Thể thao Đại học Quốc gia; PSA, kháng nguyên đặc hiệu tuyến tiền liệt; URI, nhiễm trùng đường hô hấp trên."
+            "text": "AAP 4.000 IU/ngày khuyến nghị cho tất cả trẻ sơ sinh bú mẹ. Phòng ngừa bệnh còi xương Không có bằng chứng xác thực nào cho các tuyên bố khác. $1–$3 Được khuyến nghị trong trường Liều cao làm hợp kém hấp thu chất béo tăng nguy cơ chảy máu, nên tránh. Bệnh tim mạch vành Thoái hóa điểm vàng Suy giảm nhận thức degeneration Cognitive decline Yohimbe điều trị rối loạn 15–30 mg alkaloid yohimbine mỗi ngày $10– cương dương $25 rối loạn Không có bằng chứng hoặc trong giai đoạn phẫu thuật Một số nghiên cứu bằng chứng trái ngược với các tuyên bố khác cho thấy nguy cơ đột quỵ xuất huyết và ung thư tuyến tiền liệt tăng cao. Không có thử nghiệm chất Nguy hiểm nếu dùng lượng tốt liều lượng lớn hoặc trong thời gian dài. Không sử dụng cho người mắc bệnh thận, bệnh tâm thần, phụ nữ mang thai hoặc đang cho con bú."
+          },
+          {
+            "type": "paragraph",
+            "text": "Không nên dùng kèm với Thuốc ức chế MAO, thuốc huyết áp, thuốc chống trầm cảm ba vòng, hoặc phenothiazide AAP, Học viện Nhi khoa Hoa Kỳ; ASA, axit acetylsalicylic; BP, huyết áp; BPH, phì đại tuyến tiền liệt lành tính; GI, đường tiêu hóa; G6PDD, thiếu hụt glucose-6-phosphate dehydrogenase; HTN, tăng huyết áp; IBS, hội chứng ruột kích thích; LDL, lipoprotein mật độ thấp; MAOI, chất ức chế monoamine oxidase; NCAA, Hiệp hội Thể thao Đại học Quốc gia; PSA, kháng nguyên đặc hiệu tuyến tiền liệt; URI, nhiễm trùng đường hô hấp trên."
           },
           {
             "type": "image",

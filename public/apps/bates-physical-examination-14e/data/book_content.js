@@ -397,7 +397,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Khảo sát Cộng đồng Hoa Kỳ năm 2013 của Cục Điều tra Dân số Hoa Kỳ báo cáo có hơn 726.000 hộ gia đình gồm các cặp đôi đồng giới; 34% có bạn đời cùng giới. Trong báo cáo năm 2011 về sự bất bình đẳng về sức khỏe của cộng đồng LGBT, Viện Y học đã kêu gọi các biện pháp tốt hơn để đánh giá sự bất bình đẳng trong chăm sóc sức khỏe giữa các nhóm dân số LGBT đa dạng nhằm làm rõ các hành vi sức khỏe và nhu cầu chăm sóc sức khỏe khác nhau của họ. Bệnh nhân LGBT có tỷ lệ trầm cảm, tự tử, lo âu, sử dụng ma túy, bị xâm hại tình dục và nguy cơ nhiễm HIV và các bệnh lây truyền qua đường tình dục cao hơn. Một phần ba (33%) số người chuyển giới đã đến gặp nhà cung cấp dịch vụ chăm sóc sức khỏe trong năm qua cho biết đã có ít nhất một trải nghiệm tiêu cực liên quan đến việc là người chuyển giới, chẳng hạn như “bị từ chối điều trị, bị quấy rối bằng lời nói, hoặc bị tấn công về thể chất hoặc tình dục, hoặc phải hướng dẫn nhà cung cấp dịch vụ về người chuyển giới để được chăm sóc phù hợp, với tỷ lệ cao hơn đối với người da màu và người khuyết tật.” Viện Y học đã tuyên bố rằng các rào cản trong việc tiếp cận dịch vụ chăm sóc sức khỏe chất lượng cho người lớn LGBT là “thiếu các nhà cung cấp dịch vụ am hiểu về nhu cầu sức khỏe của cộng đồng LGBT cũng như nỗi sợ bị phân biệt đối xử trong các cơ sở chăm sóc sức khỏe.” Khung 1-6. Thu thập phương thức liên lạc ưa thích của bệnh nhân."
+            "text": "Khảo sát Cộng đồng Hoa Kỳ năm 2013 của Cục Điều tra Dân số Hoa Kỳ báo cáo có hơn 726.000 hộ gia đình gồm các cặp đôi đồng giới; 34% có bạn đời cùng giới. Trong báo cáo năm 2011 về sự bất bình đẳng về sức khỏe của cộng đồng LGBT, Viện Y học đã kêu gọi các biện pháp tốt hơn để đánh giá sự bất bình đẳng trong chăm sóc sức khỏe giữa các nhóm dân số LGBT đa dạng nhằm làm rõ các hành vi sức khỏe và nhu cầu chăm sóc sức khỏe khác nhau của họ. Bệnh nhân LGBT có tỷ lệ trầm cảm, tự tử, lo âu, sử dụng ma túy, bị xâm hại tình dục và nguy cơ nhiễm HIV và các bệnh lây truyền qua đường tình dục cao hơn."
+          },
+          {
+            "type": "paragraph",
+            "text": "Một phần ba (33%) số người chuyển giới đã đến gặp nhà cung cấp dịch vụ chăm sóc sức khỏe trong năm qua cho biết đã có ít nhất một trải nghiệm tiêu cực liên quan đến việc là người chuyển giới, chẳng hạn như “bị từ chối điều trị, bị quấy rối bằng lời nói, hoặc bị tấn công về thể chất hoặc tình dục, hoặc phải hướng dẫn nhà cung cấp dịch vụ về người chuyển giới để được chăm sóc phù hợp, với tỷ lệ cao hơn đối với người da màu và người khuyết tật.” Viện Y học đã tuyên bố rằng các rào cản trong việc tiếp cận dịch vụ chăm sóc sức khỏe chất lượng cho người lớn LGBT là “thiếu các nhà cung cấp dịch vụ am hiểu về nhu cầu sức khỏe của cộng đồng LGBT cũng như nỗi sợ bị phân biệt đối xử trong các cơ sở chăm sóc sức khỏe.” Khung 1-6. Thu thập phương thức liên lạc ưa thích của bệnh nhân."
           },
           {
             "type": "paragraph",
@@ -3126,7 +3130,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Việc tích hợp thông tin thu thập được từ các công nghệ này với các phát hiện từ khám thực thể là điều cần thiết để các bác sĩ lâm sàng tối ưu hóa độ chính xác chẩn đoán. Việc quá phụ thuộc vào các xét nghiệm có thể ảnh hưởng đến việc chăm sóc bệnh nhân, tương tự như những hạn chế của việc quá phụ thuộc vào đánh giá tại giường bệnh. Câu hỏi trọng tâm không phải là liệu khám thực thể đơn thuần có vượt trội hơn công nghệ hay không, mà là liệu các bác sĩ lâm sàng có đạt được kết quả điều trị tốt hơn cho bệnh nhân bằng cách kết hợp cả hai phương pháp thay vì chỉ dựa vào một phương pháp duy nhất. Các nghiên cứu gần đây đã bắt đầu xem các phát hiện từ khám thực thể như chính các xét nghiệm chẩn đoán, xác nhận giá trị của chúng bằng cách xác định các đặc điểm của xét nghiệm. Nhiều dấu hiệu khám thực thể n Hiện nay, chúng được đánh giá tương tự như bất kỳ xét nghiệm chẩn đoán nào khác, nhằm đánh giá tính hợp lệ và khả năng xác nhận hoặc loại trừ bệnh. Theo thời gian, việc khám lâm sàng hợp lý được kỳ vọng sẽ giúp hoàn thiện quá trình ra quyết định chẩn đoán, đặc biệt là khi các năng lực quốc gia và các phương pháp giảng dạy tốt nhất về kỹ năng khám thực thể tiếp tục phát triển. Trong khi đó, khám thực thể mang lại những lợi ích vô hình, bao gồm tăng cường giao tiếp với bệnh nhân,8 thúc đẩy mối quan hệ trị liệu độc đáo, tạo điều kiện cho việc chẩn đoán chính xác hơn và cho phép đánh giá và lập kế hoạch chăm sóc mục tiêu hơn. Hướng dẫn nội dung chương Tiến hành các kỹ thuật kiểm tra cơ bản Bắt đầu khám sức khỏe Thực hiện khám sức khỏe toàn diện từ đầu đến chân Điều chỉnh phương pháp khám lâm sàng: Các tình trạng bệnh nhân cụ thể Ghi lại kết quả nghiên cứu của bạn"
+            "text": "Việc tích hợp thông tin thu thập được từ các công nghệ này với các phát hiện từ khám thực thể là điều cần thiết để các bác sĩ lâm sàng tối ưu hóa độ chính xác chẩn đoán. Việc quá phụ thuộc vào các xét nghiệm có thể ảnh hưởng đến việc chăm sóc bệnh nhân, tương tự như những hạn chế của việc quá phụ thuộc vào đánh giá tại giường bệnh. Câu hỏi trọng tâm không phải là liệu khám thực thể đơn thuần có vượt trội hơn công nghệ hay không, mà là liệu các bác sĩ lâm sàng có đạt được kết quả điều trị tốt hơn cho bệnh nhân bằng cách kết hợp cả hai phương pháp thay vì chỉ dựa vào một phương pháp duy nhất. Các nghiên cứu gần đây đã bắt đầu xem các phát hiện từ khám thực thể như chính các xét nghiệm chẩn đoán, xác nhận giá trị của chúng bằng cách xác định các đặc điểm của xét nghiệm. Nhiều dấu hiệu khám thực thể n Hiện nay, chúng được đánh giá tương tự như bất kỳ xét nghiệm chẩn đoán nào khác, nhằm đánh giá tính hợp lệ và khả năng xác nhận hoặc loại trừ bệnh. Theo thời gian, việc khám lâm sàng hợp lý được kỳ vọng sẽ giúp hoàn thiện quá trình ra quyết định chẩn đoán, đặc biệt là khi các năng lực quốc gia và các phương pháp giảng dạy tốt nhất về kỹ năng khám thực thể tiếp tục phát triển."
+          },
+          {
+            "type": "paragraph",
+            "text": "Trong khi đó, khám thực thể mang lại những lợi ích vô hình, bao gồm tăng cường giao tiếp với bệnh nhân,8 thúc đẩy mối quan hệ trị liệu độc đáo, tạo điều kiện cho việc chẩn đoán chính xác hơn và cho phép đánh giá và lập kế hoạch chăm sóc mục tiêu hơn. Hướng dẫn nội dung chương Tiến hành các kỹ thuật kiểm tra cơ bản Bắt đầu khám sức khỏe Thực hiện khám sức khỏe toàn diện từ đầu đến chân Điều chỉnh phương pháp khám lâm sàng: Các tình trạng bệnh nhân cụ thể Ghi lại kết quả nghiên cứu của bạn"
           },
           {
             "type": "subheading",
@@ -9068,7 +9076,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Các triệu chứng thường gặp hoặc đáng lo ngại Lo lắng và băn khoăn quá mức Tâm trạng chán nản Các vấn đề về bộ nhớ Các triệu chứng không thể giải thích về mặt y học Lo lắng và băn khoăn quá mức Các rối loạn lo âu bao gồm rối loạn lo âu lan tỏa (GAD), ám ảnh xã hội, rối loạn hoảng sợ, rối loạn căng thẳng sau chấn thương (PTSD) và rối loạn căng thẳng cấp tính. Đây là những rối loạn tâm thần phổ biến nhất, với tỷ lệ mắc bệnh suốt đời cao tới 31%, tuy nhiên bản chất mãn tính và gây suy nhược của những tình trạng này thường bị đánh giá thấp một cách nghiêm trọng. Các yếu tố nguy cơ phổ biến ở bệnh nhân mắc chứng lo âu và các rối loạn liên quan bao gồm tiền sử gia đình mắc chứng lo âu,11 tiền sử cá nhân mắc chứng lo âu hoặc rối loạn tâm trạng,13,14 các sự kiện hoặc chấn thương gây căng thẳng trong cuộc sống thời thơ ấu,15,16 giới tính nữ,12,17 bệnh mãn tính,13,18 và sự ức chế hành vi (Bảng 11-3). Các nguyên nhân và yếu tố phổ biến bao gồm rối loạn lo âu lan tỏa (GAD) (rối loạn mãn tính đặc trưng bởi sự lo lắng kéo dài và quá mức về...) Nhiều khía cạnh của cuộc sống, thường không tương xứng với hoàn cảnh), rối loạn hoảng sợ (các cơn hoảng sợ tái phát, bất ngờ kèm theo nỗi sợ hãi dữ dội và các triệu chứng thể chất, dẫn đến lo lắng dai dẳng về các cơn hoảng sợ trong tương lai), chứng ám ảnh sợ hãi (nỗi sợ hãi mãnh liệt, phi lý đối với các vật thể hoặc tình huống cụ thể, gây ra lo lắng đáng kể khi gặp phải hoặc dự đoán trước), và rối loạn căng thẳng sau chấn thương (PTSD) (xuất phát từ việc tiếp xúc với các sự kiện chấn thương, biểu hiện bằng những ký ức xâm nhập, sự kích thích cao độ, hành vi né tránh và lo lắng dai dẳng)."
+            "text": "Các triệu chứng thường gặp hoặc đáng lo ngại Lo lắng và băn khoăn quá mức Tâm trạng chán nản Các vấn đề về bộ nhớ Các triệu chứng không thể giải thích về mặt y học Lo lắng và băn khoăn quá mức Các rối loạn lo âu bao gồm rối loạn lo âu lan tỏa (GAD), ám ảnh xã hội, rối loạn hoảng sợ, rối loạn căng thẳng sau chấn thương (PTSD) và rối loạn căng thẳng cấp tính. Đây là những rối loạn tâm thần phổ biến nhất, với tỷ lệ mắc bệnh suốt đời cao tới 31%, tuy nhiên bản chất mãn tính và gây suy nhược của những tình trạng này thường bị đánh giá thấp một cách nghiêm trọng. Các yếu tố nguy cơ phổ biến ở bệnh nhân mắc chứng lo âu và các rối loạn liên quan bao gồm tiền sử gia đình mắc chứng lo âu,11 tiền sử cá nhân mắc chứng lo âu hoặc rối loạn tâm trạng,13,14 các sự kiện hoặc chấn thương gây căng thẳng trong cuộc sống thời thơ ấu,15,16 giới tính nữ,12,17 bệnh mãn tính,13,18 và sự ức chế hành vi (Bảng 11-3)."
+          },
+          {
+            "type": "paragraph",
+            "text": "Các nguyên nhân và yếu tố phổ biến bao gồm rối loạn lo âu lan tỏa (GAD) (rối loạn mãn tính đặc trưng bởi sự lo lắng kéo dài và quá mức về...) Nhiều khía cạnh của cuộc sống, thường không tương xứng với hoàn cảnh), rối loạn hoảng sợ (các cơn hoảng sợ tái phát, bất ngờ kèm theo nỗi sợ hãi dữ dội và các triệu chứng thể chất, dẫn đến lo lắng dai dẳng về các cơn hoảng sợ trong tương lai), chứng ám ảnh sợ hãi (nỗi sợ hãi mãnh liệt, phi lý đối với các vật thể hoặc tình huống cụ thể, gây ra lo lắng đáng kể khi gặp phải hoặc dự đoán trước), và rối loạn căng thẳng sau chấn thương (PTSD) (xuất phát từ việc tiếp xúc với các sự kiện chấn thương, biểu hiện bằng những ký ức xâm nhập, sự kích thích cao độ, hành vi né tránh và lo lắng dai dẳng)."
           },
           {
             "type": "paragraph",
@@ -14832,14 +14844,7 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "Vòng Kayser–Fleischer Vòng màu vàng đến nâu đỏ, đôi khi chuyển sang màu xanh lục hoặc xanh lam, do sự lắng đọng đồng ở vùng ngoại vi giác mạc, thường thấy trong bệnh Wilson; do một bệnh di truyền lặn trên nhiễm sắc thể thường hiếm gặp."
-          }
-        ]
-      },
-      {
-        "id": "u14_s6",
-        "code": "14.6",
-        "title": "gợi ý khả năng tăng lipid máu; thường là lành tính",
-        "blocks": [
+          },
           {
             "type": "paragraph",
             "text": "Gợi ý khả năng tăng lipid máu; thường là lành tính."
@@ -15033,8 +15038,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u14_s7",
-        "code": "14.7",
+        "id": "u14_s6",
+        "code": "14.6",
         "title": "Khám Mắt: Nhìn Sang Bên Phải",
         "blocks": [
           {
@@ -15276,8 +15281,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u14_s8",
-        "code": "14.8",
+        "id": "u14_s7",
+        "code": "14.7",
         "title": "Bạn có thể cần giảm độ sáng của chùm ánh sáng để giúp bệnh nhân cảm",
         "blocks": [
           {
@@ -15481,14 +15486,7 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "Quá trình Tăng áp lực nội sọ gây phù nề bên trong các sợi trục dọc theo dây thần kinh thị giác, dẫn đến sung huyết và sưng phù đĩa thị giác."
-          }
-        ]
-      },
-      {
-        "id": "u14_s9",
-        "code": "14.9",
-        "title": "đường kính Đĩa thị giác sưng phồng với các rìa mờ Cốc sinh lý không",
-        "blocks": [
+          },
           {
             "type": "paragraph",
             "text": "Đường kính Đĩa thị giác sưng phồng với các rìa mờ Cốc sinh lý không nhìn thấy được Thường gặp trong khối u, tổn thương hoặc xuất huyết nội sọ, viêm màng não. Bệnh Glaucoma Cupping Teo thị giác"
@@ -15744,8 +15742,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u14_s10",
-        "code": "14.10",
+        "id": "u14_s8",
+        "code": "14.8",
         "title": "Khám Mắt: Kỹ Thuật Và Diễn Tập Đặc Biệt",
         "blocks": [
           {
@@ -15853,8 +15851,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u14_s11",
-        "code": "14.11",
+        "id": "u14_s9",
+        "code": "14.9",
         "title": "Mục 14-7. Khám mắt khi có sự hiện diện của thiết bị y tế, bệnh lý",
         "blocks": [
           {
@@ -15946,8 +15944,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u14_s12",
-        "code": "14.12",
+        "id": "u14_s10",
+        "code": "14.10",
         "title": "Khám Mắt: Nâng Cao Sức Khỏe Và Tư Vấn: Bằng Chứng Và Khuyến Nghị",
         "blocks": [
           {
@@ -15956,7 +15954,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Các chủ đề quan trọng về nâng cao sức khỏe và tư vấn Suy giảm thị lực Sàng lọc bệnh tăng nhãn áp tổn thương mắt do tia cực tím UV-related eye injuries Suy giảm thị lực Suy giảm thị lực được định nghĩa là có thị lực được điều chỉnh chỉ đạt 20/40 hoặc kém hơn ở mắt tốt hơn, trong khi mù lòa theo luật định là có thị lực được điều chỉnh ở mắt tốt hơn chỉ đạt 20/200 hoặc kém hơn. Ước tính có hơn 7 triệu người Mỹ bị suy giảm thị lực, trong đó có hơn 1 triệu người bị mù theo luật định. Các nguyên nhân chính Nguyên nhân gây suy giảm thị lực bao gồm đục thủy tinh thể (ảnh hưởng đến hơn 30 triệu người trưởng thành), thoái hóa điểm vàng do tuổi tác (ảnh hưởng đến gần 2 triệu người trưởng thành), bệnh tăng nhãn áp (ảnh hưởng đến hơn 3 triệu người trưởng thành) và bệnh võng mạc tiểu đường (ảnh hưởng đến gần 5 triệu người trưởng thành). Suy giảm thị lực liên quan đến giảm khả năng hoạt động, chất lượng cuộc sống kém, mất khả năng sống độc lập, té ngã, suy giảm nhận thức, căng thẳng gia đình và tăng nguy cơ tử vong sớm cũng như mắc các bệnh lý kèm theo khác. Tuy nhiên, hơn 80% người Mỹ bị suy giảm thị lực có thể đạt được thị lực tốt với sự điều chỉnh. Vì sự khởi phát có thể diễn ra từ từ, những người bị ảnh hưởng có thể không nhận ra sự suy giảm thị lực của họ."
+            "text": "Các chủ đề quan trọng về nâng cao sức khỏe và tư vấn Suy giảm thị lực Sàng lọc bệnh tăng nhãn áp tổn thương mắt do tia cực tím UV-related eye injuries Suy giảm thị lực Suy giảm thị lực được định nghĩa là có thị lực được điều chỉnh chỉ đạt 20/40 hoặc kém hơn ở mắt tốt hơn, trong khi mù lòa theo luật định là có thị lực được điều chỉnh ở mắt tốt hơn chỉ đạt 20/200 hoặc kém hơn. Ước tính có hơn 7 triệu người Mỹ bị suy giảm thị lực, trong đó có hơn 1 triệu người bị mù theo luật định. Các nguyên nhân chính Nguyên nhân gây suy giảm thị lực bao gồm đục thủy tinh thể (ảnh hưởng đến hơn 30 triệu người trưởng thành), thoái hóa điểm vàng do tuổi tác (ảnh hưởng đến gần 2 triệu người trưởng thành), bệnh tăng nhãn áp (ảnh hưởng đến hơn 3 triệu người trưởng thành) và bệnh võng mạc tiểu đường (ảnh hưởng đến gần 5 triệu người trưởng thành). Suy giảm thị lực liên quan đến giảm khả năng hoạt động, chất lượng cuộc sống kém, mất khả năng sống độc lập, té ngã, suy giảm nhận thức, căng thẳng gia đình và tăng nguy cơ tử vong sớm cũng như mắc các bệnh lý kèm theo khác. Tuy nhiên, hơn 80% người Mỹ bị suy giảm thị lực có thể đạt được thị lực tốt với sự điều chỉnh."
+          },
+          {
+            "type": "paragraph",
+            "text": "Vì sự khởi phát có thể diễn ra từ từ, những người bị ảnh hưởng có thể không nhận ra sự suy giảm thị lực của họ."
           },
           {
             "type": "paragraph",
@@ -16266,14 +16268,7 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "Tiền sử bệnh án Bạn có tiền sử bị nhiễm trùng tai, viêm xoang, hoặc nhiễm trùng đường hô hấp trên không? Việc này có thể cung cấp thông tin hữu ích về các nguyên nhân tiềm ẩn và các yếu tố tiền đề gây ra các triệu chứng hiện tại (ví dụ: viêm tai giữa cấp Sự kiện gần đây vừa mới đi bơi, bị nhiễm trùng đường hô hấp trên, còn gọi là \"tai của người bơi\", có thể do tiếp xúc với nước và nhiễm trùng do vi khuẩn hoặc nấm. Nhiễm trên: Rối loạn chức năng ống Eustachian hoặc viêm tai giữa cấp tính có thể phát triển Sốt: Viêm tai giữa cấp tính, viêm tai ngoài Suy giảm thính lực: Viêm tai giữa, u cholesteatoma, rối loạn chức năng ống Eustachian Chóng mặt: Viêm mê nhĩ, tổn thương tai trong do nhiễm trùng tai giữa."
-          }
-        ]
-      },
-      {
-        "id": "u15_s3",
-        "code": "15.3",
-        "title": "tính tái phát, u cholesteatoma, viêm tai giữa mãn tính hoặc rối",
-        "blocks": [
+          },
           {
             "type": "paragraph",
             "text": "Tính tái phát, u cholesteatoma, viêm tai giữa mãn tính hoặc rối loạn chức năng ống Eustachian thứ phát do viêm xoang hoặc nhiễm trùng đường hô hấp trên)."
@@ -16389,8 +16384,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u15_s4",
-        "code": "15.4",
+        "id": "u15_s3",
+        "code": "15.3",
         "title": "Theo mùa hay quanh năm",
         "blocks": [
           {
@@ -16452,8 +16447,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u15_s5",
-        "code": "15.5",
+        "id": "u15_s4",
+        "code": "15.4",
         "title": "Khám Tai và Mũi: Khám Sức Khỏe: Phương Pháp Tổng Quát",
         "blocks": [
           {
@@ -16719,8 +16714,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u15_s6",
-        "code": "15.6",
+        "id": "u15_s5",
+        "code": "15.5",
         "title": "Lỗ thủng màng nhĩ, được bao quanh bởi một vòng mô hạt màu đỏ cho",
         "blocks": [
           {
@@ -16878,8 +16873,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u15_s7",
-        "code": "15.7",
+        "id": "u15_s6",
+        "code": "15.6",
         "title": "Kiểm tra khả năng định vị âm thanh (Kiểm tra Weber)",
         "blocks": [
           {
@@ -16977,8 +16972,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u15_s8",
-        "code": "15.8",
+        "id": "u15_s7",
+        "code": "15.7",
         "title": "Khám Tai và Mũi: Tai: Các Kỹ Thuật Và Động Tác Đặc Biệt",
         "blocks": [
           {
@@ -17170,8 +17165,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u15_s9",
-        "code": "15.9",
+        "id": "u15_s8",
+        "code": "15.8",
         "title": "Khám Tai và Mũi: Ghi Lại Kết Quả Nghiên Cứu Của Bạn",
         "blocks": [
           {
@@ -19127,7 +19122,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Khung 17-7. Nguồn gốc của đau ngực và các nguyên nhân liên quan Nguồn Nguyên nhân có thể xảy ra Cơ tim Đau thắt ngực, cơ tim nhồi máu cơ tim, viêm cơ tim Ngoại tâm mạc Viêm màng ngoài tim Bóc tách động mạch chủ Động mạch chủ Viêm phế quản Khí quản và phế quản lớn Màng phổi thành Viêm màng ngoài tim, viêm phổi, tràn khí màng phổi, tràn dịch màng phổi, tắc mạch phổi, mô liên kết bệnh Thành ngực, bao gồm cả da, hệ cơ xương và thần kinh hệ thống Viêm sụn sườn, zona thần kinh Thực quản Bệnh trào ngược dạ dày thực quản, co thắt thực quản, rách thực quản Các cấu trúc ngoài lồng ngực như cổ, túi mật và dạ dày Viêm khớp cổ, đau quặn mật, viêm dạ dày Các nguyên nhân chính gây đau ngực do bệnh lý phổi bao gồm viêm phổi (nhiễm trùng phổi đặc trưng bởi tình trạng viêm và tích tụ dịch, thường biểu hiện bằng cơn đau ngực dữ dội hoặc nhói, đặc biệt là khi hít thở sâu), viêm màng phổi (viêm màng phổi, lớp lót của phổi và thành ngực, dẫn đến đau ngực dữ dội, tăng lên khi thở hoặc ho), thuyên tắc phổi (tắc nghẽn đột ngột trong động mạch phổi, thường do cục máu đông, có thể gây ra đau ngực dữ dội, đột ngột và khó thở), và tràn khí màng phổi (phổi bị xẹp, trong đó không khí rò rỉ vào khoảng không giữa phổi và thành ngực, dẫn đến đau ngực đột ngột và khó thở)."
+            "text": "Khung 17-7."
+          },
+          {
+            "type": "paragraph",
+            "text": "Nguồn gốc của đau ngực và các nguyên nhân liên quan Nguồn Nguyên nhân có thể xảy ra Cơ tim Đau thắt ngực, cơ tim nhồi máu cơ tim, viêm cơ tim Ngoại tâm mạc Viêm màng ngoài tim Bóc tách động mạch chủ Động mạch chủ Viêm phế quản Khí quản và phế quản lớn Màng phổi thành Viêm màng ngoài tim, viêm phổi, tràn khí màng phổi, tràn dịch màng phổi, tắc mạch phổi, mô liên kết bệnh Thành ngực, bao gồm cả da, hệ cơ xương và thần kinh hệ thống Viêm sụn sườn, zona thần kinh Thực quản Bệnh trào ngược dạ dày thực quản, co thắt thực quản, rách thực quản Các cấu trúc ngoài lồng ngực như cổ, túi mật và dạ dày Viêm khớp cổ, đau quặn mật, viêm dạ dày Các nguyên nhân chính gây đau ngực do bệnh lý phổi bao gồm viêm phổi (nhiễm trùng phổi đặc trưng bởi tình trạng viêm và tích tụ dịch, thường biểu hiện bằng cơn đau ngực dữ dội hoặc nhói, đặc biệt là khi hít thở sâu), viêm màng phổi (viêm màng phổi, lớp lót của phổi và thành ngực, dẫn đến đau ngực dữ dội, tăng lên khi thở hoặc ho), thuyên tắc phổi (tắc nghẽn đột ngột trong động mạch phổi, thường do cục máu đông, có thể gây ra đau ngực dữ dội, đột ngột và khó thở), và tràn khí màng phổi (phổi bị xẹp, trong đó không khí rò rỉ vào khoảng không giữa phổi và thành ngực, dẫn đến đau ngực đột ngột và khó thở)."
           },
           {
             "type": "paragraph",
@@ -20647,7 +20646,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Đau ngực Đau ngực là một trong những triệu chứng nghiêm trọng nhất của bệnh nhân và chiếm 1% số lượt khám ngoại trú tại các cơ sở chăm sóc sức khỏe ban đầu. Đây là triệu chứng phổ biến nhất của bệnh tim mạch vành (CHD), ảnh hưởng đến hơn 15 triệu người Mỹ từ 20 tuổi trở lên. Năm 2009, khoảng 683.000 bệnh nhân phải nhập viện vì hội chứng mạch vành cấp tính (ASD), và hiện nay, tỷ lệ tử vong trong vòng 1 năm đối với bệnh nhân mắc ASD có ST chênh lên ước tính từ 7% đến 18%. Đau khi gắng sức điển hình; cảm giác áp lực; hoặc khó chịu ở ngực, vai, lưng, cổ hoặc cánh tay trong cơn đau thắt ngực được thấy ở 18% bệnh nhân bị nhồi máu cơ tim cấp tính (MI); các mô tả không điển hình cũng phổ biến, chẳng hạn như chuột rút; nghiến; châm chích; hoặc, hiếm khi, đau răng hoặc đau hàm. Để chẩn đoán và điều trị chính xác chứng đau ngực, việc đặt đúng câu hỏi là rất quan trọng (Bảng 18 Các nguyên nhân có thể bao gồm hội chứng mạch vành cấp tính (ACS ) (lưu lượng máu đến tim giảm, dẫn đến thiếu máu cơ tim hoặc nhồi máu cơ tim), đau thắt ngực ổn định (lưu lượng máu đến tim giảm do tắc nghẽn một phần động mạch vành), hẹp van động mạch chủ (van động mạch chủ bị thu hẹp, hạn chế lưu lượng máu từ tim đến cơ thể), viêm màng ngoài tim (viêm màng ngoài tim, thường do nhiễm trùng hoặc bệnh tự miễn), bệnh trào ngược dạ dày thực quản (GERD - axit dạ dày trào ngược vào thực quản, gây kích ứng và viêm), và thuyên tắc phổi (PE) (cục máu đông trong động mạch phổi, cản trở lưu lượng máu đến phổi)."
+            "text": "Đau ngực Đau ngực là một trong những triệu chứng nghiêm trọng nhất của bệnh nhân và chiếm 1% số lượt khám ngoại trú tại các cơ sở chăm sóc sức khỏe ban đầu. Đây là triệu chứng phổ biến nhất của bệnh tim mạch vành (CHD), ảnh hưởng đến hơn 15 triệu người Mỹ từ 20 tuổi trở lên. Năm 2009, khoảng 683.000 bệnh nhân phải nhập viện vì hội chứng mạch vành cấp tính (ASD), và hiện nay, tỷ lệ tử vong trong vòng 1 năm đối với bệnh nhân mắc ASD có ST chênh lên ước tính từ 7% đến 18%. Đau khi gắng sức điển hình; cảm giác áp lực; hoặc khó chịu ở ngực, vai, lưng, cổ hoặc cánh tay trong cơn đau thắt ngực được thấy ở 18% bệnh nhân bị nhồi máu cơ tim cấp tính (MI); các mô tả không điển hình cũng phổ biến, chẳng hạn như chuột rút; nghiến; châm chích; hoặc, hiếm khi, đau răng hoặc đau hàm."
+          },
+          {
+            "type": "paragraph",
+            "text": "Để chẩn đoán và điều trị chính xác chứng đau ngực, việc đặt đúng câu hỏi là rất quan trọng (Bảng 18 Các nguyên nhân có thể bao gồm hội chứng mạch vành cấp tính (ACS ) (lưu lượng máu đến tim giảm, dẫn đến thiếu máu cơ tim hoặc nhồi máu cơ tim), đau thắt ngực ổn định (lưu lượng máu đến tim giảm do tắc nghẽn một phần động mạch vành), hẹp van động mạch chủ (van động mạch chủ bị thu hẹp, hạn chế lưu lượng máu từ tim đến cơ thể), viêm màng ngoài tim (viêm màng ngoài tim, thường do nhiễm trùng hoặc bệnh tự miễn), bệnh trào ngược dạ dày thực quản (GERD - axit dạ dày trào ngược vào thực quản, gây kích ứng và viêm), và thuyên tắc phổi (PE) (cục máu đông trong động mạch phổi, cản trở lưu lượng máu đến phổi)."
           },
           {
             "type": "paragraph",
@@ -20784,14 +20787,7 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "Thuộc về y học Những yếu tố này làm tăng nguy cơ Bạn có tiền sử về..."
-          }
-        ]
-      },
-      {
-        "id": "u18_s4",
-        "code": "18.4",
-        "title": "lịch sử Các vấn đề về tim hoặc rối loạn nhịp tim và các vấn đề khác",
-        "blocks": [
+          },
           {
             "type": "paragraph",
             "text": "Lịch sử Các vấn đề về tim hoặc rối loạn nhịp tim và các vấn đề khác liên quan đến tuyến giáp? Các bệnh lý tim mạch tiềm ẩn Hụt hơi arrhythmia and other underlying cardiovascular conditions Khó thở là một vấn đề thường gặp ở bệnh nhân, có thể biểu hiện dưới dạng khó thở khi ngủ (dyspnea), khó thở khi nằm (orthopnea) hoặc khó thở kịch phát về đêm (PND). Khó thở khi ngủ là cảm giác khó chịu khi thở không phù hợp với mức độ gắng sức nhất định. Tình trạng này thường gặp ở bệnh nhân có vấn đề về tim mạch hoặc phổi. Khó thở khi nằm là tình trạng khó thở xảy ra khi bệnh nhân nằm ngửa và giảm bớt khi ngồi dậy. Theo kinh điển, nó được định lượng bằng số lượng gối bệnh nhân sử dụng khi ngủ, hoặc bằng việc bệnh nhân cần phải ngủ ở tư thế ngồi. Các cơn khó thở đột ngột vào ban đêm, thường đánh thức bệnh nhân sau 1 hoặc 2 giờ ngủ, được gọi là khó thở kịch phát về đêm (PND). Xem Hộp 18-9."
@@ -20907,8 +20903,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u18_s5",
-        "code": "18.5",
+        "id": "u18_s4",
+        "code": "18.4",
         "title": "Hệ Tim mạch: Khám Sức Khỏe: Phương Pháp Tổng Quát",
         "blocks": [
           {
@@ -21034,8 +21030,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u18_s6",
-        "code": "18.6",
+        "id": "u18_s5",
+        "code": "18.5",
         "title": "Xác định áp lực tĩnh mạch cảnh Áp lực tĩnh mạch cảnh (JVP) tương",
         "blocks": [
           {
@@ -21203,8 +21199,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u18_s7",
-        "code": "18.7",
+        "id": "u18_s6",
+        "code": "18.6",
         "title": "Thời điểm xuất hiện sóng tăng áp động mạch cảnh so với S1 và S2",
         "blocks": [
           {
@@ -21342,8 +21338,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u18_s8",
-        "code": "18.8",
+        "id": "u18_s7",
+        "code": "18.7",
         "title": "Nếu bạn không thể xác định được nhịp đập đỉnh tim khi bệnh nhân nằm",
         "blocks": [
           {
@@ -21511,8 +21507,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u18_s9",
-        "code": "18.9",
+        "id": "u18_s8",
+        "code": "18.8",
         "title": "Cường độ của A2 và P2",
         "blocks": [
           {
@@ -21700,8 +21696,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u18_s10",
-        "code": "18.10",
+        "id": "u18_s9",
+        "code": "18.9",
         "title": "Tiếng P2 lớn cho thấy tăng áp phổi",
         "blocks": [
           {
@@ -21899,8 +21895,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u18_s11",
-        "code": "18.11",
+        "id": "u18_s10",
+        "code": "18.10",
         "title": "Thông liên thất là một dị tật bẩm sinh được phân loại theo một",
         "blocks": [
           {
@@ -22038,8 +22034,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u18_s12",
-        "code": "18.12",
+        "id": "u18_s11",
+        "code": "18.11",
         "title": "Xác định vị trí nào trên vùng trước tim mà tiếng thổi tim nghe rõ",
         "blocks": [
           {
@@ -22247,8 +22243,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u18_s13",
-        "code": "18.13",
+        "id": "u18_s12",
+        "code": "18.12",
         "title": "BẢNG 18-12",
         "blocks": [
           {
@@ -22412,8 +22408,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u18_s14",
-        "code": "18.14",
+        "id": "u18_s13",
+        "code": "18.13",
         "title": "Hệ Tim mạch: Kỹ Thuật Và Diễn Tập Đặc Biệt",
         "blocks": [
           {
@@ -22501,8 +22497,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u18_s15",
-        "code": "18.15",
+        "id": "u18_s14",
+        "code": "18.14",
         "title": "Hệ Tim mạch: Ghi Lại Kết Quả Nghiên Cứu Của Bạn",
         "blocks": [
           {
@@ -22636,8 +22632,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u18_s16",
-        "code": "18.16",
+        "id": "u18_s15",
+        "code": "18.15",
         "title": "Hệ Tim mạch: Nâng Cao Sức Khỏe Và Tư Vấn: Bằng Chứng Và Khuyến Nghị",
         "blocks": [
           {
@@ -22761,8 +22757,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u18_s17",
-        "code": "18.17",
+        "id": "u18_s16",
+        "code": "18.16",
         "title": "Họ coi các yếu tố chính của các can thiệp bao gồm các buổi tư vấn",
         "blocks": [
           {
@@ -26921,7 +26917,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Khung 21-24. Đặc điểm của các khối u bụng sờ thấy được: Các đặc điểm chính và những điều cần xem xét Tính năng Sự miêu tả Đặc điểm/Ví dụ Hữu cơ Nguồn gốc Phát sinh từ một cơ quan (ví dụ, gan to, lách to) Khối u Khối u lành tính hoặc ác tính (ví dụ: u mỡ, ung thư biểu mô) Chức năng Những thay đổi sinh lý (ví dụ, (mang thai, bàng quang đầy) Độ mềm dẻo Dạng nang hoặc chứa dịch (ví dụ, (u nang buồng trứng, áp xe) Các cơ quan đặc hoặc xơ Vững chãi khối u (ví dụ: u xơ, thận to) Cứng Khối u ác tính hoặc vôi hóa (ví dụ: hạch bạch huyết bị xơ cứng) Vị trí Thượng vị Gần dạ dày (ví dụ, khối u tuyến tụy) Vùng quanh rốn Xung quanh rốn (ví dụ, hạch mạc treo ruột) Hạ vị Vùng bụng dưới (ví dụ, (bàng quang căng) Hông Bên hông bụng (ví dụ, khối u thận) Di động Di chuyển Di chuyển khi sờ nắn (ví dụ, (Quả thận nổi) Đã sửa Không di chuyển, được gắn cố định vào cấu trúc (ví dụ: xâm lấn) ung thư) Khả năng tái tạo Có thể tái tạo Cảm nhận một cách nhất quán trên kiểm tra (ví dụ: phóng to) gan) Không thể tái tạo Các tình trạng không liên tục (ví dụ, tắc ruột) Sự rung động Nhịp đập Nguồn gốc mạch máu (ví dụ: động mạch chủ) phình động mạch) Có liên quan triệu chứng Ước lượng kích thước gan bằng phương pháp gõ Khối đặc hoặc nang không có Không xung động thành phần mạch máu Không có triệu chứng Được phát hiện một cách tình cờ, không triệu chứng Có triệu chứng Kèm theo các triệu chứng như đau đớn, giảm cân Do lồng ngực che chắn phần lớn gan nên việc đánh giá trực tiếp bị hạn chế."
+            "text": "Khung 21-24."
+          },
+          {
+            "type": "paragraph",
+            "text": "Đặc điểm của các khối u bụng sờ thấy được: Các đặc điểm chính và những điều cần xem xét Tính năng Sự miêu tả Đặc điểm/Ví dụ Hữu cơ Nguồn gốc Phát sinh từ một cơ quan (ví dụ, gan to, lách to) Khối u Khối u lành tính hoặc ác tính (ví dụ: u mỡ, ung thư biểu mô) Chức năng Những thay đổi sinh lý (ví dụ, (mang thai, bàng quang đầy) Độ mềm dẻo Dạng nang hoặc chứa dịch (ví dụ, (u nang buồng trứng, áp xe) Các cơ quan đặc hoặc xơ Vững chãi khối u (ví dụ: u xơ, thận to) Cứng Khối u ác tính hoặc vôi hóa (ví dụ: hạch bạch huyết bị xơ cứng) Vị trí Thượng vị Gần dạ dày (ví dụ, khối u tuyến tụy) Vùng quanh rốn Xung quanh rốn (ví dụ, hạch mạc treo ruột) Hạ vị Vùng bụng dưới (ví dụ, (bàng quang căng) Hông Bên hông bụng (ví dụ, khối u thận) Di động Di chuyển Di chuyển khi sờ nắn (ví dụ, (Quả thận nổi) Đã sửa Không di chuyển, được gắn cố định vào cấu trúc (ví dụ: xâm lấn) ung thư) Khả năng tái tạo Có thể tái tạo Cảm nhận một cách nhất quán trên kiểm tra (ví dụ: phóng to) gan) Không thể tái tạo Các tình trạng không liên tục (ví dụ, tắc ruột) Sự rung động Nhịp đập Nguồn gốc mạch máu (ví dụ: động mạch chủ) phình động mạch) Có liên quan triệu chứng Ước lượng kích thước gan bằng phương pháp gõ Khối đặc hoặc nang không có Không xung động thành phần mạch máu Không có triệu chứng Được phát hiện một cách tình cờ, không triệu chứng Có triệu chứng Kèm theo các triệu chứng như đau đớn, giảm cân Do lồng ngực che chắn phần lớn gan nên việc đánh giá trực tiếp bị hạn chế."
           },
           {
             "type": "paragraph",
@@ -27833,7 +27833,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Ung thư đại trực tràng là loại ung thư được chẩn đoán thường xuyên thứ ba (>140.000 ca mắc mới hàng năm) và là nguyên nhân gây tử vong do ung thư đứng thứ ba (~50.000 ca tử vong) tại Hoa Kỳ. Nhìn chung, khoảng 80% ca mắc mới và gần 90% ca tử vong xảy ra sau tuổi 55; tuổi trung bình khi được chẩn đoán là 67 tuổi; và tuổi trung bình khi tử vong là 73 tuổi. Nguy cơ mắc ung thư đại trực tràng trong đời là khoảng 4%, trong khi nguy cơ tử vong do ung thư đại trực tràng trong đời chỉ dưới 2%. Tỷ lệ mắc và tử vong do ung thư đại trực tràng đã giảm dần nhưng đều đặn tại Hoa Kỳ trong ba thập kỷ qua. Những xu hướng này được cho là do những thay đổi trong tỷ lệ mắc các yếu tố nguy cơ, chẳng hạn như giảm sử dụng thuốc lá; tăng cường sàng lọc, vừa ngăn ngừa ung thư vừa tăng cường phát hiện ung thư giai đoạn sớm có thể chữa khỏi; và các phương pháp điều trị được cải thiện. Các yếu tố nguy cơ mạnh nhất đối với ung thư đại trực tràng là tuổi tác ngày càng tăng; tiền sử cá nhân mắc ung thư đại trực tràng, polyp tuyến hoặc bệnh viêm ruột mãn tính; và tiền sử gia đình mắc bệnh ung thư trực tràng, đặc biệt là khi có nhiều người thân ruột thịt được chẩn đoán mắc bệnh, một người thân ruột thịt được chẩn đoán trước tuổi 60, hoặc hội chứng ung thư trực tràng di truyền. Mặc dù nguy cơ mắc ung thư trực tràng suốt đời rất cao ở những bệnh nhân mắc hội chứng di truyền, nhưng khoảng 75% trường hợp ung thư trực tràng xảy ra ở những người không có bất kỳ nguy cơ di truyền rõ ràng hoặc tiền sử gia đình nào. Phòng ngừa."
+            "text": "Ung thư đại trực tràng là loại ung thư được chẩn đoán thường xuyên thứ ba (>140.000 ca mắc mới hàng năm) và là nguyên nhân gây tử vong do ung thư đứng thứ ba (~50.000 ca tử vong) tại Hoa Kỳ. Nhìn chung, khoảng 80% ca mắc mới và gần 90% ca tử vong xảy ra sau tuổi 55; tuổi trung bình khi được chẩn đoán là 67 tuổi; và tuổi trung bình khi tử vong là 73 tuổi. Nguy cơ mắc ung thư đại trực tràng trong đời là khoảng 4%, trong khi nguy cơ tử vong do ung thư đại trực tràng trong đời chỉ dưới 2%. Tỷ lệ mắc và tử vong do ung thư đại trực tràng đã giảm dần nhưng đều đặn tại Hoa Kỳ trong ba thập kỷ qua. Những xu hướng này được cho là do những thay đổi trong tỷ lệ mắc các yếu tố nguy cơ, chẳng hạn như giảm sử dụng thuốc lá; tăng cường sàng lọc, vừa ngăn ngừa ung thư vừa tăng cường phát hiện ung thư giai đoạn sớm có thể chữa khỏi; và các phương pháp điều trị được cải thiện."
+          },
+          {
+            "type": "paragraph",
+            "text": "Các yếu tố nguy cơ mạnh nhất đối với ung thư đại trực tràng là tuổi tác ngày càng tăng; tiền sử cá nhân mắc ung thư đại trực tràng, polyp tuyến hoặc bệnh viêm ruột mãn tính; và tiền sử gia đình mắc bệnh ung thư trực tràng, đặc biệt là khi có nhiều người thân ruột thịt được chẩn đoán mắc bệnh, một người thân ruột thịt được chẩn đoán trước tuổi 60, hoặc hội chứng ung thư trực tràng di truyền. Mặc dù nguy cơ mắc ung thư trực tràng suốt đời rất cao ở những bệnh nhân mắc hội chứng di truyền, nhưng khoảng 75% trường hợp ung thư trực tràng xảy ra ở những người không có bất kỳ nguy cơ di truyền rõ ràng hoặc tiền sử gia đình nào. Phòng ngừa."
           },
           {
             "type": "paragraph",
@@ -30454,7 +30458,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Hội chứng tiền kinh nguyệt. Hội chứng tiền kinh nguyệt (PMS) bao gồm các triệu chứng về cảm xúc và thể chất gây ảnh hưởng đến cuộc sống sinh hoạt hàng ngày bình thường. Các triệu chứng này có thể bao gồm trầm cảm, lo âu, cáu gắt, rối loạn giấc ngủ, đau đầu, thay đổi khẩu vị, đau bụng và thu mình khỏi xã hội. Tiêu chí chẩn đoán là các triệu chứng và dấu hiệu trong 5 ngày trước kỳ kinh nguyệt trong ít nhất ba chu kỳ liên tiếp, các triệu chứng và dấu hiệu chấm dứt trong vòng 4 ngày sau khi bắt đầu kỳ kinh nguyệt, và gây ảnh hưởng đến các hoạt động hàng ngày. Mãn kinh Mãn kinh được đặc trưng bởi sự ngừng kinh nguyệt (vô kinh) trong 12 tháng liên tiếp, xảy ra mà không có bất kỳ nguyên nhân bệnh lý hoặc sinh lý rõ ràng nào khác. Thường xuất hiện ở độ tuổi từ 48 đến 55, với độ tuổi trung bình là 51, nó được bởi thời kỳ tiền mãn kinh, giai đoạn chuyển tiếp trước khi mãn kinh do chu kỳ kinh nguyệt không đều và các triệu chứng vận mạch như bốc hỏa, đỏ mặt và đổ mồ hôi. Khi buồng trứng ngừng sản xuất estradiol và progesterone, nồng độ estrogen giảm đáng kể. Đồng thời, sự giảm phản hồi âm tính lên vùng dưới đồi dẫn đến tăng tiết hormone giải phóng gonadotropin (GnRH), từ đó làm tăng nồng độ hormone luteinizing (LH) và hormone kích thích nang trứng (FSH). Các triệu chứng mãn kinh đi kèm có thể bao gồm thay đổi tâm trạng, bốc hỏa, loãng xương nhanh, tăng nồng độ cholesterol và teo âm hộ-âm đạo, có thể dẫn đến khô âm đạo, tiểu đau (tiểu khó) và đau khi quan hệ tình dục (đau giao hợp). Các triệu chứng tiết niệu cũng có thể xuất hiện do teo niệu đạo và tam giác bàng quang."
+            "text": "Hội chứng tiền kinh nguyệt. Hội chứng tiền kinh nguyệt (PMS) bao gồm các triệu chứng về cảm xúc và thể chất gây ảnh hưởng đến cuộc sống sinh hoạt hàng ngày bình thường. Các triệu chứng này có thể bao gồm trầm cảm, lo âu, cáu gắt, rối loạn giấc ngủ, đau đầu, thay đổi khẩu vị, đau bụng và thu mình khỏi xã hội. Tiêu chí chẩn đoán là các triệu chứng và dấu hiệu trong 5 ngày trước kỳ kinh nguyệt trong ít nhất ba chu kỳ liên tiếp, các triệu chứng và dấu hiệu chấm dứt trong vòng 4 ngày sau khi bắt đầu kỳ kinh nguyệt, và gây ảnh hưởng đến các hoạt động hàng ngày. Mãn kinh Mãn kinh được đặc trưng bởi sự ngừng kinh nguyệt (vô kinh) trong 12 tháng liên tiếp, xảy ra mà không có bất kỳ nguyên nhân bệnh lý hoặc sinh lý rõ ràng nào khác. Thường xuất hiện ở độ tuổi từ 48 đến 55, với độ tuổi trung bình là 51, nó được bởi thời kỳ tiền mãn kinh, giai đoạn chuyển tiếp trước khi mãn kinh do chu kỳ kinh nguyệt không đều và các triệu chứng vận mạch như bốc hỏa, đỏ mặt và đổ mồ hôi. Khi buồng trứng ngừng sản xuất estradiol và progesterone, nồng độ estrogen giảm đáng kể."
+          },
+          {
+            "type": "paragraph",
+            "text": "Đồng thời, sự giảm phản hồi âm tính lên vùng dưới đồi dẫn đến tăng tiết hormone giải phóng gonadotropin (GnRH), từ đó làm tăng nồng độ hormone luteinizing (LH) và hormone kích thích nang trứng (FSH). Các triệu chứng mãn kinh đi kèm có thể bao gồm thay đổi tâm trạng, bốc hỏa, loãng xương nhanh, tăng nồng độ cholesterol và teo âm hộ-âm đạo, có thể dẫn đến khô âm đạo, tiểu đau (tiểu khó) và đau khi quan hệ tình dục (đau giao hợp). Các triệu chứng tiết niệu cũng có thể xuất hiện do teo niệu đạo và tam giác bàng quang."
           }
         ]
       },
@@ -40848,7 +40856,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Lực lượng đặc nhiệm dịch vụ phòng ngừa Hoa Kỳ (USPSTF) đã ban hành các hướng dẫn về sàng lọc, tư vấn và điều trị các yếu tố nguy cơ có thể điều chỉnh được, bao gồm sử dụng statin để phòng ngừa tiên phát bệnh tim mạch (Chương 18, Hệ tim mạch), cai thuốc lá (Chương 7, Duy trì sức khỏe và sàng lọc), sàng lọc tiền tiểu đường và tiểu đường loại 2 (Chương 7, Duy trì sức khỏe và sàng lọc), sàng lọc huyết áp cao (Chương 18, Hệ tim mạch), các can thiệp hành vi để giảm cân nhằm ngăn ngừa bệnh tật và tử vong liên quan đến béo phì (Chương 10, Khảo sát chung, Dấu hiệu sinh tồn và Đau), các can thiệp tư vấn hành vi về chế độ ăn uống lành mạnh và hoạt động thể chất để phòng ngừa bệnh tim mạch (Chương 18, Hệ tim mạch) và sàng lọc cũng như tư vấn hành vi đối với việc sử dụng rượu không lành mạnh (Chương 7, Duy trì sức khỏe và sàng lọc). Phòng ngừa hóa trị bằng Aspirin USPSTF đã tìm thấy bằng chứng cho thấy aspirin liều thấp có liên quan đến việc giảm nguy cơ đáng kể về mặt thống kê đối với đột quỵ không gây tử vong và nhồi máu cơ tim, mặc dù không phải đối với tử vong do tim mạch hoặc tử vong do mọi nguyên nhân. Việc sử dụng aspirin có liên quan đến tăng nguy cơ chảy máu đường tiêu hóa nghiêm trọng và chảy máu nội sọ. Nguy cơ chảy máu được ghi nhận tăng lên đặc biệt ở người lớn từ 60 tuổi trở lên."
+            "text": "Lực lượng đặc nhiệm dịch vụ phòng ngừa Hoa Kỳ (USPSTF) đã ban hành các hướng dẫn về sàng lọc, tư vấn và điều trị các yếu tố nguy cơ có thể điều chỉnh được, bao gồm sử dụng statin để phòng ngừa tiên phát bệnh tim mạch (Chương 18, Hệ tim mạch), cai thuốc lá (Chương 7, Duy trì sức khỏe và sàng lọc), sàng lọc tiền tiểu đường và tiểu đường loại 2 (Chương 7, Duy trì sức khỏe và sàng lọc), sàng lọc huyết áp cao (Chương 18, Hệ tim mạch), các can thiệp hành vi để giảm cân nhằm ngăn ngừa bệnh tật và tử vong liên quan đến béo phì (Chương 10, Khảo sát chung, Dấu hiệu sinh tồn và Đau), các can thiệp tư vấn hành vi về chế độ ăn uống lành mạnh và hoạt động thể chất để phòng ngừa bệnh tim mạch (Chương 18, Hệ tim mạch) và sàng lọc cũng như tư vấn hành vi đối với việc sử dụng rượu không lành mạnh (Chương 7, Duy trì sức khỏe và sàng lọc). Phòng ngừa hóa trị bằng Aspirin USPSTF đã tìm thấy bằng chứng cho thấy aspirin liều thấp có liên quan đến việc giảm nguy cơ đáng kể về mặt thống kê đối với đột quỵ không gây tử vong và nhồi máu cơ tim, mặc dù không phải đối với tử vong do tim mạch hoặc tử vong do mọi nguyên nhân."
+          },
+          {
+            "type": "paragraph",
+            "text": "Việc sử dụng aspirin có liên quan đến tăng nguy cơ chảy máu đường tiêu hóa nghiêm trọng và chảy máu nội sọ. Nguy cơ chảy máu được ghi nhận tăng lên đặc biệt ở người lớn từ 60 tuổi trở lên."
           },
           {
             "type": "paragraph",
@@ -41041,7 +41053,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Nhận thức: đánh giá khả năng giải quyết vấn đề của trẻ thông qua trực giác, nhận thức và lý luận, cả bằng lời nói và phi ngôn ngữ,7 và bao gồm khả năng ghi nhớ và áp dụng thông tin một cách phù hợp Ngôn ngữ: bao gồm khả năng diễn đạt, tiếp nhận và thể hiện thông tin, kể cả giao tiếp phi ngôn ngữ như vẫy tay và gật đầu; các kỹ năng này phát triển thông qua sự kết hợp từ ngữ chịu ảnh hưởng bởi tương tác với môi trường xung quanh 10,11 Về mặt xã hội và cảm xúc: bao gồm khả năng của trẻ trong việc hình thành và duy trì các mối quan hệ, điều chỉnh cảm xúc và hành vi, và phản ứng với người khác; bao gồm các kỹ năng tự chăm sóc bản thân trong các hoạt động sinh hoạt hàng ngày như ăn uống, mặc quần áo và vệ sinh cá nhân Học viện Nhi khoa Hoa Kỳ (AAP) khuyến nghị sử dụng các công cụ sàng lọc tiêu chuẩn phù hợp với độ tuổi để đánh giá các lĩnh vực này, nhằm bổ sung cho các cuộc kiểm tra phát triển toàn diện. Các công cụ được xác nhận rộng rãi bao gồm Bảng câu hỏi về Độ tuổi và Giai đoạn (ASQ), Thang đo Mốc phát triển ngôn ngữ sớm (ELM Scale-2), Danh sách kiểm tra sửa đổi về Tự kỷ ở Trẻ mới biết đi (MCHAT), Đánh giá của Cha mẹ về Tình trạng Phát triển (PEDS), và Khảo sát về Sức khỏe của Trẻ nhỏ (SWYC). Các bác sĩ lâm sàng nên định kỳ sử dụng các công cụ này trong các lần khám sức khỏe dự phòng, vì chúng hiệu quả hơn so với chỉ quan sát và khám sức khỏe đơn thuần trong việc xác định sự chậm phát triển."
+            "text": "Nhận thức: đánh giá khả năng giải quyết vấn đề của trẻ thông qua trực giác, nhận thức và lý luận, cả bằng lời nói và phi ngôn ngữ,7 và bao gồm khả năng ghi nhớ và áp dụng thông tin một cách phù hợp Ngôn ngữ: bao gồm khả năng diễn đạt, tiếp nhận và thể hiện thông tin, kể cả giao tiếp phi ngôn ngữ như vẫy tay và gật đầu; các kỹ năng này phát triển thông qua sự kết hợp từ ngữ chịu ảnh hưởng bởi tương tác với môi trường xung quanh 10,11 Về mặt xã hội và cảm xúc: bao gồm khả năng của trẻ trong việc hình thành và duy trì các mối quan hệ, điều chỉnh cảm xúc và hành vi, và phản ứng với người khác; bao gồm các kỹ năng tự chăm sóc bản thân trong các hoạt động sinh hoạt hàng ngày như ăn uống, mặc quần áo và vệ sinh cá nhân Học viện Nhi khoa Hoa Kỳ (AAP) khuyến nghị sử dụng các công cụ sàng lọc tiêu chuẩn phù hợp với độ tuổi để đánh giá các lĩnh vực này, nhằm bổ sung cho các cuộc kiểm tra phát triển toàn diện."
+          },
+          {
+            "type": "paragraph",
+            "text": "Các công cụ được xác nhận rộng rãi bao gồm Bảng câu hỏi về Độ tuổi và Giai đoạn (ASQ), Thang đo Mốc phát triển ngôn ngữ sớm (ELM Scale-2), Danh sách kiểm tra sửa đổi về Tự kỷ ở Trẻ mới biết đi (MCHAT), Đánh giá của Cha mẹ về Tình trạng Phát triển (PEDS), và Khảo sát về Sức khỏe của Trẻ nhỏ (SWYC). Các bác sĩ lâm sàng nên định kỳ sử dụng các công cụ này trong các lần khám sức khỏe dự phòng, vì chúng hiệu quả hơn so với chỉ quan sát và khám sức khỏe đơn thuần trong việc xác định sự chậm phát triển."
           },
           {
             "type": "paragraph",
@@ -50548,7 +50564,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Xem thêm Âm thanh tim. Hệ tim mạch, 472 giải phẫu và sinh lý học, 472–473 anatomy and physiology, 472–473 mạch đập động mạch và huyết áp, 477–480, 481f (Xem thêm Huyết áp) (BP)) buồng tim, van tim và hệ tuần hoàn, 473–475, 475f chu kỳ tim, 476f, 477 thành ngực và các phát hiện khi nghe tim, 476, 476b, 482f hệ dẫn truyền, 473– 475, 475f tim như một máy bơm, 475, 475b tiếng thổi tim, 485 (Xem thêm Tiếng thổi)) âm thanh tim, sự tách đôi của âm thanh, 503 áp lực và mạch đập tĩnh mạch cảnh, 480–481, 481f hình chiếu bề mặt của tim và các mạch máu lớn, 472–473, 472f–474f các thao tác tại giường, 509b–510b nắm chặt tay đẳng trương, 510b đứng và ngồi xổm, 509b tắc nghẽn động mạch tạm thời, 510b Nghiệm pháp Valsalva, 510b kỹ thuật khám, 491 huyết áp và nhịp tim, 492 động mạch cảnh, 496–497 áp lực tĩnh mạch cảnh, 492– 495 tiền sử bệnh, 485 đau ngực, 485, 486b ngất xỉu, 489 đánh trống ngực, 486, 487b khó thở, 487, 488b sưng tấy, 488, 489b tư vấn và thúc đẩy sức khỏe, 516 những thách thức trong phòng ngừa bệnh tim mạch, 517b người lớn tuổi, 1161b, 1172b khám sức khỏe, 80b, 490 ghi nhận kết quả, 513 Người chăm sóc trẻ sơ sinh, 1045, 1045b Carotene, 240, 622 Carotenemia, 622 Động mạch cảnh, 300, 303f nghe tim phổi, 496 khám, 313 sờ nắn, 496– 497, 496f mạch nghịch thường, 498b hẹp, 496 rung động, 496, 497 ngoằn ngoèo và gấp khúc, 496 Tiếng thổi động mạch cảnh, 496, 1068 Mạch cảnh, đặc điểm đánh giá 496, 497b Xoang cảnh, ấn vào, 497 Xương cổ tay, 814, 814f, 820 Hội chứng ống cổ tay, 815, 815f Hội chứng ống cổ tay, 817 Khớp sụn, 781b Biển hiệu của Castell, 634–635, 635f Đục thủy tinh thể, 339, 344, 351t nhân, 351t ngoại vi, 351t Cauda equina, 779, 901 Manh tràng, 604f, 605 Động mạch tạng, 542f Viêm mô tế bào, 547b, 548b, 553b, 572t–573t Trung tâm Kiểm soát và Phòng ngừa Dịch bệnh (CDC), 55, 129, 1011, 1140–1141, 1184 Ủy ban Tư vấn về Thực hành Tiêm chủng, 1149 về nuôi con bằng sữa mẹ/sữa công thức, 1149 về sàng lọc HIV, 1142 khuyến nghị về vệ sinh, 74b biện pháp phòng ngừa tiêu chuẩn và MRSA, 73b biện pháp phòng ngừa dựa trên đường lây truyền biện pháp phòng ngừa lây truyền qua đường không khí, 75b biện pháp phòng ngừa lây truyền qua tiếp xúc, 74b biện pháp phòng ngừa lây truyền qua giọt bắn, 74b cách ly ngược, 75b biện pháp phòng ngừa chung, 72 Hệ thần kinh trung ương (CNS), 197–200, 899 hệ acetylcholine, 199b, 199f não, 197, 899, 899f rối loạn của, 965t–967t hệ dopamine, 199b, 199f chất dẫn truyền thần kinh từ hệ điều hòa, 197 hệ norepinephrine, 198b, 198f hệ serotonin, 198, 198f tủy sống, 197, 900– 901, 901f cấu trúc và rối loạn tâm thần, 223t–224t Tụ máu dưới da đầu, 1019, 1106t Mất điều hòa tiểu não, 969t Bán cầu đại não, 899 Tai biến mạch máu não (CVA)."
+            "text": "Xem thêm Âm thanh tim."
+          },
+          {
+            "type": "paragraph",
+            "text": "Hệ tim mạch, 472 giải phẫu và sinh lý học, 472–473 anatomy and physiology, 472–473 mạch đập động mạch và huyết áp, 477–480, 481f (Xem thêm Huyết áp) (BP)) buồng tim, van tim và hệ tuần hoàn, 473–475, 475f chu kỳ tim, 476f, 477 thành ngực và các phát hiện khi nghe tim, 476, 476b, 482f hệ dẫn truyền, 473– 475, 475f tim như một máy bơm, 475, 475b tiếng thổi tim, 485 (Xem thêm Tiếng thổi)) âm thanh tim, sự tách đôi của âm thanh, 503 áp lực và mạch đập tĩnh mạch cảnh, 480–481, 481f hình chiếu bề mặt của tim và các mạch máu lớn, 472–473, 472f–474f các thao tác tại giường, 509b–510b nắm chặt tay đẳng trương, 510b đứng và ngồi xổm, 509b tắc nghẽn động mạch tạm thời, 510b Nghiệm pháp Valsalva, 510b kỹ thuật khám, 491 huyết áp và nhịp tim, 492 động mạch cảnh, 496–497 áp lực tĩnh mạch cảnh, 492– 495 tiền sử bệnh, 485 đau ngực, 485, 486b ngất xỉu, 489 đánh trống ngực, 486, 487b khó thở, 487, 488b sưng tấy, 488, 489b tư vấn và thúc đẩy sức khỏe, 516 những thách thức trong phòng ngừa bệnh tim mạch, 517b người lớn tuổi, 1161b, 1172b khám sức khỏe, 80b, 490 ghi nhận kết quả, 513 Người chăm sóc trẻ sơ sinh, 1045, 1045b Carotene, 240, 622 Carotenemia, 622 Động mạch cảnh, 300, 303f nghe tim phổi, 496 khám, 313 sờ nắn, 496– 497, 496f mạch nghịch thường, 498b hẹp, 496 rung động, 496, 497 ngoằn ngoèo và gấp khúc, 496 Tiếng thổi động mạch cảnh, 496, 1068 Mạch cảnh, đặc điểm đánh giá 496, 497b Xoang cảnh, ấn vào, 497 Xương cổ tay, 814, 814f, 820 Hội chứng ống cổ tay, 815, 815f Hội chứng ống cổ tay, 817 Khớp sụn, 781b Biển hiệu của Castell, 634–635, 635f Đục thủy tinh thể, 339, 344, 351t nhân, 351t ngoại vi, 351t Cauda equina, 779, 901 Manh tràng, 604f, 605 Động mạch tạng, 542f Viêm mô tế bào, 547b, 548b, 553b, 572t–573t Trung tâm Kiểm soát và Phòng ngừa Dịch bệnh (CDC), 55, 129, 1011, 1140–1141, 1184 Ủy ban Tư vấn về Thực hành Tiêm chủng, 1149 về nuôi con bằng sữa mẹ/sữa công thức, 1149 về sàng lọc HIV, 1142 khuyến nghị về vệ sinh, 74b biện pháp phòng ngừa tiêu chuẩn và MRSA, 73b biện pháp phòng ngừa dựa trên đường lây truyền biện pháp phòng ngừa lây truyền qua đường không khí, 75b biện pháp phòng ngừa lây truyền qua tiếp xúc, 74b biện pháp phòng ngừa lây truyền qua giọt bắn, 74b cách ly ngược, 75b biện pháp phòng ngừa chung, 72 Hệ thần kinh trung ương (CNS), 197–200, 899 hệ acetylcholine, 199b, 199f não, 197, 899, 899f rối loạn của, 965t–967t hệ dopamine, 199b, 199f chất dẫn truyền thần kinh từ hệ điều hòa, 197 hệ norepinephrine, 198b, 198f hệ serotonin, 198, 198f tủy sống, 197, 900– 901, 901f cấu trúc và rối loạn tâm thần, 223t–224t Tụ máu dưới da đầu, 1019, 1106t Mất điều hòa tiểu não, 969t Bán cầu đại não, 899 Tai biến mạch máu não (CVA)."
           },
           {
             "type": "paragraph",
@@ -50727,7 +50747,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Xem thêm Tiếng thổi tim. ở người lớn tuổi, 504 Nhịp tim ở trẻ em, 1057b kiểm tra, 182, 182f, 183 của trẻ sơ sinh, 1014b đo lường, 492 Nhịp tim bất thường, 1102t Nhịp tim bất thường, 522t, 523t Âm tim, 476, 1030 thêm trong thì tâm trương, 529t trong thì tâm thu, 528t đầu tiên, 526t biến thể, 526t thứ tư, 479, 479f thứ hai, 527t biến thể, 527t tách đôi, 484f, 503 thứ ba, 478, 478f Các nút Heberden, 821, 821f, 837t, 888 Đánh giá HEEADSSS, dành cho thanh thiếu niên, 1086, 1086b–1087b Bài kiểm tra gót chân chạm cẳng chân, 948, 948f HEENT của thanh thiếu niên, kỹ thuật khám, 1091b Biển hiệu Hegar, 1123, 1123f, 1135 Khám chiều cao trong thời kỳ mang thai, 1131–1132 trong khảo sát chung, 171–173 đo lường, 171, 171f, 172b Helix, 360, 360f Nôn ra máu, 617, 618b Đi ngoài ra máu, 618, 618b–619b, 665t, 676, 676b Liệt nửa người, 927 Ho ra máu, 428–429 Trĩ, 618, 676–678 trĩ ngoại, 684t trĩ nội, 684t Tiếng thổi ở gan, 668t Viêm gan, 611 Virus viêm gan A (HAV), 135, 651 Xét nghiệm kháng nguyên bề mặt viêm gan B (HBsAg), 1141 Virus viêm gan B (HBV), 651–652, 652b sàng lọc trong thai kỳ, 1140–1141 vắc xin, 73b, 135, 1185b. (Xem thêm Vắc xin) Virus viêm gan C (HCV), 652–653 Gan to, 646, 1033, 1070, 1092 Mảng báo hiệu của bệnh vảy phấn hồng, 273t Miễn dịch cộng đồng, 124 Bệnh giãn mao mạch xuất huyết di truyền, 407t Thoát vị, 614, 1035 phình ra, 642 thượng vị, 666t đùi, 691, 704–706, 755 bẹn (Xem Thoát vị bẹn) hoành, 619 vết mổ, 666t bẹn (Xem Thoát vị bẹn) bìu, 719t rốn, 666t bụng, 642, 666t Thoát vị đĩa đệm, 843 Virus Herpes simplex (HSV), 698 túi, 274t, 406t Vắc-xin Herpes zoster, 274t; Vắc-xin Herpes 134; Viêm miệng do Herpes, 1109t; Máy đo lồi mắt Hertel, 339; Thoát vị hoành, 619; Viêm tuyến mồ hôi mủ, 251, 591; Trở kháng âm thanh cao, 154; Tiếng khóc the thé, 1025; Xét nghiệm HPV nguy cơ cao (hrHPV), 760; Khớp bản lề, 781b; Hông."
+            "text": "Xem thêm Tiếng thổi tim. ở người lớn tuổi, 504 Nhịp tim ở trẻ em, 1057b kiểm tra, 182, 182f, 183 của trẻ sơ sinh, 1014b đo lường, 492 Nhịp tim bất thường, 1102t Nhịp tim bất thường, 522t, 523t Âm tim, 476, 1030 thêm trong thì tâm trương, 529t trong thì tâm thu, 528t đầu tiên, 526t biến thể, 526t thứ tư, 479, 479f thứ hai, 527t biến thể, 527t tách đôi, 484f, 503 thứ ba, 478, 478f Các nút Heberden, 821, 821f, 837t, 888 Đánh giá HEEADSSS, dành cho thanh thiếu niên, 1086, 1086b–1087b Bài kiểm tra gót chân chạm cẳng chân, 948, 948f HEENT của thanh thiếu niên, kỹ thuật khám, 1091b Biển hiệu Hegar, 1123, 1123f, 1135 Khám chiều cao trong thời kỳ mang thai, 1131–1132 trong khảo sát chung, 171–173 đo lường, 171, 171f, 172b Helix, 360, 360f Nôn ra máu, 617, 618b Đi ngoài ra máu, 618, 618b–619b, 665t, 676, 676b Liệt nửa người, 927 Ho ra máu, 428–429 Trĩ, 618, 676–678 trĩ ngoại, 684t trĩ nội, 684t Tiếng thổi ở gan, 668t Viêm gan, 611 Virus viêm gan A (HAV), 135, 651 Xét nghiệm kháng nguyên bề mặt viêm gan B (HBsAg), 1141 Virus viêm gan B (HBV), 651–652, 652b sàng lọc trong thai kỳ, 1140–1141 vắc xin, 73b, 135, 1185b."
+          },
+          {
+            "type": "paragraph",
+            "text": "(Xem thêm Vắc xin) Virus viêm gan C (HCV), 652–653 Gan to, 646, 1033, 1070, 1092 Mảng báo hiệu của bệnh vảy phấn hồng, 273t Miễn dịch cộng đồng, 124 Bệnh giãn mao mạch xuất huyết di truyền, 407t Thoát vị, 614, 1035 phình ra, 642 thượng vị, 666t đùi, 691, 704–706, 755 bẹn (Xem Thoát vị bẹn) hoành, 619 vết mổ, 666t bẹn (Xem Thoát vị bẹn) bìu, 719t rốn, 666t bụng, 642, 666t Thoát vị đĩa đệm, 843 Virus Herpes simplex (HSV), 698 túi, 274t, 406t Vắc-xin Herpes zoster, 274t; Vắc-xin Herpes 134; Viêm miệng do Herpes, 1109t; Máy đo lồi mắt Hertel, 339; Thoát vị hoành, 619; Viêm tuyến mồ hôi mủ, 251, 591; Trở kháng âm thanh cao, 154; Tiếng khóc the thé, 1025; Xét nghiệm HPV nguy cơ cao (hrHPV), 760; Khớp bản lề, 781b; Hông."
           },
           {
             "type": "paragraph",
@@ -50842,7 +50866,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Xem thêm Đau Tiểu đêm, 714t–715t Đau lưng về đêm, 894t. Xem thêm Đau lưng dưới Xuất tinh về đêm hoặc ban ngày, 1092 Nốt sần (da), 249b, 249f Nốt sần, vú, 592 Bệnh gan nhiễm mỡ không do rượu (NALFD), 611 Cấu trúc khớp không liên quan đến khớp, 782b Đau vú không theo chu kỳ, 582 Viêm niệu đạo không do lậu (NGU), 698 Norepinephrine, 198b, 198f Âm ruột bình thường, 628b Giải phẫu và sinh lý mũi, 363, 363f của trẻ em, 1062 kỹ thuật khám, 379 khoang mũi và niêm mạc, 379–380, 379f nasal cavity and mucosa, 379–380, 379f vách ngăn mũi, 379, 379f bề mặt mũi, 379 tiền sử bệnh, 364 chảy máu cam, 371, 371b–372b chảy máu mũi, 371, 371b–372b chảy nước mũi và nghẹt mũi, 370, 370b–371b của trẻ sơ sinh, kỹ thuật khám, 1023–1024, 1024b khám thể chất, 82b, 372 ghi nhận kết quả, 381–382 Cứng cổ, 1066 Nhân tủy, 777 Số lượng cần thiết để gây hại (NNH), 147b Số lượng cần điều trị (NNT), 147b Thang điểm đánh giá số (NRS), 186, 187b, 187f Khuỷu tay của người giữ trẻ, 1074 Viện dưỡng lão, thu thập thông tin bệnh sử, 62 Rung giật nhãn cầu, 384t, 922, 1022 ngang, 985t đập sang trái, 984t lắc lư, 984t xoay tròn, 985t dọc, 985t O Bệnh nhân béo phì, khám sức khỏe, 81b Béo phì, 120b, 129, 132b, 169, 174b, 1090, 1096 Nỗi ám ảnh, 214b Hô hấp tắc nghẽn, 464t Ngưng thở khi ngủ do tắc nghẽn (OSA), 431, 453 dịch tễ học, 453 Thang đo mức độ buồn ngủ Epworth, sàng lọc 454b, 453–454 Bảng câu hỏi STOP-Bang, 453–454, 454b Sự mê sảng, 207b Cơ bịt trong, 691, 691f Dấu hiệu bịt, 640b, 641f Dây thần kinh vận nhãn (CN III), 323, 323f liệt, 352t Mỏm răng, 778 Odynophagia, 619, 620b Người lớn tuổi, 1158f những thay đổi về giải phẫu và sinh lý ở, 1159 vú và nách, 1161b hệ tim mạch, 1161b hệ tiết niệu sinh dục nữ, 1162b hệ tiêu hóa, 1162b đầu, mắt, tai, mũi và họng, 1161b, 1161f hệ tiết niệu sinh dục nam, 1162b trạng thái tâm thần, 1160b hệ cơ xương, 1162b hệ thần kinh, 1162b hệ mạch ngoại vi, 1161b da, 1160b, 1160f ngực và phổi, 1161b cột sống, 1160b, 1160f dấu hiệu sinh tồn, 1160b tiếng tim S3 ở, 483 biểu hiện không điển hình của bệnh ở, 1179, 1179b giao tiếp với, 1162, 1163b được định nghĩa, 1159 dữ liệu nhân khẩu học, 1158 Khung 5M dành cho người cao tuổi, 1164 1164–1169 hỏi bệnh sử, 1183 tư vấn và thúc đẩy sức khỏe, 1185–1187, 1186b lạm dụng người cao tuổi, 1187, 1188, 1189b an toàn gia đình và phòng ngừa té ngã, 1189– 1190, 1189b tiêm chủng, 1184, 1185b quyết định dịch vụ sàng lọc/ phòng ngừa, 1183–1184, 1184f và hạ thân nhiệt, 183 khám sức khỏe tổng quát ở, 1170 bụng, 1172b hậu môn và trực tràng, 1172b vú và nách, 1172b hệ tim mạch, 1172b tai, 1171b mắt, 1171b hệ tiết niệu sinh dục nữ, 1172b khám tổng quát, 1170b tóc và móng, 1170b đầu và cổ, 1171b Hệ tiết niệu sinh dục nam, 1172b Hệ cơ xương, 1173b Hệ thần kinh, 1173b Mũi, 1171b Khoang miệng và răng, 1171b Hệ mạch máu ngoại vi, 1172b Da, 1170b Ngực và phổi, 1171b Dấu hiệu sinh tồn, 1170b Mỏm khuỷu, 812 Túi hoạt dịch mỏm khuỷu, 810, 810f Viêm túi hoạt dịch mỏm khuỷu, 836t Thiểu kinh, 737b Bong móng, 290t Nấm móng, 291t Trứng, 733 Bệnh tăng nhãn áp góc mở, 344 nguyên phát, 344 Câu hỏi mở, 7b Sử dụng kính soi đáy mắt, 335b–336b Sàng lọc cơ hội, 269 Đối ngón cái, 826b, 826f, 828 Thị giác teo, 355t Đĩa thị giác, 321– 322, 322f bất thường của, 355t kiểm tra, 337b– 339b biến thể của, 354t Đáy thị giác."
+            "text": "Xem thêm Đau Tiểu đêm, 714t–715t Đau lưng về đêm, 894t."
+          },
+          {
+            "type": "paragraph",
+            "text": "Xem thêm Đau lưng dưới Xuất tinh về đêm hoặc ban ngày, 1092 Nốt sần (da), 249b, 249f Nốt sần, vú, 592 Bệnh gan nhiễm mỡ không do rượu (NALFD), 611 Cấu trúc khớp không liên quan đến khớp, 782b Đau vú không theo chu kỳ, 582 Viêm niệu đạo không do lậu (NGU), 698 Norepinephrine, 198b, 198f Âm ruột bình thường, 628b Giải phẫu và sinh lý mũi, 363, 363f của trẻ em, 1062 kỹ thuật khám, 379 khoang mũi và niêm mạc, 379–380, 379f nasal cavity and mucosa, 379–380, 379f vách ngăn mũi, 379, 379f bề mặt mũi, 379 tiền sử bệnh, 364 chảy máu cam, 371, 371b–372b chảy máu mũi, 371, 371b–372b chảy nước mũi và nghẹt mũi, 370, 370b–371b của trẻ sơ sinh, kỹ thuật khám, 1023–1024, 1024b khám thể chất, 82b, 372 ghi nhận kết quả, 381–382 Cứng cổ, 1066 Nhân tủy, 777 Số lượng cần thiết để gây hại (NNH), 147b Số lượng cần điều trị (NNT), 147b Thang điểm đánh giá số (NRS), 186, 187b, 187f Khuỷu tay của người giữ trẻ, 1074 Viện dưỡng lão, thu thập thông tin bệnh sử, 62 Rung giật nhãn cầu, 384t, 922, 1022 ngang, 985t đập sang trái, 984t lắc lư, 984t xoay tròn, 985t dọc, 985t O Bệnh nhân béo phì, khám sức khỏe, 81b Béo phì, 120b, 129, 132b, 169, 174b, 1090, 1096 Nỗi ám ảnh, 214b Hô hấp tắc nghẽn, 464t Ngưng thở khi ngủ do tắc nghẽn (OSA), 431, 453 dịch tễ học, 453 Thang đo mức độ buồn ngủ Epworth, sàng lọc 454b, 453–454 Bảng câu hỏi STOP-Bang, 453–454, 454b Sự mê sảng, 207b Cơ bịt trong, 691, 691f Dấu hiệu bịt, 640b, 641f Dây thần kinh vận nhãn (CN III), 323, 323f liệt, 352t Mỏm răng, 778 Odynophagia, 619, 620b Người lớn tuổi, 1158f những thay đổi về giải phẫu và sinh lý ở, 1159 vú và nách, 1161b hệ tim mạch, 1161b hệ tiết niệu sinh dục nữ, 1162b hệ tiêu hóa, 1162b đầu, mắt, tai, mũi và họng, 1161b, 1161f hệ tiết niệu sinh dục nam, 1162b trạng thái tâm thần, 1160b hệ cơ xương, 1162b hệ thần kinh, 1162b hệ mạch ngoại vi, 1161b da, 1160b, 1160f ngực và phổi, 1161b cột sống, 1160b, 1160f dấu hiệu sinh tồn, 1160b tiếng tim S3 ở, 483 biểu hiện không điển hình của bệnh ở, 1179, 1179b giao tiếp với, 1162, 1163b được định nghĩa, 1159 dữ liệu nhân khẩu học, 1158 Khung 5M dành cho người cao tuổi, 1164 1164–1169 hỏi bệnh sử, 1183 tư vấn và thúc đẩy sức khỏe, 1185–1187, 1186b lạm dụng người cao tuổi, 1187, 1188, 1189b an toàn gia đình và phòng ngừa té ngã, 1189– 1190, 1189b tiêm chủng, 1184, 1185b quyết định dịch vụ sàng lọc/ phòng ngừa, 1183–1184, 1184f và hạ thân nhiệt, 183 khám sức khỏe tổng quát ở, 1170 bụng, 1172b hậu môn và trực tràng, 1172b vú và nách, 1172b hệ tim mạch, 1172b tai, 1171b mắt, 1171b hệ tiết niệu sinh dục nữ, 1172b khám tổng quát, 1170b tóc và móng, 1170b đầu và cổ, 1171b Hệ tiết niệu sinh dục nam, 1172b Hệ cơ xương, 1173b Hệ thần kinh, 1173b Mũi, 1171b Khoang miệng và răng, 1171b Hệ mạch máu ngoại vi, 1172b Da, 1170b Ngực và phổi, 1171b Dấu hiệu sinh tồn, 1170b Mỏm khuỷu, 812 Túi hoạt dịch mỏm khuỷu, 810, 810f Viêm túi hoạt dịch mỏm khuỷu, 836t Thiểu kinh, 737b Bong móng, 290t Nấm móng, 291t Trứng, 733 Bệnh tăng nhãn áp góc mở, 344 nguyên phát, 344 Câu hỏi mở, 7b Sử dụng kính soi đáy mắt, 335b–336b Sàng lọc cơ hội, 269 Đối ngón cái, 826b, 826f, 828 Thị giác teo, 355t Đĩa thị giác, 321– 322, 322f bất thường của, 355t kiểm tra, 337b– 339b biến thể của, 354t Đáy thị giác."
           },
           {
             "type": "paragraph",

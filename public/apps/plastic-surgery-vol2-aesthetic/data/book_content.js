@@ -820,14 +820,7 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "Phục hồi độ ẩm bình thường cho da khô ráp và giúp ngăn ngừa tình trạng khô tái phát trong thời gian dài hơn so với các sản phẩm khác, ngay cả những sản phẩm chứa petrolatum. Glycerin tạo ra sự giãn nở của lớp sừng (SC) do làm tăng độ dày của tế bào sừng và tạo ra các khoảng trống mở rộng giữa các lớp tế bào sừng. Do đó, dường như glycerin tạo ra một bể chứa khả năng giữ ẩm giúp da chống lại tình trạng khô tốt hơn. Đáng lưu ý là, trong khi glycerol có thể được cung cấp từ các chế phẩm bôi tại chỗ, nó cũng có thể được vận chuyển từ hệ tuần hoàn vào thượng bì qua các kênh aquaporin."
-          }
-        ]
-      },
-      {
-        "id": "u1_s10",
-        "code": "1.10",
-        "title": "vảy và tăng cường độ liên kết, giúp làm phẳng các mép cong cuộn của",
-        "blocks": [
+          },
           {
             "type": "paragraph",
             "text": "Vảy và tăng cường độ liên kết, giúp làm phẳng các mép cong cuộn của từng tế bào sừng riêng lẻ, chất làm mềm da (emollients) mang lại một bề mặt mịn màng, và được thêm vào mỹ phẩm để làm mềm và mịn da. Nhiều chất làm mềm da cũng hoạt động như chất giữ ẩm (humectants) và chất dưỡng ẩm khóa ẩm (occlusive moisturizers) một trong số ít các sản phẩm có nguồn gốc thực vật được Cục Quản lý Thực phẩm và Dược phẩm Hoa Kỳ (FDA) dán nhãn là chất bảo vệ da hiệu quả. Bơ hạt mỡ Được sử dụng rộng rãi trong các công thức mỹ phẩm như một chất dưỡng ẩm, đặc biệt là chất làm mềm da, bơ hạt mỡ (Butyrospermum parkii) là một chất béo tự nhiên có nguồn gốc từ cây shea hoặc karite châu Phi đã được chứng minh là có hoạt tính chống viêm. Bơ hạt mỡ được tìm thấy trong các sản phẩm chăm sóc da và các sản phẩm chăm sóc tóc khác nhau, đặc biệt là các sản phẩm chăm sóc da cao cấp, và được ca ngợi vì mang lại nhiều lợi ích làm mềm da phong phú."
@@ -999,8 +992,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u1_s11",
-        "code": "1.11",
+        "id": "u1_s10",
+        "code": "1.10",
         "title": "Điều trị bằng laser và ánh sáng Liệu pháp ánh sáng xung cường độ",
         "blocks": [
           {
@@ -1037,7 +1030,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Viêm phế quản, loét dạ dày, viêm gan, tăng đường huyết, tăng huyết áp, viêm, mất ngủ, viêm thận, suy nhược thần kinh, xơ cứng bì hệ thống và ung thư. Từ thời cổ đại, G. lucidum đã được sử dụng ở Trung Quốc dưới dạng bột khô để điều trị ung thư, và hiện nay được dùng như một phương thuốc tại nhà để điều trị vết thương và viêm. Nghiên cứu gần đây trên chuột cống và chuột nhắt đã gợi ý rằng dịch chiết ethanol từ hệ sợi nấm của G. lucidum thể hiện các đặc tính chống peroxy hóa, chống viêm, chống đột biến và chống oxy hóa đáng kể. G. cán và bột yến mạch thông thường trong kho vũ khí điều trị da liễu hiện đại. Nó phân tán dễ dàng hơn trong nước tắm và cũng có thể được thêm vào kem và sữa dưỡng trong các sản phẩm bôi tại chỗ được avenanthramide thể hiện trong một nghiên cứu, trong đó các tế bào sừng (keratinocytes) được ủ với một chất kích ứng IL8 tiền viêm khi có mặt tá dược hoặc avenanthramide. Sự giải phóng cytokine tiền viêm IL8 đã giảm 10–25% nhờ sự có mặt của avenanthramide. Selenium, một nguyên tố vi lượng thiết yếu trong cơ thể người, được cho là thể hiện hoạt tính chống ung thư, chống viêm, chống oxy hóa và do đó chống lão hóa. Nước, đất và thực phẩm thực vật là những nguồn cung cấp selenium chính. Nó cũng được tìm thấy trong thịt, cá, hạt quả hạch Brazil, động vật có vỏ, các sản phẩm từ sữa, ngũ cốc và các sản phẩm ngũ cốc."
+            "text": "Viêm phế quản, loét dạ dày, viêm gan, tăng đường huyết, tăng huyết áp, viêm, mất ngủ, viêm thận, suy nhược thần kinh, xơ cứng bì hệ thống và ung thư. Từ thời cổ đại, G. lucidum đã được sử dụng ở Trung Quốc dưới dạng bột khô để điều trị ung thư, và hiện nay được dùng như một phương thuốc tại nhà để điều trị vết thương và viêm. Nghiên cứu gần đây trên chuột cống và chuột nhắt đã gợi ý rằng dịch chiết ethanol từ hệ sợi nấm của G. lucidum thể hiện các đặc tính chống peroxy hóa, chống viêm, chống đột biến và chống oxy hóa đáng kể. G. cán và bột yến mạch thông thường trong kho vũ khí điều trị da liễu hiện đại. Nó phân tán dễ dàng hơn trong nước tắm và cũng có thể được thêm vào kem và sữa dưỡng trong các sản phẩm bôi tại chỗ được avenanthramide thể hiện trong một nghiên cứu, trong đó các tế bào sừng (keratinocytes) được ủ với một chất kích ứng IL8 tiền viêm khi có mặt tá dược hoặc avenanthramide. Sự giải phóng cytokine tiền viêm IL8 đã giảm 10–25% nhờ sự có mặt của avenanthramide. Selenium, một nguyên tố vi lượng thiết yếu trong cơ thể người, được cho là thể hiện hoạt tính chống ung thư, chống viêm, chống oxy hóa và do đó chống lão hóa."
+          },
+          {
+            "type": "paragraph",
+            "text": "Nước, đất và thực phẩm thực vật là những nguồn cung cấp selenium chính. Nó cũng được tìm thấy trong thịt, cá, hạt quả hạch Brazil, động vật có vỏ, các sản phẩm từ sữa, ngũ cốc và các sản phẩm ngũ cốc."
           },
           {
             "type": "paragraph",
@@ -1094,8 +1091,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u1_s12",
-        "code": "1.12",
+        "id": "u1_s11",
+        "code": "1.11",
         "title": "Sau 12 tuần thoa cả kem dưỡng ẩm và tá dược (vehicle) ngày hai lần",
         "blocks": [
           {
@@ -1209,8 +1206,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u1_s13",
-        "code": "1.13",
+        "id": "u1_s12",
+        "code": "1.12",
         "title": "Do đó, miễn là nếp nhăn hoặc đường nét kém thẩm mỹ ít nhất do một",
         "blocks": [
           {
@@ -1340,8 +1337,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u1_s14",
-        "code": "1.14",
+        "id": "u1_s13",
+        "code": "1.13",
         "title": "Lựa chọn bệnh nhân Chi tiết ra quyết định lựa chọn bệnh nhân cho",
         "blocks": [
           {
@@ -1439,8 +1436,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u1_s15",
-        "code": "1.15",
+        "id": "u1_s14",
+        "code": "1.14",
         "title": "Để tối đa hóa hiệu quả nâng cung mày, việc tiêm vào các phần cơ",
         "blocks": [
           {
@@ -1538,8 +1535,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u1_s16",
-        "code": "1.16",
+        "id": "u1_s15",
+        "code": "1.15",
         "title": "Cơ cằm Nhiều bệnh nhân xuất hiện tình trạng lồi lõm sần da mất thẩm",
         "blocks": [
           {
@@ -1641,8 +1638,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u1_s17",
-        "code": "1.17",
+        "id": "u1_s16",
+        "code": "1.16",
         "title": "Ngày nay, các bác sĩ phẫu thuật tạo hình đã có trong tay nhiều chất",
         "blocks": [
           {
@@ -1764,8 +1761,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u1_s18",
-        "code": "1.18",
+        "id": "u1_s17",
+        "code": "1.17",
         "title": "Collagen bò (bovine collagen), được bán trên thị trường với tên gọi",
         "blocks": [
           {
@@ -1818,7 +1815,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Kỹ thuật tiêm Trước khi sử dụng chất làm đầy dạng tiêm, cần cân nhắc gây tê các vùng cần điều trị. Các kỹ thuật phong bế thần kinh (nerve blocks), chẳng hạn như thần kinh cằm, dưới ổ mắt hoặc trên ổ mắt/trên ròng rọc, mang lại hiệu quả tốt và giúp giảm đau cho các vùng rộng trên khuôn mặt. Một lựa chọn khác bao gồm tiêm ngấm vùng điều trị bằng lidocaine; tuy nhiên, điều này có thể dẫn đến làm biến dạng cấu trúc giải phẫu cần chỉnh sửa, và do đó có khả năng dẫn đến chỉnh sửa quá mức hoặc chưa đủ. Việc sử dụng epinephrine kết hợp tiêm ngấm có thể làm giảm bầm máu với kim 30–31G. Các sản phẩm như vậy bao gồm chất làm đầy (filler) HA như Restylane Fine Lines và tất cả các collagen. Các sản phẩm HA có độ nhớt cao hơn như Restylane, Perlane và Juvaderm có thể được tiêm chậm qua kim nhỏ như 30G, hoặc qua kim 28G lớn hơn một cách dễ dàng hơn. Radiesse thường đòi hỏi kim 28G, trong khi Sculptra và ArteFill, vốn thuộc nhóm các sản phẩm tiêm có độ nhớt cao nhất, đòi hỏi kim tối thiểu 26G. Tiêm thường được thực hiện theo kỹ thuật tiêm lùi kim (retrograde), khi kim được rút ra; tuy nhiên, khi sản phẩm được phối hợp với lidocaine, vừa tiến kim vừa tiêm được chỉ định cho ít nhất một phần thể tích cần điều chỉnh."
+            "text": "Kỹ thuật tiêm Trước khi sử dụng chất làm đầy dạng tiêm, cần cân nhắc gây tê các vùng cần điều trị. Các kỹ thuật phong bế thần kinh (nerve blocks), chẳng hạn như thần kinh cằm, dưới ổ mắt hoặc trên ổ mắt/trên ròng rọc, mang lại hiệu quả tốt và giúp giảm đau cho các vùng rộng trên khuôn mặt. Một lựa chọn khác bao gồm tiêm ngấm vùng điều trị bằng lidocaine; tuy nhiên, điều này có thể dẫn đến làm biến dạng cấu trúc giải phẫu cần chỉnh sửa, và do đó có khả năng dẫn đến chỉnh sửa quá mức hoặc chưa đủ. Việc sử dụng epinephrine kết hợp tiêm ngấm có thể làm giảm bầm máu với kim 30–31G. Các sản phẩm như vậy bao gồm chất làm đầy (filler) HA như Restylane Fine Lines và tất cả các collagen. Các sản phẩm HA có độ nhớt cao hơn như Restylane, Perlane và Juvaderm có thể được tiêm chậm qua kim nhỏ như 30G, hoặc qua kim 28G lớn hơn một cách dễ dàng hơn. Radiesse thường đòi hỏi kim 28G, trong khi Sculptra và ArteFill, vốn thuộc nhóm các sản phẩm tiêm có độ nhớt cao nhất, đòi hỏi kim tối thiểu 26G."
+          },
+          {
+            "type": "paragraph",
+            "text": "Tiêm thường được thực hiện theo kỹ thuật tiêm lùi kim (retrograde), khi kim được rút ra; tuy nhiên, khi sản phẩm được phối hợp với lidocaine, vừa tiến kim vừa tiêm được chỉ định cho ít nhất một phần thể tích cần điều chỉnh."
           },
           {
             "type": "paragraph",
@@ -1863,8 +1864,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u1_s19",
-        "code": "1.19",
+        "id": "u1_s18",
+        "code": "1.18",
         "title": "Kỹ thuật luồn kim có thể thực hiện theo hướng song song hoặc đan",
         "blocks": [
           {
@@ -1962,8 +1963,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u1_s20",
-        "code": "1.20",
+        "id": "u1_s19",
+        "code": "1.19",
         "title": "Ở thái dương và cạnh cung gò má, điều quan trọng là phải đặt chất",
         "blocks": [
           {
@@ -2065,8 +2066,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u1_s21",
-        "code": "1.21",
+        "id": "u1_s20",
+        "code": "1.20",
         "title": "Việc sử dụng thuốc chống đông máu (blood thinners) (coumadin, thuốc",
         "blocks": [
           {
@@ -2168,8 +2169,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u1_s22",
-        "code": "1.22",
+        "id": "u1_s21",
+        "code": "1.21",
         "title": "Vào thời Trung Cổ, rượu vang cũ chứa acid tartaric cũng được sử",
         "blocks": [
           {
@@ -2263,14 +2264,7 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "Các tế bào biểu mô dường như là nguồn phát tín hiệu kích thích để các tế bào viêm trải qua quá trình chết tế bào theo chương trình (apoptosis). Tuy nhiên, nếu giai đoạn viêm tiếp tục kéo dài hơn 2–3 tuần, thì kích thích này có thể bị mất và có thể dẫn đến hình thành sẹo phì đại. Lột da bằng hóa chất (chemical peels) ở mức độ sâu hơn sẽ kích hoạt phản ứng viêm và tăng sinh này, dẫn đến tái cấu trúc collagen sau đó. Tuy nhiên, nếu thủ thuật lột da được thực hiện trong môi trường được kiểm soát dưới các điều kiện tối ưu, sẹo có xu hướng được giảm thiểu tối đa khi collagen được tái tổ chức lại."
-          }
-        ]
-      },
-      {
-        "id": "u1_s23",
-        "code": "1.23",
-        "title": "đơn sắc mạnh hơn",
-        "blocks": [
+          },
           {
             "type": "paragraph",
             "text": "Đơn sắc mạnh hơn. Xét về môi trường hoạt chất laser, có laser diode, laser thể rắn, và laser chất khí. Một ví dụ về laser thể rắn là laser erbium glass. Những loại laser này có một thanh tinh thể rắn được bơm kích hoạt bởi đèn flash. Các laser diode thu nhỏ ngày càng trở nên phổ biến. Một số laser diode được đặt tách rời khỏi tay cầm (handpiece) và truyền dẫn qua sợi quang. Các loại khác được cấu hình với các diode laser tích hợp ngay trong tay cầm. Các thiết bị ánh sáng xung cường độ cao ngày càng có thể so sánh được với các laser phát ra các xung thuộc miền mili giây (ms)."
@@ -2358,14 +2352,7 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "Da trước điều trị có thể là một biện pháp hỗ trợ hữu ích nhằm cải thiện kết quả tổng thể. Hoạt chất phổ biến nhất được sử dụng để chuẩn bị da là acid transretinoic (RetinA, Renova), một chất tẩy tế bào chết được cho là tạo điều kiện cho hoạt chất lột da thâm nhập đồng đều và thúc đẩy quá trình tái biểu mô hóa diễn ra nhanh hơn. Thuốc này có thể được bôi mỗi tối hoặc cách đêm trong vài tuần trước khi lột da, tùy thuộc vào mức độ kích ứng da gây ra và khả năng dung nạp của bệnh nhân."
-          }
-        ]
-      },
-      {
-        "id": "u1_s24",
-        "code": "1.24",
-        "title": "lưới (reticular dermis)",
-        "blocks": [
+          },
           {
             "type": "paragraph",
             "text": "Hydrocarbonat. Hồng ban xuất hiện sau khi bôi, thường đi kèm với phù. Các mảng trắng bắt đầu phát triển chậm, cho thấy tình trạng ly thượng bì của thượng bì khỏi lớp trung bì bên dưới. Sự xuất hiện của hiện tượng đông tuyết biểu thị độ sâu phá hủy sâu hơn vào trung bì và không được mong muốn trong các thủ thuật vốn được coi là các phương pháp điều trị nông. Sự bong vảy sẽ diễn ra trong vài ngày tiếp theo và quá trình tái biểu mô hóa hoàn tất trong vòng 7–10 ngày. Có thể cần nhiều lần điều trị để đạt được kết quả mong muốn. Các lần điều trị lặp lại này nên cách nhau vài tuần."
@@ -2465,8 +2452,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u1_s25",
-        "code": "1.25",
+        "id": "u1_s22",
+        "code": "1.22",
         "title": "Thủ thuật làm săn chắc da xung dài làm nóng sâu hơn Có một số tay",
         "blocks": [
           {
@@ -2568,8 +2555,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u1_s26",
-        "code": "1.26",
+        "id": "u1_s23",
+        "code": "1.23",
         "title": "HarmonyXL (Alma Lasers, Buffalo Grove, IL) là laser Er",
         "blocks": [
           {
@@ -2671,8 +2658,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u1_s27",
-        "code": "1.27",
+        "id": "u1_s24",
+        "code": "1.24",
         "title": "Bắn laser toàn mặt mất khoảng 20 phút",
         "blocks": [
           {
@@ -2928,14 +2915,7 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "Lớp 4 Lớp 4 là mặt phẳng thực hiện phẫu tích trong phẫu thuật căng da mặt dưới SMAS (subSMAS facelifts). Đây là một vùng có độ phức tạp đáng kể và chứa các cấu trúc sau: (1) các khoang mô mềm (soft tissue spaces); (2) các dây chằng treo (retaining ligaments); (3) các lớp sâu của các cơ nội tại đi từ chỗ bám xương đến nguyên ủy mô mềm nông hơn của chúng; và (4) các nhánh dây thần kinh mặt (facial nerve branches), đi từ sâu ra nông."
-          }
-        ]
-      },
-      {
-        "id": "u2_s5",
-        "code": "2.5",
-        "title": "biểu cảm khuôn mặt nào diễn ra ở đây, trung bì, mô dưới da, SMAS và",
-        "blocks": [
+          },
           {
             "type": "paragraph",
             "text": "Biểu cảm khuôn mặt nào diễn ra ở đây, trung bì, mô dưới da, SMAS và bao tuyến mang tai bên dưới (các lớp 1–5) liên kết với nhau thành một vùng dây chằng treo. Lớp 4 ở đây giảm đi thành một lớp dung hợp, không có khoang mô mềm. Đặc tính dạng dây chằng của vùng bất động Giải phẫu khuôn mặt lão hóa này giúp nó trở nên hữu ích về mặt phẫu thuật cho việc cố định bằng chỉ khâu."
@@ -3010,7 +2990,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Giải phẫu khuôn mặt lão hóa Hình 6.10 Khoang trước gò má nằm phủ lên thân xương gò má. Nguyên ủy của các cơ gò má trải dài dưới sàn. Trần khoang được tạo bởi cơ vòng mắt lót bởi mỡ dưới cơ vòng mi (SOOF). Bờ dây chằng phía trên được tạo bởi dây chằng giữ cơ vòng mi không khỏe bằng bờ dưới được tăng cường bởi dây chằng gò má. Khoang trước gò má Khoang hình tam giác này nằm phủ lên thân xương gò má, sàn của nó che phủ các nguyên ủy của các cơ gò má. Khoang này cho phép sự di động độc lập của cơ vòng mắt (pars orbitale) ở trần tách biệt với các cơ gò má dưới sàn hoặc liềm gò má. Những biến dạng này cho thấy sự hiện diện của độ nhão mô đáng kể và việc điều trị nhằm làm săn chắc độ nhão mô của trần và ranh giới dây chằng phía trên. Khoang trước cơ cắn Khoang này nằm phủ lên nửa dưới cơ cắn và tương tự như khoang thái dương, ở chỗ nó nằm phủ lên cân sâu của một cơ nhai (Hình 6.11). Mặt phẳng mô mềm trượt Hình 6.11 Khoang trước cơ cắn hình quả trám nằm phủ lên nửa dưới cơ cắn. Trần khoang được tạo bởi cơ bám da cổ. Bờ sau được giới hạn bởi bờ trước của PAF dày chắc và bờ trước được gia cố bởi các dây chằng cơ cắn gần bờ trước cơ cắn. Ranh giới dưới có dạng mạc treo và không chứa bất kỳ dây chằng nào."
+            "text": "Giải phẫu khuôn mặt lão hóa Hình 6.10 Khoang trước gò má nằm phủ lên thân xương gò má. Nguyên ủy của các cơ gò má trải dài dưới sàn. Trần khoang được tạo bởi cơ vòng mắt lót bởi mỡ dưới cơ vòng mi (SOOF). Bờ dây chằng phía trên được tạo bởi dây chằng giữ cơ vòng mi không khỏe bằng bờ dưới được tăng cường bởi dây chằng gò má. Khoang trước gò má Khoang hình tam giác này nằm phủ lên thân xương gò má, sàn của nó che phủ các nguyên ủy của các cơ gò má. Khoang này cho phép sự di động độc lập của cơ vòng mắt (pars orbitale) ở trần tách biệt với các cơ gò má dưới sàn hoặc liềm gò má. Những biến dạng này cho thấy sự hiện diện của độ nhão mô đáng kể và việc điều trị nhằm làm săn chắc độ nhão mô của trần và ranh giới dây chằng phía trên. Khoang trước cơ cắn Khoang này nằm phủ lên nửa dưới cơ cắn và tương tự như khoang thái dương, ở chỗ nó nằm phủ lên cân sâu của một cơ nhai (Hình 6.11). Mặt phẳng mô mềm trượt Hình 6.11 Khoang trước cơ cắn hình quả trám nằm phủ lên nửa dưới cơ cắn. Trần khoang được tạo bởi cơ bám da cổ. Bờ sau được giới hạn bởi bờ trước của PAF dày chắc và bờ trước được gia cố bởi các dây chằng cơ cắn gần bờ trước cơ cắn."
+          },
+          {
+            "type": "paragraph",
+            "text": "Ranh giới dưới có dạng mạc treo và không chứa bất kỳ dây chằng nào."
           },
           {
             "type": "paragraph",
@@ -3031,8 +3015,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u2_s6",
-        "code": "2.6",
+        "id": "u2_s5",
+        "code": "2.5",
         "title": "Các nhánh dây thần kinh mặt Vùng nguy hiểm đối với tổn thương dây",
         "blocks": [
           {
@@ -3122,8 +3106,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u2_s7",
-        "code": "2.7",
+        "id": "u2_s6",
+        "code": "2.6",
         "title": "Sự liên kết lỏng lẻo phản ánh khoang thái dương (temporal space)",
         "blocks": [
           {
@@ -3196,7 +3180,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Ranh giới của các khoang, được tăng cường bởi các dây chằng treo, là nơi tọa lạc các cấu trúc giải phẫu quan trọng. Những cấu trúc này cần được giải phóng chính xác để loại bỏ lực kéo giữ của chúng lên các mô mềm, điều này khó khăn hơn ở bệnh nhân trẻ tuổi do các dây chằng dày đặc và khỏe hơn. Việc quan sát rõ ràng, được tối ưu hóa bằng cách nâng các khoang mặt lân cận đã mở, mang lại nhiều thuận lợi. Khi sử dụng kéo đầu tù với động tác mở nhẹ hai lưỡi kéo theo chiều dọc, lớp mỡ và mô liên kết thưa xung quanh sẽ tách ra để lộ các dây chằng và các nhánh dây thần kinh mặt liên quan đến chúng các chiến lược trẻ hóa vùng trán. Vị trí chân mày là kết quả tổng hợp của các lực kéo xuống chân mày, các lực nâng chân mày và các cấu trúc neo giữ chân mày tại chỗ. Sự hạ chân mày do các cơ cau mày vùng gian mày gây ra, cùng với cơ vòng mi và trọng lực. Cơ trán là cơ duy nhất nâng mày hiệu quả. Vẻ hấp dẫn của vùng quanh ổ mắt liên quan mật thiết đến hình dạng chân mày và vị trí chân mày trong mối tương quan với mi trên và rãnh mi trên. Lão hóa gây giãn rộng lỗ ổ mắt cũng như những thay đổi về hình dạng chân mày. Ở một nhóm đối tượng, có tình trạng sa toàn bộ phức hợp trán. Các yếu tố then chốt của trẻ hóa vùng trán là làm suy giảm hoạt động của các cơ cau mày hoạt động của cơ và việc tái định vị các thành phần chân mày bị sa."
+            "text": "Ranh giới của các khoang, được tăng cường bởi các dây chằng treo, là nơi tọa lạc các cấu trúc giải phẫu quan trọng. Những cấu trúc này cần được giải phóng chính xác để loại bỏ lực kéo giữ của chúng lên các mô mềm, điều này khó khăn hơn ở bệnh nhân trẻ tuổi do các dây chằng dày đặc và khỏe hơn. Việc quan sát rõ ràng, được tối ưu hóa bằng cách nâng các khoang mặt lân cận đã mở, mang lại nhiều thuận lợi. Khi sử dụng kéo đầu tù với động tác mở nhẹ hai lưỡi kéo theo chiều dọc, lớp mỡ và mô liên kết thưa xung quanh sẽ tách ra để lộ các dây chằng và các nhánh dây thần kinh mặt liên quan đến chúng các chiến lược trẻ hóa vùng trán. Vị trí chân mày là kết quả tổng hợp của các lực kéo xuống chân mày, các lực nâng chân mày và các cấu trúc neo giữ chân mày tại chỗ. Sự hạ chân mày do các cơ cau mày vùng gian mày gây ra, cùng với cơ vòng mi và trọng lực. Cơ trán là cơ duy nhất nâng mày hiệu quả. Vẻ hấp dẫn của vùng quanh ổ mắt liên quan mật thiết đến hình dạng chân mày và vị trí chân mày trong mối tương quan với mi trên và rãnh mi trên. Lão hóa gây giãn rộng lỗ ổ mắt cũng như những thay đổi về hình dạng chân mày. Ở một nhóm đối tượng, có tình trạng sa toàn bộ phức hợp trán."
+          },
+          {
+            "type": "paragraph",
+            "text": "Các yếu tố then chốt của trẻ hóa vùng trán là làm suy giảm hoạt động của các cơ cau mày hoạt động của cơ và việc tái định vị các thành phần chân mày bị sa."
           },
           {
             "type": "paragraph",
@@ -3217,8 +3205,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u2_s8",
-        "code": "2.8",
+        "id": "u2_s7",
+        "code": "2.7",
         "title": "Giải phẫu Xương trán được bắt chéo ở phía ngoài bởi một gờ cong gọi",
         "blocks": [
           {
@@ -4310,14 +4298,7 @@ window.BOOK_CHAPTERS = [
           {
             "type": "bullet",
             "text": "Cắt bỏ da, cơ và mỡ cần thiết – chỉ khi thực sự cần thiết."
-          }
-        ]
-      },
-      {
-        "id": "u4_s7",
-        "code": "4.7",
-        "title": "các thao tác cần thiết phải được tổ chức một cách hợp lý (Khung 8",
-        "blocks": [
+          },
           {
             "type": "paragraph",
             "text": "Các thao tác cần thiết phải được tổ chức một cách hợp lý (Khung 8.4). Lập kế hoạch tiền phẫu (preoperative planning) nên được thực hiện khi bệnh nhân ở tư thế ngồi thẳng dưới ánh sáng tốt và các cơ mặt thư giãn hoàn toàn. Việc ghi nhận tư thế và vị trí của cung mày, góc mắt (canthus), mi trên và mi dưới cùng tất cả các thay đổi mong muốn khác trước phẫu thuật cũng rất quan trọng. Ảnh chụp tiền phẫu và kế hoạch phẫu thuật cần phải được đặt ở vị trí phẫu thuật viên dễ dàng quan sát trong suốt toàn bộ cuộc phẫu thuật."
@@ -4417,8 +4398,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u4_s8",
-        "code": "4.8",
+        "id": "u4_s7",
+        "code": "4.7",
         "title": "Phẫu thuật này hoàn thành nhiệm vụ đó trong khi giảm thiểu tối đa",
         "blocks": [
           {
@@ -4520,8 +4501,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u4_s9",
-        "code": "4.9",
+        "id": "u4_s8",
+        "code": "4.8",
         "title": "Chuyển vị mỡ ổ mắt Một giải pháp thay thế cho việc cắt bỏ mỡ ổ mắt",
         "blocks": [
           {
@@ -4623,8 +4604,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u4_s10",
-        "code": "4.10",
+        "id": "u4_s9",
+        "code": "4.9",
         "title": "(B) Mũi khâu cơ vòng mắt lớp thứ hai",
         "blocks": [
           {
@@ -4722,8 +4703,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u4_s11",
-        "code": "4.11",
+        "id": "u4_s10",
+        "code": "4.10",
         "title": "Tụ máu Nếp quạt mi Nang Toác vết thương Tê bì mi Đổi màu mi Sẹo",
         "blocks": [
           {
@@ -4821,8 +4802,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u4_s12",
-        "code": "4.12",
+        "id": "u4_s11",
+        "code": "4.11",
         "title": "Fasanella–Servat38 và các biến thể khác nhau của phương pháp này",
         "blocks": [
           {
@@ -4920,8 +4901,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u4_s13",
-        "code": "4.13",
+        "id": "u4_s12",
+        "code": "4.12",
         "title": "Cuối cùng, cần tiến hành thăm khám thành phần bên trong của lá sau",
         "blocks": [
           {
@@ -5023,8 +5004,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u4_s14",
-        "code": "4.14",
+        "id": "u4_s13",
+        "code": "4.13",
         "title": "Túi mỡ ngoài có thể được cắt bỏ để bộc lộ hãm ngoài tốt hơn",
         "blocks": [
           {
@@ -5452,7 +5433,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Phẫu thuật tạo hình nâng mũi một khối Các chất liệu cấy ghép silicone hình chữ L ban đầu được sử dụng cho phẫu thuật tạo hình nâng mũi ở bệnh nhân châu Á. Tuy nhiên, những chất liệu này liên quan đến nhiều biến chứng. Về lâu dài, việc đặt một mảnh vật liệu nhân tạo hình chữ L duy nhất có thể dẫn đến các vấn đề ở đầu mũi, chẳng hạn như mỏng da, đỏ da, lộ bóng, biến dạng đầu mũi, lộ chất liệu cấy ghép và chèn ép khung sụn. Một giải pháp thay thế cho chất liệu cấy ghép hình chữ L là chất liệu cấy ghép silicone thẳng được thiết kế chỉ để nâng sống mũi; kỹ thuật này ít gặp vấn đề hơn nhiều so với chất liệu cấy ghép hình chữ L. mũi. kỹ thuật không chạm (notouch technique) được áp dụng tối đa có thể, nhằm làm giảm nguy cơ nhiễm bẩn. Để định vị lý tưởng chất liệu cấy mũi, mức cao nhất được xác định theo mức ngang giữa hai đồng tử hoặc điểm giữa cung mày và góc mắt trong (medial canthus). Mặt dưới của chất liệu cấy được gọt theo dạng lõm để khớp với đường viền của sống mũi (nasal dorsum). Chất liệu cấy được khía rãnh hoặc đục lỗ để cho phép mô phát triển vào trong, từ đó giảm thiểu sự di lệch của chất liệu cấy. Các mũi khâu gian vòm và xuyên vòm thường được thực hiện bổ sung để cải thiện độ nhô đầu mũi."
+            "text": "Phẫu thuật tạo hình nâng mũi một khối Các chất liệu cấy ghép silicone hình chữ L ban đầu được sử dụng cho phẫu thuật tạo hình nâng mũi ở bệnh nhân châu Á. Tuy nhiên, những chất liệu này liên quan đến nhiều biến chứng. Về lâu dài, việc đặt một mảnh vật liệu nhân tạo hình chữ L duy nhất có thể dẫn đến các vấn đề ở đầu mũi, chẳng hạn như mỏng da, đỏ da, lộ bóng, biến dạng đầu mũi, lộ chất liệu cấy ghép và chèn ép khung sụn. Một giải pháp thay thế cho chất liệu cấy ghép hình chữ L là chất liệu cấy ghép silicone thẳng được thiết kế chỉ để nâng sống mũi; kỹ thuật này ít gặp vấn đề hơn nhiều so với chất liệu cấy ghép hình chữ L. mũi. kỹ thuật không chạm (notouch technique) được áp dụng tối đa có thể, nhằm làm giảm nguy cơ nhiễm bẩn. Để định vị lý tưởng chất liệu cấy mũi, mức cao nhất được xác định theo mức ngang giữa hai đồng tử hoặc điểm giữa cung mày và góc mắt trong (medial canthus). Mặt dưới của chất liệu cấy được gọt theo dạng lõm để khớp với đường viền của sống mũi (nasal dorsum). Chất liệu cấy được khía rãnh hoặc đục lỗ để cho phép mô phát triển vào trong, từ đó giảm thiểu sự di lệch của chất liệu cấy."
+          },
+          {
+            "type": "paragraph",
+            "text": "Các mũi khâu gian vòm và xuyên vòm thường được thực hiện bổ sung để cải thiện độ nhô đầu mũi."
           },
           {
             "type": "paragraph",
@@ -5694,7 +5679,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Hình 10.25 (A,B) Phim sọ nghiêng bên trước và sau phẫu thuật. Phim sọ nghiêng bên cho thấy các chuyển động xoay của phức hợp xương hàm trên và xương hàm dưới (MMC). Trong những trường hợp này, các thủ thuật tiến xương hàm trên có thể làm trầm trọng thêm tình trạng nhô răng xương ổ răng hoặc làm rộng chân cánh mũi và những thay đổi này gây bất lợi cho thẩm mỹ khuôn mặt người châu Á. Hơn nữa, phụ nữ châu Á có xu hướng có mặt phẳng cắn phẳng và góc xương hàm dưới nhô rõ khiến khuôn mặt của họ trông vuông vức. Vì những lý do này, việc lún xương hàm trên ra sau một lượng lớn mà không tiến xương hàm trên sẽ là lựa chọn ưu tiên ở các bệnh nhân người châu Á độ III và sau phẫu thuật là bắt buộc để thu được kết quả có thể dự đoán được. Kết quả, tiên lượng và biến chứng Hạ xương gò má Các biến chứng trong phẫu thuật là hiếm gặp. Tuy nhiên, các biến chứng lâu dài bao gồm sa trễ mô má và không liền xương gò má (malar bone nonunion). Bóc tách quá rộng có thể giải phóng các dây chằng gò má da (zygomaticocutaneous ligaments) dẫn đến sa trễ mô mềm (soft tissue ptosis). Cố định diện cắt xương kém có thể dẫn đến không liền xương. Đáng tiếc là, việc cố định qua đường miệng phức hợp gò má theo hướng trên trong không hề dễ dàng."
+            "text": "Hình 10.25 (A,B) Phim sọ nghiêng bên trước và sau phẫu thuật. Phim sọ nghiêng bên cho thấy các chuyển động xoay của phức hợp xương hàm trên và xương hàm dưới (MMC). Trong những trường hợp này, các thủ thuật tiến xương hàm trên có thể làm trầm trọng thêm tình trạng nhô răng xương ổ răng hoặc làm rộng chân cánh mũi và những thay đổi này gây bất lợi cho thẩm mỹ khuôn mặt người châu Á. Hơn nữa, phụ nữ châu Á có xu hướng có mặt phẳng cắn phẳng và góc xương hàm dưới nhô rõ khiến khuôn mặt của họ trông vuông vức. Vì những lý do này, việc lún xương hàm trên ra sau một lượng lớn mà không tiến xương hàm trên sẽ là lựa chọn ưu tiên ở các bệnh nhân người châu Á độ III và sau phẫu thuật là bắt buộc để thu được kết quả có thể dự đoán được. Kết quả, tiên lượng và biến chứng Hạ xương gò má Các biến chứng trong phẫu thuật là hiếm gặp. Tuy nhiên, các biến chứng lâu dài bao gồm sa trễ mô má và không liền xương gò má (malar bone nonunion). Bóc tách quá rộng có thể giải phóng các dây chằng gò má da (zygomaticocutaneous ligaments) dẫn đến sa trễ mô mềm (soft tissue ptosis). Cố định diện cắt xương kém có thể dẫn đến không liền xương."
+          },
+          {
+            "type": "paragraph",
+            "text": "Đáng tiếc là, việc cố định qua đường miệng phức hợp gò má theo hướng trên trong không hề dễ dàng."
           },
           {
             "type": "paragraph",
@@ -5978,14 +5967,7 @@ window.BOOK_CHAPTERS = [
                 "Nhận diện mốc 6,5 cm dưới ống tai ngoài trên đường giữa cơ"
               ]
             ]
-          }
-        ]
-      },
-      {
-        "id": "u6_s4",
-        "code": "6.4",
-        "title": "musculoaponeurotic system SMAS), được Mitz và Peyronie mô tả vào",
-        "blocks": [
+          },
           {
             "type": "paragraph",
             "text": "Musculoaponeurotic system SMAS), được Mitz và Peyronie mô tả vào năm 1976.73 SMAS, hoặc các cấu trúc tương đương của nó, có thể được coi như một bao mạc liên tục bao bọc toàn bộ mặt và cổ. Phía trên, nó tiếp tục đi vào vùng thái dương dưới dạng mạc thái dương nông (mạc thái dương đỉnh) và sau đó đi vào da đầu dưới dạng cân trên sọ (galea aponeurotica). Phía dưới, đi vào cổ, SMAS trở thành mạc cổ nông bao bọc cơ bám da cổ (platysma). Về mặt lâm sàng, độ dày và độ chắc của SMAS khác nhau giữa các bệnh nhân, và cũng khác nhau trên từng khuôn mặt riêng biệt, dày hơn và dính chắc trên tuyến mang tai, và mỏng hơn ở phía trước."
@@ -6085,8 +6067,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u6_s5",
-        "code": "6.5",
+        "id": "u6_s4",
+        "code": "6.4",
         "title": "Điều này góp phần vào sự phát triển của biến dạng rãnh lệ và sự",
         "blocks": [
           {
@@ -6188,8 +6170,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u6_s6",
-        "code": "6.6",
+        "id": "u6_s5",
+        "code": "6.5",
         "title": "Tình trạng sa trễ tuyến dưới hàm (submandibular gland) cần được ghi",
         "blocks": [
           {
@@ -6291,8 +6273,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u6_s7",
-        "code": "6.7",
+        "id": "u6_s6",
+        "code": "6.6",
         "title": "Có thể tiến hành phẫu tích vùng thái dương hoặc phẫu tích sau tai",
         "blocks": [
           {
@@ -6390,8 +6372,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u6_s8",
-        "code": "6.8",
+        "id": "u6_s7",
+        "code": "6.7",
         "title": "Việc loại bỏ mỡ sâu có thể được thực hiện bằng cách cắt bỏ một phần",
         "blocks": [
           {
@@ -6493,8 +6475,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u6_s9",
-        "code": "6.9",
+        "id": "u6_s8",
+        "code": "6.8",
         "title": "Kết luận Phẫu thuật căng da mặt đã phát triển song hành với sự hiểu",
         "blocks": [
           {
@@ -6588,8 +6570,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u6_s10",
-        "code": "6.10",
+        "id": "u6_s9",
+        "code": "6.9",
         "title": "Một số biến thể nhất định của kỹ thuật cũng cho phép tái định vị",
         "blocks": [
           {
@@ -6691,8 +6673,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u6_s11",
-        "code": "6.11",
+        "id": "u6_s10",
+        "code": "6.10",
         "title": "Đánh giá Bệnh nhân và phương pháp nghiên cứu Trong thực hành của",
         "blocks": [
           {
@@ -6786,8 +6768,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u6_s12",
-        "code": "6.12",
+        "id": "u6_s11",
+        "code": "6.11",
         "title": "Giới thiệu Phẫu thuật trẻ hóa khuôn mặt (facial rejuvenation",
         "blocks": [
           {
@@ -6881,8 +6863,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u6_s13",
-        "code": "6.13",
+        "id": "u6_s12",
+        "code": "6.12",
         "title": "Thể tích khuôn mặt Cần tiến hành đánh giá tình trạng mất thể tích",
         "blocks": [
           {
@@ -6984,8 +6966,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u6_s14",
-        "code": "6.14",
+        "id": "u6_s13",
+        "code": "6.13",
         "title": "Sự dồn mô là một vấn đề cố hữu đối với các vòng chỉ khâu MACS",
         "blocks": [
           {
@@ -7087,8 +7069,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u6_s15",
-        "code": "6.15",
+        "id": "u6_s14",
+        "code": "6.14",
         "title": "Tôi thực hiện các đường rạch trong nắp tai (intratragal incision) ở",
         "blocks": [
           {
@@ -7190,8 +7172,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u6_s16",
-        "code": "6.16",
+        "id": "u6_s15",
+        "code": "6.15",
         "title": "Có nhiều mục tiêu điều trị trong phẫu thuật căng da mặt bên cạnh",
         "blocks": [
           {
@@ -7293,8 +7275,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u6_s17",
-        "code": "6.17",
+        "id": "u6_s16",
+        "code": "6.16",
         "title": "Giãn nở ly tâm Không phải mọi hiện tượng lão hóa khuôn mặt đều diễn",
         "blocks": [
           {
@@ -7396,8 +7378,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u6_s18",
-        "code": "6.18",
+        "id": "u6_s17",
+        "code": "6.17",
         "title": "Kỹ thuật phẫu thuật",
         "blocks": [
           {
@@ -7499,8 +7481,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u6_s19",
-        "code": "6.19",
+        "id": "u6_s18",
+        "code": "6.18",
         "title": "Để đạt được độ di động thỏa đáng của phẫu tích SMAS, cần phải nâng",
         "blocks": [
           {
@@ -7594,8 +7576,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u6_s20",
-        "code": "6.20",
+        "id": "u6_s19",
+        "code": "6.19",
         "title": "Cụ thể, nếu thực hiện cắt ngang ở vị trí cao, nó có thể liên quan",
         "blocks": [
           {
@@ -7697,8 +7679,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u6_s21",
-        "code": "6.21",
+        "id": "u6_s20",
+        "code": "6.20",
         "title": "Bắt đầu từ phía trên, phân tích vùng trán khởi đầu tại đường chân",
         "blocks": [
           {
@@ -7796,14 +7778,7 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "Thứ ba, chúng tôi nhận thấy rằng phần SMAS phía trên không bám vào cung gò má, mà thay vào đó, tiếp tục đi qua cung để hợp nhất với cân thái dương đỉnh (temporoparietal fascia). Và quan trọng nhất, nhánh trán của dây thần kinh mặt (facial nerve) nằm Hình 11.7.2 Giải phóng lớp bọc SMAS của cơ gò má lớn."
-          }
-        ]
-      },
-      {
-        "id": "u6_s22",
-        "code": "6.22",
-        "title": "bên dưới một lớp cân thứ hai ở phía trên cung gò má",
-        "blocks": [
+          },
           {
             "type": "paragraph",
             "text": "Bên dưới một lớp cân thứ hai ở phía trên cung gò má. Phát hiện này cho phép chúng tôi cắt SMAS theo chiều ngang một cách an toàn ở phía trên cung gò má nhằm tạo điều kiện huy động hướng lên trên cho phần trên (gò má) của khối mỡ cùng với phần má hàm dưới ở phía dưới. Giải phóng phần trước của SMAS khỏi các dây chằng treo gò má cũng như khỏi lớp bọc của các cơ biểu cảm mặt phía trước, kết hợp với việc cắt SMAS theo chiều ngang phía trên cung gò má, mang lại sự huy động hoàn toàn vùng má. Kỹ thuật phẫu tích này được biết đến với tên gọi kỹ thuật “high SMAS”."
@@ -7903,8 +7878,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u6_s23",
-        "code": "6.23",
+        "id": "u6_s21",
+        "code": "6.21",
         "title": "Bóc tách qua rãnh mũi má vào môi Hình 11",
         "blocks": [
           {
@@ -8006,8 +7981,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u6_s24",
-        "code": "6.24",
+        "id": "u6_s22",
+        "code": "6.22",
         "title": "Các dây thần kinh vận động chạy vuông góc với hướng của đường rạch",
         "blocks": [
           {
@@ -8109,8 +8084,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u6_s25",
-        "code": "6.25",
+        "id": "u6_s23",
+        "code": "6.23",
         "title": "Sau khi hoàn thành phẫu thuật tạo hình mí mắt (blepharoplasty)",
         "blocks": [
           {
@@ -8212,8 +8187,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u6_s26",
-        "code": "6.26",
+        "id": "u6_s24",
+        "code": "6.24",
         "title": "PHẦN I Phẫu thuật Thẩm mỹ Khuôn mặt Các biến dạng thứ phát và phẫu",
         "blocks": [
           {
@@ -8315,8 +8290,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u6_s27",
-        "code": "6.27",
+        "id": "u6_s25",
+        "code": "6.25",
         "title": "Mặc dù các đường rạch trên da đầu tạo ra sẹo giấu kín trong tóc",
         "blocks": [
           {
@@ -8414,8 +8389,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u6_s28",
-        "code": "6.28",
+        "id": "u6_s26",
+        "code": "6.26",
         "title": "Điều này thường thấy ở vùng da đầu thái dương sau những nỗ lực sai",
         "blocks": [
           {
@@ -8517,8 +8492,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u6_s29",
-        "code": "6.29",
+        "id": "u6_s27",
+        "code": "6.27",
         "title": "Những nỗ lực thực hiện điều này thường sẽ dẫn đến việc đóng vết mổ",
         "blocks": [
           {
@@ -8620,8 +8595,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u6_s30",
-        "code": "6.30",
+        "id": "u6_s28",
+        "code": "6.28",
         "title": "Tình trạng này nhìn chung có thể chỉnh sửa được nếu lực căng được",
         "blocks": [
           {
@@ -8723,8 +8698,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u6_s31",
-        "code": "6.31",
+        "id": "u6_s29",
+        "code": "6.29",
         "title": "Trong những tình huống này, cần phải thận trọng trong bất kỳ phẫu",
         "blocks": [
           {
@@ -8826,8 +8801,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u6_s32",
-        "code": "6.32",
+        "id": "u6_s30",
+        "code": "6.30",
         "title": "Đoạn cơ được cô lập sau đó được cắt bỏ bằng kéo hoặc dao đốt điện",
         "blocks": [
           {
@@ -8929,8 +8904,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u6_s33",
-        "code": "6.33",
+        "id": "u6_s31",
+        "code": "6.31",
         "title": "Biến dạng và diện mạo bất thường do dịch chuyển da không phù hợp",
         "blocks": [
           {
@@ -9032,8 +9007,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u6_s34",
-        "code": "6.34",
+        "id": "u6_s32",
+        "code": "6.32",
         "title": "Những bệnh nhân muốn cải thiện thêm có thể nhận được lợi ích từ cắt",
         "blocks": [
           {
@@ -9135,8 +9110,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u6_s35",
-        "code": "6.35",
+        "id": "u6_s33",
+        "code": "6.33",
         "title": "Nhận diện biến dạng “mặt trẻ–trán già” là điều cần thiết để có thể",
         "blocks": [
           {
@@ -9234,8 +9209,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u6_s36",
-        "code": "6.36",
+        "id": "u6_s34",
+        "code": "6.34",
         "title": "Một thế hệ công nghệ “làm co da” mới hiện đã được giới thiệu, được",
         "blocks": [
           {
@@ -9337,8 +9312,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u6_s37",
-        "code": "6.37",
+        "id": "u6_s35",
+        "code": "6.35",
         "title": "Đường viền hàm sau cũng được tăng cường bằng cấy mỡ làm tăng thêm",
         "blocks": [
           {
@@ -9436,14 +9411,7 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "Do đó, phẫu thuật cắt bỏ trong bao của tuyến sẽ giảm thiểu nguy cơ chảy máu và tổn thương thần kinh."
-          }
-        ]
-      },
-      {
-        "id": "u6_s38",
-        "code": "6.38",
-        "title": "cơ bám da cổ qua đường mổ giới hạn 1997 Connell và Shamoun – Tầm",
-        "blocks": [
+          },
           {
             "type": "paragraph",
             "text": "Cơ bám da cổ qua đường mổ giới hạn 1997 Connell và Shamoun – Tầm quan trọng của việc tạo đường nét cơ hai thân 1997/2001 Baker – Căng da mặt sẹo ngắn (short scar facelift) 2002 Tonnard – Căng da treo hướng đỉnh đầu qua đường mổ tối thiểu (MACS lift) 2005 Zins và Fardo – Tiếp cận đơn thuần từ phía trước trong trẻ hóa vùng cổ 2006 Sullivan et al. – Tạo đường nét cổ bằng treo tuyến dưới hàm 2008 Mendelson et al. – Giải phẫu phẫu thuật tầng mặt dưới: Khoang trước cơ cắn, nọng cằm và nếp môi cằm."
@@ -9543,8 +9511,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u6_s39",
-        "code": "6.39",
+        "id": "u6_s36",
+        "code": "6.36",
         "title": "Giãn rộng bao mô mềm bằng tăng thể tích mô mềm qua tiêm mỡ hoặc bộ",
         "blocks": [
           {
@@ -9642,8 +9610,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u6_s40",
-        "code": "6.40",
+        "id": "u6_s37",
+        "code": "6.37",
         "title": "Một thể tích lớn (50 cc) lidocaine 0,5% (Xylocaine; AstraZeneca",
         "blocks": [
           {
@@ -9745,8 +9713,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u6_s41",
-        "code": "6.41",
+        "id": "u6_s38",
+        "code": "6.38",
         "title": "Thực hiện đường luồn thứ hai ở phía ngoài tuyến",
         "blocks": [
           {
@@ -9844,14 +9812,7 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "Tình trạng teo mô mặt (facial atrophy) do các nguyên nhân khác ngoài lão hóa25,26 đã gia tăng trong vài thập kỷ qua, đặc biệt là loạn dưỡng mỡ do thuốc (drugrelated lipodystrophy) quan sát thấy ở những bệnh nhân dùng liệu pháp kháng retrovirus và chất ức chế protease. Các bệnh nhân này thường biểu hiện sự phân bố bất thường không chỉ của mỡ mặt mà còn cả mỡ toàn thân. Trong khi lượng mỡ dư thừa có thể xuất hiện dưới dạng một bướu gù vùng lưng ở Chẩn đoán, biểu hiện của bệnh nhân, chỉ định Hình 14.1 Mô hình lão hóa. Từ trái sang phải ở mỗi hàng: (A,D) 20 tuổi, (B,E) 50 tuổi, và (C,F) 70 tuổi."
-          }
-        ]
-      },
-      {
-        "id": "u6_s42",
-        "code": "6.42",
-        "title": "lưng trên/cổ dưới, khuôn mặt thường có vẻ hõm ở vùng thái dương và",
-        "blocks": [
+          },
           {
             "type": "paragraph",
             "text": "Lưng trên/cổ dưới, khuôn mặt thường có vẻ hõm ở vùng thái dương và má, tạo nên diện mạo đặc hiệu cho bệnh (pathognomonic) teo mỡ (lipoatrophy) liên quan đến thuốc. Mỡ có thể được loại bỏ khỏi bướu lưng bằng phương pháp hút, nhưng có lẽ không nên dùng cho mục đích ghép, vì nó có thể có kiểu phát triển bất thường."
@@ -9951,8 +9912,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u6_s43",
-        "code": "6.43",
+        "id": "u6_s39",
+        "code": "6.39",
         "title": "Phẫu thuật mở sọ đã để lại cho bệnh nhân một vùng lõm đáng kể ở",
         "blocks": [
           {
@@ -10054,8 +10015,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u6_s44",
-        "code": "6.44",
+        "id": "u6_s40",
+        "code": "6.40",
         "title": "Cần thảo luận về sự bất đối xứng trên khuôn mặt với bệnh nhân trước",
         "blocks": [
           {
@@ -10157,8 +10118,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u6_s45",
-        "code": "6.45",
+        "id": "u6_s41",
+        "code": "6.41",
         "title": "342 15 Silicone khung xương tầng giữa mặt và xương hàm dưới (Hình 15",
         "blocks": [
           {
@@ -10260,8 +10221,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u6_s46",
-        "code": "6.46",
+        "id": "u6_s42",
+        "code": "6.42",
         "title": "Bờ dưới ổ mắt Do bờ dưới ổ mắt và khung xương tầng giữa mặt trên",
         "blocks": [
           {
@@ -10363,8 +10324,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u6_s47",
-        "code": "6.47",
+        "id": "u6_s43",
+        "code": "6.43",
         "title": "Do đó, đường tiếp cận trong miệng có thể liên quan đến tình trạng",
         "blocks": [
           {
@@ -10466,8 +10427,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u6_s48",
-        "code": "6.48",
+        "id": "u6_s44",
+        "code": "6.44",
         "title": "Kết quả, tiên lượng, và biến chứng Dữ liệu tốt nhất hiện có ủng hộ",
         "blocks": [
           {
@@ -10589,8 +10550,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u6_s49",
-        "code": "6.49",
+        "id": "u6_s45",
+        "code": "6.45",
         "title": "Trán là đơn vị ổn định nhất của khuôn mặt và những thay đổi nhỏ về",
         "blocks": [
           {
@@ -10684,8 +10645,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u6_s50",
-        "code": "6.50",
+        "id": "u6_s46",
+        "code": "6.46",
         "title": "Dù vẻ đẹp thẩm mỹ mang tính chủ quan, phẫu thuật viên chủ yếu dùng",
         "blocks": [
           {
@@ -10791,8 +10752,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u6_s51",
-        "code": "6.51",
+        "id": "u6_s47",
+        "code": "6.47",
         "title": "Phẫu thuật chỉnh hình xương hàm Mô tả chi tiết về các kỹ thuật phẫu",
         "blocks": [
           {
@@ -10894,8 +10855,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u6_s52",
-        "code": "6.52",
+        "id": "u6_s48",
+        "code": "6.48",
         "title": "Phân đoạn trước của xương hàm trên lần đầu tiên được mô tả như một",
         "blocks": [
           {
@@ -10997,8 +10958,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u6_s53",
-        "code": "6.53",
+        "id": "u6_s49",
+        "code": "6.49",
         "title": "Biến chứng răng Các biến chứng về răng và nha chu thường có thể",
         "blocks": [
           {
@@ -12521,14 +12482,7 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "Sự thoái lui của tình trạng sưng nề và sự ổn định của hình dáng sau cùng cần ít nhất khoảng thời gian đó đối với mũi mổ lần đầu và thường lâu hơn ở những bệnh nhân thực hiện phẫu thuật tạo hình mũi thứ phát; trong thời gian đó, các tình trạng gồ ghề, bất đối xứng hoặc đường nét chưa đẹp ban đầu dường như cần phải sửa lại có thể cải thiện thỏa đáng mà không cần phẫu thuật. Không nên can thiệp bất cứ điều gì cho đến khi quá trình lành thương hoàn tất. Phẫu thuật viên nên kiểm soát mọi biến số có thể."
-          }
-        ]
-      },
-      {
-        "id": "u8_s13",
-        "code": "8.13",
-        "title": "quả mong muốn",
-        "blocks": [
+          },
           {
             "type": "paragraph",
             "text": "Quả mong muốn. (C,D) Bệnh nhân có da mũi mỏng. Mặc dù mô mềm dự kiến sẽ co hồi nhiều hơn, nhưng các chỗ gồ ghề của khung xương và nguy cơ lộ mảnh ghép dễ xảy ra hơn, và các kỹ thuật phải được điều chỉnh tương ứng. da cùng những giới hạn mà chúng tạo ra. Ba thông số mô mềm có thể được sử dụng để xây dựng bất kỳ kế hoạch phẫu thuật tạo hình mũi nào, và do đó chúng sẽ áp dụng cho cả bệnh nhân mổ lần đầu lẫn mổ lại."
@@ -12628,8 +12582,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u8_s14",
-        "code": "8.14",
+        "id": "u8_s13",
+        "code": "8.13",
         "title": "Thứ tự thường quy của các bước phẫu thuật Phẫu thuật được thực hiện",
         "blocks": [
           {
@@ -12727,8 +12681,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u8_s15",
-        "code": "8.15",
+        "id": "u8_s14",
+        "code": "8.14",
         "title": "Chi tiết kỹ thuật Bờ đuôi của sụn mũi bên trên có thể được kéo",
         "blocks": [
           {
@@ -12830,8 +12784,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u8_s16",
-        "code": "8.16",
+        "id": "u8_s15",
+        "code": "8.15",
         "title": "Tại gốc mũi (nasal root), nơi lớp mô mềm bao phủ mỏng nhất và việc",
         "blocks": [
           {
@@ -12933,8 +12887,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u8_s17",
-        "code": "8.17",
+        "id": "u8_s16",
+        "code": "8.16",
         "title": "Ở những nơi mô mềm bị biến dạng hoặc nền mũi bị sụp đổ, việc cố",
         "blocks": [
           {
@@ -13036,8 +12990,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u8_s18",
-        "code": "8.18",
+        "id": "u8_s17",
+        "code": "8.17",
         "title": "Sự lệch góc vách ngăn là một nguyên nhân thường gặp gây ra sự lệch",
         "blocks": [
           {
@@ -13135,8 +13089,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u8_s19",
-        "code": "8.19",
+        "id": "u8_s18",
+        "code": "8.18",
         "title": "Các biến chứng sau đây được liệt kê theo thứ tự tần suất giảm dần",
         "blocks": [
           {
@@ -13238,8 +13192,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u8_s20",
-        "code": "8.20",
+        "id": "u8_s19",
+        "code": "8.19",
         "title": "Sự biệt hóa giữa tiểu thùy đầu mũi với sống mũi (điểm gãy trên đầu",
         "blocks": [
           {
@@ -13333,14 +13287,7 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "Nhiều bệnh nhân trong số này thể hiện và kể lại những chấn thương mối quan hệ và các vấn đề về lòng tự trọng nghiêm trọng khiến họ phải trải qua nhiều lần phẫu thuật, các phẫu thuật chỉnh sửa (revisions) vô tận, không hài lòng với kết quả, tức giận với phẫu thuật viên, cảm giác bị phản bội, và đôi khi là mong muốn “trả thù” – do đó tầm quan trọng của việc nhận biết ngôn ngữ và hành vi hàm ý sự tức giận của nạn nhân."
-          }
-        ]
-      },
-      {
-        "id": "u8_s21",
-        "code": "8.21",
-        "title": "viên thực hiện phẫu thuật tạo hình mũi (rhinoplasty), điều trị các",
-        "blocks": [
+          },
           {
             "type": "paragraph",
             "text": "Viên thực hiện phẫu thuật tạo hình mũi (rhinoplasty), điều trị các biến dạng thứ phát và cố gắng thấu hiểu những bệnh nhân không hài lòng phải am hiểu tường tận về BDD, để giảm thiểu tối đa khả năng bỏ sót trước phẫu thuật. Quyết định phẫu thuật lại Bệnh nhân được tư vấn kỹ lưỡng trước phẫu thuật sẽ hiểu rằng sự thoái lui (resolution) của tình trạng sưng nề cần có thời gian và diện mạo cuối cùng có thể chưa ổn định cho đến hết năm đầu tiên sau phẫu thuật hoặc muộn hơn. Trên thực tế, việc chờ đợi kết quả cuối cùng là một thách thức lớn hơn đối với một số bệnh nhân (và phẫu thuật viên) so với những người khác."
@@ -13551,6 +13498,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
+        "id": "u9_s4",
+        "code": "9.4",
         "title": "Nội dung chuyên sâu: Giải phẫu cơ quanh mũi & sinh lý đường thở mũi",
         "blocks": [
           {
@@ -13661,11 +13610,10 @@ window.BOOK_CHAPTERS = [
             "type": "paragraph",
             "text": "Vì vậy, có thể có nhiều hơn một căn nguyên và do đó có nhiều hơn một hướng điều trị. Phần này sẽ tập trung vào các căn nguyên khác nhau gây tắc nghẽn đường thở mũi, cùng các khuyến cáo điều trị tương ứng sẽ được trình bày ở phần sau của chương này. Viêm mũi Viêm mũi (rhinitis) có thể là kết quả của nhiều nguyên nhân khác nhau bao gồm nhiễm trùng, dị ứng, vận mạch, teo, viêm mũi do thuốc (rhinitis medicamentosa), sau phẫu thuật, phì đại và các nguyên nhân khác."
           }
-        ],
-        "code": "9.4"
+        ]
       },
       {
-        "id": "u9_s4",
+        "id": "u9_s5",
         "code": "9.5",
         "title": "Viêm mũi dị ứng (allergic rhinitis) được ghi nhận có tỷ lệ hiện",
         "blocks": [
@@ -13764,7 +13712,7 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u9_s5",
+        "id": "u9_s6",
         "code": "9.6",
         "title": "Thao tác này có thể phát hiện các bệnh lý như phì đại VA (adenoid",
         "blocks": [
@@ -13867,7 +13815,7 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u9_s6",
+        "id": "u9_s7",
         "code": "9.7",
         "title": "Trí nhớ hình dạng sụn được định hướng bằng các nẹp ngoài niêm mạc",
         "blocks": [
@@ -13966,7 +13914,7 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u9_s7",
+        "id": "u9_s8",
         "code": "9.8",
         "title": "Không giống như nâng ngực (breast augmentation), sự chênh lệch 1 mm",
         "blocks": [
@@ -14065,14 +14013,7 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "Sụn được cắt mảnh khoảng 1 mm, đặt vào lớp cân mạc (trên khối silicone), gập lại và khâu cố định bằng chỉ catgut thường 50. Đặt thử thanh định cỡ silicone trên sống mũi giúp ước lượng chiều dài, độ dày mảnh ghép sụn băm bọc cân (DCF) (Hình 21.8). Một lựa chọn chúng tôi cân nhắc để tái tạo ca thứ phát là dùng sụn sườn đồng loại chiếu xạ. Điều này có thể Hình 21.7 (A,B) Sụn sườn tương đối dễ lấy bằng cách rạch một đường nếp dưới vú và bộc lộ sụn sườn gần nhất hiện có (thường là sườn số 5). Thường thì chỉ cần lấy bề mặt trước của sụn sườn với sự hỗ trợ của đục xương hơi cong hoặc dao cắt vách ngăn."
-          }
-        ]
-      },
-      {
-        "id": "u9_s8",
-        "code": "9.9",
-        "title": "hữu ích khi bệnh nhân ngại lấy mô tự thân",
-        "blocks": [
+          },
           {
             "type": "paragraph",
             "text": "Hữu ích khi bệnh nhân ngại lấy mô tự thân. Vấn đề chính của ghép đồng loại tất nhiên là nguy cơ tiêu ngót. Dù có vài báo cáo tồn tại lâu dài, vẫn phải dự liệu tiêu ngót sau mổ khoảng 10 năm. Lựa chọn chúng tôi không bao giờ dùng cho tạo hình mũi thứ phát là vật liệu cấy ghép bất kỳ. Chúng tôi biết nhiều phẫu thuật viên thấy chúng hữu ích vì dễ dùng, tiết kiệm chi phí. Tuy nhiên, thất bại thỉnh thoảng xảy ra (nguy cơ hoại tử da, lộ vật liệu) dù ít gặp nhưng rất khó sửa."
@@ -14173,7 +14114,7 @@ window.BOOK_CHAPTERS = [
       },
       {
         "id": "u9_s9",
-        "code": "9.10",
+        "code": "9.9",
         "title": "Ngoài thiếu hụt đầu mũi, bệnh nhân (Hình 21",
         "blocks": [
           {
@@ -14272,7 +14213,7 @@ window.BOOK_CHAPTERS = [
       },
       {
         "id": "u9_s10",
-        "code": "9.11",
+        "code": "9.10",
         "title": "Cần cẩn trọng tránh đặt các nút chỉ lớn quá gần bề mặt da",
         "blocks": [
           {
@@ -14367,7 +14308,7 @@ window.BOOK_CHAPTERS = [
       },
       {
         "id": "u9_s11",
-        "code": "9.12",
+        "code": "9.11",
         "title": "Vấn đề thường là sự dày lên của mô mềm (do lắng đọng sẹo) ngay phía",
         "blocks": [
           {
@@ -15475,7 +15416,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Quan điểm của các tác giả là yêu cầu bệnh nhân ngừng sử dụng tất cả các thuốc NSAID, sản phẩm aspirin, dầu cá và thực phẩm bổ sung 3 tuần trước phẫu thuật. Dĩ nhiên, nếu có chỉ định và sự cần thiết y khoa đối với các thuốc này, việc hội chẩn 35% cơ hội và khả năng tăng năng suất làm việc cao gấp 2× 96% cơ hội và khả năng giảm kích thước quần áo cao gấp 15× Đem lại sự hài lòng tốt hơn Thành công lâu dài 79% cơ hội và khả năng có điểm tự đánh giá ngoại hình cao gấp 2½× 43% cơ hội và khả năng cải thiện sức khỏe cao gấp 3× 83% khả năng giảm năng suất và khả năng cao gấp 2 lần bị và tư vấn đầu tiên. Cần chú ý đặc biệt đến các vết sẹo từ trước, sự hiện diện hay vắng mặt của thoát vị, bằng chứng suy tĩnh mạch (venous insufficiency), và sự hiện diện của tình trạng bất đối xứng hoặc bất thường đường nét gồ ghề (contour irregularity) có từ trước cần được thảo luận và ghi nhận vào bệnh án. Ở lần khám ban đầu và các lần khám tiếp theo, chiều cao và cân nặng cùng với việc tính số khối cơ thể (body mass index BMI) là tối quan trọng đối với tính an toàn, cũng như để theo dõi các xu hướng dài hạn trong quá trình theo dõi. Đối với các ứng viên hút mỡ (liposuction), sáu yếu tố then chốt được ghi nhận4–6: 1."
+            "text": "Quan điểm của các tác giả là yêu cầu bệnh nhân ngừng sử dụng tất cả các thuốc NSAID, sản phẩm aspirin, dầu cá và thực phẩm bổ sung 3 tuần trước phẫu thuật. Dĩ nhiên, nếu có chỉ định và sự cần thiết y khoa đối với các thuốc này, việc hội chẩn 35% cơ hội và khả năng tăng năng suất làm việc cao gấp 2× 96% cơ hội và khả năng giảm kích thước quần áo cao gấp 15× Đem lại sự hài lòng tốt hơn Thành công lâu dài 79% cơ hội và khả năng có điểm tự đánh giá ngoại hình cao gấp 2½× 43% cơ hội và khả năng cải thiện sức khỏe cao gấp 3× 83% khả năng giảm năng suất và khả năng cao gấp 2 lần bị và tư vấn đầu tiên. Cần chú ý đặc biệt đến các vết sẹo từ trước, sự hiện diện hay vắng mặt của thoát vị, bằng chứng suy tĩnh mạch (venous insufficiency), và sự hiện diện của tình trạng bất đối xứng hoặc bất thường đường nét gồ ghề (contour irregularity) có từ trước cần được thảo luận và ghi nhận vào bệnh án. Ở lần khám ban đầu và các lần khám tiếp theo, chiều cao và cân nặng cùng với việc tính số khối cơ thể (body mass index BMI) là tối quan trọng đối với tính an toàn, cũng như để theo dõi các xu hướng dài hạn trong quá trình theo dõi."
+          },
+          {
+            "type": "paragraph",
+            "text": "Đối với các ứng viên hút mỡ (liposuction), sáu yếu tố then chốt được ghi nhận4–6: 1."
           },
           {
             "type": "paragraph",
@@ -15492,14 +15437,7 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "Các phát hiện có thể khó diễn giải ở những người to lớn, nam giới, hoặc bệnh nhân có nhiều vết sẹo. Thăm khám siêu âm (ultrasound) hoặc chụp cắt lớp vi tính (CT scan) có thể làm rõ hơn vùng này và ngăn ngừa chấn thương trong ổ bụng tiềm tàng ở những bệnh nhân này. Trong quá trình tư vấn ban đầu, khi bệnh nhân đứng trước gương, việc chỉ ra các vùng vấn đề tiềm tàng có thể dẫn đến kết quả kém tối ưu là rất quan trọng, để bệnh nhân có thể hình dung và nhận thức được các vùng này."
-          }
-        ]
-      },
-      {
-        "id": "u11_s5",
-        "code": "11.5",
-        "title": "toàn vẹn của thành bụng",
-        "blocks": [
+          },
           {
             "type": "paragraph",
             "text": "Toàn vẹn của thành bụng. thời gian hồi phục, kiểm soát đau, bầm máu và những thay đổi sau phẫu thuật sẽ giúp tăng cường sự tự tin của bệnh nhân vào thủ thuật và làm giảm khả năng xuất hiện bất kỳ sự không chắc chắn hoặc bất ngờ nào trong giai đoạn chu phẫu. Giáo dục bệnh nhân và đồng thuận sau giải thích Giáo dục bệnh nhân (patient education) được nhấn mạnh trong suốt quá trình đánh giá ban đầu, khám thực thể và lần tái khám để bệnh nhân có đủ thông tin về thủ thuật, diễn tiến sau phẫu thuật và kết quả lâu dài nhằm đưa ra quyết định thực sự thấu đáo."
@@ -15587,14 +15525,7 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "Dịch hút 2000–4000 mL epinephrine 1: 1000 Dịch hút >4000 mL epinephrine 1: 1500 Công thức UT Southwestern Dung dịch Ringer lactat 1000 mL ở 21°C Dịch hút <5000 mL lidocaine 1% Dịch hút >5000 mL lidocaine 1% Epinephrine 1: 1000 Lidocaine Epinephrine Dung dịch làm ướt và quản lý dịch chu phẫu Hầu hết các dung dịch làm ướt (wetting solution) đều sử dụng lidocaine làm thành phần thuốc tê tại chỗ trong dung dịch làm ướt."
-          }
-        ]
-      },
-      {
-        "id": "u11_s6",
-        "code": "11.6",
-        "title": "phối hợp với epinephrine là 7 mg/kg; tuy nhiên, trong bối cảnh hút",
-        "blocks": [
+          },
           {
             "type": "paragraph",
             "text": "Phối hợp với epinephrine là 7 mg/kg; tuy nhiên, trong bối cảnh hút mỡ (liposuction), nhiều nghiên cứu đã chứng minh tính an toàn của lidocaine ở nồng độ >35 mg/kg và cao tới 55 mg/kg trong các trường hợp thể tích lớn. Những mức liều cao hơn này đã được chứng minh là tạo ra nồng độ đỉnh trong huyết tương dưới ngưỡng độc tính. Người ta giả thuyết rằng biên độ an toàn này là do bản chất pha loãng của dung dịch lidocaine dùng trong hút mỡ, tiêm ngấm chậm, bình diện tiêm vô mạch và độ tan trong lipid cao của lidocaine. Có nhiều biến số khác cần phải cân nhắc khi phối hợp lidocaine vào dung dịch làm ướt."
@@ -15609,7 +15540,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Tiến cứu các bệnh nhân hút mỡ để tiêm ngấm dưới da trước phẫu thuật dung dịch làm ướt chứa 10, 20, hoặc 30 mg/kg lidocaine trước thủ thuật nhằm theo dõi nhu cầu gây mê/tê trong phẫu thuật, đau sau phẫu thuật và nhu cầu giảm đau sau phẫu thuật. Thật đáng ngạc nhiên, không có sự khác biệt có ý nghĩa nào được ghi nhận giữa bất kỳ nhóm nào trong ba nhóm. Một số người viện dẫn điều này như một lý do để loại bỏ hoàn toàn lidocaine trong dung dịch làm ướt, cho rằng khả năng mang lại hiệu quả tối thiểu không đáng với những rủi ro nhỏ mà nó đặt ra ở bệnh nhân được gây tê vùng hoặc gây mê toàn thân. Cần có các thăm dò xét nghiệm tiếp theo (further studies) có sự khác biệt có ý nghĩa về tần suất mắc các biến cố bất lợi (adverse events) hoặc thời gian nằm viện sau phẫu thuật đối với các bệnh nhân trải qua hút mỡ với bupivacaine, so với các dung dịch làm ướt khác. Epinephrine chứa trong các dung dịch làm ướt, với đặc tính co mạch, là chìa khóa giúp giảm thiểu mất máu trong quá trình hút mỡ. Tác dụng này cũng làm giảm tốc độ hấp thu vào mạch máu của lidocaine, làm tăng cường tác dụng gây tê tại chỗ. Ngộ độc epinephrine có thể dẫn đến nhịp tim nhanh, tăng huyết áp và rối loạn nhịp tim. Nhiều nhà nghiên cứu đã tìm hiểu về liều lượng epinephrine trong dung dịch làm ướt khi tiêm ngấm. Trong các trường hợp thể tích lớn hơn, khuyến cáo nên chia các giai đoạn tiêm ngấm để làm giảm tác dụng “đỉnh” của epinephrine và ảnh hưởng sau đó của nó lên hệ tim mạch. Dù vậy, cần thực hiện đánh giá bệnh nhân kỹ lưỡng, đặc biệt chú ý đến sự hiện diện của bệnh tim mạch (cardiovascular disease) để tránh các tác dụng không mong muốn liên quan đến tiêm ngấm epinephrine ở một số bệnh nhân. Mặc dù hiếm khi được sử dụng, halothane có thể làm tăng tính nhạy cảm của tim đối với catecholamine, dẫn đến vô số loại rối loạn nhịp thất (ventricular arrhythmias)."
+            "text": "Tiến cứu các bệnh nhân hút mỡ để tiêm ngấm dưới da trước phẫu thuật dung dịch làm ướt chứa 10, 20, hoặc 30 mg/kg lidocaine trước thủ thuật nhằm theo dõi nhu cầu gây mê/tê trong phẫu thuật, đau sau phẫu thuật và nhu cầu giảm đau sau phẫu thuật. Thật đáng ngạc nhiên, không có sự khác biệt có ý nghĩa nào được ghi nhận giữa bất kỳ nhóm nào trong ba nhóm. Một số người viện dẫn điều này như một lý do để loại bỏ hoàn toàn lidocaine trong dung dịch làm ướt, cho rằng khả năng mang lại hiệu quả tối thiểu không đáng với những rủi ro nhỏ mà nó đặt ra ở bệnh nhân được gây tê vùng hoặc gây mê toàn thân. Cần có các thăm dò xét nghiệm tiếp theo (further studies) có sự khác biệt có ý nghĩa về tần suất mắc các biến cố bất lợi (adverse events) hoặc thời gian nằm viện sau phẫu thuật đối với các bệnh nhân trải qua hút mỡ với bupivacaine, so với các dung dịch làm ướt khác. Epinephrine chứa trong các dung dịch làm ướt, với đặc tính co mạch, là chìa khóa giúp giảm thiểu mất máu trong quá trình hút mỡ. Tác dụng này cũng làm giảm tốc độ hấp thu vào mạch máu của lidocaine, làm tăng cường tác dụng gây tê tại chỗ. Ngộ độc epinephrine có thể dẫn đến nhịp tim nhanh, tăng huyết áp và rối loạn nhịp tim."
+          },
+          {
+            "type": "paragraph",
+            "text": "Nhiều nhà nghiên cứu đã tìm hiểu về liều lượng epinephrine trong dung dịch làm ướt khi tiêm ngấm. Trong các trường hợp thể tích lớn hơn, khuyến cáo nên chia các giai đoạn tiêm ngấm để làm giảm tác dụng “đỉnh” của epinephrine và ảnh hưởng sau đó của nó lên hệ tim mạch. Dù vậy, cần thực hiện đánh giá bệnh nhân kỹ lưỡng, đặc biệt chú ý đến sự hiện diện của bệnh tim mạch (cardiovascular disease) để tránh các tác dụng không mong muốn liên quan đến tiêm ngấm epinephrine ở một số bệnh nhân. Mặc dù hiếm khi được sử dụng, halothane có thể làm tăng tính nhạy cảm của tim đối với catecholamine, dẫn đến vô số loại rối loạn nhịp thất (ventricular arrhythmias)."
           },
           {
             "type": "paragraph",
@@ -15686,8 +15621,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u11_s7",
-        "code": "11.7",
+        "id": "u11_s5",
+        "code": "11.5",
         "title": "Đối với các vùng nhỏ hơn (chẳng hạn như cổ), một số nhà cung cấp đề",
         "blocks": [
           {
@@ -15789,8 +15724,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u11_s8",
-        "code": "11.8",
+        "id": "u11_s6",
+        "code": "11.6",
         "title": "Mỡ bụng dưới da (subcutaneous abdominal fat) thích hợp với tất cả",
         "blocks": [
           {
@@ -15888,8 +15823,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u11_s9",
-        "code": "11.9",
+        "id": "u11_s7",
+        "code": "11.7",
         "title": "Vùng gối/cổ chân Loạn dưỡng mỡ (lipodystrophy) quanh khớp gối",
         "blocks": [
           {
@@ -15991,8 +15926,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u11_s10",
-        "code": "11.10",
+        "id": "u11_s8",
+        "code": "11.8",
         "title": "PHẦN I Phẫu thuật Thẩm mỹ Vùng mặt Các phẫu thuật tạo hình thành",
         "blocks": [
           {
@@ -16094,8 +16029,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u11_s11",
-        "code": "11.11",
+        "id": "u11_s9",
+        "code": "11.9",
         "title": "Nhiễm trùng (infections) ở thành bụng phải được điều trị tỉ mỉ, vì",
         "blocks": [
           {
@@ -16241,8 +16176,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u11_s12",
-        "code": "11.12",
+        "id": "u11_s10",
+        "code": "11.10",
         "title": "Đường đi của sẹo ở bệnh nhân nam nhìn chung nên chạy phẳng hơn và",
         "blocks": [
           {
@@ -16344,8 +16279,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u11_s13",
-        "code": "11.13",
+        "id": "u11_s11",
+        "code": "11.11",
         "title": "Kỹ thuật mổ Tiêm ngấm (infiltration) dung dịch Ringer lactat pha",
         "blocks": [
           {
@@ -16447,8 +16382,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u11_s14",
-        "code": "11.14",
+        "id": "u11_s12",
+        "code": "11.12",
         "title": "Nhược điểm của việc khâu gấp nếp cân cơ thẳng bụng đường giữa có",
         "blocks": [
           {
@@ -16550,8 +16485,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u11_s15",
-        "code": "11.15",
+        "id": "u11_s13",
+        "code": "11.13",
         "title": "Những bệnh nhân có sẹo ở rốn từ các cuộc phẫu thuật trước đó như mổ",
         "blocks": [
           {
@@ -16649,14 +16584,7 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "Đóng chính xác từng lớp vết mổ là chìa khóa để lành thương (wound healing) thuận lợi và hình thành sẹo kín đáo. Trong kỹ thuật này, rốn (umbilicus) phải được gắn vào sẹo dọc. Ở độ cao rốn thích hợp, rạch một đường ngang trên cả hai vạt bụng cùng với cắt bỏ mỡ hình tròn ở vùng quanh rốn. Cuống Hình 25.21 (A,B) Đường đánh dấu tạo hình thành bụng hình hoa bách hợp."
-          }
-        ]
-      },
-      {
-        "id": "u11_s16",
-        "code": "11.16",
-        "title": "rốn sau đó được điều chỉnh gắn vào các vạt bụng, cho phép cắt bỏ da",
-        "blocks": [
+          },
           {
             "type": "paragraph",
             "text": "Rốn sau đó được điều chỉnh gắn vào các vạt bụng, cho phép cắt bỏ da để lồng ghép tối ưu. Tình trạng giãn rộng hình loa kèn thứ phát của rốn gây mất thẩm mỹ có thể là hậu quả của việc cắt bỏ da quá mức. Để kiểm soát điều này, việc cắt bỏ được thực hiện từng bước, đồng thời quan sát tác động của các lực căng theo chiều ngang."
@@ -16764,8 +16692,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u11_s17",
-        "code": "11.17",
+        "id": "u11_s14",
+        "code": "11.14",
         "title": "Một khía cạnh chính để tạo điểm nhấn cho rốn theo kinh nghiệm của",
         "blocks": [
           {
@@ -16867,8 +16795,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u11_s18",
-        "code": "11.18",
+        "id": "u11_s15",
+        "code": "11.15",
         "title": "560 26 30% 100% Hình 26",
         "blocks": [
           {
@@ -16970,8 +16898,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u11_s19",
-        "code": "11.19",
+        "id": "u11_s16",
+        "code": "11.16",
         "title": "Kết quả Trong 10 năm đầu loạt ca của tác giả, đã có sự gia tăng",
         "blocks": [
           {
@@ -17073,8 +17001,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u11_s20",
-        "code": "11.20",
+        "id": "u11_s17",
+        "code": "11.17",
         "title": "Dính thay đổi Nhìn chung, bao da/mỡ mô mềm của phần thân dưới có xu",
         "blocks": [
           {
@@ -17608,14 +17536,7 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "Nhìn chung, vùng chuyển tiếp có thể được coi là đỉnh của mông, vốn đã bị sa xuống thứ phát sau sự xẹp mô do giảm cân. Điểm dưới của phạm vi cắt bỏ tại đường giữa được đánh dấu gần mức này, đặc biệt nếu nếp lằn mông đường giữa khá thấp và cần được nâng lên. Khi đã xác định được điểm dưới, Nâng hạ thân thể Hình 27.19 Việc đánh dấu phạm vi cắt bỏ đường giữa trung tâm của lưng được thực hiện khi bệnh nhân ở tư thế gập người để mô phỏng tư thế của bệnh nhân sau khi hoàn thành phần tạo hình thành bụng. Điều này sẽ làm giảm nguy cơ toác vết mổ vì nó tính đến lực căng đối kháng giữa phía trước và phía sau vào cuối toàn bộ quy trình phẫu thuật."
-          }
-        ]
-      },
-      {
-        "id": "u12_s7",
-        "code": "12.7",
-        "title": "mô nằm phía trên điểm đó được véo lại trong khi bệnh nhân gập người",
-        "blocks": [
+          },
           {
             "type": "paragraph",
             "text": "Mô nằm phía trên điểm đó được véo lại trong khi bệnh nhân gập người ở thắt lưng, nhằm mô phỏng tư thế mà họ sẽ nằm sau khi hoàn tất phần tạo hình thành bụng (abdominoplasty). Sau đó, đường đánh dấu đường giữa phía trên được thực hiện (Hình 27.19). Thao tác này là rất cần thiết để giảm nguy cơ toác vết mổ (dehiscence)."
@@ -17715,8 +17636,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u12_s8",
-        "code": "12.8",
+        "id": "u12_s7",
+        "code": "12.7",
         "title": "Để đạt được độ kéo trượt vạt tối đa, bệnh nhân được gập ở thắt lưng",
         "blocks": [
           {
@@ -17842,8 +17763,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u12_s9",
-        "code": "12.9",
+        "id": "u12_s8",
+        "code": "12.8",
         "title": "Quy luật này luôn đúng khi so sánh các bệnh nhân theo từng nhóm",
         "blocks": [
           {
@@ -17945,8 +17866,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u12_s10",
-        "code": "12.10",
+        "id": "u12_s9",
+        "code": "12.9",
         "title": "Nếu gặp phải sẹo dưới sườn, có một số chiến lược có thể áp dụng để",
         "blocks": [
           {
@@ -18068,8 +17989,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u12_s11",
-        "code": "12.11",
+        "id": "u12_s10",
+        "code": "12.10",
         "title": "Lập kế hoạch tiền phẫu và kỹ thuật phẫu thuật được sử dụng cần được",
         "blocks": [
           {
@@ -18171,8 +18092,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u12_s12",
-        "code": "12.12",
+        "id": "u12_s11",
+        "code": "12.11",
         "title": "604 28 Hình 28",
         "blocks": [
           {
@@ -18274,8 +18195,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u12_s13",
-        "code": "12.13",
+        "id": "u12_s12",
+        "code": "12.12",
         "title": "Trong những trường hợp này, có thể kết hợp cấy ghép mỡ (fat",
         "blocks": [
           {
@@ -18377,8 +18298,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u12_s14",
-        "code": "12.14",
+        "id": "u12_s13",
+        "code": "12.13",
         "title": "Túi đo thử/kích thước túi độn Khi phẫu thuật viên đã hài lòng với",
         "blocks": [
           {
@@ -18476,8 +18397,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u12_s15",
-        "code": "12.15",
+        "id": "u12_s14",
+        "code": "12.14",
         "title": "Bất kỳ phẫu thuật chỉnh sửa sẹo (scar revision) nào cũng có thể",
         "blocks": [
           {
@@ -18575,8 +18496,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u12_s16",
-        "code": "12.16",
+        "id": "u12_s15",
+        "code": "12.15",
         "title": "Lựa chọn bệnh nhân Các ứng viên cho tạo hình tạo đường nét cánh tay",
         "blocks": [
           {
@@ -18678,8 +18599,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u12_s17",
-        "code": "12.17",
+        "id": "u12_s16",
+        "code": "12.16",
         "title": "Các thuốc cần tránh trước phẫu thuật được rà soát; bao gồm các",
         "blocks": [
           {
@@ -18781,8 +18702,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u12_s18",
-        "code": "12.18",
+        "id": "u12_s17",
+        "code": "12.17",
         "title": "Để nâng đỡ băng gạc ở nách, một băng quấn ngực cực trên được đặt",
         "blocks": [
           {
@@ -18880,8 +18801,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u12_s19",
-        "code": "12.19",
+        "id": "u12_s18",
+        "code": "12.18",
         "title": "Ở bệnh nhân MWL, các quy trình định hình đường nét cơ thể chu vi",
         "blocks": [
           {
@@ -18971,21 +18892,18 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "Giáo dục bệnh nhân phải tập trung vào những kỳ vọng trước và sau mổ, thời gian diễn ra quy trình phẫu thuật, cũng như bản chất và thời gian hồi phục sau nhiều quy trình thủ thuật. Do phần lớn các phẫu thuật viên sử dụng ống dẫn lưu trong giai đoạn đầu sau mổ, nên cần cung cấp thông tin liên quan đến chăm sóc ống dẫn lưu. Bệnh nhân phải có sự hỗ trợ xã hội phù hợp tại nhà để quá trình hồi phục diễn ra thuận lợi."
-          }
-        ]
-      },
-      {
-        "id": "u12_s20",
-        "code": "12.20",
-        "title": "nicotine ít nhất 4 tuần trước và 4 tuần sau các phẫu thuật thẩm mỹ",
-        "blocks": [
+          },
           {
             "type": "paragraph",
             "text": "Nicotine ít nhất 4 tuần trước và 4 tuần sau các phẫu thuật thẩm mỹ hoặc tái tạo có chọn lọc. Sự đồng thuận sau khi được giải thích đầy đủ (informed consent) là một yếu tố then chốt trong tư vấn tiền phẫu. Bệnh nhân phải hiểu rằng định hình đường nét cơ thể (body contouring) sau MWL có thể đòi hỏi nhiều giai đoạn, và có thể cần các phẫu thuật chỉnh sửa. Chính sách chỉnh sửa của phẫu thuật viên phải được nhấn mạnh cho bệnh nhân và cần hiểu rõ sự khác biệt giữa các phẫu thuật thứ phát (làm săn chắc da thêm) và phẫu thuật chỉnh sửa. Nhìn chung, bệnh nhân MWL có tình trạng chùng da từ nhẹ đến trung bình sau mổ, dẫn đến nhu cầu phải cắt bỏ da thêm."
           },
           {
             "type": "paragraph",
-            "text": "Ngoài ra còn có khả năng xuất hiện các bất thường đường nét gồ ghề (contour irregularities) và “tai chó” sau mổ ở các giới hạn của đường cắt. Hướng dẫn toàn diện về sự đồng thuận sau khi được giải thích đầy đủ ở bệnh nhân định hình đường nét cơ thể sau MWL đã được Hội Phẫu thuật viên Tạo hình Hoa Kỳ (American Society of Plastic Surgeons) ban hành. Lựa chọn bệnh nhân Bệnh nhân đến khám sau MWL nên đạt hoặc gần đạt cân nặng mục tiêu, và có cân nặng ổn định trong ít nhất 3 tháng trước phẫu thuật định hình đường nét cơ thể. Điều này thường tương ứng với khoảng thời gian 12– 18 tháng sau phẫu thuật giảm béo (bariatric surgery) có BMI cao được tư vấn tiếp tục giảm cân và quay lại khi đạt mức BMI lý tưởng hơn. Một ngoại lệ đáng chú ý đối với hướng dẫn này là bệnh nhân có tạp dề mỡ khổng lồ (giant pannus) gây tàn phế, hoặc tạp dề mỡ bệnh lý. Những bệnh nhân này nhìn chung sẽ hưởng lợi từ việc loại bỏ phần mô thừa vùng bụng nhằm cải thiện khả năng đi lại, chất lượng cuộc sống, vệ sinh cá nhân và thúc đẩy quá trình giảm cân của họ hơn nữa. Bệnh nhân có bệnh đồng mắc nội khoa nghiêm trọng, bệnh đồng mắc tâm thần, kỳ vọng không thực tế, và bệnh nhân hiện đang sử dụng thuốc lá cần được tối ưu hóa trước phẫu thuật."
+            "text": "Ngoài ra còn có khả năng xuất hiện các bất thường đường nét gồ ghề (contour irregularities) và “tai chó” sau mổ ở các giới hạn của đường cắt. Hướng dẫn toàn diện về sự đồng thuận sau khi được giải thích đầy đủ ở bệnh nhân định hình đường nét cơ thể sau MWL đã được Hội Phẫu thuật viên Tạo hình Hoa Kỳ (American Society of Plastic Surgeons) ban hành. Lựa chọn bệnh nhân Bệnh nhân đến khám sau MWL nên đạt hoặc gần đạt cân nặng mục tiêu, và có cân nặng ổn định trong ít nhất 3 tháng trước phẫu thuật định hình đường nét cơ thể. Điều này thường tương ứng với khoảng thời gian 12– 18 tháng sau phẫu thuật giảm béo (bariatric surgery) có BMI cao được tư vấn tiếp tục giảm cân và quay lại khi đạt mức BMI lý tưởng hơn. Một ngoại lệ đáng chú ý đối với hướng dẫn này là bệnh nhân có tạp dề mỡ khổng lồ (giant pannus) gây tàn phế, hoặc tạp dề mỡ bệnh lý. Những bệnh nhân này nhìn chung sẽ hưởng lợi từ việc loại bỏ phần mô thừa vùng bụng nhằm cải thiện khả năng đi lại, chất lượng cuộc sống, vệ sinh cá nhân và thúc đẩy quá trình giảm cân của họ hơn nữa."
+          },
+          {
+            "type": "paragraph",
+            "text": "Bệnh nhân có bệnh đồng mắc nội khoa nghiêm trọng, bệnh đồng mắc tâm thần, kỳ vọng không thực tế, và bệnh nhân hiện đang sử dụng thuốc lá cần được tối ưu hóa trước phẫu thuật."
           },
           {
             "type": "paragraph",
@@ -19114,8 +19032,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u12_s21",
-        "code": "12.21",
+        "id": "u12_s19",
+        "code": "12.19",
         "title": "Cắt bớt mỡ ở phía trên giới hạn đầu của đường cắt dọc sẽ làm giảm",
         "blocks": [
           {
@@ -19229,8 +19147,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u12_s22",
-        "code": "12.22",
+        "id": "u12_s20",
+        "code": "12.20",
         "title": "Chăm sóc hậu phẫu Bệnh nhân được giữ ở tư thế ghế bãi biển",
         "blocks": [
           {
@@ -19332,8 +19250,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u12_s23",
-        "code": "12.23",
+        "id": "u12_s21",
+        "code": "12.21",
         "title": "Một phương pháp thay thế để chỉnh sửa vùng đùi trong đã được Cram",
         "blocks": [
           {
@@ -19435,8 +19353,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u12_s24",
-        "code": "12.24",
+        "id": "u12_s22",
+        "code": "12.22",
         "title": "Đôi khi có bệnh nhân phàn nàn về việc dương vật bị ngắn đi sau khi",
         "blocks": [
           {
@@ -19530,8 +19448,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u12_s25",
-        "code": "12.25",
+        "id": "u12_s23",
+        "code": "12.23",
         "title": "Bất chấp mọi nỗ lực để lại mạc dartos, tỷ lệ biến chứng cao vẫn xảy",
         "blocks": [
           {
@@ -19633,8 +19551,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u12_s26",
-        "code": "12.26",
+        "id": "u12_s24",
+        "code": "12.24",
         "title": "Tình trạng ẩm ướt mạn tính do dương vật vùi có thể gây viêm dương",
         "blocks": [
           {
@@ -19736,8 +19654,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u12_s27",
-        "code": "12.27",
+        "id": "u12_s25",
+        "code": "12.25",
         "title": "Cơ quan sinh dục ngoài có nguồn cấp máu phong phú",
         "blocks": [
           {
@@ -19835,8 +19753,8 @@ window.BOOK_CHAPTERS = [
         ]
       },
       {
-        "id": "u12_s28",
-        "code": "12.28",
+        "id": "u12_s26",
+        "code": "12.26",
         "title": "Mô dưới da được đóng bằng chỉ Monocryl 50 có đính kèm một phần mạc",
         "blocks": [
           {
